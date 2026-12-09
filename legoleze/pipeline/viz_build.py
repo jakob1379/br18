@@ -20,6 +20,9 @@ assert max(abs(c) for xy in P.values() for c in xy) < 2000, "layout spreads too 
 pos = json.dumps(P)
 script = (SP / "viz_script.js").read_text(encoding="utf-8")
 kat = (SP / "data" / "viz_kat.json").read_text(encoding="utf-8").replace("</", "<\\/").replace("<!--", "\\u003c!--")
-out = tpl.replace("__SCRIPT__", script).replace("__DATA__", data).replace("__POS__", pos).replace("__KAT__", kat)
+dag = json.loads((SP / "data" / "final.json").read_text(encoding="utf-8"))["opdateret"][:10]
+MD = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"]
+assert "__OPDATERET__" in tpl, "the template has lost the placeholder for the registry date"
+out = tpl.replace("__OPDATERET__", f"{int(dag[8:])}. {MD[int(dag[5:7]) - 1]} {dag[:4]}").replace("__SCRIPT__", script).replace("__DATA__", data).replace("__POS__", pos).replace("__KAT__", kat)
 (SP / "dk-regulering" / "reguleringskort.html").write_text(out, encoding="utf-8")
 print(len(out))

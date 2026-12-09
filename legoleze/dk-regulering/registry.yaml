@@ -437,6 +437,12 @@ meta:
     oplysninger, der videregives til et tilsyn efter en anden lov, uden ''til brug for'' (BEK nr. 1486 af 2024 § 5, ''relevante for Styrelsen
     for Patientsikkerheds tilsyn''). Tilsyn, læseren ikke ser (runde 4): ''forestår … kontrol'', ''gennemfører rutineinspektioner'', et subjekt,
     der ikke står lige før ''påser'', ''Ministeren'' uden titel og den anden instans i en opregning.'
+  - 'Senere ændringer er kun delvist fulgt (målt 2026-12-09, se meta.evaluering): kataloget læser en ændringsforskrift, når dens tekst er i
+    tekstlaget, og da kun et navneskift gennem hele forskriften og en hel ny indledning eller titelfodnote. 11 af 394 gældende klageinstans-,
+    tilsyn- og domstolsproevelse-kanter på ændrede forskrifter er forældede (rollen flyttet eller bestemmelsen ophævet). For forskrifter med
+    tekst i tekstlaget er omkring 71 % (41-90 %) af de ændringsforskrifter, der ændrer hjemmel eller EU-retsakt i indledning eller titelfodnote,
+    læst; resten er ændringer af en del. For de gældende hovedforskrifter uden tekst (7.353 af 9.026) har kataloget som regel kun Retsinformations hjemmelsfelt, uden paragrafnumre og uden titelfodnotens EU-retsakter, uanset senere ændringer. Feltet senere_aendret_ved viser, hvilke
+    forskrifter en ændring kan gælde.'
   - Ressortforhold ændrer sig ofte. Seneste kendte ændringer er regeringsdannelsen 2026-06-03 (BEK nr. 514 af 08/06/2026) og ministerskiftet 2026-10-27.
     Se 'ressortomlaegninger' og 'uafklarede_konflikter'.
   sikkerhed:
@@ -528,7 +534,32 @@ meta:
     gennem mellemled, undtagelser som opregning, ét alias taget ud), uden at nogen klageinstans-, tilsyn- eller domstolsproevelse-kant ændrede
     sig. De 3 led, hvis indhold rettelserne ændrede (indledningen i BEK nr. 1850 af 2015 og titelfodnoten i LBK nr. 224 af 2017 og BEK nr. 357
     af 2020), er dømt igen samme dag af to dommere hver for sig og er alle rigtige (linjerne med runde 2). Den seneste dom pr. led står sidst
-    i filen og gælder, og README.md tæller filen, som den er.'
+    i filen og gælder, og README.md tæller filen, som den er. Genfinding er målt 2026-12-09 (JGA-542) for rettelserne 2026-11-27 og 2026-11-28
+    og står i genfinding.jsonl med ét dømt led pr. linje; README.md har tallene. Hvert led er dømt blindt mod de ordrette tekster af to
+    sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel), og et gennemsyn har afgjort uenighederne. Alt gælder
+    gældende forskrifter. Instansnavne (JGA-201): mod 1.006 gældende klageinstans- og tilsyn-kanter står 64 par af navn og dokument, hvor
+    teksten navngiver en instans, læseren ikke finder (28 er et andet navn på en node, 36 en instans uden node), altså 94 %; 144 par, hvor
+    instansen kun fremgår af sammenhængen (''ministeren'', ''nævnet''), er ikke fulgt og kan dække over flere. Bemyndigelser og tilsyn med en
+    person (JGA-203): 6 kanter er fjernet, 5 står tilbage (4 på en bemyndigelse, 1 på tilsyn med en person), altså 6 af 11. Ændringer af en del
+    af en indledning eller titelfodnote i hentede ændringsforskrifter (JGA-202): 3 ændrer hjemmel og er ikke læst, mod 97 indledninger og
+    titelfodnoter læst af en hel affattelse. Veje til domstolen i teksterne (JGA-204): de gældende kanter er læst fra 195 paragraffer; i et
+    udtag på 94 af 545 andre paragraffer, der nævner en domstol og et ord for at indbringe, giver 6 en særlig vej, svarende til omkring 35 (95
+    %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Domstolsprøvelse i registry''et (JGA-205): 26 kanter, og 14 par af domstol og
+    instans, som kataloget har og en lovtekst bærer, mangler (26 af 40). Kanter efter senere ændringer: 394 gældende klageinstans-, tilsyn- og
+    domstolsproevelse-kanter står på en forskrift, der er ændret siden; alle ændringsforskrifterne er læst, også dem, der kun er hentet til
+    målingen. 11 kanter følger et navneskift rigtigt, og 11 er forældede uden at kataloget ser det (rollen er flyttet til en anden instans i 4,
+    bestemmelsen ophævet i 7; for 4 af de 11 er ændringsforskriften i tekstlaget, for 7 ikke); 2 af de 7 står på lov nr. 456 af 2011, som
+    Retsinformation har som gældende, selv om lov nr. 597 af 2013 § 193, stk. 5, ophævede den 22. juli 2014. De 11 er bagefter efterprøvet mod
+    lovteksterne af en agent, der skulle modbevise dem: 10 holder, og 1 er rettet fra ophævet til en anden instans. Et kontroludtag på 30 af de
+    241 kanter, ingen ændring nævner, er alle uændrede. Ændringsforskrifter uden tekst (JGA-300): af 1.642 gældende ændringsforskrifter uden
+    tekst, der ændrer en gældende hovedforskrift, er 100 trukket og hentet (5 har ingen brødtekst hos Retsinformation). 19 ændrer hjemmel eller
+    EU-retsakt i en indledning eller titelfodnote. For 17 af dem gælder det kun en forskrift, tekstlaget ikke har teksten til (tekstlaget har
+    1.673 af 9.026 gældende hovedforskrifter); dér har kataloget i forvejen som regel hverken paragrafnumre fra indledningen eller titelfodnotens
+    EU-retsakter, så det er et hul i tekstlaget og ikke en overset ændring. 2 gælder en forskrift med tekst, begge som ændring af en del,
+    læseren heller ikke læser med teksten; det svarer til omkring 33 (95 %-interval 9-115) ændringsforskrifter mod de 81, kataloget har læst for
+    en forskrift med tekst: omkring 71 % (41-90 %). De hele nye indledninger i udtaget er først talt af katalogets egen læser og derefter dømt,
+    fordi en efterprøvelse viste, at tallet uden dom (19 %) blandede hullet i tekstlaget sammen med oversete ændringer. Målingen er en
+    engangsmåling: populationerne er bygget af engangsskripter, og tallene flytter sig først, når et mål måles om.'
 regering:
   navn: Regeringen Mette Frederiksen III
   dannet: '2026-06-03'
@@ -71122,7 +71153,7 @@ nodes:
   krydsref_moenstre: []
   note: 'Retsplejelovens kapitel 93 d er ophævet, selvom brief og tidligere spor nævner 93 b-d; opgaverne ligger i 93 b (adfærdsklager) og 93
     c (straffesager). Ledes af Politiklagerådet og en direktør (§ 118). Ministerium: justitsministeren udnævner direktøren; myndigheden er selvstændig.
-    Deler hus og ledelse med Bevismiddeltilsynet (§ 118 a), der ikke er oprettet som egen node.'
+    Deler hus og ledelse med Bevismiddeltilsynet (§ 118 a; noden tilsyn-bevismiddeltilsynet).'
 - id: sty-danmarks-faengsler
   navn: Danmarks Fængsler (Styrelsen for Danmarks Fængsler)
   type: direktorat

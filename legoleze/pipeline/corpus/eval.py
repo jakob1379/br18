@@ -43,12 +43,17 @@ uden at sætte en retsakt i stedet, efterlader ingen kant med feltet; dokumentet
 Det, kataloget læser af ændringsforskrifterne, er i stedet bedømt blindt mod de ordrette tekster: dk-regulering/eval/aendringer-domme.jsonl har én dom pr. led (slags omdoebt og laeser: én kant;
 indledning og titelfodnote: én forskrift; id, dom, forkerte, mangler, citat, grund, de to dommeres egne domme og gennemsyn på dem, et gennemsyn afgjorde). maal tæller dommene i README.md
 (aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde.
+
+Genfinding, altså det læseren og registry'et går glip af i gældende ret, står i dk-regulering/eval/genfinding.jsonl: pr. mål én hovedlinje uden id (maal, titel, enhed, note, klasser, fundet og,
+for et udtag, population og froe) og én linje pr. dømt led (maal, id, klasse og dommene). Filen er skrevet af engangsskripter ud fra blinde domme; maal regner tallene af den og skriver afsnittet
+"Genfinding" i README.md (genfindingsafsnit). Et mål måles om ved at erstatte dets linjer.
 """
 from __future__ import annotations
 
 import collections
 import gzip
 import json
+import math
 import random
 import re
 import sys
@@ -425,8 +430,48 @@ def aendringsdomme(domme: list[dict], ude: list[dict]) -> str:
             + ". Den seneste dom pr. led står sidst i filen og gælder.")
 
 
-def readme(tal: dict, facit: list[dict], foerste: dict | None = None, stik: dict | None = None, proeve: dict | None = None, ude: list[dict] = (), domme: list[dict] = ()) -> str:
-    """tal: {runde: maal(...)[0]}; foerste: en kontrolrundes første måling, før noget blev rettet efter den; ude: afvigelserne med arten UDE, hver med sin runde; domme: linjerne i aendringer-domme.jsonl."""
+def wilson(k: int, n: int) -> tuple[float, float]:
+    """95 %-intervallet (Wilson) for andelen k af n."""
+    z, p = 1.96, k / n
+    midte, halv = (p + z * z / (2 * n)) / (1 + z * z / n), z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return max(0.0, midte - halv), min(1.0, midte + halv)
+
+
+def genfindingsafsnit(linjer: list[dict]) -> list[str]:
+    """README-afsnittet om genfinding (genfinding.jsonl). En linje uden id er hovedet for et mål: maal, titel, enhed, note, klasser ({klasse: [art, tekst]}; art er "fundet", "mangler" eller
+    "udenfor"), fundet (katalogets eller registry'ets egne fundne, når de ikke står som led) og, når leddene er et udtag, population og froe. De andre linjer er led: maal, id og klasse.
+    Genfinding er fundne af fundne plus manglende. For et udtag ganges de manglende, og de led i udtaget, der er fundne, op til populationen; intervallet er 95 %-intervallet (wilson) på andelen af manglende.
+    Klasser uden led vises ikke, og et mål uden led får ingen tal."""
+    r = ["", "## Genfinding", "", ("Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28"
+         " (`genfinding.jsonl`, målt 2026-12-09): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel) mod de ordrette tekster, og et gennemsyn har afgjort"
+         " de led, hvor de var uenige. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger."
+         " \"Fundet\" er det, kataloget eller registry'et har rigtigt, \"mangler\" det, teksterne giver, og som ikke er der, og \"udenfor\" det, der ikke tæller på nogen af siderne.")]
+    for h in (x for x in linjer if "id" not in x):
+        led = collections.Counter(x["klasse"] for x in linjer if "id" in x and x["maal"] == h["maal"])
+        art = collections.Counter()
+        for k, antal in led.items():
+            art[h["klasser"][k][0]] += antal
+        mangler, n = art["mangler"], sum(led.values())
+        fundet = h.get("fundet", 0) + (round(art["fundet"] / n * h["population"]) if "population" in h and n else art["fundet"])
+        r += ["", f"### {h['titel']}", "", h["note"]]
+        if not n:
+            r += ["", "Ingen led er dømt."]
+            continue
+        r += ["", f"| Klasse | {h['enhed'][0].upper() + h['enhed'][1:]} | Tæller som |", "|---|---:|---|"]
+        r += [f"| {tekst} | {led[k]} | {a} |" for k, (a, tekst) in h["klasser"].items() if led[k]]
+        if "population" in h:
+            (lo, hi), op = wilson(mangler, n), h["population"]
+            skoen, nedre, oevre = (round(x * op) for x in (mangler / n, lo, hi))
+            r += ["", f"Udtaget er {n} af {op} {h['enhed']} (frø {h['froe']}). De {mangler} manglende svarer til omkring {skoen} i hele populationen (95 %-interval {nedre}-{oevre})."
+                  + (f" Med de {fundet} fundne er genfindingen omkring {procent(fundet, skoen)} % ({procent(fundet, oevre)}-{procent(fundet, nedre)} %)." if fundet else "")]
+        elif fundet + mangler:
+            r += ["", f"Genfinding: {fundet} af {fundet + mangler} ({procent(fundet, mangler)} %)."]
+    return r
+
+
+def readme(tal: dict, facit: list[dict], foerste: dict | None = None, stik: dict | None = None, proeve: dict | None = None, ude: list[dict] = (), domme: list[dict] = (), genf: list[dict] = ()) -> str:
+    """tal: {runde: maal(...)[0]}; foerste: en kontrolrundes første måling, før noget blev rettet efter den; ude: afvigelserne med arten UDE, hver med sin runde; domme: linjerne i aendringer-domme.jsonl;
+    genf: linjerne i genfinding.jsonl."""
     antal = collections.Counter((f["domaene"], f["runde"]) for f in facit)
     domaener = sorted({d for d, _ in antal})
     led = {k: sum(len(f[k]) for f in facit) for k in FELTER}
@@ -455,7 +500,7 @@ def readme(tal: dict, facit: list[dict], foerste: dict | None = None, stik: dict
              " feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift);"
              " de måles ikke mod facit. \"hjemmel_for, kun Retsinformations felt\" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: " + "; ".join(
                  f"{m} {sum(c.values())} (" + ", ".join(f"runde {n}: {c[n]}" for n in tal) + ")" for m, c in sorted(holdt.items())) + "." + aendringsdomme(domme, ude)] if holdt else []),
-          *(stikproeveafsnit(stik) if stik else []), *(proevelsesafsnit(proeve) if proeve else []), "", "## Forbehold", "",
+          *(stikproeveafsnit(stik) if stik else []), *(proevelsesafsnit(proeve) if proeve else []), *(genfindingsafsnit(genf) if genf else []), "", "## Forbehold", "",
           "- Annotatoren er en sprogmodel (Haiku), ikke en jurist. Hvert led er kontrolleret mekanisk: citatet står ordret i dokumentet, nummer og år står i citatet, og paragrafferne står i indledningen. At citatet betyder det, leddet siger, er kun set efter for de afvigelser, der står som rettet.",
           f"- Annotatoren ser indledning og fodnoter og, for forskrifter, de paragraffer, der indeholder et af ordene i `SOEG`; for vejledninger de første {BEGYNDELSE} tegn. En klagebestemmelse med andre ord, eller en henvisning længere nede i en vejledning, er ikke i facit.",
           "- Klage og tilsyn pr. forskrift måler katalogets kanter fra dokumentets egne bestemmelser (metode `bestemmelse`). En kant tæller kun med, når mindst én af dens paragraffer blev vist for annotatoren; kanter fra paragraffer uden et af ordene i `SOEG` (fx \"fører kontrol med\") kan facit ikke indeholde. Facit-led, hvis myndighed ikke er en node, tælles under \"er en node\" og ikke her.",
@@ -588,6 +633,17 @@ def selftest() -> None:
     assert "findes 1 i kataloget nu: 1 rigtige, 0 forkerte og 0, der ikke kan afgøres (præcision 100 %)" in readme({1: tal}, facit, None, st, pst) and "{" not in readme({1: tal}, facit, None, st, pst)
     md = readme({1: tal}, facit, None, st)
     assert "| klageinstans | 4 | 2 | 2 | 0 | 50 % | 33 % | 1 af 2 (50 %) |" in md and "| domstolsanke | 1 |" in md and "2 domme er ændret ved gennemsyn" in md
+    g_hoved = {"maal": "m", "titel": "Titel", "enhed": "sætninger", "note": "Note.", "klasser": {"a": ["fundet", "fundet af læseren"], "b": ["mangler", "ikke fundet"], "c": ["udenfor", "tæller ikke"], "d": ["mangler", "uden led"]}}
+    g_led = [{"maal": "m", "id": str(n), "klasse": k} for n, k in enumerate("aaabcc")]
+    g_afsnit = "\n".join(genfindingsafsnit([g_hoved, *g_led, {"maal": "andet", "id": "x", "klasse": "b"}]))
+    assert "### Titel\n\nNote.\n\n| Klasse | Sætninger | Tæller som |" in g_afsnit and "uden led" not in g_afsnit
+    assert "| fundet af læseren | 3 | fundet |\n| ikke fundet | 1 | mangler |\n| tæller ikke | 2 | udenfor |\n\nGenfinding: 3 af 4 (75 %)." in g_afsnit
+    g_udtag = "\n".join(genfindingsafsnit([{**g_hoved, "population": 300, "froe": 7, "fundet": 90}, *g_led]))
+    assert "Udtaget er 6 af 300 sætninger (frø 7). De 1 manglende svarer til omkring 50 i hele populationen (95 %-interval 9-169). Med de 240 fundne er genfindingen omkring 83 % (59-96 %)." in g_udtag
+    for tomt in (g_hoved, {**g_hoved, "fundet": 5}, {**g_hoved, "population": 300, "froe": 7, "fundet": 90}):
+        assert genfindingsafsnit([tomt])[-1] == "Ingen led er dømt."
+    assert wilson(0, 10)[0] == 0.0 and wilson(10, 10)[1] == 1.0 and "## Genfinding" not in readme({1: tal}, facit)
+    assert readme({1: tal}, facit, genf=[g_hoved, *g_led]).index("## Genfinding") < readme({1: tal}, facit, genf=[g_hoved, *g_led]).index("## Forbehold")
     print("selftest ok")
 
 
@@ -621,7 +677,8 @@ if __name__ == "__main__":
         proeve = stikproevetal(list(map(json.loads, f.open(encoding="utf-8"))), findes, (E.PROEVELSE,)) if (f := UD / f"{E.PROEVELSE}-stikproeve-domme.jsonl").exists() else None
         afvigelser = [{"runde": n, **a} for n, (_, afv) in maalt.items() for a in afv]
         domme = list(map(json.loads, f.open(encoding="utf-8"))) if (f := UD / "aendringer-domme.jsonl").exists() else []
-        (UD / "README.md").write_text(readme(tal, facit, foerste, stik, proeve, [a for a in afvigelser if a["art"] == UDE], domme), encoding="utf-8")
+        genf = list(map(json.loads, f.open(encoding="utf-8"))) if (f := UD / "genfinding.jsonl").exists() else []
+        (UD / "README.md").write_text(readme(tal, facit, foerste, stik, proeve, [a for a in afvigelser if a["art"] == UDE], domme, genf), encoding="utf-8")
         (EVAL / "afvigelser.jsonl").write_text("".join(map(E.linje, afvigelser)), encoding="utf-8")
         print(json.dumps({**tal, UDE: dict(collections.Counter(f"runde {a['runde']}, {a['maal']}" for a in afvigelser if a["art"] == UDE)), **({"stikprøve": stik} if stik else {}), **({"domstolsprøvelse": proeve} if proeve else {})}, ensure_ascii=False, indent=1))
     elif kommando == "stikproeve":

@@ -4,7 +4,7 @@ A map of Danish authorities and legal sources. `MANIFEST.md` says what each file
 
 ## Source and generated files
 
-- **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py` or by hand), `pipeline/`, `raw/`, `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts), `dashboard/mangler.json` (one line of JSON; keep it one line).
+- **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py` or by hand), `pipeline/`, `raw/`, `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts), `dk-regulering/eval/genfinding.jsonl` (the recall measures: per measure a header line without `id` and one line per judged item; `eval.py maal` computes the numbers from it, and a measure is re-measured by replacing its lines), `dashboard/mangler.json` (one line of JSON; keep it one line).
 - **Generated**: everything under `dk-regulering/katalog/`, `dk-regulering/README.md`, `huller.md`, the diagrams, `reguleringskort.html`, `intermediate/registry/`, `dk-regulering/eval/README.md` and `facit.jsonl`. Change the generator, then regenerate.
 
 After a change, regenerate in this order and commit the result with the change:
