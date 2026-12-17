@@ -1,6 +1,6 @@
 # Dansk regulering: kortlægning til RAG
 
-**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · kirke og trossamfund · kultur og medier · landbrug og dyr · persondata · retspleje og domstole · skat og afgifter · social · søfart · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning (356 noder; senest opdateret 2026-11-28). **Bredt (katalog):** hele Lovtidende A – 63515 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14101 gældende, og Retsinformations øvrige samlinger – 131080 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89970 ikke markeret historiske. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-11-23).
+**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · kirke og trossamfund · kultur og medier · landbrug og dyr · persondata · retspleje og domstole · skat og afgifter · social · søfart · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning (356 noder; senest opdateret 2026-12-17). **Bredt (katalog):** hele Lovtidende A – 63515 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14101 gældende, og Retsinformations øvrige samlinger – 131080 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89970 ikke markeret historiske. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-11-23).
 
 Kortlægningen dækker myndigheder, retsakter, klage- og tilsynsveje, EU-retsakter og dokumentkilder. Den skal bruges til at bygge et krydsrefereret korpus (udvidelse af `jakob1379/br18`), hvor søgning kan følge hjemmelskæder fra lov til bekendtgørelse til vejledning til praksis. Der er **ikke** hentet dokumenter til korpusset; katalog-laget er metadata og krydsreferencer udledt af en offentlig bulk-høst.
 
@@ -11,7 +11,7 @@ To lag:
 
 | Fil | Indhold |
 |-----|---------|
-| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 971 noder, 2178 kanter og 370 huller. |
+| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 971 noder, 2192 kanter og 370 huller. |
 | [`diagrammer/oversigt.md`](diagrammer/oversigt.md) | Mermaid-overblik over ministerier og instanser, med ét diagram pr. ministerområde (21 aktive ministerier plus nedlagte/omdøbte). |
 | [`datakilder.md`](datakilder.md) | Datakilder sorteret efter ingest-prioritet (værdi ÷ besvær) i tre tabeller: portaler/databaser, udstedende instanser og retsakter/samlinger. |
 | [`huller.md`](huller.md) | Betalingsmur, kun PDF, intet API, uklare forhold og ikke-fundne kilder. |
@@ -119,7 +119,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - **WebFetch var blokeret i fase 1–6** af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk og eur-lex.europa.eu. Al evidens er derfor søgeresultater (titel, URL og uddrag). `verificeret` betyder, at påstanden fremgår af et søgeresultat fra en officiel eller primær kilde, men siden er ikke åbnet direkte. Tillad fx `retsinformation.dk`, `eur-lex.europa.eu`, `ft.dk`, `naevneneshus.dk` og `sbst.dk` i miljøets netværksindstillinger, så kan næste iteration verificere mod selve dokumenterne.
 - **Katalog-lagets kilder er datasættets egne felter**, ikke søgeresultater: hver post citerer dokumentets ELI-XML-URL (for høstens dokumenter den, seed-filen selv angiver) og repoet. Status er Retsinformations markering pr. 2026-11-23 (søgeeksporten) og kan være ændret siden; et dokument kan stå som historisk, før ophævelsen har virkning. Dokumenter udstedt efter 2026-02-12 og alle dokumenter uden for Lovtidende A er tilføjet fra eksporten og har kun metadata.
 - **URL'er er aldrig konstrueret.** Er en side ikke set i et søgeresultat, står der `ikke fundet`, også når ELI-mønsteret gør adressen forudsigelig. ELI'er for 16 love og bekendtgørelser stammer fra `jakob1379/br18/xref-laws.toml`, som var tjekket mod Retsinformation 2026-10-26.
-- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 73 %, sandsynlig 17 %, ukendt 10 %.
+- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 73 %, sandsynlig 16 %, ukendt 10 %.
 - Ressortforhold ændrer sig ofte. Kortlægningen afspejler 2026-10-28, og nedlagte eller omdøbte instanser har `status` samt `tidligere_navne` med perioder.
 
 ## Datamodel (`registry.yaml`)
@@ -139,7 +139,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - `krydsref_moenstre[]` med typiske henvisningsmønstre i teksten, nyttige som regex ved ingest.
 - `ingest` (værdi og besvær 1-5), `note` og `baseline`.
 
-**Kanter** (hjemmel_for 665, ressortansvar 449, udsteder 306, henviser_til 263, implementerer_EU 252, klageinstans 109, tilsyn 90, domstolsproevelse 26, delegation 18) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
+**Kanter** (hjemmel_for 665, ressortansvar 449, udsteder 306, henviser_til 263, implementerer_EU 252, klageinstans 109, tilsyn 90, domstolsproevelse 40, delegation 18) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
 
 | Kanttype | Betydning |
 |----------|-----------|

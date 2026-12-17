@@ -245,14 +245,14 @@ Udtaget er 94 af 545 paragraffer (frø 20261209). De 0 manglende svarer til omkr
 
 ### Domstolsprøvelse, registry'et mangler (JGA-205)
 
-Registry'et har 26 `domstolsproevelse`-kanter fra en domstol til en instans ("fundet"). Kataloget har 94 gældende kanter af typen fra dokumenternes bestemmelser; 31 af dem navngiver den instans, hvis afgørelse kan indbringes, og de giver 20 par af domstol og instans. 5 af parrene står i registry'et; de 15 andre er dømt mod bestemmelsernes tekst. Målet ser kun de instanser, katalogets læser har fundet i hentede tekster.
+Registry'et havde 26 `domstolsproevelse`-kanter fra en domstol til en instans, da målet blev målt 2026-12-09 ("fundet"). Kataloget har 94 gældende kanter af typen fra dokumenternes bestemmelser; 31 af dem navngiver den instans, hvis afgørelse kan indbringes, og de giver 20 par af domstol og instans. 5 af parrene stod i registry'et; de 15 andre er dømt mod bestemmelsernes tekst. De 14 par, dommene gav, er lagt i registry'et 2026-12-17 (JGA-543) med ordrette citater, som `populate.py apply` har genfundet i de gældende tekster (`raw/populate/2026-12-17-jga-543.json` og `.kontrol.json`), så registry'et nu har 40 kanter. Tallet er derfor målt på de par, kanterne er tilføjet efter. Målet ser kun de instanser, katalogets læser har fundet i hentede tekster, og viser ikke, at 40 er alle.
 
 | Klasse | Par af domstol og instans | Tæller som |
 |---|---:|---|
-| en lov giver en særlig vej til domstolen for instansens egne afgørelser, og registry'et har ingen kant | 14 | mangler |
+| en lov giver en særlig vej til domstolen for instansens egne afgørelser, og registry'et har fået kanten 2026-12-17 (JGA-543) | 14 | fundet |
 | teksten giver ikke den vej for instansens egne afgørelser | 1 | udenfor |
 
-Genfinding: 26 af 40 (65 %).
+Genfinding: 40 af 40 (100 %).
 
 ### Klage-, tilsyns- og domstolsprøvelseskanter efter senere ændringer
 

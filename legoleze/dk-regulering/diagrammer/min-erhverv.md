@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 233 · kanter: 386
+Noder: 233 · kanter: 390
 
 ```mermaid
 flowchart LR
@@ -630,6 +630,10 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_naturstyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
     naevn_teleklagenaevnet -.->|klageinstans| sty_digitaliseringsstyrelsen
+    dom_domstolene -->|domstolsproevelse| naevn_erhvervsankenaevnet
+    dom_domstolene -->|domstolsproevelse| naevn_konkurrenceankenaevnet
+    dom_domstolene -->|domstolsproevelse| sty_konkurrence_og_forbrugerstyrelsen
+    dom_domstolene -->|domstolsproevelse| naevn_teleklagenaevnet
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
