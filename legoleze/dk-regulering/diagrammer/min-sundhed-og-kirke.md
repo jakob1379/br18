@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 54 · kanter: 111
+Noder: 55 · kanter: 113
 
 ```mermaid
 flowchart LR
@@ -44,6 +44,7 @@ flowchart LR
     naevn_ankenaevnet_for_tilsynsafgoerelser["Ankenævnet for Tilsynsafgørelser"]:::klage
     naevn_det_psykiatriske_ankenaevn["Det Psykiatriske Ankenævn"]:::klage
     naevn_det_psykiatriske_patientklagenaevn["Det Psykiatriske Patientklagenævn"]:::klage
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
@@ -179,6 +180,8 @@ flowchart LR
     min_sundhed_og_kirke -->|klageinstans| tilsyn_biskopperne
     sty_styrelsen_for_patientklager -.->|klageinstans| org_udbetaling_danmark
     min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
+    dom_domstolene -->|domstolsproevelse| naevn_ankenaevnet_for_patienterstatningen
+    dom_domstolene -->|domstolsproevelse| sty_styrelsen_for_patientsikkerhed
 ```
 
 [← Overblik](oversigt.md)

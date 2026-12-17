@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 94 · kanter: 163
+Noder: 95 · kanter: 165
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,7 @@ flowchart LR
     kilde_plandata["Plandata.dk"]:::kilde
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
     kilde_trafikstyrelsen_bl_bj["Trafikstyrelsens love og regler (BL, BJ og øvrige forskrifter)"]:::kilde
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_ekspropriationskommissionerne["Ekspropriationskommissionerne og taksationskommissionerne (efter ekspropriationsprocesloven)"]:::klage
     naevn_jernbanenaevnet["Jernbanenævnet"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
@@ -267,6 +268,8 @@ flowchart LR
     min_by_land_og_transport -->|klageinstans| kommune_alle
     min_by_land_og_transport -.->|ressortansvar| org_sund_og_baelt_holding
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
+    dom_domstolene -->|domstolsproevelse| min_by_land_og_transport
+    dom_domstolene -->|domstolsproevelse| naevn_jernbanenaevnet
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -.->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

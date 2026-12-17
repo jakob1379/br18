@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 235 · kanter: 389
+Noder: 235 · kanter: 393
 
 ```mermaid
 flowchart LR
@@ -635,6 +635,10 @@ flowchart LR
     min_erhverv -.->|ressortansvar| naevn_byfornyelsesnaevnet
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
     naevn_byfornyelsesnaevnet -->|klageinstans| kommune_alle
+    dom_domstolene -->|domstolsproevelse| naevn_erhvervsankenaevnet
+    dom_domstolene -->|domstolsproevelse| naevn_konkurrenceankenaevnet
+    dom_domstolene -->|domstolsproevelse| sty_konkurrence_og_forbrugerstyrelsen
+    dom_domstolene -->|domstolsproevelse| naevn_teleklagenaevnet
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 147 · kanter: 297
+Noder: 148 · kanter: 299
 
 ```mermaid
 flowchart LR
@@ -73,6 +73,7 @@ flowchart LR
     org_praktiserende_landinspektoerer["Praktiserende (beskikkede) landinspektører"]:::kilde
     bv_videncentret_selektiv_nedrivning["Verdibyg-vejledning om selektiv nedrivning (udgivet via GI)"]:::kilde
     kilde_ens_dk["ens.dk (Energistyrelsens website)"]:::kilde
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_landinspektoernaevnet["Landinspektørnævnet"]:::klage
@@ -438,6 +439,8 @@ flowchart LR
     sty_energistyrelsen -->|klageinstans| org_dansk_retursystem
     sty_energistyrelsen -->|tilsyn| org_dansk_retursystem
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
+    dom_domstolene -->|domstolsproevelse| min_klima_energi_og_forsyning
+    dom_domstolene -->|domstolsproevelse| org_energinet
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
