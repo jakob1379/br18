@@ -28,9 +28,9 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 
 | Mål | Rigtige | Forkerte | Mangler | Præcision | Genfinding |
 |---|---:|---:|---:|---:|---:|
-| hjemmel_for | 145 | 1 | 0 | 99 % | 100 % |
+| hjemmel_for | 140 | 1 | 0 | 99 % | 100 % |
 | hjemmel_for, kun Retsinformations felt | 120 | 1 | 30 | 99 % | 80 % |
-| bestemmelser (paragrafnummer) | 441 | 0 | 0 | 100 % | 100 % |
+| bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
 | klageinstans pr. forskrift | 18 | 0 | 1 | 100 % | 95 % |
@@ -138,7 +138,7 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 
 Rigtige og forkerte tæller katalogets eller registry'ets led, mangler tæller facit-led uden modstykke. Præcision er rigtige af rigtige plus forkerte, genfinding er andelen af facit-leddene, der har et modstykke. For vejledninger er kun genfinding målt.
 
-Facit er teksten, som den er udstedt, så 33 af de 302 dokumenter er holdt ude af de mål, hvor kataloget læser kanterne af en senere ændringsforskrift (feltet `affattet_ved`: hjemmel_for med paragrafnumre og implementerer_EU, det sidste også på katalogpostens `titelfodnote_affattet_ved`, når den nye titelfodnote ikke giver nogen kant; feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift); de måles ikke mod facit. "hjemmel_for, kun Retsinformations felt" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: hjemmel_for 14 (runde 1: 3, runde 2: 3, runde 3: 6, runde 4: 2); implementerer_EU 19 (runde 1: 3, runde 2: 5, runde 3: 8, runde 4: 3); klageinstans pr. forskrift 2 (runde 1: 0, runde 2: 0, runde 3: 2, runde 4: 0); tilsynsmyndighed pr. forskrift 5 (runde 1: 2, runde 2: 0, runde 3: 3, runde 4: 0). De læsninger er i stedet bedømt blindt mod de ordrette tekster (`aendringer-domme.jsonl`): leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel; 1 led har kun den ene models dom), og de 6 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Gennemgående navneskift: 14 af 14 kanter rigtige; ny indledning: 55 af 60 forskrifter rigtige; ny eller ophævet titelfodnote: 37 af 37 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 17 af 17 kanter rigtige. I 5 af de 5 forkerte mangler et led, uden at nogen kant er forkert (lta-1994-518, lta-1997-996, lta-2007-1292, lta-2011-176, lta-2013-1289). På de dokumenter og mål, der er holdt ude her, er 39 af 40 domme rigtige. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke. Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (3 linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne). Den seneste dom pr. led står sidst i filen og gælder.
+Facit er teksten, som den er udstedt, så 34 af de 302 dokumenter er holdt ude af de mål, hvor kataloget læser kanterne af en senere ændringsforskrift (feltet `affattet_ved`: hjemmel_for med paragrafnumre og implementerer_EU, det sidste også på katalogpostens `titelfodnote_affattet_ved`, når den nye titelfodnote ikke giver nogen kant; feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift); de måles ikke mod facit. "hjemmel_for, kun Retsinformations felt" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: hjemmel_for 16 (runde 1: 5, runde 2: 3, runde 3: 6, runde 4: 2); implementerer_EU 20 (runde 1: 3, runde 2: 5, runde 3: 9, runde 4: 3); klageinstans pr. forskrift 2 (runde 1: 0, runde 2: 0, runde 3: 2, runde 4: 0); tilsynsmyndighed pr. forskrift 5 (runde 1: 2, runde 2: 0, runde 3: 3, runde 4: 0). De læsninger er i stedet bedømt blindt mod de ordrette tekster (`aendringer-domme.jsonl`): leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel; 1 led har kun den ene models dom), og de 6 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Gennemgående navneskift: 14 af 14 kanter rigtige; ny indledning: 55 af 60 forskrifter rigtige; ny eller ophævet titelfodnote: 37 af 37 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 17 af 17 kanter rigtige. I 5 af de 5 forkerte mangler et led, uden at nogen kant er forkert (lta-1994-518, lta-1997-996, lta-2007-1292, lta-2011-176, lta-2013-1289). På de dokumenter og mål, der er holdt ude her, er 39 af 40 domme rigtige; 3 af dem har ingen dom. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke. Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (3 linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne). Den seneste dom pr. led står sidst i filen og gælder.
 
 ## Stikprøve uden for de otte domæner
 
@@ -218,18 +218,19 @@ Rettelsen 2026-11-27 fjernede 6 kanter på gældende dokumenter (5 klageinstans 
 
 Genfinding: 6 af 11 (55 %).
 
-### Ændringer af en del af en indledning eller titelfodnote (JGA-202)
+### Ændringer af en del af en indledning eller titelfodnote (JGA-202, JGA-546)
 
-Læseren følger en ændringsforskrift, når den affatter hele indledningen eller hele titelfodnoten; det har den gjort for 97 indledninger og titelfodnoter i gældende forskrifter ("fundet"). En ændring af en del ("I indledningen indsættes efter »§ 4, stk. 4«: », § 4 a,«") læser den kun oven på en ny indledning. Her er alle de 21 ændringer af den slags, der står i en hentet, gældende ændringsforskrift under en gældende forskrift, dømt mod katalogets kanter for forskriften.
+Læseren følger en ændringsforskrift, når den affatter hele indledningen eller hele titelfodnoten; det har den gjort for 97 indledninger og titelfodnoter i gældende forskrifter ("fundet"). En ændring af en del ("I indledningen indsættes efter »§ 4, stk. 4«: », § 4 a,«") læste den 2026-12-09 kun oven på en ny indledning; fra 2026-12-17 (JGA-546) sætter den også ændringen ind i forskriftens egen tekst, som den er udstedt. Her er alle de 21 ændringer af den slags, der står i en hentet, gældende ændringsforskrift under en gældende forskrift, dømt 2026-12-09 mod katalogets kanter for forskriften (`dom_a`, `dom_b`). Klasserne er ført ajour 2026-12-17 efter kataloget: to af de tre ændringer med betydning læses nu (det, kataloget læser af dem, dømmes i `aendringer-domme.jsonl`), og den tredje kan ikke læses, fordi forskriftens XML hos Retsinformation kun har metadata, så der ikke er nogen indledning at sætte ændringen ind i.
 
 | Klasse | Ændringer | Tæller som |
 |---|---:|---|
-| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget ikke har | 3 | mangler |
+| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget læser | 2 | fundet |
+| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget ikke har | 1 | mangler |
 | ændring af en del, som ikke ændrer, hvilke love, paragraffer eller EU-retsakter der nævnes, eller som kataloget har fra en senere ændring | 14 | udenfor |
 | hjemmel i en tekstanmærkning til finansloven (tælles ikke i evalueringen) | 1 | udenfor |
 | ikke forskriftens indledning eller titelfodnote (bilag, fodnote til en paragraf) | 3 | udenfor |
 
-Genfinding: 97 af 100 (97 %).
+Genfinding: 99 af 100 (99 %).
 
 ### Veje til domstolen, læseren ikke finder (JGA-204 og JGA-205)
 

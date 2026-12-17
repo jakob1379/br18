@@ -160,7 +160,7 @@
 | tilsyn | 0 | 571 | 0 |
 | udsteder | 29640 | 662 | 0 |
 
-Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 508 af 1214. 14 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 182 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 37 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant.
+Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 508 af 1214. 14 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 192 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 38 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant.
 
 ## Øvrige samlinger
 
