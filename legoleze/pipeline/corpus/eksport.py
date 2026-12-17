@@ -54,6 +54,12 @@ overalt i dokumentet ("Overalt i bekendtgørelsen ændres »A« til: »B«", omd
 afgoerelse_af. Ændringer af en enkelt bestemmelse læses ikke, et navneskift med en undtagelse, der ikke er en opregning af enkelte bestemmelser ("bortset fra §§ 5-7", "bortset fra kapitel 3"), bruges ikke
 (katalogs tal opregner ændringsforskriften), og en ændringsforskrift uden hentet tekst ses ikke: dér er senere_aendret_ved stadig eneste advarsel.
 
+De kanter, en senere ændringsforskrift har gjort forkert på en måde, læseren ikke følger (bestemmelsen ophævet eller affattet på ny, rollen lagt hos en anden instans), rettes efter en liste, der
+føres i hånden: raw/populate/2026-12-17-foraeldede-kanter.tsv (FORAELDEDE) med kolonnerne kant (fra|type|dokument), aendret_ved (ændringsforskrifterne, adskilt af komma), ny_node, ny_bestemmelse,
+ny_saetning og grund (ændringsforskriftens ordlyd). Kanten fjernes, og dokumentet får den i feltet foraeldede_kanter (ret_foraeldede). Kun en række med ny_saetning giver en kant fra den nye instans,
+og kun når sætningen står ordret i en hentet ændringsforskrift, der er trådt i kraft; ellers står den nye instans alene i feltets ny_instans. katalog stopper på en række, hvis kant ikke længere
+findes, så listen ikke forældes i stilhed: følger læseren senere selv ændringen, skal rækken fjernes.
+
 En historisk lov eller lovbekendtgørelse uden gældende version får feltet afloeser, når en af dens kandidater (kandidater: hovedlove i dens
 SenereAendringer, der selv nævner den i ÆndrerI) har en ophævelsesbestemmelse, der nævner den med nummer og dato (afloeser, i kandidatens hentede
 tekst). Lovfamilien fortsætter så til afløserens gældende version (foelg_afloeser: gaeldende_version og afloeser_fra), også på hjemmel_for-kanterne.
@@ -93,6 +99,7 @@ K = modul("katalog", HERE / "katalog.py")
 L = HERE.parents[1]
 KAT = L / "dk-regulering" / "katalog"
 OPRYDNING = L / "raw" / "populate" / "2026-11-21-afloeser-oprydning.tsv"
+FORAELDEDE = L / "raw" / "populate" / "2026-12-17-foraeldede-kanter.tsv"
 EKS = L / "intermediate" / "corpus" / "eksport"
 TL = L / "intermediate" / "corpus" / "tidslinjer.jsonl"
 TIDSLINJEFELTER = ("href", "documentTypeId", "isMainLaw", "isHistoric", "signatureDate")
@@ -570,6 +577,29 @@ def foej(led: dict, skift: list, navne: dict, type_: str, til: str, fra: str | N
     led[til, type_]["afgoerelse_af"] += [fra] if fra else []
     led[til, type_]["her"].append((par, saetning))
     led[til, type_]["omdoebt_ved"] += v + w
+
+
+def ret_foraeldede(kanter: list[dict], liste: list[dict], ids: dict, noder: set, tekst) -> list[dict]:
+    """Kanterne efter listen over forældede kanter (FORAELDEDE; liste: dens rækker): en klageinstans-, tilsyns- eller domstolsprøvelseskant fra dokumentets egne bestemmelser, som en senere
+    ændringsforskrift (aendret_ved) har gjort forkert, fjernes, og dokumentet får den i feltet foraeldede_kanter (from, type, aendret_ved og ny_instans, når rollen nu ligger hos en anden instans).
+    Har rækken en ny sætning, skal den stå ordret i en af ændringsforskrifterne (tekst(a): ændringsforskriftens tekst, når den er hentet og trådt i kraft, ellers None), og den nye instans får kanten
+    med sætningen som beskrivelse, ændringsforskriften som kilde og feltet affattet_ved, medmindre den har kanten i forvejen. Uden ny sætning lægges ingen kant ind. En række stopper kørslen, når dens
+    kant ikke findes, en ændringsforskrift ikke står i kantens senere_aendret_ved, den nye instans ikke er en node, eller sætningen ikke kan findes: rækken er da selv forældet."""
+    for r in liste:
+        (fra, type_, til), ved, ny = r["kant"].split("|"), r["aendret_ved"].split(","), r["ny_node"]
+        gammel = next((e for e in kanter if (e["from"], e["type"], e["to"], e.get("metode")) == (fra, type_, til, BESTEMMELSE)), None)
+        kilde = next((a for a in ved if r["ny_saetning"] and r["ny_saetning"] in (tekst(a) or "")), None)
+        fejl = ("kanten findes ikke i kataloget" if not gammel else "en ændringsforskrift står ikke i kantens senere_aendret_ved" if not set(ved) <= set(gammel.get("senere_aendret_ved", []))
+                else "den nye instans er ikke en node" if (ny or r["ny_saetning"]) and ny not in noder
+                else "den nye sætning står ikke i en hentet ændringsforskrift, der er trådt i kraft" if r["ny_saetning"] and not kilde else None)
+        if fejl:
+            raise SystemExit(f"{FORAELDEDE.name}: {r['kant']}: {fejl}; ret eller fjern rækken")
+        kanter = [e for e in kanter if e is not gammel]
+        ids[til].setdefault("foraeldede_kanter", []).append({"from": fra, "type": type_, "aendret_ved": ved, **({"ny_instans": ny} if ny else {})})
+        if kilde and not any((e["from"], e["type"], e["to"]) == (ny, type_, til) for e in kanter):
+            kanter.append({**{k: v for k, v in gammel.items() if k not in ("afgoerelse_af", "omdoebt_ved")}, "from": ny, "beskrivelse": r["ny_saetning"], "kilder": ids[kilde]["kilder"][:1],
+                           "to_bestemmelse": [r["ny_bestemmelse"]], "affattet_ved": kilde})
+    return kanter
 
 
 def tidslinjer(statusser: tuple = ("ok",)) -> list[dict]:
@@ -1133,6 +1163,7 @@ def katalog() -> dict:
         ny["praeambel"][b] = (a, tekst)
     for d in docs:
         d.pop("titelfodnote_affattet_ved", None)
+        d.pop("foraeldede_kanter", None)
     for b, (a, _) in ny["noter"].items():
         ids[b]["titelfodnote_affattet_ved"] = a
     stats["forskrifter med indledning affattet ved en ændringsforskrift"] = len(ny["praeambel"])
@@ -1213,6 +1244,10 @@ def katalog() -> dict:
                 if (noegle := (retten.get(til, til), PROEVELSE)) in led and (par, saetning) not in led[noegle]["her"]:
                     foej(led, skift, navne, PROEVELSE, noegle[0], fra, par, saetning)
         kanter += [bestemmelseskant(ids[t["id"]], node, type_, udsagn, senere) for (node, type_), udsagn in led.items() if (node, type_, t["id"]) not in findes]
+    rettet = list(csv.DictReader(FORAELDEDE.open(encoding="utf-8", newline=""), delimiter="\t", quoting=csv.QUOTE_NONE))
+    kanter = ret_foraeldede(kanter, rettet, ids, {n["id"] for n in reg["nodes"]}, lambda a: ren(x) if (x := laes(a)) and i_kraft(x, idag, bekendtgjort(a)) else None)
+    stats["forældede kanter fjernet efter listen (FORAELDEDE)"] = len(rettet)
+    stats["heraf med kant fra den nye instans efter ændringsforskriftens sætning"] = sum(e.get("metode") == BESTEMMELSE and "affattet_ved" in e for e in kanter)
     stats["klageinstans fra dokumentets bestemmelser"] = sum(e.get("metode") == BESTEMMELSE and e["type"] == "klageinstans" for e in kanter)
     stats["heraf med afgørende myndighed"] = sum(e.get("metode") == BESTEMMELSE and e["type"] == "klageinstans" and "afgoerelse_af" in e for e in kanter)
     stats["tilsyn fra dokumentets bestemmelser"] = sum(e.get("metode") == BESTEMMELSE and e["type"] == "tilsyn" for e in kanter)
@@ -1622,6 +1657,24 @@ def selftest() -> None:
     ophaevet = bestemmelseskant({**lov12, "status": {"vaerdi": "historisk", "pr": "2026-11-23"}}, "naevn-ae", "tilsyn", {"her": her["her"][:1], "afgoerelse_af": []}, [])
     assert ophaevet["dokumentstatus"] == "historisk" and not {"afgoerelse_af", "senere_aendret_ved"} & set(ophaevet)
     assert bestemmelseskant(lov12, "naevn-ae", "tilsyn", {**her, "omdoebt_ved": ["lta-2026-7", "lta-2026-7"]}, ["lta-2026-7"])["omdoebt_ved"] == ["lta-2026-7"]
+    gl, bliver = bestemmelseskant(lov12, "naevn-ae", "klageinstans", her, ["lta-2018-734"]), bestemmelseskant(lov12, "naevn-ae", "tilsyn", her, ["lta-2018-734"])
+    raekke = lambda **f: {"kant": "naevn-ae|klageinstans|lta-2012-1", "aendret_ved": "lta-2018-734", "ny_node": "", "ny_bestemmelse": "", "ny_saetning": "", "grund": "§ 5 ophæves", **f}
+    kat12 = lambda: {"lta-2012-1": dict(lov12), "lta-2018-734": {"id": "lta-2018-734", "kilder": ["k734", "k735"]}}
+    flyt, aendring = raekke(ny_node="naevn-p", ny_bestemmelse="§ 9", ny_saetning="Afgørelser kan påklages til Pærenævnet."), lambda a: "§ 9 affattes således: Afgørelser kan påklages til Pærenævnet. § 2"
+    assert ret_foraeldede([gl, bliver], [raekke()], k12 := kat12(), set(), lambda a: None) == [bliver] and k12["lta-2012-1"]["foraeldede_kanter"] == [{"from": "naevn-ae", "type": "klageinstans", "aendret_ved": ["lta-2018-734"]}]
+    assert ret_foraeldede([gl, bliver], [flyt], k12 := kat12(), {"naevn-p"}, aendring) == [bliver, {
+        "from": "naevn-p", "type": "klageinstans", "to": "lta-2012-1", "beskrivelse": "Afgørelser kan påklages til Pærenævnet.", "kilder": ["k734"], "sikkerhed": "sandsynlig",
+        "metode": BESTEMMELSE, "to_bestemmelse": ["§ 9"], "senere_aendret_ved": ["lta-2018-734"], "affattet_ved": "lta-2018-734"}]
+    assert k12["lta-2012-1"]["foraeldede_kanter"] == [{"from": "naevn-ae", "type": "klageinstans", "aendret_ved": ["lta-2018-734"], "ny_instans": "naevn-p"}]
+    assert ret_foraeldede([gl, {**bliver, "from": "naevn-p", "type": "klageinstans"}], [flyt], kat12(), {"naevn-p"}, aendring) == [{**bliver, "from": "naevn-p", "type": "klageinstans"}]
+    assert ret_foraeldede([gl], [raekke(ny_node="naevn-p")], k12 := kat12(), {"naevn-p"}, lambda a: None) == [] and k12["lta-2012-1"]["foraeldede_kanter"][0]["ny_instans"] == "naevn-p"
+    for kanter_, r, tekst_ in (([bliver], raekke(), aendring), ([{**gl, "metode": METODE}], raekke(), aendring), ([gl], raekke(aendret_ved="lta-2018-734,lta-2099-1"), aendring),
+                               ([gl], raekke(ny_node="naevn-findes-ikke"), aendring), ([gl], flyt, lambda a: None), ([gl], {**flyt, "ny_saetning": "Afgørelser kan påklages til Blommenævnet."}, aendring)):
+        try:
+            ret_foraeldede(kanter_, [r], kat12(), {"naevn-p"}, tekst_)
+            raise AssertionError(r)
+        except SystemExit as ex:
+            assert FORAELDEDE.name in str(ex) and r["kant"] in str(ex), ex
     aen = lambda d, nyt="": f"<AendringsNummer><Aendring><AendringDefinition><Exitus>{d}</Exitus></AendringDefinition><AendringAktion><AendringNyTekst>{nyt}</AendringNyTekst></AendringAktion></Aendring></AendringsNummer>"
     ikr = lambda x: f"<IkraftCentreretParagraf><Stk><Exitus><Linea><Char>{x}</Char></Linea></Exitus></Stk></IkraftCentreretParagraf><Bilag><Char>Direktivet træder i kraft på tyvendedagen.</Char></Bilag>"
     aexml = ("<Linea><Char>I bekendtgørelse nr. 12 af 3. marts 2015 om æbler, som ændret ved bekendtgørelse nr. 40 af 1. maj 2019, foretages følgende ændringer:</Char></Linea>"
