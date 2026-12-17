@@ -45,8 +45,10 @@ så feltet affattet_ved med ændringsforskriften. For kanter med metode praeambe
 kilde efter forskriftens egen side (hjemmelkant, praeambelkant). Forskriften skal stå i ændringsforskriften med nummer og den dato, kataloget har (en ændring, der kun falder på datoen, tælles og
 opregnes i katalogs tal), og den seneste ændringsforskrift gælder. Forskriftens fodnoter uden for titlen læses stadig, undtagen en fodnote med samme ordlyd som en erstattet titelfodnote
 (fodnotekanter), og forskriften har ændringsforskriften i feltet titelfodnote_affattet_ved, også når den nye fodnote ikke giver nogen kant. Et par i FORKERT_FODNOTE (forskrift, EU-retsakt) giver ingen
-kant: den nye fodnotes ordlyd er forvansket i kilden. En ændring af en del af indledningen ("I indledningen ændres »A« til: »B«") læses kun, når den er udstedt efter den nye affattelse, er trådt i
-kraft og kan sættes ind ordret (delaendret; så er den også kilde); ellers, og for fodnoter, læses den ikke. En ændringsforskrift uden hentet tekst ses ikke.
+kant: den nye fodnotes ordlyd er forvansket i kilden. En ændring af en del af indledningen eller titelfodnoten ("I indledningen ændres »A« til: »B«", "I fodnoten indsættes efter »A«: »B«") læses ind i
+forskriftens egen tekst, som den er udstedt, eller i den nye affattelse, i udstedelsesrækkefølge, når ændringsforskriften er gældende, er udstedt efter forskriften og efter den nye affattelse, er trådt i
+kraft og kan sættes ind ordret (delaendret, delaendringer; så er den også kilde, og uden ny affattelse er den første af dem affattet_ved); ellers ændrer den intet og står i katalogs tal. En ændringsforskrift
+uden hentet tekst ses ikke, og en forskrift uden hentet tekst har ingen egen tekst at sætte ind i.
 
 Klageinstans-, tilsyns- og domstolsprøvelseskanterne læses af dokumentets tekst, som den er udstedt. Har en senere ændringsforskrift (senere_aendret, hentet tekst) omdøbt en instans
 overalt i dokumentet ("Overalt i bekendtgørelsen ændres »A« til: »B«", omdoebninger), og er ændringsforskriften efter sin egen tekst trådt i kraft senest den dag, eksporten er hentet
@@ -274,10 +276,11 @@ def hjemmelkant(d: dict, lov: dict, citeret: list | None = None, ved: list | Non
             **({"gaeldende_version": gv} if gv else {}), **fra, **({"affattet_ved": ved[0]["id"]} if ved else {})}
 
 
-def praeambelkant(d: dict, lov: dict, bestemmelser: list[str], ved: list | None = None) -> dict:
-    """hjemmel_for fra en lov eller bekendtgørelse, som kun dokumentets præambel nævner (metode praeambel). ved som i hjemmelkant: så er ændringsforskrifterne kilden i stedet for dokumentet."""
-    return {"from": lov["id"], "type": "hjemmel_for", "to": d["id"], "beskrivelse": "hjemmel ifølge forskriftens præambel" + (", som en ændringsforskrift har affattet den" if ved else ""),
-            "kilder": [k for v in ved or [d] for k in v["kilder"][:1]], "sikkerhed": "verificeret", "metode": PRAEAMBEL,
+def praeambelkant(d: dict, lov: dict, bestemmelser: list[str], ved: list | None = None, egen: bool = False) -> dict:
+    """hjemmel_for fra en lov eller bekendtgørelse, som kun dokumentets præambel nævner (metode praeambel). ved som i hjemmelkant: så er ændringsforskrifterne kilden i stedet for dokumentet.
+    egen: ændringsforskrifterne har kun ændret en del af dokumentets egen præambel, så dokumentet står som kilde foran dem."""
+    return {"from": lov["id"], "type": "hjemmel_for", "to": d["id"], "beskrivelse": "hjemmel ifølge forskriftens præambel" + (f", som en ændringsforskrift har {'ændret' if egen else 'affattet'} den" if ved else ""),
+            "kilder": [k for v in [*([] if ved and not egen else [d]), *(ved or [])] for k in v["kilder"][:1]], "sikkerhed": "verificeret", "metode": PRAEAMBEL,
             **({"gaeldende_version": gv} if (gv := lov.get("gaeldende_version")) else {}), "from_bestemmelse": list(dict.fromkeys(bestemmelser)), **({"affattet_ved": ved[0]["id"]} if ved else {})}
 
 
@@ -648,7 +651,8 @@ OVERALT = re.compile(rf"Overalt i (?:denne )?(?:lov|bekendtgørelse)(?:n|en)?(?P
 UNDTAGET = re.compile(r",? bortset fra(?: i)?(?:,? (?:og )?(?:§ \d+(?: [a-z])?|stk\. \d+|nr\. \d+|\d+\. pkt\.|litra [a-z]))+")
 INDLEDT = re.compile(r"foretages\b.*følgende ændring")
 BASIS = re.compile(r"\bnr\. ?(\d+)\.? af (\d{1,2})\. ?(\w+) (\d{4})")
-DELAENDRING = re.compile(rf"I indledningen ændres {NAVNEPAR}(?:(?:,? og|,) {NAVNEPAR})*\.?")
+DELLED = r"(?:ændres )?»([^«»]*)«(?: ændres)? til: »([^«»]*)«|(?:indsættes )?efter:? »([^«»]*)«(?: indsættes)?: »([^«»]*)«|udgår »([^«»]*)«"
+DELHOVED = {"praeambel": r"(?i:I indledningen)", "noter": r"I fodnoten(?: til (?:lovens|bekendtgørelse\w*) (?:titel|overskrift)\b|(?! til\b))"}
 IKRAFT = re.compile(r"træder (?:(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«]){0,80}? )??i kraft(?: (?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})| (dagen efter bekendtgørelsen i Lovtidende))?")
 AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? affattes)|Fodnoten(?: til (?:lovens|bekendtgørelse\w*) titel)? affattes"
                       r"|Som fodnote til (?:lovens|bekendtgørelsens) (?:titel|overskrift) indsættes|(?P<udgaar>Fodnoten til (?:lovens|bekendtgørelsens) titel (?:udgår|ophæves))")
@@ -703,22 +707,26 @@ def gaeldende_skift(senere: list[str], navneskift: dict, basis: set) -> tuple[li
             {a for a, k in par if any(x[0] is None for x in k)})
 
 
-def delaendret(xml: str, basis: str, indledning: str) -> tuple[str, bool]:
-    """En indledning efter de ændringer af en del af den, ændringsforskriften xml har under forskriften basis ("katalog-id|dato"): (indledningen, om en ændring ikke kunne læses).
-    En ændring læses kun, når hele dens ordlyd er "I indledningen ændres »A« til: »B«[, og »C« til: »D«]" (DELAENDRING), og hvert »A« står netop ét sted i indledningen; ellers
-    ("... og efter »X« indsættes: »Y«", "udgår", et »A«, der ikke står der) er indledningen uændret af den."""
-    b, ulaest = None, False
+def delaendret(xml: str, basis: str, tekst: str, felt: str = "praeambel") -> tuple[str, bool]:
+    """En indledning (felt "praeambel") eller en forskrifts titelfodnoter (felt "noter", én pr. linje) efter de ændringer af en del af den, ændringsforskriften xml har under forskriften basis
+    ("katalog-id|dato"): (teksten, om en ændring ikke kunne læses). En ændring hører til indledningen, når den begynder med "I indledningen", og til titelfodnoten, når den begynder med
+    "I fodnoten" eller "I fodnoten til lovens (bekendtgørelsens) titel" (DELHOVED; "I fodnoten til § 5" gør ikke). Den læses kun, når resten af dens ordlyd er led af formen "ændres »A« til: »B«",
+    "indsættes efter »A«: »B«" ("efter »A« indsættes: »B«") eller "udgår »A«" med "og" eller komma imellem (DELLED), og hvert »A« står netop ét sted i teksten, når dets led sættes ind; ellers
+    ("udgår 2. pkt.", et »A«, der ikke står der eller står to steder, en forskrift uden tekst) er teksten uændret af hele ændringen. Det indsatte får et mellemrum foran sig, når det ikke begynder med et skilletegn."""
+    b, ulaest, hoved = None, False, DELHOVED[felt]
     for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", egen(xml)):
         if m[2] is not None and INDLEDT.search(linje_ := ren(m[2])):
             b = "|".join(basisforskrift(linje_) or ())
         elif m[1] is None and m[2] is None:
             b = None
-        elif m[1] is not None and b == basis and (d := ren(m[1])).startswith("I indledningen"):
-            par = re.findall(NAVNEPAR, d) if DELAENDRING.fullmatch(d) else []
-            ulaest |= not (ok := bool(par) and all(indledning.count(g) == 1 for g, _ in par))
-            for g, n in par if ok else ():
-                indledning = indledning.replace(g, n)
-    return indledning, ulaest
+        elif m[1] is not None and b == basis and re.match(hoved, d := ren(m[1])):
+            nyt = tekst if re.fullmatch(rf"{hoved} (?:{DELLED})(?:(?:,? og|,) (?:{DELLED}))*\.?", d) else None
+            for g, n, efter, ind, ud in re.findall(DELLED, d) if nyt is not None else ():
+                gl = g or efter or ud
+                nyt = nyt.replace(gl, n if g else f"{efter}{'' if ind[:1] in ',.;:)' else ' '}{ind}" if efter else "") if nyt is not None and nyt.count(gl) == 1 else None
+            ulaest |= nyt is None
+            tekst = tekst if nyt is None else re.sub(r" ([,.;:])", r"\1", re.sub(r"  +", " ", nyt))
+    return tekst, ulaest
 
 
 def indsat(xml: str) -> list[tuple[str, str, str]]:
@@ -726,7 +734,7 @@ def indsat(xml: str) -> list[tuple[str, str, str]]:
     "Indledningen (til bekendtgørelsen) affattes således:", "Fodnoten (til lovens/bekendtgørelsens titel) affattes således:", "Som fodnote til lovens (bekendtgørelsens) titel indsættes:" eller
     "Fodnoten til lovens (bekendtgørelsens) titel udgår (ophæves)" (tom XML). basis er "katalog-id|dato" for den forskrift, ændringen står under (basisforskrift, i linjen
     "I ... foretages følgende ændring(er):" i samme paragraf). Står forskriften dér uden nummer og dato, læses ændringen ikke. Den nye tekst er ændringens
-    AendringNyTekst eller, når den mangler, citatet efter » i ændringens egen ordlyd. Ændringer i en del af indledningen eller fodnoten ("I indledningen ændres »A« til: »B«") og af
+    AendringNyTekst eller, når den mangler, citatet efter » i ændringens egen ordlyd. Ændringer i en del af indledningen eller fodnoten ("I indledningen ændres »A« til: »B«"; dem læser delaendret) og af
     en indledning eller fodnote inde i forskriften ("I bilag 1 affattes indledningen til pkt. 2", "Fodnoten til § 5 affattes") læses ikke."""
     ud, basis, venter = [], None, None
     for m in re.finditer(r"(?s)<AendringNyTekst\b[^>/]*>(.*?)</AendringNyTekst>|<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", xml):
@@ -765,15 +773,16 @@ def affattet(hentet: list[dict], ids: dict, kraft: set) -> dict:
     return ud
 
 
-def delaendringer(tekst: str, basis: str, efter: str, senere: list[dict], xml, idag: str, bekendtgjort) -> tuple[str, list[str], set]:
-    """En ny indledning efter de senere ændringer af en del af den: (indledningen, de ændringsforskrifter, der er læst ind, ældste først, og dem, hvis ændring ikke kan læses eller ikke er trådt i kraft).
-    tekst er indledningen, som en ændringsforskrift har affattet den, efter den dag, den ændringsforskrift er udstedt, basis forskriften ("katalog-id|dato") og senere katalogposterne for
+def delaendringer(tekst: str, basis: str, efter: str, senere: list[dict], xml, idag: str, bekendtgjort, felt: str = "praeambel") -> tuple[str, list[str], set]:
+    """En indledning eller en forskrifts titelfodnoter (felt som i delaendret) efter de senere ændringer af en del af den: (teksten, de ændringsforskrifter, der er læst ind, ældste først, og dem, hvis
+    ændring ikke kan læses eller ikke er trådt i kraft). tekst er forskriftens egen tekst, som den er udstedt, og efter den dag, forskriften er udstedt, eller teksten, som en ændringsforskrift har
+    affattet den, og den dag, den ændringsforskrift er udstedt; basis er forskriften ("katalog-id|dato") og senere katalogposterne for
     forskriftens senere ændringsforskrifter. Kun en ændringsforskrift, der er udstedt efter den dag, er gældende og er hentet (xml(id) giver dens XML, None når den ikke er hentet), læses (delaendret), og kun en, der er trådt i kraft
-    (i_kraft; bekendtgjort(id) giver dens bekendtgørelsesdato), ændrer indledningen."""
+    (i_kraft; bekendtgjort(id) giver dens bekendtgørelsesdato), ændrer teksten."""
     dag, ved, fejl = lambda d: d["datoer"].get("udstedt", ""), [], set()
     for c in sorted((d for d in senere if dag(d) > efter and d["status"]["vaerdi"] == "gældende"), key=dag):
         if (x := xml(c["id"])) is not None:
-            nyt, ulaest = delaendret(x, basis, tekst)
+            nyt, ulaest = delaendret(x, basis, tekst, felt)
             traadt = nyt != tekst and i_kraft(x, idag, bekendtgjort(c["id"]))
             fejl |= {c["id"]} if ulaest or nyt != tekst and not traadt else set()
             if traadt:
@@ -1170,22 +1179,29 @@ def katalog() -> dict:
     bekendtgjort = lambda a: dato(eks.get(a, {}).get("BekendtgørelsesDato")) or ids[a]["datoer"].get("udstedt")
     kraft = {a for a in aendrer if i_kraft(T.gzip.decompress(T.sti(a).read_bytes()).decode("utf-8", "replace"), idag, bekendtgjort(a))}
     ny = affattet(hentet, ids, kraft)
-    udstedt, dele, delfejl = lambda i: ids[i]["datoer"].get("udstedt", ""), {}, set()
-    laes = lambda c: T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None
-    for b, (a, tekst) in sorted(ny["praeambel"].items()):
-        tekst, ved, fejl = delaendringer(tekst, f"{b}|{udstedt(b)}", udstedt(a), [ids[c] for c in senere_aendret(udstedt(b), None, eks.get(b, {}).get("SenereAendringer"), ids)], laes, idag, bekendtgjort)
-        dele.update({b: ved} if ved else {})
-        delfejl |= {f"{c} i {b}" for c in fejl}
-        ny["praeambel"][b] = (a, tekst)
+    stats["forskrifter med indledning affattet ved en ændringsforskrift"] = len(ny["praeambel"])
+    stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
+    udstedt, dele, egne, delfejl, laest_xml = lambda i: ids[i]["datoer"].get("udstedt", ""), {"praeambel": {}, "noter": {}}, set(), set(), {}
+    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
+    tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
+    egen = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
+    for b in sorted(egen.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
+        senere = [ids[c] for c in senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids) if udstedt(ids[b].get("gaeldende_version") or b) <= udstedt(c)]
+        for felt in ("praeambel", "noter") if senere else ():
+            a, foer = ny[felt].get(b) or (None, egen.get(b, {}).get(felt) or ("" if felt == "praeambel" else []))
+            tekst, ved, fejl = delaendringer(foer if felt == "praeambel" else "\n".join(foer), f"{b}|{udstedt(b)}", udstedt(a or b), senere, laes, idag, bekendtgjort, felt)
+            delfejl |= {f"{c} i {b}: {'indledning' if felt == 'praeambel' else 'titelfodnote'}" for c in fejl}
+            if ved:
+                dele[felt][b], ny[felt][b] = ved, (a or ved[0], tekst if felt == "praeambel" else tekst.split("\n"))
+                egne |= set() if a else {(felt, b)}
     for d in docs:
         d.pop("titelfodnote_affattet_ved", None)
         d.pop("foraeldede_kanter", None)
     for b, (a, _) in ny["noter"].items():
         ids[b]["titelfodnote_affattet_ved"] = a
-    stats["forskrifter med indledning affattet ved en ændringsforskrift"] = len(ny["praeambel"])
-    stats["heraf med en senere ændring af en del af den nye indledning læst ind"] = dele
-    stats["senere ændringer af en del af en ny indledning, der ikke kan læses eller ikke er trådt i kraft"] = sorted(delfejl)
-    stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
+    stats["forskrifter med en senere ændring af en del af indledningen læst ind"] = dele["praeambel"]
+    stats["forskrifter med en senere ændring af en del af titelfodnoten læst ind"] = dele["noter"]
+    stats["senere ændringer af en del af en indledning eller titelfodnote, der ikke kan læses eller ikke er trådt i kraft"] = sorted(delfejl)
     stats["ændringsforskrifter med ny indledning eller titelfodnote, der ikke kan læses som trådt i kraft"] = sorted(set(aendrer) - kraft)
     stats["nye indledninger og titelfodnoter, der ikke er læst, fordi ændringsforskriften daterer forskriften forkert"] = {"antal": len(ny["fejldateret"]), "ændringer": ny["fejldateret"]}
     praeambel = {**{t["id"]: t["praeambel"] for t in hentet if "praeambel" in t}, **{b: x for b, (_, x) in ny["praeambel"].items()}}
@@ -1193,7 +1209,7 @@ def katalog() -> dict:
     for i in sorted(hjemmel):
         if ids[i]["type"] in FORSKRIFTER or not i.startswith("lta-"):
             citeret = [(c, b) for c, b in P.praeambelhjemmel(praeambel.get(i, "")) if c in ids and c != i]
-            love, ved = list(dict.fromkeys(hjemmel[i])), [ids[a] for a in (ny["praeambel"][i][0], *dele.get(i, []))] if i in ny["praeambel"] else None
+            love, ved = list(dict.fromkeys(hjemmel[i])), [ids[a] for a in dict.fromkeys((ny["praeambel"][i][0], *dele["praeambel"].get(i, [])))] if i in ny["praeambel"] else None
             kanter += [hjemmelkant(ids[i], ids[lov], [x for x in citeret if lovled(ids, x[0]) == lovled(ids, lov)], ved) for lov in love]
             stats["præamblens henvisninger"] += len(citeret)
             stats["hjemmelsfeltets dokumenter uden for præamblen"] += sum(all(familie(c) != familie(lov) for c, _ in citeret) for lov in love) if citeret else 0
@@ -1203,7 +1219,7 @@ def katalog() -> dict:
             for c, b in citeret:
                 if (c, "hjemmel_for", i) not in findes and all(lovled(ids, c) != lovled(ids, lov) for lov in love):
                     kun[c] += b
-            kanter += [praeambelkant(ids[i], ids[c], b, ved) for c, b in kun.items()]
+            kanter += [praeambelkant(ids[i], ids[c], b, ved, ("praeambel", i) in egne) for c, b in kun.items()]
     stats["hjemmel_for med bestemmelser"] = sum("from_bestemmelse" in e for e in kanter)
     stats["heraf kun fra præamblen"] = sum(e.get("metode") == PRAEAMBEL for e in kanter)
     for d in andre:
@@ -1220,8 +1236,10 @@ def katalog() -> dict:
         stats["implementerer_EU udeladt som kendt fejl i fodnotens ordlyd (FORKERT_FODNOTE)"] += len(fejl)
         for eid, a in eu.items():
             if (i, "implementerer_EU", eid) not in findes:
-                kanter.append({"from": i, "type": "implementerer_EU", "to": eid, "beskrivelse": "dokumentets fodnote siger, at det gennemfører retsakten" + (" (titelfodnoten, som en ændringsforskrift har affattet den)" if a else ""),
-                               "kilder": ids[a or i]["kilder"][:1], "sikkerhed": "sandsynlig", "metode": FODNOTE, **({"affattet_ved": a} if a else {})})
+                fra = dict.fromkeys([*([] if a and ("noter", i) not in egne else [i]), *([a, *dele["noter"].get(i, [])] if a else [])])
+                kanter.append({"from": i, "type": "implementerer_EU", "to": eid, "beskrivelse": "dokumentets fodnote siger, at det gennemfører retsakten"
+                               + (f" (titelfodnoten, som en ændringsforskrift har {'ændret' if ('noter', i) in egne else 'affattet'} den)" if a else ""),
+                               "kilder": [k for x in fra for k in ids[x]["kilder"][:1]], "sikkerhed": "sandsynlig", "metode": FODNOTE, **({"affattet_ved": a} if a else {})})
         for noegle, n in (t.get("naevner") or {}).items() if not d.get("n_paragraffer") else ():
             c, dag = noegle.split("|")
             if c in ids and c != i and ids[c]["datoer"].get("udstedt") == dag and (i, "henviser_til", c) not in findes:
@@ -1229,7 +1247,6 @@ def katalog() -> dict:
                                "kilder": d["kilder"][:1], "sikkerhed": "verificeret", "metode": XMLTEKST,
                                **({"gaeldende_version": gv} if (gv := ids[c].get("gaeldende_version")) else {})})
     klager, tilsyn, _, proevelse = laeser(reg)
-    tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
     navne, navneskift, uden_node, venter, undtaget = instansnavne(reg), {}, set(), set(), set()
     for t in hentet:
         led = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -1407,6 +1424,8 @@ def selftest() -> None:
     pk = praeambelkant(d, lov, ["§ 5", "§ 5", "§ 6"], aendr[:1])
     assert (pk["from"], pk["to"], pk["kilder"], pk["affattet_ved"], pk["from_bestemmelse"], pk["gaeldende_version"]) == ("lta-2020-7", "lta-2026-5", ["k7"], "lta-2026-7", ["§ 5", "§ 6"], "lta-2024-1031")
     assert pk["beskrivelse"] == "hjemmel ifølge forskriftens præambel, som en ændringsforskrift har affattet den" and praeambelkant(d, lov, ["§ 5"], aendr)["kilder"] == ["k7", "k8"]
+    pk = praeambelkant(d, lov, ["§ 5"], aendr, True)
+    assert (pk["kilder"], pk["affattet_ved"], pk["beskrivelse"]) == ([d["kilder"][0], "k7", "k8"], "lta-2026-7", "hjemmel ifølge forskriftens præambel, som en ændringsforskrift har ændret den")
     pk = praeambelkant(d, {"id": "lta-2019-1"}, ["§ 5"])
     assert pk["kilder"] == d["kilder"][:1] and pk["beskrivelse"] == "hjemmel ifølge forskriftens præambel" and not {"affattet_ved", "gaeldende_version"} & set(pk) and pk["metode"] == PRAEAMBEL
     ft = [post({"DokumentType": t, "Titel": n, "Nummer": nr, "UnderskriftDato": u, "EliUrl": "https://retsinformation.dk/eli/ft/" + k}, "x")
@@ -1804,7 +1823,19 @@ def selftest() -> None:
     assert delaendret(en, "lta-2020-77|2020-02-02", gl) == (gl, False) == delaendret(dele("I § 3 ændres »§ 5« til: »§ 6«."), "lta-2015-12|2015-03-03", gl) == delaendret(aexml, "lta-2015-12|2015-03-03", gl)
     assert delaendret(dele("I indledningen ændres »§ 5« til: »§ 6«, og »nr. 7« ændres til: »nr. 8«."), "lta-2015-12|2015-03-03", gl) == (gl.replace("§ 5", "§ 6").replace("nr. 7", "nr. 8"), False)
     assert all(delaendret(dele(x), "lta-2015-12|2015-03-03", gl) == (gl, True) for x in (
-        "I indledningen ændres »§ 5« til: »§ 6«, og efter »æbler« indsættes: »og pærer«.", "I indledningen ændres »§ 8« til: »§ 9«.", "I indledningen ændres »lov« til: »anordning«.", "I indledningen udgår »§ 5 i«."))
+        "I indledningen ændres »§ 5« til: »§ 6«, og efter »pærer« indsættes: »og æbler«.", "I indledningen ændres »§ 8« til: »§ 9«.", "I indledningen ændres »lov« til: »anordning«.", "I indledningen udgår 2. pkt.",
+        "I indledningen til bilag 2 ændres »§ 5« til: »§ 6«."))
+    assert delaendret(dele("I Indledningen indsættes efter »§ 5«: », § 5 a,« og efter »nr. 7 af 1. januar 2020,«: »som ændret ved lov nr. 9 af 2. februar 2024,«."), "lta-2015-12|2015-03-03", gl) == (
+        "I medfør af § 5, § 5 a, i lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. januar 2020, som ændret ved lov nr. 9 af 2. februar 2024, fastsættes:", False)
+    assert delaendret(dele("I indledningen ændres »§ 5« til: »§ 6«, og efter »æbler« indsættes: »og pærer«."), "lta-2015-12|2015-03-03", gl) == ("I medfør af § 6 i lov om æbler og pærer, jf. lovbekendtgørelse nr. 7 af 1. januar 2020, fastsættes:", False)
+    assert delaendret(dele("I indledningen udgår », jf. lovbekendtgørelse nr. 7 af 1. januar 2020«."), "lta-2015-12|2015-03-03", gl) == ("I medfør af § 5 i lov om æbler, fastsættes:", False)
+    fod = "1) Bekendtgørelsen gennemfører direktiv 2012/27/EU, EU-Tidende 2012, nr. L 315, side 1.\n2) Bekendtgørelsen har været notificeret."
+    assert delaendret(dele("I fodnoten til bekendtgørelsens titel indsættes efter »side 1«: », og direktiv 2000/53/EF«."), "lta-2015-12|2015-03-03", fod, "noter") == (fod.replace("side 1", "side 1, og direktiv 2000/53/EF"), False)
+    assert delaendret(dele("I fodnoten udgår »direktiv 2012/27/EU, «, og »notificeret« ændres til: »anmeldt«."), "lta-2015-12|2015-03-03", fod, "noter") == (
+        "1) Bekendtgørelsen gennemfører EU-Tidende 2012, nr. L 315, side 1.\n2) Bekendtgørelsen har været anmeldt.", False)
+    assert delaendret(dele("I fodnoten ændres »direktiv 2012/28/EU« til: »direktiv 2012/27/EU«."), "lta-2015-12|2015-03-03", fod, "noter") == (fod, True) and delaendret(dele("I fodnoten indsættes efter »side 1«: »x«."), "lta-2015-12|2015-03-03", "", "noter") == ("", True)
+    assert delaendret(dele("I fodnoten til § 5 ændres »side 1« til: »side 2«."), "lta-2015-12|2015-03-03", fod, "noter") == (fod, False) == delaendret(en, "lta-2015-12|2015-03-03", fod, "noter")
+    assert delaendret(dele("I fodnoten ændres »side 1« til: »side 2«."), "lta-2015-12|2015-03-03", gl) == (gl, False)
     dok = lambda i, dag, status="gældende", **mere: {"id": i, "status": {"vaerdi": status}, "datoer": {"udstedt": dag}, **mere}
     kat = {d["id"]: d for d in (dok("lta-2015-12", "2015-03-03"), dok("lta-2020-77", "2020-02-02", gaeldende_version="lta-2026-9"), dok("lta-2026-9", "2026-09-01"), dok("lta-2014-3", "2014-01-01", "historisk"),
                                 dok("lta-2026-8", "2026-06-01"), dok("lta-2026-7", "2026-05-01"), dok("lta-2025-6", "2025-06-01"), dok("lta-2024-5", "2024-05-01", "historisk"), dok("ft-20261L00009", "2026-10-01"))}
@@ -1815,6 +1846,8 @@ def selftest() -> None:
     assert dl("2026-05-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.") == (ny9, ["lta-2026-8"], set()) and dl("2026-06-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.") == (gl, [], set())
     assert dl("2026-05-01", "Bekendtgørelsen træder i kraft den 1. januar 2027.") == (gl, [], {"lta-2026-8"}) and dl("2026-05-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.", ("lta-2026-7", "lta-2025-6")) == (gl, [], set())
     assert dl("2024-01-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.") == (ny9, ["lta-2025-6"], {"lta-2026-7", "lta-2026-8"})
+    fdl = lambda ikraft: delaendringer(fod, aeb, "2015-03-03", sen[:1], {"lta-2026-8": dele("I fodnoten ændres »side 1« til: »side 2«.") + ikr(ikraft)}.get, "2026-11-12", lambda c: None, "noter")
+    assert fdl("Bekendtgørelsen træder i kraft den 1. juli 2026.") == (fod.replace("side 1", "side 2"), ["lta-2026-8"], set()) and fdl("Bekendtgørelsen træder i kraft den 1. januar 2027.") == (fod, [], {"lta-2026-8"})
     rk = [ind("lta-2026-8", (aeb, "praeambel", "ny 8")), {"id": "lta-2015-12", "praeambel": "gammel", "noter": ["1) gammel"]}, ind("lta-2024-5", (aeb, "praeambel", "historisk ændringsforskrift")),
           ind("ft-20261L00009", (aeb, "praeambel", "lovforslag")),
           ind("lta-2026-7", (aeb, "praeambel", "ny 7"), (aeb, "noter", ["n7"]), ("lta-2015-12|2015-03-04", "praeambel", "forkert dato"), ("lta-2019-1|2019-01-01", "noter", ["ikke i kataloget"]),

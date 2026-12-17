@@ -48,7 +48,7 @@ meta:
       når lovens versioner er samlet efter Retsinformations tidslinje for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse,
       paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], eu_referencer[],
       registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner og titelfodnote_affattet_ved (katalog-id for den
-      gældende ændringsforskrift, der har affattet eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter uden for Lovtidende
+      gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter uden for Lovtidende
       A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver og bindestreger, når den ikke er en af katalogets), kilder[ELI-URL],
       status, identifikatorer{document_id, accession, sikkerhed}, datoer, territorium, udstedt_af og registry_ids[] samt, for gældende dokumenter,
       ministerium og retsomraade, når de kan sættes fra ressortfeltet eller arves fra den lovgivning, dokumentet vedrører. Folketingstidende har
@@ -372,12 +372,19 @@ meta:
     og ''har virkning fra'' ses ikke. Ændringsforskrifter uden hentet tekst ses ikke: hentet er 188 af de 609 ændringsdokumenter i senere_aendret_ved
     (158 af 331 for kanter på gældende dokumenter); af de 394 kanter på gældende dokumenter med senere_aendret_ved har 175 ingen hentet ændring
     og 62 kun nogle; af de 1.643 ændringsbekendtgørelser, kataloget fører som ændring af en gældende hovedbekendtgørelse, er 1.360 ikke hentet,
-    og 26 hentede har kun metadata. Ændringer af en enkelt bestemmelse (''I § 3 ændres …'') læses ikke. Ændringer af en del af indledningen eller
-    fodnoten (''I indledningen ændres »A« til: »B«''; optalt 2026-11-27: 15 ændringer i 14 gældende forskrifter, 7 af dem uden en ny affattelse,
-    og 2 i fodnoter) læses kun i det ene tilfælde ovenfor, hvor ændringen kommer efter en ny affattelse af samme indledning; de 7 forskrifter,
-    der kun har delændringer, og delændringer af fodnoter læses stadig ikke, og en delændring efter en ny affattelse, der ikke kan læses eller
-    ikke er trådt i kraft, står i tallene fra eksport.py katalog (''senere ændringer af en del af en ny indledning, der ikke kan læses eller ikke
-    er trådt i kraft'': ingen i dag). ''Fodnoten'' i ental erstatter alle forskriftens titelfodnoter (7 hentede dokumenter har flere end én; i
+    og 26 hentede har kun metadata. Ændringer af en enkelt bestemmelse (''I § 3 ændres …'') læses ikke. En ændring af en del af indledningen eller
+    titelfodnoten (''I indledningen ændres »A« til: »B«'', ''I indledningen indsættes efter »A«: »B«'', ''I fodnoten (til lovens/bekendtgørelsens
+    titel) udgår »A«'', også flere led i én ændring) læses fra 2026-12-17 (JGA-546) også ind i forskriftens egen tekst, som den er udstedt, i
+    udstedelsesrækkefølge (eksport.delaendret og delaendringer): ændringsforskriften skal være hentet, gældende og trådt i kraft og udstedt efter
+    forskriften og efter en eventuel ny affattelse, og hvert »A« skal stå netop ét sted. Kanterne får affattet_ved med den første ændringsforskrift,
+    og på en kant med metode praeambel eller fodnote står forskriften selv som kilde foran ændringsforskrifterne. 7 gældende forskrifter har
+    en delændring af indledningen læst ind (BEK nr. 1850 af 2015 som før og 6 nye: BEK nr. 1142 af 2008, 38 af 2012, 319 af 2019, 521 af 2021
+    og 977 og 1588 af 2024) og 1 af titelfodnoten (BEK nr. 210 af 2018, uden nogen kant): 10 hjemmel_for-kanter er ændret, ingen tilføjet eller
+    fjernet; 2 har fået andre bestemmelser (§ 3 a i lov om sommerhuse og campering m.v. for BEK nr. 319 af 2019; § 2, stk. 1, i stedet for § 8,
+    stk. 1, i BEK nr. 519 af 2023 for BEK nr. 977 af 2024), 3 citerer nu samme lovbekendtgørelse som Retsinformation, og 5 har kun fået feltet.
+    En delændring, der ikke kan sættes ind eller ikke er trådt i kraft, ændrer intet og står i tallene fra eksport.py katalog (''senere ændringer
+    af en del af en indledning eller titelfodnote, der ikke kan læses eller ikke er trådt i kraft'': 3 i dag, se huller). En delændring fra før
+    en ny affattelse læses ikke, og en forskrift uden hentet tekst og uden ny affattelse ses ikke. ''Fodnoten'' i ental erstatter alle forskriftens titelfodnoter (7 hentede dokumenter har flere end én; i
     LBK nr. 1036 af 2024 gav den anden ingen kant), og ''Fodnoten affattes således:'' uden ''til … titel'' læses som titelfodnoten (BEK nr. 285
     af 2025 om BR18). En forskrift citeret med forkert dato læses ikke (BEK nr. 1508 af 2024 citerer BEK nr. 1359 af 2013 med 12. december; kataloget
     har 5. december; fra 2026-11-28 tælles og opregnes den i tallene fra eksport.py katalog, ''nye indledninger og titelfodnoter, der ikke er
@@ -599,23 +606,23 @@ meta:
     fire er rettet i læseren 2026-11-21 (se meta.metode), resten står i meta.begraensninger. Rettelserne er lavet efter runde 4 og stikprøven,
     så begge er fra nu af data, læseren er rettet efter, og ikke uafhængige kontroller. Fra 2026-11-27 holdes et dokument ude af et mål, når kataloget
     læser de kanter, målet sammenligner, af en senere ændringsforskrift (felterne affattet_ved og omdoebt_ved, JGA-202), fordi facit er teksten,
-    som den er udstedt: 33 af de 302 dokumenter (hjemmel_for med paragrafnumre 14, implementerer_EU 19, klageinstans pr. forskrift med afgørende myndighed 3, heraf 1 på katalogpostens felt foraeldede_kanter (en kant fjernet efter listen over forældede kanter, JGA-547), tilsynsmyndighed pr. forskrift 5; README.md og intermediate/eval/afvigelser.jsonl med arten ''holdt ude''). Et dokument holdes
+    som den er udstedt: 34 af de 302 dokumenter (hjemmel_for med paragrafnumre 16, implementerer_EU 20, klageinstans pr. forskrift med afgørende myndighed 3, heraf 1 på katalogpostens felt foraeldede_kanter (en kant fjernet efter listen over forældede kanter, JGA-547), tilsynsmyndighed pr. forskrift 5; README.md og intermediate/eval/afvigelser.jsonl med arten ''holdt ude''). Et dokument holdes
     også ude af implementerer_EU, når katalogposten har titelfodnote_affattet_ved, selv om ingen kant har feltet (LBK nr. 224 af 2017); ''hjemmel_for,
     kun Retsinformations felt'' og målene mod registry''et har alle dokumenter med. De holdt-ude dokumenter måles ikke mod facit. Det, kataloget
-    læser af ændringsforskrifterne, er i stedet bedømt blindt 2026-11-28 mod de ordrette tekster (aendringer-domme.jsonl, 128 led på 131 linjer):
+    læser af ændringsforskrifterne, er i stedet bedømt blindt 2026-11-28 mod de ordrette tekster (aendringer-domme.jsonl, 135 led på 138 linjer; de 7 led med en delændring læst ind, JGA-546, er dømt 2026-12-17 og har dagen i feltet dato):
     leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel, begge med høj indsats; 1 led, indledningen
     i BEK nr. 1618 af 2016, har kun den ene models dom og gennemsynet), og de led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn
-    (7 i første omgang; 6 af de domme, der gælder nu). Gennemgående navneskift: 14 af 14 kanter rigtige. Ny indledning: 55 af 60 forskrifter rigtige;
-    i de 5 forkerte er ingen kant forkert, men den nye indledning nævner en hjemmel, præambellæseren ikke læser i nogen forskrift (en delegationsbestemmelse,
+    (7 i første omgang og 1 den 2026-12-17; 7 af de domme, der gælder nu). Gennemgående navneskift: 14 af 14 kanter rigtige. Ny eller ændret indledning: 60 af 66 forskrifter rigtige;
+    i de 6 forkerte er ingen kant forkert, men den nye eller ændrede indledning nævner en hjemmel, præambellæseren ikke læser i nogen forskrift (en delegationsbestemmelse,
     ''efter bemyndigelse i henhold til § 73'' og lignende, i BEK nr. 518 af 1994, BEK nr. 996 af 1997 og BEK nr. 1292 af 2007; en tekstanmærkning
-    til finansloven i BEK nr. 176 af 2011 og BEK nr. 1289 af 2013), så den hjemmel mangler som kant. Ny eller ophævet titelfodnote: 37 af 37 forskrifter
+    til finansloven i BEK nr. 1142 af 2008, BEK nr. 176 af 2011 og BEK nr. 1289 af 2013), så den hjemmel mangler som kant. Ny, ændret eller ophævet titelfodnote: 38 af 38 forskrifter
     rigtige; i første omgang var BEK nr. 357 af 2020 forkert på kanten til direktiv 2013/17/EU, læst af en fodnote, der har tabt ord i kilden.
     Kanten er udeladt siden (eksport.FORKERT_FODNOTE), og forskriften er dømt igen og er rigtig; kanten til direktiv 2009/147/EF mangler stadig,
     fordi nummeret ikke står i den forvanskede fodnote, og er ikke talt som en fejl (se huller). Læserens rettelser fra JGA-203 og JGA-201 (de
-    16 fjernede eller ændrede kanter og den ene nye): 17 af 17 rigtige. På de 33 holdt-ude dokumenter er 39 af 40 domme rigtige (den forkerte:
+    16 fjernede eller ændrede kanter og den ene nye): 17 af 17 rigtige. På de 34 holdt-ude dokumenter er 42 af 43 domme rigtige (den forkerte:
     BEK nr. 1292 af 2007). Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit, og den måler præcision, ikke
     genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke. Dommene er afsagt 2026-11-28, de fleste over kataloget før rettelserne
-    samme dag. De rettelser fjernede 2 kanter (LBK nr. 224 af 2017 til direktiv 2000/53/EF og BEK nr. 357 af 2020 til direktiv 2013/17/EU), gav
+    samme dag; de 7 fra 2026-12-17 er afsagt over kataloget med delændringerne læst ind, af to dommere hver for sig, som var enige om 6 (rigtige), mens et gennemsyn afgjorde BEK nr. 1142 af 2008 som forkert. De rettelser fjernede 2 kanter (LBK nr. 224 af 2017 til direktiv 2000/53/EF og BEK nr. 357 af 2020 til direktiv 2013/17/EU), gav
     74 hjemmel_for-kanter en ændringsforskrift mere som kilde og læste en senere delændring ind for BEK nr. 1850 af 2015; læserens regler er derudover
     ændret som beskrevet i meta.metode (eksport.DOEMT i genitiv, REGLER_OM_AT''s stop ved '', og'', i_kraft med ord imellem, basisforskrift, navneskift
     gennem mellemled, undtagelser som opregning, ét alias taget ud), uden at nogen klageinstans-, tilsyn- eller domstolsproevelse-kant ændrede
@@ -112690,17 +112697,19 @@ huller:
     viser det. Af de 1.643 ændringsbekendtgørelser, kataloget fører som ændring af en gældende hovedbekendtgørelse, er 1.360 ikke hentet, og 26
     hentede har kun metadata, så en ny indledning eller titelfodnote i dem ses ikke. Ikke læst pr. 2026-11-28, selv om teksten er hentet: BEK
     nr. 1508 af 2024 (ny indledning til BEK nr. 1359 af 2013, som den citerer med forkert dato; den står nu i tallene fra eksport.py katalog),
-    BEK nr. 999 af 2026 (BEK nr. 347 af 2022; træder i kraft 1. januar 2027), ændringer af en enkelt bestemmelse og af en del af indledningen
-    eller fodnoten (7 gældende forskrifter har kun sådanne ændringer af indledningen, optalt 2026-11-27; en delændring efter en ny affattelse
-    af samme indledning læses fra 2026-11-28, i dag for BEK nr. 1850 af 2015), og ændringsforskrifter, hvis ikrafttræden ikke står som en dato
+    BEK nr. 999 af 2026 (BEK nr. 347 af 2022; træder i kraft 1. januar 2027), ændringer af en enkelt bestemmelse, tre ændringer af en del af indledningen
+    eller titelfodnoten, som ikke kan sættes ind (delændringer læses fra 2026-12-17 også ind i forskriftens egen tekst, JGA-546: BEK nr. 419
+    af 2009 indsætter § 4 a i indledningen til BEK nr. 410 af 2007, hvis XML hos Retsinformation kun har metadata, så bestemmelsen mangler på
+    hjemmelskanten; BEK nr. 473 af 2024 ændrer indledningen til BEK nr. 1106 af 2017, hvis tekst ikke er hentet; i BEK nr. 485 af 2026 mangler
+    det afsluttende anførselstegn i ændringen af titelfodnoten til BEK nr. 239 af 2018, som kun tilføjer en ændringsforordning), og ændringsforskrifter, hvis ikrafttræden ikke står som en dato
     eller som ''dagen efter bekendtgørelsen i Lovtidende'' for hele forskriften (10 af de 57 hentede med gennemgående navneskift). For fire forskrifter
     kan en senere ændringsforskrift uden hentet tekst have ændret teksten igen: BEK nr. 93 af 2010 (indledningen; BEK nr. 91 af 2016), BEK nr.
     410 af 2007 (titelfodnoten; BEK nr. 558 af 2009), LBK nr. 928 af 2019 (LOV nr. 263 af 2026) og LOV nr. 341 af 2022 (LOV nr. 263 og 615 af
     2026). Kendt fejl i kilden: fodnoten, BEK nr. 474 af 2024 har indsat i BEK nr. 357 af 2020, har tabt ord. Kanten til direktiv 2013/17/EU er
     udeladt ved en navngiven undtagelse (eksport.FORKERT_FODNOTE, 2026-11-28), og kanten til direktiv 2009/147/EF mangler stadig, fordi nummeret
-    ikke står i teksten. Den blinde bedømmelse 2026-11-28 (dk-regulering/eval/aendringer-domme.jsonl, se meta.evaluering) fandt desuden, at 5
-    af de 60 nye indledninger nævner en hjemmel, præambellæseren ikke læser i nogen forskrift, så den mangler som kant: en delegationsbestemmelse
-    i BEK nr. 518 af 1994, BEK nr. 996 af 1997 og BEK nr. 1292 af 2007 og en tekstanmærkning til finansloven i BEK nr. 176 af 2011 og BEK nr.
+    ikke står i teksten. Den blinde bedømmelse 2026-11-28 og 2026-12-17 (dk-regulering/eval/aendringer-domme.jsonl, se meta.evaluering) fandt desuden, at 6
+    af de 66 nye eller ændrede indledninger nævner en hjemmel, præambellæseren ikke læser i nogen forskrift, så den mangler som kant: en delegationsbestemmelse
+    i BEK nr. 518 af 1994, BEK nr. 996 af 1997 og BEK nr. 1292 af 2007 og en tekstanmærkning til finansloven i BEK nr. 1142 af 2008 (finansloven for 2013 efter delændringen ved BEK nr. 1294 af 2013; kataloget har dokumentet retsinfo-2013-9015, men ingen kant fra det), BEK nr. 176 af 2011 og BEK nr.
     1289 af 2013. Reglerne og de øvrige grænser står i meta.metode (''Senere ændringsforskrifter'').'
   noder:
   - kilde-retsinformation
