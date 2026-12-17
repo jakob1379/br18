@@ -173,7 +173,7 @@ Ret, indtil den skriver `OK`. Redigér ingen andre filer.
 
 Alle værdier, adresser og citater i eksemplet er opdigtede, også rettelsen. Kopiér intet derfra.
 
-`rettelser` ændrer ét påstandsfelt på en node, der findes i forvejen: `id`, `felt` og feltets værdinøgler som for en ny node, plus `belaeg`. En rettelse afvises, hvis dens sikkerhed bliver lavere end den eksisterende.
+`rettelser` ændrer ét påstandsfelt på en node, der findes i forvejen: `id`, `felt` og feltets værdinøgler som for en ny node, plus `belaeg`. En rettelse afvises, hvis dens sikkerhed bliver lavere end den eksisterende. Med `"felt": "tidligere_navne"` føjer en rettelse i stedet et tidligere navn til noden: `id`, `navn`, `periode` og `belaeg` (en nedlagt eller omdøbt instans står på sin efterfølger).
 
 ### Felter
 

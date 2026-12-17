@@ -1,0 +1,459 @@
+{
+ "omraade": "jga-544",
+ "noder": [
+  {
+   "id": "naevn-ankenaevnet-for-su",
+   "navn": "Ankenævnet for Statens Uddannelsesstøtteordninger",
+   "type": "klagenævn",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "domaener": [
+    "undervisning",
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om Ankenævnet for Statens Uddannelsesstøtteordninger § 1: nævnet er klageinstans for administrative afgørelser inden for statens uddannelsesstøtteordninger, i det omfang det er fastsat ved lov.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/269",
+      "citat": "Ankenævnet for Statens Uddannelsesstøtteordninger er klageinstans for administrative afgørelser inden for statens uddannelsesstøtteordninger, i det omfang det er fastsat ved lov."
+     }
+    ]
+   },
+   "note": "Klageinstans efter bl.a. lov om institutioner for almengymnasiale uddannelser § 57 og friskolelovens § 40 a. Retsinformations ministeriefelt for loven (LOV nr. 269 af 2013) siger 'Social- og Boligministeriet', som ikke er et nuværende ministerium; noden er lagt under det ministerium, der har uddannelsesstøtten i dag, og det er ikke bekræftet på en officiel side fra 2026. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "naevn-byfornyelsesnaevnet",
+   "navn": "Byfornyelsesnævnet (et nævn i hver region)",
+   "type": "klagenævn",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "bolig",
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Byfornyelseslovens § 84: inden for hver region nedsættes et byfornyelsesnævn med en dommer som formand.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+      "citat": "Inden for hver region nedsættes et byfornyelsesnævn. Hvert nævn består af en formand, der skal være dommer, 2 bygningssagkyndige, 1 grundejer og 1 boliglejer."
+     }
+    ]
+   },
+   "note": "Behandler indbringelser af kommunalbestyrelsens beslutninger efter byfornyelsesloven (bl.a. §§ 49, 74 og 83). Medlemmerne udpeges efter lovteksten af Erhvervsministeriet (§ 84, stk. 2), mens loven hører under Børne-, Ældre- og Boligministeriet; nævnets nuværende ministerium er ikke bekræftet på en officiel side fra 2026. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "naevn-ankenaevnet-for-besoegsrestriktioner",
+   "navn": "Ankenævnet for Besøgsrestriktioner",
+   "type": "klagenævn",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed",
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Epidemilovens § 61: påbud om besøgsrestriktioner og implementeringen af dem kan påklages til nævnet, der påser, om betingelserne for påbuddet er opfyldt.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+      "citat": "Ankenævnet for Besøgsrestriktioner påser, om betingelserne for påbuddet er opfyldt, og om implementeringen heraf er i overensstemmelse med påbuddet."
+     }
+    ]
+   },
+   "note": "Uafhængigt nævn efter epidemiloven (LOV nr. 285 af 2021) §§ 61-62; Styrelsen for Patientklager er sekretariat (§ 61, stk. 5). Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "org-dansk-retursystem",
+   "navn": "Dansk Retursystem A/S",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "hjemmel": {
+    "tekst": "Pantbekendtgørelsen (BEK nr. 853 af 2026) § 107: selskabet fører løbende kontrol med reglerne om mærkning, pant og tilmelding og træffer afgørelser efter bekendtgørelsen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/853",
+      "citat": "Dansk Retursystem A/S fører løbende kontrol med overholdelsen af reglerne om mærkning af engangsemballage, opkrævning og udbetaling af pant"
+     }
+    ]
+   },
+   "note": "Driver pant- og retursystemet for drikkevareemballager. Afgørelserne kan påklages til Energistyrelsen (§ 117), som også fører tilsyn med selskabet. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "navn": "Miljømærkenævnet",
+   "type": "nævn",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe",
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Bekendtgørelse om det europæiske og det nordiske miljømærke (BEK nr. 1277 af 2021) § 8: miljøministeren nedsætter nævnet; Miljømærkning Danmarks afgørelser kan indbringes for det (§ 18).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Miljøministeren nedsætter et miljømærkenævn."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "kan indbringes for Miljømærkenævnet af afgørelsens adressat"
+     }
+    ]
+   },
+   "note": "Miljømærkning Danmark er sekretariat for nævnet (§ 7). Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "tilsyn-rigsrevisionen",
+   "navn": "Rigsrevisor (Rigsrevisionen)",
+   "type": "tilsyn",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Rigsrevisorlovens § 1: revisionen af statens regnskaber varetages af en rigsrevisor, der udnævnes af Folketingets formand.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Revisionen i henhold til denne lov varetages af en af Folketingets formand med godkendelse af Folketingets Udvalg for Forretningsordenen udnævnt rigsrevisor."
+     }
+    ]
+   },
+   "note": "Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn efter rigsrevisorlovens §§ 5 og 6. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "lov-rigsrevisorloven",
+   "navn": "Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)",
+   "type": "lov",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Herved bekendtgøres lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 3 af 7. januar 1997"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2012/101",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Herved bekendtgøres lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 3 af 7. januar 1997"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2012/101",
+    "lovtidende": "LBK nr. 101 af 19/01/2012",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Herved bekendtgøres lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 3 af 7. januar 1997"
+     }
+    ]
+   },
+   "note": "Medtaget som hjemmel for rigsrevisor (JGA-544). Retsinformation fører loven under Finansministeriet."
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "navn": "Sund og Bælt Holding A/S",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "domaener": [
+    "transport",
+    "miljoe"
+   ],
+   "hjemmel": {
+    "tekst": "Miljøbeskyttelseslovens § 15 e: selskabet varetager opgaver vedrørende kontrol af køretøjer i miljøzoner. Selskabet er reguleret i lov om Sund & Bælt Holding A/S (LBK nr. 1335 af 2024).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "Sund og Bælt Holding A/S varetager opgaver vedrørende kontrol af køretøjer i miljøzoner."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1335",
+      "citat": "Sund & Bælt Holding A/S ejer aktierne i A/S Storebæltsforbindelsen, A/S Øresundsforbindelsen, Sund og Bælt Partner A/S, BroBizz A/S og A/S Femern Landanlæg."
+     }
+    ]
+   },
+   "note": "Lovene staver navnet både 'Sund og Bælt Holding A/S' (miljøbeskyttelsesloven) og 'Sund & Bælt Holding A/S' (selskabets egen lov). Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  },
+  {
+   "id": "naevn-tipsungdomsnaevnet",
+   "navn": "Tipsungdomsnævnet",
+   "type": "klagenævn",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "domaener": [
+    "kultur-medier",
+    "klage-tilsyn-praksis"
+   ],
+   "hjemmel": {
+    "tekst": "Udlodningslovens § 5: klager over Dansk Ungdoms Fællesråds sagsbehandling og afgørelser om støtte kan indbringes for nævnet, hvis afgørelser er endelige administrativt; nævnet godkender også fællesrådets fordelingsregler.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/1532",
+      "citat": "Klage over Dansk Ungdoms Fællesråds sagsbehandling og afgørelser om tildeling af støtte kan indbringes for Tipsungdomsnævnet."
+     }
+    ]
+   },
+   "note": "Tre medlemmer, som kulturministeren udpeger (§ 5, stk. 5). Bekendtgørelse om et Tipsungdomsnævn (BEK nr. 711 af 2003) er ikke læst. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-su",
+   "beskrivelse": "Ministeren på området beskikker nævnets formand og medlemmer (lov om Ankenævnet for Statens Uddannelsesstøtteordninger § 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/269",
+     "citat": "Formanden beskikkes af ministeren for forskning, innovation og videregående uddannelser efter udpegning af vedkommende retspræsident."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-byfornyelsesnaevnet",
+   "beskrivelse": "Erhvervsministeriet udpeger nævnenes formænd og medlemmer (byfornyelseslovens § 84, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Formanden og de øvrige medlemmer af byfornyelsesnævnet udpeges af Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-byfornyelsesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-byfornyelsesnaevnet",
+   "beskrivelse": "§ 84 nedsætter et byfornyelsesnævn i hver region.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "Inden for hver region nedsættes et byfornyelsesnævn. Hvert nævn består af en formand, der skal være dommer, 2 bygningssagkyndige, 1 grundejer og 1 boliglejer."
+    }
+   ]
+  },
+  {
+   "from": "naevn-byfornyelsesnaevnet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Byfornyelseslovens § 49: kommunalbestyrelsens beslutninger kan indbringes for byfornyelsesnævnet af ejeren eller mindst 1/4 af de berørte lejere.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/794",
+     "citat": "kan af ejeren eller mindst 1/4 af de lejere, der berøres af beslutningen, indbringes for byfornyelsesnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-besoegsrestriktioner",
+   "beskrivelse": "Sundhedsministeren udpeger formand og næstformand og beskikker medlemmerne (epidemilovens § 62).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+     "citat": "Sundhedsministeren udpeger nævnets formand og næstformand, der begge skal være byretsdommere"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "klageinstans",
+   "to": "org-dansk-retursystem",
+   "beskrivelse": "Pantbekendtgørelsens § 117: Dansk Retursystem A/S' afgørelser kan påklages til Energistyrelsen inden fire uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/853",
+     "citat": "afgørelser efter denne bekendtgørelse kan påklages til Energistyrelsen. Klagefristen er fire uger fra den dag, afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "tilsyn",
+   "to": "org-dansk-retursystem",
+   "beskrivelse": "Energistyrelsen fører tilsyn med Dansk Retursystem A/S' forhold efter pantbekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/853",
+     "citat": "Årsrapporteringen skal udarbejdes, så Energistyrelsen kan foretage tilsyn med Dansk Retursystem"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "naevn-miljoemaerkenaevnet",
+   "beskrivelse": "Miljøministeren nedsætter nævnet (BEK nr. 1277 af 2021 § 8).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Miljøministeren nedsætter et miljømærkenævn."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "lov-rigsrevisorloven",
+   "beskrivelse": "Retsinformation fører loven under Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Herved bekendtgøres lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 3 af 7. januar 1997"
+    }
+   ]
+  },
+  {
+   "from": "lov-rigsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-rigsrevisionen",
+   "beskrivelse": "§ 1: revisionen varetages af rigsrevisor.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Revisionen i henhold til denne lov varetages af en af Folketingets formand med godkendelse af Folketingets Udvalg for Forretningsordenen udnævnt rigsrevisor."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "Transportministeren kan give selskaberne instrukser (lov om Sund & Bælt Holding A/S).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1335",
+     "citat": "Transportministeren kan om spørgsmål af væsentlig betydning give de aktieselskaber, der er nævnt i stk. 1, generelle eller specielle instrukser for udøvelsen af deres virksomhed."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "§ 15 e giver selskabet opgaver vedrørende kontrol af køretøjer i miljøzoner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Sund og Bælt Holding A/S varetager opgaver vedrørende kontrol af køretøjer i miljøzoner."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "naevn-tipsungdomsnaevnet",
+   "beskrivelse": "Kulturministeren udpeger nævnets medlemmer (udlodningslovens § 5, stk. 5).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1532",
+     "citat": "Tipsungdomsnævnet består af 1 juridisk uddannet medlem, 1 medlem, der er godkendt revisor, og 1 ungdomssagkyndigt medlem, som alle udpeges af kulturministeren."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-miljoestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Styrelsen for Vand- og Naturforvaltning",
+   "periode": "–2017-01-31",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9048",
+     "citat": "Pr. 1. februar 2017 sammenlægges Styrelsen for Vand- og Naturforvaltning og Miljøstyrelsen til en ny styrelse med navnet Miljøstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Plantedirektoratet",
+   "periode": "– senest januar 2012 (afløst af NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/73",
+     "citat": "I § 5, stk. 2, ændres »Plantedirektoratet« til: »NaturErhvervstyrelsen«."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "tidligere_navne",
+   "navn": "Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)",
+   "periode": "–2016 (navnet); klagesagerne i Styrelsen for Patientklager fra 2018-07-01",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/656",
+     "citat": "Overalt i loven ændres »Patientombuddet« til: »Styrelsen for Patientsikkerhed«, og »Patientombuddets« til: »Styrelsen for Patientsikkerheds«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/730",
+     "citat": "Overalt i loven ændres »Styrelsen for Patientsikkerheds« til: »Styrelsen for Patientklagers«."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Erhvervs- og Byggestyrelsens efterfølger for tilskudsloven fra 2009",
+   "type": "uklart",
+   "beskrivelse": "Lov nr. 275 af 2009 og BEK nr. 281 af 2009 om statstilskud til renoverings- og bygningsarbejder lægger tilsynet hos Erhvervs- og Byggestyrelsen, som er nedlagt. Styrelsens opgaver er delt: BEK nr. 581 af 2016 sætter Trafik- og Byggestyrelsen i dens sted i byggeskadeforsikringsbekendtgørelsen, og erhvervsdelen gik til Erhvervsstyrelsen. Ingen kilde på Retsinformation viser, hvem der har tilsynet efter tilskudsloven, så navnet er ikke ført som tidligere navn på en node (JGA-544).",
+   "noder": [
+    "sty-erhvervsstyrelsen",
+    "sty-trafik-bygge-og-boligstyrelsen"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2009/275",
+    "https://www.retsinformation.dk/eli/lta/2016/581"
+   ]
+  },
+  {
+   "emne": "Fiskerikontrollen har ingen node",
+   "type": "ikke-fundet",
+   "beskrivelse": "Lov om beskyttelse af de ydre koge i Tøndermarsken (LBK nr. 691 af 2023) § 40, stk. 2, lader 'Fiskerikontrollen' påse § 14, stk. 1. Ingen kilde på Retsinformation, der beskriver Fiskerikontrollen som instans eller viser, hvilken styrelse den hører under i dag, er fundet inden for hentereglerne, og registry'et har ingen node for Fiskeristyrelsen (JGA-544).",
+   "noder": [],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2023/691"
+   ]
+  },
+  {
+   "emne": "Instanserne fra JGA-544 har kun hjemmel",
+   "type": "andet",
+   "beskrivelse": "De otte instanser, der er tilføjet for navne i klage- og tilsynssætninger (JGA-544), er kun belagt med lovteksten på Retsinformation: hjemmeside, dokumenttyper og offentliggørelse af afgørelser er ikke undersøgt, og det nuværende ministerium er kun læst af lovteksten.",
+   "noder": [
+    "naevn-ankenaevnet-for-su",
+    "naevn-byfornyelsesnaevnet",
+    "naevn-ankenaevnet-for-besoegsrestriktioner",
+    "org-dansk-retursystem",
+    "naevn-miljoemaerkenaevnet",
+    "tilsyn-rigsrevisionen",
+    "org-sund-og-baelt-holding",
+    "naevn-tipsungdomsnaevnet"
+   ],
+   "kilder": []
+  }
+ ],
+ "noter": "Noder og tidligere navne for de instansnavne, klage- og tilsynslæseren ikke kendte i gældende forskrifter (JGA-542, JGA-544). Belæg er læst i teksten fra Retsinformation. Ingen uafhængig kontrollant har læst påstandene; dom-filen sænker kun ressortansvar-kanterne til instanser efter reglen i populate-brief.md (en lovtekst, der nævner en minister, er højst delvist)."
+}

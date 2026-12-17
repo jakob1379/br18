@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 17 · kanter: 20
+Noder: 18 · kanter: 21
 
 ```mermaid
 flowchart LR
@@ -23,6 +23,7 @@ flowchart LR
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
+    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     bek_teleklagenaevnets_virksomhed["Bekendtgørelse om Teleklagenævnets virksomhed"]:::retsakt
     lov_digital_post["Lov om Digital Post fra offentlige afsendere"]:::retsakt
@@ -51,6 +52,7 @@ flowchart LR
     lov_digital_post -->|hjemmel_for| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
     naevn_teleklagenaevnet -.->|klageinstans| sty_digitaliseringsstyrelsen
+    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_ankenaevnet_for_su
 ```
 
 [← Overblik](oversigt.md)

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 233 · kanter: 390
+Noder: 235 · kanter: 393
 
 ```mermaid
 flowchart LR
@@ -110,6 +110,7 @@ flowchart LR
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_ankenaevnet_paa_energiomraadet["Ankenævnet på Energiområdet"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
+    naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
     naevn_bygningssagkyndige["Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::klage
     naevn_disciplinaernaevnet_ejendomsmaeglere["Disciplinærnævnet for Ejendomsmæglere"]:::klage
@@ -203,6 +204,7 @@ flowchart LR
     lov_autorisationsloven["Lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet (autorisationsloven)"]:::retsakt
     lov_beskikkede_bygningssagkyndige["Lov om beskikkede bygningssagkyndige m.v."]:::retsakt
     lov_lov_om_betalinger["Lov om betalinger"]:::retsakt
+    lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
     lov_dyrlaegeloven["Lov om dyrlæger"]:::retsakt
     lov_teleloven["Lov om elektroniske kommunikationsnet og -tjenester (teleloven)"]:::retsakt
     lov_elforsyningsloven["Lov om elforsyning (elforsyningsloven)"]:::retsakt
@@ -630,6 +632,9 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_naturstyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
     naevn_teleklagenaevnet -.->|klageinstans| sty_digitaliseringsstyrelsen
+    min_erhverv -.->|ressortansvar| naevn_byfornyelsesnaevnet
+    lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
+    naevn_byfornyelsesnaevnet -->|klageinstans| kommune_alle
     dom_domstolene -->|domstolsproevelse| naevn_erhvervsankenaevnet
     dom_domstolene -->|domstolsproevelse| naevn_konkurrenceankenaevnet
     dom_domstolene -->|domstolsproevelse| sty_konkurrence_og_forbrugerstyrelsen

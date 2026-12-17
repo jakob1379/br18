@@ -306,7 +306,20 @@ meta:
     Politiklagemyndigheden gælder klager over politipersonalets adfærd, ikke klage over en afgørelse; retsplejelovens § 1019 k (''Hvis der klages
     over personale i politiet, skal kopi af notitsen sendes til Politiklagemyndigheden'') ville blive læst som klageadgang, hvis indeksets loft
     på 80 klage- og tilsynssætninger pr. dokument blev hævet; organisationsnavnet (Dansk Vand- og Spildevandsforening) ændrer ingen sætning i
-    nogen hentet tekst; afvisningen af de to gruppenavne hviler på konstruerede sætninger; ''Patientombuddet'' har intet alias (se huller).'
+    nogen hentet tekst; afvisningen af de to gruppenavne hviler på konstruerede sætninger; ''Patientombuddet'' er fra 2026-12-17
+    (JGA-544) et tidligere navn på Styrelsen for Patientklager (se huller).'
+  - 'Instansnavne fra genfindingen (2026-12-17, JGA-544): de 41 navne, målet instansnavn talte som manglende, er gennemgået mod sætningerne.
+    17 står nu i eksport.ALIAS (bl.a. ''huslejenævnet'', ''skatteankenævnene'', ''statsadvokaten'', ''provstiudvalget'', ''landsretten'', ''familieretten'',
+    ''Københavns Kommune'' som kommunerne og ''Havnaturfonden'' som Miljøstyrelsen, hvis sekretariat den er efter BEK nr. 597 af 2025 § 1), 3
+    er tidligere navne på en node, og 8 instanser har fået en node. Et aliasnavn på en domstol giver kun en klagekant, når sætningen har et
+    klageled; ''Anke ... sker til landsretten'' giver ingen kant. Samtidig læser eksport.SAG også ''erstatningsspørgsmål'': ''indbringes erstatningsspørgsmålet
+    for taksationsmyndighederne'' er første instans for erstatningen, ikke klage, og to kanter (LBK nr. 1230 af 2024 § 30 og LBK nr. 572 af 2024
+    § 46) udgik. Udeladt, fordi et alias ville give en forkert kant eller navnet afhænger af forskriften: ''kommune'', ''en domstol'', ''Kommissionen'',
+    ''voldgiftsretten'' (''Retstvister ... kan indbringes'' er en tvist, og SAG ser ikke ordet), ''Erhvervs- og Selskabsstyrelsen'' (kun i lov
+    nr. 456 af 2011, hvor to af tre sætninger er ''hverken ... påser'') og ''Styrelsen for International Rekruttering og Integration'' (sætningen
+    ''For Udlændingenævnet kan indbringes klager over Styrelsen for ... afgørelser'' er omvendt; et alias ville gøre styrelsen til klageinstans
+    for sine egne afgørelser). Kendt grænse: tilsyn-kanten fra Tipsungdomsnævnet (LBK nr. 1532 af 2017) hviler på en sætning i en bemyndigelse.'
+
   - 'Senere ændringsforskrifter (2026-11-27, JGA-202): kataloget læser to slags ændringer, en senere ændringsforskrift har gjort i en forskrift,
     af ændringsforskriftens hentede tekst. (1) Gennemgående navneskift: har en ændringsforskrift i dokumentets senere_aendret_ved ordlyden ''Overalt
     i loven (bekendtgørelsen)[, bortset fra § N,] ændres »A« til: »B«'' (eksport.omdoebninger), går dokumentets klageinstans-, tilsyn- og domstolsproevelse-kanter
@@ -618,8 +631,8 @@ meta:
     i filen og gælder, og README.md tæller filen, som den er. Genfinding er målt 2026-12-09 (JGA-542) for rettelserne 2026-11-27 og 2026-11-28
     og står i genfinding.jsonl med ét dømt led pr. linje; README.md har tallene. Hvert led er dømt blindt mod de ordrette tekster af to
     sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel), og et gennemsyn har afgjort uenighederne. Alt gælder
-    gældende forskrifter. Instansnavne (JGA-201): mod 1.006 gældende klageinstans- og tilsyn-kanter står 64 par af navn og dokument, hvor
-    teksten navngiver en instans, læseren ikke finder (28 er et andet navn på en node, 36 en instans uden node), altså 94 %; 144 par, hvor
+    gældende forskrifter. Instansnavne (JGA-201, målt om 2026-12-17 efter JGA-544 og JGA-301): mod 1.025 gældende klageinstans- og tilsyn-kanter står 17 par af navn og dokument, hvor
+    teksten navngiver en instans, læseren ikke finder (10 er et andet navn på en node, 7 en instans uden node), altså 98 %; ved første måling 2026-12-09 1.006 mod 64 (94 %). 143 par, hvor
     instansen kun fremgår af sammenhængen (''ministeren'', ''nævnet''), er ikke fulgt og kan dække over flere. Bemyndigelser og tilsyn med en
     person (JGA-203 og JGA-301): 9 kanter er fjernet (6 ved rettelsen 2026-11-27 og 3 ved rettelsen 2026-12-17, hvor målets linjer er ført
     ajour uden nye domme), 2 står tilbage på ''regler om frister for klage til Forsyningstilsynet'' og er ladt stå, altså 9 af 11. Ændringer af en del
@@ -51564,6 +51577,12 @@ nodes:
     - https://lex.dk/NaturErhvervstyrelsen
     - https://lbst.dk/Media/638581845564180922/Referat_af_moedet_den_8._december_2017_-_godkendt.pdf
     sikkerhed: verificeret
+  - navn: Plantedirektoratet
+    periode: – senest januar 2012 (afløst af NaturErhvervstyrelsen)
+    efterfoelger: sty-landbrugsstyrelsen
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/73
+    sikkerhed: verificeret
   hjemmel:
     tekst: Administrativt oprettet styrelse. NaturErhvervstyrelsen blev omdøbt til Landbrugs- og Fiskeristyrelsen pr. 1/2/2017 og senere i 2017
       (senest 8/12/2017) til Landbrugsstyrelsen. Ved kgl. res. af 29/8/2024 blev størstedelen overført til Ministeriet for Grøn Trepart og omdøbt
@@ -51638,7 +51657,13 @@ nodes:
   - miljoe
   - natur-vand-kyst
   - plan
-  tidligere_navne: []
+  tidligere_navne:
+  - navn: Styrelsen for Vand- og Naturforvaltning
+    periode: –2017-01-31
+    efterfoelger: sty-miljoestyrelsen
+    kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/2017/9048
+    sikkerhed: verificeret
   hjemmel:
     tekst: Administrativ styrelse under MIM; kompetence ved delegation (BEK ikke fundet). Enheder pr. 1/6/2026 bl.a. Vand og Hav samt Kystdirektoratet
       og Klimatilpasning.
@@ -58639,7 +58664,14 @@ nodes:
   status: aktiv
   domaener:
   - sundhed
-  tidligere_navne: []
+  tidligere_navne:
+  - navn: Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)
+    periode: –2016 (navnet); klagesagerne i Styrelsen for Patientklager fra 2018-07-01
+    efterfoelger: sty-styrelsen-for-patientklager
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/656
+    - https://www.retsinformation.dk/eli/lta/2018/730
+    sikkerhed: verificeret
   hjemmel:
     tekst: 'Klagelovens § 1 og § 11: behandler patienters klager over behandlingssteder; afgørelser kan ikke indbringes for anden administrativ
       myndighed. Sekretariat for flere nævn (§§ 13, 16 a, 16 e, 58 a).'
@@ -82415,6 +82447,439 @@ nodes:
   krydsref_moenstre: []
   note: Politiklagerådet er fælles øverste ledelse for Politiklagemyndigheden og Bevismiddeltilsynet (retsplejelovens § 118 b). Fundet via fortegnelsen
     over navne, klage- og tilsynslæseren ikke kendte (JGA-136).
+- id: naevn-ankenaevnet-for-su
+  navn: Ankenævnet for Statens Uddannelsesstøtteordninger
+  type: klagenævn
+  ministerium: min-forskning-uddannelse-og-digitalisering
+  status: aktiv
+  domaener:
+  - undervisning
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Lov om Ankenævnet for Statens Uddannelsesstøtteordninger § 1: nævnet er klageinstans for administrative afgørelser inden for statens
+      uddannelsesstøtteordninger, i det omfang det er fastsat ved lov.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2013/269
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Klageinstans efter bl.a. lov om institutioner for almengymnasiale uddannelser § 57 og friskolelovens § 40 a. Retsinformations ministeriefelt
+    for loven (LOV nr. 269 af 2013) siger 'Social- og Boligministeriet', som ikke er et nuværende ministerium; noden er lagt under det ministerium,
+    der har uddannelsesstøtten i dag, og det er ikke bekræftet på en officiel side fra 2026. Fundet via målingen af navne, klage- og tilsynslæseren
+    ikke kendte (JGA-542/JGA-544).
+- id: naevn-byfornyelsesnaevnet
+  navn: Byfornyelsesnævnet (et nævn i hver region)
+  type: klagenævn
+  ministerium: min-erhverv
+  status: aktiv
+  domaener:
+  - bolig
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Byfornyelseslovens § 84: inden for hver region nedsættes et byfornyelsesnævn med en dommer som formand.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/794
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Behandler indbringelser af kommunalbestyrelsens beslutninger efter byfornyelsesloven (bl.a. §§ 49, 74 og 83). Medlemmerne udpeges efter
+    lovteksten af Erhvervsministeriet (§ 84, stk. 2), mens loven hører under Børne-, Ældre- og Boligministeriet; nævnets nuværende ministerium
+    er ikke bekræftet på en officiel side fra 2026. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: naevn-ankenaevnet-for-besoegsrestriktioner
+  navn: Ankenævnet for Besøgsrestriktioner
+  type: klagenævn
+  ministerium: min-sundhed-og-kirke
+  status: aktiv
+  domaener:
+  - sundhed
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Epidemilovens § 61: påbud om besøgsrestriktioner og implementeringen af dem kan påklages til nævnet, der påser, om betingelserne for
+      påbuddet er opfyldt.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/285
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Uafhængigt nævn efter epidemiloven (LOV nr. 285 af 2021) §§ 61-62; Styrelsen for Patientklager er sekretariat (§ 61, stk. 5). Fundet via
+    målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: org-dansk-retursystem
+  navn: Dansk Retursystem A/S
+  type: privat-organisation
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - miljoe
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Pantbekendtgørelsen (BEK nr. 853 af 2026) § 107: selskabet fører løbende kontrol med reglerne om mærkning, pant og tilmelding og træffer
+      afgørelser efter bekendtgørelsen.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/853
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Driver pant- og retursystemet for drikkevareemballager. Afgørelserne kan påklages til Energistyrelsen (§ 117), som også fører tilsyn med
+    selskabet. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: naevn-miljoemaerkenaevnet
+  navn: Miljømærkenævnet
+  type: nævn
+  ministerium: min-miljoe
+  status: aktiv
+  domaener:
+  - miljoe
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Bekendtgørelse om det europæiske og det nordiske miljømærke (BEK nr. 1277 af 2021) § 8: miljøministeren nedsætter nævnet; Miljømærkning
+      Danmarks afgørelser kan indbringes for det (§ 18).'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2021/1277
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Miljømærkning Danmark er sekretariat for nævnet (§ 7). Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: tilsyn-rigsrevisionen
+  navn: Rigsrevisor (Rigsrevisionen)
+  type: tilsyn
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Rigsrevisorlovens § 1: revisionen af statens regnskaber varetages af en rigsrevisor, der udnævnes af Folketingets formand.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/101
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn
+    efter rigsrevisorlovens §§ 5 og 6. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: lov-rigsrevisorloven
+  navn: Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)
+  type: lov
+  ministerium: min-finans
+  status: aktiv
+  domaener:
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke relevant
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/101
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: lovbekendtgørelse
+      bindende: bindende
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/101
+    sikkerhed: verificeret
+  url:
+    vaerdi: https://www.retsinformation.dk/eli/lta/2012/101
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/101
+    sikkerhed: verificeret
+  adgang:
+    identifikator: ELI (fuldt implementeret 2016)
+    formater:
+    - HTML
+    - PDF
+    - XML
+    sprog:
+    - da
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis offentlig adgang via retsinformation.dk, det fælles statslige retsinformationssystem drevet af Civilstyrelsen under Justitsministeriet.
+      Indeholder både gældende og historiske dokumenter: de regler der var gældende ved systemets etablering (1985–1989) og alle senere udstedte.
+      Hvert dokument har en ELI-URI på formen https://www.retsinformation.dk/eli/{domæne}/{år}/{nummer}/{format}, fx /eli/lta/2023/1093/pdf. Formatet
+      kan være HTML, PDF eller XML. Desuden findes en alias-URI /eli/accn/{accessionsnummer}, der viderestiller til den kanoniske URI. Love konsolideres
+      officielt i lovbekendtgørelser. Alle dokumenter findes kun på dansk. Portal: https://www.retsinformation.dk'
+    kilder:
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=de
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=hu
+    - https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da
+    - https://www.cbs.dk/bibliotek/online-ressourcer/retsinformation
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    sikkerhed: verificeret
+    regel: retsinformation-adgang
+  identifikatorer:
+    eli: https://www.retsinformation.dk/eli/lta/2012/101
+    lovtidende: LBK nr. 101 af 19/01/2012
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/101
+    sikkerhed: verificeret
+  licens:
+    tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
+      aktstykker). Teksten kan frit gengives og genbruges. Undtagelse: værker der fremtræder som selvstændige bidrag i aktstykket (fx bilag med
+      tredjepartsværker) kan være ophavsretligt beskyttet. De må gengives i forbindelse med aktstykket, men videre udnyttelse følger de almindelige
+      regler (§ 9, stk. 2).'
+    hjemmel: Lov om ophavsret § 9
+    licens_kode: ingen ophavsret (offentligt aktstykke)
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
+    - https://www.lovguiden.dk/loven/ophavsretsloven/kapitel-1
+    - https://www.retsinformation.dk/eli/lta/2024/676/pdf
+    - https://kum.dk/ministeriet/love-og-tal/ophavsret
+    - https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8
+    sikkerhed: verificeret
+    regel: ophavsret-9-forskrifter
+  opdatering:
+    frekvens: løbende (dagligt)
+    versionshistorik: 'Retsinformation opdateres dagligt. Love og bekendtgørelser indlægges automatisk på retsinformation.dk samtidig med kundgørelsen
+      i Lovtidende (udgiver: Civilstyrelsen). Kundgørelse bestilles på hverdage med publicering den følgende dag. Cirkulærer kundgøres ikke i
+      Lovtidende, men optages i Retsinformation. Ændringer af en lov offentliggøres som selvstændige ændringslove. Den officielle konsoliderede
+      tekst ajourføres først, når der udstedes en ny lovbekendtgørelse, og indtil da gælder den seneste lovbekendtgørelse ''med senere ændringer''.
+      Datasammenskrivninger er ikke officielle.'
+    kilder:
+    - https://sprogressource.digst.govcloud.dk/dataset/retsinformation
+    - https://www.cbs.dk/bibliotek/online-ressourcer/retsinformation
+    - https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da
+    - https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8
+    - https://www.retsinformation.dk/eli/lta/2024/676/pdf
+    sikkerhed: verificeret
+    regel: retsinformation-opdatering
+  krydsref_moenstre: []
+  note: Medtaget som hjemmel for rigsrevisor (JGA-544). Retsinformation fører loven under Finansministeriet.
+- id: org-sund-og-baelt-holding
+  navn: Sund og Bælt Holding A/S
+  type: offentlig-virksomhed
+  ministerium: min-by-land-og-transport
+  status: aktiv
+  domaener:
+  - transport
+  - miljoe
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Miljøbeskyttelseslovens § 15 e: selskabet varetager opgaver vedrørende kontrol af køretøjer i miljøzoner. Selskabet er reguleret i
+      lov om Sund & Bælt Holding A/S (LBK nr. 1335 af 2024).'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/842
+    - https://www.retsinformation.dk/eli/lta/2024/1335
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Lovene staver navnet både 'Sund og Bælt Holding A/S' (miljøbeskyttelsesloven) og 'Sund & Bælt Holding A/S' (selskabets egen lov). Fundet
+    via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+- id: naevn-tipsungdomsnaevnet
+  navn: Tipsungdomsnævnet
+  type: klagenævn
+  ministerium: min-kultur
+  status: aktiv
+  domaener:
+  - kultur-medier
+  - klage-tilsyn-praksis
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Udlodningslovens § 5: klager over Dansk Ungdoms Fællesråds sagsbehandling og afgørelser om støtte kan indbringes for nævnet, hvis
+      afgørelser er endelige administrativt; nævnet godkender også fællesrådets fordelingsregler.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/1532
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste: []
+    kilder: []
+    sikkerhed: ukendt
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+  licens:
+    tekst: ikke relevant (instans)
+    kilder: []
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: Tre medlemmer, som kulturministeren udpeger (§ 5, stk. 5). Bekendtgørelse om et Tipsungdomsnævn (BEK nr. 711 af 2003) er ikke læst. Fundet
+    via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
 edges:
 - type: delegation
   from: kommune-alle
@@ -105638,6 +106103,133 @@ edges:
   domaener:
   - klage-tilsyn-praksis
   - social
+- type: ressortansvar
+  from: min-forskning-uddannelse-og-digitalisering
+  to: naevn-ankenaevnet-for-su
+  beskrivelse: Ministeren på området beskikker nævnets formand og medlemmer (lov om Ankenævnet for Statens Uddannelsesstøtteordninger § 2).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2013/269
+  sikkerhed: sandsynlig
+  domaener:
+  - undervisning
+  - klage-tilsyn-praksis
+- type: ressortansvar
+  from: min-erhverv
+  to: naevn-byfornyelsesnaevnet
+  beskrivelse: Erhvervsministeriet udpeger nævnenes formænd og medlemmer (byfornyelseslovens § 84, stk. 2).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/794
+  sikkerhed: sandsynlig
+  domaener:
+  - bolig
+  - klage-tilsyn-praksis
+- type: hjemmel_for
+  from: lov-byfornyelsesloven
+  to: naevn-byfornyelsesnaevnet
+  beskrivelse: § 84 nedsætter et byfornyelsesnævn i hver region.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/794
+  sikkerhed: verificeret
+  domaener:
+  - bolig
+  - klage-tilsyn-praksis
+- type: klageinstans
+  from: naevn-byfornyelsesnaevnet
+  to: kommune-alle
+  beskrivelse: 'Byfornyelseslovens § 49: kommunalbestyrelsens beslutninger kan indbringes for byfornyelsesnævnet af ejeren eller mindst 1/4 af
+    de berørte lejere.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/794
+  sikkerhed: verificeret
+  domaener:
+  - bolig
+  - klage-tilsyn-praksis
+- type: ressortansvar
+  from: min-sundhed-og-kirke
+  to: naevn-ankenaevnet-for-besoegsrestriktioner
+  beskrivelse: Sundhedsministeren udpeger formand og næstformand og beskikker medlemmerne (epidemilovens § 62).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/285
+  sikkerhed: sandsynlig
+  domaener:
+  - sundhed
+  - klage-tilsyn-praksis
+- type: klageinstans
+  from: sty-energistyrelsen
+  to: org-dansk-retursystem
+  beskrivelse: 'Pantbekendtgørelsens § 117: Dansk Retursystem A/S'' afgørelser kan påklages til Energistyrelsen inden fire uger.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/853
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: tilsyn
+  from: sty-energistyrelsen
+  to: org-dansk-retursystem
+  beskrivelse: Energistyrelsen fører tilsyn med Dansk Retursystem A/S' forhold efter pantbekendtgørelsen.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/853
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: ressortansvar
+  from: min-miljoe
+  to: naevn-miljoemaerkenaevnet
+  beskrivelse: Miljøministeren nedsætter nævnet (BEK nr. 1277 af 2021 § 8).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/1277
+  sikkerhed: sandsynlig
+  domaener:
+  - miljoe
+  - klage-tilsyn-praksis
+- type: ressortansvar
+  from: min-finans
+  to: lov-rigsrevisorloven
+  beskrivelse: Retsinformation fører loven under Finansministeriet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2012/101
+  sikkerhed: verificeret
+  domaener:
+  - klage-tilsyn-praksis
+- type: hjemmel_for
+  from: lov-rigsrevisorloven
+  to: tilsyn-rigsrevisionen
+  beskrivelse: '§ 1: revisionen varetages af rigsrevisor.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2012/101
+  sikkerhed: verificeret
+  domaener:
+  - klage-tilsyn-praksis
+- type: ressortansvar
+  from: min-by-land-og-transport
+  to: org-sund-og-baelt-holding
+  beskrivelse: Transportministeren kan give selskaberne instrukser (lov om Sund & Bælt Holding A/S).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1335
+  sikkerhed: sandsynlig
+  domaener:
+  - transport
+  - miljoe
+- type: hjemmel_for
+  from: lov-miljoebeskyttelsesloven
+  to: org-sund-og-baelt-holding
+  beskrivelse: § 15 e giver selskabet opgaver vedrørende kontrol af køretøjer i miljøzoner.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/842
+  sikkerhed: verificeret
+  domaener:
+  - transport
+  - miljoe
+- type: ressortansvar
+  from: min-kultur
+  to: naevn-tipsungdomsnaevnet
+  beskrivelse: Kulturministeren udpeger nævnets medlemmer (udlodningslovens § 5, stk. 5).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2017/1532
+  sikkerhed: sandsynlig
+  domaener:
+  - kultur-medier
+  - klage-tilsyn-praksis
 - type: domstolsproevelse
   from: dom-domstolene
   to: min-by-land-og-transport
@@ -112054,14 +112646,15 @@ huller:
   type: uklart
   beskrivelse: 'Straffuldbyrdelsesloven (LBK nr. 982 af 2026, gældende) § 45, stk. 3, siger, at tvangsbehandling i Anstalten ved Herstedvester
     skal ske efter reglerne i loven om frihedsberøvelse og anden tvang i psykiatrien, ''herunder også for så vidt angår adgang til at klage til
-    Patientombuddet over anstaltens beslutning om tvangsbehandling''. ''Patientombuddet'' er et forældet navn i loven: registry''et har ingen
-    node og intet tidligere navn med det, så klage- og tilsynslæseren giver ingen klageinstans-kant fra sætningen, og navnet står ikke i eksport.ALIAS
-    (JGA-201, 2026-11-27). Hvilken instans der i dag behandler disse klager, er ikke afgjort af nogen tekst i repositoriet. Psykiatriloven (LBK
+    Patientombuddet over anstaltens beslutning om tvangsbehandling''. ''Patientombuddet'' er et forældet navn i loven. Fra 2026-12-17 (JGA-544)
+    er det et tidligere navn på Styrelsen for Patientklager, så læseren giver en klageinstans-kant fra styrelsen til loven (§ 45): lov nr. 656 af
+    2016 ændrede ''Patientombuddet'' til ''Styrelsen for Patientsikkerhed'' overalt i klageloven, og lov nr. 730 af 2018 ændrede ''Styrelsen for
+    Patientsikkerheds'' til ''Styrelsen for Patientklagers''. Kanten følger navnet, ikke nødvendigvis ordningen. Psykiatriloven (LBK
     nr. 1045 af 2024) §§ 34-36 og 38 lægger klager over tvangsbehandling hos Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager
     og nævner ikke Patientombuddet, men ingen hentet tekst siger, om ''Patientombuddet'' i § 45, stk. 3, skal læses som nævnet, som Styrelsen
-    for Patientklager eller som en tredje myndighed, og hvilken myndighed der har afløst Patientombuddet, er ikke belagt. Navnet står i 11 hentede
-    tekster, bl.a. BEK nr. 1076 af 2019 § 4 (sekretariatet for Det Psykiatriske Ankenævn) og LBK nr. 339 af 2023 om lægemidler, så et alias ville
-    virke ud over denne ene sætning. Et alias kræver en kilde, der navngiver efterfølgeren: en ændringslov eller en ressortomlægning.'
+    for Patientklager eller som en tredje myndighed. Navnet står i 11 hentede
+    tekster, bl.a. BEK nr. 1076 af 2019 § 4 (sekretariatet for Det Psykiatriske Ankenævn) og LBK nr. 339 af 2023 om lægemidler; det tidligere
+    navn virker også dér, men gav 2026-12-17 kun kanter på straffuldbyrdelsesloven (den gældende og den historiske LBK nr. 201 af 2023).'
   noder:
   - lov-straffuldbyrdelsesloven
   - naevn-det-psykiatriske-patientklagenaevn
@@ -112069,6 +112662,8 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/982
   - https://www.retsinformation.dk/eli/lta/2024/1045
+  - https://www.retsinformation.dk/eli/lta/2016/656
+  - https://www.retsinformation.dk/eli/lta/2018/730
   domaener:
   - strafferet-politi
   - sundhed
@@ -112150,3 +112745,50 @@ huller:
   - miljoe
   - foedevarer
   - udlaendinge
+- emne: Erhvervs- og Byggestyrelsens efterfølger for tilskudsloven fra 2009
+  type: uklart
+  beskrivelse: 'Lov nr. 275 af 2009 og BEK nr. 281 af 2009 om statstilskud til renoverings- og bygningsarbejder lægger tilsynet hos Erhvervs-
+    og Byggestyrelsen, som er nedlagt. Styrelsens opgaver er delt: BEK nr. 581 af 2016 sætter Trafik- og Byggestyrelsen i dens sted i byggeskadeforsikringsbekendtgørelsen,
+    og erhvervsdelen gik til Erhvervsstyrelsen. Ingen kilde på Retsinformation viser, hvem der har tilsynet efter tilskudsloven, så navnet er
+    ikke ført som tidligere navn på en node (JGA-544).'
+  noder:
+  - sty-erhvervsstyrelsen
+  - sty-trafik-bygge-og-boligstyrelsen
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2009/275
+  - https://www.retsinformation.dk/eli/lta/2016/581
+  domaener:
+  - byggeri
+  - bolig
+  oprindelige_emner:
+  - Erhvervs- og Byggestyrelsens efterfølger for tilskudsloven fra 2009
+- emne: Fiskerikontrollen har ingen node
+  type: ikke-fundet
+  beskrivelse: Lov om beskyttelse af de ydre koge i Tøndermarsken (LBK nr. 691 af 2023) § 40, stk. 2, lader 'Fiskerikontrollen' påse § 14, stk.
+    1. Ingen kilde på Retsinformation, der beskriver Fiskerikontrollen som instans eller viser, hvilken styrelse den hører under i dag, er fundet
+    inden for hentereglerne, og registry'et har ingen node for Fiskeristyrelsen (JGA-544).
+  noder: []
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2023/691
+  domaener:
+  - natur-vand-kyst
+  oprindelige_emner:
+  - Fiskerikontrollen har ingen node
+- emne: Instanserne fra JGA-544 har kun hjemmel
+  type: andet
+  beskrivelse: 'De otte instanser, der er tilføjet for navne i klage- og tilsynssætninger (JGA-544), er kun belagt med lovteksten på Retsinformation:
+    hjemmeside, dokumenttyper og offentliggørelse af afgørelser er ikke undersøgt, og det nuværende ministerium er kun læst af lovteksten.'
+  noder:
+  - naevn-ankenaevnet-for-su
+  - naevn-byfornyelsesnaevnet
+  - naevn-ankenaevnet-for-besoegsrestriktioner
+  - org-dansk-retursystem
+  - naevn-miljoemaerkenaevnet
+  - tilsyn-rigsrevisionen
+  - org-sund-og-baelt-holding
+  - naevn-tipsungdomsnaevnet
+  kilder: []
+  domaener:
+  - klage-tilsyn-praksis
+  oprindelige_emner:
+  - Instanserne fra JGA-544 har kun hjemmel
