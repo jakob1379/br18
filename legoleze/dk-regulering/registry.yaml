@@ -85,7 +85,7 @@ meta:
       for en bekendtgørelse fra eksportens felt SenereAendringer; uden feltet er ingen senere ændring fundet. omdoebt_ved står på de kanter, hvor
       en af disse ændringsforskrifter med hentet tekst har omdøbt instansen overalt i dokumentet (''Overalt i bekendtgørelsen ændres »Arbejdstilsynet«
       til: »Erhvervsstyrelsen«'') og er trådt i kraft: kanten går fra den nye instans, feltet lister ændringsforskrifternes katalog-id''er, og
-      beskrivelse er stadig sætningen, som den er udstedt, med det gamle navn; det samme gælder instanserne i afgoerelse_af. dokumentstatus står
+      beskrivelse er stadig sætningen, som den er udstedt, med det gamle navn; det samme gælder instanserne i afgoerelse_af. En kant, en senere ændringsforskrift har gjort forkert, og som står i listen over forældede kanter (raw/populate/2026-12-17-foraeldede-kanter.tsv, ført i hånden), er fjernet og står i dokumentets felt foraeldede_kanter (from, type, aendret_ved og ny_instans); har listen den nye sætning fra en hentet ændringsforskrift, går en kant fra den nye instans med sætningen som beskrivelse, ændringsforskriften som kilde og feltet affattet_ved. dokumentstatus står
       på netop de kanter, hvis dokument ikke er gældende efter katalogets status, med dokumentets status (historisk), så en søgning efter gældende
       ret kan frasortere dem på kanten alene; feltet viser status pr. katalogets statusdato (status.pr på dokumentet), ikke den dag, en bestemmelse
       holdt op med at gælde, og scripts/build.py kræver det på netop de kanter). og domstolsproevelse (domstol i registry''et → samme slags dokument:
@@ -437,9 +437,8 @@ meta:
     oplysninger, der videregives til et tilsyn efter en anden lov, uden ''til brug for'' (BEK nr. 1486 af 2024 § 5, ''relevante for Styrelsen
     for Patientsikkerheds tilsyn''). Tilsyn, læseren ikke ser (runde 4): ''forestår … kontrol'', ''gennemfører rutineinspektioner'', et subjekt,
     der ikke står lige før ''påser'', ''Ministeren'' uden titel og den anden instans i en opregning.'
-  - 'Senere ændringer er kun delvist fulgt (målt 2026-12-09, se meta.evaluering): kataloget læser en ændringsforskrift, når dens tekst er i
-    tekstlaget, og da kun et navneskift gennem hele forskriften og en hel ny indledning eller titelfodnote. 11 af 394 gældende klageinstans-,
-    tilsyn- og domstolsproevelse-kanter på ændrede forskrifter er forældede (rollen flyttet eller bestemmelsen ophævet). For forskrifter med
+  - 'Senere ændringer er kun delvist fulgt (målt 2026-12-09, rettet 2026-12-17, se meta.evaluering): kataloget læser en ændringsforskrift, når dens tekst er i
+    tekstlaget, og da kun et navneskift gennem hele forskriften og en hel ny indledning eller titelfodnote. Målingen fandt 11 af 394 gældende klageinstans-, tilsyn- og domstolsproevelse-kanter på ændrede forskrifter forældede (rollen flyttet eller bestemmelsen ophævet). De 11 og én kant mere på samme ophævede lov er rettet 2026-12-17 (JGA-547) efter en liste, der føres i hånden (raw/populate/2026-12-17-foraeldede-kanter.tsv, læst af eksport.py katalog): alle 12 er fjernet, og dokumentet har dem i feltet foraeldede_kanter med ændringsforskriften. I 8 er bestemmelsen ophævet eller giver ikke længere instansen rollen. I 4 ligger rollen hos en anden instans: 1 har fået kanten med ændringsforskriftens sætning (feltet affattet_ved), 1 havde den i forvejen, og 2 mangler den, fordi ændringsforskriften ikke er i tekstlaget (begge Nævnenes Hus: byggeloven og forbrugerklageloven). Listen retter kun de kanter, målingen har set: en ændring af en enkelt bestemmelse, der kommer senere, eller som målingen overså, følges stadig ikke. En række i listen stopper katalogkørslen, når dens kant ikke længere findes. En lov, en anden lov har ophævet i sin helhed, mens Retsinformation fører den som gældende (lov nr. 456 af 2011, ophævet ved lov nr. 597 af 2013), er ikke mærket; kun dens tre kanter er fjernet. For forskrifter med
     tekst i tekstlaget er omkring 71 % (41-90 %) af de ændringsforskrifter, der ændrer hjemmel eller EU-retsakt i indledning eller titelfodnote,
     læst; resten er ændringer af en del. For de gældende hovedforskrifter uden tekst (7.353 af 9.026) har kataloget som regel kun Retsinformations hjemmelsfelt, uden paragrafnumre og uden titelfodnotens EU-retsakter, uanset senere ændringer. Feltet senere_aendret_ved viser, hvilke
     forskrifter en ændring kan gælde.'
@@ -511,8 +510,7 @@ meta:
     fire er rettet i læseren 2026-11-21 (se meta.metode), resten står i meta.begraensninger. Rettelserne er lavet efter runde 4 og stikprøven,
     så begge er fra nu af data, læseren er rettet efter, og ikke uafhængige kontroller. Fra 2026-11-27 holdes et dokument ude af et mål, når kataloget
     læser de kanter, målet sammenligner, af en senere ændringsforskrift (felterne affattet_ved og omdoebt_ved, JGA-202), fordi facit er teksten,
-    som den er udstedt: 33 af de 302 dokumenter (hjemmel_for med paragrafnumre 14, implementerer_EU 19, klageinstans pr. forskrift med afgørende
-    myndighed 2, tilsynsmyndighed pr. forskrift 5; README.md og intermediate/eval/afvigelser.jsonl med arten ''holdt ude''). Et dokument holdes
+    som den er udstedt: 33 af de 302 dokumenter (hjemmel_for med paragrafnumre 14, implementerer_EU 19, klageinstans pr. forskrift med afgørende myndighed 3, heraf 1 på katalogpostens felt foraeldede_kanter (en kant fjernet efter listen over forældede kanter, JGA-547), tilsynsmyndighed pr. forskrift 5; README.md og intermediate/eval/afvigelser.jsonl med arten ''holdt ude''). Et dokument holdes
     også ude af implementerer_EU, når katalogposten har titelfodnote_affattet_ved, selv om ingen kant har feltet (LBK nr. 224 af 2017); ''hjemmel_for,
     kun Retsinformations felt'' og målene mod registry''et har alle dokumenter med. De holdt-ude dokumenter måles ikke mod facit. Det, kataloget
     læser af ændringsforskrifterne, er i stedet bedømt blindt 2026-11-28 mod de ordrette tekster (aendringer-domme.jsonl, 128 led på 131 linjer):
@@ -551,7 +549,7 @@ meta:
     bestemmelsen ophævet i 7; for 4 af de 11 er ændringsforskriften i tekstlaget, for 7 ikke); 2 af de 7 står på lov nr. 456 af 2011, som
     Retsinformation har som gældende, selv om lov nr. 597 af 2013 § 193, stk. 5, ophævede den 22. juli 2014. De 11 er bagefter efterprøvet mod
     lovteksterne af en agent, der skulle modbevise dem: 10 holder, og 1 er rettet fra ophævet til en anden instans. Et kontroludtag på 30 af de
-    241 kanter, ingen ændring nævner, er alle uændrede. Ændringsforskrifter uden tekst (JGA-300): af 1.642 gældende ændringsforskrifter uden
+    241 kanter, ingen ændring nævner, er alle uændrede. De 11 er fjernet fra kataloget 2026-12-17 (JGA-547) efter listen over forældede kanter (raw/populate/2026-12-17-foraeldede-kanter.tsv), sammen med en 12. kant blandt de 241, som kontroludtaget ikke fangede (Erhvervsankenævnet på lov nr. 456 af 2011; læst mod lovteksten af én agent, ikke dømt af to). README.md tæller målet efter rettelsen: 21 af 23 (91 %), hvor de 2 manglende er kanterne fra Nævnenes Hus; første måling var 11 af 22 (50 %). Tallet efter rettelsen er til den pæne side, fordi listen er skrevet efter målingen. Ændringsforskrifter uden tekst (JGA-300): af 1.642 gældende ændringsforskrifter uden
     tekst, der ændrer en gældende hovedforskrift, er 100 trukket og hentet (5 har ingen brødtekst hos Retsinformation). 19 ændrer hjemmel eller
     EU-retsakt i en indledning eller titelfodnote. For 17 af dem gælder det kun en forskrift, tekstlaget ikke har teksten til (tekstlaget har
     1.673 af 9.026 gældende hovedforskrifter); dér har kataloget i forvejen som regel hverken paragrafnumre fra indledningen eller titelfodnotens
