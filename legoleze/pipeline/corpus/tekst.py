@@ -8,11 +8,13 @@
     python3 tekst.py fuld             # hele teksten som JSON-linjer på stdout: id, paragraf og tekst, én linje pr. paragraf
     python3 tekst.py selftest
 
-Udsnittet er de dokumenter, registry'ets noder peger på, og de gældende dokumenter i de otte domæner (katalog.SCOPE over retsområdet).
+Udsnittet er de dokumenter, registry'ets noder peger på, de gældende dokumenter i de otte domæner (katalog.SCOPE over retsområdet) og, i alle
+retsområder, ændringsforskrifterne til gældende ret (trinnet aendring, se aendringer).
 Trinene (TRIN) hentes i rækkefølge: registry; afløserkandidaterne (eksport.kandidatplan: de hovedlove, en historisk lov uden gældende
 version kan være afløst af, først dem for love, gældende forskrifter har hjemmel i); Lovtidende A uden tekst i bulk-høsten; vejledninger, cirkulærer og andre dokumenter uden for
-Lovtidende A, der ikke er praksis; lovforslag som fremsat til de gældende love i udsnittet; praksis (afgørelser, udtalelser, domme); og
-til sidst Lovtidende A med tekst i bulk-høsten, fordi den tekst ikke ligger i dette repo.
+Lovtidende A, der ikke er praksis; lovforslag som fremsat til de gældende love i udsnittet; praksis (afgørelser, udtalelser, domme);
+Lovtidende A med tekst i bulk-høsten, fordi den tekst ikke ligger i dette repo; og til sidst ændringsforskrifterne, som eksport.py katalog
+læser omdøbte instanser, nye indledninger og nye titelfodnoter af.
 
 Kaldene går gennem populate.get: 10,5 sekunder mellem kald til Retsinformation, delt med alle andre opslag, og svar fra de seneste syv
 dage genbruges (hentedatoen kan derfor være op til syv dage senere end selve kaldet). Nogle ældre dokumenter har kun metadata i XML-filen;
@@ -42,7 +44,7 @@ H = E.modul("harvest", E.L / "harvest" / "harvest.py")
 XML = E.L / "intermediate" / "corpus" / "xml"
 NAEVNT = re.compile(r"(?:lovbekendtgørelse|bekendtgørelse|lov|anordning|LBK|BEK)(?:n|en)?\s+nr\.?\s*(\d+)\s+af\s+(?:(\d{1,2})\.? ?(" + "|".join(E.X.MONTHS)
                     + r") (\d{4})|(\d{1,2})[./-](\d{1,2})[./-](\d{4}))", re.IGNORECASE)
-TRIN = ("registry", "afloeser", "uden-tekst", "vejledning", "lovforslag", "praksis", "med-tekst")
+TRIN = ("registry", "afloeser", "uden-tekst", "vejledning", "lovforslag", "praksis", "med-tekst", "aendring")
 
 
 def trin(d: dict) -> str | None:
@@ -56,12 +58,25 @@ def trin(d: dict) -> str | None:
     return "praksis" if d["type"] in E.PRAKSIS else "vejledning"
 
 
+def aendringer(ids: dict, kanter) -> list[str]:
+    """Trinnet aendring ud fra Lovtidende A-posterne og katalogets kanter: de forskrifter, senere_aendret_ved nævner på en kant på et gældende dokument (en kant uden
+    dokumentstatus), og de dokumenter, hvis aendrer peger på et gældende hoveddokument i Lovtidende A. Kanternes først, så de gældende ændringsforskrifter, så resten
+    (historiske og ikrafttrædelsesbekendtgørelser, som eksport.py katalog ikke læser); nyeste først inden for hver."""
+    kant = {a for e in kanter if "dokumentstatus" not in e for a in e.get("senere_aendret_ved", [])}
+    hoved = lambda b: b in ids and ids[b].get("dokumentrolle") == "hoved" and ids[b]["status"]["vaerdi"] == "gældende"
+    laest = lambda i: ids[i].get("dokumentrolle") == "ændring" and ids[i]["status"]["vaerdi"] == "gældende"
+    rest = {i for i, d in ids.items() if any(map(hoved, d.get("aendrer", [])))} - kant
+    return sorted(kant, reverse=True) + sorted(rest, key=lambda i: (laest(i), i), reverse=True)
+
+
 def plan() -> dict:
     """{trin: katalog-id'er, nyeste først}. Et lovforslag er med, når den lov, det blev til, er et gældende dokument i udsnittet."""
-    ud, love, ft = {t: [] for t in TRIN}, set(), []
+    ud, love, ft, lta = {t: [] for t in TRIN}, set(), [], {}
     for s in ("lta", *E.ANDRE):
         with (E.KAT / f"retsinformation_{s}.jsonl").open(encoding="utf-8") as f:
             for d in map(json.loads, f):
+                if s == "lta":
+                    lta[d["id"]] = d
                 if s == "ft":
                     ft.append((d["id"], d["type"], d.get("lovforslag"), d.get("lov")))
                 elif t := trin(d):
@@ -70,6 +85,8 @@ def plan() -> dict:
     sager = {sag for _, _, sag, lov in ft if lov in love}
     ud["lovforslag"] = [i for i, t, sag, _ in ft if t == "lovforslag-som-fremsat" and sag in sager]
     ud = {t: sorted(v, reverse=True) for t, v in ud.items()}
+    with (E.KAT / "kanter.jsonl").open(encoding="utf-8") as f:
+        ud["aendring"] = aendringer(lta, (json.loads(x) for x in f if "senere_aendret_ved" in x))
     return {**ud, "afloeser": [i for i in E.kandidatplan() if i not in ud["registry"]]}
 
 
@@ -197,6 +214,12 @@ def selftest() -> None:
               {**kat, "id": "retsinfo-2020-9002", "type": "afgørelse"}, {**kat, "id": "lta-2020-3", "retsomraade": "skat"},
               {**kat, "id": "lta-2020-4", "status": {"vaerdi": "historisk"}}, {**kat, "id": "lta-2020-5", "status": {"vaerdi": "historisk"}, "registry_ids": ["bek-x"]}]
     assert [trin(d) for d in poster] == ["uden-tekst", "med-tekst", "vejledning", "praksis", None, None, "registry"]
+    aen = lambda i, maal, **mere: {**kat, "id": i, "dokumentrolle": "ændring", "aendrer": [maal], **mere}
+    ids = {d["id"]: d for d in [{**kat, "id": "lta-2020-1", "dokumentrolle": "hoved"}, {**kat, "id": "lta-2020-4", "dokumentrolle": "hoved", "status": {"vaerdi": "historisk"}},
+                                aen("lta-2019-1", "lta-2020-1"), aen("lta-2021-1", "lta-2020-1"), aen("lta-2022-1", "lta-2020-4"), aen("lta-2023-1", "lta-2020-1", dokumentrolle="ikrafttræden"),
+                                aen("lta-2024-1", "lta-2020-1", status={"vaerdi": "historisk"}), aen("lta-2021-2", "retsinfo-2020-9001")]}
+    kanter = [{"senere_aendret_ved": ["lta-2018-1", "lta-2019-1"]}, {"senere_aendret_ved": ["lta-2017-1"], "dokumentstatus": "historisk"}, {}]
+    assert aendringer(ids, kanter) == ["lta-2019-1", "lta-2018-1", "lta-2021-1", "lta-2024-1", "lta-2023-1"]
     assert sti("lta-2019-1399") == XML / "lta" / "2019-1399.xml.gz" and sti("ft-202523LB0017") == XML / "ft" / "202523LB0017.xml.gz"
     assert aaben(datetime.datetime(2026, 11, 2, 12, 0)) and not aaben(datetime.datetime(2026, 11, 2, 23, 50)) and not aaben(datetime.datetime(2026, 11, 3, 1, 0))
     xml = """<Dokument><Meta><DocumentTitle>Bekendtgørelse om æbler</DocumentTitle><EuReferences>32010L0031</EuReferences><PlaceOfSignature>Æblestyrelsen</PlaceOfSignature>
