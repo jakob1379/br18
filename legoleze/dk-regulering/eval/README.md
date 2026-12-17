@@ -35,8 +35,8 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
 | klageinstans pr. forskrift | 18 | 0 | 1 | 100 % | 95 % |
 | afgørende myndighed på klagekanten | 7 | 0 | 6 | 100 % | 54 % |
-| tilsynsmyndighed pr. forskrift | 14 | 0 | 7 | 100 % | 67 % |
-| tilsynsmyndighed er en node | 29 | 0 | 4 | 100 % | 88 % |
+| tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
+| tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
 | klageinstans er en node | 23 | 0 | 1 | 100 % | 96 % |
 | klagekant mellem de to noder | 13 | 0 | 3 | 100 % | 81 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
@@ -50,11 +50,11 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 267 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 26 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 27 | 5 | 1 | 84 % | 96 % |
-| klageinstans pr. forskrift | 14 | 0 | 0 | 100 % | 100 % |
+| klageinstans pr. forskrift | 15 | 0 | 0 | 100 % | 100 % |
 | afgørende myndighed på klagekanten | 7 | 0 | 3 | 100 % | 70 % |
-| tilsynsmyndighed pr. forskrift | 8 | 0 | 0 | 100 % | 100 % |
-| tilsynsmyndighed er en node | 11 | 0 | 1 | 100 % | 92 % |
-| klageinstans er en node | 16 | 0 | 1 | 100 % | 94 % |
+| tilsynsmyndighed pr. forskrift | 9 | 0 | 0 | 100 % | 100 % |
+| tilsynsmyndighed er en node | 12 | 0 | 0 | 100 % | 100 % |
+| klageinstans er en node | 17 | 0 | 0 | 100 % | 100 % |
 | klagekant mellem de to noder | 7 | 0 | 4 | 100 % | 64 % |
 | vejledning → retsakt | 45 | – | 0 | – | 100 % |
 
@@ -112,13 +112,13 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | hjemmel_for, kun Retsinformations felt | 59 | 1 | 8 | 98 % | 88 % |
 | implementerer_EU | 51 | 15 | 2 | 77 % | 96 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 52 | 21 | 1 | 71 % | 98 % |
-| klageinstans pr. forskrift | 16 | 4 | 2 | 80 % | 89 % |
-| afgørende myndighed på klagekanten | 11 | 1 | 7 | 92 % | 61 % |
-| tilsynsmyndighed pr. forskrift | 20 | 1 | 6 | 95 % | 77 % |
+| klageinstans pr. forskrift | 18 | 3 | 2 | 86 % | 90 % |
+| afgørende myndighed på klagekanten | 13 | 1 | 7 | 93 % | 65 % |
+| tilsynsmyndighed pr. forskrift | 20 | 2 | 6 | 91 % | 77 % |
 | tilsynsmyndighed er en node | 45 | 0 | 6 | 100 % | 88 % |
-| klageinstans er en node | 24 | 0 | 4 | 100 % | 86 % |
+| klageinstans er en node | 26 | 0 | 2 | 100 % | 93 % |
 | bestemmelser (paragrafnummer) | 149 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 17 | 0 | 3 | 100 % | 85 % |
+| klagekant mellem de to noder | 18 | 0 | 4 | 100 % | 82 % |
 
 ### Runde 4 (kontrol, første måling før rettelser efter runden)
 
@@ -192,17 +192,17 @@ Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hv
 
 ### Instansnavne, læseren ikke kender (JGA-201)
 
-Læseren slår en instans op på nodens navn og på `eksport.ALIAS`. Her er alle de ord og navne, der i gældende hoveddokumenters klage- og tilsynssætninger står, hvor læseren venter en instans, uden at den finder en node: 249 forskellige i 624 par af navn og dokument. Hvert navn er dømt én gang på op til tre sætninger. "Fundet" er de gældende klageinstans- og tilsyn-kanter fra dokumenternes bestemmelser. Et navn på en node, som dokumentet i forvejen har en kant fra, tæller ikke som manglende. Navne, der kun kan forstås af sammenhængen ("ministeren", "nævnet", "retten"), er ikke fulgt til en instans og er uden for tallet; de kan dække over kanter, der mangler.
+Læseren slår en instans op på nodens navn og på `eksport.ALIAS`. Her er alle de ord og navne, der i gældende hoveddokumenters klage- og tilsynssætninger står, hvor læseren venter en instans, uden at den finder en node: 220 forskellige i 574 par af navn og dokument. Hvert navn er dømt én gang på op til tre sætninger (2026-12-09). "Fundet" er de gældende klageinstans- og tilsyn-kanter fra dokumenternes bestemmelser. Et navn på en node, som dokumentet i forvejen har en kant fra, tæller ikke som manglende. Navne, der kun kan forstås af sammenhængen ("ministeren", "nævnet", "retten"), er ikke fulgt til en instans og er uden for tallet; de kan dække over kanter, der mangler. Målt om 2026-12-17 efter JGA-544 (nye aliaser, 8 nye instansnoder og 3 tidligere navne): 50 af de 624 par fra 2026-12-09 er væk, ingen nye er kommet til, og dommene over resten står uændret. Af de 47 par, der er væk og talte som manglende, har 33 fået en klageinstans- eller tilsyn-kant på dokumentet; de 14 andre er domstolsnavne (familieretten, Københavns Byret, landsretten), som læseren nu kender, uden at sætningen giver en klage- eller tilsyn-kant: vejen til familieretten og Københavns Byret er domstolsprøvelse og læses i forvejen af domstolslæseren, og anke fra én domstol til en anden læser læseren ikke. De par, der stadig tæller som manglende, er udeladt med begrundelse i MANIFEST.md (JGA-544): navnet afhænger af forskriften eller sætningen giver ingen kant (kommune, en domstol, Kommissionen, voldgiftsretten, Styrelsen for International Rekruttering og Integration i en omvendt sætning), instansen er nedlagt uden én efterfølger eller kilde (Erhvervs- og Byggestyrelsen, Fiskerikontrollen), forskriften er reelt ophævet (lov nr. 456 af 2011: Erhvervs- og Selskabsstyrelsen, Fondsrådet), eller tilsynet gælder en person (ungekriminalforsorgen).
 
 | Klasse | Par af navn og dokument | Tæller som |
 |---|---:|---|
-| navnet er et andet navn på en node, og dokumentet har ingen kant fra den | 28 | mangler |
-| navnet er en bestemt instans uden node | 36 | mangler |
-| navnet er et andet navn på en node, som dokumentet har en kant fra | 8 | udenfor |
-| henvisning, der kun kan forstås af sammenhængen | 144 | udenfor |
+| navnet er et andet navn på en node, og dokumentet har ingen kant fra den | 10 | mangler |
+| navnet er en bestemt instans uden node | 7 | mangler |
+| navnet er et andet navn på en node, som dokumentet har en kant fra | 6 | udenfor |
+| henvisning, der kun kan forstås af sammenhængen | 143 | udenfor |
 | ikke en instans (almindeligt ord, privat part, en gruppe af myndigheder) | 408 | udenfor |
 
-Genfinding: 1006 af 1070 (94 %).
+Genfinding: 1038 af 1055 (98 %).
 
 ### Bemyndigelser og tilsyn med en person, der stadig giver en kant (JGA-203)
 

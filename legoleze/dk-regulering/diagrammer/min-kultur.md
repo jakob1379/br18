@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 27 · kanter: 43
+Noder: 28 · kanter: 44
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,7 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     naevn_ophavsretslicensnaevnet["Ophavsretslicensnævnet"]:::klage
     naevn_radio_og_tv_naevnet["Radio- og tv-nævnet"]:::klage
+    naevn_tipsungdomsnaevnet["Tipsungdomsnævnet"]:::klage
     sty_kulturarvsstyrelsen["Kulturarvsstyrelsen (nedlagt)"]:::nedlagt
     sty_kulturstyrelsen["Kulturstyrelsen (nedlagt)"]:::nedlagt
     lov_dansk_sprognaevn["Bekendtgørelse af lov om Dansk Sprognævn"]:::retsakt
@@ -84,6 +85,7 @@ flowchart LR
     lov_dansk_sprognaevn -->|hjemmel_for| bek_dansk_sprognaevns_virksomhed
     raad_dansk_sprognaevn -->|udsteder| kilde_retskrivningsordbogen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
+    min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
 ```
 
 [← Overblik](oversigt.md)

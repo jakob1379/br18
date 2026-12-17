@@ -299,11 +299,17 @@ ALIAS = {"kommunalbestyrelsen": "kommune-alle", "kommunen": "kommune-alle", "kom
          "overtaksationskommissionen": "naevn-taksationsmyndighederne", "kirkeministeren": "min-sundhed-og-kirke",
          "direktoratet for kriminalforsorgen": "sty-danmarks-faengsler", "styrelsen for danmarks fængsler": "sty-danmarks-faengsler",
          "politiklagemyndigheden": "sty-politiklagemyndigheden", "det uafhængige tilsyn med bevismidler": "tilsyn-bevismiddeltilsynet",
-         "dansk vand og spildevandsforening": "org-danva"}
+         "dansk vand og spildevandsforening": "org-danva", "de taksationsmyndigheder": "naevn-taksationsmyndighederne",
+         "de ekspropriations og taksationsmyndigheder": "naevn-ekspropriationskommissionerne", "ekspropriations og taksationsmyndighederne": "naevn-ekspropriationskommissionerne",
+         "huslejenævnet": "naevn-huslejenaevn", "skatteankenævnene": "naevn-skatteankenaevn", "vurderingsankenævnene": "naevn-vurderingsankenaevn",
+         "motorankenævnene": "naevn-motorankenaevn", "skatteankeforvaltningen": "sty-skatteankestyrelsen", "statsadvokaten": "sty-statsadvokaterne",
+         "provstiudvalget": "tilsyn-provstiudvalgene", "trafik og byggestyrelsen": "sty-trafik-bygge-og-boligstyrelsen", "landsretten": "dom-landsretterne",
+         "landsret": "dom-landsretterne", "familieretten": "dom-byretterne", "københavns byret": "dom-byretterne", "københavns kommune": "kommune-alle",
+         "havnaturfonden": "sty-miljoestyrelsen"}
 SAETNING = re.compile(r"(?<=[.;])\s+(?=[A-ZÆØÅ])")
 KLAGE = re.compile(r"(?:\b(?:påklages?|klages|indbringes?|anke[sr]?)\b(?P<m>[^.;]{0,160}?)\b(?:til|for)|\bklager? til)\s+(?P<end>(?:en\s+)?anden administrativ myndighed end\s+)?",
                    re.IGNORECASE)
-SAG = re.compile(r"\b(?:sag(?:en|er|erne)?|tvist(?:en|er|erne)?|spørgsmål(?:et)?)\b", re.IGNORECASE)
+SAG = re.compile(r"\b(?:sag(?:en|er|erne)?|tvist(?:en|er|erne)?|(?:erstatnings)?spørgsmål(?:et)?)\b", re.IGNORECASE)
 BEHANDLER = re.compile(r"\s+(?:behandler|afgør|træffer afgørelse (?:i|om)) klager\b", re.IGNORECASE)
 TILSYN = re.compile(r"\b(?:(?:kan|skal)\s+)?(?:fører?|udøver|varetager)\s+(?P<m>(?:(?!ikke\b|hverken\b)[\w,-]+\s+){0,7}?)(?:tilsyn|kontrol)(?:et|len)?\b", re.IGNORECASE)
 TILSYN_AF = re.compile(r"\b(?:tilsyn|kontrol)(?:et|len)?\b[^.;]{0,120}?\b(?:føres|udøves|varetages|foretages|udføres)\s+af\s+", re.IGNORECASE)
@@ -363,7 +369,7 @@ def laeser(reg: dict):
     """(klager, tilsyn, ukendte): tre funktioner, der læser én sætning mod registry'ets instansnavne (myndigheder, med ALIAS og genitiv-s).
     klager(sætning) giver [(klageinstans, afgørende myndighed eller None)] for "kan påklages til X", "kan indbringes for X", "klage til X",
     "ikke … anden administrativ myndighed end X" og "X behandler klager"; ikke for "kan ikke påklages til X", ikke for domstolene under ét, ikke når
-    det er en sag eller en tvist, der indbringes, ikke for en sætning, der opregner andre forskrifter, ikke i en overgangsregel ("færdigbehandles"),
+    det er en sag, en tvist eller et (erstatnings)spørgsmål, der indbringes, ikke for en sætning, der opregner andre forskrifter, ikke i en overgangsregel ("færdigbehandles"),
     ikke i en bemyndigelse til at åbne klageadgangen (REGLER_OM_AT: "ministeren kan fastsætte regler om, at afgørelser kan påklages til X"; "afgørelser efter regler fastsat i medfør af § 5
     kan påklages til X" er en klageadgang, og det er et nyt led efter ", og" også: "ministeren fastsætter regler om gebyr, og X's afgørelser om, at gebyret ikke er betalt, kan påklages til Y"; kun ", og om" og ", og regler" fører bemyndigelsen videre) og ikke for det, der ankes til
     eller indbringes for en domstol (det sidste er domstolsprøvelse, ikke klage; "kan påklages til" en domstol er stadig klage). De afgørende myndigheder er instanserne i samme sætning i formen "X's afgørelser" (ikke et sammensat ord som "X's afgørelseskompetence")
@@ -1510,6 +1516,31 @@ def selftest() -> None:
     assert laeser(kirke)[0]("Afgørelser truffet af Branchefællesskabet for arbejdsmiljø i bygge og anlæg kan påklages til Politiklagemyndigheden.") == [("sty-politiklagemyndigheden", None)]
     assert laeser(kirke)[0]("Afgørelsen kan påklages til branchefællesskabet.") == [] == laeser(kirke)[1]("Tilsynsmyndigheden kontrollerer teleudbyderes overholdelse af loven.") == laeser(kirke)[1]("Ladepunktsoperatører kontrollerer, at ladepunktet overholder kravene.")
     assert klager("Klage til taksationsmyndighederne skal være indgivet inden 4 uger.") == [("naevn-taksationsmyndighederne", None)]
+    for saetning, ventet in (("Afgørelsen kan påklages til de taksationsmyndigheder, der er nævnt i §§ 105 og 106 i lov om offentlige veje m.v.", [("naevn-taksationsmyndighederne", None)]),
+                             ("Afgørelserne kan påklages til de ekspropriations- og taksationsmyndigheder, der er nedsat i henhold til lov om fremgangsmåden ved ekspropriation.", [("naevn-ekspropriationskommissionerne", None)]),
+                             ("Afgørelser, der kan påklages til ekspropriations- og taksationsmyndighederne, er endelige.", [("naevn-ekspropriationskommissionerne", None)]),
+                             ("I tilfælde af uenighed mellem skadelidte og vejmyndigheden indbringes erstatningsspørgsmålet for de taksationsmyndigheder, der er nævnt i §§ 105 og 106.", []),
+                             ("Grundejernes Investeringsfonds afgørelse efter stk. 1 kan indbringes for huslejenævnet.", [("naevn-huslejenaevn", None)]),
+                             ("Skatteankenævnene afgør klager over forskudsregistrering.", [("naevn-skatteankenaevn", None)]),
+                             ("Vurderingsankenævnene afgør klager over vurderinger.", [("naevn-vurderingsankenaevn", None)]),
+                             ("Motorankenævnene afgør klager over værdifastsættelser.", [("naevn-motorankenaevn", None)]),
+                             ("En klage kan henvises og sendes som klage til skatteankeforvaltningen.", [("sty-skatteankestyrelsen", None)]),
+                             ("Statsadvokaten behandler klager over tilhold, opholdsforbud og bortvisning.", [("sty-statsadvokaterne", None)]),
+                             ("Afgørelser truffet af godkendelsessekretariatet kan påklages til Trafik- og Byggestyrelsen.", [("sty-trafik-bygge-og-boligstyrelsen", None)]),
+                             ("Afgørelsen kan påklages til landsretten.", [("dom-landsretterne", None)]),
+                             ("Anke og kære af boligrettens afgørelser sker til landsretten.", []),
+                             ("Bestemmelser om sagsomkostninger kan indbringes særskilt for landsret ved kære.", []),
+                             ("Familieretshusets afgørelser efter denne lov kan indbringes for familieretten.", []),
+                             ("Afgørelser efter kapitel 2 kan alene indbringes for Københavns Byret.", []),
+                             ("Afgørelsen kan ikke påklages til statsadvokaten.", []),
+                             ("Afgørelsen kan påklages til Ankenævnet for huslejenævnene i Københavns Kommune.", [])):
+        assert laeser(kirke)[0](saetning) == ventet, (saetning, laeser(kirke)[0](saetning))
+    for saetning, ventet in (("Tilsynet med menighedsrådenes økonomiske forvaltning varetages af provstiudvalget og stiftsøvrigheden.", ["tilsyn-provstiudvalgene"]),
+                             ("Tilsynet med selskabets overholdelse af reglerne varetages af Københavns Kommune for Cityringens byggepladser.", ["kommune-alle"]),
+                             ("Tilsagnshaver skal oplyse om forhold af betydning for Havnaturfondens kontrol med at fastsatte vilkår overholdes.", ["sty-miljoestyrelsen"]),
+                             ("Told- og skatteforvaltningen fører tilsyn med ordningen.", [])):
+        assert laeser(kirke)[1](saetning) == ventet, (saetning, laeser(kirke)[1](saetning))
+    assert laeser(kirke)[2]("Familieretshusets afgørelser kan indbringes for familieretten eller for Københavns Byret.") == [] == laeser(kirke)[2]("Anke sker til landsretten.")
     assert klager("Regionsrådets afgørelser kan påklages til Frugtklagenævnet.") == [("naevn-frugt", "region-alle")]
     assert tilsyn("Tilsyn med menighedsrådenes funktion udøves af biskoppen.") == ["tilsyn-biskopperne"] and tilsyn("Rigspolitichefen fører tilsyn med politidirektørerne.") == ["sty-rigspolitiet"]
     assert lovversioner(tl) == ["lta-1998-452", "lta-1975-323"]

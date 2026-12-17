@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 53 · kanter: 110
+Noder: 54 · kanter: 111
 
 ```mermaid
 flowchart LR
@@ -39,6 +39,7 @@ flowchart LR
     kilde_stps_tilsynsrapporter["Tilsynsrapporter (Styrelsen for Patientsikkerhed)"]:::kilde
     naevn_abortankenaevnet["Abortankenævnet"]:::klage
     naevn_abortnaevnet["Abortnævnet"]:::klage
+    naevn_ankenaevnet_for_besoegsrestriktioner["Ankenævnet for Besøgsrestriktioner"]:::klage
     naevn_ankenaevnet_for_patienterstatningen["Ankenævnet for Patienterstatningen"]:::klage
     naevn_ankenaevnet_for_tilsynsafgoerelser["Ankenævnet for Tilsynsafgørelser"]:::klage
     naevn_det_psykiatriske_ankenaevn["Det Psykiatriske Ankenævn"]:::klage
@@ -177,6 +178,7 @@ flowchart LR
     naevn_abortankenaevnet -->|klageinstans| naevn_abortnaevnet
     min_sundhed_og_kirke -->|klageinstans| tilsyn_biskopperne
     sty_styrelsen_for_patientklager -.->|klageinstans| org_udbetaling_danmark
+    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
 ```
 
 [← Overblik](oversigt.md)

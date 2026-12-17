@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 93 · kanter: 161
+Noder: 94 · kanter: 163
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,7 @@ flowchart LR
     sty_havarikommissionen["Havarikommissionen for Civil Luftfart og Jernbane"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_plan_og_landdistriktsstyrelsen["Plan- og Landdistriktsstyrelsen"]:::instans
+    org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans
     sty_vejdirektoratet["Vejdirektoratet"]:::instans
     kilde_jernbanenaevnet_afgoerelser["Jernbanenævnets afgørelser, beretninger m.v."]:::kilde
@@ -264,6 +265,8 @@ flowchart LR
     lov_vejloven -->|implementerer_EU| eu_dir_2011_92
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
     min_by_land_og_transport -->|klageinstans| kommune_alle
+    min_by_land_og_transport -.->|ressortansvar| org_sund_og_baelt_holding
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -.->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

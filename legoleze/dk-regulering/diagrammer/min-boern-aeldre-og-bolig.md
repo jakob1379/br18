@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 103 · kanter: 231
+Noder: 104 · kanter: 232
 
 ```mermaid
 flowchart LR
@@ -61,6 +61,7 @@ flowchart LR
     naevn_ankenaevn_koebenhavn["Ankenævnet for huslejenævnene i Københavns Kommune"]:::klage
     naevn_beboerklagenaevn["Beboerklagenævn (kommunale)"]:::klage
     dom_boligretten["Boligretten (ved byretterne)"]:::klage
+    naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
@@ -348,6 +349,7 @@ flowchart LR
     bek_sbst_opgaver -->|hjemmel_for| bek_byggesagsgebyr
     bek_sbst_opgaver -->|hjemmel_for| bek_friplejeboliger_etablering
     bek_sbst_opgaver -->|hjemmel_for| bek_sideaktiviteter_almene
+    lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
 ```
 
 [← Overblik](oversigt.md)

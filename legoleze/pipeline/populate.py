@@ -223,8 +223,12 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         where = f"rettelse {r.get('id')}.{r.get('felt')}"
         if r.get("id") not in ids:
             err(f"{where}: noden findes ikke")
-        if r.get("felt") not in B.CLAIM_FIELDS:
-            err(f"{where}: felt skal være et af {list(B.CLAIM_FIELDS)}")
+        if r.get("felt") == "tidligere_navne":
+            if not r.get("navn"):
+                err(f"{where}: navn mangler")
+            _belaeg(where, r.get("belaeg"), err)
+        elif r.get("felt") not in B.CLAIM_FIELDS:
+            err(f"{where}: felt skal være et af {list(B.CLAIM_FIELDS)} eller tidligere_navne")
         else:
             _claim(where, r["felt"], r, err)
 
@@ -483,6 +487,11 @@ def spor(b: dict, page: tuple[str, str]) -> dict:
     return {k: v for k, v in out.items() if v is not None}
 
 
+def rettet(r: dict) -> str:
+    """Nøglen for en rettelse i kontroljournalen; et tidligere navn har navnet med, så en node kan få flere."""
+    return f"rettelse {r['id']}.{r['felt']}" + (f"[{r['navn']}]" if r["felt"] == "tidligere_navne" else "")
+
+
 def review(f: dict, pages: dict | None = None) -> list[dict]:
     """Hver påstand som {hvor, paastand, belaeg}; hvor er samme nøgle som i kontroljournalen. Med pages får hvert belæg også spor()."""
     names = {n["id"]: n["navn"] for n in f.get("noder", [])}
@@ -500,7 +509,7 @@ def review(f: dict, pages: dict | None = None) -> list[dict]:
                     "paastand": f"{names.get(e['from'], e['from'])} —{e['type']}→ {names.get(e['to'], e['to'])}: {e['beskrivelse']}"})
     for r in f.get("rettelser", []):
         val = json.dumps({k: v for k, v in r.items() if k not in ("belaeg", "id", "felt")}, ensure_ascii=False)
-        out.append({"hvor": f"rettelse {r['id']}.{r['felt']}", "paastand": f"{r['id']}: {r['felt']} = {val}", "belaeg": r["belaeg"]})
+        out.append({"hvor": rettet(r), "paastand": f"{r['id']}: {r['felt']} = {val}", "belaeg": r["belaeg"]})
     for o in out if pages is not None else []:
         o["belaeg"] = [{**b, **spor(b, pages[b["url"]])} for b in o["belaeg"]]
     return out
@@ -601,9 +610,12 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                              "kilder": c["kilder"], "sikkerhed": c["sikkerhed"], "domaener": [omr]})
     for r in f.get("rettelser", []):
         node = next(n for n in reg["nodes"] if n["id"] == r["id"])
+        if r["felt"] == "tidligere_navne":
+            node["tidligere_navne"].append({"navn": r["navn"], "periode": r.get("periode", "ukendt"), "efterfoelger": r["id"], **claim(rettet(r), {"belaeg": r["belaeg"]}, r["id"])})
+            continue
         if r["felt"] == "url":
             own[r["id"]] = site(str(r.get("vaerdi")))
-        old, new = node[r["felt"]], claim(f"rettelse {r['id']}.{r['felt']}", r, r["id"], felt=r["felt"])
+        old, new = node[r["felt"]], claim(rettet(r), r, r["id"], felt=r["felt"])
         if rank.index(new["sikkerhed"]) < rank.index(old["sikkerhed"]):
             journal[-1]["afvist"] = f"ny sikkerhed {new['sikkerhed']} er lavere end den eksisterende {old['sikkerhed']}"
             continue
@@ -891,6 +903,14 @@ def selftest() -> None:
     assert got["eli"] == RI + "/eli/lta/2026/9" and got["lovtidende"] == "LBK nr. 9 af 01/09/2026" and "LBK nr. 7 af 01/07/2025" in got["katalog_note"]
     assert [e["sikkerhed"] for e in reg0["edges"][-2:]] == ["verificeret", "ukendt"] and not any("konflikt" in x for x in j)
     assert "konflikt" in merge({"omraade": "x", "noder": [{**law, "id": "lov-w"}], "kanter": [{**kanter[1], "to": "lov-w"}]}, reg0, {}, set())[-1]
+    kilde = RI + "/eli/retsinfo/2017/1"
+    foer = {"id": "min-s", "felt": "tidligere_navne", "navn": "Gammelt Ministerium", "periode": "–2017-01-31", "belaeg": [{"url": kilde, "citat": "sammenlægges Gammelt Ministerium og Sundhedsministeriet"}]}
+    assert not check({"omraade": "x", "rettelser": [foer]}, {"min-s": "ministerium"}, set()) and len(check({"omraade": "x", "rettelser": [{**foer, "navn": ""}]}, {"min-s": "ministerium"}, set())) == 1
+    mins = next(n for n in reg0["nodes"] if n["id"] == "min-s")
+    mins["tidligere_navne"] = []
+    j = merge({"omraade": "x", "rettelser": [foer]}, reg0, {kilde: ("ok", "Pr. 1. februar 2017 sammenlægges Gammelt Ministerium og Sundhedsministeriet.")}, PRIMARY)
+    assert mins["tidligere_navne"] == [{"navn": "Gammelt Ministerium", "periode": "–2017-01-31", "efterfoelger": "min-s", "kilder": [kilde], "sikkerhed": "verificeret"}]
+    assert j[-1]["hvor"] == review({"rettelser": [foer]})[0]["hvor"] == "rettelse min-s.tidligere_navne[Gammelt Ministerium]"
     hit = spor({"url": old, "citat": "afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg"}, fetch(old))
     assert hit["genfundet"] and hit["paragraf"] == "§ 99" and "§ 99. Direktørens" in hit["kontekst"]
     assert paragraf("denne sætning står ikke i dokumentet overhovedet", par) is None and kontekst("står ikke her", par) is None

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 145 · kanter: 294
+Noder: 147 · kanter: 297
 
 ```mermaid
 flowchart LR
@@ -54,10 +54,12 @@ flowchart LR
     raad_klimaraadet["Klimarådet"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
+    org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     tilsyn_vandsektortilsynet["Vandsektortilsynet"]:::instans
     bv_build_anvisning_213["BUILD-anvisning 213 Bygningers energibehov (tidl. SBi-anvisning 213; beregningsprogrammet Be18)"]:::kilde
     org_energimaerkningsfirmaer["Certificerede energimærkningsvirksomheder og energikonsulenter"]:::kilde
     std_ds_418["DS 418 Beregning af bygningers varmetab"]:::kilde
+    org_dansk_retursystem["Dansk Retursystem A/S"]:::kilde
     kilde_datafordeleren["Datafordeleren"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_energidataservice["Energi Data Service (Energinet)"]:::kilde
@@ -433,6 +435,9 @@ flowchart LR
     tilsyn_forsyningstilsynet -->|klageinstans| org_energinet
     naevn_energiklagenaevnet -->|klageinstans| min_klima_energi_og_forsyning
     min_klima_energi_og_forsyning -->|klageinstans| sty_energistyrelsen
+    sty_energistyrelsen -->|klageinstans| org_dansk_retursystem
+    sty_energistyrelsen -->|tilsyn| org_dansk_retursystem
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
