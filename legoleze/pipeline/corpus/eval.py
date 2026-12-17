@@ -42,7 +42,7 @@ myndighed og tilsynsmyndighed pr. forskrift, når en af dem har omdoebt_ved. "hj
 uden at sætte en retsakt i stedet, efterlader ingen kant med feltet; dokumentet holdes da ude af implementerer_EU på katalogpostens felt titelfodnote_affattet_ved (eksport.katalog).
 Det, kataloget læser af ændringsforskrifterne, er i stedet bedømt blindt mod de ordrette tekster: dk-regulering/eval/aendringer-domme.jsonl har én dom pr. led (slags omdoebt og laeser: én kant;
 indledning og titelfodnote: én forskrift; id, dom, forkerte, mangler, citat, grund, de to dommeres egne domme og gennemsyn på dem, et gennemsyn afgjorde). maal tæller dommene i README.md
-(aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde.
+(aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde. En dom afsagt efter 2026-11-28 har dagen i feltet dato.
 
 Genfinding, altså det læseren og registry'et går glip af i gældende ret, står i dk-regulering/eval/genfinding.jsonl: pr. mål én hovedlinje uden id (maal, titel, enhed, note, klasser, fundet og,
 for et udtag, population og froe) og én linje pr. dømt led (maal, id, klasse og dommene). Filen er skrevet af engangsskripter ud fra blinde domme; maal regner tallene af den og skriver afsnittet
@@ -427,6 +427,7 @@ def aendringsdomme(domme: list[dict], ude: list[dict]) -> str:
             + (f" På de dokumenter og mål, der er holdt ude her, er {sum(d['dom'] == 'right' for d in holdt)} af {len(holdt)} domme rigtige" + (f"; {uden} af dem har ingen dom" if uden else "") + "." if ude else "")
             + " Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke."
             " Dommene er afsagt 2026-11-28" + (f"; de led, rettelserne samme dag ændrede, er dømt igen ({igen} linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne)" if igen else "")
+            + "".join(f"; {n} led er dømt {dag} (feltet `dato`)" for dag, n in sorted(collections.Counter(d["dato"] for d in sidst.values() if "dato" in d).items()))
             + ". Den seneste dom pr. led står sidst i filen og gælder.")
 
 
@@ -583,6 +584,8 @@ def selftest() -> None:
     assert aendringsdomme([dom("laeser", "x", dommer_a={}, dommer_b={})], []).endswith("sessionens hovedmodel), og de 0 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Læserens rettelser 2026-11-27 (JGA-201 og JGA-203):"
         " 1 af 1 kanter rigtige. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke."
         " Dommene er afsagt 2026-11-28. Den seneste dom pr. led står sidst i filen og gælder.")
+    assert aendringsdomme([dom("laeser", "x"), dom("indledning", "y", dato="2026-12-17"), dom("titelfodnote", "z", dato="2026-12-17")], []).endswith(
+        " Dommene er afsagt 2026-11-28; 2 led er dømt 2026-12-17 (feltet `dato`). Den seneste dom pr. led står sidst i filen og gælder.")
     assert bedoemt in readme({1: tal3}, facit, ude=holdt, domme=liste) and "ikke målt på anden måde" not in readme({1: tal3}, facit, ude=holdt, domme=liste)
     tal5, afv5 = maal(facit, docs, [*kanter[:2], {**kanter[2], "affattet_ved": "lta-2026-4"}, *kanter[3:], {"from": "sty-aeble", "type": "tilsyn", "to": "lta-2020-9", "omdoebt_ved": ["lta-2026-5"]}], reg, {})
     assert not {"implementerer_EU", "tilsynsmyndighed pr. forskrift"} & set(tal5) and tal5["hjemmel_for"] == tal["hjemmel_for"] and tal5["klageinstans pr. forskrift"] == tal["klageinstans pr. forskrift"]
