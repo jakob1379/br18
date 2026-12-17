@@ -341,16 +341,17 @@ def gen_katalog(reg: dict, kat: dict) -> str:
     for t, c in sorted(ec.items()):
         lines.append(f"| {t} | {c['verificeret']} | {c['sandsynlig']} | {c['ukendt']} |")
     laest = [e for e in kat["edges"] if e.get("metode") == "bestemmelse"]
+    ny_saetning = sum("affattet_ved" in e for e in laest)
     lines += ["", (f"Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): "
                    f"{sum('senere_aendret_ved' in e for e in laest)} af {len(laest)}. "
                    f"{sum('omdoebt_ved' in e for e in kat['edges'])} af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; "
-                   f"beskrivelsen er stadig den oprindelige sætning). {sum('affattet_ved' in e for e in kat['edges']) - sum('affattet_ved' in e for e in laest)} `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller "
+                   f"beskrivelsen er stadig den oprindelige sætning). {sum('affattet_ved' in e for e in kat['edges']) - ny_saetning} `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller "
                    "titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); "
                    f"{sum('titelfodnote_affattet_ved' in d for d in docs)} dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. "
                    f"{sum(len(d.get('foraeldede_kanter') or []) for d in docs)} kanter fra dokumentets egne bestemmelser i {sum('foraeldede_kanter' in d for d in docs)} dokumenter er fjernet efter listen over forældede kanter "
                    "(`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` "
                    "(`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). "
-                   f"{sum('affattet_ved' in e for e in laest)} af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); "
+                   f"{ny_saetning} af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); "
                    "de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.")]
     koblet = {e["from"] if e["type"] == "henviser_til" else e["to"] for e in kat["edges"]
               if e.get("metode") == "retsinformation-eksport" and e["type"] in ("hjemmel_for", "henviser_til")}

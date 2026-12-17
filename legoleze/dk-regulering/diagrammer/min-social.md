@@ -216,7 +216,7 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggesagsgebyr
     sty_ankestyrelsen -->|klageinstans| sty_familieretshuset
     sty_ankestyrelsen -.->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
-    dom_domstolene -->|domstolsproevelse| sty_ankestyrelsen
+    dom_domstolene -.->|domstolsproevelse| sty_ankestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_familieretshuset
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
