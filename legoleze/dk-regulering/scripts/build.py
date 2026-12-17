@@ -345,8 +345,8 @@ def gen_katalog(reg: dict, kat: dict) -> str:
                    f"{sum('senere_aendret_ved' in e for e in laest)} af {len(laest)}. "
                    f"{sum('omdoebt_ved' in e for e in kat['edges'])} af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; "
                    f"beskrivelsen er stadig den oprindelige sætning). {sum('affattet_ved' in e for e in kat['edges']) - sum('affattet_ved' in e for e in laest)} `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller "
-                   "titelfodnote en senere ændringsforskrift har affattet på ny (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); "
-                   f"{sum('titelfodnote_affattet_ved' in d for d in docs)} dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. "
+                   "titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); "
+                   f"{sum('titelfodnote_affattet_ved' in d for d in docs)} dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. "
                    f"{sum(len(d.get('foraeldede_kanter') or []) for d in docs)} kanter fra dokumentets egne bestemmelser i {sum('foraeldede_kanter' in d for d in docs)} dokumenter er fjernet efter listen over forældede kanter "
                    "(`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` "
                    "(`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). "
@@ -731,14 +731,14 @@ def selftest() -> None:
     blandet = {**kat(), "docs": [d2("lta-2016-1178", "historisk"), d2("lta-2018-734", "gældende")], "edges": laest}
     tekst = gen_katalog({"nodes": [{"id": "naevn-x", "type": "nævn", "navn": "X"}]}, blandet)
     assert validate_katalog(reg, blandet) == []
-    assert "0 af dem følger et gennemgående navneskift" in tekst and "0 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in tekst and "0 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny eller ophævet, har ændringsforskriften" in tekst
+    assert "0 af dem følger et gennemgående navneskift" in tekst and "0 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in tekst and "0 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften" in tekst
     ved = {**blandet, "docs": [{**d2("lta-2016-1178", "historisk"), "titelfodnote_affattet_ved": "lta-2018-734",
                                 "foraeldede_kanter": [{"from": "naevn-x", "type": "tilsyn", "aendret_ved": ["lta-2018-734"], "ny_instans": "naevn-x"}, {"from": "naevn-x", "type": "domstolsproevelse", "aendret_ved": ["lta-2018-734"]}]},
                                d2("lta-2018-734", "gældende")],
            "edges": [{**laest[0], "senere_aendret_ved": ["lta-2018-734"], "omdoebt_ved": ["lta-2018-734"]}, {**kant, "type": "hjemmel_for", "affattet_ved": "lta-2018-734"},
                      {**laest[2], "senere_aendret_ved": ["lta-2018-734"], "affattet_ved": "lta-2018-734"}]}
     assert validate_katalog(reg, ved) == [] and "1 af dem følger et gennemgående navneskift" in (t2 := gen_katalog({"nodes": [{"id": "naevn-x", "type": "nævn", "navn": "X"}]}, ved))
-    assert "1 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in t2 and "læst af den nye tekst); 1 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant." in t2
+    assert "1 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in t2 and "læst af den nye tekst); 1 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant." in t2
     assert "2 kanter fra dokumentets egne bestemmelser i 1 dokumenter er fjernet efter listen over forældede kanter" in t2 and "1 af de nye instanser har fået kanten" in t2 and "0 kanter fra dokumentets egne bestemmelser i 0 dokumenter" in tekst
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
     print("selftest ok")
