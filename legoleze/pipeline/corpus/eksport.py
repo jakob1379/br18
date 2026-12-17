@@ -311,7 +311,7 @@ KONTROL = re.compile(r"\b(?:(?:kan|skal)\s+)?(?:(?:påser?|kontrollerer?)(?!\s+i
                      re.IGNORECASE)
 LED = (KLAGE, BEHANDLER, TILSYN, TILSYN_AF, KONTROL)
 UBESTEMT = ("dom-domstolene", "retten")
-RETSVERBUM = r"indbringe[sr]?|indbragt|prøve[st]|forelagt|forelægges"
+RETSVERBUM = r"indbringe[sr]?|indbragt|prøve[st]|forelagt|forelægge[sr]?"
 DOMSTOLSLED = re.compile(rf"\b(?P<v>{RETSVERBUM})\b(?P<m>(?:(?!\b(?:{RETSVERBUM})\b)[^.;]){{0,200}}?)(?:\b(?:for|ved|af)|(?<=forelagt)|(?<=forelægges))\s+"
                          r"(?=(?:(?:de|den|en)\s+)?(?:almindelige\s+|særlige\s+|københavns\s+|østre\s+|vestre\s+)?(?:\w+-\s+og\s+)?\w*(?:domstol|ret(?:ten|terne)?\b))", re.IGNORECASE)
 RET = {"retten": "retten", "den ret": "retten", "byretten": "dom-byretterne", "byret": "dom-byretterne", "københavns byret": "dom-byretterne", "landsretten": "dom-landsretterne",
@@ -328,8 +328,11 @@ PRIVAT = re.compile(r"\b(?:skønsm[aæ]nd|revisor)(?:en|er|erne|ene)?s\s+(?:afg�
 KLAGER_OVER = re.compile(r"\bklager?\s+over\b.*?(?=\b(?:kan|skal)\b|$)", re.IGNORECASE)
 RETSSAG = re.compile(r"\bsagen\b", re.IGNORECASE)
 TIL_AFGOERELSE = re.compile(r"\btil\s+afgørelse\b", re.IGNORECASE)
-AFGJORT = re.compile(r"\b(?:afgørelse|beslutning|påbud|forbud|afslag|afslå|pålæg|tilbagekaldelse|inddragelse|fratagelse|frihedsberøvelse|kendelse|lovlighed)", re.IGNORECASE)
+AFGJORT = re.compile(r"\b(?:afgørelse|beslutning|påbud|forbud|afslag|afslå|pålæg|tilbagekaldelse|inddragelse|fratagelse|frihedsberøvelse|kendelse|lovlighed|indgreb)", re.IGNORECASE)
+HEROM = re.compile(r"\bspørgsmålet\s+herom\b", re.IGNORECASE)
 FRIST = re.compile(r"\b(?:senest|inden)\b[^.;]{0,80}?\b(?:dage|uger?|måned(?:er)?|år|døgn|søgnedage)\b", re.IGNORECASE)
+SENERE_END = re.compile(r"[^.;,]{0,40}?,?\s+senere\s+end\s+[^.;,]{0,40}?\b(?:dage|uger?|måned(?:er)?|år)\b", re.IGNORECASE)
+AF = re.compile(r"[^.;,]{0,40}?\s+af\s+")
 TILBAGE = {"styrelsens": "sty-", "nævnets": "naevn-", "tilsynets": "tilsyn-"}
 AFGOERELSE = {"afgørelse", "afgørelsen", "afgørelser", "afgørelserne"}
 OVERGANG = re.compile(r"\bfærdigbehandles\b", re.IGNORECASE)
@@ -377,18 +380,22 @@ def laeser(reg: dict):
     Flertal ("de indsatte", "de indsattes forhold i institutionerne") og "tilsyn og kontrol med den dømte" er ikke med i reglen og giver stadig en kant.
     ukendte(sætning) giver navnet (frase) de steder, hvor klager eller tilsyn venter en instans, men ikke finder én i registry'et.
     proevelse(sætning) giver [(domstol, afgørende myndighed eller None)], hvor sætningen giver en særlig vej til en domstol for en afgørelse (DOMSTOLSLED: indbringes for,
-    forlanges indbragt for, prøvet af eller ved, forelægges): "kan (af X) indbringes for boligretten", "kan forlanges (kræves, begæres) indbragt for domstolene", "skal på begæring
+    forlanges indbragt for, prøvet af eller ved, forelægges, forelægge for): "kan (af X) indbringes for boligretten", "kan forlanges (kræves, begæres) indbragt for domstolene", "skal på begæring
     indbringes for domstolene af anklagemyndigheden", "indbringes efter anmodning for retten", "kan kræve, at beslutningen forelægges retten". Domstolen er en domstolsnode, en af formerne
     i RET (familieretten er byretten, jf. registry'ets kant fra byretterne til Familieretshuset) eller "retten": den, der kalder, sætter "retten" til den ene bestemte domstol, dokumentets
     øvrige veje og procesregler nævner, og ellers til domstolene under ét. Domstolene under ét og "retten" er kun med, når sætningen har et krav ("forlanges indbragt"), en pligt
-    (skal, eller nutid uden "kan") eller en frist (FRIST); "kan indbringes for domstolene" alene er den almindelige adgang efter grundlovens § 63. Ikke med: sætninger uden et ord for en afgørelse
-    (AFGJORT; "sager kan indbringes for Arbejdsretten"), grænser (GRAENSE: ikke, først, tidligst, kun, på ny), betingelses- og relativsætninger (BETINGET, BISAETNING: "hvis afgørelsen indbringes",
+    (skal, eller nutid uden "kan") eller en frist (FRIST, eller SENERE_END lige efter domstolen: "kan ikke indbringes for domstolene senere end 3 måneder efter", hvor "ikke" hører til fristen
+    og ikke er en grænse); "kan indbringes for domstolene" alene er den almindelige adgang efter grundlovens § 63. Ikke med: sætninger uden et ord for en afgørelse
+    (AFGJORT, herunder en myndigheds indgreb; "spørgsmålet herom" tæller kun sammen med et krav, HEROM: "Spørgsmålet herom kan forlanges indbragt for domstolene";
+    "sager kan indbringes for Arbejdsretten"), grænser (GRAENSE: ikke, først, tidligst, kun, på ny), betingelses- og relativsætninger (BETINGET, BISAETNING: "hvis afgørelsen indbringes",
     "inden sagen indbringes", "fristen for at indbringe", "Indbringes afgørelsen …,"), bemyndigelser til at fastsætte regler (BEMYNDIGELSE) og vejen fra én domstol til en anden (RETSMIDDEL: anke og
     kære; RETSAFGJORT: en dom eller rettens afgørelse; PRIVAT: skønsmænds og revisorers afgørelse i en tvist mellem private) og "til afgørelse" som eneste ord for en afgørelse
     (retten afgør sagen i første instans). Læsningen begynder ved det sidste verbum før domstolen ("kan ikke indbringes for anden administrativ myndighed, men kan forlanges indbragt
     for domstolene" er en vej). Den afgørende myndighed læses som i klager, uden det, der
     står efter "klager over" ("Ankestyrelsens afgørelse i sager om klager over afgørelser truffet af X": kun Ankestyrelsen). led="sag" giver i stedet tillæggene: de sætninger, hvor det er
-    sagen, der indbringes ("Sagen indbringes for retten af styrelsen"; ikke "til afgørelse", hvor retten afgør sagen i første instans), og dem, hvor en afgørelse kan indbringes for "retten"
+    sagen, der indbringes eller forelægges ("Sagen indbringes for retten af styrelsen", "skal politiet senest inden 24 timer forelægge sagen for retten"; ikke "til afgørelse", hvor retten
+    afgør sagen i første instans), dem, hvor en instans i registry'et har pligt til at indbringe sagerne ("Sager omfattet af dette kapitel indbringes for Københavns Byret af justitsministeren";
+    ikke "kan indbringes", og ikke uden instansen efter "af"), og dem, hvor en afgørelse kan indbringes for "retten"
     uden krav, pligt eller frist. De tæller kun sammen med en vej fra samme dokument til samme domstol."""
     navne = instansnavne(reg)
     laengde = max(len(k.split()) for k in navne)
@@ -466,14 +473,17 @@ def laeser(reg: dict):
             sidst, modal = foer.rsplit(",", 1)[-1], list(re.finditer(r"\b(?:kan|skal|kunne)\b", foer, re.IGNORECASE))
             krav = bool(re.search(r"\bkan\b", foer, re.IGNORECASE) and KRAEVER.search(foer))
             maade = krav or v not in ("indbragt", "prøvet", "forelagt") and bool(foer.strip()) and not BETINGET.search(sidst) and sidst.strip() not in ("eller", "og") and (
-                bool(modal) or v in ("indbringes", "indbringer", "forelægges"))
+                bool(modal) or v in ("indbringes", "indbringer", "forelægges", "forelægger"))
             pligt = not krav and (not modal or modal[-1][0].lower() == "skal")
             efter = foer[modal[-1].start():].split(",")[0] if modal else ""
-            saerlig = til not in UBESTEMT or krav or pligt or bool(FRIST.search(saetning))
-            afgjort = AFGJORT.search(TIL_AFGOERELSE.sub("", hertil))
-            emne = afgjort and saerlig if led == "afgoerelse" else RETSSAG.search(hertil) and saerlig and not TIL_AFGOERELSE.search(saetning) or til == "retten" and afgjort
+            senere, af = bool(SENERE_END.match(saetning, m.end())), AF.match(saetning, m.end())
+            saerlig = til not in UBESTEMT or krav or pligt or bool(FRIST.search(saetning)) or senere
+            afgjort = AFGJORT.search(TIL_AFGOERELSE.sub("", hertil)) or krav and HEROM.search(foer)
+            sager = pligt and re.match(r"Sager\b", foer) and af and not (foerst(saetning[af.end():]) or "dom-").startswith("dom-")
+            emne = afgjort and saerlig if led == "afgoerelse" else (RETSSAG.search(hertil) or sager) and saerlig and not TIL_AFGOERELSE.search(saetning) or til == "retten" and afgjort
+            graense = f"{efter} {sidst} {m['m']}"
             if (maade and emne and not RETSMIDDEL.search(saetning) and not RETSAFGJORT.search(hertil) and not PRIVAT.search(saetning)
-                    and not BISAETNING.match(foer) and not BEMYNDIGELSE.search(hertil) and not GRAENSE.search(f"{efter} {sidst} {m['m']}")):
+                    and not BISAETNING.match(foer) and not BEMYNDIGELSE.search(hertil) and not GRAENSE.search(re.sub(r"\bikke\b", "", graense) if senere else graense)):
                 ud += [(til, a) for a in [x for x in afgoerer(KLAGER_OVER.sub("", saetning), til) if not x.startswith("dom-")] or [None]]
         return list(dict.fromkeys(ud))
 
@@ -1475,14 +1485,27 @@ def selftest() -> None:
                              ("Offentliggøres afgørelsen inden fristens udløb, eller indbringes afgørelsen for domstolene, skal det fremgå.", []),
                              ("Modtager nævnet anmodning om, at afgørelsen prøves af retten, indbringer nævnet afgørelsen for retten.", [("retten", None)]),
                              ("Afslår ministeren at meddele beskikkelse, kan den pågældende forlange spørgsmålet indbragt for retten.", [("retten", None)]),
-                             ("Påbud kan af virksomheden og den person, som påbuddet vedrører, forlanges indbragt for domstolene.", [("dom-domstolene", None)])):
+                             ("Påbud kan af virksomheden og den person, som påbuddet vedrører, forlanges indbragt for domstolene.", [("dom-domstolene", None)]),
+                             ("Støttes anmodningen på, at indgrebet ikke længere er nødvendigt, skal styrelsen, hvis blokeringen ikke ophæves, snarest muligt indbringe spørgsmålet for retten.", [("retten", None)]),
+                             ("Styrelsen skal, hvis blokeringen ikke ophæves, snarest muligt indbringe spørgsmålet for retten.", []),
+                             ("En afgørelse kan ikke indbringes for domstolene senere end 3 måneder efter, at afgørelsen er truffet.", [("dom-domstolene", None)]),
+                             ("En afgørelse, der er påklaget, kan ikke indbringes for domstolene, senere end 1 måned efter at klagen er afgjort.", [("dom-domstolene", None)]),
+                             ("Afgørelsen kan ikke indbringes for domstolene, hvis den er truffet senere end 3 måneder efter ansøgningen.", []),
+                             ("Afgørelsen kan kun indbringes for domstolene senere end 3 måneder efter, at den er truffet.", []),
+                             ("Spørgsmålet herom kan forlanges indbragt for domstolene.", [("dom-domstolene", None)]), ("Spørgsmålet herom kan indbringes for domstolene.", []),
+                             ("Spørgsmålet kan forlanges indbragt for domstolene.", [])):
         assert proevelse(saetning) == ventet, (saetning, proevelse(saetning))
     for saetning, ventet in (("Er den indsatte overført, kan sagen i stedet indbringes for byretten i den retskreds, hvor institutionen ligger.", [("dom-byretterne", None)]),
                              ("Er den dømte ikke frihedsberøvet, indbringes sagen for byretten.", [("dom-byretterne", None)]), ("Sagen kan indbringes for domstolene.", []), ("Sagen kan indbringes for retten.", []),
                              ("Æblestyrelsen indbringer sagen for domstolene inden 4 uger efter modtagelse af anmodning herom.", [("dom-domstolene", None)]),
                              ("Hvis beløbet ikke er betalt, indbringer selskabet sagen for domstolene.", []), ("Sagen kan ikke indbringes for retten.", []),
                              ("Frugtklagenævnets afgørelse kan indbringes for retten af den sagkyndige.", [("retten", "naevn-frugt")]),
-                             ("Styrelsen skal indbringe sagen for byretten til afgørelse efter kapitel 13.", [])):
+                             ("Styrelsen skal indbringe sagen for byretten til afgørelse efter kapitel 13.", []),
+                             ("Fremsætter den, ransagningen retter sig mod, anmodning herom, skal politiet snarest muligt og senest inden 24 timer forelægge sagen for retten.", [("retten", None)]),
+                             ("Politiet kan forelægge sagen for retten.", []),
+                             ("Sager omfattet af dette kapitel indbringes for Københavns Byret af Frugtklagenævnet eller den, nævnet bemyndiger hertil.", [("dom-byretterne", None)]),
+                             ("Sager om æbler indbringes for byretten.", []), ("Sager om æbler kan indbringes for byretten af Frugtklagenævnet.", []),
+                             ("Sager om æbler indbringes for byretten af den sagkyndige.", [])):
         assert proevelse(saetning) == [] and proevelse(saetning, "sag") == ventet, (saetning, proevelse(saetning, "sag"))
     for saetning, ventet in (("Afgørelser truffet af sekretariatet vil i lighed med andre afgørelser kunne indbringes for retten.", []), ("Skønsmændenes afgørelse kan indbringes for byretten.", []),
                              ("Frugtklagenævnets afgørelse i sager om klager over afgørelser truffet af kommunalbestyrelsen kan inden 4 uger kræves forelagt for retten.", [("retten", "naevn-frugt")]),

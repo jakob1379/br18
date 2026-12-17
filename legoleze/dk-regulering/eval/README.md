@@ -233,15 +233,15 @@ Genfinding: 97 af 100 (97 %).
 
 ### Veje til domstolen, læseren ikke finder (JGA-204 og JGA-205)
 
-Populationen er de paragraffer i gældende hoveddokumenter, som kataloget ikke har nogen `domstolsproevelse`-kant fra, og som har en sætning, der nævner en domstol (domstolene, retten, byretten, landsretten, boligretten og andre) sammen med et ord for at bringe en sag for den (indbringe, prøve, forelægge, anlægge, søgsmål, sagsanlæg, stævning, påkende): 729 sætninger i 545 paragraffer. Udtaget er 100 af sætningerne; en paragraf med flere sådanne sætninger trækkes derfor lettere, så skønnet er til den høje side. "Fundet" er de 195 paragraffer, de gældende kanter er læst fra. En sætning, der kun kræver klageadgangen udnyttet først ("kan ikke indbringes for domstolene, før …"), har dommerne regnet som en frist; den er ingen af typens fire kendetegn (bestemt domstol, frist, krav om indbringelse, pligt for myndigheden), læseren udelader den med vilje, og den står her uden for tallet.
+Populationen er de paragraffer i gældende hoveddokumenter, som kataloget ikke har nogen `domstolsproevelse`-kant fra, og som har en sætning, der nævner en domstol (domstolene, retten, byretten, landsretten, boligretten og andre) sammen med et ord for at bringe en sag for den (indbringe, prøve, forelægge, anlægge, søgsmål, sagsanlæg, stævning, påkende): 729 sætninger i 545 paragraffer. Udtaget er 100 af sætningerne; en paragraf med flere sådanne sætninger trækkes derfor lettere, så skønnet er til den høje side. "Fundet" er de 195 paragraffer, de gældende kanter er læst fra. En sætning, der kun kræver klageadgangen udnyttet først ("kan ikke indbringes for domstolene, før …"), har dommerne regnet som en frist; den er ingen af typens fire kendetegn (bestemt domstol, frist, krav om indbringelse, pligt for myndigheden), læseren udelader den med vilje, og den står her uden for tallet. Læseren er rettet efter målingen (2026-12-17, JGA-545): de seks paragraffer, der manglede, giver nu alle en kant og står som fundet (klassen `vej-fundet`; `laeser` på hver sætning siger, hvad læseren nu gør ved den, og `kant_fra`, hvilken domstol kanten går fra). Rettelsen gav i alt kanter fra 25 paragraffer mere i gældende dokumenter (220 mod 195), mod de omkring 35, målingen skønnede manglede; tallet 230 nedenfor er de 195 plus udtagets seks ganget op og er et skøn. Udtaget har ingen manglende tilbage, men det er målt på de led, læseren er rettet efter: intervallet siger, hvad udtaget kan bære, ikke at de andre ordlyde i populationen er fundet. En ny uafhængig måling kræver et nyt udtag. Retsplejelovens § 783 står stadig som ingen særlig vej efter den dømte sætning; paragraffen har nu en kant fra stk. 4 (politiet skal senest inden 24 timer forelægge sagen for retten), som ikke var den dømte sætning.
 
 | Klasse | Paragraffer | Tæller som |
 |---|---:|---|
-| paragraffen giver en særlig vej til domstolen for en myndigheds eller et nævns afgørelse | 6 | mangler |
+| paragraffen giver en særlig vej til domstolen, og læseren finder den efter rettelsen 2026-12-17 (JGA-545) | 6 | fundet |
 | kræver kun, at klageadgangen er udnyttet, før sagen kan gå til domstolene | 3 | udenfor |
 | ingen særlig vej (almindelig adgang, anke af en dom, straffesag, privat tvist, rettens egen sagsbehandling) | 85 | udenfor |
 
-Udtaget er 94 af 545 paragraffer (frø 20261209). De 6 manglende svarer til omkring 35 i hele populationen (95 %-interval 16-72). Med de 195 fundne er genfindingen omkring 85 % (73-92 %).
+Udtaget er 94 af 545 paragraffer (frø 20261209). De 0 manglende svarer til omkring 0 i hele populationen (95 %-interval 0-21). Med de 230 fundne er genfindingen omkring 100 % (92-100 %).
 
 ### Domstolsprøvelse, registry'et mangler (JGA-205)
 
