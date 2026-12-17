@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 57 · kanter: 116
+Noder: 57 · kanter: 117
 
 ```mermaid
 flowchart LR
@@ -187,6 +187,7 @@ flowchart LR
     naevn_vurderingsankenaevn -->|klageinstans| sty_skatteforvaltningen
     naevn_motorankenaevn -.->|klageinstans| sty_skatteforvaltningen
     naevn_landsskatteretten -.->|klageinstans| sty_skattestyrelsen
+    dom_domstolene -->|domstolsproevelse| sty_finanstilsynet
 ```
 
 [← Overblik](oversigt.md)
