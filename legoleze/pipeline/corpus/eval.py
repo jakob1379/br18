@@ -68,7 +68,7 @@ RUNDER = ((20261115, {"forskrift-registry": 5, "forskrift": 7, "vejledning": 3})
           (20261117, {"forskrift-registry": 2, "forskrift": 4, "lov": 3}), (20261118, {"forskrift-registry": 2, "forskrift": 4, "lov": 3}))
 VEJLEDNING = "vejledning → retsakt"
 UDE = "holdt ude"
-AENDRING = {"omdoebt": ("gennemgående navneskift", "kanter"), "indledning": ("ny indledning", "forskrifter"), "titelfodnote": ("ny eller ophævet titelfodnote", "forskrifter"),
+AENDRING = {"omdoebt": ("gennemgående navneskift", "kanter"), "indledning": ("ny eller ændret indledning", "forskrifter"), "titelfodnote": ("ny, ændret eller ophævet titelfodnote", "forskrifter"),
             "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203)", "kanter")}
 SOEG = re.compile(r"klage|indbring|\banke|tilsyn|\bkontrol|\bpåse", re.IGNORECASE)  # runde 1 og 2 blev trukket med "kontrolmyndighed" i stedet for "kontrol", runde 1-3 uden "påse"
 BEGYNDELSE, LOFT = 10000, 1500
@@ -575,7 +575,7 @@ def selftest() -> None:
              dom("omdoebt", "A:tilsyn:sty-aeble:lta-2020-9", "wrong", ["sty-aeble"]), dom("laeser", "D:203:tilsyn:sty-aeble:lta-2020-7", dommer_a=None, dommer_b={}),
              dom("indledning", "lta-2020-8", "wrong", gennemsyn=True, dommer_a={}, dommer_b=None), dom("indledning", "lta-2020-9", runde=2, dommer_a={}, dommer_b={})]
     bedoemt = aendringsdomme(liste, holdt)
-    assert "de 1 led, hvor de ikke begge sagde rigtig" in bedoemt and "Gennemgående navneskift: 1 af 2 kanter rigtige; ny indledning: 1 af 2 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 1 af 1 kanter rigtige." in bedoemt
+    assert "de 1 led, hvor de ikke begge sagde rigtig" in bedoemt and "Gennemgående navneskift: 1 af 2 kanter rigtige; ny eller ændret indledning: 1 af 2 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 1 af 1 kanter rigtige." in bedoemt
     assert "I 1 af de 2 forkerte mangler et led, uden at nogen kant er forkert (lta-2020-8). I 1 er en kant forkert (A:tilsyn:sty-aeble:lta-2020-9). På de dokumenter og mål, der er holdt ude her, er 2 af 2 domme rigtige." in bedoemt
     assert "er 0 af 0 domme rigtige; 2 af dem har ingen dom." in aendringsdomme([dom("laeser", "x")], holdt) and "holdt ude her" not in aendringsdomme(liste, [])
     assert "sessionens hovedmodel; 2 led har kun den ene models dom), og de 1 led" in bedoemt and bedoemt.endswith(" Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (1 linjer med `runde`;"
