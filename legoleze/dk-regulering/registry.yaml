@@ -105,8 +105,7 @@ meta:
       A med tekst i bulk-høsten. Felter i tekst.jsonl: id, xml (sti fra legoleze/), hentet, n_tegn, n_paragraffer, praeambel (indledningen uden
       fodnoter), noter (fodnoterne, herunder EU-noten og noter om ressortoverførsler), n_titelnoter (hvor mange af de første fodnoter der står
       ved titlen), klage_tilsyn ([paragraf, sætning] for de sætninger i dokumentets paragraffer, der har et klage- eller tilsynsudsagn), domstol
-      ([paragraf, sætning] for de sætninger, hvor noget indbringes for, kræves indbragt for, prøves af eller forelægges en domstol, højst 80 pr.
-      dokument), naevner (de love, lovbekendtgørelser, bekendtgørelser og anordninger, teksten nævner med nummer og dato, med antal), underskrevet_af
+      ([paragraf, sætning] for de sætninger, hvor noget indbringes for, kræves indbragt for, prøves af eller forelægges en domstol), naevner (de love, lovbekendtgørelser, bekendtgørelser og anordninger, teksten nævner med nummer og dato, med antal), underskrevet_af
       (Meta-feltet PlaceOfSignature), eu (CELEX-numre fra Meta-feltet EuReferences) og indsat (på en ændringsforskrift: de indledninger og titelfodnoter,
       den sætter ind i andre forskrifter, [{i: forskriftens katalog-id og dato, praeambel: tekst}] eller [{i, noter: [tekst]}]; en titelfodnote,
       der udgår, har en tom liste). katalog/README.md viser, hvor mange dokumenter der er hentet pr. samling.'
@@ -183,7 +182,7 @@ meta:
     (JGA-205, se nedenfor), og 26 står tilbage. I kataloget gemmer tekst.py de sætninger, hvor noget indbringes for, kræves indbragt for, prøves
     af eller forelægges en domstol (feltet domstol, eksport.DOMSTOLSLED), og eksport.py læser dem for hoveddokumenter i Lovtidende A (laeser,
     proevelse): en kant fra domstolen til dokumentet, metode bestemmelse, sandsynlig, med to_bestemmelse, afgoerelse_af, senere_aendret_ved og
-    dokumentstatus som på klagekanterne; 113 kanter, heraf 94 på gældende dokumenter. En sætning giver en kant, når den taler om en afgørelse
+    dokumentstatus som på klagekanterne; 118 kanter, heraf 99 på gældende dokumenter (113 og 94 før 2026-12-17, JGA-545, se nedenfor). En sætning giver en kant, når den taler om en afgørelse
     (afgørelse, beslutning, påbud, forbud, afslag, pålæg, tilbagekaldelse, inddragelse, fratagelse, frihedsberøvelse, kendelse, lovlighed) og
     nævner en bestemt domstol eller, for domstolene under ét og ''retten'', har et krav (''kan forlanges indbragt''), en pligt (''skal indbringes'',
     ''indbringes efter anmodning'') eller en frist. ''Retten'' sættes til den ene bestemte domstol, dokumentets øvrige veje og procesregler nævner
@@ -200,8 +199,31 @@ meta:
     skifteretten, fogedretten og voldgiftsretter har ingen node og giver ingen kant; en privat parts afgørelse kan, ud over skønsmænds og revisorers,
     ikke skelnes fra en myndigheds, og en foranstaltning fastsat ved dom (straffelovens § 236) ikke fra en myndigheds afgørelse, når sætningen
     ikke nævner dommen; et tillæg kan være en regel om, at en sag indbringes til afgørelse i første instans (lov om Familieretshuset § 14, retsplejelovens
-    § 458); kantens beskrivelse er den første sætning i paragrafrækkefølge og kan være et led i en opregning; tekst.jsonl gemmer højst 80 domstolssætninger
-    pr. dokument, og retsplejeloven (LBK nr. 1298 af 2025) når loftet; kanten gengiver teksten, som dokumentet er udstedt.'
+    § 458); kantens beskrivelse er den første sætning i paragrafrækkefølge og kan være et led i en opregning; kanten gengiver teksten, som dokumentet er udstedt.'
+  - 'Domstolsprøvelse, seks oversete veje (2026-12-17, JGA-545): genfindingsmålingen 2026-12-09 fandt seks paragraffer i gældende love med en
+    særlig vej til domstolen, som læseren ikke fandt. Læseren (eksport.laeser, proevelse) er udvidet med de ordlyde, de seks viste, og alle seks
+    giver nu en kant. (1) En frist i nægtet form lige efter domstolen er en frist og ikke en grænse: ''kan ikke indbringes for domstolene senere
+    end 3 måneder efter, at afgørelsen er truffet'' (eksport.SENERE_END; skatteforvaltningslovens § 48). ''Kan ikke indbringes, før'', ''kun'' og
+    ''tidligst'' er stadig grænser. (2) Et indgreb tæller som ord for en afgørelse (eksport.AFGJORT): ''skal tilsynsmyndigheden, hvis blokeringen
+    ikke ophæves …, snarest muligt indbringe spørgsmålet for retten'' (kemikalielovens § 50 a og samme regel om blokering af en onlinegrænseflade
+    i fem andre love). (3) ''Spørgsmålet herom'' tæller som en afgørelse, når sætningen har et krav (eksport.HEROM): ''Spørgsmålet herom kan forlanges
+    indbragt for domstolene'' (færdselslovens § 56 om nægtelse af kørekort); uden kravet giver sætningen ingen kant. (4) ''Forelægge for'' er
+    med blandt verberne (eksport.RETSVERBUM): ''skal politiet snarest muligt og senest inden 24 timer forelægge sagen for retten'' (retsplejelovens
+    § 796) er et tillæg som ''sagen indbringes''; ''kan forelægge sagen for retten'' giver intet. (5) Flertal tæller som tillæg, når en instans
+    i registry''et har pligten: ''Sager omfattet af dette kapitel indbringes for Københavns Byret af justitsministeren'' (udlændingelovens § 45
+    d); ikke ''sager … kan indbringes'' og ikke uden instansen efter ''af''. (6) Loftet på 80 domstolssætninger pr. dokument i tekst.jsonl er
+    fjernet; kun retsplejeloven (LBK nr. 1298 af 2025) nåede det, og dens § 1018 f lå efter de 80. Indekset har nu 872 domstolssætninger mod
+    829 (42 flere i retsplejeloven, 1 i lov nr. 594 af 2011), og ingen andre felter er ændret. Kataloget har 5 nye kanter og 9 ændrede, alle
+    domstolsproevelse (118 mod 113; 99 mod 94 på gældende dokumenter, læst fra 220 paragraffer mod 195): 12 kanter på gældende dokumenter og
+    2 på historiske (spilleloven og den grønlandske spillelov, fristen på 3 måneder). Hver tilføjet paragraf er læst mod sin sætning. Retsplejelovens
+    kant fra domstolene under ét fik 15 paragraffer: 12 om politiets indgreb og afslag, som retten skal eller kan kræves at prøve (§§ 754 c, 771,
+    783, 791 c-e, 792 c, 796, 804, 806, 807 a og 814), § 1018 f og to, der kom med ad de gamle regler, da loftet faldt, og som er rigtige i
+    indhold, men uden et af typens fire kendetegn i sætningen: § 778 (varetægtsarrestanters klage over fængselspersonalet; fristen på 2 uger
+    er myndighedens) og § 838 (forsvarerens indbringelse af anklagemyndighedens pålæg). Kendte grænser: i skatteforvaltningslovens § 48 læses
+    sætningen om at vælge domstolene ''indtil det tidspunkt, hvor'' klageren har fået sagsfremstillingen, ikke (en hændelse, ikke et tidsrum);
+    paragraffen har kanten fra de to fristsætninger. Tre sætninger i retsplejeloven er set og ikke læst, fordi de mangler et ord for en afgørelse:
+    § 772 (tilbageholdt brev), § 773 (begrænsninger i en varetægtsarrestants rettigheder) og § 785 (genpart af materiale). ''Retten'' er i retsplejeloven
+    domstolene under ét, så § 1018 f står både på kanten fra byretterne og på kanten fra domstolene.'
   - 'Bemyndigelser og tilsyn med dømte (2026-11-27, JGA-203): to fejlklasser fra stikprøven er rettet i læseren af klage- og tilsynsbestemmelser
     (eksport.laeser). En bemyndigelse til at åbne klageadgangen giver ingen klageinstans-kant: står ''fastsætte(r) … regler (bestemmelser) … om,
     at'', ''herunder at'' eller ''hvorvidt'' foran klageleddet (''Justitsministeren kan fastsætte regler om, at afgørelser … kan påklages til
@@ -610,7 +632,9 @@ meta:
     af en indledning eller titelfodnote i hentede ændringsforskrifter (JGA-202): 3 ændrer hjemmel og er ikke læst, mod 97 indledninger og
     titelfodnoter læst af en hel affattelse. Veje til domstolen i teksterne (JGA-204): de gældende kanter er læst fra 195 paragraffer; i et
     udtag på 94 af 545 andre paragraffer, der nævner en domstol og et ord for at indbringe, giver 6 en særlig vej, svarende til omkring 35 (95
-    %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Domstolsprøvelse i registry''et (JGA-205): 26 kanter ved målingen, og 14 par af domstol og
+    %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Læseren er rettet efter de seks 2026-12-17 (JGA-545): alle seks giver nu en
+    kant, de gældende kanter er læst fra 220 paragraffer, og udtaget har ingen manglende tilbage; det er målt på de led, læseren er rettet efter,
+    og er ikke en ny uafhængig måling. Domstolsprøvelse i registry''et (JGA-205): 26 kanter ved målingen, og 14 par af domstol og
     instans, som kataloget har og en lovtekst bærer, manglede (26 af 40); de 14 er tilføjet 2026-12-17 (JGA-543), så registry''et har 40.
     Kanter efter senere ændringer: 394 gældende klageinstans-, tilsyn- og
     domstolsproevelse-kanter står på en forskrift, der er ændret siden; alle ændringsforskrifterne er læst, også dem, der kun er hentet til
