@@ -157,17 +157,17 @@ Præcision er rigtige af rigtige plus forkerte; "kan ikke afgøres" tæller ikke
 | domstolsanke | 3 | anke af en dom til en domstol læst som klagevej | rettet i læseren |
 | kompetenceafgraensning | 3 | en bestemmelse, der afgrænser et klageorgans kompetence (i dets egen lov eller forretningsorden eller over for et andet organ), læst som klagevej | kendt grænse (registry meta) |
 | til-brug-for-tilsyn | 3 | "til brug for X's tilsyn med": oplysninger videregives til et tilsyn efter en anden lov | rettet i læseren |
-| bemyndigelse | 2 | ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen "fastsætte regler om, at … kan påklages til X" er rettet i læseren 2026-11-27) | kendt grænse (registry meta) |
+| bemyndigelse | 2 | ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen "fastsætte regler om, at … kan påklages til X" er rettet i læseren 2026-11-27, "regler om adgang til at klage til X" 2026-12-17) | kendt grænse (registry meta) |
 | forkert-saetningsled | 2 | klageinstansen taget fra et andet sætningsled (en relativsætning, "adressater for X's afgørelser") | kendt grænse (registry meta) |
 | frist-eller-klageberettigelse | 2 | frist- eller klageberettigelsesregel, der forudsætter en klage, men ikke giver klageadgang over dokumentets afgørelser | kendt grænse (registry meta) |
 | godkendelse-eller-udbetaling | 2 | kontrol som led i behandlingen af en anmeldelse eller en udbetaling | kendt grænse (registry meta) |
 | overgangsregel | 2 | overgangsregel for verserende eller ældre klagesager ("færdigbehandles") | rettet i læseren |
-| tilsyn-med-person | 2 | tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes ("fører tilsyn med den dømte" og "med, at den dømte" er rettet i læseren 2026-11-27) | kendt grænse (registry meta) |
+| tilsyn-med-person | 2 | tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes ("fører tilsyn med den dømte" og "med, at den dømte" er rettet i læseren 2026-11-27, "tilsyn med personer, som i henhold til dom" 2026-12-17) | kendt grænse (registry meta) |
 | afgoerelse-sammensat-ord | 1 | afgørende myndighed læst af et sammensat ord ("X's afgørelseskompetence") | rettet i læseren |
 | henvisning-til-andet-tilsyn | 1 | omtale af et tilsyn efter anden lovgivning ("den lovgivning, som X fører tilsyn med") | kendt grænse (registry meta) |
 | undtagelse-jf-dog | 1 | klagevej, som "jf. dog" lægger hos et andet organ | kendt grænse (registry meta) |
 
-Efter rettelserne i læseren findes 93 af stikprøvens 100 klageinstans-kanter stadig i kataloget (79 rigtige, 13 forkerte, præcision 86 %) og 97 af stikprøvens 100 tilsyn-kanter stadig i kataloget (92 rigtige, 5 forkerte, præcision 95 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
+Efter rettelserne i læseren findes 91 af stikprøvens 100 klageinstans-kanter stadig i kataloget (79 rigtige, 12 forkerte, præcision 87 %) og 96 af stikprøvens 100 tilsyn-kanter stadig i kataloget (92 rigtige, 4 forkerte, præcision 96 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
 
 ## Domstolsprøvelse
 
@@ -204,19 +204,18 @@ Læseren slår en instans op på nodens navn og på `eksport.ALIAS`. Her er alle
 
 Genfinding: 1006 af 1070 (94 %).
 
-### Bemyndigelser og tilsyn med en person, der stadig giver en kant (JGA-203)
+### Bemyndigelser og tilsyn med en person, der stadig giver en kant (JGA-203 og JGA-301)
 
-Rettelsen 2026-11-27 fjernede 6 kanter på gældende dokumenter (5 klageinstans og 1 tilsyn), som kun hvilede på en bemyndigelse til at fastsætte regler om klageadgang eller på tilsyn med en dømt; de er "fundet". Her er de gældende klageinstans- og tilsyn-kanter, der har mindst én sætning med et ord, der tyder på en af de to fejl (62 kanter, 81 sætninger; klage: fastsætte, bestemme, bemyndige, regler om; tilsyn: dømte, indsatte, person, barnet, patient og lignende). Hver sætning er dømt. En kant mangler at blive fjernet, når alle dens sætninger er dømt som en af de to fejl; hviler den også på en rigtig sætning, står den ret.
+Rettelsen 2026-11-27 (JGA-203) fjernede 6 kanter på gældende dokumenter (5 klageinstans og 1 tilsyn), som kun hvilede på en bemyndigelse til at fastsætte regler om klageadgang eller på tilsyn med en dømt. Rettelsen 2026-12-17 (JGA-301) fjernede 3 mere: 2 klageinstans, der kun hvilede på "regler om adgang til at klage til X", og 1 tilsyn på "tilsyn med personer, som i henhold til dom". De 9 er "fundet". Leddene er dømt 2026-12-09 over kataloget før rettelsen 2026-12-17: de gældende klageinstans- og tilsyn-kanter, der dengang havde mindst én sætning med et ord, der tyder på en af de to fejl (62 kanter, 81 sætninger; klage: fastsætte, bestemme, bemyndige, regler om; tilsyn: dømte, indsatte, person, barnet, patient og lignende). Hver sætning er dømt. Efter rettelsen 2026-12-17 er de 3 fjernede kanter og de 10 sætninger, læseren ikke længere læser, taget ud uden ny dom; 5 kanter, hvis eneste sådanne sætning var en af dem, er dermed ude af målet, og her står 54 kanter og 71 sætninger. En kant mangler at blive fjernet, når alle dens sætninger er dømt som en af de to fejl; hviler den også på en rigtig sætning, står den ret. De 2 kanter, der mangler, går fra Forsyningstilsynet til LOV nr. 690 af 2018 og LBK nr. 1031 af 2024 og hviler kun på "regler om frister for klage til Forsyningstilsynet". De er ladt stå med vilje: begge love nævner et andet sted klage til Forsyningstilsynet, og teksten afgør ikke, om det er en klagevej (leddenes felt note).
 
 | Klasse | Kanter | Tæller som |
 |---|---:|---|
-| kanten hviler kun på en bemyndigelse til at fastsætte regler om eller bestemme klageadgangen | 4 | mangler |
-| kanten hviler kun på tilsyn med en person, ikke med at reglerne overholdes | 1 | mangler |
+| kanten hviler kun på en bemyndigelse til at fastsætte regler om eller bestemme klageadgangen | 2 | mangler |
 | kanten hviler kun på sætninger, der er forkerte af en anden grund | 1 | udenfor |
-| en af sætningerne er en af de to fejl, men kanten hviler også på andre sætninger | 13 | udenfor |
-| kandidatsætningerne er rigtige | 43 | udenfor |
+| en af sætningerne er en af de to fejl, men kanten hviler også på andre sætninger | 7 | udenfor |
+| kandidatsætningerne er rigtige | 44 | udenfor |
 
-Genfinding: 6 af 11 (55 %).
+Genfinding: 9 af 11 (82 %).
 
 ### Ændringer af en del af en indledning eller titelfodnote (JGA-202)
 

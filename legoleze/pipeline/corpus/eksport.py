@@ -334,9 +334,12 @@ TILBAGE = {"styrelsens": "sty-", "nævnets": "naevn-", "tilsynets": "tilsyn-"}
 AFGOERELSE = {"afgørelse", "afgørelsen", "afgørelser", "afgørelserne"}
 OVERGANG = re.compile(r"\bfærdigbehandles\b", re.IGNORECASE)
 TIL_BRUG = re.compile(r"\btil brug for\s+(?:[^\s,;]+\s+){0,5}[^\s,;]+$", re.IGNORECASE)
-DOEMT = re.compile(r"\s+med,?\s+(?:at\s+)?(?:den\s+(?:betinget\s+)?(?:dømte|prøveløsladte|indsatte)s?|dømtes)\b", re.IGNORECASE)
+DOEMT = re.compile(r"\s+med,?\s+(?:at\s+)?(?:den\s+(?:betinget\s+)?(?:dømte|prøveløsladte|indsatte)s?|dømtes|personer,\s+som\s+i\s+henhold\s+til\s+dom)\b", re.IGNORECASE)
 NYT_LED = r"(?:(?!,\s+og\s+(?!om\b|regler\b)).)*?"
 REGLER_OM_AT = re.compile(rf"\bfastsætte[rs]?\b{NYT_LED}\b(?:regler|bestemmelser)\b{NYT_LED}\b(?:om|herunder),?\s+(?:at|hvorvidt)\b", re.IGNORECASE)
+KAN_BESTEMME = re.compile(r"\bkan\s+(?:\w+\s+){0,2}?bestemme,?\s+at\b(?:(?!,\s+(?:(?:kan|skal)\b|og\s+(?!at\b))).)*$", re.IGNORECASE)
+REGLER_OM_ADGANG = re.compile(rf"\bfastsætte[rs]?\b{NYT_LED}\b(?:regler|bestemmelser)\b(?:(?!,\s+og\s+(?!om\b|regler\b|\w+s\s+adgang\b)).)*?\badgang(?:en)?\s+til\s+at\s*$", re.IGNORECASE)
+BEMYNDIGET = re.compile("|".join(r.pattern for r in (REGLER_OM_AT, KAN_BESTEMME, REGLER_OM_ADGANG)), re.IGNORECASE)
 
 
 FORLED = {"den", "det", "de", "en", "et", "anden", "andre", "vedkommende", "pågældende", "kompetente", "relevante", "overordnede"}
@@ -365,7 +368,10 @@ def laeser(reg: dict):
     "ikke … anden administrativ myndighed end X" og "X behandler klager"; ikke for "kan ikke påklages til X", ikke for domstolene under ét, ikke når
     det er en sag eller en tvist, der indbringes, ikke for en sætning, der opregner andre forskrifter, ikke i en overgangsregel ("færdigbehandles"),
     ikke i en bemyndigelse til at åbne klageadgangen (REGLER_OM_AT: "ministeren kan fastsætte regler om, at afgørelser kan påklages til X"; "afgørelser efter regler fastsat i medfør af § 5
-    kan påklages til X" er en klageadgang, og det er et nyt led efter ", og" også: "ministeren fastsætter regler om gebyr, og X's afgørelser om, at gebyret ikke er betalt, kan påklages til Y"; kun ", og om" og ", og regler" fører bemyndigelsen videre) og ikke for det, der ankes til
+    kan påklages til X" er en klageadgang, og det er et nyt led efter ", og" også: "ministeren fastsætter regler om gebyr, og X's afgørelser om, at gebyret ikke er betalt, kan påklages til Y"; kun ", og om" og ", og regler" fører bemyndigelsen videre;
+    KAN_BESTEMME: "ministeren kan bestemme, at sådanne afgørelser kan påklages til X", også efter ", og at", men ikke når at-sætningen er sluttet med ", kan" eller ", skal" ("afgørelser om opgaver, som
+    ministeren kan bestemme, at Y varetager, kan påklages til X") eller et nyt led er begyndt med ", og"; REGLER_OM_ADGANG: "fastsætte(r) regler om … adgang(en) til at klage til X", hvor ", og avleres
+    adgang til at" stadig er bemyndigelsen, mens ", og avleren har adgang til at klage til X" er et nyt led og en klagevej) og ikke for det, der ankes til
     eller indbringes for en domstol (det sidste er domstolsprøvelse, ikke klage; "kan påklages til" en domstol er stadig klage). De afgørende myndigheder er instanserne i samme sætning i formen "X's afgørelser" (ikke et sammensat ord som "X's afgørelseskompetence")
     eller "truffet af X", og en instans, der står lige efter en af dem med "og" eller "eller"; én tupel pr. afgørende myndighed. tilsyn(sætning) giver instanserne i "X fører tilsyn",
     "X kan føre kontrol", "fører X tilsyn", "tilsynet føres af X", "X påser, at", "X kontrollerer", "kontrollerer X" (efter et komma
@@ -373,7 +379,7 @@ def laeser(reg: dict):
     styrelse, det sidste nævn eller tilsyn (også en instans, hvis navn ender på "tilsynet"), sætningen har nævnt før; "påser" og "kontrollerer" kun, når verbets sætningsled
     eller den at-sætning, der følger det, taler om at overholde eller efterleve noget, eller om lovlighed; ikke "påser ikke", "er ikke tilsynsmyndighed", "fører ikke tilsyn" og "fører hverken tilsyn",
     og ikke "fører tilsyn (kontrol) med den dømte", "med, at den dømte", "den betinget dømte", "den prøveløsladte" eller "den indsatte", heller ikke i genitiv ("den dømtes overholdelse af",
-    "dømtes overholdelse af"; DOEMT): det er tilsyn med en person under straffuldbyrdelse, ikke med at regler overholdes. Kun ordene lige efter "med" læses, så "den indsatte kapital" falder også fra.
+    "dømtes overholdelse af") og ikke "tilsyn med personer, som i henhold til dom" (DOEMT): det er tilsyn med en person under straffuldbyrdelse, ikke med at regler overholdes. Kun ordene lige efter "med" læses, så "den indsatte kapital" falder også fra.
     Flertal ("de indsatte", "de indsattes forhold i institutionerne") og "tilsyn og kontrol med den dømte" er ikke med i reglen og giver stadig en kant.
     ukendte(sætning) giver navnet (frase) de steder, hvor klager eller tilsyn venter en instans, men ikke finder én i registry'et.
     proevelse(sætning) giver [(domstol, afgørende myndighed eller None)], hvor sætningen giver en særlig vej til en domstol for en afgørelse (DOMSTOLSLED: indbringes for,
@@ -434,8 +440,8 @@ def laeser(reg: dict):
         klage = [] if ophaever or OVERGANG.search(saetning) else [
             *((saetning[m.end():], False) for m in KLAGE.finditer(saetning)
               if (m["end"] or not (re.search(r"\bikke\b[^,]{0,40}$", saetning[:m.start()]) or re.search(r"\bikke\b", m["m"] or "") or SAG.search(saetning[:m.end()])))
-              and not (m[0][:4].lower() in ("anke", "indb") and (foerst(saetning[m.end():]) or "").startswith("dom-")) and not REGLER_OM_AT.search(saetning[:m.start()])),
-            *((saetning[:m.start()], True) for m in BEHANDLER.finditer(saetning) if not REGLER_OM_AT.search(saetning[:m.start()]))]
+              and not (m[0][:4].lower() in ("anke", "indb") and (foerst(saetning[m.end():]) or "").startswith("dom-")) and not BEMYNDIGET.search(saetning[:m.start()])),
+            *((saetning[:m.start()], True) for m in BEHANDLER.finditer(saetning) if not BEMYNDIGET.search(saetning[:m.start()]))]
         tils = [(m["m"], False) if len(m["m"].split()) > 2 or foerst(m["m"]) else (saetning[:m.start()], True) for m in TILSYN.finditer(saetning) if not DOEMT.match(saetning, m.end())]
         paa = [(saetning[m.end():], False) if m[0].lower().endswith(("påse", "påser", "kontrollere", "kontrollerer")) and (saetning[:m.start()].rstrip().endswith(",")
                or not sidst(saetning[:m.start()]) and foerst(saetning[m.end():])) else (saetning[:m.start()], True) for m in KONTROL.finditer(saetning)
@@ -1402,6 +1408,16 @@ def selftest() -> None:
                              ("Afgørelser efter § 5, hvorefter ministeren fastsætter regler om gebyrer, og afgørelser om, at en tilladelse bortfalder, kan påklages til Frugtklagenævnet.", [("naevn-frugt", None)]),
                              ("Klage over afgørelser truffet efter regler fastsat i medfør af § 5 kan påklages til Frugtklagenævnet.", [("naevn-frugt", None)]),
                              ("Klager over afgørelser om opgaver, som Æblestyrelsen i medfør af § 5 kan fastsætte regler om, kan indbringes for Frugtklagenævnet.", [("naevn-frugt", None)]),
+                             ("Æbleministeren kan bestemme, at sådanne afgørelser kan påklages til Frugtklagenævnet, eller at sådanne afgørelser ikke kan påklages til anden administrativ myndighed.", []),
+                             ("Æbleministeren kan herunder bestemme, at afgørelser efter § 3, § 4 og § 5 kan påklages til Frugtklagenævnet.", []),
+                             ("Æbleministeren kan bestemme, at gebyret bortfalder, og at afgørelser herom kan påklages til Frugtklagenævnet.", []),
+                             ("Afgørelser om de opgaver, som æbleministeren kan bestemme, at Æblestyrelsen varetager, kan påklages til Frugtklagenævnet.", [("naevn-frugt", None)]),
+                             ("Æbleministeren kan bestemme, at gebyret bortfalder, og Æblestyrelsens afgørelser herom kan påklages til Frugtklagenævnet.", [("naevn-frugt", "sty-aeble")]),
+                             ("Æbleministeren kan fastsætte regler om adgangen til at klage til Frugtklagenævnet, herunder om opsættende virkning af klage.", []),
+                             ("Æbleministeren fastsætter regler om ordningen, herunder regler om registrering af avlere og om adgang til at klage til Frugtklagenævnet over afgørelser truffet i medfør af disse regler.", []),
+                             ("Æblestyrelsen fastsætter nærmere regler om tilsyn med foreninger, herunder Æblestyrelsens mulighed for at anmode om oplysninger, og avleres adgang til at klage til Frugtklagenævnet over foreningernes beslutninger.", []),
+                             ("Æbleministeren fastsætter regler om gebyr, og avleren har adgang til at klage til Frugtklagenævnet.", [("naevn-frugt", None)]),
+                             ("Efter regler, som æbleministeren fastsætter, har avleren adgang til at klage til Frugtklagenævnet.", [("naevn-frugt", None)]),
                              ("Æblestyrelsens afgørelser kan påklages til Frugtklagenævnet, og æbleministeren kan fastsætte regler om, at klagen har opsættende virkning.", [("naevn-frugt", "sty-aeble")])):
         assert klager(saetning) == ventet, (saetning, klager(saetning))
     for saetning, ventet in (("Æblestyrelsen fører tilsyn med, at reglerne overholdes.", ["sty-aeble"]), ("I disse sager fører kommunalbestyrelsen tilsyn med anlægget.", ["kommune-alle"]),
@@ -1427,7 +1443,9 @@ def selftest() -> None:
                              ("Æblestyrelsen fører tilsyn med den dømtes overholdelse af forbud efter stk. 1.", []), ("Æblestyrelsen fører tilsyn med dømtes overholdelse af forbud efter stk. 1.", []),
                              ("Æblestyrelsen fører tilsyn med de indsattes forhold i institutionerne.", ["sty-aeble"]), ("Æblestyrelsen fører tilsyn med den indsattegruppe, der arbejder i plantagen.", ["sty-aeble"]),
                              ("Æblestyrelsen fører tilsyn med dømte personers arbejdsgivere.", ["sty-aeble"]), ("Æblestyrelsen fører tilsyn med de indsatser, kommunen iværksætter.", ["sty-aeble"]),
-                             ("Æblestyrelsen fører tilsyn med de institutioner, hvor den dømte afsoner.", ["sty-aeble"])):
+                             ("Æblestyrelsen fører tilsyn med de institutioner, hvor den dømte afsoner.", ["sty-aeble"]),
+                             ("Æblestyrelsen fører et kriminalpræventivt tilsyn med personer, som i henhold til dom eller kendelse skal undergives tilsyn af de sociale myndigheder.", []),
+                             ("Æblestyrelsen fører tilsyn med personer, som i henhold til tilladelse dyrker æbler.", ["sty-aeble"])):
         assert tilsyn(saetning) == ventet, (saetning, tilsyn(saetning))
     klager, tilsyn, ukendte, _ = laeser({"nodes": [{"id": "naevn-frugt", "type": "nævn", "navn": "Frugtklagenævnet"}, {"id": "min-ae", "type": "ministerium", "navn": "Æbleministeriet",
                                                 "tidligere_navne": [{"navn": "Frugt- og Bærministeriet"}]}, {"id": "min-p", "type": "ministerium", "navn": "Ministeriet for Pærer"}]})
