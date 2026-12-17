@@ -591,7 +591,7 @@
 
 | Sikkerhed | Antal |
 |-----------|------:|
-| verificeret | 6560 |
+| verificeret | 6574 |
 | sandsynlig | 1481 |
 | ukendt | 934 |
 
