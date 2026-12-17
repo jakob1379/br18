@@ -4,7 +4,7 @@ meta:
   titel: 'Kortlægning af dansk regulering: byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand, el/gas/VVS – plus katalog over hele Lovtidende
     A'
   dato: '2026-10-28'
-  opdateret: '2026-11-28 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
+  opdateret: '2026-12-17 (fase 7: instanslag uden for de otte domæner, flettet med pipeline/populate.py)'
   formaal: Kortlægning (ikke indhentning) af myndigheder, retsakter, klage-/tilsynsveje, EU-retsakter og dokumentkilder til et krydsrefereret
     RAG-korpus (udvidelse af jakob1379/br18), så søgning kan følge hjemmelskæder lov → bekendtgørelse → vejledning → praksis.
   scope:
@@ -360,6 +360,27 @@ meta:
     loven; ændringslove, der ikke lå lokalt, er ikke læst (bl.a. lov nr. 482 af 12/05/2023 § 5 om lov om boligforhold, fem ændringslove til almenlejeloven
     efter LBK nr. 928 af 2019 og lov nr. 1780 af 29/12/2025 om spil); de sammenlagte og flyttede kanter har stadig kilder, der kun bar de udgåede
     sætninger om retsplejelovens § 224 og § 226; instanser uden særlig vej har ingen kant fra en domstol (se huller).'
+  - 'Domstolsprøvelse i registry''et, 14 kanter mere (2026-12-17, JGA-543): genfindingsmålingen 2026-12-09 (JGA-542) fandt 14 par af domstol og
+    instans, som kataloget læser af gældende forskrifter, som to blinde dommere bekræftede mod teksten, og som registry''et ikke havde. Alle 14
+    er tilføjet som domstolsproevelse-kanter fra dom-domstolene: til min-by-land-og-transport (postlovens § 5), min-klima-energi-og-forsyning
+    (elforsyningslovens § 72 a og § 54), org-energinet (elforsyningslovens § 31), naevn-ankenaevnet-for-patienterstatningen (lov om klage- og
+    erstatningsadgang inden for sundhedsvæsenet § 58 d), naevn-erhvervsankenaevnet (kapitalmarkedslovens § 233), naevn-jernbanenaevnet (jernbanelovens
+    § 115 og bekendtgørelse om Jernbanenævnet § 17), naevn-konkurrenceankenaevnet og sty-konkurrence-og-forbrugerstyrelsen (konkurrencelovens
+    § 20), naevn-teleklagenaevnet (telelovens § 71), sty-ankestyrelsen (servicelovens § 135), sty-familieretshuset (værgemålslovens §§ 21 og 22),
+    sty-finanstilsynet (lov om finansiel virksomhed §§ 199 og 351, lov om forsikringsvirksomhed §§ 193 og 280 og kapitalmarkedslovens § 233),
+    sty-miljoestyrelsen (rottebekendtgørelsens § 59) og sty-styrelsen-for-patientsikkerhed (autorisationslovens §§ 11 c, 11 d, 36 og 37). Hver
+    kant har en særlig vej i teksten: en frist, et krav om indbringelse eller myndighedens pligt til at anlægge sagen, og loven siger ''domstolene''
+    eller ''retten'' uden at vise hvilken ret. Kanterne er kørt gennem populate.py apply med 60 ordrette citater fra 14 gældende dokumenter, hentet
+    fra Retsinformation 2026-12-17 og alle genfundet, uden kontrollant-fil (raw/populate/2026-12-17-jga-543.json og .kontrol.json); alle 14 er
+    verificeret, og registry''et har nu 40 domstolsproevelse-kanter fra en domstol til en instans. Kun gældende, sammenskrevne tekster er citeret:
+    den oprindelige jernbanelov (lov nr. 686 af 2015) er dækket af lovbekendtgørelsen, og på kanten til sty-ankestyrelsen er tre af katalogets
+    fire forskrifter ikke lagt til grund: barnets lov § 147 står på kanten fra dom-byretterne, fordi loven nævner byretten (§ 148), voksenansvarslovens
+    § 24 henviser til de samme regler i barnets lov, og ungdomskriminalitetslovens § 56 er kun hentet, som loven blev udstedt i 2018, med en henvisning
+    til servicelovens §§ 170-172, som ikke står i den gældende servicelov. Senere ændringslove til de citerede dokumenter er ikke hentet her;
+    målingen 2026-12-09 (målet kant-efter-aendring i dk-regulering/eval/genfinding.jsonl) fandt de berørte bestemmelser uændrede eller ikke berørt.
+    Målet domstolsvej-registry i genfinding.jsonl er skrevet om: de 14 led har klassen tilfoejet og tæller som fundet (40 af 40). Det tal er målt
+    på de par, kanterne er tilføjet efter, og målet ser kun de instanser, katalogets læser har fundet i hentede tekster; det viser ikke, at 40
+    er alle.'
   - 'Evaluering (fra 2026-11-15): pipeline/corpus/eval.py trækker et tilfældigt udtag af gældende forskrifter og vejledninger, lader annotatorer
     læse dokumenternes egen tekst og måler katalogets hjemmel_for-, implementerer_EU- og henviser_til-kanter og registry''ets klage- og tilsynsinstanser
     mod deres svar (meta.evaluering). Målingen førte til tre nye udtræk fra tekstlaget: implementerer_EU fra fodnoterne, henviser_til fra teksten
@@ -544,8 +565,9 @@ meta:
     af en indledning eller titelfodnote i hentede ændringsforskrifter (JGA-202): 3 ændrer hjemmel og er ikke læst, mod 97 indledninger og
     titelfodnoter læst af en hel affattelse. Veje til domstolen i teksterne (JGA-204): de gældende kanter er læst fra 195 paragraffer; i et
     udtag på 94 af 545 andre paragraffer, der nævner en domstol og et ord for at indbringe, giver 6 en særlig vej, svarende til omkring 35 (95
-    %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Domstolsprøvelse i registry''et (JGA-205): 26 kanter, og 14 par af domstol og
-    instans, som kataloget har og en lovtekst bærer, mangler (26 af 40). Kanter efter senere ændringer: 394 gældende klageinstans-, tilsyn- og
+    %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Domstolsprøvelse i registry''et (JGA-205): 26 kanter ved målingen, og 14 par af domstol og
+    instans, som kataloget har og en lovtekst bærer, manglede (26 af 40); de 14 er tilføjet 2026-12-17 (JGA-543), så registry''et har 40.
+    Kanter efter senere ændringer: 394 gældende klageinstans-, tilsyn- og
     domstolsproevelse-kanter står på en forskrift, der er ændret siden; alle ændringsforskrifterne er læst, også dem, der kun er hentet til
     målingen. 11 kanter følger et navneskift rigtigt, og 11 er forældede uden at kataloget ser det (rollen er flyttet til en anden instans i 4,
     bestemmelsen ophævet i 7; for 4 af de 11 er ændringsforskriften i tekstlaget, for 7 ikke); 2 af de 7 står på lov nr. 456 af 2011, som
@@ -105553,6 +105575,180 @@ edges:
   domaener:
   - klage-tilsyn-praksis
   - social
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: min-by-land-og-transport
+  beskrivelse: 'Postlovens § 5, stk. 3: transportministerens afgørelse om tilbagekaldelse af en tilladelse til at udøve postbefordring kan af
+    postvirksomheden forlanges indbragt for domstolene; anmodningen fremsættes over for transportministeren senest 4 uger efter, at afgørelsen
+    er meddelt postvirksomheden, og transportministeren indbringer derefter sagen for retten i den borgerlige retsplejes former. Loven siger ''transportministeren'';
+    Retsinformation fører loven under By-, Land- og Transportministeriet.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/151
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: min-klima-energi-og-forsyning
+  beskrivelse: 'Elforsyningslovens § 72 a, stk. 7: klima-, energi- og forsyningsministerens afgørelse om at fratage en elhandelsvirksomhed retten
+    til at være registreret i datahubben (stk. 6, 2. pkt.) kan af virksomheden forlanges indbragt for domstolene; anmodningen fremsættes over
+    for ministeren inden 4 uger efter, at afgørelsen er meddelt virksomheden, og ministeren anlægger sag mod virksomheden efter retsplejelovens
+    regler om borgerlige sager. Domstolsprøvelsen har ikke opsættende virkning. § 54, stk. 5: den, hvis bevilling ministeren midlertidigt har
+    inddraget efter stk. 4, kan forlange inddragelsen prøvet af retten.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/544
+  sikkerhed: verificeret
+  domaener:
+  - energi
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: org-energinet
+  beskrivelse: 'Elforsyningslovens § 31, stk. 5: Energinets afgørelser efter stk. 3, der medfører afregistrering af en virksomhed som bruger af
+    datahubben, kan af virksomheden forlanges indbragt for domstolene; anmodningen fremsættes over for Energinet inden 4 uger efter, at afgørelsen
+    er meddelt virksomheden, og Energinet anlægger sag mod virksomheden efter retsplejelovens regler om borgerlige sager. Energinets øvrige afgørelser
+    efter § 31 kan indbringes for Forsyningstilsynet (stk. 4).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/544
+  sikkerhed: verificeret
+  domaener:
+  - energi
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: naevn-ankenaevnet-for-patienterstatningen
+  beskrivelse: 'Lov om klage- og erstatningsadgang inden for sundhedsvæsenet § 58 d: Ankenævnet for Patienterstatningens afgørelser kan indbringes
+    for retten, der kan stadfæste, ophæve eller ændre afgørelsen (stk. 1); afgørelsen skal indbringes for retten inden 6 måneder efter, at den
+    er meddelt (stk. 2). Loven siger ''retten'' om prøvelsen og viser ikke hvilken ret.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1250
+  sikkerhed: verificeret
+  domaener:
+  - sundhed
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: naevn-erhvervsankenaevnet
+  beskrivelse: 'Kapitalmarkedslovens § 233, stk. 2: Erhvervsankenævnets afgørelser kan af den, som afgørelsen retter sig mod, indbringes for domstolene
+    senest 8 uger efter, at afgørelsen er meddelt den pågældende. Kanten hviler på kapitalmarkedsloven alene; om andre love sætter en frist for
+    at indbringe nævnets afgørelser, er ikke undersøgt.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/464
+  sikkerhed: verificeret
+  domaener:
+  - finansiel
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: naevn-jernbanenaevnet
+  beskrivelse: 'Jernbanelovens § 115, stk. 1: søgsmål til prøvelse af afgørelser og beslutninger om forhold omfattet af loven, herunder Jernbanenævnets
+    afgørelser, skal indbringes for domstolene senest 8 uger efter, at afgørelsen eller beslutningen er kommet frem til klageren; ellers er afgørelsen
+    eller beslutningen endelig. Den kan ikke indbringes for domstolene, før den administrative klageadgang er udnyttet (stk. 3). Bekendtgørelse
+    om Jernbanenævnet (BEK nr. 2424 af 2021) § 17, stk. 3: søgsmål til prøvelse af nævnets afgørelser efter bekendtgørelsen skal indbringes for
+    domstolene senest 8 uger efter, at afgørelsen er meddelt den pågældende.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2023/1091
+  - https://www.retsinformation.dk/eli/lta/2021/2424
+  sikkerhed: verificeret
+  domaener:
+  - transport
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: naevn-konkurrenceankenaevnet
+  beskrivelse: 'Konkurrencelovens § 20, stk. 3: Konkurrenceankenævnets afgørelse kan indbringes for domstolene senest 8 uger efter, at afgørelsen
+    er meddelt den pågældende; sker det ikke inden for fristen, er afgørelsen endelig, jf. dog stk. 2, 1. pkt., og § 24 a, stk. 1.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1150
+  sikkerhed: verificeret
+  domaener:
+  - forbruger-konkurrence
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-konkurrence-og-forbrugerstyrelsen
+  beskrivelse: 'Konkurrencelovens § 20, stk. 3: Konkurrence- og Forbrugerstyrelsens materielle afgørelse kan indbringes for domstolene senest
+    8 uger efter, at afgørelsen er meddelt den pågældende; sker det ikke inden for fristen, er afgørelsen endelig, jf. dog stk. 2, 1. pkt., og
+    § 24 a, stk. 1. Styrelsens formelle afgørelser kan ikke indbringes for domstolene, før Konkurrenceankenævnets afgørelse foreligger (stk. 1,
+    2. pkt.).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1150
+  sikkerhed: verificeret
+  domaener:
+  - forbruger-konkurrence
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: naevn-teleklagenaevnet
+  beskrivelse: 'Teleloven (lov om elektroniske kommunikationsnet og -tjenester) § 71, stk. 2: Teleklagenævnets afgørelse kan indbringes for domstolene
+    senest 8 uger efter, at afgørelsen er meddelt den pågældende. Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed (stk.
+    1).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/681
+  sikkerhed: verificeret
+  domaener:
+  - digitalisering-tele
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-ankestyrelsen
+  beskrivelse: 'Servicelovens § 135, stk. 1: ved henvendelse til Ankestyrelsen inden 4 uger efter, at klageren har fået meddelelse om Ankestyrelsens
+    afgørelse, kan klageren kræve afgørelser om optagelse i botilbud uden samtykke (§§ 131 og 131 a) og om fastholdelse m.v., der udgør frihedsberøvelse
+    (§ 133, stk. 2, 2. pkt.), forelagt retten efter reglerne i retsplejelovens kapitel 43 a. Loven siger ''retten'' og viser ikke hvilken ret.
+    Barnets lov § 147, hvor loven nævner byretten, står på kanten fra dom-byretterne.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/641
+  sikkerhed: verificeret
+  domaener:
+  - social
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-familieretshuset
+  beskrivelse: 'Værgemålslovens § 22: Familieretshusets afgørelse efter § 5 eller §§ 7-10 kan inden fire uger efter, at der er givet meddelelse
+    om afgørelsen, indbringes for retten (stk. 1); anmodningen indgives til Familieretshuset, der oversender sagen til retten (stk. 2), og den
+    har ikke opsættende virkning, medmindre retten bestemmer andet (stk. 3). Familieretshusets foreløbige afgørelser efter § 21, stk. 1, kan indbringes
+    for retten, der da også færdigbehandler sagen (§ 21, stk. 4). Loven siger ''retten'' og viser ikke hvilken ret; familierettens prøvelse efter
+    lov om Familieretshuset står på kanten fra dom-byretterne.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/1122
+  sikkerhed: verificeret
+  domaener:
+  - familie-person
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-finanstilsynet
+  beskrivelse: 'Lov om finansiel virksomhed § 199, stk. 5: en revisor, som Finanstilsynet har frataget certificeringen efter stk. 4, kan forlange
+    afgørelsen indbragt for domstolene; anmodningen indgives til Finanstilsynet inden 4 uger efter, at afgørelsen er meddelt, og Finanstilsynet
+    indbringer sagen for domstolene inden 4 uger. § 351, stk. 7: påbud efter stk. 1-5 kan af den finansielle virksomhed og af den person, påbuddet
+    vedrører, forlanges indbragt for domstolene, og Finanstilsynet indbringer sagen inden 4 uger efter, at det har modtaget anmodningen. Lov om
+    forsikringsvirksomhed giver samme krav for revisorer (§ 193, stk. 6) og for påbud efter § 280, stk. 1-4 (§ 280, stk. 6). Kapitalmarkedslovens
+    § 233, stk. 2: afgørelser, Finanstilsynet træffer efter stk. 1, kan af den, afgørelsen retter sig mod, indbringes for domstolene senest 8
+    uger efter, at afgørelsen er meddelt.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/432
+  - https://www.retsinformation.dk/eli/lta/2026/461
+  - https://www.retsinformation.dk/eli/lta/2026/464
+  sikkerhed: verificeret
+  domaener:
+  - finansiel
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-miljoestyrelsen
+  beskrivelse: 'Bekendtgørelse om forebyggelse og bekæmpelse af rotter (BEK nr. 991 af 2024) § 59, stk. 1: Miljøstyrelsens afgørelser efter §
+    50 (tilbagekaldelse af autorisation eller tilladelse og nedlæggelse af forbud på grund af grov eller oftere gentagen forsømmelighed) kan af
+    den relevante part forlanges indbragt for domstolene; anmodningen fremsættes over for Miljøstyrelsen inden 4 uger efter, at afgørelsen er
+    meddelt den pågældende, og Miljøstyrelsen anlægger sag mod den pågældende i den borgerlige retsplejes former. Sagsanlægget har opsættende
+    virkning (stk. 2). Kanten dækker kun disse afgørelser.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/991
+  sikkerhed: verificeret
+  domaener:
+  - miljoe
+- type: domstolsproevelse
+  from: dom-domstolene
+  to: sty-styrelsen-for-patientsikkerhed
+  beskrivelse: 'Autorisationslovens § 36, stk. 2: en læge kan forlange Styrelsen for Patientsikkerheds afgørelse efter stk. 1 om at fratage lægen
+    retten til at ordinere afhængighedsskabende lægemidler indbragt for domstolene; begæringen fremsættes over for styrelsen inden 3 uger efter,
+    at afgørelsen er meddelt, og styrelsen anlægger sag mod lægen i den borgerlige retsplejes former. Afgørelsen kan ikke indbringes for anden
+    administrativ myndighed. Samme krav med 3 ugers frist gælder styrelsens afslag på generhvervelse af autorisation eller ophævelse af indskrænket
+    virksomhedsområde (§ 11 c, stk. 2 og 3, og § 11 d, stk. 3 og 4) og afslag på tilbagegivelse af ordinationsretten (§ 37, stk. 3 og 4).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1008
+  sikkerhed: verificeret
+  domaener:
+  - sundhed
 huller:
 - emne: Kommercielle branchevejledninger (SBi/BUILD, DBI, Molio) bag betalingsmur
   type: betalingsmur

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 110 · kanter: 226
+Noder: 111 · kanter: 227
 
 ```mermaid
 flowchart LR
@@ -50,6 +50,7 @@ flowchart LR
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
     kilde_mst_dk["mst.dk (Miljøstyrelsens hjemmeside)"]:::kilde
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_fredningsnaevn["Fredningsnævnene"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
@@ -344,6 +345,7 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_miljoe
     min_miljoe -->|klageinstans| sty_miljoestyrelsen
     sty_miljoestyrelsen -.->|klageinstans| fond_danak
+    dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
     bek_affald -.->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98
