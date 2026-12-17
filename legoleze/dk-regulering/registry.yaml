@@ -217,7 +217,8 @@ meta:
     ingen kant er ændret, for ''politiet'' er ikke et navn, læseren kender. 9 klageinstans- og 2 tilsyn-kanter er fjernet (5 og 1 på gældende
     dokumenter), ingen tilføjet, og 5 klageinstans-kanter på gældende dokumenter har mistet en bestemmelse; alle 16 er læst mod deres sætninger.
     Begge kanter fra Danmarks Fængsler til straffuldbyrdelsesloven (LBK nr. 982 af 2026: tilsyn §§ 78 d og 103, klageinstans § 111, stk. 3) er
-    udgået; lovens domstolsproevelse-kant fra byretterne er uændret. Kendte grænser: bemyndigelser i navneform læses stadig som klagevej (''regler
+    udgået; lovens domstolsproevelse-kant fra byretterne er uændret. Kendte grænser pr. 2026-11-28 (''adgang til at klage til X'', ''kan bestemme, at'' og ''tilsyn med personer, som i henhold
+    til dom'' er rettet 2026-12-17, JGA-301, se næste punkt): bemyndigelser i navneform læses stadig som klagevej (''regler
     om adgang til at klage til X'', ''regler om frister for klage til X'', ''regler om … klage til X''): kanterne fra Klimadatastyrelsen til LBK
     nr. 958 af 2022 (§ 31), fra Digitaliseringsstyrelsen til LBK nr. 333 af 2025 (§§ 4 og 9) og fra Forsyningstilsynet til LOV nr. 690 af 2018
     (§ 78) og LBK nr. 1031 af 2024 (§ 65) hviler kun på en sådan sætning, og på andre kanter står en sådan paragraf stadig i to_bestemmelse; en
@@ -237,6 +238,38 @@ meta:
     overholdelse af vilkårene'') og ''tilsyn og kontrol med den dømte'' er ikke dækket: de giver stadig en kant, og ''fører tilsyn med de indsattes
     forhold i institutionerne'' er dermed stadig tilsyn; ingen sætning i indekset har de former i dag. Reglerne er regulære udtryk over teksten
     foran klageleddet og efter tilsynsordet, ikke en sætningsanalyse.'
+  - 'Bemyndigelser i to former mere og tilsyn med personer under dom (2026-12-17, JGA-301): læseren af klage- og tilsynsbestemmelser
+    (eksport.laeser) har fået tre snævre regler. Et klageled læses ikke efter ''kan bestemme, at'' (eksport.KAN_BESTEMME: ''Miljøministeren
+    kan bestemme, at sådanne afgørelser kan påklages til Miljø- og Fødevareklagenævnet'', også efter '', og at''); reglen gælder ikke, når
+    at-sætningen er sluttet med '', kan'' eller '', skal'' (''afgørelser om opgaver, som ministeren kan bestemme, at X varetager, kan
+    påklages til Y'' er en klagevej), eller når et nyt sætningsled er begyndt med '', og''. ''Adgang(en) til at klage til X'' læses ikke
+    efter ''fastsætte(r) … regler (bestemmelser)'' (eksport.REGLER_OM_ADGANG: ''fastsætter regler om … og om adgang til at klage til
+    Digitaliseringsstyrelsen''); '', og fabrikanters adgang til at'' fører bemyndigelsen videre, mens '', og avleren har adgang til at klage
+    til X'' er et nyt led og en klagevej. ''…, som Digitaliseringsstyrelsen i medfør af §§ 27-30 kan fastsætte regler om, kan indbringes for
+    Digitaliseringsstyrelsen'' (LBK nr. 119 af 2026 § 49) er stadig en klagevej. ''Fører (et kriminalpræventivt) tilsyn med personer, som i
+    henhold til dom'' giver ingen tilsyn-kant (eksport.DOEMT). 12 sætninger i tekstindekset skiftede læsning, alle fra kant til ingen kant,
+    og hver er læst mod teksten: 8 med ''adgang(en) til at klage til'' (LBK nr. 958 af 2022 § 31, LBK nr. 333 af 2025 §§ 4 og 9, LBK nr.
+    2166 af 2021 § 14, LBK nr. 186 af 2022 § 11, LBK nr. 118 af 2026 § 134 a og de historiske LOV nr. 308 af 2008 § 14 og LOV nr. 1521 af
+    2018 § 11), 3 med ''kan bestemme, at'' (LBK nr. 927 af 2024 § 78, LBK nr. 1017 af 2025 § 29 t og LBK nr. 245 af 2025 § 18) og 1 om
+    tilsyn (LBK nr. 680 af 2026 § 16 a). 3 kanter på gældende dokumenter er fjernet: klageinstans fra Klimadatastyrelsen til LBK nr. 958 af
+    2022 og fra Digitaliseringsstyrelsen til LBK nr. 333 af 2025 (ingen af de to love har en anden sætning om klage til styrelsen) og tilsyn
+    fra kommunerne til LBK nr. 680 af 2026. Ingen anden kant er ændret: de 8 andre sætninger står i paragraffer, der også har en rigtig
+    klagevej til samme instans, så paragraffen står stadig på kanten. ''Regler om frister for klage til X'' er ikke rettet: kanterne fra
+    Forsyningstilsynet til LOV nr. 690 af 2018 (§ 78) og LBK nr. 1031 af 2024 (§ 65) hviler kun på ''kan endvidere fastsætte regler om
+    frister for klage til Forsyningstilsynet'' og er ladt stå, fordi begge love et andet sted nævner klage til Forsyningstilsynet med ord,
+    læseren ikke læser (''Forsyningstilsynet kan behandle og afgøre sager … på eget initiativ eller på grundlag af en anmeldelse eller en
+    klage'', LOV nr. 690 af 2018 § 3, stk. 2, og LBK nr. 1031 af 2024 § 62; ''regler om Forsyningstilsynets behandling af klager''). Teksten
+    siger ikke, hvis afgørelser eller forhold der klages over, og afgør derfor ikke, om det er en klagevej; kanterne står med bemyndigelsen
+    som beskrivelse. I LOV nr. 690 af 2018 står sætningen desuden i den § 78, loven sætter ind i lov om elforsyning, ikke i lovens egne
+    paragraffer. Kendte grænser: andre bemyndigelser i navneform læses stadig som klagevej på kanter, der også hviler på en rigtig sætning
+    (''regler om … samt om klage til X'', LBK nr. 690 af 2023 § 16; ''gebyr for indgivelse af klage til Advokatnævnet'', LBK nr. 1298 af
+    2025 § 144; ''frister for at indbringe et budget for Kulturministeriet'', LBK nr. 1017 af 2025 § 26; ''regler om frister for klage til
+    Forsyningstilsynet'', LBK nr. 544 af 2026 § 78). eksport.KAN_BESTEMME ser en at-sætning som sluttet ved '', kan'' og '', skal'', så
+    ''kan bestemme, at afgørelser, der er truffet efter § 3, kan påklages til X'' læses stadig som klagevej, og et led efter '', og'' uden
+    ''at'' læses som klagevej, også når det hører til bemyndigelsen; ingen sætning i indekset har de former i dag. Efter rettelsen har
+    kataloget ingen tilsyn-kant fra kommunerne til LBK nr. 680 af 2026, selv om lovens § 16 giver et tilsyn (''Kommunalbestyrelsen har pligt
+    til at føre tilsyn med, hvordan de kommunale opgaver løses''): læseren kender ikke ''har pligt til at føre tilsyn''. Genfindingsmålet
+    bemyndigelse-persontilsyn i genfinding.jsonl er ført ajour uden nye blinde domme: 9 af 11.'
   - 'Navne i parentes (2026-11-27, JGA-201): læseren kender en instans på nodens navn med og uden parentes og på tidligere navne, ikke på teksten
     i parentesen (eksport.myndigheder). 51 instansnoder har et navn på formen ''X (Y)''. De seks Y, der kunne være rigtige navne på instansen,
     er gennemgået mod noden og de hentede tekster, og tre står nu i eksport.ALIAS: ''Politiklagemyndigheden'' og ''Det Uafhængige Tilsyn med Bevismidler''
@@ -434,15 +467,13 @@ meta:
     i nævnets egen lov; LBK nr. 537 af 2025 § 28 a, stk. 2, og BEK nr. 2424 af 2021 § 2 om kompetencen over for Ankenævnet for Bus, Tog og Metro);
     klage over en privat virksomheds eller et massemedies afgørelse eller en tvist mellem private læses som klage over en myndigheds afgørelse
     (4; LBK nr. 914 af 2014 § 34, ''Massemediets afgørelse kan … indbringes for Pressenævnet''; LBK nr. 464 af 2026 § 233 om markedspladsoperatørers
-    afgørelser; LBK nr. 524 af 2015 § 19 om forbrugeres klager over erhvervsdrivende); ministerens bemyndigelse til at fastsætte regler om klageadgang
-    eller til at bestemme, at afgørelser kan påklages, læses som klagevej, når den ikke har formen ''fastsætte regler om, at … kan påklages til
-    X'' (2 i stikprøven; den form er rettet 2026-11-27, JGA-203, og gav 9 forkerte kanter, heraf LBK nr. 1298 af 2025 § 178 fra stikprøven og
-    LBK nr. 982 af 2026 § 111; tilbage står ''regler om adgang til at klage til X'', ''regler om frister for klage til X'' og ''regler om … klage
-    til X'': LBK nr. 958 af 2022 § 31 fra stikprøven, LBK nr. 333 af 2025 §§ 4 og 9, ''fastsætter regler om … adgang til at klage til Digitaliseringsstyrelsen'',
-    og LOV nr. 690 af 2018 § 78 og LBK nr. 1031 af 2024 § 65, ''regler om frister for klage til Forsyningstilsynet'', er de kanter på gældende
-    dokumenter, der kun hviler på en sådan sætning; desuden ''ministeren kan bestemme, at sådanne afgørelser kan påklages til X'' i LBK nr. 927
-    af 2024 § 78, LBK nr. 1017 af 2025 § 29 t og LBK nr. 245 af 2025 § 18, hvor ingen kant kun hviler på sætningen, fordi paragrafferne også har
-    rigtige klageveje til Miljø- og Fødevareklagenævnet); en frist- eller klageberettigelsesregel, der forudsætter en klage, læses som klagevej
+    afgørelser; LBK nr. 524 af 2015 § 19 om forbrugeres klager over erhvervsdrivende); ministerens bemyndigelse til at fastsætte regler om klage læses som klagevej, når den står i navneform uden ''adgang til at'' (2 i
+    stikprøven; formen ''fastsætte regler om, at … kan påklages til X'' er rettet 2026-11-27, JGA-203, og gav 9 forkerte kanter, heraf LBK
+    nr. 1298 af 2025 § 178 fra stikprøven og LBK nr. 982 af 2026 § 111; ''regler om adgang(en) til at klage til X'' og ''kan bestemme, at …
+    kan påklages til X'' er rettet 2026-12-17, JGA-301, og gav 2 forkerte kanter, LBK nr. 958 af 2022 § 31 fra stikprøven og LBK nr. 333 af
+    2025 §§ 4 og 9; tilbage står ''regler om frister for klage til X'' og ''regler om … klage til X'': kanterne fra Forsyningstilsynet til
+    LOV nr. 690 af 2018 (§ 78) og LBK nr. 1031 af 2024 (§ 65) hviler kun på ''regler om frister for klage til Forsyningstilsynet'' og er
+    ladt stå, fordi lovene et andet sted nævner klage til Forsyningstilsynet, se meta.metode); en frist- eller klageberettigelsesregel, der forudsætter en klage, læses som klagevej
     (2; LBK nr. 448 af 2025 § 6, ''Klage til Klagenævnet for Udbud kan indgives af''; LBK nr. 1228 af 2025 § 48 om søgsmålsfrist efter klage til
     Folketingets Ombudsmand); klageinstansen tages fra et andet sætningsled (2; BEK nr. 967 af 2023, ''afgørelser, der kan påklages til Landsskatteretten
     …, afgøres af Skatteankestyrelsen''; LBK nr. 242 af 2026 § 19, ''adressater for socialtilsynets afgørelser''); en klagevej, som ''jf. dog''
@@ -457,7 +488,9 @@ meta:
     BEK nr. 798 af 2017 § 1, ''finder anvendelse på Arbejdstilsynets tilsyn med''); tilsyn med en person under strafferetlige vilkår, når personen
     ikke kaldes ''den dømte'', ''den betinget dømte'', ''den prøveløsladte'' eller ''den indsatte'', i ental, også i genitiv (2 i stikprøven;
     ''fører tilsyn (kontrol) med den dømte'' og ''med, at den dømte'' er rettet 2026-11-27, JGA-203: LBK nr. 201 af 2023 og LBK nr. 982 af 2026
-    §§ 78 d og 103; tilbage står LBK nr. 680 af 2026 § 16 a, ''fører et kriminalpræventivt tilsyn med personer, som i henhold til dom …''; formerne
+    §§ 78 d og 103; ''fører et kriminalpræventivt tilsyn med personer, som i henhold til dom …'' i LBK nr. 680 af 2026 § 16 a er rettet 2026-12-17, JGA-301,
+    og lovens tilsyn-kant fra kommunerne er udgået, selv om § 16 giver et tilsyn med ord, læseren ikke kender (''har pligt til at føre
+    tilsyn''); formerne
     ''tilsynet med den dømte føres af X'' og ''X''s tilsyn med den dømte'', flertal (''de dømte'', ''de indsatte'') og ''tilsyn og kontrol med
     den dømte'' er ikke dækket, og ingen sætning i indekset har dem i dag; omvendt udelader reglen også sætninger, der ikke er tilsyn med en person,
     når ''den indsatte'' følger lige efter ''med'', se meta.metode); kontrol som led i behandlingen af en anmeldelse eller en udbetaling (2; BEK
@@ -568,7 +601,8 @@ meta:
     gældende forskrifter. Instansnavne (JGA-201): mod 1.006 gældende klageinstans- og tilsyn-kanter står 64 par af navn og dokument, hvor
     teksten navngiver en instans, læseren ikke finder (28 er et andet navn på en node, 36 en instans uden node), altså 94 %; 144 par, hvor
     instansen kun fremgår af sammenhængen (''ministeren'', ''nævnet''), er ikke fulgt og kan dække over flere. Bemyndigelser og tilsyn med en
-    person (JGA-203): 6 kanter er fjernet, 5 står tilbage (4 på en bemyndigelse, 1 på tilsyn med en person), altså 6 af 11. Ændringer af en del
+    person (JGA-203 og JGA-301): 9 kanter er fjernet (6 ved rettelsen 2026-11-27 og 3 ved rettelsen 2026-12-17, hvor målets linjer er ført
+    ajour uden nye domme), 2 står tilbage på ''regler om frister for klage til Forsyningstilsynet'' og er ladt stå, altså 9 af 11. Ændringer af en del
     af en indledning eller titelfodnote i hentede ændringsforskrifter (JGA-202): 3 ændrer hjemmel og er ikke læst, mod 97 indledninger og
     titelfodnoter læst af en hel affattelse. Veje til domstolen i teksterne (JGA-204): de gældende kanter er læst fra 195 paragraffer; i et
     udtag på 94 af 545 andre paragraffer, der nævner en domstol og et ord for at indbringe, giver 6 en særlig vej, svarende til omkring 35 (95
@@ -111867,7 +111901,8 @@ huller:
   - 'Lovfamilier kobles på titel: en ældre version af en lov kobles ikke altid til den gældende'
 - emne: Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit
   type: andet
-  beskrivelse: 'Kataloget har 530 klageinstans-kanter og 571 tilsyn-kanter fra instans til lov eller forskrift (metode bestemmelse, sandsynlig;
+  beskrivelse: 'Kataloget har 528 klageinstans-kanter og 570 tilsyn-kanter fra instans til lov eller forskrift (metode bestemmelse, sandsynlig; 530 og
+    571, før ''regler om adgang til at klage til X'' og tilsyn med personer under dom 2026-12-17 holdt op med at give kanter, JGA-301;
     529 og 571, før læseren 2026-11-27 fik navnet ''Politiklagemyndigheden'', JGA-201; 538 og 573, før tilsyn med den dømte og ministerens bemyndigelse
     til at åbne klageadgang samme dag holdt op med at give kanter, JGA-203; 543 og 573 før 2026-11-24, da fire kanter fra boligretten blev til
     domstolsproevelse og kanten fra Højesteret til retsplejeloven udgik, JGA-204; 483 og 512 før 2026-11-23, da tekstindekset fik 605 nye dokumenter,
