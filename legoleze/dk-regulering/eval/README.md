@@ -269,18 +269,19 @@ Rettet 2026-12-17: 3 led pegede på kanter, læseren siden har fjernet af en and
 
 Rettet 2026-12-20 (JGA-300): ændringsforskrifterne er nu hentet til tekstlaget. Med lov nr. 640 af 2024 i tekstlaget følger læseren selv navneskiftet i forbrugerklageloven (lov nr. 524 af 2015): kanten går fra Nævnenes Hus (§ 9, `omdoebt_ved`), rækken er slettet fra listen over forældede kanter (10 rækker i 8 dokumenter), og leddet har klassen `foelger`. Byggeloven (LBK nr. 1178 af 2016) mangler stadig kanten fra Nævnenes Hus: lov nr. 1711 af 2018 er hentet, men ændrer kun navnet i § 23, stk. 1, og § 24, stk. 1, og læseren følger kun et navneskift gennem hele loven. To blinde dommere har dømt den nye kant på forbrugerklageloven (`aendringer-domme.jsonl`): navneskiftet er fulgt rigtigt, men begge finder, at § 9 er en forbrugers klage over en erhvervsdrivende i første instans og ikke en klage over en afgørelse. Det gjaldt også kanten fra Konkurrence- og Forbrugerstyrelsen før navneskiftet; det er en kendt læserfejl og ikke en følge af ændringen, så leddet tæller her som fulgt.
 
+Rettet 2026-12-20 (JGA-554): læseren følger nu også et navneskift i nævnte paragraffer og læser ikrafttræden for hver ændring for sig. Lov nr. 1711 af 2018 § 35, nr. 1 (»I § 23, stk. 1, og § 24, stk. 1, ændres »statsforvaltningen« til: »Nævnenes Hus««, i kraft 1. januar 2019) flytter derfor byggelovens klagekant: den går fra Nævnenes Hus (§ 24, `omdoebt_ved`), rækken er slettet fra listen over forældede kanter (9 rækker i 7 dokumenter), og leddet har klassen `foelger`. Ingen af de 22 kanter, ændringerne har flyttet eller ophævet, mangler nu.
+
 | Klasse | Kanter | Tæller som |
 |---|---:|---|
-| kataloget har fulgt et navneskift, og teksten giver nu den instans rollen | 12 | fundet |
+| kataloget har fulgt et navneskift, og teksten giver nu den instans rollen | 13 | fundet |
 | bestemmelsen er ophævet eller giver ikke længere instansen rollen; kanten er fjernet efter listen over forældede kanter | 7 | fundet |
 | rollen ligger nu hos en anden instans; den gamle kant er fjernet efter listen, og kataloget har kanten fra den nye instans | 2 | fundet |
-| rollen ligger nu hos en anden instans; den gamle kant er fjernet efter listen, men kanten fra den nye instans mangler, fordi læseren ikke følger ændringen (før 2026-12-17 fordi ændringsforskriften ikke var i tekstlaget) | 1 | mangler |
 | bestemmelsen giver stadig samme instans rollen | 131 | udenfor |
 | ingen ændring nævner paragraffen, instansen, hele forskriften eller kapitlet | 237 | udenfor |
 | kan ikke afgøres | 1 | udenfor |
 | læseren har siden fjernet kanten, fordi sætningen ikke giver instansen rollen; ændringerne er uden betydning for den | 3 | udenfor |
 
-Genfinding: 21 af 22 (95 %).
+Genfinding: 22 af 22 (100 %).
 
 ### Ændringsforskrifter uden tekst: ændret indledning eller titelfodnote (JGA-300)
 
