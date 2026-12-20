@@ -23,7 +23,8 @@ maal tæller mikro-gennemsnit pr. runde. For vejledninger måles kun genfinding,
 er facit-dokumentets; kanter fra dokumenter uden for Lovtidende A (tekstanmærkninger til finansloven) tælles ikke, fordi facit kun har love,
 lovbekendtgørelser, bekendtgørelser og anordninger. Paragraffer sammenlignes på paragrafnummer ("§ 6"), kun inden for samme lov: en lov og dens
 afløser er samme familie, men to led (eksport.lovled). Klage- og tilsynsmyndigheder slås
-op på navn som i læseren (eksport.instansnavne: registry'ets navne og eksport.ALIAS for navne, der ikke står i registry'et, som kommunalbestyrelsen).
+op på navn som i læseren (eksport.instansnavne: registry'ets navne og eksport.ALIAS for navne, der ikke står i registry'et, som kommunalbestyrelsen) og domstolene desuden på navnene i eksport.RET
+(landsretten), så en ventet anke til landsretten tæller som en manglende kant.
 
 stikproeve trækker med frøet i STIKPROEVE op til det antal klage- og tilsynskanter (metode bestemmelse) fra dokumenter uden for de otte
 domæner, hvor udtaget ikke kommer. Hvert led står alene: dokumentet, myndighedens og den afgørende myndigheds navn som i registry'et,
@@ -214,7 +215,7 @@ def maal(facit: list[dict], docs: dict, kanter: list[dict], reg: dict, tx: dict)
     for k in kanter:
         ind[k["to"]].append(k)
         ud[k["from"]].append(k)
-    navne = E.instansnavne(reg)
+    navne = {**{k: v for k, v in E.RET.items() if v in {n["id"] for n in reg["nodes"]}}, **E.instansnavne(reg)}
     klage = {(k["from"], k["to"]) for k in reg["edges"] if k["type"] in ("klageinstans", E.PROEVELSE)}
     klagekant = lambda k: k["type"] == "klageinstans" or k["type"] == E.PROEVELSE and k["from"] != "dom-domstolene"
     node = lambda navn: navne.get(E.P.norm(navn)) if navn else None
@@ -445,7 +446,7 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
     """README-afsnittet om genfinding (genfinding.jsonl). En linje uden id er hovedet for et mål: maal, titel, enhed, note, klasser ({klasse: [art, tekst]}; art er "fundet", "mangler" eller
     "udenfor"), fundet (katalogets eller registry'ets egne fundne, når de ikke står som led) og, når leddene er et udtag, population og froe. De andre linjer er led: maal, id og klasse.
     Genfinding er fundne af fundne plus manglende. For et udtag ganges de manglende, og de led i udtaget, der er fundne, op til populationen; intervallet er 95 %-intervallet (wilson) på andelen af manglende.
-    Klasser uden led vises ikke, og et mål uden led får ingen tal."""
+    Klasser uden led vises ikke, og et mål uden led får ingen tal. Hovedets felt tal giver tallet et andet navn end "Genfinding" (et mål for præcision: "fundet" er de rigtige, "mangler" de forkerte, der står)."""
     r = ["", "## Genfinding", "", ("Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28"
          " (`genfinding.jsonl`, målt 2026-12-09): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel) mod de ordrette tekster, og et gennemsyn har afgjort"
          " de led, hvor de var uenige. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger."
@@ -469,7 +470,7 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
             r += ["", f"Udtaget er {n} af {op} {h['enhed']} (frø {h['froe']}). De {mangler} manglende svarer til omkring {skoen} i hele populationen (95 %-interval {nedre}-{oevre})."
                   + (f" Med de {fundet} fundne er genfindingen omkring {procent(fundet, skoen)} % ({procent(fundet, oevre)}-{procent(fundet, nedre)} %)." if fundet else "")]
         elif fundet + mangler:
-            r += ["", f"Genfinding: {fundet} af {fundet + mangler} ({procent(fundet, mangler)} %)."]
+            r += ["", f"{h.get('tal', 'Genfinding')}: {fundet} af {fundet + mangler} ({procent(fundet, mangler)} %)."]
     return r
 
 
@@ -605,6 +606,8 @@ def selftest() -> None:
     navn = lambda *x: [{"id": "lta-2025-9", "runde": 1, "gruppe": "forskrift", "hjemmel": [], "eu": [], "tilsyn": [], "klage": [{"klageinstans": n} for n in x]}]
     tal7, _ = maal(navn("Dansk Vand- og Spildevandsforening", "Kommunalbestyrelsen", "Pærenævnet"), {}, [{"from": "org-danva", "type": "klageinstans", "to": "lta-2025-9"}], reg, {})
     assert tal7["klageinstans er en node"] == pr(2, 0, 1) and tal7["klageinstans pr. forskrift"] == pr(1, 0, 1)
+    ret = {**reg, "nodes": [*reg["nodes"], {"id": "dom-landsretterne", "type": "domstol", "navn": "Landsretterne"}]}
+    assert maal(navn("landsretten"), {}, [], ret, {})[0]["klageinstans er en node"] == pr(1, 0, 0) and maal(navn("landsretten"), {}, [], reg, {})[0]["klageinstans er en node"] == pr(0, 0, 1)
     afl = {"lta-2007-1": {"gaeldende_version": "lta-2020-2", "afloeser_fra": "lta-2007-1"}, "lta-2020-2": {}}
     f2 = [{"id": "lta-2025-9", "runde": 1, "gruppe": "forskrift", "hjemmel": [{"dok": "lta-2020-2", "bestemmelser": ["§ 2"]}, {"dok": "lta-2007-1", "bestemmelser": ["§ 3"]}],
            "eu": [], "klage": [], "tilsyn": []}]
@@ -651,6 +654,7 @@ def selftest() -> None:
     g_afsnit = "\n".join(genfindingsafsnit([g_hoved, *g_led, {"maal": "andet", "id": "x", "klasse": "b"}]))
     assert "### Titel\n\nNote.\n\n| Klasse | Sætninger | Tæller som |" in g_afsnit and "uden led" not in g_afsnit
     assert "| fundet af læseren | 3 | fundet |\n| ikke fundet | 1 | mangler |\n| tæller ikke | 2 | udenfor |\n\nGenfinding: 3 af 4 (75 %)." in g_afsnit
+    assert "\n\nPræcision: 3 af 4 (75 %)." in "\n".join(genfindingsafsnit([{**g_hoved, "tal": "Præcision"}, *g_led]))
     g_udtag = "\n".join(genfindingsafsnit([{**g_hoved, "population": 300, "froe": 7, "fundet": 90}, *g_led]))
     assert "Udtaget er 6 af 300 sætninger (frø 7). De 1 manglende svarer til omkring 50 i hele populationen (95 %-interval 9-169). Med de 240 fundne er genfindingen omkring 83 % (59-96 %)." in g_udtag
     for tomt in (g_hoved, {**g_hoved, "fundet": 5}, {**g_hoved, "population": 300, "froe": 7, "fundet": 90}):

@@ -158,7 +158,7 @@ meta:
     nævnt før; ''nævnets'' det sidste nævn og ''tilsynets'' det sidste tilsyn, også en styrelse, hvis navn ender på ''tilsynet'' (Arbejdstilsynet,
     Finanstilsynet). ''X''s kontrol (tilsyn) med'' læses bevidst for enhver instans i genitiv, ikke kun for tilbagehenvisningen, som JGA-134 bad
     om; det giver to kendte forkerte kanter: LBK nr. 544 af 2026 §§ 26 og 28 (''herunder om Energinets tilsyn med overholdelse af forskrifterne'',
-    en bemyndigelse) og BEK nr. 798 af 2017 § 1 (''finder anvendelse på Arbejdstilsynets tilsyn med''). Af de 28 klageinstans-kanter, der skiftede
+    en bemyndigelse) og BEK nr. 798 af 2017 § 1 (''finder anvendelse på Arbejdstilsynets tilsyn med''). To blinde dommere fandt 2026-12-17 to kanter mere af samme slags forkerte, fra Tipsungdomsnævnet til lov nr. 1532 af 2017 § 5 og den historiske lov nr. 696 af 2010 § 4 (''fastsætter nærmere regler om Tipsungdomsnævnets virke, herunder om Tipsungdomsnævnets tilsyn med''); de står også som kendte fejl (se ''Dommene over de nye kanter'' nedenfor). Af de 28 klageinstans-kanter, der skiftede
     afgørende myndighed med JGA-136, fik 5 deres tilbage 2026-11-16 (JGA-134); at de 23 andre og 14, der fik en afgørende myndighed, er sammenholdt
     med deres sætninger, står kun som en sætning i commit f5f91a453, og der er ikke gemt en dom pr. kant. ''Kan ikke påklages til X'', domstolene
     under ét, sager, tvister og spørgsmål, der indbringes, og ændringsdokumenter giver ingen kant; fra 2026-11-21 (JGA-137) heller ikke en overgangsregel
@@ -182,7 +182,7 @@ meta:
     (JGA-205, se nedenfor), og 26 står tilbage. I kataloget gemmer tekst.py de sætninger, hvor noget indbringes for, kræves indbragt for, prøves
     af eller forelægges en domstol (feltet domstol, eksport.DOMSTOLSLED), og eksport.py læser dem for hoveddokumenter i Lovtidende A (laeser,
     proevelse): en kant fra domstolen til dokumentet, metode bestemmelse, sandsynlig, med to_bestemmelse, afgoerelse_af, senere_aendret_ved og
-    dokumentstatus som på klagekanterne; 118 kanter, heraf 99 på gældende dokumenter (113 og 94 før 2026-12-17, JGA-545, se nedenfor). En sætning giver en kant, når den taler om en afgørelse
+    dokumentstatus som på klagekanterne; 117 kanter, heraf 98 på gældende dokumenter (113 og 94 før 2026-12-17: 5 kom til med JGA-545, se nedenfor, og 1 udgik med listen over forældede kanter, JGA-547). En sætning giver en kant, når den taler om en afgørelse
     (afgørelse, beslutning, påbud, forbud, afslag, pålæg, tilbagekaldelse, inddragelse, fratagelse, frihedsberøvelse, kendelse, lovlighed) og
     nævner en bestemt domstol eller, for domstolene under ét og ''retten'', har et krav (''kan forlanges indbragt''), en pligt (''skal indbringes'',
     ''indbringes efter anmodning'') eller en frist. ''Retten'' sættes til den ene bestemte domstol, dokumentets øvrige veje og procesregler nævner
@@ -194,8 +194,9 @@ meta:
     fra Højesteret til retsplejeloven (kære af Den Særlige Klagerets afgørelse) er udgået; ''kan påklages til Den Særlige Klageret'' er stadig
     klageinstans. Målt 2026-11-24 på alle 87 kanter, der da stod på gældende dokumenter, af to uafhængige dommere og et gennemsyn (dk-regulering/eval/domstolsproevelse-stikproeve.jsonl
     og -stikproeve-domme.jsonl): 83 rigtige og 4 forkerte (95 %). Læseren er rettet efter målingen og igen efter et review af ændringen, og de
-    kanter, der var nye eller havde fået andet indhold, er bedømt igen (runde 2 og 3); alle 94 kanter på gældende dokumenter har nu en dom over
-    deres nuværende indhold, alle rigtige, men det tal er målt på de data, læseren er rettet efter. Kendte grænser: genfindingen er ikke målt;
+    kanter, der var nye eller havde fået andet indhold, er bedømt igen (runde 2 og 3); alle 94 kanter, der da stod på gældende dokumenter, havde dermed en dom over
+    deres indhold, alle rigtige, men det tal er målt på de data, læseren er rettet efter. Af de 98 kanter 2026-12-17 er 5 nye og 9 ændrede (JGA-545)
+    ikke dømt i den fil; to blinde dommere har dømt dem samme dag (genfinding.jsonl, målet nye-kanter-2026-12-17): alle 27 nye paragraffer på domstolsprøvelseskanter er rigtige. Kendte grænser: genfindingen er ikke målt;
     skifteretten, fogedretten og voldgiftsretter har ingen node og giver ingen kant; en privat parts afgørelse kan, ud over skønsmænds og revisorers,
     ikke skelnes fra en myndigheds, og en foranstaltning fastsat ved dom (straffelovens § 236) ikke fra en myndigheds afgørelse, når sætningen
     ikke nævner dommen; et tillæg kan være en regel om, at en sag indbringes til afgørelse i første instans (lov om Familieretshuset § 14, retsplejelovens
@@ -214,7 +215,8 @@ meta:
     d); ikke ''sager … kan indbringes'' og ikke uden instansen efter ''af''. (6) Loftet på 80 domstolssætninger pr. dokument i tekst.jsonl er
     fjernet; kun retsplejeloven (LBK nr. 1298 af 2025) nåede det, og dens § 1018 f lå efter de 80. Indekset har nu 872 domstolssætninger mod
     829 (42 flere i retsplejeloven, 1 i lov nr. 594 af 2011), og ingen andre felter er ændret. Kataloget har 5 nye kanter og 9 ændrede, alle
-    domstolsproevelse (118 mod 113; 99 mod 94 på gældende dokumenter, læst fra 220 paragraffer mod 195): 12 kanter på gældende dokumenter og
+    domstolsproevelse (118 mod 113; 99 mod 94 på gældende dokumenter, læst fra 220 paragraffer mod 195; med listen over forældede kanter
+    og rettelserne fra samme dag er det 117, 98 og 218): 12 kanter på gældende dokumenter og
     2 på historiske (spilleloven og den grønlandske spillelov, fristen på 3 måneder). Hver tilføjet paragraf er læst mod sin sætning. Retsplejelovens
     kant fra domstolene under ét fik 15 paragraffer: 12 om politiets indgreb og afslag, som retten skal eller kan kræves at prøve (§§ 754 c, 771,
     783, 791 c-e, 792 c, 796, 804, 806, 807 a og 814), § 1018 f og to, der kom med ad de gamle regler, da loftet faldt, og som er rigtige i
@@ -223,7 +225,8 @@ meta:
     sætningen om at vælge domstolene ''indtil det tidspunkt, hvor'' klageren har fået sagsfremstillingen, ikke (en hændelse, ikke et tidsrum);
     paragraffen har kanten fra de to fristsætninger. Tre sætninger i retsplejeloven er set og ikke læst, fordi de mangler et ord for en afgørelse:
     § 772 (tilbageholdt brev), § 773 (begrænsninger i en varetægtsarrestants rettigheder) og § 785 (genpart af materiale). ''Retten'' er i retsplejeloven
-    domstolene under ét, så § 1018 f står både på kanten fra byretterne og på kanten fra domstolene.'
+    domstolene under ét, så § 1018 f først stod både på kanten fra byretterne og på kanten fra domstolene; fra rettelserne samme dag står den
+    kun på kanten fra byretterne (se ''Rettelser efter review'' nedenfor).'
   - 'Bemyndigelser og tilsyn med dømte (2026-11-27, JGA-203): to fejlklasser fra stikprøven er rettet i læseren af klage- og tilsynsbestemmelser
     (eksport.laeser). En bemyndigelse til at åbne klageadgangen giver ingen klageinstans-kant: står ''fastsætte(r) … regler (bestemmelser) … om,
     at'', ''herunder at'' eller ''hvorvidt'' foran klageleddet (''Justitsministeren kan fastsætte regler om, at afgørelser … kan påklages til
@@ -304,21 +307,56 @@ meta:
     på instansens plads, så ''kontrollerer teleudbyderes overholdelse'' ville give en tilsyn-kant fra gruppen; ''ladepunktsoperatør'' står kun
     i ét hentet lovforslag). Y er nu en nøgle for 5 af de 51 noder (KL, Danmarks Fængsler og de tre) og ikke for 46. Kendte grænser: kanten fra
     Politiklagemyndigheden gælder klager over politipersonalets adfærd, ikke klage over en afgørelse; retsplejelovens § 1019 k (''Hvis der klages
-    over personale i politiet, skal kopi af notitsen sendes til Politiklagemyndigheden'') ville blive læst som klageadgang, hvis indeksets loft
-    på 80 klage- og tilsynssætninger pr. dokument blev hævet; organisationsnavnet (Dansk Vand- og Spildevandsforening) ændrer ingen sætning i
+    over personale i politiet, skal kopi af notitsen sendes til Politiklagemyndigheden'') læstes 2026-12-17 som klageadgang, efter at indeksets loft
+    på 80 klage- og tilsynssætninger pr. dokument var fjernet; to blinde dommere fandt det forkert, og fra 2026-12-20 er ''kopi af … sendes til X'' ikke en klage (eksport.ANDET_END_KLAGE); organisationsnavnet (Dansk Vand- og Spildevandsforening) ændrer ingen sætning i
     nogen hentet tekst; afvisningen af de to gruppenavne hviler på konstruerede sætninger; ''Patientombuddet'' er fra 2026-12-17
     (JGA-544) et tidligere navn på Styrelsen for Patientklager (se huller).'
   - 'Instansnavne fra genfindingen (2026-12-17, JGA-544): de 41 navne, målet instansnavn talte som manglende, er gennemgået mod sætningerne.
-    17 står nu i eksport.ALIAS (bl.a. ''huslejenævnet'', ''skatteankenævnene'', ''statsadvokaten'', ''provstiudvalget'', ''landsretten'', ''familieretten'',
-    ''Københavns Kommune'' som kommunerne og ''Havnaturfonden'' som Miljøstyrelsen, hvis sekretariat den er efter BEK nr. 597 af 2025 § 1), 3
+    17 kom i eksport.ALIAS (bl.a. ''huslejenævnet'', ''skatteankenævnene'', ''statsadvokaten'', ''provstiudvalget'', ''landsretten'', ''familieretten'',
+    ''Københavns Kommune'' som kommunerne og ''Havnaturfonden'' som Miljøstyrelsen, hvis sekretariat den er efter BEK nr. 597 af 2025 § 1; det alias er taget ud igen 2026-12-20, se ''Dommene over de nye kanter''), 3
     er tidligere navne på en node, og 8 instanser har fået en node. Et aliasnavn på en domstol giver kun en klagekant, når sætningen har et
-    klageled; ''Anke ... sker til landsretten'' giver ingen kant. Samtidig læser eksport.SAG også ''erstatningsspørgsmål'': ''indbringes erstatningsspørgsmålet
+    klageled; ''Anke ... sker til landsretten'' giver ingen kant. De fire domstolsnavne er taget ud af eksport.ALIAS igen ved rettelserne samme
+    dag, så 13 af de 17 står tilbage. Samtidig læser eksport.SAG også ''erstatningsspørgsmål'': ''indbringes erstatningsspørgsmålet
     for taksationsmyndighederne'' er første instans for erstatningen, ikke klage, og to kanter (LBK nr. 1230 af 2024 § 30 og LBK nr. 572 af 2024
     § 46) udgik. Udeladt, fordi et alias ville give en forkert kant eller navnet afhænger af forskriften: ''kommune'', ''en domstol'', ''Kommissionen'',
     ''voldgiftsretten'' (''Retstvister ... kan indbringes'' er en tvist, og SAG ser ikke ordet), ''Erhvervs- og Selskabsstyrelsen'' (kun i lov
     nr. 456 af 2011, hvor to af tre sætninger er ''hverken ... påser'') og ''Styrelsen for International Rekruttering og Integration'' (sætningen
     ''For Udlændingenævnet kan indbringes klager over Styrelsen for ... afgørelser'' er omvendt; et alias ville gøre styrelsen til klageinstans
     for sine egne afgørelser). Kendt grænse: tilsyn-kanten fra Tipsungdomsnævnet (LBK nr. 1532 af 2017) hviler på en sætning i en bemyndigelse.'
+  - 'Rettelser efter review (2026-12-17): et review af dagens seks ændringer (JGA-301, 543, 544, 545, 546 og 547) gav rettelser i læseren, kataloget
+    og registry''et, uden ny hentning. (1) Tekstindeksets loft på 80 klage- og tilsynssætninger pr. dokument er fjernet; tre rækker har flere
+    sætninger (retsplejeloven, LBK nr. 1298 af 2025, 80 → 188; lov nr. 1715 af 2016 og lovforslaget ft-201612L00044 80 → 82). Det gav én ny
+    klageinstans-kant, fra statsadvokaterne til retsplejeloven (§ 1020 d: ''Politiklagemyndighedens afgørelser efter 1. pkt. kan påklages til
+    statsadvokaten''), og seks paragraffer på kanter, der fandtes: retsplejelovens § 1018 e (Justitsministeriet og Rigsadvokaten), §§ 903 og 932
+    (Procesbevillingsnævnet) og § 1019 k (Politiklagemyndigheden) og § 21 a i lov nr. 1715 af 2016 (Miljø- og Fødevareklagenævnet). De blinde dommere fandt §§ 903 og 932 (''Ansøgning om tilladelse til anke skal indgives til Procesbevillingsnævnet'', en ansøgning)
+    og § 1019 k (en kopi af en notits) forkerte, og gennemsynet fandt § 21 a forkert; hvad der skete med dem, står i ''Dommene over de nye kanter'' nedenfor. (2) ''har pligt til at føre tilsyn'' læses som ''fører tilsyn'' (eksport.PLIGT):
+    én ny tilsyn-kant, fra kommunerne til retssikkerhedsloven (LBK nr. 680 af 2026 § 16: ''Kommunalbestyrelsen har pligt til at føre tilsyn med,
+    hvordan de kommunale opgaver løses''); ingen anden sætning i indekset har ordlyden. (3) ''men'', ''idet'' og semikolon afslutter en bemyndigelses
+    rækkevidde (eksport.KAN_BESTEMME og REGLER_OM_ADGANG), og ''som i henhold til dommen'' og ''der i henhold til dom'' er tilsyn med en person
+    (eksport.DOEMT); ingen sætning i indekset læses anderledes. (4) De fire domstolsnavne fra JGA-544 (''landsretten'', ''landsret'', ''familieretten'',
+    ''Københavns Byret'') er taget ud af eksport.ALIAS: de gav ingen kant og kunne kun fejllæse (''Præsidenten for Vestre Landsret fører tilsyn'');
+    ingen kant udgik. Et navn uden genitiv, der kun står som stedet i ''i X'' eller ''ved X'' lige før tilsynsleddet, er ikke subjekt (eksport.laeser,
+    sidst); reglen fjerner ingen kant i kataloget, og ''for X'' er ikke med, fordi ''Direktøren for Styrelsen for Arbejdsmarked og Rekruttering
+    fører tilsyn'' er en rigtig kant. Evalueringen slår facits navne op med læserens navne, så facits ''landsretten'' (LBK nr. 928 af 2019) igen
+    står som klageinstans uden node. (5) I et tillæg (''Sagen indbringes for retten af vedkommende statsadvokat'') er ''retten'' den ene bestemte
+    domstol, sætningen lige før i samme paragraf giver en vej til (eksport.retsveje); retsplejelovens § 1018 f står derfor kun på kanten fra
+    byretterne. (6) Delændringer af indledning og titelfodnote: kun det indsatte »B« normaliseres; en ændring, hvis hoved nævner forskriftens
+    nummer med en anden dato, kan ikke læses; ''I lovens/bekendtgørelsens indledning'' og ''I fodnote 1 til bekendtgørelsens titel'' læses; ændringsforskrifter
+    fra samme dag sættes ind i nummerorden; en ændringsforskrift tidligere i rækken, der ikke er hentet eller ikke gælder, sætter forskriften
+    i tallene over det, der ikke kan læses; og en delændring, der ikke ændrer, hvilke love, bestemmelser eller EU-retsakter teksten nævner,
+    giver hverken affattet_ved eller titelfodnote_affattet_ved. Tre mærker er derfor væk: hjemmelskanten til BEK nr. 1142 af 2008 og til BEK
+    nr. 1588 af 2024 og titelfodnoten i BEK nr. 210 af 2018; 191 kanter har affattet_ved, 5 forskrifter har en delændring af indledningen læst
+    ind og ingen en af titelfodnoten. Antallet af delændringer, der ikke kan læses (3), står kun i udskriften fra eksport.py katalog og er ikke
+    gemt i nogen fil. (7) populate.py afviser en rettelse med felt tidligere_navne, når noden allerede har navnet, og stopper, når navnet er
+    et tidligere navn på en anden node; et tidligere navn, der er en anden nodes nuværende navn, er stadig tilladt (7 noder har det i dag,
+    og nodens eget navn går forud i eksport.myndigheder). (8) To uafhængige kontrollanter har dømt fundene fra JGA-543 og JGA-544 (raw/populate/2026-12-17-jga-543.dom.json
+    og -jga-544.dom.json): 13 baerer og 1 delvist, og 19 baerer og 8 delvist. Tre påstande er sat fra verificeret til sandsynlig i hånden efter
+    reglen i populate.py apply: kanten dom-domstolene → sty-ankestyrelsen og de tidligere navne Plantedirektoratet (sty-landbrugsstyrelsen)
+    og Patientombuddet (sty-styrelsen-for-patientklager). Kataloget havde herefter 346.927 kanter; fra bestemmelser 544 klageinstans, 584 tilsyn
+    og 117 domstolsproevelse (98 på gældende dokumenter, læst fra 218 paragraffer). Alle kanter og paragraffer af de tre typer, der er kommet
+    til siden commit 31bb679d3 (86 led), de 8 led, læseren har fjernet, og den 12. række i listen over forældede kanter blev lagt til to blinde
+    dommere; dommene står i dk-regulering/eval/genfinding.jsonl som målet nye-kanter-2026-12-17.'
+  - 'Dommene over de nye kanter (2026-12-20): to blinde dommere (en Haiku-agent og en agent på hovedmodellen) har 2026-12-17 dømt de 86 nye paragraffer på klageinstans-, tilsyn- og domstolsproevelse-kanter, de 8 paragraffer, læseren har fjernet, den 12. række i listen over forældede kanter og 19 nye par af ukendt navn i retsplejeloven (genfinding.jsonl, målene nye-kanter-2026-12-17, som måler præcision, og instansnavn). De var enige om 106 af 114 led; de 8 andre er afgjort ved gennemsyn mod teksten. Af de 86: 71 rigtige, 13 forkerte og 2, der ikke kan afgøres (85 % af de afgjorte). Alle 8 fjernelser er rigtige; de 19 par er ord (17) eller kun forståelige af sammenhængen (2). Rettet efter dommene, uden ny hentning: (1) eksport.ANDET_END_KLAGE: det er ikke en klage til X, når sætningen har ''tilladelse til anke … til X'', ''ansøgning(en) til X'', ''kopi af … til X'', ''indbringe opsigelsen for X'', ''oplysning om, at … kan indbringes for X'' eller ''der ved lov kan påklages til X''. Det fjerner 7 af de forkerte paragraffer og ingen anden paragraf i kataloget: retsplejelovens §§ 903 og 932 (Procesbevillingsnævnet) og § 1019 k (Politiklagemyndigheden), lejelovens § 26 og den historiske boligreguleringslovs § 9 a (huslejenævnene), byfornyelseslovens § 58 (byfornyelsesnævnene) og BEK nr. 855 af 2023 § 19 (ekspropriationskommissionerne). (2) Aliasset ''havnaturfonden'' er taget ud af eksport.ALIAS; kanten fra Miljøstyrelsen til BEK nr. 597 af 2025 (§§ 8 og 10) er væk, og parret står i målet instansnavn uden for tallet. (3) Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er taget ud af listen over forældede kanter, fordi kun den ene dommer bekræftede den (den anden kunne ikke afgøre, om lovbekendtgørelse nr. 333 af 2013, som lov nr. 597 af 2013 ophæver, er den lov; LBK''en er ikke i tekstlaget); kanten står igen, ved siden af to rettede kanter på samme lov (se huller). (4) eval.py slår også facits domstolsnavne op i eksport.RET, så en ventet anke til landsretten igen tæller som en manglende kant og ikke som en instans uden node. Kendte læserfejl, der står i kataloget, fordi ingen smal regel fjerner dem uden at ramme andet: Tipsungdomsnævnet → lov nr. 1532 af 2017 § 5 og den historiske lov nr. 696 af 2010 § 4 (tilsyn; ''fastsætter nærmere regler om Tipsungdomsnævnets virke, herunder om Tipsungdomsnævnets tilsyn med'' er en bemyndigelse, men en regel for den ville også fjerne ''Erhvervsministeren kan fastsætte regler om Sikkerhedsstyrelsens kontrol med'', LBK nr. 798 af 2020 § 13, som gennemsynet 2026-12-09 fandt rigtig, og 3 hele kanter og 3 andre paragraffer, som ikke er dømt forkerte), Skatteankestyrelsen → skatteforvaltningsloven (LBK nr. 1228 af 2025) § 6 b (''henvise en klage til skatteankeforvaltningen''; samme ordlyd i § 6 a bærer alene kanten fra Landsskatteretten, som er lovens klageinstans) og Miljø- og Fødevareklagenævnet → lov nr. 1715 af 2016 § 21 a (en paragraf, loven sætter ind i en anden lov; kantens ældre paragraffer af formen ''§ … a'' har samme fejl og er ikke dømt). Tvivlsomme kanter, som dommerne ikke kunne afgøre: Sund og Bælt Holding A/S → miljøbeskyttelsesloven (LBK nr. 842 af 2026) § 15 e (''varetager opgaver vedrørende kontrol af køretøjer i miljøzoner''; stk. 2 nævner en anden kontrolmyndighed) og Skatteankestyrelsen → skatteforvaltningsloven § 4 a (loven siger ''skatteankeforvaltningen''; at det er Skatteankestyrelsen, står i BEK nr. 2372 af 2021 § 1, som dommerne ikke havde). Kataloget har herefter 346.925 kanter; fra bestemmelser 543 klageinstans, 583 tilsyn og 117 domstolsproevelse (493, 533 og 98 på gældende dokumenter).'
 
   - 'Senere ændringsforskrifter (2026-11-27, JGA-202): kataloget læser to slags ændringer, en senere ændringsforskrift har gjort i en forskrift,
     af ændringsforskriftens hentede tekst. (1) Gennemgående navneskift: har en ændringsforskrift i dokumentets senere_aendret_ved ordlyden ''Overalt
@@ -376,12 +414,15 @@ meta:
     titelfodnoten (''I indledningen ændres »A« til: »B«'', ''I indledningen indsættes efter »A«: »B«'', ''I fodnoten (til lovens/bekendtgørelsens
     titel) udgår »A«'', også flere led i én ændring) læses fra 2026-12-17 (JGA-546) også ind i forskriftens egen tekst, som den er udstedt, i
     udstedelsesrækkefølge (eksport.delaendret og delaendringer): ændringsforskriften skal være hentet, gældende og trådt i kraft og udstedt efter
-    forskriften og efter en eventuel ny affattelse, og hvert »A« skal stå netop ét sted. Kanterne får affattet_ved med den første ændringsforskrift,
+    forskriften og efter en eventuel ny affattelse, og hvert »A« skal stå netop ét sted. Kanterne får affattet_ved med den første ændringsforskrift
+    (fra rettelserne samme dag kun, når ændringen flytter, hvilke love, bestemmelser eller EU-retsakter teksten nævner),
     og på en kant med metode praeambel eller fodnote står forskriften selv som kilde foran ændringsforskrifterne. 7 gældende forskrifter har
     en delændring af indledningen læst ind (BEK nr. 1850 af 2015 som før og 6 nye: BEK nr. 1142 af 2008, 38 af 2012, 319 af 2019, 521 af 2021
     og 977 og 1588 af 2024) og 1 af titelfodnoten (BEK nr. 210 af 2018, uden nogen kant): 10 hjemmel_for-kanter er ændret, ingen tilføjet eller
     fjernet; 2 har fået andre bestemmelser (§ 3 a i lov om sommerhuse og campering m.v. for BEK nr. 319 af 2019; § 2, stk. 1, i stedet for § 8,
-    stk. 1, i BEK nr. 519 af 2023 for BEK nr. 977 af 2024), 3 citerer nu samme lovbekendtgørelse som Retsinformation, og 5 har kun fået feltet.
+    stk. 1, i BEK nr. 519 af 2023 for BEK nr. 977 af 2024), 3 citerer nu samme lovbekendtgørelse som Retsinformation, og 5 har kun fået feltet
+    (efter rettelserne samme dag 3: BEK nr. 1142 af 2008, BEK nr. 1588 af 2024 og titelfodnoten i BEK nr. 210 af 2018 er ikke længere mærket,
+    så 5 forskrifter har en delændring af indledningen læst ind og ingen en af titelfodnoten).
     En delændring, der ikke kan sættes ind eller ikke er trådt i kraft, ændrer intet og står i tallene fra eksport.py katalog (''senere ændringer
     af en del af en indledning eller titelfodnote, der ikke kan læses eller ikke er trådt i kraft'': 3 i dag, se huller). En delændring fra før
     en ny affattelse læses ikke, og en forskrift uden hentet tekst og uden ny affattelse ses ikke. ''Fodnoten'' i ental erstatter alle forskriftens titelfodnoter (7 hentede dokumenter har flere end én; i
@@ -400,8 +441,8 @@ meta:
     kan en senere ændringsforskrift uden hentet tekst have ændret teksten igen (indledningen i BEK nr. 93 af 2010; titelfodnoten i BEK nr. 410
     af 2007, LBK nr. 928 af 2019 og LOV nr. 341 af 2022). Fra 2026-11-28 har kantbyggerne egne selftest-tilfælde (eksport.fodnotekanter, hjemmelkant,
     praeambelkant, foej, gaeldende_skift og delaendret) og valget af senere delændringer sit (eksport.delaendringer); selve koblingen i eksport.katalog
-    (sammenfletningen af den nye indledning, feltet titelfodnote_affattet_ved og tallene) har stadig ingen selftest og er kontrolleret gennem
-    kantdiffen. scripts/build.py validerer omdoebt_ved, affattet_ved og titelfodnote_affattet_ved, og katalog/README.md tæller dem. Evalueringens
+    er fra 2026-12-17 trukket ud i eksport.delvis, fodnotekant og retsveje med egne selftest-tilfælde; sammenfletningen af tallene er stadig
+    kun kontrolleret gennem kantdiffen. scripts/build.py validerer omdoebt_ved, affattet_ved og titelfodnote_affattet_ved, og katalog/README.md tæller dem. Evalueringens
     facit er teksten, som den er udstedt, så dokumenter med disse felter holdes ude af de berørte mål; det, kataloget læser af ændringsforskrifterne,
     er i stedet bedømt blindt (dk-regulering/eval/aendringer-domme.jsonl, se meta.evaluering).'
   - 'Domstolsprøvelse i registry''et (2026-11-27, JGA-205): registry''ets 35 domstolsproevelse-kanter fra en domstol til en myndighed eller et
@@ -534,7 +575,7 @@ meta:
     for Patientsikkerheds tilsyn''). Tilsyn, læseren ikke ser (runde 4): ''forestår … kontrol'', ''gennemfører rutineinspektioner'', et subjekt,
     der ikke står lige før ''påser'', ''Ministeren'' uden titel og den anden instans i en opregning.'
   - 'Senere ændringer er kun delvist fulgt (målt 2026-12-09, rettet 2026-12-17, se meta.evaluering): kataloget læser en ændringsforskrift, når dens tekst er i
-    tekstlaget, og da kun et navneskift gennem hele forskriften og en hel ny indledning eller titelfodnote. Målingen fandt 11 af 394 gældende klageinstans-, tilsyn- og domstolsproevelse-kanter på ændrede forskrifter forældede (rollen flyttet eller bestemmelsen ophævet). De 11 og én kant mere på samme ophævede lov er rettet 2026-12-17 (JGA-547) efter en liste, der føres i hånden (raw/populate/2026-12-17-foraeldede-kanter.tsv, læst af eksport.py katalog): alle 12 er fjernet, og dokumentet har dem i feltet foraeldede_kanter med ændringsforskriften. I 8 er bestemmelsen ophævet eller giver ikke længere instansen rollen. I 4 ligger rollen hos en anden instans: 1 har fået kanten med ændringsforskriftens sætning (feltet affattet_ved), 1 havde den i forvejen, og 2 mangler den, fordi ændringsforskriften ikke er i tekstlaget (begge Nævnenes Hus: byggeloven og forbrugerklageloven). Listen retter kun de kanter, målingen har set: en ændring af en enkelt bestemmelse, der kommer senere, eller som målingen overså, følges stadig ikke. En række i listen stopper katalogkørslen, når dens kant ikke længere findes. En lov, en anden lov har ophævet i sin helhed, mens Retsinformation fører den som gældende (lov nr. 456 af 2011, ophævet ved lov nr. 597 af 2013), er ikke mærket; kun dens tre kanter er fjernet. For forskrifter med
+    tekstlaget, og da kun et navneskift gennem hele forskriften og en hel ny indledning eller titelfodnote. Målingen fandt 11 af 394 gældende klageinstans-, tilsyn- og domstolsproevelse-kanter på ændrede forskrifter forældede (rollen flyttet eller bestemmelsen ophævet). De 11 og én kant mere på samme ophævede lov er rettet 2026-12-17 (JGA-547) efter en liste, der føres i hånden (raw/populate/2026-12-17-foraeldede-kanter.tsv, læst af eksport.py katalog): de 11 er fjernet, og dokumentet har dem i feltet foraeldede_kanter med ændringsforskriften (den 12., Erhvervsankenævnet på lov nr. 456 af 2011, er taget ud af listen igen 2026-12-20, fordi to blinde dommere ikke begge bekræftede den). I 7 er bestemmelsen ophævet eller giver ikke længere instansen rollen. I 4 ligger rollen hos en anden instans: 1 har fået kanten med ændringsforskriftens sætning (feltet affattet_ved), 1 havde den i forvejen, og 2 mangler den, fordi ændringsforskriften ikke er i tekstlaget (begge Nævnenes Hus: byggeloven og forbrugerklageloven). Listen retter kun de kanter, målingen har set: en ændring af en enkelt bestemmelse, der kommer senere, eller som målingen overså, følges stadig ikke. En række i listen stopper katalogkørslen, når dens kant ikke længere findes. En lov, en anden lov har ophævet i sin helhed, mens Retsinformation fører den som gældende (lov nr. 456 af 2011, ophævet ved lov nr. 597 af 2013), er ikke mærket; kun to af dens tre kanter er fjernet. For forskrifter med
     tekst i tekstlaget er omkring 71 % (41-90 %) af de ændringsforskrifter, der ændrer hjemmel eller EU-retsakt i indledning eller titelfodnote,
     læst; resten er ændringer af en del. For de gældende hovedforskrifter uden tekst (7.353 af 9.026) har kataloget som regel kun Retsinformations hjemmelsfelt, uden paragrafnumre og uden titelfodnotens EU-retsakter, uanset senere ændringer. Feltet senere_aendret_ved viser, hvilke
     forskrifter en ændring kan gælde.'
@@ -631,8 +672,8 @@ meta:
     i filen og gælder, og README.md tæller filen, som den er. Genfinding er målt 2026-12-09 (JGA-542) for rettelserne 2026-11-27 og 2026-11-28
     og står i genfinding.jsonl med ét dømt led pr. linje; README.md har tallene. Hvert led er dømt blindt mod de ordrette tekster af to
     sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel), og et gennemsyn har afgjort uenighederne. Alt gælder
-    gældende forskrifter. Instansnavne (JGA-201, målt om 2026-12-17 efter JGA-544 og JGA-301): mod 1.025 gældende klageinstans- og tilsyn-kanter står 17 par af navn og dokument, hvor
-    teksten navngiver en instans, læseren ikke finder (10 er et andet navn på en node, 7 en instans uden node), altså 98 %; ved første måling 2026-12-09 1.006 mod 64 (94 %). 143 par, hvor
+    gældende forskrifter. Instansnavne (JGA-201, målt om 2026-12-17 efter JGA-544 og JGA-301): mod 1.026 gældende klageinstans- og tilsyn-kanter (talt 2026-12-20) står 21 par af navn og dokument, hvor
+    teksten navngiver en instans, læseren ikke finder (14 er et andet navn på en node, heraf 4 landsretten som ankeinstans, og 7 en instans uden node), altså 98 %; 19 nye par i retsplejeloven fra sætningerne efter det gamle loft på 80 er dømt 2026-12-17 og er alle uden for tallet (17 ord, 2 kontekst); ved første måling 2026-12-09 1.006 mod 64 (94 %). 143 par, hvor
     instansen kun fremgår af sammenhængen (''ministeren'', ''nævnet''), er ikke fulgt og kan dække over flere. Bemyndigelser og tilsyn med en
     person (JGA-203 og JGA-301): 9 kanter er fjernet (6 ved rettelsen 2026-11-27 og 3 ved rettelsen 2026-12-17, hvor målets linjer er ført
     ajour uden nye domme), 2 står tilbage på ''regler om frister for klage til Forsyningstilsynet'' og er ladt stå, altså 9 af 11. Ændringer af en del
@@ -640,7 +681,7 @@ meta:
     titelfodnoter læst af en hel affattelse. Veje til domstolen i teksterne (JGA-204): de gældende kanter er læst fra 195 paragraffer; i et
     udtag på 94 af 545 andre paragraffer, der nævner en domstol og et ord for at indbringe, giver 6 en særlig vej, svarende til omkring 35 (95
     %-interval 16-72) og en genfinding på omkring 85 % (73-92 %). Læseren er rettet efter de seks 2026-12-17 (JGA-545): alle seks giver nu en
-    kant, de gældende kanter er læst fra 220 paragraffer, og udtaget har ingen manglende tilbage; det er målt på de led, læseren er rettet efter,
+    kant, de gældende kanter er læst fra 220 paragraffer (218 efter listen over forældede kanter og rettelserne samme dag), og udtaget har ingen manglende tilbage; det er målt på de led, læseren er rettet efter,
     og er ikke en ny uafhængig måling. Domstolsprøvelse i registry''et (JGA-205): 26 kanter ved målingen, og 14 par af domstol og
     instans, som kataloget har og en lovtekst bærer, manglede (26 af 40); de 14 er tilføjet 2026-12-17 (JGA-543), så registry''et har 40.
     Kanter efter senere ændringer: 394 gældende klageinstans-, tilsyn- og
@@ -649,7 +690,7 @@ meta:
     bestemmelsen ophævet i 7; for 4 af de 11 er ændringsforskriften i tekstlaget, for 7 ikke); 2 af de 7 står på lov nr. 456 af 2011, som
     Retsinformation har som gældende, selv om lov nr. 597 af 2013 § 193, stk. 5, ophævede den 22. juli 2014. De 11 er bagefter efterprøvet mod
     lovteksterne af en agent, der skulle modbevise dem: 10 holder, og 1 er rettet fra ophævet til en anden instans. Et kontroludtag på 30 af de
-    241 kanter, ingen ændring nævner, er alle uændrede. De 11 er fjernet fra kataloget 2026-12-17 (JGA-547) efter listen over forældede kanter (raw/populate/2026-12-17-foraeldede-kanter.tsv), sammen med en 12. kant blandt de 241, som kontroludtaget ikke fangede (Erhvervsankenævnet på lov nr. 456 af 2011; læst mod lovteksten af én agent, ikke dømt af to). README.md tæller målet efter rettelsen: 21 af 23 (91 %), hvor de 2 manglende er kanterne fra Nævnenes Hus; første måling var 11 af 22 (50 %). Tallet efter rettelsen er til den pæne side, fordi listen er skrevet efter målingen. Ændringsforskrifter uden tekst (JGA-300): af 1.642 gældende ændringsforskrifter uden
+    241 kanter, ingen ændring nævner, er alle uændrede. De 11 er fjernet fra kataloget 2026-12-17 (JGA-547) efter listen over forældede kanter (raw/populate/2026-12-17-foraeldede-kanter.tsv), sammen med en 12. kant blandt de 241, som kontroludtaget ikke fangede (Erhvervsankenævnet på lov nr. 456 af 2011; læst mod lovteksten af én agent, ikke dømt af to); den række er taget ud igen 2026-12-20, fordi to blinde dommere ikke begge bekræftede den, og leddet står som kan-ikke-afgoeres uden for tallet. README.md tæller målet efter rettelsen: 20 af 22 (91 %), hvor de 2 manglende er kanterne fra Nævnenes Hus; første måling var 11 af 22 (50 %). Tallet efter rettelsen er til den pæne side, fordi listen er skrevet efter målingen. Ændringsforskrifter uden tekst (JGA-300): af 1.642 gældende ændringsforskrifter uden
     tekst, der ændrer en gældende hovedforskrift, er 100 trukket og hentet (5 har ingen brødtekst hos Retsinformation). 19 ændrer hjemmel eller
     EU-retsakt i en indledning eller titelfodnote. For 17 af dem gælder det kun en forskrift, tekstlaget ikke har teksten til (tekstlaget har
     1.673 af 9.026 gældende hovedforskrifter); dér har kataloget i forvejen som regel hverken paragrafnumre fra indledningen eller titelfodnotens
@@ -51582,7 +51623,7 @@ nodes:
     efterfoelger: sty-landbrugsstyrelsen
     kilder:
     - https://www.retsinformation.dk/eli/lta/2012/73
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   hjemmel:
     tekst: Administrativt oprettet styrelse. NaturErhvervstyrelsen blev omdøbt til Landbrugs- og Fiskeristyrelsen pr. 1/2/2017 og senere i 2017
       (senest 8/12/2017) til Landbrugsstyrelsen. Ved kgl. res. af 29/8/2024 blev størstedelen overført til Ministeriet for Grøn Trepart og omdøbt
@@ -58671,7 +58712,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2016/656
     - https://www.retsinformation.dk/eli/lta/2018/730
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   hjemmel:
     tekst: 'Klagelovens § 1 og § 11: behandler patienters klager over behandlingssteder; afgørelser kan ikke indbringes for anden administrativ
       myndighed. Sekretariat for flere nævn (§§ 13, 16 a, 16 e, 58 a).'
@@ -106345,7 +106386,7 @@ edges:
     Barnets lov § 147, hvor loven nævner byretten, står på kanten fra dom-byretterne.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/641
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - social
 - type: domstolsproevelse
@@ -112515,7 +112556,10 @@ huller:
   - 'Lovfamilier kobles på titel: en ældre version af en lov kobles ikke altid til den gældende'
 - emne: Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit
   type: andet
-  beskrivelse: 'Kataloget har 528 klageinstans-kanter og 570 tilsyn-kanter fra instans til lov eller forskrift (metode bestemmelse, sandsynlig; 530 og
+  beskrivelse: 'Kataloget har 543 klageinstans-kanter og 583 tilsyn-kanter fra instans til lov eller forskrift (metode bestemmelse, sandsynlig; 544 og 584, før dommene over de nye kanter 2026-12-20 fjernede 2 og 1 og satte 1 klageinstans-kant tilbage; 543 og
+    583, før loftet på 80 klage- og tilsynssætninger pr. dokument blev fjernet og ''har pligt til at føre tilsyn'' kom med 2026-12-17 (rettelser efter
+    review); 519 og 569, før læseren samme dag fik 17 navne mere og registry''et 8 instansnoder, JGA-544; 528 og 570, før listen over forældede
+    kanter samme dag fjernede 10 og 1 og lagde 1 klageinstans-kant ind, JGA-547; 530 og
     571, før ''regler om adgang til at klage til X'' og tilsyn med personer under dom 2026-12-17 holdt op med at give kanter, JGA-301;
     529 og 571, før læseren 2026-11-27 fik navnet ''Politiklagemyndigheden'', JGA-201; 538 og 573, før tilsyn med den dømte og ministerens bemyndigelse
     til at åbne klageadgang samme dag holdt op med at give kanter, JGA-203; 543 og 573 før 2026-11-24, da fire kanter fra boligretten blev til
@@ -112792,3 +112836,48 @@ huller:
   - klage-tilsyn-praksis
   oprindelige_emner:
   - Instanserne fra JGA-544 har kun hjemmel
+- emne: Nævnenes Hus mangler klagekanten til byggeloven og forbrugerklageloven i kataloget
+  type: andet
+  beskrivelse: 'Listen over forældede kanter (raw/populate/2026-12-17-foraeldede-kanter.tsv, JGA-547) har fjernet katalogets klagekant fra Statsforvaltningen
+    til byggeloven (LBK nr. 1178 af 2016) og fra Konkurrence- og Forbrugerstyrelsen til forbrugerklageloven (lov nr. 524 af 2015), fordi lov
+    nr. 1711 af 2018 § 35 og lov nr. 640 af 2024 § 6 har sat Nævnenes Hus i deres sted. Kataloget har ingen kant fra Nævnenes Hus til de to
+    love, før de to ændringslove er i tekstlaget og er læst (JGA-300).'
+  noder:
+  - sty-naevnenes-hus
+  - lov-byggeloven
+  - lov-forbrugerklageloven
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2018/1711
+  - https://www.retsinformation.dk/eli/lta/2024/640
+  domaener:
+  - byggeri
+  - finansiel
+  - klage-tilsyn-praksis
+  oprindelige_emner:
+  - Nævnenes Hus mangler klagekanten til byggeloven og forbrugerklageloven i kataloget
+- emne: Lov nr. 456 af 2011 står som gældende i kataloget, selv om den er ophævet
+  type: andet
+  beskrivelse: 'Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet i sin helhed ved lov nr. 597 af 2013 § 193, stk. 5 (den 22. juli
+    2014), men Retsinformation fører den som gældende, og kataloget tager status derfra. Kataloget har ingen almindelig regel, der mærker en
+    lov, som en anden lov har ophævet i sin helhed. Lovens tilsyns- og domstolsprøvelseskant er fjernet efter listen over forældede
+    kanter (JGA-547). Klagekanten fra Erhvervsankenævnet (§ 220) var fjernet på samme måde, men står igen fra 2026-12-20: af to blinde dommere fandt den ene den forældet, og den anden kunne ikke afgøre, om lovbekendtgørelse nr. 333 af 2013, som lov nr. 597 af 2013 ophæver, er denne lov (LBK''en er ikke i tekstlaget). Lovens status og øvrige kanter står urettet.'
+  noder: []
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2011/456
+  - https://www.retsinformation.dk/eli/lta/2013/597
+  domaener:
+  - finansiel
+  oprindelige_emner:
+  - Lov nr. 456 af 2011 står som gældende i kataloget, selv om den er ophævet
+- emne: Rigsrevisorloven har ingen katalogpost
+  type: andet
+  beskrivelse: 'Noden lov-rigsrevisorloven (tilføjet 2026-12-17, JGA-544) har ingen katalog_id og er derfor ikke koblet til kataloget: populate.py
+    ajour, som slår hver aktiv retsakt op hos Retsinformation, er ikke kørt siden. Den næste ajour-kørsel lukker hullet.'
+  noder:
+  - lov-rigsrevisorloven
+  - tilsyn-rigsrevisionen
+  kilder: []
+  domaener:
+  - klage-tilsyn-praksis
+  oprindelige_emner:
+  - Rigsrevisorloven har ingen katalogpost

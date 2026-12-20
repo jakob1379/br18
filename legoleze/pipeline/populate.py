@@ -611,7 +611,14 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
     for r in f.get("rettelser", []):
         node = next(n for n in reg["nodes"] if n["id"] == r["id"])
         if r["felt"] == "tidligere_navne":
-            node["tidligere_navne"].append({"navn": r["navn"], "periode": r.get("periode", "ukendt"), "efterfoelger": r["id"], **claim(rettet(r), {"belaeg": r["belaeg"]}, r["id"])})
+            anden = next((n["id"] for n in reg["nodes"] if n is not node and any(norm(t["navn"]) == norm(r["navn"]) for t in n.get("tidligere_navne") or [])), None)
+            if anden:
+                raise SystemExit(f"{rettet(r)}: navnet er allerede et tidligere navn på {anden}; et navn på to noder læses ikke af kataloget")
+            ny = {"navn": r["navn"], "periode": r.get("periode", "ukendt"), "efterfoelger": r["id"], **claim(rettet(r), {"belaeg": r["belaeg"]}, r["id"])}
+            if norm(r["navn"]) in {norm(x) for x in (node["navn"], *(t["navn"] for t in node.get("tidligere_navne") or []))}:
+                journal[-1]["afvist"] = "noden har allerede navnet"
+            else:
+                node.setdefault("tidligere_navne", []).append(ny)
             continue
         if r["felt"] == "url":
             own[r["id"]] = site(str(r.get("vaerdi")))
@@ -911,6 +918,14 @@ def selftest() -> None:
     j = merge({"omraade": "x", "rettelser": [foer]}, reg0, {kilde: ("ok", "Pr. 1. februar 2017 sammenlægges Gammelt Ministerium og Sundhedsministeriet.")}, PRIMARY)
     assert mins["tidligere_navne"] == [{"navn": "Gammelt Ministerium", "periode": "–2017-01-31", "efterfoelger": "min-s", "kilder": [kilde], "sikkerhed": "verificeret"}]
     assert j[-1]["hvor"] == review({"rettelser": [foer]})[0]["hvor"] == "rettelse min-s.tidligere_navne[Gammelt Ministerium]"
+    for igen in (foer, {**foer, "navn": "gammelt  ministerium"}, {**foer, "navn": "Sundhedsministeriet"}):
+        j = merge({"omraade": "x", "rettelser": [igen]}, reg0, {kilde: ("ok", "Pr. 1. februar 2017 sammenlægges Gammelt Ministerium og Sundhedsministeriet.")}, PRIMARY)
+        assert len(mins["tidligere_navne"]) == 1 and "allerede" in j[-1]["afvist"], igen
+    try:
+        merge({"omraade": "x", "rettelser": [{**foer, "id": "min-a"}]}, reg0, {}, PRIMARY)
+        raise AssertionError("et tidligere navn på en anden node skal stoppe kørslen")
+    except SystemExit as ex:
+        assert "min-s" in str(ex) and "tidligere_navne" not in next(n for n in reg0["nodes"] if n["id"] == "min-a")
     hit = spor({"url": old, "citat": "afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg"}, fetch(old))
     assert hit["genfundet"] and hit["paragraf"] == "§ 99" and "§ 99. Direktørens" in hit["kontekst"]
     assert paragraf("denne sætning står ikke i dokumentet overhovedet", par) is None and kontekst("står ikke her", par) is None
