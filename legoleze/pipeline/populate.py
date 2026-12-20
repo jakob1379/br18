@@ -671,7 +671,8 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
     som er en node (samme lovfamilie som nodens katalog_id), får en hjemmel_for-kant, eller kanten bekræftes. En hjemmel_for-kant til
     forskriften fra en node, hvis lovfamilie præamblen ikke nævner, prøves mod lovens tidslinje hos Retsinformation: citerer præamblen en
     version derfra, bekræftes kanten. Ellers står den i journalen med ikke_i_praeamblen; hviler den kun på Retsinformations relation,
-    bliver den sandsynlig med beskrivelsen UDEN_FOR, ellers røres den ikke.
+    bliver den sandsynlig med beskrivelsen UDEN_FOR, ellers røres den ikke. Retsinformations relationsliste alene hæver ikke en sandsynlig
+    hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har).
     Returnér journalen over noder og berørte kanter."""
     journal, ri_min, node_af, relationer, citeret, opslag = [], {}, {}, [], {}, {}
     for n in reg["nodes"]:
@@ -758,13 +759,18 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
             journal.append({"hvor": hvor, "opgraderet_fra": e["sikkerhed"], **ekstra})
             e["sikkerhed"], e["kilder"] = "verificeret", list(dict.fromkeys([kilde, *e["kilder"]]))
 
-    for a, typ, b, kilde in dict.fromkeys(relationer):
-        fra, til = node_af.get(a), node_af.get(b)
-        if fra and til and fra != til:
-            skriv(fra, typ, til, kilde, tekst[typ])
     familie = kataloget if isinstance(kataloget, dict) else {}
     i_familie = {familie[n["katalog_id"]]: n["id"] for n in reg["nodes"] if n.get("status") == "aktiv" and n.get("katalog_id") in familie}
     kid = {n["id"]: n.get("katalog_id") for n in reg["nodes"]}
+
+    def ikke_nævnt(fra: str, til: str) -> bool:
+        henvist = citeret.get(til, (None, []))[1]
+        return bool(henvist) and (familie.get(kid.get(fra)) is None or familie[kid[fra]] not in {familie.get(c) for c, _ in henvist})
+
+    for a, typ, b, kilde in dict.fromkeys(relationer):
+        fra, til = node_af.get(a), node_af.get(b)
+        if fra and til and fra != til and not (typ == "hjemmel_for" and (fra, typ, til) in kanter and ikke_nævnt(fra, til)):
+            skriv(fra, typ, til, kilde, tekst[typ])
     for til, (kilde, henvist) in citeret.items():
         nævnt = {familie.get(c) for c, _ in henvist}
         for e in [e for e in reg["edges"] if henvist and e["type"] == "hjemmel_for" and e["to"] == til and kid.get(e["from"]) in familie]:
@@ -1019,6 +1025,17 @@ def selftest() -> None:
     assert (hjemler[1]["sikkerhed"], hjemler[1]["beskrivelse"], hjemler[1]["kilder"]) == ("verificeret", relation, [RI + "/eli/lta/2026/11"])
     assert log[-1] == {"hvor": "kant lov-c|hjemmel_for|bek-p", "ny": True, "praeambel": ["§ 5, stk. 2"]} and hjemler[2]["kilder"] == [RI + "/eli/lta/2026/11"]
     assert hjemler[2]["beskrivelse"] == "Forskriftens præambel nævner § 5, stk. 2 som hjemmel." and len(hjemler) == 3
+    put(RI + "/eli/lta/2026/14/xml", meta.format(2026, 14, "Valid").replace("LBK H#X", "BEK H#X") + indl)
+    put(RI + "/api/document/14/references/1", json.dumps({"referenceGroups": [{"header": LOVGIVNING, "references": [{"eliPath": "/eli/lta/2026/13"}, {"eliPath": "/eli/lta/2026/9"}]}]}))
+    put(RI + "/eli/lta/2026/13/xml", meta.format(2026, 13, "Valid") + "</Dokument>")
+    put(RI + "/api/document/13/references/1", "{}")
+    bekv = {**copy.deepcopy(bekp), "id": "bek-v", "navn": "Bekendtgørelse om pærer (BEK nr. 14 af 2026)", "identifikatorer": {"eli": RI + "/eli/lta/2026/14", "kilder": [], "sikkerhed": "ukendt"}}
+    lovs = {**copy.deepcopy(kun_katalog), "id": "lov-s", "katalog_id": None, "identifikatorer": {"eli": RI + "/eli/lta/2026/13", "kilder": [], "sikkerhed": "sandsynlig"}}
+    lovu = {**copy.deepcopy(kun_katalog), "id": "lov-u", "identifikatorer": {"eli": RI + "/eli/lta/2026/9", "kilder": [], "sikkerhed": "sandsynlig"}}
+    haand = "Afgjort ved hånd: kun en ændringsbekendtgørelse angiver relationen."
+    raekke = [{"type": "hjemmel_for", "from": f, "to": "bek-v", "beskrivelse": haand, "kilder": [], "sikkerhed": "sandsynlig"} for f in ("lov-s", "lov-u")]
+    ajour({"nodes": [lovs, lovu, bekv], "edges": raekke}, {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-14": "lta-2026-14"})
+    assert (raekke[0]["sikkerhed"], raekke[0]["kilder"]) == ("sandsynlig", []) and (raekke[1]["sikkerhed"], raekke[1]["kilder"]) == ("verificeret", [RI + "/eli/lta/2026/14"])
     b = [{"url": "https://www.retsinformation.dk/eli/lta/1/1", "citat": q}]
     assert certainty(b, PRIMARY, {b[0]["url"]: ("ok", page)})[0] == "verificeret"
     assert certainty(b, set(), {b[0]["url"]: ("ok", page)})[0] == "sandsynlig"

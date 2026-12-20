@@ -14557,8 +14557,7 @@ nodes:
     - betegnelse: BEK nr 1181 af 02/12/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/1181
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-07); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-07); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (BEK nr. 1181 af 02/12/2026, som ophæver BEK nr. 845 af 2025, § 40, stk. 2).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/845
     - https://www.retsinformation.dk/eli/lta/2025/845/pdf
@@ -36181,8 +36180,7 @@ nodes:
     - betegnelse: LOV nr 1274 af 15/12/2026 § 51
       eli: https://www.retsinformation.dk/eli/lta/2026/1274
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (teleinfrastrukturloven, lov nr. 1274 af 15/12/2026).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/420
     - https://www.lovguiden.dk/loven/masteloven/2
@@ -39094,8 +39092,7 @@ nodes:
     - betegnelse: LOV nr 1290 af 15/12/2026 § 3
       eli: https://www.retsinformation.dk/eli/lta/2026/1290
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (lov nr. 1290 af 15/12/2026, som ophæver den (§ 3)).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2007/1410
     - https://www.retsinformation.dk/eli/lta/2007/1410/pdf
@@ -64981,8 +64978,7 @@ nodes:
     - betegnelse: LOV nr 1272 af 15/12/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/1272
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (lov nr. 1272 af 15/12/2026 om en aktiv beskæftigelsesindsats).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/280
     sikkerhed: verificeret
@@ -65087,8 +65083,7 @@ nodes:
     - betegnelse: LOV nr 1272 af 15/12/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/1272
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (lov nr. 1272 af 15/12/2026 om en aktiv beskæftigelsesindsats).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/254
     sikkerhed: verificeret
@@ -76332,8 +76327,7 @@ nodes:
     - betegnelse: LOV nr 1273 af 15/12/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/1273
     aendringer_kontrolleret: '2026-12-20'
-    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); den gældende afløser er ikke identificeret (kontrolleret
-      2026-12-20).
+    katalog_note: Retsinformation markerer denne version som historisk (2026-12-15); afløseren er læst ved hånd hos Retsinformation 2026-12-20 (lov nr. 1273 af 15/12/2026 om autorisation af virksomheder på huseftersynsområdet).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2010/1532
     sikkerhed: verificeret
@@ -92228,7 +92222,7 @@ edges:
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: bek-byggesagsgebyr
-  beskrivelse: Gebyrbekendtgørelsen efter byggeloven (slutning)
+  beskrivelse: Gebyrbekendtgørelsen efter byggeloven (slutning). Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1164
   - https://rebild.dk/sites/default/files/2024-01/Takstblad%20for%20byggesagsbehandling%202024.pdf
@@ -93343,7 +93337,7 @@ edges:
 - type: ressortansvar
   from: min-justits
   to: lov-retsplejeloven
-  beskrivelse: faglig viden
+  beskrivelse: faglig viden. Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1330
   sikkerhed: verificeret
@@ -93440,7 +93434,7 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: bek-affaldsvarmeprisloft
-  beskrivelse: KEFM udstedte BEK 1479/2025 (ikrafttræden 1/1/2026).
+  beskrivelse: KEFM udstedte BEK 1131/2026 (afløser BEK 1479/2025, ikrafttræden 1/1/2026). Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1131
   - https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14
@@ -94009,7 +94003,7 @@ edges:
 - type: ressortansvar
   from: min-miljoe
   to: lov-raastofloven
-  beskrivelse: Udledt af MIM's svar om regionernes miljøopgaver
+  beskrivelse: Udledt af MIM's svar om regionernes miljøopgaver. Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1230
   - https://www.ft.dk/samling/20241/almdel/mof/spm/467/svar/2148032/3037962.pdf
@@ -94366,7 +94360,7 @@ edges:
   from: min-oekonomi-og-indenrigs
   to: lov-regionsloven
   beskrivelse: Baseline-området Kommunaltilsyn nævner regionsloven sammen med kommunestyrelsesloven under OEM (indenrigsområdet overført 3/6/2026).
-    At hele loven ligger her, er en slutning.
+    At hele loven ligger her, er en slutning. Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.
   gyldig_fra: '2026-06-03'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1031
@@ -106355,10 +106349,9 @@ edges:
     § 41 forbliver regler fastsat efter den i kraft, indtil de ophæves eller erstattes af regler efter produktloven. Sandsynlig, fordi kun BEK
     nr. 493 af 2026 angiver relationen (begge dommere: delvist).'
   kilder:
-  - https://www.retsinformation.dk/eli/lta/2015/190
   - https://www.retsinformation.dk/eli/lta/2026/493
   - https://www.retsinformation.dk/eli/lta/2026/22
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmiljoe
 - type: klageinstans
@@ -113235,6 +113228,22 @@ huller:
   - finansiel
   oprindelige_emner:
   - Lov nr. 456 af 2011 står som gældende i kataloget, selv om den er ophævet
+- emne: To vejledninger står som gældende, men Retsinformation markerer dem historiske
+  type: uklart
+  beskrivelse: 'populate.py ajour 2026-12-20 (journal legoleze/raw/populate/2026-12-20T1541-ajour.kontrol.json) læste status Historic for
+    de to dokumenter, nodernes adresse peger på, og lod nodernes titel_afviger stå urørt: vejl-boligstoette-satser (identifikatorer.lovtidende
+    siger "VEJ nr. 10077 af 10/11/2025 (Gældende)"; Retsinformation har retsinfo/2025/10077 som "Vejledning om regulering pr. 1. januar 2026 af
+    satser på Beskæftigelsesministeriets område", historisk) og vejl-at-vejledninger (retsinfo/2025/10211, "AT-vejledning om bygge- og anlægsarbejde",
+    historisk). Noderne er ikke ændret; den gældende version er ikke fundet.'
+  noder:
+  - vejl-boligstoette-satser
+  - vejl-at-vejledninger
+  kilder:
+  - https://www.retsinformation.dk/eli/retsinfo/2025/10077
+  - https://www.retsinformation.dk/eli/retsinfo/2025/10211
+  domaener:
+  - bolig
+  - arbejdsmiljoe
 - emne: Seks retsakter er historiske hos Retsinformation uden afløser i registry'et
   type: uklart
   beskrivelse: 'populate.py ajour 2026-12-20 fandt seks aktive noder, hvis dokument Retsinformation har markeret historisk 2026-12-07 til
@@ -113244,7 +113253,7 @@ huller:
     nr. 280 af 2024) og lov-organisering-beskaeftigelsesindsatsen (LBK nr. 254 af 2024), begge afløst af lov nr. 1272 af 15/12/2026 om en aktiv
     beskæftigelsesindsats, og lov-beskikkede-bygningssagkyndige (lov nr. 1532 af 2010, afløst af lov nr. 1273 af 15/12/2026 om autorisation af
     virksomheder på huseftersynsområdet). Nodernes navn, hjemmel og kanter er ikke ført over på afløserne, og nodernes status er ikke ændret;
-    hver node har en katalog_note om det historiske dokument.'
+    hver node har en katalog_note om det historiske dokument, og noten nævner afløseren, som er læst ved hånd hos Retsinformation 2026-12-20 (BEK nr. 1181/2026 er hentet og ophæver BEK nr. 845/2025 i § 40, stk. 2, fra 1/1/2027).'
   noder:
   - bek-vd-opgaver
   - lov-masteloven
