@@ -44,8 +44,9 @@ uden at sætte en retsakt i stedet, efterlader ingen kant med feltet; dokumentet
 En klageinstans-, tilsyns- eller domstolsprøvelseskant, kataloget har fjernet efter listen over forældede kanter (eksport.ret_foraeldede), står i katalogpostens felt foraeldede_kanter med
 ændringsforskriften; dokumentet holdes da ude af klageinstans pr. forskrift eller tilsynsmyndighed pr. forskrift efter kantens type. De kanter er dømt i genfinding.jsonl (målet kant-efter-aendring).
 Det, kataloget læser af ændringsforskrifterne, er i stedet bedømt blindt mod de ordrette tekster: dk-regulering/eval/aendringer-domme.jsonl har én dom pr. led (slags omdoebt og laeser: én kant;
-indledning og titelfodnote: én forskrift; id, dom, forkerte, mangler, citat, grund, de to dommeres egne domme og gennemsyn på dem, et gennemsyn afgjorde). maal tæller dommene i README.md
+indledning og titelfodnote: én forskrift; kant: én ny paragraf på en klageinstans-kant fra en nyhentet forskrifts egen tekst; id, dom, forkerte, mangler, citat, grund, de to dommeres egne domme og gennemsyn på dem, et gennemsyn afgjorde). maal tæller dommene i README.md
 (aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde. En dom afsagt efter 2026-11-28 har dagen i feltet dato.
+Feltet dommer_b_model siger, hvilken model den anden dommer var, når det ikke var sessionens hovedmodel, og rettet, hvad der er rettet efter dommen, uden at leddet er dømt igen.
 
 Genfinding, altså det læseren og registry'et går glip af i gældende ret, står i dk-regulering/eval/genfinding.jsonl: pr. mål én hovedlinje uden id (maal, titel, enhed, note, klasser, fundet og,
 for et udtag, population og froe) og én linje pr. dømt led (maal, id, klasse og dommene). Filen er skrevet af engangsskripter ud fra blinde domme; maal regner tallene af den og skriver afsnittet
@@ -72,7 +73,7 @@ RUNDER = ((20261115, {"forskrift-registry": 5, "forskrift": 7, "vejledning": 3})
 VEJLEDNING = "vejledning → retsakt"
 UDE = "holdt ude"
 AENDRING = {"omdoebt": ("gennemgående navneskift", "kanter"), "indledning": ("ny eller ændret indledning", "forskrifter"), "titelfodnote": ("ny, ændret eller ophævet titelfodnote", "forskrifter"),
-            "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203)", "kanter")}
+            "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203)", "kanter"), "kant": ("ny paragraf på en klageinstans-kant fra en nyhentet forskrifts egen tekst (JGA-300)", "paragraffer")}
 SOEG = re.compile(r"klage|indbring|\banke|tilsyn|\bkontrol|\bpåse", re.IGNORECASE)  # runde 1 og 2 blev trukket med "kontrolmyndighed" i stedet for "kontrol", runde 1-3 uden "påse"
 BEGYNDELSE, LOFT = 10000, 1500
 EU = {"direktiv": "dir", "forordning": "reg", "afgørelse": "dec", "beslutning": "dec"}
@@ -421,9 +422,9 @@ def aendringsdomme(domme: list[dict], ude: list[dict]) -> str:
     type_ = {"klageinstans pr. forskrift": "klageinstans", "tilsynsmyndighed pr. forskrift": "tilsyn"}
     par = [[d for (slags, i), d in sidst.items() if (slags, i) == (slag.get(a["maal"]), a["id"]) or (slags == "omdoebt" and i.endswith(":" + a["id"]) and i.split(":")[1] == type_.get(a["maal"]))] for a in ude]
     holdt, uden = [d for p in par for d in p], sum(not p for p in par)
-    en, igen = sum(None in (d.get("dommer_a", ""), d.get("dommer_b", "")) for d in sidst.values()), sum("runde" in d for d in domme)
+    en, igen = sum(None in (d.get("dommer_a", ""), d.get("dommer_b", "")) for d in sidst.values()), sum("runde" in d and "dato" not in d for d in domme)
     return (" De læsninger er i stedet bedømt blindt mod de ordrette tekster (`aendringer-domme.jsonl`): leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel"
-            + (f"; {en} led har kun den ene models dom" if en else "") + f"), og de {sum('gennemsyn' in d for d in sidst.values())} led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. "
+            + (f"; {en} led har kun den ene models dom" if en else "") + "".join(f"; for {n} led var den anden dommer en {m}-agent" for m, n in collections.Counter(d["dommer_b_model"] for d in sidst.values() if "dommer_b_model" in d).items()) + f"), og de {sum('gennemsyn' in d for d in sidst.values())} led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. "
             + "; ".join(f"{navn[0].upper() + navn[1:] if n == 0 else navn}: {sum(d['dom'] == 'right' for d in pr_slags[slags])} af {len(pr_slags[slags])} {enhed} rigtige"
                         for n, (slags, (navn, enhed)) in enumerate((s, a) for s, a in AENDRING.items() if s in pr_slags)) + "."
             + (f" I {len(mangler)} af de {len(forkerte)} forkerte mangler et led, uden at nogen kant er forkert ({', '.join(mangler)})." if mangler else "")
@@ -586,6 +587,8 @@ def selftest() -> None:
     assert "er 0 af 0 domme rigtige; 2 af dem har ingen dom." in aendringsdomme([dom("laeser", "x")], holdt) and "holdt ude her" not in aendringsdomme(liste, [])
     assert "sessionens hovedmodel; 2 led har kun den ene models dom), og de 1 led" in bedoemt and bedoemt.endswith(" Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (1 linjer med `runde`;"
                                                                                                                      " `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne). Den seneste dom pr. led står sidst i filen og gælder.")
+    sonnet = aendringsdomme([dom("laeser", "x", dommer_a={}, dommer_b={}, dommer_b_model="Sonnet", runde=2, dato="2026-12-20")], [])
+    assert "en agent på sessionens hovedmodel; for 1 led var den anden dommer en Sonnet-agent), og" in sonnet and "dømt igen" not in sonnet and sonnet.endswith("2026-11-28; 1 led er dømt 2026-12-20 (feltet `dato`). Den seneste dom pr. led står sidst i filen og gælder.")
     assert aendringsdomme([dom("laeser", "x", dommer_a={}, dommer_b={})], []).endswith("sessionens hovedmodel), og de 0 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Læserens rettelser 2026-11-27 (JGA-201 og JGA-203):"
         " 1 af 1 kanter rigtige. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke."
         " Dommene er afsagt 2026-11-28. Den seneste dom pr. led står sidst i filen og gælder.")

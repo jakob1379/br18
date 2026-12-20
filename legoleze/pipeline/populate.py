@@ -107,7 +107,7 @@ UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
 CACHE = Path(os.environ.get("TMPDIR", "/tmp")) / "legoleze-citatkontrol"
 OK = 0.6
 LISTE = re.compile(r"(§(?:\s|§|\d+|[a-zæøåA-ZÆØÅ]\b|stk\.?|nr\.?|pkt\.?|litra|og|samt|[,.\-–])+?),?\s+(?:i\s+(?=[a-zæøåA-ZÆØÅ])|jf\.\s+(?=lov))")
-CITAT = re.compile(r"\b(?:lovbekendtgørelse|lov|bekendtgørelse|anordning)(?: nr\.?)? (\d+)\.? af \d+\. \w+,? (\d{4})")
+CITAT = re.compile(r"\b(?:lovbekendtgørelse|lov|bekendtgørelse|anordningsbekendtgørelse|anordning)(?: nr\.?){0,2} (\d+)\.? af \d+\. \w+,? (\d{4})")
 
 
 def site(url: str) -> str:
@@ -998,6 +998,8 @@ def selftest() -> None:
                             "2017, og efter bemyndigelse i henhold til § 2, stk. 1, nr. 10, i bekendtgørelse nr. 1137 af 24. september 2015, som ændret ved "
                             "bekendtgørelse nr. 734 af 13. juni 2017, fastsættes:") == [("lta-2015-1529", ["§ 54 b, stk 6 og 7"]), ("lta-2015-1137", ["§ 2, stk. 1, nr. 10"])]
     assert praeambelhjemmel("I medfør af tekstanmærkning nr. 206 ad 23.24.54. til § 23 på finansloven for finansåret 2026 fastsættes:") == []
+    assert praeambelhjemmel("I medfør af § 4, stk. 1, i anordning om ikrafttræden for Grønland af lov om æbler, jf. anordningsbekendtgørelse nr. 1674 af 16. december 2015, og § 9 i lov om "
+                            "pærer, jf. lovbekendtgørelse nr. nr. 115 af 6. februar 2020, fastsættes:") == [("lta-2015-1674", ["§ 4, stk. 1"]), ("lta-2020-115", ["§ 9"])]
     put(RI + "/eli/lta/2026/11/xml", meta.format(2026, 11, "Valid").replace("LBK H#X", "BEK H#X") + indl)
     put(RI + "/api/document/11/references/1", "{}")
     bekp = {**copy.deepcopy(bek), "id": "bek-p", "navn": "Bekendtgørelse om pærer (BEK nr. 11 af 2026)", "identifikatorer": {"eli": RI + "/eli/lta/2026/11", "kilder": [], "sikkerhed": "ukendt"}}
