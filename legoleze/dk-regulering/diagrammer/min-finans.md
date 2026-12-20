@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 1 · kanter: 0
+Noder: 3 · kanter: 2
 
 ```mermaid
 flowchart LR
@@ -15,6 +15,10 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_finans["Finansministeriet"]:::ministerium
+    tilsyn_rigsrevisionen["Rigsrevisor (Rigsrevisionen)"]:::instans
+    lov_rigsrevisorloven["Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)"]:::retsakt
+    min_finans -->|ressortansvar| lov_rigsrevisorloven
+    lov_rigsrevisorloven -->|hjemmel_for| tilsyn_rigsrevisionen
 ```
 
 [← Overblik](oversigt.md)

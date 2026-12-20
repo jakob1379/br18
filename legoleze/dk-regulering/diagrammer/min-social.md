@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 92 · kanter: 126
+Noder: 93 · kanter: 128
 
 ```mermaid
 flowchart LR
@@ -55,6 +55,7 @@ flowchart LR
     dom_byretterne["Byretterne"]:::klage
     naevn_boerne_og_ungeudvalg["Børne- og ungeudvalget (kommunalt)"]:::klage
     naevn_socialfaglige_naevn_magtanvendelse["Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap"]:::klage
+    dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
     naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
@@ -215,6 +216,8 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggesagsgebyr
     sty_ankestyrelsen -->|klageinstans| sty_familieretshuset
     sty_ankestyrelsen -.->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
+    dom_domstolene -.->|domstolsproevelse| sty_ankestyrelsen
+    dom_domstolene -->|domstolsproevelse| sty_familieretshuset
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen

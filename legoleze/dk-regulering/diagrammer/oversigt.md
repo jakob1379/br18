@@ -39,8 +39,10 @@ flowchart LR
     sty_administrations_og_servicestyrelsen["Administrations- og Servicestyrelsen"]:::instans
     naevn_adoptionsnaevnet["Adoptionsnævnet"]:::klage
     naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
+    naevn_ankenaevnet_for_besoegsrestriktioner["Ankenævnet for Besøgsrestriktioner"]:::klage
     naevn_ankenaevnet_patenter_varemaerker["Ankenævnet for Patenter og Varemærker"]:::klage
     naevn_ankenaevnet_for_patienterstatningen["Ankenævnet for Patienterstatningen"]:::klage
+    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_ankenaevnet_for_tilsynsafgoerelser["Ankenævnet for Tilsynsafgørelser"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
@@ -59,6 +61,7 @@ flowchart LR
     tilsyn_biskopperne["Biskopperne"]:::instans
     sty_bolig_og_planstyrelsen["Bolig- og Planstyrelsen (nedlagt)"]:::nedlagt
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
+    naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
     fond_byggeskadefonden["Byggeskadefonden"]:::instans
     fond_byggeskadefonden_bygningsfornyelse["Byggeskadefonden vedrørende Bygningsfornyelse (nedlagt)"]:::nedlagt
@@ -132,6 +135,7 @@ flowchart LR
     fond_loenmodtagernes_garantifond["Lønmodtagernes Garantifond (LG)"]:::instans
     raad_menighedsraadene["Menighedsrådene"]:::instans
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
+    naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     naevn_motorankenaevn["Motorankenævn"]:::klage
     sty_motorstyrelsen["Motorstyrelsen"]:::instans
@@ -176,6 +180,7 @@ flowchart LR
     sty_styrelsen_for_patientsikkerhed["Styrelsen for Patientsikkerhed"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
     sty_stuk["Styrelsen for Undervisning og Kvalitet (STUK)"]:::instans
+    org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
@@ -185,6 +190,7 @@ flowchart LR
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     tilsyn_it_tilsynet["Tilsynet med told- og skatteforvaltningens it-område (It-tilsynet)"]:::instans
     raad_tilsynsraadet["Tilsynsrådet (STAR)"]:::instans
+    naevn_tipsungdomsnaevnet["Tipsungdomsnævnet"]:::klage
     sty_toldstyrelsen["Toldstyrelsen"]:::instans
     sty_trafik_bygge_og_boligstyrelsen["Trafik-, Bygge- og Boligstyrelsen (omdøbt)"]:::nedlagt
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans
@@ -370,6 +376,12 @@ flowchart LR
     min_sundhed_og_kirke -.->|ressortansvar| naevn_abortnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| naevn_abortankenaevnet
     min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
+    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_ankenaevnet_for_su
+    min_erhverv -.->|ressortansvar| naevn_byfornyelsesnaevnet
+    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
+    min_miljoe -.->|ressortansvar| naevn_miljoemaerkenaevnet
+    min_by_land_og_transport -.->|ressortansvar| org_sund_og_baelt_holding
+    min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
 ```
 
 ## Ministerområder

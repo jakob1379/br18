@@ -28,15 +28,15 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 
 | Mål | Rigtige | Forkerte | Mangler | Præcision | Genfinding |
 |---|---:|---:|---:|---:|---:|
-| hjemmel_for | 145 | 1 | 0 | 99 % | 100 % |
+| hjemmel_for | 140 | 1 | 0 | 99 % | 100 % |
 | hjemmel_for, kun Retsinformations felt | 120 | 1 | 30 | 99 % | 80 % |
-| bestemmelser (paragrafnummer) | 441 | 0 | 0 | 100 % | 100 % |
+| bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
 | klageinstans pr. forskrift | 18 | 0 | 1 | 100 % | 95 % |
 | afgørende myndighed på klagekanten | 7 | 0 | 6 | 100 % | 54 % |
-| tilsynsmyndighed pr. forskrift | 14 | 0 | 7 | 100 % | 67 % |
-| tilsynsmyndighed er en node | 29 | 0 | 4 | 100 % | 88 % |
+| tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
+| tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
 | klageinstans er en node | 23 | 0 | 1 | 100 % | 96 % |
 | klagekant mellem de to noder | 13 | 0 | 3 | 100 % | 81 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
@@ -50,11 +50,11 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 267 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 26 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 27 | 5 | 1 | 84 % | 96 % |
-| klageinstans pr. forskrift | 14 | 0 | 0 | 100 % | 100 % |
+| klageinstans pr. forskrift | 15 | 0 | 0 | 100 % | 100 % |
 | afgørende myndighed på klagekanten | 7 | 0 | 3 | 100 % | 70 % |
-| tilsynsmyndighed pr. forskrift | 8 | 0 | 0 | 100 % | 100 % |
-| tilsynsmyndighed er en node | 11 | 0 | 1 | 100 % | 92 % |
-| klageinstans er en node | 16 | 0 | 1 | 100 % | 94 % |
+| tilsynsmyndighed pr. forskrift | 9 | 0 | 0 | 100 % | 100 % |
+| tilsynsmyndighed er en node | 12 | 0 | 0 | 100 % | 100 % |
+| klageinstans er en node | 17 | 0 | 0 | 100 % | 100 % |
 | klagekant mellem de to noder | 7 | 0 | 4 | 100 % | 64 % |
 | vejledning → retsakt | 45 | – | 0 | – | 100 % |
 
@@ -80,8 +80,8 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | hjemmel_for, kun Retsinformations felt | 45 | 1 | 9 | 98 % | 83 % |
 | implementerer_EU | 49 | 3 | 0 | 94 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 55 | 4 | 8 | 93 % | 87 % |
-| klageinstans pr. forskrift | 21 | 0 | 1 | 100 % | 95 % |
-| afgørende myndighed på klagekanten | 14 | 1 | 4 | 93 % | 78 % |
+| klageinstans pr. forskrift | 20 | 0 | 1 | 100 % | 95 % |
+| afgørende myndighed på klagekanten | 13 | 1 | 4 | 93 % | 76 % |
 | tilsynsmyndighed pr. forskrift | 24 | 2 | 4 | 92 % | 86 % |
 | bestemmelser (paragrafnummer) | 129 | 0 | 3 | 100 % | 98 % |
 | tilsynsmyndighed er en node | 52 | 0 | 6 | 100 % | 90 % |
@@ -112,13 +112,13 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | hjemmel_for, kun Retsinformations felt | 59 | 1 | 8 | 98 % | 88 % |
 | implementerer_EU | 51 | 15 | 2 | 77 % | 96 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 52 | 21 | 1 | 71 % | 98 % |
-| klageinstans pr. forskrift | 16 | 4 | 2 | 80 % | 89 % |
-| afgørende myndighed på klagekanten | 11 | 1 | 7 | 92 % | 61 % |
-| tilsynsmyndighed pr. forskrift | 20 | 1 | 6 | 95 % | 77 % |
+| klageinstans pr. forskrift | 18 | 3 | 2 | 86 % | 90 % |
+| afgørende myndighed på klagekanten | 13 | 1 | 7 | 93 % | 65 % |
+| tilsynsmyndighed pr. forskrift | 20 | 2 | 6 | 91 % | 77 % |
 | tilsynsmyndighed er en node | 45 | 0 | 6 | 100 % | 88 % |
-| klageinstans er en node | 24 | 0 | 4 | 100 % | 86 % |
+| klageinstans er en node | 26 | 0 | 2 | 100 % | 93 % |
 | bestemmelser (paragrafnummer) | 149 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 17 | 0 | 3 | 100 % | 85 % |
+| klagekant mellem de to noder | 18 | 0 | 4 | 100 % | 82 % |
 
 ### Runde 4 (kontrol, første måling før rettelser efter runden)
 
@@ -138,7 +138,7 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 
 Rigtige og forkerte tæller katalogets eller registry'ets led, mangler tæller facit-led uden modstykke. Præcision er rigtige af rigtige plus forkerte, genfinding er andelen af facit-leddene, der har et modstykke. For vejledninger er kun genfinding målt.
 
-Facit er teksten, som den er udstedt, så 33 af de 302 dokumenter er holdt ude af de mål, hvor kataloget læser kanterne af en senere ændringsforskrift (feltet `affattet_ved`: hjemmel_for med paragrafnumre og implementerer_EU, det sidste også på katalogpostens `titelfodnote_affattet_ved`, når den nye titelfodnote ikke giver nogen kant; feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift); de måles ikke mod facit. "hjemmel_for, kun Retsinformations felt" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: hjemmel_for 14 (runde 1: 3, runde 2: 3, runde 3: 6, runde 4: 2); implementerer_EU 19 (runde 1: 3, runde 2: 5, runde 3: 8, runde 4: 3); klageinstans pr. forskrift 2 (runde 1: 0, runde 2: 0, runde 3: 2, runde 4: 0); tilsynsmyndighed pr. forskrift 5 (runde 1: 2, runde 2: 0, runde 3: 3, runde 4: 0). De læsninger er i stedet bedømt blindt mod de ordrette tekster (`aendringer-domme.jsonl`): leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel; 1 led har kun den ene models dom), og de 6 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Gennemgående navneskift: 14 af 14 kanter rigtige; ny indledning: 55 af 60 forskrifter rigtige; ny eller ophævet titelfodnote: 37 af 37 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 17 af 17 kanter rigtige. I 5 af de 5 forkerte mangler et led, uden at nogen kant er forkert (lta-1994-518, lta-1997-996, lta-2007-1292, lta-2011-176, lta-2013-1289). På de dokumenter og mål, der er holdt ude her, er 39 af 40 domme rigtige. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke. Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (3 linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne). Den seneste dom pr. led står sidst i filen og gælder.
+Facit er teksten, som den er udstedt, så 34 af de 302 dokumenter er holdt ude af de mål, hvor kataloget læser kanterne af en senere ændringsforskrift (feltet `affattet_ved`: hjemmel_for med paragrafnumre og implementerer_EU, det sidste også på katalogpostens `titelfodnote_affattet_ved`, når den nye titelfodnote ikke giver nogen kant; feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift; de to mål også på katalogpostens `foraeldede_kanter`, når en kant er fjernet efter listen over forældede kanter, og de kanter er dømt under Genfinding nedenfor); de måles ikke mod facit. "hjemmel_for, kun Retsinformations felt" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: hjemmel_for 16 (runde 1: 5, runde 2: 3, runde 3: 6, runde 4: 2); implementerer_EU 19 (runde 1: 3, runde 2: 5, runde 3: 8, runde 4: 3); klageinstans pr. forskrift 3 (runde 1: 0, runde 2: 0, runde 3: 3, runde 4: 0); tilsynsmyndighed pr. forskrift 5 (runde 1: 2, runde 2: 0, runde 3: 3, runde 4: 0). De læsninger er i stedet bedømt blindt mod de ordrette tekster (`aendringer-domme.jsonl`): leddene er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel; 1 led har kun den ene models dom), og de 7 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Gennemgående navneskift: 14 af 14 kanter rigtige; ny eller ændret indledning: 60 af 66 forskrifter rigtige; ny, ændret eller ophævet titelfodnote: 38 af 38 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 17 af 17 kanter rigtige. I 6 af de 6 forkerte mangler et led, uden at nogen kant er forkert (lta-1994-518, lta-1997-996, lta-2007-1292, lta-2011-176, lta-2013-1289, lta-2008-1142). På de dokumenter og mål, der er holdt ude her, er 41 af 42 domme rigtige; 1 af dem har ingen dom. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke. Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (3 linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne); 7 led er dømt 2026-12-17 (feltet `dato`). Den seneste dom pr. led står sidst i filen og gælder.
 
 ## Stikprøve uden for de otte domæner
 
@@ -157,17 +157,17 @@ Præcision er rigtige af rigtige plus forkerte; "kan ikke afgøres" tæller ikke
 | domstolsanke | 3 | anke af en dom til en domstol læst som klagevej | rettet i læseren |
 | kompetenceafgraensning | 3 | en bestemmelse, der afgrænser et klageorgans kompetence (i dets egen lov eller forretningsorden eller over for et andet organ), læst som klagevej | kendt grænse (registry meta) |
 | til-brug-for-tilsyn | 3 | "til brug for X's tilsyn med": oplysninger videregives til et tilsyn efter en anden lov | rettet i læseren |
-| bemyndigelse | 2 | ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen "fastsætte regler om, at … kan påklages til X" er rettet i læseren 2026-11-27) | kendt grænse (registry meta) |
+| bemyndigelse | 2 | ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen "fastsætte regler om, at … kan påklages til X" er rettet i læseren 2026-11-27, "regler om adgang til at klage til X" 2026-12-17) | kendt grænse (registry meta) |
 | forkert-saetningsled | 2 | klageinstansen taget fra et andet sætningsled (en relativsætning, "adressater for X's afgørelser") | kendt grænse (registry meta) |
 | frist-eller-klageberettigelse | 2 | frist- eller klageberettigelsesregel, der forudsætter en klage, men ikke giver klageadgang over dokumentets afgørelser | kendt grænse (registry meta) |
 | godkendelse-eller-udbetaling | 2 | kontrol som led i behandlingen af en anmeldelse eller en udbetaling | kendt grænse (registry meta) |
 | overgangsregel | 2 | overgangsregel for verserende eller ældre klagesager ("færdigbehandles") | rettet i læseren |
-| tilsyn-med-person | 2 | tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes ("fører tilsyn med den dømte" og "med, at den dømte" er rettet i læseren 2026-11-27) | kendt grænse (registry meta) |
+| tilsyn-med-person | 2 | tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes ("fører tilsyn med den dømte" og "med, at den dømte" er rettet i læseren 2026-11-27, "tilsyn med personer, som i henhold til dom" 2026-12-17) | kendt grænse (registry meta) |
 | afgoerelse-sammensat-ord | 1 | afgørende myndighed læst af et sammensat ord ("X's afgørelseskompetence") | rettet i læseren |
 | henvisning-til-andet-tilsyn | 1 | omtale af et tilsyn efter anden lovgivning ("den lovgivning, som X fører tilsyn med") | kendt grænse (registry meta) |
 | undtagelse-jf-dog | 1 | klagevej, som "jf. dog" lægger hos et andet organ | kendt grænse (registry meta) |
 
-Efter rettelserne i læseren findes 93 af stikprøvens 100 klageinstans-kanter stadig i kataloget (79 rigtige, 13 forkerte, præcision 86 %) og 97 af stikprøvens 100 tilsyn-kanter stadig i kataloget (92 rigtige, 5 forkerte, præcision 95 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
+Efter rettelserne i læseren findes 90 af stikprøvens 100 klageinstans-kanter stadig i kataloget (78 rigtige, 12 forkerte, præcision 87 %) og 97 af stikprøvens 100 tilsyn-kanter stadig i kataloget (93 rigtige, 4 forkerte, præcision 96 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
 
 ## Domstolsprøvelse
 
@@ -184,7 +184,7 @@ Efter rettelserne i læseren findes 93 af stikprøvens 100 klageinstans-kanter s
 | generel-adgang | 1 | omtale af den almindelige adgang til domstolene uden bestemt domstol, frist, krav eller pligt | rettet i læseren |
 | privat-afgoerelse | 1 | afgørelse truffet af private i en tvist mellem private læst som en myndigheds afgørelse (skønsmænd og revisorer er rettet i læseren) | kendt grænse (registry meta) |
 
-Efter rettelserne i læseren er de kanter, der er nye eller har fået andet indhold (bestemmelser, første sætning eller afgørende myndighed), bedømt igen: 24 domme med feltet `runde` i de to filer, hver afsagt af to dommere eller af én dommer og et gennemsyn. Den seneste dom pr. kant gælder. Af de kanter, der har en dom, findes 94 i kataloget nu: 94 rigtige, 0 forkerte og 0, der ikke kan afgøres (præcision 100 %). Rettelserne er lavet efter den første måling, så dette tal er til den pæne side. Genfindingen er ikke målt: en vej til domstolen med andre ord end læserens, eller til en domstol uden node (skifteretten), giver ingen kant.
+Efter rettelserne i læseren er de kanter, der er nye eller har fået andet indhold (bestemmelser, første sætning eller afgørende myndighed), bedømt igen: 24 domme med feltet `runde` i de to filer, hver afsagt af to dommere eller af én dommer og et gennemsyn. Den seneste dom pr. kant gælder. Af de kanter, der har en dom, findes 93 i kataloget nu: 93 rigtige, 0 forkerte og 0, der ikke kan afgøres (præcision 100 %). Rettelserne er lavet efter den første måling, så dette tal er til den pæne side. Genfindingen er ikke målt: en vej til domstolen med andre ord end læserens, eller til en domstol uden node (skifteretten), giver ingen kant.
 
 ## Genfinding
 
@@ -192,84 +192,93 @@ Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hv
 
 ### Instansnavne, læseren ikke kender (JGA-201)
 
-Læseren slår en instans op på nodens navn og på `eksport.ALIAS`. Her er alle de ord og navne, der i gældende hoveddokumenters klage- og tilsynssætninger står, hvor læseren venter en instans, uden at den finder en node: 249 forskellige i 624 par af navn og dokument. Hvert navn er dømt én gang på op til tre sætninger. "Fundet" er de gældende klageinstans- og tilsyn-kanter fra dokumenternes bestemmelser. Et navn på en node, som dokumentet i forvejen har en kant fra, tæller ikke som manglende. Navne, der kun kan forstås af sammenhængen ("ministeren", "nævnet", "retten"), er ikke fulgt til en instans og er uden for tallet; de kan dække over kanter, der mangler.
+Læseren slår en instans op på nodens navn og på `eksport.ALIAS`. Her er alle de ord og navne, der i gældende hoveddokumenters klage- og tilsynssætninger står, hvor læseren venter en instans, uden at den finder en node: 218 forskellige i 531 par af navn og dokument. Hvert navn er dømt én gang på op til tre sætninger (2026-12-09). "Fundet" er de gældende klageinstans- og tilsyn-kanter fra dokumenternes bestemmelser. Et navn på en node, som dokumentet i forvejen har en kant fra, tæller ikke som manglende. Navne, der kun kan forstås af sammenhængen ("ministeren", "nævnet", "retten"), er ikke fulgt til en instans og er uden for tallet; de kan dække over kanter, der mangler. Målt om 2026-12-17 efter JGA-544 (nye aliaser, 8 nye instansnoder og 3 tidligere navne) og JGA-301 (læseren læser ikke længere to formuleringer af en bemyndigelse som klagevej): 93 af de 624 par fra 2026-12-09 er væk, ingen nye er kommet til, og dommene over resten står uændret. 43 af dem er ord, der ikke er en instans (mest "bemyndigelse"), og faldt bort med JGA-301; resten faldt bort med JGA-544. Af de 47 par, der er væk og talte som manglende, har 33 fået en klageinstans- eller tilsyn-kant på dokumentet; de 14 andre er domstolsnavne (familieretten, Københavns Byret, landsretten), som læseren nu kender, uden at sætningen giver en klage- eller tilsyn-kant: vejen til familieretten og Københavns Byret er domstolsprøvelse og læses i forvejen af domstolslæseren, og anke fra én domstol til en anden læser læseren ikke. De par, der stadig tæller som manglende, er udeladt med begrundelse i MANIFEST.md (JGA-544): navnet afhænger af forskriften eller sætningen giver ingen kant (kommune, en domstol, Kommissionen, voldgiftsretten, Styrelsen for International Rekruttering og Integration i en omvendt sætning), instansen er nedlagt uden én efterfølger eller kilde (Erhvervs- og Byggestyrelsen, Fiskerikontrollen), forskriften er reelt ophævet (lov nr. 456 af 2011: Erhvervs- og Selskabsstyrelsen, Fondsrådet), eller tilsynet gælder en person (ungekriminalforsorgen).
+
+Rettet 2026-12-17 efter gennemgangen af JGA-544: aliaserne for landsretten, familieretten og Københavns Byret gav ingen kant i kataloget og er fjernet fra læseren igen, så de 15 par med de navne står her igen. De 4 par med landsretten, som talte som manglende (LBK nr. 928 af 2019, LBK nr. 342 af 2022 og to i retsplejeloven, LBK nr. 1298 af 2025), mangler stadig: anke og kære fra én domstol til en anden er en klageinstans-kant, som læseren ikke bygger (leddenes felt `rettet`). De 10 par med familieretten og Københavns Byret er nu `alias-kant-findes` (klassen fra første måling står i `foer_rettelsen`): domstolslæseren læser navnet som byretten, og alle 10 dokumenter har en `domstolsproevelse`-kant fra `dom-byretterne`. Parret "at" i LBK nr. 680 af 2026 er væk, fordi læseren nu læser "har pligt til at føre tilsyn". Tekstindekset skærer ikke længere et dokuments klage- og tilsynssætninger af ved 80; det giver 19 nye par i retsplejeloven, som to blinde dommere har dømt 2026-12-17 (feltet `dato`): 17 er ord, der ikke er en instans, og 2 kan kun forstås af sammenhængen; ingen tæller som manglende. To af dem var dommerne uenige om (`gennemsyn`).
+
+Rettet 2026-12-20 efter dommene over de nye kanter (målet `nye-kanter-2026-12-17`): aliasset »havnaturfonden« er fjernet igen, og parret står her med klassen `ingen-rolle` uden for tallet. "Fundet" er talt om: 1026.
 
 | Klasse | Par af navn og dokument | Tæller som |
 |---|---:|---|
-| navnet er et andet navn på en node, og dokumentet har ingen kant fra den | 28 | mangler |
-| navnet er en bestemt instans uden node | 36 | mangler |
-| navnet er et andet navn på en node, som dokumentet har en kant fra | 8 | udenfor |
-| henvisning, der kun kan forstås af sammenhængen | 144 | udenfor |
-| ikke en instans (almindeligt ord, privat part, en gruppe af myndigheder) | 408 | udenfor |
+| navnet er et andet navn på en node, og dokumentet har ingen kant fra den | 14 | mangler |
+| navnet er en bestemt instans uden node | 7 | mangler |
+| navnet er et andet navn på en node, som dokumentet har en kant fra | 17 | udenfor |
+| henvisning, der kun kan forstås af sammenhængen | 146 | udenfor |
+| ikke en instans (almindeligt ord, privat part, en gruppe af myndigheder) | 380 | udenfor |
+| navnet er en bestemt instans, men sætningerne giver den ingen klage- eller tilsynsrolle | 1 | udenfor |
 
-Genfinding: 1006 af 1070 (94 %).
+Genfinding: 1026 af 1047 (98 %).
 
-### Bemyndigelser og tilsyn med en person, der stadig giver en kant (JGA-203)
+### Bemyndigelser og tilsyn med en person, der stadig giver en kant (JGA-203 og JGA-301)
 
-Rettelsen 2026-11-27 fjernede 6 kanter på gældende dokumenter (5 klageinstans og 1 tilsyn), som kun hvilede på en bemyndigelse til at fastsætte regler om klageadgang eller på tilsyn med en dømt; de er "fundet". Her er de gældende klageinstans- og tilsyn-kanter, der har mindst én sætning med et ord, der tyder på en af de to fejl (62 kanter, 81 sætninger; klage: fastsætte, bestemme, bemyndige, regler om; tilsyn: dømte, indsatte, person, barnet, patient og lignende). Hver sætning er dømt. En kant mangler at blive fjernet, når alle dens sætninger er dømt som en af de to fejl; hviler den også på en rigtig sætning, står den ret.
+Rettelsen 2026-11-27 (JGA-203) fjernede 6 kanter på gældende dokumenter (5 klageinstans og 1 tilsyn), som kun hvilede på en bemyndigelse til at fastsætte regler om klageadgang eller på tilsyn med en dømt. Rettelsen 2026-12-17 (JGA-301) fjernede 3 mere: 2 klageinstans, der kun hvilede på "regler om adgang til at klage til X", og 1 tilsyn på "tilsyn med personer, som i henhold til dom". De 9 er "fundet". Leddene er dømt 2026-12-09 over kataloget før rettelsen 2026-12-17: de gældende klageinstans- og tilsyn-kanter, der dengang havde mindst én sætning med et ord, der tyder på en af de to fejl (62 kanter, 81 sætninger; klage: fastsætte, bestemme, bemyndige, regler om; tilsyn: dømte, indsatte, person, barnet, patient og lignende). Hver sætning er dømt. Efter rettelsen 2026-12-17 er de 3 fjernede kanter og de 10 sætninger, læseren ikke længere læser, taget ud uden ny dom; 5 kanter, hvis eneste sådanne sætning var en af dem, er dermed ude af målet, og her står 54 kanter og 71 sætninger. En kant mangler at blive fjernet, når alle dens sætninger er dømt som en af de to fejl; hviler den også på en rigtig sætning, står den ret. De 2 kanter, der mangler, går fra Forsyningstilsynet til LOV nr. 690 af 2018 og LBK nr. 1031 af 2024 og hviler kun på "regler om frister for klage til Forsyningstilsynet". De er ladt stå med vilje: begge love nævner et andet sted klage til Forsyningstilsynet, og teksten afgør ikke, om det er en klagevej (leddenes felt note).
 
 | Klasse | Kanter | Tæller som |
 |---|---:|---|
-| kanten hviler kun på en bemyndigelse til at fastsætte regler om eller bestemme klageadgangen | 4 | mangler |
-| kanten hviler kun på tilsyn med en person, ikke med at reglerne overholdes | 1 | mangler |
+| kanten hviler kun på en bemyndigelse til at fastsætte regler om eller bestemme klageadgangen | 2 | mangler |
 | kanten hviler kun på sætninger, der er forkerte af en anden grund | 1 | udenfor |
-| en af sætningerne er en af de to fejl, men kanten hviler også på andre sætninger | 13 | udenfor |
-| kandidatsætningerne er rigtige | 43 | udenfor |
+| en af sætningerne er en af de to fejl, men kanten hviler også på andre sætninger | 7 | udenfor |
+| kandidatsætningerne er rigtige | 44 | udenfor |
 
-Genfinding: 6 af 11 (55 %).
+Genfinding: 9 af 11 (82 %).
 
-### Ændringer af en del af en indledning eller titelfodnote (JGA-202)
+### Ændringer af en del af en indledning eller titelfodnote (JGA-202, JGA-546)
 
-Læseren følger en ændringsforskrift, når den affatter hele indledningen eller hele titelfodnoten; det har den gjort for 97 indledninger og titelfodnoter i gældende forskrifter ("fundet"). En ændring af en del ("I indledningen indsættes efter »§ 4, stk. 4«: », § 4 a,«") læser den kun oven på en ny indledning. Her er alle de 21 ændringer af den slags, der står i en hentet, gældende ændringsforskrift under en gældende forskrift, dømt mod katalogets kanter for forskriften.
+Læseren følger en ændringsforskrift, når den affatter hele indledningen eller hele titelfodnoten; det har den gjort for 97 indledninger og titelfodnoter i gældende forskrifter ("fundet"). En ændring af en del ("I indledningen indsættes efter »§ 4, stk. 4«: », § 4 a,«") læste den 2026-12-09 kun oven på en ny indledning; fra 2026-12-17 (JGA-546) sætter den også ændringen ind i forskriftens egen tekst, som den er udstedt. Her er alle de 21 ændringer af den slags, der står i en hentet, gældende ændringsforskrift under en gældende forskrift, dømt 2026-12-09 mod katalogets kanter for forskriften (`dom_a`, `dom_b`). Klasserne er ført ajour 2026-12-17 efter kataloget: to af de tre ændringer med betydning læses nu (det, kataloget læser af dem, dømmes i `aendringer-domme.jsonl`), og den tredje kan ikke læses, fordi forskriftens XML hos Retsinformation kun har metadata, så der ikke er nogen indledning at sætte ændringen ind i.
 
 | Klasse | Ændringer | Tæller som |
 |---|---:|---|
-| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget ikke har | 3 | mangler |
+| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget læser | 2 | fundet |
+| ændring af en del af indledningen eller titelfodnoten, som ændrer hjemmel eller EU-retsakt, og som kataloget ikke har | 1 | mangler |
 | ændring af en del, som ikke ændrer, hvilke love, paragraffer eller EU-retsakter der nævnes, eller som kataloget har fra en senere ændring | 14 | udenfor |
 | hjemmel i en tekstanmærkning til finansloven (tælles ikke i evalueringen) | 1 | udenfor |
 | ikke forskriftens indledning eller titelfodnote (bilag, fodnote til en paragraf) | 3 | udenfor |
 
-Genfinding: 97 af 100 (97 %).
+Genfinding: 99 af 100 (99 %).
 
 ### Veje til domstolen, læseren ikke finder (JGA-204 og JGA-205)
 
-Populationen er de paragraffer i gældende hoveddokumenter, som kataloget ikke har nogen `domstolsproevelse`-kant fra, og som har en sætning, der nævner en domstol (domstolene, retten, byretten, landsretten, boligretten og andre) sammen med et ord for at bringe en sag for den (indbringe, prøve, forelægge, anlægge, søgsmål, sagsanlæg, stævning, påkende): 729 sætninger i 545 paragraffer. Udtaget er 100 af sætningerne; en paragraf med flere sådanne sætninger trækkes derfor lettere, så skønnet er til den høje side. "Fundet" er de 195 paragraffer, de gældende kanter er læst fra. En sætning, der kun kræver klageadgangen udnyttet først ("kan ikke indbringes for domstolene, før …"), har dommerne regnet som en frist; den er ingen af typens fire kendetegn (bestemt domstol, frist, krav om indbringelse, pligt for myndigheden), læseren udelader den med vilje, og den står her uden for tallet.
+Populationen er de paragraffer i gældende hoveddokumenter, som kataloget ikke har nogen `domstolsproevelse`-kant fra, og som har en sætning, der nævner en domstol (domstolene, retten, byretten, landsretten, boligretten og andre) sammen med et ord for at bringe en sag for den (indbringe, prøve, forelægge, anlægge, søgsmål, sagsanlæg, stævning, påkende): 729 sætninger i 545 paragraffer. Udtaget er 100 af sætningerne; en paragraf med flere sådanne sætninger trækkes derfor lettere, så skønnet er til den høje side. "Fundet" er de 195 paragraffer, de gældende kanter er læst fra. En sætning, der kun kræver klageadgangen udnyttet først ("kan ikke indbringes for domstolene, før …"), har dommerne regnet som en frist; den er ingen af typens fire kendetegn (bestemt domstol, frist, krav om indbringelse, pligt for myndigheden), læseren udelader den med vilje, og den står her uden for tallet. Læseren er rettet efter målingen (2026-12-17, JGA-545): de seks paragraffer, der manglede, giver nu alle en kant og står som fundet (klassen `vej-fundet`; `laeser` på hver sætning siger, hvad læseren nu gør ved den, og `kant_fra`, hvilken domstol kanten går fra). Rettelsen gav i alt kanter fra 25 paragraffer mere i gældende dokumenter (220 mod 195), mod de omkring 35, målingen skønnede manglede; tallet 230 nedenfor er de 195 plus udtagets seks ganget op og er et skøn. Udtaget har ingen manglende tilbage, men det er målt på de led, læseren er rettet efter: intervallet siger, hvad udtaget kan bære, ikke at de andre ordlyde i populationen er fundet. En ny uafhængig måling kræver et nyt udtag. Retsplejelovens § 783 står stadig som ingen særlig vej efter den dømte sætning; paragraffen har nu en kant fra stk. 4 (politiet skal senest inden 24 timer forelægge sagen for retten), som ikke var den dømte sætning.
 
 | Klasse | Paragraffer | Tæller som |
 |---|---:|---|
-| paragraffen giver en særlig vej til domstolen for en myndigheds eller et nævns afgørelse | 6 | mangler |
+| paragraffen giver en særlig vej til domstolen, og læseren finder den efter rettelsen 2026-12-17 (JGA-545) | 6 | fundet |
 | kræver kun, at klageadgangen er udnyttet, før sagen kan gå til domstolene | 3 | udenfor |
 | ingen særlig vej (almindelig adgang, anke af en dom, straffesag, privat tvist, rettens egen sagsbehandling) | 85 | udenfor |
 
-Udtaget er 94 af 545 paragraffer (frø 20261209). De 6 manglende svarer til omkring 35 i hele populationen (95 %-interval 16-72). Med de 195 fundne er genfindingen omkring 85 % (73-92 %).
+Udtaget er 94 af 545 paragraffer (frø 20261209). De 0 manglende svarer til omkring 0 i hele populationen (95 %-interval 0-21). Med de 230 fundne er genfindingen omkring 100 % (92-100 %).
 
 ### Domstolsprøvelse, registry'et mangler (JGA-205)
 
-Registry'et har 26 `domstolsproevelse`-kanter fra en domstol til en instans ("fundet"). Kataloget har 94 gældende kanter af typen fra dokumenternes bestemmelser; 31 af dem navngiver den instans, hvis afgørelse kan indbringes, og de giver 20 par af domstol og instans. 5 af parrene står i registry'et; de 15 andre er dømt mod bestemmelsernes tekst. Målet ser kun de instanser, katalogets læser har fundet i hentede tekster.
+Registry'et havde 26 `domstolsproevelse`-kanter fra en domstol til en instans, da målet blev målt 2026-12-09 ("fundet"). Kataloget havde da 94 gældende kanter af typen fra dokumenternes bestemmelser (98 den 2026-12-17); 31 af dem navngiver den instans, hvis afgørelse kan indbringes, og de giver 20 par af domstol og instans. 5 af parrene stod i registry'et; de 15 andre er dømt mod bestemmelsernes tekst. De 14 par, dommene gav, er lagt i registry'et 2026-12-17 (JGA-543) med ordrette citater, som `populate.py apply` har genfundet i de gældende tekster (`raw/populate/2026-12-17-jga-543.json` og `.kontrol.json`), så registry'et nu har 40 kanter. Tallet er derfor målt på de par, kanterne er tilføjet efter. Målet ser kun de instanser, katalogets læser har fundet i hentede tekster, og viser ikke, at 40 er alle.
 
 | Klasse | Par af domstol og instans | Tæller som |
 |---|---:|---|
-| en lov giver en særlig vej til domstolen for instansens egne afgørelser, og registry'et har ingen kant | 14 | mangler |
+| en lov giver en særlig vej til domstolen for instansens egne afgørelser, og registry'et har fået kanten 2026-12-17 (JGA-543) | 14 | fundet |
 | teksten giver ikke den vej for instansens egne afgørelser | 1 | udenfor |
 
-Genfinding: 26 af 40 (65 %).
+Genfinding: 40 af 40 (100 %).
 
 ### Klage-, tilsyns- og domstolsprøvelseskanter efter senere ændringer
 
-394 gældende kanter fra dokumenternes bestemmelser står på en forskrift, der er ændret siden (`senere_aendret_ved`), af i alt 331 ændringsforskrifter. Tekstlaget har 158 af dem; resten er hentet til målingen og ligger ikke i tekstlaget (JGA-300). Læseren følger kun et navneskift gennem hele forskriften (`omdoebt_ved`). For 153 kanter nævner mindst én ændring kantens paragraf, instansens navn i et citat, hele forskriften ("Overalt i loven") eller et kapitel, der ophæves eller affattes; de er alle dømt mod ændringernes ordlyd. Af de 241 andre er 30 trukket (frø 20261209) og dømt mod samtlige ændringer under forskriften som kontrol af det filter: 30 er uændrede. "Fundet" er de kanter, hvor kataloget har fulgt et navneskift, og teksten nu giver den instans rollen. En kant mangler at blive fulgt, når rollen efter ændringerne ligger hos en anden instans, eller bestemmelsen er ophævet; "hentet" og "ikke hentet" siger, om tekstlaget har de ændringsforskrifter, der gør det. De 11 kanter, dommerne fandt forældede, er bagefter efterprøvet af en agent, der skulle modbevise dem mod lovteksterne: 10 holder, og 1 er rettet fra ophævet til en anden instans (feltet `efterproevet`).
+394 gældende kanter fra dokumenternes bestemmelser stod 2026-12-09 på en forskrift, der er ændret siden (`senere_aendret_ved`), af i alt 331 ændringsforskrifter. Tekstlaget havde 158 af dem; resten er hentet til målingen og ligger ikke i tekstlaget (JGA-300). Læseren følger kun et navneskift gennem hele forskriften (`omdoebt_ved`). For 153 kanter nævner mindst én ændring kantens paragraf, instansens navn i et citat, hele forskriften ("Overalt i loven") eller et kapitel, der ophæves eller affattes; de er alle dømt mod ændringernes ordlyd. Af de 241 andre er 30 trukket (frø 20261209) og dømt mod samtlige ændringer under forskriften som kontrol af det filter: 30 er uændrede. De 11 kanter, dommerne fandt forældede, er bagefter efterprøvet af en agent, der skulle modbevise dem mod lovteksterne: 10 holder, og 1 er rettet fra ophævet til en anden instans (feltet `efterproevet`). Første måling: kataloget havde fulgt 11 af de 22 kanter, ændringerne har flyttet eller ophævet (50 %).
+
+Rettet 2026-12-17 (JGA-547): de 11 forældede kanter er fjernet fra kataloget efter en liste, der føres i hånden (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, hver række med ændringsforskriften som kilde), og leddenes klasse er sat efter kataloget, som det er nu; klassen fra første måling står i feltet `foer_rettelsen`. Under rettelsen blev en 12. forældet kant fundet blandt de 241, filteret sorterede fra: `naevn-erhvervsankenaevnet|klageinstans|lta-2011-456` står på den lov, lov nr. 597 af 2013 ophæver i sin helhed, og filteret ser ikke en ophævelse, der står i en anden lovs egne bestemmelser. Den kant blev læst mod lovteksten af én agent og rettet på samme måde. To blinde dommere fik den 2026-12-17: én fandt den forældet, én kunne ikke afgøre det, fordi teksterne ikke viser, at lovbekendtgørelse nr. 333 af 2013 er lov nr. 456 af 2011. Rækken er derfor taget ud af listen igen 2026-12-20, kanten står i kataloget, og leddet har klassen `kan-ikke-afgoeres` uden for tallet (dommene står i målet `nye-kanter-2026-12-17`). De to andre kanter på samme lov er stadig rettet. "Fundet" er nu de kanter, hvor kataloget har fulgt et navneskift, og dem, listen har rettet, så kataloget ikke længere giver en instans en rolle, den ikke har. En kant mangler, når rollen ligger hos en anden instans, som kataloget ikke har kanten fra. Tallet er til den pæne side: listen er skrevet efter netop denne måling og retter kun de kanter, målingen har set, filteret har mindst ét hul (en lov, en anden lov ophæver i sin helhed), og kontrollen af 30 fangede det ikke.
+
+Rettet 2026-12-17: 3 led pegede på kanter, læseren siden har fjernet af en anden grund end en ændring: `sty-klimadatastyrelsen|klageinstans|lta-2022-958` (JGA-301: sætningen er en bemyndigelse) og `naevn-taksationskommissionen|klageinstans|lta-2024-1230` og `naevn-taksationsmyndighederne|klageinstans|lta-2024-572` (JGA-544: det er et erstatningsspørgsmål, der indbringes i første instans). De har nu klassen `kant-fjernet` og er uden for tallet, som de var som `ikke-beroert` (`foer_rettelsen`).
 
 | Klasse | Kanter | Tæller som |
 |---|---:|---|
 | kataloget har fulgt et navneskift, og teksten giver nu den instans rollen | 11 | fundet |
-| rollen ligger nu hos en anden instans; ændringsforskriften er i tekstlaget | 1 | mangler |
-| rollen ligger nu hos en anden instans; ændringsforskriften er ikke i tekstlaget | 2 | mangler |
-| bestemmelsen er ophævet eller giver ikke længere instansen rollen; ændringsforskriften er i tekstlaget | 3 | mangler |
-| bestemmelsen er ophævet eller giver ikke længere instansen rollen; ændringsforskriften er ikke i tekstlaget | 4 | mangler |
-| rollen ligger nu hos en anden instans, som kataloget i forvejen har en kant fra, og den gamle kant står stadig; ændringsforskriften er ikke i tekstlaget | 1 | mangler |
+| bestemmelsen er ophævet eller giver ikke længere instansen rollen; kanten er fjernet efter listen over forældede kanter | 7 | fundet |
+| rollen ligger nu hos en anden instans; den gamle kant er fjernet efter listen, og kataloget har kanten fra den nye instans | 2 | fundet |
+| rollen ligger nu hos en anden instans; den gamle kant er fjernet efter listen, men kanten fra den nye instans mangler, fordi ændringsforskriften ikke er i tekstlaget | 2 | mangler |
 | bestemmelsen giver stadig samme instans rollen | 131 | udenfor |
-| ingen ændring nævner paragraffen, instansen, hele forskriften eller kapitlet | 241 | udenfor |
+| ingen ændring nævner paragraffen, instansen, hele forskriften eller kapitlet | 237 | udenfor |
+| kan ikke afgøres | 1 | udenfor |
+| læseren har siden fjernet kanten, fordi sætningen ikke giver instansen rollen; ændringerne er uden betydning for den | 3 | udenfor |
 
-Genfinding: 11 af 22 (50 %).
+Genfinding: 20 af 22 (91 %).
 
 ### Ændringsforskrifter uden tekst: ændret indledning eller titelfodnote (JGA-300)
 
@@ -285,6 +294,27 @@ Læseren kan kun følge en ændringsforskrift, tekstlaget har. Populationen er d
 | rører hverken indledning eller titelfodnote | 66 | udenfor |
 
 Udtaget er 100 af 1642 ændringsforskrifter (frø 20261209). De 2 manglende svarer til omkring 33 i hele populationen (95 %-interval 9-115). Med de 81 fundne er genfindingen omkring 71 % (41-90 %).
+
+### Nye klage-, tilsyns- og domstolsprøvelseskanter efter rettelserne 2026-12-17 (præcision, ikke genfinding)
+
+Tallet her er præcision, ikke genfinding: hvor mange af de nye læsninger, der er rigtige. Det siger intet om, hvad læseren går glip af. Ordene i tabellen passer derfor kun halvt: "fundet" er de rigtige, og "mangler" er de forkerte, der stadig står i kataloget.
+
+Leddene er alle de steder, hvor kataloget efter rettelserne 2026-12-17 (JGA-301, 543, 544, 545, 546, 547 og gennemgangen af dem) har en klageinstans-, tilsyn- eller domstolsprøvelseskant fra en paragraf, som det ikke havde ved målingen 2026-12-09 (commit 31bb679d3): 86 paragraffer på 62 kanter (47 nye kanter med 57 paragraffer og 29 nye paragraffer på 15 ældre kanter). Dertil 8 paragraffer, læseren ikke længere giver en kant fra, og 1 række i listen over forældede kanter. To sprogmodeller har dømt hvert led for sig 2026-12-17 mod sætningerne og hele paragraffen (en Haiku-agent og en agent på sessionens hovedmodel; `dom_a`, `dom_b`); de var enige om 89 af de 95 led, og de 6 andre er afgjort ved gennemsyn mod teksten (`gennemsyn`, med grunden på dansk). Hvor dommerne er enige, er `grund` dommer B's egen, på engelsk.
+
+Som dømt: 71 rigtige, 13 forkerte og 2 uafgjorte af 86, altså 71 af 84 afgjorte (85 %). Rettet 2026-12-20: 9 af de forkerte er væk (7 ved en smal regel i læseren, `eksport.ANDET_END_KLAGE`: en ansøgning om ankebevilling, en kopi, en udlejers opsigelse, en oplysningspligt og en anden lovs klagevej er ikke en klage til instansen; 2 ved at aliasset »havnaturfonden« er fjernet). Kataloget tabte ingen anden paragraf ved det. De 4 forkerte, der står, er kendte læserfejl uden en smal regel (feltet `rettet` siger hvorfor), og de 2 uafgjorte står som tvivlsomme. Tallet nedenfor er efter rettelsen. Alle 8 fjernelser er dømt rigtige. Rækken i listen over forældede kanter (Erhvervsankenævnet, lov nr. 456 af 2011) blev ikke bekræftet af begge dommere og er taget ud af listen. De 19 nye par af et ukendt navn og retsplejeloven, som dommerne fik samtidig, står i målet `instansnavn`.
+
+Forbehold: leddene er netop de læsninger, rettelserne tilføjede, ikke et tilfældigt udtag af kataloget, og rettelsen 2026-12-20 er skrevet efter disse domme, så tallet efter rettelsen er til den pæne side.
+
+| Klasse | Paragraffer på kanter | Tæller som |
+|---|---:|---|
+| ny paragraf på en kant, som dommerne finder rigtig | 71 | fundet |
+| dømt forkert og står stadig i kataloget (kendt læserfejl) | 4 | mangler |
+| dømt forkert; læseren giver den ikke længere efter rettelsen 2026-12-20 | 9 | udenfor |
+| kan ikke afgøres af teksten; står i kataloget som tvivlsom | 2 | udenfor |
+| paragraf, læseren ikke længere giver kanten fra; dommerne finder fjernelsen rigtig | 8 | udenfor |
+| række i listen over forældede kanter, som dommerne ikke begge bekræfter; rækken er taget ud | 1 | udenfor |
+
+Præcision: 71 af 75 (95 %).
 
 ## Forbehold
 

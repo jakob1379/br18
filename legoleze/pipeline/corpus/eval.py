@@ -23,7 +23,8 @@ maal tæller mikro-gennemsnit pr. runde. For vejledninger måles kun genfinding,
 er facit-dokumentets; kanter fra dokumenter uden for Lovtidende A (tekstanmærkninger til finansloven) tælles ikke, fordi facit kun har love,
 lovbekendtgørelser, bekendtgørelser og anordninger. Paragraffer sammenlignes på paragrafnummer ("§ 6"), kun inden for samme lov: en lov og dens
 afløser er samme familie, men to led (eksport.lovled). Klage- og tilsynsmyndigheder slås
-op på navn som i læseren (eksport.instansnavne: registry'ets navne og eksport.ALIAS for navne, der ikke står i registry'et, som kommunalbestyrelsen).
+op på navn som i læseren (eksport.instansnavne: registry'ets navne og eksport.ALIAS for navne, der ikke står i registry'et, som kommunalbestyrelsen) og domstolene desuden på navnene i eksport.RET
+(landsretten), så en ventet anke til landsretten tæller som en manglende kant.
 
 stikproeve trækker med frøet i STIKPROEVE op til det antal klage- og tilsynskanter (metode bestemmelse) fra dokumenter uden for de otte
 domæner, hvor udtaget ikke kommer. Hvert led står alene: dokumentet, myndighedens og den afgørende myndigheds navn som i registry'et,
@@ -40,9 +41,11 @@ Facit er dokumentets egen tekst, som den er udstedt. Læser kataloget de kanter,
 myndighed og tilsynsmyndighed pr. forskrift, når en af dem har omdoebt_ved. "hjemmel_for, kun Retsinformations felt" sammenligner kun, hvilke love Retsinformations hjemmelsfelt nævner, og det ændrer en
 ændringsforskrift ikke; det mål, målene mod registry'et ("er en node", "klagekant mellem de to noder") og XML-metadata har alle dokumenter med. En titelfodnote, en ændringsforskrift har ophævet
 uden at sætte en retsakt i stedet, efterlader ingen kant med feltet; dokumentet holdes da ude af implementerer_EU på katalogpostens felt titelfodnote_affattet_ved (eksport.katalog).
+En klageinstans-, tilsyns- eller domstolsprøvelseskant, kataloget har fjernet efter listen over forældede kanter (eksport.ret_foraeldede), står i katalogpostens felt foraeldede_kanter med
+ændringsforskriften; dokumentet holdes da ude af klageinstans pr. forskrift eller tilsynsmyndighed pr. forskrift efter kantens type. De kanter er dømt i genfinding.jsonl (målet kant-efter-aendring).
 Det, kataloget læser af ændringsforskrifterne, er i stedet bedømt blindt mod de ordrette tekster: dk-regulering/eval/aendringer-domme.jsonl har én dom pr. led (slags omdoebt og laeser: én kant;
 indledning og titelfodnote: én forskrift; id, dom, forkerte, mangler, citat, grund, de to dommeres egne domme og gennemsyn på dem, et gennemsyn afgjorde). maal tæller dommene i README.md
-(aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde.
+(aendringsdomme); den sidste dom pr. slags og id gælder, så en ny dom over et ændret led føjes til som en ny linje med feltet runde. En dom afsagt efter 2026-11-28 har dagen i feltet dato.
 
 Genfinding, altså det læseren og registry'et går glip af i gældende ret, står i dk-regulering/eval/genfinding.jsonl: pr. mål én hovedlinje uden id (maal, titel, enhed, note, klasser, fundet og,
 for et udtag, population og froe) og én linje pr. dømt led (maal, id, klasse og dommene). Filen er skrevet af engangsskripter ud fra blinde domme; maal regner tallene af den og skriver afsnittet
@@ -68,7 +71,7 @@ RUNDER = ((20261115, {"forskrift-registry": 5, "forskrift": 7, "vejledning": 3})
           (20261117, {"forskrift-registry": 2, "forskrift": 4, "lov": 3}), (20261118, {"forskrift-registry": 2, "forskrift": 4, "lov": 3}))
 VEJLEDNING = "vejledning → retsakt"
 UDE = "holdt ude"
-AENDRING = {"omdoebt": ("gennemgående navneskift", "kanter"), "indledning": ("ny indledning", "forskrifter"), "titelfodnote": ("ny eller ophævet titelfodnote", "forskrifter"),
+AENDRING = {"omdoebt": ("gennemgående navneskift", "kanter"), "indledning": ("ny eller ændret indledning", "forskrifter"), "titelfodnote": ("ny, ændret eller ophævet titelfodnote", "forskrifter"),
             "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203)", "kanter")}
 SOEG = re.compile(r"klage|indbring|\banke|tilsyn|\bkontrol|\bpåse", re.IGNORECASE)  # runde 1 og 2 blev trukket med "kontrolmyndighed" i stedet for "kontrol", runde 1-3 uden "påse"
 BEGYNDELSE, LOFT = 10000, 1500
@@ -212,7 +215,7 @@ def maal(facit: list[dict], docs: dict, kanter: list[dict], reg: dict, tx: dict)
     for k in kanter:
         ind[k["to"]].append(k)
         ud[k["from"]].append(k)
-    navne = E.instansnavne(reg)
+    navne = {**{k: v for k, v in E.RET.items() if v in {n["id"] for n in reg["nodes"]}}, **E.instansnavne(reg)}
     klage = {(k["from"], k["to"]) for k in reg["edges"] if k["type"] in ("klageinstans", E.PROEVELSE)}
     klagekant = lambda k: k["type"] == "klageinstans" or k["type"] == E.PROEVELSE and k["from"] != "dom-domstolene"
     node = lambda navn: navne.get(E.P.norm(navn)) if navn else None
@@ -227,7 +230,7 @@ def maal(facit: list[dict], docs: dict, kanter: list[dict], reg: dict, tx: dict)
 
     def ude(maal_: str, i: str, ks: list[dict], felt: str) -> bool:
         """Om dokumentet holdes ude af målet: en af de kanter, målet sammenligner, er læst af en senere ændringsforskrift (felt; for implementerer_EU også katalogpostens
-        titelfodnote_affattet_ved, lagt ind som en kant uden andet), og facit er teksten, som den er udstedt."""
+        titelfodnote_affattet_ved, lagt ind som en kant uden andet, og for klage og tilsyn de kanter, katalogpostens foraeldede_kanter siger er fjernet), og facit er teksten, som den er udstedt."""
         ved = sorted({a for k in ks if felt in k for a in ([k[felt]] if isinstance(k[felt], str) else k[felt])})
         afv.extend([{"id": i, "maal": maal_, "art": UDE, "led": ", ".join(ved)}] if ved else [])
         return bool(ved)
@@ -262,12 +265,13 @@ def maal(facit: list[dict], docs: dict, kanter: list[dict], reg: dict, tx: dict)
             if not til:
                 afv.append({"id": i, "maal": "klage", "art": "facit uden node", "led": x.get("klageinstans")})
         kl, ti = [k for k in ind[i] if klagekant(k)], [k for k in ind[i] if k["type"] == "tilsyn"]
-        if not ude("klageinstans pr. forskrift", i, kl, "omdoebt_ved"):
+        fjernet = [{**r, "omdoebt_ved": r["aendret_ved"]} for r in (docs.get(i) or {}).get("foraeldede_kanter", [])]
+        if not ude("klageinstans pr. forskrift", i, [*kl, *filter(klagekant, fjernet)], "omdoebt_ved"):
             g = {node(x.get("klageinstans")) for x in f["klage"]} - {None}
             saet("klageinstans pr. forskrift", i, g, {k["from"]: {k["from"]} & g for k in kl})
             g = {f"{til} ← {fra}" for til, fra in ((node(x.get("klageinstans")), node(x.get("afgoerelse_af"))) for x in f["klage"]) if til and fra}
             saet("afgørende myndighed på klagekanten", i, g, {p: {p} & g for k in kl for p in (f"{k['from']} ← {a}" for a in k.get("afgoerelse_af", []))})
-        if not ude("tilsynsmyndighed pr. forskrift", i, ti, "omdoebt_ved"):
+        if not ude("tilsynsmyndighed pr. forskrift", i, [*ti, *(r for r in fjernet if r["type"] == "tilsyn")], "omdoebt_ved"):
             g = {node(x.get("myndighed")) for x in f["tilsyn"]} - {None}
             saet("tilsynsmyndighed pr. forskrift", i, g, {k["from"]: {k["from"]} & g for k in ti})
         for x in f["tilsyn"]:
@@ -311,7 +315,7 @@ def stikproeve(kanter: list[dict], docs: dict, navne: dict, afsnit, n: int, froe
 KLASSER = {"kompetenceafgraensning": ("en bestemmelse, der afgrænser et klageorgans kompetence (i dets egen lov eller forretningsorden eller over for et andet organ), læst som klagevej", False),
            "klage-over-privat": ("klage over en privat virksomheds eller et massemedies afgørelse eller en tvist mellem private læst som klage over en myndigheds afgørelse", False),
            "domstolsanke": ("anke af en dom til en domstol læst som klagevej", True),
-           "bemyndigelse": ("ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen \"fastsætte regler om, at … kan påklages til X\" er rettet i læseren 2026-11-27)", False),
+           "bemyndigelse": ("ministerens bemyndigelse til at fastsætte regler om klageadgang læst som klagevej (formen \"fastsætte regler om, at … kan påklages til X\" er rettet i læseren 2026-11-27, \"regler om adgang til at klage til X\" 2026-12-17)", False),
            "overgangsregel": ("overgangsregel for verserende eller ældre klagesager (\"færdigbehandles\")", True),
            "frist-eller-klageberettigelse": ("frist- eller klageberettigelsesregel, der forudsætter en klage, men ikke giver klageadgang over dokumentets afgørelser", False),
            "forkert-saetningsled": ("klageinstansen taget fra et andet sætningsled (en relativsætning, \"adressater for X's afgørelser\")", False),
@@ -319,7 +323,7 @@ KLASSER = {"kompetenceafgraensning": ("en bestemmelse, der afgrænser et klageor
            "afgoerelse-sammensat-ord": ("afgørende myndighed læst af et sammensat ord (\"X's afgørelseskompetence\")", True),
            "til-brug-for-tilsyn": ("\"til brug for X's tilsyn med\": oplysninger videregives til et tilsyn efter en anden lov", True),
            "henvisning-til-andet-tilsyn": ("omtale af et tilsyn efter anden lovgivning (\"den lovgivning, som X fører tilsyn med\")", False),
-           "tilsyn-med-person": ("tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes (\"fører tilsyn med den dømte\" og \"med, at den dømte\" er rettet i læseren 2026-11-27)", False),
+           "tilsyn-med-person": ("tilsyn med en dømt eller en person under strafferetlige vilkår, ikke med at lovens regler overholdes (\"fører tilsyn med den dømte\" og \"med, at den dømte\" er rettet i læseren 2026-11-27, \"tilsyn med personer, som i henhold til dom\" 2026-12-17)", False),
            "godkendelse-eller-udbetaling": ("kontrol som led i behandlingen af en anmeldelse eller en udbetaling", False),
            "forkert-domstol": ("\"retten\" sat til en domstol, som en anden sætning i dokumentet nævner uden at give en vej til den", True),
            "forkert-afgoerende-myndighed": ("afgørende myndighed læst af \"klager over afgørelser truffet af X\", hvor kun klageinstansens afgørelse kan indbringes", True),
@@ -427,6 +431,7 @@ def aendringsdomme(domme: list[dict], ude: list[dict]) -> str:
             + (f" På de dokumenter og mål, der er holdt ude her, er {sum(d['dom'] == 'right' for d in holdt)} af {len(holdt)} domme rigtige" + (f"; {uden} af dem har ingen dom" if uden else "") + "." if ude else "")
             + " Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke."
             " Dommene er afsagt 2026-11-28" + (f"; de led, rettelserne samme dag ændrede, er dømt igen ({igen} linjer med `runde`; `MANIFEST.md`, evalueringsafsnittet, nævner rettelserne)" if igen else "")
+            + "".join(f"; {n} led er dømt {dag} (feltet `dato`)" for dag, n in sorted(collections.Counter(d["dato"] for d in sidst.values() if "dato" in d).items()))
             + ". Den seneste dom pr. led står sidst i filen og gælder.")
 
 
@@ -441,7 +446,7 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
     """README-afsnittet om genfinding (genfinding.jsonl). En linje uden id er hovedet for et mål: maal, titel, enhed, note, klasser ({klasse: [art, tekst]}; art er "fundet", "mangler" eller
     "udenfor"), fundet (katalogets eller registry'ets egne fundne, når de ikke står som led) og, når leddene er et udtag, population og froe. De andre linjer er led: maal, id og klasse.
     Genfinding er fundne af fundne plus manglende. For et udtag ganges de manglende, og de led i udtaget, der er fundne, op til populationen; intervallet er 95 %-intervallet (wilson) på andelen af manglende.
-    Klasser uden led vises ikke, og et mål uden led får ingen tal."""
+    Klasser uden led vises ikke, og et mål uden led får ingen tal. Hovedets felt tal giver tallet et andet navn end "Genfinding" (et mål for præcision: "fundet" er de rigtige, "mangler" de forkerte, der står)."""
     r = ["", "## Genfinding", "", ("Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28"
          " (`genfinding.jsonl`, målt 2026-12-09): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel) mod de ordrette tekster, og et gennemsyn har afgjort"
          " de led, hvor de var uenige. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger."
@@ -465,7 +470,7 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
             r += ["", f"Udtaget er {n} af {op} {h['enhed']} (frø {h['froe']}). De {mangler} manglende svarer til omkring {skoen} i hele populationen (95 %-interval {nedre}-{oevre})."
                   + (f" Med de {fundet} fundne er genfindingen omkring {procent(fundet, skoen)} % ({procent(fundet, oevre)}-{procent(fundet, nedre)} %)." if fundet else "")]
         elif fundet + mangler:
-            r += ["", f"Genfinding: {fundet} af {fundet + mangler} ({procent(fundet, mangler)} %)."]
+            r += ["", f"{h.get('tal', 'Genfinding')}: {fundet} af {fundet + mangler} ({procent(fundet, mangler)} %)."]
     return r
 
 
@@ -497,7 +502,8 @@ def readme(tal: dict, facit: list[dict], foerste: dict | None = None, stik: dict
     r += ["", "Rigtige og forkerte tæller katalogets eller registry'ets led, mangler tæller facit-led uden modstykke. Præcision er rigtige af rigtige plus forkerte, genfinding er andelen af facit-leddene, der har et modstykke. For vejledninger er kun genfinding målt.",
           *(["", f"Facit er teksten, som den er udstedt, så {len({a['id'] for a in ude})} af de {len(facit)} dokumenter er holdt ude af de mål, hvor kataloget læser kanterne af en senere ændringsforskrift"
              " (feltet `affattet_ved`: hjemmel_for med paragrafnumre og implementerer_EU, det sidste også på katalogpostens `titelfodnote_affattet_ved`, når den nye titelfodnote ikke giver nogen kant;"
-             " feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift);"
+             " feltet `omdoebt_ved`: klageinstans pr. forskrift med afgørende myndighed og tilsynsmyndighed pr. forskrift; de to mål også på katalogpostens `foraeldede_kanter`,"
+             " når en kant er fjernet efter listen over forældede kanter, og de kanter er dømt under Genfinding nedenfor);"
              " de måles ikke mod facit. \"hjemmel_for, kun Retsinformations felt\" og målene mod registry'et har alle dokumenter med. Holdt ude pr. mål: " + "; ".join(
                  f"{m} {sum(c.values())} (" + ", ".join(f"runde {n}: {c[n]}" for n in tal) + ")" for m, c in sorted(holdt.items())) + "." + aendringsdomme(domme, ude)] if holdt else []),
           *(stikproeveafsnit(stik) if stik else []), *(proevelsesafsnit(proeve) if proeve else []), *(genfindingsafsnit(genf) if genf else []), "", "## Forbehold", "",
@@ -575,7 +581,7 @@ def selftest() -> None:
              dom("omdoebt", "A:tilsyn:sty-aeble:lta-2020-9", "wrong", ["sty-aeble"]), dom("laeser", "D:203:tilsyn:sty-aeble:lta-2020-7", dommer_a=None, dommer_b={}),
              dom("indledning", "lta-2020-8", "wrong", gennemsyn=True, dommer_a={}, dommer_b=None), dom("indledning", "lta-2020-9", runde=2, dommer_a={}, dommer_b={})]
     bedoemt = aendringsdomme(liste, holdt)
-    assert "de 1 led, hvor de ikke begge sagde rigtig" in bedoemt and "Gennemgående navneskift: 1 af 2 kanter rigtige; ny indledning: 1 af 2 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 1 af 1 kanter rigtige." in bedoemt
+    assert "de 1 led, hvor de ikke begge sagde rigtig" in bedoemt and "Gennemgående navneskift: 1 af 2 kanter rigtige; ny eller ændret indledning: 1 af 2 forskrifter rigtige; læserens rettelser 2026-11-27 (JGA-201 og JGA-203): 1 af 1 kanter rigtige." in bedoemt
     assert "I 1 af de 2 forkerte mangler et led, uden at nogen kant er forkert (lta-2020-8). I 1 er en kant forkert (A:tilsyn:sty-aeble:lta-2020-9). På de dokumenter og mål, der er holdt ude her, er 2 af 2 domme rigtige." in bedoemt
     assert "er 0 af 0 domme rigtige; 2 af dem har ingen dom." in aendringsdomme([dom("laeser", "x")], holdt) and "holdt ude her" not in aendringsdomme(liste, [])
     assert "sessionens hovedmodel; 2 led har kun den ene models dom), og de 1 led" in bedoemt and bedoemt.endswith(" Dommene er afsagt 2026-11-28; de led, rettelserne samme dag ændrede, er dømt igen (1 linjer med `runde`;"
@@ -583,15 +589,25 @@ def selftest() -> None:
     assert aendringsdomme([dom("laeser", "x", dommer_a={}, dommer_b={})], []).endswith("sessionens hovedmodel), og de 0 led, hvor de ikke begge sagde rigtig, er afgjort af et gennemsyn. Læserens rettelser 2026-11-27 (JGA-201 og JGA-203):"
         " 1 af 1 kanter rigtige. Bedømmelsen dækker alle forskrifter og kanter med de to felter, ikke kun dem i facit. Den måler, om det læste er rigtigt, ikke genfinding: en ændringsforskrift, hvis tekst ikke er hentet, ses ikke."
         " Dommene er afsagt 2026-11-28. Den seneste dom pr. led står sidst i filen og gælder.")
+    assert aendringsdomme([dom("laeser", "x"), dom("indledning", "y", dato="2026-12-17"), dom("titelfodnote", "z", dato="2026-12-17")], []).endswith(
+        " Dommene er afsagt 2026-11-28; 2 led er dømt 2026-12-17 (feltet `dato`). Den seneste dom pr. led står sidst i filen og gælder.")
     assert bedoemt in readme({1: tal3}, facit, ude=holdt, domme=liste) and "ikke målt på anden måde" not in readme({1: tal3}, facit, ude=holdt, domme=liste)
     tal5, afv5 = maal(facit, docs, [*kanter[:2], {**kanter[2], "affattet_ved": "lta-2026-4"}, *kanter[3:], {"from": "sty-aeble", "type": "tilsyn", "to": "lta-2020-9", "omdoebt_ved": ["lta-2026-5"]}], reg, {})
     assert not {"implementerer_EU", "tilsynsmyndighed pr. forskrift"} & set(tal5) and tal5["hjemmel_for"] == tal["hjemmel_for"] and tal5["klageinstans pr. forskrift"] == tal["klageinstans pr. forskrift"]
     assert [(a["maal"], a["led"]) for a in afv5 if a["art"] == UDE] == [("implementerer_EU", "lta-2026-4"), ("tilsynsmyndighed pr. forskrift", "lta-2026-5")]
     tal6, afv6 = maal(facit, {**docs, "lta-2020-9": {"titelfodnote_affattet_ved": "lta-2026-6"}}, kanter, reg, {})
     assert "implementerer_EU" not in tal6 and tal6["hjemmel_for"] == tal["hjemmel_for"] and [(a["maal"], a["led"]) for a in afv6 if a["art"] == UDE] == [("implementerer_EU", "lta-2026-6")]
+    fjernet = [{"from": "naevn-frugt", "type": "klageinstans", "aendret_ved": ["lta-2026-8"]}, {"from": "dom-domstolene", "type": E.PROEVELSE, "aendret_ved": ["lta-2026-9"]}]
+    tal7, afv7 = maal(facit, {**docs, "lta-2020-9": {"foraeldede_kanter": fjernet}}, kanter, reg, {})
+    assert not {"klageinstans pr. forskrift", "afgørende myndighed på klagekanten"} & set(tal7) and tal7["tilsynsmyndighed pr. forskrift"] == tal["tilsynsmyndighed pr. forskrift"] and tal7["hjemmel_for"] == tal["hjemmel_for"]
+    assert [(a["maal"], a["led"]) for a in afv7 if a["art"] == UDE] == [("klageinstans pr. forskrift", "lta-2026-8")]
+    afv8 = maal(facit, {**docs, "lta-2020-9": {"foraeldede_kanter": [{"from": "sty-aeble", "type": "tilsyn", "aendret_ved": ["lta-2026-8"]}]}}, kanter, reg, {})[1]
+    assert [(a["maal"], a["led"]) for a in afv8 if a["art"] == UDE] == [("tilsynsmyndighed pr. forskrift", "lta-2026-8")]
     navn = lambda *x: [{"id": "lta-2025-9", "runde": 1, "gruppe": "forskrift", "hjemmel": [], "eu": [], "tilsyn": [], "klage": [{"klageinstans": n} for n in x]}]
     tal7, _ = maal(navn("Dansk Vand- og Spildevandsforening", "Kommunalbestyrelsen", "Pærenævnet"), {}, [{"from": "org-danva", "type": "klageinstans", "to": "lta-2025-9"}], reg, {})
     assert tal7["klageinstans er en node"] == pr(2, 0, 1) and tal7["klageinstans pr. forskrift"] == pr(1, 0, 1)
+    ret = {**reg, "nodes": [*reg["nodes"], {"id": "dom-landsretterne", "type": "domstol", "navn": "Landsretterne"}]}
+    assert maal(navn("landsretten"), {}, [], ret, {})[0]["klageinstans er en node"] == pr(1, 0, 0) and maal(navn("landsretten"), {}, [], reg, {})[0]["klageinstans er en node"] == pr(0, 0, 1)
     afl = {"lta-2007-1": {"gaeldende_version": "lta-2020-2", "afloeser_fra": "lta-2007-1"}, "lta-2020-2": {}}
     f2 = [{"id": "lta-2025-9", "runde": 1, "gruppe": "forskrift", "hjemmel": [{"dok": "lta-2020-2", "bestemmelser": ["§ 2"]}, {"dok": "lta-2007-1", "bestemmelser": ["§ 3"]}],
            "eu": [], "klage": [], "tilsyn": []}]
@@ -638,6 +654,7 @@ def selftest() -> None:
     g_afsnit = "\n".join(genfindingsafsnit([g_hoved, *g_led, {"maal": "andet", "id": "x", "klasse": "b"}]))
     assert "### Titel\n\nNote.\n\n| Klasse | Sætninger | Tæller som |" in g_afsnit and "uden led" not in g_afsnit
     assert "| fundet af læseren | 3 | fundet |\n| ikke fundet | 1 | mangler |\n| tæller ikke | 2 | udenfor |\n\nGenfinding: 3 af 4 (75 %)." in g_afsnit
+    assert "\n\nPræcision: 3 af 4 (75 %)." in "\n".join(genfindingsafsnit([{**g_hoved, "tal": "Præcision"}, *g_led]))
     g_udtag = "\n".join(genfindingsafsnit([{**g_hoved, "population": 300, "froe": 7, "fundet": 90}, *g_led]))
     assert "Udtaget er 6 af 300 sætninger (frø 7). De 1 manglende svarer til omkring 50 i hele populationen (95 %-interval 9-169). Med de 240 fundne er genfindingen omkring 83 % (59-96 %)." in g_udtag
     for tomt in (g_hoved, {**g_hoved, "fundet": 5}, {**g_hoved, "population": 300, "froe": 7, "fundet": 90}):
