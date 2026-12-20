@@ -7,7 +7,7 @@
 ## development
 - execute commands inside the nix devshell using `nix develop -c <command>`
 - add programs to devshell in flake.nix when you need them
-- never run `nix profile install`, and never change the system or user environment (Nix profile, home-manager, global config) unless explicitly told; a missing tool goes in flake.nix
+- use flake.nix to manage the environment
 - manage python dependencies using uv (`nix develop -c uv ...`)
 - prefer using bash tools over custom python scripts.
 
