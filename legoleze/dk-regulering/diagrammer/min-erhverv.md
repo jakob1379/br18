@@ -628,7 +628,7 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_miljoe
     naevn_energiklagenaevnet -.->|klageinstans| sty_erhvervsstyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| org_udbetaling_danmark
-    lov_produktloven -.->|hjemmel_for| bek_trykbaerende_udstyr
+    lov_produktloven -->|hjemmel_for| bek_trykbaerende_udstyr
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_naturstyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
     naevn_teleklagenaevnet -.->|klageinstans| sty_digitaliseringsstyrelsen

@@ -154,7 +154,7 @@ flowchart LR
     min_justits -->|ressortansvar| lov_forvaltningsloven
     min_justits -.->|ressortansvar| lov_lovtidendeloven
     min_justits -->|ressortansvar| lov_offentlighedsloven
-    min_justits -.->|ressortansvar| lov_retsplejeloven
+    min_justits -->|ressortansvar| lov_retsplejeloven
     min_justits -->|ressortansvar| lov_retssikkerhedsloven_tvangsindgreb
     min_justits -->|ressortansvar| sty_civilstyrelsen
     min_justits -->|ressortansvar| sty_domstolsstyrelsen
@@ -202,7 +202,7 @@ flowchart LR
     min_justits -->|ressortansvar| sty_danmarks_faengsler
     min_justits -.->|ressortansvar| naevn_erstatningsnaevnet
     min_justits -.->|ressortansvar| naevn_ungdomskriminalitetsnaevnet
-    min_justits -.->|ressortansvar| lov_straffeloven
+    min_justits -->|ressortansvar| lov_straffeloven
     min_justits -.->|ressortansvar| lov_politiloven
     min_justits -->|ressortansvar| lov_straffuldbyrdelsesloven
     min_justits -->|ressortansvar| lov_offererstatningsloven
