@@ -563,7 +563,8 @@ def fodnotekanter(t: dict, ny: tuple | None) -> tuple[dict, list[str]]:
     """({EU-retsakt: ændringsforskrift eller None}, udeladte retsakter) for ét dokument: de retsakter, dets fodnoter siger, det gennemfører (t: tekstindeksets række; ny: (ændringsforskrift,
     nye titelfodnoter) fra affattet, eller None). Har en ændringsforskrift affattet eller ophævet titelfodnoten, læses de nye titelfodnoter i stedet for dokumentets egne (de første n_titelnoter),
     og en fodnote længere nede med samme ordlyd som en af de erstattede læses heller ikke: en lovbekendtgørelse gengiver den ændringslov, der satte fodnoten ind, med dens egen titelfodnote.
-    Retsakterne fra den nye fodnote har ændringsforskriften som værdi. Et par i FORKERT_FODNOTE (dokument, retsakt) er udeladt: fodnotens ordlyd i kilden er forvansket, og retsakten er læst forkert."""
+    Retsakterne fra den nye fodnote har ændringsforskriften som værdi. Et par i FORKERT_FODNOTE (dokument, retsakt) er udeladt: fodnotens ordlyd i kilden er forvansket, eller to blinde dommere har fundet kanten forkert, og ingen smal regel retter læsningen
+    (en anden ændringsretsakt efter "som ændret ved A og", en retsakt i en anden retsakts titel uden for TITEL)."""
     ved, titel = ny or (None, [])
     n, uden = t.get("n_titelnoter", 0) if ved else 0, lambda x: re.sub(r"^\d+\)\s*", "", x)
     gamle = {uden(x) for x in t.get("noter", [])[:n]}
@@ -671,10 +672,11 @@ BASIS = re.compile(r"\bnr\. ?(\d+)\.? af (\d{1,2})\. ?(\w+) (\d{4})")
 DELLED = r"(?:ændres )?»([^«»]*)«(?: ændres)? til: »([^«»]*)«|(?:indsættes )?efter:? »([^«»]*)«(?: indsættes)?: »([^«»]*)«|udgår »([^«»]*)«"
 DELHOVED = {"praeambel": r"(?i:I indledningen|I (?:lovens|bekendtgørelsens) indledning)", "noter": r"I fodnote(?:n| (?P<nr>\d+))(?: til (?:lovens|bekendtgørelse\w*) (?:titel|overskrift)\b|(?! til\b))"}
 IKRAFT = re.compile(r"træder (?:(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«]){0,80}? )??i kraft(?: (?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})| (dagen efter bekendtgørelsen i Lovtidende))?")
-AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? affattes)|Fodnoten(?: til (?:lovens|bekendtgørelse\w*) titel)? affattes"
+AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? affatt?es)|Fodnoten(?: til (?:lovens|bekendtgørelse\w*) titel)? affattes"
                       r"|Som fodnote til (?:lovens|bekendtgørelsens) (?:titel|overskrift) indsættes|(?P<udgaar>Fodnoten til (?:lovens|bekendtgørelsens) titel (?:udgår|ophæves))")
 MINISTERDATO = re.compile(r"fastsætter? tidspunktet for|ikrafttræde\w* fastsættes")
-FORKERT_FODNOTE = {("lta-2020-357", "eu-dir-2013-17")}
+FORKERT_FODNOTE = {("lta-2020-357", "eu-dir-2013-17"), ("lta-2005-1233", "eu-dir-2011-62"), ("lta-2010-1021", "eu-dir-2011-15"), ("lta-2022-978", "eu-reg-2012-1024"), ("lta-2023-774", "eu-reg-2012-1024"),
+                   ("lta-2015-1280", "eu-dir-2008-57")}
 NAEVNT = {"praeambel": P.praeambelhjemmel, "noter": lambda t: gennemfoerer(t.split("\n"))}
 
 
@@ -695,6 +697,13 @@ def basisforskrift(indledning: str) -> tuple[str, str] | None:
     foer = re.split(r"ændret|med de ændringer", indledning)[0]
     b = None if "sat i kraft for" in indledning else re.search(r"jf\. lovbekendtgørelse " + BASIS.pattern, foer) or BASIS.search(foer)
     return b and (f"lta-{b[4]}-{int(b[1])}", f"{b[4]}-{X.MONTHS.get(b[3].lower(), 0):02d}-{int(b[2]):02d}")
+
+
+def fejlcitat(praeambel: str, ids: dict) -> set[str]:
+    """De katalog-id'er, en henvisning "lov (lovbekendtgørelse) nr. … af <dato>" i præamblen rammer forkert: katalogets dokument med det nummer og år er ikke en lov og er udstedt en anden dag
+    ("lov nr. 2 af 28. december 2022" er ikke BEK nr. 2 af 3. januar 2022). En lov med en anden dato er en skrivefejl i datoen og er ikke med."""
+    return {i for b in re.finditer(r"\blov(?:bekendtgørelse)? " + BASIS.pattern, praeambel)
+            if (i := f"lta-{b[4]}-{int(b[1])}") in ids and "lov" not in ids[i]["type"] and ids[i]["datoer"].get("udstedt") != f"{b[4]}-{X.MONTHS.get(b[3].lower(), 0):02d}-{int(b[2]):02d}"}
 
 
 def omdoebninger(xml: str) -> list[tuple[str, set | None, str, str]]:
@@ -1267,7 +1276,7 @@ def katalog() -> dict:
     findes = {(e["from"], e["type"], e["to"]) for e in kanter}
     for i in sorted(hjemmel):
         if ids[i]["type"] in FORSKRIFTER or not i.startswith("lta-"):
-            citeret = [(c, b) for c, b in P.praeambelhjemmel(praeambel.get(i, "")) if c in ids and c != i]
+            citeret = [(c, b) for c, b in P.praeambelhjemmel(praeambel.get(i, "")) if c in ids and c != i and c not in fejlcitat(praeambel.get(i, ""), ids)]
             love, ved = list(dict.fromkeys(hjemmel[i])), [ids[a] for a in dict.fromkeys((ny["praeambel"][i][0], *dele["praeambel"].get(i, [])))] if i in ny["praeambel"] else None
             kanter += [hjemmelkant(ids[i], ids[lov], [x for x in citeret if lovled(ids, x[0]) == lovled(ids, lov)], ved) for lov in love]
             stats["præamblens henvisninger"] += len(citeret)
@@ -1899,6 +1908,9 @@ def selftest() -> None:
     tom = indl("I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændringer:") + aen("<Linea><Char>Indledningen affattes således:</Char></Linea>")
     assert indsat(tom + aen("<Linea><Char>§ 9 affattes således:</Char></Linea>", "<Paragraf>z</Paragraf>")) == []
     assert indsat(tom.replace("<AendringNyTekst>", "<AendringNyTekst></AendringNyTekst><AendringNyTekst>a</AendringNyTekst><AendringNyTekst>b")) == [("lta-2015-12|2015-03-03", "praeambel", "a")]
+    assert indsat(tom.replace("affattes", "affates").replace("<AendringNyTekst>", "<AendringNyTekst>a</AendringNyTekst><AendringNyTekst>b")) == [("lta-2015-12|2015-03-03", "praeambel", "a")]
+    ikkelov = {"lta-2022-2": {"type": "bekendtgørelse", "datoer": {"udstedt": "2022-01-03"}}, "lta-2022-9": {"type": "ændringslov", "datoer": {"udstedt": "2022-05-01"}}, "lta-2022-7": {"type": "bekendtgørelse", "datoer": {"udstedt": "2022-03-03"}}}
+    assert fejlcitat("I medfør af § 1 i midlertidig bevillingslov, lov nr. 2 af 28. december 2022, § 3 i lov nr. 9 af 2. maj 2022, § 5 i bekendtgørelse nr. 7 af 4. marts 2022 og § 6 i lov nr. 8 af 1. juni 2022 fastsættes:", ikkelov) == {"lta-2022-2"}
     assert indsat(indl("I lov om dykkerarbejde, jf. lovbekendtgørelse nr. 18 af 7. januar 2000, som sat i kraft for Grønland ved anordning nr. 728 af 19. august 2003, foretages følgende ændring:")
                   + aen("<Linea><Char>Fodnoten til lovens titel ophæves.</Char></Linea>")) == []
     dele = lambda x: indl("I bekendtgørelse nr. 12 af 3. marts 2015 om æbler, som ændret ved bekendtgørelse nr. 40 af 1. maj 2019, foretages følgende ændringer:") + aen(f"<Linea><Char>{x}</Char></Linea>")
