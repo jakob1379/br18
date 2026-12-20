@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 113 · kanter: 229
+Noder: 115 · kanter: 231
 
 ```mermaid
 flowchart LR
@@ -82,6 +82,8 @@ flowchart LR
     bek_udledning_forurenende_stoffer["Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr. 1433 af 21/11/2017)"]:::retsakt
     bek_miljoeaktiviteter["Bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
+    bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
     bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
     bek_vandindvinding["Bekendtgørelse om vandindvinding og vandforsyning (BEK nr. 867 af 20/06/2025)"]:::retsakt
@@ -179,7 +181,7 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_bekaempelsesmidler
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_brugerbetaling_miljoe
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_godkendelse
-    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_jordflytning
+    lov_miljoebeskyttelsesloven -.->|hjemmel_for| bek_jordflytning
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoeaktiviteter
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoetilsyn
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_olietanke
@@ -252,7 +254,7 @@ flowchart LR
     min_miljoe -.->|ressortansvar| lov_miljoeskadeloven
     min_miljoe -.->|ressortansvar| lov_naturbeskyttelsesloven
     min_miljoe -.->|ressortansvar| lov_oversvoemmelsesloven
-    min_miljoe -.->|ressortansvar| lov_raastofloven
+    min_miljoe -->|ressortansvar| lov_raastofloven
     min_miljoe -->|ressortansvar| lov_vandforsyningsloven
     min_miljoe -->|ressortansvar| naevn_natur_og_miljoeklagenaevnet
     min_miljoe -.->|ressortansvar| org_danmarks_miljoeportal
@@ -356,6 +358,8 @@ flowchart LR
     bek_habitat -->|implementerer_EU| eu_dir_1992_43
     bek_habitat -->|implementerer_EU| eu_dir_2009_147
     bek_affaldsaktoer -->|implementerer_EU| eu_dir_2008_98
+    bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
+    bek_ens_opgaver -->|hjemmel_for| bek_energisyn
 ```
 
 [← Overblik](oversigt.md)

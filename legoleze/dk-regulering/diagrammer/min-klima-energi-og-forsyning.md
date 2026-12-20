@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 148 · kanter: 299
+Noder: 148 · kanter: 301
 
 ```mermaid
 flowchart LR
@@ -235,7 +235,7 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_bekaempelsesmidler
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_brugerbetaling_miljoe
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_godkendelse
-    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_jordflytning
+    lov_miljoebeskyttelsesloven -.->|hjemmel_for| bek_jordflytning
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoeaktiviteter
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoetilsyn
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_olietanke
@@ -309,7 +309,7 @@ flowchart LR
     sty_energistyrelsen -->|klageinstans| org_energimaerkningsfirmaer
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affald
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affaldsaktoer
-    min_klima_energi_og_forsyning -.->|ressortansvar| bek_affaldsvarmeprisloft
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_affaldsvarmeprisloft
     min_klima_energi_og_forsyning -->|ressortansvar| lov_adresseloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_betalingsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_co2_kvoteloven
@@ -441,6 +441,8 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     dom_domstolene -->|domstolsproevelse| min_klima_energi_og_forsyning
     dom_domstolene -->|domstolsproevelse| org_energinet
+    bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
+    bek_ens_opgaver -->|hjemmel_for| bek_energisyn
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

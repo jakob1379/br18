@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 69 · kanter: 125
+Noder: 71 · kanter: 127
 
 ```mermaid
 flowchart LR
@@ -54,6 +54,8 @@ flowchart LR
     bek_udledning_forurenende_stoffer["Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr. 1433 af 21/11/2017)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
     bek_miljoevurdering["Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter (miljøvurderingsbekendtgørelsen)"]:::retsakt
+    bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_vandloebsregulativer["Bekendtgørelse om regulativer for offentlige vandløb (BEK nr. 919 af 27/06/2016)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
     vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 10226 af 2019)"]:::retsakt
@@ -208,6 +210,8 @@ flowchart LR
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
+    bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
+    bek_ens_opgaver -->|hjemmel_for| bek_energisyn
 ```
 
 [← Overblik](oversigt.md)

@@ -89,10 +89,10 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| raad_laegemiddelnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| org_patienterstatningen
     min_sundhed_og_kirke -->|ressortansvar| lov_sundhedsloven
-    min_sundhed_og_kirke -.->|ressortansvar| lov_autorisation_sundhedspersoner
-    min_sundhed_og_kirke -.->|ressortansvar| lov_klage_og_erstatningsloven
+    min_sundhed_og_kirke -->|ressortansvar| lov_autorisation_sundhedspersoner
+    min_sundhed_og_kirke -->|ressortansvar| lov_klage_og_erstatningsloven
     min_sundhed_og_kirke -->|ressortansvar| lov_laegemiddelloven
-    min_sundhed_og_kirke -.->|ressortansvar| lov_psykiatriloven
+    min_sundhed_og_kirke -->|ressortansvar| lov_psykiatriloven
     lov_sundhedsloven -->|hjemmel_for| sty_sundhedsstyrelsen
     lov_sundhedsloven -->|hjemmel_for| sty_styrelsen_for_patientsikkerhed
     lov_autorisation_sundhedspersoner -->|hjemmel_for| sty_styrelsen_for_patientsikkerhed
@@ -102,31 +102,31 @@ flowchart LR
     lov_laegemiddelloven -->|hjemmel_for| raad_laegemiddelnaevnet
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_forretningsorden_disciplinaernaevn
     bek_forretningsorden_disciplinaernaevn -.->|hjemmel_for| naevn_sundhedsvaesenets_disciplinaernaevn
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_disciplinaernaevn
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_disciplinaernaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_forretningsorden_ankenaevnet_for_patienterstatningen
     bek_forretningsorden_ankenaevnet_for_patienterstatningen -.->|hjemmel_for| naevn_ankenaevnet_for_patienterstatningen
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_ankenaevnet_for_patienterstatningen
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_ankenaevnet_for_patienterstatningen
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_forretningsorden_tvangsbehandlingsnaevnet
     bek_forretningsorden_tvangsbehandlingsnaevnet -.->|hjemmel_for| naevn_tvangsbehandlingsnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_tvangsbehandlingsnaevnet
     lov_psykiatriloven -->|hjemmel_for| bek_forretningsorden_psykiatriske_patientklagenaevn
     bek_forretningsorden_psykiatriske_patientklagenaevn -.->|hjemmel_for| naevn_det_psykiatriske_patientklagenaevn
-    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_psykiatriske_patientklagenaevn
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_psykiatriske_patientklagenaevn
     lov_psykiatriloven -->|hjemmel_for| bek_forretningsorden_psykiatriske_ankenaevn
     bek_forretningsorden_psykiatriske_ankenaevn -.->|hjemmel_for| naevn_det_psykiatriske_ankenaevn
     min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_psykiatriske_ankenaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_vedtaegter_patienterstatningen
     bek_vedtaegter_patienterstatningen -.->|hjemmel_for| org_patienterstatningen
-    min_sundhed_og_kirke -.->|ressortansvar| bek_vedtaegter_patienterstatningen
+    min_sundhed_og_kirke -->|ressortansvar| bek_vedtaegter_patienterstatningen
     lov_laegemiddelloven -->|hjemmel_for| bek_forretningsorden_laegemiddelnaevnet
     bek_forretningsorden_laegemiddelnaevnet -.->|hjemmel_for| raad_laegemiddelnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_laegemiddelnaevnet
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_patientklager_screening_af_klager
     bek_patientklager_screening_af_klager -.->|hjemmel_for| sty_styrelsen_for_patientklager
-    min_sundhed_og_kirke -.->|ressortansvar| bek_patientklager_screening_af_klager
+    min_sundhed_og_kirke -->|ressortansvar| bek_patientklager_screening_af_klager
     lov_klage_og_erstatningsloven -->|hjemmel_for| bek_ikke_autoriserede_persongrupper_disciplinaernaevn
     bek_ikke_autoriserede_persongrupper_disciplinaernaevn -.->|hjemmel_for| naevn_sundhedsvaesenets_disciplinaernaevn
-    min_sundhed_og_kirke -.->|ressortansvar| bek_ikke_autoriserede_persongrupper_disciplinaernaevn
+    min_sundhed_og_kirke -->|ressortansvar| bek_ikke_autoriserede_persongrupper_disciplinaernaevn
     naevn_ankenaevnet_for_patienterstatningen -.->|klageinstans| org_patienterstatningen
     naevn_ankenaevnet_for_tilsynsafgoerelser -->|klageinstans| sty_styrelsen_for_patientsikkerhed
     sty_styrelsen_for_patientklager -.->|klageinstans| kommune_alle

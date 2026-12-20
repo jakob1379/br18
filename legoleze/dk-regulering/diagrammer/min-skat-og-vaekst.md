@@ -155,7 +155,7 @@ flowchart LR
     min_skat_og_vaekst -.->|ressortansvar| raad_det_systemiske_risikoraad
     min_skat_og_vaekst -.->|ressortansvar| lov_finansiel_virksomhed
     min_skat_og_vaekst -.->|ressortansvar| lov_hvidvaskloven
-    min_skat_og_vaekst -.->|ressortansvar| lov_lov_om_betalinger
+    min_skat_og_vaekst -->|ressortansvar| lov_lov_om_betalinger
     min_skat_og_vaekst -.->|ressortansvar| lov_kapitalmarkedsloven
     min_skat_og_vaekst -.->|ressortansvar| lov_forsikringsvirksomhed
     min_skat_og_vaekst -.->|ressortansvar| lov_restrukturering_og_afvikling

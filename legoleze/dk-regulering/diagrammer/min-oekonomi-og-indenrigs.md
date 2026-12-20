@@ -33,7 +33,7 @@ flowchart LR
     lov_regionsloven -->|hjemmel_for| region_alle
     lov_regionsloven -->|hjemmel_for| sty_ankestyrelsen
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_kommunestyrelsesloven
-    min_oekonomi_og_indenrigs -.->|ressortansvar| lov_regionsloven
+    min_oekonomi_og_indenrigs -->|ressortansvar| lov_regionsloven
     min_oekonomi_og_indenrigs -->|ressortansvar| org_statsforvaltningen
     min_oekonomi_og_indenrigs -->|tilsyn| kommune_alle
     min_oekonomi_og_indenrigs -->|tilsyn| region_alle

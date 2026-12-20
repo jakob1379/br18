@@ -256,7 +256,7 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_andelsbolig_oplysningspligt
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_br18
     min_boern_aeldre_og_bolig -.->|ressortansvar| bek_bsf_eftersyn
-    min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggesagsgebyr
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggesagsgebyr
     min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggevarer_cpr2011
     min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggevarer_cpr2024
     min_boern_aeldre_og_bolig -.->|ressortansvar| bek_certificering

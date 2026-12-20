@@ -6,7 +6,7 @@
 - Øvrige samlinger: **131080** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)
 - Seneste udstedelsesdato i datasættet: 2026-11-20
 - Status høstet: 2026-11-12 – 2026-11-23
-- Kanter: 349864 · EU-retsakter refereret: 1986 · koblet til registry-noder: 413
+- Kanter: 349864 · EU-retsakter refereret: 1986 · koblet til registry-noder: 414
 
 ## Dokumenttyper
 
