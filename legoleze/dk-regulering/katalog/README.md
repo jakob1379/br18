@@ -6,7 +6,7 @@
 - Øvrige samlinger: **131080** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)
 - Seneste udstedelsesdato i datasættet: 2026-11-20
 - Status høstet: 2026-11-12 – 2026-11-23
-- Kanter: 346925 · EU-retsakter refereret: 1943 · koblet til registry-noder: 413
+- Kanter: 349868 · EU-retsakter refereret: 1986 · koblet til registry-noder: 413
 
 ## Dokumenttyper
 
@@ -151,16 +151,16 @@
 
 | Kanttype | verificeret | sandsynlig | ukendt |
 |---|---:|---:|---:|
-| domstolsproevelse | 0 | 117 | 0 |
-| henviser_til | 101677 | 92122 | 0 |
-| hjemmel_for | 88597 | 0 | 0 |
-| implementerer_EU | 0 | 1353 | 1141 |
-| klageinstans | 0 | 543 | 0 |
+| domstolsproevelse | 0 | 118 | 0 |
+| henviser_til | 104136 | 92122 | 0 |
+| hjemmel_for | 88815 | 0 | 0 |
+| implementerer_EU | 0 | 1631 | 1118 |
+| klageinstans | 0 | 551 | 0 |
 | ressortansvar | 19613 | 10460 | 247 |
-| tilsyn | 0 | 583 | 0 |
+| tilsyn | 0 | 585 | 0 |
 | udsteder | 29809 | 663 | 0 |
 
-Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 520 af 1243. 14 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 190 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 37 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 11 kanter fra dokumentets egne bestemmelser i 9 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
+Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 530 af 1254. 16 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 736 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 96 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 10 kanter fra dokumentets egne bestemmelser i 8 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
 
 ## Øvrige samlinger
 
@@ -212,11 +212,11 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 
 ## Tekst
 
-Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 119 af de 1243 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
+Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 126 af de 1254 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
 
 | Samling | XML hentet | heraf med tekst | heraf gældende med tekst | Tegn (mio.) | med præambel | med EU-retsakt |
 |---|---:|---:|---:|---:|---:|---:|
-| Lovtidende A | 2945 | 2058 | 1968 | 103.9 | 1386 | 672 |
+| Lovtidende A | 4904 | 3849 | 3672 | 116.4 | 1507 | 815 |
 | Ministerialtidende | 120 | 16 | 16 | 0.7 | 2 | 0 |
 | Retsinformation (administrative forskrifter og afgørelser) | 1293 | 735 | 735 | 24.8 | 5 | 14 |
 | Folketingets Ombudsmand | 19 | 19 | 19 | 0.9 | 0 | 0 |
@@ -230,12 +230,12 @@ Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/t
 | `eu-reg-2004-853` | 32004R0853 | 183 | 20 | 0 |  |
 | `eu-reg-2016-429` | 32016R0429 | 160 | 37 | 0 |  |
 | `eu-reg-2013-575` | 32013R0575 | 159 | 70 | 0 |  |
-| `eu-dir-1992-43` | 31992L0043 | 151 | 44 | 109 | ja |
+| `eu-dir-1992-43` | 31992L0043 | 151 | 44 | 110 | ja |
 | `eu-reg-2014-651` | 32014R0651 | 151 | 68 | 0 |  |
 | `eu-reg-2009-987` | 32009R0987 | 140 | 23 | 0 |  |
-| `eu-dir-2005-36` | 32005L0036 | 127 | 48 | 60 | ja |
+| `eu-dir-2005-36` | 32005L0036 | 127 | 48 | 69 | ja |
 | `eu-reg-2002-178` | 32002R0178 | 108 | 19 | 0 |  |
-| `eu-dir-2009-138` | 32009L0138 | 106 | 31 | 18 |  |
+| `eu-dir-2009-138` | 32009L0138 | 106 | 31 | 17 |  |
 | `eu-reg-2009-1069` | 32009R1069 | 104 | 30 | 0 |  |
 | `eu-reg-2001-999` | 32001R0999 | 103 | 13 | 0 |  |
 | `eu-reg-2008-1272` | 32008R1272 | 100 | 22 | 0 | ja |
@@ -244,15 +244,15 @@ Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/t
 | `eu-reg-2013-1308` | 32013R1308 | 94 | 28 | 0 |  |
 | `eu-reg-1994-2100` | 31994R2100 | 92 | 6 | 0 |  |
 | `eu-dir-1979-117` | 31979L0117 | 92 | 13 | 5 |  |
-| `eu-dir-2009-65` | 32009L0065 | 91 | 19 | 45 |  |
+| `eu-dir-2009-65` | 32009L0065 | 91 | 19 | 48 |  |
 | `eu-dir-2003-87` | 32003L0087 | 89 | 13 | 20 | ja |
-| `eu-dir-2004-39` | 32004L0039 | 88 | 13 | 42 |  |
+| `eu-dir-2004-39` | 32004L0039 | 88 | 13 | 40 |  |
 | `eu-reg-2014-808` | 32014R0808 | 88 | 29 | 0 |  |
 | `eu-dir-2013-36` | 32013L0036 | 87 | 30 | 32 |  |
 | `eu-reg-2013-1307` | 32013R1307 | 85 | 20 | 0 |  |
 | `eu-reg-2013-1407` | 32013R1407 | 82 | 38 | 0 |  |
 | `eu-reg-2017-625` | 32017R0625 | 82 | 18 | 0 |  |
-| `eu-dir-2014-65` | 32014L0065 | 80 | 24 | 48 |  |
+| `eu-dir-2014-65` | 32014L0065 | 80 | 24 | 51 |  |
 | `eu-reg-2004-882` | 32004R0882 | 79 | 1 | 0 |  |
 | `eu-reg-2004-852` | 32004R0852 | 75 | 4 | 0 |  |
 | `eu-reg-2013-1306` | 32013R1306 | 73 | 20 | 0 |  |
