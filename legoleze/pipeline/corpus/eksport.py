@@ -326,11 +326,12 @@ ALIAS = {"kommunalbestyrelsen": "kommune-alle", "kommunen": "kommune-alle", "kom
          "de ekspropriations og taksationsmyndigheder": "naevn-ekspropriationskommissionerne", "ekspropriations og taksationsmyndighederne": "naevn-ekspropriationskommissionerne",
          "huslejenævnet": "naevn-huslejenaevn", "skatteankenævnene": "naevn-skatteankenaevn", "vurderingsankenævnene": "naevn-vurderingsankenaevn",
          "motorankenævnene": "naevn-motorankenaevn", "skatteankeforvaltningen": "sty-skatteankestyrelsen", "statsadvokaten": "sty-statsadvokaterne",
-         "provstiudvalget": "tilsyn-provstiudvalgene", "trafik og byggestyrelsen": "sty-trafik-bygge-og-boligstyrelsen", "københavns kommune": "kommune-alle",
-         "havnaturfonden": "sty-miljoestyrelsen"}
+         "provstiudvalget": "tilsyn-provstiudvalgene", "trafik og byggestyrelsen": "sty-trafik-bygge-og-boligstyrelsen", "københavns kommune": "kommune-alle"}
 SAETNING = re.compile(r"(?<=[.;])\s+(?=[A-ZÆØÅ])")
 KLAGE = re.compile(r"(?:\b(?:påklages?|klages|indbringes?|anke[sr]?)\b(?P<m>[^.;]{0,160}?)\b(?:til|for)|\bklager? til)\s+(?P<end>(?:en\s+)?anden administrativ myndighed end\s+)?",
                    re.IGNORECASE)
+ANDET_END_KLAGE = re.compile(r"\btilladelse\s+til\s+anke\b[^,;]*$|\b(?:ansøgning(?:en)?|kopi\s+af\b[^,;]*|indbringe[rs]?\s+opsigelsen)\s+(?:til|for)\s+$|\boplysning\s+om,\s+at\b[^,;]*$|\bved\s+lov,?\s+kan\s+påklages\s+til\s+$",
+                             re.IGNORECASE)
 SAG = re.compile(r"\b(?:sag(?:en|er|erne)?|tvist(?:en|er|erne)?|(?:erstatnings)?spørgsmål(?:et)?)\b", re.IGNORECASE)
 BEHANDLER = re.compile(r"\s+(?:behandler|afgør|træffer afgørelse (?:i|om)) klager\b", re.IGNORECASE)
 TILSYN = re.compile(r"\b(?:(?:kan|skal)\s+)?(?:fører?|udøver|varetager)\s+(?P<m>(?:(?!ikke\b|hverken\b)[\w,-]+\s+){0,7}?)(?:tilsyn|kontrol)(?:et|len)?\b", re.IGNORECASE)
@@ -398,7 +399,8 @@ def laeser(reg: dict):
     """(klager, tilsyn, ukendte): tre funktioner, der læser én sætning mod registry'ets instansnavne (myndigheder, med ALIAS og genitiv-s).
     klager(sætning) giver [(klageinstans, afgørende myndighed eller None)] for "kan påklages til X", "kan indbringes for X", "klage til X",
     "ikke … anden administrativ myndighed end X" og "X behandler klager"; ikke for "kan ikke påklages til X", ikke for domstolene under ét, ikke når
-    det er en sag, en tvist eller et (erstatnings)spørgsmål, der indbringes, ikke for en sætning, der opregner andre forskrifter, ikke i en overgangsregel ("færdigbehandles"),
+    det er en sag, en tvist eller et (erstatnings)spørgsmål, der indbringes, ikke når det er noget andet end en klage, der går til X (ANDET_END_KLAGE: "Ansøgning om tilladelse til anke skal indgives til X",
+    "ansøgningen til X", "skal kopi af notitsen sendes til X", "skal udlejeren indbringe opsigelsen for X", "oplysning om, at beregningen kan indbringes for X" og "der ved lov kan påklages til X", som er en anden lovs klagevej), ikke for en sætning, der opregner andre forskrifter, ikke i en overgangsregel ("færdigbehandles"),
     ikke i en bemyndigelse til at åbne klageadgangen (REGLER_OM_AT: "ministeren kan fastsætte regler om, at afgørelser kan påklages til X"; "afgørelser efter regler fastsat i medfør af § 5
     kan påklages til X" er en klageadgang, og det er et nyt led efter ", og" også: "ministeren fastsætter regler om gebyr, og X's afgørelser om, at gebyret ikke er betalt, kan påklages til Y"; kun ", og om" og ", og regler" fører bemyndigelsen videre;
     KAN_BESTEMME: "ministeren kan bestemme, at sådanne afgørelser kan påklages til X", også efter ", og at", men ikke når at-sætningen er sluttet med ", kan" eller ", skal" ("afgørelser om opgaver, som
@@ -478,7 +480,7 @@ def laeser(reg: dict):
         klage = [] if ophaever or OVERGANG.search(saetning) else [
             *((saetning[m.end():], False) for m in KLAGE.finditer(saetning)
               if (m["end"] or not (re.search(r"\bikke\b[^,]{0,40}$", saetning[:m.start()]) or re.search(r"\bikke\b", m["m"] or "") or SAG.search(saetning[:m.end()])))
-              and not (m[0][:4].lower() in ("anke", "indb") and (foerst(saetning[m.end():]) or "").startswith("dom-")) and not BEMYNDIGET.search(saetning[:m.start()])),
+              and not (m[0][:4].lower() in ("anke", "indb") and (foerst(saetning[m.end():]) or "").startswith("dom-")) and not BEMYNDIGET.search(saetning[:m.start()]) and not ANDET_END_KLAGE.search(saetning[:m.end()])),
             *((saetning[:m.start()], True) for m in BEHANDLER.finditer(saetning) if not BEMYNDIGET.search(saetning[:m.start()]))]
         tils = [(m["m"], False) if len(m["m"].split()) > 2 or foerst(m["m"]) else (PLIGT.sub(r"\1", saetning[:m.start()]), True) for m in TILSYN.finditer(saetning) if not DOEMT.match(saetning, m.end())]
         paa = [(saetning[m.end():], False) if m[0].lower().endswith(("påse", "påser", "kontrollere", "kontrollerer")) and (saetning[:m.start()].rstrip().endswith(",")
@@ -1508,6 +1510,15 @@ def selftest() -> None:
     for saetning, ventet in (("Æblestyrelsens afgørelser efter § 4 kan påklages til Frugtklagenævnet.", [("naevn-frugt", "sty-aeble")]),
                              ("Afgørelser efter bekendtgørelsen kan indbringes for Æble- og Pærenævnet inden 4 uger.", [("naevn-ae-og-p", None)]),
                              ("Afgørelser efter § 4 kan ikke påklages til Frugtklagenævnet.", []),
+                             ("Ansøgning om tilladelse til anke skal indgives til Frugtklagenævnet inden 14 dage efter dommens afsigelse.", []),
+                             ("Hvis det er avleren, der ønsker at anke, skal den samtidig med ansøgningen til Frugtklagenævnet sende underretning til modparten.", []),
+                             ("Hvis der klages over personale i plantagen, skal kopi af notitsen sendes til Frugtklagenævnet.", []),
+                             ("Beregningen skal sammen med oplysning om, at beregningen kan indbringes for Frugtklagenævnet, være kommet frem til lejerne.", []),
+                             ("Gør lejeren indsigelse, skal udlejeren indbringe opsigelsen for Frugtklagenævnet senest 6 uger efter fristens udløb.", []),
+                             ("Afgørelser truffet af Æblestyrelsen, der ved lov, kan påklages til Frugtklagenævnet, kan ikke påklages til ministeren.", []),
+                             ("Afslag på ansøgning om tilladelse kan påklages til Frugtklagenævnet.", [("naevn-frugt", None)]),
+                             ("Æblestyrelsens afgørelse om opsigelse kan påklages til Frugtklagenævnet.", [("naevn-frugt", "sty-aeble")]),
+                             ("Afgørelsen skal indeholde oplysning om klagefrist og kan påklages til Frugtklagenævnet.", [("naevn-frugt", None)]),
                              ("Afgørelser kan ikke indbringes for anden administrativ myndighed end Frugtklagenævnet.", [("naevn-frugt", None)]),
                              ("Frugtklagenævnet behandler klager over afgørelser truffet af kommunalbestyrelsen.", [("naevn-frugt", "kommune-alle")]),
                              ("Klage til Frugtklagenævnet over kommunalbestyrelsens afgørelser indgives skriftligt.", [("naevn-frugt", "kommune-alle")]),
@@ -1704,7 +1715,7 @@ def selftest() -> None:
         assert laeser(kirke)[0](saetning) == ventet, (saetning, laeser(kirke)[0](saetning))
     for saetning, ventet in (("Tilsynet med menighedsrådenes økonomiske forvaltning varetages af provstiudvalget og stiftsøvrigheden.", ["tilsyn-provstiudvalgene"]),
                              ("Tilsynet med selskabets overholdelse af reglerne varetages af Københavns Kommune for Cityringens byggepladser.", ["kommune-alle"]),
-                             ("Tilsagnshaver skal oplyse om forhold af betydning for Havnaturfondens kontrol med at fastsatte vilkår overholdes.", ["sty-miljoestyrelsen"]),
+                             ("Tilsagnshaver skal oplyse om forhold af betydning for Havnaturfondens kontrol med at fastsatte vilkår overholdes.", []),
                              ("Borgerrådgiveren i Københavns Kommune fører tilsyn med, at reglerne overholdes.", []), ("Præsidenten for Vestre Landsret fører tilsyn med, at reglerne overholdes.", []),
                              ("Told- og skatteforvaltningen fører tilsyn med ordningen.", [])):
         assert laeser(kirke)[1](saetning) == ventet, (saetning, laeser(kirke)[1](saetning))
