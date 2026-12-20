@@ -701,7 +701,8 @@ def basisforskrift(indledning: str) -> tuple[str, str] | None:
 
 def fejlcitat(praeambel: str, ids: dict) -> set[str]:
     """De katalog-id'er, en henvisning "lov (lovbekendtgørelse) nr. … af <dato>" i præamblen rammer forkert: katalogets dokument med det nummer og år er ikke en lov og er udstedt en anden dag
-    ("lov nr. 2 af 28. december 2022" er ikke BEK nr. 2 af 3. januar 2022). En lov med en anden dato er en skrivefejl i datoen og er ikke med."""
+    ("lov nr. 2 af 28. december 2022" er ikke BEK nr. 2 af 3. januar 2022). En lov med en anden dato er en skrivefejl i datoen og er ikke med.
+    Kaldestedet fjerner alle præamblens henvisninger til id'et, også en rigtig henvisning til samme dokument i samme præambel (ingen kendt forekomst)."""
     return {i for b in re.finditer(r"\blov(?:bekendtgørelse)? " + BASIS.pattern, praeambel)
             if (i := f"lta-{b[4]}-{int(b[1])}") in ids and "lov" not in ids[i]["type"] and ids[i]["datoer"].get("udstedt") != f"{b[4]}-{X.MONTHS.get(b[3].lower(), 0):02d}-{int(b[2]):02d}"}
 
