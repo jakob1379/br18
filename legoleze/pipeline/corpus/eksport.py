@@ -39,23 +39,33 @@ katalog/eu_index.jsonl ajourføres med de retsakter, kun fodnoterne nævner (eui
 tekst-samforekomst: retsakten står i samme bestemmelse som "gennemfører") fjernes for dokumenter, hvis tekst er hentet, fordi fodnoten dér er læst,
 og sættes ellers til ukendt: i evalueringssættet (eval.py) var de kun rigtige, når fodnoten også nævnte retsakten.
 
-Har en gældende ændringsforskrift i Lovtidende A, der efter sin egen tekst er trådt i kraft (i_kraft), affattet en gældende forskrifts indledning eller titelfodnote på ny (tekstindeksets felt
+Har en gældende ændringsforskrift i Lovtidende A ved en ændring, der efter ændringsforskriftens egen tekst er trådt i kraft (se Ikrafttræden nedenfor), affattet en gældende forskrifts indledning eller titelfodnote på ny (tekstindeksets felt
 indsat; indsat og affattet), læses hjemmel og EU-retsakter af den nye tekst i stedet for forskriftens egen. Forskriftens hjemmel_for-kanter og de implementerer_EU-kanter, den nye fodnote giver, har
 så feltet affattet_ved med ændringsforskriften. For kanter med metode praeambel og fodnote er den kilden, og for kanter fra hjemmelsfeltet, hvis bestemmelser er læst af den nye indledning, står den som
 kilde efter forskriftens egen side (hjemmelkant, praeambelkant). Forskriften skal stå i ændringsforskriften med nummer og den dato, kataloget har (en ændring, der kun falder på datoen, tælles og
 opregnes i katalogs tal), og den seneste ændringsforskrift gælder. Forskriftens fodnoter uden for titlen læses stadig, undtagen en fodnote med samme ordlyd som en erstattet titelfodnote
 (fodnotekanter), og forskriften har ændringsforskriften i feltet titelfodnote_affattet_ved, også når den nye fodnote ikke giver nogen kant. Et par i FORKERT_FODNOTE (forskrift, EU-retsakt) giver ingen
 kant: den nye fodnotes ordlyd er forvansket i kilden. En ændring af en del af indledningen eller titelfodnoten ("I indledningen ændres »A« til: »B«", "I fodnoten indsættes efter »A«: »B«") læses ind i
-forskriftens egen tekst, som den er udstedt, eller i den nye affattelse, i udstedelsesrækkefølge, når ændringsforskriften er gældende, er udstedt efter forskriften og efter den nye affattelse, er trådt i
+forskriftens egen tekst, som den er udstedt, eller i den nye affattelse, i udstedelsesrækkefølge, når ændringsforskriften er gældende og er udstedt efter forskriften og efter den nye affattelse, og ændringen er trådt i
 kraft og kan sættes ind ordret (delaendret, delaendringer, delvis; så er den også kilde, og uden ny affattelse er den første af dem affattet_ved); ellers ændrer den intet og står i katalogs tal. En delændring, der
 ikke ændrer, hvilke love, bestemmelser eller EU-retsakter læseren finder i teksten, sættes ind uden at blive affattet_ved, titelfodnote_affattet_ved eller kilde. En ændringsforskrift uden hentet tekst, eller en der
 ikke er gældende, kan ikke læses; ligger den før en delændring, der er læst ind, står den i katalogs tal. En forskrift uden hentet tekst har ingen egen tekst at sætte ind i.
 
 Klageinstans-, tilsyns- og domstolsprøvelseskanterne læses af dokumentets tekst, som den er udstedt. Har en senere ændringsforskrift (senere_aendret, hentet tekst) omdøbt en instans
-overalt i dokumentet ("Overalt i bekendtgørelsen ændres »A« til: »B«", omdoebninger), og er ændringsforskriften efter sin egen tekst trådt i kraft senest den dag, eksporten er hentet
-(i_kraft: en dato eller "dagen efter bekendtgørelsen i Lovtidende" med eksportens BekendtgørelsesDato), går kanten fra den nye instans og har feltet omdoebt_ved med ændringsforskriften (omdoeb); beskrivelsen er stadig den oprindelige sætning. Det samme gælder instanserne i
-afgoerelse_af. Ændringer af en enkelt bestemmelse læses ikke, et navneskift med en undtagelse, der ikke er en opregning af enkelte bestemmelser ("bortset fra §§ 5-7", "bortset fra kapitel 3"), bruges ikke
+overalt i dokumentet ("Overalt i bekendtgørelsen ændres »A« til: »B«", omdoebninger) eller i nævnte paragraffer ("I § 23, stk. 1, og § 24, stk. 1, ændres »A« til: »B«"; så kun for sætninger i de
+paragraffer, og stykke og punktum i ændringen læses ikke), og er hver af ændringsforskriftens navneskift under dokumentet trådt i kraft senest den dag, eksporten er hentet (se Ikrafttræden nedenfor), går kanten fra den nye instans og har feltet omdoebt_ved med ændringsforskriften (omdoeb); beskrivelsen er stadig den oprindelige sætning. Det samme gælder instanserne i
+afgoerelse_af. Andre ændringer af en enkelt bestemmelse (ophævet, affattet på ny) læses ikke, et navneskift med en undtagelse, der ikke er en opregning af enkelte bestemmelser ("bortset fra §§ 5-7", "bortset fra kapitel 3"), bruges ikke
 (katalogs tal opregner ændringsforskriften), og en ændringsforskrift uden hentet tekst ses ikke: dér er senere_aendret_ved stadig eneste advarsel.
+
+Ikrafttræden læses for hver ændring for sig (sted: ændringsforskriftens paragraf og nummer; ikraftled, ikraftdato): dagen er den seneste blandt de ikrafttrædelsesled, der gælder hele forskriften
+("Loven træder i kraft den 1. januar 2026" eller "dagen efter bekendtgørelsen i Lovtidende" med eksportens BekendtgørelsesDato), og dem, der nævner ændringen ("§ 35 træder i kraft den 1. januar 2019",
+"Ministeren fastsætter tidspunktet for ikrafttrædelse af § 9 og § 15, nr. 2 og 3"). En ændring er kun trådt i kraft, når dagen kan læses og ikke ligger efter den dag, eksporten er hentet; dagen gættes aldrig.
+Et nyt emne med egen dato i samme sætning er et led for sig ("§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028"), og en virkningsdato for hele forskriften eller for ændringen
+("§ 4 har virkning fra den 1. januar 2030", "finder anvendelse fra den …") udskyder dagen, men er ikke selv en ikrafttræden. Ministerens ikrafttræden læses af de ordlyde, MINISTERDATO opregner (se ikraftled);
+en anden ordlyd for, at dagen fastsættes senere, giver intet led, så ændringen står med forskriftens almindelige dag.
+Fastsætter ministeren tidspunktet for hele forskriften, er dagen den, en hentet gældende ikrafttrædelsesbekendtgørelse sætter hele loven i kraft ("Lov nr. … af … sættes i kraft.", sat_i_kraft); en
+ikrafttrædelsesbekendtgørelse for enkelte paragraffer læses ikke, så de ændringer står som ikke trådt i kraft. En delændring, som en senere af forskriftens ændringsforskrifter har ophævet, før den trådte i
+kraft ("§ 2, nr. 1 og 3, og § 3 ophæves", ophaever), springes over. katalogs tal opregner de ændringsforskrifter, hvor en ændring af indledning, titelfodnote eller navn ikke kan læses som trådt i kraft.
 
 De kanter, en senere ændringsforskrift har gjort forkert på en måde, læseren ikke følger (bestemmelsen ophævet eller affattet på ny, rollen lagt hos en anden instans), rettes efter en liste, der
 føres i hånden: raw/populate/2026-12-17-foraeldede-kanter.tsv (FORAELDEDE) med kolonnerne kant (fra|type|dokument), aendret_ved (ændringsforskrifterne, adskilt af komma), ny_node, ny_bestemmelse,
@@ -74,6 +84,7 @@ from __future__ import annotations
 import collections
 import csv
 import datetime
+import functools
 import hashlib
 import importlib.util
 import io
@@ -541,9 +552,10 @@ def gennemfoerer(noter: list[str]) -> list[str]:
     "senest ved" er en ændringsretsakt og er ikke med, og det er de følgende heller ikke, før teksten igen siger "dele af" eller "gennemfører" (også når ændringsretsakten ikke selv genkendes: "forordning 2019/1381/EU"),
     eller der efter en henvisning til EU-Tidende kommer en retsakt, hvis egen titel ikke begynder med "om ændring af".
     Retsakter i en anden retsakts titel (efter "om ændring af", "om ophævelse af", "i henhold til" eller "om (for) gennemførelse af" og frem til henvisningen til EU-Tidende
-    eller en slutparentes) er heller ikke med."""
+    eller en slutparentes) er heller ikke med. "beslutning (afgørelse) nr. 2009/965/EF" læses som "beslutning 2009/965/EF", når tallet efter "nr." er et årstal (19xx eller 20xx) og tallet efter
+    skråstregen ikke er det (BESLUTNING_NR); ellers står nummeret først efter "nr." ("afgørelse nr. 1673/2006/EF"), og retsakten læses ikke. Et nummer fra 1900 til 2099 foran et tocifret år læses derfor forkert (ingen kendt forekomst)."""
     ud = []
-    for note in noter:
+    for note in (BESLUTNING_NR.sub(r"\1 ", x) for x in noter):
         for start in (m.end() for m in X.R_GF.finditer(note)):
             slut = SLUT.search(note, start)
             led, pos, kaede, titel = note[start:slut.start() if slut else len(note)], 0, False, False
@@ -671,12 +683,27 @@ INDLEDT = re.compile(r"foretages\b.*følgende ændring")
 BASIS = re.compile(r"\bnr\. ?(\d+)\.? af (\d{1,2})\. ?(\w+) (\d{4})")
 DELLED = r"(?:ændres )?»([^«»]*)«(?: ændres)? til: »([^«»]*)«|(?:indsættes )?efter:? »([^«»]*)«(?: indsættes)?: »([^«»]*)«|udgår »([^«»]*)«"
 DELHOVED = {"praeambel": r"(?i:I indledningen|I (?:lovens|bekendtgørelsens) indledning)", "noter": r"I fodnote(?:n| (?P<nr>\d+))(?: til (?:lovens|bekendtgørelse\w*) (?:titel|overskrift)\b|(?! til\b))"}
-IKRAFT = re.compile(r"træder (?:(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«]){0,80}? )??i kraft(?: (?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})| (dagen efter bekendtgørelsen i Lovtidende))?")
+ISAETNING = r"(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«])"
+DAG = r"(?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})"
+IKRAFT = re.compile(rf"træder (?:{ISAETNING}{{0,80}}? )??i kraft(?: {DAG}| (dagen efter bekendtgørelsen i Lovtidende))?")
+VIRKNING = re.compile(rf"(?:(?<![Mm]ed )virkning|anvendelse) fra(?: og med)? {DAG}")
+ELLIPSE = re.compile(rf"§§?(?:[\d ,.–-]|\b(?:nr|stk|pkt|og|litra|[a-z])\b)*? {DAG}")
 AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? affatt?es)|Fodnoten(?: til (?:lovens|bekendtgørelse\w*) titel)? affattes"
                       r"|Som fodnote til (?:lovens|bekendtgørelsens) (?:titel|overskrift) indsættes|(?P<udgaar>Fodnoten til (?:lovens|bekendtgørelsens) titel (?:udgår|ophæves))")
-MINISTERDATO = re.compile(r"fastsætter? tidspunktet for|ikrafttræde\w* fastsættes")
+MINISTERDATO = re.compile(rf"fastsætter? tidspunktet for|fastsætter?\b(?:(?!\bregler\b){ISAETNING})*?\b(?:tidspunkt\w* for\b{ISAETNING}*?ikrafttræde|ikrafttrædelsestidspunkt)"
+                          rf"|ikrafttræde\w* fastsættes|(?i:ikrafttræde)\w* (?:af|for)\b{ISAETNING}*? fastsættes (?:af|ved)\b|sættes i kraft af\b")
+BESTEMT = re.compile(r"\bfastsætte|\bbestemmer?\b|\bnærmere bestemmelse\b")
+SKEL = re.compile(r"(?<=[.;])(?<!\bnr\.)(?<!\bjf\.)(?<!\bstk\.)(?<!\bpkt\.)\s+(?=[A-ZÆØÅ§])")
+NRLISTE = r"\d+(?:[-–]\d+)?(?:(?:,| og) (?:nr\. ?)?\d+(?:[-–]\d+)?(?!\. pkt))*"
+PARHENV = re.compile(rf"§§ (?P<flere>\d+(?: [a-z]\b)?(?:(?:[-–]|,| og) ?\d+(?: [a-z]\b)?)*)|§ (?P<en>\d+)(?P<bogstav> [a-hj-zæøå]\b)?(?:, nr\. ?(?P<nr>{NRLISTE}))?")
+REST = re.compile(rf"{PARHENV.pattern}|stk\. ?{NRLISTE}|\d+\. pkt\.|(?:kapitel|bilag) \d+")
+STED = re.compile(r"<\w+\b[^>]*>\s*<Explicatus>[^<\d]*(\d+)")
+SAT = re.compile(r"Lov nr\. [^§]* sættes i kraft\.")
+ETSTED = r"(?:§ \d+(?: [a-zA-Z])?|stk\. \d+(?:-\d+)?|nr\. \d+(?:-\d+)?|\d+\. pkt\.|litra [a-z]|\d+(?:-\d+)?)"
+INAEVNT = re.compile(rf"(?:Overalt i|To steder i|I) (?P<s>§ \d+(?: [a-zA-Z])?(?:(?:, og|,| og) {ETSTED})*),? ændres (?P<par>{NAVNEPAR}(?:(?:,? og|,) {NAVNEPAR})*)")
+BESLUTNING_NR = re.compile(r"(?i)\b(afgørelse|beslutning) nr\. ?(?=(?:19|20)\d\d/(?!(?:19|20)\d\d\b))")
 FORKERT_FODNOTE = {("lta-2020-357", "eu-dir-2013-17"), ("lta-2005-1233", "eu-dir-2011-62"), ("lta-2010-1021", "eu-dir-2011-15"), ("lta-2022-978", "eu-reg-2012-1024"), ("lta-2023-774", "eu-reg-2012-1024"),
-                   ("lta-2015-1280", "eu-dir-2008-57")}
+                   ("lta-2015-1280", "eu-dir-2008-57"), ("lta-2012-827", "eu-dir-2011-62"), ("lta-2026-785", "eu-reg-2012-1024"), ("lta-2026-786", "eu-reg-2012-1024")}
 NAEVNT = {"praeambel": P.praeambelhjemmel, "noter": lambda t: gennemfoerer(t.split("\n"))}
 
 
@@ -707,35 +734,85 @@ def fejlcitat(praeambel: str, ids: dict) -> set[str]:
             if (i := f"lta-{b[4]}-{int(b[1])}") in ids and "lov" not in ids[i]["type"] and ids[i]["datoer"].get("udstedt") != f"{b[4]}-{X.MONTHS.get(b[3].lower(), 0):02d}-{int(b[2]):02d}"}
 
 
-def omdoebninger(xml: str) -> list[tuple[str, set | None, str, str]]:
-    """De gennemgående navneskift i en ændringsforskrift: (basis, undtagne paragrafnumre, gammelt navn, nyt navn) for hvert par i en ændring med ordlyden
-    "Overalt i loven (bekendtgørelsen)[, bortset fra § N,] ændres »A« til: »B«[, og »As« (ændres) til: »Bs«]". basis er katalog-id'et for den forskrift, ændringen står under
+def sted(xml: str, pos: int) -> tuple[str, str]:
+    """(paragraf, nummer) i ændringsforskriften for den ændring, der står ved pos i dens XML: tallet i mærkaten på den seneste AendringCentreretParagraf ("§ 3") og på det seneste AendringsNummer
+    efter den ("1."). "" for den del, der ikke kan læses: en paragraf uden mærkat, en ændring uden nummer."""
+    par, nr = xml.rfind("<AendringCentreretParagraf", 0, pos), xml.rfind("<AendringsNummer", 0, pos)
+    tal = lambda i: (m := STED.match(xml, i)) and m[1] or ""
+    return tal(par) if par >= 0 else "", tal(nr) if nr > par else ""
+
+
+def saetninger(xml: str) -> list[list[str]]:
+    """Sætningerne i en forskrifts egen tekst (egen), samlet pr. stykke eller paragraf og uden mærkater ("§ 5", "Stk. 2."). En sætning ender ved punktum eller semikolon foran et stort bogstav eller
+    et paragraftegn; punktummet i "nr.", "jf.", "stk." og "pkt." ender den ikke."""
+    return [SKEL.split(ren(e)) for e in re.split(r"<(?:Stk|\w*Paragraf)\b[^>]*>", re.sub(r"(?s)<Explicatus\b.*?</Explicatus>", "", egen(xml)))]
+
+
+def naevner(tekst: str, par: str, nr: str) -> bool:
+    """Om teksten nævner ændringsforskriftens egen § par, nr. nr: "§ 3", "§ 1, nr. 2, 9-11 og 15", "§§ 1-4", "§§ 3, 12 og 16" (PARHENV). Læst bredt, så en ændring hellere tæller som nævnt end
+    overses: en paragraf uden "nr." nævner alle dens numre, et tomt nr er nævnt af enhver henvisning til paragraffen, og en anden lovs paragraf med samme tal ("minimumsbeskatningslovens § 53")
+    tæller med. En paragraf med bogstav ("§ 55 a") er aldrig ændringsforskriftens egen; "§ 2 i lov om" er § 2."""
+    tal = lambda liste: {str(i) for a, b in re.findall(r"(\d+)(?:[-–](\d+))?", liste) for i in range(int(a), int(b or a) + 1)}
+    return any(par in tal(m["flere"]) if m["flere"] else m["en"] == par and not m["bogstav"] and (not m["nr"] or not nr or nr in tal(m["nr"])) for m in PARHENV.finditer(tekst))
+
+
+@functools.cache
+def ophaevelser(xml: str) -> tuple:
+    """(basis, ordlyd, sted) for hver ændring i en ændringsforskrift med ordlyden "§ … ophæves" ("§ 2, nr. 1 og 3, og § 3 ophæves"; ikke en ophævelse af et stykke eller punktum, "§ 69, stk. 2, ophæves", som ikke er en hel ændring): basis er "katalog-id|dato" for den forskrift, ændringen står
+    under (basisforskrift, i linjen "I lov nr. … af … om ændring af … foretages følgende ændring(er):"), og sted ændringens eget sted (sted)."""
+    ud, b, e = [], None, egen(xml)
+    for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", e):
+        if m[2] is not None and INDLEDT.search(linje_ := ren(m[2])):
+            b = basisforskrift(linje_)
+        elif m[1] is None and m[2] is None:
+            b = None
+        elif m[1] is not None and b and re.fullmatch(r"§(?:(?!stk\.|pkt\.)[^»«])* ophæves\.?", d := ren(m[1])):
+            ud.append(("|".join(b), d, sted(e, m.start())))
+    return tuple(ud)
+
+
+def ophaever(xml: str, basis: str, sted_: tuple[str, str]) -> tuple[str, str] | None:
+    """Stedet i ændringsforskriften xml for den ændring, der ophæver ændringen sted_ i ændringsforskriften basis ("katalog-id|dato"), eller None: den første af dens ophævelser (ophaevelser) under
+    basis, der nævner stedet (naevner)."""
+    return next((s for b, d, s in ophaevelser(xml) if b == basis and naevner(d, *sted_)), None)
+
+
+def omdoebninger(xml: str, traadt=None, navne: dict | None = None) -> list[tuple]:
+    """Navneskiftene i en ændringsforskrift: (basis, undtagne paragrafnumre, gammelt navn, nyt navn) for hvert par i en ændring med ordlyden
+    "Overalt i loven (bekendtgørelsen)[, bortset fra § N,] ændres »A« til: »B«[, og »As« (ændres) til: »Bs«]", og (basis, set(), gammelt navn, nyt navn, de nævnte paragraffer) for et navneskift
+    i nævnte paragraffer: "I § 23, stk. 1, og § 24, stk. 1, ændres »A« til: »B«", også "Overalt i § 60" og "To steder i § 5" (INAEVNT). basis er katalog-id'et for den forskrift, ændringen står under
     (basisforskrift, i linjen "I ... foretages følgende ændring(er):" før den i samme paragraf), så en forskrift, der ændrer flere, kun omdøber i den, navneskiftet står under; uden en sådan
-    linje i paragraffen læses navneskiftet ikke.
-    "I § 3 og § 7 ændres" og "Overalt i § 60 ændres" er ikke gennemgående og er ikke med. Af en opregning læses parrene, så langt de står som »A« til: »B«
+    linje i paragraffen læses navneskiftet ikke. Med traadt (funktion af stedet, se sted) er kun de ændringer med, den siger ja til.
+    Af en opregning læses parrene, så langt de står som »A« til: »B«
     (»A« og »As« til: »B« og »Bs« læses ikke, og heller ikke et par, hvor et anførselstegn mangler). Undtagelsen læses kun som en opregning af enkelte bestemmelser (UNDTAGET: "bortset fra i § 22 og § 8, stk. 3");
-    hvert tal i den tæller som en undtaget paragraf. Er den noget andet (et interval "§§ 5-7", et kapitel, et bilag), er de undtagne None, og navneskiftet må ikke bruges."""
-    ud, basis = [], None
-    for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", egen(xml)):
+    hvert tal i den tæller som en undtaget paragraf. Er den noget andet (et interval "§§ 5-7", et kapitel, et bilag), er de undtagne None, og navneskiftet må ikke bruges.
+    De nævnte paragraffer er hver "§ N" i opregningen, med små bogstaver ("16 c"); stykke, nummer og punktum i den læses ikke, så navneskiftet gælder hele paragraffen. En opregning med andet end
+    enkelte paragraffer og deres stykker, numre, punktummer og litra ("§§ 5-7", "§ 5 og bilag 1", "overskriften til § 5") læses ikke. Ordlyden "I § N ændres »A« til: »B«" bruges om enhver ordændring, så med
+    navne (instansnavne) er et par i nævnte paragraffer kun med, når det gamle eller det nye navn er en instans' navn; et navneskift i nævnte paragraffer mellem to navne, registry'et ikke har, ses da ikke."""
+    ud, basis, e = [], None, egen(xml)
+    for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", e):
         if m[2] is not None and INDLEDT.search(indledning := ren(m[2])):
             basis = (b := basisforskrift(indledning)) and b[0]
         elif m[1] is None and m[2] is None:
             basis = None
-        elif m[1] is not None and basis and (o := OVERALT.match(ren(m[1]))):
-            ud += [(basis, set(re.findall(r"\d+", o["u"] or "")) if not o["u"] or UNDTAGET.fullmatch(o["u"]) else None, g, n) for g, n in re.findall(NAVNEPAR, o["par"])]
+        elif m[1] is not None and basis and (o := OVERALT.match(d := ren(m[1])) or INAEVNT.match(d)) and (not traadt or traadt(sted(e, m.start()))):
+            u, kun = o.groupdict().get("u"), [{k.lower() for k in re.findall(r"§ (\d+(?: [a-zA-Z])?)(?![\w-])", o["s"])}] if "s" in o.groupdict() else []
+            ud += [(basis, set(re.findall(r"\d+", u or "")) if not u or UNDTAGET.fullmatch(u) else None, g, n, *kun) for g, n in re.findall(NAVNEPAR, o["par"])
+                   if not kun or navne is None or P.norm(g) in navne or P.norm(n) in navne]
     return ud
 
 
 def gaeldende_skift(senere: list[str], navneskift: dict, basis: set) -> tuple[list, set, set]:
     """Et dokuments navneskift til omdoeb: (skift, de ændringsforskrifter, der ikke kan læses som trådt i kraft, og dem, hvis undtagelse ikke kan læses). senere er dokumentets senere
-    ændringsforskrifter, ældste først, navneskift {ændringsforskrift: (i_kraft, omdoebninger)} og basis dokumentet og dets versioner. Med i skift er kun de navneskift, der står under dokumentet,
-    i en ændringsforskrift, der er trådt i kraft, og hvis undtagelse kan læses."""
-    par = [(a, [x[1:] for x in navneskift[a][1] if x[0] in basis]) for a in senere]
-    return ([(a, l) for a, k in par if (l := [x for x in k if x[0] is not None]) and navneskift[a][0]], {a for a, k in par if k and not navneskift[a][0]},
-            {a for a, k in par if any(x[0] is None for x in k)})
+    ændringsforskrifter, ældste først, navneskift {ændringsforskrift: (de af dens navneskift, der er trådt i kraft, alle dens navneskift)} (omdoebninger med og uden traadt) og basis dokumentet og
+    dets versioner. Med i skift er kun de navneskift, der står under dokumentet, i en ændringsforskrift, hvis navneskift under dokumentet alle er trådt i kraft, og hvis undtagelse kan læses. Et
+    navneskift, der venter under en anden forskrift i samme ændringsforskrift, holder ikke dokumentets tilbage; venter ét af dem under dokumentet, bruges ingen af dem."""
+    her = lambda l: [x[1:] for x in l if x[0] in basis]
+    par = [(a, her(navneskift[a][1]), her(navneskift[a][0])) for a in senere]
+    return ([(a, l) for a, k, t in par if (l := [x for x in k if x[0] is not None]) and k == t], {a for a, k, t in par if k != t}, {a for a, k, t in par if any(x[0] is None for x in k)})
 
 
-def delaendret(xml: str, basis: str, tekst: str, felt: str = "praeambel") -> tuple[str, bool]:
+def delaendret(xml: str, basis: str, tekst: str, felt: str = "praeambel", traadt=None) -> tuple[str, bool]:
     """En indledning (felt "praeambel") eller en forskrifts titelfodnoter (felt "noter", én pr. linje) efter de ændringer af en del af den, ændringsforskriften xml har under forskriften basis
     ("katalog-id|dato"): (teksten, om en ændring ikke kunne læses). En ændring hører til indledningen, når den begynder med "I indledningen" eller "I bekendtgørelsens (lovens) indledning", og til
     titelfodnoten, når den begynder med "I fodnoten", "I fodnote 1" eller "I fodnoten (fodnote 1) til lovens (bekendtgørelsens) titel" (DELHOVED; "I fodnoten til § 5" gør ikke); med et nummer er det
@@ -743,17 +820,19 @@ def delaendret(xml: str, basis: str, tekst: str, felt: str = "praeambel") -> tup
     "indsættes efter »A«: »B«" ("efter »A« indsættes: »B«") eller "udgår »A«" med "og" eller komma imellem (DELLED), og hvert »A« står netop ét sted i teksten, når dets led sættes ind; ellers
     ("udgår 2. pkt.", et »A«, der ikke står der eller står to steder, en fodnote med et nummer, titlen ikke har, en forskrift uden tekst, eller en ændringsforskrift, der nævner forskriften med en
     anden dato end katalogets) er teksten uændret af hele ændringen. Det indsatte får et mellemrum foran sig, når det ikke begynder med et skilletegn. Kun det indsatte renses for dobbelte mellemrum
-    og mellemrum foran skilletegn, og hvor noget udgår, fjernes ét mellemrum foran et mellemrum eller skilletegn; resten af teksten står, som den er."""
-    b, ulaest, hoved, taet = None, False, DELHOVED[felt], lambda x: re.sub(r" ([,.;:])", r"\1", re.sub(r"  +", " ", x))
-    for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", egen(xml)):
+    og mellemrum foran skilletegn, og hvor noget udgår, fjernes ét mellemrum foran et mellemrum eller skilletegn; resten af teksten står, som den er.
+    Med traadt (funktion af ændringens sted, se sted) læses en ændring kun, når den siger True; ved False er teksten uændret af ændringen, som om den ikke kunne læses (den er ikke trådt i kraft),
+    og ved None springes ændringen over uden at tælle som ulæst (den er ophævet, før den trådte i kraft)."""
+    b, ulaest, hoved, taet, e = None, False, DELHOVED[felt], lambda x: re.sub(r" ([,.;:])", r"\1", re.sub(r"  +", " ", x)), egen(xml)
+    for m in re.finditer(r"(?s)<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", e):
         if m[2] is not None and INDLEDT.search(linje_ := ren(m[2])):
             b = basisforskrift(linje_)
         elif m[1] is None and m[2] is None:
             b = None
-        elif m[1] is not None and b and b[0] == basis.split("|")[0] and (h := re.match(hoved, d := ren(m[1]))):
+        elif m[1] is not None and b and b[0] == basis.split("|")[0] and (h := re.match(hoved, d := ren(m[1]))) and (kraft := traadt(sted(e, m.start())) if traadt else True) is not None:
             linjer, nr = tekst.split("\n"), h.groupdict().get("nr")
             her = [i for i, x in enumerate(linjer) if x.startswith(f"{nr})")] if nr else []
-            nyt = (linjer[her[0]] if len(her) == 1 else None if nr else tekst) if "|".join(b) == basis and re.fullmatch(rf"{hoved} (?:{DELLED})(?:(?:,? og|,) (?:{DELLED}))*\.?", d) else None
+            nyt = (linjer[her[0]] if len(her) == 1 else None if nr else tekst) if kraft and "|".join(b) == basis and re.fullmatch(rf"{hoved} (?:{DELLED})(?:(?:,? og|,) (?:{DELLED}))*\.?", d) else None
             for g, n, efter, ind, ud in re.findall(DELLED, d) if nyt is not None else ():
                 foer, gl, rest = nyt.partition(g or efter or ud) if nyt is not None and nyt.count(g or efter or ud) == 1 else ("", "", "")
                 sat = taet(n) if g else f"{efter}{'' if ind[:1] in ',.;:)' else ' '}{taet(ind)}" if efter else ""
@@ -763,20 +842,21 @@ def delaendret(xml: str, basis: str, tekst: str, felt: str = "praeambel") -> tup
     return tekst, ulaest
 
 
-def indsat(xml: str) -> list[tuple[str, str, str]]:
+def indsat(xml: str, traadt=None) -> list[tuple[str, str, str]]:
     """De nye indledninger og titelfodnoter, en ændringsforskrift sætter ind i en anden forskrift: (basis, "praeambel" eller "noter", den indsatte XML) for hver ændring med ordlyden
     "Indledningen (til bekendtgørelsen) affattes således:", "Fodnoten (til lovens/bekendtgørelsens titel) affattes således:", "Som fodnote til lovens (bekendtgørelsens) titel indsættes:" eller
     "Fodnoten til lovens (bekendtgørelsens) titel udgår (ophæves)" (tom XML). basis er "katalog-id|dato" for den forskrift, ændringen står under (basisforskrift, i linjen
     "I ... foretages følgende ændring(er):" i samme paragraf). Står forskriften dér uden nummer og dato, læses ændringen ikke. Den nye tekst er ændringens
     AendringNyTekst eller, når den mangler, citatet efter » i ændringens egen ordlyd. Ændringer i en del af indledningen eller fodnoten ("I indledningen ændres »A« til: »B«"; dem læser delaendret) og af
-    en indledning eller fodnote inde i forskriften ("I bilag 1 affattes indledningen til pkt. 2", "Fodnoten til § 5 affattes") læses ikke."""
+    en indledning eller fodnote inde i forskriften ("I bilag 1 affattes indledningen til pkt. 2", "Fodnoten til § 5 affattes") læses ikke. Med traadt (funktion af ændringens sted, se sted)
+    er kun de ændringer med, den siger ja til."""
     ud, basis, venter = [], None, None
     for m in re.finditer(r"(?s)<AendringNyTekst\b[^>/]*>(.*?)</AendringNyTekst>|<AendringDefinition\b[^>/]*>(.*?)</AendringDefinition>|<Linea\b[^>/]*>(.*?)</Linea>|<(?:AendringCentreret)?Paragraf\b", xml):
         if m[3] is not None:
             if INDLEDT.search(indledning := ren(m[3])):
                 basis = "|".join(basisforskrift(indledning) or ()) or None
         elif m[2] is not None:
-            a = AFFATTET.match(ren(m[2])) if basis else None
+            a = AFFATTET.match(ren(m[2])) if basis and (not traadt or traadt(sted(xml, m.start()))) else None
             felt, ny = a and ("praeambel" if a["praeambel"] else "noter"), re.sub(r"«(?:\s|<[^>]+>)*$", "", m[2].partition("»")[2])
             ud += [(basis, felt, ny)] if a and (ny.strip() or a["udgaar"]) else []
             venter = (basis, felt) if a and not ny.strip() and not a["udgaar"] else None
@@ -789,15 +869,15 @@ def indsat(xml: str) -> list[tuple[str, str, str]]:
 
 def affattet(hentet: list[dict], ids: dict, kraft: set) -> dict:
     """{"praeambel": {forskrift: (ændringsforskrift, ny indledning)}, "noter": {forskrift: (ændringsforskrift, nye titelfodnoter)}, "fejldateret": [...]} fra tekstindeksets felt indsat (tekst.py, indsat):
-    den indledning og de titelfodnoter, en gældende forskrift har fået ved en gældende ændringsforskrift i Lovtidende A, der er trådt i kraft (kraft: de ændringsforskrifter, i_kraft siger ja til;
-    et lovforslag i Folketingstidende har samme ordlyd, men er ikke en ændringsforskrift).
+    den indledning og de titelfodnoter, en gældende forskrift har fået ved en gældende ændringsforskrift i Lovtidende A, hvis ændring er trådt i kraft (kraft: (ændringsforskrift, "katalog-id|dato",
+    felt) for de ændringer, i_kraft siger ja til for ændringens sted; et lovforslag i Folketingstidende har samme ordlyd, men er ikke en ændringsforskrift).
     Forskriften skal stå i kataloget med det nummer og den dato, ændringsforskriften nævner, og være gældende, og dens gældende version må ikke være udstedt efter ændringsforskriften
     (så har den nye version selv teksten). Har flere ændringsforskrifter affattet samme indledning eller fodnote, gælder den senest udstedte, og af to fra samme dag den med det højeste nummer.
     En fodnote, der udgår, giver en tom liste. "fejldateret" opregner de ændringer, der ikke er læst, alene fordi ændringsforskriften nævner forskriften med en anden dato end katalogets."""
     ud, udstedt = {"praeambel": {}, "noter": {}, "fejldateret": []}, lambda i: ids[i]["datoer"].get("udstedt", "")
-    for t in sorted((t for t in hentet if t.get("indsat") and t["id"].startswith("lta-") and t["id"] in kraft and ids[t["id"]]["status"]["vaerdi"] == "gældende"),
+    for t in sorted((t for t in hentet if t.get("indsat") and t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"),
                     key=lambda t: (udstedt(t["id"]), *map(int, t["id"].split("-")[1:]))):
-        for p in t["indsat"]:
+        for p in (p for p in t["indsat"] if (t["id"], p["i"], "praeambel" if "praeambel" in p else "noter") in kraft):
             b, dag = p["i"].split("|")
             ok = b in ids and b != t["id"] and ids[b]["status"]["vaerdi"] == "gældende" and udstedt(ids[b].get("gaeldende_version") or b) <= udstedt(t["id"])
             ud["fejldateret"] += [f"{t['id']} i {b}: {'indledning' if 'praeambel' in p else 'titelfodnote'}, forskriften dateret {dag}"] if ok and udstedt(b) != dag else []
@@ -807,38 +887,49 @@ def affattet(hentet: list[dict], ids: dict, kraft: set) -> dict:
     return ud
 
 
-def delaendringer(tekst: str, basis: str, efter: str, senere: list[dict], xml, idag: str, bekendtgjort, felt: str = "praeambel") -> tuple[str, list[str], set]:
+def delaendringer(tekst: str, basis: str, efter: str, senere: list[dict], xml, idag: str, bekendtgjort, felt: str = "praeambel", sat=lambda a: None) -> tuple[str, list[str], set]:
     """En indledning eller en forskrifts titelfodnoter (felt som i delaendret) efter de senere ændringer af en del af den: (teksten, de ændringsforskrifter, der har ændret, hvad teksten nævner, ældste
     først, og dem, hvis ændring ikke kan læses eller ikke er trådt i kraft). tekst er forskriftens egen tekst, som den er udstedt, og efter den dag, forskriften er udstedt, eller teksten, som en ændringsforskrift har
     affattet den, og den dag, den ændringsforskrift er udstedt; basis er forskriften ("katalog-id|dato") og senere katalogposterne for
     forskriftens senere ændringsforskrifter. Kun en ændringsforskrift, der er udstedt efter den dag, er gældende og er hentet (xml(id) giver dens XML, None når den ikke er hentet), læses (delaendret), i udstedelsesrækkefølge
-    og for samme dag i nummerorden, og kun en, der er trådt i kraft (i_kraft; bekendtgjort(id) giver dens bekendtgørelsesdato), ændrer teksten. En ændring, der ikke ændrer, hvilke love, bestemmelser eller EU-retsakter læseren
+    og for samme dag i nummerorden, og kun en ændring, der selv er trådt i kraft senest idag (ikraftdato for ændringens sted; bekendtgjort(id) giver ændringsforskriftens bekendtgørelsesdato og sat(id) den dag, en hentet
+    ikrafttrædelsesbekendtgørelse har sat den i kraft), ændrer teksten. En ændring, som en senere af forskriftens ændringsforskrifter har ophævet (ophaever) senest den dag, den selv skulle træde i kraft, er aldrig trådt i kraft
+    og springes over; en ophævelse i en forskrift, der ikke ændrer denne forskrift, ses ikke. En ændring, der ikke ændrer, hvilke love, bestemmelser eller EU-retsakter læseren
     finder i teksten (NAEVNT: "efter forhandling med", en ny ændringsretsakt efter "som ændret ved"), sættes ind, men står ikke blandt ændringsforskrifterne, så den hverken bliver affattet_ved eller kilde.
     En ændringsforskrift, der ikke er hentet eller ikke er gældende, kan ikke læses: ligger den før en, der står blandt ændringsforskrifterne, står den blandt dem, der ikke kan læses."""
     dag, ved, fejl, uset = lambda d: d["datoer"].get("udstedt", ""), [], set(), set()
-    for c in sorted((d for d in senere if dag(d) > efter), key=lambda d: (dag(d), *map(int, d["id"].split("-")[1:]))):
-        if (x := xml(c["id"]) if c["status"]["vaerdi"] == "gældende" else None) is None:
+    laes = lambda d: xml(d["id"]) if d["status"]["vaerdi"] == "gældende" else None
+    raekke = sorted((d for d in senere if dag(d) > efter), key=lambda d: (dag(d), *map(int, d["id"].split("-")[1:])))
+    for n, c in enumerate(raekke):
+        if (x := laes(c)) is None:
             uset.add(c["id"])
             continue
-        nyt, ulaest = delaendret(x, basis, tekst, felt)
-        traadt = nyt != tekst and i_kraft(x, idag, bekendtgjort(c["id"]))
-        fejl |= {c["id"]} if ulaest or nyt != tekst and not traadt else set()
-        if traadt and NAEVNT[felt](nyt) != NAEVNT[felt](tekst):
+
+        def traadt(s: tuple[str, str], c: dict = c, x: str = x, n: int = n) -> bool | None:
+            egen_dag = ikraftdato(x, bekendtgjort(c["id"]), s, sat(c["id"]))
+            for r in raekke[n + 1:] if egen_dag else ():
+                if (rx := laes(r)) and (o := ophaever(rx, f"{c['id']}|{dag(c)}", s)) and (slut := ikraftdato(rx, bekendtgjort(r["id"]), o, sat(r["id"]))) and slut <= egen_dag:
+                    return None
+            return bool(egen_dag) and egen_dag <= idag
+
+        nyt, ulaest = delaendret(x, basis, tekst, felt, traadt)
+        fejl |= {c["id"]} if ulaest else set()
+        if nyt != tekst and NAEVNT[felt](nyt) != NAEVNT[felt](tekst):
             ved, fejl = [*ved, c["id"]], fejl | uset
-        tekst = nyt if traadt else tekst
+        tekst = nyt
     return tekst, ved, fejl
 
 
-def delvis(b: str, ids: dict, senere: list[str], ny: dict, udstedt_tekst: dict, xml, idag: str, bekendtgjort) -> tuple[dict, set]:
+def delvis(b: str, ids: dict, senere: list[str], ny: dict, udstedt_tekst: dict, xml, idag: str, bekendtgjort, sat=lambda a: None) -> tuple[dict, set]:
     """De senere ændringer af en del af forskriften b's indledning og titelfodnoter: ({felt: (ændringsforskriften, der har affattet teksten på ny, eller None; ændringsforskrifterne, der har ændret en
     del af den; den nye tekst)} for de felter, hvor en delændring har ændret, hvad teksten nævner, og katalogs tal for dem, der ikke kan læses). senere er b's senere ændringsforskrifter
-    (senere_aendret), ny resultatet af affattet og udstedt_tekst b's egen indledning og egne titelfodnoter (tom uden hentet tekst); xml, idag og bekendtgjort som i delaendringer. En ændringsforskrift, der er
+    (senere_aendret), ny resultatet af affattet og udstedt_tekst b's egen indledning og egne titelfodnoter (tom uden hentet tekst); xml, idag, bekendtgjort og sat som i delaendringer. En ændringsforskrift, der er
     udstedt før b's gældende version, læses ikke: den nye version har selv teksten."""
     udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
     sen, ud, fejl = [ids[c] for c in senere if udstedt(ids[b].get("gaeldende_version") or b) <= udstedt(c)], {}, set()
     for felt in ("praeambel", "noter") if sen else ():
         a, foer = ny[felt].get(b) or (None, udstedt_tekst.get(felt) or ("" if felt == "praeambel" else []))
-        tekst, ved, ulaest = delaendringer(foer if felt == "praeambel" else "\n".join(foer), f"{b}|{udstedt(b)}", udstedt(a or b), sen, xml, idag, bekendtgjort, felt)
+        tekst, ved, ulaest = delaendringer(foer if felt == "praeambel" else "\n".join(foer), f"{b}|{udstedt(b)}", udstedt(a or b), sen, xml, idag, bekendtgjort, felt, sat)
         fejl |= {f"{c} i {b}: {'indledning' if felt == 'praeambel' else 'titelfodnote'}" for c in ulaest}
         ud.update({felt: (a, ved, tekst if felt == "praeambel" else tekst.split("\n"))} if ved else {})
     return ud, fejl
@@ -862,17 +953,76 @@ def retsveje(retsled: list, proevelse) -> list[tuple[str, str | None, str, str]]
     return ud
 
 
-def i_kraft(xml: str, idag: str, bekendtgjort: str | None = None) -> bool:
-    """Om en ændringsforskrift efter sin egen tekst er trådt i kraft i sin helhed senest idag: hvert "træder i kraft" i teksten (egen), også med ord imellem ("træder dog først i kraft",
-    "træder tidligst i kraft", "Dog træder § 1, nr. 4, i kraft"; IKRAFT: op til 80 tegn i samme sætning, med punktum kun i "nr.", "stk.", "pkt.", "jf." og efter et ciffer), har lige efter sig en dato ("den 30. maj 2026" eller "1. oktober 2019"), der ikke ligger
+@functools.cache
+def ikraftled(xml: str, bekendtgjort: str | None = None) -> tuple[tuple[str, str | None, bool], ...]:
+    """Leddene i en forskrifts ikrafttrædelsesregler: (emne, dag eller None, om ministeren fastsætter dagen, om leddet er en virkningsdato) for hvert "træder … i kraft" (IKRAFT) i dens sætninger (saetninger). Emnet er sætningen
+    frem til datoen: uden paragraftegn gælder leddet hele forskriften ("Loven træder i kraft"), ellers de ændringer, det nævner (naevner). Dagen er datoen lige efter "i kraft" eller dagen efter
+    bekendtgjort for "dagen efter bekendtgørelsen i Lovtidende", ellers None; None også, når sætningen siger "ophæves" ("træder i kraft den 1. januar 2023 og ophæves den 1. januar 2024").
+    Et nyt emne med egen dato efter et led i samme sætning er et led for sig ("§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028"; ELLIPSE: paragraftegn, kun henvisningens ord
+    og tal, og en dato). En virkningsdato ("har virkning fra den 1. januar 2030", "får virkning fra og med den …", "finder anvendelse fra den …"; VIRKNING, ikke "med virkning fra") er et led med mærket
+    virkning: det kan udskyde dagen, men er ikke en ikrafttræden. Ikke læst: en virkning uden dato lige efter ("har virkning fra og med indkomståret 2027") og en senere dato uden paragraftegn i samme
+    sætning ("og fra den 31. december 2024 for …").
+    En sætning, hvor ministeren fastsætter tidspunktet (MINISTERDATO: "fastsætter [efter forhandling med …] tidspunktet for ikrafttræden af", "fastsætter ikrafttrædelsestidspunktet for", "Tidspunktet for
+    ikrafttræden af §§ 18-20 fastsættes af", "Ikrafttrædelsen af § 4 fastsættes ved", "sættes i kraft af"; ikke "fastsætte nærmere regler om … tidspunktet for"; en anden ordlyd for, at dagen fastsættes
+    senere, læses ikke og giver intet led), eller hvor "træder i kraft" står sammen med "fastsætte", "bestemmer" eller "nærmere bestemmelse" (BESTEMT), er ét led uden dag med
+    hele sætningen som emne; står den uden paragraftegn lige efter en sådan sætning i samme stykke ("Ministeren kan herunder fastsætte, at bestemmelserne træder i kraft på forskellige tidspunkter"),
+    hører den til leddet før og er ikke med."""
+    ud = []
+    for enhed in saetninger(xml):
+        foer = False
+        for s in enhed:
+            minister = bool(MINISTERDATO.search(s) or IKRAFT.search(s) and BESTEMT.search(s))
+            ud += [(s, None, True, False)] if minister and not (foer and "§" not in s) else []
+            pos, led, dato = 0, [] if minister else sorted([*IKRAFT.finditer(s), *VIRKNING.finditer(s)], key=lambda m: m.start()), lambda m, s=s: None if "ophæves" in s else f"{m[3]}-{X.MONTHS[m[2]]:02d}-{int(m[1]):02d}"
+            for n, m in enumerate(led):
+                efter = m.re is IKRAFT and m[4]
+                dag = dato(m) if m[3] else (datetime.date.fromisoformat(bekendtgjort) + datetime.timedelta(1)).isoformat() if efter and bekendtgjort and "ophæves" not in s else None
+                ud.append((s[pos:m.start(1) if m[1] else m.start(4) if efter else m.end()], dag, False, m.re is VIRKNING))
+                pos = m.end()
+                for e in ELLIPSE.finditer(s, pos, led[n + 1].start() if n + 1 < len(led) else len(s)):
+                    ud.append((s[e.start():e.start(1)], dato(e), False, m.re is VIRKNING))
+                    pos = e.end()
+            foer = minister
+    return tuple(ud)
+
+
+def ikraftdato(xml: str, bekendtgjort: str | None = None, sted_: tuple[str, str] = ("", ""), sat: str | None = None) -> str | None:
+    """Den dag, ændringen sted_ (paragraf, nummer; se sted) i en ændringsforskrift træder i kraft efter forskriftens egen tekst, eller None, når dagen ikke kan læses: den seneste dag blandt de led
+    (ikraftled), der gælder ændringen. Det gør hvert led for hele forskriften og hvert led, der nævner ændringen (naevner), også kun en del af den ("§ 53, stk. 8, som affattet ved denne lovs § 1,
+    nr. 9"). Et led, hvis emne har et tal, der ikke kan læses som en henvisning (REST), gælder enhver ændring, og det gør alle led, når ændringens paragraf ikke kendes. Har et af dem ingen dag, eller
+    gælder intet led ændringen, er svaret None: dagen gættes aldrig. Et led, hvor ministeren fastsætter tidspunktet for hele forskriftens ikrafttræden, har dagen sat: den dag, en hentet
+    ikrafttrædelsesbekendtgørelse har sat hele forskriften i kraft (sat_i_kraft), None uden en sådan. En ikrafttrædelsesbekendtgørelse for enkelte paragraffer læses ikke, så en ændring, ministeren
+    sætter i kraft for sig, har ingen dag. En ændring, der både står under hele forskriftens dag og er nævnt med en tidligere dag, får den seneste af dem, også når den tidligere alene gælder.
+    En virkningsdato gælder kun hele forskriften eller den ændring, den nævner (ikke efter et tal, der ikke kan læses: "§ 9 a, for svin under 40 kg, finder anvendelse fra"), og tæller kun sammen med
+    et ikrafttrædelsesled: gælder kun virkningsdatoer ændringen, er svaret None."""
+    led = [(sat if minister and "§" not in e else d, virkning) for e, d, minister, virkning in ikraftled(xml, bekendtgjort)
+           if "§" not in e or not sted_[0] or not virkning and re.search(r"\d", REST.sub("", e)) or naevner(e, *sted_)]
+    return max(d for d, _ in led) if not all(virkning for _, virkning in led) and all(d for d, _ in led) else None
+
+
+def sat_i_kraft(xml: str, bekendtgjort: str | None = None) -> dict:
+    """{"katalog-id|dato": dag} for de love, en ikrafttrædelsesbekendtgørelse sætter i kraft i deres helhed: en sætning med ordlyden "Lov nr. … af … om … sættes i kraft." uden paragraftegn (SAT),
+    og dagen er den ene dag, bekendtgørelsen selv træder i kraft (ét led for hele bekendtgørelsen). "§ 1, nr. 5, i lov nr. … sættes i kraft", "sættes i kraft den …, jf. dog stk. 2" og en
+    bekendtgørelse med flere ikrafttrædelsesled læses ikke. Kaldestedet ser efter, at loven står i kataloget med den dato."""
+    led = ikraftled(xml, bekendtgjort)
+    dag = led[0][1] if len(led) == 1 and "§" not in led[0][0] and not led[0][3] else None
+    return {"|".join(b): dag for e in saetninger(xml) for s in e if SAT.fullmatch(s) and (b := basisforskrift(s))} if dag else {}
+
+
+def i_kraft(xml: str, idag: str, bekendtgjort: str | None = None, sted: tuple[str, str] | None = None, sat: str | None = None) -> bool:
+    """Med sted (paragraf, nummer): om den ændring i ændringsforskriften er trådt i kraft senest idag (ikraftdato; sat som dér). Uden sted:
+    Om en ændringsforskrift efter sin egen tekst er trådt i kraft i sin helhed senest idag: den har mindst ét ikrafttrædelsesled, og hvert led (ikraftled), også en virkningsdato og et nyt emne med egen
+    dato i samme sætning, har en dag, der ikke ligger efter idag. Det har hvert "træder i kraft", også med ord imellem ("træder dog først i kraft",
+    "træder tidligst i kraft", "Dog træder § 1, nr. 4, i kraft"; IKRAFT: op til 80 tegn i samme sætning, med punktum kun i "nr.", "stk.", "pkt.", "jf." og efter et ciffer), med en dato lige efter sig ("den 30. maj 2026" eller "1. oktober 2019"), der ikke ligger
     efter idag, eller ordlyden "dagen efter bekendtgørelsen i Lovtidende", når forskriften er bekendtgjort før idag (bekendtgjort: eksportens BekendtgørelsesDato; katalog bruger udstedelsesdatoen
-    for de rækker fra før 2010, der mangler den, og en forskrift er aldrig bekendtgjort før den dag), og ingen del er overladt til ministeren ("fastsætter tidspunktet for", "ikrafttræden fastsættes af").
+    for de rækker fra før 2010, der mangler den, og en forskrift er aldrig bekendtgjort før den dag); et led, ministeren fastsætter dagen for, og en sætning, der også siger "ophæves", har ingen dag.
     False også uden bekendtgjort, for "træder i kraft på forskellige tidspunkter", "træder dog i kraft efter ministerens nærmere bestemmelse" og en dato før "i kraft" ("træder den 1. juli 2027 i kraft"),
     og for en forskrift, hvor kun en anden del end den, der spørges om, venter: teksten læses under ét, ikke paragraf for paragraf. Ord imellem, der ikke er en ikrafttræden ("Udlægget træder således i kraft, hvis"),
     giver også False. Ikke læst, så en senere dato dér ikke ses: et "træder" med et andet forkortelsespunktum ("m.v.", "kap.") eller mere end 80 tegn før "i kraft"."""
-    t = ren(egen(xml))
-    led = IKRAFT.findall(t)
-    return bool(led) and all(f"{aar}-{X.MONTHS[md]:02d}-{int(dag):02d}" <= idag if aar else bool(efter and bekendtgjort) and bekendtgjort < idag for dag, md, aar, efter in led) and not MINISTERDATO.search(t)
+    if sted is not None:
+        return bool(dag := ikraftdato(xml, bekendtgjort, sted, sat)) and dag <= idag
+    led = ikraftled(xml, bekendtgjort)
+    return not all(virkning for *_, virkning in led) and all(dag and dag <= idag for _, dag, *_ in led)
 
 
 def omdoeb(node: str | None, par: str | None, saetning: str, skift: list[tuple[str, list[tuple[set, str, str]]]], navne: dict) -> tuple[str | None, list[str]]:
@@ -880,10 +1030,13 @@ def omdoeb(node: str | None, par: str | None, saetning: str, skift: list[tuple[s
     og de ændringsforskrifter, der har flyttet den. Et navneskift flytter noden, når det gamle navn er nodens og står i sætningen, det nye navn er en anden node, og paragraffen ikke er
     undtaget ("bortset fra § 22"). Det næste navneskift læses mod det nye navn (A til B, senere B til C). Er det nye navn et andet navn på samme node, eller kendes det ikke, bliver noden stående,
     men sætningen har nu det nye navn, så et senere navneskift fra det navn til en anden node flytter den (A til A2, senere A2 til C); de ændringsforskrifter, der kun skiftede navnet, står da
-    også i listen. Flytter et af en ændringsforskrifts navneskift noden, går det forud for dem, der kun skifter navnet."""
+    også i listen. Flytter et af en ændringsforskrifts navneskift noden, går det forud for dem, der kun skifter navnet. Et navneskift med et fjerde led (de nævnte paragraffer, se omdoebninger)
+    gælder kun, når par er en af dem: "§ 16 C," er "16 c", og "§ 23 a" er ikke "23"."""
     s, ved, nr, egne, lag = f" {P.norm(saetning)} ", [], (re.findall(r"\d+", par or "") or [""])[0], set(), []
+    her = " ".join(re.findall(r"\d+|[a-zæøå]+", (par or "").lower()))
     for a, klausuler in skift:
-        kand = [(g, n) for u, g, n in ((u, P.norm(g), P.norm(n)) for u, g, n in klausuler) if node and (navne.get(g) == node or g in egne) and g != n and f" {g}" in s and nr not in u]
+        kand = [(g, n) for u, g, n, *kun in ((u, P.norm(g), P.norm(n), *k) for u, g, n, *k in klausuler)
+                if node and (navne.get(g) == node or g in egne) and g != n and f" {g}" in s and nr not in u and (not kun or her in kun[0])]
         hop = next((x for x in kand if navne.get(x[1], node) != node), kand[0] if kand else None)
         if hop:
             s, egne, lag = s.replace(f" {hop[0]}", f" {hop[1]}"), {hop[1]}, [*lag, a]
@@ -1249,16 +1402,25 @@ def katalog() -> dict:
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     aendrer = [t["id"] for t in hentet if t.get("indsat") and t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"]
     bekendtgjort = lambda a: dato(eks.get(a, {}).get("BekendtgørelsesDato")) or ids[a]["datoer"].get("udstedt")
-    kraft = {a for a in aendrer if i_kraft(T.gzip.decompress(T.sti(a).read_bytes()).decode("utf-8", "replace"), idag, bekendtgjort(a))}
+    udstedt, laest_xml = lambda i: ids[i]["datoer"].get("udstedt", ""), {}
+    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
+    sat = {b.split("|")[0]: dag for t in hentet if ids[t["id"]].get("dokumentrolle") == "ikrafttræden" and ids[t["id"]]["status"]["vaerdi"] == "gældende" and laes(t["id"])
+           for b, dag in sat_i_kraft(laes(t["id"]), bekendtgjort(t["id"])).items() if b.split("|")[0] in ids and udstedt(b.split("|")[0]) == b.split("|")[1]}
+    stats["love sat i kraft i deres helhed ved en hentet ikrafttrædelsesbekendtgørelse"] = sat
+    traadt = lambda a: lambda s: i_kraft(laes(a), idag, bekendtgjort(a), s, sat.get(a))
+    kraft, ikke_kraft = set(), set()
+    for a in aendrer:
+        hver, gaelder = indsat(laes(a)), indsat(laes(a), traadt(a))
+        kraft |= {(a, b, felt) for b, felt, _ in gaelder}
+        ikke_kraft |= {a} if len(gaelder) < len(hver) else set()
     ny = affattet(hentet, ids, kraft)
     stats["forskrifter med indledning affattet ved en ændringsforskrift"] = len(ny["praeambel"])
     stats["forskrifter med titelfodnote affattet ved en ændringsforskrift"] = len(ny["noter"])
-    udstedt, dele, egne, delfejl, laest_xml = lambda i: ids[i]["datoer"].get("udstedt", ""), {"praeambel": {}, "noter": {}}, set(), set(), {}
-    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
+    dele, egne, delfejl = {"praeambel": {}, "noter": {}}, set(), set()
     tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
     udstedt_tekst = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
     for b in sorted(udstedt_tekst.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
-        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort)
+        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
         delfejl |= fejl
         for felt, (a, ved, tekst) in laest.items():
             dele[felt][b], ny[felt][b] = ved, (a or ved[0], tekst)
@@ -1271,7 +1433,7 @@ def katalog() -> dict:
     stats["forskrifter med en senere ændring af en del af indledningen læst ind"] = dele["praeambel"]
     stats["forskrifter med en senere ændring af en del af titelfodnoten læst ind"] = dele["noter"]
     stats["senere ændringer af en del af en indledning eller titelfodnote, der ikke kan læses eller ikke er trådt i kraft"] = sorted(delfejl)
-    stats["ændringsforskrifter med ny indledning eller titelfodnote, der ikke kan læses som trådt i kraft"] = sorted(set(aendrer) - kraft)
+    stats["ændringsforskrifter med ny indledning eller titelfodnote, der ikke kan læses som trådt i kraft"] = sorted(ikke_kraft)
     stats["nye indledninger og titelfodnoter, der ikke er læst, fordi ændringsforskriften daterer forskriften forkert"] = {"antal": len(ny["fejldateret"]), "ændringer": ny["fejldateret"]}
     praeambel = {**{t["id"]: t["praeambel"] for t in hentet if "praeambel" in t}, **{b: x for b, (_, x) in ny["praeambel"].items()}}
     findes = {(e["from"], e["type"], e["to"]) for e in kanter}
@@ -1322,11 +1484,10 @@ def katalog() -> dict:
         ordnet = sorted(senere, key=udstedt) if t.get("klage_tilsyn") or t.get("domstol") else []
         for a in ordnet:
             if a not in navneskift:
-                xml = T.gzip.decompress(T.sti(a).read_bytes()).decode("utf-8", "replace") if T.sti(a).exists() else ""
-                navneskift[a] = (i_kraft(xml, idag, bekendtgjort(a)), omdoebninger(xml))
+                navneskift[a] = (omdoebninger(laes(a) or "", traadt(a), navne), omdoebninger(laes(a) or "", None, navne))
         skift, v, u = gaeldende_skift(ordnet, navneskift, basis)
         venter, undtaget = venter | v, undtaget | u
-        uden_node |= {f"{g} → {n} ({a} i {t['id']})" for a, klausuler in skift for _, g, n in klausuler if bool(navne.get(P.norm(g))) != bool(navne.get(P.norm(n)))}
+        uden_node |= {f"{g} → {n} ({a} i {t['id']})" for a, klausuler in skift for _, g, n, *_ in klausuler if bool(navne.get(P.norm(g))) != bool(navne.get(P.norm(n)))}
         for par, saetning in t.get("klage_tilsyn", []) if hoved else ():
             for til, fra in klager(saetning):
                 foej(led, skift, navne, "klageinstans", til, fra, par, saetning)
@@ -1853,6 +2014,7 @@ def selftest() -> None:
              + aen("<Linea><Char>Overalt i loven, bortset fra i § 22 og § 8, stk. 3, ændres »Frugtnævnet« til: »Pærenævnet«, »Nævnet« og »nævnet« til: »Klagenævnet«.</Char></Linea>")
              + "<Linea><Char>I lov om blommer foretages følgende ændring:</Char></Linea>" + aen("<Linea><Char>Overalt i loven ændres »Frugtnævnet« til: »Pærenævnet«.</Char></Linea>"))
     assert omdoebninger(aexml) == [("lta-2015-12", set(), "Frugtstyrelsen", "Æblestyrelsen"), ("lta-2015-12", set(), "Frugtstyrelsens", "Æblestyrelsens"),
+                                   ("lta-2015-12", set(), "Æblestyrelsen", "Pærestyrelsen", {"3", "7"}), ("lta-2020-77", set(), "Frugtnævnet", "Pærenævnet", {"60"}),
                                    ("lta-2020-77", {"22", "8", "3"}, "Frugtnævnet", "Pærenævnet")]
     assert omdoebninger(aen("<Linea><Char>Overalt i loven ændres »Frugtnævnet« til: »Pærenævnet«.</Char></Linea>")) == []
     assert [basisforskrift(x) for x in (
@@ -1873,7 +2035,24 @@ def selftest() -> None:
     assert [omdoebninger(par("I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændring:") + overalt(u))[0][1] for u in (
         ", bortset fra § 10 a,", ", bortset fra i § 2, nr. 14, 1. pkt., og nr. 18, 3. pkt.,", ", bortset fra §§ 5-7,", ", bortset fra §§ 5 til 7,", ", bortset fra i kapitel 3,", ", bortset fra i bilag 1,")] == [
             {"10"}, {"2", "14", "1", "18", "3"}, None, None, None, None]
-    ns = {"lta-2025-6": (True, []), "lta-2026-7": (True, [*frugt("lta-2015-12"), *frugt("lta-2020-77"), *frugt("lta-2015-12", None)]), "lta-2027-1": (False, frugt("lta-2015-12"))}
+    kun = lambda x: omdoebninger(par("I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændring:") + aen(f"<Linea><Char>{x} ændres »Frugtstyrelsen« til: »Æblestyrelsen«.</Char></Linea>"))
+    assert [kun(x)[0][4] for x in ("I § 23, stk. 1, og § 24, stk. 1,", "I § 8, stk. 1 og 2, og § 9, stk. 1, 1. pkt., og stk. 2,", "I § 16 C, stk. 4, nr. 2,", "To steder i § 5")] == [
+        {"23", "24"}, {"8", "9"}, {"16 c"}, {"5"}]
+    assert not any(kun(x) for x in ("I §§ 5-7", "I §§ 5 og 7", "I § 5-7", "I bilag 1", "I overskriften til § 5", "I § 5 og bilag 1", "I kapitel 3", "I § 5 og overskriften før § 7"))
+    apar = lambda nr, x: f"<AendringCentreretParagraf><Explicatus>§ {nr}</Explicatus><Linea><Char>{x}</Char></Linea>"
+    anr = lambda nr, d, nyt="": aen(f"<Linea><Char>{d}</Char></Linea>", nyt).replace("<AendringsNummer>", f"<AendringsNummer><Explicatus>{nr}.</Explicatus>")
+    ikp = lambda *stk: "<IkraftCentreretParagraf><Explicatus>§ 40</Explicatus>" + "".join(
+        f"<Stk><Explicatus>Stk. {n}.</Explicatus><Exitus><Linea><Char>{x}</Char></Linea></Exitus></Stk>" for n, x in enumerate(stk, 1)) + "</IkraftCentreretParagraf>"
+    tokl = (apar(1, "I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændringer:") + anr(1, "Overalt i bekendtgørelsen ændres »Frugtstyrelsen« til: »Æblestyrelsen«.")
+          + anr(2, "I § 23 ændres »Frugtnævnet« til: »Pærenævnet«."))
+    assert sted(tokl, tokl.index("Overalt")) == ("1", "1") and sted(tokl, tokl.index("I § 23")) == ("1", "2") and sted(tokl, 0) == ("", "") == sted(aexml, len(aexml))
+    assert sted(tokl + "<AendringCentreretParagraf><Linea>", len(tokl) + 40) == ("", "") and sted(tokl + apar(2, "I lov om pærer foretages følgende ændring:"), len(tokl) + 99) == ("2", "")
+    assert omdoebninger(tokl, None, {"pærenævnet": "x"}) == omdoebninger(tokl) == omdoebninger(tokl, None, {"frugtnævnet": "x"}) and omdoebninger(tokl, None, {"frugtstyrelsen": "x"}) == omdoebninger(tokl)[:1]
+    assert {len(x) for x in omdoebninger(aexml)} == {4, 5} and {len(x) for x in omdoebninger(aexml, None, {})} == {4}
+    assert omdoebninger(tokl, lambda s: s == ("1", "2")) == [("lta-2015-12", set(), "Frugtnævnet", "Pærenævnet", {"23"})] and len(omdoebninger(tokl, lambda s: True)) == 2 == len(omdoebninger(tokl))
+    syv = [*frugt("lta-2015-12"), *frugt("lta-2020-77"), *frugt("lta-2015-12", None)]
+    ns = {"lta-2025-6": ([], []), "lta-2026-7": (syv, syv), "lta-2027-1": ([], frugt("lta-2015-12")), "lta-2027-2": (frugt("lta-2015-12"), [*frugt("lta-2015-12"), *frugt("lta-2020-77")])}
+    assert gaeldende_skift(["lta-2027-2"], ns, {"lta-2015-12"}) == ([("lta-2027-2", [(set(), "Frugtstyrelsen", "Æblestyrelsen")])], set(), set()) and gaeldende_skift(["lta-2027-2"], ns, {"lta-2020-77"}) == ([], {"lta-2027-2"}, set())
     assert gaeldende_skift(["lta-2025-6", "lta-2026-7", "lta-2027-1"], ns, {"lta-2015-12"}) == ([("lta-2026-7", [(set(), "Frugtstyrelsen", "Æblestyrelsen")])], {"lta-2027-1"}, {"lta-2026-7"})
     assert gaeldende_skift(["lta-2026-7"], ns, {"lta-2019-1"}) == ([], set(), set()) == gaeldende_skift([], ns, {"lta-2015-12"})
     assert i_kraft(aexml + ikr("Bekendtgørelsen træder i kraft den 30. maj 2026."), "2026-11-12") and not i_kraft(aexml + ikr("Bekendtgørelsen træder i kraft den 1. januar 2027."), "2026-11-12")
@@ -1894,6 +2073,72 @@ def selftest() -> None:
     assert [i_kraft(aexml + ikr(efter + "."), "2026-11-12", dag) for dag in ("2021-03-28", "2026-11-11", "2026-11-12", "2026-11-13", None)] == [True, True, False, False, False]
     assert i_kraft(aexml + ikr(efter + ", jf. dog stk. 2. Stk. 2. § 1 træder i kraft den 1. februar 2026."), "2026-11-12", "2026-01-20") and not i_kraft(aexml + ikr(efter + "."), "2026-11-12")
     assert i_kraft(aexml + ikr("Bekendtgørelsen træder i kraft 1. oktober 2019."), "2026-11-12") and not i_kraft(aexml + ikr("Bekendtgørelsen træder i kraft 1. januar 2027."), "2026-11-12")
+    led409 = ikp("Loven træder i kraft den 1. maj 2025, jf. dog stk. 2 og 3.",
+                 "§ 1, nr. 1-14, skatteindberetningslovens § 55 a, stk. 1, som affattet ved denne lovs § 1, nr. 15, § 1, nr. 16-18, § 2, nr. 1, 3 og 4, og § 3 træder i kraft den 1. januar 2026.",
+                 "Skatteindberetningslovens § 55 a, stk. 2 og 3, som affattet ved denne lovs § 1, nr. 15, træder i kraft den 1. januar 2028.")
+    klausul = lambda x, idag, *steder, **f: [i_kraft(x, idag, sted=s, **f) for s in steder]
+    assert klausul(led409, "2026-12-20", ("3", "1"), ("1", "14"), ("1", "15"), ("2", "2"), ("2", "3"), ("4", "1"), ("55", "1")) == [True, True, False, True, True, True, True] and not i_kraft(led409, "2026-12-20")
+    assert klausul(led409, "2025-12-31", ("3", "1"), ("2", "2"), ("2", "4"), ("1", "")) == [False, True, False, False] and klausul(led409, "2025-04-30", ("2", "2")) == [False]
+    assert [ikraftdato(led409, None, s) for s in (("3", "1"), ("2", "2"), ("1", "15"), ("", "1"))] == ["2026-01-01", "2025-05-01", "2028-01-01", "2028-01-01"]
+    led1711 = ikp("Loven træder i kraft den 1. april 2019, jf. dog stk. 2-4.", "§ 35 træder i kraft den 1. januar 2019.", "Børne- og socialministeren fastsætter tidspunktet for ikrafttræden af § 9.",
+                  "Justitsministeren fastsætter tidspunktet for ikrafttræden af § 15, nr. 2 og 3. Ministeren kan herunder fastsætte, at bestemmelserne træder i kraft på forskellige tidspunkter.")
+    assert klausul(led1711, "2026-12-20", ("35", "1"), ("9", "1"), ("15", "2"), ("15", "1"), ("2", "6")) == [True, False, False, True, True] and klausul(led1711, "2019-02-01", ("35", "1")) == [False]
+    assert klausul(led1711, "2026-12-20", ("9", "1"), ("15", "3"), sat="2020-01-01") == [False, False] and not i_kraft(led1711, "2026-12-20")
+    led710 = "<Paragraf><Explicatus>§ 7</Explicatus><Stk><Linea><Char>Erhvervsministeren fastsætter tidspunktet for lovens ikrafttræden.</Char></Linea></Stk></Paragraf>" + ikp(
+        "Loven gælder ikke for Færøerne og Grønland, jf. dog stk. 2.", "§§ 2-4 kan ved kongelig anordning helt eller delvis sættes i kraft for Grønland. Lovens bestemmelser kan sættes i kraft på forskellige tidspunkter.")
+    assert klausul(led710, "2026-12-20", ("2", "1")) == [False] and klausul(led710, "2026-12-20", ("2", "1"), ("6", ""), sat="2025-09-01") == [True, True] and klausul(led710, "2026-12-20", ("2", "1"), sat="2027-01-01") == [False]
+    assert klausul(ikp("Klimaministeren fastsætter tidspunktet for lovens ikrafttræden og kan herunder fastsætte, at dele af loven træder i kraft på forskellige tidspunkter."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    led729 = ikp(efter + ", jf. dog stk. 2-4.", "§ 2, nr. 11, træder i kraft den 5. december 2026.", "Erhvervsministeren fastsætter tidspunktet for ikrafttrædelse af § 7.", "§ 5, nr. 2 og 3, træder i kraft den 10. januar 2030.")
+    assert klausul(led729, "2026-12-20", ("5", "1"), ("5", "2"), ("7", "1"), ("2", "11"), ("12", "1"), bekendtgjort="2026-09-01") == [True, False, False, True, True]
+    assert klausul(led729, "2026-12-01", ("2", "11"), ("2", "1"), bekendtgjort="2026-09-01") == [False, True] and klausul(led729, "2026-12-20", ("5", "1"), ("12", "1")) == [False, False]
+    assert klausul(ikp("§ 5 træder i kraft ved bekendtgørelsen i Lovtidende.", "§§ 1-4 træder i kraft den 1. juli 2021."), "2026-12-20", ("2", "1"), ("5", "1"), ("6", "1")) == [True, False, False]
+    assert klausul(ikp("Bekendtgørelsen træder i kraft den 12. november 2008. Dog træder § 1, nr. 4, i kraft den 1. juli 2027."), "2026-12-20", ("1", "4"), ("1", "5")) == [False, True]
+    assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "§ 1, nr. 5, træder i kraft den 1. januar 2023 og ophæves den 1. januar 2024."), "2026-12-20", ("1", "5"), ("1", "6")) == [False, True]
+    assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "§ 1, nr. 5 samt 7, træder i kraft den 1. januar 2030."), "2026-12-20", ("1", "7"), ("2", "1")) == [False, False]
+    assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "§ 1, nr. 12, 15 og nr. 43, og § 3, nr. 2-4, træder i kraft den 1. januar 2030."), "2026-12-20", ("1", "43"), ("3", "3"), ("1", "13"), ("3", "5")) == [
+        False, False, True, True]
+    assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "Loven finder ikke anvendelse for klager over afgørelser, der træffes, før loven træder i kraft."), "2026-12-20", ("1", "1")) == [False]
+    assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "Ministeren kan fastsætte, at § 19 i lov om æbler som affattet ved denne lovs § 1, nr. 10, træder i kraft på et andet tidspunkt."), "2026-12-20", ("1", "10"), ("1", "9")) == [
+        False, True]
+    g26 = "Loven træder i kraft den 1. juli 2026."
+    ell = ikp(g26, "§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028.", "§ 5 træder i kraft den 1. januar 2027, § 6 den 1. januar 2028 og § 7 1. januar 2029.",
+              "§ 11 træder i kraft den 1. januar 2027, og § 12 den 1. januar 2028, og § 13 træder i kraft den 1. januar 2029.")
+    assert [ikraftdato(ell, None, s) for s in (("1", "1"), ("1", "2"), ("1", "3"), ("5", "1"), ("6", "1"), ("7", "1"), ("8", "1"), ("12", "1"), ("13", "1"))] == [
+        "2027-01-01", "2028-01-01", "2026-07-01", "2027-01-01", "2028-01-01", "2029-01-01", "2026-07-01", "2028-01-01", "2029-01-01"]
+    assert not i_kraft(ikp(g26, "§ 1, nr. 1, træder i kraft den 1. august 2026, og § 1, nr. 2, den 1. januar 2028."), "2026-12-20") and i_kraft(ikp(g26, "§ 1, nr. 1, træder i kraft den 1. august 2026."), "2026-12-20")
+    assert all(klausul(ikp(g26, f"§ 4 {x} den 1. januar 2030."), "2026-12-20", ("4", "1"), ("5", "1")) == [False, True] and not i_kraft(ikp(g26, f"§ 4 {x} den 1. januar 2030."), "2026-12-20")
+               for x in ("har virkning fra", "får virkning fra og med", "finder anvendelse fra"))
+    assert klausul(ikp(g26, "§ 4 har virkning fra den 1. januar 2025.", "Overtagelsen efter § 5 sker med virkning fra den 1. januar 2030.", "§ 6 har virkning fra og med indkomståret 2030.",
+                       "Med virkning fra den 1. januar 2030 nedlægges nævnet efter § 7."), "2026-12-20", ("4", "1"), ("5", "1"), ("6", "1"), ("7", "1")) == [True, True, True, True]
+    kun_virkning = ikp("Bekendtgørelsen har virkning fra den 1. september 2022.", "§ 2 har virkning fra den 1. januar 2023, og § 3 den 1. januar 2024.")
+    assert klausul(kun_virkning, "2026-12-20", ("1", "1"), ("2", "1"), ("3", "1")) == [False, False, False] and not i_kraft(kun_virkning, "2026-12-20")
+    assert [ikraftdato(ikp(g26, "§ 2 har virkning fra den 1. januar 2027, og § 3 den 1. januar 2028."), None, s) for s in (("2", "1"), ("3", "1"), ("4", "1"))] == ["2027-01-01", "2028-01-01", "2026-07-01"]
+    assert [ikraftdato(ikp(g26, "§ 2 træder i kraft den 1. januar 2027, jf. § 4, stk. 2, i lov nr. 558 af 27. maj 2030."), None, s) for s in (("2", "1"), ("4", "1"))] == ["2027-01-01", "2026-07-01"]
+    assert klausul(ikp(g26, "Bestemmelsen i § 9 a, for svin under 40 kg, finder anvendelse fra den 1. april 2031.", "For virksomheder, der inden den 1. januar 2025 har haft anlæg, har § 1, nr. 2, 5 og 6, virkning fra den 1. januar 2035."),
+                   "2026-12-20", ("1", "1"), ("9", "1"), ("1", "5"), ("", "1")) == [True, True, False, False]
+    assert all(klausul(ikp(g26, x), "2026-12-20", ("2", "1"), ("7", "1"), sat="2026-08-01") == [False, True] and not i_kraft(ikp(g26, x), "2026-12-20") for x in (
+        "Justitsministeren fastsætter efter forhandling med erhvervsministeren tidspunktet for ikrafttræden af §§ 1-3.", "Ikrafttrædelsen af § 2 fastsættes ved kongelig anordning.",
+        "Erhvervsministeren fastsætter efter høring af skatteministeren tidspunktet for ikrafttrædelsen af §§ 2-4, 19 og 20.", "Tidspunktet for ikrafttræden af §§ 2-4 fastsættes af klima-, energi- og forsyningsministeren.",
+        "§ 2 sættes i kraft af ministeren.", "Erhvervs- og vækstministeren fastsætter ikrafttrædelsestidspunktet for § 75 a i lov om æbler som affattet ved denne lovs § 2, nr. 1.", "Ikrafttrædelsestidspunktet for § 2 fastsættes af ministeren."))
+    assert klausul(ikp(g26, "Tidspunktet for ikrafttræden af §§ 18-20 og kapitlerne 3-6 og 12 fastsættes af klima-, energi- og forsyningsministeren."), "2026-12-20", ("18", "1"), ("2", "1")) == [False, False]
+    assert all(klausul(ikp(g26, x), "2026-12-20", ("2", "1")) == [True] and i_kraft(ikp(g26, x), "2026-12-20") for x in (
+        "Kulturministeren kan fastsætte nærmere overgangsbestemmelser i forbindelse med lovens ikrafttræden.", "Efter lovens ikrafttræden kan der fastsættes regler efter § 2.",
+        "Sundhedsministeren kan fastsætte nærmere regler om påbud efter § 2 og om tidspunktet for disses ikrafttræden.", "Senest 5 år efter lovens ikrafttræden fastsætter kulturministeren den fremtidige støtte efter § 2.",
+        "Dagpenge efter § 2 og efter anordning om ikrafttræden af lov om forsikring mod følger af ulykkestilfælde fastsættes til det dobbelte af grundrenten."))
+    assert klausul(ikp("Loven træder i kraft efter erhvervsministerens nærmere bestemmelse."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    assert klausul(ikp("Ministeren fastsætter tidspunktet for lovens ikrafttræden. Ministeren kan herunder bestemme, at ændringerne træder i kraft på forskellige tidspunkter."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    assert all(klausul(ikp(g26, f"§ 3 i lov om æbler, jf. {x} 2, {fork} A, træder i kraft den 1. januar 2030."), "2026-12-20", ("3", "1"), ("4", "1")) == [False, True]
+               for x, fork in (("bilag", "nr."), ("kapitel", "stk."), ("bilag", "jf."), ("bilag", "1. pkt.")))
+    ordre = lambda *par: "".join(f"<Paragraf><Explicatus>§ {n}.</Explicatus><Stk><Linea><Char>{x}</Char></Linea></Stk></Paragraf>" for n, x in enumerate(par, 1))
+    lov710 = "Lov nr. 710 af 20. juni 2025 om ændring af lov om Det Centrale Virksomhedsregister, selskabsloven og forskellige andre love (Begrænsning af adgangen til oplysninger om reelle ejere) sættes i kraft."
+    assert sat_i_kraft(ordre(lov710, "Bekendtgørelsen træder i kraft den 1. september 2025.")) == {"lta-2025-710|2025-06-20": "2025-09-01"}
+    assert not any(sat_i_kraft(ordre(x, y)) for x, y in (
+        ("§ 1, nr. 5 og 6, i lov nr. 368 af 9. april 2019 om ændring af lov om sommerhuse og campering m.v. sættes i kraft.", "Bekendtgørelsen træder i kraft den 10. januar 2021."),
+        ("Lov nr. 275 af 27. marts 2017 om Haagerkonventionen af 2007 og § 9 i lov nr. 1711 af 27. december 2018 om ændring af forældreansvarsloven sættes i kraft.", "Bekendtgørelsen træder i kraft den 1. juli 2025."),
+        ("Lov nr. 1387 af 5. oktober 2022 om en indefrysningsordning sættes i kraft den 1. november 2022, jf. dog stk. 2.", "Bekendtgørelsen træder i kraft den 1. november 2022."),
+        (lov710, "Bekendtgørelsen træder i kraft den 1. september 2025, jf. dog stk. 2. § 1 træder i kraft den 1. januar 2027."), (lov710, "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden."),
+        (lov710, "Bekendtgørelsen har virkning fra den 1. september 2025."),
+        (lov710.replace("sættes i kraft", "ophæves"), "Bekendtgørelsen træder i kraft den 1. september 2025.")))
     indl = lambda x: f"<AendringCentreretParagraf><Linea><Char>{x}</Char></Linea>"
     nyxml = (indl("I bekendtgørelsen nr. 12 af 3. marts 2015 om æbler, som ændret ved bekendtgørelse nr. 40 af 1. maj 2019, foretages efter bemyndigelse følgende ændringer:")
              + aen("<Linea><Char>Indledningen</Char><Char> affattes således:</Char></Linea>", "<Indledning><Char>I medfør af § 5 i lov om æbler fastsættes:</Char></Indledning>")
@@ -1910,6 +2155,8 @@ def selftest() -> None:
     assert indsat(tom + aen("<Linea><Char>§ 9 affattes således:</Char></Linea>", "<Paragraf>z</Paragraf>")) == []
     assert indsat(tom.replace("<AendringNyTekst>", "<AendringNyTekst></AendringNyTekst><AendringNyTekst>a</AendringNyTekst><AendringNyTekst>b")) == [("lta-2015-12|2015-03-03", "praeambel", "a")]
     assert indsat(tom.replace("affattes", "affates").replace("<AendringNyTekst>", "<AendringNyTekst>a</AendringNyTekst><AendringNyTekst>b")) == [("lta-2015-12|2015-03-03", "praeambel", "a")]
+    affat = apar(1, "I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændringer:") + anr(1, "Indledningen affattes således:", "a") + anr(2, "Fodnoten til bekendtgørelsens titel affattes således:", "<Nota>b</Nota>")
+    assert indsat(affat, lambda s: s == ("1", "2")) == [("lta-2015-12|2015-03-03", "noter", "<Nota>b</Nota>")] and indsat(affat, lambda s: False) == [] and len(indsat(affat)) == 2
     ikkelov = {"lta-2022-2": {"type": "bekendtgørelse", "datoer": {"udstedt": "2022-01-03"}}, "lta-2022-9": {"type": "ændringslov", "datoer": {"udstedt": "2022-05-01"}}, "lta-2022-7": {"type": "bekendtgørelse", "datoer": {"udstedt": "2022-03-03"}}}
     assert fejlcitat("I medfør af § 1 i midlertidig bevillingslov, lov nr. 2 af 28. december 2022, § 3 i lov nr. 9 af 2. maj 2022, § 5 i bekendtgørelse nr. 7 af 4. marts 2022 og § 6 i lov nr. 8 af 1. juni 2022 fastsættes:", ikkelov) == {"lta-2022-2"}
     assert indsat(indl("I lov om dykkerarbejde, jf. lovbekendtgørelse nr. 18 af 7. januar 2000, som sat i kraft for Grønland ved anordning nr. 728 af 19. august 2003, foretages følgende ændring:")
@@ -1942,11 +2189,16 @@ def selftest() -> None:
     assert delaendret(dele("I fodnote 2 ændres »notificeret« til: »anmeldt«."), "lta-2015-12|2015-03-03", fod, "noter") == (fod.replace("notificeret", "anmeldt"), False)
     assert all(delaendret(dele(x), "lta-2015-12|2015-03-03", fod, "noter") == (fod, True) for x in ("I fodnote 2 til bekendtgørelsens titel ændres »side 1« til: »side 2«.", "I fodnote 3 ændres »side 1« til: »side 2«."))
     assert delaendret(dele("I fodnote 1 til § 5 ændres »side 1« til: »side 2«."), "lta-2015-12|2015-03-03", fod, "noter") == (fod, False)
+    fod3 = lambda til="direktiv 2000/53/EF": apar(3, "I bekendtgørelse nr. 12 af 3. marts 2015 om æbler foretages følgende ændring:") + anr(1, f"I fodnoten ændres »direktiv 2012/27/EU« til: »{til}«.")
+    aeb = "lta-2015-12|2015-03-03"
+    assert delaendret(fod3(), aeb, fod, "noter", lambda s: s == ("3", "1")) == (fod.replace("2012/27/EU", "2000/53/EF"), False) and delaendret(fod3(), aeb, fod, "noter", lambda s: s != ("3", "1")) == (fod, True)
+    ophaev = lambda x: apar(4, "I bekendtgørelse nr. 8 af 1. juni 2026 om ændring af bekendtgørelse om æbler foretages følgende ændringer:") + anr(1, x)
+    assert [ophaever(ophaev(x), "lta-2026-8|2026-06-01", ("3", "1")) for x in ("§ 2, nr. 1 og 3, og § 3 ophæves.", "§ 3, nr. 1, ophæves.", "§ 3, nr. 2, ophæves.", "§ 2 ophæves.", "I § 3 ændres »a« til: »b«.", "§ 3, stk. 2, ophæves.",
+                                                                                 "§ 3, stk. 1, 2. pkt., ophæves.")] == [("4", "1"), ("4", "1"), None, None, None, None, None] and ophaever(ophaev("§ 3 ophæves."), "lta-2026-7|2026-05-01", ("3", "1")) is None and ophaever(ophaev("§ 3 ophæves."), "lta-2026-8|2026-06-02", ("3", "1")) is None
     dok = lambda i, dag, status="gældende", **mere: {"id": i, "status": {"vaerdi": status}, "datoer": {"udstedt": dag}, **mere}
     kat = {d["id"]: d for d in (dok("lta-2015-12", "2015-03-03"), dok("lta-2020-77", "2020-02-02", gaeldende_version="lta-2026-9"), dok("lta-2026-9", "2026-09-01"), dok("lta-2014-3", "2014-01-01", "historisk"),
                                 dok("lta-2026-8", "2026-06-01"), dok("lta-2026-7", "2026-05-01"), dok("lta-2025-6", "2025-06-01"), dok("lta-2024-5", "2024-05-01", "historisk"), dok("ft-20261L00009", "2026-10-01"))}
     ind = lambda a, *poster: {"id": a, "indsat": [{"i": i, felt: v} for i, felt, v in poster]}
-    aeb = "lta-2015-12|2015-03-03"
     sen, ny9 = [kat[i] for i in ("lta-2026-8", "lta-2026-7", "lta-2025-6", "lta-2024-5")], gl.replace("nr. 7 af 1. januar 2020", "nr. 9 af 2. februar 2024")
     dl = lambda efter, ikraft, hentet=("lta-2026-8", "lta-2026-7", "lta-2025-6", "lta-2024-5"): delaendringer(gl, aeb, efter, sen, {i: en + ikr(ikraft) for i in hentet}.get, "2026-11-12", lambda c: None)
     assert dl("2026-05-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.") == (ny9, ["lta-2026-8"], set()) and dl("2026-06-01", "Bekendtgørelsen træder i kraft den 1. juli 2026.") == (gl, [], set())
@@ -1962,6 +2214,18 @@ def selftest() -> None:
     fdl = lambda ikraft, fra="direktiv 2012/27/EU", til="direktiv 2000/53/EF": delaendringer(fod, aeb, "2015-03-03", sen[:1], {"lta-2026-8": dele(f"I fodnoten ændres »{fra}« til: »{til}«.") + ikr(ikraft)}.get, "2026-11-12", lambda c: None, "noter")
     assert fdl("Bekendtgørelsen træder i kraft den 1. juli 2026.") == (fod.replace("2012/27/EU", "2000/53/EF"), ["lta-2026-8"], set()) and fdl("Bekendtgørelsen træder i kraft den 1. januar 2027.") == (fod, [], {"lta-2026-8"})
     assert fdl("Bekendtgørelsen træder i kraft den 1. juli 2026.", "side 1", "side 1, som ændret ved direktiv 2000/53/EF") == (fod.replace("side 1", "side 1, som ændret ved direktiv 2000/53/EF"), [], set())
+    led3 = lambda dag: ikp("Bekendtgørelsen træder i kraft den 1. juli 2026, jf. dog stk. 2.", f"§ 3 træder i kraft den {dag}.")
+    kdl = lambda dag, **f: delaendringer(fod, aeb, "2015-03-03", sen[:1], {"lta-2026-8": fod3() + led3(dag)}.get, "2026-11-12", lambda c: None, "noter", **f)
+    assert kdl("1. oktober 2026") == (fod.replace("2012/27/EU", "2000/53/EF"), ["lta-2026-8"], set()) and kdl("1. januar 2028") == (fod, [], {"lta-2026-8"})
+    min8 = {"lta-2026-8": fod3() + ikp("Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden.")}.get
+    assert [delaendringer(fod, aeb, "2015-03-03", sen[:1], min8, "2026-11-12", lambda c: None, "noter", sat=s.get)[1:] for s in ({}, {"lta-2026-8": "2026-08-01"}, {"lta-2026-8": "2027-01-01"}, {"lta-2026-7": "2026-08-01"})] == [
+        ([], {"lta-2026-8"}), (["lta-2026-8"], set()), ([], {"lta-2026-8"}), ([], {"lta-2026-8"})]
+    sen9 = [kat["lta-2026-8"], dok("lta-2026-90", "2026-09-01")]
+    igen = lambda ophaevelse, dag9="1. oktober 2026": {"lta-2026-8": fod3() + led3("1. oktober 2026"), "lta-2026-90": fod3("direktiv 2009/41/EF").replace("§ 3<", "§ 1<") + ophaev(ophaevelse) + ikp(
+        f"Bekendtgørelsen træder i kraft den {dag9}.")}.get
+    rdl = lambda *a: delaendringer(fod, aeb, "2015-03-03", sen9, igen(*a), "2026-11-12", lambda c: None, "noter")
+    assert rdl("§ 3 ophæves.") == (fod.replace("2012/27/EU", "2009/41/EF"), ["lta-2026-90"], set()) == rdl("§ 2, nr. 4, og § 3, nr. 1, ophæves.", "30. september 2026")
+    assert rdl("§ 2 ophæves.") == (fod.replace("2012/27/EU", "2000/53/EF"), ["lta-2026-8"], {"lta-2026-90"}) == rdl("§ 3 ophæves.", "2. oktober 2026") == rdl("§ 3 ophæves.", "1. januar 2027")
     xml8 = lambda c: en + ikr("Bekendtgørelsen træder i kraft den 1. juli 2026.") if c == "lta-2026-8" else None
     ingen = {"praeambel": {}, "noter": {}}
     assert delvis("lta-2015-12", kat, ["lta-2026-8"], ingen, {"praeambel": gl, "noter": []}, xml8, "2026-11-12", lambda c: None) == ({"praeambel": (None, ["lta-2026-8"], ny9)}, set())
@@ -1977,12 +2241,15 @@ def selftest() -> None:
           ind("lta-2026-7", (aeb, "praeambel", "ny 7"), (aeb, "noter", ["n7"]), ("lta-2015-12|2015-03-04", "praeambel", "forkert dato"), ("lta-2019-1|2019-01-01", "noter", ["ikke i kataloget"]),
               ("lta-2014-3|2014-01-01", "noter", ["historisk forskrift"]), ("lta-2020-77|2020-02-02", "noter", ["nyere version"]), ("lta-2026-7|2026-05-01", "noter", ["sig selv"])),
           ind("lta-2025-6", (aeb, "praeambel", "ny 6"), (aeb, "noter", []))]
-    assert affattet(rk, kat, {"lta-2026-7", "lta-2025-6", "lta-2024-5", "ft-20261L00009"}) == {"praeambel": {"lta-2015-12": ("lta-2026-7", "ny 7")}, "noter": {"lta-2015-12": ("lta-2026-7", ["n7"])},
+    kr = lambda *a: {(t["id"], p["i"], "praeambel" if "praeambel" in p else "noter") for t in rk if t["id"] in a for p in t.get("indsat", [])}
+    assert affattet(rk, kat, kr("lta-2026-7", "lta-2025-6", "lta-2024-5", "ft-20261L00009")) == {"praeambel": {"lta-2015-12": ("lta-2026-7", "ny 7")}, "noter": {"lta-2015-12": ("lta-2026-7", ["n7"])},
                                                                                                "fejldateret": ["lta-2026-7 i lta-2015-12: indledning, forskriften dateret 2015-03-04"]}
-    assert affattet(rk, kat, {"lta-2026-8", "lta-2026-7"})["praeambel"] == {"lta-2015-12": ("lta-2026-8", "ny 8")} and affattet(rk, kat, set()) == {"praeambel": {}, "noter": {}, "fejldateret": []}
-    assert affattet(rk, kat, {"lta-2025-6"}) == {"praeambel": {"lta-2015-12": ("lta-2025-6", "ny 6")}, "noter": {"lta-2015-12": ("lta-2025-6", [])}, "fejldateret": []} and affattet(rk, kat, {"lta-2024-5"}) == affattet(rk, kat, set())
+    assert affattet(rk, kat, kr("lta-2026-8", "lta-2026-7"))["praeambel"] == {"lta-2015-12": ("lta-2026-8", "ny 8")} and affattet(rk, kat, set()) == {"praeambel": {}, "noter": {}, "fejldateret": []}
+    assert affattet(rk, kat, kr("lta-2025-6")) == {"praeambel": {"lta-2015-12": ("lta-2025-6", "ny 6")}, "noter": {"lta-2015-12": ("lta-2025-6", [])}, "fejldateret": []} and affattet(rk, kat, kr("lta-2024-5")) == affattet(rk, kat, set())
+    assert affattet(rk, kat, kr("lta-2026-7") - {("lta-2026-7", aeb, "noter")}) == {"praeambel": {"lta-2015-12": ("lta-2026-7", "ny 7")}, "noter": {}, "fejldateret": ["lta-2026-7 i lta-2015-12: indledning, forskriften dateret 2015-03-04"]}
     samme = {**kat, "lta-2026-100": dok("lta-2026-100", "2026-07-01"), "lta-2026-11": dok("lta-2026-11", "2026-07-01")}
-    assert affattet([ind("lta-2026-100", (aeb, "praeambel", "nr. 100")), ind("lta-2026-11", (aeb, "praeambel", "nr. 11"))], samme, {"lta-2026-100", "lta-2026-11"})["praeambel"] == {"lta-2015-12": ("lta-2026-100", "nr. 100")}
+    assert affattet([ind("lta-2026-100", (aeb, "praeambel", "nr. 100")), ind("lta-2026-11", (aeb, "praeambel", "nr. 11"))], samme, {("lta-2026-100", aeb, "praeambel"), ("lta-2026-11", aeb, "praeambel")})["praeambel"] == {
+        "lta-2015-12": ("lta-2026-100", "nr. 100")}
     nv = {"frugtstyrelsen": "sty-frugt", "frugtkontoret": "sty-frugt", "æblestyrelsen": "sty-aeble", "pærestyrelsen": "sty-p"}
     skift = [("lta-2026-7", [(set(), "Frugtstyrelsen", "Æblestyrelsen"), (set(), "Frugtstyrelsens", "Æblestyrelsens")])]
     assert omdoeb("sty-frugt", "§ 6", "Frugtstyrelsen fører tilsyn.", skift, nv) == ("sty-aeble", ["lta-2026-7"]) == omdoeb("sty-frugt", "§ 8", "Frugtstyrelsens afgørelser kan påklages.", skift, nv)
@@ -1996,6 +2263,9 @@ def selftest() -> None:
     assert omdoeb("sty-frugt", "§ 6", "Frugtstyrelsen fører tilsyn.", til_p("Frugtkontoret")[:1], nv) == ("sty-frugt", []) == omdoeb("sty-frugt", "§ 6", "Frugtkontoret fører tilsyn.", [("lta-2026-7", [(set(), "Frugtkontoret", "Frugtstyrelsen")])], nv)
     assert omdoeb("sty-frugt", "§ 6", "Frugtstyrelsen og Bærstyrelsen fører tilsyn.", [("lta-2026-7", [(set(), "Bærstyrelsen", "Pærestyrelsen")])], nv) == ("sty-frugt", [])
     assert omdoeb("sty-frugt", "§ 6", "Frugtstyrelsen og Frugtkontoret fører tilsyn.", [("lta-2026-7", [(set(), "Frugtkontoret", "Frugtstyrelsen"), (set(), "Frugtstyrelsen", "Æblestyrelsen")])], nv) == ("sty-aeble", ["lta-2026-7"])
+    i23 = [("lta-2026-7", [(set(), "Frugtstyrelsen", "Æblestyrelsen", {"23", "24", "16 c"})])]
+    assert [omdoeb("sty-frugt", p, "Afgørelser kan påklages til Frugtstyrelsen.", i23, nv) for p in ("§ 23", "§ 24", "§ 16 C,", "§ 25", "§ 23 a", "§ 16", "§ 2", None)] == [
+        *[("sty-aeble", ["lta-2026-7"])] * 3, *[("sty-frugt", [])] * 5]
     led = collections.defaultdict(lambda: collections.defaultdict(list))
     foej(led, skift, nv, "tilsyn", "sty-frugt", None, "§ 6", "Frugtstyrelsen fører tilsyn.")
     foej(led, skift, nv, "klageinstans", "sty-p", "sty-frugt", "§ 8", "Frugtstyrelsens afgørelser kan påklages til Pærestyrelsen.")
@@ -2028,6 +2298,8 @@ def selftest() -> None:
     uden = "1) Loven gennemfører dele af direktiv 2001/18/EF, EF-Tidende 2001, nr. L 106, side 1, som ændret senest ved Europa-Parlamentets og Rådets forordning 2019/1381/EU, EU-Tidende 2019, nr. L 231, side 1, "
     assert gennemfoerer([uden + "dele af direktiv 2004/35/EF, EU-Tidende 2004, nr. L 143, side 56, som ændret senest ved forordning 2019/1010/EU, EU-Tidende 2019, nr. L 170, side 115, og dele af direktiv 2009/41/EF."]) == [
         "eu-dir-2001-18", "eu-dir-2004-35", "eu-dir-2009-41"] and gennemfoerer([uden + "og Rådets direktiv 2013/17/EU af 13. maj 2013 om ændring af visse direktiver, EU-Tidende 2013, nr. L 158, side 193."]) == ["eu-dir-2001-18"]
+    assert [gennemfoerer([f"1) Bekendtgørelsen gennemfører Kommissionens {x} af 30. november 2009, EU-Tidende 2009, nr. L 341, side 1."]) for x in (
+        "beslutning nr. 2009/965/EF", "beslutning 2009/965/EF", "afgørelse nr. 1673/2006/EF", "afgørelse nr. 1982/2006/EF", "beslutning nr. 280/2004/EF")] == [["eu-dec-2009-965"], ["eu-dec-2009-965"], [], [], []]
     biler = "Loven indeholder bestemmelser, der gennemfører direktiv 2000/53/EF om udrangerede køretøjer, EF-Tidende 2000, nr. L 269, side 34."
     lbk = {"id": "lta-2017-224", "n_titelnoter": 1, "noter": [f"1) {biler}", "2) Kapitel 3 a er ophævet.", f"4) {biler}", "5) Loven gennemfører direktiv 2012/19/EU, EU-Tidende 2012, nr. L 197, side 38."]}
     ny27 = ("lta-2026-7", ["1) Loven gennemfører direktiv 2012/27/EU, EU-Tidende 2012, nr. L 315, side 1, og direktiv 2012/19/EU, EU-Tidende 2012, nr. L 197, side 38."])
@@ -2036,6 +2308,10 @@ def selftest() -> None:
     assert fodnotekanter({**lbk, "n_titelnoter": 0}, ("lta-2025-1773", [])) == fodnotekanter(lbk, None) and fodnotekanter({"id": "lta-2020-9"}, None) == ({}, [])
     assert fodnotekanter({"id": "lta-2020-357"}, ("lta-2024-474", [f"1) {biler[:-1]}, og Rådets direktiv 2013/17/EU af 13. maj 2013."])) == ({"eu-dir-2000-53": "lta-2024-474"}, ["eu-dir-2013-17"])
     assert fodnotekanter({"id": "lta-2020-358", "noter": [f"1) {biler[:-1]}, og Rådets direktiv 2013/17/EU af 13. maj 2013."]}, None) == ({"eu-dir-2000-53": None, "eu-dir-2013-17": None}, [])
+    imi = "1) Bekendtgørelsen gennemfører dele af direktiv 2005/36/EF, EU-Tidende 2005, nr. L 255, side 22, som senest ændret ved direktiv (EU) 2024/782, EU-Tidende, L af 31. maj 2024 og forordning (EU) nr. 1024/2012, EU-Tidende 2012, nr. L 316, side 1."
+    assert [fodnotekanter({"id": i, "noter": [imi], "n_titelnoter": 1}, None) for i in ("lta-2026-785", "lta-2026-786", "lta-2026-787")] == [
+        *[({"eu-dir-2005-36": None}, ["eu-reg-2012-1024"])] * 2, ({"eu-dir-2005-36": None, "eu-reg-2012-1024": None}, [])]
+    assert ("lta-2012-827", "eu-dir-2011-62") in FORKERT_FODNOTE and ("lta-2012-827", "eu-dir-2001-83") not in FORKERT_FODNOTE
     delt = [{"id": "naevn-nm", "type": "klagenævn", "navn": "Frugtklagenævnet"}, {"id": "naevn-ny", "type": "klagenævn", "navn": "Æbleklagenævnet",
                                                                                 "tidligere_navne": [{"navn": "Frugtklagenævnet (æblesager)"}, {"navn": "Bærnævnet"}]},
             {"id": "naevn-ny2", "type": "klagenævn", "navn": "Pæreklagenævnet", "tidligere_navne": [{"navn": "Bærnævnet"}]}]
