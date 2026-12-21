@@ -35,6 +35,7 @@ import importlib.util
 import json
 import os
 import re
+import signal
 import subprocess
 import sys
 import tempfile
@@ -106,7 +107,7 @@ SENERE, LOVGIVNING, IMPLEMENTERER = "Senere ændringer til forskriften", "Lovgiv
 UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
 CACHE = Path(os.environ.get("TMPDIR", "/tmp")) / "legoleze-citatkontrol"
 OK = 0.6
-LISTE = re.compile(r"(§(?:\s|§|\d+|[a-zæøåA-ZÆØÅ]\b|stk\.?|nr\.?|pkt\.?|litra|og|samt|[,.\-–])+?),?\s+(?:i\s+(?=[a-zæøåA-ZÆØÅ])|jf\.\s+(?=lov))")
+LISTE = re.compile(r"(§(?:\s|§|\d|[a-zæøåA-ZÆØÅ]\b|stk|nr|pkt|litra|og|samt|[,.\-–])+?),?\s+(?:i\s+(?=[a-zæøåA-ZÆØÅ])|jf\.\s+(?=lov))")
 CITAT = re.compile(r"\b(?:lovbekendtgørelse|lov|bekendtgørelse|anordningsbekendtgørelse|anordning)(?: nr\.?){0,2} (\d+)\.? af \d+\. \w+,? (\d{4})")
 
 
@@ -1006,6 +1007,21 @@ def selftest() -> None:
     assert praeambelhjemmel("I medfør af tekstanmærkning nr. 206 ad 23.24.54. til § 23 på finansloven for finansåret 2026 fastsættes:") == []
     assert praeambelhjemmel("I medfør af § 4, stk. 1, i anordning om ikrafttræden for Grønland af lov om æbler, jf. anordningsbekendtgørelse nr. 1674 af 16. december 2015, og § 9 i lov om "
                             "pærer, jf. lovbekendtgørelse nr. nr. 115 af 6. februar 2020, fastsættes:") == [("lta-2015-1674", ["§ 4, stk. 1"]), ("lta-2020-115", ["§ 9"])]
+    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("praeambelhjemmel hænger")))
+    signal.alarm(10)
+    assert praeambelhjemmel(
+        "Herved bekendtgøres lov om folkekirkens økonomi, jf. lovbekendtgørelse nr. 95 af 29. januar 2020, med de ændringer, der følger af lov nr. 2068 af 21. "
+        "december 2020 og § 2 i lov nr. 393 af 18. april 2023. Den bekendtgjorte lovtekst vedrørende § 1, stk. 2 og 3, § 4, § 5, stk. 4, nr. 2, 3 og 4, § 5, "
+        "stk. 6, § 5, stk. 8, § 5, stk. 9, 1. og 2. pkt., § 6, stk. 1. 3. pkt., § 7, § 7 a, § 7 b, stk. 1 og 2, § 8, stk. 2, § 9, stk. 1, 2. og 3. pkt., § 9, "
+        "stk. 2, § 17 c, stk. 8, § 17 d, stk. 1, § 17 d, stk. 2, 1. og 2. pkt., § 17 f, § 17 g, stk. 2, § 17 g, stk. 4, 1. og 2. pkt., § 17 h, stk. 2, 4, 5 og "
+        "6, § 17 h, stk. 8, 2. pkt., og § 19, stk. 1, 2., 3. og 4. pkt., træder i kraft den 1. maj 2023, jf. § 4, stk. 1, i lov nr. 393 af 18. april 2023 om "
+        "ændring af lov om menighedsråd og lov om folkekirkens økonomi og om ophævelse af lov om forsøg i folkekirken (Udvidelse og forenkling af "
+        "samarbejdsmuligheder, øget transparens og fleksibilitet i den lokale økonomistyring m.v. og ophævelse af lov om forsøg i folkekirken). Den "
+        "bekendtgjorte lovtekst vedrørende § 23 a, stk. 2, nr. 4, træder i kraft den 1. januar 2024, jf. § 4, stk. 2, i lov nr. 393 af 18. april 2023 om "
+        "ændring af lov om menighedsråd og lov om folkekirkens økonomi og om ophævelse af lov om forsøg i folkekirken (Udvidelse og forenkling af "
+        "samarbejdsmuligheder, øget transparens og fleksibilitet i den lokale økonomistyring m.v. og ophævelse af lov om forsøg i folkekirken)."
+    ) == []
+    signal.alarm(0)
     put(RI + "/eli/lta/2026/11/xml", meta.format(2026, 11, "Valid").replace("LBK H#X", "BEK H#X") + indl)
     put(RI + "/api/document/11/references/1", "{}")
     bekp = {**copy.deepcopy(bek), "id": "bek-p", "navn": "Bekendtgørelse om pærer (BEK nr. 11 af 2026)", "identifikatorer": {"eli": RI + "/eli/lta/2026/11", "kilder": [], "sikkerhed": "ukendt"}}

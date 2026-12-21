@@ -692,7 +692,7 @@ AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? aff
                       r"|Som fodnote til (?:lovens|bekendtgørelsens) (?:titel|overskrift) indsættes|(?P<udgaar>Fodnoten til (?:lovens|bekendtgørelsens) titel (?:udgår|ophæves))")
 MINISTERDATO = re.compile(rf"fastsætter? tidspunktet for|fastsætter?\b(?:(?!\bregler\b){ISAETNING})*?\b(?:tidspunkt\w* for\b{ISAETNING}*?ikrafttræde|ikrafttrædelsestidspunkt)"
                           rf"|ikrafttræde\w* fastsættes|(?i:ikrafttræde)\w* (?:af|for)\b{ISAETNING}*? fastsættes (?:af|ved)\b|sættes i kraft af\b")
-BESTEMT = re.compile(r"\bfastsætte|\bbestemmer?\b|\bnærmere bestemmelse\b")
+BESTEMT = re.compile(r"\bfastsætte(?!lse)|\bbestemmer?\b|\bnærmere bestemmelse\b")
 SKEL = re.compile(r"(?<=[.;])(?<!\bnr\.)(?<!\bjf\.)(?<!\bstk\.)(?<!\bpkt\.)\s+(?=[A-ZÆØÅ§])")
 NRLISTE = r"\d+(?:[-–]\d+)?(?:(?:,| og) (?:nr\. ?)?\d+(?:[-–]\d+)?(?!\. pkt))*"
 PARHENV = re.compile(rf"§§ (?P<flere>\d+(?: [a-z]\b)?(?:(?:[-–]|,| og) ?\d+(?: [a-z]\b)?)*)|§ (?P<en>\d+)(?P<bogstav> [a-hj-zæøå]\b)?(?:, nr\. ?(?P<nr>{NRLISTE}))?")
@@ -964,7 +964,7 @@ def ikraftled(xml: str, bekendtgjort: str | None = None) -> tuple[tuple[str, str
     sætning ("og fra den 31. december 2024 for …").
     En sætning, hvor ministeren fastsætter tidspunktet (MINISTERDATO: "fastsætter [efter forhandling med …] tidspunktet for ikrafttræden af", "fastsætter ikrafttrædelsestidspunktet for", "Tidspunktet for
     ikrafttræden af §§ 18-20 fastsættes af", "Ikrafttrædelsen af § 4 fastsættes ved", "sættes i kraft af"; ikke "fastsætte nærmere regler om … tidspunktet for"; en anden ordlyd for, at dagen fastsættes
-    senere, læses ikke og giver intet led), eller hvor "træder i kraft" står sammen med "fastsætte", "bestemmer" eller "nærmere bestemmelse" (BESTEMT), er ét led uden dag med
+    senere, læses ikke og giver intet led), eller hvor "træder i kraft" står sammen med "fastsætte" (ikke "fastsættelse": "finder anvendelse ved fastsættelse af vederlaget"), "bestemmer" eller "nærmere bestemmelse" (BESTEMT), er ét led uden dag med
     hele sætningen som emne; står den uden paragraftegn lige efter en sådan sætning i samme stykke ("Ministeren kan herunder fastsætte, at bestemmelserne træder i kraft på forskellige tidspunkter"),
     hører den til leddet før og er ikke med."""
     ud = []
@@ -1508,7 +1508,7 @@ def katalog() -> dict:
     stats["heraf klage og tilsyn fra et dokument, der ikke er gældende"] = sum(e.get("metode") == BESTEMMELSE and "dokumentstatus" in e for e in kanter)
     stats["heraf med en instans omdøbt overalt ved en senere ændring"] = sum("omdoebt_ved" in e for e in kanter)
     stats["heraf omdøbt i et gældende dokument"] = sum("omdoebt_ved" in e and "dokumentstatus" not in e for e in kanter)
-    stats["gennemgående navneskift med en instans uden node"] = {"antal": len(uden_node), "navne": sorted(uden_node)}
+    stats["navneskift (gennemgående eller i nævnte paragraffer) med en instans uden node"] = {"antal": len(uden_node), "navne": sorted(uden_node)}
     stats["ændringsforskrifter med navneskift, der ikke kan læses som trådt i kraft"] = sorted(venter)
     stats["ændringsforskrifter med navneskift, hvis undtagelse ikke kan læses"] = sorted(undtaget)
     stats["implementerer_EU fra fodnoter"] = sum(e.get("metode") == FODNOTE for e in kanter)
@@ -2126,6 +2126,9 @@ def selftest() -> None:
         "Sundhedsministeren kan fastsætte nærmere regler om påbud efter § 2 og om tidspunktet for disses ikrafttræden.", "Senest 5 år efter lovens ikrafttræden fastsætter kulturministeren den fremtidige støtte efter § 2.",
         "Dagpenge efter § 2 og efter anordning om ikrafttræden af lov om forsikring mod følger af ulykkestilfælde fastsættes til det dobbelte af grundrenten."))
     assert klausul(ikp("Loven træder i kraft efter erhvervsministerens nærmere bestemmelse."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    vederlag = ikp("Bekendtgørelsen træder i kraft den 1. januar 2024, således at dens bestemmelser finder anvendelse ved fastsættelse af vederlaget i sager, hvor arbejdet er udført efter dette tidspunkt.")
+    assert klausul(vederlag, "2026-12-20", ("1", "1")) == [True] and i_kraft(vederlag, "2026-12-20") and ikraftdato(vederlag, None, ("1", "1")) == "2024-01-01"
+    assert klausul(ikp("Loven træder i kraft på det tidspunkt, som ministeren fastsætter."), "2026-12-20", ("1", "1")) == [False] and not i_kraft(ikp("Loven træder i kraft på det tidspunkt, som ministeren fastsætter."), "2026-12-20")
     assert klausul(ikp("Ministeren fastsætter tidspunktet for lovens ikrafttræden. Ministeren kan herunder bestemme, at ændringerne træder i kraft på forskellige tidspunkter."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
     assert all(klausul(ikp(g26, f"§ 3 i lov om æbler, jf. {x} 2, {fork} A, træder i kraft den 1. januar 2030."), "2026-12-20", ("3", "1"), ("4", "1")) == [False, True]
                for x, fork in (("bilag", "nr."), ("kapitel", "stk."), ("bilag", "jf."), ("bilag", "1. pkt.")))
