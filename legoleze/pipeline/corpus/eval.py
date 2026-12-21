@@ -73,7 +73,7 @@ RUNDER = ((20261115, {"forskrift-registry": 5, "forskrift": 7, "vejledning": 3})
 VEJLEDNING = "vejledning → retsakt"
 UDE = "holdt ude"
 AENDRING = {"omdoebt": ("navneskift, gennemgående eller i nævnte paragraffer", "kanter"), "indledning": ("ny eller ændret indledning", "forskrifter"), "titelfodnote": ("ny, ændret eller ophævet titelfodnote", "forskrifter"),
-            "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203) og 2026-12-20 (JGA-554)", "kanter"), "kant": ("ny paragraf på en klageinstans-kant fra en nyhentet forskrifts egen tekst (JGA-300)", "paragraffer")}
+            "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203) og 2026-12-20 (JGA-554)", "kanter"), "kant": ("ny paragraf på en klageinstans-kant fra en nyhentet forskrifts egen tekst (JGA-300 og JGA-563)", "paragraffer")}
 SOEG = re.compile(r"klage|indbring|\banke|tilsyn|\bkontrol|\bpåse", re.IGNORECASE)  # runde 1 og 2 blev trukket med "kontrolmyndighed" i stedet for "kontrol", runde 1-3 uden "påse"
 BEGYNDELSE, LOFT = 10000, 1500
 EU = {"direktiv": "dir", "forordning": "reg", "afgørelse": "dec", "beslutning": "dec"}
