@@ -60,6 +60,9 @@ afgoerelse_af. Andre ændringer af en enkelt bestemmelse (ophævet, affattet på
 Ikrafttræden læses for hver ændring for sig (sted: ændringsforskriftens paragraf og nummer; ikraftled, ikraftdato): dagen er den seneste blandt de ikrafttrædelsesled, der gælder hele forskriften
 ("Loven træder i kraft den 1. januar 2026" eller "dagen efter bekendtgørelsen i Lovtidende" med eksportens BekendtgørelsesDato), og dem, der nævner ændringen ("§ 35 træder i kraft den 1. januar 2019",
 "Ministeren fastsætter tidspunktet for ikrafttrædelse af § 9 og § 15, nr. 2 og 3"). En ændring er kun trådt i kraft, når dagen kan læses og ikke ligger efter den dag, eksporten er hentet; dagen gættes aldrig.
+Et nyt emne med egen dato i samme sætning er et led for sig ("§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028"), og en virkningsdato for hele forskriften eller for ændringen
+("§ 4 har virkning fra den 1. januar 2030", "finder anvendelse fra den …") udskyder dagen, men er ikke selv en ikrafttræden. Ministerens ikrafttræden læses af de ordlyde, MINISTERDATO opregner (se ikraftled);
+en anden ordlyd for, at dagen fastsættes senere, giver intet led, så ændringen står med forskriftens almindelige dag.
 Fastsætter ministeren tidspunktet for hele forskriften, er dagen den, en hentet gældende ikrafttrædelsesbekendtgørelse sætter hele loven i kraft ("Lov nr. … af … sættes i kraft.", sat_i_kraft); en
 ikrafttrædelsesbekendtgørelse for enkelte paragraffer læses ikke, så de ændringer står som ikke trådt i kraft. En delændring, som en senere af forskriftens ændringsforskrifter har ophævet, før den trådte i
 kraft ("§ 2, nr. 1 og 3, og § 3 ophæves", ophaever), springes over. katalogs tal opregner de ændringsforskrifter, hvor en ændring af indledning, titelfodnote eller navn ikke kan læses som trådt i kraft.
@@ -680,10 +683,15 @@ INDLEDT = re.compile(r"foretages\b.*følgende ændring")
 BASIS = re.compile(r"\bnr\. ?(\d+)\.? af (\d{1,2})\. ?(\w+) (\d{4})")
 DELLED = r"(?:ændres )?»([^«»]*)«(?: ændres)? til: »([^«»]*)«|(?:indsættes )?efter:? »([^«»]*)«(?: indsættes)?: »([^«»]*)«|udgår »([^«»]*)«"
 DELHOVED = {"praeambel": r"(?i:I indledningen|I (?:lovens|bekendtgørelsens) indledning)", "noter": r"I fodnote(?:n| (?P<nr>\d+))(?: til (?:lovens|bekendtgørelse\w*) (?:titel|overskrift)\b|(?! til\b))"}
-IKRAFT = re.compile(r"træder (?:(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«]){0,80}? )??i kraft(?: (?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})| (dagen efter bekendtgørelsen i Lovtidende))?")
+ISAETNING = r"(?:(?:nr|stk|pkt|jf|\d)\.|[^.;»«])"
+DAG = r"(?:den\.? )?(\d{1,2})\. (" + "|".join(X.MONTHS) + r") (\d{4})"
+IKRAFT = re.compile(rf"træder (?:{ISAETNING}{{0,80}}? )??i kraft(?: {DAG}| (dagen efter bekendtgørelsen i Lovtidende))?")
+VIRKNING = re.compile(rf"(?:(?<![Mm]ed )virkning|anvendelse) fra(?: og med)? {DAG}")
+ELLIPSE = re.compile(rf"§§?(?:[\d ,.–-]|\b(?:nr|stk|pkt|og|litra|[a-z])\b)*? {DAG}")
 AFFATTET = re.compile(r"(?P<praeambel>Indledningen(?: til bekendtgørelsen)? affatt?es)|Fodnoten(?: til (?:lovens|bekendtgørelse\w*) titel)? affattes"
                       r"|Som fodnote til (?:lovens|bekendtgørelsens) (?:titel|overskrift) indsættes|(?P<udgaar>Fodnoten til (?:lovens|bekendtgørelsens) titel (?:udgår|ophæves))")
-MINISTERDATO = re.compile(r"fastsætter? tidspunktet for|ikrafttræde\w* fastsættes")
+MINISTERDATO = re.compile(rf"fastsætter? tidspunktet for|fastsætter?\b(?:(?!\bregler\b){ISAETNING})*?\b(?:tidspunkt\w* for\b{ISAETNING}*?ikrafttræde|ikrafttrædelsestidspunkt)"
+                          rf"|ikrafttræde\w* fastsættes|(?i:ikrafttræde)\w* (?:af|for)\b{ISAETNING}*? fastsættes (?:af|ved)\b|sættes i kraft af\b")
 BESTEMT = re.compile(r"\bfastsætte|\bbestemmer?\b|\bnærmere bestemmelse\b")
 SKEL = re.compile(r"(?<=[.;])(?<!\bnr\.)(?<!\bjf\.)(?<!\bstk\.)(?<!\bpkt\.)\s+(?=[A-ZÆØÅ§])")
 NRLISTE = r"\d+(?:[-–]\d+)?(?:(?:,| og) (?:nr\. ?)?\d+(?:[-–]\d+)?(?!\. pkt))*"
@@ -947,10 +955,16 @@ def retsveje(retsled: list, proevelse) -> list[tuple[str, str | None, str, str]]
 
 @functools.cache
 def ikraftled(xml: str, bekendtgjort: str | None = None) -> tuple[tuple[str, str | None, bool], ...]:
-    """Leddene i en forskrifts ikrafttrædelsesregler: (emne, dag eller None, om ministeren fastsætter dagen) for hvert "træder … i kraft" (IKRAFT) i dens sætninger (saetninger). Emnet er sætningen
+    """Leddene i en forskrifts ikrafttrædelsesregler: (emne, dag eller None, om ministeren fastsætter dagen, om leddet er en virkningsdato) for hvert "træder … i kraft" (IKRAFT) i dens sætninger (saetninger). Emnet er sætningen
     frem til datoen: uden paragraftegn gælder leddet hele forskriften ("Loven træder i kraft"), ellers de ændringer, det nævner (naevner). Dagen er datoen lige efter "i kraft" eller dagen efter
     bekendtgjort for "dagen efter bekendtgørelsen i Lovtidende", ellers None; None også, når sætningen siger "ophæves" ("træder i kraft den 1. januar 2023 og ophæves den 1. januar 2024").
-    En sætning, hvor ministeren fastsætter tidspunktet (MINISTERDATO), eller hvor "træder i kraft" står sammen med "fastsætte", "bestemmer" eller "nærmere bestemmelse" (BESTEMT), er ét led uden dag med
+    Et nyt emne med egen dato efter et led i samme sætning er et led for sig ("§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028"; ELLIPSE: paragraftegn, kun henvisningens ord
+    og tal, og en dato). En virkningsdato ("har virkning fra den 1. januar 2030", "får virkning fra og med den …", "finder anvendelse fra den …"; VIRKNING, ikke "med virkning fra") er et led med mærket
+    virkning: det kan udskyde dagen, men er ikke en ikrafttræden. Ikke læst: en virkning uden dato lige efter ("har virkning fra og med indkomståret 2027") og en senere dato uden paragraftegn i samme
+    sætning ("og fra den 31. december 2024 for …").
+    En sætning, hvor ministeren fastsætter tidspunktet (MINISTERDATO: "fastsætter [efter forhandling med …] tidspunktet for ikrafttræden af", "fastsætter ikrafttrædelsestidspunktet for", "Tidspunktet for
+    ikrafttræden af §§ 18-20 fastsættes af", "Ikrafttrædelsen af § 4 fastsættes ved", "sættes i kraft af"; ikke "fastsætte nærmere regler om … tidspunktet for"; en anden ordlyd for, at dagen fastsættes
+    senere, læses ikke og giver intet led), eller hvor "træder i kraft" står sammen med "fastsætte", "bestemmer" eller "nærmere bestemmelse" (BESTEMT), er ét led uden dag med
     hele sætningen som emne; står den uden paragraftegn lige efter en sådan sætning i samme stykke ("Ministeren kan herunder fastsætte, at bestemmelserne træder i kraft på forskellige tidspunkter"),
     hører den til leddet før og er ikke med."""
     ud = []
@@ -958,12 +972,16 @@ def ikraftled(xml: str, bekendtgjort: str | None = None) -> tuple[tuple[str, str
         foer = False
         for s in enhed:
             minister = bool(MINISTERDATO.search(s) or IKRAFT.search(s) and BESTEMT.search(s))
-            ud += [(s, None, True)] if minister and not (foer and "§" not in s) else []
-            pos = 0
-            for m in () if minister else IKRAFT.finditer(s):
-                dag = f"{m[3]}-{X.MONTHS[m[2]]:02d}-{int(m[1]):02d}" if m[3] else (datetime.date.fromisoformat(bekendtgjort) + datetime.timedelta(1)).isoformat() if m[4] and bekendtgjort else None
-                ud.append((s[pos:m.start(1) if m[1] else m.start(4) if m[4] else m.end()], None if "ophæves" in s else dag, False))
+            ud += [(s, None, True, False)] if minister and not (foer and "§" not in s) else []
+            pos, led, dato = 0, [] if minister else sorted([*IKRAFT.finditer(s), *VIRKNING.finditer(s)], key=lambda m: m.start()), lambda m, s=s: None if "ophæves" in s else f"{m[3]}-{X.MONTHS[m[2]]:02d}-{int(m[1]):02d}"
+            for n, m in enumerate(led):
+                efter = m.re is IKRAFT and m[4]
+                dag = dato(m) if m[3] else (datetime.date.fromisoformat(bekendtgjort) + datetime.timedelta(1)).isoformat() if efter and bekendtgjort and "ophæves" not in s else None
+                ud.append((s[pos:m.start(1) if m[1] else m.start(4) if efter else m.end()], dag, False, m.re is VIRKNING))
                 pos = m.end()
+                for e in ELLIPSE.finditer(s, pos, led[n + 1].start() if n + 1 < len(led) else len(s)):
+                    ud.append((s[e.start():e.start(1)], dato(e), False, m.re is VIRKNING))
+                    pos = e.end()
             foer = minister
     return tuple(ud)
 
@@ -974,9 +992,12 @@ def ikraftdato(xml: str, bekendtgjort: str | None = None, sted_: tuple[str, str]
     nr. 9"). Et led, hvis emne har et tal, der ikke kan læses som en henvisning (REST), gælder enhver ændring, og det gør alle led, når ændringens paragraf ikke kendes. Har et af dem ingen dag, eller
     gælder intet led ændringen, er svaret None: dagen gættes aldrig. Et led, hvor ministeren fastsætter tidspunktet for hele forskriftens ikrafttræden, har dagen sat: den dag, en hentet
     ikrafttrædelsesbekendtgørelse har sat hele forskriften i kraft (sat_i_kraft), None uden en sådan. En ikrafttrædelsesbekendtgørelse for enkelte paragraffer læses ikke, så en ændring, ministeren
-    sætter i kraft for sig, har ingen dag. En ændring, der både står under hele forskriftens dag og er nævnt med en tidligere dag, får den seneste af dem, også når den tidligere alene gælder."""
-    dage = [sat if minister and "§" not in e else d for e, d, minister in ikraftled(xml, bekendtgjort) if "§" not in e or not sted_[0] or re.search(r"\d", REST.sub("", e)) or naevner(e, *sted_)]
-    return max(dage) if dage and None not in dage else None
+    sætter i kraft for sig, har ingen dag. En ændring, der både står under hele forskriftens dag og er nævnt med en tidligere dag, får den seneste af dem, også når den tidligere alene gælder.
+    En virkningsdato gælder kun hele forskriften eller den ændring, den nævner (ikke efter et tal, der ikke kan læses: "§ 9 a, for svin under 40 kg, finder anvendelse fra"), og tæller kun sammen med
+    et ikrafttrædelsesled: gælder kun virkningsdatoer ændringen, er svaret None."""
+    led = [(sat if minister and "§" not in e else d, virkning) for e, d, minister, virkning in ikraftled(xml, bekendtgjort)
+           if "§" not in e or not sted_[0] or not virkning and re.search(r"\d", REST.sub("", e)) or naevner(e, *sted_)]
+    return max(d for d, _ in led) if not all(virkning for _, virkning in led) and all(d for d, _ in led) else None
 
 
 def sat_i_kraft(xml: str, bekendtgjort: str | None = None) -> dict:
@@ -984,24 +1005,24 @@ def sat_i_kraft(xml: str, bekendtgjort: str | None = None) -> dict:
     og dagen er den ene dag, bekendtgørelsen selv træder i kraft (ét led for hele bekendtgørelsen). "§ 1, nr. 5, i lov nr. … sættes i kraft", "sættes i kraft den …, jf. dog stk. 2" og en
     bekendtgørelse med flere ikrafttrædelsesled læses ikke. Kaldestedet ser efter, at loven står i kataloget med den dato."""
     led = ikraftled(xml, bekendtgjort)
-    dag = led[0][1] if len(led) == 1 and "§" not in led[0][0] else None
+    dag = led[0][1] if len(led) == 1 and "§" not in led[0][0] and not led[0][3] else None
     return {"|".join(b): dag for e in saetninger(xml) for s in e if SAT.fullmatch(s) and (b := basisforskrift(s))} if dag else {}
 
 
 def i_kraft(xml: str, idag: str, bekendtgjort: str | None = None, sted: tuple[str, str] | None = None, sat: str | None = None) -> bool:
     """Med sted (paragraf, nummer): om den ændring i ændringsforskriften er trådt i kraft senest idag (ikraftdato; sat som dér). Uden sted:
-    Om en ændringsforskrift efter sin egen tekst er trådt i kraft i sin helhed senest idag: hvert "træder i kraft" i teksten (egen), også med ord imellem ("træder dog først i kraft",
-    "træder tidligst i kraft", "Dog træder § 1, nr. 4, i kraft"; IKRAFT: op til 80 tegn i samme sætning, med punktum kun i "nr.", "stk.", "pkt.", "jf." og efter et ciffer), har lige efter sig en dato ("den 30. maj 2026" eller "1. oktober 2019"), der ikke ligger
+    Om en ændringsforskrift efter sin egen tekst er trådt i kraft i sin helhed senest idag: den har mindst ét ikrafttrædelsesled, og hvert led (ikraftled), også en virkningsdato og et nyt emne med egen
+    dato i samme sætning, har en dag, der ikke ligger efter idag. Det har hvert "træder i kraft", også med ord imellem ("træder dog først i kraft",
+    "træder tidligst i kraft", "Dog træder § 1, nr. 4, i kraft"; IKRAFT: op til 80 tegn i samme sætning, med punktum kun i "nr.", "stk.", "pkt.", "jf." og efter et ciffer), med en dato lige efter sig ("den 30. maj 2026" eller "1. oktober 2019"), der ikke ligger
     efter idag, eller ordlyden "dagen efter bekendtgørelsen i Lovtidende", når forskriften er bekendtgjort før idag (bekendtgjort: eksportens BekendtgørelsesDato; katalog bruger udstedelsesdatoen
-    for de rækker fra før 2010, der mangler den, og en forskrift er aldrig bekendtgjort før den dag), og ingen del er overladt til ministeren ("fastsætter tidspunktet for", "ikrafttræden fastsættes af").
+    for de rækker fra før 2010, der mangler den, og en forskrift er aldrig bekendtgjort før den dag); et led, ministeren fastsætter dagen for, og en sætning, der også siger "ophæves", har ingen dag.
     False også uden bekendtgjort, for "træder i kraft på forskellige tidspunkter", "træder dog i kraft efter ministerens nærmere bestemmelse" og en dato før "i kraft" ("træder den 1. juli 2027 i kraft"),
     og for en forskrift, hvor kun en anden del end den, der spørges om, venter: teksten læses under ét, ikke paragraf for paragraf. Ord imellem, der ikke er en ikrafttræden ("Udlægget træder således i kraft, hvis"),
     giver også False. Ikke læst, så en senere dato dér ikke ses: et "træder" med et andet forkortelsespunktum ("m.v.", "kap.") eller mere end 80 tegn før "i kraft"."""
     if sted is not None:
         return bool(dag := ikraftdato(xml, bekendtgjort, sted, sat)) and dag <= idag
-    t = ren(egen(xml))
-    led = IKRAFT.findall(t)
-    return bool(led) and all(f"{aar}-{X.MONTHS[md]:02d}-{int(dag):02d}" <= idag if aar else bool(efter and bekendtgjort) and bekendtgjort < idag for dag, md, aar, efter in led) and not MINISTERDATO.search(t)
+    led = ikraftled(xml, bekendtgjort)
+    return not all(virkning for *_, virkning in led) and all(dag and dag <= idag for _, dag, *_ in led)
 
 
 def omdoeb(node: str | None, par: str | None, saetning: str, skift: list[tuple[str, list[tuple[set, str, str]]]], navne: dict) -> tuple[str | None, list[str]]:
@@ -2079,6 +2100,35 @@ def selftest() -> None:
     assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "Loven finder ikke anvendelse for klager over afgørelser, der træffes, før loven træder i kraft."), "2026-12-20", ("1", "1")) == [False]
     assert klausul(ikp("Loven træder i kraft den 1. juli 2024.", "Ministeren kan fastsætte, at § 19 i lov om æbler som affattet ved denne lovs § 1, nr. 10, træder i kraft på et andet tidspunkt."), "2026-12-20", ("1", "10"), ("1", "9")) == [
         False, True]
+    g26 = "Loven træder i kraft den 1. juli 2026."
+    ell = ikp(g26, "§ 1, nr. 1, træder i kraft den 1. januar 2027, og § 1, nr. 2, den 1. januar 2028.", "§ 5 træder i kraft den 1. januar 2027, § 6 den 1. januar 2028 og § 7 1. januar 2029.",
+              "§ 11 træder i kraft den 1. januar 2027, og § 12 den 1. januar 2028, og § 13 træder i kraft den 1. januar 2029.")
+    assert [ikraftdato(ell, None, s) for s in (("1", "1"), ("1", "2"), ("1", "3"), ("5", "1"), ("6", "1"), ("7", "1"), ("8", "1"), ("12", "1"), ("13", "1"))] == [
+        "2027-01-01", "2028-01-01", "2026-07-01", "2027-01-01", "2028-01-01", "2029-01-01", "2026-07-01", "2028-01-01", "2029-01-01"]
+    assert not i_kraft(ikp(g26, "§ 1, nr. 1, træder i kraft den 1. august 2026, og § 1, nr. 2, den 1. januar 2028."), "2026-12-20") and i_kraft(ikp(g26, "§ 1, nr. 1, træder i kraft den 1. august 2026."), "2026-12-20")
+    assert all(klausul(ikp(g26, f"§ 4 {x} den 1. januar 2030."), "2026-12-20", ("4", "1"), ("5", "1")) == [False, True] and not i_kraft(ikp(g26, f"§ 4 {x} den 1. januar 2030."), "2026-12-20")
+               for x in ("har virkning fra", "får virkning fra og med", "finder anvendelse fra"))
+    assert klausul(ikp(g26, "§ 4 har virkning fra den 1. januar 2025.", "Overtagelsen efter § 5 sker med virkning fra den 1. januar 2030.", "§ 6 har virkning fra og med indkomståret 2030.",
+                       "Med virkning fra den 1. januar 2030 nedlægges nævnet efter § 7."), "2026-12-20", ("4", "1"), ("5", "1"), ("6", "1"), ("7", "1")) == [True, True, True, True]
+    kun_virkning = ikp("Bekendtgørelsen har virkning fra den 1. september 2022.", "§ 2 har virkning fra den 1. januar 2023, og § 3 den 1. januar 2024.")
+    assert klausul(kun_virkning, "2026-12-20", ("1", "1"), ("2", "1"), ("3", "1")) == [False, False, False] and not i_kraft(kun_virkning, "2026-12-20")
+    assert [ikraftdato(ikp(g26, "§ 2 har virkning fra den 1. januar 2027, og § 3 den 1. januar 2028."), None, s) for s in (("2", "1"), ("3", "1"), ("4", "1"))] == ["2027-01-01", "2028-01-01", "2026-07-01"]
+    assert [ikraftdato(ikp(g26, "§ 2 træder i kraft den 1. januar 2027, jf. § 4, stk. 2, i lov nr. 558 af 27. maj 2030."), None, s) for s in (("2", "1"), ("4", "1"))] == ["2027-01-01", "2026-07-01"]
+    assert klausul(ikp(g26, "Bestemmelsen i § 9 a, for svin under 40 kg, finder anvendelse fra den 1. april 2031.", "For virksomheder, der inden den 1. januar 2025 har haft anlæg, har § 1, nr. 2, 5 og 6, virkning fra den 1. januar 2035."),
+                   "2026-12-20", ("1", "1"), ("9", "1"), ("1", "5"), ("", "1")) == [True, True, False, False]
+    assert all(klausul(ikp(g26, x), "2026-12-20", ("2", "1"), ("7", "1"), sat="2026-08-01") == [False, True] and not i_kraft(ikp(g26, x), "2026-12-20") for x in (
+        "Justitsministeren fastsætter efter forhandling med erhvervsministeren tidspunktet for ikrafttræden af §§ 1-3.", "Ikrafttrædelsen af § 2 fastsættes ved kongelig anordning.",
+        "Erhvervsministeren fastsætter efter høring af skatteministeren tidspunktet for ikrafttrædelsen af §§ 2-4, 19 og 20.", "Tidspunktet for ikrafttræden af §§ 2-4 fastsættes af klima-, energi- og forsyningsministeren.",
+        "§ 2 sættes i kraft af ministeren.", "Erhvervs- og vækstministeren fastsætter ikrafttrædelsestidspunktet for § 75 a i lov om æbler som affattet ved denne lovs § 2, nr. 1.", "Ikrafttrædelsestidspunktet for § 2 fastsættes af ministeren."))
+    assert klausul(ikp(g26, "Tidspunktet for ikrafttræden af §§ 18-20 og kapitlerne 3-6 og 12 fastsættes af klima-, energi- og forsyningsministeren."), "2026-12-20", ("18", "1"), ("2", "1")) == [False, False]
+    assert all(klausul(ikp(g26, x), "2026-12-20", ("2", "1")) == [True] and i_kraft(ikp(g26, x), "2026-12-20") for x in (
+        "Kulturministeren kan fastsætte nærmere overgangsbestemmelser i forbindelse med lovens ikrafttræden.", "Efter lovens ikrafttræden kan der fastsættes regler efter § 2.",
+        "Sundhedsministeren kan fastsætte nærmere regler om påbud efter § 2 og om tidspunktet for disses ikrafttræden.", "Senest 5 år efter lovens ikrafttræden fastsætter kulturministeren den fremtidige støtte efter § 2.",
+        "Dagpenge efter § 2 og efter anordning om ikrafttræden af lov om forsikring mod følger af ulykkestilfælde fastsættes til det dobbelte af grundrenten."))
+    assert klausul(ikp("Loven træder i kraft efter erhvervsministerens nærmere bestemmelse."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    assert klausul(ikp("Ministeren fastsætter tidspunktet for lovens ikrafttræden. Ministeren kan herunder bestemme, at ændringerne træder i kraft på forskellige tidspunkter."), "2026-12-20", ("1", "1"), sat="2025-09-01") == [True]
+    assert all(klausul(ikp(g26, f"§ 3 i lov om æbler, jf. {x} 2, {fork} A, træder i kraft den 1. januar 2030."), "2026-12-20", ("3", "1"), ("4", "1")) == [False, True]
+               for x, fork in (("bilag", "nr."), ("kapitel", "stk."), ("bilag", "jf."), ("bilag", "1. pkt.")))
     ordre = lambda *par: "".join(f"<Paragraf><Explicatus>§ {n}.</Explicatus><Stk><Linea><Char>{x}</Char></Linea></Stk></Paragraf>" for n, x in enumerate(par, 1))
     lov710 = "Lov nr. 710 af 20. juni 2025 om ændring af lov om Det Centrale Virksomhedsregister, selskabsloven og forskellige andre love (Begrænsning af adgangen til oplysninger om reelle ejere) sættes i kraft."
     assert sat_i_kraft(ordre(lov710, "Bekendtgørelsen træder i kraft den 1. september 2025.")) == {"lta-2025-710|2025-06-20": "2025-09-01"}
@@ -2087,6 +2137,7 @@ def selftest() -> None:
         ("Lov nr. 275 af 27. marts 2017 om Haagerkonventionen af 2007 og § 9 i lov nr. 1711 af 27. december 2018 om ændring af forældreansvarsloven sættes i kraft.", "Bekendtgørelsen træder i kraft den 1. juli 2025."),
         ("Lov nr. 1387 af 5. oktober 2022 om en indefrysningsordning sættes i kraft den 1. november 2022, jf. dog stk. 2.", "Bekendtgørelsen træder i kraft den 1. november 2022."),
         (lov710, "Bekendtgørelsen træder i kraft den 1. september 2025, jf. dog stk. 2. § 1 træder i kraft den 1. januar 2027."), (lov710, "Ministeren fastsætter tidspunktet for bekendtgørelsens ikrafttræden."),
+        (lov710, "Bekendtgørelsen har virkning fra den 1. september 2025."),
         (lov710.replace("sættes i kraft", "ophæves"), "Bekendtgørelsen træder i kraft den 1. september 2025.")))
     indl = lambda x: f"<AendringCentreretParagraf><Linea><Char>{x}</Char></Linea>"
     nyxml = (indl("I bekendtgørelsen nr. 12 af 3. marts 2015 om æbler, som ændret ved bekendtgørelse nr. 40 af 1. maj 2019, foretages efter bemyndigelse følgende ændringer:")
