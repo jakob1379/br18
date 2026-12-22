@@ -1,0 +1,156 @@
+[
+ {
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|bek-br18",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byggeloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-erhvervslejeloven|henviser_til|lov-lejeloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant lov-andelsboligloven|hjemmel_for|bek-andelsbolig-oplysningspligt",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|klageinstans|sty-social-og-boligstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/734",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-individuel-maaling",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-vedligeholdelsesplaner",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/752",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-statsministeriet|udsteder|bek-ressortoverfoersel-bolig-2026",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

@@ -1,0 +1,53 @@
+[
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-groen-arealomlaegning-og-vandmiljoe",
+  "dom": "delvist",
+  "grund": "§ 3 bærer SGAV's opgaver for statens projekter; belægget nævner ikke min-natur-og-dyrevelfaerd som delegerende part, kun miljøministeren."
+ },
+ {
+  "hvor": "kant bek-affald|henviser_til|bek-selektiv-nedrivning",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-brugerbetaling-miljoe|henviser_til|bek-godkendelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoevurderingsloven|hjemmel_for|sty-miljoestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
+  "dom": "delvist",
+  "grund": "§ 7 a hjemler generelle regler om EU-forordninger; CLP-forordningen nævnes ikke i loven, kun i BEK 787/2009."
+ },
+ {
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|min-miljoe",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affaldstilsyn",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-pcb",
+  "dom": "baerer-ikke",
+  "grund": "Belægget viser Miljø- og Ligestillingsministeriet i ministeriefeltet, ikke Klima-, Energi- og Forsyningsministeriet; ingen ressortbekendtgørelse for PCB."
+ }
+]

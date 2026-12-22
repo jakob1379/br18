@@ -1,0 +1,72 @@
+[
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-landsskatteretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-motorankenaevn",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-skatteankenaevn",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-vurderingsankenaevn",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-juridisk-vejledning|henviser_til|lov-skatteforvaltningsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-skm-databasen|henviser_til|kilde-juridisk-vejledning",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Teksten viser, at vejledningen får links til afgørelserne; retningen er omvendt eller uklar.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|raad-skatteraadet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-gaeldsstyrelsen",
+  "dom": "delvist",
+  "grund": "Belægget viser Landsskatteretten som klageinstans for restanceinddrivelse, men ikke at myndigheden er Gældsstyrelsen; BEK 967/2023 sender klagen til Skatteankestyrelsen."
+ },
+ {
+  "hvor": "kant naevn-motorankenaevn|klageinstans|sty-motorstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-motorankenaevn|klageinstans|sty-skatteforvaltningen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-vurderingsankenaevn|klageinstans|sty-vurderingsstyrelsen",
+  "dom": "delvist",
+  "grund": "Belægget viser nævnets kompetence og at Vurderingsstyrelsen hører under Skatteforvaltningen, men ikke at nævnet er klageinstans for Vurderingsstyrelsen."
+ },
+ {
+  "hvor": "kant sty-skatteankestyrelsen|klageinstans|sty-gaeldsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

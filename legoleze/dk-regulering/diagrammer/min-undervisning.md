@@ -35,7 +35,7 @@ flowchart LR
     lov_erhvervsuddannelser["Lov om erhvervsuddannelser (erhvervsuddannelsesloven)"]:::retsakt
     lov_friskoleloven["Lov om friskoler og private grundskoler m.v. (friskoleloven)"]:::retsakt
     lov_institutioner_almengymnasiale["Lov om institutioner for almengymnasiale uddannelser og almen voksenuddannelse m.v."]:::retsakt
-    min_undervisning -.->|ressortansvar| lov_erhvervsuddannelser
+    min_undervisning -->|ressortansvar| lov_erhvervsuddannelser
     lov_erhvervsuddannelser -->|hjemmel_for| naevn_tvistighedsnaevnet
     lov_erhvervsuddannelser -->|hjemmel_for| bek_tvistighedsnaevnet
     min_undervisning -->|ressortansvar| sty_stuk
@@ -46,22 +46,22 @@ flowchart LR
     min_undervisning -->|ressortansvar| lov_friskoleloven
     min_undervisning -->|ressortansvar| lov_gymnasieloven
     min_undervisning -.->|ressortansvar| lov_institutioner_almengymnasiale
-    lov_folkeskoleloven -.->|hjemmel_for| naevn_klagenaevnet_specialundervisning
+    lov_folkeskoleloven -->|hjemmel_for| naevn_klagenaevnet_specialundervisning
     lov_folkeskoleloven -->|hjemmel_for| bek_forretningsorden_klagenaevnet_specialundervisning
-    naevn_klagenaevnet_specialundervisning -.->|klageinstans| kommune_alle
+    naevn_klagenaevnet_specialundervisning -->|klageinstans| kommune_alle
     sty_stuk -->|udsteder| kilde_stuk_tilsynsberetninger
     naevn_klagenaevnet_specialundervisning -->|udsteder| kilde_k_meddelelser_specialundervisning
     lov_erhvervsuddannelser -->|hjemmel_for| naevn_ankenaevn_oplaeringsvirksomheder
     lov_erhvervsuddannelser -->|hjemmel_for| bek_ankenaevn_praktikvirksomheder
-    lov_friskoleloven -.->|hjemmel_for| sty_stuk
-    lov_gymnasieloven -.->|hjemmel_for| sty_stuk
+    lov_friskoleloven -->|hjemmel_for| sty_stuk
+    lov_gymnasieloven -->|hjemmel_for| sty_stuk
     lov_folkeskoleloven -->|implementerer_EU| eu_dir_2005_36
     min_undervisning -->|ressortansvar| lov_dansk_retskrivning
-    lov_dansk_retskrivning -.->|hjemmel_for| raad_dansk_sprognaevn
+    lov_dansk_retskrivning -->|hjemmel_for| raad_dansk_sprognaevn
     min_undervisning -->|delegation| sty_stuk
     bek_stuk_opgaver -->|hjemmel_for| sty_stuk
-    min_undervisning -.->|ressortansvar| bek_stuk_opgaver
-    bek_tvistighedsnaevnet -.->|hjemmel_for| naevn_tvistighedsnaevnet
+    min_undervisning -->|ressortansvar| bek_stuk_opgaver
+    bek_tvistighedsnaevnet -->|hjemmel_for| naevn_tvistighedsnaevnet
     bek_ankenaevn_praktikvirksomheder -->|hjemmel_for| naevn_ankenaevn_oplaeringsvirksomheder
 ```
 

@@ -1,0 +1,112 @@
+{
+ "omraade": "transport",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-jernbaneloven",
+   "type": "hjemmel_for",
+   "to": "sty-trafikstyrelsen",
+   "beskrivelse": "Jernbaneloven gør Trafikstyrelsen til sikkerhedsmyndighed på jernbaneområdet (§ 55) og giver den tilladelse og tilsyn for veteranbaner (§ 40, stk. 2) og tilsyn efter kap. 6 a (§ 38 o).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Trafikstyrelsen er sikkerhedsmyndighed på jernbaneområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Trafikstyrelsen udsteder tilladelse, jf. stk. 1, og fører tilsyn med drift af veteranbaner og med udførelse af veterantogskørsel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "For projekter, der er omfattet af § 38 a, stk. 1 og 2, fører Trafikstyrelsen tilsyn med overholdelse af bestemmelserne i dette kapitel og med, at vilkår m.v. for projekternes gennemførelse overholdes."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "klageinstans",
+   "to": "sty-banedanmark",
+   "beskrivelse": "BEK 855/2023 § 19, stk. 1: Banedanmarks afgørelser i opgaverne efter §§ 6-18 kan påklages til transportministeren, jf. dog stk. 3 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+     "citat": "Afgørelser truffet af Banedanmark i forbindelse med varetagelse af de opgaver, der er nævnt i §§ 6-18, kan påklages til transportministeren jf. dog stk. 3 og 4."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/bestyrelser-raad-mv",
+     "citat": "de af by-, land- og transportministeren udpegede bestyrelsesmedlemmer"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "naevn-jernbanenaevnet",
+   "beskrivelse": "Transportministeren fastsætter reglerne om det uafhængige Jernbanenævn (jernbanelovens § 103, stk. 7), og nævnets sekretariat er placeret i Trafikstyrelsen, en styrelse under By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Transportministeren fastsætter nærmere regler om Jernbanenævnet, herunder om udpegning af medlemmer, udførelse af dets virksomhed, opgaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+     "citat": "Jernbanenævnet sekretariatsbetjenes af et selvstændigt sekretariat, som organisatorisk er placeret i Trafikstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "Trafikstyrelsen er en styrelse under By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "org-sund-og-baelt-holding",
+   "beskrivelse": "Sund & Bælt Holding A/S er et statsligt aktieselskab under By-, Land- og Transportministeriet (ejerandel 100 pct.).",
+   "belaeg": [
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/selskaber",
+     "citat": "Selskaber og virksomheder under By-, Land- og Transportministeriet: Aktieselskaber: Sund & Bælt Holding A/S. (Ejerandel 100 pct.)"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "sty-havarikommissionen",
+   "beskrivelse": "Havarikommissionen for Civil Luftfart og Jernbane står på ministeriets oversigt over institutioner under By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/institutioner",
+     "citat": "Oversigt over institutioner under By-, Land-og Transportministeriet."
+    },
+    {
+     "url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/institutioner",
+     "citat": "Havarikommissionen for Civil Luftfart og Jernbane Jættevej 50A"
+    }
+   ]
+  },
+  {
+   "from": "sty-trafikstyrelsen",
+   "type": "tilsyn",
+   "to": "sty-banedanmark",
+   "beskrivelse": "Jernbaneloven § 38 o: Trafikstyrelsen fører tilsyn med kap. 6 a for projekter efter § 38 a, stk. 1 og 2, dvs. Banedanmarks statslige jernbaneanlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "For projekter, der er omfattet af § 38 a, stk. 1 og 2, fører Trafikstyrelsen tilsyn med overholdelse af bestemmelserne i dette kapitel og med, at vilkår m.v. for projekternes gennemførelse overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Banedanmarks etablering, udvidelse eller ændring af statslige jernbaneanlæg og dertil knyttede projekter, der er omfattet af bilag 1"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": [
+  "BEK 169/2026 (Trafikstyrelsens opgaver) er historisk pr. 07/12/2026 og afløst af BEK 1182 af 02/12/2026; sty-trafikstyrelsen.hjemmel bør opdateres.",
+  "Jernbanenævnet står hverken på ministeriets institutionsoversigt eller under Institutionsansvar; ressortkanten bygger på regelkompetence og sekretariatets placering."
+ ]
+}

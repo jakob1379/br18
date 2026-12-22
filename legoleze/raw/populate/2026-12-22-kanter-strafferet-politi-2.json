@@ -1,0 +1,112 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-vaabenloven",
+   "beskrivelse": "Justitsministeriet behandler ansøgninger om tilladelse efter våbenlovens § 1.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/temaer/vaabentilladelser/",
+     "citat": "Der skal ansøges om tilladelse, hvis de pågældende genstande er omfattet af våbenlovens § 1 . Ansøgning sendes til jm@jm.dk eller Justitsministeriet, Sikkerhedskontoret"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-erstatningsnaevnet",
+   "beskrivelse": "Nævnet nedsættes af justitsministeren (offererstatningslovens § 11); Justitsministeriet udsteder i 2026 bekendtgørelse efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1400",
+     "citat": "Afgørelse om erstatning træffes af et nævn, der nedsættes af justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1139",
+     "citat": "Justitsministeriet Bekendtgørelse om regulering af erstatningsbeløb i henhold til lov om erstatning fra staten til ofre for forbrydelser"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-politiklagemyndigheden",
+   "beskrivelse": "Selvstændig myndighed, der organisatorisk hører under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+     "citat": "Myndighederne hører organisatorisk under Justitsministeriet og er fysisk placeret i Aarhus."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+     "citat": "Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) og Det Uafhængige Tilsyn med Bevismidler (Bevismiddeltilsynet) er to selvstændige myndigheder under samme ledelse."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Justitsministeren er øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen og politidirektørerne.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+     "citat": "Justitsministeren er den øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen og politidirektørerne."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+     "citat": "Hver enkelt politikreds ledes af en politidirektør."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-rigspolitiet",
+   "beskrivelse": "Justitsministeren er øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+     "citat": "Justitsministeren er den øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen og politidirektørerne."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-statsadvokaterne",
+   "beskrivelse": "Anklagemyndigheden, herunder statsadvokaterne, er underlagt justitsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/anklagemyndigheden/",
+     "citat": "Anklagemyndigheden er underlagt justitsministeren, der fører tilsyn med de offentlige anklagere."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/anklagemyndigheden/",
+     "citat": "Anklagemyndigheden består af Rigsadvokaten, statsadvokaterne og politidirektørerne."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "tilsyn-bevismiddeltilsynet",
+   "beskrivelse": "Selvstændig myndighed, der organisatorisk hører under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+     "citat": "Myndighederne hører organisatorisk under Justitsministeriet og er fysisk placeret i Aarhus."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+     "citat": "Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) og Det Uafhængige Tilsyn med Bevismidler (Bevismiddeltilsynet) er to selvstændige myndigheder under samme ledelse."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "naevn-erstatningsnaevnet: nævnet har egen side https://www.erstatningsnaevnet.dk/ (node-url er civilstyrelsen.dk). BEK nr. 974 af 06/11/2026 (våben) og BEK nr. 1139 af 02/12/2026 (offererstatning) er udstedt af Justitsministeriet. BEK nr. 732 af 31/08/2026 under ungdomskriminalitetsloven er udstedt af Socialministeriet."
+}

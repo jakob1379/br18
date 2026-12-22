@@ -1,0 +1,109 @@
+[
+ {
+  "kant": "min-erhverv|delegation|sty-erhvervsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/351",
+    "citat": "Beføjelser, som efter lov om supplerende bestemmelser til forordning om indførelse af en kulstofgrænsetilpasningsmekanisme er tillagt erhvervsministeren, udøves af Erhvervsstyrelsen."
+   }
+  ],
+  "begrundelse": "BEK 351/2026 viser delegation til Erhvervsstyrelsen (andet område); ingen på el/gas/vvs fundet."
+ },
+ {
+  "kant": "bek-byggevarer-cpr2011|henviser_til|bek-drikkevand-byggevarer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "citat": "§ 3 i denne bekendtgørelse, og §§ 3-4 i bekendtgørelse nr. 1007 af 29. juni 2016 om markedsføring og salg af byggevarer i kontakt med drikkevand, overholdes."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+    "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+   }
+  ],
+  "begrundelse": "§ 4 (ikke § 3) henviser til BEK 1007; styrelsesnavnet ændret ved BEK 10/2026."
+ },
+ {
+  "kant": "lov-gassikkerhedsloven|henviser_til|eu-reg-2016-426",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+   }
+  ],
+  "begrundelse": "LBK 257/2026 § 31, stk. 3, henviser til forordningen."
+ },
+ {
+  "kant": "vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "sik.dk lukket; hverken Erhvervsstyrelsens sider, Retsinformation eller søgning gav en gældende vejledning om elsikkerhedsloven. En sådan vejledning vil afgøre kanten."
+ },
+ {
+  "kant": "lov-autorisationsloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+    "citat": "Sikkerhedsstyrelsen meddeler autorisation til elinstallatørvirksomheder, jf. § 2, stk. 1, til vvs-installatørvirksomheder"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav."
+   }
+  ],
+  "begrundelse": "Lovteksten nævner Sikkerhedsstyrelsen; området er lagt ind under Erhvervsstyrelsen, som udsteder autorisationer."
+ },
+ {
+  "kant": "bek-gasmateriel|implementerer_EU|eu-reg-2016-426",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "§ 2. Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof og om ophævelse af direktiv 2009/142/EF, jf. §§ 39-45."
+   }
+  ],
+  "begrundelse": "BEK 239/2018 § 2 gennemfører forordningen; status gældende."
+ },
+ {
+  "kant": "naevn-erhvervsankenaevnet|klageinstans|sty-sikkerhedsstyrelsen",
+  "udfald": "forkert",
+  "rigtig": "naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   }
+  ],
+  "begrundelse": "Sikkerhedsstyrelsen er ikke længere førsteinstans; området ligger i Erhvervsstyrelsen."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|bek-drikkevand-byggevarer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1197",
+    "citat": "Børne-, Ældre- og Boligministeriet Social- og Boligstyrelsen Bekendtgørelse om ændring af bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "begrundelse": "Ressortbekendtgørelsen og BEK 1197/2026 viser nuværende ministerium."
+ }
+]

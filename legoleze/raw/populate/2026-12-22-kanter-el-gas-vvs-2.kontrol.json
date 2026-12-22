@@ -1,0 +1,140 @@
+[
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-autorisationsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/myndigheder/stat/SIK/selvbetjening/Virksomhedsansoegning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.em.dk/ministeriet/organisation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-gassikkerhedsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "status": "ok",
+    "andel": 0.9
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.em.dk/ministeriet/organisation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-produktloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-erhvervsankenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/udtalelser/1992/1992-149-315",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|udsteder|bek-olietanke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret",
+  "efter_review": "Sat tilbage til sandsynlig: BEK 1257/2019 er underskrevet i Miljø- og Fødevareministeriet (Lea Wermelin / Christian Bruhn Rieper); Miljøstyrelsen står kun ved journalnummeret og som administrerende myndighed."
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-elinstallationer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+    "status": "ok",
+    "andel": 0.93
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret",
+  "efter_review": "Sat tilbage til sandsynlig: BEK 1082/2016 er underskrevet i Erhvervs- og Vækstministeriet (Troels Lund Poulsen / Lone Saaby); Sikkerhedsstyrelsen står kun ved journalnummeret og som administrerende myndighed."
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-gasinstallationer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/247",
+    "status": "ok",
+    "andel": 0.89
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

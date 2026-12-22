@@ -1,0 +1,184 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "vejl-br18-vejledninger",
+   "beskrivelse": "Byggeri og bygningsreglementet hører under Børne-, Ældre- og Boligministeriet (BEK 514/2026, § 11); vejledningerne er bygningsreglementets vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 11. Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/2ljfy0jq/oversigt_br_vejledninger.pdf",
+     "citat": "Nedenfor findes en samlet oversigt over bygningsreglementets vejledninger."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-erhvervsfremmeloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet: § 8 lader erhvervsministeren nedsætte Danmarks Erhvervsfremmebestyrelse, og ministeriet udpegede formanden den 28/10/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "§ 8. Erhvervsministeren nedsætter Danmarks Erhvervsfremmebestyrelse."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15252587/ny-formand-for-danmarks-erhvervsfremme-bestyrelse-skal-styrke-konkurrencekraften-i-danske-smver?lang=da",
+     "citat": "28.10.2026 07:00:00 CET | Erhvervsministeriet | Pressemeddelelse Del Erhvervs- og konkurrencekraftsminister Martin Lidegaard har udpeget Sofie Irgens, CEO i Schneider Electric Denmark, som ny formand for Danmarks Erhvervsfremmebestyrelse."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-mfkn-loven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet, der 24/6/2026 udstedte BEK 567 i medfør af lovens § 11, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet I medfør af § 11, stk. 3, i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Nævnet sekretariatsbetjenes af Nævnenes Hus, en styrelse under Erhvervsministeriet (lovens § 14); ministeriet udstedte 24/6/2026 BEK 567 om nævnets prøvelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Nævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf",
+     "citat": "Nævnenes Hus er en styrelse under Erhvervsministeriet, der har hjemsted i Viborg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet I medfør af § 11, stk. 3, i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Nævnet sekretariatsbetjenes af Nævnenes Hus, en styrelse under Erhvervsministeriet (lovens § 10, stk. 2); ministeriet udstedte 24/6/2026 BEK 567 om nævnets prøvelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Planklagenævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/cxslyv2p/aarsrapport-for-naevnenes-hus-2025docx.pdf",
+     "citat": "Nævnenes Hus er en styrelse under Erhvervsministeriet, der har hjemsted i Viborg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-domsdatabasen",
+   "beskrivelse": "Bekendtgørelsen hører under Justitsministeriet; den er udstedt af Domstolsstyrelsen, som hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Justitsministeriet Domstolsstyrelsen Bekendtgørelse om Domsdatabasen I medfør af § 9 a, stk. 4, i lov om Domstolsstyrelsen"
+    },
+    {
+     "url": "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/dk_da",
+     "citat": "Domstolsstyrelsen hører under Justitsministeriet, men justitsministeren kan ikke bestemme over styrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-statstidende-2014",
+   "beskrivelse": "Bekendtgørelsen om Statstidende hører under Justitsministeriet; Statstidende udgives af Civilstyrelsen, der er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Justitsministeriet Digitaliseringsstyrelsen Bekendtgørelse om forskellige forhold vedrørende Statstidende"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-lovtidendeloven",
+   "beskrivelse": "Justitsministeren forestår drift af den elektroniske Lovtidende (§ 1 a); Civilstyrelsen, en del af Justitsministeriet, udgiver den.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1098",
+     "citat": "§ 1 a. Justitsministeren forestår drift af Lovtidende i elektronisk form."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-statstidendeloven",
+   "beskrivelse": "Loven om Statstidende hører under Justitsministeriet; Statstidende udgives af Civilstyrelsen, der er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2000/419",
+     "citat": "6190 Lov om Statstidende 2000 2000-05-31"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-ophavsretsloven",
+   "beskrivelse": "Ophavsretsloven hører under Kulturministeriet, hvis ændringslov nr. 1302 af 15/12/2026 ændrer den.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1302",
+     "citat": "Kulturministeriet Lov om ændring af lov om ophavsret"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ministerialtidende-kanten er forkert (kun historisk); det samme gælder hjemmel_for lov-lovtidendeloven→kilde-ministerialtidende. bek-statstidende-2014: teksten udpeger Digitaliseringsstyrelsen som udgiver, mens Civilstyrelsen nu udgiver Statstidende. naevn-planklagenaevnet: hjemmel-teksten siger, at konsolideret LBK ikke er fundet; LOV 1658/2016 er selv den gældende version ifølge Retsinformation. vejl-br18-vejledninger: bygningsreglementet.dk henviser stadig til Social- og Boligstyrelsen."
+}

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 59 · kanter: 121
+Noder: 59 · kanter: 122
 
 ```mermaid
 flowchart LR
@@ -130,18 +130,18 @@ flowchart LR
     bek_spillemyndigheden -->|hjemmel_for| sty_spillemyndigheden
     lov_it_tilsynsloven -->|hjemmel_for| tilsyn_it_tilsynet
     naevn_landsskatteretten -->|klageinstans| sty_skatteforvaltningen
-    naevn_landsskatteretten -.->|klageinstans| raad_skatteraadet
+    naevn_landsskatteretten -->|klageinstans| raad_skatteraadet
     naevn_landsskatteretten -->|klageinstans| sty_spillemyndigheden
     sty_skatteankestyrelsen -->|klageinstans| sty_skatteforvaltningen
     naevn_skatteankenaevn -->|klageinstans| sty_skatteforvaltningen
     naevn_vurderingsankenaevn -.->|klageinstans| sty_vurderingsstyrelsen
-    naevn_motorankenaevn -.->|klageinstans| sty_motorstyrelsen
-    dom_domstolene -.->|domstolsproevelse| naevn_landsskatteretten
+    naevn_motorankenaevn -->|klageinstans| sty_motorstyrelsen
+    dom_domstolene -->|domstolsproevelse| naevn_landsskatteretten
     dom_domstolene -->|domstolsproevelse| sty_skatteforvaltningen
     dom_domstolene -->|domstolsproevelse| sty_spillemyndigheden
-    dom_domstolene -.->|domstolsproevelse| naevn_skatteankenaevn
-    dom_domstolene -.->|domstolsproevelse| naevn_vurderingsankenaevn
-    dom_domstolene -.->|domstolsproevelse| naevn_motorankenaevn
+    dom_domstolene -->|domstolsproevelse| naevn_skatteankenaevn
+    dom_domstolene -->|domstolsproevelse| naevn_vurderingsankenaevn
+    dom_domstolene -->|domstolsproevelse| naevn_motorankenaevn
     raad_skatteraadet -->|tilsyn| naevn_skatteankenaevn
     raad_skatteraadet -->|tilsyn| naevn_vurderingsankenaevn
     raad_skatteraadet -->|tilsyn| naevn_motorankenaevn
@@ -150,32 +150,32 @@ flowchart LR
     sty_skatteforvaltningen -->|udsteder| kilde_skm_databasen
     naevn_landsskatteretten -->|udsteder| kilde_afgoerelsesdatabasen
     sty_spillemyndigheden -->|udsteder| kilde_spillemyndigheden_afgoerelser
-    kilde_juridisk_vejledning -.->|henviser_til| lov_skatteforvaltningsloven
+    kilde_juridisk_vejledning -->|henviser_til| lov_skatteforvaltningsloven
     kilde_skm_databasen -.->|henviser_til| kilde_juridisk_vejledning
     min_skat_og_vaekst -->|ressortansvar| sty_finanstilsynet
-    min_skat_og_vaekst -.->|ressortansvar| org_finansiel_stabilitet
+    min_skat_og_vaekst -->|ressortansvar| org_finansiel_stabilitet
     min_skat_og_vaekst -.->|ressortansvar| raad_det_systemiske_risikoraad
-    min_skat_og_vaekst -.->|ressortansvar| lov_finansiel_virksomhed
-    min_skat_og_vaekst -.->|ressortansvar| lov_hvidvaskloven
+    min_skat_og_vaekst -->|ressortansvar| lov_finansiel_virksomhed
+    min_skat_og_vaekst -->|ressortansvar| lov_hvidvaskloven
     min_skat_og_vaekst -->|ressortansvar| lov_lov_om_betalinger
-    min_skat_og_vaekst -.->|ressortansvar| lov_kapitalmarkedsloven
-    min_skat_og_vaekst -.->|ressortansvar| lov_forsikringsvirksomhed
-    min_skat_og_vaekst -.->|ressortansvar| lov_restrukturering_og_afvikling
-    min_skat_og_vaekst -.->|ressortansvar| lov_indskyder_og_investorgarantiordning
-    lov_finansiel_virksomhed -.->|hjemmel_for| sty_finanstilsynet
-    lov_finansiel_virksomhed -.->|hjemmel_for| raad_det_systemiske_risikoraad
-    lov_hvidvaskloven -.->|hjemmel_for| sty_finanstilsynet
-    lov_lov_om_betalinger -.->|hjemmel_for| sty_finanstilsynet
-    lov_kapitalmarkedsloven -.->|hjemmel_for| sty_finanstilsynet
-    lov_forsikringsvirksomhed -.->|hjemmel_for| sty_finanstilsynet
+    min_skat_og_vaekst -->|ressortansvar| lov_kapitalmarkedsloven
+    min_skat_og_vaekst -->|ressortansvar| lov_forsikringsvirksomhed
+    min_skat_og_vaekst -->|ressortansvar| lov_restrukturering_og_afvikling
+    min_skat_og_vaekst -->|ressortansvar| lov_indskyder_og_investorgarantiordning
+    lov_finansiel_virksomhed -->|hjemmel_for| sty_finanstilsynet
+    lov_finansiel_virksomhed -->|hjemmel_for| raad_det_systemiske_risikoraad
+    lov_hvidvaskloven -->|hjemmel_for| sty_finanstilsynet
+    lov_lov_om_betalinger -->|hjemmel_for| sty_finanstilsynet
+    lov_kapitalmarkedsloven -->|hjemmel_for| sty_finanstilsynet
+    lov_forsikringsvirksomhed -->|hjemmel_for| sty_finanstilsynet
     lov_restrukturering_og_afvikling -->|hjemmel_for| org_finansiel_stabilitet
-    lov_indskyder_og_investorgarantiordning -.->|hjemmel_for| org_finansiel_stabilitet
-    naevn_erhvervsankenaevnet -.->|klageinstans| sty_finanstilsynet
-    naevn_erhvervsankenaevnet -.->|klageinstans| org_finansiel_stabilitet
+    lov_indskyder_og_investorgarantiordning -->|hjemmel_for| org_finansiel_stabilitet
+    naevn_erhvervsankenaevnet -->|klageinstans| sty_finanstilsynet
+    naevn_erhvervsankenaevnet -->|klageinstans| org_finansiel_stabilitet
     sty_finanstilsynet -->|udsteder| kilde_finanstilsynet_tilsynsreaktioner
     sty_finanstilsynet -->|udsteder| kilde_finanstilsynet_lovsamling
-    lov_finansiel_virksomhed -.->|henviser_til| lov_restrukturering_og_afvikling
-    lov_finansiel_virksomhed -.->|implementerer_EU| eu_reg_2013_575
+    lov_finansiel_virksomhed -->|henviser_til| lov_restrukturering_og_afvikling
+    lov_finansiel_virksomhed -->|implementerer_EU| eu_reg_2013_575
     lov_finansiel_virksomhed -->|implementerer_EU| eu_dir_2013_36
     lov_forsikringsvirksomhed -->|implementerer_EU| eu_dir_2009_138
     lov_kapitalmarkedsloven -->|implementerer_EU| eu_dir_2014_65
@@ -187,13 +187,14 @@ flowchart LR
     lov_lov_om_betalinger -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_finansiel_virksomhed -->|implementerer_EU| eu_dir_2022_2555
     naevn_vurderingsankenaevn -->|klageinstans| sty_skatteforvaltningen
-    naevn_motorankenaevn -.->|klageinstans| sty_skatteforvaltningen
-    naevn_landsskatteretten -.->|klageinstans| sty_skattestyrelsen
+    naevn_motorankenaevn -->|klageinstans| sty_skatteforvaltningen
+    naevn_landsskatteretten -->|klageinstans| sty_skattestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_finanstilsynet
     naevn_landsskatteretten -.->|klageinstans| sty_gaeldsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| bek_bbr_finansiering_kombit
     lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
     bek_bbr_finansiering_kombit -.->|hjemmel_for| org_kombit
+    sty_skatteankestyrelsen -->|klageinstans| sty_gaeldsstyrelsen
 ```
 
 [← Overblik](oversigt.md)

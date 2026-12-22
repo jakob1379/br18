@@ -1,0 +1,70 @@
+[
+ {
+  "kant": "min-erhverv|ressortansvar|bek-fyrvaerkeri-krav",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Retsinformation angiver Erhvervsministeriet; fyrværkeri ligger i dag i Erhvervsstyrelsen; produktloven er under ministeriet november 2026."
+ },
+ {
+  "kant": "min-samfundssikkerhed-og-beredskab|ressortansvar|bek-risikobaseret-dimensionering",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ministeriet udstedte bekendtgørelsen og har i dag området på egen side."
+ },
+ {
+  "kant": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-brandfarlig-virksomhed-og-oplag",
+  "udfald": "forkert",
+  "rigtig": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-braendbare-faste-stoffer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+    "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+   }
+  ],
+  "begrundelse": "TF-visse er ophævet ved BEK 1070/2020 § 10; et ophævet dokument har intet ressortansvar i dag. Efterfølgerens kant findes allerede."
+ },
+ {
+  "kant": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-brandfarlige-vaesker",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ændringsbekendtgørelse 2025 fra ministeriet; ministeriets side viser brandfarlige virksomheder og oplag i dag."
+ },
+ {
+  "kant": "ombud-folketingets-ombudsmand|tilsyn|sty-beredskabsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ombudsmandslovens § 7 og styrelsens status som statslig styrelse."
+ },
+ {
+  "kant": "sty-arbejdstilsynet|tilsyn|bek-kontrol-risiko-stoerre-uheld",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 600/2026 § 7 og arbejdsmiljølovens § 72. Kilden BEK 372/2016 er miljøbekendtgørelsen, ikke denne node."
+ },
+ {
+  "kant": "min-samfundssikkerhed-og-beredskab|udsteder|bek-risikobaseret-dimensionering",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Bekendtgørelsens hoved viser ministeriet som udsteder."
+ },
+ {
+  "kant": "sty-social-og-boligstyrelsen|udsteder|kilde-bygningsreglementet-dk",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Tilgængelighedserklæringen, som sitet linker til, udpeger styrelsen som ansvarlig for webstedet."
+ },
+ {
+  "kant": "sty-social-og-boligstyrelsen|udsteder|vejl-br18-brandvejledninger",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Styrelsens egne sider viser, at den udarbejder og opdaterer brandvejledningerne."
+ }
+]

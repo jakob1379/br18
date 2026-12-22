@@ -1,0 +1,172 @@
+{
+ "omraade": "persondata",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-databeskyttelsesloven",
+   "type": "henviser_til",
+   "to": "eu-reg-2016-679",
+   "beskrivelse": "§ 1, stk. 1: loven supplerer og gennemfører databeskyttelsesforordningen, jf. lovens bilag 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Loven supplerer og gennemfører Europa-Parlamentets og Rådets forordning nr. 2016/679 af 27. april 2016 om beskyttelse af fysiske personer i forbindelse med behandling af personoplysninger og om fri udveksling af sådanne oplysninger (databeskyttelsesforordningen), jf. bilag 1 til denne lov."
+    }
+   ]
+  },
+  {
+   "from": "eu-reg-2016-679",
+   "type": "hjemmel_for",
+   "to": "eu-edpb",
+   "beskrivelse": "Forordningen (art. 68, stk. 1) opretter Databeskyttelsesrådet som et EU-organ med status som juridisk person.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Det Europæiske Databeskyttelsesråd (»Databeskyttelsesrådet«) oprettes herved som et EU-organ med status som juridisk person."
+    }
+   ]
+  },
+  {
+   "from": "lov-databeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-domstolsstyrelsen",
+   "beskrivelse": "§ 37, stk. 1: Domstolsstyrelsen fører tilsyn med behandling for domstolene, når de ikke handler som domstol; § 38: styrelsens afgørelser er endelige.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Domstolsstyrelsen fører i overensstemmelse med databeskyttelsesforordningens kapitel VI og VII tilsyn med behandling af oplysninger, der foretages for domstolene, når disse ikke handler i deres egenskab af domstol."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Domstolsstyrelsens afgørelser er endelige."
+    }
+   ]
+  },
+  {
+   "from": "lov-retshaandhaevelsesloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-datatilsynet",
+   "beskrivelse": "§ 37, stk. 1: Datatilsynet fører tilsyn med behandling omfattet af loven, bortset fra domstolene; § 42, stk. 2: afgørelser kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+     "citat": "Datatilsynet, der består af et råd og et sekretariat, fører tilsyn med enhver behandling, der omfattes af loven, jf. dog kapitel 19."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+     "citat": "Tilsynsmyndighedernes afgørelser efter denne lov kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-dataraadet-forretningsorden",
+   "beskrivelse": "Forretningsordenen gælder Datarådet, der er en del af Datatilsynet på Justitsministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/454",
+     "citat": "kan formanden anmode justitsministeren, erhvervsministeren eller ministeren for offentlig innovation om at beskikke en stedfortræder"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+     "citat": "Datarådet er en del af Datatilsynet."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Datatilsynet Datatilsynet er en uafhængig myndighed, der fører tilsyn med, at reglerne om databeskyttelse bliver overholdt."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-databeskyttelsesloven",
+   "beskrivelse": "Loven giver justitsministeren beføjelser (§ 27, stk. 3), og lovens tilsynsmyndighed, Datatilsynet, hører til Justitsministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Justitsministeren nedsætter Datarådet, som består af 1 formand, der skal være landsdommer eller højesteretsdommer, og af 7 andre medlemmer."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+     "citat": "fører tilsyn med enhver behandling, der er omfattet af databeskyttelsesforordningen og databeskyttelsesloven, bortset fra behandlinger, der foretages for domstolene."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Datatilsynet Datatilsynet er en uafhængig myndighed, der fører tilsyn med, at reglerne om databeskyttelse bliver overholdt."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-retshaandhaevelsesloven",
+   "beskrivelse": "Justitsministeriet har i juni 2026 udstedt bekendtgørelse (BEK 589/2026) med hjemmel i lovens § 16, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/589",
+     "citat": "Justitsministeriet Bekendtgørelse om behandling af personoplysninger i Det Centrale Kriminalregister (Kriminalregisteret) I medfør af § 16, stk. 4, i lov nr. 410 af 27. april 2017 om retshåndhævende myndigheders behandling af personoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/589",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-dataraadet",
+   "beskrivelse": "Justitsministeren nedsætter Datarådet (databeskyttelseslovens § 27, stk. 3); rådet er en del af Datatilsynet på Justitsministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Justitsministeren nedsætter Datarådet, som består af 1 formand, der skal være landsdommer eller højesteretsdommer, og af 7 andre medlemmer."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+     "citat": "Datarådet er en del af Datatilsynet."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+     "citat": "Datatilsynet Datatilsynet er en uafhængig myndighed, der fører tilsyn med, at reglerne om databeskyttelse bliver overholdt."
+    }
+   ]
+  },
+  {
+   "from": "sty-domstolsstyrelsen",
+   "type": "tilsyn",
+   "to": "dom-domstolene",
+   "beskrivelse": "Databeskyttelseslovens § 37, stk. 1, og retshåndhævelseslovens § 38, stk. 1: tilsyn med behandling for domstolene uden for domstolsfunktionen; efter databeskyttelseslovens § 38 er afgørelserne endelige.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Domstolsstyrelsen fører i overensstemmelse med databeskyttelsesforordningens kapitel VI og VII tilsyn med behandling af oplysninger, der foretages for domstolene, når disse ikke handler i deres egenskab af domstol."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+     "citat": "Domstolsstyrelsen fører tilsyn med behandling af oplysninger, der foretages for domstolene, når disse ikke handler i deres egenskab af domstol."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+     "citat": "Domstolsstyrelsens afgørelser er endelige."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "lov-retshaandhaevelsesloven: ELI 2017/410 er den oprindelige lovtekst; LOV 503/2018 § 1 har bl.a. ophævet § 37, stk. 2-9, og ladet databeskyttelseslovens § 27, stk. 2-9, gælde for Datatilsynet."
+}

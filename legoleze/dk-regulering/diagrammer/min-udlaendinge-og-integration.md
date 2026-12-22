@@ -35,31 +35,29 @@ flowchart LR
     lov_hjemrejseloven["Hjemrejseloven (lov om hjemrejse for udlændinge uden lovligt ophold)"]:::retsakt
     lov_integrationsloven["Integrationsloven (lov om integration af udlændinge i Danmark)"]:::retsakt
     lov_udlaendingeloven["Udlændingeloven"]:::retsakt
-    min_udlaendinge_og_integration -.->|ressortansvar| sty_udlaendingestyrelsen
-    min_udlaendinge_og_integration -.->|ressortansvar| sty_siri
+    min_udlaendinge_og_integration -->|ressortansvar| sty_udlaendingestyrelsen
+    min_udlaendinge_og_integration -->|ressortansvar| sty_siri
     min_udlaendinge_og_integration -->|ressortansvar| sty_hjemrejsestyrelsen
     min_udlaendinge_og_integration -->|ressortansvar| naevn_udlaendingenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| naevn_flygtningenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| lov_udlaendingeloven
     min_udlaendinge_og_integration -.->|ressortansvar| lov_hjemrejseloven
-    min_udlaendinge_og_integration -.->|ressortansvar| bek_forretningsorden_udlaendingenaevnet
-    min_udlaendinge_og_integration -.->|ressortansvar| bek_forretningsorden_flygtningenaevnet
-    lov_udlaendingeloven -.->|hjemmel_for| naevn_udlaendingenaevnet
-    lov_udlaendingeloven -.->|hjemmel_for| naevn_flygtningenaevnet
+    min_udlaendinge_og_integration -->|ressortansvar| bek_forretningsorden_udlaendingenaevnet
+    min_udlaendinge_og_integration -->|ressortansvar| bek_forretningsorden_flygtningenaevnet
+    lov_udlaendingeloven -->|hjemmel_for| naevn_udlaendingenaevnet
+    lov_udlaendingeloven -->|hjemmel_for| naevn_flygtningenaevnet
     lov_udlaendingeloven -->|hjemmel_for| bek_forretningsorden_udlaendingenaevnet
     lov_udlaendingeloven -->|hjemmel_for| bek_forretningsorden_flygtningenaevnet
-    bek_forretningsorden_udlaendingenaevnet -.->|hjemmel_for| naevn_udlaendingenaevnet
-    bek_forretningsorden_flygtningenaevnet -.->|hjemmel_for| naevn_flygtningenaevnet
-    lov_udlaendingeloven -.->|hjemmel_for| sty_udlaendingestyrelsen
-    lov_udlaendingeloven -.->|hjemmel_for| sty_siri
-    lov_hjemrejseloven -.->|hjemmel_for| sty_hjemrejsestyrelsen
+    lov_udlaendingeloven -->|hjemmel_for| sty_udlaendingestyrelsen
+    lov_udlaendingeloven -->|hjemmel_for| sty_siri
+    lov_hjemrejseloven -->|hjemmel_for| sty_hjemrejsestyrelsen
     naevn_udlaendingenaevnet -->|klageinstans| sty_udlaendingestyrelsen
-    naevn_udlaendingenaevnet -.->|klageinstans| sty_siri
+    naevn_udlaendingenaevnet -->|klageinstans| sty_siri
     naevn_udlaendingenaevnet -->|klageinstans| sty_hjemrejsestyrelsen
     naevn_flygtningenaevnet -->|klageinstans| sty_udlaendingestyrelsen
-    sty_ankestyrelsen -.->|klageinstans| sty_udlaendingestyrelsen
-    dom_byretterne -.->|domstolsproevelse| naevn_udlaendingenaevnet
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_hjemrejsestyrelsen
+    sty_ankestyrelsen -->|klageinstans| sty_udlaendingestyrelsen
+    dom_byretterne -->|domstolsproevelse| naevn_udlaendingenaevnet
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_hjemrejsestyrelsen
     naevn_udlaendingenaevnet -->|udsteder| kilde_udln_praksis
     naevn_udlaendingenaevnet -->|udsteder| kilde_udln_aarsberetninger
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_praksis
@@ -70,6 +68,8 @@ flowchart LR
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_beretninger
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_aarsrapporter
     dom_byretterne -->|domstolsproevelse| lov_udlaendingeloven
+    naevn_flygtningenaevnet -->|udsteder| bek_forretningsorden_flygtningenaevnet
+    naevn_udlaendingenaevnet -->|udsteder| bek_forretningsorden_udlaendingenaevnet
 ```
 
 [← Overblik](oversigt.md)

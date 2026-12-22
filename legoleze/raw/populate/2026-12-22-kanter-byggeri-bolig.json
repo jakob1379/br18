@@ -1,0 +1,144 @@
+{
+ "omraade": "byggeri-bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-ressortoverfoersel-bolig-2026",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "BEK 514/2026 § 11 nævner bygningsreglementet blandt de sager, der overføres til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    }
+   ]
+  },
+  {
+   "from": "bek-ressortoverfoersel-bolig-2026",
+   "type": "henviser_til",
+   "to": "lov-byggeloven",
+   "beskrivelse": "BEK 514/2026 § 11 nævner byggeloven blandt de sager, der overføres til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    }
+   ]
+  },
+  {
+   "from": "lov-erhvervslejeloven",
+   "type": "henviser_til",
+   "to": "lov-lejeloven",
+   "beskrivelse": "Erhvervslejelovens § 31, stk. 1, henviser til § 146 i lov om leje.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+     "citat": "Ved vurdering af den forøgede brugsværdi ses der bort fra forbedringer, der er gennemført efter § 146 i lov om leje."
+    }
+   ]
+  },
+  {
+   "from": "lov-andelsboligloven",
+   "type": "hjemmel_for",
+   "to": "bek-andelsbolig-oplysningspligt",
+   "beskrivelse": "BEK 336/2025 om oplysningspligt ved salg af andelsboliger er udstedt i medfør af bl.a. § 6, stk. 2 og 4, og § 6 c, stk. 4, i andelsboligloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+     "citat": "I medfør af § 6, stk. 2 og 4, 1. pkt., og § 6 c, stk. 4, i lov om andelsboligforeninger og andre boligfællesskaber, jf. lovbekendtgørelse nr. 1281 af 28. august 2020"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "klageinstans",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "BEK 519/2023 § 15: styrelsens afgørelser på bolig- og byggeområdet kan påklages til ministeren, medmindre stk. 2 udelukker det; bolig og byggeri er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026 § 11.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Medmindre andet følger af stk. 2, kan Social- og Boligstyrelsens afgørelser påklages til social- og boligministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/734",
+     "citat": "Afgørelser truffet af Social- og Boligstyrelsen efter denne bekendtgørelse kan ikke indbringes for børne, ældre- og boligministeren eller anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-individuel-maaling",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven, som ved BEK 514/2026 § 11 er overført til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-vedligeholdelsesplaner",
+   "beskrivelse": "Bekendtgørelsen om vedligeholdelsesplaner for private udlejningsejendomme hører under privat udlejning, som ved BEK 514/2026 § 11 er overført til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/752",
+     "citat": "Bekendtgørelsen gælder for udlejere af lejemål i private udlejningsejendomme"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    }
+   ]
+  },
+  {
+   "from": "min-statsministeriet",
+   "type": "udsteder",
+   "to": "bek-ressortoverfoersel-bolig-2026",
+   "beskrivelse": "Statsministeriet har udstedt BEK 514 af 8. juni 2026 om forretningernes fordeling mellem ministrene.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Statsmin., j.nr. 2026-3343 Statsministeriet Statsministeriet Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "bek-andelsbolig-oplysningspligt angiver BEK 1333/2021 (historisk); gældende er BEK 336/2025, udstedt af Social- og Boligministeriet. BEK 514/2026 § 11 nævner også andelsboligloven og ejerlejlighedsloven udtrykkeligt, men ikke lejeloven. Node bek-ressortoverfoersel-bolig-2026 har url til den kgl. resolution på stm.dk og id som ressortoverførsel; bekendtgørelsen selv er https://www.retsinformation.dk/eli/lta/2026/514."
+}

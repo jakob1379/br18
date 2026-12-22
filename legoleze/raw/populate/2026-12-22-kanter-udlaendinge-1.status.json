@@ -1,0 +1,68 @@
+[
+ {
+  "kant": "dom-byretterne|domstolsproevelse|naevn-udlaendingenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 52 navngiver Københavns Byret og bopælsretten; nævnets årsberetning 2025 knytter § 52, stk. 1 til nævnets afgørelser."
+ },
+ {
+  "kant": "bek-forretningsorden-flygtningenaevnet|hjemmel_for|naevn-flygtningenaevnet",
+  "udfald": "forkert",
+  "rigtig": "naevn-flygtningenaevnet|udsteder|bek-forretningsorden-flygtningenaevnet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+    "citat": "Flygtningenævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "begrundelse": "Forkert relation: nævnet oprettes ved loven og udsteder selv forretningsordenen; den er ikke hjemmel for nævnet."
+ },
+ {
+  "kant": "bek-forretningsorden-udlaendingenaevnet|hjemmel_for|naevn-udlaendingenaevnet",
+  "udfald": "forkert",
+  "rigtig": "naevn-udlaendingenaevnet|udsteder|bek-forretningsorden-udlaendingenaevnet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+    "citat": "Udlændingenævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "begrundelse": "Forkert relation: nævnet oprettes ved loven og udsteder selv forretningsordenen; den er ikke hjemmel for nævnet."
+ },
+ {
+  "kant": "lov-hjemrejseloven|hjemmel_for|sty-hjemrejsestyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§§ 1 og 22 citeret fra gældende LBK 1014/2024."
+ },
+ {
+  "kant": "lov-udlaendingeloven|hjemmel_for|naevn-flygtningenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 53, stk. 1 citeret fra LBK 953/2026."
+ },
+ {
+  "kant": "lov-udlaendingeloven|hjemmel_for|naevn-udlaendingenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 52 a, stk. 1 citeret fra LBK 953/2026."
+ },
+ {
+  "kant": "lov-udlaendingeloven|hjemmel_for|sty-siri",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 46, stk. 2 citeret fra LBK 953/2026."
+ },
+ {
+  "kant": "lov-udlaendingeloven|hjemmel_for|sty-udlaendingestyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "§ 46, stk. 1 citeret fra LBK 953/2026."
+ }
+]

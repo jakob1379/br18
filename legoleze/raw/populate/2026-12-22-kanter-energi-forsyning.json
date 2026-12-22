@@ -1,0 +1,148 @@
+{
+ "omraade": "energi-forsyning",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-ekn-gebyr",
+   "type": "henviser_til",
+   "to": "lov-undergrundsloven",
+   "beskrivelse": "§ 1: gebyr for klager til Energiklagenævnet over afgørelser om CO2-lagring på land efter undergrundsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+     "citat": "over afgørelser vedrørende CO 2 -lagring på land truffet efter lov om anvendelse af Danmarks undergrund"
+    }
+   ]
+  },
+  {
+   "from": "bek-ekn-gebyr",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "§ 2: Energiklagenævnet opkræver det fastsatte klagegebyr.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+     "citat": "§ 2. Det fastsatte gebyr opkræves af Energiklagenævnet."
+    }
+   ]
+  },
+  {
+   "from": "lov-offshoresikkerhedsloven",
+   "type": "henviser_til",
+   "to": "lov-undergrundsloven",
+   "beskrivelse": "§ 2, stk. 2: dele af offshoresikkerhedsloven gælder også aktiviteter, der er omfattet af undergrundsloven og medfører visse risici.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/794",
+     "citat": "hvis aktiviteterne er omfattet af lov om anvendelse af Danmarks undergrund, og disse medfører sikkerheds- eller sundhedsmæssige risici eller risici for større miljøhændelser"
+    }
+   ]
+  },
+  {
+   "from": "bek-energinet-oekonomi",
+   "type": "hjemmel_for",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "§ 11: Energinet indsender årsrapporter til brug for Forsyningstilsynets tilsyn med Energinets økonomiske regulering, herunder efter bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "§ 11. Energinet indsender hvert år senest den 1. juni til Forsyningstilsynet årsrapporter og øvrige regnskaber for det foregående regnskabsår"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1559",
+     "citat": "til brug for Forsyningstilsynets tilsyn med Energinets økonomiske regulering efter § 71 i lov om elforsyning, § 37 d i lov om gasforsyning, kapitel 5 i lov om Energinet og denne bekendtgørelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-kontinentalsokkelloven",
+   "type": "hjemmel_for",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Energistyrelsen udøver ministerens beføjelser efter kontinentalsokkelloven (BEK 1439/2026 § 4), medmindre andet er fastsat.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "2) Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet (Kontinentalsokkelloven)."
+    }
+   ]
+  },
+  {
+   "from": "lov-ecodesignloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Loven medtager visse bestemmelser fra markedsovervågningsforordningen 2019/1020 (fodnoten til loven).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+     "citat": "I loven er der medtaget visse bestemmelser fra Europa-Parlamentets og Rådets forordning 2019/1020/EU af 20. juni 2019 om markedsovervågning og produktoverensstemmelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-943",
+   "beskrivelse": "Loven medtager en bestemmelse fra elmarkedsforordningen 2019/943 (fodnoten til loven).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "I loven er der medtaget en bestemmelse fra Europa-Parlamentets og Rådets forordning 2019/943/EU af 5. juni 2019 om det indre marked for elektricitet"
+    }
+   ]
+  },
+  {
+   "from": "lov-forsyningstilsynsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2019-944",
+   "beskrivelse": "Danmark har meddelt lov nr. 690/2018 om Forsyningstilsynet som gennemførelsesforanstaltning til direktiv 2019/944 (EUR-Lex).",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32019L0944",
+     "citat": "National transposition measures communicated by the Member States concerning: Europa-Parlamentets og Rådets direktiv (EU) 2019/944"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/NIM/?uri=CELEX:32019L0944",
+     "citat": "Lov nr. 690 af 6. juni 2018 om Forsyningstilsynet."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-co2-forskningslagring",
+   "beskrivelse": "Energistyrelsen udsteder bekendtgørelsen efter delegation (BEK 261/2026, indledningen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om geologisk lagring af CO 2 på under 100 kt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-co2-kvoter",
+   "beskrivelse": "Energistyrelsen udsteder bekendtgørelsen om CO2-kvoter efter delegation (BEK 1453/2025, indledningen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om CO 2 -kvoter m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Forældede noder: bek-co2-forskningslagring (BEK 974/2022 er afløst af 261/2026, og 1263/2026 træder i kraft 1/1/2027); lov-offshoresikkerhedsloven har url 'ikke fundet' (gældende: LBK 794 af 16/09/2026); sty-energistyrelsen henviser til BEK 244/2026 (afløst af BEK 1439 af 08/12/2026); LOV 1299 og 1300 af 15/12/2026 ændrer undergrunds-/kontinentalsokkelloven og gasforsyningsloven."
+}

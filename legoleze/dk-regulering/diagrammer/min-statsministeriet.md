@@ -31,10 +31,10 @@ flowchart LR
     lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
     lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
     lov_lejeloven["Lov om leje (lejeloven)"]:::retsakt
-    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| bek_br18
+    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| bek_br18
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_almenboligloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byfornyelsesloven
-    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_byggeloven
+    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
     kilde_kgl_res_2024_08_29 -->|henviser_til| lov_husdyrbrugloven
     kilde_kgl_res_2024_08_29 -->|henviser_til| min_groen_trepart
@@ -44,8 +44,8 @@ flowchart LR
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_miljoe_og_ligestilling
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_natur_og_dyrevelfaerd
     lov_grundloven -->|hjemmel_for| ombud_folketingets_ombudsmand
-    min_statsministeriet -.->|ressortansvar| lov_grundloven
-    min_statsministeriet -.->|udsteder| bek_ressortoverfoersel_bolig_2026
+    min_statsministeriet -->|ressortansvar| lov_grundloven
+    min_statsministeriet -->|udsteder| bek_ressortoverfoersel_bolig_2026
 ```
 
 [← Overblik](oversigt.md)

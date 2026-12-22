@@ -1,0 +1,83 @@
+[
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514 § 11 flytter almene boliger til BÆBM; fonden reguleres i almenboligloven kap. 11."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|naevn-beboerklagenaevn",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514 § 11 og almenlejeloven § 96."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|naevn-byggeklageenheden",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514 § 11 flytter byggeloven til BÆBM; enheden afgør klager efter den."
+ },
+ {
+  "kant": "min-boern-aeldre-og-bolig|ressortansvar|naevn-huslejenaevn",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 514 § 11 og boligforholdsloven § 78."
+ },
+ {
+  "kant": "min-by-land-og-transport|ressortansvar|sty-trafik-bygge-og-boligstyrelsen",
+  "udfald": "forkert",
+  "rigtig": "min-by-land-og-transport|ressortansvar|sty-trafikstyrelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2432",
+    "citat": "Bekendtgørelse nr. 2243 af 29. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+    "citat": "Bekendtgørelse nr. 2118 af 11. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser samt klageadgang på boligområdet ophæves."
+   }
+  ],
+  "begrundelse": "Styrelsen findes ikke længere under det navn; opgavebekendtgørelserne er ophævet. Transportdelen er Trafikstyrelsen, hvis kant allerede findes."
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|naevn-erhvervsankenaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Nævnenes Hus under EM betjener nævnet; ingen ressortflytning fundet i BEK 514."
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|sty-konkurrence-og-forbrugerstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "em.dk lister styrelsen under Erhvervsministeriet."
+ },
+ {
+  "kant": "min-miljoe|ressortansvar|org-danmarks-miljoeportal",
+  "udfald": "forkert",
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|org-danmarks-miljoeportal",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/5ltnaehx/27-ministeriet-for-natur-og-dyrevelfaerd.pdf",
+    "citat": "Den generelle fordelingsnøgle for stemmer og finansiering i partnerskabet er Ministeriet for Natur og Dyrevelfærd med 45 pct., KL på vegne af kommunerne med 45 pct. og Danske Regioner på vegne af regionerne med 10 pct."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "begrundelse": "Statens part i partnerskabet er Ministeriet for Natur og Dyrevelfærd; kontoen ligger på § 27, ikke hos Miljøministeriet."
+ },
+ {
+  "kant": "min-social|ressortansvar|sty-social-og-boligstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Styrelsens egen organisationsside."
+ }
+]

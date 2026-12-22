@@ -1,0 +1,184 @@
+{
+ "omraade": "erhvervsret",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "naevn-ankenaevnet-patenter-varemaerker",
+   "type": "klageinstans",
+   "to": "sty-patent-og-varemaerkestyrelsen",
+   "beskrivelse": "Klage over Patent- og Varemærkestyrelsens afgørelser til ankenævnet (patentlovens §§ 24-25, varemærkelovens § 46, designlovens §§ 34-35). Fristen er 2 måneder, og ankenævnets afgørelser kan ikke indbringes for højere (design: anden) administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Klage efter § 24 indgives til Ankenævnet for Patenter og Varemærker senest 2 måneder efter, at styrelsen har givet den pågældende underretning om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Ankenævnets afgørelser kan ikke indbringes for højere administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Klage over styrelsens endelige afgørelse af en patentansøgning kan indgives til Ankenævnet for Patenter og Varemærker af ansøgeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/88",
+     "citat": "Patent- og Varemærkestyrelsens afgørelser efter denne lov kan indbringes for Patentankenævnet (Ankenævnet for Patenter og Varemærker) senest 2 måneder efter, at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+     "citat": "Klage efter § 34 indgives til Patentankenævnet senest 2 måneder efter, at Patent- og Varemærkestyrelsen har givet den pågældende underretning om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+     "citat": "Patentankenævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-ankenaevnet-patenter-varemaerker",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet; den er senest ændret ved BEK nr. 1114 af 30/11/2026 fra samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/892",
+     "citat": "Bekendtgørelse om Ankenævnet for Patenter og Varemærker"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1114",
+     "citat": "I bekendtgørelse nr. 892 af 21. september 2009 om Ankenævnet for Patenter og Varemærker foretages følgende ændring"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-bygningssagkyndige-naevn",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet; LOV nr. 1273 af 15/12/2026 fra samme ministerium regulerer huseftersynsområdet og de beskikkede bygningssagkyndige.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/20",
+     "citat": "Bekendtgørelse om disciplinær- og klagenævnet for beskikkede bygningssagkyndige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+     "citat": "Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-disciplinaernaevnet-ejendomsmaeglere",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet; hjemmelsloven om formidling af fast ejendom er ændret ved LOV nr. 729 af 01/09/2026 fra samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1258",
+     "citat": "I medfør af § 51, stk. 3, i lov nr. 526 af 28. maj 2014 om formidling af fast ejendom m.v. fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "I lov om formidling af fast ejendom m.v., jf. lovbekendtgørelse nr. 510 af 24. februar 2021, som ændret ved § 1 i lov nr. 733 af 13. juni 2023, foretages følgende ændring"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-patenter-og-scc",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet; Patent- og Varemærkestyrelsen er en styrelse under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+     "citat": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater"
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Bekendtgørelsen om enheden i Patent- og Varemærkestyrelsen hører under Erhvervsministeriet, som styrelsen ligger under.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+     "citat": "Der etableres en særlig enhed i Patent- og Varemærkestyrelsen, som varetager de opgaver og beføjelser vedrørende håndhævelse og piratkopiering"
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-pvs-vederlag",
+   "beskrivelse": "Bekendtgørelsen om Patent- og Varemærkestyrelsens vederlag hører under Erhvervsministeriet, som styrelsen ligger under.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+     "citat": "For Patent- og Varemærkestyrelsens løsning af særlige opgaver, herunder udførelse af søgninger i styrelsens rettighedsregistre, betales et nærmere fastsat beløb"
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-revisornaevnet",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet; hjemmelsloven (revisorloven) er ændret ved LOV nr. 1287 af 15/12/2026 fra samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "I medfør af § 47, stk. 1, i revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1287",
+     "citat": "I revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, som ændret ved § 2 i lov nr. 480 af 22. maj 2024 og § 3 i lov nr. 729 af 1. september 2026, foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-aarsregnskabsloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet; den er ændret ved LOV nr. 1287 af 15/12/2026 fra samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/402",
+     "citat": "Bekendtgørelse af årsregnskabsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1287",
+     "citat": "Lov om ændring af årsregnskabsloven, lov om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering, selskabsloven og revisorloven"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-designloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet; den administreres af Patent- og Varemærkestyrelsen, som er en styrelse under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+     "citat": "Klage efter § 34 indgives til Patentankenævnet senest 2 måneder efter, at Patent- og Varemærkestyrelsen har givet den pågældende underretning om afgørelsen."
+    },
+    {
+     "url": "https://www.em.dk/",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1114/2026: fra 1/1 2027 ændres BEK 892/2009 § 2, stk. 1 (bemyndigelsen går til direktøren for Nævnenes Hus); node naevn-ankenaevnet-patenter-varemaerker/bek kan opdateres. LOV 1273/2026 ophæver lov 1532/2010 (hjemlen for BEK 20/2011) fra 1/1 2027; forskrifterne gælder til de ophæves (§ 32), og loven opretter Klagenævnet for Tilstandsrapporter (§ 18). bek-bygningssagkyndige-naevn bør genses. bek-disciplinaernaevnet-ejendomsmaeglere: hjemlen er i dag LBK 510/2021, ikke lov 526/2014."
+}

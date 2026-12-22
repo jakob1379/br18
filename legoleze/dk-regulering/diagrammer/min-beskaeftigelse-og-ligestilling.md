@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 121 · kanter: 218
+Noder: 120 · kanter: 217
 
 ```mermaid
 flowchart LR
@@ -71,7 +71,6 @@ flowchart LR
     naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     raad_arbejdsmiljoeraadet["Arbejdsmiljørådet (nedlagt)"]:::nedlagt
-    bek_autoriserede_arbejdsmiljoeraadgivere["Bekendtgørelse om brug af autoriserede arbejdsmiljørådgivere (ophævet)"]:::nedlagt
     vejl_at_bygge_og_anlaeg["AT-vejledning om bygge- og anlægsarbejde"]:::retsakt
     vejl_at_bygherrens_pligter["AT-vejledning om bygherrens pligter"]:::retsakt
     vejl_at_vejledninger["AT-vejledninger (samling)"]:::retsakt
@@ -140,12 +139,12 @@ flowchart LR
     bek_graensevaerdier_kemiske_agenser -.->|henviser_til| bek_kemiske_agenser
     bek_skiftende_arbejdssteder -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| bek_bygge_og_anlaeg
-    bv_bfa_branchevejledninger -.->|henviser_til| kilde_at_dk
+    bv_bfa_branchevejledninger -->|henviser_til| kilde_at_dk
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_arbejdsmiljoeloven
     kilde_ast_principmeddelelser -->|henviser_til| lov_boligstoetteloven
     lov_1656_2024_arbejdsmarkedsraad -->|henviser_til| lov_arbejdsmiljoeloven
     lov_1656_2024_arbejdsmarkedsraad -->|henviser_til| raad_arbejdsmiljoeraadet
-    lov_offshoresikkerhedsloven -.->|henviser_til| lov_undergrundsloven
+    lov_offshoresikkerhedsloven -->|henviser_til| lov_undergrundsloven
     vejl_at_bygge_og_anlaeg -->|henviser_til| bek_bygge_og_anlaeg
     vejl_at_bygherrens_pligter -->|henviser_til| bek_bygherrens_pligter
     vejl_at_vejledninger -->|henviser_til| lov_arbejdsmiljoeloven
@@ -155,28 +154,27 @@ flowchart LR
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_amkn_forretningsorden
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_arbejdets_udfoerelse
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_asbest
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_autoriserede_arbejdsmiljoeraadgivere
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_biologiske_agenser
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_bygge_og_anlaeg
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_bygherrens_pligter
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_eksisterende_elevatorer
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_eksplosiv_atmosfaere
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_elektromagnetiske_felter
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_faste_arbejdssteder
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_graensevaerdier_kemiske_agenser
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_hvileperiode
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_faste_arbejdssteder
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_graensevaerdier_kemiske_agenser
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_hvileperiode
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kemiske_agenser
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrol_risiko_stoerre_uheld
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kraeftrisiko
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_offentliggoerelse_arbejdsmiljoe
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_personlige_vaernemidler
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_personlige_vaernemidler
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_psykisk_arbejdsmiljoe
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_risiko
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_skiftende_arbejdssteder
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_systematisk_arbejdsmiljoearbejde
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_tekniske_hjaelpemidler_anvendelse
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_tekniske_hjaelpemidler_indretning
-    lov_arbejdsmiljoeloven -.->|hjemmel_for| bek_udvinding_mineralske_materialer
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_udvinding_mineralske_materialer
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_unges_arbejde
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_vibrationer
     lov_arbejdsmiljoeloven -->|hjemmel_for| naevn_arbejdsmiljoeklagenaevnet
@@ -198,15 +196,15 @@ flowchart LR
     bek_elektromagnetiske_felter -->|implementerer_EU| eu_dir_2013_35
     bek_faste_arbejdssteder -->|implementerer_EU| eu_dir_1989_654
     bek_graensevaerdier_kemiske_agenser -.->|implementerer_EU| eu_dir_1998_24
-    bek_graensevaerdier_kemiske_agenser -.->|implementerer_EU| eu_dir_2004_37
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2004_37
     bek_hvileperiode -.->|implementerer_EU| eu_dir_2003_88
-    bek_kemiske_agenser -.->|implementerer_EU| eu_dir_1998_24
+    bek_kemiske_agenser -->|implementerer_EU| eu_dir_1998_24
     bek_kontrol_risiko_stoerre_uheld -->|implementerer_EU| eu_dir_2012_18
     bek_kraeftrisiko -->|implementerer_EU| eu_dir_2004_37
     bek_systematisk_arbejdsmiljoearbejde -->|implementerer_EU| eu_dir_1989_391
     bek_tekniske_hjaelpemidler_anvendelse -->|implementerer_EU| eu_dir_2009_104
     bek_unges_arbejde -->|implementerer_EU| eu_dir_1994_33
-    bek_vibrationer -.->|implementerer_EU| eu_dir_2002_44
+    bek_vibrationer -->|implementerer_EU| eu_dir_2002_44
     lov_arbejdsmiljoeloven -->|implementerer_EU| eu_dir_1989_391
     lov_offshoresikkerhedsloven -->|implementerer_EU| eu_dir_2013_30
     naevn_arbejdsmiljoeklagenaevnet -->|klageinstans| sty_arbejdstilsynet
@@ -220,9 +218,9 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_arbejdsmarkedsraadet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_arbejdsmiljoeraadet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| sty_arbejdstilsynet
-    ombud_folketingets_ombudsmand -.->|tilsyn| naevn_arbejdsmiljoeklagenaevnet
+    ombud_folketingets_ombudsmand -->|tilsyn| naevn_arbejdsmiljoeklagenaevnet
     ombud_folketingets_ombudsmand -->|tilsyn| org_udbetaling_danmark
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_arbejdstilsynet
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_arbejdstilsynet
     sty_arbejdstilsynet -->|tilsyn| eu_dir_2006_42
     sty_arbejdstilsynet -->|tilsyn| eu_reg_2006_1907
     sty_arbejdstilsynet -->|tilsyn| org_autoriserede_arbejdsmiljoeraadgivere
@@ -231,28 +229,27 @@ flowchart LR
     naevn_arbejdsmiljoeklagenaevnet -->|udsteder| kilde_ast_amkn
     sty_arbejdstilsynet -->|udsteder| bek_arbejdets_udfoerelse
     sty_arbejdstilsynet -->|udsteder| bek_asbest
-    sty_arbejdstilsynet -.->|udsteder| bek_autoriserede_arbejdsmiljoeraadgivere
-    sty_arbejdstilsynet -.->|udsteder| bek_biologiske_agenser
+    sty_arbejdstilsynet -->|udsteder| bek_biologiske_agenser
     sty_arbejdstilsynet -->|udsteder| bek_bygge_og_anlaeg
     sty_arbejdstilsynet -->|udsteder| bek_bygherrens_pligter
-    sty_arbejdstilsynet -.->|udsteder| bek_eksisterende_elevatorer
+    sty_arbejdstilsynet -->|udsteder| bek_eksisterende_elevatorer
     sty_arbejdstilsynet -->|udsteder| bek_eksplosiv_atmosfaere
-    sty_arbejdstilsynet -.->|udsteder| bek_elektromagnetiske_felter
+    sty_arbejdstilsynet -->|udsteder| bek_elektromagnetiske_felter
     sty_arbejdstilsynet -.->|udsteder| bek_elevatorer
     sty_arbejdstilsynet -->|udsteder| bek_faste_arbejdssteder
-    sty_arbejdstilsynet -.->|udsteder| bek_graensevaerdier_kemiske_agenser
-    sty_arbejdstilsynet -.->|udsteder| bek_kemiske_agenser
+    sty_arbejdstilsynet -->|udsteder| bek_graensevaerdier_kemiske_agenser
+    sty_arbejdstilsynet -->|udsteder| bek_kemiske_agenser
     sty_arbejdstilsynet -->|udsteder| bek_kontrol_risiko_stoerre_uheld
     sty_arbejdstilsynet -->|udsteder| bek_kraeftrisiko
-    sty_arbejdstilsynet -.->|udsteder| bek_offentliggoerelse_arbejdsmiljoe
-    sty_arbejdstilsynet -.->|udsteder| bek_personlige_vaernemidler
+    sty_arbejdstilsynet -->|udsteder| bek_offentliggoerelse_arbejdsmiljoe
+    sty_arbejdstilsynet -->|udsteder| bek_personlige_vaernemidler
     sty_arbejdstilsynet -->|udsteder| bek_psykisk_arbejdsmiljoe
     sty_arbejdstilsynet -.->|udsteder| bek_skiftende_arbejdssteder
     sty_arbejdstilsynet -->|udsteder| bek_systematisk_arbejdsmiljoearbejde
     sty_arbejdstilsynet -.->|udsteder| bek_tekniske_hjaelpemidler_anvendelse
     sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_indretning
     sty_arbejdstilsynet -->|udsteder| bek_udvinding_mineralske_materialer
-    sty_arbejdstilsynet -.->|udsteder| bek_unges_arbejde
+    sty_arbejdstilsynet -->|udsteder| bek_unges_arbejde
     sty_arbejdstilsynet -->|udsteder| bek_vibrationer
     sty_arbejdstilsynet -->|udsteder| kilde_at_dk
     sty_arbejdstilsynet -.->|udsteder| kilde_regler_at_dk
@@ -264,12 +261,12 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aktiv_socialpolitik
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_seniorpensionsenheden
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_seniorpensionsenheden
-    lov_arbejdsloeshedsforsikring -.->|hjemmel_for| sty_star
+    lov_arbejdsloeshedsforsikring -->|hjemmel_for| sty_star
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| org_a_kasser
     lov_seniorpensionsenheden -->|hjemmel_for| org_seniorpensionsenheden
     lov_seniorpensionsenheden -->|henviser_til| lov_retssikkerhedsloven_social
-    sty_star -.->|tilsyn| org_a_kasser
-    sty_star -.->|klageinstans| org_a_kasser
+    sty_star -->|tilsyn| org_a_kasser
+    sty_star -->|klageinstans| org_a_kasser
     sty_ankestyrelsen -->|klageinstans| sty_star
     sty_ankestyrelsen -->|klageinstans| org_seniorpensionsenheden
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aktiv_beskaeftigelsesindsats
@@ -281,8 +278,8 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_aes
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_loenmodtagernes_garantifond
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_atp
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_arbejdsmarkedets_erhvervssikring
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| fond_loenmodtagernes_garantifond
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_arbejdsmarkedets_erhvervssikring
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_garantifond
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_atp
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ankenaevn_atp
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| raad_tilsynsraadet
@@ -297,8 +294,8 @@ flowchart LR
     lov_sygedagpenge -->|henviser_til| lov_retssikkerhedsloven_social
     lov_udbetaling_danmark -->|henviser_til| lov_retssikkerhedsloven_social
     lov_arbejdsskadesikring -->|henviser_til| lov_atp
-    lov_loenmodtagernes_garantifond -.->|henviser_til| lov_atp
-    sty_ankestyrelsen -.->|klageinstans| org_arbejdsmarkedets_erhvervssikring
+    lov_loenmodtagernes_garantifond -->|henviser_til| lov_atp
+    sty_ankestyrelsen -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
     naevn_ankenaevn_atp -->|klageinstans| org_atp
     naevn_ankenaevn_atp -.->|klageinstans| fond_loenmodtagernes_garantifond
     naevn_ankenaevn_atp -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
@@ -313,8 +310,8 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_funktionaerloven
     lov_arbejdsretsloven -->|hjemmel_for| dom_arbejdsretten
     lov_arbejdsretsloven -->|hjemmel_for| org_faglige_voldgiftsretter
-    lov_forligsmandsloven -.->|hjemmel_for| sty_forligsinstitutionen
-    lov_ligebehandlingsnaevnet -.->|hjemmel_for| naevn_ligebehandlingsnaevnet
+    lov_forligsmandsloven -->|hjemmel_for| sty_forligsinstitutionen
+    lov_ligebehandlingsnaevnet -->|hjemmel_for| naevn_ligebehandlingsnaevnet
     lov_ligebehandlingsnaevnet -->|henviser_til| lov_ligebehandlingsloven
     lov_ligebehandlingsnaevnet -->|henviser_til| lov_forskelsbehandlingsloven
     bek_arbejdets_udfoerelse -->|implementerer_EU| eu_dir_1989_391
@@ -335,21 +332,22 @@ flowchart LR
     lov_offshoresikkerhedsloven -->|implementerer_EU| eu_dir_2005_36
     lov_offshoresikkerhedsloven -->|implementerer_EU| eu_dir_2006_42
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
-    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| org_udbetaling_danmark
-    sty_styrelsen_for_patientklager -.->|klageinstans| org_udbetaling_danmark
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| org_udbetaling_danmark
+    sty_styrelsen_for_patientklager -->|klageinstans| org_udbetaling_danmark
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
-    lov_340_2025_arbejdsmiljoe_boeder -.->|henviser_til| lov_arbejdsmiljoeloven
-    lov_302_2026_arbejdsmiljoe_faengsel -.->|henviser_til| lov_arbejdsmiljoeloven
+    lov_340_2025_arbejdsmiljoe_boeder -->|henviser_til| lov_arbejdsmiljoeloven
+    lov_302_2026_arbejdsmiljoe_faengsel -->|henviser_til| lov_arbejdsmiljoeloven
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_302_2026_arbejdsmiljoe_faengsel
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_autorisation_raadgivningsvirksomheder
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_autorisation_raadgivningsvirksomheder
     bek_autorisation_raadgivningsvirksomheder -->|hjemmel_for| org_autoriserede_arbejdsmiljoeraadgivere
     lov_udbetaling_danmark -->|hjemmel_for| org_udbetaling_danmark
-    sty_arbejdstilsynet -.->|tilsyn| bek_kontrol_risiko_stoerre_uheld
+    sty_arbejdstilsynet -->|tilsyn| bek_kontrol_risiko_stoerre_uheld
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_asbestautorisation
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrolinstanser_kls
+    min_beskaeftigelse_og_ligestilling -.->|udsteder| bek_skiftende_arbejdssteder
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -->|hjemmel_for| sty_politikredsene

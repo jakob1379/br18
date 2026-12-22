@@ -38,7 +38,7 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
 | tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
 | klageinstans er en node | 23 | 0 | 1 | 100 % | 96 % |
-| klagekant mellem de to noder | 14 | 0 | 2 | 100 % | 88 % |
+| klagekant mellem de to noder | 13 | 0 | 3 | 100 % | 81 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, nuværende stand)
@@ -55,7 +55,7 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | tilsynsmyndighed pr. forskrift | 9 | 0 | 0 | 100 % | 100 % |
 | tilsynsmyndighed er en node | 12 | 0 | 0 | 100 % | 100 % |
 | klageinstans er en node | 17 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 9 | 0 | 2 | 100 % | 82 % |
+| klagekant mellem de to noder | 7 | 0 | 4 | 100 % | 64 % |
 | vejledning → retsakt | 45 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, første måling før rettelser efter runden)
@@ -86,7 +86,7 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 129 | 0 | 3 | 100 % | 98 % |
 | tilsynsmyndighed er en node | 52 | 0 | 6 | 100 % | 90 % |
 | klageinstans er en node | 33 | 0 | 1 | 100 % | 97 % |
-| klagekant mellem de to noder | 15 | 0 | 4 | 100 % | 79 % |
+| klagekant mellem de to noder | 14 | 0 | 5 | 100 % | 74 % |
 
 ### Runde 3 (kontrol, første måling før rettelser efter runden)
 

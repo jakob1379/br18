@@ -1,0 +1,124 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "dom-byretterne",
+   "type": "domstolsproevelse",
+   "to": "naevn-udlaendingenaevnet",
+   "beskrivelse": "Udlændingeloven § 52, stk. 1: særlig adgang til at indbringe visse af Udlændingenævnets afgørelser; endelige afgørelser efter § 46 kan inden 14 dage kræves indbragt for den ret, hvor udlændingen har bopæl, ellers Københavns Byret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 52. Endelige administrative afgørelser efter § 46 kan inden 14 dage efter, at afgørelsen er meddelt udlændingen, af denne kræves indbragt til prøvelse for den ret, hvor udlændingen har bopæl, eller, hvis udlændingen ikke har bopæl noget sted i riget, for Københavns Byret"
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "For visse afgørelser gælder der desuden en særlig og mere lempelig adgang til at indbringe sagen for domstolene efter udlændingelovens § 52, stk. 1."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Adgangen til domstolsprøvelse omfatter alle typer af Udlændingenævnets afgørelser."
+    }
+   ]
+  },
+  {
+   "from": "naevn-flygtningenaevnet",
+   "type": "udsteder",
+   "to": "bek-forretningsorden-flygtningenaevnet",
+   "beskrivelse": "Udlændingeloven § 56, stk. 9: Flygtningenævnet fastsætter selv sin forretningsorden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Flygtningenævnet fastsætter selv sin forretningsorden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Bekendtgørelse om forretningsorden for Flygtningenævnet I medfør af § 56, stk. 9, i udlændingeloven"
+    }
+   ]
+  },
+  {
+   "from": "naevn-udlaendingenaevnet",
+   "type": "udsteder",
+   "to": "bek-forretningsorden-udlaendingenaevnet",
+   "beskrivelse": "Udlændingeloven § 52 a, stk. 10: Udlændingenævnet fastsætter selv sin forretningsorden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændingenævnet fastsætter selv sin forretningsorden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Bekendtgørelse om forretningsorden for Udlændingenævnet I medfør af § 52 a, stk. 10, i udlændingeloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-hjemrejseloven",
+   "type": "hjemmel_for",
+   "to": "sty-hjemrejsestyrelsen",
+   "beskrivelse": "Hjemrejseloven § 1, stk. 2: Hjemrejsestyrelsen kontrollerer udrejse; § 22, stk. 1: styrelsens afgørelser efter loven kan som udgangspunkt påklages til Udlændingenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Hjemrejsestyrelsen foretager kontrol med, om en udlænding er udrejst."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Hjemrejsestyrelsens afgørelser efter denne lov kan påklages til Udlændingenævnet, jf. dog stk. 3, stk. 4, 2. pkt., stk. 7 og stk. 8."
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "naevn-flygtningenaevnet",
+   "beskrivelse": "Udlændingeloven § 53, stk. 1: Flygtningenævnets sammensætning og uafhængighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 53. Flygtningenævnet består af en formand og næstformænd (formandskabet) og andre medlemmer. Flygtningenævnets medlemmer er uafhængige og kan ikke modtage eller søge instruktion"
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "naevn-udlaendingenaevnet",
+   "beskrivelse": "Udlændingeloven § 52 a, stk. 1: Udlændingenævnets sammensætning og uafhængighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 52 a. Udlændingenævnet består af 1 formand og næstformænd (formandskabet) og andre medlemmer. Udlændingenævnets medlemmer er uafhængige og kan ikke modtage eller søge instruktion"
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "sty-siri",
+   "beskrivelse": "Udlændingeloven § 46, stk. 2: en række afgørelser, bl.a. efter § 9 a, træffes af Styrelsen for International Rekruttering og Integration.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "i forbindelse med sådanne sager træffes af Styrelsen for International Rekruttering og Integration."
+    }
+   ]
+  },
+  {
+   "from": "lov-udlaendingeloven",
+   "type": "hjemmel_for",
+   "to": "sty-udlaendingestyrelsen",
+   "beskrivelse": "Udlændingeloven § 46, stk. 1: afgørelser efter loven træffes, med de opregnede undtagelser, af Udlændingestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 46. Afgørelser efter denne lov træffes med de undtagelser, der fremgår af stk. 2-5 og 11, og af § 4 d, stk. 3 og 4, § 9, stk. 26, 27 og 37-39, §§ 46 a-49, §§ 50-50 b, § 51, stk. 2, 2. pkt., § 56 a, stk. 1-5, § 58 i og § 58 j, jf. § 58 d, stk. 1, 2. pkt., af Udlændingestyrelsen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "De to kanter bek-forretningsorden-* -hjemmel_for-> nævn er forkert typet; erstattet af nævn -udsteder-> bek (fjern de gamle). Ministeriets ressortansvar-kanter til de to forretningsordener siger 'Bekendtgørelse udstedt af ministeriet', men preamblen/§ 52 a, stk. 10 og § 56, stk. 9 viser, at nævnene selv fastsætter dem."
+}

@@ -1,0 +1,127 @@
+[
+ {
+  "kant": "min-justits|ressortansvar|lov-vaabenloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/temaer/vaabentilladelser/",
+    "citat": "Der skal ansøges om tilladelse, hvis de pågældende genstande er omfattet af våbenlovens § 1 . Ansøgning sendes til jm@jm.dk eller Justitsministeriet, Sikkerhedskontoret"
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|lov-vagtvirksomhed",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Loven, lov-henvisninger, katalog og ministeriets sider gennemgået; intet dokument efter 3. juni 2026 fundet. Kræver ministeriets egen side eller nyt JM-dokument efter loven. Intet tyder på ressortskifte."
+ },
+ {
+  "kant": "min-justits|ressortansvar|naevn-erstatningsnaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1400",
+    "citat": "Afgørelse om erstatning træffes af et nævn, der nedsættes af justitsministeren."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1139",
+    "citat": "Justitsministeriet Bekendtgørelse om regulering af erstatningsbeløb i henhold til lov om erstatning fra staten til ofre for forbrydelser"
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|naevn-ungdomskriminalitetsnaevnet",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ministeriets nævnsside viser ingen nævnsliste; BEK 732/2026 er fra Socialministeriet. Kræver nævnets egen om-side eller JM-dokument efter 3. juni 2026."
+ },
+ {
+  "kant": "min-justits|ressortansvar|sty-politiklagemyndigheden",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+    "citat": "Myndighederne hører organisatorisk under Justitsministeriet og er fysisk placeret i Aarhus."
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+    "citat": "Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) og Det Uafhængige Tilsyn med Bevismidler (Bevismiddeltilsynet) er to selvstændige myndigheder under samme ledelse."
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|sty-politikredsene",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+    "citat": "Justitsministeren er den øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen og politidirektørerne."
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+    "citat": "Hver enkelt politikreds ledes af en politidirektør."
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|sty-rigspolitiet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/politi-2/",
+    "citat": "Justitsministeren er den øverste leder af politiet og udøver sin beføjelse gennem rigspolitichefen og politidirektørerne."
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|sty-statsadvokaterne",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/anklagemyndigheden/",
+    "citat": "Anklagemyndigheden er underlagt justitsministeren, der fører tilsyn med de offentlige anklagere."
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/anklagemyndigheden/",
+    "citat": "Anklagemyndigheden består af Rigsadvokaten, statsadvokaterne og politidirektørerne."
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "min-justits|ressortansvar|tilsyn-bevismiddeltilsynet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+    "citat": "Myndighederne hører organisatorisk under Justitsministeriet og er fysisk placeret i Aarhus."
+   },
+   {
+    "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/05/Aarsrapport-2025.pdf",
+    "citat": "Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden) og Det Uafhængige Tilsyn med Bevismidler (Bevismiddeltilsynet) er to selvstændige myndigheder under samme ledelse."
+   }
+  ],
+  "begrundelse": "Officiel kilde viser relationen."
+ },
+ {
+  "kant": "sty-rigsadvokaten|udsteder|kilde-vidensbasen",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Kilderne kalder den anklagemyndighedens Vidensbase med Rigsadvokatens retningslinjer; ingen siger, at Rigsadvokaten udgiver eller driver basen. Kræver sådan erklæring."
+ }
+]

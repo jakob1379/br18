@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 98 · kanter: 141
+Noder: 100 · kanter: 143
 
 ```mermaid
 flowchart LR
@@ -45,6 +45,7 @@ flowchart LR
     org_dukh["Den Uvildige Konsulentordning på Handicapområdet (DUKH)"]:::kilde
     std_eurocodes["Eurocodes (DS/EN 1990-1999) med danske nationale annekser"]:::kilde
     kilde_familieretshuset_lovsamling["Familieretshusets lovsamling"]:::kilde
+    kilde_huslejenaevn_dk["Huslejenævnsdatabasen (huslejenævn.dk)"]:::kilde
     kilde_k_meddelelser_specialundervisning["K-meddelelser fra Klagenævnet for Specialundervisning (ast.dk)"]:::kilde
     kilde_ligebehandlingsnaevnet_afgoerelser["Ligebehandlingsnævnets afgørelser (ast.dk og Retsinformation)"]:::kilde
     kilde_parallelsamfundslister["Liste over parallelsamfund og liste over omdannelsesområder (offentliggøres årligt 1. december efter almenboligloven § 61 a)"]:::kilde
@@ -53,6 +54,7 @@ flowchart LR
     kilde_bygningsreglementet_dk["bygningsreglementet.dk"]:::kilde
     naevn_adoptionsnaevnet["Adoptionsnævnet"]:::klage
     naevn_adoptionssamraadet["Adoptionssamrådet"]:::klage
+    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_arbejdsmiljoeklagenaevnet["Arbejdsmiljøklagenævnet"]:::klage
     dom_byretterne["Byretterne"]:::klage
     naevn_boerne_og_ungeudvalg["Børne- og ungeudvalget (kommunalt)"]:::klage
@@ -119,20 +121,20 @@ flowchart LR
     lov_kommunestyrelsesloven -->|hjemmel_for| sty_ankestyrelsen
     lov_regionsloven -->|hjemmel_for| sty_ankestyrelsen
     lov_retssikkerhedsloven_social -->|hjemmel_for| sty_ankestyrelsen
-    min_boern_aeldre_og_bolig -.->|klageinstans| sty_social_og_boligstyrelsen
+    min_boern_aeldre_og_bolig -->|klageinstans| sty_social_og_boligstyrelsen
     sty_ankestyrelsen -->|klageinstans| kommune_alle
     sty_ankestyrelsen -->|klageinstans| org_udbetaling_danmark
     min_social -->|ressortansvar| lov_retssikkerhedsloven_social
     min_social -->|ressortansvar| sty_ankestyrelsen
-    min_social -.->|ressortansvar| sty_social_og_boligstyrelsen
+    min_social -->|ressortansvar| sty_social_og_boligstyrelsen
     min_oekonomi_og_indenrigs -->|tilsyn| sty_ankestyrelsen
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_ankestyrelsen
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_social_og_boligstyrelsen
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_ankestyrelsen
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_social_og_boligstyrelsen
     sty_ankestyrelsen -->|tilsyn| kommune_alle
     sty_ankestyrelsen -->|tilsyn| kommune_redningsberedskaber
     sty_ankestyrelsen -->|tilsyn| region_alle
     sty_social_og_boligstyrelsen -->|tilsyn| fond_danak
-    sty_social_og_boligstyrelsen -.->|tilsyn| org_almene_boligorganisationer
+    sty_social_og_boligstyrelsen -->|tilsyn| org_almene_boligorganisationer
     min_social -->|udsteder| bek_almen_drift
     min_social -->|udsteder| bek_almen_udlejning
     min_social -->|udsteder| kilde_parallelsamfundslister
@@ -144,16 +146,16 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2011
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggevarer_cpr2024
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering
-    sty_social_og_boligstyrelsen -.->|udsteder| bek_danak_byggevarer
-    sty_social_og_boligstyrelsen -.->|udsteder| kilde_bygningsreglementet_dk
+    sty_social_og_boligstyrelsen -->|udsteder| bek_danak_byggevarer
+    sty_social_og_boligstyrelsen -->|udsteder| kilde_bygningsreglementet_dk
     sty_social_og_boligstyrelsen -->|udsteder| kilde_parallelsamfundslister
     sty_social_og_boligstyrelsen -->|udsteder| std_eurocodes
     sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_vejledninger
-    sty_social_og_boligstyrelsen -.->|udsteder| vejl_br18_brandvejledninger
-    sty_social_og_boligstyrelsen -.->|udsteder| vejl_br18_vejledninger
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_br18_brandvejledninger
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_br18_vejledninger
     sty_social_og_boligstyrelsen -->|udsteder| vejl_satsvejledning_leje_almen
     sty_social_og_boligstyrelsen -->|udsteder| vejl_tilsyn_almen_boligsektor
-    sty_ankestyrelsen -.->|klageinstans| sty_udlaendingestyrelsen
+    sty_ankestyrelsen -->|klageinstans| sty_udlaendingestyrelsen
     min_social -->|ressortansvar| lov_serviceloven
     min_social -->|ressortansvar| lov_barnets_lov
     min_social -.->|ressortansvar| lov_socialtilsynsloven
@@ -164,7 +166,7 @@ flowchart LR
     lov_socialtilsynsloven -->|hjemmel_for| tilsyn_socialtilsynene
     lov_socialtilsynsloven -->|hjemmel_for| bek_socialtilsyn
     bek_socialtilsyn -->|hjemmel_for| tilsyn_socialtilsynene
-    lov_barnets_lov -.->|hjemmel_for| naevn_boerne_og_ungeudvalg
+    lov_barnets_lov -->|hjemmel_for| naevn_boerne_og_ungeudvalg
     lov_serviceloven -->|hjemmel_for| naevn_socialfaglige_naevn_magtanvendelse
     lov_serviceloven -->|hjemmel_for| bek_forretningsorden_socialfaglige_naevn
     bek_forretningsorden_socialfaglige_naevn -->|hjemmel_for| naevn_socialfaglige_naevn_magtanvendelse
@@ -172,37 +174,37 @@ flowchart LR
     bek_raad_paa_det_sociale_omraade -->|hjemmel_for| raad_boerneraadet
     bek_raad_paa_det_sociale_omraade -->|hjemmel_for| raad_det_centrale_handicapraad
     sty_ankestyrelsen -->|klageinstans| naevn_boerne_og_ungeudvalg
-    dom_byretterne -.->|domstolsproevelse| sty_ankestyrelsen
+    dom_byretterne -->|domstolsproevelse| sty_ankestyrelsen
     sty_ankestyrelsen -->|klageinstans| tilsyn_socialtilsynene
     lov_socialtilsynsloven -->|henviser_til| lov_retssikkerhedsloven_social
     lov_voksenansvarsloven -->|henviser_til| lov_retssikkerhedsloven_social
-    sty_social_og_boligstyrelsen -.->|udsteder| kilde_tilbudsportalen
+    sty_social_og_boligstyrelsen -->|udsteder| kilde_tilbudsportalen
     lov_seniorpensionsenheden -->|henviser_til| lov_retssikkerhedsloven_social
     sty_ankestyrelsen -->|klageinstans| sty_star
     sty_ankestyrelsen -->|klageinstans| org_seniorpensionsenheden
     lov_aktiv_beskaeftigelsesindsats -->|henviser_til| lov_retssikkerhedsloven_social
     lov_sygedagpenge -->|henviser_til| lov_retssikkerhedsloven_social
     lov_udbetaling_danmark -->|henviser_til| lov_retssikkerhedsloven_social
-    sty_ankestyrelsen -.->|klageinstans| org_arbejdsmarkedets_erhvervssikring
+    sty_ankestyrelsen -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
     sty_ankestyrelsen -->|klageinstans| naevn_ungdomskriminalitetsnaevnet
     min_social -->|ressortansvar| naevn_ligebehandlingsnaevnet
-    lov_ligebehandlingsnaevnet -.->|hjemmel_for| naevn_ligebehandlingsnaevnet
+    lov_ligebehandlingsnaevnet -->|hjemmel_for| naevn_ligebehandlingsnaevnet
     naevn_ligebehandlingsnaevnet -->|udsteder| kilde_ligebehandlingsnaevnet_afgoerelser
     naevn_ligebehandlingsnaevnet -->|udsteder| kilde_retsinformation
     lov_serviceloven -->|hjemmel_for| bek_socialtilsyn
     naevn_klagenaevnet_specialundervisning -->|udsteder| kilde_k_meddelelser_specialundervisning
     min_social -->|ressortansvar| sty_familieretshuset
-    min_social -.->|ressortansvar| naevn_adoptionsnaevnet
-    min_social -.->|ressortansvar| lov_familieretshusloven
+    min_social -->|ressortansvar| naevn_adoptionsnaevnet
+    min_social -->|ressortansvar| lov_familieretshusloven
     min_social -->|ressortansvar| lov_foraeldreansvarsloven
     min_social -->|ressortansvar| lov_aegteskabsloven
     min_social -.->|ressortansvar| lov_boerneloven
     min_social -->|ressortansvar| lov_adoptionsloven
-    min_social -.->|ressortansvar| lov_boerns_forsoergelse
-    min_social -.->|ressortansvar| lov_navneloven
+    min_social -->|ressortansvar| lov_boerns_forsoergelse
+    min_social -->|ressortansvar| lov_navneloven
     min_social -.->|ressortansvar| lov_bidragsopkraevningsloven
-    min_social -.->|ressortansvar| bek_adoptionsnaevnet_forretningsorden
-    min_social -.->|ressortansvar| bek_adoption
+    min_social -->|ressortansvar| bek_adoptionsnaevnet_forretningsorden
+    min_social -->|ressortansvar| bek_adoption
     lov_familieretshusloven -->|hjemmel_for| sty_familieretshuset
     lov_vaergemaalsloven -->|hjemmel_for| sty_familieretshuset
     lov_adoptionsloven -->|hjemmel_for| naevn_adoptionsnaevnet
@@ -221,10 +223,10 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggesagsgebyr
     sty_ankestyrelsen -->|klageinstans| sty_familieretshuset
     sty_ankestyrelsen -->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
-    dom_domstolene -.->|domstolsproevelse| sty_ankestyrelsen
+    dom_domstolene -->|domstolsproevelse| sty_ankestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_familieretshuset
     sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
-    min_social -.->|ressortansvar| naevn_adoptionssamraadet
+    min_social -->|ressortansvar| naevn_adoptionssamraadet
     lov_adoptionsloven -->|hjemmel_for| naevn_adoptionssamraadet
     naevn_adoptionsnaevnet -->|klageinstans| naevn_adoptionssamraadet
     naevn_adoptionsnaevnet -->|tilsyn| naevn_adoptionssamraadet
@@ -233,15 +235,17 @@ flowchart LR
     min_social -->|ressortansvar| bek_tilbudsportalen
     lov_serviceloven -->|hjemmel_for| bek_tilbudsportalen
     lov_socialtilsynsloven -->|hjemmel_for| bek_tilbudsportalen
-    lov_serviceloven -.->|hjemmel_for| org_dukh
+    lov_serviceloven -->|hjemmel_for| org_dukh
     lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
+    sty_social_og_boligstyrelsen -.->|udsteder| kilde_huslejenaevn_dk
+    min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_almen_drift -->|implementerer_EU| eu_dec_2012_21
-    bek_br18 -.->|implementerer_EU| eu_dir_2010_31
+    bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_byggevarer_cpr2011 -->|implementerer_EU| eu_reg_2011_305
     bek_byggevarer_cpr2011 -.->|implementerer_EU| eu_reg_2019_1020

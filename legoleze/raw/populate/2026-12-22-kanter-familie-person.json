@@ -1,0 +1,192 @@
+{
+ "omraade": "familie-person",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-vaergemaalsloven",
+   "beskrivelse": "Værgemålsloven hører under Justitsministeriets ressort.",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/media/vuhjfsc1/familieretshusets-resultatplan-2025.pdf",
+     "citat": "Lovgivningen på området for værgemål og fremtidsfuldmagter hører under Justitsministeriets ressort"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1122",
+     "citat": "Bekendtgørelse af værgemålsloven"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "bek-adoption",
+   "beskrivelse": "Adoptionsbekendtgørelsen hører under Socialministeriet, der har ansvaret for sager om adoption. Retsinformations ministeriefelt viser det ældre navn Social- og Boligministeriet, som BEK nr. 514 af 08/06/2026 § 12 ændrede til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "samt ansvaret for sager om skilsmisse, adoption og forældremyndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 12. Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1755",
+     "citat": "Bekendtgørelse om adoption"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "bek-adoptionsnaevnet-forretningsorden",
+   "beskrivelse": "Forretningsordenen for Adoptionsnævnet hører under Socialministeriet; socialministeren fastsætter den efter adoptionslovens § 25 b, stk. 1. Retsinformations ministeriefelt viser det ældre navn Social- og Boligministeriet, som BEK nr. 514 af 08/06/2026 § 12 ændrede til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Socialministeren fastsætter forretningsordenen for nævnet."
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "samt ansvaret for sager om skilsmisse, adoption og forældremyndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 12. Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1754",
+     "citat": "Bekendtgørelse om forretningsordenen for Adoptionsnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-bidragsopkraevningsloven",
+   "beskrivelse": "Bidragsopkrævningsloven hører til familieretsområdet, som Socialministeriet har ressortansvaret for. Retsinformations ministeriefelt viser det ældre navn Social- og Boligministeriet, som BEK nr. 514 af 08/06/2026 § 12 ændrede til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 12. Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1092",
+     "citat": "Bekendtgørelse af lov om opkrævning af underholdsbidrag"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-boerneloven",
+   "beskrivelse": "Børneloven hører til familieretsområdet, som Socialministeriet har ressortansvaret for. Retsinformations ministeriefelt viser det ældre navn Social- og Boligministeriet, som BEK nr. 514 af 08/06/2026 § 12 ændrede til Socialministeriet.",
+   "belaeg": [
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 12. Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/772",
+     "citat": "Bekendtgørelse af børneloven"
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-boerns-forsoergelse",
+   "beskrivelse": "Lov om børns forsørgelse hører under Socialministeriet, der i BEK nr. 977 af 09/11/2026 har fastsat gebyrregler efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/977",
+     "citat": "i lov om børns forsørgelse, jf. lovbekendtgørelse nr. 773 af 7. august 2019"
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-familieretshusloven",
+   "beskrivelse": "Familieretshusloven hører under Socialministeriet, der i 2026 har udstedt bekendtgørelse om det rådgivende udvalg efter lovens § 45, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/932",
+     "citat": "I medfør af § 45, stk. 2, i lov om Familieretshuset, jf. lovbekendtgørelse nr. 766 af 7. august 2019"
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "lov-navneloven",
+   "beskrivelse": "Navneloven hører under Socialministeriet, der i BEK nr. 977 af 09/11/2026 har fastsat gebyrregler efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/977",
+     "citat": "§ 25 a, stk. 1, i navneloven, jf. lovbekendtgørelse nr. 1074 af 9. august 2023"
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "Socialministeriet har det overordnede ressortansvar for socialområdet og familieretsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "naevn-adoptionsnaevnet",
+   "beskrivelse": "Socialministeren fastsætter nævnets forretningsorden og beskikker medlemmerne (adoptionslovens § 25 b, stk. 1 og 2); Socialministeriet har ansvaret for adoption.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Socialministeren fastsætter forretningsordenen for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Nævnets medlemmer samt stedfortrædere for disse beskikkes af socialministeren for indtil 4 år ad gangen."
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "samt ansvaret for sager om skilsmisse, adoption og forældremyndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-social",
+   "type": "ressortansvar",
+   "to": "naevn-adoptionssamraadet",
+   "beskrivelse": "Socialministeren opretter adoptionssamråd (adoptionslovens § 25 a, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+     "citat": "Socialministeren opretter et eller flere samråd, der efter undersøgelse foretaget af Familieretshuset afgør, om en ansøger kan godkendes som adoptant"
+    },
+    {
+     "url": "https://sm.dk/ministeriet/organisation",
+     "citat": "samt ansvaret for sager om skilsmisse, adoption og forældremyndighed."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Alle 10 kanter hævet. BEK nr. 514 af 08/06/2026 § 12 omdøber Social- og Boligministeriet til Socialministeriet."
+}

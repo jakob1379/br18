@@ -1,0 +1,56 @@
+[
+ {
+  "kant": "min-by-land-og-transport|delegation|sty-plan-og-landdistriktsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 470/2023 § 1 gælder; ressortet overført til BLTM ved BEK 514/2026."
+ },
+ {
+  "kant": "bek-affald|hjemmel_for|plan-affaldsplan",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 810/2026 § 13 pålægger kommunalbestyrelsen planen."
+ },
+ {
+  "kant": "bek-miljoetilsyn|hjemmel_for|kilde-dma",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1536/2019 gælder og kræver offentliggørelse i Miljøstyrelsens løsning (DMA)."
+ },
+ {
+  "kant": "lov-kystbeskyttelsesloven|hjemmel_for|plan-risikostyringsplaner",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 894/2016 gælder og har hjemmel i kystbeskyttelsesloven; § 1, stk. 2, findes i LBK 245/2025."
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|bek-planklage-udnyttelse-klagefrist",
+  "udfald": "forkert",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+    "citat": "Bekendtgørelse nr. 130 af 28. januar 2017 om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love ophæves."
+   }
+  ],
+  "begrundelse": "BEK 130/2017 er ophævet fra 15/1/2024; der er ingen gældende retsakt at have ressort for."
+ },
+ {
+  "kant": "min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1171 af december 2026 fra MNDV ændrer lovens bilag 2."
+ },
+ {
+  "kant": "min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "MNDV udsteder i 2026 bekendtgørelser efter vandløbsloven."
+ }
+]

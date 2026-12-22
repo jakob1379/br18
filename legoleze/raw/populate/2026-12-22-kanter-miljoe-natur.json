@@ -1,0 +1,25 @@
+{
+ "omraade": "miljoe-natur",
+ "noder": [],
+ "kanter": [
+  {"from": "vejl-indsatsprogrammer", "type": "henviser_til", "to": "bek-miljoemaal",
+   "beskrivelse": "Vejledningens gennemgang af § 8, stk. 6, henviser til bilag 1 til miljømålsbekendtgørelsen.",
+   "belaeg": [{"url": "https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf", "citat": "§ 8, stk. 6, angiver i relation til overfladevandområder, at der i vurderingen af, om der kan træffes afgørelse efter stk. 2-4, skal inddrages de normgivende definitioner af kvalitetsklasser for økologisk tilstand og økologisk potentiale, jf. bilag 1 til bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand"}]},
+  {"from": "lov-jagtloven", "type": "implementerer_EU", "to": "eu-dir-2009-147",
+   "beskrivelse": "Jagt- og vildtforvaltningsloven gennemfører dele af fuglebeskyttelsesdirektivet (lovbekendtgørelsens note 1).",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/639", "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"}]},
+  {"from": "min-miljoe", "type": "ressortansvar", "to": "lov-havmiljoeloven",
+   "beskrivelse": "Miljøministeriet har ansvaret for havmiljøloven.",
+   "belaeg": [{"url": "https://mim.dk/miljoe/natur-og-biodiversitet/naturen-i-havet", "citat": "Miljøministeriet har desuden ansvaret for en lang række love og regler, som vedrører havmiljøet, herunder havmiljøloven."}]},
+  {"from": "min-miljoe", "type": "ressortansvar", "to": "lov-miljoeskadeloven",
+   "beskrivelse": "Miljøministerens opgaver efter miljøskadeloven er delegeret til Miljøstyrelsen, som hører under Miljøministeriet.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2021/1514", "citat": "Bekendtgørelsen omhandler delegation af visse af miljøministerens opgaver og beføjelser i følgende love til Miljøstyrelsen"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2021/1514", "citat": "6) Lov om undersøgelse, forebyggelse og afhjælpning af miljøskader (miljøskadeloven)."},
+    {"url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen", "citat": "Bekendtgørelsen omhandler delegation af visse af miljøministerens opgaver og beføjelser til Miljøstyrelsen."},
+    {"url": "https://mim.dk/om-ministeriet/organisering", "citat": "Miljøministeriet består af et departement og Miljøstyrelsen."}
+   ]}
+ ],
+ "huller": [],
+ "noter": "Kanten min-groen-trepart|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe var historisk korrekt, men ministeriet er omdøbt (BEK 514/2026 § 3); den gældende kant findes allerede. Det samme gælder formentlig min-groen-trepart|ressortansvar|sty-naturstyrelsen. lov-miljoeskadeloven er ændret ved § 63 i lov nr. 759 af 08/09/2026 (gødskningsloven), som mangler i nodens hjemmel; gødskningslovens § 33 giver ministeren for natur og dyrevelfærd regler om miljøskader fra gødning. lov-jagtloven: Retsinformations ministeriefelt for LBK 639/2023 er Ministeriet for Natur og Dyrevelfærd, ikke Miljøministeriet, og loven har ingen ressortansvar-kant."
+}
