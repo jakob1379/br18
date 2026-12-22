@@ -1,0 +1,262 @@
+[
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "241146",
+   "DocumentTitle": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet",
+   "Year": "2023",
+   "DiesSigni": "2023-12-19",
+   "Status": "Valid",
+   "Number": "1867",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "241146",
+   "DocumentTitle": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet",
+   "Year": "2023",
+   "DiesSigni": "2023-12-19",
+   "Status": "Valid",
+   "Number": "1867",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-autorisation-raadgivningsvirksomheder.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "241146",
+   "DocumentTitle": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet",
+   "Year": "2023",
+   "DiesSigni": "2023-12-19",
+   "Status": "Valid",
+   "Number": "1867",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/1867",
+   "lovtidende": "BEK nr. 1867 af 19/12/2023"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-ophaevelse-maskiner.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258573",
+   "DocumentTitle": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner",
+   "Year": "2026",
+   "DiesSigni": "2026-11-04",
+   "Status": "Valid",
+   "Number": "961",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-ophaevelse-maskiner.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258573",
+   "DocumentTitle": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner",
+   "Year": "2026",
+   "DiesSigni": "2026-11-04",
+   "Status": "Valid",
+   "Number": "961",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-ophaevelse-maskiner.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258573",
+   "DocumentTitle": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner",
+   "Year": "2026",
+   "DiesSigni": "2026-11-04",
+   "Status": "Valid",
+   "Number": "961",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/961",
+   "lovtidende": "BEK nr. 961 af 04/11/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-autorisation-raadgivningsvirksomheder",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-autorisation-raadgivningsvirksomheder",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-autorisation-raadgivningsvirksomheder|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-ophaevelse-maskiner",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Erhvervsministeriet"
+  }
+ },
+ {
+  "hvor": "kant bek-ophaevelse-maskiner|henviser_til|bek-maskiner",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-maskinforordning-supplerende|hjemmel_for|sty-erhvervsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse bek-trykbaerende-udstyr.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

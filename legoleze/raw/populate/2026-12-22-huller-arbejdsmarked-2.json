@@ -1,0 +1,20 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [
+  {"from": "dom-domstolene", "type": "domstolsproevelse", "to": "naevn-tvistighedsnaevnet",
+   "beskrivelse": "Erhvervsuddannelseslovens § 65, stk. 4: senest 8 uger efter nævnets afgørelse kan hver af parterne indbringe sagen for domstolene. Loven nævner ikke en bestemt ret.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/381", "citat": "Senest 8 uger efter, at nævnet har truffet afgørelse, kan sagen af hver af parterne indbringes for domstolene."}]}
+ ],
+ "rettelser": [
+  {"id": "org-afskedigelsesnaevnet", "felt": "hjemmel",
+   "tekst": "Afskedigelsesnævnet er det permanente nævn, der er nedsat efter Hovedaftalens § 4, stk. 3. Ifølge nævnets forretningsorden, pkt. 1, består det af 2 repræsentanter valgt af hver af hovedorganisationerne samt en formand, og formanden udpeges blandt Højesterets medlemmer.",
+   "belaeg": [{"url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf", "citat": "for det i henhold til § 4, stk. 3, i Hovedaftalen af 1973 med senere ændringer nedsatte permanente nævn, Afskedigelsesnævnet."},
+             {"url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf", "citat": "Afskedigelsesnævnet består af 2 repræsentanter valgt af hver af hovedorganisationerne samt en formand."},
+             {"url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf", "citat": "Afskedigelsesnævnets formand og dennes stedfortrædere udpeges blandt Højesterets medlemmer."}]},
+  {"id": "kilde-tvistighedsnaevnet-kendelser", "felt": "url", "vaerdi": "https://tvist.naevneneshus.dk/",
+   "belaeg": [{"url": "https://naevneneshus.dk/start-din-klage/tvistighedsnaevnet/", "citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."}]}
+ ],
+ "huller": [],
+ "noter": "Afskedigelsesnævnets forretningsorden er 2006-udgaven på fho.dk; parter (DA og FH) kun set som parter i FV2021-515 (arbejdsretten.dk/media/19636). Ligebehandlingsnævnets lov har ingen særlig domstolsvej (kun § 4, stk. 2 og 3)."
+}

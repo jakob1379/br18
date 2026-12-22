@@ -1,0 +1,93 @@
+[
+ {
+  "emne": "Medierådet for Børn og Unge: bekendtgørelse om rådet og aldersvurdering",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-medieraadet-boern-unge.hjemmel",
+   "bek-medieraadet-boern-unge.url",
+   "bek-medieraadet-boern-unge.identifikatorer",
+   "lov-filmloven.hjemmel",
+   "lov-filmloven.url",
+   "lov-filmloven.identifikatorer",
+   "kant min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+   "kant min-kultur|ressortansvar|lov-filmloven",
+   "kant lov-filmloven|hjemmel_for|bek-medieraadet-boern-unge"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2020/978",
+   "https://www.retsinformation.dk/eli/lta/2020/1354"
+  ],
+  "begrundelse": "Katalogsøgning fandt BEK 978/2020; lov-kommandoen viser den under LBK 1354/2020. Tekstkommandoen gav indledning og filmlovens kapitel 6."
+ },
+ {
+  "emne": "Ophavsretslicensnævnets egen hjemmeside og afgørelsesdatabase",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+   "kilde-ophavsretslicensnaevnets-kendelser.url",
+   "kilde-ophavsretslicensnaevnets-kendelser.adgang",
+   "kilde-ophavsretslicensnaevnets-kendelser.identifikatorer",
+   "kilde-ophavsretslicensnaevnets-kendelser.opdatering",
+   "kant naevn-ophavsretslicensnaevnet|udsteder|kilde-ophavsretslicensnaevnets-kendelser",
+   "rettelse naevn-ophavsretslicensnaevnet.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Nævnets side på slks.dk (sekretariat i Slots- og Kulturstyrelsen siden 1. juli 2025) og kum.dk lister kendelser fra 1965 med sagsnummer; leveret som dokumentkilde. Vilkår for genbrug (licens) er ikke fundet på siderne (søgt 2026-12-22); formatet pr. kendelse (PDF) er ikke belagt med citat.",
+  "kilder": [
+   "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+   "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser"
+  ],
+  "begrundelse": "Åbnede nævnets sider på slks.dk og kum.dk samt privatlivspolitik; websøgning. Ingen vilkårs- eller licenstekst fundet."
+ },
+ {
+  "emne": "Biblioteksafgift: gældende hjemmelslov og efterfølger for Styrelsen for Bibliotek og Medier",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-biblioteksafgiftsnaevnet|klageinstans|sty-slots-og-kulturstyrelsen",
+   "rettelse naevn-biblioteksafgiftsnaevnet.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1262",
+   "https://www.retsinformation.dk/eli/lta/2002/1175"
+  ],
+  "begrundelse": "BEK 1262/2026 (§ 26) viser klage fra Slots- og Kulturstyrelsen til nævnet og hjemlen i biblioteksafgiftslovens § 7, LBK 1175/2002 stadig gældende."
+ },
+ {
+  "emne": "Bindende virkning af retskrivningen for offentlige myndigheder",
+  "udfald": "delvist",
+  "paastande": [
+   "lov-dansk-retskrivning.hjemmel",
+   "lov-dansk-retskrivning.url",
+   "lov-dansk-retskrivning.identifikatorer",
+   "kant min-undervisning|ressortansvar|lov-dansk-retskrivning",
+   "kant lov-dansk-retskrivning|hjemmel_for|raad-dansk-sprognaevn"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lov om dansk retskrivning (LOV nr. 332 af 14/05/1997, ELI lta/1997/332) findes og er gældende; dens § 2 siger, at retskrivningen skal følges af den offentlige forvaltning, Folketinget og domstolene. Lovteksten står ikke i Retsinformations tekstlag, kun på danskelove.dk (sekundær), så bindende virkning er ikke rettet på raad-dansk-sprognaevn. Mangler: officiel kilde til § 2 (søgt 2026-12-22).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/1997/332",
+   "https://danskelove.dk/retskrivningsloven"
+  ],
+  "begrundelse": "Katalog og lov-kommandoen fandt loven; tekstkommando på Retsinformation gav kun metadata. Websøgning og danskelove.dk gav § 2."
+ },
+ {
+  "emne": "Radio- og tv-nævnets afgørelser som dokumentkilde",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-radio-og-tv-naevnets-afgoerelser.dokumenttyper",
+   "kilde-radio-og-tv-naevnets-afgoerelser.url",
+   "kilde-radio-og-tv-naevnets-afgoerelser.adgang",
+   "kant naevn-radio-og-tv-naevnet|udsteder|kilde-radio-og-tv-naevnets-afgoerelser"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Dokumentkilde oprettet med url, dokumenttyper og adgang (HTML) fra slks.dk. Mangler: licens/genbrugsvilkår og et sagsnummersystem (afgørelser ordnes efter område og år, fx reklameafgørelser pr. år), og om afgørelserne er PDF; søgt 2026-12-22.",
+  "kilder": [
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/",
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/"
+  ],
+  "begrundelse": "Åbnede oversigtssiden og to undersider; ingen vilkår, licens eller sagsnumre belagt."
+ }
+]

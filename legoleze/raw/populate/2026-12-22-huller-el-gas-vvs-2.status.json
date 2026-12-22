@@ -1,0 +1,134 @@
+[
+ {
+  "emne": "Delegationsbekendtgørelse for Erhvervsstyrelsen efter fusionen 1/1/2026",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-erhverv|delegation|sty-sikkerhedsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/1310",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "Katalog, lov, tekst på BEK 1310 og Erhvervsstyrelsens side læst; ingen afløser fundet.",
+  "ny_beskrivelse": "BEK nr. 1310 af 14/06/2021 står pr. 22/12/2026 som gældende på Retsinformation, uden ændring eller ophævelse set; en delegation til Erhvervsstyrelsen er ikke fundet i kataloget (til 11/11/2026) eller i bekendtgørelsens henvisninger. Sikkerhedsstyrelsen er fra januar 2026 en afdeling i Erhvervsstyrelsen. Åbent: om en ny delegation er udstedt efter 11/11/2026."
+ },
+ {
+  "emne": "Erhvervsankenævnets oprettelsesgrundlag og autorisationslovens klageparagraf",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-erhvervsankenaevnet|klageinstans|sty-sikkerhedsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/30",
+   "https://www.retsinformation.dk/eli/lta/2013/1374"
+  ],
+  "begrundelse": "Læst autorisationslovens § 35 og lov om Erhvervsankenævnet § 1 på Retsinformation."
+ },
+ {
+  "emne": "Godkendelse af materialer i kontakt med drikkevand (GDV og DWD art. 11)",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-delegation-danak-drikkevand.hjemmel",
+   "bek-delegation-danak-drikkevand.url",
+   "bek-delegation-danak-drikkevand.identifikatorer",
+   "bek-bemyndigede-organer-drikkevand.hjemmel",
+   "bek-bemyndigede-organer-drikkevand.url",
+   "bek-bemyndigede-organer-drikkevand.identifikatorer",
+   "kant min-miljoe|ressortansvar|bek-delegation-danak-drikkevand",
+   "kant min-miljoe|ressortansvar|bek-bemyndigede-organer-drikkevand",
+   "kant lov-vandforsyningsloven|hjemmel_for|bek-delegation-danak-drikkevand",
+   "kant lov-vandforsyningsloven|hjemmel_for|bek-bemyndigede-organer-drikkevand",
+   "kant min-miljoe|delegation|fond-danak",
+   "rettelse bek-drikkevand-byggevarer.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1007",
+   "https://www.retsinformation.dk/eli/lta/2025/1062",
+   "https://www.retsinformation.dk/eli/lta/2025/1063",
+   "https://www.retsinformation.dk/eli/lta/2026/1197",
+   "https://www.retsinformation.dk/eli/lta/2026/887",
+   "https://www.retsinformation.dk/eli/lta/2024/1149"
+  ],
+  "begrundelse": "Lov, tekst og katalog brugt; BEK 1062/1063/2025 og BEK 1197/2026 fundet.",
+  "ny_beskrivelse": "Dansk udmøntning fundet: vandforsyningsloven § 56 a-d, BEK 1062/2025 (delegation til DANAK) og BEK 1063/2025 (bemyndigede organer, jf. EU delegeret forordning 2024/370). BEK 1007/2016 har ELI. BEK 1197/2026 (i kraft 1/1/2027): efter 31/12/2026 kan der ikke udstedes eller fornyes GDV-godkendelser. Åbent: Kommissionens øvrige retsakter (positivlister m.v.) og deres numre er ikke kortlagt som noder; overgangen fra GDV til EU-systemet pr. 31/12/2026 er ikke belagt."
+ },
+ {
+  "emne": "Indgangs-URL'er for instanser og kilder",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-arbejdstilsynet.url",
+   "rettelse org-dansk-fjernvarme.url",
+   "rettelse kilde-lovtidende.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://at.dk/",
+   "https://danskfjernvarme.dk/",
+   "https://www.lovtidende.dk"
+  ],
+  "begrundelse": "Forsider åbnet; øvrige noder har allerede verificerede forside-url'er.",
+  "ny_beskrivelse": "Åbent: Lovtidendes side (lovtidende.dk) er en JavaScript-skal uden egen præsentationstekst, så url'en hviler på et svagt citat. Øvrige noder i hullet har verificerede url'er i registry."
+ },
+ {
+  "emne": "Krydsreference BR18 → DS 469",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-br18|henviser_til|std-ds-469"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1399"
+  ],
+  "begrundelse": "BR18 læst på Retsinformation: §§ 387 og 388 henviser til DS 469."
+ },
+ {
+  "emne": "Olietankbekendtgørelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-olietanke.hjemmel",
+   "kant kommune-alle|tilsyn|bek-olietanke",
+   "kant sty-miljoestyrelsen|tilsyn|bek-olietanke",
+   "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-olietanke",
+   "kant lov-jordforureningsloven|hjemmel_for|bek-olietanke"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1257"
+  ],
+  "begrundelse": "BEK 1257/2019 læst: indledning og § 50."
+ },
+ {
+  "emne": "Vandsektorleddet for kloak og vand",
+  "udfald": "lukket",
+  "paastande": [
+   "kant kommune-alle|tilsyn|lov-vandforsyningsloven"
+  ],
+  "daekket_af": [
+   "tilsyn-vandsektortilsynet",
+   "lov-vandsektorloven",
+   "lov-betalingsloven",
+   "lov-vandforsyningsloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1149",
+   "https://www.retsinformation.dk/eli/lta/2025/1243"
+  ],
+  "begrundelse": "Vandsektortilsynet, vandsektorloven, betalingsloven findes i registry; vandforsyningslovens LBK 1149/2024 stadig gældende."
+ },
+ {
+  "emne": "Rådet for El- og Gasteknisk Sikkerhed efter 1. januar 2027",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/962",
+   "https://www.retsinformation.dk/eli/lta/2026/57",
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed/"
+  ],
+  "begrundelse": "Retsinformation, sik.dk, Erhvervsstyrelsen og to søgninger: intet om rådets fremtid.",
+  "ny_beskrivelse": "BEK nr. 962 af 04/11/2026 ophæver BEK 1170/2024 pr. 1/1/2027 uden begrundelse; elsikkerhedslovens § 25 er stadig en kan-bestemmelse. Ingen kilde fundet pr. 22/12/2026 om nedlæggelse eller videreførelse. Rådets sik.dk-side er væk: sik.dk lukkede 18/12/2026, indhold flyttet til erhvervsstyrelsen.dk."
+ }
+]

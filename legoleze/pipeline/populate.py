@@ -539,7 +539,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         return {**{k: v for k, v in val.items() if k not in ("belaeg", "id", "felt")}, "kilder": kilder, "sikkerhed": s}
 
     def rule(field: str, name: str) -> dict:
-        return next(copy.deepcopy(n[field]) for n in reg["nodes"] if n[field].get("regel") == name)
+        return copy.deepcopy(min((n[field] for n in reg["nodes"] if n[field].get("regel") == name), key=lambda x: len(x.get("kilder", []))))
 
     def from_meta(nid: str, felt: str, val: dict, meta: dict, agent) -> dict:
         journal.append({"hvor": f"{nid}.{felt}", "sikkerhed": "verificeret", "dom": None, "metadata": meta, "agent": agent, "belaeg": []})
@@ -592,7 +592,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
             elif c in n:
                 out[c] = claim(f"{nid}.{c}", n[c], nid, felt=c)
             elif on_ri and c in RULES:
-                out[c] = rule(c, RULES[c] + ("-vejledninger" if n["type"] == "vejledning" else ""))
+                out[c] = rule(c, RULES[c].removesuffix("-forskrifter") + "-vejledninger" if n["type"] == "vejledning" else RULES[c])
             elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
                 out[c] = {"tekst": "ikke relevant (instans)", "kilder": [], "sikkerhed": "sandsynlig"}
             else:
@@ -982,6 +982,12 @@ def selftest() -> None:
     law.update(id="lov-y", navn="Lov om noget helt andet")
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     assert reg0["nodes"][2]["url"]["sikkerhed"] == "ukendt"
+
+    vejl = {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}
+    regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": k} for c, r in vejl.items()}} for i, k in (("v1", [eli, "generel"]), ("v2", ["generel"]))],
+            "edges": [], "huller": []}
+    merge({"omraade": "x", "noder": [{**law, "id": "vejl-x", "type": "vejledning"}]}, regv, {}, set())
+    assert {c: regv["nodes"][2][c] for c in vejl} == {c: {"regel": r, "kilder": ["generel"]} for c, r in vejl.items()}
 
     def put(target: str, body: str) -> None:
         (CACHE / (hashlib.sha1(target.encode()).hexdigest() + ".raw")).write_bytes(body.encode())

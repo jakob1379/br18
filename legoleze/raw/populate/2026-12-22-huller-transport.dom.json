@@ -1,0 +1,11 @@
+[
+  {"hvor": "kilde-havarikommissionen-undersoegelsesresultater.dokumenttyper", "dom": "delvist", "grund": "Fem kategorier fremgår; 'bindende: vejledende' fremgår ikke af belægget."},
+  {"hvor": "kilde-havarikommissionen-undersoegelsesresultater.url", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-havarikommissionen-undersoegelsesresultater.adgang", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-havarikommissionen-undersoegelsesresultater.opdatering", "dom": "baerer", "grund": ""},
+  {"hvor": "kant sty-havarikommissionen|udsteder|kilde-havarikommissionen-undersoegelsesresultater", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-luftfartsloven|hjemmel_for|sty-havarikommissionen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant sty-trafikstyrelsen|klageinstans|sty-faerdselsstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]", "dom": "delvist", "grund": "Navnet og ophævelse pr. 1/1/2022 fremgår; startdatoen dec. 2016 fremgår ikke."},
+  {"hvor": "rettelse sty-havarikommissionen.hjemmel", "dom": "delvist", "grund": "§ 134, § 134 a og jernbanelovens § 94 belagt; § 136 (hvilke havarier) ikke belagt."}
+]

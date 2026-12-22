@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 104 · kanter: 232
+Noder: 111 · kanter: 248
 
 ```mermaid
 flowchart LR
@@ -40,6 +40,7 @@ flowchart LR
     std_ds_418["DS 418 Beregning af bygningers varmetab"]:::kilde
     std_ds_432["DS 432 Norm for afløbsinstallationer"]:::kilde
     std_ds_439["DS 439 Norm for vandinstallationer"]:::kilde
+    std_ds_469["DS 469 Varme- og køleanlæg i bygninger"]:::kilde
     std_en_13501["DS/EN 13501-1 og -2 (brandklassifikation af byggevarer og bygningsdele)"]:::kilde
     std_ds_en_1717["DS/EN 1717 Beskyttelse mod tilbagestrømning i drikkevandsinstallationer"]:::kilde
     std_ds_en_iso_iec_17024["DS/EN ISO/IEC 17024 (certificering af personer)"]:::kilde
@@ -75,10 +76,14 @@ flowchart LR
     eu_dec_2012_21["Kommissionens afgørelse 2012/21/EU af 20. december 2011 om SGEI-kompensation (ophævet)"]:::nedlagt
     lov_lejeloven_1979["Lov om leje (den tidligere lejelov fra 1979; senest LBK 927/2019) (ophævet)"]:::nedlagt
     sty_trafik_bygge_og_boligstyrelsen["Trafik-, Bygge- og Boligstyrelsen (omdøbt)"]:::nedlagt
+    vejl_ab18["AB 18 – Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed"]:::retsakt
+    vejl_abr18["ABR 18 – Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed"]:::retsakt
+    vejl_abt18["ABT 18 – Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed"]:::retsakt
     bek_ressortoverfoersel_bolig_2026["Bekendtgørelse nr. 514 af 8. juni 2026 om ressortoverførsel (kgl. resolution): bolig- og byggeområdet overføres fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet"]:::retsakt
     bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
     bek_sbst_opgaver["Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet (BEK nr. 519/2023)"]:::retsakt
     bek_administration_private_udlejningsejendomme["Bekendtgørelse om administration af private udlejningsejendomme efter § 25 i lov om boligforhold (BEK nr. 750 af 30/05/2022)"]:::retsakt
+    bek_byggeskadeforsikring["Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
@@ -106,6 +111,7 @@ flowchart LR
     lov_boligforholdsloven["Lov om boligforhold"]:::retsakt
     lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
     lov_ejerlejlighedsloven["Lov om ejerlejligheder (ejerlejlighedsloven)"]:::retsakt
+    lov_ejendomsformidling["Lov om formidling af fast ejendom m.v."]:::retsakt
     lov_friplejeboligloven["Lov om friplejeboliger (friplejeboligloven)"]:::retsakt
     lov_lejeloven["Lov om leje (lejeloven)"]:::retsakt
     lov_almenlejeloven["Lov om leje af almene boliger (almenlejeloven)"]:::retsakt
@@ -116,9 +122,10 @@ flowchart LR
     vejl_individuel_maaling["Vejledning om individuel måling (VEJ nr. 9880 af 03/12/2020)"]:::retsakt
     vejl_satsvejledning_leje_almen["Vejledning om regulering af satser i lejelovgivningen og almenboligloven for 2026 (VEJ 9886/2025)"]:::retsakt
     vejl_tilsyn_almen_boligsektor["Vejledning om tilsyn med den almene boligsektor (Social- og Boligstyrelsen, juni 2023)"]:::retsakt
+    vejl_almen_udlejning["Vejledning om udlejning af almene boliger (VEJ nr. 9518 af 11/07/2024)"]:::retsakt
     vejl_almen_vejledninger["Vejledninger på almenområdet fra Social- og Boligstyrelsen og forgængere (samling)"]:::retsakt
     vejl_br18_brandvejledninger["Vejledninger til BR18 kapitel 5 Brand (brandvejledningerne: præaccepterede løsninger, brandklasser, certificerede brandrådgivere, brandteknisk dimensionering, kontrol)"]:::retsakt
-    min_boern_aeldre_og_bolig -.->|delegation| sty_social_og_boligstyrelsen
+    min_boern_aeldre_og_bolig -->|delegation| sty_social_og_boligstyrelsen
     bek_almen_stoette -.->|henviser_til| bek_bsf_eftersyn
     bek_br18 -->|henviser_til| bek_certificering
     bek_br18 -.->|henviser_til| bek_skorstensfejer
@@ -180,7 +187,7 @@ flowchart LR
     vejl_tilsyn_almen_boligsektor -->|henviser_til| naevn_beboerklagenaevn
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_sbst_opgaver -->|hjemmel_for| bek_byggevarer_cpr2011
@@ -350,6 +357,22 @@ flowchart LR
     bek_sbst_opgaver -->|hjemmel_for| bek_friplejeboliger_etablering
     bek_sbst_opgaver -->|hjemmel_for| bek_sideaktiviteter_almene
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
+    dom_boligretten -->|domstolsproevelse| lov_lejeloven
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
+    kommune_alle -->|tilsyn| bek_skorstensfejer
+    min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggeskadeforsikring
+    lov_byggeloven -->|hjemmel_for| bek_byggeskadeforsikring
+    min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
+    min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abr18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
+    min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abt18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
+    bek_br18 -->|henviser_til| std_ds_469
+    bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
+    lov_almenboligloven -->|hjemmel_for| vejl_almen_udlejning
+    lov_almenboligloven -->|hjemmel_for| vejl_ab18
+    lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
 ```
 
 [← Overblik](oversigt.md)

@@ -1,0 +1,115 @@
+[
+ {
+  "emne": "VEJ 10076: dato vs. ELI-år",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "vejl-planloven-vejledninger"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/10076"
+  ],
+  "begrundelse": "Retsinformations metadata: udstedt 2018-06-05, registreret 2019-11-28, ELI-år 2019. Noden har det allerede i identifikatorer.andet (verificeret). Ingen modstrid."
+ },
+ {
+  "emne": "BBR-loven: ELI og Vurderingsstyrelsens rolle",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse lov-bbr-loven.url",
+   "bek-bbr-finansiering-kombit.hjemmel",
+   "bek-bbr-finansiering-kombit.dokumenttyper",
+   "bek-bbr-finansiering-kombit.url",
+   "bek-bbr-finansiering-kombit.identifikatorer",
+   "kant min-skat-og-vaekst|ressortansvar|bek-bbr-finansiering-kombit",
+   "kant lov-bbr-loven|hjemmel_for|bek-bbr-finansiering-kombit",
+   "kant bek-bbr-finansiering-kombit|hjemmel_for|org-kombit"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "ELI er fundet og leveret (LBK 797/2019). § 1 a-bemyndigelsen gik til Kombit A/S (BEK 836/2017), ikke til Vurderingsstyrelsen; leveret som node og kanter. Åbent: BBR-lovens § 3, stk. 3 lægger tilsynet med kommunerne hos skatteministeren, og ingen officiel side, der i dag er tilgængelig, nævner Vurderingsstyrelsen som udøver (vurdst.dk-siden om BBR og ki.bbr.dk giver 404 eller login; søgt 2026-12-22). Kombit-bemyndigelsens nuværende udløb efter ændringerne 2021-2025 er ikke læst.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/797",
+   "https://www.retsinformation.dk/eli/lta/2017/836",
+   "https://ki.bbr.dk/ansvars-og-rollefordeling-for-bbr"
+  ],
+  "begrundelse": "Lov og BEK 836 læst via tool; ELI og Kombit-delegation leveret. Tilsynsrollen for Vurderingsstyrelsen mangler officiel kilde."
+ },
+ {
+  "emne": "Fagministrenes § 29-indsigelse efter L 116",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "plst.dk's side om nationale interesser (set 2026-12-22) lister pr. ministerium en 'ansvarlig myndighed' med mail (bl.a. Energistyrelsen, Slots- og Kulturstyrelsen, Miljøstyrelsen, SGAV, Trafikstyrelsen, Vejdirektoratet, Forsvarets Etablissements- og Terrænkommando), men siger ikke, at de fremsætter indsigelse efter § 29 eller på hvilket delegationsgrundlag. Ingen delegationsbreve for disse fundet i to websøgninger.",
+  "kilder": [
+   "https://www.plst.dk/landsplanlaegning/nationale-interesser"
+  ],
+  "begrundelse": "PLST-siden viser kontaktmyndigheder, ikke § 29-delegation. Websøgninger og delegationsvejledningen gav intet."
+ },
+ {
+  "emne": "Historisk planmyndighed 2011–2015",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-naturstyrelsen|udsteder|vejl-planloven-vejledninger"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "By- og Landskabsstyrelsens nedlæggelse (31/12/2010, sammenlagt til Naturstyrelsen 1/1/2011) står allerede på sty-by-og-landskabsstyrelsen og sty-naturstyrelsen. Åbent: en kilde, der siger udtrykkeligt, at Naturstyrelsen (Miljøministeriet) havde planlovsadministrationen 2011-2015. Set: Planloven i praksis (Miljøministeriet 2012, tekst Naturstyrelsen); LBK 587/2013 er udsendt af Naturstyrelsen; BEK 1137/2015 henlægger til Erhvervsstyrelsen (Erhvervs- og Vækstministeriet). Plan- og ressortskiftet i 2011 er ikke belagt.",
+  "kilder": [
+   "https://www.plandata.dk/Media/637915738452311663/2012_planlov_dk_vejledning.pdf",
+   "https://www.retsinformation.dk/eli/lta/2013/587",
+   "https://www.retsinformation.dk/eli/lta/2015/1137"
+  ],
+  "begrundelse": "Naturstyrelsen som planmyndighed 2012 er vist i en udgivelse, ikke i et forskriftscitat. Nedlæggelsesdatoen er allerede dækket i registry."
+ },
+ {
+  "emne": "Plan- og Landdistriktsstyrelsens delegationsbekendtgørelse",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-plst-henlaeggelse.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/470"
+  ],
+  "begrundelse": "BEK nr. 470 af 08/05/2023, Valid, og Retsinformation fører ingen senere ændringer af den. Nummer, dato og § 1 leveret med citater."
+ },
+ {
+  "emne": "Planlovens EU-fodnote og mulige EU-koblinger",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-planloven|implementerer_EU|eu-dir-1992-43",
+   "kant lov-planloven|implementerer_EU|eu-dir-2009-147"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fodnoten i LBK 572/2024 er set og nævner kun 92/43/EØF, 2009/147/EF og 2018/1972/EU (elektronisk kommunikation); Seveso III (2012/18/EU) står der ikke, så kanten til eu-dir-2012-18 er uden støtte. 2018/1972 har ingen node. Havplanlægningsdirektivet 2014/89/EU, INSPIRE 2007/2/EF og RED III 2023/2413 er ikke undersøgt (2026-12-22).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/572"
+  ],
+  "begrundelse": "Fodnoten læst og to kanter belagt. Seveso mangler i fodnoten; øvrige direktiver ikke undersøgt."
+ },
+ {
+  "emne": "Sommerhusloven og kolonihaveloven: ressort, ELI og klageveje",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse lov-kolonihaveloven.url",
+   "kant naevn-planklagenaevnet|klageinstans|sty-plan-og-landdistriktsstyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "ELI for begge love står nu i registry (LBK 400/2024, LBK 790/2007); ressort og PLST-delegation dækkes af ressortansvar-kanter og BEK 470/2023. Sommerhuslovens klagevej (§ 10 e, Planklagenævnet, 4 uger) er leveret. Åbent: klagevej efter kolonihaveloven; teksten på Retsinformation viste ingen klagebestemmelse ved søgning 2026-12-22.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/400",
+   "https://www.retsinformation.dk/eli/lta/2007/790",
+   "https://www.retsinformation.dk/eli/lta/2023/470"
+  ],
+  "begrundelse": "Sommerhusloven afklaret med primærkilder; kolonihaveloven har ingen fundet klagebestemmelse."
+ },
+ {
+  "emne": "Seks retsakter er historiske hos Retsinformation uden afløser i registry'et",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "De seks afløsere er nye retsakter, hvoraf flere endnu ikke er trådt i kraft, og afklaringen kræver ændring af nodernes status og kanter, ikke nye påstande i de tre former. Skal afgøres af orkestratoren.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1181"
+  ],
+  "begrundelse": "Ikke en påstand, der passer til noder, kanter eller rettelser; ikke forsøgt."
+ }
+]

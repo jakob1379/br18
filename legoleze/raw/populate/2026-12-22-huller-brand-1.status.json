@@ -1,0 +1,109 @@
+[
+ {
+  "emne": "ATEX: dansk gennemførelse, gældende bekendtgørelser og myndighed",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|bek-atex-produkter",
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+   "rettelse bek-eksplosionsfarlige-omraader.url",
+   "rettelse bek-eksplosiv-atmosfaere.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2003/478",
+   "https://www.retsinformation.dk/eli/lta/2003/590",
+   "https://www.retsinformation.dk/eli/lta/2026/484",
+   "https://erhvervsstyrelsen.dk/vejledning-atex-produkter"
+  ],
+  "begrundelse": "Retsinformation lov/tekst, Erhvervsstyrelsens ATEX-vejledning, websøgning; paragraffer findes ikke i XML.",
+  "ny_beskrivelse": "Åbent pr. 2026-12-22: hjemmelsparagrafferne i BEK 478/2003 og BEK 590/2003 (Retsinformations XML har kun metadata, ikke paragraffer). Fundet: BEK 478/2003 og BEK 590/2003 står som gældende (Valid) hos Retsinformation uden senere ophævelse; Erhvervsstyrelsen er kontrolmyndighed for ATEX-produkter (BEK 484/2026); zoneklassifikation hører under Beredskabsstyrelsen. Afløsning af BEK 478 pr. 1/7/2026 ikke fundet. Søgt: lov og tekst på de tre bekendtgørelser, erhvervsstyrelsen.dk, at.dk, 1 websøgning."
+ },
+ {
+  "emne": "Beredskabsloven: ændringer 2025/2026",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741"
+  ],
+  "begrundelse": "lov-kommando og katalogsøgning viser ingen ændringslov; intet at levere som påstand.",
+  "ny_beskrivelse": "Pr. 2026-12-22 viser Retsinformation ingen senere ændringer til LBK 1741/2025, og kataloget til 11/11/2026 rummer ingen ændringslov til beredskabsloven fra 2026. Ikke efterprøvet på Folketingets side."
+ },
+ {
+  "emne": "Delegation MSSB → Beredskabsstyrelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-brs-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2015/1913",
+   "https://www.retsinformation.dk/eli/lta/2025/1741"
+  ],
+  "begrundelse": "BEK 1913/2015 står som gældende hos Retsinformation under MSSB og er ikke afløst; beredskabslovens § 33 a findes i LBK 1741/2025."
+ },
+ {
+  "emne": "Fyrværkeri: hjemmelslov, bekendtgørelser og delt ressort",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-fyrvaerkeriloven",
+   "kant kommune-alle|tilsyn|lov-fyrvaerkeriloven",
+   "kant min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+   "kant min-erhverv|ressortansvar|bek-fyrvaerkeri-krav",
+   "rettelse bek-fyrvaerkeri-krav.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/23",
+   "https://www.retsinformation.dk/eli/lta/2021/1798",
+   "https://www.retsinformation.dk/eli/lta/2021/1799",
+   "https://erhvervsstyrelsen.dk/markedsovervaagning"
+  ],
+  "begrundelse": "Fyrværkeriloven LBK 23/2026 under Erhvervsministeriet; BEK 1798 og 1799 gældende; roller fra § 3 a. Ingen MSSB-del fundet."
+ },
+ {
+  "emne": "Seveso III: risikobekendtgørelser, udstedere og risikomyndigheder",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-miljoestyrelsen|tilsyn|bek-risiko",
+   "kant kommune-alle|tilsyn|bek-risiko",
+   "kant sty-arbejdstilsynet|tilsyn|bek-kontrol-risiko-stoerre-uheld"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2026/600",
+   "https://www.retsinformation.dk/eli/lta/2016/370"
+  ],
+  "begrundelse": "lov og tekst på BEK 372/2016, 600/2026, 370/2016; risikomyndigheder i § 4 nr. 19 leveret som kanter.",
+  "ny_beskrivelse": "Åbent pr. 2026-12-22: om Beredskabsstyrelsen har en rolle ud over godkendelsessager efter beredskabsloven (§ 6, stk. 2 og 3) og om eksterne beredskabsplaner ligger i en særskilt bekendtgørelse; BEK 372/2016 (Miljøministeriet) dækker også beredskabsdelen. Arbejdstilsynets nye bekendtgørelse er BEK 600/2026 (ELI 2026/600, i kraft efter 370/2016 blev historisk 29/6/2026)."
+ },
+ {
+  "emne": "Skorstensfejerordningen: udsteder, hjemmel og klagevej",
+  "udfald": "delvist",
+  "paastande": [
+   "kant kommune-alle|tilsyn|bek-skorstensfejer",
+   "kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/541",
+   "https://www.retsinformation.dk/eli/lta/2023/1245",
+   "https://www.retsinformation.dk/eli/lta/2016/1178"
+  ],
+  "begrundelse": "lov og tekst på BEK 541/2017 og 1245/2023; distriktsordning og anerkendelse ikke belagt.",
+  "ny_beskrivelse": "Åbent pr. 2026-12-22: hjemlen er verificeret som byggelovens § 15 m.fl. (præamblen), og klage til Byggeklageenheden dækkes af eksisterende kant mod kommune-alle. Uafklaret: om distriktsordningen er ændret siden 2017 og SBST's anerkendelse af skorstensfejere fra 1/1/2024 (kun BEK 1245/2023 i kraft 1/1/2024 er set). Retsinformation fører stadig Social- og Boligministeriet som ressort for BEK 541/2017."
+ },
+ {
+  "emne": "Styrelsen for Samfundssikkerhed: opgaver",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://samsik.dk/om-os/"
+  ],
+  "begrundelse": "samsik.dk om-os læst; ingen brandrolle fundet; nodens hjemmel dækker allerede opgaverne.",
+  "ny_beskrivelse": "samsik.dk/om-os beskriver rådgivning og kommunikation om forebyggelse og håndtering af trusler, beredskabsplanlægning og koordination af national krisestyring; ingen brandforebyggende rolle nævnt. Registerets node dækker opgaverne i hjemmel. Ikke belagt som ny påstand."
+ }
+]

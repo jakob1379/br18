@@ -1,0 +1,226 @@
+[
+ {
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-indsamlingsnaevnet|udsteder|kilde-indsamlingsnaevnets-afgoerelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-indsamlingsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-advokatnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-advokatnaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-advokatnaevnet-afgoerelser.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-advokatnaevnet-afgoerelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-advokatnaevnet-afgoerelser.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-advokatsamfundet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatsamfundets-opgaver/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-advokatraadet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-retslaegeraadet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-retslaegeraadet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-indsamlingsnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-indsamlingsnaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

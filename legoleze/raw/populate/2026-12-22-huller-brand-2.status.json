@@ -1,0 +1,94 @@
+[
+ {
+  "emne": "Tekniske forskrifter for brandfarlige væsker, gasser og oplag",
+  "udfald": "delvist",
+  "paastande": [
+   "kant tf-braendbare-faste-stoffer|henviser_til|tf-brandfarlig-virksomhed-og-oplag",
+   "rettelse tf-braendbare-faste-stoffer.opdatering",
+   "rettelse tf-brandfarlig-virksomhed-og-oplag.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "TF-visse (1990) er afklaret: ophævet ved BEK 1070/2020 § 10, stk. 2, nr. 6 (Retsinformation, 22/12/2026). BEK 1070/2020 står som gældende uden senere ændringer. Stadig åbent: hvilken forskrift der regulerer oplag af brændbart affald (ordet 'affald' står ikke i BEK 1070/2020), og snitfladen til gassikkerhedsreglerne hos Erhvervsstyrelsen samt ATEX-zoneklassificering (gasreglementet er ophævet ved BEK 703/2022 ifølge kataloget, ikke læst på siden).",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2020/1070",
+   "https://www.retsinformation.dk/eli/retsinfo/1990/60227"
+  ],
+  "begrundelse": "Åbnede BEK 1070/2020 med lov og tekst, 1990-forskriften på Retsinformation og katalogsøgning på gas og eksplosiv atmosfære. Ingen websøgning på affald eller ATEX."
+ },
+ {
+  "emne": "Beredskabsstyrelsens forgængere og ressorthistorik før 2004",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Sammenlægningen af Civilforsvarsstyrelsen og Statens Brandinspektion er allerede ført på sty-beredskabsstyrelsen som tidligere_navne (verificeret). BRS' egen side (brs.dk/link/bfa3a1359fe04b5781788e64a8030c29.aspx) bekræfter sammenlægningen, men uden årstal. Folketingstidende-PDF'erne for L 132 (1992/93) kunne ikke læses (0 træf/403). Åbent: ingen node for det historiske Indenrigsministerium, så ældre ressort kan ikke føres som kant.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://brs.dk/link/bfa3a1359fe04b5781788e64a8030c29.aspx"
+  ],
+  "begrundelse": "Læste BRS-siden og forsøgte Folketingstidende L 132 (tekst og WebFetch, 403); én websøgning. Registry dækker sammenlægningen, men datoen og ministeriet kan ikke belægges."
+ },
+ {
+  "emne": "Brandsynsbekendtgørelsen: gældende nummer, ELI og udsteder",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Nummer, ELI og udsteder er afklaret og står verificeret på bek-brandsyn: BEK 2341 af 09/12/2021, ændret ved BEK 1435/2025, Retsinformation viser Valid og Beredskabsstyrelsen som udsteder. Åbent kun som notefakta: brandsynsterminer fastsættes individuelt af kommunen (§ 6, stk. 1; revurdering mindst hvert 3. år, § 6, stk. 4) med udgangsterminer og liste over brandsynsobjekter i bilag 1 og 2; ingen kantform passer.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/2341"
+  ],
+  "begrundelse": "Kørte lov og tekst på BEK 2341/2021. Premissen om nummer, ELI og udsteder holder ikke, men intervallerne kan ikke leveres som node, kant eller rettelse."
+ },
+ {
+  "emne": "Driftsmæssige forskrifter: opdeling, titler og numre",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-driftsmaessige-forskrifter",
+   "bek-brs-ophaevelse-2021|henviser_til|bek-driftsmaessige-forskrifter"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/2340",
+   "https://www.retsinformation.dk/eli/lta/2008/212"
+  ],
+  "begrundelse": "BEK 212/2008 og BEK 174/2008 er ophævet pr. 1/1/2022 ved BEK 2340/2021 (Retsinformation: Historic). Der er ingen særskilte gældende bekendtgørelser at dele op."
+ },
+ {
+  "emne": "Politiets rolle i brand og beredskab",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-beredskabsloven|hjemmel_for|sty-politikredsene",
+   "kant bek-risiko|hjemmel_for|sty-politikredsene"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Belagt: politidirektøren koordinerer indsatsen ved større skader (beredskabslovens § 17) og er medlem af beredskabskommissionen (§ 10-kommissionen; ikke som kant), og politiet er myndighed efter våbenloven i risikobekendtgørelsen. Fyrværkeri: fyrværkeriloven (LBK 23/2026) nævner ikke politiet, og BEK 1798/2021 nævner kun anmeldelse af tyveri til politiet (§ 56); en politirolle som fyrværkerimyndighed er ikke fundet. Seveso-risikomyndighedens fordeling mellem politi og andre er ikke udtømt.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2025/1298"
+  ],
+  "begrundelse": "Læste beredskabsloven, risikobekendtgørelsen, retsplejeloven § 110 og søgte 'politi' i fyrværkeriloven og BEK 1798/2021. Politiets rolle i Seveso og fyrværkeri er kun delvist belagt."
+ },
+ {
+  "emne": "Register over certificerede brandrådgivere og certificeringsorganer",
+  "udfald": "delvist",
+  "paastande": [
+   "org-ramboll-certificering.hjemmel",
+   "org-ramboll-certificering.url",
+   "org-ramboll-certificering.dokumenttyper",
+   "kant fond-danak|tilsyn|org-ramboll-certificering"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fundet: ét akkrediteret certificeringsorgan (Rambøll, på egen side). BEK 1693/2023 § 10 siger, at Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database over certificerede, men en eksisterende database er ikke fundet; ældre Q&A fra bygningsreglementet.dk (2018-version) sagde, at den ikke ville være offentlig. Oversigterne over certificerede på bygningsreglementet.dk er fra 2020 og forældede. Der er ingen samlet officiel liste over akkrediterede organer (DANAK-oversigt ikke åbnet).",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+   "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "https://www.bygningsreglementet.dk/media/dtmdb5wp/certificering_statikere_brandradgivere.pdf"
+  ],
+  "begrundelse": "Læste BEK 1693/2023, bygningsreglementet.dk Q&A og Rambølls side; to websøgninger. DANAKs eget register blev ikke åbnet."
+ }
+]

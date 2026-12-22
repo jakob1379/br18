@@ -1,0 +1,252 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [
+  {
+   "id": "lov-integrationsloven",
+   "navn": "Integrationsloven (lov om integration af udlændinge i Danmark)",
+   "type": "lov",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "domaener": [
+    "udlaendinge"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+      "citat": "Bekendtgørelse af lov om integration af udlændinge i Danmark (integrationsloven)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/453",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+      "citat": "Bekendtgørelse af lov om integration af udlændinge i Danmark (integrationsloven)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/453",
+    "lovtidende": "LBK nr. 453 af 16/04/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+      "citat": "Herved bekendtgøres lov om integration af udlændinge i Danmark (integrationsloven), jf. lovbekendtgørelse nr. 1146 af 22. juni 2020"
+     }
+    ]
+   },
+   "note": "Integrationsloven: kommunalbestyrelsens afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (stk. 2 i klagebestemmelsen); § 43-44: ministeren nedsætter Det Nationale Integrationsråd. Klagekanten fra Ankestyrelsen til kommunerne findes i forvejen med anden lov i beskrivelsen og er ikke leveret igen."
+  },
+  {
+   "id": "kilde-fln-beretninger",
+   "navn": "Flygtningenævnets beretninger",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "domaener": [
+    "udlaendinge"
+   ],
+   "url": {
+    "vaerdi": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+      "citat": "Beretninger Senest opdateret: 21-06-2018 Udgiver: Flygtningenævnet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "beretning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+      "citat": "Titel Formandskabet, 34. beretning 2025 Udgivelsesår og -måned 2026/08 Udgivende myndighed Flygtningenævnet"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Liste over beretninger med en side pr. beretning og link til PDF-fil.",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+      "citat": "Genvej til PDF-fil Beretning 2025"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Beretninger nummereres løbende (34. beretning 2025) og har ISBN-nummer, fx 978-87-91763-38-0 for den trykte udgave.",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+      "citat": "Oplag 600 ISBN-nummer 978-87-91763-38-0 Elektronisk ISBN-nummer 978-87-91763-37-3"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "ukendt",
+    "versionshistorik": "34. beretning 2025 er den seneste; listen går tilbage til 1. beretning 1983-1987",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+      "citat": "34. beretning 2025 33. beretning 2024 32. beretning 2023"
+     },
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+      "citat": "1. beretning 1983-1987"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-fln-aarsrapporter",
+   "navn": "Flygtningenævnets årsrapporter",
+   "type": "dokumentkilde",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "domaener": [
+    "udlaendinge"
+   ],
+   "url": {
+    "vaerdi": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+      "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsrapport (regnskabsmæssige nøgletal)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+      "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed i henhold til nævnets bevilling på Finansloven § 14.41.02"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Liste over årsrapporter med en side pr. rapport og link til PDF-fil.",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/aarsrapport-2024/",
+      "citat": "Genvej til PDF-fil Årsrapport 2024.pdf"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Årsrapporter hedder Årsrapport [år], fx Årsrapport 2024.",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+      "citat": "Årsrapport 2024 Årsrapport 2023 Årsrapport 2022"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "årlig",
+    "versionshistorik": "listen går tilbage til Årsrapport for Flygtningenævnet 2002",
+    "belaeg": [
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+      "citat": "Flygtningenævnet udgiver årligt en rapport"
+     },
+     {
+      "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+      "citat": "Årsrapport for Flygtningenævnet 2002"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-integrationsloven",
+   "beskrivelse": "Loven hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/453",
+     "citat": "Herved bekendtgøres lov om integration af udlændinge i Danmark (integrationsloven), jf. lovbekendtgørelse nr. 1146 af 22. juni 2020"
+    }
+   ]
+  },
+  {
+   "from": "naevn-flygtningenaevnet",
+   "type": "udsteder",
+   "to": "kilde-fln-beretninger",
+   "beskrivelse": "Flygtningenævnet er udgivende myndighed for beretningerne.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/",
+     "citat": "Titel Formandskabet, 34. beretning 2025 Udgivelsesår og -måned 2026/08 Udgivende myndighed Flygtningenævnet"
+    }
+   ]
+  },
+  {
+   "from": "naevn-flygtningenaevnet",
+   "type": "udsteder",
+   "to": "kilde-fln-aarsrapporter",
+   "beskrivelse": "Flygtningenævnet udgiver årsrapporterne.",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+     "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed"
+    }
+   ]
+  },
+  {
+   "from": "dom-byretterne",
+   "type": "domstolsproevelse",
+   "to": "lov-udlaendingeloven",
+   "beskrivelse": "Udlændingeloven kapitel 7 b: sager om bl.a. udvisning efter § 25, nr. 1 indbringes for Københavns Byret af justitsministeren (§ 45 d, stk. 2); kapitel 7 c: Københavns Byret prøver Danmarks indsigelse mod Schengenvisum, sagen kan indbringes inden 8 uger (§ 45 l, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Sager omfattet af dette kapitel indbringes for Københavns Byret af justitsministeren eller den, ministeren bemyndiger hertil."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Sager omfattet af stk. 1 kan indbringes for Københavns Byret af udlændingen, inden 8 uger efter at den pågældende har fået meddelelse om afgørelsen om afslag på visum."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug af Flygtningenævnets beretninger og årsrapporter",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen licens- eller genbrugsvilkår er fundet på fln.dk for beretninger og årsrapporter.",
+   "noder": [
+    "kilde-fln-beretninger",
+    "kilde-fln-aarsrapporter"
+   ],
+   "kilder": [
+    "https://fln.dk/publikationer-og-notater/publikationer/"
+   ]
+  }
+ ],
+ "noter": "Kanten dom-byretterne til naevn-udlaendingenaevnet blev leveret igen med citat fra § 52. Årsrapporter findes fra 2002 til 2024; siden siger selv, at oplysninger fra 1. aug. 2020 også kan ligge hos Hjemrejsestyrelsen. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant dom-byretterne|domstolsproevelse|naevn-udlaendingenaevnet (delvist: § 52 nævner ikke Udlændingenævnet)."
+}

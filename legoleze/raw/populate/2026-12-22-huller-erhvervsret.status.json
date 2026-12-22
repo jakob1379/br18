@@ -1,0 +1,126 @@
+[
+ {
+  "emne": "Antal afgørelser og periode i Ankenævnet for Patenter og Varemærkers portal",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://apv.naevneneshus.dk/",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ],
+  "begrundelse": "Åbnet portalen og dens JS; kaldt portalens egen søge-API; ingen sidetekst viser antal eller periode, så intet citat. WebSearch ikke brugt til dette.",
+  "ny_beskrivelse": "Portalens egen JSON-grænseflade (/api/search, som siden selv kalder) gav 2026-12-22 ved tom søgning 1583 afgørelser, ældste afgørelsesdato 1979 (offentliggjort på portalen 2019), seneste 10/4/2026; fordelt på varemærke 1121, patent 405, øvrige 40, indbragt for retten 18, Madrid-protokol 13, brugsmodel 8, design 4, genoprettelse 4. Sporet om cirka 280 afgørelser siden 1991 holder altså ikke. Tallet kan ikke citeres fra en side, så det er ikke leveret som påstand.",
+  "ny_type": "andet"
+ },
+ {
+  "emne": "Licens og opdateringsfrekvens for portalerne apv, rn og dnfe",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-apv-afgoerelser.opdatering",
+   "rettelse kilde-rn-kendelser.opdatering",
+   "rettelse kilde-dnfe-kendelser.opdatering"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://apv.naevneneshus.dk/api/sitesettings",
+   "https://rn.naevneneshus.dk/api/sitesettings",
+   "https://dnfe.naevneneshus.dk/api/sitesettings",
+   "https://naevneneshus.dk/afgoerelsesportaler/"
+  ],
+  "begrundelse": "Læst portalernes sitesettings og Nævnenes Hus' portalside; opdatering belagt via abonnementstekst; ingen licenstekst fundet.",
+  "ny_beskrivelse": "Opdatering: portalernes abonnementstekst siger, at abonnenter hver mandag får liste over det, der er publiceret i den seneste uge; versionshistorik ikke angivet. Licens: ingen vilkårs-, ophavsrets- eller om-databasen-tekst fundet på portalerne (sitesettings, footer, naevneneshus.dk/afgoerelsesportaler) pr. 2026-12-22; kun tilgængelighedserklæring, privatlivs- og cookiepolitik.",
+  "ny_type": "uklart"
+ },
+ {
+  "emne": "Patent- og Varemærkestyrelsens bekendtgørelser, retningslinjer og vejledninger",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-pvs-vederlag.hjemmel",
+   "bek-pvs-vederlag.url",
+   "bek-pvs-vederlag.identifikatorer",
+   "bek-pvs-haandhaevelse.hjemmel",
+   "bek-pvs-haandhaevelse.url",
+   "bek-pvs-haandhaevelse.identifikatorer",
+   "bek-patenter-og-scc.hjemmel",
+   "bek-patenter-og-scc.url",
+   "bek-patenter-og-scc.identifikatorer",
+   "kant min-erhverv|ressortansvar|bek-pvs-vederlag",
+   "kant min-erhverv|ressortansvar|bek-pvs-haandhaevelse",
+   "kant min-erhverv|ressortansvar|bek-patenter-og-scc",
+   "kant lov-patentloven|hjemmel_for|bek-pvs-vederlag",
+   "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-vederlag",
+   "kant lov-designloven|hjemmel_for|bek-pvs-vederlag",
+   "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-haandhaevelse",
+   "kant lov-designloven|hjemmel_for|bek-pvs-haandhaevelse",
+   "kant lov-patentloven|hjemmel_for|bek-pvs-haandhaevelse",
+   "kant lov-patentloven|hjemmel_for|bek-patenter-og-scc"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.dkpto.dk/lovstof",
+   "https://www.dkpto.dk/bliv-klogere-paa-rettigheder/brochurer-og-vejledninger",
+   "https://www.retsinformation.dk/eli/lta/2019/90"
+  ],
+  "begrundelse": "Kørt lov på BEK 1519 og 1578, lov 2019/90; tekst på alle bekendtgørelser; læst dkpto.dk-sider. Retningslinjer ikke fundet.",
+  "ny_beskrivelse": "Bekendtgørelserne 1519/2025, 1578/2016 og 2111/2021 er nu læst og knyttet til lovene. Styrelsens retningslinjer er ikke fundet på dkpto.dk pr. 2026-12-22: Lovstof-siden lister kun love og bekendtgørelser, og Brochurer og vejledninger rummer informationsmaterialer uden angivelse af retsvirkning. Øvrige bekendtgørelser (459/2023, 892/2009, 728/1999) er ikke lagt ind.",
+  "ny_type": "ikke-fundet"
+ },
+ {
+  "emne": "Afgørelsesportal for beskikkede bygningssagkyndige",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-dkbb-afgoerelser.dokumenttyper",
+   "kilde-dkbb-afgoerelser.url",
+   "kilde-dkbb-afgoerelser.adgang",
+   "kilde-dkbb-afgoerelser.identifikatorer",
+   "kilde-dkbb-afgoerelser.opdatering",
+   "kant sty-naevnenes-hus|udsteder|kilde-dkbb-afgoerelser",
+   "kant naevn-bygningssagkyndige|udsteder|kilde-dkbb-afgoerelser"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://dkbb.naevneneshus.dk/api/sitesettings",
+   "https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a"
+  ],
+  "begrundelse": "Portalen er dkbb.naevneneshus.dk (fra Nævnenes Hus' liste); nummersystem og indhold belagt via portalens egne sitesettings og en afgørelse."
+ },
+ {
+  "emne": "Revisortilsynets afvikling",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-revisorloven-aendring-2016.hjemmel",
+   "lov-revisorloven-aendring-2016.url",
+   "lov-revisorloven-aendring-2016.identifikatorer",
+   "kant min-erhverv|ressortansvar|lov-revisorloven-aendring-2016",
+   "kant lov-revisorloven-aendring-2016|hjemmel_for|sty-erhvervsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/631",
+   "https://www.retsinformation.dk/eli/lta/2025/206"
+  ],
+  "begrundelse": "LOV 631/2016 affatter § 32, erstatter Revisortilsynet med Erhvervsstyrelsen i flere bestemmelser, træder i kraft 17/6/2016. Læst via lov og tekst.",
+  "ny_beskrivelse": "LOV nr. 631 af 08/06/2016 om ændring af revisorloven og forskellige andre love affatter revisorlovens § 32, så Erhvervsstyrelsen er ansvarlig for tilsynet med revisorer og revisionsvirksomheder, og ændrer »Revisortilsynet« til »Erhvervsstyrelsen« i flere bestemmelser; i kraft den 17. juni 2016 (læst på Retsinformation 2026-12-22). Åbent: ændringsloven er ikke en node, fordi dens ressort ikke er belagt med et citat."
+ },
+ {
+  "emne": "Tilsyn med ejendomsmæglere og dokumenttyper for org-godkendte-revisorer",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|lov-revisorloven-aendring-2016",
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-ejendomsformidling",
+   "kant min-erhverv|ressortansvar|lov-ejendomsformidling",
+   "kant min-erhverv|ressortansvar|lov-revisorloven",
+   "kant lov-ejendomsformidling|hjemmel_for|naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "rettelse org-godkendte-revisorer.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/510",
+   "https://www.retsinformation.dk/eli/lta/2026/433",
+   "https://www.retsinformation.dk/eli/lta/2025/206"
+  ],
+  "begrundelse": "Læst ejendomsformidlingsloven og hvidvaskloven med tekst; én WebSearch på erhvervsstyrelsen.dk gav kun hvidvasktilsyn. Generel hjemmel ikke fundet.",
+  "ny_beskrivelse": "Hvidvasktilsynet med ejendomsmæglere er belagt (hvidvaskloven § 57, jf. § 1 nr. 15). En generel tilsynshjemmel efter ejendomsformidlingsloven er ikke fundet i lovteksten pr. 2026-12-22; loven nævner kun registerføring, godkendelse, fratagelse og tilsyn efter hvidvaskloven."
+ }
+]

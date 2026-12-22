@@ -1,0 +1,22 @@
+[
+ {"hvor": "lov-erhvervsfremmeloven.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-erhvervsfremmeloven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-erhvervsfremmeloven.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-informationsprocedure-tekniske-forskrifter.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-informationsprocedure-tekniske-forskrifter.url", "dom": "baerer", "grund": ""},
+ {"hvor": "bek-informationsprocedure-tekniske-forskrifter.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.dokumenttyper", "dom": "baerer", "grund": ""},
+ {"hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.url", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-erhverv|ressortansvar|lov-erhvervsfremmeloven", "dom": "delvist", "grund": "Ministeriefeltet for loven vises ikke; kun en ændringslovs titel om Erhvervsministeriets område."},
+ {"hvor": "kant lov-erhvervsfremmeloven|hjemmel_for|std-dansk-standard", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-erhvervsfremmeloven|henviser_til|eu-reg-2012-1025", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-erhverv|ressortansvar|bek-informationsprocedure-tekniske-forskrifter", "dom": "baerer", "grund": ""},
+ {"hvor": "kant lov-erhvervsfremmeloven|hjemmel_for|bek-informationsprocedure-tekniske-forskrifter", "dom": "delvist", "grund": "Belægget viser forløberloven (LBK 820/2016), ikke LBK 230/2024; forbindelsen kun via metadata-ID."},
+ {"hvor": "kant bek-informationsprocedure-tekniske-forskrifter|implementerer_EU|eu-dir-2015-1535", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-erhvervsstyrelsen|udsteder|vejl-erhvervsstyrelsen-notifikation-informationsprocedure", "dom": "baerer", "grund": ""},
+ {"hvor": "kant vejl-erhvervsstyrelsen-notifikation-informationsprocedure|henviser_til|eu-dir-2015-1535", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-ministerialtidende.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse eu-reg-2011-305.opdatering", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse eu-dir-1991-271.opdatering", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-ft-oda.licens", "dom": "delvist", "grund": "Citatet bærer påstanden, men siden kunne ikke hentes; uefterprøvet, højst delvist."}
+]

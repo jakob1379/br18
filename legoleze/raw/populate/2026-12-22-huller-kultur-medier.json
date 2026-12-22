@@ -1,0 +1,350 @@
+{
+ "omraade": "kultur-medier",
+ "noder": [
+  {
+   "id": "bek-medieraadet-boern-unge",
+   "navn": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold (BEK nr. 978 af 18/06/2020)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af filmlovens § 19, stk. 2 og 3, § 20, stk. 4, § 21 og § 25, stk. 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "I medfør af § 19, stk. 2 og 3, § 20, stk. 4, § 21 og § 25, stk. 2, i lov nr. 186 af 12. marts 1997 om film, som ændret ved lov nr. 805 af 9. juni 2020, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/978",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/978",
+    "lovtidende": "BEK nr. 978 af 18/06/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+      "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold"
+     }
+    ]
+   },
+   "note": "Fastsætter Medierådet for Børn og Unges sammensætning (kapitel 1), aldersvurdering af film og af programmer på tv og on demand samt videogrammer."
+  },
+  {
+   "id": "lov-filmloven",
+   "navn": "Bekendtgørelse af lov om film (filmloven)",
+   "type": "lov",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "Bekendtgørelse af lov om film"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/1354",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "Bekendtgørelse af lov om film"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/1354",
+    "lovtidende": "LBK nr. 1354 af 04/09/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+      "citat": "Herved bekendtgøres lov nr. 186 af 12. marts 1997 om film"
+     }
+    ]
+   },
+   "note": "Kapitel 6 (§§ 19-21) om Medierådet for Børn og Unge, kapitel 7 (§ 23) om klage over rådets afgørelser. Lov nr. 1747 af 29/12/2025 § 16 er opført af Retsinformation som senere ændring."
+  },
+  {
+   "id": "lov-dansk-retskrivning",
+   "navn": "Lov om dansk retskrivning (retskrivningsloven, lov nr. 332 af 14/05/1997)",
+   "type": "lov",
+   "ministerium": "min-undervisning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/332",
+      "citat": "Lov om dansk retskrivning"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1997/332",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/332",
+      "citat": "Lov om dansk retskrivning"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1997/332",
+    "lovtidende": "LOV nr. 332 af 14/05/1997",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/332",
+      "citat": "Lov om dansk retskrivning"
+     }
+    ]
+   },
+   "note": "§ 2: dansk retskrivning skal følges af den offentlige forvaltning, Folketinget og domstolene (belagt på danskelove.dk, ikke på Retsinformations tekstlag). Retsinformation fører loven under Børne- og Undervisningsministeriet."
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "navn": "Ophavsretslicensnævnets kendelser (slks.dk og kum.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+      "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "kendelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+      "citat": "Ophavsretslicensnævnet træffer endelige administrative afgørelser i sager, der forelægges for nævnet efter regler fastsat i ophavsretsloven."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Liste over kendelser på nævnets side hos Slots- og Kulturstyrelsen; en ældre liste står på kum.dk.",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+      "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Kendelser nummereres Sag nr. N, fx Sag nr. 130 med dato 09.01.2026.",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser",
+      "citat": "Sag nr. 130 09.01.2026 Roskilde DampRadio mod Koda"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "ukendt",
+    "versionshistorik": "kendelser fra 1965 og frem",
+    "belaeg": [
+     {
+      "url": "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser",
+      "citat": "Nedenfor ses nævnets kendelser siden 1965."
+     }
+    ]
+   },
+   "note": "Licens for genbrug er ikke fundet."
+  },
+  {
+   "id": "kilde-radio-og-tv-naevnets-afgoerelser",
+   "navn": "Radio- og tv-nævnets afgørelser og udtalelser (slks.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-kultur",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+      "citat": "Radio- og tv-nævnet offentliggør sine afgørelser på Slots- og Kulturstyrelsens hjemmeside."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse i klager over skjult reklame",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "udtalelse om public servicemediernes overholdelse af kontrakter og tilladelser",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/",
+      "citat": "Radio- og tv-nævnet træffer blandt andet afgørelser i klager over skjult reklame, afgiver udtalelser om public servicemediernes overholdelse af deres kontrakter og tilladelser mm."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Afgørelser er samlet pr. område og år på slks.dk.",
+    "belaeg": [
+     {
+      "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+      "citat": "Radio- og tv-nævnet offentliggør sine afgørelser på Slots- og Kulturstyrelsens hjemmeside."
+     }
+    ]
+   },
+   "note": "Sagsnummersystem og licens er ikke fundet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "bek-medieraadet-boern-unge",
+   "beskrivelse": "Bekendtgørelsen hører under Kulturministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+     "citat": "Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold"
+    }
+   ]
+  },
+  {
+   "from": "min-kultur",
+   "type": "ressortansvar",
+   "to": "lov-filmloven",
+   "beskrivelse": "Loven hører under kulturministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1354",
+     "citat": "Bekendtgørelse af lov om film"
+    }
+   ]
+  },
+  {
+   "from": "lov-filmloven",
+   "type": "hjemmel_for",
+   "to": "bek-medieraadet-boern-unge",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af filmlovens § 19, stk. 2 og 3, § 20, stk. 4, § 21 og § 25, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/978",
+     "citat": "I medfør af § 19, stk. 2 og 3, § 20, stk. 4, § 21 og § 25, stk. 2, i lov nr. 186 af 12. marts 1997 om film, som ændret ved lov nr. 805 af 9. juni 2020, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "lov-dansk-retskrivning",
+   "beskrivelse": "Retsinformation fører loven under Børne- og Undervisningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1997/332",
+     "citat": "Lov om dansk retskrivning"
+    }
+   ]
+  },
+  {
+   "from": "lov-dansk-retskrivning",
+   "type": "hjemmel_for",
+   "to": "raad-dansk-sprognaevn",
+   "beskrivelse": "§ 1, stk. 1: Dansk retskrivning fastlægges af Dansk Sprognævn og offentliggøres i nævnets retskrivningsordbog.",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/retskrivningsloven",
+     "citat": "Dansk retskrivning fastlægges af Dansk Sprognævn og offentliggøres i Dansk Sprognævns retskrivningsordbog."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ophavsretslicensnaevnet",
+   "type": "udsteder",
+   "to": "kilde-ophavsretslicensnaevnets-kendelser",
+   "beskrivelse": "Kendelserne er nævnets egne, og listen står på nævnets side.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    }
+   ]
+  },
+  {
+   "from": "naevn-radio-og-tv-naevnet",
+   "type": "udsteder",
+   "to": "kilde-radio-og-tv-naevnets-afgoerelser",
+   "beskrivelse": "Nævnet offentliggør sine afgørelser på Slots- og Kulturstyrelsens hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+     "citat": "Radio- og tv-nævnet offentliggør sine afgørelser på Slots- og Kulturstyrelsens hjemmeside."
+    }
+   ]
+  },
+  {
+   "from": "naevn-biblioteksafgiftsnaevnet",
+   "type": "klageinstans",
+   "to": "sty-slots-og-kulturstyrelsen",
+   "beskrivelse": "Bekendtgørelse om biblioteksafgift (BEK nr. 1262 af 02/12/2026) § 26: Slots- og Kulturstyrelsens afgørelser efter § 25 kan indbringes for nævnet, som har den endelige administrative afgørelse; klagen skal være nævnet i hænde senest 8 uger efter endelig afgørelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 25 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven. Klage skal være Biblioteksafgiftsnævnet i hænde senest førstkommende hverdag 8 uger efter, at Slots- og Kulturstyrelsen har meddelt endelig afgørelse."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-ophavsretslicensnaevnet",
+   "felt": "url",
+   "vaerdi": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnet træffer endelige administrative afgørelser i sager, der forelægges for nævnet efter regler fastsat i ophavsretsloven."
+    }
+   ]
+  },
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Biblioteksafgiftslovens § 7, stk. 1 (lovbekendtgørelse nr. 1175 af 17/12/2002 som ændret ved lov nr. 676 af 08/06/2017): nævnet har den endelige administrative afgørelse over Slots- og Kulturstyrelsens afgørelser, jf. bekendtgørelse om biblioteksafgift nr. 1262 af 02/12/2026 § 26.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 25 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "§ 7, § 8, stk. 2 og stk. 3, og § 9, stk. 2, i lov om biblioteksafgift, jf. lovbekendtgørelse nr. 1175 af 17. december 2002 som ændret ved lov nr. 676 af 8. juni 2017"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK nr. 1262 af 02/12/2026 om biblioteksafgift afløser BEK nr. 1448/2017 (historisk) og er udstedt også efter lov nr. 1747/2025; registryets note om Styrelsen for Bibliotek og Medier som førsteinstans i BEK 683/2008 er overhalet af § 26 i BEK 1262/2026 (Slots- og Kulturstyrelsen). Retsinformations tekstlag for LOV 332/1997 og LBK 1175/2002 indeholder ikke lovteksten, så citater fra retskrivningsloven er taget fra danskelove.dk (halv vægt). Retskrivningsordbogens bindende virkning (§ 2) er derfor ikke leveret som rettelse på raad-dansk-sprognaevn."
+}

@@ -1,0 +1,65 @@
+{
+ "omraade": "undervisning",
+ "noder": [
+  {
+   "id": "bek-stuk-opgaver",
+   "navn": "Bekendtgørelse om Styrelsen for Undervisning og Kvalitet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-undervisning",
+   "status": "aktiv",
+   "domaener": ["undervisning"],
+   "hjemmel": {"tekst": "I medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed.",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "I medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes"}]},
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1210",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Bekendtgørelse om Styrelsen for Undervisning og Kvalitet"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2025/1210", "lovtidende": "BEK nr. 1210 af 09/10/2025",
+    "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Bekendtgørelse om Styrelsen for Undervisning og Kvalitet"}]},
+   "note": "Retsinformation fører stadig ministeriet under navnet Børne- og Undervisningsministeriet; området ligger i dag under Undervisningsministeriet."
+  },
+  {
+   "id": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+   "navn": "Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus)",
+   "type": "dokumentkilde",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": ["undervisning"],
+   "url": {"vaerdi": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+    "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "I formandens årsberetninger finder du referater af tidligere sager"}]},
+   "dokumenttyper": {"liste": [{"type": "årsberetning med referater af sager", "bindende": "ukendt"}],
+    "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "I formandens årsberetninger finder du referater af tidligere sager"}]},
+   "adgang": {"vaerdier": ["HTML", "PDF"], "note": "Oversigtsside med én PDF pr. årsberetning.",
+    "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf)"}]},
+   "identifikatorer": {"andet": "Én årsberetning pr. år, navngivet Årsberetning ÅÅÅÅ.",
+    "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf)"}]},
+   "opdatering": {"frekvens": "årlig", "versionshistorik": "årsberetninger fra 2019 til 2025",
+    "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"}, {"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf)"}]}
+  }
+ ],
+ "kanter": [
+  {"from": "min-undervisning", "type": "delegation", "to": "sty-stuk",
+   "beskrivelse": "BEK 1210/2025 § 1, stk. 1: styrelsen varetager på ministeriets område afgørelsesvirksomhed efter lovgivningen og tilsyn på børne- og undervisningsområdet, medmindre andet er bestemt.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Styrelsen for Undervisning og Kvalitet varetager på Børne- og Undervisningsministeriets område følgende opgaver, medmindre andet er bestemt"},
+              {"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Afgørelsesvirksomhed i henhold til lovgivningen på Børne- og Undervisningsministeriets område"},
+              {"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Tilsyn på børne- og undervisningsområdet og det kvalitetsarbejde, som påhviler ministeriet"}]},
+  {"from": "bek-stuk-opgaver", "type": "hjemmel_for", "to": "sty-stuk",
+   "beskrivelse": "§ 1, stk. 1 fastlægger styrelsens opgaver, herunder afgørelsesvirksomhed og tilsyn.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Styrelsen for Undervisning og Kvalitet varetager på Børne- og Undervisningsministeriets område følgende opgaver, medmindre andet er bestemt"}]},
+  {"from": "min-undervisning", "type": "ressortansvar", "to": "bek-stuk-opgaver",
+   "beskrivelse": "Bekendtgørelsen er udstedt af det daværende Børne- og Undervisningsministerium; området hører i dag under Undervisningsministeriet efter regeringsskiftet 3. juni 2026.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Bekendtgørelse om Styrelsen for Undervisning og Kvalitet I medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes"}]},
+  {"from": "naevn-ankenaevn-oplaeringsvirksomheder", "type": "udsteder", "to": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+   "beskrivelse": "Formandens årsberetninger med referater af nævnets sager.",
+   "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/", "citat": "I formandens årsberetninger finder du referater af tidligere sager"}]}
+ ],
+ "rettelser": [
+  {"id": "naevn-ankenaevn-oplaeringsvirksomheder", "felt": "url", "vaerdi": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder",
+   "belaeg": [{"url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder", "citat": "Ankenævnet vedrørende Oplæringsvirksomheder behandler sager, hvor en virksomhed klager over, at den ikke er blevet godkendt som praktikplads af det faglige udvalg"}]},
+  {"id": "sty-stuk", "felt": "hjemmel",
+   "tekst": "Bekendtgørelse om Styrelsen for Undervisning og Kvalitet (BEK 1210/2025) § 1, stk. 1: styrelsen varetager på ministeriets område afgørelsesvirksomhed efter lovgivningen og tilsyn på børne- og undervisningsområdet, medmindre andet er bestemt; delegationen sker efter den ulovbestemte adgang til at delegere til en underordnet myndighed.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "I medfør af den ulovbestemte adgang til at delegere til en underordnet myndighed fastsættes"},
+              {"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Afgørelsesvirksomhed i henhold til lovgivningen på Børne- og Undervisningsministeriets område"},
+              {"url": "https://www.retsinformation.dk/eli/lta/2025/1210", "citat": "Tilsyn på børne- og undervisningsområdet og det kvalitetsarbejde, som påhviler ministeriet"}]}
+ ],
+ "huller": [],
+ "noter": "kilde-k-meddelelser-specialundervisning står med ministerium min-social, mens nævnet er min-undervisning; Ankestyrelsen er sekretariat. BEK 970/2024 (afskæring af klageadgang til ministeren for visse afgørelser truffet af STUK) er ikke indlæst som node. Folketingets svar (20191 BUU spm 459/461) om domstolsprøvelse af nævnets afgørelser kunne ikke hentes (ft.dk giver 403)."
+}

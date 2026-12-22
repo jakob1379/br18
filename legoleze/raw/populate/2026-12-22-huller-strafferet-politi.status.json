@@ -1,0 +1,150 @@
+[
+ {
+  "emne": "Politiets tilladelser (våben, vagtvirksomhed, fyrværkeri) og klagevejen",
+  "udfald": "delvist",
+  "paastande": [
+   "kant bek-vaaben-og-ammunition|hjemmel_for|sty-politikredsene",
+   "kant bek-vagtvirksomhed|hjemmel_for|sty-politikredsene",
+   "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+   "lov-vaabenloven.identifikatorer",
+   "lov-vagtvirksomhed.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/1736",
+   "https://www.retsinformation.dk/eli/lta/2016/112",
+   "https://www.retsinformation.dk/eli/lta/2021/2531",
+   "https://www.retsinformation.dk/eli/lta/2017/1408",
+   "https://www.retsinformation.dk/eli/lta/2026/23",
+   "https://www.retsinformation.dk/eli/lta/2025/1298"
+  ],
+  "begrundelse": "lov og tekst på våbenlov, vagtlov, deres bekendtgørelser og fyrværkerilov; klageregel ikke fundet.",
+  "ny_beskrivelse": "Våben- og vagtloven samt bekendtgørelserne er kortlagt med politidirektøren som tilladelsesmyndighed (våbenbek. § 3, vagtbek. § 1). Ingen af dem har en klageregel; at klage går til Rigspolitiet efter rpl. § 109, stk. 2 er ikke vist for netop disse tilladelser. Fyrværkeritilladelser gives ikke af politiet (Erhvervsministeriets lov). Søgt 2026-12-22 i lovene og bekendtgørelserne (klage, påklag, indbringes)."
+ },
+ {
+  "emne": "Domstolsprøvelse af Erstatningsnævnets afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/ofte-stillede-spoergsmaal",
+   "https://www.retsinformation.dk/eli/lta/2025/1400"
+  ],
+  "begrundelse": "Officiel kilde fundet, men den viser kun almindelig domstolsadgang; passer ikke til en kant.",
+  "ny_beskrivelse": "Civilstyrelsens ofte stillede spørgsmål om Erstatningsnævnet siger, at afgørelser ikke kan påklages til anden myndighed, men at man kan anlægge en retssag mod nævnet og klage til Folketingets Ombudsmand. Det er den almindelige adgang til domstolene, ikke en særlig vej, så ingen kant kan belægges. Offererstatningsloven har ingen særregel (søgt på domstol|indbringes|retten 2026-12-22)."
+ },
+ {
+  "emne": "Erstatningsnævnets offentliggjorte afgørelsesresuméer",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-erstatningsnaevnet-konkrete-afgoerelser.url",
+   "kilde-erstatningsnaevnet-konkrete-afgoerelser.dokumenttyper",
+   "kilde-erstatningsnaevnet-konkrete-afgoerelser.adgang",
+   "kilde-erstatningsnaevnet-konkrete-afgoerelser.identifikatorer",
+   "kilde-erstatningsnaevnet-konkrete-afgoerelser.opdatering",
+   "kant naevn-erstatningsnaevnet|udsteder|kilde-erstatningsnaevnet-konkrete-afgoerelser"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.civilstyrelsen.dk/",
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser"
+  ],
+  "begrundelse": "Linket fundet via forsidens HTML; siden åbnet og ny dokumentkilde med kant leveret."
+ },
+ {
+  "emne": "Ungdomskriminalitetsnævnets egen hjemmeside og årsberetninger",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Nævnets side og domstol.dk-pdf kunne ikke hentes; websøgning uden belæg.",
+  "ny_beskrivelse": "Nævnets hjemmeside kunne ikke åbnes 2026-12-22 (forbindelsen fik ingen svar); årsberetningen 2024 på domstol.dk gav HTTP 403. En websøgning nævner adressen ungdomskriminalitetsnaevnet.dk, men siden er ikke åbnet, så url er ikke belagt.",
+  "ny_type": "uklart"
+ },
+ {
+  "emne": "Klagefrist og -procedure til Danmarks Fængsler (Direktoratet)",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-danmarks-faengsler.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.retsinformation.dk/eli/lta/2026/202",
+   "https://www.retsinformation.dk/eli/lta/2026/269",
+   "https://www.retsinformation.dk/eli/lta/2025/903"
+  ],
+  "begrundelse": "§ 111, stk. 3 og § 28, stk. 3 citeret; øvrige klagebekendtgørelser ikke fuldt kortlagt.",
+  "ny_beskrivelse": "Hjemmel og klagefrist er nu belagt for de afgørelser, anbringelses- og overførselsbekendtgørelsen (BEK 202/2026 § 28) nævner: to måneder. Andre bekendtgørelser (fx fællesskab, udgang) har egne klageregler, som ikke er gennemgået; søgt 2026-12-22 i fire af dem."
+ },
+ {
+  "emne": "Vilkår for genbrug af Vidensbasen og Rigsadvokatmeddelelsen",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+   "https://vidensbasen.anklagemyndigheden.dk/Content/help/VejledningVidensbasen.pdf"
+  ],
+  "begrundelse": "Ingen vilkår på åbnede sider.",
+  "ny_beskrivelse": "Vidensbasens ofte stillede spørgsmål og brugervejledning (pdf) er åbnet 2026-12-22 og indeholder ingen vilkårs- eller ophavsrettstekst. Forsiden er en JavaScript-skal uden læsbar tekst."
+ },
+ {
+  "emne": "Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-politiklagemyndigheden-afgoerelser.url",
+   "kilde-politiklagemyndigheden-afgoerelser.dokumenttyper",
+   "kilde-politiklagemyndigheden-afgoerelser.adgang",
+   "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+   "kilde-politiklagemyndigheden-afgoerelser.opdatering",
+   "kant sty-politiklagemyndigheden|udsteder|kilde-politiklagemyndigheden-afgoerelser"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://politiklagemyndigheden.dk/",
+   "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+   "https://politiklagemyndigheden.dk/afgoerelser/",
+   "https://politiklagemyndigheden.dk/om-hjemmesiden/"
+  ],
+  "begrundelse": "Afgørelsessiden fundet via menuen; genbrugsvilkår findes ikke.",
+  "ny_beskrivelse": "Politiklagemyndigheden offentliggør referater af udvalgte sager på /afgoerelser/ (ny dokumentkilde leveret). Der findes ingen vilkårs- eller ophavsrettstekst på afgørelsessiden, om-hjemmesiden eller forsiden; kun en copyright-linje i bunden. Søgt 2026-12-22."
+ },
+ {
+  "emne": "Nummersystem for domme i Vidensbasen",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://vidensbasen.anklagemyndigheden.dk/Content/help/VejledningVidensbasen.pdf"
+  ],
+  "begrundelse": "Ingen dom-nummerering beskrevet i åbnede sider.",
+  "ny_beskrivelse": "Brugervejledning og ofte stillede spørgsmål er åbnet; de beskriver RM-numre (udgået, oversigt version 3. marts 2023), men ikke nummerering af domme. Websøgning gav intet; domme ses kun med GUID i adressen."
+ },
+ {
+  "emne": "Bevismiddeltilsynets egen side",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse tilsyn-bevismiddeltilsynet.url",
+   "rettelse tilsyn-bevismiddeltilsynet.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://bevismiddeltilsynet.dk/",
+   "https://bevismiddeltilsynet.dk/tematisk-tilsyn/afsluttede-tilsyn/",
+   "https://politiklagemyndigheden.dk/om-politiklagemyndigheden/"
+  ],
+  "begrundelse": "Adresse fundet via websøgning og åbnet; url og tilsynsrapporter belagt."
+ },
+ {
+  "emne": "Straffuldbyrdelsesloven § 45, stk. 3: klage til Patientombuddet over tvangsbehandling i Anstalten ved Herstedvester",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/982"
+  ],
+  "begrundelse": "Spørgsmålet er en fortolkning; ingen officiel tekst fundet, forarbejde uåbnet.",
+  "ny_beskrivelse": "Ingen yderligere hentet tekst afgør, hvordan 'Patientombuddet' i § 45, stk. 3 skal læses. En websøgning peger på, at en lovændring i 2011 (L 9, 2011-12) erstattede 'patientklagenævnet' med 'Patientombuddet'; forarbejdet er ikke åbnet. Passer ikke til kant, rettelse eller node."
+ }
+]

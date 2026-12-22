@@ -1,0 +1,48 @@
+[
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-afskedigelsesnaevnet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tvistighedsnaevnet-kendelser.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/start-din-klage/tvistighedsnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

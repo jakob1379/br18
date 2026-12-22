@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 32 · kanter: 36
+Noder: 36 · kanter: 42
 
 ```mermaid
 flowchart LR
@@ -17,6 +17,7 @@ flowchart LR
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     eu_dir_1991_271["Byspildevandsdirektivet – Rådets direktiv 91/271/EØF af 21. maj 1991"]:::eu
     eu_dir_2010_75["Direktiv 2010/75/EU om industrielle emissioner (IED)"]:::eu
+    eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
     eu_dir_2018_2001["Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning) (RED II), som ændret ved direktiv (EU) 2023/2413"]:::eu
     eu_reg_2006_1907["Forordning (EF) nr. 1907/2006 (REACH)"]:::eu
@@ -25,6 +26,7 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mst_dk["mst.dk (Miljøstyrelsens hjemmeside)"]:::kilde
@@ -45,9 +47,11 @@ flowchart LR
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
     plan_spildevandsplan["Spildevandsplan (inkl. tillæg)"]:::retsakt
     vejl_miljoeoplysningsloven["Vejledning om aktindsigt i miljøoplysninger (VEJ nr. 10564 af 2006)"]:::retsakt
+    vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
+    vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
-    min_miljoe -.->|delegation| sty_kystdirektoratet
-    min_miljoe -.->|delegation| sty_miljoestyrelsen
+    min_miljoe -->|delegation| sty_kystdirektoratet
+    min_miljoe -->|delegation| sty_miljoestyrelsen
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_miljoe_og_ligestilling
     lov_kemikalieloven -->|hjemmel_for| sty_miljoestyrelsen
     lov_kystbeskyttelsesloven -->|hjemmel_for| sty_kystdirektoratet
@@ -76,12 +80,18 @@ flowchart LR
     min_miljoe -->|klageinstans| sty_miljoestyrelsen
     sty_miljoestyrelsen -.->|klageinstans| fond_danak
     dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
+    sty_miljoestyrelsen -->|tilsyn| bek_risiko
+    sty_miljoestyrelsen -->|tilsyn| bek_olietanke
+    sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
+    sty_miljoestyrelsen -->|udsteder| vejl_stoej_transformationsomraader
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_spildevand -->|implementerer_EU| eu_dir_1991_271
     bek_vandindvinding -->|implementerer_EU| eu_dir_2020_2184
     bek_spildevand -->|implementerer_EU| eu_dir_2010_75
     bek_spildevand -->|implementerer_EU| eu_dir_2018_2001
+    bek_risiko -->|hjemmel_for| sty_politikredsene
+    vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
 ```
 
 [← Overblik](oversigt.md)

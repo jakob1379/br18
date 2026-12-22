@@ -1,0 +1,328 @@
+[
+ {
+  "hvor": "lov-statstidendeloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "6190",
+   "DocumentTitle": "Lov om Statstidende",
+   "Year": "2000",
+   "DiesSigni": "2000-05-31",
+   "Status": "Valid",
+   "Number": "419",
+   "PopularTitle": "Statstidendeloven",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-statstidendeloven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "6190",
+   "DocumentTitle": "Lov om Statstidende",
+   "Year": "2000",
+   "DiesSigni": "2000-05-31",
+   "Status": "Valid",
+   "Number": "419",
+   "PopularTitle": "Statstidendeloven",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-statstidendeloven.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "6190",
+   "DocumentTitle": "Lov om Statstidende",
+   "Year": "2000",
+   "DiesSigni": "2000-05-31",
+   "Status": "Valid",
+   "Number": "419",
+   "PopularTitle": "Statstidendeloven",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-statstidendeloven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "6190",
+   "DocumentTitle": "Lov om Statstidende",
+   "Year": "2000",
+   "DiesSigni": "2000-05-31",
+   "Status": "Valid",
+   "Number": "419",
+   "PopularTitle": "Statstidendeloven",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2000/419",
+   "lovtidende": "LOV nr. 419 af 31/05/2000"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-statstidende-2014.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-statstidende-2014.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "162572",
+   "DocumentTitle": "Bekendtgørelse om forskellige forhold vedrørende Statstidende",
+   "Year": "2014",
+   "DiesSigni": "2014-04-04",
+   "Status": "Valid",
+   "Number": "349",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-statstidende-2014.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "162572",
+   "DocumentTitle": "Bekendtgørelse om forskellige forhold vedrørende Statstidende",
+   "Year": "2014",
+   "DiesSigni": "2014-04-04",
+   "Status": "Valid",
+   "Number": "349",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-statstidende-2014.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "162572",
+   "DocumentTitle": "Bekendtgørelse om forskellige forhold vedrørende Statstidende",
+   "Year": "2014",
+   "DiesSigni": "2014-04-04",
+   "Status": "Valid",
+   "Number": "349",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2014/349",
+   "lovtidende": "BEK nr. 349 af 04/04/2014"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-statstidendeloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2000/419",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|bek-statstidende-2014",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-statstidendeloven|hjemmel_for|bek-statstidende-2014",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-statstidende-2014|hjemmel_for|kilde-statstidende",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-civilstyrelsen|udsteder|kilde-statstidende",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-civilstyrelsen|udsteder|kilde-lovtidende",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse eu-dec-2011-833.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-lovtidende.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-lovtidende.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ministerialtidende.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-statstidende.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lex.dk/Statstidende",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

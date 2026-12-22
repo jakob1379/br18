@@ -1,0 +1,105 @@
+[
+ {
+  "emne": "Enkeltreaktioners adressemønster og nummer",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Enkeltreaktioner ligger som HTML-sider under /tilsyn/inspektionsredegoerelser-og-afgoerelser/ÅÅÅÅ/mdr/<slug> (belagt for 2026/jun/danske_bank_290626); søgemaskiner viser også /tilsyn/inspektion-og-afgoerelser/..., men de sider gav 404 i værktøjet 22/12/2026. Intet fast nummer er set. Genbrugsvilkår (licens) findes ikke på arkivsiden eller i footerlinks (cookies, privatliv, tilgængelighed); søgt 22/12/2026.",
+  "kilder": [
+   "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626",
+   "https://www.finanstilsynet.dk/tilsyn/inspektion-og-afgoerelser"
+  ],
+  "begrundelse": "Åbnede arkivside, to enkeltsider og footer; ét websøg på mønsteret. Mønster og dato belagt, licens ikke fundet."
+ },
+ {
+  "emne": "Finanstilsynets vejledninger som selvstændig samling",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-finanstilsynet-lovsamling.dokumenttyper",
+   "rettelse kilde-finanstilsynet-lovsamling.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lovsamlingen har ingen egen vejledningsdatabase eller eget nummersystem: vejledninger står som VEJ-numre fra Retsinformation med link dertil. Om vejledningerne er bindende, og samlingens opdateringsfrekvens og licens, er ikke vist på siden; set 22/12/2026.",
+  "kilder": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling"
+  ],
+  "begrundelse": "Åbnede lovsamlingens forside og tværgående side. Nummersystem og dokumenttyper belagt; bindende, licens og opdatering ikke."
+ },
+ {
+  "emne": "Erhvervsankenævnets kendelser på det finansielle område",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "ean.naevneneshus.dk er en JavaScript-portal uden tekst for værktøjet, så filtre for finansielle sager kan ikke bekræftes. Erhvervsankenævnets årsberetning 2024 gengiver kendelser opdelt efter lov (fx betalingsloven, aktindsigt hos Finanstilsynet) med links til PDF-kendelser, og siger at afgørelserne kan indbringes for domstolene efter de almindelige regler; om alle finansielle sager offentliggøres, er ikke belagt. Søgt 22/12/2026.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+   "https://ean.naevneneshus.dk/media/documents/Kendelse_af_28-08-2025.pdf"
+  ],
+  "begrundelse": "Åbnede portal, årsberetning 2024 og en kendelse; ét websøg. Portalen kan ikke læses, intet belæg for fuld offentliggørelse."
+ },
+ {
+  "emne": "Finansiel Stabilitets etablering og klagevej",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-restrukturering-og-afvikling|hjemmel_for|org-finansiel-stabilitet",
+   "rettelse org-finansiel-stabilitet.hjemmel"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Etableringen er fundet: restruktureringsloven § 60 (omdannelse af Finansiel Stabilitet A/S til selvstændig offentlig virksomhed) og § 63. Klagevej over afviklingsafgørelser er stadig ikke fundet: loven indeholder ingen klagebestemmelse (kun § 11 om domstolsprøvelse af værdiansættelser); garantiloven § 23 b gælder kun Garantiformuen. Søgt 22/12/2026.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/24",
+   "https://www.retsinformation.dk/eli/lta/2024/39",
+   "https://fs.dk/om-os/regelgrundlag"
+  ],
+  "begrundelse": "Kørte lov og tekst på restruktureringsloven og garantiloven samt FS's regelgrundlag. Etablering belagt, klagevej findes ikke i loven."
+ },
+ {
+  "emne": "Hvilken minister godkender Det finansielle ankenævn efter 3/6/2026",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|lov-forbrugerklageloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsinformation fører forbrugerklageloven under Erhvervsministeriet pr. 12/11/2026 og lovens § 6 nævner Erhvervs- og vækstministeren; en 2026-kilde, der siger hvilken minister der godkender Det finansielle ankenævn efter 3/6/2026, er ikke fundet (KFST's 2025-rapport siger Erhvervsministeriet). Søgt 22/12/2026.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2015/524"
+  ],
+  "begrundelse": "Kørte lov og tekst på forbrugerklageloven; ét websøg på KFST's ressort. Intet 2026-dokument om ministeransvaret."
+ },
+ {
+  "emne": "Domstolsprøvelse af Finanstilsynets afgørelser",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "dom-domstolene|domstolsproevelse|sty-finanstilsynet"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/432",
+   "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf"
+  ],
+  "begrundelse": "FIL har ingen generel frist; kun særbestemmelser (§§ 199, 351), som kanten dækker. Nævnets afgørelser prøves efter almindelige regler, frister står i de enkelte love (årsberetning 2024)."
+ },
+ {
+  "emne": "Nationalbankens lov og forhold til ministeriet",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-danmarks-nationalbank.hjemmel",
+   "lov-danmarks-nationalbank.url",
+   "lov-danmarks-nationalbank.identifikatorer",
+   "org-danmarks-nationalbank.hjemmel",
+   "org-danmarks-nationalbank.url",
+   "kant min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+   "kant lov-danmarks-nationalbank|hjemmel_for|org-danmarks-nationalbank"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.nationalbanken.dk/da/om-os/hvad-siger-loven",
+   "https://www.retsinformation.dk/eli/lta/1936/116"
+  ],
+  "begrundelse": "Åbnede loven på Retsinformation og Nationalbankens lovside; lov, institution og ressortkant leveret."
+ }
+]

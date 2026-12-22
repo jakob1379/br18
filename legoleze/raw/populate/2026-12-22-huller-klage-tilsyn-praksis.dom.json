@@ -1,0 +1,18 @@
+[
+ {"hvor": "lov-voldgiftsloven.hjemmel", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-voldgiftsloven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "lov-voldgiftsloven.identifikatorer", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-justits|ressortansvar|lov-voldgiftsloven", "dom": "baerer", "grund": ""},
+ {"hvor": "kant dom-domstolene|domstolsproevelse|kommune-alle", "dom": "baerer", "grund": ""},
+ {"hvor": "kant naevn-planklagenaevnet|klageinstans|kommune-alle", "dom": "baerer", "grund": ""},
+ {"hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle", "dom": "baerer", "grund": ""},
+ {"hvor": "kant naevn-energiklagenaevnet|klageinstans|kommune-alle", "dom": "baerer", "grund": ""},
+ {"hvor": "kant naevn-energiklagenaevnet|klageinstans|min-klima-energi-og-forsyning", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-ankestyrelsen|tilsyn|kommune-alle", "dom": "baerer", "grund": ""},
+ {"hvor": "kant naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen", "dom": "delvist", "grund": "Belæg viser kun klage over afslag fra Sikkerhedsstyrelsen (nu Erhvervsstyrelsen), ikke generelt; gasloven udelukker klage over Erhvervsstyrelsens afgørelser."},
+ {"hvor": "kant min-erhverv|ressortansvar|lov-gassikkerhedsloven", "dom": "delvist", "grund": "Citatet er lovtekst med en minister; det viser ikke, at loven hører under Erhvervsministeriet i dag."},
+ {"hvor": "rettelse lov-retsplejeloven.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse naevn-konkurrenceankenaevnet.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse kilde-fob-database.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse org-voldgiftsnaevnet-byggeri.adgang", "dom": "delvist", "grund": "Betalingsmur bæres af belægget, men 'ingen offentlig kendelsesdatabase' modsiges: nævnet offentliggør selv i helt særlige tilfælde."}
+]

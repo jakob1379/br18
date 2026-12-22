@@ -1,0 +1,59 @@
+[
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-koebeloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/723",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/723",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1853",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-forsikring.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ankeforsikring.dk/kendelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ankeforsikring.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-forsikring.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ankeforsikring.dk/adm-ankenaevnet/Sider/viewdoc.aspx?CN=101759",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ankeforsikring.dk/adm-ankenaevnet/Sider/viewdoc.aspx?CN=101759",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

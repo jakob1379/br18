@@ -1,0 +1,18 @@
+[
+ {"hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-atex-produkter", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader", "dom": "baerer", "grund": ""},
+ {"hvor": "kant bek-brs-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-fyrvaerkeriloven", "dom": "baerer", "grund": ""},
+ {"hvor": "kant kommune-alle|tilsyn|lov-fyrvaerkeriloven", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-erhverv|ressortansvar|lov-fyrvaerkeriloven", "dom": "baerer", "grund": ""},
+ {"hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri-krav", "dom": "delvist", "grund": "Ministeriefeltet står ikke i det hentede udsnit; kun titel, gyldighed og EU-henvisninger fremgår."},
+ {"hvor": "kant sty-miljoestyrelsen|tilsyn|bek-risiko", "dom": "baerer", "grund": ""},
+ {"hvor": "kant kommune-alle|tilsyn|bek-risiko", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-arbejdstilsynet|tilsyn|bek-kontrol-risiko-stoerre-uheld", "dom": "delvist", "grund": "Risikobekendtgørelsen nævner kontrol-bekendtgørelsen kun i en betingelse; paastanden hviler på arbejdsmiljøloven."},
+ {"hvor": "kant kommune-alle|tilsyn|bek-skorstensfejer", "dom": "baerer", "grund": ""},
+ {"hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer", "dom": "delvist", "grund": "Viser omdøbning af styrelsen i bekendtgørelsen, ikke at den udsteder den; udstederfeltet mangler."},
+ {"hvor": "rettelse bek-eksplosionsfarlige-omraader.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse bek-eksplosiv-atmosfaere.url", "dom": "baerer", "grund": ""},
+ {"hvor": "rettelse bek-fyrvaerkeri-krav.url", "dom": "baerer", "grund": ""}
+]

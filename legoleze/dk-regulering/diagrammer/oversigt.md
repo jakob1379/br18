@@ -38,6 +38,7 @@ flowchart LR
     naevn_abortnaevnet["Abortnævnet"]:::klage
     sty_administrations_og_servicestyrelsen["Administrations- og Servicestyrelsen"]:::instans
     naevn_adoptionsnaevnet["Adoptionsnævnet"]:::klage
+    naevn_adoptionssamraadet["Adoptionssamrådet"]:::klage
     naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
     naevn_ankenaevnet_for_besoegsrestriktioner["Ankenævnet for Besøgsrestriktioner"]:::klage
     naevn_ankenaevnet_patenter_varemaerker["Ankenævnet for Patenter og Varemærker"]:::klage
@@ -117,6 +118,7 @@ flowchart LR
     naevn_jernbanenaevnet["Jernbanenævnet"]:::klage
     raad_kirkegaardsbestyrelser["Kirkegårdsbestyrelser"]:::instans
     naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
+    naevn_tilstandsrapporter["Klagenævnet for Tilstandsrapporter"]:::klage
     naevn_klagenaevnet_for_udbud["Klagenævnet for Udbud"]:::klage
     sty_klimadatastyrelsen["Klimadatastyrelsen"]:::instans
     raad_klimaraadet["Klimarådet"]:::instans
@@ -163,6 +165,7 @@ flowchart LR
     sty_skatteforvaltningen["Skatteforvaltningen"]:::instans
     raad_skatteraadet["Skatterådet"]:::instans
     sty_skattestyrelsen["Skattestyrelsen"]:::instans
+    sty_skibsregistrator["Skibsregistrator (Det Digitale Skibsregister, Dansk Skibsregister og Dansk Internationalt Skibsregister)"]:::instans
     raad_skibstilsynsraadet["Skibstilsynsrådet"]:::instans
     sty_slots_og_kulturstyrelsen["Slots- og Kulturstyrelsen"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
@@ -187,6 +190,7 @@ flowchart LR
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
     naevn_taksationskommissionen["Taksationskommissionen (naturbeskyttelsesloven)"]:::klage
     naevn_taksationsmyndighederne["Taksationskommissionerne og overtaksationskommissionerne (efter vejloven)"]:::klage
+    naevn_ve_taksationsmyndigheden["Taksationsmyndigheden (VE-lovens værditabs- og salgsoptionsordning)"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     tilsyn_it_tilsynet["Tilsynet med told- og skatteforvaltningens it-område (It-tilsynet)"]:::instans
     raad_tilsynsraadet["Tilsynsrådet (STAR)"]:::instans
@@ -291,11 +295,11 @@ flowchart LR
     min_skat_og_vaekst -->|ressortansvar| naevn_vurderingsankenaevn
     min_skat_og_vaekst -->|ressortansvar| naevn_motorankenaevn
     min_skat_og_vaekst -->|ressortansvar| tilsyn_it_tilsynet
-    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsstyrelsen
+    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsstyrelsen
     min_sundhed_og_kirke -.->|ressortansvar| sty_styrelsen_for_patientsikkerhed
-    min_sundhed_og_kirke -.->|ressortansvar| sty_styrelsen_for_patientklager
+    min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientklager
     min_sundhed_og_kirke -.->|ressortansvar| sty_laegemiddelstyrelsen
-    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsdatastyrelsen
+    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsdatastyrelsen
     min_sundhed_og_kirke -->|ressortansvar| sty_statens_serum_institut
     min_sundhed_og_kirke -.->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
     min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_patienterstatningen
@@ -382,6 +386,10 @@ flowchart LR
     min_miljoe -.->|ressortansvar| naevn_miljoemaerkenaevnet
     min_by_land_og_transport -.->|ressortansvar| org_sund_og_baelt_holding
     min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
+    min_erhverv -->|ressortansvar| naevn_tilstandsrapporter
+    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_ve_taksationsmyndigheden
+    min_social -.->|ressortansvar| naevn_adoptionssamraadet
+    min_erhverv -.->|ressortansvar| sty_skibsregistrator
 ```
 
 ## Ministerområder

@@ -1,0 +1,107 @@
+[
+ {
+  "emne": "Advokatnævnets publikationspraksis og hjemmeside",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-advokatnaevnet-afgoerelser.url",
+   "rettelse kilde-advokatnaevnet-afgoerelser.adgang",
+   "rettelse kilde-advokatnaevnet-afgoerelser.opdatering",
+   "rettelse naevn-advokatnaevnet.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afgørelser mod navngivne advokater offentliggøres på nævnets hjemmeside (afsnit 'Afgørelser mod navngivne advokater', /afgorelser/ er JavaScript-styret) og en årsberetning udgives hvert år. Retningslinjen (udateret i teksten) siger bøder fra 20.000 kr., ikke frifindelser eller salærsager. Fjernelse efter 12 måneder og om retningslinjen stadig gælder er ikke belagt (søgt 2026-12-22 på nævnets sider og PDF'en).",
+  "kilder": [
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+   "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/"
+  ],
+  "begrundelse": "Nævnets egne sider åbnet, PDF læst; sletningsfrist og aktualitet af retningslinjen ikke at finde i teksten."
+ },
+ {
+  "emne": "Hjemmesider for Advokatsamfundet, Advokatrådet og Advokatnævnet",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse naevn-advokatnaevnet.url",
+   "rettelse org-advokatsamfundet.url",
+   "rettelse raad-advokatraadet.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.xn--advokatnvnet-edb.dk/",
+   "https://www.advokatsamfundet.dk/",
+   "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/"
+  ],
+  "begrundelse": "Alle tre instansers sider åbnet via Advokatsamfundets forside og nævnets forside."
+ },
+ {
+  "emne": "Lovtekst for Retslægerådet og dets forretningsorden",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse raad-retslaegeraadet.url",
+   "rettelse raad-retslaegeraadet.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsinformations tekst for LOV 60/1961 og BEK 1068/2001 er stadig kun metadata (også /pdf, søgt 2026-12-22). Civilstyrelsens side Om Retslægerådet har afsnit om organisation og sammensætning og relevant lovgivning, ikke læst i denne kørsel. Operative bestemmelser mangler.",
+  "ny_type": "kun-pdf",
+  "kilder": [
+   "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+   "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet",
+   "https://www.retsinformation.dk/eli/lta/1961/60"
+  ],
+  "begrundelse": "Lovtekst utilgængelig i tool; levede url og dokumenttype fra Civilstyrelsen."
+ },
+ {
+  "emne": "Dommerudnævnelsesrådets forretningsorden og redegørelse",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsplejelovens § 43 d om årlig redegørelse er belagt i registry; udgivelsessted ikke fundet. Søgning 2026-12-22 gav kun Højesterets/domstolenes årsberetninger på domstol.dk, og domstol.dk kan ikke hentes af værktøjet. BEK 589/1999 har kun metadata.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/1999/589"
+  ],
+  "begrundelse": "Websøgning og Retsinformation uden belæg; domstol.dk spærret."
+ },
+ {
+  "emne": "Sø- og Handelsrettens og Tinglysningsrettens egne sider og afgørelsespraksis",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "domstol.dk (forside og undersider) giver 403/ingen tekst til værktøjet 2026-12-22, så retternes egne sider kan ikke læses. e-justice.europa.eu beskriver kun retternes kompetence, ikke URL eller afgørelsespraksis.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-specialised-courts/dk_da"
+  ],
+  "begrundelse": "Domstol.dk blokerer hentning; ingen anden officiel side med url."
+ },
+ {
+  "emne": "Den Særlige Klageret: url og afgørelsespraksis",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Websøgning 2026-12-22 viser enkelte afgørelser som PDF på domstol.dk, men domstol.dk kan ikke hentes af værktøjet, så url og praksis kan ikke citeres.",
+  "ny_type": "andet",
+  "kilder": [],
+  "begrundelse": "Domstol.dk spærret for hentning; kun søgesnippets."
+ },
+ {
+  "emne": "Indsamlingsnævnets klagevej og afgørelsesdatabase",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse naevn-indsamlingsnaevnet.url",
+   "rettelse naevn-indsamlingsnaevnet.adgang",
+   "kilde-indsamlingsnaevnets-afgoerelser.url",
+   "kilde-indsamlingsnaevnets-afgoerelser.adgang",
+   "kant dom-domstolene|domstolsproevelse|naevn-indsamlingsnaevnet",
+   "kant naevn-indsamlingsnaevnet|udsteder|kilde-indsamlingsnaevnets-afgoerelser",
+   "kilde-indsamlingsnaevnets-afgoerelser.hjemmel",
+   "kilde-indsamlingsnaevnets-afgoerelser.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/867",
+   "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/",
+   "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser"
+  ],
+  "begrundelse": "Loven læst: § 9 stk. 4, § 13 a, § 3 a. Afgørelsessiden hos Civilstyrelsen åbnet."
+ }
+]

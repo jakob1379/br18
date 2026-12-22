@@ -1,0 +1,145 @@
+{
+ "omraade": "brand",
+ "noder": [
+  {
+   "id": "org-ramboll-certificering",
+   "navn": "Rambøll, certificering (akkrediteret certificeringsorgan for brandrådgivere)",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Akkrediteret af DANAK til at certificere brandrådgivere inden for brandklasse 2, brandklasse 3 og 4 og til at foretage tredjepartskontrol.",
+    "belaeg": [
+     {
+      "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+      "citat": "Rambøll er akkrediteret af DANAK til at certificere brandrådgivere inden for brandklasse 2, brandklasse 3 og 4 og til at foretage tredjepartskontrol."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+    "belaeg": [
+     {
+      "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+      "citat": "Rambøll er akkrediteret af DANAK til at certificere brandrådgivere inden for brandklasse 2, brandklasse 3 og 4 og til at foretage tredjepartskontrol."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "certifikat for brandrådgivere",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+      "citat": "Er betingelserne for certificering opfyldt, udstedes et certifikat"
+     }
+    ]
+   },
+   "note": "Ét konkret certificeringsorgan fundet på organets egen side. En samlet officiel liste over akkrediterede certificeringsorganer er ikke fundet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "tf-braendbare-faste-stoffer",
+   "type": "henviser_til",
+   "to": "tf-brandfarlig-virksomhed-og-oplag",
+   "beskrivelse": "BEK 1070/2020 ophæver i § 10, stk. 2, nr. 6, tekniske forskrifter af 1. februar 1990 (TF-visse); bekendtgørelsen træder i kraft 1. juli 2020.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Følgende bekendtgørelser ophæves:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2020."
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Beredskabslovens § 17: politidirektøren koordinerer den samlede indsats ved større skader og sørger i fornødent omfang for varsling, afspærring og evakuering; § 10-kommissionen skal bestå af bl.a. politidirektøren. Politidirektøren leder politikredsen efter retsplejelovens § 110, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Den samlede indsats ved større skader koordineres i øvrigt af politidirektøren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "I forbindelse med indsættelse af redningsberedskabet skal politidirektøren i fornødent omfang sørge for varsling, afspærring, evakuering og andre nødvendige foranstaltninger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "hjemmel_for",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Risikobekendtgørelsen nævner politiet som tilladelses- og tilsynsmyndighed i sager efter lov om våben og eksplosivstoffer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Politiet, når politiet er tilladelses- og tilsynsmyndighed i sager efter lov om våben og eksplosivstoffer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1298",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    }
+   ]
+  },
+  {
+   "from": "fond-danak",
+   "type": "tilsyn",
+   "to": "org-ramboll-certificering",
+   "beskrivelse": "DANAK har akkrediteret organet og kan overvære certificeringsprøver som led i kontrollen med, at det lever op til kravene som akkrediteret certificeringsorgan.",
+   "belaeg": [
+    {
+     "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+     "citat": "DANAK kan, som et led i deres kontrol af, om Certificering, Rambøll til stadighed lever op til kravene som akkrediteret certificeringsorgan, overvære prøven eller projektfremlæggelsen."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "tf-braendbare-faste-stoffer",
+   "felt": "opdatering",
+   "versionshistorik": "I kraft 1/7/2020; ophæver bl.a. tekniske forskrifter af 1/2/1990 for visse brandfarlige virksomheder og oplag (§ 10, stk. 2, nr. 6).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2020."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+    }
+   ]
+  },
+  {
+   "id": "tf-brandfarlig-virksomhed-og-oplag",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+     "citat": "Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "brand-2: gasreglementet er ophævet (BEK 703/2022, set i katalog, ikke i registry). TF-visse = FSK 60227 (historisk). Registry-fejl: se status."
+}

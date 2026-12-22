@@ -1,0 +1,117 @@
+[
+ {
+  "emne": "Arbejdsmiljørådet/Arbejdsmarkedsrådet: vedtagelse og hjemmel",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-1656-2024-arbejdsmarkedsraad",
+   "raad-arbejdsmarkedsraadet",
+   "raad-arbejdsmiljoeraadet",
+   "lov-1656-2024-arbejdsmarkedsraad|hjemmel_for|raad-arbejdsmarkedsraadet",
+   "lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmarkedsraadet"
+  ],
+  "kilder": [],
+  "begrundelse": "Registret har LOV 1656/2024 som node med hjemmel_for-kant til Arbejdsmarkedsrådet og arbejdsmiljølovens kap. 12 (§ 66) i LBK 442/2026; Arbejdsmiljørådet står som nedlagt."
+ },
+ {
+  "emne": "Bemyndigelse/delegation fra ministeren til Arbejdstilsynet",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Søgt 22/12/2026: arbejdsmiljøloven (LBK 442/2026) har ingen bestemmelse, der delegerer bekendtgørelseskompetencen til Arbejdstilsynet; bekendtgørelserne (fx BEK 608/2026) hjemles i lovens enkelte bemyndigelser (bl.a. § 84) 'fastsættes efter bemyndigelse' og er udstedt under Beskæftigelses- og Ligestillingsministeriet med Arbejdstilsynet som udstedende enhed. Selve delegationsakten (bekendtgørelse eller ministerbeslutning) er ikke fundet; den eksisterende delegation-kant citerer kun offshoreloven.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/608",
+   "https://www.retsinformation.dk/eli/lta/2026/442"
+  ],
+  "begrundelse": "Delegationsakten er ikke fundet på Retsinformation eller via søgning; kun bemyndigelsesformlen i bekendtgørelserne ses."
+ },
+ {
+  "emne": "Bødeniveau og fængselsstraf i arbejdsmiljøsager",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-340-2025-arbejdsmiljoe-boeder.hjemmel",
+   "lov-340-2025-arbejdsmiljoe-boeder.url",
+   "lov-340-2025-arbejdsmiljoe-boeder.identifikatorer",
+   "lov-302-2026-arbejdsmiljoe-faengsel.hjemmel",
+   "lov-302-2026-arbejdsmiljoe-faengsel.url",
+   "lov-302-2026-arbejdsmiljoe-faengsel.identifikatorer",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-340-2025-arbejdsmiljoe-boeder",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-302-2026-arbejdsmiljoe-faengsel",
+   "kant lov-340-2025-arbejdsmiljoe-boeder|henviser_til|lov-arbejdsmiljoeloven",
+   "kant lov-302-2026-arbejdsmiljoe-faengsel|henviser_til|lov-arbejdsmiljoeloven",
+   "kant cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-340-2025-arbejdsmiljoe-boeder",
+   "kant cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-302-2026-arbejdsmiljoe-faengsel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+   "https://www.retsinformation.dk/eli/lta/2025/340",
+   "https://www.retsinformation.dk/eli/lta/2026/302"
+  ],
+  "begrundelse": "Grundbøden steg 1/7/2025 ved LOV 340/2025 (36.900/66.900 kr.); fængselsniveauer ved LOV 302/2026. Begge vedtaget og nu noder med kanter; Rigsadvokatmeddelelsen bekræfter tallene."
+ },
+ {
+  "emne": "De 19 sammenskrevne arbejdsmiljøbekendtgørelser 1/7/2026: numre og indhold",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Listen på 19 er bekræftet 22/12/2026 af Arbejdstilsynets nyhed 1/7/2026: BEK 594-601, 603-612 og 618 (618 afløser 602 om skiftende arbejdssteders indretning). BEK 613 (grænseværdier), 581 og 582 (kemiske agenser, CMR) hører ikke til de 19. Bygge og anlæg (BEK 2107/2021), tekniske hjælpemidler (BEK 428/2022) er ikke nummereret om og står uden for de 19; bygherrens pligter er BEK 1003/2026. Kun 6 af de 19 er noder i registret (595, 600, 605, 608, 609, 611); resten mangler som noder.",
+  "kilder": [
+   "https://at.dk/nyheder/2026/07/arbejdstilsynet-udsteder-19-sammenskrevne-bekendtgoerelser/"
+  ],
+  "begrundelse": "Listen er bekræftet, men svaret er en fakta-note og passer ikke i node/kant/rettelse; ingen nye noder bestilt af hullet."
+ },
+ {
+  "emne": "Gennemførelse af CMRD 2004/37/EF",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-kraeftrisiko",
+   "bek-kraeftrisiko|implementerer_EU|eu-dir-2004-37",
+   "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/582",
+   "https://www.retsinformation.dk/eli/lta/2026/613"
+  ],
+  "begrundelse": "CMR-direktivet gennemføres af BEK 582/2026 (bek-kraeftrisiko) og nævnes i BEK 613/2026 (grænseværdier); BEK 581/2026 nævner kun 98/24/EF. Kanterne findes."
+ },
+ {
+  "emne": "Klagevej for Erhvervsstyrelsens markedsovervågningsafgørelser og Færdselsstyrelsens AFIR-afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Søgt 22/12/2026: Færdselsstyrelsens AFIR-afgørelser: AFI-loven § 15, stk. 2 overlader klageregler til ministeren, og BEK 787/2025 § 13 giver klage til transportministeren, med undtagelser i §§ 14-20 som ikke omfatter AFI-loven; kanten min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen dækker det. Erhvervsstyrelsen: produktlovens § 34 (LBK 22/2026) udelukker klage til anden administrativ myndighed; maskiner, CPR og gas er ikke afklaret (gas: se gasloven § 24 a).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/787",
+   "https://www.retsinformation.dk/eli/lta/2024/1043",
+   "https://www.retsinformation.dk/eli/lta/2026/22"
+  ],
+  "begrundelse": "Færdselsstyrelsen afklaret og dækket; Erhvervsstyrelsens klagevej kun afklaret for produktloven (ingen), ikke maskiner/CPR."
+ },
+ {
+  "emne": "Officiel kilde til Rigsadvokatmeddelelsen (CIR1H 9502/2026)",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.url",
+   "rettelse cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9502"
+  ],
+  "begrundelse": "Meddelelsen findes som CIR1H 9502/2026 på Retsinformation (udstedt af Rigsadvokaten, gældende), en officiel kilde; node-url og identifikatorer rettes dertil."
+ },
+ {
+  "emne": "Overførsel af naturgasområdet fra Arbejdstilsynet",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Datoen 1/3/2023 er set 22/12/2026 i Sikkerhedsstyrelsens foredrag på Grønne Gasdage 26/9/2023: 'Overtaget fra Arbejdstilsynet d. 1. marts 2023'. Erhvervsstyrelsens vejledning om ny gaslovgivning nævner også overtagelsen. Selve ressortoverdragelsen (kgl. resolution eller bekendtgørelse) er ikke fundet; kun sekundære kilder bærer datoen.",
+  "kilder": [
+   "https://www.danskindustri.dk/globalassets/medlemsforeninger/green-gas-denmark/gronne-gasdage-2023/dag1_spor3.pdf?v=251107",
+   "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej"
+  ],
+  "begrundelse": "Dato bekræftet af styrelsens eget foredrag, men overdragelsesakten er ikke fundet og svaret passer ikke i en claim-form."
+ }
+]

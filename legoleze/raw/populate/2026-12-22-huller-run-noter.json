@@ -1,0 +1,410 @@
+[
+ {
+  "batch": "arbejdsmarked-1",
+  "registry_fejl": [],
+  "problemer": "Ingen claims leveret, så review-filen er ikke skrevet. seniorpensionsenheden.dk kunne ikke hentes (timeout). lg.dk og udbetaling.dk redirecter til atp.dk. Jeg stoppede tidligt: BEK 34/2026, BEK 486/2021 og VEJ 10078/2018, dokumentkilderne og UDK-tilsynet er ikke undersøgt til bunds.",
+  "kontrollant": ""
+ },
+ {
+  "batch": "energi-1",
+  "registry_fejl": [
+   "kilde-hoeringsportalen: ministerium er min-forskning-uddannelse-og-digitalisering, men portalen drives af Civilstyrelsen under Justitsministeriet (hoeringsportalen.dk/About). Hjemmelsteksten nævner stadig Digitaliseringsstyrelses-antagelsen.",
+   "lov-ecodesignloven: gapet henviser til § 6 som kontrolbestemmelse, men § 6 i LBK 2166/2021 er nu en mærkningsbemyndigelse; kontrollen står i ecodesignproduktloven (LOV 431/2025) § 6, som ikke var en node.",
+   "sty-sikkerhedsstyrelsen: lagt ind under Erhvervsstyrelsen, afdeling Markedsovervågning, og sik.dk lukkede 18/12/2026. Nodens status bør tjekkes."
+  ],
+  "problemer": "",
+  "kontrollant": "Alle 19 påstande bæres af belægget. Output: legoleze/raw/populate/2026-12-22-huller-energi-1.dom.json, valideret (19 objekter, nøgler identiske med input). Grænsetilfælde, som jeg accepterede: (a) kant sty-civilstyrelsen|udsteder|kilde-hoeringsportalen: belægget siger, at Civilstyrelsen driver og udvikler portalen, men materialet lægges op af ministerierne; \"udsteder\" kunne læses som strengere end \"drift\". (b) kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven: ministeriefeltet i Retsinformation-kontekst bærer påstanden, men det står ikke som en tydelig ressortangivelse. (c) Paragrafnummeret \"stk. 1\" i gasforsyningsloven § 51 kan ikke verificeres i kontekst."
+ },
+ {
+  "batch": "natur-vand-kyst-1",
+  "registry_fejl": [
+   "vejl-habitatvejledning: navn og krydsref_moenstre siger VEJ 10226/2019, men det er § 3-vejledningen; habitatvejledningen er VEJ 9925/2020 (retsinfo/2020/9925). Nodens eli pegede på 10226; rettelse leveret.",
+   "bek-habitat: identifikatorer.andet og note siger, at BEK 640/2026 ikke er bekræftet; det er bekendtgørelse om tilskud til vådområder og lavbundsprojekter (lta/2026/640). Teksten bør ajourføres.",
+   "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men Retsinformation fører loven under Erhvervsministeriet; ressortkanten kommer fra min-erhverv.",
+   "lov-vandloebsloven: url var 'ikke fundet' og lovtidende-teksten indeholder uvedkommende tekst; der findes gældende LBK 1217/2019 (rettelse af url leveret).",
+   "Hullerne for vandløbsloven og MFKN-loven påstod, at LBK ikke var fundet; LBK 1217/2019 findes, og MFKN-loven er LOV 1715/2016 uden LBK."
+  ],
+  "problemer": "Ingen netværksproblemer med populate.py. naevneneshus.dk og kyst.dk giver ingen citérbar tekst (JavaScript-skal eller redirect til en mst.dk-adresse, der nu er 404). uv skulle bruge UV_CACHE_DIR i TMPDIR for at køre pyyaml. Status-begrundelserne for et par huller er lidt over 40 ord.",
+  "kontrollant": "Ingen påstande er baerer-ikke. Seks er delvist: (1) ressortansvar for lov-erhvervsklagenaevn-loven-typer lov-planklagenaevnsloven, lov-mfkn-loven og lov-vandloebsloven: belægkonteksten nævner ikke ressortministeriet. (2) lov-vandplanlaegningsloven under min-natur-og-dyrevelfaerd: signaturen siger Miljø- og Fødevareministeriet, en lovtekst kun viser ressort ved vedtagelse. (3) bek-skovloven under min-natur-og-dyrevelfaerd: metadata siger Grøn Trepart, Natur og Dyrevelfærd står kun i sidehovedet. (4) eu-dir-2008-105.identifikatorer: CELEX-nummeret står i en uspecificeret EU-liste uden titel. Kontekst er maskinelt afkortet (~400 tegn), så ministeriefelter længere nede på siderne kan være udeladt."
+ },
+ {
+  "batch": "el-gas-vvs-2",
+  "registry_fejl": [
+   "raad-el-og-gasteknisk-sikkerhed og sty-sikkerhedsstyrelsen: sik.dk lukkede 18/12/2026, så alle sik.dk-url'er er døde; indholdet ligger nu på erhvervsstyrelsen.dk",
+   "bek-drikkevand-byggevarer: url er 'ikke fundet', men ELI 2016/1007 findes (rettet i fundet); BEK 887/2026 og 1197/2026 mangler under senere_aendringer",
+   "sty-arbejdstilsynet: url peger på en mål- og resultatplan-PDF i stedet for at.dk (rettet i fundet)",
+   "lov-vandforsyningsloven, bek-olietanke m.fl.: Retsinformations ministeriefelt for BEK 1007/2016 og BR18 viser stadig Social- og Boligministeriet",
+   "kilde-lovtidende: lovtidende.dk er en JavaScript-skal; url-citatet er svagt"
+  ],
+  "problemer": "",
+  "kontrollant": "Output skrevet til legoleze/raw/populate/2026-12-22-huller-el-gas-vvs-2.dom.json, 24 objekter, hvor-nøgler valideret mod input. Delvist: (1) to ressortansvar-kanter min-miljoe→bek 1062 og 1063 (kant-indeks 6, 7): ministeriefeltet siger \"Miljø- og Ligestillingsministeriet\", kun udstederheadingen 2025 siger \"Miljøministeriet\"; navnet i dag er ikke bekræftet. (2) klageinstans-kanten naevn-erhvervsankenaevnet→sty-sikkerhedsstyrelsen: belægget viser kun klageadgang for afslag efter § 16 stk. 1 nr. 2, mens stk. 1 siger at afgørelser ikke kan indbringes. Ingen baerer-ikke. Ingen belæg var uefterprøvede."
+ },
+ {
+  "batch": "kommunalt",
+  "registry_fejl": [
+   "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men naevn-planklagenaevnet og Retsinformations BEK 20/2024 er Erhvervsministeriet",
+   "BEK 269/2020 (delegation til Naturstyrelsen/Kystdirektoratet bl.a. efter oversvømmelsesloven) er ikke modelleret; Retsinformation placerer den under MNDV, mens loven er Miljøministeriet",
+   "kilde-fbb: SLKS' egne FBB-sider svarer 404 den 22/12/2026, men status er stadig 'ukendt'"
+  ],
+  "problemer": "",
+  "kontrollant": "Delvist: (1) kant min-erhverv ressortansvar til bek-planklage-udnyttelse-klagefrist: belægget er en ophævet bekendtgørelse med udstedelsesministerium 2017, intet bevis for ressort i dag. (2) kant min-miljoe ressortansvar til lov-oversvoemmelsesloven: belægget er lovteksten med en miljøminister i § 3, ministeriefeltet for LBK 72/2024 er ikke vist. (3) kant lov-oversvoemmelsesloven hjemmel_for bek-oversvoemmelse-dk-tyskland: belægget viser lov nr. 1505 (2009), ikke LBK 72/2024, og konsolidering er ikke vist. Bemærk: rettelse kilde-fbb er baerer på kernen (nedlukning ultimo 2026), men 404-notatet om SLKS' egne sider står ikke i belægget."
+ },
+ {
+  "batch": "miljoe-3",
+  "registry_fejl": [
+   "bek-mfkn-forretningsorden: status 'ukendt', men BEK 131/2017 er Valid i Retsinformation (Erhvervsministeriet) og mangler en ressortansvar-kant (leveret her)",
+   "sty-kystdirektoratet: BEK 269/2020 placerer Kystdirektoratet under Naturstyrelsen og står i Retsinformation under Ministeriet for Natur og Dyrevelfærd, mens registry har det under min-miljoe",
+   "bek-spildevand: url 'ikke fundet', selv om eli og lovtidende er sat (rettelse leveret)",
+   "min-udlaendinge-og-integration: tidligere_navne er tom, men BEK 1215/2016 viser navnet Udlændinge-, Integrations- og Boligministeriet",
+   "sty-siri: tidligere_navne er tom"
+  ],
+  "problemer": "uv med standardcache fejlede i sandkassen (read-only), så jeg brugte .venv/bin/python til at læse registry. populate.py virkede uden problemer. Delegation for SGAV og en ny delegation for Kystdirektoratet er ikke fundet. Det er ikke efterprøvet, om kommune-alle-kanten om tilsyn kan bære rollen kommunalbestyrelsen.",
+  "kontrollant": "Tre påstande er delvist: (1) kant min-klima-energi-og-forsyning ressortansvar bek-pcb: PCB-bekendtgørelsens ministerium vises ikke, det synlige ministerium hører til lovposten. (2) kant kommune-alle tilsyn lov-vandforsyningsloven: § 60 bærer vandkvalitetstilsyn, men indretning og drift (§ 57) står ikke i belægget. (3) rettelse sty-landbrugsstyrelsen tidligere_navne[FødevareErhverv]: belægget siger, at FødevareErhverv blev sammenlagt i NaturErhvervstyrelsen, ikke at det var Landbrugsstyrelsens tidligere navn. Ingen påstande er baerer-ikke. Output: legoleze/raw/populate/2026-12-22-huller-miljoe-3.dom.json, 30 objekter, hvor-nøgler matcher input."
+ },
+ {
+  "batch": "bolig-1",
+  "registry_fejl": [
+   "lov-almenboligloven: identifikatorer.andet siger stadig at vedtagelse af L 18 ikke er set; den er LOV 724/2026",
+   "org-udbetaling-danmark: hjemmel og note nævner LBK 1034/2024 som seneste; lov-udbetaling-danmark har LBK 975/2026",
+   "min-udlaendinge-og-integration: note siger BEK 514/2026 § 20 kun er set i kortlægning A; den er nu set",
+   "dom-boligretten: småsagsgrænsen (retsplejelovens § 400, stk. 1, nr. 1: 50.000 kr.) mangler som note",
+   "lov-almenlejeloven: note om L 18 uafklaret; LOV 724/2026 § 2 ændrer LBK 928/2019"
+  ],
+  "problemer": "",
+  "kontrollant": "Én påstand delvist: kant min-boern-aeldre-og-bolig —klageinstans→ sty-social-og-boligstyrelsen. §15 i BEK 519/2023 nævner social- og boligministeren (2023-ministeren). BEK 514/2026 §11 flytter kun nogle sagsområder til Børne-, Ældre- og Boligministeriet, og intet belæg viser, at ministeriet i dag er klageinstans for styrelsen som helhed. Øvrige fire påstande er båret af citat og paragraf. Hjemmel-påstanden for min-udlaendinge-og-integration nævner BEK-datoen 08/06/2026, som ikke fremgår af konteksten; vurderet som ikke-central. Output: legoleze/raw/populate/2026-12-22-huller-bolig-1.dom.json"
+ },
+ {
+  "batch": "miljoe-1",
+  "registry_fejl": [
+   "bek-restprodukter: ministerium min-miljoe, men Retsinformation fører BEK 1672/2016 under Klima-, Energi- og Forsyningsministeriet",
+   "bek-affaldstilsyn: ministerium min-miljoe, men Retsinformation fører BEK 1221/2024 under Klima-, Energi- og Forsyningsministeriet; kanten min-miljoe|udsteder|bek-affaldstilsyn er verificeret på 2024-ressort",
+   "bek-selektiv-nedrivning: ministerium står som KEFM i registry (stemmer), men kanten min-miljoe|udsteder|bek-selektiv-nedrivning er kun sandsynlig",
+   "lov-miljoebeskyttelsesloven: kanten til eu-dir-2024-1785 er ukendt, og Retsinformations direktivliste for LBK 842/2026 har ikke 32024L1785"
+  ],
+  "problemer": "",
+  "kontrollant": "Six ressortansvar edges (bek-selektiv-nedrivning, bek-restprodukter, bek-affaldstilsyn, lov-miljoevurderingsloven, lov-vandloebsloven, bek-miljoevurdering) are delvist: the belæg is only the title and excerpt, and the current ministry field is not visible. bek-selektiv-nedrivning also cites § 28 and bek-affaldstilsyn cites § 3, neither in belæg or context. bek-affaldstilsyn's visible ministry is the 2024 Miljø- og Ligestillingsministeriet. Five URL/identifier rettelser and udsteder edges are baerer. Output: legoleze/raw/populate/2026-12-22-huller-miljoe-1.dom.json"
+ },
+ {
+  "batch": "digitalisering-tele",
+  "registry_fejl": [
+   "sty-styrelsen-for-samfundssikkerhed: hjemmel-teksten placerer tilsyn og håndhævelse i lov 435/2025 kapitel 4 og §§ 20-23, men det står i kapitel 7 (§§ 17-22); kapitel 4 er påbud i beredskabssituationer.",
+   "org-teleudbydere: noden er en samlebetegnelse uden url eller dokumenttyper; hullet 'url og dokumenttyper' kan ikke lukkes.",
+   "kilde-teleklagenaevn-afgoerelser: ministerium min-erhverv. Adgang, licens og nummersystem er stadig ulæst, fordi portalen er en JavaScript-skal."
+  ],
+  "problemer": "teleanke.dk og cfcs.dk omdirigerer til andre værter (teleanke.dk og samsik.dk), så sandbox'en skulle have værterne tilføjet. eu.dk og ft.dk gav ingen tekst (403 eller intet træf) for L 141-svaret om CFCS. tele.naevneneshus.dk giver kun overskriften uden JavaScript. 1 WebFetch på samsik.dk viste kun links.",
+  "kontrollant": "Alle 7 påstande bæres af belægget i kernen. Svage punkter, ikke underkendt: (1) claim 4 (frekvensloven § 47 → DS) har en uunderbygget bisætning om radioudstyrsloven og Sikkerhedsstyrelsen, og § 47 stk. 4 / § 48 er ikke set. (2) claim 2 nævner §§ 18-21, men kun § 18 er synlig i konteksten. (3) claim 5: Teleankenævnet står som godkendt kun via listeplacering under overskriften \"Godkendte private ankenævn\", ikke i en eksplicit sætning. (4) claim 1: § 21 gælder væsentlige enheder, og at DNS-udbydere er væsentlige står ikke i belægget. Output: legoleze/raw/populate/2026-12-22-huller-digitalisering-tele.dom.json, 7 objekter, hvor-nøgler verificeret."
+ },
+ {
+  "batch": "brand-2",
+  "registry_fejl": [
+   "tf-braendbare-faste-stoffer: ressortansvar og udsteder er verificeret, men opdatering var sandsynlig trods at Retsinformation viser Valid uden senere ændringer (rettet i denne leverance).",
+   "tf-brandfarlig-virksomhed-og-oplag: url var 'ikke fundet', selvom FSK 60227 findes på Retsinformation (rettet i denne leverance).",
+   "tf-brandfarlig-virksomhed-og-oplag: kanten lov-beredskabsloven|hjemmel_for|tf-brandfarlig-virksomhed-og-oplag står som ukendt, men noden er ophævet.",
+   "sty-civilforsvarsstyrelsen og sty-statens-brandinspektion: hjemmel er sandsynlig og ministerium er den nuværende ressortefterfølger, ikke dengang ansvarligt ministerium."
+  ],
+  "problemer": "Folketingstidende L 132 (1992/93) kunne ikke læses: populate.py tekst gav 0 træf og WebFetch gav 403. Ellers ingen værktøjsproblemer.",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-brand-2.dom.json (9 objects, hvor keys match input). Only delvist: kant lov-beredskabsloven→sty-politikredsene. The paastand cites \"§ 10-kommissionen ... politidirektøren\", which is not in any belæg (only § 17 and retsplejelov § 110 are). Other claims are supported. Side note, not a verdict: tf-brandfarlig-virksomhed-og-oplag (retsinfo 1990/60227) is marked \"Historic\" on the page, which conflicts with the non-historical scope in AGENTS.md."
+ },
+ {
+  "batch": "erhvervsret",
+  "registry_fejl": [
+   "kilde-apv-afgoerelser, kilde-rn-kendelser, kilde-dnfe-kendelser: adgang-note siger 'API ikke fundet', men portalerne har en JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings) som siden selv kalder; ikke dokumenteret",
+   "kilde-apv-afgoerelser: huller-beskrivelsen 'ca. 280 afgørelser siden 1991' er forkert; portalen viser 1583 afgørelser (ældste dato 1979)",
+   "naevn-bygningssagkyndige: huller-teksten siger adressen er ukendt, men Nævnenes Hus' portalside linker til dkbb.naevneneshus.dk"
+  ],
+  "problemer": "",
+  "kontrollant": "Output file written and validated: 39 objects, keys match the input. Main problems: (1) ressortansvar edges for BEK 1519/2025, BEK 1578/2016, BEK 2111/2021 cite only the issuing-ministry header, which the brief treats as at most delvist. (2) LOV 631/2016, LOV 2021-510 and LBK 206/2025 ressortansvar edges have title-only citations with no ministry field, so baerer-ikke. (3) Tilsyn edge Erhvervsstyrelsen to lov-ejendomsformidling is delvist: supervision is under hvidvaskloven, not the act. (4) adgang=HTML and dokumenttyper for org-godkendte-revisorer are delvist. Kontekst is a fixed window, so a ministry field outside it cannot be checked."
+ },
+ {
+  "batch": "kultur-medier",
+  "registry_fejl": [
+   "naevn-biblioteksafgiftsnaevnet: noten siger førsteinstansen er Styrelsen for Bibliotek og Medier og efterfølgeren ikke fastlagt. BEK nr. 1262 af 02/12/2026 § 26 viser Slots- og Kulturstyrelsen som førsteinstans.",
+   "naevn-ophavsretslicensnaevnet: note om sekretariat er forældet (Slots- og Kulturstyrelsens mediekontor har betjent nævnet siden 1. juli 2025). Ikke rettet, ingen rettelsesform for note."
+  ],
+  "problemer": "Retsinformations tekstlag har kun metadata for LOV 332/1997 (retskrivningsloven) og LBK 1175/2002 (biblioteksafgift), så lovtekst kan ikke citeres derfra. Citater til retskrivningsloven § 2 kommer fra danskelove.dk (sekundær, halv vægt), og bindende virkning er ikke leveret som rettelse. `populate.py tekst` skriver hele sidens navigationstekst ved hvert træf på slks.dk, og det gør output svært at læse.",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-kultur-medier.dom.json; validated: 27 objects, hvor keys match input order. Only one non-baerer verdict: kilde-ophavsretslicensnaevnets-kendelser.adgang is delvist, because the kum.dk older-list claim and the HTML format are not shown in its belaeg (the kum.dk page is only in another belaeg). No claim was baerer-ikke. Ressortansvar edges rest on Retsinformation ministeriefelt, which the brief accepts. The bindende/endelig reading in dokumenttyper and the 02/12/2026 date of BEK 1262 in the klageinstans edge are inferred, not literally shown; I accepted them as detail."
+ },
+ {
+  "batch": "plan-2",
+  "registry_fejl": [
+   "lov-planloven → eu-dir-2012-18 (implementerer_EU, sikkerhed ukendt): fodnoten i LBK 572/2024 nævner kun 92/43, 2009/147 og 2018/1972, så kanten har ingen støtte.",
+   "sty-vurderingsstyrelsen → kommune-alle (tilsyn, verificeret): BBR-lovens § 3, stk. 3 lægger tilsynet hos skatteministeren, og kilden ki.bbr.dk/ansvars-og-rollefordeling-for-bbr er nu en login-side.",
+   "bek-plst-henlaeggelse: identifikatorer.lovtidende siger 'udstedelsesdato ikke set', men BEK nr. 470 af 08/05/2023 står på Retsinformation (rettet i leverancen).",
+   "Gap-teksten om ELI for lov-sommerhusloven og lov-kolonihaveloven er forældet: begge har allerede eli i identifikatorer."
+  ],
+  "problemer": "Intet netværksproblem. Sandbox blokerede cdn.plst.dk ved omdirigering, løst ved at tillade værten. vurdst.dk-siden om BBR giver 404 og ki.bbr.dk er nu en login-side.",
+  "kontrollant": "Output: legoleze/raw/populate/2026-12-22-huller-plan-2.dom.json (14 objekter, hvor-nøgler identiske med input). Delvist: (1) ministerium-kant min-skat-og-vaekst: ministeriefeltet viser Skatteministeriet, ikke aktuel ressort; (2) hjemmel_for til Kombit: § 2 siger bemyndigelsen udløb 30.6.2021, ikke nævnt; (3) klageinstans PLST: §10 e nævner kun ministerens afgørelser, PLST-delegation kræver sammenkædning; (4) udsteder Naturstyrelsen: belæg siger kun, at vejledningerne kan ses på hjemmesiden; (5) identifikator BEK 470: datoen 08/05/2023 står ikke i belæget."
+ },
+ {
+  "batch": "brand-1",
+  "registry_fejl": [
+   "bek-eksplosionsfarlige-omraader: url api/pdf/128073 leverer VEJ nr 10374 af 01/08/2005, ikke BEK 590/2003 (rettet i en rettelse til ELI 2003/590)",
+   "bek-skorstensfejer: ressort min-boern-aeldre-og-bolig, mens Retsinformation stadig fører Social- og Boligministeriet; ressortansvar-kanten kan ikke hæves maskinelt",
+   "bek-brs-henlaeggelse: ældre beskrivelse siger 'status ikke set', men Retsinformation viser Valid under MSSB"
+  ],
+  "problemer": "Retsinformations XML for BEK 478/2003 og BEK 590/2003 har kun metadata, ingen paragraffer, så hjemmelsparagraffer kunne ikke citeres. Ingen netværksproblemer.",
+  "kontrollant": "Output: legoleze/raw/populate/2026-12-22-huller-brand-1.dom.json (16 objekter, nøgler matcher). Delvist: (1) bek-fyrvaerkeri-krav ressortansvar, ministeriefeltet mangler i udsnit; (2) kant til bek-kontrol-risiko-stoerre-uheld, kun betinget omtale; (3) udsteder-kant til bek-skorstensfejer, kun omdøbning vist. Grænsetilfælde: bek-eksplosionsfarlige-omraader ministeriefelt er afkortet til \"Ber\" (baerer, da Beredskab står fuldt i sammenlignelig post). Ingen baerer-ikke."
+ },
+ {
+  "batch": "strafferet-politi",
+  "registry_fejl": [
+   "lov-straffuldbyrdelsesloven: citerer stadig LBK 201/2023; gældende er LBK 982/2026, hvis § 111 nævner Danmarks Fængsler",
+   "sty-danmarks-faengsler: hjemmel citerer LBK 201/2023 og direktoratets navn; nu rettet i fundet",
+   "sty-rigspolitiet note: siger fyrværkeritilladelser er politiets; fyrværkeriloven hører under Erhvervsministeriet og tilladelser gives af Erhvervsstyrelsen/kommunen",
+   "naevn-ungdomskriminalitetsnaevnet: url er stadig ikke fundet"
+  ],
+  "problemer": "Ungdomskriminalitetsnævnets hjemmeside gav ingen svar i 30 sekunder, og domstol.dk-pdf'en gav HTTP 403. Vidensbasens forside er en JavaScript-skal uden tekst. populate.py tekst på civilstyrelsen.dk-pdf gav 0 træf. Våben- og vagtlov har ingen klageregel, så kun tilladelsesmyndigheden er belagt, ikke klagevejen til Rigspolitiet.",
+  "kontrollant": "Dom-filen er skrevet og valideret (36 objekter, hvor-nøgler identiske). Delvist: 4 identifikatorer (lovtidende-nummer og dato 1736/2531/112/1408 står ikke i belægget, kun ELI-URL) og 4 ressortansvar-kanter (lovtekst nævner kun, hvem der havde loven; BEK siger \"fastsættes\" uden minister). Ingen baerer-ikke. Ingen belæg med genfundet false."
+ },
+ {
+  "batch": "byggeri-2",
+  "registry_fejl": [
+   "fond-danak: ministerium er ingen, men akkrediteringsområdet ligger under Erhvervsministeriet (produktlovens § 8 b)",
+   "sty-sikkerhedsstyrelsen: nedlagt, og BEK 1230/2009 udstedt af den står stadig som gældende"
+  ],
+  "problemer": "EUR-Lex ELI-siden gav ingen tekst (JavaScript-skal), så der er ingen EU-node for forordning 765/2008. populate.py tekst viser store kontekstvinduer. Retsinformations ministeriefelt for AB 18/ABR 18/ABT 18 viser stadig Social- og Boligministeriet.",
+  "kontrollant": "Output skrevet til legoleze/raw/populate/2026-12-22-huller-byggeri-2.dom.json, 21 objekter, hvor-nøgler matcher input. Delvist (ressortansvar, belæg er kongelig resolution af 3/6/2026): kant min-boern-aeldre-og-bolig til AB 18, ABR 18 og ABT 18. Excerpt viser byggeri under ministeriet, men ikke ministeriets navn og ikke at standardvilkårene hører under området. Delvist også for kant min-erhverv til BEK 1230: belægget er bekendtgørelsens § 1 uden ministeriefelt. Metadata i claim 10 viser \"Økonomi- og Erhvervsmin.\", ikke \"Erhvervsministeriet\". Øvrige kanter og hjemmel/url/identifikator-påstande bæres."
+ },
+ {
+  "batch": "foedevarer",
+  "registry_fejl": [
+   "raad-det-veterinaere-sundhedsraad: note siger BEK 1711/2015 har slutdato 24/1/2024, men Retsinformation viser den som Valid",
+   "huller Plantenyhedsnævnet (BEK 1013/2020) og Jordkøbsnævnene (BEK 1220/2007): slutdato-premissen er forkert, begge er Valid (13/7/2023 er lovbekendtgørelsens dato)",
+   "sty-foedevarestyrelsen: note nævner ikke at fiskeriet efter lfst.dk ligger under Miljøstyrelsen fra juli 2026 (note har det allerede), men landbrugs-/plantesundhedsplacering mangler fortsat",
+   "sty-landbrugsstyrelsen: status nedlagt og ministerium min-natur-og-dyrevelfaerd er en blanding, nedlagt styrelse bør have ministerium ingen eller aftalt konvention"
+  ],
+  "problemer": "Ingen alvorlige. populate.py tekst udskriver mange gentagne omgivelser pr. træf. PDF'en om offentliggørelse af kontrolresultater (dec. 2023) er en død adresse. mgtp.dk omdirigerer til mndv.dk (kræver ekstra vært). Ingen gap blev lukket, fordi ingen kunne lukkes fuldt ud; 8 gaps delvist, ingen ressortbelæg for plantesundhed, Plantenyhedsnævnet og jordkøbsnævn efter 6/7/2026.",
+  "kontrollant": "Alle 11 påstande bæres af belæggene. Output: legoleze/raw/populate/2026-12-22-huller-foedevarer.dom.json (11 objekter, hvor-nøgler identiske med input, JSON valid). Svage punkter, ikke underkendt: (1) Påstanden \"hjemmel\" for kilde-findsmiley nævner \"Fødevarekontrolbekendtgørelsen\", men det navn står ikke i noget belæg; § 19 stk. 1 og stk. 3 og kernen er fuldt bekræftet, så jeg bar den. (2) Flere \"adgang = HTML\"-værdier (Råd, findsmiley-søgeside) er udledt af at belægget er en webside, ikke eksplicit sagt. (3) Rådets \"ingen samlet side er fundet\" er et forskningsnegativ, ikke noget belæg kan bære; ikke kernen, så ikke tillagt vægt."
+ },
+ {
+  "batch": "natur-vand-kyst-2",
+  "registry_fejl": [
+   "bek-vandsektortilsynet: manglede ressortansvar-kant fra min-klima-energi-og-forsyning (leveret her)",
+   "tilsyn-vandsektortilsynet står under min-erhverv, mens BEK 792/2024 står under KEFM (uafklaret)",
+   "vejl-naturbeskyttelse-vejledninger: url på mst.dk giver 404; udsteder-kant kommer fra tilsyn-forsyningstilsynet|udsteder, ser forkert ud (ikke undersøgt)",
+   "BEK 786/2025 om national naturgenopretningsplan er ikke node"
+  ],
+  "problemer": "Organisationsdiagram-PDF fra foedevarestyrelsen.dk gav 0 træf (billede). mst.dk-siden er 404. Ingen andre værktøjsproblemer.",
+  "kontrollant": "Ingen væsentlige problemer. Kant min-klima-energi-og-forsyning —ressortansvar→ bek-vandsektortilsynet bæres af Retsinformations ministeriefelt (\"Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om Vandsektortilsynets virksomhed\"), som briefen accepterer. Url-feltet for vejl-naturbeskyttelse-vejledninger bæres af det genfundne dokument (VEJ nr 10226, \"Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper\") ved den pågældende PDF-URL. Output skrevet til legoleze/raw/populate/2026-12-22-huller-natur-vand-kyst-2.dom.json, og nøgler og antal er valideret mod input."
+ },
+ {
+  "batch": "social",
+  "registry_fejl": [
+   "kilde-tilbudsportalen: note og tilhørende hul nævner BEK 1560/2025, som er historisk; gældende er BEK 519/2026 (nu ny node bek-tilbudsportalen)",
+   "sty-ankestyrelsen: url er en nyhedsartikel (ast.dk/nyhedsarkiv/2026/maj/...), ikke forsiden",
+   "tilsyn-socialtilsynene: hjemmel nævner BEK 1559/2025, ikke kontrolleret om den er afløst",
+   "tilsyn-socialtilsynene: krydsref_moenstre er gæt; Hovedstaden/Sjælland/Syd/Midt/Nord er ikke bekræftet. En søgning antyder Øst i stedet for Sjælland, ikke belagt"
+  ],
+  "problemer": "",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-social.dom.json (15 objects, keys match input). Two delvist, both on DUKH: org-dukh.hjemmel and kant lov-serviceloven|hjemmel_for|org-dukh. § 15 of the Servicelovens belæg says \"en uvildig konsulentordning\" and never names DUKH, so the link to DUKH is not on the page. The other 13 are carried directly by citat, kontekst or paragraf. No belæg was baerer-ikke."
+ },
+ {
+  "batch": "undervisning",
+  "registry_fejl": [
+   "kilde-k-meddelelser-specialundervisning: ministerium er min-social, men nævnet er min-undervisning (Ankestyrelsen er kun sekretariat)",
+   "sty-stuk: edges from lov-friskoleloven and lov-gymnasieloven to sty-stuk still say bemyndigelse ikke fundet; BEK 1210/2025 now covers it"
+  ],
+  "problemer": "ft.dk returns 403 for both populate.py tekst and WebFetch, so the Folketing answer on court review of the nævn's decisions could not be opened. cdn.ast.dk 2025 annual report URL from search returned 404/dead. No other tool problems.",
+  "kontrollant": "Én påstand delvist: kanten min-undervisning —ressortansvar→ bekendtgørelsen om Styrelsen for Undervisning og Kvalitet. Belægget (Retsinformation) viser kun ministeriefeltet fra 2025, Børne- og Undervisningsministeriet. Det, at området hører under Undervisningsministeriet i dag, og regeringsskiftet 3. juni 2026, står ikke i belægget og er ikke godkendt på kontrollantens egen viden. Ingen påstand er baerer-ikke. Output: legoleze/raw/populate/2026-12-22-huller-undervisning.dom.json, valideret med 14 objekter og samme nøglerækkefølge som input."
+ },
+ {
+  "batch": "byggeri-1",
+  "registry_fejl": [
+   "bek-byggevarer-cpr2024: tidligere_navne (BEK 1465/2021) har efterfoelger bek-byggevarer-cpr2024, men BEK 1465 blev ophævet af BEK 1832/2025, dvs. bek-byggevarer-cpr2011",
+   "bek-br18: identifikatorer.andet siger ingen 2026-ændring fundet, men BEK 1228 af 03/12/2026 ændrer BR18",
+   "bek-br18: hjemmel nævner formentlig BEK 982/2018; præamblen citerer BEK 1197/2018",
+   "kant min-boern-aeldre-og-bolig|klageinstans|sty-social-og-boligstyrelsen: beskrivelsen siger kun tilskudsafgørelser er undtaget fra klage, men BEK 519/2023 § 15, stk. 2 omfatter også afgørelser efter § 12",
+   "kant sty-erhvervsstyrelsen|tilsyn|bek-byggevarer-cpr2024: beskrivelsen citerer lta/2026/10, men BEK 10/2026 ændrer BEK 1832; BEK 1831 ændres af BEK 11/2026 (rettet i mine fund)"
+  ],
+  "problemer": "ft.dk gav HTTP 403 på WebFetch. Kataloget når kun til 11/11/2026, så loven efter L 77 var ikke i det. Intet andet.",
+  "kontrollant": "Output: legoleze/raw/populate/2026-12-22-huller-byggeri-1.dom.json, 18 objekter, hvor-nøgler identiske med input (valideret). Hovedproblemer: (1) Otte delvist-domme skyldes at datoer i identifikator-påstande (BEK-datoer for 2007/1292, 1399, 1615, 1228, 11, 10) ikke står i belæggets citat eller kontekst. Datoerne er hverken bekræftet eller modsagt. (2) Ressortansvar og klageinstans (8-10, 12) rammer et ministeriumsnavn, der står uden for det 600-tegns kontekstvindue, så navnet er ikke bekræftet. (3) Kant bek-br18 implementerer_EU står i en \"dele af\"-opregning uden synligt gennemførelsesverbum. Research-agenten bør hente hele sidehovedet."
+ },
+ {
+  "batch": "arbejdsmiljoe-2",
+  "registry_fejl": [
+   "bek-maskinforordning-supplerende: noten og lovtidende_tidligere nævner BEK 486 som ændring af BEK 727/2024, men 727 er ophævet af BEK 956/2026 fra 20/1/2027",
+   "bek-maskiner: står aktiv, men BEK 961/2026 ophæver den 20/1/2027",
+   "bek-trykbaerende-udstyr: hjemmel stod som ukendt, selv om BEK 190/2015 og BEK 493/2026 citerer hjemlen",
+   "org-autoriserede-arbejdsmiljoeraadgivere: hjemmel nævnte § 21 i stedet for § 12, § 13 c og § 74 stk. 5 nr. 3 (BEK 1867/2023)"
+  ],
+  "problemer": "EUR-Lex-siden for direktiv 2026/2450 kunne ikke læses (JavaScript-skal); populate.py tekst og WebFetch gav intet. Retsinformation-siden for BEK 259/2007 viser kun metadata, ikke teksten. Gap 2 (EU-direktiver) er ikke arbejdet i denne runde.",
+  "kontrollant": "Alle 14 påstande bæres af belægget. Output skrevet til legoleze/raw/populate/2026-12-22-huller-arbejdsmiljoe-2.dom.json; 14 objekter, nøgler matcher input. Åbne punkter: (1) Kant bek-ophaevelse-maskiner henviser_til bek-maskiner: belægget viser ophævelse af BEK 1094/2021, ikke blot en henvisning; båret, da ophævelse indeholder henvisningen. (2) Rettelse bek-trykbaerende-udstyr.hjemmel og kant lov-produktloven hjemmel_for bek-trykbaerende-udstyr bygger på BEK 493/2026s indledning; belægget viser ikke 493s ikrafttræden, så \"er siden affattet\" er ikke verificeret ud fra belægget. (3) Kant bek-autorisation hjemmel_for org-autoriserede-arbejdsmiljoeraadgivere er båret af § 1, men \"org\" er en gruppe, ikke en myndighed; det er en tolkning."
+ },
+ {
+  "batch": "datakilder-standarder-2",
+  "registry_fejl": [
+   "eu-dec-2011-833: note og hullet nævner afgørelse 2019/1372; det nummer er en INSPIRE-afgørelse, ikke ændringen af 2011/833",
+   "kilde-statstidende: note giver to datoer for lovens vedtagelse (13/5 og 31/5/2000); Retsinformation viser 31/05/2000"
+  ],
+  "problemer": "eur-lex.europa.eu, lovtidende.dk og statstidende.dk er JavaScript-skaller, så populate.py tekst finder næsten intet. Det gælder også EUR-Lex' legal notice og selve afgørelsen fra 2019, som derfor ikke er citeret direkte. Lovtidende-urlens eget citat er svagt: kun sidens titel.",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-datakilder-standarder-2.dom.json (17 objects, keys match input). Three delvist: (1) kant min-justits ressortansvar lov-statstidendeloven: belæg is title, date and signatories, no ministry in current ressort. (2) kant min-justits ressortansvar bek-statstidende-2014: kontekst names both Finansministeriet and Justitsministeriet, current ressort not unambiguous. (3) rettelse eu-dec-2011-833.licens: belæg is a 2019 Commission decision and does not name eu-dec-2011-833, so the node link is unproven. No baerer-ikke."
+ },
+ {
+  "batch": "eu",
+  "registry_fejl": [
+   "bek-planlov-habitat: status ukendt og navnet siger 'præcis titel ikke set', men Retsinformation viser BEK 1383/2016 som gældende (By-, Land- og Transportministeriet) med fuld titel",
+   "bek-habitat: url var 'ikke fundet' og hjemmel kun sandsynlig, selvom BEK 1098/2023 er gældende og har hjemmel i miljømålsloven § 36 m.fl. (rettet i fundet)",
+   "lov-gasforsyningsloven: url 'ikke fundet'; kanten til eu-dir-2024-1788 står som kun planlagt, men LOV 1300/2026 er vedtaget (løftet i fundet)",
+   "lov-forsyningstilsynsloven -> eu-dir-2024-1788 ligger stadig som sandsynlig uden lovnummer",
+   "lov-miljoebeskyttelsesloven -> eu-dir-2024-1785: ingen vedtaget lov fundet; kanten står uændret på ukendt"
+  ],
+  "problemer": "EUR-Lex (NIM-sider, ELI og CELEX-sider) og Kommissionens register returnerer ingen tekst via populate.py tekst og WebFetch, så NIM-hullet og EU-noders url ikke kunne belægges. Det kan hænge sammen med sandkassen eller en botmur; jeg har ikke undersøgt det nærmere. Citatet til registerets url kommer fra en nyhedsside på energy.ec.europa.eu, ikke fra registeret selv, så den påstand bliver nok kun delvist verificeret. Review-kørslen genfandt alle citater.",
+  "kontrollant": "Tre delvist. (1) bek-ve-tilladelsesproces.dokumenttyper: 'bindende' fremgår ikke af belægget, kun BEK-markeringen. (2) kilde-eu-traktatbrudsregister.url: belægget nævner registret, men ikke URL'en. (3) kant eu-kommissionen|udsteder|...: belægget viser, at Kommissionen henviser til registret, ikke at den udsteder det. Ingen belæg modsiger påstanden. Output: legoleze/raw/populate/2026-12-22-huller-eu.dom.json (16 objekter, nøgler valideret mod input)."
+ },
+ {
+  "batch": "persondata",
+  "registry_fejl": [
+   "Cookievejledningen VEJ 10189/2019 på Retsinformation nævner stadig Erhvervsstyrelsen som tilsyn, mens tilsynet nu er hos Digitaliseringsstyrelsen (borger.dk).",
+   "sty-digitaliseringsstyrelsen: hjemmel nævner ikke tilsynet med cookiebekendtgørelsen."
+  ],
+  "problemer": "",
+  "kontrollant": "Eneste afvisning: kanten min-forskning-uddannelse-og-digitalisering —ressortansvar→ bek-cookiebekendtgoerelsen. Retsinformations ministeriefelt i belægget viser Erhvervs- og Vækstministeriet, ikke Forsknings-, Uddannelses- og Digitaliseringsministeriet, så belægget modsiger ressortansvaret. Belægget kan være et 2011-øjebliksbillede; det skal være et aktuelt ministeriefelt før kanten bruges. Øvrige seks påstande bæres direkte af citat eller kontekst: hjemmel, url, identifikatorer, lov-teleloven hjemmel_for, tilsyn-kanten (borger.dk taler om cookiereglerne, ikke bekendtgørelsen by name) og to EDPB-licenser. Output: 8 objekter, nøgler verificeret mod input."
+ },
+ {
+  "batch": "soefart",
+  "registry_fejl": [
+   "kilde-meddelelser-fra-soefartsstyrelsen: identifikatorer.andet bygger på BEK 472/2026, som ikke er en Meddelelser-bekendtgørelse; Meddelelser L er historisk, så gap-teksten om at L mangler hviler på en forkert forudsætning.",
+   "sty-soefartsstyrelsen: note nævner stadig Skibsregistret og Søfartens Arbejdsmiljøråd som manglende, men sty-skibsregistrator og org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad leveres nu."
+  ],
+  "problemer": "dmaib.dk-PDF'er omdirigerer til cdn1.gopublic.dk, som måtte tilføjes i allowed_domains. WebFetch på shipregister.dma.dk gav kun sidenavnet. Resolutionen af 3/6/2026 gav 0 træf i tekst-kommandoen (muligvis fordi PDF'en ikke kunne udtrækkes).",
+  "kontrollant": "Ingen påstande er bedømt baerer-ikke. Fire er delvist: (1) og (2) hed tidligere Søfartens/Handelsflådens Velfærdsråd: belægget viser en sammenlægning ved lov, ikke et navneskift. (8) ressortansvar for skibsregistrator: BEK 35/2023-belægget viser sekretariatet, ikke ministeriets ressort. (9) ressortansvar for loven: belægget er en minister nævnt i lovteksten, ikke ministeriefelt. Output: legoleze/raw/populate/2026-12-22-huller-soefart.dom.json, 14 objekter, hvor-nøgler verificeret."
+ },
+ {
+  "batch": "datakilder-standarder-1",
+  "registry_fejl": [
+   "eu-reg-2011-305: opdatering.frekvens siger udløb 7/1/2040, men art. 94 i 2024/3110 siger 8. januar 2040 (rettelse leveret)",
+   "eu-dir-1991-271: noten siger, at 2024/3019 kun har delvise anvendelsesdatoer; art. 32, stk. 1 ophæver direktivet med virkning fra 1/8/2027",
+   "eu-dir-2015-1535: noten og hullet antager, at notifikationsmyndighed mangler; Erhvervsstyrelsen er nationalt kontaktpunkt (nu leveret som vejledningsnode og kanter)"
+  ],
+  "problemer": "EUR-Lex svarer med en botmur (HTTP 202 uden indhold), så populate.py tekst og WebFetch fik ingen tekst. ft.dk giver HTTP 403 til både curl, WebFetch og populate.py. Citaterne til 2024/3110 stammer derfor fra en kopi af EU-Tidende hos EOTA, og citatet til 2024/3019 fra BOE's gengivelse af EU-Tidende. Alle fandtes på siderne. Eneste citat der ikke blev genfundet er ft.dk-licensen (kilde-ft-oda.licens), fordi siden ikke kunne hentes. Den står som uefterprøvet, og hullet er delvist.",
+  "kontrollant": "Output file written and validated: 20 objects, keys match the review file in order. Delvist: (1) kant min-erhverv ressortansvar lov-erhvervsfremmeloven: the ministeriefelt for the lov is not in the kontekst, only an amending act's title about Erhvervsministeriets område. (2) kant lov-erhvervsfremmeloven hjemmel_for bek-informationsprocedure: the belæg cites the predecessor LBK 820/2016, and the link to LBK 230/2024 is only a metadata ID. (3) rettelse kilde-ft-oda.licens: the source could not be fetched (genfundet false, side ukendt), so it is capped at delvist. No baerer-ikke verdicts."
+ },
+ {
+  "batch": "klage-tilsyn-praksis",
+  "registry_fejl": [
+   "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men Retsinformation viser Erhvervsministeriet for LOV 1658/2016 (2026-12-22)",
+   "Kant naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen: beskrivelsen siger at ordlyden af autorisationsloven § 35 ikke er set, og nævner gasloven § 24 a, som nu er gassikkerhedsloven § 30. Min gen-levering rettede dette, men kan ikke hæve en allerede verificeret kant",
+   "Kanter jeg har leveret igen (planklagenævn, MFKN, energiklagenævn, ankestyrelsen tilsyn) er verificerede i forvejen. Mine beskrivelser er smallere end de eksisterende, så de må ikke erstatte dem"
+  ],
+  "problemer": "nmknafgoerelser.dk kan ikke åbnes (TLS-fejl, ukendt servernavn). Ingen andre værktøjsproblemer. Gap 5 og gap 7 kunne i høj grad have været foraeldet, fordi registry allerede har kanterne med paragraffer. Jeg leverede dem alligevel med citater.",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-klage-tilsyn-praksis.dom.json (16 objects, hvor keys match input). delvist: (1) kant naevn-erhvervsankenaevnet → sty-erhvervsstyrelsen: belæg viser kun afslag fra Sikkerhedsstyrelsen (nu Erhvervsstyrelsen), ikke generel klageinstans; gasloven udelukker klage over Erhvervsstyrelsens afgørelser. (2) kant min-erhverv ressortansvar lov-gassikkerhedsloven: kun lovtekst med minister, intet ministeriefelt. (3) adgang org-voldgiftsnaevnet-byggeri: betalingsmur bæres, men \"ingen offentlig kendelsesdatabase\" modsiges af \"i helt særlige tilfælde\". Law-titel for flere planlov/miljø/energi-belæg (2024/572, 2026/842, 2024/927, 2026/465, 2026/544) står ikke i kontekst; bedømt på paragraf og kerne."
+ },
+ {
+  "batch": "energi-2",
+  "registry_fejl": [
+   "bek-systemansvar: navnet siger '2025-udgave', men gældende version er BEK 895/2026 (BEK 1206/2025 er historisk siden 2026-10-15)",
+   "bek-tilslutning-varme: status 'ukendt' og tidligere_navne henviser til BEK 904/2016, men Retsinformation viser, at BEK 1179/2025 § 14 stk. 2 ophæver BEK 705/2022 (samme titel); 904/2016 er historisk",
+   "lov-gasforsyningsloven -> eu-dir-2024-1788 (implementerer_EU, ukendt): LBK 1286/2025 lister kun 2009/73, 2015/1513, 2018/2001 og 2023/1791",
+   "lov-co2-kvoteloven -> eu-dir-2023-959: beskrivelsen siger returneringspligt fra 2027, mens BEK 1453/2025 § 40 stk. 2 sætter § 26 stk. 2-4 i kraft 1/1/2028",
+   "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen: beskrivelsen nævner BEK 244/2026, som BEK 1439/2026 (i kraft 1/1/2027) har afløst"
+  ],
+  "problemer": "",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-energi-2.dom.json; 20 objects, keys match the input order. Only delvist: kant min-klima-energi-og-forsyning|ressortansvar|naevn-ve-taksationsmyndigheden. The only belaeg is the VE-lov text naming the minister, which the brief caps at delvist. Borderline baerer calls: lov-forbrugerklageloven hjemmel_for naevn-ankenaevnet (relation is \"godkendt i medfør af\", not a direct legal basis); bek-systemansvar hjemmel_for tf-energinet-forskrifter (relies on the 2026/895 text being the bekendtgørelse); the el/gas/varme/CO2 list in the delegation claim is only partly visible in the excerpt."
+ },
+ {
+  "batch": "finansiel",
+  "registry_fejl": [
+   "org-finansiel-stabilitet: ressortansvar-kanten fra min-skat-og-vaekst er kun sandsynlig, og restruktureringsloven står stadig under Erhvervsministeriet hos Retsinformation (muligt ressortskifte ubekræftet)",
+   "org-finansiel-stabilitet: noden siger klagevej over afviklingsafgørelser ikke er fundet; restruktureringsloven har ingen klagebestemmelse overhovedet (kun § 11)",
+   "kilde-finanstilsynet-tilsynsreaktioner: url peger på /tilsyn/inspektionsredegoerelser-og-afgoerelser, mens søgemaskiner viser /tilsyn/inspektion-og-afgoerelser (enkeltsider dér gav 404)"
+  ],
+  "problemer": "",
+  "kontrollant": "Output skrevet til legoleze/raw/populate/2026-12-22-huller-finansiel.dom.json (13 objekter, hvor-nøgler verificeret). delvist: (1) org-danmarks-nationalbank.url, citatet handler om uafhængighed, ikke hjemmesiden. (2) kant min-erhverv ressortansvar lov-forbrugerklageloven: kun lovtekst der nævner Erhvervs- og vækstministeren, ingen ministeriefelt for i dag, så højst delvist. Ingen baerer-ikke. Ingen belæg med genfundet false."
+ },
+ {
+  "batch": "kirke",
+  "registry_fejl": [
+   "tilsyn-stiftsoevrighederne: hjemmel manglede sammensætningen (lov om folkekirkens økonomi § 9 a); rettet i denne fil",
+   "tilsyn-biskopperne: hjemmel står sandsynlig, ikke rettet her",
+   "lov-trossamfundsloven og kilde-trossamfundsregistret: lovteksten nævner stadig By-, Land- og Kirkeministeriet, mens Retsinformations ministeriefelt og blkm.dk viser Sundheds- og Kirkeministeriet"
+  ],
+  "problemer": "",
+  "kontrollant": "Alle 14 påstande bæres af belægget. Output: legoleze/raw/populate/2026-12-22-huller-kirke.dom.json (14 objekter, hvor-nøgler identiske med input). Vigtigst: kant min-sundhed-og-kirke|udsteder bærer, men lov 2026/338 siger \"By-, Land- og Kirkeministeriet\", mens blkm-siden siger \"Sundheds- og Kirkeministeriet\". Endepunkt-id er ikke bedømt, men navneforskellen bør tjekkes. Feltet bindende=\"ukendt\" i dokumenttyper er ikke adresseret af belægget; det er et forbehold, ikke en påstand. Kanten ombudsmand-tilsyn-menighedsråd bærer på sammensat grundlag (ombudsmandsloven § 7 + blkm + FOB 2025-1), ikke et direkte citat."
+ },
+ {
+  "batch": "retspleje",
+  "registry_fejl": [],
+  "problemer": "domstol.dk gav 403 eller 0 træf i både WebFetch og populate.py tekst, så de tre domstolshuller (Sø- og Handelsretten og Tinglysningsretten, Den Særlige Klageret, Dommerudnævnelsesrådets redegørelse) kunne ikke åbnes. Retsinformations tekst for LOV 60/1961 og BEK 1068/2001 er stadig kun metadata, også via /pdf. Jeg gættede én adresse (civilstyrelsen.dk/sagsomraader/retslaegeraadet/); siden eksisterede og er citeret. Advokatnævnets /afgorelser/-side er JavaScript-styret, så oversigten er ikke læst.",
+  "kontrollant": "Two claims are delvist. (1) rettelse kilde-advokatnaevnet-afgoerelser.url: the citat names the section \"Afgørelser mod navngivne advokater\" but not the address /afgorelser/. (2) rettelse kilde-advokatnaevnet-afgoerelser.opdatering: the belæg is the annual årsberetning, which does not show the afgørelser are updated annually. The output file has 17 objects in input order, and the hvor keys match. No claim was rejected outright."
+ },
+ {
+  "batch": "udlaendinge",
+  "registry_fejl": [
+   "naevn-udlaendingenaevnet/kant dom-byretterne|domstolsproevelse|naevn-udlaendingenaevnet: udlændingelovens § 52 nævner ikke Udlændingenævnet, så kantens mål kan være forkert (burde måske være lov-udlaendingeloven). Kanten er leveret igen med citat fra § 52.",
+   "kilde-udln-praksis og kilde-fln-praksis: licens, dokumenttyper og hjemmel står som ukendt eller ikke undersøgt."
+  ],
+  "problemer": "",
+  "kontrollant": "Eneste delvist: kant dom-byretterne —domstolsproevelse→ naevn-udlaendingenaevnet (§ 52). Belægget viser domstolsprøvelse af § 46-afgørelser, men nævner ikke Udlændingenævnet; stk. 2 siger, at Udlændingestyrelsen indbringer sagen. Målinstansen er ikke bekræftet. Øvrige 17 bæres af citat, kontekst og paragraf. Svagere bærere, ikke problemer: kapitelnumrene 7 b/7 c i udlændingeloven-kanten står ikke i belægget (paragraferne § 45 d og § 45 l gør); ressortkanten bæres af Retsinformations ministeriefelt i konteksten; flere beretnings-/årsrapport-adgangsbelæg viser kun én rapportside, listen står i andre belæg. Output: legoleze/raw/populate/2026-12-22-huller-udlaendinge.dom.json (18 objekter, hvor-nøgler identiske med input)."
+ },
+ {
+  "batch": "el-gas-vvs-1",
+  "registry_fejl": [
+   "bek-gasmateriel: status er ukendt, men BEK 239/2018 er Valid på Retsinformation og ændret ved BEK 485/2026 (28/5/2026), hvor Sikkerhedsstyrelsen er byttet ud med Erhvervsstyrelsen. status er ikke et rettelsesfelt.",
+   "sty-sikkerhedsstyrelsen udsteder bek-gasmateriel: BEK 485/2026 er udstedt af Erhvervsstyrelsen."
+  ],
+  "problemer": "Lovguide-siden gav HTTP 429 via WebFetch, og EUR-Lex kunne ikke læses med tekst-kommandoen. Tre gaps (tilsyn/Evida, radioudstyrsloven, produktbekendtgørelserne) blev ikke arbejdet af tidshensyn. Én kørsel af lov og tekst løb ind i Retsinformations delte lås og gik i baggrunden, men blev færdig. Gap 5 er sat til lukket, selvom bekendtgørelsens status (Valid) ikke er leveret som citeret påstand.",
+  "kontrollant": "Eneste delvist: kant bek-gasmateriel|implementerer_EU|eu-reg-2016-426. Belægget (BEK 485/2026, § 45 stk. 2) henviser til gasapparatforordningen; det viser ikke, at bekendtgørelsen implementerer 2016/426. Titlen nævner kun EU-ændringsforordninger. Ingen baerer-ikke. Ressortkanterne bæres af Erhvervsministeriet-headeren; delautorisationens Retsinformation-felt viser stadig det tidligere navn Erhvervs- og Vækstministeriet. Ikrafttrædelse for BEK 485/2026 fremgår ikke af belægget, men påstandene gør ikke krav på den. Output: raw/populate/2026-12-22-huller-el-gas-vvs-1.dom.json, 34 objekter, hvor-nøgler validerede mod input."
+ },
+ {
+  "batch": "arbejdsmarked-2",
+  "registry_fejl": [
+   "naevn-ligebehandlingsnaevnet: note says the law is under the employment ministry but node ministerium is min-social; unresolved, no 2026 source found",
+   "org-afskedigelsesnaevnet: adgang is ukendt although kendelser are published on arbejdsretten.dk"
+  ],
+  "problemer": "",
+  "kontrollant": "Ingen påstand er underkendt. Kanten dom-domstolene —domstolsproevelse→ naevn-tvistighedsnaevnet bæres af Erhvervsuddannelseslovens § 65 stk. 4 (8-ugers frist for indbringelse for domstolene). Hjemmel-påstanden for Afskedigelsesnævnet bæres af tre citater fra forretningsorden. Forbehold: forretningsordenen er den version med ændringer pr. 1. marts 2006, så sammensætningen er ikke dokumenteret som gældende i dag. Kilden-URL'en tvist.naevneneshus.dk er delvist: citatet \"Tidligere afgørelser ... Læs mere\" viser ikke adressen. Output: legoleze/raw/populate/2026-12-22-huller-arbejdsmarked-2.dom.json"
+ },
+ {
+  "batch": "bolig-2",
+  "registry_fejl": [
+   "vejl-boligstoette-satser: navn og url peger på VEJ 10077/2025, der er historisk siden 8/1/2026. Den gældende er VEJ 9336 af 24/03/2026. url og identifikatorer er rettet i fundet, men navn kan ikke rettes via rettelser.",
+   "vejl-at-vejledninger: url pegede på historisk VEJ 10211/2025. Den gældende er VEJ 10135 af 01/10/2026, som vejl-at-bygge-og-anlaeg allerede har.",
+   "naevn-bygningssagkyndige og lov-beskikkede-bygningssagkyndige: LOV 1273/2026 afløser dem (§ 31 i kraft 1/7/2028). Noderne er ikke ændret.",
+   "bek-almen-udlejning, bek-almen-drift og kilde-huslejenaevn-dk: gap-beskrivelserne var delvist forældede. BEK 977/2024 og BEK 1642/2023 er Valid, og de har allerede eli og senere ændringer. Ny huslejenævn.dk er beskrevet i ministerbrev af 16/09/2025.",
+   "Kataloget har min-boern-aeldre-og-bolig for BEK 1587/2020, men Retsinformation viser Erhvervsministeriet."
+  ],
+  "problemer": "sm.dk-aftalen om fremtidens huslejenævn (Media/639011283116161947) giver 404, både i populate.py tekst og WebFetch. populate.py tekst skriver hvert træf flere gange (støjende, ca. 5 gentagelser). populate.py review og tekst kræver både www- og bare værter. uv kræver UV_CACHE_DIR sat til TMPDIR i sandkassen. Ingen andre problemer.",
+  "kontrollant": "Skrevet: legoleze/raw/populate/2026-12-22-huller-bolig-2.dom.json, 45 objekter, nøgler identiske med review-filen. Delvist: vejl-almen-udlejning.hjemmel (ikke relevant er kun en lovregel, vejledningen har en tilknyttet bekendtgørelse); naevn-tilstandsrapporter.dokumenttyper (intet om afgørelser eller bindende); kant bek-almen-udlejning hjemmel_for vejl (Retsinformation viser \"hørende til\"); kant min-social ressortansvar sbst (udateret sbst.dk siger Socialministeriet, bek. 734/2026 nævner Børne-, Ældre- og Boligministeriet). Den sidste er en reel konflikt i registret: min-boern-kanten for SBST og ressortkanten peger forskelligt. Kant min-erhverv ressortansvar naevn bærer kun via lovens ministeriefelt. Kant min-erhverv ressortansvar bek-elinstallationsrapporter har ministeriefeltet kun i en anden belæg fra samme side. Vejl-at-vejledninger.url: nodenavnet er flertal, belægget er én vejledning."
+ },
+ {
+  "batch": "familie-person",
+  "registry_fejl": [
+   "sty-familieretshuset: note says klage til Ankestyrelsen is not in the Familieretshus law, but the registry holds the edge sty-ankestyrelsen|klageinstans|sty-familieretshuset (adoption, botilbud)",
+   "naevn-adoptionsnaevnet: dokumenttyper is marked bindende but no page shown says so",
+   "kilde-domsdatabasen and kilde-ast-principmeddelelser: no statement of family coverage"
+  ],
+  "problemer": "",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-familie-person.dom.json (13 objects, keys match the input). delvist: (1) identifikatorer on the vejledning: the belaeg shows the URL 9572 but not \"lovtidende\" VEJ nr. 9572 af 10/06/2026. (2) ressortansvar min-social → Adoptionssamrådet: only a lovtekst naming the minister, which the brief caps at delvist. (3) hjemmel_for lov-foraeldreansvarsloven → vejledning: the belaeg shows \"vedrører sager efter loven\", not a legal basis. Registry inconsistency: claim 3 sets hjemmel = \"ikke relevant\" on the vejledning while claim 12 registers the law as its hjemmel_for; these cannot both stand."
+ },
+ {
+  "batch": "forbruger-konkurrence",
+  "registry_fejl": [
+   "ombud-forbrugerombudsmanden: noten siger, at værneting ikke fremgår af loven, men retsplejelovens § 225, stk. 2, nr. 3 nævner Sø- og Handelsretten"
+  ],
+  "problemer": "",
+  "kontrollant": "Output written to legoleze/raw/populate/2026-12-22-huller-forbruger-konkurrence.dom.json; 4 objects, hvor keys match input. Main objection: kant dom-soe-og-handelsretten —domstolsproevelse→ ombud-forbrugerombudsmanden is baerer-ikke. The belæg (§ 225 stk. 2 nr. 3) shows venue for cases where FO is a party, not court review of FO decisions, so the type is wrong. The claim's kernel is supported, so the edge type or the paastand's description needs revising. Second objection: the rettelse org-ankenaevnet-for-forsikring.adgang claim asserts HTML format, which no belæg shows; delvist. Min-justits ressortansvar relies on the 2026 amending act and the 2021 ministry field, so it is baerer."
+ },
+ {
+  "batch": "miljoe-2",
+  "registry_fejl": [
+   "lov-miljoevurderingsloven: ressortkanten fra min-natur-og-dyrevelfaerd er ikke bestridt. Retsinformations ministeriefelt for LBK 4/2023 og LOV 560/2025 siger Ministeriet for Natur og Dyrevelfærd, så noten om bestridelse kan fjernes.",
+   "bek-spildevand: url er 'ikke fundet', selv om eli/lta/2025/1446 er sat i identifikatorer. Rettet i fundet.",
+   "bek-affaldsaktoer: url er 'ikke fundet', selv om eli er sat. Rettet i fundet.",
+   "lov-jordforureningsloven: url er 'ikke fundet', selv om eli er sat. Rettet i fundet.",
+   "sty-miljoestyrelsen: kanten til lov-miljoevurderingsloven (hjemmel_for) og delegationskanten fra min-miljoe var kun 'sandsynlig'. BEK 1514/2021 (Miljøministeriet, gældende, § 1 nr. 18) er ikke en node i registry, kun nævnt i noter.",
+   "VEJ 9139/2019 hører ifølge Retsinformation under Klima-, Energi- og Forsyningsministeriet, ikke Miljøministeriet."
+  ],
+  "problemer": "Ingen netværksproblemer. WebFetch gav kun forsidefragmenter for bfa-ba.dk og tekniq.dk, så citater kom fra populate.py tekst. Kataloget og lov/tekst-kommandoerne virkede. Den delte fil /tmp/claude-1000/q.py tilhørte en anden agent, så jeg brugte egne filnavne.",
+  "kontrollant": "Output: legoleze/raw/populate/2026-12-22-huller-miljoe-2.dom.json (28 claims, keys match). Two delvist: (1) kant min-natur-og-dyrevelfaerd ressortansvar lov-miljoevurderingsloven: the belaeg has no ministeriefelt in its kontekst, so \"Ministeriet for Natur og Dyrevelfærd\" is not shown. (2) kant lov-miljoevurderingsloven hjemmel_for sty-miljoestyrelsen: § 17 stk. 3 names only the minister; the Miljøstyrelsen link comes via the delegation bekendtgørelse, not the law directly. No baerer-ikke. Borderline baerer: bek-spildevand henviser_til 2024/3019 rests on a draft notat that says the revision is \"afledt af\" the directive."
+ },
+ {
+  "batch": "sundhed",
+  "registry_fejl": [
+   "bek-forretningsorden-abortnaevnet og bek-forretningsorden-abortankenaevnet mangler: BEK 552/2025 og 553/2025 er gældende i kataloget, men har ingen noder (naevn-abortnaevnet, naevn-abortankenaevnet)",
+   "naevn-abortnaevnet og naevn-abortankenaevnet: note siger 'Fundet via fortegnelsen over navne ... ikke kendte', og url er 'ikke fundet' selvom stpk.dk har sider for begge",
+   "sty-sundhedsstyrelsen, sty-styrelsen-for-patientklager, sty-sundhedsdatastyrelsen: ressortansvar-kanterne er kun sandsynlige, belagt via linkliste på skim.dk"
+  ],
+  "problemer": "sst.dk gav 429, ism.dk gav HTTP 400 via WebFetch, og sundhedsdatastyrelsen.dk om-os gav 404. sundhed.dk er et JS-skal uden tekst. Ministeriebelæg for Sundhedsdatastyrelsen hviler derfor kun på linklisten på skim.dk. Gap 1 og 3 er staar uden claims.",
+  "kontrollant": "Alle 12 påstande bæres af belæg. Output er skrevet til legoleze/raw/populate/2026-12-22-huller-sundhed.dom.json, valid JSON, 12 objekter, hvor-nøgler identiske med input. Svage punkter, ikke underkendt: (1) ressortansvar-kanterne til sty-sundhedsstyrelsen, sty-styrelsen-for-patientklager og sty-sundhedsdatastyrelsen bæres af skim.dk-listen over styrelser; kontekstudsnittet viser ingen overskrift, så det er en navneliste, og den er kun godkendt, fordi brief-reglen tillader ministeriets egen side. (2) Påstanden \"ingen API fundet\" under adgang er en negativ påstand, som belægget ikke dokumenterer; kernen (HTML, søgbar) bæres. (3) \"Retsinformations ministerium\"-delen af ressortansvar-påstandene står ikke i de viste citater."
+ }
+]

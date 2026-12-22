@@ -1,0 +1,78 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [
+  {
+   "id": "lov-statstidendeloven",
+   "navn": "Lov om Statstidende (statstidendeloven)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": ["datakilder-standarder"],
+   "hjemmel": {"tekst": "ikke relevant", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2000/419", "citat": "Lov om Statstidende 2000 2000-05-31 2000-06-01"}]},
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2000/419", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2000/419", "citat": "Lov om Statstidende 2000 2000-05-31 2000-06-01"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2000/419", "lovtidende": "LOV nr. 419 af 31/05/2000", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2000/419", "citat": "Lov om Statstidende 2000 2000-05-31 2000-06-01"}]},
+   "krydsref_moenstre": ["lov nr. 419 af 31. maj 2000 om Statstidende", "lov om Statstidende"],
+   "note": "Retsinformation fører loven som LOV nr. 419 af 31/05/2000 (ikke 13/5/2000); ændret ved lov nr. 621 af 12/06/2013."
+  },
+  {
+   "id": "bek-statstidende-2014",
+   "navn": "Bekendtgørelse om forskellige forhold vedrørende Statstidende (BEK nr. 349 af 04/04/2014)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": ["datakilder-standarder"],
+   "hjemmel": {"tekst": "Udstedt i medfør af § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9 i lov nr. 419 af 31. maj 2000 om Statstidende, som ændret ved lov nr. 621 af 12. juni 2013.", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "I medfør af § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9 i lov nr. 419 af 31. maj 2000 om Statstidende, som ændret ved lov nr. 621 af 12. juni 2013, fastsættes:"}]},
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2014/349", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "Bekendtgørelse om forskellige forhold vedrørende Statstidende I medfør af § 1, stk. 3-4"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2014/349", "lovtidende": "BEK nr. 349 af 04/04/2014", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "Bekendtgørelse om forskellige forhold vedrørende Statstidende I medfør af § 1, stk. 3-4"}]},
+   "krydsref_moenstre": ["bekendtgørelse om forskellige forhold vedrørende Statstidende"],
+   "note": "Nævner stadig Digitaliseringsstyrelsen som udgiver, udpeget af finansministeren; i dag står Civilstyrelsen for udgivelsen (se kanten sty-civilstyrelsen|udsteder|kilde-statstidende)."
+  }
+ ],
+ "kanter": [
+  {"from": "min-justits", "type": "ressortansvar", "to": "lov-statstidendeloven", "beskrivelse": "Loven hører under Justitsministeriet ifølge Retsinformation.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2000/419", "citat": "Lov om Statstidende 2000 2000-05-31 2000-06-01"}]},
+  {"from": "min-justits", "type": "ressortansvar", "to": "bek-statstidende-2014", "beskrivelse": "Bekendtgørelsen hører under Justitsministeriet ifølge Retsinformation.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "Bekendtgørelse om forskellige forhold vedrørende Statstidende I medfør af § 1, stk. 3-4"}]},
+  {"from": "lov-statstidendeloven", "type": "hjemmel_for", "to": "bek-statstidende-2014", "beskrivelse": "Bekendtgørelsen er udstedt i medfør af lovens § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "I medfør af § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9 i lov nr. 419 af 31. maj 2000 om Statstidende, som ændret ved lov nr. 621 af 12. juni 2013, fastsættes:"}]},
+  {"from": "bek-statstidende-2014", "type": "hjemmel_for", "to": "kilde-statstidende", "beskrivelse": "§ 2, stk. 1: hvor der er knyttet retsvirkninger til offentliggørelsen i Statstidende, følger retsvirkningerne af offentliggørelsen på www.statstidende.dk.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "følger retsvirkningerne af offentliggørelsen på www.statstidende.dk"}]},
+  {"from": "sty-civilstyrelsen", "type": "udsteder", "to": "kilde-statstidende", "beskrivelse": "Civilstyrelsen har ansvaret for udgivelsen af Statstidende og driften af statstidende.dk (mål- og resultatplan 2024).",
+   "belaeg": [{"url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf", "citat": "Styrelsen har derudover ansvaret for Retsinformation og udgivelsen af Statstidende og Lovtidende."},
+              {"url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf", "citat": "Civilstyrelsens nuværende kontrakt om drift, vedligehold og videreudvikling af Lex Dania produktion, retsinformation.dk, lovtidende.dk og statstidende.dk"}]},
+  {"from": "sty-civilstyrelsen", "type": "udsteder", "to": "kilde-lovtidende", "beskrivelse": "Civilstyrelsen har ansvaret for udgivelsen af Lovtidende og driften af lovtidende.dk (mål- og resultatplan 2024).",
+   "belaeg": [{"url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf", "citat": "Styrelsen har derudover ansvaret for Retsinformation og udgivelsen af Statstidende og Lovtidende."},
+              {"url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf", "citat": "Civilstyrelsens nuværende kontrakt om drift, vedligehold og videreudvikling af Lex Dania produktion, retsinformation.dk, lovtidende.dk og statstidende.dk"}]}
+ ],
+ "rettelser": [
+  {"id": "eu-dec-2011-833", "felt": "licens",
+   "tekst": "Kommissionen vedtog i februar 2019 en afgørelse, der gør Creative Commons CC BY 4.0 til standardlicens for Kommissionens indhold (kilden skal angives) og CC0 1.0 til rå data, metadata og lignende dokumenter.",
+   "belaeg": [
+    {"url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information", "citat": "in February 2019 the Commission also adopted a Decision that defines two Creative Commons licences as default licences for Commission content"},
+    {"url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information", "citat": "Creative Commons Attribution 4.0 International Public License (CC BY 4.0) for all content. This means that the content (documents, data) can be reused provided that the source is acknowledged"},
+    {"url": "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information", "citat": "Commons Universal Public Domain Dedication deed (CC0 1.0) for raw data, metadata or other documents of comparable nature"}]},
+  {"id": "kilde-lovtidende", "felt": "url", "vaerdi": "https://www.lovtidende.dk/",
+   "belaeg": [
+    {"url": "https://www.lovtidende.dk/", "citat": "Lovtidende You need to enable JavaScript to run this app."},
+    {"url": "https://op.europa.eu/en/web/forum/denmark-oj", "citat": "Online edition http://www.lovtidende.dk"},
+    {"url": "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf", "citat": "retsinformation.dk, lovtidende.dk og statstidende.dk"}]},
+  {"id": "kilde-lovtidende", "felt": "adgang", "vaerdier": ["PDF"],
+   "note": "Online udgave på lovtidende.dk: tekster som PDF fra 1/1/2008, gratis. Den trykte udgave udgives ikke længere og var retligt gældende til 31/12/2007; Lovtidende før 2008 findes derfor ikke online som tekster på siden.",
+   "belaeg": [
+    {"url": "https://op.europa.eu/en/web/forum/denmark-oj", "citat": "Online edition http://www.lovtidende.dk Available texts PDF from 1 January 2008 Access and price Free"},
+    {"url": "https://op.europa.eu/en/web/forum/denmark-oj", "citat": "Paper edition Lovtidende A paper edition is no longer published."},
+    {"url": "https://op.europa.eu/en/web/forum/denmark-oj", "citat": "Until 31 December 2007 the paper edition was legally binding."}]},
+  {"id": "kilde-ministerialtidende", "felt": "url", "vaerdi": "https://www.retsinformation.dk",
+   "belaeg": [
+    {"url": "https://op.europa.eu/en/web/forum/denmark-oj", "citat": "Ministerialtidende has been online since 1998 via the same website ( https://www.retsinformation.dk )."}]},
+  {"id": "kilde-statstidende", "felt": "opdatering",
+   "frekvens": "Hverdage kl. 04.00 som PDF-fil, undtagen mandage og dagen efter 2. påskedag, 2. pinsedag og 2. juledag (BEK 349/2014 § 2, stk. 2).",
+   "versionshistorik": "Statstidende blev også udgivet i fysisk form indtil 14/10/2005; lex.dk dateres overgangen til elektronisk form til 2002.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2014/349", "citat": "Offentliggørelse efter stk. 1 sker ved en opdatering af Statstidende alle hverdage kl. 04.00 i form af en PDF-fil, undtagen mandage og dagen efter 2. påskedag, 2. pinsedag og 2. juledag."},
+    {"url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da", "citat": "Indtil den 14. oktober 2005 blev Statstidende også udgivet i fysisk form."},
+    {"url": "https://lex.dk/Statstidende", "citat": "I 2002 overgik bladet til elektronisk form."}]}
+ ],
+ "huller": [],
+ "noter": "Gap 1: nummeret 2019/1372 i hullet er forkert; det er en INSPIRE-gennemførelsesafgørelse. Kommissionens egen side siger kun 'a Decision' fra februar 2019; selve afgørelsens nummer og OJ-tekst er ikke fundet (EUR-Lex er en JS-skal for værktøjet). lov-lovtidendeloven er allerede verificeret med titel og LBK 1098/2016."
+}

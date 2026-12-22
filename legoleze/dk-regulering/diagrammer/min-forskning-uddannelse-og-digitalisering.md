@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 18 · kanter: 21
+Noder: 22 · kanter: 25
 
 ```mermaid
 flowchart LR
@@ -19,13 +19,17 @@ flowchart LR
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
     org_build_aau["BUILD – Institut for Byggeri, By og Miljø, Aalborg Universitet (tidl. SBi)"]:::instans
+    sty_civilstyrelsen["Civilstyrelsen"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
+    org_dns_topdomaeneudbydere["DNS-tjenesteudbydere og topdomænenavneadministratorer"]:::kilde
+    kilde_hoeringsportalen["Høringsportalen"]:::kilde
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     bek_teleklagenaevnets_virksomhed["Bekendtgørelse om Teleklagenævnets virksomhed"]:::retsakt
+    bek_cookiebekendtgoerelsen["Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr (cookiebekendtgørelsen)"]:::retsakt
     lov_digital_post["Lov om Digital Post fra offentlige afsendere"]:::retsakt
     lov_mitid["Lov om MitID og NemLog-in"]:::retsakt
     lov_teleloven["Lov om elektroniske kommunikationsnet og -tjenester (teleloven)"]:::retsakt
@@ -51,8 +55,12 @@ flowchart LR
     lov_mitid -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_digital_post -->|hjemmel_for| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
-    naevn_teleklagenaevnet -.->|klageinstans| sty_digitaliseringsstyrelsen
+    naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
     min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_ankenaevnet_for_su
+    sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
+    sty_civilstyrelsen -->|udsteder| kilde_hoeringsportalen
+    lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
+    sty_digitaliseringsstyrelsen -->|tilsyn| bek_cookiebekendtgoerelsen
 ```
 
 [← Overblik](oversigt.md)

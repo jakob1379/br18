@@ -1,0 +1,75 @@
+[
+ {
+  "emne": "Vilkår for genbrug af Datatilsynets afgørelser og vejledninger",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 2026-12-22: afgørelser, regler-og-vejledning, forside og 'Om hjemmesiden' på datatilsynet.dk har ingen licens-, ophavsrets- eller genbrugstekst; 'Om hjemmesiden' omtaler kun oplæsning og tekniske cookies.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.datatilsynet.dk/afgoerelser",
+   "https://www.datatilsynet.dk/regler-og-vejledning",
+   "https://www.datatilsynet.dk/om-hjemmesiden"
+  ],
+  "begrundelse": "Læste kilderne og den linkede om-hjemmesiden-side; ingen vilkårstekst findes."
+ },
+ {
+  "emne": "Vilkår for genbrug af EDPB-indhold",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-edpb-oss-register.licens",
+   "rettelse kilde-edpb-retningslinjer.licens"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.edpb.europa.eu/copyright_en"
+  ],
+  "begrundelse": "EDPB's copyright-side (fundet via søgning) angiver genbrug tilladt med kildeangivelse og uden fordrejning; citeret ordret."
+ },
+ {
+  "emne": "Tilsynet med cookiereglerne",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen",
+   "bek-cookiebekendtgoerelsen.hjemmel",
+   "bek-cookiebekendtgoerelsen.url",
+   "bek-cookiebekendtgoerelsen.identifikatorer",
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|bek-cookiebekendtgoerelsen",
+   "kant lov-teleloven|hjemmel_for|bek-cookiebekendtgoerelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.borger.dk/internet-og-sikkerhed/klag-over-overtraedelse-af-cookiereglerne",
+   "https://www.retsinformation.dk/eli/lta/2011/1148",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/10189"
+  ],
+  "begrundelse": "borger.dk: Digitaliseringsstyrelsens tilsyn; ny bek-node for cookiebekendtgørelsen. Vejledningen fra 2019 nævner stadig Erhvervsstyrelsen (forældet).",
+  "ny_beskrivelse": "Digitaliseringsstyrelsen fører tilsyn med cookiereglerne (borger.dk, set 2026-12-22), og cookiebekendtgørelsen (BEK 1148/2011) er nu en node; vejledningen VEJ 10189/2019 nævner stadig Erhvervsstyrelsen. Åbent: hvilket ministerium der har ressortet for bekendtgørelsen i dag; Retsinformations ministeriefelt viser Erhvervs- og Vækstministeriet."
+ },
+ {
+  "emne": "Antal vejledninger og bekendtgørelser under databeskyttelsesloven",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsinformations 'lov'-visning 2026-12-22 for LBK 289/2024 lister 7 BEK (291/2025, 736/2022, 1509/2019, 454/2019, 594/2018, 1287/2010, 531/2000), 1 VEJ (9607/2017) og 2 SKR; BEK 777/2021 står ikke længere. Antal Datatilsynet-vejledninger er ikke talt; kun BEK 454/2019 er oprettet.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/289",
+   "https://www.datatilsynet.dk/regler-og-vejledning"
+  ],
+  "begrundelse": "Antal er ikke en påstand i de tre former; ingen nodeoprettelse bedt om."
+ },
+ {
+  "emne": "Ministerium for Datatilsynet efter 3. juni 2026",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Justitsministeriet.dk har egen Datatilsynet-side under Justitsvæsenet, men siden siger kun at Datatilsynet er en uafhængig myndighed; ingen sætning om hører under. Retsinformation viser Justitsministeriet for databeskyttelsesloven.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/datatilsynet/",
+   "https://www.datatilsynet.dk/om-datatilsynet/organisation"
+  ],
+  "begrundelse": "Læste ministeriets og tilsynets sider; ingen citerbar ressortsætning."
+ }
+]

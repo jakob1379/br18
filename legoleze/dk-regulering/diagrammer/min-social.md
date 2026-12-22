@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 93 · kanter: 128
+Noder: 98 · kanter: 141
 
 ```mermaid
 flowchart LR
@@ -42,6 +42,7 @@ flowchart LR
     kilde_ast_amkn["Ankestyrelsen – Arbejdsmiljøklagenævnets publikationer (ast.dk)"]:::kilde
     kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser og tilsynsudtalelser"]:::kilde
     kilde_ast_tilsynsudtalelser["Ankestyrelsens udtalelsesdatabase (kommunaltilsynet)"]:::kilde
+    org_dukh["Den Uvildige Konsulentordning på Handicapområdet (DUKH)"]:::kilde
     std_eurocodes["Eurocodes (DS/EN 1990-1999) med danske nationale annekser"]:::kilde
     kilde_familieretshuset_lovsamling["Familieretshusets lovsamling"]:::kilde
     kilde_k_meddelelser_specialundervisning["K-meddelelser fra Klagenævnet for Specialundervisning (ast.dk)"]:::kilde
@@ -51,6 +52,7 @@ flowchart LR
     kilde_tilbudsportalen["Tilbudsportalen"]:::kilde
     kilde_bygningsreglementet_dk["bygningsreglementet.dk"]:::kilde
     naevn_adoptionsnaevnet["Adoptionsnævnet"]:::klage
+    naevn_adoptionssamraadet["Adoptionssamrådet"]:::klage
     naevn_arbejdsmiljoeklagenaevnet["Arbejdsmiljøklagenævnet"]:::klage
     dom_byretterne["Byretterne"]:::klage
     naevn_boerne_og_ungeudvalg["Børne- og ungeudvalget (kommunalt)"]:::klage
@@ -69,6 +71,7 @@ flowchart LR
     lov_barnets_lov["Barnets lov"]:::retsakt
     bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
     bek_sbst_opgaver["Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet (BEK nr. 519/2023)"]:::retsakt
+    bek_tilbudsportalen["Bekendtgørelse om Tilbudsportalen"]:::retsakt
     bek_adoption["Bekendtgørelse om adoption (BEK nr. 1755 af 30/12/2024)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
@@ -102,12 +105,14 @@ flowchart LR
     lov_voksenansvarsloven["Lov om voksenansvar for anbragte børn og unge (voksenansvarsloven)"]:::retsakt
     lov_aegteskabsloven["Lov om ægteskabs indgåelse og opløsning"]:::retsakt
     lov_navneloven["Navneloven"]:::retsakt
+    vejl_boernesagkyndige_undersoegelser["Vejledning om børnesagkyndige undersøgelser (VEJ nr. 9572 af 10/06/2026)"]:::retsakt
     vejl_satsvejledning_leje_almen["Vejledning om regulering af satser i lejelovgivningen og almenboligloven for 2026 (VEJ 9886/2025)"]:::retsakt
     vejl_tilsyn_almen_boligsektor["Vejledning om tilsyn med den almene boligsektor (Social- og Boligstyrelsen, juni 2023)"]:::retsakt
+    vejl_almen_udlejning["Vejledning om udlejning af almene boliger (VEJ nr. 9518 af 11/07/2024)"]:::retsakt
     vejl_almen_vejledninger["Vejledninger på almenområdet fra Social- og Boligstyrelsen og forgængere (samling)"]:::retsakt
     vejl_br18_brandvejledninger["Vejledninger til BR18 kapitel 5 Brand (brandvejledningerne: præaccepterede løsninger, brandklasser, certificerede brandrådgivere, brandteknisk dimensionering, kontrol)"]:::retsakt
     lov_vaergemaalsloven["Værgemålsloven"]:::retsakt
-    min_boern_aeldre_og_bolig -.->|delegation| sty_social_og_boligstyrelsen
+    min_boern_aeldre_og_bolig -->|delegation| sty_social_og_boligstyrelsen
     kilde_ast_principmeddelelser -->|henviser_til| lov_boligstoetteloven
     kilde_ast_principmeddelelser -->|henviser_til| lov_kommunestyrelsesloven
     bek_sbst_opgaver -->|hjemmel_for| sty_social_og_boligstyrelsen
@@ -215,12 +220,24 @@ flowchart LR
     lov_foraeldreansvarsloven -->|hjemmel_for| bek_adoption
     sty_social_og_boligstyrelsen -->|udsteder| bek_byggesagsgebyr
     sty_ankestyrelsen -->|klageinstans| sty_familieretshuset
-    sty_ankestyrelsen -.->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
+    sty_ankestyrelsen -->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
     dom_domstolene -.->|domstolsproevelse| sty_ankestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_familieretshuset
+    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
+    min_social -.->|ressortansvar| naevn_adoptionssamraadet
+    lov_adoptionsloven -->|hjemmel_for| naevn_adoptionssamraadet
+    naevn_adoptionsnaevnet -->|klageinstans| naevn_adoptionssamraadet
+    naevn_adoptionsnaevnet -->|tilsyn| naevn_adoptionssamraadet
+    min_social -->|ressortansvar| vejl_boernesagkyndige_undersoegelser
+    sty_ankestyrelsen -->|tilsyn| tilsyn_socialtilsynene
+    min_social -->|ressortansvar| bek_tilbudsportalen
+    lov_serviceloven -->|hjemmel_for| bek_tilbudsportalen
+    lov_socialtilsynsloven -->|hjemmel_for| bek_tilbudsportalen
+    lov_serviceloven -.->|hjemmel_for| org_dukh
+    lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_almen_drift -->|implementerer_EU| eu_dec_2012_21
@@ -235,6 +252,7 @@ flowchart LR
     bek_almen_drift -->|hjemmel_for| vejl_satsvejledning_leje_almen
     bek_br18 -->|implementerer_EU| eu_dir_2012_27
     bek_certificering -->|implementerer_EU| eu_dir_2005_36
+    bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
 ```
 
 [← Overblik](oversigt.md)

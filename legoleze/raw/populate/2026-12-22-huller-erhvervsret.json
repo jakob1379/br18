@@ -1,0 +1,392 @@
+{
+ "omraade": "erhvervsret",
+ "noder": [
+  {
+   "id": "kilde-dkbb-afgoerelser",
+   "navn": "Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelsesportal (dkbb.naevneneshus.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "erhvervsret"
+   ],
+   "url": {
+    "vaerdi": "https://dkbb.naevneneshus.dk/",
+    "belaeg": [
+     {
+      "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+      "citat": "Her kan du finde Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelser."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (klagesag)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a",
+      "citat": "Klagesag 26/01378 Afgørelse Den bygningssagkyndige er ikke erstatningsansvarlig."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "belaeg": [
+     {
+      "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+      "citat": "Her kan du finde Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelser."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Klagesager nummereres ÅÅ/NNNNN (fx 26/01378).",
+    "belaeg": [
+     {
+      "url": "https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a",
+      "citat": "Klagesag 26/01378 Afgørelse"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge",
+    "versionshistorik": "ukendt",
+    "belaeg": [
+     {
+      "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+      "citat": "hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+     }
+    ]
+   },
+   "note": "Portalen er en JavaScript-app over en ikke-dokumenteret JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings), som siden selv kalder. Pr. 2026-12-22 gav en tom søgning 4475 afgørelser, hvoraf de ældste er fra 2000; nyere afgørelser står som tekst i selve posten, ældre som PDF under /media/documents/. Antallet er ikke belagt med citat."
+  },
+  {
+   "id": "bek-pvs-vederlag",
+   "navn": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v. (BEK 1519/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af patentlovens § 68 og § 71, stk. 2, varemærkelovens § 47, stk. 2, og § 48 og designlovens § 49, stk. 1, 2 og 4, og § 52, stk. 3.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+      "citat": "I medfør af § 68 og § 71, stk. 2, i patentloven, jf. lovbekendtgørelse nr. 90 af 29. januar 2019, § 47, stk. 2, og § 48 i varemærkeloven, jf. lovbekendtgørelse nr. 88 af 29. januar 2019, § 49, stk. 1, 2 og 4, og § 52, stk. 3, i designloven, jf. lovbekendtgørelse nr. 89 af 29. januar 2019"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+      "citat": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "lovtidende": "BEK nr. 1519 af 03/12/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+      "citat": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-pvs-haandhaevelse",
+   "navn": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen (BEK 1578/2016)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af varemærkelovens § 45 b, stk. 4, designlovens § 41 b, stk. 4, og patentlovens § 65 b, stk. 4.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+      "citat": "I medfør af § 45 b, stk. 4, i varemærkeloven, jf. lovbekendtgørelse nr. 192 af 1. marts 2016"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+      "citat": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "lovtidende": "BEK nr. 1578 af 14/12/2016",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+      "citat": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-patenter-og-scc",
+   "navn": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater (BEK 2111/2021)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af en række bestemmelser i patentloven (bl.a. § 5, stk. 2, § 22, stk. 7 og 8, § 69 og § 91).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+      "citat": "I medfør af § 5, stk. 2, § 6, stk. 2, § 8 a, § 8 b, stk. 2, § 9, § 11, § 22, stk. 7, § 22, stk. 8, § 28, stk. 2, § 31, § 34, § 38, stk. 2, § 45, stk. 2, § 48, stk. 3, § 69, § 88, stk. 1, nr. 3, § 90 og § 91 i patentloven, jf. lovbekendtgørelse nr. 90 af 29. januar 2019, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+      "citat": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "lovtidende": "BEK nr. 2111 af 24/11/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+      "citat": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-pvs-vederlag",
+   "beskrivelse": "Dokumentet hører under Erhvervsministeriet ifølge Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+     "citat": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Dokumentet hører under Erhvervsministeriet ifølge Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+     "citat": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-patenter-og-scc",
+   "beskrivelse": "Dokumentet hører under Erhvervsministeriet ifølge Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+     "citat": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater"
+    }
+   ]
+  },
+  {
+   "from": "lov-patentloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-vederlag",
+   "beskrivelse": "Patentlovens § 68 og § 71, stk. 2, er blandt hjemlerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+     "citat": "I medfør af § 68 og § 71, stk. 2, i patentloven, jf. lovbekendtgørelse nr. 90 af 29. januar 2019"
+    }
+   ]
+  },
+  {
+   "from": "lov-varemaerkeloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-vederlag",
+   "beskrivelse": "Varemærkelovens § 47, stk. 2, og § 48 er blandt hjemlerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+     "citat": "§ 47, stk. 2, og § 48 i varemærkeloven, jf. lovbekendtgørelse nr. 88 af 29. januar 2019"
+    }
+   ]
+  },
+  {
+   "from": "lov-designloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-vederlag",
+   "beskrivelse": "Designlovens § 49 og § 52, stk. 3, er blandt hjemlerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+     "citat": "§ 49, stk. 1, 2 og 4, og § 52, stk. 3, i designloven, jf. lovbekendtgørelse nr. 89 af 29. januar 2019"
+    }
+   ]
+  },
+  {
+   "from": "lov-varemaerkeloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Varemærkelovens § 45 b, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+     "citat": "I medfør af § 45 b, stk. 4, i varemærkeloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-designloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Designlovens § 41 b, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+     "citat": "§ 41 b, stk. 4, i designloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-patentloven",
+   "type": "hjemmel_for",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Patentlovens § 65 b, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+     "citat": "§ 65 b, stk. 4, i patentloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-patentloven",
+   "type": "hjemmel_for",
+   "to": "bek-patenter-og-scc",
+   "beskrivelse": "Udstedt i medfør af en række bestemmelser i patentloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+     "citat": "§ 90 og § 91 i patentloven, jf. lovbekendtgørelse nr. 90 af 29. januar 2019, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "sty-naevnenes-hus",
+   "type": "udsteder",
+   "to": "kilde-dkbb-afgoerelser",
+   "beskrivelse": "Nævnenes Hus driver afgørelsesportalen for nævnet.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+     "citat": "Nævnenes Hus afgørelsesportaler: Forbrugerklagenævnet Planklagenævnet Miljø og Fødevareklagenævnet Disciplinær- og klagenævnet for beskikkede bygningssagkyndige Disciplinærnævnet for Ejendomsmæglere"
+    }
+   ]
+  },
+  {
+   "from": "naevn-bygningssagkyndige",
+   "type": "udsteder",
+   "to": "kilde-dkbb-afgoerelser",
+   "beskrivelse": "Portalen rummer nævnets afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+     "citat": "Her kan du finde Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelser."
+    }
+   ]
+  },
+  {
+   "from": "lov-ejendomsformidling",
+   "type": "hjemmel_for",
+   "to": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "beskrivelse": "Lovens kapitel 7 (§§ 51-52) opretter nævnet og giver det kompetence til at behandle klager over ejendomsmæglere.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Kapitel 7 Disciplinærnævnet for Ejendomsmæglere § 51. Disciplinærnævnet for Ejendomsmæglere består af 1 formand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Disciplinærnævnet behandler klager over, at en ejendomsmægler, som er godkendt i henhold til § 6, har tilsidesat de pligter, som følger af denne lov."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/api/sitesettings",
+     "citat": "hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/api/sitesettings",
+     "citat": "hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "opdatering",
+   "frekvens": "løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+     "citat": "hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    }
+   ]
+  },
+  {
+   "id": "org-godkendte-revisorer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "revisionspåtegning på regnskaber",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "Loven finder anvendelse ved revisors afgivelse af revisionspåtegninger på regnskaber"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "APV-portalen: tom søgning via portalens egen JSON-grænseflade gav 1583 afgørelser pr. 2026-12-22 (ældste afgørelsesdato 1979, seneste 10/4/2026); RN 1308, DNFE 647, DKBB 4475. Disse tal kan ikke citeres fra en side og står derfor kun her. Portalens adresse for bygningssagkyndige er dkbb.naevneneshus.dk (fra Nævnenes Hus' liste). Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant min-erhverv|ressortansvar|lov-revisorloven-aendring-2016 (baerer-ikke); kant min-erhverv|ressortansvar|lov-ejendomsformidling (baerer-ikke); kant min-erhverv|ressortansvar|lov-revisorloven (baerer-ikke); kant sty-erhvervsstyrelsen|tilsyn|lov-ejendomsformidling (delvist: tilsynet følger af hvidvaskloven, ikke af ejendomsformidlingsloven); kant lov-revisorloven-aendring-2016|hjemmel_for|sty-erhvervsstyrelsen (følger noden, der ikke kan stå uden ressortkant); node lov-revisorloven-aendring-2016 (kræver en ressortkant, og den blev underkendt)."
+}

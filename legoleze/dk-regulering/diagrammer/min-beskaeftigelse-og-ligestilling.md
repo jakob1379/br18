@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 115 · kanter: 204
+Noder: 121 · kanter: 218
 
 ```mermaid
 flowchart LR
@@ -46,6 +46,7 @@ flowchart LR
     sty_forligsinstitutionen["Forligsinstitutionen"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     fond_loenmodtagernes_garantifond["Lønmodtagernes Garantifond (LG)"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_star["Styrelsen for Arbejdsmarked og Rekruttering (STAR)"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
@@ -83,6 +84,8 @@ flowchart LR
     bek_udvinding_mineralske_materialer["Bekendtgørelse om arbejde med udvinding af mineralske materialer"]:::retsakt
     bek_arbejdets_udfoerelse["Bekendtgørelse om arbejdets udførelse"]:::retsakt
     bek_asbest["Bekendtgørelse om asbest i arbejdsmiljøet"]:::retsakt
+    bek_autorisation_raadgivningsvirksomheder["Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet"]:::retsakt
+    bek_asbestautorisation["Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"]:::retsakt
     bek_vibrationer["Bekendtgørelse om beskyttelse mod udsættelse for vibrationer i forbindelse med arbejdet (ændret ved BEK nr 1882 af 19/12/2023)"]:::retsakt
     bek_biologiske_agenser["Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr 1652 af 19/11/2020 med senere ændringer 2023 og 2024)"]:::retsakt
     bek_bygge_og_anlaeg["Bekendtgørelse om bygge- og anlægsarbejde"]:::retsakt
@@ -91,6 +94,7 @@ flowchart LR
     bek_faste_arbejdssteder["Bekendtgørelse om faste arbejdssteders indretning"]:::retsakt
     bek_kraeftrisiko["Bekendtgørelse om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer"]:::retsakt
     bek_amkn_forretningsorden["Bekendtgørelse om forretningsorden for Arbejdsmiljøklagenævnet (2026)"]:::retsakt
+    bek_kontrolinstanser_kls["Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer for autoriserede og godkendte virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet"]:::retsakt
     bek_graensevaerdier_kemiske_agenser["Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet"]:::retsakt
     bek_hvileperiode["Bekendtgørelse om hvileperiode og fridøgn m.v."]:::retsakt
     bek_tekniske_hjaelpemidler_indretning["Bekendtgørelse om indretning af tekniske hjælpemidler"]:::retsakt
@@ -104,6 +108,8 @@ flowchart LR
     bek_systematisk_arbejdsmiljoearbejde["Bekendtgørelse om systematisk arbejdsmiljøarbejde"]:::retsakt
     bek_unges_arbejde["Bekendtgørelse om unges arbejde (ungebekendtgørelsen)"]:::retsakt
     lov_1656_2024_arbejdsmarkedsraad["Lov nr. 1656 af 30/12/2024 om ændring af lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., lov om arbejdsmiljø og forskellige andre love (Nedlæggelse af Arbejdsmiljørådet og oprettelse af nyt Arbejdsmarkedsråd)"]:::retsakt
+    lov_302_2026_arbejdsmiljoe_faengsel["Lov nr. 302 af 24. februar 2026 om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Asbestprøver, fængselsstraf til ledelsen, forhøjelse af bøder)"]:::retsakt
+    lov_340_2025_arbejdsmiljoe_boeder["Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"]:::retsakt
     lov_atp["Lov om Arbejdsmarkedets Tillægspension (ATP-loven)"]:::retsakt
     lov_arbejdsretsloven["Lov om Arbejdsretten og faglige voldgiftsretter (arbejdsretsloven)"]:::retsakt
     lov_ligebehandlingsnaevnet["Lov om Ligebehandlingsnævnet"]:::retsakt
@@ -331,8 +337,22 @@ flowchart LR
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| org_udbetaling_danmark
     sty_styrelsen_for_patientklager -.->|klageinstans| org_udbetaling_danmark
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
+    lov_340_2025_arbejdsmiljoe_boeder -.->|henviser_til| lov_arbejdsmiljoeloven
+    lov_302_2026_arbejdsmiljoe_faengsel -.->|henviser_til| lov_arbejdsmiljoeloven
+    cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
+    cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_302_2026_arbejdsmiljoe_faengsel
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_autorisation_raadgivningsvirksomheder
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_autorisation_raadgivningsvirksomheder
+    bek_autorisation_raadgivningsvirksomheder -->|hjemmel_for| org_autoriserede_arbejdsmiljoeraadgivere
+    lov_udbetaling_danmark -->|hjemmel_for| org_udbetaling_danmark
+    sty_arbejdstilsynet -.->|tilsyn| bek_kontrol_risiko_stoerre_uheld
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_asbestautorisation
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrolinstanser_kls
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
+    bek_risiko -->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

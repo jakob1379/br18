@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 101 · kanter: 156
+Noder: 121 · kanter: 186
 
 ```mermaid
 flowchart LR
@@ -43,10 +43,14 @@ flowchart LR
     kilde_domsdatabasen["Domsdatabasen"]:::kilde
     kilde_eurlex["EUR-Lex"]:::kilde
     kilde_eurlex_nim["EUR-Lex: nationale gennemførelsesforanstaltninger (NIM) for direktiver"]:::kilde
+    kilde_erstatningsnaevnet_konkrete_afgoerelser["Erstatningsnævnets konkrete afgørelser (resuméer)"]:::kilde
     kilde_fob_database["Folketingets Ombudsmands udtalelser"]:::kilde
     kilde_folketingstidende["Folketingstidende og ft.dk-samlinger (lovforslag, bemærkninger, betænkninger, svar)"]:::kilde
+    kilde_hoeringsportalen["Høringsportalen"]:::kilde
+    kilde_indsamlingsnaevnets_afgoerelser["Indsamlingsnævnets afgørelser (Civilstyrelsens hjemmeside)"]:::kilde
     kilde_lovguiden["Lovguiden (lovguiden.dk)"]:::kilde
     kilde_lovtidende["Lovtidende"]:::kilde
+    kilde_politiklagemyndigheden_afgoerelser["Politiklagemyndighedens afgørelser (referater af udvalgte sager)"]:::kilde
     kilde_politiklagemyndigheden_udgivelser["Politiklagemyndighedens årsberetninger og årsrapporter"]:::kilde
     kilde_pressenaevnet_kendelser["Pressenævnets kendelser"]:::kilde
     kilde_retsinformation["Retsinformation"]:::kilde
@@ -72,31 +76,44 @@ flowchart LR
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
     kilde_ministerialtidende["Ministerialtidende (nedlagt)"]:::nedlagt
+    sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
     lov_medieansvarsloven["Bekendtgørelse af medieansvarsloven"]:::retsakt
     bek_advokatnaevnets_virksomhed["Bekendtgørelse om Advokatnævnets virksomhed ved behandling af klager over advokater m.v."]:::retsakt
     bek_domsdatabasen["Bekendtgørelse om Domsdatabasen"]:::retsakt
     bek_erstatningsnaevnets_behandling_af_ansoegninger["Bekendtgørelse om Erstatningsnævnets behandling af ansøgninger om erstatning fra staten til ofre for forbrydelser"]:::retsakt
+    bek_tilstandsrapporter["Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020)"]:::retsakt
+    bek_elinstallationsrapporter["Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen (BEK nr. 626 af 02/06/2017)"]:::retsakt
     bek_energimaerkning["Bekendtgørelse om energimærkning af bygninger (energimærkningsbekendtgørelsen)"]:::retsakt
     bek_dataraadet_forretningsorden["Bekendtgørelse om forretningsorden for Datarådet (BEK nr. 454 af 01/01/2019)"]:::retsakt
     bek_forretningsorden_erstatningsnaevnet["Bekendtgørelse om forretningsorden for Erstatningsnævnet"]:::retsakt
     bek_pressenaevn_forretningsorden["Bekendtgørelse om forretningsorden for Pressenævnet (BEK nr. 86 af 09/02/1998)"]:::retsakt
+    bek_statstidende_2014["Bekendtgørelse om forskellige forhold vedrørende Statstidende (BEK nr. 349 af 04/04/2014)"]:::retsakt
     bek_drikkevand_byggevarer["Bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand (GDV-ordningen)"]:::retsakt
     bek_lag["Bekendtgørelse om tilskud til lokale aktionsgrupper – lokalt styret udvikling (LEADER) (BEK nr. 948 af 2025)"]:::retsakt
     bek_ungekriminalforsorgens_reaktioner["Bekendtgørelse om ungekriminalforsorgens reaktioner ved overtrædelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
     bek_ungekriminalforsorgens_tilsyn["Bekendtgørelse om ungekriminalforsorgens tilsyn med barnets eller den unges efterlevelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
+    bek_vagtvirksomhed["Bekendtgørelse om vagtvirksomhed (BEK nr. 1408 af 2017)"]:::retsakt
+    bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
+    lov_beredskabsloven["Beredskabsloven"]:::retsakt
     cirk_retsinformation_afgoerelser["Cirkulære om indlæggelse af afgørelser i Retsinformation"]:::retsakt
     lov_databeskyttelsesloven["Databeskyttelsesloven"]:::retsakt
     vejl_fob_myndighedsguiden["Folketingets Ombudsmands Myndighedsguide"]:::retsakt
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
+    lov_302_2026_arbejdsmiljoe_faengsel["Lov nr. 302 af 24. februar 2026 om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Asbestprøver, fængselsstraf til ledelsen, forhøjelse af bøder)"]:::retsakt
+    lov_340_2025_arbejdsmiljoe_boeder["Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"]:::retsakt
     lov_domstolsstyrelsesloven["Lov om Domstolsstyrelsen"]:::retsakt
+    lov_statstidendeloven["Lov om Statstidende (statstidendeloven)"]:::retsakt
     lov_miljoeoplysningsloven["Lov om aktindsigt i miljøoplysninger (miljøoplysningsloven)"]:::retsakt
+    lov_huseftersyn_autorisation["Lov om autorisation af virksomheder på huseftersynsområdet (LOV nr. 1273 af 15/12/2026)"]:::retsakt
     lov_ungdomskriminalitetsloven["Lov om bekæmpelse af ungdomskriminalitet"]:::retsakt
     lov_dyrevelfaerdsloven["Lov om dyrevelfærd (dyrevelfærdsloven)"]:::retsakt
     lov_offererstatningsloven["Lov om erstatning fra staten til ofre for forbrydelser (offererstatningsloven)"]:::retsakt
     lov_forbrugeraftaleloven["Lov om forbrugeraftaler (forbrugeraftaleloven)"]:::retsakt
+    lov_forbrugerbeskyttelse_fast_ejendom["Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov)"]:::retsakt
     lov_straffuldbyrdelsesloven["Lov om fuldbyrdelse af straf m.v. (straffuldbyrdelsesloven)"]:::retsakt
     lov_indsamlingsloven["Lov om indsamling m.v."]:::retsakt
+    lov_jagtloven["Lov om jagt og vildtforvaltning (jagt- og vildtforvaltningsloven)"]:::retsakt
     lov_koebeloven["Lov om køb (købeloven)"]:::retsakt
     lov_markedsfoeringsloven["Lov om markedsføring (markedsføringsloven)"]:::retsakt
     lov_offentlighedsloven["Lov om offentlighed i forvaltningen (offentlighedsloven)"]:::retsakt
@@ -104,6 +121,8 @@ flowchart LR
     lov_retslaegeraadet["Lov om retslægerådet"]:::retsakt
     lov_retssikkerhedsloven_tvangsindgreb["Lov om retssikkerhed ved forvaltningens anvendelse af tvangsindgreb og oplysningspligter"]:::retsakt
     lov_lovtidendeloven["Lov om udgivelsen af en Lovtidende (lovtidendeloven)"]:::retsakt
+    lov_vagtvirksomhed["Lov om vagtvirksomhed"]:::retsakt
+    lov_vaabenloven["Lov om våben og eksplosivstoffer m.v. (våbenloven)"]:::retsakt
     lov_retshaandhaevelsesloven["Retshåndhævelsesloven (lov om retshåndhævende myndigheders behandling af personoplysninger)"]:::retsakt
     lov_retsplejeloven["Retsplejeloven"]:::retsakt
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe["Rigsadvokatmeddelelsen, afsnittet om arbejdsmiljø"]:::retsakt
@@ -114,6 +133,7 @@ flowchart LR
     vejl_forvaltningsloven["Vejledning om forvaltningsloven (Justitsministeriet)"]:::retsakt
     vejl_offentlighedsloven["Vejledning om lov om offentlighed i forvaltningen (Justitsministeriet)"]:::retsakt
     vejl_lovkvalitet["Vejledning om lovkvalitet (Justitsministeriet)"]:::retsakt
+    lov_voldgiftsloven["Voldgiftsloven (lov om voldgift)"]:::retsakt
     lov_vaergemaalsloven["Værgemålsloven"]:::retsakt
     bek_domsdatabasen -->|henviser_til| kilde_domsdatabasen
     cirk_retsinformation_afgoerelser -->|henviser_til| kilde_retsinformation
@@ -267,10 +287,40 @@ flowchart LR
     min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
     lov_retsplejeloven -->|hjemmel_for| tilsyn_bevismiddeltilsynet
     min_justits -.->|klageinstans| sty_rigsadvokaten
+    cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
+    cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_302_2026_arbejdsmiljoe_faengsel
+    min_justits -->|ressortansvar| lov_forbrugerbeskyttelse_fast_ejendom
+    lov_huseftersyn_autorisation -->|henviser_til| lov_forbrugerbeskyttelse_fast_ejendom
+    lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_tilstandsrapporter
+    lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_elinstallationsrapporter
+    lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
+    bek_risiko -->|hjemmel_for| sty_politikredsene
+    min_justits -.->|ressortansvar| lov_statstidendeloven
+    min_justits -.->|ressortansvar| bek_statstidende_2014
+    lov_statstidendeloven -->|hjemmel_for| bek_statstidende_2014
+    bek_statstidende_2014 -->|hjemmel_for| kilde_statstidende
+    sty_civilstyrelsen -->|udsteder| kilde_hoeringsportalen
+    min_justits -->|ressortansvar| lov_voldgiftsloven
+    naevn_indsamlingsnaevnet -->|udsteder| kilde_indsamlingsnaevnets_afgoerelser
+    dom_domstolene -->|domstolsproevelse| naevn_indsamlingsnaevnet
+    min_justits -.->|ressortansvar| lov_vaabenloven
+    min_justits -.->|ressortansvar| lov_vagtvirksomhed
+    min_justits -.->|ressortansvar| bek_vaaben_og_ammunition
+    min_justits -.->|ressortansvar| bek_vagtvirksomhed
+    lov_vaabenloven -->|hjemmel_for| bek_vaaben_og_ammunition
+    lov_vagtvirksomhed -->|hjemmel_for| bek_vagtvirksomhed
+    bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
+    bek_vagtvirksomhed -->|hjemmel_for| sty_politikredsene
+    naevn_erstatningsnaevnet -->|udsteder| kilde_erstatningsnaevnet_konkrete_afgoerelser
+    sty_politiklagemyndigheden -->|udsteder| kilde_politiklagemyndigheden_afgoerelser
+    lov_vaabenloven -->|hjemmel_for| bek_risiko
+    lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
+    bek_vagtvirksomhed -->|implementerer_EU| eu_dir_2005_36
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36
     bek_energimaerkning -->|implementerer_EU| eu_dir_2012_27
+    bek_tilstandsrapporter -->|hjemmel_for| sty_sikkerhedsstyrelsen
 ```
 
 [← Overblik](oversigt.md)
