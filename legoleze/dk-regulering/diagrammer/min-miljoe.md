@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 136 · kanter: 274
+Noder: 135 · kanter: 271
 
 ```mermaid
 flowchart LR
@@ -48,7 +48,6 @@ flowchart LR
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
-    kilde_miljoeportal["Danmarks Miljøportal (miljoeportal.dk, DKjord, Danmarks Arealinformation)"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_fob_database["Folketingets Ombudsmands udtalelser"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
@@ -162,7 +161,6 @@ flowchart LR
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_miljoe
     kilde_mfkn_afgoerelser -->|henviser_til| lov_kystbeskyttelsesloven
     kilde_mfkn_afgoerelser -->|henviser_til| lov_miljoebeskyttelsesloven
-    kilde_miljoeportal -->|henviser_til| lov_naturbeskyttelsesloven
     lov_kystbeskyttelsesloven -->|henviser_til| lov_naturbeskyttelsesloven
     lov_miljoeoplysningsloven -->|henviser_til| lov_forvaltningsloven
     lov_miljoeoplysningsloven -->|henviser_til| lov_offentlighedsloven
@@ -297,13 +295,11 @@ flowchart LR
     min_miljoe -->|udsteder| vejl_lokalplanlaegning
     min_miljoe_og_ligestilling -->|udsteder| bek_vandindvinding
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
-    org_danmarks_miljoeportal -->|udsteder| kilde_miljoeportal
     region_alle -->|udsteder| kilde_dk_jord
-    region_alle -->|udsteder| kilde_miljoeportal
     region_alle -->|udsteder| plan_jordforurening_indsatsplaner
     region_alle -->|udsteder| plan_raastofplan
     sty_by_og_landskabsstyrelsen -->|udsteder| vejl_planloven_vejledninger
-    sty_miljoestyrelsen -->|udsteder| bek_olietanke
+    sty_miljoestyrelsen -.->|udsteder| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| bek_risiko
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk

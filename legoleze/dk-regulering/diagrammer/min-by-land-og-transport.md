@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 102 · kanter: 176
+Noder: 101 · kanter: 175
 
 ```mermaid
 flowchart LR
@@ -44,7 +44,6 @@ flowchart LR
     naevn_taksationsmyndighederne["Taksationskommissionerne og overtaksationskommissionerne (efter vejloven)"]:::klage
     min_erhverv["Erhvervsministeriet"]:::ministerium
     min_miljoe["Miljøministeriet"]:::ministerium
-    bek_planklage_udnyttelse_klagefrist["Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet) (ophævet)"]:::nedlagt
     sty_bolig_og_planstyrelsen["Bolig- og Planstyrelsen (nedlagt)"]:::nedlagt
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
     min_by_land_og_kirke["By-, Land- og Kirkeministeriet (nedlagt)"]:::nedlagt
@@ -282,7 +281,6 @@ flowchart LR
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
     bek_planlov_habitat -->|implementerer_EU| eu_dir_2009_147
     min_by_land_og_transport -->|ressortansvar| bek_planlov_habitat
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_planklage_udnyttelse_klagefrist
     lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_planlaegning_risikovirksomheder -->|implementerer_EU| eu_dir_2012_18
     lov_planloven -->|hjemmel_for| bek_planlaegning_risikovirksomheder

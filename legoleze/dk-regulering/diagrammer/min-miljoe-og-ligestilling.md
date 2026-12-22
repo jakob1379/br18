@@ -63,7 +63,7 @@ flowchart LR
     sty_miljoestyrelsen -->|tilsyn| eu_reg_2006_1907
     sty_miljoestyrelsen -.->|tilsyn| kommune_alle
     min_miljoe_og_ligestilling -->|udsteder| bek_vandindvinding
-    sty_miljoestyrelsen -->|udsteder| bek_olietanke
+    sty_miljoestyrelsen -.->|udsteder| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| bek_risiko
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 6 · kanter: 5
+Noder: 3 · kanter: 2
 
 ```mermaid
 flowchart LR
@@ -15,16 +15,10 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_groen_trepart["Ministeriet for Grøn Trepart (29/8/2024-3/6/2026) (omdøbt)"]:::nedlagt
-    sty_naturstyrelsen["Naturstyrelsen"]:::instans
     kilde_kgl_res_2024_08_29["Kongelig resolution af 29. august 2024 (oprettelse af Ministeriet for Grøn Trepart)"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
-    naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
-    min_natur_og_dyrevelfaerd["Ministeriet for Natur og Dyrevelfærd"]:::ministerium
-    min_natur_og_dyrevelfaerd -->|delegation| sty_naturstyrelsen
     kilde_kgl_res_2024_08_29 -->|henviser_til| min_groen_trepart
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_groen_trepart
-    min_groen_trepart -->|ressortansvar| sty_naturstyrelsen
-    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_naturstyrelsen
 ```
 
 [← Overblik](oversigt.md)

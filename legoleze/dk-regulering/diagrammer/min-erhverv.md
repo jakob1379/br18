@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 270 · kanter: 470
+Noder: 270 · kanter: 469
 
 ```mermaid
 flowchart LR
@@ -477,7 +477,7 @@ flowchart LR
     sty_naevnenes_hus -->|udsteder| kilde_pkn_afgoerelser
     sty_sikkerhedsstyrelsen -->|udsteder| bek_atex_produkter
     sty_sikkerhedsstyrelsen -->|udsteder| bek_autorisation
-    sty_sikkerhedsstyrelsen -->|udsteder| bek_elinstallationer
+    sty_sikkerhedsstyrelsen -.->|udsteder| bek_elinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasmateriel
     sty_sikkerhedsstyrelsen -->|udsteder| bek_maskiner
@@ -732,7 +732,6 @@ flowchart LR
     min_erhverv -->|ressortansvar| lov_danmarks_nationalbank
     lov_danmarks_nationalbank -->|hjemmel_for| org_danmarks_nationalbank
     sty_foedevarestyrelsen -->|udsteder| kilde_foedevarestyrelsen_lovstof
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_planklage_udnyttelse_klagefrist
     bek_pkn_forretningsorden -->|henviser_til| bek_planklage_udnyttelse_klagefrist
     min_erhverv -->|ressortansvar| bek_mfkn_forretningsorden
     lov_dis_loven -->|hjemmel_for| sty_skibsregistrator

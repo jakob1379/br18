@@ -206,7 +206,7 @@ flowchart LR
     plan_affaldsplan -->|henviser_til| lov_miljoevurderingsloven
     reg_affaldsregulativer -->|henviser_til| bek_affald
     vejl_forsyningstilsynet_vejledninger -->|henviser_til| eu_reg_2011_1227
-    vejl_udstykningskontrol -->|henviser_til| bek_udstykningskontrol
+    vejl_udstykningskontrol -.->|henviser_til| bek_udstykningskontrol
     vejl_udstykningskontrol -->|henviser_til| lov_udstykningsloven
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
@@ -371,7 +371,7 @@ flowchart LR
     min_miljoe -->|udsteder| bek_selektiv_nedrivning
     org_energinet -->|udsteder| kilde_energidataservice
     org_energinet -->|udsteder| tf_energinet_forskrifter
-    sty_energistyrelsen -->|udsteder| bek_affald
+    sty_energistyrelsen -.->|udsteder| bek_affald
     sty_energistyrelsen -->|udsteder| bek_co2_forskningslagring
     sty_energistyrelsen -->|udsteder| bek_co2_kvoter
     sty_energistyrelsen -->|udsteder| bek_energieffektivisering_offentlige

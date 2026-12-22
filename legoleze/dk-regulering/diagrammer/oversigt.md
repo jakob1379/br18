@@ -25,7 +25,6 @@ flowchart LR
     min_kultur["Kulturministeriet"]:::ministerium
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     min_miljoe["Miljøministeriet"]:::ministerium
-    min_groen_trepart["Ministeriet for Grøn Trepart (29/8/2024-3/6/2026) (omdøbt)"]:::nedlagt
     min_natur_og_dyrevelfaerd["Ministeriet for Natur og Dyrevelfærd"]:::ministerium
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
     min_skat_og_vaekst["Skatte- og Vækstministeriet"]:::ministerium
@@ -240,7 +239,6 @@ flowchart LR
     min_erhverv -->|ressortansvar| sty_sikkerhedsstyrelsen
     min_erhverv -->|ressortansvar| tilsyn_vandsektortilsynet
     min_forsvar -->|ressortansvar| sty_beredskabsstyrelsen
-    min_groen_trepart -->|ressortansvar| sty_naturstyrelsen
     min_indenrigs_og_bolig -->|ressortansvar| sty_bolig_og_planstyrelsen
     min_justits -->|ressortansvar| sty_civilstyrelsen
     min_justits -->|ressortansvar| sty_domstolsstyrelsen

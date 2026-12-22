@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 121 · kanter: 185
+Noder: 120 · kanter: 184
 
 ```mermaid
 flowchart LR
@@ -75,7 +75,6 @@ flowchart LR
     naevn_ungdomskriminalitetsnaevnet["Ungdomskriminalitetsnævnet"]:::klage
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
-    kilde_ministerialtidende["Ministerialtidende (nedlagt)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
     lov_medieansvarsloven["Bekendtgørelse af medieansvarsloven"]:::retsakt
@@ -162,7 +161,6 @@ flowchart LR
     lov_domstolsstyrelsesloven -->|hjemmel_for| kilde_domsdatabasen
     lov_domstolsstyrelsesloven -->|hjemmel_for| sty_domstolsstyrelsen
     lov_lovtidendeloven -->|hjemmel_for| kilde_lovtidende
-    lov_lovtidendeloven -->|hjemmel_for| kilde_ministerialtidende
     lov_retsplejeloven -->|hjemmel_for| dom_byretterne
     lov_retsplejeloven -->|hjemmel_for| dom_domstolene
     lov_retsplejeloven -->|hjemmel_for| dom_hoejesteret

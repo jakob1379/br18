@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 120 · kanter: 216
+Noder: 120 · kanter: 217
 
 ```mermaid
 flowchart LR
@@ -244,6 +244,7 @@ flowchart LR
     sty_arbejdstilsynet -->|udsteder| bek_offentliggoerelse_arbejdsmiljoe
     sty_arbejdstilsynet -->|udsteder| bek_personlige_vaernemidler
     sty_arbejdstilsynet -->|udsteder| bek_psykisk_arbejdsmiljoe
+    sty_arbejdstilsynet -.->|udsteder| bek_skiftende_arbejdssteder
     sty_arbejdstilsynet -->|udsteder| bek_systematisk_arbejdsmiljoearbejde
     sty_arbejdstilsynet -.->|udsteder| bek_tekniske_hjaelpemidler_anvendelse
     sty_arbejdstilsynet -->|udsteder| bek_tekniske_hjaelpemidler_indretning

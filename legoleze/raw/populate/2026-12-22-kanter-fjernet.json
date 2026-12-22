@@ -1,18 +1,5 @@
 [
  {
-  "kant": "sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
-  "beskrivelse": "BEK 602/2026",
-  "grund": "Gældende BEK 618/2026 er underskrevet i ministeriet, ikke i Arbejdstilsynet; BEK 602/2026 er ophævet ved 618.",
-  "belaeg": [
-   {
-    "url": "https://www.lovtidende.dk/api/pdf/256909",
-    "citat": "Beskæftigelses- og Ligestillingsministeriet, den 29. juni 2026 Ane Halsboe-Jørgensen / Marianne Sørensen"
-   }
-  ],
-  "rigtig": "min-beskaeftigelse-og-ligestilling|udsteder|bek-skiftende-arbejdssteder",
-  "batch": "arbejdsmiljoe-2"
- },
- {
   "kant": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-brandfarlig-virksomhed-og-oplag",
   "beskrivelse": "Historisk: TF-visse er ophævet ved BEK 1070/2020 (Beredskabsstyrelsen). Ressortet for efterfølgeren ligger hos MSSB, som består efter regeringsdannelsen i juni 2026 med Beredskabsstyrelsen som underliggende styrelse.",
   "grund": "TF-visse er ophævet ved BEK 1070/2020 § 10; et ophævet dokument har intet ressortansvar i dag. Efterfølgerens kant findes allerede.",
@@ -342,5 +329,61 @@
   ],
   "rigtig": "naevn-flygtningenaevnet|udsteder|bek-forretningsorden-flygtningenaevnet",
   "batch": "udlaendinge-1"
+ },
+ {
+  "kant": "min-groen-trepart|ressortansvar|sty-naturstyrelsen",
+  "beskrivelse": "Historisk (2024-2026): hele Naturstyrelsen overført fra Miljøministeriet til Grøn Trepart i 2024",
+  "grund": "Ministeriet for Grøn Trepart findes ikke længere; kanten var kun historisk (2024-2026), og den gældende kant findes. Samme grund som for sty-groen-arealomlaegning-og-vandmiljoe.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|sty-naturstyrelsen",
+  "batch": "efter-review"
+ },
+ {
+  "kant": "lov-lovtidendeloven|hjemmel_for|kilde-ministerialtidende",
+  "beskrivelse": "HISTORISK – gælder ikke pr. 2026-10-28: Den tidligere lov om udgivelsen af en Lovtidende og en Ministerialtidende (senest LBK nr. 608 af 2008) var hjemmel for Ministerialtidende. Ministerialtidende blev afskaffet ved lov nr. 1245 af 18/12/2012 (§ 2) med ophør pr. 1/1/2013. Den gældende LBK nr. 1098 af 10/08/2016 omfatter kun Lovtidende. [HISTORISK – gælder ikke pr. 2026-10-28: Forældet. Den gældende lovtidendelov (LBK 2016/1098) handler kun om Lovtidende og siger, at ministerielle bekendtgørelser optages i Lovtidende. Titlen 'lov om udgivelsen af en Lovtidende og en Ministerialtidende' (LBK 2008/608) blev ændret ved lov nr]",
+  "grund": "Den gældende lovtidendelov er ikke hjemmel for Ministerialtidende, som blev afskaffet 1/1/2013.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1245",
+    "citat": "1. I lovens titel udgår »og en Ministerialtidende«. 2. I § 1 udgår »og en Ministerialtidende«. 3. §§ 5 og 6 ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1245",
+    "citat": "Loven træder i kraft den 1. januar 2013."
+   }
+  ],
+  "rigtig": "",
+  "batch": "efter-review"
+ },
+ {
+  "kant": "lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist",
+  "beskrivelse": "Udstedt i medfør af §§ 6, 7, stk. 2, 9 og 11, stk. 1 og 2 i lov om Planklagenævnet.",
+  "grund": "BEK 130/2017 er ophævet fra 15/1/2024; en ophævet bekendtgørelse skal ikke stå i hjemmelskæden fra en gældende lov. Hjemlen står i nodens hjemmelsfelt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+    "citat": "Bekendtgørelse nr. 130 af 28. januar 2017 om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love ophæves."
+   }
+  ],
+  "rigtig": "",
+  "batch": "efter-review"
+ },
+ {
+  "kant": "lov-beredskabsloven|hjemmel_for|tf-brandfarlig-virksomhed-og-oplag",
+  "beskrivelse": "HISTORISK og usikker: TF-visse (1990) var knyttet til BEK 613/1982 fra før beredskabsloven (1992), og den oprindelige hjemmel er ikke set. Forskrifterne er ophævet/afløst ved BEK 1070/2020.",
+  "grund": "Forskrifterne er ophævet ved BEK 1070/2020 § 10, og ingen kilde viser beredskabsloven som deres hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+    "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+   }
+  ],
+  "rigtig": "",
+  "batch": "efter-review"
  }
 ]

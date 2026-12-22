@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 26 · kanter: 38
+Noder: 25 · kanter: 37
 
 ```mermaid
 flowchart LR
@@ -25,7 +25,6 @@ flowchart LR
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
     bek_driftsmaessige_forskrifter["Driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker (BEK nr. 212 af 27/03/2008), ophævet 1/1/2022 (ophævet)"]:::nedlagt
-    tf_brandfarlig_virksomhed_og_oplag["Tekniske forskrifter for visse brandfarlige virksomheder og oplag (TF-visse, 1990) (ophævet)"]:::nedlagt
     tf_brandfarlige_vaesker["Bekendtgørelse om brandfarlige og brændbare væsker (BEK nr. 1639 af 06/12/2016), tidligere 'tekniske forskrifter for brandfarlige væsker'"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_brs_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1913 af 2015)"]:::retsakt
@@ -55,7 +54,6 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| kommune_redningsberedskaber
     lov_beredskabsloven -->|hjemmel_for| sty_beredskabsstyrelsen
     lov_beredskabsloven -->|hjemmel_for| tf_braendbare_faste_stoffer
-    lov_beredskabsloven -.->|hjemmel_for| tf_brandfarlig_virksomhed_og_oplag
     lov_beredskabsloven -->|hjemmel_for| tf_brandfarlige_vaesker
     lov_beredskabsloven -->|hjemmel_for| tf_gasser
     min_forsvar -.->|ressortansvar| lov_beredskabsloven

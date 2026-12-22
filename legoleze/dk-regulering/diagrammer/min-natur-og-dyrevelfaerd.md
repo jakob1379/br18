@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 79 · kanter: 153
+Noder: 80 · kanter: 154
 
 ```mermaid
 flowchart LR
@@ -33,6 +33,7 @@ flowchart LR
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
+    region_alle["Regionerne (5 regionsråd)"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
     kilde_miljoeportal["Danmarks Miljøportal (miljoeportal.dk, DKjord, Danmarks Arealinformation)"]:::kilde
@@ -181,6 +182,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|udsteder| plan_vandomraadeplaner
     org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
     org_danmarks_miljoeportal -->|udsteder| kilde_miljoeportal
+    region_alle -->|udsteder| kilde_miljoeportal
     sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| plan_natura2000_planer
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
     sty_miljoestyrelsen -->|udsteder| vejl_naturbeskyttelse_vejledninger
