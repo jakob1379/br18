@@ -7,12 +7,15 @@
     python3 populate.py hosts FUND.json...   # værter der skal kunne nås af review og apply
     python3 populate.py review FUND.json     # hent kilder; påstand, citat, kontekst og paragraf til en kontrollant, som skriver FUND.dom.json
     python3 populate.py apply FUND.json...   # tjek citater (kilderne ligger i cachen efter review), flet, skriv registry.yaml + FUND.kontrol.json
+    python3 populate.py huller STATUS.json...  # luk, omskriv eller lad huller stå efter apply: en påstand tæller kun, når FUND.kontrol.json har den verificeret;
+                                             # skriver registry.yaml + STATUS.huller.kontrol.json
     python3 populate.py ajour                # slå alle aktive retsakter op: gældende version, senere ændringer og de kanter, Retsinformation fører;
                                              # én journal pr. kørsel i raw/populate/DATO[TKLOKKESLÆT]-ajour.kontrol.json
     python3 populate.py sitemap              # Retsinformations sitemap som fortegnelse over alle dokumenter: intermediate/corpus/retsinformation_sitemap.jsonl
     python3 populate.py selftest
 
-En agent leverer noder, kanter og rettelser med belaeg: [{url, citat}]. Sikkerheden sættes her, ikke af agenten:
+En agent leverer noder, kanter og rettelser med belaeg: [{url, citat}]. En kant, registry'et har, kan leveres igen med belæg: den hæves, når
+det nye belæg giver højere sikkerhed (beskrivelse og kilder følger med), ellers står den, og journalen siger afvist. Sikkerheden sættes her, ikke af agenten:
 verificeret = citatet er genfundet på en officiel side eller på to uafhængige sekundære sider (for url: på selve siden),
 eller feltet er læst direkte af Retsinformation (nummer, dato, titel, status og ministerium for love og bekendtgørelser;
 gældende version af en lov fra tidslinjen),
@@ -194,6 +197,7 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
 
     known = {**ids, **new}
     seen = set(edges)
+    infile = set()
     linked = set()
     for e in f.get("kanter", []):
         key = (e.get("from"), e.get("type"), e.get("to"))
@@ -203,8 +207,9 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         for end in ("from", "to"):
             if e.get(end) not in known:
                 err(f"kant {lab}: {end}-node findes ikke")
-        if key in seen:
-            err(f"kant {lab}: findes allerede")
+        if key in infile:
+            err(f"kant {lab}: står to gange i fundet")
+        infile.add(key)
         seen.add(key)
         linked.update(key)
         for end, allowed in zip(("from", "to"), ENDS.get(e.get("type"), (None, None))):
@@ -598,6 +603,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         out["note"] = n.get("note", "")
         reg["nodes"].append(out)
     ministre = {n["id"]: n["navn"] for n in reg["nodes"] if n["type"] == "ministerium" and n.get("status") == "aktiv"}
+    eksisterende = {(x["from"], x["type"], x["to"]): x for x in reg["edges"]}
     for e in f.get("kanter", []):
         c = claim("kant " + "|".join((e["from"], e["type"], e["to"])), e, e["from"], e["to"])
         m = ri_min.get(e["to"]) if e["type"] == "ressortansvar" else None
@@ -607,8 +613,16 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         elif m in ministre.values() and not any(ministre.get(x["from"]) == m and (x["type"], x["to"]) == ("ressortansvar", e["to"]) for x in f["kanter"]):
             c["sikkerhed"] = min(c["sikkerhed"], "sandsynlig", key=rank.index)
             journal[-1].update(sikkerhed=c["sikkerhed"], konflikt=f"Retsinformation angiver {m} som ministerium for {e['to']}")
-        reg["edges"].append({"type": e["type"], "from": e["from"], "to": e["to"], "beskrivelse": e["beskrivelse"],
-                             "kilder": c["kilder"], "sikkerhed": c["sikkerhed"], "domaener": [omr]})
+        gammel = eksisterende.get((e["from"], e["type"], e["to"]))
+        if gammel is None:
+            eksisterende[e["from"], e["type"], e["to"]] = {"type": e["type"], "from": e["from"], "to": e["to"], "beskrivelse": e["beskrivelse"],
+                                                           "kilder": c["kilder"], "sikkerhed": c["sikkerhed"], "domaener": [omr]}
+            reg["edges"].append(eksisterende[e["from"], e["type"], e["to"]])
+        elif rank.index(c["sikkerhed"]) > rank.index(gammel["sikkerhed"]):
+            journal[-1]["genbelagt"] = f"{gammel['sikkerhed']} → {c['sikkerhed']}"
+            gammel.update(sikkerhed=c["sikkerhed"], beskrivelse=e["beskrivelse"], kilder=list(dict.fromkeys(c["kilder"] + gammel["kilder"])))
+        else:
+            journal[-1]["afvist"] = f"ny sikkerhed {c['sikkerhed']} er ikke højere end den eksisterende {gammel['sikkerhed']}"
     for r in f.get("rettelser", []):
         node = next(n for n in reg["nodes"] if n["id"] == r["id"])
         if r["felt"] == "tidligere_navne":
@@ -848,7 +862,7 @@ def apply(paths: list[str]) -> int:
         tal = {s: sum(j["sikkerhed"] == s for j in journal) for s in sorted(B.CERTAINTY)}
         used = {site(b["url"]) for j in journal for b in j["belaeg"]}
         print(f"\n{path}: {len(f.get('noder', []))} noder, {len(f.get('kanter', []))} kanter, {len(f.get('rettelser', []))} rettelser, {len(f.get('huller', []))} huller; påstande {tal}")
-        print(*(f"  {k} {j['hvor']}: {j[k]}\n" for j in journal for k in ("afvist", "konflikt", "flyttet_fra") if k in j), sep="", end="")
+        print(*(f"  {k} {j['hvor']}: {j[k]}\n" for j in journal for k in ("afvist", "genbelagt", "konflikt", "flyttet_fra") if k in j), sep="", end="")
         print(f"  kontrollant: {'ingen dom-fil' if dom is None else {v: sum(j['dom'] == v for j in journal) for v in ('baerer', 'delvist', 'baerer-ikke', None)}}")
         print("  primære domæner brugt:", sorted(used & primary), "\n  øvrige:", sorted(used - primary))
         for j in journal:
@@ -861,8 +875,79 @@ def apply(paths: list[str]) -> int:
     return 1 if bad else 0
 
 
+def huller(paths: list[str]) -> int:
+    raw = REG.read_text(encoding="utf-8")
+    reg = yaml.load(raw, Loader=yaml.CSafeLoader)
+    ids, edges = index(reg)
+    errs, skrevet, total = [], {}, collections.Counter()
+    for path in paths:
+        p = Path(path)
+        stem = p.name.removesuffix(".status.json")
+        if stem == p.name:
+            errs.append(f"{path}: skal hedde X.status.json")
+            continue
+        poster = json.loads(p.read_text(encoding="utf-8"))
+        fil, egen = p.with_name(stem + ".kontrol.json"), p.with_name(stem + ".huller.kontrol.json")
+        if not fil.exists() and any(s.get("paastande") for s in poster):
+            errs.append(f"{path}: påstande, men {fil.name} findes ikke")
+        verificeret = {j["hvor"] for j in json.loads(fil.read_text(encoding="utf-8")) if j.get("sikkerhed") == "verificeret" and "afvist" not in j} if fil.exists() else set()
+        for s in poster:
+            if s.get("udfald") not in ("lukket", "delvist", "staar", "foraeldet"):
+                errs.append(f"{path}: {s.get('emne')!r}: ukendt udfald {s.get('udfald')!r}")
+            if "ny_type" in s and s["ny_type"] not in HUL_TYPES:
+                errs.append(f"{path}: {s.get('emne')!r}: ny_type skal være i {sorted(HUL_TYPES)}")
+        tidligere = {j["emne"]: j for j in json.loads(egen.read_text(encoding="utf-8")) if j["resultat"] == "fjernet"} if egen.exists() else {}
+        journal = []
+        for s in poster:
+            emne = s.get("emne")
+            hul = next((h for h in reg["huller"] if h["emne"] == emne), None)
+            if hul is None and emne in tidligere:
+                journal.append(tidligere[emne])
+                continue
+            if hul is None:
+                errs.append(f"{path}: intet hul med emnet {emne!r}")
+                continue
+            udfald, paa, grund = s.get("udfald"), s.get("paastande") or [], ""
+            ikke = [k for k in paa if k not in verificeret]
+            faldt = udfald == "lukket" and not (paa and not ikke)
+            if udfald == "lukket" and not faldt:
+                resultat = "fjernet"
+            elif faldt:
+                grund = "ingen påstande" if not paa else "ikke verificeret: " + ", ".join(ikke)
+            if udfald == "foraeldet":
+                dk = s.get("daekket_af") or []
+                mangler = [d for d in dk if d not in ids and tuple(d.split("|")) not in edges]
+                resultat = "fjernet" if dk and not mangler else "uaendret"
+                grund = "" if resultat == "fjernet" else "daekket_af mangler" if not dk else "findes ikke: " + ", ".join(mangler)
+            elif udfald in ("delvist", "staar") or faldt:
+                gammel = copy.deepcopy(hul)
+                if s.get("ny_beskrivelse"):
+                    hul["beskrivelse"] = s["ny_beskrivelse"]
+                elif faldt:
+                    hul["beskrivelse"] = f"{hul['beskrivelse']} Forsøgt lukket {datetime.date.today()}: {len(paa) - len(ikke)} af {len(paa)} påstande blev verificeret."
+                if s.get("ny_type"):
+                    hul["type"] = s["ny_type"]
+                hul["kilder"] = list(dict.fromkeys([*hul.get("kilder", []), *(k for k in s.get("kilder", []) if B.URL_RE.match(str(k)))]))
+                resultat = "omskrevet" if hul != gammel else "uaendret"
+            if resultat == "fjernet":
+                reg["huller"] = [h for h in reg["huller"] if h is not hul]
+            journal.append({"emne": emne, "udfald": udfald, "resultat": resultat, "grund": grund})
+        skrevet[egen] = journal
+        tal = collections.Counter(j["resultat"] for j in journal)
+        total += tal
+        print(f"{path}: " + ", ".join(f"{k} {tal[k]}" for k in ("fjernet", "omskrevet", "uaendret")))
+    if errs:
+        print(*errs, f"{len(errs)} fejl, intet skrevet", sep="\n  ")
+        return 1
+    gem(raw, reg)
+    for egen, journal in skrevet.items():
+        egen.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("i alt: " + ", ".join(f"{k} {total[k]}" for k in ("fjernet", "omskrevet", "uaendret")))
+    return 0
+
+
 def selftest() -> None:
-    global CACHE
+    global CACHE, REG
     CACHE = Path(tempfile.mkdtemp())
 
     def offline(*_args, **_kwargs):
@@ -1074,6 +1159,43 @@ def selftest() -> None:
     assert merge(fix, reg, {u: ("ok", page)}, set(), {review(fix)[0]["hvor"]: "delvist"})[0]["sikkerhed"] == "sandsynlig"
     fix["rettelser"][0]["vaerdi"] = "https://andet.dk/"
     assert "afvist" in merge(fix, reg, {u: ("død", "HTTP 404")}, set())[0] and reg["nodes"][0]["url"]["vaerdi"] == "https://n.dk/"
+    pu = "https://www.retsinformation.dk/eli/lta/1/1"
+    pb = {pu: ("ok", page)}
+    reg = {"nodes": [{"id": "a", "type": "styrelse"}, {"id": "b", "type": "styrelse"}], "huller": [],
+           "edges": [{"type": "tilsyn", "from": "a", "to": "b", "beskrivelse": "gammel", "kilder": ["https://old.dk/"], "sikkerhed": "sandsynlig", "domaener": ["d"]}]}
+    gen = {"omraade": "x", "kanter": [{"from": "a", "type": "tilsyn", "to": "b", "beskrivelse": "ny", "belaeg": [{"url": pu, "citat": q}]}]}
+    assert check(gen, {"a": "styrelse", "b": "styrelse"}, {("a", "tilsyn", "b")}) == []
+    assert any("to gange" in e for e in check({**gen, "kanter": gen["kanter"] * 2}, {"a": "styrelse", "b": "styrelse"}, set()))
+    assert merge(gen, reg, pb, PRIMARY)[0]["genbelagt"] == "sandsynlig → verificeret"
+    assert reg["edges"] == [{"type": "tilsyn", "from": "a", "to": "b", "beskrivelse": "ny", "kilder": [pu, "https://old.dk/"], "sikkerhed": "verificeret", "domaener": ["d"]}]
+    assert "ikke højere" in merge(gen, reg, pb, PRIMARY)[0]["afvist"] and len(reg["edges"]) == 1 and reg["edges"][0]["kilder"] == [pu, "https://old.dk/"]
+    rod, REG = REG, Path(tempfile.mkdtemp()) / "registry.yaml"
+    try:
+        hul = lambda emne: {"emne": emne, "type": "ingen-api", "beskrivelse": "gammel", "noder": [], "kilder": [], "domaener": ["d"], "oprindelige_emner": [emne]}
+        reg = {"meta": {"metode": []}, "nodes": [{"id": "a", "type": "styrelse"}], "edges": [{"type": "tilsyn", "from": "a", "to": "b"}],
+               "huller": [hul(e) for e in ("g1", "g2", "g3", "g4")]}
+        REG.write_text("#\n#\n" + yaml.dump(reg, allow_unicode=True, sort_keys=False), encoding="utf-8")
+        d = REG.parent
+        (d / "X.kontrol.json").write_text(json.dumps([{"hvor": "kant a|tilsyn|b", "sikkerhed": "verificeret"}, {"hvor": "a.url", "sikkerhed": "sandsynlig"},
+                                                      {"hvor": "a.licens", "sikkerhed": "verificeret", "afvist": "x"}]), encoding="utf-8")
+        ny = {"emne": "g4", "udfald": "delvist", "ny_beskrivelse": "ny", "ny_type": "uklart", "kilder": ["https://k.dk/", "ikke en url"]}
+        stat = [{"emne": "g1", "udfald": "lukket", "paastande": ["kant a|tilsyn|b"]}, {"emne": "g2", "udfald": "lukket", "paastande": ["kant a|tilsyn|b", "a.url"]},
+                {"emne": "g3", "udfald": "foraeldet", "daekket_af": ["a", "a|tilsyn|c"]}, ny]
+        (d / "X.status.json").write_text(json.dumps(stat), encoding="utf-8")
+        (d / "Z.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar"}, {"emne": "findes-ikke", "udfald": "staar"}]), encoding="utf-8")
+        foer = REG.read_text(encoding="utf-8")
+        assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
+        assert huller([str(d / "X.status.json")]) == 0
+        got = {h["emne"]: h for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"]}
+        assert sorted(got) == ["g2", "g3", "g4"] and got["g2"]["beskrivelse"] == f"gammel Forsøgt lukket {datetime.date.today()}: 1 af 2 påstande blev verificeret."
+        assert got["g3"]["beskrivelse"] == "gammel" and (got["g4"]["beskrivelse"], got["g4"]["type"], got["g4"]["kilder"]) == ("ny", "uklart", ["https://k.dk/"])
+        assert got["g4"]["oprindelige_emner"] == ["g4"] and got["g4"]["domaener"] == ["d"]
+        assert [(j["emne"], j["resultat"]) for j in json.loads((d / "X.huller.kontrol.json").read_text(encoding="utf-8"))] == [("g1", "fjernet"), ("g2", "omskrevet"), ("g3", "uaendret"), ("g4", "omskrevet")]
+        assert "a|tilsyn|c" in json.loads((d / "X.huller.kontrol.json").read_text(encoding="utf-8"))[2]["grund"]
+        (d / "X.status.json").write_text(json.dumps(stat[:1]), encoding="utf-8")
+        assert huller([str(d / "X.status.json")]) == 0 and json.loads((d / "X.huller.kontrol.json").read_text(encoding="utf-8"))[0]["resultat"] == "fjernet"
+    finally:
+        REG = rod
     print("selftest ok")
 
 
@@ -1112,6 +1234,8 @@ if __name__ == "__main__":
         print(*(text[max(0, m.start() - 300):m.end() + 600] for m in hits[:20]), f"{status}: {len(hits)} træf", sep="\n\n")
     elif cmd == "apply" and args:
         sys.exit(apply(args))
+    elif cmd == "huller" and args:
+        sys.exit(huller(args))
     elif cmd == "sitemap":
         print(json.dumps(sitemap(), ensure_ascii=False, indent=1))
     elif cmd == "ajour":
