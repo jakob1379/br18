@@ -8,6 +8,7 @@
 - execute commands inside the nix devshell using `nix develop -c <command>`
 - add programs to devshell in flake.nix when you need them
 - use flake.nix to manage the environment
+- pick the subagent model per job: Haiku for high-volume checkable work (judging, extraction, classification), Sonnet for well-scoped research, coding and review, Opus for long or hard agentic work; look up the current models in https://platform.claude.com/docs/en/about-claude/models/choosing-a-model
 - manage python dependencies using uv (`nix develop -c uv ...`)
 - prefer using bash tools over custom python scripts.
 
