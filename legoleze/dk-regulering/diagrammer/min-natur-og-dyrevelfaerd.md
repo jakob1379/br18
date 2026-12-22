@@ -62,7 +62,7 @@ flowchart LR
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_vandloebsregulativer["Bekendtgørelse om regulativer for offentlige vandløb (BEK nr. 919 af 27/06/2016)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
-    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 10226 af 2019)"]:::retsakt
+    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
     reg_vandloebsregulativer["Kommunale vandløbsregulativer"]:::retsakt
     lov_landbrugsstoetteloven["Lov om administration af EU-forordninger om den fælles landbrugspolitik (landbrugsstøtteloven)"]:::retsakt

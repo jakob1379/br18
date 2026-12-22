@@ -746,8 +746,8 @@ flowchart LR
     naevn_ankenaevn_oplaeringsvirksomheder -->|udsteder| kilde_ankenaevn_oplaeringsvirksomheder_aarsberetninger
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
-    lov_huseftersyn_autorisation -->|hjemmel_for| bek_bygningssagkyndige_naevn
-    lov_huseftersyn_autorisation -->|hjemmel_for| bek_tilstandsrapporter
+    lov_huseftersyn_autorisation -.->|hjemmel_for| bek_bygningssagkyndige_naevn
+    lov_huseftersyn_autorisation -.->|hjemmel_for| bek_tilstandsrapporter
     lov_erhvervsfremmeloven -->|hjemmel_for| bek_udpegning_akkrediteringsorgan
     bek_fagligt_ansvarlige_el_vvs_gas -->|implementerer_EU| eu_dir_2020_2184
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|implementerer_EU| eu_dir_1989_391

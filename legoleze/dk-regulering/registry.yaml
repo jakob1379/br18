@@ -617,10 +617,17 @@ meta:
     i denne runde. 5 nye huller er kommet til. populate.py ajour samme dag slog 455 retsakter op (445 gældende, 10 historiske, ingen ulæselige),
     flyttede ingen til en ny version, gav 50 nye kanter (40 hjemmel_for og 10 implementerer_EU) og hævede 3 til verificeret. Registry''et gik
     fra 980 til 1.063 noder, fra 2.207 til 2.473 kanter (verificeret 1.689 til 1.949, sandsynlig 511 til 518, ukendt 7 til 6) og fra 377 til 314
-    huller. To hjemmel_for-kanter, som kontrollanten fandt delvist belagt (almenboligudlejning og børnesagkyndige undersøgelser, begge til en
-    vejledning), er taget ud af fundene, men lagt ind igen af ajour, fordi Retsinformation selv fører vejledningen under den retsakt. Filerne
-    er raw/populate/2026-12-22-huller-*; det, agenterne fandt forkert i registry''et uden selv at rette det, står i raw/populate/2026-12-22-huller-run-noter.json
-    og er arbejdslisten til en senere runde.'
+    huller. To blinde review af runden samme dag førte til rettelser: af 29 fjernede huller, reviewet anfægtede, er 16 lagt tilbage med en beskrivelse
+    af det, der stadig er åbent (11 forældede og 5 lukkede; runden har dermed fjernet 52 og omskrevet 252), mens 13 forbliver fjernet, fordi registry,
+    kataloget eller Retsinformation afgør dem. To kanter er taget ud (dom-boligretten til lejeloven som domstolsproevelse, som er værneting, og
+    spildevandsbekendtgørelsen til direktiv 2024/3019, som gælder en planlagt revision), og to hjemmel_for-kanter fra lov nr. 1273 af 2026 om
+    huseftersyn er sat til sandsynlig, fordi forskrifternes præambler ikke nævner loven; ajour gør nu det samme for en ny lov, der ikke står i
+    kataloget. Satsvejledningen, habitatvejledningen og samlingen af AT-vejledninger har fået rettet navn, adresse eller note. Efter rettelserne
+    har registry''et 1.063 noder, 2.471 kanter (1.945 verificeret, 520 sandsynlig og 6 ukendt) og 330 huller. To hjemmel_for-kanter, som kontrollanten
+    fandt delvist belagt (almenboligudlejning og børnesagkyndige undersøgelser, begge til en vejledning), er taget ud af fundene, men lagt ind
+    igen af ajour, fordi Retsinformation selv fører vejledningen under den retsakt. Filerne er raw/populate/2026-12-22-huller-*; det, agenterne
+    fandt forkert i registry''et uden selv at rette det, står i raw/populate/2026-12-22-huller-run-noter.json og er arbejdslisten til en senere
+    runde.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -8414,7 +8421,7 @@ nodes:
     andet: Lovguiden angiver BEK 1098/2023 som gældende med BEK 1058/2025 som ændring. Ændringsbekendtgørelsen opdaterer bilagene, bl.a. med et
       kompensationsareal på 35 ha for udvidelsen af Testcenter Høvsøre (høring 70128, forventet ikrafttræden 1/7/2025). FAOLEX angiver en ændringsbekendtgørelse
       med samme titel som 'Order no. 1443'; nummeret afviger, og forholdet er uafklaret. Ingen 2026-ændring er fundet. Konditionalitetsbekendtgørelsen
-      BEK 580 af 24/06/2026 henviser stadig til BEK 1098/2023. BEK 640/2026 er ikke bekræftet som habitatbekendtgørelse.
+      BEK 580 af 24/06/2026 henviser stadig til BEK 1098/2023. BEK 640 af 01/07/2026 er en anden forskrift (tilskud til vådområder og lavbundsprojekter).
     eli: https://www.retsinformation.dk/eli/lta/2023/1098
     senere_aendringer:
     - betegnelse: BEK nr 1058 af 22/08/2025
@@ -8470,8 +8477,7 @@ nodes:
     begrundelse: Central for bilag IV og Natura 2000 i byggesager; ligger på Retsinformation.
   note: 'Relevant for byggeri og lokalplaner nær Natura 2000-områder og ved bilag IV-arter. Ressort MNDV (baseline-område ''Natur''); relationen
     er modelleret som udsteder-kant. BEK 1098/2023 er udstedt af det daværende Miljøministerium, ændrings-BEK 1058/2025 under Ministeriet for
-    Grøn Trepart. Habitatvejledningerne VEJ 10226/2019 og VEJ 9925/2020 knytter sig hertil. Gældende version pr. 28/10/2026 er uafklaret: BEK
-    640/2026 kunne ikke bekræftes som ny habitatbekendtgørelse, og konditionalitetsbekendtgørelsen BEK 580/2026 henviser stadig til BEK 1098/2023.
+    Grøn Trepart. Habitatvejledningen VEJ 9925/2020 knytter sig hertil. Konditionalitetsbekendtgørelsen BEK 580/2026 henviser stadig til BEK 1098/2023.
     Hovedbehandling hos natur-agenten. | Retsinformation-opslag 2026-11-12 via katalogposten: BEK nr. 1098 af 21/08/2023 er gældende (lta/2023/1098).
     Ældre forbehold i noden om manglende ELI eller ubekræftet version er dermed overhalet. | Præamblen i BEK nr. 1098 af 21/08/2023 er læst hos
     Retsinformation 2026-11-13 (https://www.retsinformation.dk/eli/lta/2023/1098): den nævner 14 love som hjemmel, og planloven er ikke blandt
@@ -10177,7 +10183,7 @@ nodes:
   navn: Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet
   type: bekendtgørelse
   ministerium: min-erhverv
-  status: ukendt
+  status: aktiv
   domaener:
   - miljoe
   tidligere_navne: []
@@ -10269,7 +10275,7 @@ nodes:
     vaerdi: 2
     besvaer: 1
     begrundelse: Procesregler (formandsafgørelser, mødeform) for den centrale klageinstans; ELI på Retsinformation.
-  note: Tilføjet af miljø-verifikator; tidligere kun nævnt i MFKN-noten som 'BEK 2017/131'. Gyldigheden pr. 28/10/2026 er ikke efterprøvet.
+  note: Tilføjet af miljø-verifikator; tidligere kun nævnt i MFKN-noten som 'BEK 2017/131'. Retsinformation fører den som gældende (læst 2026-12-22).
   katalog_id: lta-2017-131
 - id: bek-miljoeaktiviteter
   navn: Bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)
@@ -17044,7 +17050,7 @@ nodes:
     (slutning). CELEX følger standardformatet (formatkontrol; ikke set på EUR-Lex). | Medtaget for plan-snitfladen via habitatbekendtgørelsen.
     CELEX afledt af formatet (ikke set i kilde). Hovedbehandling hos natur-agenten. | Frist/anvendelse: gennemført (oprindelig frist 1994). Dansk
     gennemførelse/administration: naturbeskyttelsesloven, habitatbekendtgørelsen (BEK nr. 1098 af 21/08/2023, ændret ved BEK nr. 1058 af 22/08/2025)
-    og planloven; bilag IV-arter ved byggeri; Habitatvejledning VEJ nr. 10226/2019. Natura 2000 og bilag IV-beskyttelse indgår i plan- og byggesager.'
+    og planloven; bilag IV-arter ved byggeri; Habitatvejledning VEJ nr. 9925/2020. Natura 2000 og bilag IV-beskyttelse indgår i plan- og byggesager.'
 - id: eu-dir-1992-57
   navn: Rådets direktiv 92/57/EØF om midlertidige eller mobile byggepladser (byggepladsdirektivet)
   type: eu-direktiv
@@ -54364,10 +54370,10 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2025/10212/pdf
     sikkerhed: verificeret
   url:
-    vaerdi: https://www.retsinformation.dk/eli/retsinfo/2026/10135
+    vaerdi: https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/
     kilder:
-    - https://www.retsinformation.dk/eli/retsinfo/2026/10135
-    sikkerhed: verificeret
+    - https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ELI
@@ -54379,9 +54385,10 @@ nodes:
     sikkerhed: verificeret
     note: De nye AT-vejledninger ligger på Retsinformation under eli/retsinfo/ÅÅÅÅ/NNNNN
   identifikatorer:
-    andet: VEJ-numre på Retsinformation (fx VEJ nr. 10211 og 10212 af 09/12/2025)
+    andet: VEJ-numre på Retsinformation (fx VEJ nr. 10135 af 01/10/2026 og VEJ nr. 10212 af 09/12/2025)
     kilder:
-    - https://www.retsinformation.dk/eli/retsinfo/2025/10211/pdf
+    - https://www.retsinformation.dk/eli/retsinfo/2026/10135
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10212
     sikkerhed: verificeret
   licens:
     tekst: Formentlig fri efter ophavsretslovens § 9
@@ -54413,7 +54420,7 @@ nodes:
   note: De 14 nye vejledninger omfatter bl.a. Bygge og anlægsarbejde, Bygherrens pligter, Kemi og biologi i arbejdsmiljøet – udvalgte emner og
     Unges arbejde. Den fulde liste er ikke verificeret.
 - id: vejl-boligstoette-satser
-  navn: Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 10077 af 10/11/2025)
+  navn: Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 9336 af 24/03/2026)
   type: vejledning
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
@@ -54424,6 +54431,7 @@ nodes:
     tekst: ikke relevant. Vejleder om reguleringen af satser pr. 1/1/2026 på Beskæftigelsesministeriets område. Bilag 1 omfatter lov om individuel
       boligstøtte (LBK 995/2025), hvor årsreguleringen er hjemlet i boligstøttelovens § 72.
     kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/2026/9336
     - https://www.retsinformation.dk/eli/retsinfo/2025/10077/pdf
     sikkerhed: verificeret
   dokumenttyper:
@@ -54470,14 +54478,14 @@ nodes:
   krydsref_moenstre:
   - VEJ nr 10077 af 10/11/2025
   - boligstøttelovens § 72
-  - VEJ nr. 9336 af 24/03/2026 (baseline, ubekræftet)
+  - VEJ nr. 9336 af 24/03/2026
   ingest:
     vaerdi: 3
     besvaer: 2
     begrundelse: Årlige satser til boligstøtteberegning; findes som VEJ på Retsinformation
-  note: 'Rettet: noden pegede på VEJ 9336/2026, som ikke kunne genfindes. Den gældende satsvejledning for 2026, med boligstøtte i bilag 1, er
-    VEJ 10077 af 10/11/2025, udstedt af det daværende Beskæftigelsesministerium (nu min-beskaeftigelse-og-ligestilling). Node-id''et er bevaret.
-    Baseline bør rettes.'
+  note: Den gældende satsvejledning for 2026, med boligstøtte i bilag 1, er VEJ 9336 af 24/03/2026 (Retsinformation, set 2026-12-22; Retsinformations
+    dokument-id er 255457). VEJ 10077 af 10/11/2025, udstedt af det daværende Beskæftigelsesministerium (nu min-beskaeftigelse-og-ligestilling),
+    er den tidligere udgave og er historisk.
 - id: vejl-br18-brandvejledninger
   navn: 'Vejledninger til BR18 kapitel 5 Brand (brandvejledningerne: præaccepterede løsninger, brandklasser, certificerede brandrådgivere, brandteknisk
     dimensionering, kontrol)'
@@ -55138,7 +55146,7 @@ nodes:
   krydsref_moenstre: []
   note: Vejledningen er gammel og nævnes i et folketingssvar fra 2011. Det er ikke fundet, om den er afløst.
 - id: vejl-habitatvejledning
-  navn: Habitatvejledningen (VEJ nr. 10226 af 2019)
+  navn: Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)
   type: vejledning
   ministerium: min-natur-og-dyrevelfaerd
   status: aktiv
@@ -55159,7 +55167,7 @@ nodes:
     - type: vejledning
       bindende: vejledende
     kilder:
-    - https://www.retsinformation.dk/eli/retsinfo/2019/10226
+    - https://www.retsinformation.dk/eli/retsinfo/2020/9925
     sikkerhed: verificeret
   url:
     vaerdi: https://www.retsinformation.dk/api/pdf/218512
@@ -55173,7 +55181,7 @@ nodes:
     - PDF
     note: Retsinformation-ELI (retsinfo-serien).
     kilder:
-    - https://www.retsinformation.dk/eli/retsinfo/2019/10226
+    - https://www.retsinformation.dk/eli/retsinfo/2020/9925
     sikkerhed: verificeret
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2020/9925
@@ -55203,17 +55211,14 @@ nodes:
     sikkerhed: sandsynlig
   krydsref_moenstre:
   - habitatvejledningen
-  - VEJ nr. 10226
-  - vejledning nr. 10226
   - afsnit om bilag IV-arter
   - VEJ nr 9925 af 11/11/2020
   ingest:
     vaerdi: 4
     besvaer: 2
     begrundelse: Vejledning på Retsinformation med ELI og central fortolkning af bilag IV og Natura 2000. Licensen for vejledninger er uklar.
-  note: Det er uafklaret, hvilken af VEJ 10226/2019 og VEJ 9925/2020 der er 'Habitatvejledningen'. VEJ 9925/2020 er bekræftet gældende og omhandler
-    habitatbekendtgørelsen. Hvis VEJ 10226/2019 viser sig at være en anden vejledning (fx om bilag IV-arter), bør der oprettes en separat node
-    for 9925/2020. Udsteder i 2019 er formentlig Miljøstyrelsen under Miljø- og Fødevareministeriet (slutning). Den nuværende ressort er MNDV.
+  note: Habitatvejledningen er VEJ 9925/2020. VEJ 10226/2019 er vejledningen om naturbeskyttelseslovens § 3-beskyttede naturtyper og hører ikke
+    til noden.
   katalog_id: retsinfo-2020-9925
 - id: vejl-henvisning-standarder
   navn: Vejledning om henvisning til visse internationale standarder i lovgivning (Erhvervsstyrelsen)
@@ -92501,7 +92506,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/api/pdf/218512
   - https://sgavmst.dk/media/kqyb2h5i/habitatvejledningen.pdf
-  - https://www.retsinformation.dk/eli/retsinfo/2019/10226
+  - https://www.retsinformation.dk/eli/retsinfo/2020/9925
   sikkerhed: verificeret
   domaener:
   - miljoe
@@ -97086,7 +97091,7 @@ edges:
   beskrivelse: Habitatbekendtgørelsen gennemfører fuglebeskyttelsesdirektivets områdebeskyttelse – faglig viden.
   kilder:
   - https://sgavmst.dk/media/kqyb2h5i/habitatvejledningen.pdf
-  - https://www.retsinformation.dk/eli/retsinfo/2019/10226
+  - https://www.retsinformation.dk/eli/retsinfo/2020/9925
   sikkerhed: verificeret
   domaener:
   - eu
@@ -101319,7 +101324,7 @@ edges:
   from: min-skat-og-vaekst
   to: lov-bbr-loven
   beskrivelse: '§ 1 (LBK 797/2019): skatteministeren etablerer og driver BBR og er dataansvarlig; BEK 925/2021 om BBR-finansiering er udstedt
-    af Skatteministeriet (nu Skatte- og Vækstministeriet). Ingen kilde efter 3/6/2026.'
+    af Skatteministeriet (nu Skatte- og Vækstministeriet). Retsinformation fører loven under Skatte- og Vækstministeriet (læst 2026-12-22).'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/797
   - https://www.lovguiden.dk/loven/bbr-loven/1
@@ -102644,7 +102649,8 @@ edges:
 - type: udsteder
   from: min-beskaeftigelse-og-ligestilling
   to: vejl-boligstoette-satser
-  beskrivelse: VEJ 10077 af 10/11/2025 (satser pr. 1/1/2026; bilag 1 omfatter boligstøtteloven), udstedt af det daværende Beskæftigelsesministerium
+  beskrivelse: Den tidligere udgave, VEJ 10077 af 10/11/2025 (satser pr. 1/1/2026; bilag 1 omfatter boligstøtteloven), udstedt af det daværende
+    Beskæftigelsesministerium
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2025/10077/pdf
   sikkerhed: verificeret
@@ -104496,7 +104502,7 @@ edges:
   - https://www.retsinformation.dk/api/pdf/218512
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
   - https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd
-  - https://www.retsinformation.dk/eli/retsinfo/2019/10226
+  - https://www.retsinformation.dk/eli/retsinfo/2020/9925
   sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
@@ -113755,16 +113761,6 @@ edges:
   sikkerhed: verificeret
   domaener:
   - bolig
-- type: domstolsproevelse
-  from: dom-boligretten
-  to: lov-lejeloven
-  beskrivelse: 'Lejelovens § 202, stk. 1: tvister om lejeforhold omfattet af loven kan i 1. instans indbringes for byretten, som i disse sager
-    benævnes boligretten, hvis spørgsmålet ikke efter loven kan indbringes for huslejenævnet eller ankenævnet i Københavns Kommune.'
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2022/341
-  sikkerhed: verificeret
-  domaener:
-  - bolig
 - type: udsteder
   from: sty-social-og-boligstyrelsen
   to: vejl-almen-udlejning
@@ -115057,15 +115053,6 @@ edges:
   sikkerhed: verificeret
   domaener:
   - miljoe
-- type: henviser_til
-  from: bek-spildevand
-  to: eu-dir-2024-3019
-  beskrivelse: Revisionen af spildevandsbekendtgørelsen, med forventet ikrafttræden 31/7/2027, er afledt af byspildevandsdirektivet 2024/3019.
-  kilder:
-  - https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf
-  sikkerhed: verificeret
-  domaener:
-  - miljoe
 - type: udsteder
   from: sty-miljoestyrelsen
   to: vejl-bygge-anlaegsaffald-2019
@@ -115895,10 +115882,11 @@ edges:
 - type: hjemmel_for
   from: lov-huseftersyn-autorisation
   to: bek-bygningssagkyndige-naevn
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører.
+  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
+    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2011/20
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener: *id069
 - type: hjemmel_for
   from: lov-foraeldreansvarsloven
@@ -115911,10 +115899,11 @@ edges:
 - type: hjemmel_for
   from: lov-huseftersyn-autorisation
   to: bek-tilstandsrapporter
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører.
+  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
+    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1273
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener: *id113
 - type: hjemmel_for
   from: lov-erhvervsfremmeloven
@@ -116518,6 +116507,23 @@ huller:
   - kommunalt
   oprindelige_emner:
   - 'Klagefrist i plansager: henvisning til ''planklagebekendtgørelse'''
+- emne: 'Administration af VE-støtte: Energinet eller Energistyrelsen'
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: klagevejen er afklaret; formandsbemyndigelsen af 19/12/2025 omfatter afgørelser om pristillæg efter
+    VE-lovens § 47 fra Energinet eller Energistyrelsen. Åbent: hvornår administrationen af VE-støtten i givet fald er overført fra Energinet til
+    Energistyrelsen, og hvilke støtteordninger Energinet stadig administrerer.'
+  noder:
+  - naevn-energiklagenaevnet
+  - org-energinet
+  - sty-energistyrelsen
+  - lov-ve-loven
+  kilder:
+  - https://www.lovguiden.dk/praksisoversigt/miljoeret/vedvarende-energi-tilskud/historie
+  - https://naevneneshus.dk/media/4okd2det/formandsbemyndigelse-af-19-december-2025-efter-lov-om-fremme-af-vedvarende-energi.pdf
+  domaener:
+  - energi
+  oprindelige_emner:
+  - 'Administration af VE-støtte: Energinet eller Energistyrelsen'
 - emne: 'Affaldsressort: snitflade KEFM/Energistyrelsen og Miljøministeriet/Miljøstyrelsen (bestridte kanter)'
   type: uklart
   beskrivelse: 'Undersøgt 22/12/2026. BEK 810/2026 er udstedt af KEFM, og Energistyrelsen er myndighed efter den (§ 4 klassificering, § 71 tilsyn);
@@ -116558,6 +116564,21 @@ huller:
   - 'Bestridt kant: min-klima-energi-og-forsyning ressortansvar bek-affald'
   - 'Bestridt kant: min-klima-energi-og-forsyning udsteder bek-affald'
   - 'Bestridt kant: sty-energistyrelsen udsteder bek-affald'
+- emne: Arbejdstilsynets vejledningsstruktur efter reformen 1/7/2026
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: nye AT-vejledninger har VEJ-numre på Retsinformation, også udgaverne efter 1/7/2026 (fx VEJ 10135 af
+    01/10/2026), og de fleste ældre med bogstav-/talnumre er ophævet 15/12/2025; Arbejdsmiljøklagenævnets afgørelser offentliggøres anonymiseret.
+    Åbent: om de ophævede vejledninger med de gamle numre (fx A.1.1) stadig er arkiveret og tilgængelige et sted.'
+  noder:
+  - kilde-at-dk
+  - sty-arbejdstilsynet
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/608
+  - https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/
+  domaener:
+  - datakilder-standarder
+  oprindelige_emner:
+  - Arbejdstilsynets vejledningsstruktur efter reformen 1/7/2026
 - emne: 'ATEX: dansk gennemførelse, gældende bekendtgørelser og myndighed'
   type: uklart
   beskrivelse: 'Åbent pr. 2026-12-22: hjemmelsparagrafferne i BEK 478/2003 og BEK 590/2003 (Retsinformations XML har kun metadata, ikke paragraffer).
@@ -116984,6 +117005,26 @@ huller:
   - Baseline-fejl om BEK 608 og 581/2026
   - Asbest- og byggepladsbekendtgørelsernes numre efter 1/7/2026
   - Fuld liste over de 19 sammenskrevne arbejdsmiljøbekendtgørelser 1/7/2026
+- emne: Delegation MSSB → Beredskabsstyrelsen
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: BEK 1913/2015 gælder stadig, hører under MSSB og lader Beredskabsstyrelsen fastsætte regler efter beredskabslovens
+    § 33, stk. 1-6, og § 70, stk. 4 og 5. Åbent: om styrelsen også træffer afgørelser på ministerens vegne. BEK 1913/2015 § 2 forudsætter, at
+    styrelsen træffer afgørelser efter regler udstedt i medfør af § 33, stk. 1, 4 og 6, § 70, stk. 4 og 5, og § 79, stk. 5, og afskærer klage
+    til (dengang) forsvarsministeren, men ingen påstand i registry bygger på § 2, og en delegation af ministerens egne afgørelser efter loven
+    er ikke set.'
+  noder:
+  - min-samfundssikkerhed-og-beredskab
+  - sty-beredskabsstyrelsen
+  - bek-brs-henlaeggelse
+  kilder:
+  - https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/
+  - https://www.retsinformation.dk/eli/lta/2015/1913/pdf
+  - https://www.retsinformation.dk/eli/lta/2015/1913
+  domaener:
+  - brand
+  oprindelige_emner:
+  - Delegationsbekendtgørelse MSSB → Beredskabsstyrelsen
+  - Gældende henlæggelsesbekendtgørelse for Beredskabsstyrelsen efter ressortoverførslen til MSSB
 - emne: 'EED-gennemførelse: energieffektiviserings-, energisyns- og fjernkølingsregler'
   type: uklart
   beskrivelse: 'Hjemmelsparagrafferne for BEK 1193/2025 og energisynsbekendtgørelsen BEK 1092/2026 (som ikke længere er ''ikke fundet'') er fastlagt
@@ -117134,6 +117175,24 @@ huller:
   - 'Fyrværkeri: ressort og hjemmel'
   - 'Fyrværkeri: hjemmelslov, nummer og delt ressort'
   - 'BEK 1799/2021 om krav til fyrværkeri: ELI og status'
+- emne: Fælleskommunale redningsberedskaber (§ 60-selskaber)
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: de fælleskommunale beredskaber er en node med hjemmel i beredskabslovens § 10 og kommunestyrelseslovens
+    § 60. Åbent: antal og navne (32 beredskaber i alt er kun sandsynligt, og navnelisten er ikke efterprøvet), og hvor hvert beredskabs plan for
+    risikobaseret dimensionering, påbudspraksis og lokale vejledninger ligger.'
+  noder:
+  - plan-risikobaseret-dimensionering
+  - kommune-alle
+  - lov-kommunestyrelsesloven
+  - kommune-redningsberedskaber
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1741
+  domaener:
+  - kommunalt
+  - brand
+  oprindelige_emner:
+  - Fælleskommunale redningsberedskaber og beredskabskommissioner
+  - 'Fælleskommunale redningsberedskaber: antal, navne og dokumenter'
 - emne: 'Gasmateriel: hjemmel og gældende status efter LOV 1637/2025'
   type: uklart
   beskrivelse: 'Hjemlen er gassikkerhedsloven (LBK 257/2026) efter ændringen i BEK 485/2026, og BEK 239/2018 står som gældende på Retsinformation
@@ -117157,6 +117216,62 @@ huller:
   oprindelige_emner:
   - 'Gasmateriel: hjemmel og gældende status'
   - Gasmateriel efter LOV 1637/2025
+- emne: Gældende konsolideringer af energilovene
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: gasforsyningsloven (LBK 1286/2025), ecodesignloven (LBK 2166/2021) og lov om Forsyningstilsynet (LOV
+    690/2018, ingen LBK) har verificerede identifikatorer. Åbent: VE-loven (LBK 1031/2024), lov om Energinet (LBK 271/2023), lov om effektiv energianvendelse
+    (LBK 1036/2024) og AFI-loven (LBK 1043/2024) er slået op som gældende hos Retsinformation, men nodernes identifikatorer er kun sandsynlige.
+    Versionshistorikken for lov om Energinet er ikke efterprøvet: kataloget har LBK 118 af 06/02/2020 (Retsinformation-id 212782), og hvad id
+    213035 er, er uafklaret.'
+  noder:
+  - lov-gasforsyningsloven
+  - lov-ve-loven
+  - lov-energinetloven
+  - lov-forsyningstilsynsloven
+  - lov-afi-loven
+  - lov-effektiv-energianvendelse
+  - lov-ecodesignloven
+  kilder:
+  - https://www.retsinformation.dk/api/pdf/248919
+  - https://www.retsinformation.dk/eli/lta/2024/1031/pdf
+  - https://www.retsinformation.dk/eli/lta/2025/1768/pdf
+  - https://www.retsinformation.dk/eli/lta/2018/690/pdf
+  - https://www.retsinformation.dk/eli/lta/2017/1537/pdf
+  - https://www.retsinformation.dk/api/pdf/213035
+  - https://www.retsinformation.dk/api/pdf/213286
+  - https://www.retsinformation.dk/eli/lta/2023/271/pdf
+  - https://www.retsinformation.dk/eli/lta/2024/1036/pdf
+  - https://www.retsinformation.dk/eli/lta/2021/2166/pdf
+  - https://www.retsinformation.dk/eli/lta/2025/1286
+  domaener:
+  - energi
+  oprindelige_emner:
+  - Gældende konsoliderede versioner af gas-, VE-, Energinet- og Forsyningstilsynsloven
+  - Gældende konsolidering af AFI-loven og versionshistorik for lov om Energinet
+  - Gældende konsolideringer af energilove (LBK 2025/2026)
+- emne: Gældende konsolideringer af øvrige boliglove
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: almenlejeloven (LBK 928/2019), byfornyelsesloven (LBK 794/2021), friplejeboligloven (LBK 1254/2025),
+    erhvervslejeloven (LBK 1446/2022) og BEK 977/2024 er gældende hos Retsinformation og har ELI i registry. Åbent: ressorten for erhvervslejeloven
+    efter 3/6/2026. Kanten fra min-erhverv er kun sandsynlig, og om "privat udlejning" i BEK 514/2026 omfatter erhvervsleje, er ikke afgjort.'
+  noder:
+  - lov-almenlejeloven
+  - lov-byfornyelsesloven
+  - bek-almen-udlejning
+  - lov-friplejeboligloven
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2019/928/pdf
+  - https://www.retsinformation.dk/eli/lta/2018/1218/pdf
+  - https://www.retsinformation.dk/api/pdf/256544
+  - https://www.retsinformation.dk/eli/lta/2022/889/pdf
+  - https://www.lovtidende.dk/api/pdf/222304
+  - https://www.retsinformation.dk/eli/lta/2022/1446
+  domaener:
+  - bolig
+  oprindelige_emner:
+  - Gældende konsolideringer
+  - Erhvervslejeloven udeladt
+  - Byfornyelseslovens gældende konsolidering
 - emne: Gældende LBK for jordforurenings-, kemikalie- og råstofloven
   type: uklart
   beskrivelse: 'Jordforureningsloven: kun LBK 282/2017 set (citeret 2025, ikke bekræftet); loven består som selvstændig lov (lovprogram 2025/26),
@@ -117567,6 +117682,23 @@ huller:
   - plan
   oprindelige_emner:
   - L 116 (FT 2024-25) – ikrafttræden og lovnummer
+- emne: L 18 (2025-26, 2. samling) – ændring af almenboligloven og almenlejeloven
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: LOV nr. 724 af 01/09/2026 ændrer LBK 207/2026 (§ 1) og LBK 928/2019 (§ 2) og står som senere ændring
+    på begge lovnoder. Åbent: at LOV 724/2026 er det vedtagne L 18, står ikke i registry (kataloget kobler de to på titel og dato, sandsynlig),
+    og almenboliglovens og almenlejelovens identifikatorer og noter siger stadig, at vedtagelse og lovnummer ikke er set.'
+  noder:
+  - lov-almenboligloven
+  - lov-almenlejeloven
+  - fond-blandede-byer
+  kilder:
+  - https://www.folketingstidende.dk/samling/20252/lovforslag/L18/20252_L18_som_fremsat.pdf
+  - https://www.lovguiden.dk/folketinget/sager/lovforslag/105382
+  - https://www.retsinformation.dk/eli/lta/2026/724
+  domaener:
+  - bolig
+  oprindelige_emner:
+  - L 18 (2025-26, 2. samling) – ændring af almenboligloven og almenlejeloven
 - emne: Landinspektørloven og Landinspektørnævnet pr. 2026
   type: uklart
   beskrivelse: '22/12/2026: Retsinformation viser LBK 680/2013 som gældende med kun LOV 1871/2015 som senere ændring, og BEK 1138/2024 om Landinspektørnævnet
@@ -118594,6 +118726,19 @@ huller:
   - byggeri
   oprindelige_emner:
   - Domstolsled efter byggelovens § 25
+- emne: 'Driftsmæssige forskrifter: opdeling, titler og numre'
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: BEK 212/2008 og BEK 174/2008 om hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler,
+    daginstitutioner og butikker er ophævet 1/1/2022 ved BEK 2340/2021. Åbent: hvilke driftsmæssige brandforskrifter der gælder eller har været
+    for campingpladser og midlertidige overnatningssteder.'
+  noder:
+  - bek-driftsmaessige-forskrifter
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2021/2340
+  domaener:
+  - brand
+  oprindelige_emner:
+  - 'Driftsmæssige forskrifter: opdeling, titler og numre (inkl. campingpladser)'
 - emne: Drikkevandsbekendtgørelsen og BEK 625/2026
   type: ikke-fundet
   beskrivelse: 'Drikkevandsbekendtgørelsen (i kraft 1/12/2025) er kun set via Lovguiden; nummer, titel, ELI og direktivfodnote (2020/2184) er
@@ -118670,6 +118815,85 @@ huller:
   - klage-tilsyn-praksis
   oprindelige_emner:
   - EU-niveau for klage og håndhævelse
+- emne: EUR-Lex-URL'er, EU-ELI og CELEX ikke verificeret
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: de EU-retsakter, hullet oprindeligt nævnte, og ECHA har nu verificeret url, og retsakterne har CELEX.
+    Åbent på seks andre noder: url er "ikke fundet" for eu-dec-2012-21, eu-reg-2016-679, eu-dir-2016-680 og eu-dir-2008-105; CELEX mangler for
+    eu-reg-2011-1227, eu-reg-2016-679 og eu-dir-2016-680; og identifikatorerne for eu-dir-2022-2555 er kun sandsynlige.'
+  noder:
+  - kilde-eurlex
+  - eu-echa
+  - eu-dir-2010-75
+  - eu-dir-2024-1275
+  - eu-dir-2010-31
+  - eu-dir-2023-1791
+  - eu-dir-2023-2413
+  - eu-reg-2024-1781
+  - eu-dir-2009-125
+  - eu-reg-2017-1369
+  - eu-dir-2024-1788
+  - eu-reg-2023-1804
+  - eu-dir-2023-959
+  - eu-dir-2019-944
+  - kilde-cellar
+  - kilde-eurlex-nim
+  - eu-reg-2024-3110
+  - eu-reg-2012-1025
+  - eu-reg-2011-305
+  - eu-dir-2019-1024
+  - eu-reg-2023-138
+  - eu-dir-2015-1535
+  - eu-reg-2001-1049
+  - eu-dec-2011-833
+  - eu-dom-c-588-21-p
+  - eu-dir-1999-92
+  - eu-dir-2014-34
+  - eu-reg-2016-364
+  - eu-dir-2002-49
+  - eu-dir-2005-36
+  - eu-dir-2006-42
+  - eu-dir-2007-60
+  - eu-dir-2009-148
+  - eu-dir-2012-27
+  - eu-dir-2014-35
+  - eu-dir-2014-94
+  - eu-dir-2018-2001
+  - eu-dir-2024-1785
+  - eu-reg-2006-1907
+  - eu-reg-2016-426
+  - eu-reg-2019-1020
+  - eu-reg-2023-1230
+  - eu-reg-2024-1991
+  - eu-dir-2008-98
+  - eu-dir-2011-92
+  - eu-dir-2024-3019
+  - eu-dir-2009-104
+  - eu-dir-2014-33
+  - eu-dir-2014-68
+  kilder:
+  - https://www.legislation.gov.uk/eur/2016/364
+  - https://lawplayer.com/eu/act/32016R0364
+  - https://eur-lex.europa.eu/content/help/data-reuse/reuse-contents-eurlex-details.html
+  - https://eur-lex.europa.eu/EN/legal-content/summary/urban-wastewater-treatment-from-2027.html
+  - https://eur-lex.europa.eu/eli/dir/2001/42/oj
+  domaener:
+  - miljoe
+  - energi
+  - eu
+  - datakilder-standarder
+  - brand
+  - kommunalt
+  - arbejdsmiljoe
+  oprindelige_emner:
+  - EUR-Lex/ECHA URL'er
+  - EUR-Lex-URL'er og CELEX
+  - EUR-Lex-URL'er, ELI-URI'er og Cellar-endpoint ikke set
+  - 'EUR-Lex: URL''er og endpoints er ikke set'
+  - EUR-Lex-URL'er for 1999/92/EF, 2014/34/EU og 2016/364
+  - Manglende EUR-Lex-URL'er for EU-retsakter
+  - EUR-Lex-URL'er for direktiv 2002/49, 2007/60, 2008/98, 2011/92 og 2024/3019
+  - EUR-Lex-URL'er for øvrige EU-retsakter i energidomænet
+  - EUR-Lex-URL'er for 1999/92/EF, 2009/104/EF, 2014/33/EU, 2014/34/EU og 2014/68/EU
 - emne: Fagministrenes § 29-indsigelse efter L 116
   type: ikke-fundet
   beskrivelse: plst.dk's side om nationale interesser (set 2026-12-22) lister pr. ministerium en 'ansvarlig myndighed' med mail (bl.a. Energistyrelsen,
@@ -118888,6 +119112,25 @@ huller:
   - Kanoniske ELI'er ikke set
   - Kun PDF-udskrifter af lejelovgivningen
   - Retsinformation-ELI for centrale miljøbekendtgørelser
+- emne: Klagevej for Energinets virksomhed og hjemmelsled for forskrifterne
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: klagevejen (Forsyningstilsynet, derefter Energiklagenævnet), metodegodkendelsen og systemansvarsbekendtgørelsen
+    (BEK 895/2026 § 8) som hjemmel for forskrifterne er belagt. Åbent: bekendtgørelsen om nettilslutning er ikke en node. Kataloget har BEK nr.
+    894 af 09/10/2026 om nettilslutning af elproduktionsanlæg, med hjemmel i elforsyningsloven og VE-loven, men dens forhold til Energinets forskrifter
+    er ikke læst.'
+  noder:
+  - org-energinet
+  - tilsyn-forsyningstilsynet
+  - tf-energinet-forskrifter
+  - lov-elforsyningsloven
+  - naevn-energiklagenaevnet
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/894
+  - https://www.retsinformation.dk/eli/lta/2026/895
+  domaener:
+  - energi
+  oprindelige_emner:
+  - Klagevej for Energinets virksomhed og bekendtgørelsesleddet bag Energinets forskrifter
 - emne: Kommissionens CC BY 4.0-licens (afgørelse 2019/1372)
   type: ikke-fundet
   beskrivelse: 'At afgørelse 2011/833/EU er ændret, så Kommissionens dokumenter som standard er CC BY 4.0 og metadata CC0, er ikke bekræftet i
@@ -118941,10 +119184,10 @@ huller:
 - emne: Manglende EU-retsakter i energidomænets hjemmelskæder
   type: ikke-fundet
   beskrivelse: 'Registry har nu RED II (eu-dir-2018-2001), EED (eu-dir-2012-27, eu-dir-2023-1791), AFID (eu-dir-2014-94), EPBD 2018/844, elmarkedsforordningen
-    (eu-reg-2019-943) og elmarkedsdirektivet (eu-dir-2019-944) med implementerer_EU-kanter. Mangler stadig som noder: direktiv (EU) 2024/1711,
-    forordning (EU) 2024/1789 (gasforordningen) og netreglerne (fx RfG), og ingen dansk retsakt, der implementerer dem, er set på Retsinformation
-    pr. 2026-12-22. Kanten lov-gasforsyningsloven|implementerer_EU|eu-dir-2024-1788 er ukendt, og LBK 1286/2025 lister på Retsinformation kun
-    2009/73, 2015/1513, 2018/2001 og 2023/1791.'
+    (eu-reg-2019-943) og elmarkedsdirektivet (eu-dir-2019-944) med implementerer_EU-kanter. Mangler stadig som noder: direktiv (EU) 2024/1711
+    og forordning (EU) 2024/1747 (elmarkedsreformen), forordning (EU) 2024/1789 (gasforordningen) og netreglerne (fx RfG), og ingen dansk retsakt,
+    der implementerer dem, er set på Retsinformation pr. 2026-12-22. Gasdirektivet 2024/1788 er dækket: LOV 1300/2026 gennemfører dele af det
+    i gasforsyningsloven (verificeret kant), mens LBK 1286/2025 på Retsinformation kun lister 2009/73, 2015/1513, 2018/2001 og 2023/1791.'
   noder:
   - eu-dir-2023-2413
   - eu-dir-2023-1791
@@ -118957,6 +119200,7 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1286
   - https://www.retsinformation.dk/eli/lta/2026/544
+  - https://www.retsinformation.dk/eli/lta/2026/1300
   domaener:
   - energi
   oprindelige_emner:
@@ -118995,6 +119239,20 @@ huller:
   - natur-vand-kyst
   oprindelige_emner:
   - National genopretningsplan (forordning 2024/1991)
+- emne: Natura 2000-planer og bekendtgørelse om vandområdeplaner
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: planerne og bekendtgørelserne om indsatsprogrammer (BEK 1669/2025) og miljømål (BEK 1668/2025) er noder
+    med verificeret hjemmelskant fra miljømålsloven og vandplanlægningsloven. Åbent: sidste led plan → EU er kun sandsynligt (plan-natura2000-planer
+    → 92/43/EØF og 2009/147/EF; plan-vandomraadeplaner → 2000/60/EF, uden kilde), og url er "ikke fundet" for plan-natura2000-planer og bek-indsatsprogrammer.'
+  noder:
+  - lov-miljoemaalsloven
+  - lov-vandplanlaegningsloven
+  - plan-vandomraadeplaner
+  kilder: []
+  domaener:
+  - natur-vand-kyst
+  oprindelige_emner:
+  - Natura 2000-planer og bekendtgørelse om vandområdeplaner
 - emne: Nyt ændringsdirektiv til CMRD (vedtaget i Rådet 19/10/2026)
   type: uklart
   beskrivelse: 'Rådets afstemningsresultat 14697/26 (20/10/2026, sag 2025/0232 COD) og PE-CONS 54/26 viser, at direktivet ændrer 2004/37/EF; PE-CONS
@@ -119127,6 +119385,18 @@ huller:
   - brand
   oprindelige_emner:
   - Register over certificerede brandrådgivere og certificeringsorganer
+- emne: Retspraksiskilde for EU-Domstolen
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: InfoCuria er oprettet som dokumentkilde (kilde-curia) med kant fra eu-domstolen, og C-588/21 P har
+    verificeret url, ECLI og CELEX. Åbent: url, ECLI og CELEX for naturdommene C-323/17 (People Over Wind) og C-473/19 og C-474/19 (Skydda Skogen),
+    som registry kun nævner med sekundære kilder.'
+  noder:
+  - eu-domstolen
+  kilder: []
+  domaener:
+  - natur-vand-kyst
+  oprindelige_emner:
+  - Retspraksiskilde for EU-Domstolen
 - emne: 'Rådgivningspåbud og autoriserede arbejdsmiljørådgivere: gældende bekendtgørelser'
   type: uklart
   beskrivelse: 'BEK 1867/2023 er nu node og hjemmel for org-noden (§ 12, § 13 c, § 74 stk. 5 nr. 3). Åbent: hjemmelen i BEK 259/2007 (Retsinformation
@@ -119878,6 +120148,21 @@ huller:
   - sundhed
   oprindelige_emner:
   - Forretningsorden for Ankenævnet for Tilsynsafgørelser
+- emne: Sundhedsstyrelsens vejledninger og Styrelsen for Patientsikkerheds sundhedsfaglige vejledninger
+  type: ikke-fundet
+  beskrivelse: 'Delvist lukket 2026-12-22: begge styrelsers vejledninger udgives som VEJ på Retsinformation (fx VEJ 9738/2025 og VEJ 9566/2025).
+    Åbent: der er ikke oprettet vejl-noder for dem.'
+  noder:
+  - sty-sundhedsstyrelsen
+  - sty-styrelsen-for-patientsikkerhed
+  kilder:
+  - https://stps.dk/da/om-os/
+  - https://www.retsinformation.dk/eli/retsinfo/2025/9738
+  - https://www.retsinformation.dk/eli/retsinfo/2025/9566
+  domaener:
+  - sundhed
+  oprindelige_emner:
+  - Sundhedsstyrelsens vejledninger og Styrelsen for Patientsikkerheds sundhedsfaglige vejledninger
 - emne: Nummersystem og bulkadgang for stpk.dk-afgørelser
   type: ingen-api
   beskrivelse: Afgørelsessiderne indlæser resultater dynamisk; hverken afgørelsesnumre, antal, startår, genbrugsvilkår eller API er fundet.
@@ -120011,6 +120296,22 @@ huller:
   - finansiel
   oprindelige_emner:
   - Hvilken minister godkender Det finansielle ankenævn efter 3/6/2026
+- emne: Domstolsprøvelse af Finanstilsynets afgørelser
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: særreglerne står på kanten dom-domstolene|domstolsproevelse|sty-finanstilsynet: revisorer og påbud
+    (lov om finansiel virksomhed §§ 199 og 351, lov om forsikringsvirksomhed §§ 193 og 280) med 4 uger og kapitalmarkedslovens § 233, stk. 2,
+    med 8 uger. Åbent: hvilken frist og hvilken domstol (byret eller Sø- og Handelsretten) der gælder for de øvrige afgørelser; ingen generel
+    regel er set i de gennemgåede love.'
+  noder:
+  - sty-finanstilsynet
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/432
+  - https://www.retsinformation.dk/eli/lta/2026/461
+  - https://www.retsinformation.dk/eli/lta/2026/464
+  domaener:
+  - finansiel
+  oprindelige_emner:
+  - Domstolsprøvelse af Finanstilsynets afgørelser
 - emne: Nationalbankens lov og forhold til ministeriet
   type: ikke-fundet
   beskrivelse: 'Lov om Danmarks Nationalbank er ikke gennemgået; kun rollen i Risikorådet og høringsrollen er belagt. Forsøgt lukket 2026-12-22:
@@ -121297,6 +121598,21 @@ huller:
   - digitalisering-tele
   oprindelige_emner:
   - 'Center for Cybersikkerhed: placering efter NIS 2'
+- emne: 'Styrelsen for Samfundssikkerhed: tilsyn og håndhævelse over teleudbydere (lov 435/2025)'
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: tilsynet efter § 17 er belagt med kanten til org-teleudbydere. Åbent: kapitel 4 (§ 13, prioritering
+    i beredskabssituationer), påbud (§ 18) og håndhævelsen over for væsentlige (§§ 20-21) og vigtige (§ 23) teleudbydere er ikke belagt med citat,
+    og styrelsesnodens hjemmelstekst fører fejlagtigt hele §§ 20-23 til væsentlige teleudbydere.'
+  noder:
+  - sty-styrelsen-for-samfundssikkerhed
+  - lov-telesektoren-sikkerhed
+  - org-teleudbydere
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/435
+  domaener:
+  - digitalisering-tele
+  oprindelige_emner:
+  - 'Styrelsen for Samfundssikkerhed: tilsyn og håndhævelse over teleudbydere (lov 435/2025)'
 - emne: 'Frekvens-, radioudstyrs- og MitID-afgørelser: klageinstans og dokumentkilde'
   type: uklart
   beskrivelse: 'Frekvensloven § 47 stk. 1: klage til Teleklagenævnet (belagt). Radioudstyrsloven: Sikkerhedsstyrelsen er kontrolmyndighed (§ 32),
@@ -121329,6 +121645,22 @@ huller:
   - digitalisering-tele
   oprindelige_emner:
   - 'Teleudbydere: url og dokumenttyper'
+- emne: Styrelsen for Samfundssikkerheds rolle efter NIS 2-loven
+  type: uklart
+  beskrivelse: 'Delvist lukket 2026-12-22: styrelsen er kompetent myndighed for kommunerne efter BEK 620/2025 § 1. NIS 2-lovens § 20 er læst:
+    stk. 1 lader ministeren udpege kompetente myndigheder, stk. 2 vedrører tilsynet med ministeriet selv og dets underliggende myndigheder, og
+    ingen af dem giver styrelsen en koordinerende rolle, så den foreslåede kant er med rette ikke oprettet. Åbent: indholdet af § 20 er ikke ført
+    ind i registry, og om styrelsen har fået en koordinerende rolle ved regler efter § 20, stk. 3, er ikke undersøgt.'
+  noder:
+  - lov-nis2
+  - sty-styrelsen-for-samfundssikkerhed
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/620
+  - https://www.retsinformation.dk/eli/lta/2025/434
+  domaener:
+  - digitalisering-tele
+  oprindelige_emner:
+  - Styrelsen for Samfundssikkerheds rolle efter NIS 2-loven
 - emne: Advokatnævnets publikationspraksis og hjemmeside
   type: uklart
   beskrivelse: Afgørelser mod navngivne advokater offentliggøres på nævnets hjemmeside (afsnit 'Afgørelser mod navngivne advokater', /afgorelser/

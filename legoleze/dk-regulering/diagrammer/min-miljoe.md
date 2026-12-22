@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 142 · kanter: 292
+Noder: 141 · kanter: 291
 
 ```mermaid
 flowchart LR
@@ -15,7 +15,6 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_miljoe["Miljøministeriet"]:::ministerium
-    eu_dir_2024_3019["Byspildevandsdirektivet (omarbejdning) – direktiv (EU) 2024/3019 af 27. november 2024"]:::eu
     eu_dir_1991_271["Byspildevandsdirektivet – Rådets direktiv 91/271/EØF af 21. maj 1991"]:::eu
     eu_dir_2024_1785["Direktiv (EU) 2024/1785 om ændring af IE-direktivet"]:::eu
     eu_dir_2002_49["Direktiv 2002/49/EF om vurdering og styring af ekstern støj (støjdirektivet)"]:::eu
@@ -112,7 +111,7 @@ flowchart LR
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     lov_fyrvaerkeriloven["Fyrværkeriloven (lov om fyrværkeri og andre pyrotekniske artikler)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
-    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 10226 af 2019)"]:::retsakt
+    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     plan_indsatsplan_grundvand["Indsatsplan for grundvandsbeskyttelse"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
     reg_affaldsregulativer["Kommunale affaldsregulativer"]:::retsakt
@@ -402,7 +401,6 @@ flowchart LR
     min_miljoe -->|ressortansvar| bek_pop_opgaver
     bek_pop_opgaver -->|henviser_til| eu_reg_2019_1021
     bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
-    bek_spildevand -->|henviser_til| eu_dir_2024_3019
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport

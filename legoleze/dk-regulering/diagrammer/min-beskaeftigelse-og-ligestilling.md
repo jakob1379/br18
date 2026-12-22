@@ -134,7 +134,7 @@ flowchart LR
     lov_sygedagpenge["Lov om sygedagpenge (sygedagpengeloven)"]:::retsakt
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe["Rigsadvokatmeddelelsen, afsnittet om arbejdsmiljø"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
-    vejl_boligstoette_satser["Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 10077 af 10/11/2025)"]:::retsakt
+    vejl_boligstoette_satser["Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 9336 af 24/03/2026)"]:::retsakt
     min_beskaeftigelse_og_ligestilling -->|delegation| sty_arbejdstilsynet
     bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
     bek_graensevaerdier_kemiske_agenser -.->|henviser_til| bek_kemiske_agenser

@@ -788,8 +788,9 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
             skriv(fra, typ, til, kilde, tekst[typ])
     for til, (kilde, henvist) in citeret.items():
         nævnt = {familie.get(c) for c, _ in henvist}
-        for e in [e for e in reg["edges"] if henvist and e["type"] == "hjemmel_for" and e["to"] == til and kid.get(e["from"]) in familie]:
-            if familie[kid[e["from"]]] in nævnt:
+        for e in [e for e in reg["edges"] if henvist and e["type"] == "hjemmel_for" and e["to"] == til
+                  and (kid.get(e["from"]) in familie or e.get("beskrivelse") == tekst["hjemmel_for"])]:
+            if familie.get(kid.get(e["from"]), "") in nævnt:
                 continue
             versioner = {"-".join(str(d.get("href")).split("/")[-3:]) for d in tidslinje(opslag.get(e["from"], {}))}
             i_tidslinjen = list(dict.fromkeys(b for c, bs in henvist if c in versioner for b in bs))
@@ -1145,6 +1146,10 @@ def selftest() -> None:
     haand = "Afgjort ved hånd: kun en ændringsbekendtgørelse angiver relationen."
     raekke = [{"type": "hjemmel_for", "from": f, "to": "bek-v", "beskrivelse": haand, "kilder": [], "sikkerhed": "sandsynlig"} for f in ("lov-s", "lov-u")]
     ajour({"nodes": [lovs, lovu, bekv], "edges": raekke}, {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-14": "lta-2026-14"})
+    put(RI + "/api/document/13/timeline", "[]")
+    nye = []
+    ajour({"nodes": [lovs, lovu, bekv], "edges": nye}, {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-14": "lta-2026-14"})
+    assert {e["from"]: (e["sikkerhed"], e["beskrivelse"]) for e in nye} == {"lov-s": ("sandsynlig", UDEN_FOR), "lov-u": ("verificeret", relation)}
     assert (raekke[0]["sikkerhed"], raekke[0]["kilder"]) == ("sandsynlig", []) and (raekke[1]["sikkerhed"], raekke[1]["kilder"]) == ("verificeret", [RI + "/eli/lta/2026/14"])
     b = [{"url": "https://www.retsinformation.dk/eli/lta/1/1", "citat": q}]
     assert certainty(b, PRIMARY, {b[0]["url"]: ("ok", page)})[0] == "verificeret"
