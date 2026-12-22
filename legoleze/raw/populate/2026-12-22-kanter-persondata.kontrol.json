@@ -1,0 +1,189 @@
+[
+ {
+  "hvor": "kant lov-databeskyttelsesloven|henviser_til|eu-reg-2016-679",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant eu-reg-2016-679|hjemmel_for|eu-edpb",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|sty-domstolsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-retshaandhaevelsesloven|hjemmel_for|tilsyn-datatilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|bek-dataraadet-forretningsorden",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/454",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-databeskyttelsesloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-retshaandhaevelsesloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/589",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/589",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|raad-dataraadet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataraadet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-domstolsstyrelsen|tilsyn|dom-domstolene",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/410",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

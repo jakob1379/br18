@@ -1,0 +1,116 @@
+{
+ "omraade": "plan-kultur-kommunalt",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-udstykningskontrol",
+   "type": "henviser_til",
+   "to": "bek-udstykningskontrol",
+   "beskrivelse": "Vejledningen (ajourført 16/6/2021) knytter sig til bekendtgørelsen om udstykningskontrollen i 2018-udgaven (BEK 1447), som BEK 601/2025 § 4 har ophævet.",
+   "belaeg": [
+    {
+     "url": "https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf",
+     "citat": "Denne vejledning knytter sig til reglerne i bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/601",
+     "citat": "Bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen ophæves."
+    }
+   ]
+  },
+  {
+   "from": "naevn-planklagenaevnet",
+   "type": "klageinstans",
+   "to": "sty-plan-og-landdistriktsstyrelsen",
+   "beskrivelse": "Sommerhuslovens § 10 e: ministerens afgørelser efter § 2 kan påklages til Planklagenævnet; beføjelsen til udlejningstilladelse efter § 2 udøves af styrelsen (BEK 470/2023 § 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/400",
+     "citat": "Afgørelser truffet efter §§ 2 og 8 af ministeren for byer og landdistrikter, afgørelser truffet efter forskrifter fastsat i medfør af § 3, eller afgørelser truffet efter bemyndigelse af en kommunalbestyrelse, jf. § 2, stk. 2, kan påklages til Planklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "udøves af Plan- og Landdistriktsstyrelsen: 1) Meddele tilladelse til udlejning eller fremleje m.v., jf. lovens § 2, stk. 1, jf. § 1."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-landdistriktsfonden",
+   "beskrivelse": "LAG-delen af loven: Plan- og Landdistriktsstyrelsen administrerer dele af loven, og ressorten for LAG-tilskudspolitikken lå i By-, Land- og Kirkeministeriet, hvis forretninger 3/6/2026 gik til det nuværende By-, Land- og Transportministerium (BEK 514/2026 §§ 6 og 9).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "lov om støtte til de små øsamfund samt dele af lov om Landdistriktsfonden"
+    },
+    {
+     "url": "https://www.plst.dk/landdistriktsudvikling/lag-ordningen",
+     "citat": "By-, Land- og Kirkeministeriet (herunder Plan- og Landdistriktsstyrelsen) er ressortansvarlig for tilrettelæggelsen og administrationen af politikken for tilskud til lokale aktionsgrupper"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-inspire-loven",
+   "beskrivelse": "Klima-, Energi- og Forsyningsministeriet udstedte 18/12/2026 BEK 1459 efter lovens § 11 om, at en styrelse under ministeriet udøver beføjelser efter loven (i kraft 1/1/2027).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "§ 11 i lov om infrastruktur for geografisk information i Den Europæiske Union, jf. lovbekendtgørelse nr. 746 af 15. juni 2017"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "DMI, Kort og Grunddata er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "Følgende beføjelser i lov om infrastruktur for geografisk information i Den Europæiske Union udøves af DMI, Kort og Grunddata"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "Bekendtgørelsen træder i kraft 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "from": "sty-kulturarvsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-save",
+   "beskrivelse": "Kulturarvsstyrelsen udgav den reviderede SAVE-vejledning i 2011.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf",
+     "citat": "Udgivet af: Kulturarvsstyrelsen"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf",
+     "citat": "Med denne opdaterede SAVE-vejledning ønsker Kulturarvsstyrelsen at sætte fokus på SAVE-metoden"
+    }
+   ]
+  },
+  {
+   "from": "sty-slots-og-kulturstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-save",
+   "beskrivelse": "Slots- og Kulturstyrelsen udgiver i dag SAVE-vejledningen fra 2011 på slks.dk.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/bevaringsvaerdige-bygninger-metode/save/",
+     "citat": "Vejledning er udgivet af styrelsen i 2011. Hent vejledningen fra 2011"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1459/2026 (18/12/2026) henlægger geodataopgaver til 'DMI, Kort og Grunddata' og ophæver BEK 485/2025 (Klimadatastyrelsen) pr. 1/1/2027; registry'ets styrelsesnoder på området bør tjekkes. vejl-udstykningskontrol bygger på ophævet BEK 1447/2018. lov-landdistriktsfonden: kun LAG-delen er belagt under BLTM; resten af lovens ressort er ikke afklaret."
+}

@@ -1,0 +1,212 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-forretningsorden-ankenaevnet-for-patienterstatningen",
+   "type": "hjemmel_for",
+   "to": "naevn-ankenaevnet-for-patienterstatningen",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for ankenævnet, som efter § 1 er klageinstans for Patienterstatningens afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Ankenævnet for Patienterstatningen er klageinstans for afgørelser truffet af Patienterstatningen, der er oprettet i medfør af lov om klage- og erstatningsadgang inden for sundhedsvæsenet."
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-disciplinaernaevn",
+   "type": "hjemmel_for",
+   "to": "naevn-sundhedsvaesenets-disciplinaernaevn",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for disciplinærnævnet og fastlægger i § 1, hvilke klager nævnet kan behandle.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1496",
+     "citat": "Bekendtgørelse om forretningsorden for Sundhedsvæsenets Disciplinærnævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1496",
+     "citat": "Sundhedsvæsenets Disciplinærnævn kan behandle klager fra patienter over autoriserede sundhedspersoners sundhedsfaglige virksomhed"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-laegemiddelnaevnet",
+   "type": "hjemmel_for",
+   "to": "raad-laegemiddelnaevnet",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for Lægemiddelnævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1214",
+     "citat": "Bekendtgørelse om forretningsorden for Lægemiddelnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1214",
+     "citat": "Lægemiddelnævnet består af højst 15 medlemmer, hvoraf 2 skal repræsentere patient- og forbrugerinteresser, jf. lægemiddellovens § 96, stk. 2."
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-psykiatriske-ankenaevn",
+   "type": "hjemmel_for",
+   "to": "naevn-det-psykiatriske-ankenaevn",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for Det Psykiatriske Ankenævn og fastlægger i § 1 nævnets klagesager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1076",
+     "citat": "Bekendtgørelse om forretningsorden for Det Psykiatriske Ankenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1076",
+     "citat": "Det Psykiatriske Ankenævn behandler klager over Det Psykiatriske Patientklagenævns afgørelser vedrørende tvangsbehandling, anvendelse af fysisk magt"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-psykiatriske-patientklagenaevn",
+   "type": "hjemmel_for",
+   "to": "naevn-det-psykiatriske-patientklagenaevn",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for Det Psykiatriske Patientklagenævn og fastlægger dets opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/171",
+     "citat": "Bekendtgørelse om forretningsorden for Det Psykiatriske Patientklagenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/171",
+     "citat": "Det Psykiatriske Patientklagenævn behandler klager over tvangsindlæggelse, tvangstilbageholdelse, tilbageførsel, tvangsbehandling, tvangsfiksering"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-tvangsbehandlingsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-tvangsbehandlingsnaevnet",
+   "beskrivelse": "Bekendtgørelsen er forretningsorden for Tvangsbehandlingsnævnet og fastlægger i § 1 nævnets klagesager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/979",
+     "citat": "Bekendtgørelse om forretningsorden for Tvangsbehandlingsnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/979",
+     "citat": "Tvangsbehandlingsnævnet behandler klager over beslutninger om anvendelse af tvangsbehandling og andre tvangsindgreb"
+    }
+   ]
+  },
+  {
+   "from": "bek-ikke-autoriserede-persongrupper-disciplinaernaevn",
+   "type": "hjemmel_for",
+   "to": "naevn-sundhedsvaesenets-disciplinaernaevn",
+   "beskrivelse": "§ 1 fastsætter, hvilke ikke-autoriserede persongrupper der er omfattet af Sundhedsvæsenets Disciplinærnævns virksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1663",
+     "citat": "er den sundhedsfaglige virksomhed, der udøves af følgende persongrupper i sundhedsvæsenet, omfattet af Sundhedsvæsenets Disciplinærnævns virksomhed"
+    }
+   ]
+  },
+  {
+   "from": "bek-patientklager-screening-af-klager",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-patientklager",
+   "beskrivelse": "Bekendtgørelsen regulerer styrelsens sundhedsfaglige screening af klager og videregivelse af sagsoplysninger til Styrelsen for Patientsikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1486",
+     "citat": "Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter og sagsoplysninger fra klagesager til Styrelsen for Patientsikkerhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1486",
+     "citat": "Styrelsen for Patientklager foretager en sundhedsfaglig screening af de klager, som styrelsen modtager"
+    }
+   ]
+  },
+  {
+   "from": "bek-vedtaegter-patienterstatningen",
+   "type": "hjemmel_for",
+   "to": "org-patienterstatningen",
+   "beskrivelse": "Bekendtgørelsen er vedtægter for foreningen Patienterstatningen og fastlægger dens formål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1724",
+     "citat": "Bekendtgørelse om vedtægter for Patienterstatningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1724",
+     "citat": "Foreningens formål er at administrere den i lov om klage- og erstatningsadgang inden for sundhedsvæsenet regulerede patienterstatningsordning."
+    }
+   ]
+  },
+  {
+   "from": "lov-klage-og-erstatningsloven",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-patientklager",
+   "beskrivelse": "§ 1: styrelsen behandler patienters klager over behandlingssteders sundhedsfaglige virksomhed; § 11, stk. 3: afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklager, jf. §§ 11 og 12, behandler klager fra patienter over behandlingssteders sundhedsfaglige virksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklagers afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-for-patienterstatningen",
+   "type": "klageinstans",
+   "to": "org-patienterstatningen",
+   "beskrivelse": "Ankenævnet er klageinstans for Patienterstatningens afgørelser. Klagelovens § 58 b: klage inden 1 måned; ankenævnet træffer den endelige administrative afgørelse. § 58 d: indbringelse for retten inden 6 måneder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Ankenævnet for Patienterstatningen er klageinstans for afgørelser truffet af Patienterstatningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "De afgørelser, der træffes efter §§ 33 og 55, kan indbringes for Ankenævnet for Patienterstatningen, der træffer den endelige administrative afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Klage til Ankenævnet for Patienterstatningen skal indgives, inden 1 måned efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Ankenævnet for Patienterstatningens afgørelser kan indbringes for retten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Afgørelsen skal indbringes for retten, inden 6 måneder efter at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientklager",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Klagelovens § 5: visse af kommunalbestyrelsens afgørelser efter sundhedsloven kan påklages til Styrelsen for Patientklager; § 10: inden 4 uger; § 11, stk. 3: kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Kommunalbestyrelsens afgørelser m.v. kan påklages til Styrelsen for Patientklager, når de vedrører"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Klager efter §§ 5-8 skal indgives, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklagers afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Node bek-forretningsorden-laegemiddelnaevnet: efter gældende lægemiddellov (LBK 339/2023) § 99 fastsætter Lægemiddelstyrelsen forretningsordenen; bekendtgørelsen fra 2013 står dog stadig som gældende. LBK 1250/2025 § 11, stk. 1, skriver fortsat Indenrigs- og Sundhedsministeriet om Styrelsen for Patientklager."
+}

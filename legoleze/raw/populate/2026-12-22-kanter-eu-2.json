@@ -1,0 +1,176 @@
+{
+ "omraade": "eu",
+ "noder": [
+  {
+   "id": "bek-planlaegning-risikovirksomheder",
+   "navn": "Bekendtgørelse om planlægning omkring risikovirksomheder",
+   "type": "bekendtgørelse",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Planlovens § 3, stk. 1.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+      "citat": "I medfør af § 3, stk. 1, i lov om planlægning, jf. lovbekendtgørelse nr. 1529 af 23. november 2015, fastsættes:"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/371",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+      "citat": "Bekendtgørelse om planlægning omkring risikovirksomheder"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/371",
+    "lovtidende": "BEK nr. 371 af 21/04/2016",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+      "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer"
+     }
+    ]
+   },
+   "domaener": [
+    "plan",
+    "eu"
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2009-147",
+   "beskrivelse": "Lovens fodnote (LBK 927/2024): loven gennemfører dele af fuglebeskyttelsesdirektivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Rådets direktiv 92/43/EØF af 21. maj 1992 om bevaring af naturtyper samt vilde dyr og planter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/147/EF af 30. november 2009 om beskyttelse af vilde fugle"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2000-60",
+   "beskrivelse": "Lovens fodnote (LBK 126/2017): loven gennemfører dele af vandrammedirektivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF af 23. oktober 2000 om fastlæggelse af en ramme for Fællesskabets vandpolitiske foranstaltninger (vandrammedirektivet)"
+    }
+   ]
+  },
+  {
+   "from": "lov-ve-loven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "LOV 1676/2024, der i § 2 ændrer VE-loven, gennemfører dele af direktiv (EU) 2018/2001; VE-lovens fodnote nævner ændringsdirektivet 2023/2413.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1676",
+     "citat": "§ 2 I lov om fremme af vedvarende energi, jf. lovbekendtgørelse nr. 1031 af 6. september 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1031",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/2413 af 18. oktober 2023 om ændring af direktiv (EU) 2018/2001"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandplanlaegningsloven",
+   "beskrivelse": "Vandrammedirektivets gennemførelse overgik i 2024 til Ministeriet for Grøn Trepart, som i 2026 omdøbtes til Ministeriet for Natur og Dyrevelfærd; loven gennemfører direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "sager vedrørende implementering af vandrammedirektivet samt sager vedrørende miljøregulering af husdyrbrug"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF af 23. oktober 2000 om fastlæggelse af en ramme for Fællesskabets vandpolitiske foranstaltninger (vandrammedirektivet)"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2016-426",
+   "beskrivelse": "Gassikkerhedslovens § 12: Erhvervsstyrelsen kontrollerer regler udstedt efter loven, herunder BEK 239/2018, der gennemfører gasapparatforordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+     "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    }
+   ]
+  },
+  {
+   "from": "bek-planlaegning-risikovirksomheder",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2012-18",
+   "beskrivelse": "BEK 371/2016 om planlægning omkring risikovirksomheder gennemfører dele af Seveso III-direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer"
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "bek-planlaegning-risikovirksomheder",
+   "beskrivelse": "BEK 371/2016 er udstedt i medfør af planlovens § 3, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+     "citat": "I medfør af § 3, stk. 1, i lov om planlægning, jf. lovbekendtgørelse nr. 1529 af 23. november 2015, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "bek-planlaegning-risikovirksomheder",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+     "citat": "Bekendtgørelse om planlægning omkring risikovirksomheder"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanten lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2024-1785 er forkert i dag: lovforslaget var i fornyet høring 28/9-19/10/2026 med ikrafttræden 1/2/2027 (hoeringsportalen.dk/Hearing/Details/71549). Genbesøg efter vedtagelse. L 33 (2026-27) gælder kun husdyrbrugsloven (lovguiden, sekundær). lov-planloven|implementerer_EU|eu-dir-2012-18 afløses af BEK 371/2016."
+}

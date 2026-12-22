@@ -1,0 +1,346 @@
+[
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "beskrivelse": "BEK 602/2026",
+  "grund": "Gældende BEK 618/2026 er underskrevet i ministeriet, ikke i Arbejdstilsynet; BEK 602/2026 er ophævet ved 618.",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256909",
+    "citat": "Beskæftigelses- og Ligestillingsministeriet, den 29. juni 2026 Ane Halsboe-Jørgensen / Marianne Sørensen"
+   }
+  ],
+  "rigtig": "min-beskaeftigelse-og-ligestilling|udsteder|bek-skiftende-arbejdssteder",
+  "batch": "arbejdsmiljoe-2"
+ },
+ {
+  "kant": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-brandfarlig-virksomhed-og-oplag",
+  "beskrivelse": "Historisk: TF-visse er ophævet ved BEK 1070/2020 (Beredskabsstyrelsen). Ressortet for efterfølgeren ligger hos MSSB, som består efter regeringsdannelsen i juni 2026 med Beredskabsstyrelsen som underliggende styrelse.",
+  "grund": "TF-visse er ophævet ved BEK 1070/2020 § 10; et ophævet dokument har intet ressortansvar i dag. Efterfølgerens kant findes allerede.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+    "citat": "6) Tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990."
+   }
+  ],
+  "rigtig": "min-samfundssikkerhed-og-beredskab|ressortansvar|tf-braendbare-faste-stoffer",
+  "batch": "brand-2"
+ },
+ {
+  "kant": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2024-1785",
+  "beskrivelse": "Planlagt, ikke set gennemført: Miljøministeriet sendte 19/12/2025 et udkast til ændring af miljøbeskyttelsesloven og jordforureningsloven, der skal gennemføre dele af direktiv (EU) 2024/1785, i høring med frist 22/1/2026. Forslaget stod på ministeriets lovoversigt for 2025-26, og EU's gennemførelsesfrist var 1/7/2026. Der er ikke fundet vedtagelse eller lovnummer, og forslaget kan være bortfaldet ved valget i 2026.",
+  "grund": "Gennemførelsen er kun et lovudkast i fornyet høring med ikrafttræden 1/2/2027; gældende lov gennemfører ikke direktivet endnu.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71549",
+    "citat": "Fornyet høring af udkast til lov om ændring af lov om miljøbeskyttelse og lov om ændring af lov om jordforurening - (Implementering af dele af direktiv 2024/1785"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71549",
+    "citat": "Ikrafttrædelsesdato 01-02-2027"
+   }
+  ],
+  "rigtig": "",
+  "batch": "eu-2"
+ },
+ {
+  "kant": "sty-miljoestyrelsen|udsteder|bek-spildevand",
+  "beskrivelse": "Miljøstyrelsen forbereder revisionen af spildevandsbekendtgørelsen (afgrænsningsnotat i høring juli 2026). Den formelle udsteder af den gældende version er ikke set.",
+  "grund": "Udstedt og journaliseret i ministeriet, ikke i Miljøstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "citat": "Nej Magnus Heunicke Lea Frimann Hansen Miljø- og Ligestillingsministeriet Miljø- og Ligestillingsmin., j.nr. 2025-4144"
+   }
+  ],
+  "rigtig": "min-miljoe|udsteder|bek-spildevand",
+  "batch": "kommunalt-2"
+ },
+ {
+  "kant": "naevn-miljoeklagenaevnet|klageinstans|kommune-alle",
+  "beskrivelse": "Historisk klageinstans indtil 31/12/2010 for bl.a. kommunalbestyrelsens afgørelser efter miljøbeskyttelsesloven (efter kommunalreformen 1/1/2007 også husdyrbrugssager) og vandforsyningsloven. Før 2007 gik mange kommunale miljøafgørelser til amtet. LOV nr. 484 af 11/05/2010 ændrede »Miljøklagenævnet« til »Natur- og Miljøklagenævnet« overalt i miljøbeskyttelsesloven og ændrede klagereglerne i vandforsyningsloven med virkning fra 1/1/2011.",
+  "grund": "Miljøklagenævnet findes ikke længere: afløst af Natur- og Miljøklagenævnet (2011) og derefter Miljø- og Fødevareklagenævnet (2017). Rigtig kant findes allerede.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+    "citat": "Overalt i loven ændres »Miljøklagenævnet« til: »Natur- og Miljøklagenævnet«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Verserende klagesager i Natur- og Miljøklagenævnet eller Klagecenter for Fødevarer, Landbrug og Fiskeri, der ikke er færdigbehandlet ved denne lovs ikrafttræden, færdigbehandles og afgøres af Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "rigtig": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+  "batch": "natur-vand-kyst"
+ },
+ {
+  "kant": "bek-forretningsorden-udlaendingenaevnet|hjemmel_for|naevn-udlaendingenaevnet",
+  "beskrivelse": "Forretningsorden for nævnets sammensætning, organisation og sagsbehandling.",
+  "grund": "Forkert relation: nævnet oprettes ved loven og udsteder selv forretningsordenen; den er ikke hjemmel for nævnet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+    "citat": "Udlændingenævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "rigtig": "naevn-udlaendingenaevnet|udsteder|bek-forretningsorden-udlaendingenaevnet",
+  "batch": "udlaendinge-1"
+ },
+ {
+  "kant": "lov-almenlejeloven|henviser_til|lov-lejeloven-1979",
+  "beskrivelse": "§ 107 (ikke § 106) i LBK 928/2019 henviser til 'kapitel XVIII i lov om leje', dvs. kapitlet Boligretten (§§ 106-113) i den tidligere lejelov fra 1979.",
+  "grund": "LOV 344/2022 erstattede henvisningen til den tidligere lejelovs kapitel XVIII.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/344",
+    "citat": "I § 107, stk. 2, ændres »kapitel XVIII i lov om leje« til: »kapitel 10 i lov om boligforhold«."
+   }
+  ],
+  "rigtig": "lov-almenlejeloven|henviser_til|lov-boligforholdsloven",
+  "batch": "bolig-1"
+ },
+ {
+  "kant": "sty-civilstyrelsen|udsteder|kilde-ministerialtidende",
+  "beskrivelse": "Historisk: Civilstyrelsen var udgiver af Lovtidende og Ministerialtidende efter den tidligere lov. Ministerialtidende ophørte 1/1/2013 (afskaffet ved lov nr. 1245 af 18/12/2012).",
+  "grund": "Ministerialtidende blev afskaffet 1/1/2013; Civilstyrelsen udgiver den ikke i dag. Ingen erstatningskant.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1245",
+    "citat": "1. I lovens titel udgår »og en Ministerialtidende«. 2. I § 1 udgår »og en Ministerialtidende«. 3. §§ 5 og 6 ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1245",
+    "citat": "Loven træder i kraft den 1. januar 2013."
+   }
+  ],
+  "rigtig": "",
+  "batch": "datakilder-standarder-2"
+ },
+ {
+  "kant": "lov-planloven|implementerer_EU|eu-dir-2012-18",
+  "beskrivelse": "IKKE BELAGT: planlovens EU-fodnoter (LBK 1529/2015; L 165 2010-11) nævner bl.a. habitat- og fuglebeskyttelsesdirektivet, men ikke 2012/18/EU. Planloven indeholder regler om placering af risikovirksomheder, men ingen kilde knytter gennemførelsen af Seveso III art. 13 til planloven. Kanten bør fjernes eller ændres til en relation til risikoplanlægningsreglerne, hvis den ikke kan belægges.",
+  "grund": "Seveso III's plandel gennemføres ved BEK 371/2016; planlovens fodnote nævner kun 92/43, 2009/147 og 2018/1972.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+    "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2018/1972/EU af 11. december 2018 om oprettelse af en europæisk kodeks for elektronisk kommunikation"
+   }
+  ],
+  "rigtig": "bek-planlaegning-risikovirksomheder|implementerer_EU|eu-dir-2012-18",
+  "batch": "eu-2"
+ },
+ {
+  "kant": "sty-plan-og-landdistriktsstyrelsen|udsteder|bek-plandata",
+  "beskrivelse": "BEK 508 af 16/05/2025 er underskrevet i By-, Land- og Kirkeministeriet. Plan- og Landdistriktsstyrelsens rolle som medunderskriver og administrerende styrelse er ikke set direkte.",
+  "grund": "Underskrevet af ministeren; styrelsen fører registret Plandata.dk (§ 1), men udsteder ikke bekendtgørelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "citat": "Nej Morten Dahlin Christian Vind By-, Land- og Kirkeministeriet"
+   }
+  ],
+  "rigtig": "min-by-land-og-transport|udsteder|bek-plandata",
+  "batch": "kommunalt-2"
+ },
+ {
+  "kant": "min-miljoe|ressortansvar|lov-naturbeskyttelsesloven",
+  "beskrivelse": "Administrativ delrolle, ikke hovedressort: Kystdirektoratet (enhed i Miljøstyrelsen under Miljøministeriet) træffer stadig i 2026 afgørelser om dispensation fra strandbeskyttelseslinjen efter naturbeskyttelseslovens § 15 og § 65 b (fx kyst.dk sag 2026-50160, mst.dk sag 2026-37050). Om miljøministeren også er formelt kompetent minister for bestemmelserne efter kgl. res. 29/8/2024, er bestridt og ikke afklaret. [BESTRIDT af completeness-kritiker: Kanten er forældet eller upræcis som hovedressort. Ved kgl. res. 29/8/2024 blev sager om beskyttede områder, fredede områder og strandbeskyttelseslinjen samt hele Naturstyrelsen overført fra Miljøministeriet til Grøn Trepart, der nu hedder Ministeriet for Natur og Dyrevelfærd. Miljøministeriet har k]",
+  "grund": "Beskyttede områder og strandbeskyttelseslinjen forlod Miljøministeriet i 2024; ministeriet hedder nu Natur og Dyrevelfærd. Delegeret sagsbehandling er ikke ressortansvar.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "1) fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|lov-naturbeskyttelsesloven",
+  "batch": "natur-vand-kyst"
+ },
+ {
+  "kant": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-ankenaevnet-for-su",
+  "beskrivelse": "Ministeren på området beskikker nævnets formand og medlemmer (lov om Ankenævnet for Statens Uddannelsesstøtteordninger § 2).",
+  "grund": "Ressortansvaret blev flyttet fra uddannelses- og forskningsministeren i 2015; Retsinformation fører loven under socialministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+    "citat": "Ressortansvaret for Ankenævnet for Statens Uddannelsesstøtteordninger overføres fra Uddannelses- og Forskningsministeriet til Social- og Indenrigsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Social- og Boligministeriet ændres til Socialministeriet."
+   }
+  ],
+  "rigtig": "min-social|ressortansvar|naevn-ankenaevnet-for-su",
+  "batch": "undervisning"
+ },
+ {
+  "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-autoriserede-arbejdsmiljoeraadgivere",
+  "beskrivelse": "§ 77 a (påbud om brug af autoriseret arbejdsmiljørådgiver, rådgivningspåbud), formentlig sammen med § 13 c; § 21 ikke bekræftet. Ordningen er siden afløst af kompetencepåbud (2021), som blev ophævet i 2024",
+  "grund": "BEK 259/2007 er ophævet af BEK 59/2013 (kun tidligere påbud overgangsvis); BEK 59/2013 er selv historisk.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+    "citat": "Samtidigt ophæves følgende bekendtgørelser: 1) Bekendtgørelse nr. 259 af 20. marts 2007 om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud)."
+   }
+  ],
+  "rigtig": "",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "kant": "min-by-land-og-transport|ressortansvar|sty-trafik-bygge-og-boligstyrelsen",
+  "beskrivelse": "Historisk ressortansvar: TBST hørte 2016-2021 under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet. Ressortefterfølgeren er By-, Land- og Transportministeriet, hvorunder Trafikstyrelsen (TBST's videreførte transportdel) i dag hører sammen med bl.a. Banedanmark, Bygningsstyrelsen, Færdselsstyrelsen, Plan- og Landdistriktsstyrelsen og Vejdirektoratet. Bygge- og boligdelen gik i 2021 til Bolig- og Planstyrelsen og i 2022 videre til Social- og Boligstyrelsen. Kanten bør flyttes til en node for Trafikstyrelsen. [HISTORISK – gælder ikke pr. 2026-10-28: Forældet navn. Ministeriets nuværende underliggende institutioner omfatter 'Trafikstyrelsen', mens bygge- og boligområderne er overført til Social- og Boligstyrelsen. Kanten bør pege på den aktuelle Trafikstyrelsen (ny node eller omdøbning af noden).]",
+  "grund": "Styrelsen findes ikke længere under det navn; opgavebekendtgørelserne er ophævet. Transportdelen er Trafikstyrelsen, hvis kant allerede findes.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2432",
+    "citat": "Bekendtgørelse nr. 2243 af 29. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+    "citat": "Bekendtgørelse nr. 2118 af 11. december 2020 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser samt klageadgang på boligområdet ophæves."
+   }
+  ],
+  "rigtig": "min-by-land-og-transport|ressortansvar|sty-trafikstyrelsen",
+  "batch": "baseline"
+ },
+ {
+  "kant": "naevn-erhvervsankenaevnet|klageinstans|sty-sikkerhedsstyrelsen",
+  "beskrivelse": "Autorisationslovens § 35, stk. 2: afslag på ansøgning om autorisation, virksomhedsgodkendelse på gasområdet og godkendelse som fagligt ansvarlig, begrundet i § 16, stk. 1, nr. 2, kan indbringes for Erhvervsankenævnet senest 4 uger efter afslaget er meddelt. Efter stk. 1 kan Sikkerhedsstyrelsens øvrige afgørelser ikke indbringes for anden administrativ myndighed. Nævnets generelle grundlag er lov om Erhvervsankenævnet § 1 (LBK nr. 1374 af 10/12/2013).",
+  "grund": "Sikkerhedsstyrelsen er ikke længere førsteinstans; området ligger i Erhvervsstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   }
+  ],
+  "rigtig": "naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen",
+  "batch": "el-gas-vvs-1"
+ },
+ {
+  "kant": "min-erhverv|ressortansvar|bek-planklage-udnyttelse-klagefrist",
+  "beskrivelse": "Bekendtgørelsen er udstedt af Erhvervsministeriet (Erhvervsstyrelsen) og er nu ophævet.",
+  "grund": "BEK 130/2017 er ophævet fra 15/1/2024; der er ingen gældende retsakt at have ressort for.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+    "citat": "Bekendtgørelse nr. 130 af 28. januar 2017 om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love ophæves."
+   }
+  ],
+  "rigtig": "",
+  "batch": "kommunalt-1"
+ },
+ {
+  "kant": "sty-kulturstyrelsen|udsteder|vejl-save",
+  "beskrivelse": "Den reviderede SAVE-vejledning (2011) blev udgivet af Kulturarvsstyrelsen under Kulturministeriet, som er forgænger for Kulturstyrelsen og Slots- og Kulturstyrelsen. Vejledningen hostes i dag på slks.dk. Den er en opdatering af SAVE-vejledningen fra 1997.",
+  "grund": "Vejledningen er udgivet af Kulturarvsstyrelsen, ikke Kulturstyrelsen (oprettet 2012). Slots- og Kulturstyrelsen stiller den til rådighed i dag.",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf",
+    "citat": "Udgivet af: Kulturarvsstyrelsen"
+   }
+  ],
+  "rigtig": "sty-kulturarvsstyrelsen|udsteder|vejl-save",
+  "batch": "plan-kultur-kommunalt"
+ },
+ {
+  "kant": "sty-arbejdstilsynet|udsteder|bek-autoriserede-arbejdsmiljoeraadgivere",
+  "beskrivelse": "Bekendtgørelse om brug af autoriserede arbejdsmiljørådgivere",
+  "grund": "Retsakten BEK 259/2007 er ophævet fra 1/2 2013; kun overgang for tidligere afgivne påbud.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/59",
+    "citat": "Samtidigt ophæves følgende bekendtgørelser: 1) Bekendtgørelse nr. 259 af 20. marts 2007 om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud)."
+   }
+  ],
+  "rigtig": "",
+  "batch": "arbejdsmiljoe-2"
+ },
+ {
+  "kant": "min-miljoe|ressortansvar|org-danmarks-miljoeportal",
+  "beskrivelse": "Organisatorisk ressortansvar (baseline pr. 2026-10-28)",
+  "grund": "Statens part i partnerskabet er Ministeriet for Natur og Dyrevelfærd; kontoen ligger på § 27, ikke hos Miljøministeriet.",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/5ltnaehx/27-ministeriet-for-natur-og-dyrevelfaerd.pdf",
+    "citat": "Den generelle fordelingsnøgle for stemmer og finansiering i partnerskabet er Ministeriet for Natur og Dyrevelfærd med 45 pct., KL på vegne af kommunerne med 45 pct. og Danske Regioner på vegne af regionerne med 10 pct."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|org-danmarks-miljoeportal",
+  "batch": "baseline"
+ },
+ {
+  "kant": "fond-grundejernes-investeringsfond|udsteder|kilde-huslejenaevn-dk",
+  "beskrivelse": "Historisk medudgiver: GI etablerede huslejenævn.dk sammen med det daværende Socialministerium (2011-12). Den nuværende videreudvikling varetages af Social- og Boligstyrelsen (aftale med Knowledge Cube og Kruso i foråret 2024), og GI's nuværende rolle er ikke bekræftet.",
+  "grund": "I dag driver SBST webstedet; GI nævnes ikke. GI's medvirken er kun historisk (2011-12).",
+  "belaeg": [
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+    "citat": "Webstedet huslejenaevn.dk er udviklet og drevet af Social- og Boligstyrelsen."
+   }
+  ],
+  "rigtig": "sty-social-og-boligstyrelsen|udsteder|kilde-huslejenaevn-dk",
+  "batch": "bolig-2"
+ },
+ {
+  "kant": "bek-ekn-gebyr|henviser_til|naevn-energiklagenaevnet",
+  "beskrivelse": "Energiklagenævnet opkræver og tilbagebetaler gebyret. Ubetalt gebyr fører til afvisning.",
+  "grund": "henviser_til går kun mellem dokumenter; nævnet er en instans, som bekendtgørelsen tillægger en opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/568",
+    "citat": "§ 2. Det fastsatte gebyr opkræves af Energiklagenævnet."
+   }
+  ],
+  "rigtig": "bek-ekn-gebyr|hjemmel_for|naevn-energiklagenaevnet",
+  "batch": "energi-forsyning"
+ },
+ {
+  "kant": "sty-energistyrelsen|udsteder|bek-affaldsaktoer",
+  "beskrivelse": "Energistyrelsen har ansvaret for den økonomiske regulering af affaldsområdet, herunder regler om kommunale og private aktører og affaldsgebyrer (ens.dk). Den formelle udsteder af BEK 1743/2024 er ikke set.",
+  "grund": "Underskrevet af ministeren i departementets navn; Energistyrelsen står kun ved journalnummeret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "citat": "Nej Lars Aagaard Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+   }
+  ],
+  "rigtig": "min-klima-energi-og-forsyning|udsteder|bek-affaldsaktoer",
+  "batch": "kommunalt-2"
+ },
+ {
+  "kant": "min-groen-trepart|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe",
+  "beskrivelse": "Historisk (2024-2026): SGAV var styrelse under Ministeriet for Grøn Trepart",
+  "grund": "Ministeriet for Grøn Trepart findes ikke længere; kanten var kun historisk. Gældende kant findes allerede verificeret i registry.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+   }
+  ],
+  "rigtig": "min-natur-og-dyrevelfaerd|ressortansvar|sty-groen-arealomlaegning-og-vandmiljoe",
+  "batch": "miljoe-natur"
+ },
+ {
+  "kant": "bek-forretningsorden-flygtningenaevnet|hjemmel_for|naevn-flygtningenaevnet",
+  "beskrivelse": "Forretningsorden for nævnets sammensætning, organisation og sagsbehandling.",
+  "grund": "Forkert relation: nævnet oprettes ved loven og udsteder selv forretningsordenen; den er ikke hjemmel for nævnet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+    "citat": "Flygtningenævnet fastsætter selv sin forretningsorden."
+   }
+  ],
+  "rigtig": "naevn-flygtningenaevnet|udsteder|bek-forretningsorden-flygtningenaevnet",
+  "batch": "udlaendinge-1"
+ }
+]

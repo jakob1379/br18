@@ -1,0 +1,184 @@
+[
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-arbejdsmiljoeklagenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-arbejdstilsynet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|sty-erhvervsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/mission-vision-og-strategi",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-graensevaerdier-kemiske-agenser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256897",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/258777",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/258777",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-kemiske-agenser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256820",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-offentliggoerelse-arbejdsmiljoe",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256610",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-personlige-vaernemidler",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256611",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|udsteder|bek-skiftende-arbejdssteder",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256909",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-anvendelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/230269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/241152",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-trykbaerende-udstyr",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256302",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lovtidende.dk/api/pdf/256302",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

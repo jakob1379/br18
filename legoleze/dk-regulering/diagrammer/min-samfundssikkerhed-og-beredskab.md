@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 43 · kanter: 81
+Noder: 43 · kanter: 80
 
 ```mermaid
 flowchart LR
@@ -58,9 +58,9 @@ flowchart LR
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
     lov_soeloven["Søloven"]:::retsakt
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_beredskabsstyrelsen
-    bek_br18 -.->|henviser_til| lov_beredskabsloven
+    bek_br18 -->|henviser_til| lov_beredskabsloven
     bek_brandsyn -->|henviser_til| bek_br18
-    bek_brandsyn -.->|henviser_til| lov_byggeloven
+    bek_brandsyn -->|henviser_til| lov_byggeloven
     bek_brs_ophaevelse_2021 -->|henviser_til| bek_driftsmaessige_forskrifter
     bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
     bek_risiko -.->|henviser_til| lov_beredskabsloven
@@ -91,22 +91,21 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brandsyn
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_henlaeggelse
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_eksplosionsfarlige_omraader
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_risikobaseret_dimensionering
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_risikobaseret_dimensionering
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_beredskabsloven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_forsyningssikkerhed
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_samfundssikkerhed
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| tf_braendbare_faste_stoffer
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| tf_brandfarlig_virksomhed_og_oplag
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| tf_brandfarlige_vaesker
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| tf_brandfarlige_vaesker
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| tf_gasser
     min_samfundssikkerhed_og_beredskab -->|tilsyn| kommune_alle
     min_samfundssikkerhed_og_beredskab -->|tilsyn| kommune_redningsberedskaber
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_beredskabsstyrelsen
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| kommune_alle
     sty_beredskabsstyrelsen -->|tilsyn| kommune_redningsberedskaber
     kommune_alle -->|udsteder| plan_risikobaseret_dimensionering
-    min_samfundssikkerhed_og_beredskab -.->|udsteder| bek_risikobaseret_dimensionering
+    min_samfundssikkerhed_og_beredskab -->|udsteder| bek_risikobaseret_dimensionering
     sty_beredskabsstyrelsen -->|udsteder| bek_brandsyn
     sty_beredskabsstyrelsen -->|udsteder| bek_brs_ophaevelse_2021
     sty_beredskabsstyrelsen -->|udsteder| bek_driftsmaessige_forskrifter
@@ -119,7 +118,7 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
     lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    bek_soefartsstyrelsen_henlaeggelse -.->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
     lov_dis_loven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_lodsloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
@@ -130,7 +129,7 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_telesektoren_sikkerhed
     sty_styrelsen_for_samfundssikkerhed -->|tilsyn| kommune_alle
     lov_nis2 -->|implementerer_EU| eu_dir_2022_2555
-    lov_telesektoren_sikkerhed -.->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
+    lov_telesektoren_sikkerhed -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2022_2555
     tf_braendbare_faste_stoffer -->|henviser_til| tf_brandfarlig_virksomhed_og_oplag
     lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene

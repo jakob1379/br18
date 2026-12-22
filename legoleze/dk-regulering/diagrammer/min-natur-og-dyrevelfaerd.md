@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 77 · kanter: 150
+Noder: 79 · kanter: 153
 
 ```mermaid
 flowchart LR
@@ -25,6 +25,7 @@ flowchart LR
     eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2000_60["Vandrammedirektivet – direktiv 2000/60/EF af 23. oktober 2000"]:::eu
+    org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
     tilsyn_dyreforsoegstilsynet["Dyreforsøgstilsynet og Rådet for Dyreforsøg"]:::instans
     sty_energistyrelsen["Energistyrelsen"]:::instans
@@ -33,6 +34,7 @@ flowchart LR
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
+    kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
     kilde_miljoeportal["Danmarks Miljøportal (miljoeportal.dk, DKjord, Danmarks Arealinformation)"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_kgl_res_2024_08_29["Kongelig resolution af 29. august 2024 (oprettelse af Ministeriet for Grøn Trepart)"]:::kilde
@@ -99,12 +101,12 @@ flowchart LR
     bek_udledning_forurenende_stoffer -->|henviser_til| bek_miljoemaal
     kilde_kgl_res_2024_08_29 -->|henviser_til| lov_husdyrbrugloven
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_natur_og_dyrevelfaerd
-    kilde_mfkn_afgoerelser -.->|henviser_til| lov_miljoevurderingsloven
+    kilde_mfkn_afgoerelser -->|henviser_til| lov_miljoevurderingsloven
     kilde_mfkn_afgoerelser -->|henviser_til| lov_naturbeskyttelsesloven
     kilde_mfkn_afgoerelser -->|henviser_til| lov_vandloebsloven
     kilde_miljoeportal -->|henviser_til| lov_naturbeskyttelsesloven
     kilde_pkn_afgoerelser -->|henviser_til| lov_miljoevurderingsloven
-    lov_kystbeskyttelsesloven -.->|henviser_til| lov_naturbeskyttelsesloven
+    lov_kystbeskyttelsesloven -->|henviser_til| lov_naturbeskyttelsesloven
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
     lov_planloven -.->|henviser_til| lov_miljoevurderingsloven
     plan_affaldsplan -->|henviser_til| lov_miljoevurderingsloven
@@ -113,7 +115,7 @@ flowchart LR
     plan_spildevandsplan -->|henviser_til| lov_miljoevurderingsloven
     vejl_habitatvejledning -->|henviser_til| bek_habitat
     vejl_indsatsprogrammer -->|henviser_til| bek_indsatsprogrammer
-    vejl_indsatsprogrammer -.->|henviser_til| bek_miljoemaal
+    vejl_indsatsprogrammer -->|henviser_til| bek_miljoemaal
     vejl_miljoevurdering_planer -->|henviser_til| lov_miljoevurderingsloven
     vejl_naturbeskyttelse_vejledninger -->|henviser_til| lov_naturbeskyttelsesloven
     bek_vandloebsregulativer -->|hjemmel_for| reg_vandloebsregulativer
@@ -124,13 +126,13 @@ flowchart LR
     lov_miljoevurderingsloven -->|hjemmel_for| kommune_alle
     lov_miljoevurderingsloven -->|hjemmel_for| naevn_planklagenaevnet
     lov_miljoevurderingsloven -->|hjemmel_for| sty_energistyrelsen
-    lov_miljoevurderingsloven -.->|hjemmel_for| sty_miljoestyrelsen
+    lov_miljoevurderingsloven -->|hjemmel_for| sty_miljoestyrelsen
     lov_naturbeskyttelsesloven -->|hjemmel_for| bek_fredningsnaevn_forretningsorden
     lov_naturbeskyttelsesloven -->|hjemmel_for| bek_habitat
     lov_naturbeskyttelsesloven -->|hjemmel_for| kommune_alle
     lov_naturbeskyttelsesloven -->|hjemmel_for| naevn_fredningsnaevn
     lov_naturbeskyttelsesloven -->|hjemmel_for| naevn_taksationskommissionen
-    lov_naturbeskyttelsesloven -.->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
+    lov_naturbeskyttelsesloven -->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
     lov_naturbeskyttelsesloven -->|hjemmel_for| sty_kystdirektoratet
     lov_naturbeskyttelsesloven -->|hjemmel_for| sty_miljoestyrelsen
     lov_raastofloven -->|hjemmel_for| bek_habitat
@@ -152,9 +154,9 @@ flowchart LR
     lov_miljoevurderingsloven -->|implementerer_EU| eu_dir_2011_92
     lov_miljoevurderingsloven -->|implementerer_EU| eu_dir_2014_52
     lov_naturbeskyttelsesloven -->|implementerer_EU| eu_dir_1992_43
-    lov_naturbeskyttelsesloven -.->|implementerer_EU| eu_dir_2009_147
-    lov_vandplanlaegningsloven -.->|implementerer_EU| eu_dir_2000_60
-    plan_vandomraadeplaner -.->|implementerer_EU| eu_dir_2000_60
+    lov_naturbeskyttelsesloven -->|implementerer_EU| eu_dir_2009_147
+    lov_vandplanlaegningsloven -->|implementerer_EU| eu_dir_2000_60
+    plan_vandomraadeplaner -->|implementerer_EU| eu_dir_2000_60
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_fredningsnaevn
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_groen_arealomlaegning_og_vandmiljoe
     naevn_natur_og_miljoeklagenaevnet -->|klageinstans| naevn_fredningsnaevn
@@ -168,15 +170,17 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_naturbeskyttelsesloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_skovloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_vandloebsloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_vandplanlaegningsloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_vandplanlaegningsloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_landbrugsstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_naturstyrelsen
     min_natur_og_dyrevelfaerd -->|udsteder| bek_habitat
-    min_natur_og_dyrevelfaerd -.->|udsteder| bek_miljoevurdering
+    min_natur_og_dyrevelfaerd -->|udsteder| bek_miljoevurdering
     min_natur_og_dyrevelfaerd -->|udsteder| plan_vandomraadeplaner
+    org_danmarks_miljoeportal -->|udsteder| kilde_dk_jord
+    org_danmarks_miljoeportal -->|udsteder| kilde_miljoeportal
     sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| plan_natura2000_planer
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
     sty_miljoestyrelsen -->|udsteder| vejl_naturbeskyttelse_vejledninger
@@ -187,7 +191,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsstoetteloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsejendomme
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
-    lov_dyreforsoegsloven -.->|hjemmel_for| tilsyn_dyreforsoegstilsynet
+    lov_dyreforsoegsloven -->|hjemmel_for| tilsyn_dyreforsoegstilsynet
     lov_husdyrbrugloven -->|hjemmel_for| bek_brugerbetaling_miljoe
     bek_miljoevurdering -->|implementerer_EU| eu_dir_2001_42
     bek_vandloebsregulativer -->|implementerer_EU| eu_dir_1992_43
@@ -212,7 +216,7 @@ flowchart LR
     lov_husdyrbrugloven -->|hjemmel_for| bek_miljoetilsyn
     lov_vandloebsloven -->|implementerer_EU| eu_dir_1992_43
     lov_vandloebsloven -->|implementerer_EU| eu_dir_2004_35
-    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_naturstyrelsen
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_naturstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoevurdering
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_delegation_naturstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_skovloven_digital_selvbetjening
@@ -236,7 +240,8 @@ flowchart LR
     lov_vandloebsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
-    bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
+    min_natur_og_dyrevelfaerd -->|ressortansvar| org_danmarks_miljoeportal
+    bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft

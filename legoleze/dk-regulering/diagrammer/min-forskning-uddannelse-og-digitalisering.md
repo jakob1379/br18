@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 22 · kanter: 25
+Noder: 21 · kanter: 24
 
 ```mermaid
 flowchart LR
@@ -26,7 +26,6 @@ flowchart LR
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
-    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     bek_teleklagenaevnets_virksomhed["Bekendtgørelse om Teleklagenævnets virksomhed"]:::retsakt
     bek_cookiebekendtgoerelsen["Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr (cookiebekendtgørelsen)"]:::retsakt
@@ -56,7 +55,6 @@ flowchart LR
     lov_digital_post -->|hjemmel_for| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
     naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
-    min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| naevn_ankenaevnet_for_su
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
     sty_civilstyrelsen -->|udsteder| kilde_hoeringsportalen
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen

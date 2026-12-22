@@ -41,7 +41,7 @@ flowchart LR
     plan_risikobaseret_dimensionering["Plan for risikobaseret dimensionering af det kommunale redningsberedskab"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_beredskabsstyrelsen
-    bek_br18 -.->|henviser_til| lov_beredskabsloven
+    bek_br18 -->|henviser_til| lov_beredskabsloven
     bek_risiko -.->|henviser_til| lov_beredskabsloven
     bek_brs_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
@@ -60,7 +60,7 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| tf_gasser
     min_forsvar -.->|ressortansvar| lov_beredskabsloven
     min_forsvar -->|ressortansvar| sty_beredskabsstyrelsen
-    ombud_folketingets_ombudsmand -.->|tilsyn| sty_beredskabsstyrelsen
+    ombud_folketingets_ombudsmand -->|tilsyn| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| kommune_alle
     sty_beredskabsstyrelsen -->|tilsyn| kommune_redningsberedskaber
     sty_beredskabsstyrelsen -->|udsteder| bek_brandsyn

@@ -1,0 +1,86 @@
+[
+ {
+  "kant": "min-sundhed-og-kirke|ressortansvar|naevn-sundhedsvaesenets-disciplinaernaevn",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Klageloven § 13 plus navneskiftet i BEK 514/2026 § 8."
+ },
+ {
+  "kant": "min-sundhed-og-kirke|ressortansvar|naevn-tvangsbehandlingsnaevnet",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Klageloven § 16 a plus navneskiftet i BEK 514/2026 § 8."
+ },
+ {
+  "kant": "min-sundhed-og-kirke|ressortansvar|org-patienterstatningen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Klageloven § 32 plus navneskiftet i BEK 514/2026 § 8."
+ },
+ {
+  "kant": "min-sundhed-og-kirke|ressortansvar|sty-laegemiddelstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Styrelsens egen om-side."
+ },
+ {
+  "kant": "min-sundhed-og-kirke|ressortansvar|sty-styrelsen-for-patientsikkerhed",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Styrelsens egen om-side."
+ },
+ {
+  "kant": "sty-styrelsen-for-patientsikkerhed|tilsyn|kommune-alle",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Kommunale behandlingssteder er omfattet. § 220 nævner ikke kommunen og er udeladt af beskrivelsen."
+ },
+ {
+  "kant": "sty-styrelsen-for-patientsikkerhed|tilsyn|region-alle",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Sundhedsloven §§ 213 og 213 c."
+ },
+ {
+  "kant": "naevn-ankenaevnet-for-patienterstatningen|udsteder|kilde-stpk-erstatningsdomme",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Siden på stpk.dk findes ikke længere, og oversigten over afgørelser og domme linker ingen erstatningsdomme. Kræver en ny officiel side fra Styrelsen for Patientklager."
+ },
+ {
+  "kant": "naevn-sundhedsvaesenets-disciplinaernaevn|udsteder|kilde-stpk-disciplinaernaevn-afgoerelser",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "BEK 1109/2015 og sidens egen tekst."
+ },
+ {
+  "kant": "sty-styrelsen-for-patientklager|udsteder|kilde-stpk-klageafgoerelser",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Sidens egen tekst på styrelsens websted."
+ },
+ {
+  "kant": "sty-styrelsen-for-patientklager|udsteder|kilde-stpk-publikationer",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Sidens egen tekst. Praksissammenfatninger er udeladt af beskrivelsen."
+ },
+ {
+  "kant": "sty-styrelsen-for-patientsikkerhed|udsteder|kilde-stps-tilsynsrapporter",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Sundhedsloven § 213 b og styrelsens side."
+ }
+]

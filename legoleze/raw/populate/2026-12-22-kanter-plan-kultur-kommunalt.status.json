@@ -1,0 +1,101 @@
+[
+ {
+  "kant": "vejl-save|henviser_til|lov-bygningsfredningsloven",
+  "udfald": "staar",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "SAVE-PDF'en (2011) og SLKS' SAVE-side nævner ikke bygningsfredningsloven ved navn. Kræver en udgave eller vejledningstekst, der henviser til loven."
+ },
+ {
+  "kant": "vejl-udstykningskontrol|henviser_til|bek-udstykningskontrol",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf",
+    "citat": "Denne vejledning knytter sig til reglerne i bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/601",
+    "citat": "Bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen ophæves."
+   }
+  ],
+  "begrundelse": "Vejledningen henviser til udstykningskontrolbekendtgørelsen, dog den ophævede 2018-udgave; BEK 601/2025 har afløst den."
+ },
+ {
+  "kant": "naevn-planklagenaevnet|klageinstans|sty-plan-og-landdistriktsstyrelsen",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/400",
+    "citat": "Afgørelser truffet efter §§ 2 og 8 af ministeren for byer og landdistrikter, afgørelser truffet efter forskrifter fastsat i medfør af § 3, eller afgørelser truffet efter bemyndigelse af en kommunalbestyrelse, jf. § 2, stk. 2, kan påklages til Planklagenævnet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+    "citat": "udøves af Plan- og Landdistriktsstyrelsen: 1) Meddele tilladelse til udlejning eller fremleje m.v., jf. lovens § 2, stk. 1, jf. § 1."
+   }
+  ],
+  "begrundelse": "Sommerhuslovens § 10 e sammenholdt med BEK 470/2023 § 3."
+ },
+ {
+  "kant": "min-by-land-og-transport|ressortansvar|lov-landdistriktsfonden",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+    "citat": "lov om støtte til de små øsamfund samt dele af lov om Landdistriktsfonden"
+   },
+   {
+    "url": "https://www.plst.dk/landdistriktsudvikling/lag-ordningen",
+    "citat": "By-, Land- og Kirkeministeriet (herunder Plan- og Landdistriktsstyrelsen) er ressortansvarlig for tilrettelæggelsen og administrationen af politikken for tilskud til lokale aktionsgrupper"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+   }
+  ],
+  "begrundelse": "Belagt for LAG-delen; lovens øvrige ressort er ikke afklaret."
+ },
+ {
+  "kant": "min-klima-energi-og-forsyning|ressortansvar|lov-inspire-loven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "citat": "§ 11 i lov om infrastruktur for geografisk information i Den Europæiske Union, jf. lovbekendtgørelse nr. 746 af 15. juni 2017"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "citat": "DMI, Kort og Grunddata er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "citat": "Følgende beføjelser i lov om infrastruktur for geografisk information i Den Europæiske Union udøves af DMI, Kort og Grunddata"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+    "citat": "Bekendtgørelsen træder i kraft 1. januar 2027."
+   }
+  ],
+  "begrundelse": "BEK 1459 af 18/12/2026 (i kraft 1/1/2027) viser ministeriets ressort i dag."
+ },
+ {
+  "kant": "sty-kulturstyrelsen|udsteder|vejl-save",
+  "udfald": "forkert",
+  "rigtig": "sty-kulturarvsstyrelsen|udsteder|vejl-save",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf",
+    "citat": "Udgivet af: Kulturarvsstyrelsen"
+   }
+  ],
+  "begrundelse": "Vejledningen er udgivet af Kulturarvsstyrelsen, ikke Kulturstyrelsen (oprettet 2012). Slots- og Kulturstyrelsen stiller den til rådighed i dag."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 36 · kanter: 42
+Noder: 31 · kanter: 37
 
 ```mermaid
 flowchart LR
@@ -15,11 +15,8 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
-    eu_dir_1991_271["Byspildevandsdirektivet – Rådets direktiv 91/271/EØF af 21. maj 1991"]:::eu
-    eu_dir_2010_75["Direktiv 2010/75/EU om industrielle emissioner (IED)"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
-    eu_dir_2018_2001["Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning) (RED II), som ændret ved direktiv (EU) 2023/2413"]:::eu
     eu_reg_2006_1907["Forordning (EF) nr. 1907/2006 (REACH)"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
@@ -35,7 +32,6 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     min_miljoe["Miljøministeriet"]:::ministerium
     bek_olietanke["Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines (olietankbekendtgørelsen)"]:::retsakt
-    bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
     bek_vandindvinding["Bekendtgørelse om vandindvinding og vandforsyning (BEK nr. 867 af 20/06/2025)"]:::retsakt
     vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     lov_kemikalieloven["Lov om kemikalier (kemikalieloven)"]:::retsakt
@@ -45,7 +41,6 @@ flowchart LR
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     vejl_mst_vejledninger["Miljøstyrelsens vejledninger (samling: godkendelse, tilsyn, støj, midlertidige aktiviteter, jord m.m.)"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
-    plan_spildevandsplan["Spildevandsplan (inkl. tillæg)"]:::retsakt
     vejl_miljoeoplysningsloven["Vejledning om aktindsigt i miljøoplysninger (VEJ nr. 10564 af 2006)"]:::retsakt
     vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
     vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
@@ -56,7 +51,7 @@ flowchart LR
     lov_kemikalieloven -->|hjemmel_for| sty_miljoestyrelsen
     lov_kystbeskyttelsesloven -->|hjemmel_for| sty_kystdirektoratet
     lov_miljoebeskyttelsesloven -->|hjemmel_for| sty_miljoestyrelsen
-    lov_miljoevurderingsloven -.->|hjemmel_for| sty_miljoestyrelsen
+    lov_miljoevurderingsloven -->|hjemmel_for| sty_miljoestyrelsen
     lov_naturbeskyttelsesloven -->|hjemmel_for| sty_kystdirektoratet
     lov_naturbeskyttelsesloven -->|hjemmel_for| sty_miljoestyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_kystdirektoratet
@@ -68,9 +63,8 @@ flowchart LR
     sty_miljoestyrelsen -->|tilsyn| eu_reg_2006_1907
     sty_miljoestyrelsen -.->|tilsyn| kommune_alle
     min_miljoe_og_ligestilling -->|udsteder| bek_vandindvinding
-    sty_miljoestyrelsen -.->|udsteder| bek_olietanke
+    sty_miljoestyrelsen -->|udsteder| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| bek_risiko
-    sty_miljoestyrelsen -.->|udsteder| bek_spildevand
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
@@ -78,18 +72,14 @@ flowchart LR
     sty_miljoestyrelsen -->|udsteder| vejl_mst_vejledninger
     sty_miljoestyrelsen -->|udsteder| vejl_naturbeskyttelse_vejledninger
     min_miljoe -->|klageinstans| sty_miljoestyrelsen
-    sty_miljoestyrelsen -.->|klageinstans| fond_danak
+    sty_miljoestyrelsen -->|klageinstans| fond_danak
     dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
     sty_miljoestyrelsen -->|tilsyn| bek_risiko
     sty_miljoestyrelsen -->|tilsyn| bek_olietanke
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_transformationsomraader
-    bek_spildevand -->|hjemmel_for| plan_spildevandsplan
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_spildevand -->|implementerer_EU| eu_dir_1991_271
     bek_vandindvinding -->|implementerer_EU| eu_dir_2020_2184
-    bek_spildevand -->|implementerer_EU| eu_dir_2010_75
-    bek_spildevand -->|implementerer_EU| eu_dir_2018_2001
     bek_risiko -->|hjemmel_for| sty_politikredsene
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
 ```

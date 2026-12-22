@@ -1,0 +1,172 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-arbejdsmiljoeklagenaevnet",
+   "beskrivelse": "Ombudsmandslovens § 7: virksomheden omfatter hele den offentlige forvaltning. Efter arbejdsmiljølovens § 81, stk. 5, er nævnet en administrativ instans, hvis afgørelser ikke kan indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Afgørelser truffet af Arbejdsmiljøklagenævnet kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-arbejdstilsynet",
+   "beskrivelse": "Ombudsmandslovens § 7: virksomheden omfatter hele den offentlige forvaltning; Arbejdstilsynet er en styrelse (arbejdsmiljølovens § 70).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Arbejdstilsynet er en styrelse under Beskæftigelsesministeriet og består af en central afdeling samt et antal lokale afdelinger."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Ombudsmandslovens § 7: virksomheden omfatter hele den offentlige forvaltning; Erhvervsstyrelsen er en styrelse under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/mission-vision-og-strategi",
+     "citat": "Erhvervsstyrelsen er en styrelse under Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-graensevaerdier-kemiske-agenser",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK 613 af 29/6 2026 og afløseren BEK 1129 af 1/12 2026, som ophæver 613 og træder i kraft 1/1 2027.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256897",
+     "citat": "Arbejdstilsynet, den 29. juni 2026 Marianne Sørensen / Ina Josefine Jochimsen"
+    },
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/258777",
+     "citat": "Arbejdstilsynet, den 1. december 2026 Marianne Sørensen / Ina Josefine Jochimsen"
+    },
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/258777",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 613 af 29. juni 2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet ophæves."
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-kemiske-agenser",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK 581 af 25/6 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256820",
+     "citat": "Arbejdstilsynet, den 25. juni 2026 Marianne Sørensen / Ina Josefine Jochimsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-offentliggoerelse-arbejdsmiljoe",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK 611 af 29/6 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256610",
+     "citat": "Arbejdstilsynet, den 29. juni 2026 Marianne Sørensen / Sofie Bisbjerg"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-personlige-vaernemidler",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK 612 af 29/6 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256611",
+     "citat": "Arbejdstilsynet, den 29. juni 2026 Marianne Sørensen / Thomas Bugge"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "udsteder",
+   "to": "bek-skiftende-arbejdssteder",
+   "beskrivelse": "Den gældende BEK 618 af 29/6 2026 er underskrevet i ministeriet, ikke i Arbejdstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256909",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet, den 29. juni 2026 Ane Halsboe-Jørgensen / Marianne Sørensen"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-tekniske-hjaelpemidler-anvendelse",
+   "beskrivelse": "Arbejdstilsynet har udstedt BEK 428 af 5/4 2022 og ændringen BEK 1876 af 19/12 2023.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/230269",
+     "citat": "Arbejdstilsynet, den 5. april 2022 Sine Frederiksen / Gro Iversen"
+    },
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/241152",
+     "citat": "Arbejdstilsynet, den 19. december 2023 Sine Frederiksen / Sofie Bisbjerg"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "kilde-regler-at-dk",
+   "beskrivelse": "regler.at.dk angiver Arbejdstilsynet som kontakt; Arbejdstilsynets hjemmeside rummer bekendtgørelser og vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Kontakt Arbejdstilsynet Landskronagade 33 2100 København Ø at@at.dk"
+    },
+    {
+     "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+     "citat": "Arbejdstilsynets hjemmeside, at.dk, er en samlet indgang til viden om arbejdsmiljø og rummer alt fra bekendtgørelser og vejledninger"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-trykbaerende-udstyr",
+   "beskrivelse": "Erhvervsstyrelsen har udstedt ændringsbekendtgørelse BEK 493 af 28/5 2026 til BEK 190/2015.",
+   "belaeg": [
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256302",
+     "citat": "Erhvervsstyrelsen, den 28. maj 2026 Katrine Winding / Heidi Pedersen 28. maj 2026. 3 Nr. 493."
+    },
+    {
+     "url": "https://www.lovtidende.dk/api/pdf/256302",
+     "citat": "I bekendtgørelse nr. 190 af 19. februar 2015 om indretning m.v. af trykbærende udstyr, som ændret ved bekendtgørelse nr. 480 af 25. maj 2016, foretages følgende ændringer"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "bek-autoriserede-arbejdsmiljoeraadgivere (BEK 259/2007) er ophævet ved BEK 59/2013, der selv er historisk; noden bør sættes ophævet. bek-graensevaerdier-kemiske-agenser: BEK 1129/2026 afløser 613/2026 fra 1/1 2027; Retsinformation markerer allerede 613 historisk. bek-graensevaerdier-kemiske-agenser og bek-skiftende-arbejdssteder har ikke-officiel eller forældet url/hjemmel (618 afløste 602, hjemmel § 17, stk. 3, § 39, stk. 1, § 43 og § 84). bek-trykbaerende-udstyr: url er lovguiden; gældende grundtekst https://www.retsinformation.dk/eli/lta/2015/190, ændret også ved BEK 959/2026."
+}

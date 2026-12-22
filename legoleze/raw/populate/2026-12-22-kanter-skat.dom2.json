@@ -1,0 +1,52 @@
+[
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-landsskatteretten",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-motorankenaevn",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-skatteankenaevn",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-vurderingsankenaevn",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-juridisk-vejledning|henviser_til|lov-skatteforvaltningsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kilde-skm-databasen|henviser_til|kilde-juridisk-vejledning",
+  "dom": "delvist",
+  "grund": "Teksten viser, at vejledningen får links til afgørelserne; retningen er omvendt eller uklar."
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|raad-skatteraadet",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-motorankenaevn|klageinstans|sty-motorstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-motorankenaevn|klageinstans|sty-skatteforvaltningen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant sty-skatteankestyrelsen|klageinstans|sty-gaeldsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ }
+]

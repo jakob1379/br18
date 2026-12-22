@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 121 · kanter: 186
+Noder: 121 · kanter: 185
 
 ```mermaid
 flowchart LR
@@ -143,7 +143,7 @@ flowchart LR
     kilde_fob_database -->|henviser_til| lov_offentlighedsloven
     kilde_lovguiden -.->|henviser_til| kilde_retsinformation
     kilde_lovtidende -->|henviser_til| kilde_retsinformation
-    kilde_retsinformation -.->|henviser_til| kilde_eurlex
+    kilde_retsinformation -->|henviser_til| kilde_eurlex
     kilde_retsinformation -->|henviser_til| kilde_folketingstidende
     kilde_ugeskrift_for_retsvaesen -.->|henviser_til| kilde_domsdatabasen
     lov_miljoeoplysningsloven -->|henviser_til| lov_forvaltningsloven
@@ -172,7 +172,7 @@ flowchart LR
     min_justits -.->|ressortansvar| bek_domsdatabasen
     min_justits -->|ressortansvar| lov_domstolsstyrelsesloven
     min_justits -->|ressortansvar| lov_forvaltningsloven
-    min_justits -.->|ressortansvar| lov_lovtidendeloven
+    min_justits -->|ressortansvar| lov_lovtidendeloven
     min_justits -->|ressortansvar| lov_offentlighedsloven
     min_justits -->|ressortansvar| lov_retsplejeloven
     min_justits -->|ressortansvar| lov_retssikkerhedsloven_tvangsindgreb
@@ -182,13 +182,12 @@ flowchart LR
     dom_byretterne -.->|udsteder| kilde_domsdatabasen
     dom_hoejesteret -.->|udsteder| kilde_domsdatabasen
     dom_landsretterne -.->|udsteder| kilde_domsdatabasen
-    min_justits -.->|udsteder| cirk_retsinformation_afgoerelser
+    min_justits -->|udsteder| cirk_retsinformation_afgoerelser
     min_justits -->|udsteder| vejl_administrative_forskrifter
     min_justits -->|udsteder| vejl_forvaltningsloven
     min_justits -->|udsteder| vejl_lovkvalitet
     min_justits -->|udsteder| vejl_offentlighedsloven
     sty_civilstyrelsen -->|udsteder| kilde_lovtidende
-    sty_civilstyrelsen -.->|udsteder| kilde_ministerialtidende
     sty_civilstyrelsen -->|udsteder| kilde_retsinformation
     sty_civilstyrelsen -->|udsteder| kilde_statstidende
     sty_domstolsstyrelsen -->|udsteder| bek_domsdatabasen
@@ -198,49 +197,49 @@ flowchart LR
     min_justits -->|ressortansvar| lov_dyrevelfaerdsloven
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
     min_justits -->|ressortansvar| tilsyn_datatilsynet
-    min_justits -.->|ressortansvar| raad_dataraadet
-    min_justits -.->|ressortansvar| lov_databeskyttelsesloven
+    min_justits -->|ressortansvar| raad_dataraadet
+    min_justits -->|ressortansvar| lov_databeskyttelsesloven
     min_justits -.->|ressortansvar| lov_retshaandhaevelsesloven
     min_justits -->|ressortansvar| lov_tv_overvaagningsloven
     min_justits -.->|ressortansvar| bek_dataraadet_forretningsorden
     lov_databeskyttelsesloven -->|hjemmel_for| tilsyn_datatilsynet
     lov_databeskyttelsesloven -->|hjemmel_for| raad_dataraadet
     lov_databeskyttelsesloven -->|hjemmel_for| bek_dataraadet_forretningsorden
-    lov_databeskyttelsesloven -.->|hjemmel_for| sty_domstolsstyrelsen
-    lov_retshaandhaevelsesloven -.->|hjemmel_for| tilsyn_datatilsynet
+    lov_databeskyttelsesloven -->|hjemmel_for| sty_domstolsstyrelsen
+    lov_retshaandhaevelsesloven -->|hjemmel_for| tilsyn_datatilsynet
     lov_retshaandhaevelsesloven -->|hjemmel_for| sty_domstolsstyrelsen
     lov_tv_overvaagningsloven -->|hjemmel_for| tilsyn_datatilsynet
-    lov_databeskyttelsesloven -.->|henviser_til| eu_reg_2016_679
+    lov_databeskyttelsesloven -->|henviser_til| eu_reg_2016_679
     lov_retshaandhaevelsesloven -->|implementerer_EU| eu_dir_2016_680
-    sty_domstolsstyrelsen -.->|tilsyn| dom_domstolene
+    sty_domstolsstyrelsen -->|tilsyn| dom_domstolene
     tilsyn_datatilsynet -->|udsteder| kilde_datatilsynet_afgoerelser
     tilsyn_datatilsynet -->|udsteder| kilde_datatilsynet_vejledninger
-    min_justits -.->|ressortansvar| sty_rigspolitiet
-    min_justits -.->|ressortansvar| sty_politikredsene
-    min_justits -.->|ressortansvar| sty_statsadvokaterne
+    min_justits -->|ressortansvar| sty_rigspolitiet
+    min_justits -->|ressortansvar| sty_politikredsene
+    min_justits -->|ressortansvar| sty_statsadvokaterne
     min_justits -.->|ressortansvar| sty_politiklagemyndigheden
     min_justits -->|ressortansvar| sty_danmarks_faengsler
     min_justits -.->|ressortansvar| naevn_erstatningsnaevnet
     min_justits -.->|ressortansvar| naevn_ungdomskriminalitetsnaevnet
     min_justits -->|ressortansvar| lov_straffeloven
-    min_justits -.->|ressortansvar| lov_politiloven
+    min_justits -->|ressortansvar| lov_politiloven
     min_justits -->|ressortansvar| lov_straffuldbyrdelsesloven
     min_justits -->|ressortansvar| lov_offererstatningsloven
-    min_justits -.->|ressortansvar| lov_ungdomskriminalitetsloven
+    min_justits -->|ressortansvar| lov_ungdomskriminalitetsloven
     lov_retsplejeloven -->|hjemmel_for| sty_rigspolitiet
-    lov_retsplejeloven -.->|hjemmel_for| sty_politikredsene
-    lov_retsplejeloven -.->|hjemmel_for| sty_statsadvokaterne
+    lov_retsplejeloven -->|hjemmel_for| sty_politikredsene
+    lov_retsplejeloven -->|hjemmel_for| sty_statsadvokaterne
     lov_retsplejeloven -->|hjemmel_for| sty_politiklagemyndigheden
-    lov_straffuldbyrdelsesloven -.->|hjemmel_for| sty_danmarks_faengsler
-    lov_offererstatningsloven -.->|hjemmel_for| naevn_erstatningsnaevnet
+    lov_straffuldbyrdelsesloven -->|hjemmel_for| sty_danmarks_faengsler
+    lov_offererstatningsloven -->|hjemmel_for| naevn_erstatningsnaevnet
     lov_ungdomskriminalitetsloven -->|hjemmel_for| naevn_ungdomskriminalitetsnaevnet
     lov_offererstatningsloven -->|hjemmel_for| bek_erstatningsnaevnets_behandling_af_ansoegninger
     lov_offererstatningsloven -->|hjemmel_for| bek_forretningsorden_erstatningsnaevnet
     lov_ungdomskriminalitetsloven -->|hjemmel_for| bek_ungekriminalforsorgens_tilsyn
     lov_ungdomskriminalitetsloven -->|hjemmel_for| bek_ungekriminalforsorgens_reaktioner
     sty_rigspolitiet -->|klageinstans| sty_politikredsene
-    sty_statsadvokaterne -.->|klageinstans| sty_politikredsene
-    sty_rigsadvokaten -.->|klageinstans| sty_statsadvokaterne
+    sty_statsadvokaterne -->|klageinstans| sty_politikredsene
+    sty_rigsadvokaten -->|klageinstans| sty_statsadvokaterne
     sty_ankestyrelsen -->|klageinstans| naevn_ungdomskriminalitetsnaevnet
     dom_byretterne -->|domstolsproevelse| sty_danmarks_faengsler
     sty_rigspolitiet -->|tilsyn| sty_politikredsene
@@ -253,7 +252,7 @@ flowchart LR
     lov_forvaltningsloven -->|hjemmel_for| bek_energimaerkning
     lov_forvaltningsloven -->|hjemmel_for| bek_lag
     lov_politiloven -->|hjemmel_for| bek_risiko
-    min_justits -.->|ressortansvar| lov_forbrugeraftaleloven
+    min_justits -->|ressortansvar| lov_forbrugeraftaleloven
     min_justits -->|ressortansvar| lov_koebeloven
     lov_forbrugeraftaleloven -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_forbrugeraftaleloven -->|henviser_til| lov_markedsfoeringsloven
@@ -272,10 +271,10 @@ flowchart LR
     lov_retsplejeloven -->|hjemmel_for| dom_tinglysningsretten
     lov_retsplejeloven -->|hjemmel_for| raad_dommerudnaevnelsesraadet
     lov_retsplejeloven -->|hjemmel_for| dom_den_saerlige_klageret
-    lov_retslaegeraadet -.->|hjemmel_for| raad_retslaegeraadet
+    lov_retslaegeraadet -->|hjemmel_for| raad_retslaegeraadet
     lov_indsamlingsloven -->|hjemmel_for| naevn_indsamlingsnaevnet
     min_justits -.->|ressortansvar| lov_medieansvarsloven
-    min_justits -.->|ressortansvar| naevn_pressenaevnet
+    min_justits -->|ressortansvar| naevn_pressenaevnet
     lov_medieansvarsloven -->|hjemmel_for| naevn_pressenaevnet
     lov_medieansvarsloven -->|hjemmel_for| bek_pressenaevn_forretningsorden
     naevn_pressenaevnet -->|udsteder| kilde_pressenaevnet_kendelser
@@ -286,7 +285,7 @@ flowchart LR
     lov_retsplejeloven -->|hjemmel_for| bek_advokatnaevnets_virksomhed
     min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
     lov_retsplejeloven -->|hjemmel_for| tilsyn_bevismiddeltilsynet
-    min_justits -.->|klageinstans| sty_rigsadvokaten
+    min_justits -->|klageinstans| sty_rigsadvokaten
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_302_2026_arbejdsmiljoe_faengsel
     min_justits -->|ressortansvar| lov_forbrugerbeskyttelse_fast_ejendom
@@ -295,18 +294,18 @@ flowchart LR
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_elinstallationsrapporter
     lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
     bek_risiko -->|hjemmel_for| sty_politikredsene
-    min_justits -.->|ressortansvar| lov_statstidendeloven
-    min_justits -.->|ressortansvar| bek_statstidende_2014
+    min_justits -->|ressortansvar| lov_statstidendeloven
+    min_justits -->|ressortansvar| bek_statstidende_2014
     lov_statstidendeloven -->|hjemmel_for| bek_statstidende_2014
     bek_statstidende_2014 -->|hjemmel_for| kilde_statstidende
     sty_civilstyrelsen -->|udsteder| kilde_hoeringsportalen
     min_justits -->|ressortansvar| lov_voldgiftsloven
     naevn_indsamlingsnaevnet -->|udsteder| kilde_indsamlingsnaevnets_afgoerelser
     dom_domstolene -->|domstolsproevelse| naevn_indsamlingsnaevnet
-    min_justits -.->|ressortansvar| lov_vaabenloven
+    min_justits -->|ressortansvar| lov_vaabenloven
     min_justits -.->|ressortansvar| lov_vagtvirksomhed
-    min_justits -.->|ressortansvar| bek_vaaben_og_ammunition
-    min_justits -.->|ressortansvar| bek_vagtvirksomhed
+    min_justits -->|ressortansvar| bek_vaaben_og_ammunition
+    min_justits -->|ressortansvar| bek_vagtvirksomhed
     lov_vaabenloven -->|hjemmel_for| bek_vaaben_og_ammunition
     lov_vagtvirksomhed -->|hjemmel_for| bek_vagtvirksomhed
     bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene

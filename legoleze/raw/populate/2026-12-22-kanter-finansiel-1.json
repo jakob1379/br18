@@ -1,0 +1,177 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-finansiel-virksomhed",
+   "type": "henviser_til",
+   "to": "lov-restrukturering-og-afvikling",
+   "beskrivelse": "FIL henviser til restruktureringsloven, bl.a. til Afviklingsformuen i lovens kapitel 11.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "betales forskellen af Afviklingsformuen, jf. kapitel 11 i lov om restrukturering og afvikling af visse finansielle virksomheder."
+    }
+   ]
+  },
+  {
+   "from": "lov-finansiel-virksomhed",
+   "type": "hjemmel_for",
+   "to": "raad-det-systemiske-risikoraad",
+   "beskrivelse": "§ 343 s: erhvervsministeren nedsætter Det Systemiske Risikoråd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Erhvervsministeren nedsætter Det Systemiske Risikoråd, som består af 10 medlemmer."
+    }
+   ]
+  },
+  {
+   "from": "lov-finansiel-virksomhed",
+   "type": "hjemmel_for",
+   "to": "sty-finanstilsynet",
+   "beskrivelse": "§ 344, stk. 1: Finanstilsynet påser overholdelsen af loven og regler udstedt i medfør af den; § 345: erhvervsministeren udpeger bestyrelse og direktør.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "og denne lov og af de regler, der er udstedt i medfør af loven, undtagen § 75 b"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "§ 344. Finanstilsynet påser overholdelsen af Europa-Parlamentets og Rådets forordning (EU) nr. 575/2013"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Erhvervsministeren udpeger en bestyrelse og en direktør for Finanstilsynet."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-det-finansielle-ankenaevn",
+   "beskrivelse": "§ 6, stk. 1 er grundlaget for godkendelsen af Det finansielle ankenævn som privat tvistløsningsorgan; vedtægterne er godkendt pr. 18/9/2025 frem til 31/1/2028.",
+   "belaeg": [
+    {
+     "url": "https://www.fanke.dk/det-finansielle-ankenaevn/",
+     "citat": "Det finansielle ankenævn er efter § 6, stk. 1, i lov om forbrugerklager et godkendt privat ankenævn"
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_årsberetning-2025_endelig-version.pdf",
+     "citat": "vedtægter blev godkendt pr. 18. september 2025 af erhvervsministeren frem til den 31. januar 2028"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    }
+   ]
+  },
+  {
+   "from": "lov-forsikringsvirksomhed",
+   "type": "hjemmel_for",
+   "to": "sty-finanstilsynet",
+   "beskrivelse": "§ 259: Finanstilsynet påser overholdelsen af loven; § 309: afgørelser kan indbringes for Erhvervsankenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/461",
+     "citat": "§ 259. Finanstilsynet påser overholdelse af denne lov og regler udstedt i medfør af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/461",
+     "citat": "Afgørelser truffet af Finanstilsynet eller Erhvervsstyrelsen kan af den, som afgørelsen retter sig til, indbringes for Erhvervsankenævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-hvidvaskloven",
+   "type": "hjemmel_for",
+   "to": "sty-finanstilsynet",
+   "beskrivelse": "§ 47, stk. 1: Finanstilsynet påser, at virksomheder og personer omfattet af § 1, stk. 1, nr. 1-12, 18 og 22, overholder loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+     "citat": "§ 47. Finanstilsynet påser, at virksomheder og personer omfattet af § 1, stk. 1, nr. 1-12, 18 og 22, og filialer, distributører og agenter her i landet"
+    }
+   ]
+  },
+  {
+   "from": "lov-indskyder-og-investorgarantiordning",
+   "type": "hjemmel_for",
+   "to": "org-finansiel-stabilitet",
+   "beskrivelse": "§ 1: Garantiformuen administreres af Finansiel Stabilitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+     "citat": "Garantiformuen administreres af Finansiel Stabilitet i overensstemmelse med denne lov."
+    }
+   ]
+  },
+  {
+   "from": "lov-kapitalmarkedsloven",
+   "type": "hjemmel_for",
+   "to": "sty-finanstilsynet",
+   "beskrivelse": "§ 211: Finanstilsynet påser overholdelsen af loven; § 232: afgørelser kan indbringes for Erhvervsankenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+     "citat": "§ 211. Finanstilsynet påser overholdelsen af denne lov og regler fastsat i medfør heraf"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/464",
+     "citat": "§ 232. Afgørelser truffet af Finanstilsynet i henhold til de i § 211 og § 213, stk. 1-3 og 5, nævnte regler kan indbringes for Erhvervsankenævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-lov-om-betalinger",
+   "type": "hjemmel_for",
+   "to": "sty-finanstilsynet",
+   "beskrivelse": "§ 130: Finanstilsynet påser overholdelsen af loven (undtagen § 27) og af regler udstedt i medfør af loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "§ 130. Finanstilsynet påser overholdelsen af loven med undtagelse af § 27 og påser overholdelsen af regler udstedt i medfør af loven"
+    }
+   ]
+  },
+  {
+   "from": "lov-finansiel-virksomhed",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2013-575",
+   "beskrivelse": "FIL indeholder bestemmelser fra CRR (forordning 575/2013), som gælder umiddelbart; § 344, stk. 1: Finanstilsynet påser overholdelsen af forordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "I loven er der endvidere medtaget visse bestemmelser fra Kommissionens forordning nr. 584/2010/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Europa-Parlamentets og Rådets forordning nr. 575/2013/EU af 26. juni 2013 (CRR)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "§ 344. Finanstilsynet påser overholdelsen af Europa-Parlamentets og Rådets forordning (EU) nr. 575/2013"
+    }
+   ]
+  },
+  {
+   "from": "naevn-erhvervsankenaevnet",
+   "type": "klageinstans",
+   "to": "org-finansiel-stabilitet",
+   "beskrivelse": "Indskyder- og investorgarantilovens § 23 b: Finansiel Stabilitets afgørelser på vegne af Garantiformuen kan indbringes for Erhvervsankenævnet senest 4 uger efter meddelelsen. Fælles beslutninger efter FIL kan ikke indbringes (FIL § 372, stk. 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+     "citat": "Afgørelser truffet af Finansiel Stabilitet på vegne af Garantiformuen i henhold til loven eller regler udstedt i medfør af loven kan af den, som afgørelsen retter sig imod, indbringes for Erhvervsankenævnet, senest 4 uger efter at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Fælles beslutninger truffet af Finanstilsynet, Finansiel Stabilitet, de kompetente myndigheder, der er en del af tilsynskollegiet, eller andre myndigheder i medfør af denne lov, kan uanset stk. 1 ikke indbringes for Erhvervsankenævnet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "Alle 11 kanter hævet. Hvidvasklovens § 47 udvides med nr. 23, når lov nr. 1276/2026 § 34 sættes i kraft af skatte- og vækstministeren. Edgen til lov om betalinger havde historisk LBK 463/2026 som kilde; gældende er LBK 1410/2026."
+}

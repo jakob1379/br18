@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 33 · kanter: 51
+Noder: 33 · kanter: 52
 
 ```mermaid
 flowchart LR
@@ -46,11 +46,11 @@ flowchart LR
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_kulturbidragsloven["Lov om visse medietjenesteudbyderes bidrag til fremme af dansk kultur (kulturbidragsloven)"]:::retsakt
     lov_museumsloven["Museumsloven"]:::retsakt
-    vejl_save["SAVE – Kortlægning og registrering af bymiljøers og bygningers bevaringsværdi (Naturstyrelsen 1997; revideret af Kulturstyrelsen 2011)"]:::retsakt
+    vejl_save["SAVE – Kortlægning og registrering af bymiljøers og bygningers bevaringsværdi (Naturstyrelsen 1997; revideret af Kulturarvsstyrelsen 2011)"]:::retsakt
     min_kultur -->|delegation| sty_slots_og_kulturstyrelsen
     kilde_slks_fredningsafgoerelser -->|henviser_til| lov_bygningsfredningsloven
     lov_bygningsfredningsloven -->|henviser_til| lov_planloven
-    vejl_lokalplaner_og_kulturarv -.->|henviser_til| lov_bygningsfredningsloven
+    vejl_lokalplaner_og_kulturarv -->|henviser_til| lov_bygningsfredningsloven
     vejl_lokalplaner_og_kulturarv -->|henviser_til| lov_planloven
     vejl_save -.->|henviser_til| lov_bygningsfredningsloven
     lov_bygningsfredningsloven -->|hjemmel_for| bek_bygningsfredning_arbejder
@@ -59,22 +59,21 @@ flowchart LR
     lov_bygningsfredningsloven -->|hjemmel_for| raad_det_saerlige_bygningssyn
     lov_museumsloven -->|hjemmel_for| kommune_alle
     lov_museumsloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
-    lov_museumsloven -.->|hjemmel_for| org_statsanerkendte_museer
+    lov_museumsloven -->|hjemmel_for| org_statsanerkendte_museer
     min_kultur -->|klageinstans| sty_slots_og_kulturstyrelsen
     sty_slots_og_kulturstyrelsen -->|klageinstans| org_statsanerkendte_museer
     min_kultur -->|ressortansvar| lov_bygningsfredningsloven
     min_kultur -.->|ressortansvar| lov_museumsloven
-    min_kultur -.->|ressortansvar| lov_ophavsretsloven
+    min_kultur -->|ressortansvar| lov_ophavsretsloven
     min_kultur -->|ressortansvar| raad_det_saerlige_bygningssyn
     min_kultur -->|ressortansvar| sty_kulturarvsstyrelsen
     min_kultur -->|ressortansvar| sty_kulturstyrelsen
     min_kultur -->|ressortansvar| sty_slots_og_kulturstyrelsen
     min_kultur -->|udsteder| bek_slks_henlaeggelse
-    sty_kulturstyrelsen -.->|udsteder| vejl_save
     sty_slots_og_kulturstyrelsen -.->|udsteder| kilde_fbb
     sty_slots_og_kulturstyrelsen -->|udsteder| kilde_slks_fredningsafgoerelser
     sty_slots_og_kulturstyrelsen -->|udsteder| vejl_lokalplaner_og_kulturarv
-    min_kultur -.->|ressortansvar| lov_radio_og_fjernsynsloven
+    min_kultur -->|ressortansvar| lov_radio_og_fjernsynsloven
     min_kultur -->|ressortansvar| lov_kulturbidragsloven
     min_kultur -.->|ressortansvar| naevn_radio_og_tv_naevnet
     lov_radio_og_fjernsynsloven -->|hjemmel_for| naevn_radio_og_tv_naevnet
@@ -85,19 +84,21 @@ flowchart LR
     lov_ophavsretsloven -->|hjemmel_for| naevn_ophavsretslicensnaevnet
     min_kultur -.->|ressortansvar| naevn_biblioteksafgiftsnaevnet
     min_kultur -.->|ressortansvar| lov_dansk_sprognaevn
-    min_kultur -.->|ressortansvar| raad_dansk_sprognaevn
+    min_kultur -->|ressortansvar| raad_dansk_sprognaevn
     lov_dansk_sprognaevn -->|hjemmel_for| raad_dansk_sprognaevn
     lov_dansk_sprognaevn -->|hjemmel_for| bek_dansk_sprognaevns_virksomhed
     raad_dansk_sprognaevn -->|udsteder| kilde_retskrivningsordbogen
-    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| min_kultur
     min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
     min_kultur -->|ressortansvar| bek_medieraadet_boern_unge
     min_kultur -->|ressortansvar| lov_filmloven
     lov_filmloven -->|hjemmel_for| bek_medieraadet_boern_unge
-    lov_dansk_retskrivning -.->|hjemmel_for| raad_dansk_sprognaevn
+    lov_dansk_retskrivning -->|hjemmel_for| raad_dansk_sprognaevn
     naevn_ophavsretslicensnaevnet -->|udsteder| kilde_ophavsretslicensnaevnets_kendelser
     naevn_radio_og_tv_naevnet -->|udsteder| kilde_radio_og_tv_naevnets_afgoerelser
     naevn_biblioteksafgiftsnaevnet -->|klageinstans| sty_slots_og_kulturstyrelsen
+    sty_kulturarvsstyrelsen -->|udsteder| vejl_save
+    sty_slots_og_kulturstyrelsen -->|udsteder| vejl_save
 ```
 
 [← Overblik](oversigt.md)

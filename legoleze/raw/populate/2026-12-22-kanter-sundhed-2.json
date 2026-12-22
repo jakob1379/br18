@@ -1,0 +1,241 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-styrelsen-for-patientklager",
+   "type": "klageinstans",
+   "to": "org-udbetaling-danmark",
+   "beskrivelse": "Klagelovens § 5 a: Udbetaling Danmarks afgørelser om særligt sundhedskort, sikringsgruppe og begravelseshjælp efter sundhedsloven kan påklages til Styrelsen for Patientklager inden 4 uger (§ 10); styrelsens afgørelse kan ikke indbringes for anden administrativ myndighed (§ 11, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Udbetaling Danmarks afgørelser kan påklages til Styrelsen for Patientklager, når de vedrører 1) udstedelse af et særligt sundhedskort efter § 12 a, stk. 3, i sundhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "3) begravelseshjælp efter § 160, stk. 1 og 2, i sundhedsloven og regler fastsat i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Klager efter §§ 5-8 skal indgives, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklagers afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientklager",
+   "type": "klageinstans",
+   "to": "region-alle",
+   "beskrivelse": "Klagelovens § 6: regionsrådets afgørelser efter sundhedsloven, bl.a. om tolkebistand, praksissektoren og sygehusbehandling, kan påklages til Styrelsen for Patientklager inden 4 uger (§ 10); styrelsens afgørelse kan ikke indbringes for anden administrativ myndighed (§ 11, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Regionsrådets afgørelser m.v. kan påklages til Styrelsen for Patientklager, når de vedrører 1) tolkebistand efter § 50 i sundhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "2) behandling i praksissektoren efter §§ 60 og 64-72 og § 73 a, stk. 2, i sundhedsloven og regler fastsat med hjemmel heri, 3) vilkår for en persons ret til sygehusbehandling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Klager efter §§ 5-8 skal indgives, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklagers afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-laegemiddelnaevnet",
+   "beskrivelse": "Forretningsorden for Lægemiddelnævnet efter lægemiddelloven; nævnets medlemmer beskikkes af sundhedsministeren (§ 98), og ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1214",
+     "citat": "Bekendtgørelse om forretningsorden for Lægemiddelnævnet I medfør af § 99 i lov om lægemidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Medlemmerne af de nævn, der er omtalt i §§ 96 og 97, beskikkes for 4 år ad gangen af Sundhedsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-psykiatriske-ankenaevn",
+   "beskrivelse": "Forretningsorden udstedt efter psykiatrilovens § 38 a, stk. 4, hvor sundhedsministeren fastsætter den; ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1076",
+     "citat": "I medfør af § 38 a, stk. 4, i lov om anvendelse af tvang i psykiatrien m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "Indenrigs- og sundhedsministeren fastsætter efter forhandling med Det Psykiatriske Ankenævn dettes forretningsorden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-tvangsbehandlingsnaevnet",
+   "beskrivelse": "Forretningsorden udstedt efter klagelovens § 16 a, stk. 3, hvor sundhedsministeren fastsætter den; ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/979",
+     "citat": "I medfør af § 16 a, stk. 3, i lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren fastsætter efter forhandling med Tvangsbehandlingsnævnet dettes forretningsorden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-abortankenaevnet",
+   "beskrivelse": "Sundhedsministeren opretter Abortankenævnet (sundhedslovens § 98); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren opretter Abortankenævnet, der træffer afgørelse i sager, som er indbragt efter § 97, stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-abortnaevnet",
+   "beskrivelse": "Sundhedsministeren opretter Abortnævnet (sundhedslovens § 97); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsministeren opretter Abortnævnet, der træffer afgørelse i sager om anmodning om tilladelse til abort og fosterreduktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-besoegsrestriktioner",
+   "beskrivelse": "Sundhedsministeren udpeger formand og næstformand og beskikker medlemmerne (epidemilovens § 62); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+     "citat": "Sundhedsministeren udpeger nævnets formand og næstformand, der begge skal være byretsdommere, og beskikker de 6 medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+     "citat": "Ankenævnet for Besøgsrestriktioner består af 1 formand, 1 næstformand og 6 beskikkede medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-patienterstatningen",
+   "beskrivelse": "Sundhedsministeren nedsætter ankenævnet (klagelovens § 58 a); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren nedsætter et ankenævn for Patienterstatningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-for-tilsynsafgoerelser",
+   "beskrivelse": "Sundhedsministeren nedsætter nævnet (klagelovens § 16 e); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Indenrigs- og sundhedsministeren nedsætter Ankenævnet for Tilsynsafgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-det-psykiatriske-ankenaevn",
+   "beskrivelse": "Nævnet nedsættes af sundhedsministeren (psykiatrilovens § 38 a); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "Det Psykiatriske Ankenævn nedsættes af indenrigs- og sundhedsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "naevn-det-psykiatriske-patientklagenaevn",
+   "beskrivelse": "Nævnet oprettes ved Styrelsen for Patientklager, og sundhedsministeren beskikker medlemmer og fastsætter forretningsordenen (psykiatrilovens §§ 34 og 36); ministeriet hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "Ved Styrelsen for Patientklager oprettes et psykiatrisk patientklagenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "Indenrigs- og sundhedsministeren beskikker et antal medlemmer efter indstilling fra henholdsvis Lægeforeningen og Danske Handicaporganisationer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "Indenrigs- og sundhedsministeren fastsætter en forretningsorden for Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": []
+}

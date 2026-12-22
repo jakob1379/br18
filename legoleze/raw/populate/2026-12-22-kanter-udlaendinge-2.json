@@ -1,0 +1,120 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "naevn-udlaendingenaevnet",
+   "type": "klageinstans",
+   "to": "sty-siri",
+   "beskrivelse": "Udlændingeloven § 46 a, stk. 1 og stk. 2, nr. 2: SIRI's afgørelser og konstatering af, at en opholdsret efter § 6 er ophørt, kan påklages til Udlændingenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændingestyrelsens, Hjemrejsestyrelsens og Styrelsen for International Rekruttering og Integrations afgørelser efter denne lov kan påklages til Udlændingenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "2) Styrelsen for International Rekruttering og Integrations konstatering af, at en opholdsret efter § 6 er ophørt."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "sty-udlaendingestyrelsen",
+   "beskrivelse": "Udlændingeloven § 46 a, stk. 4: Udlændingestyrelsens afgørelser om afholdelse af udgifter til sundhedsmæssige ydelser og sociale indsatser efter § 42 a kan påklages til Ankestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændingestyrelsens afgørelser om afholdelse af udgifter til sundhedsmæssige ydelser og sociale indsatser, jf. § 42 a, stk. 1 og 2, vedrørende udlændinge, der er omfattet af Udlændingestyrelsens forsørgelsesforpligtelse efter § 42 a, stk. 1 og 2, jf. dog stk. 3 og 4, kan påklages til Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-flygtningenaevnet",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter udlændingeloven og hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "Udlændinge- og Integrationsministeriet Bekendtgørelse om forretningsorden for Flygtningenævnet I medfør af § 56, stk. 9, i udlændingeloven"
+    },
+    {
+     "url": "https://us.dk/om-os/",
+     "citat": "Departementet varetager ministerbetjening og den overordnede planlægning og administration af lovgivning på Udlændinge- og Integrationsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-udlaendingenaevnet",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter udlændingeloven og hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "Udlændinge- og Integrationsministeriet Udlændingenævnet Bekendtgørelse om forretningsorden for Udlændingenævnet I medfør af § 52 a, stk. 10, i udlændingeloven"
+    },
+    {
+     "url": "https://us.dk/om-os/",
+     "citat": "Departementet varetager ministerbetjening og den overordnede planlægning og administration af lovgivning på Udlændinge- og Integrationsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-hjemrejseloven",
+   "beskrivelse": "Hjemrejseloven hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/837",
+     "citat": "Udlændinge- og Integrationsministeriet Bekendtgørelse om tillæg til hjemrejsestøtte ved udrejse til Afghanistan, Iran eller Syrien I medfør af § 8, stk. 6, 2. pkt., i hjemrejseloven"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "sty-siri",
+   "beskrivelse": "SIRI er en styrelse under Udlændinge- og Integrationsministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://siri.dk/om-os/",
+     "citat": "Vi er en styrelse, som hører under Udlændinge- og Integrationsministeriets koncern."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "sty-udlaendingestyrelsen",
+   "beskrivelse": "Styrelse under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://us.dk/om-os/",
+     "citat": "Udlændingestyrelsen er en styrelse under Udlændinge- og Integrationsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "sty-hjemrejsestyrelsen",
+   "beskrivelse": "Hjemrejseloven § 19: Ombudsmanden fører tilsyn med tvangsmæssig udsendelse på grundlag af bl.a. indberetninger fra Hjemrejsestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Folketingets Ombudsmand fører tilsyn med tvangsmæssig udsendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Folketingets Ombudsmands tilsyn foretages på grundlag af regelmæssige indberetninger fra Hjemrejsestyrelsen og ved gennemgang af et antal afsluttede udsendelsessager."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LOV nr. 765 af 08/09/2026 (i kraft 1. januar 2027) tilføjer en undtagelse i udlændingelovens § 46 a, stk. 6, nr. 11, for SIRI's certificeringsafgørelser; beskrivelsen af SIRI-klagekanten bør genbesøges derefter."
+}

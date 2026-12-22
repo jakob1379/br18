@@ -1,0 +1,69 @@
+[
+ {
+  "kant": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2024-1785",
+  "udfald": "forkert",
+  "rigtig": "",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71549",
+    "citat": "Fornyet høring af udkast til lov om ændring af lov om miljøbeskyttelse og lov om ændring af lov om jordforurening - (Implementering af dele af direktiv 2024/1785"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71549",
+    "citat": "Ikrafttrædelsesdato 01-02-2027"
+   }
+  ],
+  "begrundelse": "Gennemførelsen er kun et lovudkast i fornyet høring med ikrafttræden 1/2/2027; gældende lov gennemfører ikke direktivet endnu."
+ },
+ {
+  "kant": "lov-naturbeskyttelsesloven|implementerer_EU|eu-dir-2009-147",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Lovens fodnote i LBK 927/2024 nævner direktivet."
+ },
+ {
+  "kant": "lov-planloven|implementerer_EU|eu-dir-2012-18",
+  "udfald": "forkert",
+  "rigtig": "bek-planlaegning-risikovirksomheder|implementerer_EU|eu-dir-2012-18",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+    "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2018/1972/EU af 11. december 2018 om oprettelse af en europæisk kodeks for elektronisk kommunikation"
+   }
+  ],
+  "begrundelse": "Seveso III's plandel gennemføres ved BEK 371/2016; planlovens fodnote nævner kun 92/43, 2009/147 og 2018/1972."
+ },
+ {
+  "kant": "lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2000-60",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Lovens fodnote i LBK 126/2017."
+ },
+ {
+  "kant": "lov-ve-loven|implementerer_EU|eu-dir-2018-2001",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Fodnoterne i LOV 1676/2024 og LBK 1031/2024."
+ },
+ {
+  "kant": "min-natur-og-dyrevelfaerd|ressortansvar|lov-vandplanlaegningsloven",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Ressortbekendtgørelserne 1005/2024 og 514/2026."
+ },
+ {
+  "kant": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "udfald": "haevet",
+  "rigtig": "",
+  "belaeg": [],
+  "begrundelse": "Gassikkerhedslovens § 12 sammenholdt med BEK 239/2018 og 485/2026."
+ }
+]

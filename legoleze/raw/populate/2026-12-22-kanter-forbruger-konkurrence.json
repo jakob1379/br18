@@ -1,0 +1,169 @@
+{
+ "omraade": "forbruger-konkurrence",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevnet-for-bus-tog-og-metro",
+   "beskrivelse": "Forbrugerklagelovens § 6 giver adgang til at godkende private tvistløsningsorganer; Ankenævnet for Bus, Tog og Metro er et privat ankenævn godkendt af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://www.abtm.dk/om-os",
+     "citat": "Ankenævnet for Bus, Tog og Metro er et uafhængigt, privat ankenævn, godkendt af erhvervsministeren"
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-ankenaevnet-for-forsikring",
+   "beskrivelse": "Forbrugerklagelovens § 6 giver adgang til at godkende private tvistløsningsorganer; Ankenævnet for Forsikring står på Nævnenes Hus' liste over godkendte.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Ankenævnet for Forsikring Ankenævnet behandler klager fra private forbrugere om forsikrings- og pensionsforhold."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-byggeriets-ankenaevn",
+   "beskrivelse": "Forbrugerklagelovens § 6 giver adgang til at godkende private tvistløsningsorganer; Byggeriets Ankenævn er et privat ankenævn, hvis vedtægter er godkendt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://www.byggerietsankenaevn.dk/",
+     "citat": "Byggeriets Ankenævn er et privat ankenævn, hvis vedtægter er godkendt af Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-godkendelse-private-tvistloesningsorganer",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter forbrugerklagelovens § 6, stk. 3; godkendelsesområdet hører i dag under erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1151",
+     "citat": "I medfør af § 6, stk. 3, i lov nr. 524 af 29. april 2015 om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven) fastsættes:"
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer, som behandler klager inden for bestemte brancher eller andre afgrænsede områder."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-markedsfoeringsloven",
+   "beskrivelse": "Loven hører under erhvervs- og konkurrencekraftsministeren, der i lovprogrammet 2026-27 har ændringen af markedsføringsloven.",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Ændring af lov om markedsføring og lov om urimelig handelspraksis i relationer mellem virksomheder i landbrugs- og fødevareforsyningskæden (Forbud mod markedsføring af usunde føde- og drikkevarer"
+    },
+    {
+     "url": "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+     "citat": "Erhvervs- og konkurrencekraftsministeren Ændring af selskabsloven, erhvervsvirksomhedsloven og forskellige andre love"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-forbrugerklagenaevnet",
+   "beskrivelse": "Nævnets medlemmer udnævnes af erhvervsministeren (forbrugerklagelovens § 25, stk. 2); sekretariatet er Nævnenes Hus, en del af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Nævnets medlemmer udnævnes af erhvervs- og vækstministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "Nævnenes Hus varetager Forbrugerklagenævnets sekretariatsopgaver, jf. § 24 i forbrugerklageloven."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "ombud-forbrugerombudsmanden",
+   "beskrivelse": "Forbrugerombudsmanden udnævnes af erhvervsministeren og sekretariatsbetjenes af Konkurrence- og Forbrugerstyrelsen, en styrelse under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/om-os/vores-arbejde/",
+     "citat": "Forbrugerombudsmanden udnævnes af Erhvervsministeren, men Forbrugerombudsmanden er uafhængig i sine aktiviteter."
+    },
+    {
+     "url": "https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf",
+     "citat": "Herudover sekretariatsbetjenes Forbrugerombudsmanden, Naturskaderådet og Ankenævnet på Energiområdet af KFST."
+    },
+    {
+     "url": "https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf",
+     "citat": "KFST er en styrelse under Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-forbrugeraftaleloven",
+   "beskrivelse": "Forbrugeraftaleloven hører til forbrugerområdet i Justitsministeriets Formueretskontor.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/civil-og-internationalafdeling/",
+     "citat": "forbrugerområdet (bl.a. forbrugeraftaleloven, købeloven, pakkerejseloven og huseftersynsordningen)"
+    }
+   ]
+  },
+  {
+   "from": "naevn-forbrugerklagenaevnet",
+   "type": "udsteder",
+   "to": "kilde-fkn-afgoerelser",
+   "beskrivelse": "Forbrugerklagenævnet træffer afgørelserne (forbrugerklagelovens § 21); Nævnenes Hus offentliggør dem (BEK 65/2019 § 23).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Forbrugerklagenævnet træffer afgørelse i klager, som indbringes for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "Nævnenes Hus offentliggør information og statistik om forskellige forhold inden for forbrugerklageområdet, herunder nævnets afgørelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "naevn-forbrugerklagenaevnet.hjemmel siger, at loven (§ 24) nævner Konkurrence- og Forbrugerstyrelsen som sekretariat; LOV 640/2024 § 6 har ændret det til Nævnenes Hus overalt i forbrugerklageloven. Nævnenes Hus er faktisk udgiver af kilde-fkn-afgoerelser (BEK 65/2019 § 23) uden at have en udsteder-kant herfor i dette fund."
+}
