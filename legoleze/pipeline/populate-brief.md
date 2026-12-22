@@ -208,6 +208,8 @@ Alle værdier, adresser og citater i eksemplet er opdigtede, også rettelsen. Ko
 | `implementerer_EU` | dansk retsakt → EU-retsakt |
 | `henviser_til` | dokument → dokument |
 
+En kant, registry'et allerede har, må leveres igen med belæg (nyt `beskrivelse` og `belaeg`): `apply` hæver den, når belægget giver højere sikkerhed end kantens (så får den fundets beskrivelse og kilder), og lader den ellers stå. Samme kant to gange i ét fund afvises.
+
 Hver instans og hver lov skal have en `ressortansvar`-kant fra sit ministerium (medmindre `ministerium` er `ingen`), og hver ny node skal have mindst én kant.
 
 Endepunkterne kontrolleres. Instans betyder en nodetype fra instanslisten, dokument en fra dokumentlisten: `klageinstans` og `delegation` går fra instans til instans, `domstolsproevelse` fra en domstol, `udsteder` fra instans til dokument, `hjemmel_for` fra dokument, `tilsyn` fra instans, og `henviser_til` og `implementerer_EU` fra dokument til dokument. Passer en relation ikke i en type (fx at en instans er sekretariat for en anden, eller indbringer sager for et nævn), så skriv den i `note`, ikke som kant.
@@ -234,7 +236,10 @@ Skriv `legoleze/raw/populate/<dato>-<omraade>.dom.json`: en JSON-liste med ét o
     python3 legoleze/pipeline/populate.py hosts  FUND.json...         # værter til netværkstilladelsen (se adresserne igennem først)
     python3 legoleze/pipeline/populate.py review FUND.json > FUND.review.json   # henter kilderne; til kontrollanten (Haiku, effort high), som skriver FUND.dom.json
     uv run --no-project --with pyyaml python legoleze/pipeline/populate.py apply FUND.json...   # kilderne ligger i cachen; tidslinjer hentes
+    uv run --no-project --with pyyaml python legoleze/pipeline/populate.py huller X.status.json...   # luk eller omskriv huller efter apply; skriver X.huller.kontrol.json
     uv run --no-project --with pyyaml python legoleze/pipeline/populate.py ajour                # alle aktive retsakter: gældende version, dokumenttype og ministerium
     uv run --no-project --with pyyaml bash legoleze/pipeline/views.sh  # README, views, final.json og kortet
+
+Statusfilen `X.status.json` er en JSON-liste med ét objekt pr. hul: `emne` (ordret fra registry'et) og `udfald` (`lukket`, `delvist`, `staar` eller `foraeldet`) er påkrævet; dertil `paastande` (`hvor`-nøgler fra `X.kontrol.json`, som `apply` skrev for fundet `X.json`), `daekket_af` (node-id'er eller kanter `fra|type|til`), `ny_beskrivelse`, `ny_type`, `kilder` og `begrundelse`. `lukket` fjerner hullet kun, når alle påstande er verificeret i journalen (ellers behandles det som `delvist`); `foraeldet` kun, når alt i `daekket_af` findes i registry'et. Et ukendt `emne` stopper kørslen, før noget er skrevet.
 
 Læs kontrollantens indvendinger mod kanterne, før du fletter: en forkert typet kant er værre end en manglende, og den fjernes fra fundet med en note. `git checkout` må ikke bruges på LFS-filerne (`intermediate/`, `reguleringskort.html`, `*.jsonl`) uden `git-lfs` på stien; uden filteret sletter den dem i arbejdstræet.

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 40 · kanter: 76
+Noder: 43 · kanter: 81
 
 ```mermaid
 flowchart LR
@@ -21,8 +21,10 @@ flowchart LR
     sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
+    org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
@@ -46,6 +48,7 @@ flowchart LR
     lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
     lov_lodsloven["Lodsloven (Bekendtgørelse af lodslov)"]:::retsakt
     lov_dis_loven["Lov om Dansk Internationalt Skibsregister (DIS-loven)"]:::retsakt
+    lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad["Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"]:::retsakt
     lov_nis2["Lov om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven)"]:::retsakt
     lov_telesektoren_sikkerhed["Lov om sikkerhed og beredskab i telesektoren"]:::retsakt
     lov_sikkerhed_til_soes["Lov om sikkerhed til søs"]:::retsakt
@@ -68,7 +71,7 @@ flowchart LR
     vejl_brs_vejledninger -->|henviser_til| tf_brandfarlige_vaesker
     vejl_brs_vejledninger -->|henviser_til| tf_gasser
     bek_brandsyn -->|hjemmel_for| kommune_alle
-    bek_brs_henlaeggelse -.->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_brs_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risikobaseret_dimensionering -->|hjemmel_for| plan_risikobaseret_dimensionering
     lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
     lov_beredskabsloven -->|hjemmel_for| bek_brs_henlaeggelse
@@ -86,8 +89,8 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| tf_gasser
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brandsyn
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_eksplosionsfarlige_omraader
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_eksplosionsfarlige_omraader
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_risikobaseret_dimensionering
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_beredskabsloven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
@@ -129,7 +132,12 @@ flowchart LR
     lov_nis2 -->|implementerer_EU| eu_dir_2022_2555
     lov_telesektoren_sikkerhed -.->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2022_2555
+    tf_braendbare_faste_stoffer -->|henviser_til| tf_brandfarlig_virksomhed_og_oplag
+    lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
+    sty_styrelsen_for_samfundssikkerhed -->|tilsyn| org_teleudbydere
+    lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
+    bek_risiko -->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

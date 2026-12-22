@@ -1,0 +1,278 @@
+{
+ "omraade": "byggeri",
+ "noder": [
+  {
+   "id": "bek-byggeskadeforsikring",
+   "navn": "Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4 og § 25 F, stk. 4 og 5",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+      "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven, jf. lovbekendtgørelse nr. 452 af 24. juni 1998"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+      "citat": "Bekendtgørelse om byggeskadeforsikring I medfør af § 25 B, stk. 7"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/1292",
+    "lovtidende": "BEK nr. 1292 af 24/10/2007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+      "citat": "Bekendtgørelse om byggeskadeforsikring I medfør af § 25 B, stk. 7"
+     }
+    ]
+   },
+   "note": "Bekendtgørelsen om byggeskadeforsikringsordningen (forsikringsvilkår m.m.). Ændret senest ved BEK 1492/2016 ifølge Retsinformation. L 77 (2026-27) udfaser ordningen med virkning fra 1/1/2027; bekendtgørelsens skæbne er ikke set."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-br18",
+   "beskrivelse": "BR18 (BEK 1399/2019) er udstedt i medfør af bl.a. byggelovens § 2, stk. 4, § 3, § 4 B, stk. 1, § 4 C, § 5, § 6, § 7, § 8, § 9, § 10, § 12, stk. 6, § 16 A-C, § 18, stk. 5, § 21, § 22, stk. 9, § 28, § 30, stk. 2, § 30 A og § 30 C, jf. LBK 1178/2016, efter bemyndigelse i § 18 i BEK 1197/2018 om TBST's opgaver og beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "I medfør af § 2, stk. 4, § 3, § 4 B, stk. 1, § 4 C, § 5, § 6, stk. 1, litra a-d, f, g, j og k, § 6, stk. 2 og 3, § 7, stk. 1, § 8, stk. 1 og 2, § 9, stk. 1, § 10, stk. 1, § 12, stk. 6, § 16 A, § 16 B, stk. 1, § 16 C, stk. 9, § 18, stk. 5, § 21, stk. 1 og 3, § 22, stk. 9, § 28, stk. 3, 4 og 7, § 30, stk. 2, § 30 A og § 30 C i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som senest ændret ved lov nr. 734 af 8. juni 2018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "fastsættes efter bemyndigelse og efter bemyndigelse i henhold til § 18 i bekendtgørelse nr. 1197 af 28. september 2018 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2010-31",
+   "beskrivelse": "BR18's indledende note oplister direktiv 2010/31/EU om bygningers energimæssige ydeevne blandt de direktiver, bekendtgørelsen gennemfører dele af.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne, EU-tidende 2010, nr. L 153, side 13"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "BEK 1832/2025 er udstedt i medfør af byggelovens § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, efter bemyndigelse i § 12 i BEK 519/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-byggevarer-cpr2024",
+   "beskrivelse": "BEK 1831/2025 § 4 lægger tilsynet hos Sikkerhedsstyrelsen; ændringsbekendtgørelse BEK 11/2026 (ikke BEK 10/2026, som ændrer BEK 1832/2025) erstatter 'Sikkerhedsstyrelsen' med 'Erhvervsstyrelsen' fra 9/1/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 2024/3110-forordningen og § 3 i denne bekendtgørelse overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "§ 1 I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "BEK 11/2026 erstatter overalt i BEK 1831/2025 'Sikkerhedsstyrelsen' med 'Erhvervsstyrelsen' med virkning fra 9/1/2026; Erhvervsstyrelsen er dermed den myndighed, der fører tilsyn efter bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "§ 1 I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggevarer-cpr2024",
+   "beskrivelse": "BEK 1831/2025 er udstedt i medfør af byggeloven; byggeloven og byggeri er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "BEK 1832/2025 er udstedt i medfør af byggeloven; byggeloven og byggeri er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggeskadeforsikring",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af byggeloven; byggeloven er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+     "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven, jf. lovbekendtgørelse nr. 452 af 24. juni 1998"
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-byggeskadeforsikring",
+   "beskrivelse": "Udstedt i medfør af byggelovens § 25 B, stk. 7, § 25 C, stk. 5, § 25 E, stk. 4 og § 25 F, stk. 4 og 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+     "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven, jf. lovbekendtgørelse nr. 452 af 24. juni 1998"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "klageinstans",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "BEK 519/2023 § 15, stk. 1: SBST's afgørelser kan påklages til social- og boligministeren (nu den minister, der har området, jf. BEK 514/2026 for bygge- og boligsager); stk. 2: afgørelser efter §§ 2-6, 8, 12 og 13 (herunder byggelovens beføjelser efter § 12) kan ikke påklages til ministeren eller anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 15. Medmindre andet følger af stk. 2, kan Social- og Boligstyrelsens afgørelser påklages til social- og boligministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Afgørelser truffet af Social- og Boligstyrelsen i medfør af §§ 2, 3, 4, 5, 6, 8, 12 og 13 samt tekstanmærkning nr. 103, 104 og 106 på § 15 til finansloven for finansåret 2023 kan ikke påklages til social- og boligministeren eller anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv., samt sager vedrørende Christiania"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-br18",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 2, stk. 4, § 3, § 4 B, stk. 1, § 4 C, § 5, § 6, stk. 1, litra a-d, f, g, j og k, § 6, stk. 2 og 3, § 7, stk. 1, § 8, stk. 1 og 2, § 9, stk. 1, § 10, stk. 1, § 12, stk. 6, § 16 A, § 16 B, stk. 1, § 16 C, stk. 9, § 18, stk. 5, § 21, stk. 1 og 3, § 22, stk. 9, § 28, stk. 3, 4 og 7, § 30, stk. 2, § 30 A og § 30 C, jf. LBK nr. 1178 af 23/09/2016, som senest ændret ved lov nr. 734 af 8/6/2018, efter bemyndigelse i § 18 i BEK nr. 1197 af 28/09/2018 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af styrelsens forskrifter",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "I medfør af § 2, stk. 4, § 3, § 4 B, stk. 1, § 4 C, § 5, § 6, stk. 1, litra a-d, f, g, j og k, § 6, stk. 2 og 3, § 7, stk. 1, § 8, stk. 1 og 2, § 9, stk. 1, § 10, stk. 1, § 12, stk. 6, § 16 A, § 16 B, stk. 1, § 16 C, stk. 9, § 18, stk. 5, § 21, stk. 1 og 3, § 22, stk. 9, § 28, stk. 3, 4 og 7, § 30, stk. 2, § 30 A og § 30 C i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som senest ændret ved lov nr. 734 af 8. juni 2018"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "fastsættes efter bemyndigelse og efter bemyndigelse i henhold til § 18 i bekendtgørelse nr. 1197 af 28. september 2018 om Trafik-, Bygge- og Boligstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafik-, Bygge- og Boligstyrelsens forskrifter"
+    }
+   ]
+  },
+  {
+   "id": "bek-br18",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "lovtidende": "BEK nr. 1399 af 12/12/2019",
+   "andet": "Den oprindelige BR18, BEK nr. 1615 af 13/12/2017, trådte i kraft 1/1/2018. BEK nr. 1228 af 03/12/2026 ændrer BEK 1399/2019.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelse om bygningsreglement 2018 (BR18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+     "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18), som senest ændret ved bekendtgørelse nr. 1485 af 1. december 2025, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1615",
+     "citat": "Kapitel 37 Ikrafttrædelse § 565. Bekendtgørelsen træder i kraft den 1. januar 2018."
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2011",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, jf. LBK nr. 1178 af 23/09/2016, som ændret ved lov nr. 734 af 8/6/2018 og lov nr. 1560 af 12/12/2023, efter bemyndigelse i § 12 i BEK nr. 519 af 16/05/2023",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "I medfør af § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som ændret ved lov nr. 734 af 8. juni 2018 og lov nr. 1560 af 12. december 2023, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2011",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Bekendtgørelse om markedsføring og markedsovervågning af byggevarer I medfør af § 30, stk. 2, § 30 C"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2024",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "lovtidende": "BEK nr. 1831 af 22/12/2025; træder i kraft 8/1/2026, dog § 9 først 8/1/2027",
+   "andet": "Ændret ved BEK nr. 11 af 06/01/2026 (Sikkerhedsstyrelsen ændres til Erhvervsstyrelsen, i kraft 9/1/2026). Søsterbekendtgørelsen BEK nr. 1832 af 22/12/2025 (træder i kraft 8/1/2026) ophæver BEK nr. 1465 af 28/06/2021 og er ændret ved BEK nr. 10 af 06/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "§ 10. Bekendtgørelsen træder i kraft den 8. januar 2026, jf. dog stk. 2. Stk. 2. § 9 træder i kraft den 8. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "§ 1 I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 10. Bekendtgørelsen træder i kraft den 8. januar 2026. Stk. 2. Bekendtgørelse nr. 1465 af 28. juni 2021 om markedsføring, salg og markedskontrol af byggevarer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "§ 1 I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1465/2021 efterfølges af BEK 1832/2025 (cpr2011-noden), ikke af BEK 1831/2025: tidligere_navne paa bek-byggevarer-cpr2024 har efterfoelger bek-byggevarer-cpr2024, hvilket er forkert. Registryets note om kapitel 7 (BEK 519/2023 § 15) naevner kun tilskudsafgoerelser; stk. 2 omfatter ogsaa afgoerelser efter § 12 (byggelovens beføjelser). Ingen 2026-aendring af BR18 er ikke rigtigt: BEK 1228/2026 findes."
+}

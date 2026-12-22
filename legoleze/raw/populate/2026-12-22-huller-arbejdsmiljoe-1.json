@@ -1,0 +1,182 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [
+  {
+   "id": "lov-340-2025-arbejdsmiljoe-boeder",
+   "navn": "Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)",
+   "type": "lov",
+   "ministerium": "min-beskaeftigelse-og-ligestilling",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+      "citat": "Lov om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/340",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+      "citat": "Lov om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/340",
+    "lovtidende": "LOV nr. 340 af 03/04/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+      "citat": "Lov om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"
+     }
+    ]
+   },
+   "note": "Ændringslov til arbejdsmiljøloven. Retsinformation markerer loven som historisk, fordi den er indarbejdet i senere lovbekendtgørelser; ændringerne gælder videre i arbejdsmiljøloven."
+  },
+  {
+   "id": "lov-302-2026-arbejdsmiljoe-faengsel",
+   "navn": "Lov nr. 302 af 24. februar 2026 om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Asbestprøver, fængselsstraf til ledelsen, forhøjelse af bøder)",
+   "type": "lov",
+   "ministerium": "min-beskaeftigelse-og-ligestilling",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+      "citat": "Lov om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Ansattes adgang til oplysninger fra tredjepart om resultater af asbestprøver, fængselsstraf til personer i ledelsen i særlig grove sager, forhøjelse af bøden for udvalgte formelle overtrædelser m.v.)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/302",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+      "citat": "Lov om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Ansattes adgang til oplysninger fra tredjepart om resultater af asbestprøver, fængselsstraf til personer i ledelsen i særlig grove sager, forhøjelse af bøden for udvalgte formelle overtrædelser m.v.)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/302",
+    "lovtidende": "LOV nr. 302 af 24/02/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+      "citat": "Lov om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Ansattes adgang til oplysninger fra tredjepart om resultater af asbestprøver, fængselsstraf til personer i ledelsen i særlig grove sager, forhøjelse af bøden for udvalgte formelle overtrædelser m.v.)"
+     }
+    ]
+   },
+   "note": "Ændringslov til arbejdsmiljøloven. Retsinformation markerer loven som historisk, fordi den er indarbejdet i senere lovbekendtgørelser; ændringerne gælder videre i arbejdsmiljøloven."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "lov-340-2025-arbejdsmiljoe-boeder",
+   "beskrivelse": "Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "Lov om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "lov-302-2026-arbejdsmiljoe-faengsel",
+   "beskrivelse": "Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "Lov om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Ansattes adgang til oplysninger fra tredjepart om resultater af asbestprøver, fængselsstraf til personer i ledelsen i særlig grove sager, forhøjelse af bøden for udvalgte formelle overtrædelser m.v.)"
+    }
+   ]
+  },
+  {
+   "from": "lov-340-2025-arbejdsmiljoe-boeder",
+   "type": "henviser_til",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "Ændrer arbejdsmiljøloven: forhøjer grundbøden i § 82, stk. 1, og § 83, stk. 1, for overtrædelser begået fra 1/7/2025 (L 115, 2024-25).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/340",
+     "citat": "§ 1 I lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021"
+    }
+   ]
+  },
+  {
+   "from": "lov-302-2026-arbejdsmiljoe-faengsel",
+   "type": "henviser_til",
+   "to": "lov-arbejdsmiljoeloven",
+   "beskrivelse": "Ændrer arbejdsmiljøloven: sproglige ændringer i § 82, stk. 1 og 2, om fængselsstraf til ledelsen i særligt grove sager, og forhøjet bøde for udvalgte formelle overtrædelser (L 89, 2025-26).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/302",
+     "citat": "§ 1 I lov om arbejdsmiljø, jf. lovbekendtgørelse nr."
+    }
+   ]
+  },
+  {
+   "from": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+   "type": "henviser_til",
+   "to": "lov-340-2025-arbejdsmiljoe-boeder",
+   "beskrivelse": "Meddelelsen angiver, at grundbøden for materielle overtrædelser begået fra 1/7/2025 er forhøjet fra 24.600 til 36.900 kr. og fra 44.600 til 66.900 kr.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "Ved lov nr. 340 af 3. april 2025 er der sket en yderligere forhøjelse af grundbøden for materielle overtrædelser begået den 1. juli 2025 eller senere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "Grundbøden er fra den 1. juli 2025 forhøjet fra 24.600 kr. til 36.900 kr. og fra 44.600 kr. til 66.900 kr."
+    }
+   ]
+  },
+  {
+   "from": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+   "type": "henviser_til",
+   "to": "lov-302-2026-arbejdsmiljoe-faengsel",
+   "beskrivelse": "Meddelelsen beskriver lov nr. 302 af 24/2/2026: sproglige ændringer i § 82, stk. 1 og 2, så bemærkningerne kan angive vejledende niveauer for fængselsstraf til ledelsespersoner ved særligt grove overtrædelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "Ved lov nr. 302 af 24. februar 2026 er der gennemført sproglige ændringer i arbejdsmiljølovens § 82, stk. 1 og 2"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "Rigsadvokatmeddelelsen, afsnittet: Arbejdsmiljø 1. Overblik og tjekliste"
+    }
+   ]
+  },
+  {
+   "id": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+   "felt": "identifikatorer",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "Valid 9502 Retsinformation 2026-05-19 Nej Rigsadvokaten Rigsadvokaten Rigsadvokaten CMS VB 11631"
+    }
+   ],
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+   "andet": "CIR1H nr. 9502 af 18/05/2026 på Retsinformation; Anklagemyndighedens Vidensbase VB 11631. Udstedt af Rigsadvokaten."
+  }
+ ],
+ "huller": [],
+ "noter": "Rigsadvokatmeddelelsen om arbejdsmiljø står som CIR1H 9502/2026 (gældende) på Retsinformation, og den afløser fire historiske udgaver (2016/10495, 2020/9850, 2021/9753, 2025/10068). Vidensbasens adresse kan ikke hentes maskinelt (JavaScript-side); url-rettelsen flytter noden til Retsinformation. De to ændringslove 340/2025 og 302/2026 er markeret historiske hos Retsinformation fordi de er indarbejdet; status aktiv følger lov-1656-2024-arbejdsmarkedsraad."
+}

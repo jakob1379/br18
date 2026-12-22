@@ -1,0 +1,46 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [
+  {"id": "bek-autorisation-raadgivningsvirksomheder", "navn": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet", "type": "bekendtgørelse", "ministerium": "min-beskaeftigelse-og-ligestilling", "status": "aktiv",
+   "domaener": ["arbejdsmiljoe"],
+   "hjemmel": {"tekst": "§ 12, § 13 c og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø (jf. lovbekendtgørelse nr. 2062 af 16/11/2021, som ændret ved lov nr. 1540 af 12/12/2023)",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "I medfør af § 12, § 13 c, og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023, fastsættes efter bemyndigelse"}]},
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1867", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2023/1867", "lovtidende": "BEK nr. 1867 af 19/12/2023", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet"}]},
+   "note": "Gældende autorisationsbekendtgørelse; afløste BEK nr. 622 af 8/4/2021 pr. 1/2/2024."},
+  {"id": "bek-ophaevelse-maskiner", "navn": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner", "type": "bekendtgørelse", "ministerium": "min-erhverv", "status": "aktiv",
+   "domaener": ["arbejdsmiljoe"],
+   "url": {"vaerdi": "https://www.retsinformation.dk/eli/lta/2026/961", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/961", "citat": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner"}]},
+   "identifikatorer": {"eli": "https://www.retsinformation.dk/eli/lta/2026/961", "lovtidende": "BEK nr. 961 af 04/11/2026", "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/961", "citat": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner"}]},
+   "note": "Ophæver BEK nr. 1094/2021 om maskiner med virkning fra 20/1/2027."}
+ ],
+ "kanter": [
+  {"from": "min-beskaeftigelse-og-ligestilling", "type": "ressortansvar", "to": "bek-autorisation-raadgivningsvirksomheder", "beskrivelse": "Bekendtgørelsen hører under Beskæftigelses- og Ligestillingsministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet"}]},
+  {"from": "lov-arbejdsmiljoeloven", "type": "hjemmel_for", "to": "bek-autorisation-raadgivningsvirksomheder", "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 12, § 13 c og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "I medfør af § 12, § 13 c, og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023, fastsættes efter bemyndigelse"}]},
+  {"from": "bek-autorisation-raadgivningsvirksomheder", "type": "hjemmel_for", "to": "org-autoriserede-arbejdsmiljoeraadgivere", "beskrivelse": "Bekendtgørelsens § 1 giver en virksomhed adgang til efter ansøgning at opnå autorisation som arbejdsmiljørådgiver.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "§ 1. En virksomhed kan efter ansøgning opnå autorisation som arbejdsmiljørådgiver."}]},
+  {"from": "min-erhverv", "type": "ressortansvar", "to": "bek-ophaevelse-maskiner", "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet ifølge Retsinformations ministeriefelt.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/961", "citat": "Bekendtgørelse om ophævelse af bekendtgørelse om maskiner § 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves."}]},
+  {"from": "bek-ophaevelse-maskiner", "type": "henviser_til", "to": "bek-maskiner", "beskrivelse": "§ 1 ophæver BEK nr. 1094 af 1/6/2021 om maskiner; § 2: ophævelsen træder i kraft 20/1/2027.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/961", "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."}]},
+  {"from": "bek-maskinforordning-supplerende", "type": "hjemmel_for", "to": "sty-erhvervsstyrelsen", "beskrivelse": "BEK 956/2026 § 8 lader Erhvervsstyrelsen udpege bemyndigede organer efter maskinforordningen; bekendtgørelsen træder i kraft 20/1/2027 (§ 16).",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/956", "citat": "§ 8. Erhvervsstyrelsen kan udpege bemyndigede organer, jf. maskinforordningens artikel 27, stk. 1, til at foretage overensstemmelsesvurdering af maskiner og relaterede produkter"},
+            {"url": "https://www.retsinformation.dk/eli/lta/2026/956", "citat": "§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves."}]},
+  {"from": "lov-produktloven", "type": "hjemmel_for", "to": "bek-trykbaerende-udstyr", "beskrivelse": "BEK 493/2026 har omskrevet indledningen, så bekendtgørelsen udstedes efter produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3. Produktlovens § 41 lader regler efter den ophævede lov 155/2013 forblive i kraft, indtil de ophæves eller erstattes; BEK 959/2026 sætter § 40 i kraft 1/1/2027.",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2026/493", "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"},
+            {"url": "https://www.retsinformation.dk/eli/lta/2026/22", "citat": "forbliver i kraft, indtil de ophæves eller erstattes af regler fastsat i medfør af denne lov"},
+            {"url": "https://www.retsinformation.dk/eli/lta/2026/959", "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."}]}
+ ],
+ "rettelser": [
+  {"id": "bek-trykbaerende-udstyr", "felt": "hjemmel", "tekst": "Udstedt 2015 i medfør af § 2, stk. 2, § 4, stk. 3, § 6, stk. 3, § 7, stk. 2, § 8, stk. 3, § 9, stk. 3, § 11, § 13, § 17, stk. 4, § 20, § 21, stk. 1, og § 27, stk. 4, i lov nr. 155 af 20/2/2013 om indretning m.v. af visse produkter; indledningen er siden BEK 493/2026 affattet med produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK 22/2026)",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2015/190", "citat": "I medfør af § 2, stk. 2, § 4, stk. 3, § 6, stk. 3, § 7, stk. 2, § 8, stk. 3, § 9, stk. 3, § 11, § 13, § 17, stk. 4, § 20, § 21, stk. 1, og § 27, stk. 4, i lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter"},
+            {"url": "https://www.retsinformation.dk/eli/lta/2026/493", "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"}]},
+  {"id": "org-autoriserede-arbejdsmiljoeraadgivere", "felt": "hjemmel", "tekst": "Autorisationsordningen for rådgivningsvirksomheder på arbejdsmiljøområdet hører under § 12, § 13 c og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø (BEK nr. 1867 af 19/12/2023), ikke § 21; Arbejdstilsynets afgørelser efter bekendtgørelsen kan påklages efter lovens § 81",
+   "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "I medfør af § 12, § 13 c, og § 74, stk. 5, nr. 3, i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023, fastsættes efter bemyndigelse"},
+            {"url": "https://www.retsinformation.dk/eli/lta/2023/1867", "citat": "§ 14. Arbejdstilsynets afgørelser efter bekendtgørelsen kan påklages efter § 81 i lov om arbejdsmiljø."}]}
+ ],
+ "huller": [],
+ "noter": "Maskinbekendtgørelsen BEK 1094/2021 ophæves 20/1/2027 (BEK 961); BEK 956 ophæver BEK 727/2024 samme dato. bek-maskinforordning-supplerende note nævner stadig BEK 486 som ændring af 727, som nu er historisk. bek-trykbaerende-udstyr status/hjemmel: BEK 493/2026 flyttede hjemlen til produktloven. Direktiv (EU) 2026/2450 (CMRD-ændring) set kun i websøgningsresultat, ikke læst på EUR-Lex."
+}

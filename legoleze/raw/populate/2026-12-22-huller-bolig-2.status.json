@@ -1,0 +1,159 @@
+[
+ {
+  "emne": "Reform af huslejenævnene",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Pr. 22/12/2026 viser Retsinformation ingen ændringslov til lov om boligforhold efter LOV 719/2025 (lov 342/2022 senere ændringer). Aftaleteksten (sm.dk) giver nu 404. Websøgning 22/12/2026 fandt aftalens krav om eksigible afgørelser fra 1/1/2027 og en omtale af et lovforslag i høring 22/1-20/2/2026, men intet fremsat eller vedtaget lovforslag om huslejenævnene; L 85 2026-27 om boligforhold handler om beboermaksimum. Tjek ft.dk lovforslag 2026-27.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/342"
+  ],
+  "begrundelse": "lov-kommandoen på LOV 342/2022, to websøgninger, aftale-PDF døde; ingen vedtaget reform fundet."
+ },
+ {
+  "emne": "Satsvejledning for boligstøtte (VEJ 9336/2026)",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse vejl-boligstoette-satser.url",
+   "rettelse vejl-boligstoette-satser.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10077"
+  ],
+  "begrundelse": "api/pdf/255457 er VEJ 9336 af 24/03/2026 (gældende); 10077 er historisk. lov og tekst kørt; url og identifikatorer rettet."
+ },
+ {
+  "emne": "Social- og Boligstyrelsens placering og delegationsgrundlag",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-social|ressortansvar|sty-social-og-boligstyrelsen",
+   "kant min-boern-aeldre-og-bolig|delegation|sty-social-og-boligstyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Styrelsens egen side siger, at den er en del af Socialministeriet (sbst.dk, udateret, set 22/12/2026), mens BEK 734/2026 af 01/09/2026 nævner Børne-, Ældre- og Boligministeriet; ressortet er derfor ikke afklaret. BEK 519 af 16/05/2023 (ELI lta/2023/519, Valid) er fortsat bemyndigelsesgrundlag i BEK 734/2026. En opdeling eller ny byggestyrelse og en afløser af BEK 519/2023 er ikke fundet pr. 22/12/2026 (Retsinformation, sbst.dk, katalog).",
+  "kilder": [
+   "https://www.sbst.dk/om-os/organisation",
+   "https://www.retsinformation.dk/eli/lta/2023/519",
+   "https://www.retsinformation.dk/eli/lta/2026/734"
+  ],
+  "begrundelse": "lov på BEK 519 og 734, sbst.dk, katalog; ingen afløser fundet, negativt fund kan ikke belægges."
+ },
+ {
+  "emne": "Udlejnings- og driftsbekendtgørelsen: gældende versioner",
+  "udfald": "delvist",
+  "paastande": [
+   "vejl-almen-udlejning.hjemmel",
+   "vejl-almen-udlejning.url",
+   "vejl-almen-udlejning.identifikatorer",
+   "kant bek-almen-udlejning|hjemmel_for|vejl-almen-udlejning",
+   "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning"
+  ],
+  "ny_beskrivelse": "BEK 977 af 21/08/2024 (ændret ved BEK 848/2025) og BEK 1642 af 07/12/2023 (ændret ved BEK 934/2025) er Valid pr. 22/12/2026. Gældende udlejningsvejledning er VEJ 9518 af 11/07/2024 (nu node vejl-almen-udlejning). BEK 734/2026 er en bekendtgørelse om bidrag til forbedringsarbejder ved fortætning med nye almene boliger, ikke udlejning eller drift. Åbent: virkningsdato 1/7/2025 for BEK 848/2025 og høringsudkast til drift ikke efterprøvet.",
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/977",
+   "https://www.retsinformation.dk/eli/lta/2023/1642",
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+   "https://www.retsinformation.dk/eli/lta/2026/734"
+  ],
+  "begrundelse": "lov på 977, 1642, 9518, 734; ny vejledningsnode med to kanter; virkningsdato 1/7/2025 ikke belagt."
+ },
+ {
+  "emne": "Huseftersynsordningen ved bolighandel",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-forbrugerbeskyttelse-fast-ejendom.hjemmel",
+   "lov-forbrugerbeskyttelse-fast-ejendom.url",
+   "lov-forbrugerbeskyttelse-fast-ejendom.identifikatorer",
+   "lov-huseftersyn-autorisation.hjemmel",
+   "lov-huseftersyn-autorisation.url",
+   "lov-huseftersyn-autorisation.identifikatorer",
+   "naevn-tilstandsrapporter.hjemmel",
+   "naevn-tilstandsrapporter.dokumenttyper",
+   "bek-tilstandsrapporter.hjemmel",
+   "bek-tilstandsrapporter.url",
+   "bek-tilstandsrapporter.identifikatorer",
+   "bek-elinstallationsrapporter.hjemmel",
+   "bek-elinstallationsrapporter.url",
+   "bek-elinstallationsrapporter.identifikatorer",
+   "kant min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+   "kant min-erhverv|ressortansvar|lov-huseftersyn-autorisation",
+   "kant lov-huseftersyn-autorisation|hjemmel_for|sty-erhvervsstyrelsen",
+   "kant lov-huseftersyn-autorisation|hjemmel_for|naevn-tilstandsrapporter",
+   "kant lov-huseftersyn-autorisation|henviser_til|lov-beskikkede-bygningssagkyndige",
+   "kant lov-huseftersyn-autorisation|henviser_til|lov-forbrugerbeskyttelse-fast-ejendom",
+   "kant min-erhverv|ressortansvar|naevn-tilstandsrapporter",
+   "kant min-erhverv|ressortansvar|bek-tilstandsrapporter",
+   "kant lov-forbrugerbeskyttelse-fast-ejendom|hjemmel_for|bek-tilstandsrapporter",
+   "kant bek-tilstandsrapporter|hjemmel_for|sty-sikkerhedsstyrelsen",
+   "kant min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+   "kant lov-forbrugerbeskyttelse-fast-ejendom|hjemmel_for|bek-elinstallationsrapporter"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2015/1123",
+   "https://www.retsinformation.dk/eli/lta/2026/1273",
+   "https://www.retsinformation.dk/eli/lta/2020/1587",
+   "https://www.retsinformation.dk/eli/lta/2017/626",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "Lov, bekendtgørelser, ressort, forvaltning og nyt klagenævn (LOV 1273/2026) kortlagt via lov og tekst; ministerier fra Retsinformations felt."
+ },
+ {
+  "emne": "Huslejenævns og beboerklagenævns afgørelser: ingen central samling",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Socialministerens brev af 16/09/2025 til Københavns Kommune beskriver et nyt Huslejenævn.dk med søgning i to databaser over tidligere afgørelser; om det er i drift pr. 22/12/2026 og dets adresse er ikke fundet (kk.dk-siden om indbringelse nævner det ikke). Ingen anden central samling fundet.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.kk.dk/sites/default/files/2025-09/2025-09-17%20Svar%20fra%20social-%20og%20boligministeren%20vedr.%20huslejen%C3%A6vn.dk_.pdf",
+   "https://www.kk.dk/artikel/generelt-om-naevn-og-sagsbehandling"
+  ],
+  "begrundelse": "To websøgninger, kk.dk-sider og ministerbrev læst; driftsstatus og url ikke belagt."
+ },
+ {
+  "emne": "Kanoniske værks-ELI'er ikke set – kun PDF-manifestationer",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse lov-lejeloven.url",
+   "rettelse lov-ejerlejlighedsloven.url",
+   "rettelse lov-andelsboligloven.url",
+   "rettelse lov-boligstoetteloven.url",
+   "rettelse lov-byfornyelsesloven.url",
+   "rettelse bek-roerledninger-gas.url",
+   "rettelse bek-spildevand.url",
+   "rettelse bek-affaldsaktoer.url",
+   "rettelse bek-habitat.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Alle de nævnte noder har nu eli-felt med værks-ELI; url-feltet er rettet til ELI for ni noder (lov-lejeloven, lov-ejerlejlighedsloven, lov-andelsboligloven, lov-boligstoetteloven, lov-byfornyelsesloven, bek-roerledninger-gas, bek-spildevand, bek-affaldsaktoer, bek-habitat). Øvrige noder har url på ELI/pdf og er ikke ændret (22/12/2026).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/341",
+   "https://www.retsinformation.dk/eli/lta/2020/1281",
+   "https://www.retsinformation.dk/eli/lta/2025/995",
+   "https://www.retsinformation.dk/eli/lta/2026/1252",
+   "https://www.retsinformation.dk/eli/lta/2025/1446"
+  ],
+  "begrundelse": "lov kørt på ni acts; eli-felter findes allerede i registry; kun url rettet."
+ },
+ {
+  "emne": "To vejledninger står som gældende, men Retsinformation markerer dem historiske",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse vejl-boligstoette-satser.url",
+   "rettelse vejl-boligstoette-satser.identifikatorer",
+   "rettelse vejl-at-vejledninger.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10211"
+  ],
+  "begrundelse": "Gældende er VEJ 9336/2026 (satser) og VEJ 10135 af 01/10/2026 (AT bygge og anlæg); url rettet."
+ }
+]

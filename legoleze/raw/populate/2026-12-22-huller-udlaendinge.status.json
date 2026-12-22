@@ -1,0 +1,101 @@
+[
+ {
+  "emne": "Retsprøvelse af nævnenes afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "kant dom-byretterne|domstolsproevelse|lov-udlaendingeloven",
+   "kant dom-byretterne|domstolsproevelse|naevn-udlaendingenaevnet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Særlige veje til domstolene er belagt og leveret: udlændingelovens § 52 (14 dage, bortfald efter § 21 b og udvisning efter § 25 b), kapitel 7 b (Københavns Byret, § 45 d, stk. 2) og kapitel 7 c (Københavns Byret, 8 uger, § 45 l, stk. 2). Almindelig domstolsprøvelse efter Grundlovens § 63 er ikke en kantform og er ikke belagt fra en åbnet kilde. Søgt 2026-12-22 i udlændingeloven (LBK 953/2026) på indbringes/retten/domstol.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/953"
+  ],
+  "begrundelse": "Læste § 46 g, § 52, kap. 7 b og 7 c i udlændingeloven med tekst-værktøjet. Grundlovens § 63 kan ikke leveres som kant."
+ },
+ {
+  "emne": "Praksis-nummersystem i Udlændingenævnets nye praksisarkiv",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbnet 2026-12-22: udln.dk/da/prakis/ og underemnerne (fx familiesammenføring, ægtefællesammenføring, bortfald) viser kun emnetræ og forklarende tekst; ingen liste over afgørelser eller journalnumre i sidernes statiske tekst. Nummersystem ikke fundet.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://udln.dk/da/prakis/",
+   "https://udln.dk/da/prakis/bortfald/"
+  ],
+  "begrundelse": "Åbnede praksisforsiden og tre underemner; ingen resuméer eller numre i HTML. Kræver sandsynligvis rendering."
+ },
+ {
+  "emne": "Vilkår for genbrug af nævnenes praksis og baggrundsmateriale",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Søgt 2026-12-22 efter ophavsret, copyright, genbrug, åbne data, vilkår og Creative Commons på forsiderne udln.dk, fln.dk, nyidanmark.dk/da og fln.dk/praksis/: intet træf. Kun tilgængelighedserklæring er linket.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://udln.dk/",
+   "https://fln.dk/",
+   "https://www.nyidanmark.dk/da",
+   "https://fln.dk/praksis/"
+  ],
+  "begrundelse": "Tekstsøgning på fire sider uden vilkår for genbrug."
+ },
+ {
+  "emne": "Integrationsloven, repatrieringsloven og indfødsretsloven",
+  "udfald": "delvist",
+  "paastande": [
+   "lov-integrationsloven.hjemmel",
+   "lov-integrationsloven.url",
+   "lov-integrationsloven.identifikatorer",
+   "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Integrationsloven (LBK 453/2026) er leveret som node; den opretter integrationsråd og Det Nationale Integrationsråd og har klage til Ankestyrelsen (kanten Ankestyrelsen til kommunerne findes i forvejen). Indfødsretsloven (LBK 1656/2022): 0 træf på påklages/nedsætter/Indfødsretsudvalg 2026-12-22. Repatrieringsloven ikke undersøgt.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/453",
+   "https://www.retsinformation.dk/eli/lta/2022/1656"
+  ],
+  "begrundelse": "Læste integrationsloven med lov og tekst; slog indfødsretsloven op uden træf."
+ },
+ {
+  "emne": "Tidligere navne og stiftelsesdatoer for Udlændingestyrelsen, SIRI og Hjemrejsestyrelsen",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Søgt 2026-12-22 på us.dk, siri.dk, hjemst.dk samt web. Retsinformation (lov om ændring af udlændingeloven, 2012) viser Udlændingeservice erstattet af Udlændingestyrelsen, men ingen ikrafttrædelsesdato kan citeres. Hjemrejsestyrelsen oprettet 1. august 2020 står kun på sekundære sider. SIRI's stiftelsesdato ikke fundet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://us.dk/",
+   "https://siri.dk/",
+   "https://hjemst.dk/",
+   "https://www.retsinformation.dk/api/pdf/141568"
+  ],
+  "begrundelse": "Åbnede tre styrelsessider, en retsakt fra 2012 og to websøgninger; perioder kan ikke citeres."
+ },
+ {
+  "emne": "Flygtningenævnets og Udlændingenævnets årsberetninger/publikationer",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-fln-beretninger.dokumenttyper",
+   "kilde-fln-beretninger.url",
+   "kilde-fln-beretninger.adgang",
+   "kilde-fln-beretninger.identifikatorer",
+   "kilde-fln-beretninger.opdatering",
+   "kilde-fln-aarsrapporter.dokumenttyper",
+   "kilde-fln-aarsrapporter.url",
+   "kilde-fln-aarsrapporter.adgang",
+   "kilde-fln-aarsrapporter.identifikatorer",
+   "kilde-fln-aarsrapporter.opdatering",
+   "kant naevn-flygtningenaevnet|udsteder|kilde-fln-beretninger",
+   "kant naevn-flygtningenaevnet|udsteder|kilde-fln-aarsrapporter"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://fln.dk/publikationer-og-notater/publikationer/beretninger/",
+   "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/"
+  ],
+  "begrundelse": "Fandt beretninger (1983-2025) og årsrapporter (2002-2024) på fln.dk og leverede dem som to kilder."
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "emne": "Familieretshusets praksis og vejledninger",
+  "udfald": "delvist",
+  "paastande": [
+   "vejl-boernesagkyndige-undersoegelser.hjemmel",
+   "vejl-boernesagkyndige-undersoegelser.dokumenttyper",
+   "vejl-boernesagkyndige-undersoegelser.url",
+   "vejl-boernesagkyndige-undersoegelser.identifikatorer",
+   "kant min-social|ressortansvar|vejl-boernesagkyndige-undersoegelser",
+   "kant lov-foraeldreansvarsloven|hjemmel_for|vejl-boernesagkyndige-undersoegelser"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Vejledningen om børnesagkyndige undersøgelser (VEJ 9572/2026) er oprettet. Stadig åbent: vejledninger under ægteskabsloven og øvrige familieretlige vejledninger er ikke oprettet som noder, og familieretshuset.dk/emner/ er set 22/12/2026 uden vejledninger eller søgbar afgørelsespraksis.",
+  "kilder": [
+   "https://familieretshuset.dk/emner/",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9572"
+  ],
+  "begrundelse": "Åbnede emner-siden, kørte lov og tekst på VEJ 9572, søgte i kataloget på titel; ingen søgbar praksis fundet."
+ },
+ {
+  "emne": "Adoptionsnævnets og adoptionssamrådenes hjemmeside og praksis",
+  "udfald": "lukket",
+  "paastande": [
+   "naevn-adoptionssamraadet.hjemmel",
+   "naevn-adoptionssamraadet.dokumenttyper",
+   "kant min-social|ressortansvar|naevn-adoptionssamraadet",
+   "kant lov-adoptionsloven|hjemmel_for|naevn-adoptionssamraadet",
+   "kant naevn-adoptionsnaevnet|klageinstans|naevn-adoptionssamraadet",
+   "kant naevn-adoptionsnaevnet|tilsyn|naevn-adoptionssamraadet",
+   "rettelse naevn-adoptionsnaevnet.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://ast.dk/naevn/adoptionsnaevnet",
+   "https://www.retsinformation.dk/eli/lta/2026/669"
+  ],
+  "begrundelse": "Nævnets side ligger på ast.dk; samrådet oprettet som node efter adoptionsloven § 25 a og b. Samrådet har ingen egen side."
+ },
+ {
+  "emne": "Familieretlige domme i Domsdatabasen og Ankestyrelsens principmeddelelser på familieområdet",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "22/12/2026: Domsdatabasens forside og en websøgning viser ikke, om familieretlige domme offentliggøres; bekendtgørelsen lader Domstolsstyrelsen udvælge sagstyper. Ankestyrelsen har principmeddelelser om adoption på ast.dk/for-myndigheder/principmeddelelser (fx 6-21 om stedbarnsadoption), men ingen om Familieretshusets afgørelser.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://domsdatabasen.dk"
+  ],
+  "begrundelse": "Åbnede Domsdatabasen og to websøgninger; ingen kilde viser dækning af familiesager, så intet kan belægges."
+ },
+ {
+  "emne": "Klage til Ankestyrelsen over Familieretshusets afgørelser (flytning uden samtykke)",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-ankestyrelsen|klageinstans|sty-familieretshuset",
+   "sty-familieretshuset"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2021/1122"
+  ],
+  "begrundelse": "Registret har allerede kanten Ankestyrelsen over Familieretshuset (adoptionsloven og botilbud efter serviceloven); lov om Familieretshuset indeholder ingen anden klage til Ankestyrelsen."
+ },
+ {
+  "emne": "Civilstyrelsens rolle ud over værgemålsloven § 22 a",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "22/12/2026: Værgemålsloven § 28 lægger tilsyn med værger hos Familieretshuset og forvaltningsafdelingerne, ikke Civilstyrelsen; Civilstyrelsen er kun klageinstans efter § 22 a. Civilstyrelsens om-os-side nævner sager om fonde, fri proces og sekretariat for Erstatningsnævnet, Retslægerådet, Offerfonden og Indsamlingsnævnet; ingen af disse er oprettet som noder eller kanter her (uden for kerneområdet).",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.retsinformation.dk/eli/lta/2021/1122"
+  ],
+  "begrundelse": "Åbnede om-os og værgemålsloven; tilsynet ligger hos Familieretshuset. Fonde og fri proces ikke modelleret."
+ }
+]

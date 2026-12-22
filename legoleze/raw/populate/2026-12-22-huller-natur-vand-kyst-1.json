@@ -1,0 +1,280 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [
+  {
+   "id": "bek-skovloven-digital-selvbetjening",
+   "navn": "Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven (BEK nr. 770 af 20/06/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Skovlovens § 45, stk. 1, nr. 2",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+      "citat": "I medfør af § 45, stk. 1, nr. 2, i lov om skove"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/770",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+      "citat": "Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/770",
+    "lovtidende": "BEK nr. 770 af 20/06/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+      "citat": "Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven"
+     }
+    ]
+   },
+   "note": "Viser, at ansøgninger efter skovlovens § 3, § 4, § 6, § 12 og §§ 37-38 samt anmeldelser efter § 17, stk. 1 indgives til Styrelsen for Grøn Arealomlægning og Vandmiljø."
+  },
+  {
+   "id": "eu-dir-2008-105",
+   "navn": "Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "identifikatorer": {
+    "celex": "32008L0105",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+      "citat": "32009L0147 32008L0105"
+     }
+    ]
+   },
+   "note": "Dele af direktivet gennemføres ved lov om vandplanlægning; set som direktivhenvisning i LBK 126/2017."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-skovloven-digital-selvbetjening",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter skovloven; Retsinformation fører den under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+     "citat": "Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-skovloven",
+   "type": "hjemmel_for",
+   "to": "bek-skovloven-digital-selvbetjening",
+   "beskrivelse": "Skovlovens § 45, stk. 1, nr. 2 er hjemmel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+     "citat": "I medfør af § 45, stk. 1, nr. 2, i lov om skove"
+    }
+   ]
+  },
+  {
+   "from": "bek-skovloven-digital-selvbetjening",
+   "type": "hjemmel_for",
+   "to": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "beskrivelse": "§ 1: meddelelser og ansøgninger efter skovlovens § 3, § 4, § 6, § 12 og §§ 37-38 og anmeldelser efter § 17, stk. 1 indgives til SGAV; § 2: SGAV afviser det, der ikke indgives digitalt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+     "citat": "der indgives til Styrelsen for Grøn Arealomlægning og Vandmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/770",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø afviser en meddelelse, ansøgning og anmeldelse, der ikke indgives digitalt"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2008-105",
+   "beskrivelse": "Loven gennemfører dele af direktiv 2008/105/EF om miljøkvalitetskrav inden for vandpolitikken.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2008/105/EF af 16. december 2008 om miljøkvalitetskrav inden for vandpolitikken (direktiv om miljøkvalitetskrav)"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-mfkn-loven",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet (status gældende ved opslag 22/12/2026, efter regeringsskiftet 3/6/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Lov om Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-planklagenaevnsloven",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet (opslag 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Lov om Planklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-energiklagenaevnsloven",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet (opslag 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "Lov om Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Retsinformation fører LBK 1217/2019 under Ministeriet for Natur og Dyrevelfærd (opslag 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Bekendtgørelse af lov om vandløb"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandplanlaegningsloven",
+   "beskrivelse": "Retsinformation fører LBK 126/2017 under Ministeriet for Natur og Dyrevelfærd (opslag 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Bekendtgørelse af lov om vandplanlægning"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-oversvoemmelsesloven",
+   "beskrivelse": "Retsinformation fører LBK 72/2024 under Miljøministeriet (opslag 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Bekendtgørelse af lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-vandloebsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/1217",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Bekendtgørelse af lov om vandløb"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandplanlaegningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/126",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Bekendtgørelse af lov om vandplanlægning"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandplanlaegningsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2017/126",
+   "lovtidende": "LBK nr. 126 af 26/01/2017",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Bekendtgørelse af lov om vandplanlægning"
+    }
+   ]
+  },
+  {
+   "id": "lov-vandforsyningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1149",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Bekendtgørelse af lov om vandforsyning m.v."
+    }
+   ]
+  },
+  {
+   "id": "lov-vandforsyningsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1149",
+   "lovtidende": "LBK nr. 1149 af 28/10/2024",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+     "citat": "Bekendtgørelse af lov om vandforsyning m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1098",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  },
+  {
+   "id": "bek-habitat",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/1098",
+   "lovtidende": "BEK nr. 1098 af 21/08/2023",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1098",
+     "citat": "Bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  },
+  {
+   "id": "vejl-habitatvejledning",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+   "lovtidende": "VEJ nr. 9925 af 11/11/2020",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9925",
+     "citat": "Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018 om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Navnet på vejl-habitatvejledning siger VEJ 10226/2019, men Retsinformation fører 10226/2019 som vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper; habitatvejledningen er VEJ 9925/2020 (retsinfo/2020/9925, Retsinformation kobler den til BEK 1098/2023). Nodens navn og krydsref_moenstre bør rettes. BEK nr. 640 af 01/07/2026 (accn B20260064005, lta/2026/640) er bekendtgørelse om tilskud til vådområder og lavbundsprojekter (SGAV), ikke en habitatbekendtgørelse; identifikatorer.andet på bek-habitat og nodens note bør ajourføres. lov-planklagenaevnsloven har ministerium min-by-land-og-transport, men Retsinformation fører den under Erhvervsministeriet. LOV 355/2026 har titlen om CO2-fangst, -rørtransport og -lagring (Energistyrelsen); ændrer vandløbsloven og skovloven. kyst.dk viser nu Miljøstyrelsens side 'Kyster og klimatilpasning - Miljøstyrelsen' (se status)."
+}

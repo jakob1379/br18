@@ -1,0 +1,266 @@
+{
+ "omraade": "klage-tilsyn-praksis",
+ "noder": [
+  {
+   "id": "lov-voldgiftsloven",
+   "navn": "Voldgiftsloven (lov om voldgift)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2005/553",
+      "citat": "Lov om voldgift 2005 2005-06-24"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2005/553",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2005/553",
+      "citat": "Lov om voldgift 2005 2005-06-24"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2005/553",
+    "lovtidende": "LOV nr. 553 af 24/06/2005",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2005/553",
+      "citat": "Lov om voldgift 2005 2005-06-24"
+     }
+    ]
+   },
+   "domaener": [
+    "klage-tilsyn-praksis"
+   ],
+   "note": "Ingen lovbekendtgørelse: Retsinformation viser den oprindelige lov som gældende (2026-12-22), ændret ved LOV nr. 106 af 26/02/2008 § 40."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-voldgiftsloven",
+   "beskrivelse": "Loven hører under Justitsministeriet ifølge Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2005/553",
+     "citat": "Justitsmin., j.nr. 2005-745-0001 Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "kommune-alle",
+   "beskrivelse": "Søgsmål til prøvelse af afgørelser efter planloven (§ 62, stk. 1), miljøbeskyttelsesloven (§ 101, stk. 1), naturbeskyttelsesloven (§ 88, stk. 1) og beslutninger efter byggeloven (§ 25, stk. 1) skal anlægges inden 6 måneder efter, at afgørelsen er meddelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Søgsmål til prøvelse af afgørelser om forhold, der er omfattet af denne lov, skal være anlagt inden 6 måneder efter, at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Søgsmål til prøvelse af afgørelser efter loven eller de regler, der fastsættes i medfør af loven, skal være anlagt inden 6 måneder efter, at afgørelsen eller beslutningen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Søgsmål til prøvelse af afgørelser efter loven eller de regler, der udstedes efter loven, skal være anlagt inden 6 måneder efter, at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Søgsmål til prøvelse af beslutninger, der er truffet af administrationen i henhold til denne lov eller de i medfør af loven udfærdigede forskrifter, skal anlægges inden 6 måneder efter den dag, beslutningen er meddelt den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "naevn-planklagenaevnet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Planloven § 58, stk. 1: Planklagenævnet behandler klager over kommunalbestyrelsens afgørelser efter § 35, stk. 1, efter § 47, stk. 1, og over andre afgørelser efter loven, for så vidt angår retlige spørgsmål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Til Planklagenævnet kan påklages: 1) Kommunalbestyrelsens afgørelser efter § 35, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "2) Kommunalbestyrelsens afgørelser efter § 47, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "3) Kommunalbestyrelsens afgørelser om andre forhold, der er omfattet af denne lov og regler udstedt i medfør af loven, for så vidt angår retlige spørgsmål"
+    }
+   ]
+  },
+  {
+   "from": "naevn-miljoe-og-foedevareklagenaevnet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Miljøbeskyttelsesloven § 91, stk. 1 og naturbeskyttelsesloven § 78, stk. 1: kommunalbestyrelsens afgørelser efter lovene kan påklages til Miljø- og Fødevareklagenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "kan kommunalbestyrelsens afgørelser og beslutninger efter loven eller regler, der er fastsat med hjemmel i loven, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsens afgørelser efter loven eller de regler, der udstedes efter loven, kan påklages til Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Varmeforsyningsloven § 26, stk. 1: Energiklagenævnet behandler klager over kommunens afgørelser efter loven; klagen skal indgives skriftligt inden fire uger efter, at afgørelsen er meddelt (stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af kommunen, klima-, energi- og forsyningsministeren, Forsyningstilsynet eller andre statslige myndigheder efter denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Stk. 3. Klage skal være indgivet skriftligt inden fire uger efter, at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "to": "min-klima-energi-og-forsyning",
+   "beskrivelse": "Elforsyningsloven § 89: Energiklagenævnet behandler klager over klima-, energi- og forsyningsministerens afgørelser efter loven eller regler udstedt i henhold til loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler udstedt i henhold til loven."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunestyrelsesloven kapitel VI, § 47 og § 48: Ankestyrelsen varetager tilsynet med kommunerne og fører tilsyn med, at de overholder den lovgivning, der særligt gælder for offentlige myndigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Ankestyrelsen fører tilsyn med, at kommunerne og kommunale fællesskaber, jf. § 60, overholder den lovgivning, der særligt gælder for offentlige myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "naevn-erhvervsankenaevnet",
+   "type": "klageinstans",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Autorisationsloven (LBK 30/2019) § 35, stk. 2: afslag på autorisation, virksomhedsgodkendelse på gasområdet og godkendelse som fagligt ansvarlig kan indbringes for Erhvervsankenævnet senest 4 uger efter, at afslaget er meddelt; stk. 1 afskærer i øvrigt klage over Sikkerhedsstyrelsens afgørelser til anden administrativ myndighed. Gassikkerhedsloven (LBK 257/2026) § 30, stk. 1: Erhvervsstyrelsens afgørelser efter loven kan ikke indbringes for anden administrativ myndighed. Sikkerhedsstyrelsen er fra januar 2026 en del af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Afslag på ansøgning om autorisation, virksomhedsgodkendelse på gasområdet og godkendelse som fagligt ansvarlig, som er begrundet i de forhold, der er nævnt i § 16, stk. 1, nr. 2, kan dog indbringes for Erhvervsankenævnet, senest 4 uger efter at afslaget er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "Sikkerhedsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør af denne lov kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-gassikkerhedsloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet ifølge Retsinformation (LBK 257/2026); § 5 tillægger erhvervsministeren regeludstedelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Erhvervsministeren kan fastsætte regler om 1) udførelse, drift og vedligehold af gasanlæg"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-retsplejeloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje"
+    }
+   ]
+  },
+  {
+   "id": "naevn-konkurrenceankenaevnet",
+   "felt": "url",
+   "vaerdi": "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/",
+     "citat": "Nævnet behandler klager over afgørelser, truffet af Konkurrencerådet samt klager over afgørelser efter Lov om vandsektorens organisering og økonomiske forhold."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fob-database",
+   "felt": "url",
+   "vaerdi": "https://www.ombudsmanden.dk/find-viden/udtalelser",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/udtalelser",
+     "citat": "FOB-sager fra 1980 til i dag"
+    }
+   ]
+  },
+  {
+   "id": "org-voldgiftsnaevnet-byggeri",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur"
+   ],
+   "note": "Kendelser offentliggøres anonymiseret efter parternes tilsagn hos Karnov (T:BB), Djøf (KfE) og Pandektes; adgang købes hos den enkelte udbyder. Ingen offentlig kendelsesdatabase hos nævnet selv.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Når der afsiges fuld kendelse vil parterne i langt de fleste sager blive forespurgt, om kendelsen må offentliggøres i anonymiseret form."
+    },
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Adgang kan købes ved henvendelse til den enkelte udbyder."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Gasdistributionsselskaber (klage efter gassikkerhedsloven § 30, stk. 2)",
+   "type": "uklart",
+   "beskrivelse": "Gassikkerhedsloven § 30, stk. 2-3: klager over gasdistributionsselskabers afgørelser (§ 24, stk. 1) indbringes for Erhvervsstyrelsen inden 4 uger. Der er ingen node for gasdistributionsselskaberne (fx Evida), så klagekanten kan ikke oprettes.",
+   "noder": [
+    "sty-erhvervsstyrelsen",
+    "lov-gassikkerhedsloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/257"
+   ]
+  }
+ ],
+ "noter": "Registry: lov-planklagenaevnsloven har ministerium min-by-land-og-transport, men Retsinformation (2026-12-22) viser Erhvervsministeriet for LOV 1658/2016. MFKN-loven er ligeledes Erhvervsministeriet. Re-leverede kanter er smallere end de eksisterende beskrivelser; hvis apply erstatter dem, mistes ældre led (fx gasforsyningsloven § 51 på energiklagenævn->min-klima). Varmeforsyningsloven § 26 og elforsyningsloven § 89 læst i LBK 465/2026 og 544/2026. Beredskabsloven § 33 a, stk. 2 bemyndiger ministeren til at fastsætte klageregler for BRS-afgørelser."
+}

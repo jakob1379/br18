@@ -1,0 +1,38 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {"from": "sty-ankestyrelsen", "type": "klageinstans", "to": "org-udbetaling-danmark",
+   "beskrivelse": "Boligstøtteloven § 73 a: Udbetaling Danmarks afgørelser om boligsikring og boligydelse kan påklages til Ankestyrelsen, jf. retssikkerhedslovens § 64 a. § 42, stk. 2, udelukker kun klage til anden administrativ myndighed over afgørelser efter dens 2. pkt.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2025/995", "citat": "Udbetaling Danmarks afgørelser om boligsikring og boligydelse kan påklages til Ankestyrelsen, jf. § 64 a i lov om retssikkerhed og administration på det sociale område, jf. § 42, stk. 2 og 5."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2025/995", "citat": "Udbetaling Danmarks afgørelser efter 2. pkt. kan ikke påklages til anden administrativ myndighed."}
+   ]},
+  {"from": "lov-udbetaling-danmark", "type": "hjemmel_for", "to": "org-udbetaling-danmark",
+   "beskrivelse": "Lovens § 1: Udbetaling Danmark varetager de opgaver, der tillægges det efter loven og efter bl.a. lov om individuel boligstøtte.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/975", "citat": "Udbetaling Danmark varetager de opgaver, der tillægges Udbetaling Danmark i henhold til denne lov og til: 1) Lov om social pension. 2) Lov om højeste, mellemste, forhøjet almindelig og almindelig førtidspension m.v. 3) Lov om individuel boligstøtte"}
+   ]},
+  {"from": "min-boern-aeldre-og-bolig", "type": "klageinstans", "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "BEK 519/2023 § 15, stk. 1: Social- og Boligstyrelsens afgørelser kan påklages til social- og boligministeren, medmindre stk. 2 udelukker det. Områderne almene boliger, friplejeboliger, privat udlejning og byfornyelse er overført til Børne-, Ældre- og Boligministeriet ved BEK 514/2026 § 11.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2023/519", "citat": "Medmindre andet følger af stk. 2, kan Social- og Boligstyrelsens afgørelser påklages til social- og boligministeren."},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/514", "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"},
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/514", "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"}
+   ]},
+  {"from": "dom-boligretten", "type": "domstolsproevelse", "to": "lov-lejeloven",
+   "beskrivelse": "Lejelovens § 202, stk. 1: tvister om lejeforhold omfattet af loven kan i 1. instans indbringes for byretten, som i disse sager benævnes boligretten, hvis spørgsmålet ikke efter loven kan indbringes for huslejenævnet eller ankenævnet i Københavns Kommune.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2022/341", "citat": "Tvister om lejeforhold, der er omfattet af denne lov, kan i 1. instans indbringes for byretten, hvis spørgsmålet ikke efter denne lov kan indbringes for huslejenævnet eller i Københavns Kommune ankenævnet. Retten benævnes boligretten."}
+   ]}
+ ],
+ "rettelser": [
+  {"id": "min-udlaendinge-og-integration", "felt": "hjemmel",
+   "tekst": "Forretningsfordeling jf. BEK nr. 514 af 08/06/2026 om ændring i forretningernes fordeling mellem ministrene: § 20 overfører ressortansvaret for sager vedrørende indsatsen mod parallelsamfund, herunder ghettorepræsentanter og parallelsamfundsredegørelse, fra Social- og Boligministeriet til Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {"url": "https://www.retsinformation.dk/eli/lta/2026/514", "citat": "Ressortansvaret for sager vedrørende indsatsen mod parallelsamfund, herunder ghettorepræsentanter og parallelsamfundsredegørelse, overføres fra Social- og Boligministeriet til Udlændinge- og Integrationsministeriet."}
+   ]}
+ ],
+ "huller": [],
+ "noter": "Registry er forud for hullerne: lov-almenboligloven.identifikatorer.andet siger stadig 'vedtagelse og lovnummer er ikke set' for L 18; Retsinformation har LOV nr. 724 af 01/09/2026 (§ 1 ændrer LBK 207/2026, § 2 ændrer LBK 928/2019, ikrafttræden 4/9/2026; ministerium BÆBM), der allerede står i senere_aendringer. Almenlejelovens og almenboliglovens note bør ajourføres. min-udlaendinge-og-integration har note 'kun set i kortlægning A' om BEK 514/2026 § 20: nu set. org-udbetaling-danmark.note og hjemmel siger 'LBK 1034/2024 seneste', men lov-udbetaling-danmark har LBK 975/2026 (5/11/2026). Retsplejelovens § 400, stk. 1, nr. 1 (LBK 1298/2025): forenklet proces for boligretssager op til 50.000 kr. (100.000 kr. ellers) er ikke i registry. BEK 1642/2023 § 2, stk. 2 henviser stadig til Kommissionens afgørelse af 20/12/2011 (kun ændret ved BEK 934/2025). Friplejeboligloven § 59 henviser tvister til boligretten, og § 4 lader afgørelser indbringe for Ankestyrelsen; ingen domstolsproevelse-kant dom-boligretten til lov-friplejeboligloven findes. Efter reviewet af runde 6 (2026-12-22) er kant dom-boligretten|domstolsproevelse|lov-lejeloven taget ud af registry: lejelovens § 202, stk. 1, fastlægger værnetinget for lejesager i 1. instans, ikke prøvelse af en myndigheds eller et nævns afgørelse."
+}

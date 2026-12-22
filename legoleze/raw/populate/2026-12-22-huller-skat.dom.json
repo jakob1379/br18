@@ -1,0 +1,42 @@
+[
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-gaeldsstyrelsen",
+  "dom": "delvist",
+  "grund": "Belægget viser Landsskatteretten som klageinstans for restanceinddrivelsesmyndigheden; at den er Gældsstyrelsen, står ikke i belægget."
+ },
+ {
+  "hvor": "rettelse kilde-afgoerelsesdatabasen.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Belægget viser offentliggørelse i Afgørelsesdatabasen, men intet om at afgørelserne er bindende."
+ },
+ {
+  "hvor": "rettelse naevn-skatteankenaevn.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Belægget viser offentliggørelse af almen-interesse-afgørelser, anonymiseret; bindende-status står ikke der."
+ },
+ {
+  "hvor": "rettelse naevn-vurderingsankenaevn.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Belægget viser offentliggørelse af almen-interesse-afgørelser, anonymiseret; bindende-status står ikke der."
+ },
+ {
+  "hvor": "rettelse naevn-motorankenaevn.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Belægget viser offentliggørelse af almen-interesse-afgørelser, anonymiseret; bindende-status står ikke der."
+ },
+ {
+  "hvor": "rettelse sty-spillemyndigheden.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Afgørelser er belagt; vejledning står kun som indholdsfortegnelsespost, og JavaScript-noten og bindende-status er ikke belagt."
+ },
+ {
+  "hvor": "rettelse tilsyn-it-tilsynet.url",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-it-tilsynet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Redegørelse, offentliggørelse og udvalgsforelæggelse er belagt, men status som vejledende står ikke i belægget."
+ }
+]

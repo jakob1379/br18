@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 115 · kanter: 231
+Noder: 141 · kanter: 291
 
 ```mermaid
 flowchart LR
@@ -28,10 +28,12 @@ flowchart LR
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2013_30["Direktiv 2013/30/EU om sikkerhed i forbindelse med offshore olie- og gasaktiviteter (offshoresikkerhedsdirektivet)"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
+    eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
     eu_dir_2018_2001["Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning) (RED II), som ændret ved direktiv (EU) 2023/2413"]:::eu
     eu_reg_2008_1272["Forordning (EF) nr. 1272/2008 (CLP)"]:::eu
     eu_reg_2006_1907["Forordning (EF) nr. 1907/2006 (REACH)"]:::eu
+    eu_reg_2019_1021["Forordning (EU) 2019/1021 om persistente organiske miljøgifte (POP)"]:::eu
     eu_reg_2012_528["Forordning (EU) nr. 528/2012 om tilgængeliggørelse på markedet og anvendelse af biocidholdige produkter (biocidforordningen)"]:::eu
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2007_60["Oversvømmelsesdirektivet – direktiv 2007/60/EF af 23. oktober 2007"]:::eu
@@ -41,15 +43,19 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
+    sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
+    org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
     kilde_miljoeportal["Danmarks Miljøportal (miljoeportal.dk, DKjord, Danmarks Arealinformation)"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_fob_database["Folketingets Ombudsmands udtalelser"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
+    org_ramboll_certificering["Rambøll, certificering (akkrediteret certificeringsorgan for brandrådgivere)"]:::kilde
     kilde_mst_dk["mst.dk (Miljøstyrelsens hjemmeside)"]:::kilde
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
@@ -64,7 +70,9 @@ flowchart LR
     naevn_naturklagenaevnet["Naturklagenævnet (nedlagt)"]:::nedlagt
     sty_planstyrelsen["Planstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
+    bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
+    bek_pcb["Bekendtgørelse om PCB, PCT og erstatningsstoffer herfor"]:::retsakt
     bek_affald["Bekendtgørelse om affald (affaldsbekendtgørelsen)"]:::retsakt
     bek_affaldsaktoer["Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v. (affaldsaktørbekendtgørelsen)"]:::retsakt
     bek_affaldstilsyn["Bekendtgørelse om affaldstilsyn (affaldstilsynsbekendtgørelsen)"]:::retsakt
@@ -72,10 +80,14 @@ flowchart LR
     bek_restprodukter["Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald (restproduktbekendtgørelsen)"]:::retsakt
     bek_badevand["Bekendtgørelse om badevand og badeområder (badevandsbekendtgørelsen, BEK nr. 917 af 2016)"]:::retsakt
     bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 952 af 2025)"]:::retsakt
+    bek_bemyndigede_organer_drikkevand["Bekendtgørelse om bemyndigede organer, der udfører tredjepartskontrol med produkter i kontakt med drikkevand (BEK nr. 1063 af 2025)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
+    bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
+    bek_delegation_danak_drikkevand["Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v. (BEK nr. 1062 af 2025)"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
     bek_fredningsnaevn_forretningsorden["Bekendtgørelse om forretningsorden for fredningsnævn"]:::retsakt
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
+    bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
     bek_olietanke["Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines (olietankbekendtgørelsen)"]:::retsakt
     bek_stoejkortlaegning["Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner (støjbekendtgørelsen)"]:::retsakt
@@ -83,22 +95,29 @@ flowchart LR
     bek_miljoeaktiviteter["Bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
+    bek_affald_import_eksport["Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"]:::retsakt
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
+    bek_oversvoemmelse_dk_tyskland["Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt (BEK nr. 1042 af 01/09/2010)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
     bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
+    bek_pop_opgaver["Bekendtgørelse om udførelse af opgaver i henhold til POP-forordningen (EU) 2019/1021"]:::retsakt
+    bek_udpegning_akkrediteringsorgan["Bekendtgørelse om udpegning af det nationale akkrediteringsorgan (BEK nr. 1230 af 11/12/2009)"]:::retsakt
+    bek_udpegning_drikkevandsressourcer["Bekendtgørelse om udpegning af drikkevandsressourcer"]:::retsakt
     bek_vandindvinding["Bekendtgørelse om vandindvinding og vandforsyning (BEK nr. 867 af 20/06/2025)"]:::retsakt
     bek_drikkevand["Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg (drikkevandsbekendtgørelsen)"]:::retsakt
     bek_oversvoemmelsesrisiko["Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet (BEK nr. 894 af 21/06/2016)"]:::retsakt
+    bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     lov_fyrvaerkeriloven["Fyrværkeriloven (lov om fyrværkeri og andre pyrotekniske artikler)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
-    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 10226 af 2019)"]:::retsakt
+    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     plan_indsatsplan_grundvand["Indsatsplan for grundvandsbeskyttelse"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
     reg_affaldsregulativer["Kommunale affaldsregulativer"]:::retsakt
     reg_forskrifter_bygge_anlaeg["Kommunale forskrifter/regulativer for bygge-, anlægs- og nedrivningsaktiviteter"]:::retsakt
     plan_risikostyringsplaner["Kommunale risikostyringsplaner for oversvømmelse"]:::retsakt
+    lov_landdistriktsfonden["Lov om Landdistriktsfonden (lov nr. 114 af 6. februar 2020)"]:::retsakt
     lov_miljoeoplysningsloven["Lov om aktindsigt i miljøoplysninger (miljøoplysningsloven)"]:::retsakt
     lov_havmiljoeloven["Lov om beskyttelse af havmiljøet (havmiljøloven)"]:::retsakt
     lov_fiskeriloven["Lov om fiskeri og fiskeopdræt (fiskeriloven)"]:::retsakt
@@ -109,14 +128,19 @@ flowchart LR
     lov_kemikalieloven["Lov om kemikalier (kemikalieloven)"]:::retsakt
     lov_kystbeskyttelsesloven["Lov om kystbeskyttelse (kystbeskyttelsesloven)"]:::retsakt
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
+    lov_miljoemaalsloven["Lov om miljømål m.v. for internationale naturbeskyttelsesområder (miljømålsloven)"]:::retsakt
     lov_miljoevurderingsloven["Lov om miljøvurderinger (miljøvurderingsloven, VVM/SMV)"]:::retsakt
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     lov_offentlighedsloven["Lov om offentlighed i forvaltningen (offentlighedsloven)"]:::retsakt
     lov_politiloven["Lov om politiets virksomhed (politiloven)"]:::retsakt
     lov_raastofloven["Lov om råstoffer (råstofloven)"]:::retsakt
+    lov_skovloven["Lov om skove (skovloven)"]:::retsakt
     lov_miljoeskadeloven["Lov om undersøgelse, forebyggelse og afhjælpning af miljøskader (miljøskadeloven)"]:::retsakt
     lov_vandforsyningsloven["Lov om vandforsyning m.v. (vandforsyningsloven)"]:::retsakt
+    lov_vandloebsloven["Lov om vandløb (vandløbsloven)"]:::retsakt
+    lov_vandplanlaegningsloven["Lov om vandplanlægning"]:::retsakt
     lov_oversvoemmelsesloven["Lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer (oversvømmelsesloven)"]:::retsakt
+    lov_vaabenloven["Lov om våben og eksplosivstoffer m.v. (våbenloven)"]:::retsakt
     vejl_mst_vejledninger["Miljøstyrelsens vejledninger (samling: godkendelse, tilsyn, støj, midlertidige aktiviteter, jord m.m.)"]:::retsakt
     plan_raastofplan["Regional råstofplan"]:::retsakt
     plan_jordforurening_indsatsplaner["Regionale indsatsplaner for jordforurening"]:::retsakt
@@ -125,12 +149,14 @@ flowchart LR
     plan_stoejhandlingsplaner["Støjkortlægning og støjhandlingsplaner (kommuner, infrastrukturejere)"]:::retsakt
     plan_vandforsyningsplan["Vandforsyningsplan"]:::retsakt
     vejl_miljoeoplysningsloven["Vejledning om aktindsigt i miljøoplysninger (VEJ nr. 10564 af 2006)"]:::retsakt
+    vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
     vejl_landzoneadministration["Vejledning om landzoneadministration – planlovens §§ 34-38 (16/10/2002)"]:::retsakt
     vejl_lokalplanlaegning["Vejledning om lokalplanlægning (VEJ nr. 9922 af 28/09/2009)"]:::retsakt
+    vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
-    min_miljoe -.->|delegation| sty_kystdirektoratet
-    min_miljoe -.->|delegation| sty_miljoestyrelsen
+    min_miljoe -->|delegation| sty_kystdirektoratet
+    min_miljoe -->|delegation| sty_miljoestyrelsen
     bek_bekaempelsesmidler -->|henviser_til| eu_reg_2012_528
     bek_brugerbetaling_miljoe -.->|henviser_til| bek_godkendelse
     bek_miljoetilsyn -->|henviser_til| bek_godkendelse
@@ -153,6 +179,7 @@ flowchart LR
     vejl_miljoeoplysningsloven -->|henviser_til| lov_miljoeoplysningsloven
     vejl_mst_vejledninger -->|henviser_til| bek_miljoeaktiviteter
     vejl_naturbeskyttelse_vejledninger -->|henviser_til| lov_naturbeskyttelsesloven
+    bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_oversvoemmelsesrisiko -->|hjemmel_for| plan_risikostyringsplaner
@@ -253,7 +280,7 @@ flowchart LR
     min_miljoe -.->|ressortansvar| lov_miljoeoplysningsloven
     min_miljoe -.->|ressortansvar| lov_miljoeskadeloven
     min_miljoe -.->|ressortansvar| lov_naturbeskyttelsesloven
-    min_miljoe -.->|ressortansvar| lov_oversvoemmelsesloven
+    min_miljoe -->|ressortansvar| lov_oversvoemmelsesloven
     min_miljoe -->|ressortansvar| lov_raastofloven
     min_miljoe -->|ressortansvar| lov_vandforsyningsloven
     min_miljoe -->|ressortansvar| naevn_natur_og_miljoeklagenaevnet
@@ -262,10 +289,12 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
     min_miljoe -->|ressortansvar| sty_planstyrelsen
+    fond_danak -->|tilsyn| org_certificeringsorganer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_miljoestyrelsen
     sty_kystdirektoratet -.->|tilsyn| kommune_alle
     sty_miljoestyrelsen -->|tilsyn| eu_reg_2006_1907
     sty_miljoestyrelsen -.->|tilsyn| kommune_alle
+    sty_social_og_boligstyrelsen -->|tilsyn| fond_danak
     kommune_alle -->|udsteder| kilde_dma
     kommune_alle -->|udsteder| plan_indsatsplan_grundvand
     kommune_alle -->|udsteder| plan_spildevandsplan
@@ -352,6 +381,60 @@ flowchart LR
     min_miljoe -.->|ressortansvar| naevn_miljoemaerkenaevnet
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
+    sty_miljoestyrelsen -->|tilsyn| bek_risiko
+    kommune_alle -->|tilsyn| bek_risiko
+    bek_risiko -->|hjemmel_for| sty_politikredsene
+    fond_danak -->|tilsyn| org_ramboll_certificering
+    bek_udpegning_akkrediteringsorgan -->|hjemmel_for| fond_danak
+    min_miljoe -->|ressortansvar| bek_delegation_danak_drikkevand
+    min_miljoe -->|ressortansvar| bek_bemyndigede_organer_drikkevand
+    lov_vandforsyningsloven -->|hjemmel_for| bek_delegation_danak_drikkevand
+    lov_vandforsyningsloven -->|hjemmel_for| bek_bemyndigede_organer_drikkevand
+    min_miljoe -->|delegation| fond_danak
+    kommune_alle -->|tilsyn| bek_olietanke
+    sty_miljoestyrelsen -->|tilsyn| bek_olietanke
+    kommune_alle -->|tilsyn| lov_vandforsyningsloven
+    min_miljoe -->|ressortansvar| bek_oversvoemmelse_dk_tyskland
+    lov_oversvoemmelsesloven -->|hjemmel_for| bek_oversvoemmelse_dk_tyskland
+    bek_oversvoemmelse_dk_tyskland -->|implementerer_EU| eu_dir_2007_60
+    lov_kemikalieloven -->|hjemmel_for| bek_pop_opgaver
+    min_miljoe -->|ressortansvar| bek_pop_opgaver
+    bek_pop_opgaver -->|henviser_til| eu_reg_2019_1021
+    bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
+    sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
+    vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
+    min_miljoe -->|ressortansvar| bek_delegation_miljoestyrelsen
+    min_miljoe -->|ressortansvar| bek_udpegning_drikkevandsressourcer
+    lov_vandforsyningsloven -->|hjemmel_for| bek_udpegning_drikkevandsressourcer
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb
+    min_miljoe -->|ressortansvar| vejl_stoej_transformationsomraader
+    sty_miljoestyrelsen -->|udsteder| vejl_stoej_transformationsomraader
+    lov_vaabenloven -->|hjemmel_for| bek_risiko
+    bek_udledning_forurenende_stoffer -->|implementerer_EU| eu_dir_2008_105
+    lov_havmiljoeloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_havstrategiloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_husdyrbrugloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
+    lov_jagtloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_jagtloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_jordforureningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_kemikalieloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_kystbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoemaalsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoeskadeloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoevurderingsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_naturbeskyttelsesloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_naturbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_oversvoemmelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_raastofloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_skovloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_vandforsyningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_vandloebsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_fiskeriloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_affald -.->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98
@@ -360,6 +443,9 @@ flowchart LR
     bek_affaldsaktoer -->|implementerer_EU| eu_dir_2008_98
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
+    bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
+    bek_habitat -->|hjemmel_for| vejl_habitatvejledning
+    vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
 ```
 
 [← Overblik](oversigt.md)

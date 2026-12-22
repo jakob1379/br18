@@ -1,0 +1,249 @@
+{
+ "omraade": "retspleje",
+ "noder": [
+  {
+   "id": "kilde-indsamlingsnaevnets-afgoerelser",
+   "navn": "Indsamlingsnævnets afgørelser (Civilstyrelsens hjemmeside)",
+   "type": "dokumentkilde",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": [
+    "retspleje"
+   ],
+   "hjemmel": {
+    "tekst": "Indsamlingslovens § 3 a: nævnet offentliggør på sin hjemmeside afgørelser om afslag på og tilbagekaldelse af tilladelser.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+      "citat": "Indsamlingsnævnet offentliggør på nævnets hjemmeside afgørelser om afslag på ansøgninger om tilladelser efter § 3, stk. 2, 1. pkt., og om tilbagekaldelser af tilladelser efter § 3, stk. 2, 2. pkt."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "belaeg": [
+     {
+      "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+      "citat": "Indsamlingsnævnets afgørelser Indhold Afgørelser vedrørende god indsamlingsskik Afgørelser om afslag på ansøgning om tilladelse til indsamling Afgørelser om tilbagekaldelse af en indsamlingstilladelse"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "kritik vedrørende god indsamlingsskik",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "afgørelse om afslag på tilladelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "afgørelse om tilbagekaldelse af tilladelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+      "citat": "Indsamlingsnævnets afgørelser Indhold Afgørelser vedrørende god indsamlingsskik Afgørelser om afslag på ansøgning om tilladelse til indsamling Afgørelser om tilbagekaldelse af en indsamlingstilladelse"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Afgørelserne står som tekst på én side under Civilstyrelsens hjemmeside.",
+    "belaeg": [
+     {
+      "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+      "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-indsamlingsnaevnet",
+   "type": "udsteder",
+   "to": "kilde-indsamlingsnaevnets-afgoerelser",
+   "beskrivelse": "Indsamlingslovens § 3 a: nævnet offentliggør afgørelser om afslag og tilbagekaldelse på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnet offentliggør på nævnets hjemmeside afgørelser om afslag på ansøgninger om tilladelser efter § 3, stk. 2, 1. pkt., og om tilbagekaldelser af tilladelser efter § 3, stk. 2, 2. pkt."
+    }
+   ]
+  },
+  {
+   "from": "dom-domstolene",
+   "type": "domstolsproevelse",
+   "to": "naevn-indsamlingsnaevnet",
+   "beskrivelse": "Indsamlingslovens § 13 a: søgsmål til prøvelse af afgørelser efter loven skal anlægges inden 6 måneder efter, at afgørelsen er meddelt; § 9, stk. 4: afgørelserne kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Søgsmål til prøvelse af afgørelser efter denne lov skal være anlagt, inden 6 måneder efter at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.xn--advokatnvnet-edb.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/",
+     "citat": "Advokatnævnet er et uafhængigt klagenævn, der behandler klager over advokaters adfærd og salær."
+    }
+   ]
+  },
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afgørelser i adfærdsklager mod navngivne advokater offentliggøres på nævnets hjemmeside; nævnet udgiver hvert år en årsberetning.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+     "citat": "Offentliggørelse sker her på hjemmesiden under afsnittet Afgørelser mod navngivne advokater"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning med statistik for klagesager samt udvalgte kendelser og domme om god advokatskik."
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://www.xn--advokatnvnet-edb.dk/afgorelser/",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+     "citat": "Offentliggørelse sker her på hjemmesiden under afsnittet Afgørelser mod navngivne advokater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Retningslinjer på Advokatsamfundets side: bøder på 20.000 kr. eller derover offentliggøres; frifindende afgørelser og afgørelser i salærsager offentliggøres ikke. Retningslinjerne er udateret i teksten og kan være forældede.",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Advokatnævnet offentliggør bøder på 20.000 kr. eller derover."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Nævnet offentliggør ikke frifindende afgørelser eller afgørelser i salærsager."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/afgorelsernes-betydning/",
+     "citat": "Offentliggørelse sker her på hjemmesiden under afsnittet Afgørelser mod navngivne advokater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "årlig årsberetning",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning med statistik for klagesager samt udvalgte kendelser og domme om god advokatskik."
+    }
+   ]
+  },
+  {
+   "id": "org-advokatsamfundet",
+   "felt": "url",
+   "vaerdi": "https://www.advokatsamfundet.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatsamfundets-opgaver/",
+     "citat": "Vi fører tilsyn med alle landets advokater og værner om advokaternes uafhængighed og integritet."
+    }
+   ]
+  },
+  {
+   "id": "raad-advokatraadet",
+   "felt": "url",
+   "vaerdi": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/",
+     "citat": "Advokatrådet er Advokatsamfundets bestyrelse, som afgør de overordnede linjer og træffer de overordnede beslutninger for Advokatsamfundet."
+    }
+   ]
+  },
+  {
+   "id": "raad-retslaegeraadet",
+   "felt": "url",
+   "vaerdi": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+     "citat": "Retslægerådet afgiver lægevidenskabelige og farmaceutiske skøn til offentlige myndigheder i sager om enkeltpersoners retsforhold."
+    }
+   ]
+  },
+  {
+   "id": "raad-retslaegeraadet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lægefaglig udtalelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/",
+     "citat": "Retslægerådet afgiver lægefaglige udtalelser i flere forskellige typer sager."
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/",
+     "citat": "Indsamlingsnævnet giver tilladelse til indsamlinger og fører kontrol med, at indsamlede midler anvendes til de formål, som indsamler har oplyst."
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afslag og tilbagekaldelser offentliggøres på nævnets hjemmeside, jf. indsamlingslovens § 3 a.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnet offentliggør på nævnets hjemmeside afgørelser om afslag på ansøgninger om tilladelser efter § 3, stk. 2, 1. pkt., og om tilbagekaldelser af tilladelser efter § 3, stk. 2, 2. pkt."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "domstol.dk er spaerret for vaerktoejet (0 traef). Advokatsamfundets og Civilstyrelsens sider er hentet. Retslaegeraadets side ligger paa civilstyrelsen.dk; retslaegeraadet.dk (mailadresse) er ikke aabnet."
+}

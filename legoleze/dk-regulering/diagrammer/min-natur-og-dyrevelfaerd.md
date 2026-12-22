@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 71 · kanter: 127
+Noder: 77 · kanter: 150
 
 ```mermaid
 flowchart LR
@@ -22,6 +22,7 @@ flowchart LR
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2014_52["Direktiv 2014/52/EU om ændring af VVM-direktivet"]:::eu
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
+    eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2000_60["Vandrammedirektivet – direktiv 2000/60/EF af 23. oktober 2000"]:::eu
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
@@ -47,18 +48,21 @@ flowchart LR
     naevn_naturklagenaevnet["Naturklagenævnet (nedlagt)"]:::nedlagt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
+    bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
     bek_fredningsnaevn_forretningsorden["Bekendtgørelse om forretningsorden for fredningsnævn"]:::retsakt
     bek_husdyrgodkendelse["Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug (husdyrgodkendelsesbekendtgørelsen), BEK nr. 443 af 2023, ændret ved BEK nr. 300 af 2024"]:::retsakt
+    bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_indsatsprogrammer["Bekendtgørelse om indsatsprogrammer for vandområdedistrikter"]:::retsakt
     bek_udledning_forurenende_stoffer["Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr. 1433 af 21/11/2017)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
     bek_miljoevurdering["Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter (miljøvurderingsbekendtgørelsen)"]:::retsakt
+    bek_skovloven_digital_selvbetjening["Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven (BEK nr. 770 af 20/06/2025)"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_vandloebsregulativer["Bekendtgørelse om regulativer for offentlige vandløb (BEK nr. 919 af 27/06/2016)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
-    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 10226 af 2019)"]:::retsakt
+    vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
     reg_vandloebsregulativer["Kommunale vandløbsregulativer"]:::retsakt
     lov_landbrugsstoetteloven["Lov om administration af EU-forordninger om den fælles landbrugspolitik (landbrugsstøtteloven)"]:::retsakt
@@ -72,6 +76,7 @@ flowchart LR
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
     lov_miljoemaalsloven["Lov om miljømål m.v. for internationale naturbeskyttelsesområder (miljømålsloven)"]:::retsakt
     lov_miljoevurderingsloven["Lov om miljøvurderinger (miljøvurderingsloven, VVM/SMV)"]:::retsakt
+    lov_nationalparkloven["Lov om nationalparker (nationalparkloven)"]:::retsakt
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_raastofloven["Lov om råstoffer (råstofloven)"]:::retsakt
@@ -79,6 +84,7 @@ flowchart LR
     lov_vandforsyningsloven["Lov om vandforsyning m.v. (vandforsyningsloven)"]:::retsakt
     lov_vandloebsloven["Lov om vandløb (vandløbsloven)"]:::retsakt
     lov_vandplanlaegningsloven["Lov om vandplanlægning"]:::retsakt
+    lov_oversvoemmelsesloven["Lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer (oversvømmelsesloven)"]:::retsakt
     plan_natura2000_planer["Natura 2000-planer (3. planperiode 2022-2027)"]:::retsakt
     plan_spildevandsplan["Spildevandsplan (inkl. tillæg)"]:::retsakt
     plan_vandomraadeplaner["Vandområdeplaner (3. planperiode 2021-2027)"]:::retsakt
@@ -86,7 +92,7 @@ flowchart LR
     vejl_indsatsprogrammer["Vejledning til bekendtgørelse om indsatsprogrammer (konsolideret udgave af 3. april 2025)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
     min_natur_og_dyrevelfaerd -.->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
-    min_natur_og_dyrevelfaerd -.->|delegation| sty_naturstyrelsen
+    min_natur_og_dyrevelfaerd -->|delegation| sty_naturstyrelsen
     bek_fredningsnaevn_forretningsorden -->|henviser_til| naevn_fredningsnaevn
     bek_habitat -.->|henviser_til| lov_planloven
     bek_indsatsprogrammer -->|henviser_til| plan_vandomraadeplaner
@@ -207,6 +213,29 @@ flowchart LR
     lov_vandloebsloven -->|implementerer_EU| eu_dir_1992_43
     lov_vandloebsloven -->|implementerer_EU| eu_dir_2004_35
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_naturstyrelsen
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoevurdering
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_delegation_naturstyrelsen
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_skovloven_digital_selvbetjening
+    lov_skovloven -->|hjemmel_for| bek_skovloven_digital_selvbetjening
+    bek_skovloven_digital_selvbetjening -->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
+    lov_vandplanlaegningsloven -->|implementerer_EU| eu_dir_2008_105
+    bek_habitat -->|hjemmel_for| vejl_habitatvejledning
+    bek_indsatsprogrammer -->|implementerer_EU| eu_dir_2008_105
+    bek_miljoemaal -->|implementerer_EU| eu_dir_2008_105
+    lov_husdyrbrugloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_jagtloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_kystbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_miljoemaalsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoevurderingsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_miljoevurderingsloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_nationalparkloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_naturbeskyttelsesloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_naturbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_oversvoemmelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
+    lov_skovloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_vandloebsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
     bek_miljoetilsyn -.->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 57 · kanter: 117
+Noder: 59 · kanter: 121
 
 ```mermaid
 flowchart LR
@@ -41,6 +41,7 @@ flowchart LR
     kilde_juridisk_vejledning["Den juridiske vejledning (info.skat.dk)"]:::kilde
     kilde_finanstilsynet_lovsamling["Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger)"]:::kilde
     kilde_finanstilsynet_tilsynsreaktioner["Finanstilsynets inspektionsredegørelser og tilsynsreaktioner"]:::kilde
+    org_kombit["KOMBIT"]:::kilde
     kilde_skm_databasen["SKM-databasen: afgørelser, domme, styresignaler og SKM-meddelelser (info.skat.dk)"]:::kilde
     kilde_spillemyndigheden_afgoerelser["Spillemyndighedens afgørelser og domme (spillemyndigheden.dk)"]:::kilde
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
@@ -54,6 +55,7 @@ flowchart LR
     bek_skatteankestyrelsen["Bekendtgørelse om Skatteankestyrelsen (BEK nr. 2372 af 10/12/2021)"]:::retsakt
     bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)"]:::retsakt
     bek_bbr_ajourfoering["Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) (BEK nr. 1010 af 24/10/2012)"]:::retsakt
+    bek_bbr_finansiering_kombit["Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)"]:::retsakt
     bek_landsskatteretten_forretningsorden["Bekendtgørelse om forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021)"]:::retsakt
     bek_motorankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for motorankenævn (BEK nr. 1043 af 22/06/2022)"]:::retsakt
     bek_skatteankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for skatteankenævn (BEK nr. 1041 af 22/06/2022)"]:::retsakt
@@ -166,7 +168,7 @@ flowchart LR
     lov_lov_om_betalinger -.->|hjemmel_for| sty_finanstilsynet
     lov_kapitalmarkedsloven -.->|hjemmel_for| sty_finanstilsynet
     lov_forsikringsvirksomhed -.->|hjemmel_for| sty_finanstilsynet
-    lov_restrukturering_og_afvikling -.->|hjemmel_for| org_finansiel_stabilitet
+    lov_restrukturering_og_afvikling -->|hjemmel_for| org_finansiel_stabilitet
     lov_indskyder_og_investorgarantiordning -.->|hjemmel_for| org_finansiel_stabilitet
     naevn_erhvervsankenaevnet -.->|klageinstans| sty_finanstilsynet
     naevn_erhvervsankenaevnet -.->|klageinstans| org_finansiel_stabilitet
@@ -188,6 +190,10 @@ flowchart LR
     naevn_motorankenaevn -.->|klageinstans| sty_skatteforvaltningen
     naevn_landsskatteretten -.->|klageinstans| sty_skattestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_finanstilsynet
+    naevn_landsskatteretten -.->|klageinstans| sty_gaeldsstyrelsen
+    min_skat_og_vaekst -->|ressortansvar| bek_bbr_finansiering_kombit
+    lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
+    bek_bbr_finansiering_kombit -.->|hjemmel_for| org_kombit
 ```
 
 [← Overblik](oversigt.md)

@@ -1,0 +1,352 @@
+{
+ "omraade": "miljoe",
+ "noder": [
+  {
+   "id": "bek-pop-opgaver",
+   "navn": "Bekendtgørelse om udførelse af opgaver i henhold til POP-forordningen (EU) 2019/1021",
+   "type": "bekendtgørelse",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om kemikalier, § 7 a, § 45, stk. 1, § 46, stk. 1 og 2, og § 47",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+      "citat": "I medfør af § 7 a, § 45, stk. 1, § 46, stk. 1 og 2, og § 47 i lov om kemikalier"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/1567",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+      "citat": "Bekendtgørelse om udførelse af opgaver i henhold til Europa-Parlamentets og Rådets forordning (EU) nr. 2019/1021 om persistente organiske miljøgifte"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/1567",
+    "lovtidende": "BEK nr. 1567 af 19/12/2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+      "citat": "Bekendtgørelse om udførelse af opgaver i henhold til Europa-Parlamentets og Rådets forordning (EU) nr. 2019/1021 om persistente organiske miljøgifte"
+     }
+    ]
+   }
+  },
+  {
+   "id": "vejl-bygge-anlaegsaffald-2019",
+   "navn": "Vejledning om håndtering af bygge- og anlægsaffald",
+   "type": "vejledning",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+      "citat": "Vejledning om håndtering af bygge- og anlægsaffald"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "lovtidende": "VEJ nr. 9139 af 25/02/2019",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+      "citat": "Vejledning om håndtering af bygge- og anlægsaffald"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+      "citat": "Vejledning om håndtering af bygge- og anlægsaffald"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-affald-import-eksport",
+   "navn": "Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om miljøbeskyttelse, § 44, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 a, stk. 1 og 2, og § 110, stk. 3",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+      "citat": "I medfør af § 44, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 a, stk. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+      "citat": "Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "lovtidende": "BEK nr. 1006 af 16/11/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+      "citat": "Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Retsinformations ministeriefelt for lovbekendtgørelsen angiver Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Bekendtgørelse af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "delegation",
+   "to": "sty-miljoestyrelsen",
+   "beskrivelse": "Delegationsbekendtgørelsen (eli/lta/2021/1514) delegerer visse af miljøministerens opgaver og beføjelser efter bl.a. VVM-loven (nr. 18 i § 1) til Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+     "citat": "§ 1. Bekendtgørelsen omhandler delegation af visse af miljøministerens opgaver og beføjelser i følgende love til Miljøstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+     "citat": "18) Lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1514",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "lov-kemikalieloven",
+   "type": "hjemmel_for",
+   "to": "bek-pop-opgaver",
+   "beskrivelse": "Bekendtgørelsen udstedes i medfør af kemikalielovens § 7 a, § 45, stk. 1, § 46, stk. 1 og 2, og § 47.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+     "citat": "I medfør af § 7 a, § 45, stk. 1, § 46, stk. 1 og 2, og § 47 i lov om kemikalier"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-pop-opgaver",
+   "beskrivelse": "Bekendtgørelsen hører under Miljøministeriet, som med sine institutioner udfører forordningens opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+     "citat": "Miljøministeriet og dets institutioner udfører de opgaver, som tildeles de kompetente myndigheder i henhold til Europa-Parlamentets og Rådets forordning"
+    }
+   ]
+  },
+  {
+   "from": "bek-pop-opgaver",
+   "type": "henviser_til",
+   "to": "eu-reg-2019-1021",
+   "beskrivelse": "Bekendtgørelsen fordeler opgaverne efter POP-forordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+     "citat": "Bekendtgørelse om udførelse af opgaver i henhold til Europa-Parlamentets og Rådets forordning (EU) nr. 2019/1021 om persistente organiske miljøgifte"
+    }
+   ]
+  },
+  {
+   "from": "bek-pop-opgaver",
+   "type": "henviser_til",
+   "to": "lov-miljoebeskyttelsesloven",
+   "beskrivelse": "§ 2: Miljøstyrelsens tilsyn og kontrol sker efter bl.a. kapitel 9 i miljøbeskyttelsesloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1567",
+     "citat": "§ 2. Miljøstyrelsen fører tilsyn og kontrol med overholdelsen af reglerne i POP-forordningen i overensstemmelse med reglerne i lov om kemikalier, kapitel 9 i lov om miljøbeskyttelse og POP-forordningen"
+    }
+   ]
+  },
+  {
+   "from": "bek-spildevand",
+   "type": "henviser_til",
+   "to": "eu-dir-2024-3019",
+   "beskrivelse": "Revisionen af spildevandsbekendtgørelsen, med forventet ikrafttræden 31/7/2027, er afledt af byspildevandsdirektivet 2024/3019.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Miljøstyrelsen har igangsat en revision af Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen), med forventet ikrafttræden den 31. juli 2027."
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Revisionen af spildevandsbekendtgørelserne er afledt af EU"
+    },
+    {
+     "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2024/3019 af 27. november 2024"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-bygge-anlaegsaffald-2019",
+   "beskrivelse": "Vejledningen er udstedt af Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Miljøstyrelsen Vejledning om håndtering af bygge- og anlægsaffald"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "vejl-bygge-anlaegsaffald-2019",
+   "beskrivelse": "Retsinformations ministeriefelt for vejledningen angiver Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Miljøstyrelsen Vejledning om håndtering af bygge- og anlægsaffald"
+    }
+   ]
+  },
+  {
+   "from": "vejl-bygge-anlaegsaffald-2019",
+   "type": "henviser_til",
+   "to": "lov-miljoebeskyttelsesloven",
+   "beskrivelse": "Vejledningen angiver, at reglerne om bygge- og anlægsaffald bl.a. findes i miljøbeskyttelsesloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+     "citat": "Reglerne om håndtering af bygge- og anlægsaffald findes bl.a. i miljøbeskyttelsesloven"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-affald-import-eksport",
+   "beskrivelse": "Retsinformations ministeriefelt angiver Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-affald-import-eksport",
+   "beskrivelse": "Udstedt i medfør af bl.a. miljøbeskyttelseslovens § 44, stk. 1 og § 46 a, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "I medfør af § 44, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 a, stk. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-affald-import-eksport",
+   "beskrivelse": "Bekendtgørelsen er udarbejdet af Energistyrelsen, som efter § 3 udøver den kompetente myndigheds beføjelser efter forordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "Energistyrelsen udøver de beføjelser, der er tillagt den kompetente myndighed i henhold til forordningen."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-spildevand",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    }
+   ]
+  },
+  {
+   "id": "lov-jordforureningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/964",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Bekendtgørelse af lov om forurenet jord"
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "hjemmel",
+   "tekst": "Lov om miljøbeskyttelse, bl.a. § 45, stk. 2 og 5, og § 48, stk. 4 og 8",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "I medfør af § 7 b, § 44, stk. 1 og 4, § 45, stk. 2 og 5, § 45 h, stk. 2, § 46 a, § 46 b, § 48, stk. 4 og 8, § 48 a, stk. 4, § 48 d, stk. 1, § 49 b, stk. 3, § 49 c, stk. 3 og 4, § 49 d, stk. 4, § 49 f, stk. 3, § 49 g, stk. 4 og 5, § 67, § 73, stk. 1 og 3, § 79 b, stk. 1, nr. 13, 17 og 18, § 80, stk. 1 og 2, § 88, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse"
+    }
+   ]
+  },
+  {
+   "id": "org-tekniq",
+   "felt": "url",
+   "vaerdi": "https://www.tekniq.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/",
+     "citat": "TEKNIQ - erhvervsorganisation for det tekniske erhvervsliv"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Gap miljoe-2. Registry: bek-spildevand har allerede BEK 1446/2025 som gældende (katalog: 866/2025 historisk). VEJ 9139/2019 hører ifølge Retsinformation under KEFM, udgivet af Miljøstyrelsen. Delegationsbekendtgørelsen BEK 1514/2021 (Miljøministeriet, gældende) er ikke noden i registry; ikke oprettet her for at undgå dobbelt med andet hul. Orkestratoren fjernede 2026-12-22 efter kontrollantens dom: kant lov-miljoevurderingsloven|hjemmel_for|sty-miljoestyrelsen (delvist: loven peger på ministeren; styrelsens kompetence kommer fra delegationsbekendtgørelsen). Efter reviewet af runde 6 (2026-12-22) er kant bek-spildevand|henviser_til|eu-dir-2024-3019 taget ud af registry: kilden beskriver en planlagt revision, ikke den gældende bekendtgørelse."
+}

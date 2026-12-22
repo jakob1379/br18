@@ -1,0 +1,65 @@
+[
+  {
+    "emne": "Endelighed af Klagenævnet for Specialundervisnings afgørelser",
+    "udfald": "staar",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "Folkeskoleloven § 51-51 c, BEK 998/2014 og nævnets side på ast.dk siger intet om endelighed eller domstolsprøvelse. Årsrapport 2024 (cdn.ast.dk) siger kun, at afgørelsen er bindende for kommunen. Et folketingssvar (BUU spm. 459/461, samling 2019-20) anføres af søgning at sige, at afgørelser kan indbringes for domstolene, men ft.dk kunne ikke hentes 2026-12-22 (403). Søgt 2026-12-22 på Retsinformation, ast.dk og web.",
+    "ny_type": "ikke-fundet",
+    "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2026/870",
+      "https://www.retsinformation.dk/eli/lta/2014/998",
+      "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning"
+    ],
+    "begrundelse": "Lov, bekendtgørelse, nævnets side og årsrapport gennemlæst; to websøgninger; ft.dk-svaret kunne ikke åbnes."
+  },
+  {
+    "emne": "Bemyndigelse af STUK til tilsyn og afgørelser",
+    "udfald": "delvist",
+    "paastande": [
+      "kant min-undervisning|delegation|sty-stuk",
+      "kant bek-stuk-opgaver|hjemmel_for|sty-stuk",
+      "kant min-undervisning|ressortansvar|bek-stuk-opgaver",
+      "rettelse sty-stuk.hjemmel"
+    ],
+    "daekket_af": [],
+    "ny_beskrivelse": "Bemyndigelsen er fundet: BEK 1210/2025 § 1, stk. 1 overdrager afgørelsesvirksomhed og tilsyn til STUK. Åbent er kun, at tilsynsafgørelser/påbud over for frie grundskoler og gymnasier ikke er fundet offentliggjort som samling på stukuvm.dk (kun tilsynsplaner og beretninger); søgt 2026-12-22.",
+    "kilder": [
+      "https://www.retsinformation.dk/eli/lta/2025/1210",
+      "https://stukuvm.dk/tilsyn/"
+    ],
+    "begrundelse": "Retsinformation lov/tekst på BEK 1210/2025, friskole- og gymnasielov, STUK-siden og én websøgning; ingen afgørelsessamling."
+  },
+  {
+    "emne": "Licens og vilkår for K-meddelelser og STUK-tilsynsberetninger",
+    "udfald": "staar",
+    "paastande": [],
+    "daekket_af": [],
+    "ny_beskrivelse": "Hverken ast.dk eller stukuvm.dk har side om ophavsret, vilkår eller genbrug; fodlinkene er kun tilgængelighed, cookies, persondata (kontrolleret 2026-12-22).",
+    "ny_type": "uklart",
+    "kilder": [
+      "https://stukuvm.dk/tilsyn/",
+      "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning"
+    ],
+    "begrundelse": "Begge sider og deres fodlinks gennemgået; ingen vilkårstekst."
+  },
+  {
+    "emne": "Ankenævnet vedrørende Oplæringsvirksomheder: egen hjemmeside og praksis",
+    "udfald": "lukket",
+    "paastande": [
+      "rettelse naevn-ankenaevn-oplaeringsvirksomheder.url",
+      "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.url",
+      "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.dokumenttyper",
+      "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.adgang",
+      "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.identifikatorer",
+      "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.opdatering",
+      "kant naevn-ankenaevn-oplaeringsvirksomheder|udsteder|kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger"
+    ],
+    "daekket_af": [],
+    "kilder": [
+      "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder",
+      "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/"
+    ],
+    "begrundelse": "Nævnet har side hos Nævnenes Hus; praksis ligger som referater i årsberetninger 2019-2025 (PDF)."
+  }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 28 · kanter: 44
+Noder: 33 · kanter: 51
 
 ```mermaid
 flowchart LR
@@ -20,6 +20,8 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_slots_og_kulturstyrelsen["Slots- og Kulturstyrelsen"]:::instans
     kilde_fbb["FBB – Fredede og Bevaringsværdige Bygninger (register, inkl. SAVE-registreringer)"]:::kilde
+    kilde_ophavsretslicensnaevnets_kendelser["Ophavsretslicensnævnets kendelser (slks.dk og kum.dk)"]:::kilde
+    kilde_radio_og_tv_naevnets_afgoerelser["Radio- og tv-nævnets afgørelser og udtalelser (slks.dk)"]:::kilde
     kilde_retskrivningsordbogen["Retskrivningsordbogen"]:::kilde
     kilde_slks_fredningsafgoerelser["Slots- og Kulturstyrelsens og Kulturministeriets afgørelser i fredningssager (publiceret på slks.dk)"]:::kilde
     org_statsanerkendte_museer["Statsanerkendte museer (arkæologisk ansvar ved anlægsarbejde)"]:::kilde
@@ -31,12 +33,15 @@ flowchart LR
     sty_kulturarvsstyrelsen["Kulturarvsstyrelsen (nedlagt)"]:::nedlagt
     sty_kulturstyrelsen["Kulturstyrelsen (nedlagt)"]:::nedlagt
     lov_dansk_sprognaevn["Bekendtgørelse af lov om Dansk Sprognævn"]:::retsakt
+    lov_filmloven["Bekendtgørelse af lov om film (filmloven)"]:::retsakt
     lov_radio_og_fjernsynsloven["Bekendtgørelse af lov om radio- og fjernsynsvirksomhed m.v."]:::retsakt
     bek_dansk_sprognaevns_virksomhed["Bekendtgørelse om Dansk Sprognævns virksomhed og sammensætning (BEK nr. 1059 af 22/09/2024)"]:::retsakt
+    bek_medieraadet_boern_unge["Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold (BEK nr. 978 af 18/06/2020)"]:::retsakt
     bek_slks_henlaeggelse["Bekendtgørelse om henlæggelse af kulturministerens opgaver efter bygningsfredningsloven til Slots- og Kulturstyrelsen (BEK nr. 1566 af 09/12/2024)"]:::retsakt
     bek_bygningsfredning_arbejder["Bekendtgørelse om visse typer af bygningsarbejder vedrørende fredede bygninger, der ikke kræver forudgående tilladelse (Underretningsbekendtgørelsen) (BEK nr. 1565 af 09/12/2024)"]:::retsakt
     vejl_lokalplaner_og_kulturarv["Lokalplaner og kulturarv – en guide (Slots- og Kulturstyrelsen)"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
+    lov_dansk_retskrivning["Lov om dansk retskrivning (retskrivningsloven, lov nr. 332 af 14/05/1997)"]:::retsakt
     lov_ophavsretsloven["Lov om ophavsret (ophavsretsloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_kulturbidragsloven["Lov om visse medietjenesteudbyderes bidrag til fremme af dansk kultur (kulturbidragsloven)"]:::retsakt
@@ -86,6 +91,13 @@ flowchart LR
     raad_dansk_sprognaevn -->|udsteder| kilde_retskrivningsordbogen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| min_kultur
     min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
+    min_kultur -->|ressortansvar| bek_medieraadet_boern_unge
+    min_kultur -->|ressortansvar| lov_filmloven
+    lov_filmloven -->|hjemmel_for| bek_medieraadet_boern_unge
+    lov_dansk_retskrivning -.->|hjemmel_for| raad_dansk_sprognaevn
+    naevn_ophavsretslicensnaevnet -->|udsteder| kilde_ophavsretslicensnaevnets_kendelser
+    naevn_radio_og_tv_naevnet -->|udsteder| kilde_radio_og_tv_naevnets_afgoerelser
+    naevn_biblioteksafgiftsnaevnet -->|klageinstans| sty_slots_og_kulturstyrelsen
 ```
 
 [← Overblik](oversigt.md)

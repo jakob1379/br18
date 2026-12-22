@@ -1,0 +1,155 @@
+[
+ {
+  "emne": "Fagtidsskrifter og private ankenævn",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse org-voldgiftsnaevnet-byggeri.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Voldgiftsnævnets egen side (voldgift.dk/kendelser) viser, at kendelser offentliggøres anonymiseret efter parternes tilsagn i T:BB (Karnov), KfE (Djøf) og hos Pandektes (abonnement). Åbent 2026-12-22: ingen noder for T:BB, KfE og PandektesByg (indhold, licens, citatmønstre) og for andre private ankenævn og taksationsmyndigheder; miljøretlige samlinger ikke undersøgt ud over MRF-portalen på jura.ku.dk.",
+  "kilder": [
+   "https://voldgift.dk/kendelser/",
+   "https://www.danskindustri.dk/brancher/di-byggeri/viden-og-vejledning/byggejura/samarbejde-og-tvistlosning/voldgift/"
+  ],
+  "begrundelse": "Voldgiftsnævnets side og DI-side læst; to søgninger; T:BB/KfE ikke egne noder."
+ },
+ {
+  "emne": "Gældende konsolideringer af nævns- og proceslove",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-voldgiftsloven.hjemmel",
+   "lov-voldgiftsloven.url",
+   "lov-voldgiftsloven.identifikatorer",
+   "kant min-justits|ressortansvar|lov-voldgiftsloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://www.retsinformation.dk/eli/lta/2013/1374",
+   "https://www.retsinformation.dk/eli/lta/2025/448",
+   "https://www.retsinformation.dk/eli/lta/2005/553",
+   "https://www.retsinformation.dk/eli/lta/2016/1658",
+   "https://www.retsinformation.dk/eli/lta/2016/1715"
+  ],
+  "begrundelse": "lov-kørsel viser: ingen LBK for plan-, MFKN-, forsynings- og voldgiftsloven; retsplejelov LBK 1330/2026; øvrige i registry. Voldgiftsloven mangler node, leveret."
+ },
+ {
+  "emne": "Historiske afgørelser fra Statsforvaltningen og NMKN",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "2012-bilag på ft.dk angiver, at NMKN's afgørelser blev offentliggjort på nmknafgoerelser.dk; domænet kan ikke åbnes 2026-12-22 (TLS-fejl). Rigsrevisionen siger, at Statsforvaltningen kun lagde få udtalelser på nettet. Intet arkiv for ældre afgørelser fundet; MFKN's database er på mfkn.naevneneshus.dk.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://nmknafgoerelser.dk/"
+  ],
+  "begrundelse": "To søgninger og forsøg på nmknafgoerelser.dk; ingen officiel side kunne citeres."
+ },
+ {
+  "emne": "Klageadgang efter gassikkerhedsloven efter lov 1637/2025 og fusionen 1/1/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-erhvervsankenaevnet|klageinstans|sty-erhvervsstyrelsen",
+   "kant min-erhverv|ressortansvar|lov-gassikkerhedsloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://www.retsinformation.dk/eli/lta/2019/30",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen"
+  ],
+  "begrundelse": "LBK 257/2026 kap. 8 § 30 og autorisationsloven § 35 læst på Retsinformation; fusionen belagt på erhvervsstyrelsen.dk."
+ },
+ {
+  "emne": "Klagebestemmelsernes paragrafnumre",
+  "udfald": "lukket",
+  "paastande": [
+   "kant dom-domstolene|domstolsproevelse|kommune-alle",
+   "kant naevn-planklagenaevnet|klageinstans|kommune-alle",
+   "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+   "kant naevn-energiklagenaevnet|klageinstans|kommune-alle",
+   "kant naevn-energiklagenaevnet|klageinstans|min-klima-energi-og-forsyning",
+   "kant sty-ankestyrelsen|tilsyn|kommune-alle"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://www.retsinformation.dk/eli/lta/2026/465",
+   "https://www.retsinformation.dk/eli/lta/2026/544",
+   "https://www.retsinformation.dk/eli/lta/2026/13"
+  ],
+  "begrundelse": "Alle seks love læst i gældende LBK på Retsinformation; paragraffer og citater fundet."
+ },
+ {
+  "emne": "Klagevej for afgørelser efter beredskabsloven (brandsyn, påbud, tekniske forskrifter)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "2026-12-22: LBK 1741/2025 har ingen klagebestemmelse for brandsyn eller påbud; § 33 a, stk. 2 bemyndiger ministeren til at fastsætte regler om adgang til at påklage BRS' afgørelser efter § 33, § 70, stk. 4 og 6 og § 79, stk. 5, herunder at de ikke kan indbringes for ministeren; § 58 afskærer klage over beredskabspligt. BEK 2341/2021 har ingen klageregler. Kommunal klagevej og § 60-selskaber stadig ikke belagt.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1741",
+   "https://www.retsinformation.dk/eli/lta/2021/2341",
+   "https://www.retsinformation.dk/eli/lta/2016/1639"
+  ],
+  "begrundelse": "Lov og to bekendtgørelser søgt på klage/indbringes; kun bemyndigelsen i § 33 a, stk. 2 fundet."
+ },
+ {
+  "emne": "Voldgiftsnævnets kendelser",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse org-voldgiftsnaevnet-byggeri.adgang"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://voldgift.dk/kendelser/"
+  ],
+  "begrundelse": "Nævnets egen side beskriver offentliggørelse og betalt adgang via udbyderne."
+ },
+ {
+  "emne": "EU-niveau for klage og håndhævelse",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [
+   "eu-dir-2014-52",
+   "eu-dir-2007-66",
+   "lov-miljoevurderingsloven|implementerer_EU|eu-dir-2011-92",
+   "lov-miljoevurderingsloven|implementerer_EU|eu-dir-2014-52",
+   "lov-klagenaevn-for-udbud-loven|implementerer_EU|eu-dir-2007-66"
+  ],
+  "ny_beskrivelse": "Registry har allerede 2014/52/EU, 2007/66/EF (ændrer 89/665/EØF og 92/13/EØF) og kanterne fra miljøvurderingsloven og Klagenævnet for Udbud-loven. Åbent: EU-Domstolens præjudicielle rolle passer ikke i nogen kanttype; 92/13/EØF (forsyningsvirksomhed) og 2014/24/25 er ikke egne noder.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/448"
+  ],
+  "begrundelse": "Registry-søgning viser dækning; præjudiciel rolle kan ikke udtrykkes som kant."
+ },
+ {
+  "emne": "Konkurrenceankenævnets afgørelsesportal",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse naevn-konkurrenceankenaevnet.url"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/",
+   "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/tidligere-afgoerelser/"
+  ],
+  "begrundelse": "Nævnets side hos Nævnenes Hus fundet; afgørelser offentliggøres på kfst.dk."
+ },
+ {
+  "emne": "Ombudsmandens udtalelsesdatabase",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-fob-database.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Udtalelsesdatabasen ligger på ombudsmanden.dk/find-viden/udtalelser (FOB-sager fra 1980). Ingen RSS- eller API-adresse fundet på find-viden eller udtalelser 2026-12-22; kun nyhedsabonnement.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://www.ombudsmanden.dk/find-viden",
+   "https://www.ombudsmanden.dk/find-viden/udtalelser"
+  ],
+  "begrundelse": "Siderne læst og søgt på RSS; ingen feed fundet."
+ }
+]

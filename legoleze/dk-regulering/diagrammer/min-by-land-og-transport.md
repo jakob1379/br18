@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 95 · kanter: 165
+Noder: 101 · kanter: 175
 
 ```mermaid
 flowchart LR
@@ -30,6 +30,7 @@ flowchart LR
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans
     sty_vejdirektoratet["Vejdirektoratet"]:::instans
+    kilde_havarikommissionen_undersoegelsesresultater["Havarikommissionens undersøgelsesresultater (luftfart og jernbane)"]:::kilde
     kilde_jernbanenaevnet_afgoerelser["Jernbanenævnets afgørelser, beretninger m.v."]:::kilde
     org_ladepunktsoperatoerer["Operatører af offentligt tilgængelige ladepunkter (ladepunktsoperatører)"]:::kilde
     kilde_plandata["Plandata.dk"]:::kilde
@@ -43,6 +44,7 @@ flowchart LR
     naevn_taksationsmyndighederne["Taksationskommissionerne og overtaksationskommissionerne (efter vejloven)"]:::klage
     min_erhverv["Erhvervsministeriet"]:::ministerium
     min_miljoe["Miljøministeriet"]:::ministerium
+    bek_planklage_udnyttelse_klagefrist["Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet) (ophævet)"]:::nedlagt
     sty_bolig_og_planstyrelsen["Bolig- og Planstyrelsen (nedlagt)"]:::nedlagt
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
     min_by_land_og_kirke["By-, Land- og Kirkeministeriet (nedlagt)"]:::nedlagt
@@ -50,6 +52,9 @@ flowchart LR
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
     eu_dir_2014_94["Europa-Parlamentets og Rådets direktiv 2014/94/EU af 22. oktober 2014 om etablering af infrastruktur for alternative drivmidler (AFID) (ophævet)"]:::nedlagt
     sty_trafik_bygge_og_boligstyrelsen["Trafik-, Bygge- og Boligstyrelsen (omdøbt)"]:::nedlagt
+    vejl_ab18["AB 18 – Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed"]:::retsakt
+    vejl_abr18["ABR 18 – Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed"]:::retsakt
+    vejl_abt18["ABT 18 – Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed"]:::retsakt
     bek_klagenaevn_sagsbehandlingslofter["Bekendtgørelse om (mål for) sagsbehandlingslofter i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet (BEK nr. 1555 af 2025; præcis titel ikke set)"]:::retsakt
     bek_banedanmark_opgaver["Bekendtgørelse om Banedanmarks opgaver og beføjelser (BEK nr. 855 af 2023)"]:::retsakt
     bek_faerdselsstyrelsen_opgaver["Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (BEK nr. 787 af 2025)"]:::retsakt
@@ -58,6 +63,7 @@ flowchart LR
     bek_trafikstyrelsen_opgaver["Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 169 af 2026)"]:::retsakt
     bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
+    bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_pkn_forretningsorden["Bekendtgørelse om forretningsorden for Planklagenævnet (BEK nr. 20 af 11/01/2024)"]:::retsakt
     bek_pkn_gebyr["Bekendtgørelse om gebyr for indbringelse af klager for Planklagenævnet (BEK nr. 108 af 28/01/2017)"]:::retsakt
     bek_projektbekendtgoerelsen["Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg (projektbekendtgørelsen)"]:::retsakt
@@ -163,7 +169,7 @@ flowchart LR
     lov_afi_loven -->|implementerer_EU| eu_dir_2014_94
     lov_afi_loven -->|implementerer_EU| eu_reg_2023_1804
     lov_planloven -->|implementerer_EU| eu_dir_1992_43
-    lov_planloven -.->|implementerer_EU| eu_dir_2009_147
+    lov_planloven -->|implementerer_EU| eu_dir_2009_147
     lov_planloven -.->|implementerer_EU| eu_dir_2012_18
     min_by_land_og_transport -->|klageinstans| sty_vejdirektoratet
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| min_by_land_og_transport
@@ -270,6 +276,16 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     dom_domstolene -->|domstolsproevelse| min_by_land_og_transport
     dom_domstolene -->|domstolsproevelse| naevn_jernbanenaevnet
+    sty_havarikommissionen -->|udsteder| kilde_havarikommissionen_undersoegelsesresultater
+    lov_luftfartsloven -->|hjemmel_for| sty_havarikommissionen
+    sty_trafikstyrelsen -->|klageinstans| sty_faerdselsstyrelsen
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
+    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
+    bek_planlov_habitat -->|implementerer_EU| eu_dir_2009_147
+    min_by_land_og_transport -->|ressortansvar| bek_planlov_habitat
+    lov_planklagenaevnsloven -->|hjemmel_for| bek_planklage_udnyttelse_klagefrist
+    lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -.->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

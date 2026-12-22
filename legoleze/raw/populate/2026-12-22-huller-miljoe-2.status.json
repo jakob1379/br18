@@ -1,0 +1,120 @@
+[
+ {
+  "emne": "Miljøvurderingsloven: ressort, VVM-delegation og klagebestemmelser (bestridt kant)",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+   "kant min-miljoe|delegation|sty-miljoestyrelsen",
+   "kant lov-miljoevurderingsloven|hjemmel_for|sty-miljoestyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsinformations ministeriefelt for LBK 4/2023 og LOV 560/2025 angiver Ministeriet for Natur og Dyrevelfærd, så ressortkanten holder. Delegation til Miljøstyrelsen sker ved BEK 1514/2021 (Miljøministeriet), § 1, nr. 18; § 17 og klagekapitlet er læst (MFKN § 49, Energiklagenævnet efter BEK 576/2025). Åbent: om delegationen fra miljøministeren er tilpasset, nu hvor loven hører under MNDV. Søgt 2026-12-22 på Retsinformation.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/4",
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://www.retsinformation.dk/eli/lta/2025/576"
+  ],
+  "begrundelse": "Læst lov-kommando og tekst for LBK 4/2023, BEK 1514/2021, BEK 576/2025, LOV 560/2025, LOV 355/2026. Delegation og § 17 leveret; tilpasning til ressortskifte ikke fundet."
+ },
+ {
+  "emne": "POP-forordningens danske supplerende regler",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-pop-opgaver.hjemmel",
+   "bek-pop-opgaver.url",
+   "bek-pop-opgaver.identifikatorer",
+   "kant lov-kemikalieloven|hjemmel_for|bek-pop-opgaver",
+   "kant min-miljoe|ressortansvar|bek-pop-opgaver",
+   "kant bek-pop-opgaver|henviser_til|eu-reg-2019-1021",
+   "kant bek-pop-opgaver|henviser_til|lov-miljoebeskyttelsesloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK 1567/2022 udfører POP-forordningens opgaver efter kemikalieloven; tilsyn efter kemikalieloven og miljøbeskyttelseslovens kapitel 9. Åbent: selve straffebestemmelserne for POP-overtrædelser er ikke læst (2026-12-22).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/1567"
+  ],
+  "begrundelse": "Katalog og Retsinformation: fandt BEK 1567/2022. Straffebestemmelser ikke søgt i kemikalieloven."
+ },
+ {
+  "emne": "Spildevandsbekendtgørelsen: gældende nummer og revision efter direktiv 2024/3019",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse bek-spildevand.url",
+   "kant bek-spildevand|henviser_til|eu-dir-2024-3019"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK 1446 af 27/11/2025 er gældende på Retsinformation (eli/lta/2025/1446) og afløste BEK 866/2025 (historisk); nummerspørgsmålet er afgjort. Revisionen er afledt af direktiv 2024/3019. Åbent: om revisionen kræver lovændring; afgrænsningsnotatet siger kun, at bekendtgørelsen udstedes i medfør af miljøbeskyttelsesloven. Ingen implementerer_EU-kant, før de nye bekendtgørelser findes.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf"
+  ],
+  "begrundelse": "Retsinformation lov-kommando og MST-notat læst. Lovændringsbehov ikke fastslået."
+ },
+ {
+  "emne": "Søgsmålsfrist efter jordforureningslovens § 87",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse lov-jordforureningsloven.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/964"
+  ],
+  "begrundelse": "§ 87 stk. 1 (12 måneder) læst i LBK 964/2026; Retsinformation viser ingen senere ændringer. Fristen ligger i eksisterende kant dom-domstolene|domstolsproevelse|naevn-miljoe-og-foedevareklagenaevnet. Url leveret."
+ },
+ {
+  "emne": "VEJ nr. 9139 af 25/02/2019 – ukendt titel",
+  "udfald": "lukket",
+  "paastande": [
+   "vejl-bygge-anlaegsaffald-2019.dokumenttyper",
+   "vejl-bygge-anlaegsaffald-2019.url",
+   "vejl-bygge-anlaegsaffald-2019.identifikatorer",
+   "kant sty-miljoestyrelsen|udsteder|vejl-bygge-anlaegsaffald-2019",
+   "kant min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019",
+   "kant vejl-bygge-anlaegsaffald-2019|henviser_til|lov-miljoebeskyttelsesloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9139"
+  ],
+  "begrundelse": "Titel Vejledning om håndtering af bygge- og anlægsaffald, udgiver Miljøstyrelsen, ministerium KEFM pr. Retsinformation. Node og kanter leveret."
+ },
+ {
+  "emne": "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse bek-affaldsaktoer.url",
+   "rettelse bek-affaldsaktoer.hjemmel",
+   "bek-affald-import-eksport.hjemmel",
+   "bek-affald-import-eksport.url",
+   "bek-affald-import-eksport.identifikatorer",
+   "kant min-klima-energi-og-forsyning|ressortansvar|bek-affald-import-eksport",
+   "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-affald-import-eksport",
+   "kant sty-energistyrelsen|udsteder|bek-affald-import-eksport"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gældende affaldsaktørbekendtgørelse er BEK 1743/2024 (eli/lta/2024/1743), udstedt af KEFM/Energistyrelsen; import/eksport er BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3). Åbent: snitfladen mod MST's Cirkulær Økonomi og eventuelle ændringsbekendtgørelser er ikke belagt (2026-12-22).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.retsinformation.dk/eli/lta/2026/1006"
+  ],
+  "begrundelse": "lov og tekst på begge bekendtgørelser; Retsinformation viser ingen senere ændringer for 1743/2024. Baseline-konflikt MST/ENS uløst."
+ },
+ {
+  "emne": "Branchevejledninger og faglige publikationer ikke kortlagt",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse org-tekniq.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "TEKNIQ's url er leveret (tekniq.dk). Resten er ikke kortlagt: bfa-ba.dk-forsiden har ingen tekst om branchevejledninger eller genbrugsvilkår; støjstandarder, BAT-referencer, DANVA/Dansk Fjernvarme-vejledninger og Teknologisk Instituts publikationer er ikke undersøgt (2026-12-22).",
+  "kilder": [
+   "https://www.tekniq.dk/",
+   "https://bfa-ba.dk/"
+  ],
+  "ny_type": "andet",
+  "begrundelse": "Bredt kortlægningshul; kun TEKNIQ-url kunne belægges. BFA's forside nævner hverken vejledninger eller vilkår."
+ }
+]

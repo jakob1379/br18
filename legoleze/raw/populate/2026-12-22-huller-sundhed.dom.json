@@ -1,0 +1,14 @@
+[
+  {"hvor": "kilde-patienterstatningen-afgoerelser.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-patienterstatningen-afgoerelser.url", "dom": "baerer", "grund": ""},
+  {"hvor": "kilde-patienterstatningen-afgoerelser.adgang", "dom": "baerer", "grund": ""},
+  {"hvor": "kant org-patienterstatningen|udsteder|kilde-patienterstatningen-afgoerelser", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-styrelsen-for-patientklager", "dom": "baerer", "grund": ""},
+  {"hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse sty-sundhedsstyrelsen.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse sty-styrelsen-for-patientsikkerhed.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-ankenaevnet-for-patienterstatningen.dokumenttyper", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-abortnaevnet.url", "dom": "baerer", "grund": ""},
+  {"hvor": "rettelse naevn-abortankenaevnet.url", "dom": "baerer", "grund": ""}
+]

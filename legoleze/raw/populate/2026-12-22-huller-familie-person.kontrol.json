@@ -1,0 +1,167 @@
+[
+ {
+  "hvor": "naevn-adoptionssamraadet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "naevn-adoptionssamraadet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-boernesagkyndige-undersoegelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "VEJ#LOKDOK15",
+   "UniqueDocumentId": "256658",
+   "DocumentTitle": "Vejledning om børnesagkyndige undersøgelser",
+   "Year": "2026",
+   "DiesSigni": "2026-06-10",
+   "Status": "Valid",
+   "Number": "9572",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "vejl-boernesagkyndige-undersoegelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "vejl-boernesagkyndige-undersoegelser.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "VEJ#LOKDOK15",
+   "UniqueDocumentId": "256658",
+   "DocumentTitle": "Vejledning om børnesagkyndige undersøgelser",
+   "Year": "2026",
+   "DiesSigni": "2026-06-10",
+   "Status": "Valid",
+   "Number": "9572",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "vejl-boernesagkyndige-undersoegelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "VEJ#LOKDOK15",
+   "UniqueDocumentId": "256658",
+   "DocumentTitle": "Vejledning om børnesagkyndige undersøgelser",
+   "Year": "2026",
+   "DiesSigni": "2026-06-10",
+   "Status": "Valid",
+   "Number": "9572",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+   "lovtidende": "VEJ nr. 9572 af 10/06/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|naevn-adoptionssamraadet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-adoptionsloven|hjemmel_for|naevn-adoptionssamraadet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-adoptionsnaevnet|klageinstans|naevn-adoptionssamraadet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-adoptionsnaevnet|tilsyn|naevn-adoptionssamraadet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/669",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|vejl-boernesagkyndige-undersoegelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9572",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Socialministeriet"
+  }
+ },
+ {
+  "hvor": "rettelse naevn-adoptionsnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/adoptionsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://foedevarestyrelsen.dk/lovstof/vejledninger/offentliggoerelsesvejledning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-foedevarestyrelsen-lovstof.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-foedevarestyrelsen|udsteder|kilde-foedevarestyrelsen-lovstof",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-foedevarestyrelsen|udsteder|kilde-findsmiley",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1225",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1225",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1225",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-findsmiley.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-det-veterinaere-sundhedsraad.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1711",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/nyheder/faglige-nyheder/2023/jan/udtalelse-om-korrigering-af-oerestilling-hos-hunde",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

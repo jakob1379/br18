@@ -1,0 +1,106 @@
+[
+ {
+  "emne": "BR18 og byggevarebekendtgørelserne: hjemmels-§§ og EU-note",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-byggeloven|hjemmel_for|bek-br18",
+   "kant bek-br18|implementerer_EU|eu-dir-2010-31",
+   "rettelse bek-br18.hjemmel",
+   "kant lov-byggeloven|hjemmel_for|bek-byggevarer-cpr2011"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2025/1832"
+  ],
+  "begrundelse": "BR18-præamblen (BEK 1399) læst: byggelovs-§§, BEK 1197/2018 (ikke 982) og direktiv 2010/31 i noten. BEK 1832 præamble citeret."
+ },
+ {
+  "emne": "BR18: gældende BEK/ELI, versionskæde og kommende bygningsreglement",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse bek-br18.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gældende BR18 er BEK 1399 af 12/12/2019 (ELI https://www.retsinformation.dk/eli/lta/2019/1399), senest ændret ved BEK 1228 af 03/12/2026; den oprindelige BEK 1615/2017 trådte i kraft 1/1/2018. Åbent: det helhedsorienterede bygningsreglement. SBST's tids- og handlingsplan (set 22/12/2026) siger trinvis implementering 2025-2028 og status ultimo 2026; at kap. 5 Brand omlægges, står ikke på siden.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2026/1228",
+   "https://www.retsinformation.dk/eli/lta/2017/1615",
+   "https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/tids-og-handlingsplan"
+  ],
+  "begrundelse": "Retsinformation lov og tekst på 1399, 1228, 1615; sbst.dk-plan læst. Kommende reglement kan ikke leveres som kant eller rettelse."
+ },
+ {
+  "emne": "Byggeskadeforsikring: bekendtgørelser og udfasning (L 77, 2026-27)",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-byggeskadeforsikring.hjemmel",
+   "bek-byggeskadeforsikring.url",
+   "bek-byggeskadeforsikring.identifikatorer",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring",
+   "kant lov-byggeloven|hjemmel_for|bek-byggeskadeforsikring"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Bekendtgørelsen om ordningen er BEK 1292 af 24/10/2007 (ændret senest ved BEK 1492/2016); oprettet som node bek-byggeskadeforsikring. L 77 (2026-27), fremsat 21/10/2026, står på Retsinformation som vedtaget (110 for, 1 imod), 3. behandling 3/12/2026, ikrafttræden 1/1/2027 (§ 2). Åbent: lovens nummer og ophævelse af BEK 1292/2007 er ikke set (kataloget når kun til 11/11/2026; lovforslaget nævner ikke ophævelse). Soeg 22/12/2026 i Retsinformation og via websoeg.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2007/1292",
+   "https://www.retsinformation.dk/eli/ft/202612L00077",
+   "https://hoeringsportalen.dk/Hearing/Details/71424"
+  ],
+  "begrundelse": "Katalog, lov-kommando på BEK 1292, lovforslagets tekst og høringsside læst; ft.dk gav 403. Loven er ikke udkommet i kataloget."
+ },
+ {
+  "emne": "Byggevarebekendtgørelserne BEK 1831/2025 og 1832/2025",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-byggevarer-cpr2011.hjemmel",
+   "rettelse bek-byggevarer-cpr2011.url",
+   "rettelse bek-byggevarer-cpr2024.identifikatorer",
+   "kant bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+   "kant sty-erhvervsstyrelsen|tilsyn|bek-byggevarer-cpr2024",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2024",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2026/10",
+   "https://www.retsinformation.dk/eli/lta/2026/11",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Alle fire bekendtgørelser og BEK 514/2026 læst. 1832 ophæver 1465; BEK 10 ændrer 1832, BEK 11 ændrer 1831; begge udstedt 22/12/2025, i kraft 8/1/2026."
+ },
+ {
+  "emne": "Klagevej for afgørelser om byggevarer",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ingen administrativ klagevej fundet, og Erhvervsankenævnet er ikke hjemlet. BEK 1831 og 1832 § 8, stk. 2: afgørelser efter byggelovens § 31 A eller bekendtgørelsen kan ikke indbringes for ministeren. BEK 519/2023 § 15, stk. 2 afskærer klage over SBST-afgørelser efter § 12 (byggelovens beføjelser). Byggelovens § 31 D, stk. 2 tillader at afskære klage. Domstolsprøvelse er den eneste vej; blokering af onlinegrænseflader afgøres af domstolene (§ 7, stk. 2). Søgt 22/12/2026.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2023/519",
+   "https://www.retsinformation.dk/eli/lta/2016/1178"
+  ],
+  "begrundelse": "Læst bekendtgørelser, BEK 519 og byggeloven; nævnets vejledning har ingen byggevarehit. Ingen kantform for fravær af klageadgang."
+ },
+ {
+  "emne": "Klagevej for SBST's og certificeringsorganernes afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-boern-aeldre-og-bolig|klageinstans|sty-social-og-boligstyrelsen"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Certificeringsorganets afgørelser efter BEK 1693/2023 kan ikke påklages til en administrativ myndighed (§ 41). SBST's afgørelser om skorstensfejeres etablering (BEK 541/2017 kap. 2) kan ikke indbringes for ministeren eller anden administrativ myndighed (§ 25). Generelt kan SBST-afgørelser påklages til ministeren efter BEK 519/2023 § 15, stk. 1, undtagen efter bl.a. § 12. Ikke fundet: DANAKs eventuelle rolle som klageinstans.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "https://www.retsinformation.dk/eli/lta/2017/541",
+   "https://www.retsinformation.dk/eli/lta/2023/519"
+  ],
+  "begrundelse": "Læst BEK 1693 (§ 41), BEK 541 (§ 25), BEK 519 (§ 15). Fraværet af klageadgang kan ikke leveres som kant."
+ }
+]

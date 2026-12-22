@@ -40,7 +40,7 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - An abolished or renamed body is recorded on its successor with "tidligere navn".
 - Registry text is in Danish.
 - `populate.py apply` writes the findings file's `omraade` as the edge's domain tag; replace it with real domain tags afterwards.
-- A data gap that stays open goes in the registry's `huller` list.
+- A data gap that stays open goes in the registry's `huller` list. A gap is settled through a status file and `populate.py huller`, and is removed only when every claim it rests on is `verificeret`.
 
 ## Catalog edges read from a document's text
 

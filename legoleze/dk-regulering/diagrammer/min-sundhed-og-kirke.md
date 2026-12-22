@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 55 · kanter: 113
+Noder: 58 · kanter: 119
 
 ```mermaid
 flowchart LR
@@ -35,8 +35,10 @@ flowchart LR
     kilde_stpk_disciplinaernaevn_afgoerelser["Afgørelser fra Sundhedsvæsenets Disciplinærnævn (stpk.dk)"]:::kilde
     kilde_stpk_erstatningsdomme["Domme fra erstatningsområdet (stpk.dk)"]:::kilde
     org_patienterstatningen["Patienterstatningen"]:::kilde
+    kilde_patienterstatningen_afgoerelser["Patienterstatningens arkiv over tidligere afgørelser"]:::kilde
     kilde_stpk_publikationer["Publikationer, årsrapporter og praksissammenfatninger (stpk.dk)"]:::kilde
     kilde_stps_tilsynsrapporter["Tilsynsrapporter (Styrelsen for Patientsikkerhed)"]:::kilde
+    kilde_trossamfundsregistret["Trossamfundsregistret (liste over anerkendte trossamfund og menigheder)"]:::kilde
     naevn_abortankenaevnet["Abortankenævnet"]:::klage
     naevn_abortnaevnet["Abortnævnet"]:::klage
     naevn_ankenaevnet_for_besoegsrestriktioner["Ankenævnet for Besøgsrestriktioner"]:::klage
@@ -45,6 +47,7 @@ flowchart LR
     naevn_det_psykiatriske_ankenaevn["Det Psykiatriske Ankenævn"]:::klage
     naevn_det_psykiatriske_patientklagenaevn["Det Psykiatriske Patientklagenævn"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
+    ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
@@ -69,11 +72,11 @@ flowchart LR
     lov_menighedsraadsloven["Lov om menighedsråd"]:::retsakt
     lov_sundhedsloven["Sundhedsloven"]:::retsakt
     lov_trossamfundsloven["Trossamfundsloven (lov om trossamfund uden for folkekirken)"]:::retsakt
-    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsstyrelsen
+    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsstyrelsen
     min_sundhed_og_kirke -.->|ressortansvar| sty_styrelsen_for_patientsikkerhed
-    min_sundhed_og_kirke -.->|ressortansvar| sty_styrelsen_for_patientklager
+    min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientklager
     min_sundhed_og_kirke -.->|ressortansvar| sty_laegemiddelstyrelsen
-    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsdatastyrelsen
+    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsdatastyrelsen
     min_sundhed_og_kirke -->|ressortansvar| sty_statens_serum_institut
     min_sundhed_og_kirke -.->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_sundhedsvaesenets_disciplinaernaevn
@@ -182,6 +185,12 @@ flowchart LR
     min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
     dom_domstolene -->|domstolsproevelse| naevn_ankenaevnet_for_patienterstatningen
     dom_domstolene -->|domstolsproevelse| sty_styrelsen_for_patientsikkerhed
+    min_sundhed_og_kirke -->|udsteder| kilde_trossamfundsregistret
+    lov_trossamfundsloven -->|hjemmel_for| kilde_trossamfundsregistret
+    ombud_folketingets_ombudsmand -->|tilsyn| raad_menighedsraadene
+    ombud_folketingets_ombudsmand -->|tilsyn| raad_kirkegaardsbestyrelser
+    ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_stiftsoevrighederne
+    org_patienterstatningen -->|udsteder| kilde_patienterstatningen_afgoerelser
 ```
 
 [← Overblik](oversigt.md)

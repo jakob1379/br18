@@ -1,0 +1,473 @@
+[
+ {
+  "hvor": "kilde-dkbb-afgoerelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-pvs-vederlag.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-pvs-vederlag.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "254137",
+   "DocumentTitle": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-12-03",
+   "Status": "Valid",
+   "Number": "1519",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-pvs-vederlag.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "254137",
+   "DocumentTitle": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-12-03",
+   "Status": "Valid",
+   "Number": "1519",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-pvs-vederlag.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "254137",
+   "DocumentTitle": "Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v.",
+   "Year": "2025",
+   "DiesSigni": "2025-12-03",
+   "Status": "Valid",
+   "Number": "1519",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1519",
+   "lovtidende": "BEK nr. 1519 af 03/12/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "185685",
+   "DocumentTitle": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen",
+   "Year": "2016",
+   "DiesSigni": "2016-12-14",
+   "Status": "Valid",
+   "Number": "1578",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "185685",
+   "DocumentTitle": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen",
+   "Year": "2016",
+   "DiesSigni": "2016-12-14",
+   "Status": "Valid",
+   "Number": "1578",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "185685",
+   "DocumentTitle": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen",
+   "Year": "2016",
+   "DiesSigni": "2016-12-14",
+   "Status": "Valid",
+   "Number": "1578",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2016/1578",
+   "lovtidende": "BEK nr. 1578 af 14/12/2016"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-patenter-og-scc.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-patenter-og-scc.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "226281",
+   "DocumentTitle": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater",
+   "Year": "2021",
+   "DiesSigni": "2021-11-24",
+   "Status": "Valid",
+   "Number": "2111",
+   "PopularTitle": "Patentbekendtgørelsen",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-patenter-og-scc.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "226281",
+   "DocumentTitle": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater",
+   "Year": "2021",
+   "DiesSigni": "2021-11-24",
+   "Status": "Valid",
+   "Number": "2111",
+   "PopularTitle": "Patentbekendtgørelsen",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-patenter-og-scc.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "226281",
+   "DocumentTitle": "Bekendtgørelse om patenter og supplerende beskyttelsescertifikater",
+   "Year": "2021",
+   "DiesSigni": "2021-11-24",
+   "Status": "Valid",
+   "Number": "2111",
+   "PopularTitle": "Patentbekendtgørelsen",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2021/2111",
+   "lovtidende": "BEK nr. 2111 af 24/11/2021"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-pvs-vederlag",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-pvs-haandhaevelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-patenter-og-scc",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-pvs-vederlag",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-vederlag",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-designloven|hjemmel_for|bek-pvs-vederlag",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1519",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-designloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1578",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-patenter-og-scc",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2111",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-dkbb-afgoerelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-bygningssagkyndige|udsteder|kilde-dkbb-afgoerelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-ejendomsformidling|hjemmel_for|naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-apv-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-rn-kendelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://rn.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dnfe-kendelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-godkendte-revisorer.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

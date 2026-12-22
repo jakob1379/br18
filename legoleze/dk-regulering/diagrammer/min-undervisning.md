@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 18 · kanter: 23
+Noder: 21 · kanter: 28
 
 ```mermaid
 flowchart LR
@@ -16,6 +16,7 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_undervisning["Undervisningsministeriet"]:::ministerium
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
+    raad_dansk_sprognaevn["Dansk Sprognævn"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_stil["Styrelsen for It og Læring (STIL)"]:::instans
     sty_stuk["Styrelsen for Undervisning og Kvalitet (STUK)"]:::instans
@@ -25,9 +26,11 @@ flowchart LR
     naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
     naevn_tvistighedsnaevnet["Tvistighedsnævnet"]:::klage
     bek_ankenaevn_praktikvirksomheder["Bekendtgørelse om Ankenævnet vedrørende Praktikvirksomheder (BEK nr. 1517 af 13/12/2007)"]:::retsakt
+    bek_stuk_opgaver["Bekendtgørelse om Styrelsen for Undervisning og Kvalitet"]:::retsakt
     bek_tvistighedsnaevnet["Bekendtgørelse om Tvistighedsnævnet"]:::retsakt
     bek_forretningsorden_klagenaevnet_specialundervisning["Bekendtgørelse om forretningsorden for Klagenævnet for Specialundervisning (BEK nr. 998 af 15/09/2014)"]:::retsakt
     lov_folkeskoleloven["Folkeskoleloven"]:::retsakt
+    lov_dansk_retskrivning["Lov om dansk retskrivning (retskrivningsloven, lov nr. 332 af 14/05/1997)"]:::retsakt
     lov_gymnasieloven["Lov om de gymnasiale uddannelser (gymnasieloven)"]:::retsakt
     lov_erhvervsuddannelser["Lov om erhvervsuddannelser (erhvervsuddannelsesloven)"]:::retsakt
     lov_friskoleloven["Lov om friskoler og private grundskoler m.v. (friskoleloven)"]:::retsakt
@@ -53,6 +56,11 @@ flowchart LR
     lov_friskoleloven -.->|hjemmel_for| sty_stuk
     lov_gymnasieloven -.->|hjemmel_for| sty_stuk
     lov_folkeskoleloven -->|implementerer_EU| eu_dir_2005_36
+    min_undervisning -->|ressortansvar| lov_dansk_retskrivning
+    lov_dansk_retskrivning -.->|hjemmel_for| raad_dansk_sprognaevn
+    min_undervisning -->|delegation| sty_stuk
+    bek_stuk_opgaver -->|hjemmel_for| sty_stuk
+    min_undervisning -.->|ressortansvar| bek_stuk_opgaver
     bek_tvistighedsnaevnet -.->|hjemmel_for| naevn_tvistighedsnaevnet
     bek_ankenaevn_praktikvirksomheder -->|hjemmel_for| naevn_ankenaevn_oplaeringsvirksomheder
 ```

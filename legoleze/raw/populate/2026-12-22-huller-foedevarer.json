@@ -1,0 +1,53 @@
+{
+  "omraade": "foedevarer",
+  "noder": [
+    {
+      "id": "kilde-foedevarestyrelsen-lovstof",
+      "navn": "Fødevarestyrelsens lovstof og vejledninger",
+      "type": "dokumentkilde",
+      "ministerium": "min-erhverv",
+      "status": "aktiv",
+      "domaener": ["foedevarer"],
+      "url": {"vaerdi": "https://www.foedevarestyrelsen.dk/lovstof",
+              "belaeg": [{"url": "https://www.foedevarestyrelsen.dk/lovstof", "citat": "På denne side linkes til lovgivningen indenfor styrelsens forskellige myndighedsområder."}]},
+      "dokumenttyper": {"liste": [{"type": "vejledning", "bindende": "ukendt", "note": "Fødevarestyrelsens vejledninger til bekendtgørelser og regler"}],
+                        "belaeg": [{"url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger", "citat": "Fødevarestyrelsen har udarbejdet nedenstående vejledninger til bekendtgørelser og regler."}]},
+      "adgang": {"vaerdier": ["HTML", "PDF"], "note": "Lovstof og vejledninger er sider på foedevarestyrelsen.dk; en vejledning kan hentes som PDF.",
+                 "belaeg": [{"url": "https://foedevarestyrelsen.dk/lovstof/vejledninger/offentliggoerelsesvejledning", "citat": "Hent den samlede vejledning i PDF-version her"}]},
+      "opdatering": {"frekvens": "løbende",
+                     "belaeg": [{"url": "https://www.foedevarestyrelsen.dk/lovstof", "citat": "Lovgivningen på de enkelte sider opdateres løbende"}]},
+      "note": "Nummersystem og genbrugsvilkår for vejledningerne er ikke fundet. Vejledningen om offentliggørelse af kontrolresultater er revideret december 2023."
+    }
+  ],
+  "kanter": [
+    {"from": "sty-foedevarestyrelsen", "type": "udsteder", "to": "kilde-foedevarestyrelsen-lovstof",
+     "beskrivelse": "Fødevarestyrelsen udgiver lovstofsiderne og vejledningerne på sit websted.",
+     "belaeg": [{"url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger", "citat": "Fødevarestyrelsen har udarbejdet nedenstående vejledninger til bekendtgørelser og regler."}]},
+    {"from": "sty-foedevarestyrelsen", "type": "udsteder", "to": "kilde-findsmiley",
+     "beskrivelse": "Fødevarekontrolbekendtgørelsens § 19, stk. 1: Fødevarestyrelsen offentliggør kontrolrapporterne på findsmiley.dk.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1225", "citat": "Fødevarestyrelsen offentliggør på www.findsmiley.dk de seneste fire kontrolrapporter for følgende virksomheder"}]}
+  ],
+  "rettelser": [
+    {"id": "kilde-findsmiley", "felt": "hjemmel",
+     "tekst": "Fødevarekontrolbekendtgørelsens § 19, stk. 1: Fødevarestyrelsen offentliggør på findsmiley.dk de seneste fire kontrolrapporter. Stk. 3: offentliggørelsen sker, indtil virksomheden ophører, eller der er anmeldt ejerskifte eller flytning.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2024/1225", "citat": "Fødevarestyrelsen offentliggør på www.findsmiley.dk de seneste fire kontrolrapporter for følgende virksomheder"},
+                {"url": "https://www.retsinformation.dk/eli/lta/2024/1225", "citat": "En virksomheds seneste fire kontrolrapporter eller kontrolresumeer offentliggøres på www.findsmiley.dk, indtil virksomheden ophører, eller der er anmeldt ejerskifte eller flytning"}]},
+    {"id": "kilde-findsmiley", "felt": "adgang", "vaerdier": ["HTML", "bulk"],
+     "note": "Søgeside; alt tilgængeligt data kan hentes som Excel- eller XML-fil under Hent smileydata.",
+     "belaeg": [{"url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata", "citat": "Du kan hente alt data, der er tilgængelig på findsmiley.dk. Hent smileydata i Excel- eller XML-format"}]},
+    {"id": "kilde-findsmiley", "felt": "licens",
+     "tekst": "Omfattet af vilkår for videreanvendelse af offentlige data; supplerende betingelser: angiv Fødevarestyrelsen som kilde, brug ikke Fødevarestyrelsens logo.",
+     "belaeg": [{"url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata", "citat": "Anvendelse af smileydata fra Fødevarestyrelsen tilgængelig på findsmiley.dk er omfattet af vilkår for videreanvendelse af offentlige data."},
+                {"url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata", "citat": "Du skal angive Fødevarestyrelsen som kilde Du må ikke anvende Fødevarestyrelsens logo"}]},
+    {"id": "kilde-findsmiley", "felt": "opdatering", "frekvens": "ukendt for dataudtrækket; statistiksiden opdateres kvartalsvis",
+     "versionshistorik": "Kontrolrapporter og kontrolresuméer fra før 24. januar 2012 vises ikke.",
+     "belaeg": [{"url": "https://www.findsmiley.dk/om-smiley/statistik-og-data", "citat": "Statistikken opdateres i starten af hvert kvartal"},
+                {"url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata", "citat": "Kontrolrapporter og kontrolresuméer fra før den 24. januar 2012 vises ikke på findsmiley.dk"}]},
+    {"id": "raad-det-veterinaere-sundhedsraad", "felt": "adgang", "vaerdier": ["HTML"],
+     "note": "Rådet offentliggør sine udtalelser; udtalelser i straffesager først efter afgørelse. En udtalelse er set offentliggjort som faglig nyhed på foedevarestyrelsen.dk; ingen samlet side for rådet er fundet.",
+     "belaeg": [{"url": "https://www.retsinformation.dk/eli/lta/2015/1711", "citat": "Det Veterinære Sundhedsråd offentliggør sine udtalelser. Er der tale om udtalelser i straffesager, offentliggøres disse først, når der foreligger en afgørelse."},
+                {"url": "https://www.foedevarestyrelsen.dk/nyheder/faglige-nyheder/2023/jan/udtalelse-om-korrigering-af-oerestilling-hos-hunde", "citat": "Det Veterinære Sundhedsråd har udtalt sig om brug af metoder med lim, tape og vægte til at korrigere ørestilling hos hunde."}]}
+  ],
+  "huller": [],
+  "noter": "Registry: raad-det-veterinaere-sundhedsraad har note om slutdato 24/1/2024 for BEK 1711/2015, men Retsinformation viser den som gældende (Valid, ingen historisk-mærkning), og hullerne for Plantenyhedsnævnet (BEK 1013/2020) og jordkøbsnævn (BEK 1220/2007) bygger på samme fejllæsning af en slutdato; begge er Valid. Fødevarestyrelsens side om Det Veterinærmedicinske Råd er et andet organ end Det Veterinære Sundhedsråd. Sty-landbrugsstyrelsen står som nedlagt og er forgænger til SGAV."
+}

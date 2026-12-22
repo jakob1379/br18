@@ -1,0 +1,104 @@
+[
+ {
+  "emne": "AB 18/ABR 18/ABT 18",
+  "udfald": "delvist",
+  "paastande": [
+   "vejl-ab18.hjemmel",
+   "vejl-ab18.url",
+   "vejl-ab18.identifikatorer",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-ab18",
+   "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+   "vejl-abr18.hjemmel",
+   "vejl-abr18.url",
+   "vejl-abr18.identifikatorer",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abr18",
+   "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-abr18",
+   "vejl-abt18.hjemmel",
+   "vejl-abt18.url",
+   "vejl-abt18.identifikatorer",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-abt18",
+   "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-abt18"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Udgiver (Trafik-, Bygge- og Boligstyrelsen) og status (gældende på Retsinformation: VEJ 9632/2018, 9021/2019, 9022/2019) er nu kortlagt. Åbent: cirkulære om statslig anvendelse af AB 18, ABR 18 og ABT 18; kun cirkulærer om AB 72 og AB 92 findes i kataloget (søgt 2026-12-22 i kataloget og på nettet).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9022"
+  ],
+  "begrundelse": "Katalog, lov/tekst på de tre dokumenter og én websøgning; intet cirkulære for 2018-udgaverne fundet."
+ },
+ {
+  "emne": "Byggeriets Evaluerings Center (BEC)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Alle nøgletalsbekendtgørelser for statsligt og alment byggeri er historiske (fx BEK 675/2010 historisk 13/10/2015); BEC er kun set i sekundære kilder. Ingen officiel side om BEC fundet 2026-12-22.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2010/675"
+  ],
+  "begrundelse": "Katalogsøgning, lov på BEK 675/2010, tekst på BEK 1469/2009 (ingen omtale af BEC) og én websøgning."
+ },
+ {
+  "emne": "DANAK: oprettelsesgrundlag, udpegning og EU-akkrediteringsramme",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-udpegning-akkrediteringsorgan.hjemmel",
+   "bek-udpegning-akkrediteringsorgan.url",
+   "bek-udpegning-akkrediteringsorgan.identifikatorer",
+   "kant min-erhverv|ressortansvar|bek-udpegning-akkrediteringsorgan",
+   "kant bek-udpegning-akkrediteringsorgan|hjemmel_for|fond-danak"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Udpegningen er BEK nr. 1230 af 11/12/2009 (nu leveret som node). Nuværende bemyndigelse: produktlovens § 8 b (LBK 22/2026), og klage over DANAK efter § 35 til Erhvervsstyrelsen. Åbent: EU-node for forordning 765/2008 (EUR-Lex kunne ikke læses 2026-12-22) og kanter fra produktloven § 8 b og § 35.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2009/1230",
+   "https://www.retsinformation.dk/eli/lta/2026/22"
+  ],
+  "begrundelse": "Katalog, lov og tekst på BEK 1230/2009 og produktloven, websøgning; EUR-Lex gav ingen tekst."
+ },
+ {
+  "emne": "Domstolsled efter byggelovens § 25",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-byggeklageenheden|klageinstans|kommune-alle"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2018/1711",
+   "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-ejere"
+  ],
+  "begrundelse": "Lov 1711/2018 § 35 flytter byggelovens § 23-klage til Nævnenes Hus; enhedens egen side viser Byggeklageenheden som klageinstans. Byggeloven og Byggeklageenhedens side læst."
+ },
+ {
+  "emne": "Gebyrvejledning på bygningsreglementet.dk (gebyr.pdf) er ikke set",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "vejl-br18-vejledninger",
+   "bek-byggesagsgebyr",
+   "reg-byggesagsgebyr",
+   "vejl-br18-vejledninger|henviser_til|reg-byggesagsgebyr"
+  ],
+  "kilder": [
+   "https://www.bygningsreglementet.dk/media/0u3nldqc/gebyr.pdf",
+   "https://www.bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr"
+  ],
+  "begrundelse": "gebyr.pdf læst: TBST-vejledning fra juli 2018 om kommunernes byggesagsgebyr (BR18 § 39); registry dækker den allerede."
+ },
+ {
+  "emne": "Erhvervs- og Byggestyrelsens efterfølger for tilskudsloven fra 2009",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lov 275/2009 og BEK 281/2009 er gældende på Retsinformation (ministeriefelt: Social- og Boligministeriet), men ingen gældende tekst nævner tilsynsmyndighed. Lex.dk: Erhvervs- og Byggestyrelsen blev 2012 lagt ind i Erhvervsstyrelsen; byggeområdet gik til Klima-, Energi- og Bygningsministeriet, bolig- og ejendomsdata til By-, Bolig- og Landdistriktsministeriet. Ingen kilde viser, hvem der har tilsynet efter tilskudsloven i dag.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2009/275",
+   "https://lex.dk/Erhvervs-_og_Byggestyrelsen",
+   "https://lex.dk/Erhvervsstyrelsen"
+  ],
+  "begrundelse": "Lov og tekst på lov 275 og BEK 278-282/2009, lex.dk, én websøgning."
+ }
+]

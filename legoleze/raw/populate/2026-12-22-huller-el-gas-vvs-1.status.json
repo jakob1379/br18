@@ -1,0 +1,138 @@
+[
+ {
+  "emne": "Autorisationsregimet: autorisationsloven, søsterbekendtgørelser og asbestautorisation",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-delautorisation.hjemmel",
+   "bek-delautorisation.dokumenttyper",
+   "bek-delautorisation.url",
+   "bek-delautorisation.identifikatorer",
+   "bek-fagligt-ansvarlige-el-vvs-gas.hjemmel",
+   "bek-fagligt-ansvarlige-el-vvs-gas.dokumenttyper",
+   "bek-fagligt-ansvarlige-el-vvs-gas.url",
+   "bek-fagligt-ansvarlige-el-vvs-gas.identifikatorer",
+   "bek-asbestautorisation.hjemmel",
+   "bek-asbestautorisation.dokumenttyper",
+   "bek-asbestautorisation.url",
+   "bek-asbestautorisation.identifikatorer",
+   "bek-kontrolinstanser-kls.hjemmel",
+   "bek-kontrolinstanser-kls.dokumenttyper",
+   "bek-kontrolinstanser-kls.url",
+   "bek-kontrolinstanser-kls.identifikatorer",
+   "kant min-erhverv|ressortansvar|bek-delautorisation",
+   "kant min-erhverv|ressortansvar|bek-fagligt-ansvarlige-el-vvs-gas",
+   "kant min-erhverv|ressortansvar|bek-asbestautorisation",
+   "kant min-erhverv|ressortansvar|bek-kontrolinstanser-kls",
+   "kant lov-autorisationsloven|hjemmel_for|bek-delautorisation",
+   "kant lov-autorisationsloven|hjemmel_for|bek-fagligt-ansvarlige-el-vvs-gas",
+   "kant lov-autorisationsloven|hjemmel_for|bek-kontrolinstanser-kls",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-asbestautorisation",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kontrolinstanser-kls"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/30",
+   "https://www.retsinformation.dk/eli/lta/2014/542",
+   "https://www.retsinformation.dk/eli/lta/2018/1415",
+   "https://www.retsinformation.dk/eli/lta/2024/723",
+   "https://www.retsinformation.dk/eli/lta/2024/724",
+   "https://www.retsinformation.dk/eli/lta/2024/629",
+   "https://www.retsinformation.dk/eli/lta/2024/637"
+  ],
+  "begrundelse": "Lov-kommandoen og tekst på fem retsakter, kataloget; sik.dk-siderne ikke åbnet; ingen websøgning.",
+  "ny_beskrivelse": "Delt 2026-12-22: BEK 542, 1415, 723 og 724 er kortlagt som noder (alle Valid på Retsinformation; LBK 30/2019 er stadig gældende, ingen nyere LBK i kataloget). Stadig åbent: om lov 637/2024 § 3 (elsikkerhedsloven) rører autorisation (tekstsøgning gav intet træf), om Erhvervsstyrelsen har afløst Sikkerhedsstyrelsen i autorisationsloven og arbejdsmiljølovens kap. 8 a (ordlyden i LBK 30/2019 og lov 629/2024 siger Sikkerhedsstyrelsen), og de godkendte kontrolinstanser for KLS som navngivne noder."
+ },
+ {
+  "emne": "BR18: paragrafgrænser for kap. 21 og afløbskapitlet",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav"
+  ],
+  "begrundelse": "Siden åbnet; findes ingen node-, kant- eller rettelsesform til paragrafgrænser.",
+  "ny_beskrivelse": "Delt 2026-12-22: bygningsreglementet.dk viser 'Vand (§ 403 - § 419)' for kap. 21 og 'Afløb (§ 69 - § 81)' for kap. 4, så grænserne er bekræftet; ingen påstandsform passer. BR18's ELI står allerede som url på bek-br18 (eli/lta/2019/1399)."
+ },
+ {
+  "emne": "El- og gasunderbekendtgørelser: gældende status og gaspakken 2025",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-gebyr-gas.hjemmel",
+   "bek-gebyr-gas.dokumenttyper",
+   "bek-gebyr-gas.url",
+   "bek-gebyr-gas.identifikatorer",
+   "kant min-erhverv|ressortansvar|bek-gebyr-gas",
+   "kant lov-gassikkerhedsloven|hjemmel_for|bek-gebyr-gas"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1701",
+   "https://www.retsinformation.dk/eli/lta/2025/1576"
+  ],
+  "begrundelse": "Katalog, lov og tekst på BEK 1701; Lovguide-siden kunne ikke hentes (429); ikke søgt på brint.",
+  "ny_beskrivelse": "Delt 2026-12-22: BEK 1701/2025 om gebyr på gasområdet er identificeret og leveret som node. Alle fem bekendtgørelser står som Valid i kataloget og lov-kommandoen (BEK 253/2018 historisk, BEK 1702/2025 gældende); dette er metadata, ikke en citeret påstand. Den fjerde hørings-bekendtgørelse (brint) er ikke identificeret; Lovguidens høringsside gav HTTP 429. RI 2025/1576 er en ændring af BEK 542 om delautorisation, ikke gas."
+ },
+ {
+  "emne": "EU-ændringsretsakter 2026 til LVD og GAR",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex%3A32016R0426"
+  ],
+  "begrundelse": "EUR-Lex gav ingen tekst; én websøgning.",
+  "ny_beskrivelse": "Søgt 2026-12-22: EUR-Lex kunne ikke læses maskinelt. En websøgning peger på, at LVD er ændret ved direktiv (EU) 2024/2749 (hasteprocedurer) i konsolideringen 30/5/2026; BEK 485/2026 nævner forordning (EU) 2024/2748 som ændring af GAR. Ingen citerbar EUR-Lex-side, derfor ingen node."
+ },
+ {
+  "emne": "Gasmateriel: hjemmel og gældende status efter LOV 1637/2025",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-gasmateriel.hjemmel",
+   "kant lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel",
+   "kant bek-gasmateriel|implementerer_EU|eu-reg-2016-426"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2018/239",
+   "https://www.retsinformation.dk/eli/lta/2026/485",
+   "https://www.retsinformation.dk/eli/lta/2026/257"
+  ],
+  "begrundelse": "BEK 485/2026 ændrer indledningen til gassikkerhedsloven (LBK 257/2026), så hjemlen ikke er flyttet; lov-kommandoen viser Valid.",
+  "ny_beskrivelse": "Hjemlen er gassikkerhedsloven (LBK 257/2026) efter ændringen i BEK 485/2026, og BEK 239/2018 står som gældende på Retsinformation (2026-12-22). Åbent: om bekendtgørelsen gennemfører eller supplerer gasapparatforordningen (EU) 2016/426; § 45, stk. 2, henviser kun til den."
+ },
+ {
+  "emne": "Klageadgang efter elsikkerhedsloven",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/57"
+  ],
+  "begrundelse": "Tekstsøgning på LBK 57/2026; ingen kanttype passer.",
+  "ny_beskrivelse": "Delt 2026-12-22: LBK 57/2026 kap. 9 § 33 er læst i primærkilden: Erhvervsstyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed (stk. 1); klager over bemyndigede kontrolorganers afgørelser kan indbringes for Erhvervsstyrelsen (stk. 2) inden 4 uger (stk. 3). Ingen klage til Erhvervsankenævnet. Der er ingen passende kantform (ingen node for kontrolorganer)."
+ },
+ {
+  "emne": "Produktbekendtgørelser (elevatorer, trykbærende udstyr, tovbaner, maskiner): numre, hjemmel og udsteder",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Ikke nået; gaps med klare officielle kilder prioriteret."
+ },
+ {
+  "emne": "Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Ikke nået."
+ },
+ {
+  "emne": "Tilsyn med el-, VVS- og gasinstallationer og Evida",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "kilder": [],
+  "begrundelse": "Ikke nået."
+ }
+]

@@ -1,0 +1,232 @@
+{
+ "omraade": "kirke",
+ "noder": [
+  {
+   "id": "kilde-trossamfundsregistret",
+   "navn": "Trossamfundsregistret (liste over anerkendte trossamfund og menigheder)",
+   "type": "dokumentkilde",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "kirke"
+   ],
+   "url": {
+    "vaerdi": "https://tsreg.blkm.dk",
+    "belaeg": [
+     {
+      "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+      "citat": "Du kan få adgang til Trossamfundsregistret på tsreg.blkm.dk"
+     },
+     {
+      "url": "https://tsreg.blkm.dk",
+      "citat": "Liste over anerkendte trossamfund og tilknyttede menigheder"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Offentlig liste på en webside med trossamfund og menigheder, anerkendelsesår og årsregnskaber.",
+    "belaeg": [
+     {
+      "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+      "citat": "Trossamfundsregistret er et offentligt register, der sikrer åbenhed om de anerkendte trossamfunds forhold."
+     },
+     {
+      "url": "https://tsreg.blkm.dk",
+      "citat": "Anerkendt 2008 Årsregnskab 2025 Har ikke modtaget donationer (2025)"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "register over anerkendte trossamfund og menigheder",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1592",
+      "citat": "Oplysninger i Trossamfundsregistret er offentligt tilgængelige via By-, Land- og Kirkeministeriets hjemmeside"
+     }
+    ]
+   },
+   "note": "Registret føres af ministeriet efter trossamfundsloven § 7, stk. 4 og BEK 1592/2025. Licens, identifikatorer og opdateringsfrekvens er ikke fundet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "udsteder",
+   "to": "kilde-trossamfundsregistret",
+   "beskrivelse": "Ministeriet fører Trossamfundsregistret og giver adgang til det via sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+     "citat": "Anerkendelsen indføres i Trossamfundsregistret, der henhører under By-, Land- og Kirkeministeriet."
+    },
+    {
+     "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+     "citat": "Kontakt Sundheds- og Kirkeministeriet Kirkeministeriet Frederiksholms Kanal 21"
+    }
+   ]
+  },
+  {
+   "from": "lov-trossamfundsloven",
+   "type": "hjemmel_for",
+   "to": "kilde-trossamfundsregistret",
+   "beskrivelse": "§ 7, stk. 4: anerkendelsen indføres i Trossamfundsregistret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/338",
+     "citat": "Anerkendelsen indføres i Trossamfundsregistret, der henhører under By-, Land- og Kirkeministeriet."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "raad-menighedsraadene",
+   "beskrivelse": "Ombudsmandens virksomhed omfatter hele den offentlige forvaltning (ombudsmandsloven § 7, stk. 1); menighedsråd er myndigheder, og ombudsmanden har behandlet sager om dem (FOB 2025-1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation",
+     "citat": "folkekirkens menighedsråd er selvstændige myndigheder, som biskoppen ikke har instruktionsbeføjelse over"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+     "citat": "Menighedsråd er kollegiale organer, der ikke indgår i et over-/underordnelsesforhold til andre myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "raad-kirkegaardsbestyrelser",
+   "beskrivelse": "Ombudsmanden tog i FOB 2025-1 stilling til en kirkegårdsbestyrelses udelukkelse af et medlem, inden for hans virksomhed over for den offentlige forvaltning (ombudsmandsloven § 7, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2025/1",
+     "citat": "Det var ombudsmandens opfattelse, at kirkegårdsbestyrelsen hverken efter lov- eller aftalegrundlaget for samarbejdet om kirkegårdene"
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "tilsyn-stiftsoevrighederne",
+   "beskrivelse": "Ombudsmanden behandlede i FOB 2014-33 en klagesag, hvor ansatte i stiftsøvrigheden var inhabile, inden for hans virksomhed over for den offentlige forvaltning (ombudsmandsloven § 7, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2014/0033",
+     "citat": "Biskop og ansatte i stiftsøvrighed var inhabile i klagesag angående provstesyn, som biskoppen havde deltaget i som provst"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "tilsyn-stiftsoevrighederne",
+   "felt": "hjemmel",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+     "citat": "Tilsynet med menighedsrådenes økonomiske forvaltning varetages af provstiudvalget og stiftsøvrigheden efter de bestemmelser, der er fastsat herom."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+     "citat": "Har menighedsrådet truffet en beslutning, der strider mod lovgivningen, kan stiftsøvrigheden sætte beslutningen ud af kraft, hvis den ikke er bragt til udførelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/424",
+     "citat": "Stiftsøvrigheden består af stiftets biskop og stiftamtmanden. Stk. 2. Direktøren for Ankestyrelsen er stiftamtmanden."
+    }
+   ],
+   "tekst": "Menighedsrådsloven § 45: tilsynet med menighedsrådenes økonomiske forvaltning varetages af provstiudvalget og stiftsøvrigheden. § 46: stiftsøvrigheden kan sætte en menighedsrådsbeslutning ud af kraft, hvis den strider mod lovgivningen og ikke er bragt til udførelse. Lov om folkekirkens økonomi § 9 a: stiftsøvrigheden består af stiftets biskop og stiftamtmanden, og direktøren for Ankestyrelsen er stiftamtmanden."
+  },
+  {
+   "id": "tilsyn-stiftsoevrighederne",
+   "felt": "url",
+   "vaerdi": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation",
+     "citat": "Biskoppen udgør desuden sammen med stiftamtmanden den såkaldte stiftsøvrighed, som sammen med provstiudvalget fører tilsyn med menighedsrådenes økonomiske forvaltning."
+    }
+   ]
+  },
+  {
+   "id": "raad-menighedsraadene",
+   "felt": "url",
+   "vaerdi": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/menighedsraadet-det-lille-naerdemokrati-med-den-store-indflydelse",
+   "belaeg": [
+    {
+     "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/menighedsraadet-det-lille-naerdemokrati-med-den-store-indflydelse",
+     "citat": "Stort set alle beslutninger i din lokale kirke bliver truffet af menighedsrådet."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-provstiudvalgene",
+   "felt": "url",
+   "vaerdi": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti",
+   "belaeg": [
+    {
+     "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti",
+     "citat": "Hvert provsti ledes af en provst og et provstiudvalg."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-biskopperne",
+   "felt": "url",
+   "vaerdi": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift",
+   "belaeg": [
+    {
+     "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift",
+     "citat": "Stiftets øverste gejstlige og administrative myndighed er biskoppen"
+    }
+   ]
+  },
+  {
+   "id": "raad-raadgivende-udvalg-trossamfund",
+   "felt": "url",
+   "vaerdi": "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "belaeg": [
+    {
+     "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+     "citat": "Det Rådgivende Udvalg vedrørende Trossamfund er et uafhængigt, sagkyndigt udvalg, der består af fire uvildige sagkyndige inden for religionshistorie, religionssociologi, teologi og retsvidenskab."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Trossamfundsregistret: licens, identifikatorer og opdateringsfrekvens",
+   "type": "uklart",
+   "beskrivelse": "tsreg.blkm.dk viser listen over anerkendte trossamfund, men ingen vilkår for genbrug, ingen nummersystem og ingen opdateringsfrekvens er fundet pr. 2026-12-22. Ingen API er fundet.",
+   "noder": [
+    "kilde-trossamfundsregistret"
+   ],
+   "kilder": [
+    "https://tsreg.blkm.dk",
+    "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret"
+   ]
+  }
+ ],
+ "noter": "Trossamfundsloven § 7 stk. 4 og BEK 1592/2025 nævner stadig By-, Land- og Kirkeministeriet; blkm.dk viser Sundheds- og Kirkeministeriet som kontakt, så ministeriet er sat til min-sundhed-og-kirke. url for menighedsråd, provstiudvalg og biskopper er folkekirken.dk-sider, der præsenterer organerne; de har ingen egne adresser. Stiftsøvrighedens sammensætning står i lov om folkekirkens økonomi § 9 a (LBK 424/2023): biskoppen og stiftamtmanden, hvor direktøren for Ankestyrelsen er stiftamtmand. Registry-teksten for tilsyn-biskopperne har hjemmel sandsynlig, ikke rettet her."
+}

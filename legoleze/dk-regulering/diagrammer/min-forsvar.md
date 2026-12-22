@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 25 · kanter: 36
+Noder: 26 · kanter: 38
 
 ```mermaid
 flowchart LR
@@ -20,6 +20,7 @@ flowchart LR
     sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
@@ -42,7 +43,7 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_beredskabsstyrelsen
     bek_br18 -.->|henviser_til| lov_beredskabsloven
     bek_risiko -.->|henviser_til| lov_beredskabsloven
-    bek_brs_henlaeggelse -.->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_brs_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
     lov_beredskabsloven -->|hjemmel_for| bek_brs_henlaeggelse
     lov_beredskabsloven -.->|hjemmel_for| bek_brs_ophaevelse_2021
@@ -71,10 +72,12 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
+    lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
     bek_brandsyn -->|hjemmel_for| kommune_alle
     bek_risikobaseret_dimensionering -->|hjemmel_for| plan_risikobaseret_dimensionering
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
+    bek_risiko -->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

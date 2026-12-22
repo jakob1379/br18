@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 18 · kanter: 31
+Noder: 21 · kanter: 35
 
 ```mermaid
 flowchart LR
@@ -20,7 +20,9 @@ flowchart LR
     sty_siri["Styrelsen for International Rekruttering og Integration (SIRI)"]:::instans
     sty_udlaendingestyrelsen["Udlændingestyrelsen"]:::instans
     kilde_fln_baggrundsmateriale["Flygtningenævnets baggrundsmateriale"]:::kilde
+    kilde_fln_beretninger["Flygtningenævnets beretninger"]:::kilde
     kilde_fln_praksis["Flygtningenævnets praksis (resuméer)"]:::kilde
+    kilde_fln_aarsrapporter["Flygtningenævnets årsrapporter"]:::kilde
     kilde_nyidanmark["Nyidanmark.dk (Udlændingestyrelsen og SIRI)"]:::kilde
     kilde_udln_praksis["Udlændingenævnets praksis (udln.dk)"]:::kilde
     kilde_udln_aarsberetninger["Udlændingenævnets årsberetninger"]:::kilde
@@ -31,6 +33,7 @@ flowchart LR
     bek_forretningsorden_flygtningenaevnet["Bekendtgørelse om forretningsorden for Flygtningenævnet"]:::retsakt
     bek_forretningsorden_udlaendingenaevnet["Bekendtgørelse om forretningsorden for Udlændingenævnet"]:::retsakt
     lov_hjemrejseloven["Hjemrejseloven (lov om hjemrejse for udlændinge uden lovligt ophold)"]:::retsakt
+    lov_integrationsloven["Integrationsloven (lov om integration af udlændinge i Danmark)"]:::retsakt
     lov_udlaendingeloven["Udlændingeloven"]:::retsakt
     min_udlaendinge_og_integration -.->|ressortansvar| sty_udlaendingestyrelsen
     min_udlaendinge_og_integration -.->|ressortansvar| sty_siri
@@ -63,6 +66,10 @@ flowchart LR
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_baggrundsmateriale
     sty_udlaendingestyrelsen -->|udsteder| kilde_nyidanmark
     sty_siri -->|udsteder| kilde_nyidanmark
+    min_udlaendinge_og_integration -->|ressortansvar| lov_integrationsloven
+    naevn_flygtningenaevnet -->|udsteder| kilde_fln_beretninger
+    naevn_flygtningenaevnet -->|udsteder| kilde_fln_aarsrapporter
+    dom_byretterne -->|domstolsproevelse| lov_udlaendingeloven
 ```
 
 [← Overblik](oversigt.md)

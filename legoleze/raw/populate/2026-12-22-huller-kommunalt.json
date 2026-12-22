@@ -1,0 +1,205 @@
+{
+ "omraade": "kommunalt",
+ "noder": [
+  {
+   "id": "bek-planklage-udnyttelse-klagefrist",
+   "navn": "Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "ophævet",
+   "hjemmel": {
+    "tekst": "§ 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20/12/2016 om Planklagenævnet",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+      "citat": "I medfør af § 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/130",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+      "citat": "Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/130",
+    "lovtidende": "BEK nr. 130 af 28/01/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+      "citat": "Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love"
+     }
+    ]
+   },
+   "note": "Det er denne bekendtgørelse, som kk.dk's klagevejledning kalder 'planklagebekendtgørelsen'; § 2, stk. 1 fastsatte en klagefrist på 4 uger. Bekendtgørelsen er ophævet ved § 10, stk. 2 i BEK nr. 20 af 11/01/2024 (forretningsorden for Planklagenævnet, i kraft 15/1/2024). Klagefristen står i dag i planlovens § 60, stk. 1 (LBK nr. 572 af 29/05/2024). kk.dk-siden henviser altså til en ophævet bekendtgørelse."
+  },
+  {
+   "id": "bek-oversvoemmelse-dk-tyskland",
+   "navn": "Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt (BEK nr. 1042 af 01/09/2010)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 13 i lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer (dagældende lov nr. 1505 af 27/12/2009)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+      "citat": "I medfør af § 13 i lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer, jf. lov nr. 1505 af 27. december 2009, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2010/1042",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+      "citat": "Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2010/1042",
+    "lovtidende": "BEK nr. 1042 af 01/09/2010",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+      "citat": "Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt"
+     }
+    ]
+   },
+   "note": "Den eneste udfyldende bekendtgørelse til oversvømmelsesloven (LBK 72/2024), som Retsinformation lister ud over delegationsbekendtgørelsen BEK 269/2020: regler om dansk-tysk samarbejde i det internationale vanddistrikt (Vidå, Kruså, Meden Å, Jardelund Grøft)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-planklage-udnyttelse-klagefrist",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Erhvervsministeriet (Erhvervsstyrelsen) og er nu ophævet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+     "citat": "Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage"
+    }
+   ]
+  },
+  {
+   "from": "lov-planklagenaevnsloven",
+   "type": "hjemmel_for",
+   "to": "bek-planklage-udnyttelse-klagefrist",
+   "beskrivelse": "Udstedt i medfør af §§ 6, 7, stk. 2, 9 og 11, stk. 1 og 2 i lov om Planklagenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/130",
+     "citat": "I medfør af § 6, § 7, stk. 2, § 9 og § 11, stk. 1 og 2, i lov nr. 1658 af 20. december 2016 om Planklagenævnet fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-pkn-forretningsorden",
+   "type": "henviser_til",
+   "to": "bek-planklage-udnyttelse-klagefrist",
+   "beskrivelse": "Forretningsordenens § 10, stk. 2 ophæver planklagebekendtgørelsen; bekendtgørelsen træder i kraft 15/1/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "Bekendtgørelsen træder i kraft den 15. januar 2024. Stk. 2. Bekendtgørelse nr. 130 af 28. januar 2017 om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love ophæves."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-oversvoemmelsesloven",
+   "beskrivelse": "Loven hører under Miljøministeriet: Retsinformations ministeriefelt for LBK nr. 72 af 18/01/2024 er Miljøministeriet, og § 3 lægger vurderingen og udpegningen af risikoområder hos miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Miljøministeren foretager en vurdering af oversvømmelsesrisikoen for hvert vanddistrikt."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-oversvoemmelse-dk-tyskland",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Miljøministeriet; Retsinformations ministeriefelt er Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+     "citat": "mellem Miljøministeriet ved Miljøcenter Ribe og Slesvig-Holstens ministerium for landbrug, miljø og åbent land"
+    }
+   ]
+  },
+  {
+   "from": "lov-oversvoemmelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-oversvoemmelse-dk-tyskland",
+   "beskrivelse": "Udstedt i medfør af § 13 i oversvømmelsesloven (dagældende lov nr. 1505 af 27/12/2009).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+     "citat": "I medfør af § 13 i lov om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer, jf. lov nr. 1505 af 27. december 2009, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-oversvoemmelse-dk-tyskland",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2007-60",
+   "beskrivelse": "Gennemfører dele af oversvømmelsesdirektivet for vandløb og søer i det internationale vanddistrikt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1042",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2007/60/EF af 23. oktober 2007 om vurdering og styring af risikoen for oversvømmelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-fbb",
+   "felt": "opdatering",
+   "frekvens": "Registret nedlægges ultimo 2026 ifølge KL's notat revideret 3/6/2026.",
+   "versionshistorik": "Ved lukningen overdrager Slots- og Kulturstyrelsen SAVE-data for bevaringsværdige bygninger til kommunerne; registret erstattes af et statsligt system, der kun understøtter fredede bygninger. Lukningen er ikke bekræftet af Slots- og Kulturstyrelsens egne sider (de tidligere FBB-vejledningssider svarer 404 den 22/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.kl.dk/media/wzip4sgg/ny-database-for-bevaringsvaerdige-bygninger-i-geofa.pdf",
+     "citat": "Slots- og Kulturstyrelsen (SLKS) nedlægger det nationale register for Fredede og Bevaringsværdige Bygninger (FBB) ultimo 2026. FBB erstattes af et nyt statslige system, som kun vil understøtte fredede bygninger."
+    },
+    {
+     "url": "https://www.kl.dk/media/wzip4sgg/ny-database-for-bevaringsvaerdige-bygninger-i-geofa.pdf",
+     "citat": "Når FBB lukker, vil SLKS overdrage SAVE-data for bevaringsværdige bygninger til de respektive kommuner."
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-spildevand",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Registry: kommunale gap 'Beredskabsstyrelsens tilsyn' og 'Fælleskommunale redningsberedskaber' er allerede dækket af noder/kanter. lov-planklagenaevnsloven har ministerium min-by-land-og-transport, mens naevn-planklagenaevnet og Retsinformations BEK 20/2024 er Erhvervsministeriet; ressorten bør kontrolleres. BEK 269/2020 (delegation til Naturstyrelsen/Kystdirektoratet bl.a. efter oversvømmelsesloven) er ikke modelleret og står under MNDV i Retsinformation, mens loven står under Miljøministeriet."
+}
