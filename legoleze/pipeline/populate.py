@@ -890,15 +890,18 @@ def huller(paths: list[str]) -> int:
         fil, egen = p.with_name(stem + ".kontrol.json"), p.with_name(stem + ".huller.kontrol.json")
         if not fil.exists() and any(s.get("paastande") for s in poster):
             errs.append(f"{path}: påstande, men {fil.name} findes ikke")
-        verificeret = {j["hvor"] for j in json.loads(fil.read_text(encoding="utf-8")) if j.get("sikkerhed") == "verificeret" and "afvist" not in j} if fil.exists() else set()
+        verificeret = {j.get("hvor") for j in json.loads(fil.read_text(encoding="utf-8")) if j.get("sikkerhed") == "verificeret" and "afvist" not in j} if fil.exists() else set()
+        gyldige = []
         for s in poster:
             if s.get("udfald") not in ("lukket", "delvist", "staar", "foraeldet"):
                 errs.append(f"{path}: {s.get('emne')!r}: ukendt udfald {s.get('udfald')!r}")
-            if "ny_type" in s and s["ny_type"] not in HUL_TYPES:
+            elif "ny_type" in s and s["ny_type"] not in HUL_TYPES:
                 errs.append(f"{path}: {s.get('emne')!r}: ny_type skal være i {sorted(HUL_TYPES)}")
-        tidligere = {j["emne"]: j for j in json.loads(egen.read_text(encoding="utf-8")) if j["resultat"] == "fjernet"} if egen.exists() else {}
+            else:
+                gyldige.append(s)
+        tidligere = {j.get("emne"): j for j in json.loads(egen.read_text(encoding="utf-8")) if j.get("resultat") == "fjernet"} if egen.exists() else {}
         journal = []
-        for s in poster:
+        for s in gyldige:
             emne = s.get("emne")
             hul = next((h for h in reg["huller"] if h["emne"] == emne), None)
             if hul is None and emne in tidligere:
@@ -927,7 +930,7 @@ def huller(paths: list[str]) -> int:
                     hul["beskrivelse"] = f"{hul['beskrivelse']} Forsøgt lukket {datetime.date.today()}: {len(paa) - len(ikke)} af {len(paa)} påstande blev verificeret."
                 if s.get("ny_type"):
                     hul["type"] = s["ny_type"]
-                hul["kilder"] = list(dict.fromkeys([*hul.get("kilder", []), *(k for k in s.get("kilder", []) if B.URL_RE.match(str(k)))]))
+                hul["kilder"] = list(dict.fromkeys([*hul.get("kilder", []), *(k for k in s.get("kilder") or [] if B.URL_RE.match(str(k)))]))
                 resultat = "omskrevet" if hul != gammel else "uaendret"
             if resultat == "fjernet":
                 reg["huller"] = [h for h in reg["huller"] if h is not hul]
@@ -1183,7 +1186,16 @@ def selftest() -> None:
                 {"emne": "g3", "udfald": "foraeldet", "daekket_af": ["a", "a|tilsyn|c"]}, ny]
         (d / "X.status.json").write_text(json.dumps(stat), encoding="utf-8")
         (d / "Z.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar"}, {"emne": "findes-ikke", "udfald": "staar"}]), encoding="utf-8")
+        (d / "Y.status.json").write_text(json.dumps([{"emne": "g1", "udfald": "lukkt"}, {"emne": "g2", "udfald": "staar", "ny_type": "xx"}, {"emne": "g3", "udfald": "staar", "kilder": None}, {"emne": "g4", "udfald": "lukket", "paastande": ["a.licens"]}]), encoding="utf-8")
         foer = REG.read_text(encoding="utf-8")
+        assert huller([str(d / "Y.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Y.huller.kontrol.json").exists()
+        (d / "Y.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar", "kilder": None}]), encoding="utf-8")
+        assert huller([str(d / "Y.status.json")]) == 0
+        (d / "Y.status.json").write_text(json.dumps([{"emne": "g4", "udfald": "lukket", "paastande": ["a.licens"]}]), encoding="utf-8")
+        (d / "Y.kontrol.json").write_text((d / "X.kontrol.json").read_text(encoding="utf-8"), encoding="utf-8")
+        assert huller([str(d / "Y.status.json")]) == 0 and any(h["emne"] == "g4" for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"])
+        (d / "Y.status.json").unlink()
+        REG.write_text(foer, encoding="utf-8")
         assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
         assert huller([str(d / "X.status.json")]) == 0
         got = {h["emne"]: h for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"]}
