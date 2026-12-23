@@ -8,7 +8,7 @@
    "bek-faste-arbejdssteder: note siger, at snitfladen til bygningsreglementet ikke er efterprøvet. BEK 607 §§ 60-61 gør bygningsreglementet på indretnings- eller ombygningstidspunktet til mindstekrav. Kandidat til note eller henviser_til-kant.",
    "bek-graensevaerdier-kemiske-agenser: Retsinformation markerer BEK 613 som Historic (2026-12-03), men BEK 1129 § 5 ophæver den først 1/1/2027. Statusautomatik må ikke markere noden ophævet før da."
   ],
-  "problemer": "Ingen værktøjsproblemer. Rettelserne af identifikatorer for 611 (og evt. 607 og 612) indeholder ikke senere_aendringer og aendringer_kontrolleret; kør ændringskontrollen igen efter apply. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-1.json, .status.json og .review.json."
+  "problemer": "Ingen værktøjsproblemer. Rettelserne af identifikatorer for 611 (og evt. 607 og 612) indeholder ikke senere_aendringer og aendringer_kontrolleret; kør ændringskontrollen igen efter apply. Filer: legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-1.json, .status.json og .review.json."
  },
  "sundhed-1": {
   "registry_fejl": [
@@ -29,7 +29,7 @@
    "sty-dmi-kort-og-grunddata: BEK 1459/2026 is not in force until 2027-01-01. dmikg.dk/lovstof and vilkaar-og-priser still name Klimadatastyrelsen.",
    "vejl-erhvervsstyrelsen-notifikation-informationsprocedure: the guidance text cites BEK 1087/2016. An edge from that order is worth checking; edges were not reviewed."
   ],
-  "problemer": "No tool failures. populate.py tekst returns no readable text for webshop.ds.dk, and bygningsreglementet.dk krav pages do not contain the provision text in raw HTML. $TMPDIR appears shared with other agents, so I used my own subfolder. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-datakilder-standarder-3 .json, .status.json and .review.json). No apply and no commit."
+  "problemer": "No tool failures. populate.py tekst returns no readable text for webshop.ds.dk, and bygningsreglementet.dk krav pages do not contain the provision text in raw HTML. $TMPDIR appears shared with other agents, so I used my own subfolder. Files are in legoleze/raw/populate/ (2026-12-23-felter-datakilder-standarder-3 .json, .status.json and .review.json). No apply and no commit."
  },
  "arbejdsmarked-1": {
   "registry_fejl": [
@@ -39,7 +39,7 @@
    "fond-loenmodtagernes-garantifond: Retsinformation lister BEK 1399 af 17/12/2026 og BEK 1187 af 03/12/2026 under LG-loven. De er ikke undersøgt.",
    "kilde-aes-love-og-praksis: aes.dk oplyser, at ESUA fra 1. januar 2027 behandler arbejdsskader for statsligt udsendte. ESUA er ikke tjekket i registry."
   ],
-  "problemer": "populate.py tekst gav 0 træf på aes.dk uden www (viderestilling til www.aes.dk, som skal stå i allowed_domains). tvist.naevneneshus.dk er en JavaScript-side med kun titlen 'Afgørelsesportal', så url er belagt med en PDF på samme domæne og nævnets henvisning. De 4 'staar' er søgt i de nævnte sider og retsakter, ikke i al lovgivning. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-1.json, .status.json og .review.json."
+  "problemer": "populate.py tekst gav 0 træf på aes.dk uden www (viderestilling til www.aes.dk, som skal stå i allowed_domains). tvist.naevneneshus.dk er en JavaScript-side med kun titlen 'Afgørelsesportal', så url er belagt med en PDF på samme domæne og nævnets henvisning. De 4 'staar' er søgt i de nævnte sider og retsakter, ikke i al lovgivning. Filer: legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-1.json, .status.json og .review.json."
  },
  "arbejdsmarked-3": {
   "registry_fejl": [
@@ -50,7 +50,7 @@
    "org-afskedigelsesnaevnet: url'en arbejdsretten.dk/afgoerelser nævner ikke nævnet i sidens tekst og bør overvejes fjernet.",
    "sty-forligsinstitutionen: institutionens om-side henviser stadig til den gamle LBK 192/1997; gældende er LBK 1290/2025."
   ],
-  "problemer": "Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-3.json, .status.json og .review.json. Alle 23 citater er genfundet. Tilsynsrådets hjemmel er en negativ påstand: den bygger på, at det gamle afsnit III nyaffattes uden rådet, ikke på en tekst der ordret nedlægger det, og den citerer bevidst den historiske LBK 254/2024. Den strenge dommer kan derfor give delvist. Afskedigelsesnævnets forretningsorden er 2006-udgaven; en nyere er ikke fundet."
+  "problemer": "Filer: legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-3.json, .status.json og .review.json. Alle 23 citater er genfundet. Tilsynsrådets hjemmel er en negativ påstand: den bygger på, at det gamle afsnit III nyaffattes uden rådet, ikke på en tekst der ordret nedlægger det, og den citerer bevidst den historiske LBK 254/2024. Den strenge dommer kan derfor give delvist. Afskedigelsesnævnets forretningsorden er 2006-udgaven; en nyere er ikke fundet."
  },
  "arbejdsmiljoe-2": {
   "registry_fejl": [
@@ -59,7 +59,7 @@
    "kilde-domsdatabasen: identifikatorer sagde, at ECLI ikke ses anvendt; domsdatabasen.dk's Spørgsmål og svar viser, at ECLI-sagsnummer vises på sagen.",
    "kilde-lovguiden: ifølge søgeresultat (siden ikke hentet) drives den af Lovguiden AI ApS, CVR 46562747, og datapolitikken forbyder scraping og crawling uden skriftlig aftale. Det bør efterses i licens/adgang og i vores egen brug."
   ],
-  "problemer": "populate.py tekst kunne ikke hente www.domstol.dk, ft.dk og www.lovguiden.dk (status ukendt; WebFetch gav 429 på lovguiden). Grundlovens tekst på eli/lta/1953/169 gav kun metadata, så § 63 er udeladt af dom-domstolene.hjemmel. dom-domstolene.identifikatorer leveres uden eksempelnummer, fordi ingen side med et eksempel kunne hentes. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-2.json, .status.json og .review.json. Kontrollantens dom er ikke kørt."
+  "problemer": "populate.py tekst kunne ikke hente www.domstol.dk, ft.dk og www.lovguiden.dk (status ukendt; WebFetch gav 429 på lovguiden). Grundlovens tekst på eli/lta/1953/169 gav kun metadata, så § 63 er udeladt af dom-domstolene.hjemmel. dom-domstolene.identifikatorer leveres uden eksempelnummer, fordi ingen side med et eksempel kunne hentes. Filer: legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-2.json, .status.json og .review.json. Kontrollantens dom er ikke kørt."
  },
  "arbejdsmarked-2": {
   "registry_fejl": [
@@ -71,7 +71,7 @@
    "org-seniorpensionsenheden: ATP's side kalder myndigheden 'Seniorpension' og siger, den hører under ATP-koncernen (https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension); noten kalder den selvejende institution uden at nævne ATP.",
    "lov-atp: LOV nr. 1280 af 15/12/2026 § 11 ændrer LBK 976/2026 (§§ 2 a og 17 s; §§ 1, 20 og 28 er ikke berørt)."
   ],
-  "problemer": "populate.py tekst og curl mod aes.dk omdirigerer til www.aes.dk, som sandboxen afviste, når værten ikke var tilladt; tekst skrev da kun 'ukendt: 0 træf'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-2.json, .status.json og .review.json. 'populate.py hosts' blev kørt; alle 11 citater er genfundet."
+  "problemer": "populate.py tekst og curl mod aes.dk omdirigerer til www.aes.dk, som sandboxen afviste, når værten ikke var tilladt; tekst skrev da kun 'ukendt: 0 træf'. Filer: legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-2.json, .status.json og .review.json. 'populate.py hosts' blev kørt; alle 11 citater er genfundet."
  },
  "blandet-1": {
   "registry_fejl": [
@@ -83,7 +83,7 @@
    "bek-ressortoverfoersel-bolig-2026: note ('udstederen er en slutning') er forældet; Retsinformations ministeriefelt viser Statsministeriet.",
    "lov-erhvervslejeloven: note ('den viste URL er den historiske LBK fra 2018', nummer ikke set, ressort ikke verificeret) er forældet. Gældende er LBK 1446/2022 under Erhvervsministeriet ifølge Retsinformation."
   ],
-  "problemer": "Alle 11 felter er leveret med citater, der genfindes på siden; check gav OK. Svagest er bek-hvileperiode.dokumenttyper: at AT-meddelelserne er vejledende, hviler på Arbejdstilsynets engelske side om WEA Guidelines, som nævner At-meddelelser som ældre publikationer af samme art, ikke på meddelelsen selv. kilde-parallelsamfundslister har fået bindende=ukendt i stedet for 'blandet', så apply kan afvise rettelsen, hvis den vurderes lavere. regler.at.dk's vejledningsadresser videresender nu til Retsinformation. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-blandet-1.json, .status.json og .review.json."
+  "problemer": "Alle 11 felter er leveret med citater, der genfindes på siden; check gav OK. Svagest er bek-hvileperiode.dokumenttyper: at AT-meddelelserne er vejledende, hviler på Arbejdstilsynets engelske side om WEA Guidelines, som nævner At-meddelelser som ældre publikationer af samme art, ikke på meddelelsen selv. kilde-parallelsamfundslister har fået bindende=ukendt i stedet for 'blandet', så apply kan afvise rettelsen, hvis den vurderes lavere. regler.at.dk's vejledningsadresser videresender nu til Retsinformation. Filer: legoleze/raw/populate/2026-12-23-felter-blandet-1.json, .status.json og .review.json."
  },
  "blandet-2": {
   "registry_fejl": [
@@ -91,7 +91,7 @@
    "naevn-adoptionsnaevnet: dokumenttype 'afgørelse i klagesager' leveres med bindende=ukendt (før 'bindende'); ingen citerbar tekst om bindende virkning fundet",
    "naevn-adoptionssamraadet: BEK 296 af 20/03/2019 (forretningsorden for et adoptionssamråd) står som Valid på Retsinformation; noden nævner den ikke"
   ],
-  "problemer": "www.eu.dk, eu.dk/ og de prøvede ft.dk-sider svarede 403, så kilde-eu-dk.url står. ast.dk-PDF'er viderestiller til cdn.ast.dk, som måtte tillades særskilt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-blandet-2.json, .status.json og .review.json i samme mappe. Kontrollant-bedømmelse er ikke kørt; identifikatoren for Adoptionsnævnet hviler på ét eksempel (2024-1)."
+  "problemer": "www.eu.dk, eu.dk/ og de prøvede ft.dk-sider svarede 403, så kilde-eu-dk.url står. ast.dk-PDF'er viderestiller til cdn.ast.dk, som måtte tillades særskilt. Filer: legoleze/raw/populate/2026-12-23-felter-blandet-2.json, .status.json og .review.json i samme mappe. Kontrollant-bedømmelse er ikke kørt; identifikatoren for Adoptionsnævnet hviler på ét eksempel (2024-1)."
  },
  "arbejdsmiljoe-3": {
   "registry_fejl": [
@@ -114,7 +114,7 @@
    "std-ds-en-iso-iec-17024: søgeresultat (ikke efterprøvet på officiel side) siger, at ISO/IEC 17024:2026 er udkommet; BR18-vejledningen linker til 2012-udgaven.",
    "std-ds-en-iso-iec-17024: BEK 1693/2023 ændres af BEK nr. 1255 af 02/12/2026 fra 1/1/2027; intet træf på 17024 i ændringsbekendtgørelsen."
   ],
-  "problemer": "Uafklaret: std-ds-en-iso-iec-17024 url (iso.org svarer 403; webshop.ds.dk giver tom side uden JavaScript). byg.naevneneshus.dk er en JavaScript-side, hvor kun titlen 'Afgørelsesportal' kan læses, så url-citaterne kommer fra naevneneshus.dk og et KK-notat; en streng dommer kan sænke den. sty-naevnenes-hus hjemmel viser kun sekretariatsopgaven, ikke en oprettelse. Ændringslovene til de to nævnslove er ikke gennemgået for ændringer af § 10/§ 14. 'populate.py tekst' gentager samme kontekstvindue mange gange og giver meget lang output. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-byggeri.json, .status.json og .review.json."
+  "problemer": "Uafklaret: std-ds-en-iso-iec-17024 url (iso.org svarer 403; webshop.ds.dk giver tom side uden JavaScript). byg.naevneneshus.dk er en JavaScript-side, hvor kun titlen 'Afgørelsesportal' kan læses, så url-citaterne kommer fra naevneneshus.dk og et KK-notat; en streng dommer kan sænke den. sty-naevnenes-hus hjemmel viser kun sekretariatsopgaven, ikke en oprettelse. Ændringslovene til de to nævnslove er ikke gennemgået for ændringer af § 10/§ 14. 'populate.py tekst' gentager samme kontekstvindue mange gange og giver meget lang output. Filer: legoleze/raw/populate/2026-12-23-felter-byggeri.json, .status.json og .review.json."
  },
  "datakilder-standarder-2": {
   "registry_fejl": [
@@ -134,7 +134,7 @@
    "kilde-ast-principmeddelelser: noten nævner § 76 og ældre konsolidering som hjemmel. Offentliggørelsen står i retssikkerhedslovens § 70 og forretningsordenens § 20 (gældende LBK 680/2026).",
    "naevn-byfornyelsesnaevnet: nævnets side siger, at afgørelser kan indbringes for boligretten inden 4 uger. Tjek at der er en domstolsproevelse-kant fra dom-boligretten."
   ],
-  "problemer": "domstol.dk svarer HTTP 403 til både værktøjet og WebFetch, så url for dom-boligretten står. Kandidaten er https://www.domstol.dk/alle-emner/boligret/, som ikke er åbnet.\n\nSvage belæg, som kontrollanten kan forventes at underkende:\n- identifikatorer for huslejenævnsdatabasen og ankenævnet hviler på feltnavne i registerets JavaScript-fil, uden eksempelnummer.\n- dom-boligrettens eksempel BS-30534/2023-KBH er en byretssag, ikke en boligretssag (aendret=false, formatet er som før).\n- dokumenttyper for huslejenaevn.dk citerer rå JSON med unicode-escapes, fordi værktøjet ikke afkoder dem.\n\nfond-blandede-byer dokumenttyper er indsnævret til tilsagn om grundkøbslån. 'Aftaler med kommuner' og 'statusopgørelse' blev ikke citeret og er udeladt.\n\nFor byfornyelsesnævnets journalnummer brugte jeg afgørelsesportalens eget API (/api/search med POST, derefter /api/publication/<id>). Ruterne står i sidens kode.\n\nFiler i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/:\n2026-12-23-felter-bolig-1.json, .status.json og .review.json."
+  "problemer": "domstol.dk svarer HTTP 403 til både værktøjet og WebFetch, så url for dom-boligretten står. Kandidaten er https://www.domstol.dk/alle-emner/boligret/, som ikke er åbnet.\n\nSvage belæg, som kontrollanten kan forventes at underkende:\n- identifikatorer for huslejenævnsdatabasen og ankenævnet hviler på feltnavne i registerets JavaScript-fil, uden eksempelnummer.\n- dom-boligrettens eksempel BS-30534/2023-KBH er en byretssag, ikke en boligretssag (aendret=false, formatet er som før).\n- dokumenttyper for huslejenaevn.dk citerer rå JSON med unicode-escapes, fordi værktøjet ikke afkoder dem.\n\nfond-blandede-byer dokumenttyper er indsnævret til tilsagn om grundkøbslån. 'Aftaler med kommuner' og 'statusopgørelse' blev ikke citeret og er udeladt.\n\nFor byfornyelsesnævnets journalnummer brugte jeg afgørelsesportalens eget API (/api/search med POST, derefter /api/publication/<id>). Ruterne står i sidens kode.\n\nFiler i legoleze/raw/populate/:\n2026-12-23-felter-bolig-1.json, .status.json og .review.json."
  },
  "brand": {
   "registry_fejl": [
@@ -146,7 +146,7 @@
    "kilde-bygningsreglementet-dk: BEK 519/2023 og Retsinformations ministeriefelt for den bruger stadig 'Social- og Boligministeriet'.",
    "std-en-13501: DS' webshop viser DS/EN 13501-1:2018 og DS/EN 13501-2:2023 (M316960, M351766); siderne kan ikke citeres maskinelt, fordi indholdet kræver JavaScript."
   ],
-  "problemer": "populate.py tekst giver 'ukendt' på webshop.ds.dk (klientrenderet) og lovguiden.dk (429 og Vercel-botkontrol, ikke omgået). Retsinformations XML for BEK 590/2003 indeholder kun metadata, så dens indledning kan ikke citeres. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-brand{.json,.status.json,.review.json}."
+  "problemer": "populate.py tekst giver 'ukendt' på webshop.ds.dk (klientrenderet) og lovguiden.dk (429 og Vercel-botkontrol, ikke omgået). Retsinformations XML for BEK 590/2003 indeholder kun metadata, så dens indledning kan ikke citeres. Filerne ligger i legoleze/raw/populate/2026-12-23-felter-brand{.json,.status.json,.review.json}."
  },
  "bolig-2": {
   "registry_fejl": [
@@ -157,7 +157,7 @@
    "org-udbetaling-danmark: Retsinformation viser senere ændringer til LBK 975/2026 ved LOV 1072 af 28/11/2026 § 19 og LOV 1280 af 15/12/2026 § 10. Noten nævner dem ikke.",
    "sty-social-og-boligstyrelsen: BEK 519/2023 er stadig Valid, men dens tekst taler om social- og boligministeren. De delegerede beføjelser efter almen- og lejelovgivningen ligger efter ressortflytningen hos en anden minister."
   ],
-  "problemer": "populate.py tekst meldte den døde lbf.dk-PDF som 'død: 0 træf' uden HTTP-kode; curl viste 404. virk.dk-siden om Udbetaling Danmark er en JavaScript-skal uden tekst. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-bolig-2.{json,status.json,review.json}. Ikke kørt: apply og commit."
+  "problemer": "populate.py tekst meldte den døde lbf.dk-PDF som 'død: 0 træf' uden HTTP-kode; curl viste 404. virk.dk-siden om Udbetaling Danmark er en JavaScript-skal uden tekst. Filer: legoleze/raw/populate/2026-12-23-felter-bolig-2.{json,status.json,review.json}. Ikke kørt: apply og commit."
  },
  "el-gas-vvs": {
   "registry_fejl": [
@@ -169,7 +169,7 @@
    "vejl-sik-vejledninger: dokumenttyper-kilderne ligger på sik.dk, som ifølge erhvervsstyrelsen.dk lukkede 18/12/2026; de er døde eller bliver det.",
    "kilde-ean-afgoerelser: LBK 1374/2013 er ændret ved LOV 665/2017 § 15 og LOV 1400/2022 § 19 (§ 3), og BEK 1135/2017 ved BEK 1430/2022 (§ 4)."
   ],
-  "problemer": "populate.py læser webshop.ds.dk som tom side (indholdet ligger i JSON i siden), så DS' standardsider kan ikke bruges som belæg. Derfor står std-ds-en-50110.url, og std-ds-en-1717.url peger på DS' temaside med den ældre titel, som en streng dommer kan afvise. Ingen gennemgang ved dommer og ingen apply er kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-el-gas-vvs.json, .status.json og .review.json."
+  "problemer": "populate.py læser webshop.ds.dk som tom side (indholdet ligger i JSON i siden), så DS' standardsider kan ikke bruges som belæg. Derfor står std-ds-en-50110.url, og std-ds-en-1717.url peger på DS' temaside med den ældre titel, som en streng dommer kan afvise. Ingen gennemgang ved dommer og ingen apply er kørt. Filer: legoleze/raw/populate/2026-12-23-felter-el-gas-vvs.json, .status.json og .review.json."
  },
  "energi-1": {
   "registry_fejl": [
@@ -189,7 +189,7 @@
    "org-dns-topdomaeneudbydere: BEK 620/2025 ændres af BEK 1465/2026 fra 1/1 2027. Ændringen rører kun §§ 2 og 4, ikke § 6.",
    "sty-digitaliseringsstyrelsen: den nye hjemmel udelader cookie-tilsyn og dataansvar for Digital Post, som jeg ikke har citeret. Noten om § 69/§ 70 bør rettes sammen med klagekanten."
   ],
-  "problemer": "Ingen blokerende. check, hosts og review kørte, og alle citater blev genfundet. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ som 2026-12-23-felter-digitalisering-tele.json, .status.json og .review.json. Jeg kaldte /api/search på tele.naevneneshus.dk med tom JSON-body; ruten står i registry'et. Svagest belagt: Teleankenævnets 'nummer i parentes', som ingen side kalder et sagsnummer. Vejledningers bindende virkning står som ukendt. Dommeren har ikke set påstandene endnu."
+  "problemer": "Ingen blokerende. check, hosts og review kørte, og alle citater blev genfundet. Filerne ligger i legoleze/raw/populate/ som 2026-12-23-felter-digitalisering-tele.json, .status.json og .review.json. Jeg kaldte /api/search på tele.naevneneshus.dk med tom JSON-body; ruten står i registry'et. Svagest belagt: Teleankenævnets 'nummer i parentes', som ingen side kalder et sagsnummer. Vejledningers bindende virkning står som ukendt. Dommeren har ikke set påstandene endnu."
  },
  "datakilder-standarder-1": {
   "registry_fejl": [
@@ -200,7 +200,7 @@
    "kilde-miljoeportal: BEK 658/2014 §§ (indberetning til DKjord) er en manglende bekendtgørelsesnode/hjemmel_for-kant. BEK'ens definition nævner Miljøministeriet, og LBK 964/2026 står under Miljøministeriet; nodens ministerium (min-natur-og-dyrevelfaerd) er ikke efterprøvet her.",
    "kilde-mst-dk: identifikator-påstanden 'vejledninger nummereres pr. år' er ikke belagt (nr. 79 i september 2025)."
   ],
-  "problemer": "ft.dk, folketingstidende.dk og miljoeportal.dk-PDF'en svarede 403 (WebFetch), og populate.py tekst fik intet indhold; de er ikke omgået. plst.dk omdirigerer til www.plst.dk og cdn.plst.dk, som begge skulle med i allowed_domains. populate.py hosts foreslår den meningsløse vært www.www2.mst.dk. Datafordelerens hjemmel beskriver grundlaget, men ingen opretter-bestemmelse er fundet. Miljøportalens hjemmel dækker kun DKjord. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-datakilder-standarder-1.{json,status.json,review.json}"
+  "problemer": "ft.dk, folketingstidende.dk og miljoeportal.dk-PDF'en svarede 403 (WebFetch), og populate.py tekst fik intet indhold; de er ikke omgået. plst.dk omdirigerer til www.plst.dk og cdn.plst.dk, som begge skulle med i allowed_domains. populate.py hosts foreslår den meningsløse vært www.www2.mst.dk. Datafordelerens hjemmel beskriver grundlaget, men ingen opretter-bestemmelse er fundet. Miljøportalens hjemmel dækker kun DKjord. Filer: legoleze/raw/populate/2026-12-23-felter-datakilder-standarder-1.{json,status.json,review.json}"
  },
  "erhvervsret-1": {
   "registry_fejl": [
@@ -237,7 +237,7 @@
    "org-godkendte-revisorer: url står som teksten 'ikke fundet'. Noden er en persongruppe, så feltet kan ikke få en værdi.",
    "naevn-bygningssagkyndige: BEK 20/2011 er ændret ved BEK 211/2011 (§ 1, stk. 2, og § 3, stk. 4). Det bør nævnes, hvor bekendtgørelsen citeres."
   ],
-  "problemer": "Alle 30 citater blev genfundet. Svage punkter for den strenge dommer: (1) 'bindende' for ejendomsmægler- og revisornævnet hviler kun på, at afgørelsen ikke kan indbringes for anden administrativ myndighed. (2) 'bindende' for PVS-afgørelser er nedsat til 'ukendt', fordi intet citat siger det. (3) PVS-identifikatorerne dækker kun varemærkenumre (VA), ikke patent, brugsmodel eller design. (4) Sagsnummerformaterne er udledt af eksempler i årsberetninger. Afgørelsesportalerne er JavaScript-sider og blev ikke læst. Ikke committet, og apply er ikke kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-erhvervsret-2.json (samt .status.json og .review.json)."
+  "problemer": "Alle 30 citater blev genfundet. Svage punkter for den strenge dommer: (1) 'bindende' for ejendomsmægler- og revisornævnet hviler kun på, at afgørelsen ikke kan indbringes for anden administrativ myndighed. (2) 'bindende' for PVS-afgørelser er nedsat til 'ukendt', fordi intet citat siger det. (3) PVS-identifikatorerne dækker kun varemærkenumre (VA), ikke patent, brugsmodel eller design. (4) Sagsnummerformaterne er udledt af eksempler i årsberetninger. Afgørelsesportalerne er JavaScript-sider og blev ikke læst. Ikke committet, og apply er ikke kørt. Filer: legoleze/raw/populate/2026-12-23-felter-erhvervsret-2.json (samt .status.json og .review.json)."
  },
  "finansiel-2": {
   "registry_fejl": [
@@ -246,7 +246,7 @@
    "eu-reg-2013-575: EUR-Lex viser en nyere konsolideret udgave (26/06/2026). Noden peger på grundretsakten.",
    "raad-det-systemiske-risikoraad og sty-finanstilsynet: LBK 432/2026 har senere ændringslove (senest LOV 1276 af 15/12/2026). §§ 343 s, 344 og 345 er citeret fra LBK; ændringslovene er kun tjekket med en mønstersøgning."
   ],
-  "problemer": "WebFetch på https://fs.dk/om-os/selskabsforhold meldte, at sideteksten indeholdt en indlejret instruktion om formatering af citater og svar. Den blev ikke fulgt, og siden er ikke brugt som belæg. FS identifikatorer står (ingen nummerordning set; CVR-nummer blev ikke set på de åbnede sider). Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-finansiel-2.json, .status.json og .review.json."
+  "problemer": "WebFetch på https://fs.dk/om-os/selskabsforhold meldte, at sideteksten indeholdt en indlejret instruktion om formatering af citater og svar. Den blev ikke fulgt, og siden er ikke brugt som belæg. FS identifikatorer står (ingen nummerordning set; CVR-nummer blev ikke set på de åbnede sider). Filer: legoleze/raw/populate/2026-12-23-felter-finansiel-2.json, .status.json og .review.json."
  },
  "energi-forsyning": {
   "registry_fejl": [
@@ -258,7 +258,7 @@
    "lov-kontinentalsokkelloven: navn siger LBK 1189 af 21/09/2018; gældende er LBK 199 af 27/02/2024, og lovens titel er nu 'lov om kontinentalsoklen og visse aktiviteter på søterritoriet'. Noten er forældet.",
    "lov-kontinentalsokkelloven: LOV 1299 af 15/12/2026 § 2 ændrer loven fra 01/01/2027."
   ],
-  "problemer": "Ingen problemer med værktøjerne. Kanter på noderne er ikke kontrolleret. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-energi-forsyning.json, .status.json og .review.json. Ingen apply eller commit."
+  "problemer": "Ingen problemer med værktøjerne. Kanter på noderne er ikke kontrolleret. Filer: legoleze/raw/populate/2026-12-23-felter-energi-forsyning.json, .status.json og .review.json. Ingen apply eller commit."
  },
  "forbruger-konkurrence": {
   "registry_fejl": [
@@ -279,7 +279,7 @@
    "min-udenrigs: identifikatorer (verificeret) indeholder kun domæne og pressevagt-mail. um.dk viser CVR-nr. 43271911, som ville være en reel identifikator.",
    "sty-styrelsen-for-samfundssikkerhed: noten 'Opgaver og oprettelsesdato er ikke efterprøvet' er forældet i forhold til det verificerede hjemmel-felt. BEK 936 af 27/10/2026 (delegation af CER-lovens beføjelser til styrelsen, i kraft 1/11/2026) mangler muligvis som hjemmel og kant."
   ],
-  "problemer": "Alle 9 felter er rettet, check giver OK, og alle 23 citater blev genfundet. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-baseline.json, .status.json og .review.json. Svage punkter for kontrollanten: ministeriernes dokumenttyper er eksempler på det, der udgives, ikke udtømmende lister (fx ingen lovforslag for OEM og SKIM). Kun bekendtgørelser og påbud har bindende-angivelse, resten er 'ukendt'. CVR og EAN er brugt som identifikatorer. Værktøj: review viste kun fremdriftstekst på stderr; ingen fejl ud over at www.oim.dk måtte tilføjes til allowed_domains."
+  "problemer": "Alle 9 felter er rettet, check giver OK, og alle 23 citater blev genfundet. Filer: legoleze/raw/populate/2026-12-23-felter-baseline.json, .status.json og .review.json. Svage punkter for kontrollanten: ministeriernes dokumenttyper er eksempler på det, der udgives, ikke udtømmende lister (fx ingen lovforslag for OEM og SKIM). Kun bekendtgørelser og påbud har bindende-angivelse, resten er 'ukendt'. CVR og EAN er brugt som identifikatorer. Værktøj: review viste kun fremdriftstekst på stderr; ingen fejl ud over at www.oim.dk måtte tilføjes til allowed_domains."
  },
  "energi-3": {
   "registry_fejl": [
@@ -290,7 +290,7 @@
    "vejl-ens-energivejledninger (url, adgang, opdatering, dokumenttyper): url dækker kun energimærkning. Flere gamle kilder under www.ens.dk/sites/ens.dk/files/Energimaerke/ er døde (nyhedsbrev 22, 24, 29, 33), også kilder til felter markeret verificeret.",
    "sty-faerdselsstyrelsen (note): 'url er en emneside om AFIR, ikke styrelsens forside', men url står som verificeret."
   ],
-  "problemer": "populate.py tekst/review kan ikke læse energinet.dk's regelsider, fordi teksten ligger som JSON i JavaScript. Derfor står url for tf-energinet-forskrifter, selv om siden https://www.energinet.dk/regler/el/nettilslutning/ findes (dækker kun el). Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-energi-3.json, .status.json og .review.json."
+  "problemer": "populate.py tekst/review kan ikke læse energinet.dk's regelsider, fordi teksten ligger som JSON i JavaScript. Derfor står url for tf-energinet-forskrifter, selv om siden https://www.energinet.dk/regler/el/nettilslutning/ findes (dækker kun el). Filer: legoleze/raw/populate/2026-12-23-felter-energi-3.json, .status.json og .review.json."
  },
  "kultur-medier-1": {
   "registry_fejl": [
@@ -308,7 +308,7 @@
    "raad-det-dyreetiske-raad: noten 'egen webside ikke fundet' er forældet (https://www.detdyreetiskeraad.dk/; kontakt er på mndv.dk). Forretningsordenen BEK 1260/2015 er udstedt efter dyreværnsloven, men står som gældende, og Retsinformation knytter den til LBK 994/2025.",
    "tilsyn-dyreforsoegstilsynet: noten 'ministerium er en antagelse / webside ikke fundet' er forældet. BEK 1422 af 03/12/2026 (gebyrer for dyreforsøgstilladelser, i kraft 1/1/2027) har ministeriet Natur og Dyrevelfærd og Styrelsen for Grøn Arealomlægning og Vandmiljø i teksten; tilsynets side henviser til samme styrelses kundecenter. Mulig manglende kant til den styrelse."
   ],
-  "problemer": "Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-foedevarer.json, .status.json og .review.json. Findsmiley-identifikatoren hviler på en 60 MB XML-fil, der opdateres dagligt: citaterne kan holde op med at matche, og tags strippes, så dommeren ikke ser feltnavnene (risiko for 'delvist'). Citaterne for journalnummer og BEK 1260-nummeret står i Retsinformations metadatahoved. Et WebSearch-resultat for en PDF på foedevarestyrelsen.dk gav 404 og er ikke brugt. populate.py check/review virkede."
+  "problemer": "Filer: legoleze/raw/populate/2026-12-23-felter-foedevarer.json, .status.json og .review.json. Findsmiley-identifikatoren hviler på en 60 MB XML-fil, der opdateres dagligt: citaterne kan holde op med at matche, og tags strippes, så dommeren ikke ser feltnavnene (risiko for 'delvist'). Citaterne for journalnummer og BEK 1260-nummeret står i Retsinformations metadatahoved. Et WebSearch-resultat for en PDF på foedevarestyrelsen.dk gav 404 og er ikke brugt. populate.py check/review virkede."
  },
  "kultur-medier-2": {
   "registry_fejl": [
@@ -317,13 +317,13 @@
    "naevn-biblioteksafgiftsnaevnet: KUM's nævnsside viser afgørelser med sagsnumre, så noten 'Ingen egen hjemmeside belagt' kan præciseres. Noten om førsteinstansen er forældet: hjemmel nævner nu Slots- og Kulturstyrelsen.",
    "naevn-biblioteksafgiftsnaevnet: dokumenttyper (allerede verificeret) citerer BEK 683/2008, mens hjemmel citerer en bekendtgørelse nr. 1262 af 2026 med datoen 02/12/2026; ikke efterprøvet."
   ],
-  "problemer": "Første 'check' fejlede på et citat under 20 tegn; rettet, og derefter OK. Identifikatorerne for Dansk Sprognævn er skriftseriens numre (udgivelser), ikke sagsnumre. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-kultur-medier-2{.json,.status.json,.review.json}"
+  "problemer": "Første 'check' fejlede på et citat under 20 tegn; rettet, og derefter OK. Identifikatorerne for Dansk Sprognævn er skriftseriens numre (udgivelser), ikke sagsnumre. Filer: legoleze/raw/populate/2026-12-23-felter-kultur-medier-2{.json,.status.json,.review.json}"
  },
  "kirke": {
   "registry_fejl": [
    "raad-kirkegaardsbestyrelser: noten kalder dem 'fælles organer for flere menighedsråd'. Menighedsrådsloven (LBK 675/2026) § 20 a kalder det fælles organ 'fælles udvalg om kirkegårdsdrift'. blkm.dk's kirkegårdsside og kirkegårdsloven tyder på, at menighedsrådet eller kommunen normalt bestyrer kirkegården, så nodens afgrænsning bør efterses. § 20 a kan også supplere hjemlen."
   ],
-  "problemer": "All 8 'staar' fields are 'Findes ikke' on the weaker ground that no page I checked shows a numbering scheme or own page, not that a source states there is none. For the identifikatorer fields I used 3 web searches in total, not two wordings per field. The ombudsman PDF (redirects to cdn.ombudsmanden.dk) and a Viborg Stift guide could not be read with populate.py tekst; neither is used in a claim. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-kirke.json, .status.json, .review.json)."
+  "problemer": "All 8 'staar' fields are 'Findes ikke' on the weaker ground that no page I checked shows a numbering scheme or own page, not that a source states there is none. For the identifikatorer fields I used 3 web searches in total, not two wordings per field. The ombudsman PDF (redirects to cdn.ombudsmanden.dk) and a Viborg Stift guide could not be read with populate.py tekst; neither is used in a claim. Files are in legoleze/raw/populate/ (2026-12-23-felter-kirke.json, .status.json, .review.json)."
  },
  "klage-tilsyn-praksis": {
   "registry_fejl": [
@@ -333,7 +333,7 @@
    "org-voldgiftsnaevnet-byggeri: voldgift.dk/bibliotek linker nyere dokumenter fra 2026-mappen (Procesregler-samlet_WEB.pdf, praksisnotater), som identifikatorer (statut 2024, regler 2018 og 2010) ikke nævner; indholdet af Procesregler-samlet er ikke læst.",
    "dom-hoejesteret: hoejesteret.dk kunne ikke læses af værktøjet, og domstol.dk svarer 403; url og kilder på domstol.dk kan ikke genefterprøves maskinelt."
   ],
-  "problemer": "domstol.dk svarede HTTP 403, så Højesterets sagsnummerformat hviler på et advokatfirmas kopi af en dom (sekundær kilde). Skønserklæring og forligsforslag står som bindende 'ukendt' (før 'vejledende'), fordi intet citat siger det. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-klage-tilsyn-praksis.json, .status.json og .review.json. Intet apply, ingen commit, ingen uafhængig dom endnu."
+  "problemer": "domstol.dk svarede HTTP 403, så Højesterets sagsnummerformat hviler på et advokatfirmas kopi af en dom (sekundær kilde). Skønserklæring og forligsforslag står som bindende 'ukendt' (før 'vejledende'), fordi intet citat siger det. Filer: legoleze/raw/populate/2026-12-23-felter-klage-tilsyn-praksis.json, .status.json og .review.json. Intet apply, ingen commit, ingen uafhængig dom endnu."
  },
  "klage-praksis-kilder-eu": {
   "registry_fejl": [
@@ -343,7 +343,7 @@
    "vejl-forvaltningsloven: the note says replacement is unknown; Retsinformation shows VEJ 11740 of 04/12/1986 with status Valid, so url is now set.",
    "vejl-fob-myndighedsguiden: hjemmel claims the guide springs from preventive work under ombudsmandsloven; no official page seen ties it to that act."
   ],
-  "problemer": "lovguiden.dk returned HTTP 429 to WebFetch, and populate.py tekst could not fetch it, so the circular's text was never read. Retsinformation has only metadata for CIR 85/1988. populate.py tekst also could not fetch several PDFs (ombudsmanden.dk FOB2018 and the kommune article, civilstyrelsen.dk guide). The EUT binding values changed from bindende/vejledende to ukendt for lack of a quote; check that apply does not refuse this as lower certainty. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/, prefix 2026-12-23-felter-klage-praksis-kilder-eu (.json, .status.json, .review.json)."
+  "problemer": "lovguiden.dk returned HTTP 429 to WebFetch, and populate.py tekst could not fetch it, so the circular's text was never read. Retsinformation has only metadata for CIR 85/1988. populate.py tekst also could not fetch several PDFs (ombudsmanden.dk FOB2018 and the kommune article, civilstyrelsen.dk guide). The EUT binding values changed from bindende/vejledende to ukendt for lack of a quote; check that apply does not refuse this as lower certainty. Files are in legoleze/raw/populate/, prefix 2026-12-23-felter-klage-praksis-kilder-eu (.json, .status.json, .review.json)."
  },
  "miljoe-2": {
   "registry_fejl": [
@@ -354,7 +354,7 @@
    "vejl-stoej-transformationsomraader: the text says the addendum replaces 'Vejledning nr. 56' of February 2022 and rests on planlovens § 15 a, stk. 3. A link to planloven may be missing (edges not checked).",
    "vejl-mst-vejledninger: this collection node's url and hjemmel rest on a single guide (midlertidige aktiviteter 2017)."
   ],
-  "problemer": "No tool problems. All 18 quotes were found by the review step. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/: 2026-12-23-felter-miljoe-2.json, .status.json and .review.json. Nothing was applied or committed. The blind judge verdicts have not been run."
+  "problemer": "No tool problems. All 18 quotes were found by the review step. Files are in legoleze/raw/populate/: 2026-12-23-felter-miljoe-2.json, .status.json and .review.json. Nothing was applied or committed. The blind judge verdicts have not been run."
  },
  "kommunalt-2": {
   "registry_fejl": [
@@ -365,7 +365,7 @@
    "reg-vandloebsregulativer: noten siger, at ministerium er sat til min-natur-og-dyrevelfaerd, men feltet er 'ingen'. Retsinformation fører BEK 919/2016 under Ministeriet for Natur og Dyrevelfærd.",
    "plan-risikostyringsplaner: den gamle dokumenttype-kilde (Dragørs udkast på dragoer.dk/media/4emjvspg) er død."
   ],
-  "problemer": "Kontrollant-dom er ikke kørt. To rettelser kan få 'delvist': plan-risikostyringsplaner (bindende 'blandet' hviler på to kommuners egne formuleringer) og plan-vandforsyningsplan. Spildevandsvejledningen (url og dokumenttyper) er fra 2018 og knytter sig til en ældre bekendtgørelse. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-kommunalt-2.json, .status.json og .review.json."
+  "problemer": "Kontrollant-dom er ikke kørt. To rettelser kan få 'delvist': plan-risikostyringsplaner (bindende 'blandet' hviler på to kommuners egne formuleringer) og plan-vandforsyningsplan. Spildevandsvejledningen (url og dokumenttyper) er fra 2018 og knytter sig til en ældre bekendtgørelse. Filer: legoleze/raw/populate/2026-12-23-felter-kommunalt-2.json, .status.json og .review.json."
  },
  "persondata": {
   "registry_fejl": [
@@ -394,7 +394,7 @@
    "plan-jordforurening-indsatsplaner: den verificerede url (rn.dk, Indsatsplan 2022 PDF) giver nu 302 til /Forside/Fejl/404.",
    "lov-miljoevurderingsloven: identifikatorer.senere_aendringer har BEK 1375/2025, som Retsinformation markerer historisk. Listen over afledte forskrifter viser nyere bekendtgørelser fra december 2026 (bl.a. BEK 1341/2026 og 1439/2026), så noten om BEK 1608/2024 bør efterses."
   ],
-  "problemer": "echa.europa.eu og chesar.echa.europa.eu svarer 403 (både værktøj og WebFetch); eur-lex gav ingen tekst, så eu-echa.identifikatorer står. populate.py tekst melder 'død' for flere kyst.dk- og mst.dk-adresser. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-miljoe-1.json, .status.json og .review.json (samme sti og præfiks). check gav OK, og alle citater blev genfundet. Dommen (.dom.json) er ikke kørt."
+  "problemer": "echa.europa.eu og chesar.echa.europa.eu svarer 403 (både værktøj og WebFetch); eur-lex gav ingen tekst, så eu-echa.identifikatorer står. populate.py tekst melder 'død' for flere kyst.dk- og mst.dk-adresser. Filer: legoleze/raw/populate/2026-12-23-felter-miljoe-1.json, .status.json og .review.json (samme sti og præfiks). check gav OK, og alle citater blev genfundet. Dommen (.dom.json) er ikke kørt."
  },
  "miljoe-natur": {
   "registry_fejl": [
@@ -403,7 +403,7 @@
    "lov-jagtloven: noten ('Nyere LBK kan findes', ressort 'sandsynligvis') er forældet; LBK 639/2023 er gældende, ministerium Ministeriet for Natur og Dyrevelfærd.",
    "lov-havmiljoeloven og lov-jagtloven: identifikatorer-rettelsen indeholder ikke senere_aendringer og aendringer_kontrolleret. Sørg for, at apply ikke sletter dem (ikke undersøgt)."
   ],
-  "problemer": "Ingen værktøjsfejl. 'aendret' er sat til false for de to lov-hjemler, hvor beskrivende tekst er erstattet af 'ikke relevant' efter briefens format; vurderer dommerne det som lavere sikkerhed, afvises rettelsen. Grundloven § 14 er ikke citeret for bindende-værdien på kongelig resolution; den bygger kun på BEK 514/2026's 'fastsat følgende bestemmelser'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-miljoe-natur.json, .status.json og .review.json."
+  "problemer": "Ingen værktøjsfejl. 'aendret' er sat til false for de to lov-hjemler, hvor beskrivende tekst er erstattet af 'ikke relevant' efter briefens format; vurderer dommerne det som lavere sikkerhed, afvises rettelsen. Grundloven § 14 er ikke citeret for bindende-værdien på kongelig resolution; den bygger kun på BEK 514/2026's 'fastsat følgende bestemmelser'. Filer: legoleze/raw/populate/2026-12-23-felter-miljoe-natur.json, .status.json og .review.json."
  },
  "natur-vand-kyst": {
   "registry_fejl": [
@@ -412,7 +412,7 @@
    "bek-oversvoemmelsesrisiko: note/ministerium bør tjekkes. Retsinformation viser Miljøministeriet, status Valid, og henviser nu til kystbeskyttelsesloven LBK 245/2025 (ikke LBK 15/2016).",
    "eu-dir-2008-105: direktivet er ændret (konsolideret version 10/05/2026 på EUR-Lex); noden bør have en note om ændringsretsakten, som jeg ikke har slået op."
   ],
-  "problemer": "populate.py afviser citater under 20 tegn (ét rettet før review). Ingen øvrige problemer. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-natur-vand-kyst.{json,status.json,review.json}"
+  "problemer": "populate.py afviser citater under 20 tegn (ét rettet før review). Ingen øvrige problemer. Filer: legoleze/raw/populate/2026-12-23-felter-natur-vand-kyst.{json,status.json,review.json}"
  },
  "retspleje-1": {
   "registry_fejl": [
@@ -421,7 +421,7 @@
    "naevn-advokatnaevnet: note henviser til BEK 1630/2024. Den er gældende, men dens indledning henviser til den ældre LBK 1160/2024.",
    "kilde-indsamlingsnaevnets-afgoerelser: navn siger Civilstyrelsens hjemmeside, men de fulde afgørelser ligger på Retsinformation (eli/retsinfo/...), som siden linker til."
   ],
-  "problemer": "domstol.dk svarede 403 på curl og WebFetch (forsider, sitemap, robots.txt), og populate.py tekst fik intet indhold fra domstol.dk-adresser. Jeg omgik det ikke, så de tre domstoles url og sagsnummersystem står uændret. domsdatabasen.dk og tinglysning.dk giver ingen tekst uden JavaScript. Sessionens delte websøgebudget (200) blev opbrugt: 2 af mine 4 kald gav intet resultat. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-retspleje-1.json, .status.json og .review.json."
+  "problemer": "domstol.dk svarede 403 på curl og WebFetch (forsider, sitemap, robots.txt), og populate.py tekst fik intet indhold fra domstol.dk-adresser. Jeg omgik det ikke, så de tre domstoles url og sagsnummersystem står uændret. domsdatabasen.dk og tinglysning.dk giver ingen tekst uden JavaScript. Sessionens delte websøgebudget (200) blev opbrugt: 2 af mine 4 kald gav intet resultat. Filer: legoleze/raw/populate/2026-12-23-felter-retspleje-1.json, .status.json og .review.json."
  },
  "plan-kultur-kommunalt": {
   "registry_fejl": [
@@ -433,7 +433,7 @@
    "vejl-save: noten 'Kun sekundære kilder er fundet' er forældet; url er SLKS' egen PDF.",
    "naevn-ekspropriationskommissionerne: url dækker kun Det Jyske Kommissariat; kommissariatet for Øerne er ikke undersøgt."
   ],
-  "problemer": "WebSearch-budgettet (200 pr. tur, delt) var opbrugt: begge kald blev afvist. Jeg fandt i stedet siderne ved at følge links med curl og tekst-værktøjet. trm.dk viderestiller til www.bltm.dk. Briefens regel om historiske dokumenter rammer forkert for BEK 845/2025 og masteloven, som gælder til 31/12/2026; jeg har fulgt reglen og sat dem til staar. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-kultur-kommunalt.{json,status.json,review.json}"
+  "problemer": "WebSearch-budgettet (200 pr. tur, delt) var opbrugt: begge kald blev afvist. Jeg fandt i stedet siderne ved at følge links med curl og tekst-værktøjet. trm.dk viderestiller til www.bltm.dk. Briefens regel om historiske dokumenter rammer forkert for BEK 845/2025 og masteloven, som gælder til 31/12/2026; jeg har fulgt reglen og sat dem til staar. Filer: legoleze/raw/populate/2026-12-23-felter-plan-kultur-kommunalt.{json,status.json,review.json}"
  },
  "skat-3": {
   "registry_fejl": [
@@ -453,7 +453,7 @@
    "vejl-lokalplaner-og-kulturarv: note siger, at titlen er udledt af URL'en. Guidens forside (.../lokalplaner-og-kulturarv-en-guide/) bekræfter titlen og viser 'Opdateret 23. juli 2019'.",
    "sty-vurderingsstyrelsen: BBR-overdragelsen pr. 1/11/2026 stod i hjemmel-feltet med en pressemeddelelse som kilde. Den er udeladt af den nye hjemmel og står allerede i note."
   ],
-  "problemer": "WebSearch-budgettet for hele turen (200, delt mellem agenterne) var opbrugt efter mine 3 udførte søgninger; 2 yderligere kald blev afvist. ft.dk og eu.dk gav 403. Derfor står sty-vurderingsstyrelsen.identifikatorer: et søgeuddrag viste 'Vores sagsnr. 25-3117386', men jeg har ikke åbnet en officiel side, der viser det. Ikke undersøgt: om der findes en nyere udgave af oversigten over nationale interesser end 1. oktober 2025. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-2.json, .status.json og .review.json."
+  "problemer": "WebSearch-budgettet for hele turen (200, delt mellem agenterne) var opbrugt efter mine 3 udførte søgninger; 2 yderligere kald blev afvist. ft.dk og eu.dk gav 403. Derfor står sty-vurderingsstyrelsen.identifikatorer: et søgeuddrag viste 'Vores sagsnr. 25-3117386', men jeg har ikke åbnet en officiel side, der viser det. Ikke undersøgt: om der findes en nyere udgave af oversigten over nationale interesser end 1. oktober 2025. Filer: legoleze/raw/populate/2026-12-23-felter-plan-2.json, .status.json og .review.json."
  },
  "retspleje-2": {
   "registry_fejl": [
@@ -462,7 +462,7 @@
    "raad-dommerudnaevnelsesraadet: dokumenttyper (verificeret) bygger på historisk LBK 1298/2025; gældende er LBK 1330/2026",
    "raad-retslaegeraadet: note og ministerium 'ingen': Civilstyrelsens side om årsberetninger skriver, at rådet siden 2014 har hørt under Civilstyrelsen; det kan bære en ressort- eller sekretariatsoplysning (ikke vurderet)"
   ],
-  "problemer": "WebSearch-kvoten for hele kørslen var opbrugt: 3 forsøg blev afvist, og ingen søgning blev udført, så dybdekravets to websøgninger er ikke opfyldt for felterne, der står. domstol.dk svarede 403 (botværn), så Dommerudnævnelsesrådets url og redegørelser er ikke set. Årsberetnings-PDF'erne fra Civilstyrelsen kunne ikke læses. raad-advokatraadet.identifikatorer hviler på ét høringssvar fra 2016, så formatet er ikke bekræftet for nyere svar. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-retspleje-2.json, .status.json og .review.json."
+  "problemer": "WebSearch-kvoten for hele kørslen var opbrugt: 3 forsøg blev afvist, og ingen søgning blev udført, så dybdekravets to websøgninger er ikke opfyldt for felterne, der står. domstol.dk svarede 403 (botværn), så Dommerudnævnelsesrådets url og redegørelser er ikke set. Årsberetnings-PDF'erne fra Civilstyrelsen kunne ikke læses. raad-advokatraadet.identifikatorer hviler på ét høringssvar fra 2016, så formatet er ikke bekræftet for nyere svar. Filer: legoleze/raw/populate/2026-12-23-felter-retspleje-2.json, .status.json og .review.json."
  },
  "social": {
   "registry_fejl": [
@@ -470,7 +470,7 @@
    "org-dukh: note siger, at tilskudsgiver ikke er belagt; servicelovens § 180 og barnets lov § 201 siger, at staten afholder udgifterne til den uvildige konsulentfunktion. CVR 26643058 står på dukh.dk.",
    "naevn-boerne-og-ungeudvalg: note og hjemmel bygger kun på barnets lov; den oprettende bestemmelse er retssikkerhedslovens § 18 (LBK 680/2026). Tjek om der mangler en hjemmel_for-kant fra retssikkerhedsloven."
   ],
-  "problemer": "WebSearch var ikke tilgængelig: det delte loft på 200 kald var brugt op, så mine to forsøg blev afvist, og websøgningstrinnet i dybdekravet er sprunget over for alle 8 'staar'-felter. Nogle sider blev hentet med curl for at læse deres egne links. https://dukh.dk omdirigerer til www.dukh.dk, som også skal på værtslisten. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-social.json, .status.json og .review.json."
+  "problemer": "WebSearch var ikke tilgængelig: det delte loft på 200 kald var brugt op, så mine to forsøg blev afvist, og websøgningstrinnet i dybdekravet er sprunget over for alle 8 'staar'-felter. Nogle sider blev hentet med curl for at læse deres egne links. https://dukh.dk omdirigerer til www.dukh.dk, som også skal på værtslisten. Filer: legoleze/raw/populate/2026-12-23-felter-social.json, .status.json og .review.json."
  },
  "skat-1": {
   "registry_fejl": [
@@ -479,20 +479,20 @@
    "kilde-skm-databasen: den gamle identifikatorer-værdi nævner endelserne .HR og .SANST, som ikke er set på de åbnede sider. De er udeladt i rettelsen; det er ikke vist, at de er forkerte.",
    "kilde-spillemyndigheden-afgoerelser: spilleloven (LBK 1182/2025) har en ændringslov af 15/12/2026 og hvidvaskloven (LBK 433/2026) en af 08/09/2026. Det er ikke kontrolleret, om de ændrer § 63 a eller § 68, eller hvornår de træder i kraft."
   ],
-  "problemer": "WebSearch var opbrugt (fælles loft på 200 kald); mine to forsøg blev ikke udført, så de felter, der står, er ikke søgt på nettet. $TMPDIR deles mellem agenterne: en anden agent overskrev mit hjælpescript, så jeg flyttede til en egen undermappe. rss.skat.dk fejler på TLS-certifikatet. Spillemyndighedens afgørelsesliste og afgoerelsesdatabasen.dk kræver JavaScript. Alle citater blev genfundet. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-skat-1.json, .status.json, .review.json)."
+  "problemer": "WebSearch var opbrugt (fælles loft på 200 kald); mine to forsøg blev ikke udført, så de felter, der står, er ikke søgt på nettet. $TMPDIR deles mellem agenterne: en anden agent overskrev mit hjælpescript, så jeg flyttede til en egen undermappe. rss.skat.dk fejler på TLS-certifikatet. Spillemyndighedens afgørelsesliste og afgoerelsesdatabasen.dk kræver JavaScript. Alle citater blev genfundet. Filerne ligger i legoleze/raw/populate/ (2026-12-23-felter-skat-1.json, .status.json, .review.json)."
  },
  "skat-2": {
   "registry_fejl": [
    "naevn-vurderingsankenaevn: dokumenttyper har 'bindende', men hverken skatteforvaltningsloven (LBK 1228/2025), BEK 2289/2021, BEK 2372/2021 eller ankenævnssiderne gav en ordret bestemmelse om bindende virkning."
   ],
-  "problemer": "WebSearch blev afvist, fordi turens fælles budget på 200 kald var brugt (3 forsøg, 0 udførte søgninger). De to 'Findes ikke' for Administrations- og Servicestyrelsen bygger derfor kun på adst.dk og de gennemsete info.skat.dk-sider, uden websøgning. rss.skat.dk fejlede på TLS-certifikatet og blev ikke brugt. Dokumenttyperne for Gældsstyrelsen og Motorstyrelsen har kun den type, der er set på en side, og er næppe udtømmende. Kontrollantdom (.dom.json) er ikke kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-skat-2.json, .status.json og .review.json."
+  "problemer": "WebSearch blev afvist, fordi turens fælles budget på 200 kald var brugt (3 forsøg, 0 udførte søgninger). De to 'Findes ikke' for Administrations- og Servicestyrelsen bygger derfor kun på adst.dk og de gennemsete info.skat.dk-sider, uden websøgning. rss.skat.dk fejlede på TLS-certifikatet og blev ikke brugt. Dokumenttyperne for Gældsstyrelsen og Motorstyrelsen har kun den type, der er set på en side, og er næppe udtømmende. Kontrollantdom (.dom.json) er ikke kørt. Filer: legoleze/raw/populate/2026-12-23-felter-skat-2.json, .status.json og .review.json."
  },
  "udlaendinge-1": {
   "registry_fejl": [
    "kilde-fln-baggrundsmateriale, kilde-fln-beretninger: forretningsordenen (bek-forretningsorden-flygtningenaevnet, §§ 16 og 25-26) giver hjemlen; eventuelle hjemmel_for-kanter er ikke kontrolleret eller tilføjet.",
    "kilde-udln-aarsberetninger: tilsvarende hjemler bek-forretningsorden-udlaendingenaevnet § 21 beretningen; kant ikke kontrolleret eller tilføjet."
   ],
-  "problemer": "WebSearch kunne ikke bruges: turens fælles budget på 200 kald var opbrugt (2 forsøg afvist, 0 søgninger udført). De to 'Findes ikke'-felter på kilde-nyidanmark bygger derfor kun på nyidanmark.dk's egne sider og et træfløst opslag i udlændingeloven (LBK 2026/953); bekendtgørelser er ikke gennemsøgt, og websøgningen fra brief'ens dybdekrav mangler. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-udlaendinge-1.json, .status.json og .review.json."
+  "problemer": "WebSearch kunne ikke bruges: turens fælles budget på 200 kald var opbrugt (2 forsøg afvist, 0 søgninger udført). De to 'Findes ikke'-felter på kilde-nyidanmark bygger derfor kun på nyidanmark.dk's egne sider og et træfløst opslag i udlændingeloven (LBK 2026/953); bekendtgørelser er ikke gennemsøgt, og websøgningen fra brief'ens dybdekrav mangler. Filer: legoleze/raw/populate/2026-12-23-felter-udlaendinge-1.json, .status.json og .review.json."
  },
  "soefart": {
   "registry_fejl": [
@@ -502,7 +502,7 @@
    "raad-skibstilsynsraadet: forretningsordenen BEK nr. 883 af 1996 (Valid) findes og er linket fra Søfartsstyrelsens råds-side; den er ikke nævnt på noden.",
    "sty-skibsregistrator: type 'styrelse' passer dårligt; noden er ifølge sin egen note en funktion."
   ],
-  "problemer": "WebSearch gav intet: turens fælles kvote på 200 kald var opbrugt, så alle 4 forsøg blev afvist. HFAV's hjemmeside og en serieside for Meddelelser er derfor ikke søgt på nettet. Feltet url står på de to og på skibsregistrator. dmaib.dk's rapportlister indlæses med JavaScript, så nyere rapporters nummerering er ikke belagt. 'findes_ikke' er kun Skibstilsynsrådets identifikatorer. Filer i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/: 2026-12-23-felter-soefart.json, .status.json og .review.json. check gav OK, og alle 33 citater blev genfundet. Intet apply og ingen commit."
+  "problemer": "WebSearch gav intet: turens fælles kvote på 200 kald var opbrugt, så alle 4 forsøg blev afvist. HFAV's hjemmeside og en serieside for Meddelelser er derfor ikke søgt på nettet. Feltet url står på de to og på skibsregistrator. dmaib.dk's rapportlister indlæses med JavaScript, så nyere rapporters nummerering er ikke belagt. 'findes_ikke' er kun Skibstilsynsrådets identifikatorer. Filer i legoleze/raw/populate/: 2026-12-23-felter-soefart.json, .status.json og .review.json. check gav OK, og alle 33 citater blev genfundet. Intet apply og ingen commit."
  },
  "sundhed-2": {
   "registry_fejl": [
@@ -512,7 +512,7 @@
    "naevn-det-psykiatriske-ankenaevn: note mangler ændringsbekendtgørelse BEK 336/2026 til BEK 1076/2019 (i kraft 1. marts 2026)",
    "naevn-det-psykiatriske-patientklagenaevn: BEK 171/2023 har senere ændringsbekendtgørelser (bl.a. 2025/1049 og 2026/335, 614, 628, 744); notens udsagn om 'Nævnenes Hus' bør kontrolleres mod dem, det er ikke gjort her"
   ],
-  "problemer": "WebSearch var opbrugt (fælles loft på 200 pr. tur); to kald blev afvist, og intet er søgt. De tre 'staar' (identifikatorer for Ankenævnet for Patienterstatningen, Det Psykiatriske Patientklagenævn og Tvangsbehandlingsnævnet) bygger derfor kun på stpk.dk, sitemap og retskilder, ikke på websøgning; det er 'ikke fundet', ikke 'findes ikke'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-sundhed-2.json, .status.json og .review.json."
+  "problemer": "WebSearch var opbrugt (fælles loft på 200 pr. tur); to kald blev afvist, og intet er søgt. De tre 'staar' (identifikatorer for Ankenævnet for Patienterstatningen, Det Psykiatriske Patientklagenævn og Tvangsbehandlingsnævnet) bygger derfor kun på stpk.dk, sitemap og retskilder, ikke på websøgning; det er 'ikke fundet', ikke 'findes ikke'. Filer: legoleze/raw/populate/2026-12-23-felter-sundhed-2.json, .status.json og .review.json."
  },
  "strafferet-politi-2": {
   "registry_fejl": [
@@ -520,14 +520,14 @@
    "sty-statsadvokaterne: noten siger 'Regionale statsadvokater', men anklagemyndigheden.dk viser tre statsadvokaturer (Viborg, København, Særlig Kriminalitet), hvoraf den sidste er sagsområdebaseret.",
    "kilde-rigsadvokatmeddelelsen og sty-politikredsene: 'bindende' er i mine rettelser sat til ukendt (før 'blandet' og 'bindende'), fordi intet citat siger det. Overvej det før apply."
   ],
-  "problemer": "WebSearch-budgettet (200 pr. tur, fælles for alle agenter) var opbrugt: alle 3 kald blev afvist uden resultat. De 3 'staar'-felter (identifikatorer for politikredsene, statsadvokaterne og Bevismiddeltilsynet) bygger derfor kun på navigation på officielle sider og det lokale katalog og kan være værd at prøve igen. Et citat med 'Rigspolitiet, j.nr.' blev ikke genfundet af review (siden har et bogstaveligt \\n foran) og er erstattet af et andet ordret udsnit. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-strafferet-politi-2.{json,status.json,review.json}"
+  "problemer": "WebSearch-budgettet (200 pr. tur, fælles for alle agenter) var opbrugt: alle 3 kald blev afvist uden resultat. De 3 'staar'-felter (identifikatorer for politikredsene, statsadvokaterne og Bevismiddeltilsynet) bygger derfor kun på navigation på officielle sider og det lokale katalog og kan være værd at prøve igen. Et citat med 'Rigspolitiet, j.nr.' blev ikke genfundet af review (siden har et bogstaveligt \\n foran) og er erstattet af et andet ordret udsnit. Filer: legoleze/raw/populate/2026-12-23-felter-strafferet-politi-2.{json,status.json,review.json}"
  },
  "udlaendinge-2": {
   "registry_fejl": [
    "naevn-udlaendingenaevnet: note siger 'Sekretariat i Hjemrejsestyrelsen'. BEK 248/2026 § 25 siger, at Udlændingestyrelsen yder sekretariatsbistanden, når Hjemrejsestyrelsen har truffet afgørelse i 1. instans.",
    "sty-hjemrejsestyrelsen: samme forbehold mangler i noten om Udlændingenævnets sekretariat. LBK 1014/2024 har desuden senere ændringslove (bl.a. 726, 766 og 767 af 2026), som ikke er gennemgået her."
   ],
-  "problemer": "WebSearch var utilgængelig, fordi turens fælles kvote på 200 kald var brugt: to forsøg blev afvist, ingen søgninger blev udført. De fem 'Findes ikke' (identifikatorer) hviler derfor på de officielle sider og retsakter alene, uden websøgning. udln.dk's praksisliste hentes af JavaScript; jeg brugte ét POST-kald til den API-rute, som sidens eget script angiver (/umbraco/api/DynamicListSearchApi/search), for at finde resumésiderne. Alle citater blev genfundet. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-udlaendinge-2.json, .status.json og .review.json."
+  "problemer": "WebSearch var utilgængelig, fordi turens fælles kvote på 200 kald var brugt: to forsøg blev afvist, ingen søgninger blev udført. De fem 'Findes ikke' (identifikatorer) hviler derfor på de officielle sider og retsakter alene, uden websøgning. udln.dk's praksisliste hentes af JavaScript; jeg brugte ét POST-kald til den API-rute, som sidens eget script angiver (/umbraco/api/DynamicListSearchApi/search), for at finde resumésiderne. Alle citater blev genfundet. Filer: legoleze/raw/populate/2026-12-23-felter-udlaendinge-2.json, .status.json og .review.json."
  },
  "transport-1": {
   "registry_fejl": [
@@ -537,7 +537,7 @@
    "kilde-havarikommissionen-undersoegelsesresultater: dokumenttypernes 'vejledende' havde intet belæg; rettet til 'ukendt'.",
    "kilde-jernbanenaevnet-afgoerelser: adgang har kun sikkerhed sandsynlig. Årsberetning 2025 ligger som PDF på cdn.trafikstyrelsen.dk, og filnavnet indeholder 'udkast-med-grafik', så det bør kontrolleres, at det er den endelige udgave. naevn-jernbanenaevnet har adgang 'ukendt'."
   ],
-  "problemer": "Alle 14 felter er rettet, og alle citater blev genfundet. 11 ændret i indhold; de 3 url-felter er uændrede. WebSearch: 1 forsøg blev afvist, fordi den fælles søgekvote var brugt op, så 0 søgninger blev udført. Retsinformation viser BEK 169/2026 som Historic, selv om afløseren først træder i kraft 1/1-2027. Jeg har behandlet 169 som gældende i dag, mod briefets Historic-regel, så orkestratoren bør tage stilling. ABTM-kildens hjemmel er privatretlige vedtægter (§ 29), ikke en lovbestemmelse. Havarikommissionens hjemmel nævner § 142, stk. 3; jernbanelovens § 81 er ikke citeret. j.nr.-eksemplet for Jernbanenævnet stammer fra årsberetningen og ikke fra en afgørelsesside, fordi listen kun vises med JavaScript. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-transport-1.json, .status.json og .review.json."
+  "problemer": "Alle 14 felter er rettet, og alle citater blev genfundet. 11 ændret i indhold; de 3 url-felter er uændrede. WebSearch: 1 forsøg blev afvist, fordi den fælles søgekvote var brugt op, så 0 søgninger blev udført. Retsinformation viser BEK 169/2026 som Historic, selv om afløseren først træder i kraft 1/1-2027. Jeg har behandlet 169 som gældende i dag, mod briefets Historic-regel, så orkestratoren bør tage stilling. ABTM-kildens hjemmel er privatretlige vedtægter (§ 29), ikke en lovbestemmelse. Havarikommissionens hjemmel nævner § 142, stk. 3; jernbanelovens § 81 er ikke citeret. j.nr.-eksemplet for Jernbanenævnet stammer fra årsberetningen og ikke fra en afgørelsesside, fordi listen kun vises med JavaScript. Filer: legoleze/raw/populate/2026-12-23-felter-transport-1.json, .status.json og .review.json."
  },
  "sundhed-3": {
   "registry_fejl": [
@@ -558,7 +558,7 @@
    "kilde-k-meddelelser-specialundervisning: nævnets forside linker nu til /naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet; den verificerede url (meddelelser-om-praksis-...) svarer stadig.",
    "naevn-klagenaevnet-specialundervisning: BEK 998/2014 § 16 pålægger en årlig rapport, offentliggjort på nævnets hjemmeside; dokumenttypen står ikke på noden."
   ],
-  "problemer": "WebSearch-budgettet for turen (200 kald, delt mellem alle agenter) var opbrugt, så mit ene kald gav intet resultat. De fire 'staar'-felter er derfor ikke prøvet med to websøgninger, som briefet kræver; de bygger kun på de officielle sider og forskrifter, jeg selv åbnede. Sagsnummer-eksemplet for Ankenævnet vedrørende Oplæringsvirksomheder er fra 2014 (gammelt navn), fordi årsberetningerne for 2024 og 2025 ikke viste numre i mine søgninger i teksten. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ som 2026-12-23-felter-undervisning.json, .status.json og .review.json."
+  "problemer": "WebSearch-budgettet for turen (200 kald, delt mellem alle agenter) var opbrugt, så mit ene kald gav intet resultat. De fire 'staar'-felter er derfor ikke prøvet med to websøgninger, som briefet kræver; de bygger kun på de officielle sider og forskrifter, jeg selv åbnede. Sagsnummer-eksemplet for Ankenævnet vedrørende Oplæringsvirksomheder er fra 2014 (gammelt navn), fordi årsberetningerne for 2024 og 2025 ikke viste numre i mine søgninger i teksten. Filerne ligger i legoleze/raw/populate/ som 2026-12-23-felter-undervisning.json, .status.json og .review.json."
  },
  "plan-1": {
   "registry_fejl": [
@@ -569,7 +569,7 @@
    "naevn-taksationsmyndighederne: taksationsmyndigheden.dk, som optræder andetsteds i projektet, er VE-lovens værditabsorgan og må ikke bruges som url for denne node.",
    "org-statsanerkendte-museer: noten henviser til museumslovens §§ 25/27 ud fra ældre kommunale dokumenter. Paragrafferne er nu bekræftet i LBK 1017/2025 (ændret ved LOV 1747/2025 § 24, der ikke rører dem). Statsanerkendelse gives af Museumsnævnet (§ 13), og der mangler muligvis en kant."
   ],
-  "problemer": "WebSearch-budgettet for hele turen (200) var brugt op, så alle fire søgninger blev afvist og ingen websøgning blev udført. Søgetrinnet i dybdekravet mangler derfor for felterne med 'staar', især naevn-taksationsmyndighederne url, som bør søges igen. Vejdirektoratets forside gav ingen brugbare links, fordi den tilsyneladende bygges med JavaScript. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-1.json (med .status.json og .review.json). check giver OK, og alle citater blev genfundet. Ingen apply eller commit."
+  "problemer": "WebSearch-budgettet for hele turen (200) var brugt op, så alle fire søgninger blev afvist og ingen websøgning blev udført. Søgetrinnet i dybdekravet mangler derfor for felterne med 'staar', især naevn-taksationsmyndighederne url, som bør søges igen. Vejdirektoratets forside gav ingen brugbare links, fordi den tilsyneladende bygges med JavaScript. Filer: legoleze/raw/populate/2026-12-23-felter-plan-1.json (med .status.json og .review.json). check giver OK, og alle citater blev genfundet. Ingen apply eller commit."
  },
  "strafferet-politi-1": {
   "registry_fejl": [
@@ -579,7 +579,7 @@
    "Retsplejeloven: LBK 1298/2025 is Historic since 2026-12-16; current is LBK 1330 af 15/12/2026. Nodes and edges citing 1298 need updating.",
    "kilde-vidensbasen: adgang, opdatering and url rest on a FAQ PDF dated 20 November 2019; anklagemyndigheden.dk/forside/vidensbasen/ is a current official page."
   ],
-  "problemer": "WebSearch budget for the turn was already used up: 2 calls attempted, none performed. ungdomskriminalitetsnaevnet.dk (with and without www) did not answer, so url stays open. populate.py tekst reports 'ukendt: 0 træf' for an unreachable page, which is easy to mistake for a page with no match. Claims were not judged by a blind reviewer yet. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-strafferet-politi-1{.json,.status.json,.review.json}."
+  "problemer": "WebSearch budget for the turn was already used up: 2 calls attempted, none performed. ungdomskriminalitetsnaevnet.dk (with and without www) did not answer, so url stays open. populate.py tekst reports 'ukendt: 0 træf' for an unreachable page, which is easy to mistake for a page with no match. Claims were not judged by a blind reviewer yet. Files are in legoleze/raw/populate/2026-12-23-felter-strafferet-politi-1{.json,.status.json,.review.json}."
  },
  "transport-2": {
   "registry_fejl": [

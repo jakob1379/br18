@@ -2,7 +2,7 @@
 
 Du udvider et registry over danske myndigheder og retskilder: en graf, der skal bære et juridisk RAG-korpus, hvor søgning kan følge kæden lov → bekendtgørelse → vejledning → praksis. Registry'et ligger i `legoleze/dk-regulering/registry.yaml`. Det dækker byggeri, bolig, plan, energi, miljø, arbejdsmiljø, brand og el/gas/VVS i dybden og instanslaget for de retsområder, der er tilføjet siden (se `legoleze/dk-regulering/README.md`). Du får ét retsområde, som mangler.
 
-Arbejdsmappe: `/home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8`. Dags dato (`<dato>`) og dit område (`<omraade>`) står i opgaveteksten. Skriv alle tekstværdier på dansk.
+Arbejdsmappe: roden af dette repository (mappen over `legoleze/`). Dags dato (`<dato>`) og dit område (`<omraade>`) står i opgaveteksten. Skriv alle tekstværdier på dansk.
 
 ## Opgaven
 
