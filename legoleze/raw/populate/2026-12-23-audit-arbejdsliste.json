@@ -2,6 +2,20 @@
  "omraader": {
   "arbejdsmarked": [
    {
+    "element": "org-seniorpensionsenheden.dokumenttyper",
+    "noder": [
+     "org-seniorpensionsenheden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "org-seniorpensionsenheden.dokumenttyper",
+      "paastand": "Seniorpensionsenheden (offentlig-virksomhed, ministerium min-beskaeftigelse-og-ligestilling): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse om seniorpension\", \"bindende\": \"bindende\", \"note\": \"Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64).\"}]}",
+      "grund": "Afgørelser, § 64 og Ankestyrelsens Beskæftigelsesudvalg fremgår, men intet citat siger, at afgørelserne er bindende; undtagelsen gælder kun love og bekendtgørelser. Den strengere kontrollant savnede også, at § 64 står i retssikkerhedsloven; konteksten nævner ikke lovens navn."
+     }
+    ]
+   },
+   {
     "element": "kilde-star-love-og-regler.adgang",
     "noder": [
      "kilde-star-love-og-regler"
@@ -1732,6 +1746,21 @@
       "grund": "Eneste belæg er ministeriefeltet på en lov fra 1997; seneste dato i konteksten er 2025-02-01. Ressortet efter 3. juni 2026 er ikke vist."
      }
     ]
+   },
+   {
+    "element": "naevn-biblioteksafgiftsnaevnet.hjemmel",
+    "noder": [
+     "naevn-biblioteksafgiftsnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kultur-medier",
+      "hvor": "rettelse naevn-biblioteksafgiftsnaevnet.hjemmel",
+      "paastand": "naevn-biblioteksafgiftsnaevnet: hjemmel = {\"tekst\": \"Biblioteksafgiftslovens § 7, stk. 1 (lovbekendtgørelse nr. 1175 af 17/12/2002 som ændret ved lov nr. 676 af 08/06/2017): nævnet har den endelige administrative afgørelse over Slots- og Kulturstyrelsens afgørelser, jf. bekendtgørelse om biblioteksafgift nr. 1262 af 02/12/2026 § 26.\"}",
+      "grund": "§ 7, stk. 1, § 26 og lovens numre er vist, men bekendtgørelsens dato 02/12/2026 står hverken i citat, kontekst eller paragraf.",
+      "bemaerkning": "Feltets tekst i registry'et er fra runde 10 og uden datoen. Det åbne er LBK nr. 1175/2002; præamblen til BEK 1262/2026 nævner den (citat i 2026-12-22-huller-kultur-medier.review.json), men ingen kontrollant har læst det citat mod den nuværende tekst."
+     }
+    ]
    }
   ],
   "miljoe": [
@@ -2848,6 +2877,15 @@
    "antal_krav": 4
   },
   {
+   "emne": "Biblioteksafgift: gældende hjemmelslov og efterfølger for Styrelsen for Bibliotek og Medier",
+   "fil": "2026-12-22-huller-kultur-medier",
+   "saenkede_krav": [
+    "rettelse naevn-biblioteksafgiftsnaevnet.hjemmel"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 2
+  },
+  {
    "emne": "Medierådet for Børn og Unge: bekendtgørelse om rådet og aldersvurdering",
    "fil": "2026-12-22-huller-kultur-medier",
    "saenkede_krav": [
@@ -2884,5 +2922,12 @@
    "allerede_lavere": [],
    "antal_krav": 12
   }
+ ],
+ "efter-review": [
+  "Fire hjemmel_for-kanter, som runden sænkede, står som verificeret i kataloget (kanter.jsonl, metode retsinformation-eksport): lov-gassikkerhedsloven → bek-gasmateriel, lov-serviceloven → bek-tilbudsportalen, lov-sikkerhed-til-soes → bek-skibstilsynsraadet-forretningsorden og lov-produktloven → bek-trykbaerende-udstyr (dér fra forgængeren lta-2013-155 med lta-2026-22 som gældende version). skriv() i populate.py ajour kan hæve dem til verificeret igen uden et nyt citat. Læst i koden; ajour er ikke kørt.",
+  "Tre klageinstans-krav med handling findes-ikke lever videre som verificeret domstolsproevelse-kanter, som ingen strengere kontrollant har læst: dom-domstolene → ombud-forbrugerombudsmanden og dom-byretterne → sty-danmarks-faengsler (journal 2026-11-28-jga-205, dom null, ingen .review.json) og dom-domstolene → naevn-ankenaevnet-for-soefartsforhold (ingen journal under den nuværende kanttype).",
+  "sty-soefartsstyrelsen: noten siger, at lodsloven er ressortmæssigt flyttet til Ministeriet for Samfundssikkerhed og Beredskab. Kanten er nu sandsynlig, og hullet 'Ressort for lodsloven og lodstilsyn' siger, at ingen officiel kilde fra 2026 bekræfter det. Teksten er ældre end runden.",
+  "vejl-ab18: noten siger, at AB 18 er udgivet på Retsinformation af Trafik-, Bygge- og Boligstyrelsen. Det er den relation, kanten sty-trafik-bygge-og-boligstyrelsen → vejl-ab18 (udsteder, nu sandsynlig) mangler citat for. Teksten er ældre end runden.",
+  "populate.py apply sætter hjemmel 'ikke relevant' til verificeret for ethvert dokument med metadata hos Retsinformation, uanset kontrollantens dom. Undtagelsen i pipeline/populate-brief.md gælder kun love. Det har ramt to vejledninger: vejl-boernesagkyndige-undersoegelser (sænket i runden) og vejl-almen-udlejning (dømt delvist af første kontrollant, stadig verificeret)."
  ]
 }

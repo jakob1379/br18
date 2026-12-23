@@ -27,23 +27,12 @@
   "hvor": "org-seniorpensionsenheden.dokumenttyper",
   "element": "org-seniorpensionsenheden.dokumenttyper",
   "dom": "delvist",
-  "grund": "Afgørelser, § 64 og Ankestyrelsens Beskæftigelsesudvalg fremgår, men intet citat siger, at afgørelserne er bindende; undtagelsen gælder kun love og bekendtgørelser.",
-  "handling": "bindende-ukendt",
-  "fra": [
-   {
-    "type": "afgørelse om seniorpension",
-    "bindende": "bindende",
-    "note": "Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64)."
-   }
-  ],
-  "til": [
-   {
-    "type": "afgørelse om seniorpension",
-    "bindende": "ukendt",
-    "note": "Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64)."
-   }
-  ],
-  "erstattet_af": null
+  "grund": "Afgørelser, § 64 og Ankestyrelsens Beskæftigelsesudvalg fremgår, men intet citat siger, at afgørelserne er bindende; undtagelsen gælder kun love og bekendtgørelser. Den strengere kontrollant savnede også, at § 64 står i retssikkerhedsloven; konteksten nævner ikke lovens navn.",
+  "handling": "saenket",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "erstattet_af": null,
+  "bemaerkning": "Sænket efter de blinde reviews. Typen 'afgørelse om seniorpension' fik desuden bindende ændret fra 'bindende' til 'ukendt'."
  },
  {
   "fil": "2026-11-12-arbejdsmarked",
@@ -642,7 +631,7 @@
   "fra": "verificeret",
   "til": "verificeret",
   "erstattet_af": "2026-12-23-noter10-blandet-3",
-  "bemaerkning": "Runde 10 dømte rettelsen delvist (kun nummeret 211/2011 manglede) og lagde den ind i hånden; dens citater viser § 14."
+  "bemaerkning": "Runde 10 dømte rettelsen delvist (sandsynlig i dens journal), kun fordi nummeret 211/2011 manglede, og lagde den ind i hånden; dens citater viser § 14, som var denne rundes indvending, og nummeret står i Retsinformations metadata for lta/2011/211. Kun den første af runde 10's to kontrollanter dømte teksten baerer."
  },
  {
   "fil": "2026-11-12-erhvervsret",
@@ -2390,7 +2379,7 @@
   "fra": "verificeret",
   "til": "verificeret",
   "erstattet_af": "2026-12-23-noter10-baseline",
-  "bemaerkning": "Runde 10 dømte rettelsen delvist på grund af datoen og lagde den ind i hånden uden dato og titel, som var indvendingen."
+  "bemaerkning": "Runde 10 dømte rettelsen delvist (sandsynlig i dens journal), kun på grund af datoen, og lagde den ind i hånden uden dato og titel, som var indvendingen. Ingen kontrollant har læst teksten efter den ændring."
  },
  {
   "fil": "2026-12-22-huller-bolig-2",
@@ -2938,11 +2927,11 @@
   "element": "naevn-biblioteksafgiftsnaevnet.hjemmel",
   "dom": "delvist",
   "grund": "§ 7, stk. 1, § 26 og lovens numre er vist, men bekendtgørelsens dato 02/12/2026 står hverken i citat, kontekst eller paragraf.",
-  "handling": "erstattet",
+  "handling": "saenket",
   "fra": "verificeret",
-  "til": "verificeret",
-  "erstattet_af": "2026-12-23-noter10-kultur-medier",
-  "bemaerkning": "Runde 10 dømte rettelsen delvist og lagde den ind i hånden uden datoen 02/12/2026, som var indvendingen. Runde 10s dommer savnede også nyere belæg for LBK nr. 1175/2002."
+  "til": "sandsynlig",
+  "erstattet_af": null,
+  "bemaerkning": "Sænket efter de blinde reviews: runde 10 dømte også sin rettelse delvist og lagde den ind i hånden uden datoen 02/12/2026. Dens anden indvending står åben: LBK nr. 1175/2002 har kun belæg i en forretningsorden fra 2008."
  },
  {
   "fil": "2026-12-22-huller-miljoe-1",

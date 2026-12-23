@@ -744,14 +744,16 @@ meta:
     ingen side er hentet. Den sænkede 342 til delvist; en tredje læser gennemgik de 342 og gav 82 af dem tilbage, så 260 er sænket af begge. Intet
     krav er vist at være forkert: belægget viser kun mindre, end påstanden siger (fx et ministeriefelt på et dokument fra før regeringsdannelsen,
     en paragraf, der forudsætter en opgave uden at give den, eller et nummer, der ikke står i citatet). Hvert af de 260 krav er sammenholdt med
-    det, registry''et har i dag. 188 bar alene et element, der stod som verificeret, og de 187 elementer (101 kanter, heraf 61 ressortansvar og
-    18 hjemmel_for, og 86 felter og navne på noder) er nu sandsynlig; værdi, kilder og tekst er uændret. På 28 dokumenttyper-felter var den eneste
-    indvending, at intet citat siger, om typen er bindende eller vejledende; der er bindende sat til ukendt på 32 typer, og feltets sikkerhed
-    er uændret. 24 ressortansvar-kanter er læst af Retsinformations ministeriefelt af populate.py og ikke af kontrollanten, 14 krav er erstattet
+    det, registry''et har i dag. 190 bar alene et element, der stod som verificeret, og de 189 elementer (101 kanter, heraf 61 ressortansvar og
+    18 hjemmel_for, og 88 felter og navne på noder) er nu sandsynlig; værdi, kilder og tekst er uændret. På 27 dokumenttyper-felter var den eneste
+    indvending, at intet citat siger, om typen er bindende eller vejledende; der er bindende sat til ukendt på 31 typer, og feltets sikkerhed
+    er uændret. 24 ressortansvar-kanter er læst af Retsinformations ministeriefelt af populate.py og ikke af kontrollanten, 13 krav er erstattet
     af en senere runde, 2 elementer var allerede sandsynlig, og 4 kanter findes ikke længere. Tallet for verificeret er derfor faldet: kanter
-    2.315 → 2.214 (sandsynlig 203 → 304, ukendt 1) og nodernes mærker (de syv påstandsfelter og baseline) 6.586 → 6.501 (sandsynlig 619 → 704,
-    ukendt 432). Faldet kommer af den anden læsning, ikke af fejl i kilderne. 10 huller, som runde 6 lukkede på et nu sænket krav, er ikke genåbnet;
-    de står med de 187 elementer i raw/populate/2026-12-23-audit-arbejdsliste.json. Journalen over de 260 krav er raw/populate/2026-12-23-audit-saenket.json.'
+    2.315 → 2.214 (sandsynlig 203 → 304, ukendt 1) og nodernes mærker (de syv påstandsfelter og baseline) 6.586 → 6.499 (sandsynlig 619 → 706,
+    ukendt 432). Faldet kommer af den anden læsning, ikke af fejl i kilderne. 11 huller, som runde 6 lukkede på et nu sænket krav, er ikke genåbnet;
+    de står med de 189 elementer i raw/populate/2026-12-23-audit-arbejdsliste.json. Journalen over de 260 krav er raw/populate/2026-12-23-audit-saenket.json.
+    Tallene er efter de blinde reviews, der sænkede to felter mere (det ene, org-seniorpensionsenheden.dokumenttyper, har også fået bindende sat
+    til ukendt på sin ene type); det, de fandt uden for runden, står i arbejdslisten under efter-review.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -65301,7 +65303,7 @@ nodes:
       note: Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/680
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension
     kilder:
@@ -83924,7 +83926,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2017/1448
     - https://www.retsinformation.dk/eli/lta/2026/1262
     - https://www.retsinformation.dk/eli/lta/2008/683
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: endelig administrativ afgørelse i klager over fordelingen af den almindelige biblioteksafgift
@@ -125063,9 +125065,9 @@ huller:
   - 'Tvistighedsnævnets portal: opdatering og licens'
 - emne: Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene
   type: uklart
-  beskrivelse: 'Tvistighedsnævnet er afklaret (erhvervsuddannelseslovens § 65, stk. 4: 8 uger). Ligebehandlingsloven (LBK 1779/2024) har ingen
-    særlig domstolsvej, kun § 4, stk. 2 og 3 om verserende sager. Afskedigelsesnævnets vej til faglig voldgift/Arbejdsretten og domstolene er
-    ikke læst i Hovedaftalen 2026-12-22.'
+  beskrivelse: 'Tvistighedsnævnet: erhvervsuddannelseslovens § 65, stk. 4, giver 8 uger, men det gemte citat siger kun "nævnet", så kanten fra
+    domstolene er sandsynlig (runde 13). Ligebehandlingsloven (LBK 1779/2024) har ingen særlig domstolsvej, kun § 4, stk. 2 og 3 om verserende
+    sager. Afskedigelsesnævnets vej til faglig voldgift/Arbejdsretten og domstolene er ikke læst i Hovedaftalen 2026-12-22.'
   noder:
   - naevn-tvistighedsnaevnet
   - naevn-ligebehandlingsnaevnet
