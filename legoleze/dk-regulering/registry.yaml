@@ -720,22 +720,23 @@ meta:
     udfaldet staar. populate.py har ledt efter hvert citat på siden, og to blinde kontrollanter har dømt påstandene; den laveste dom gælder. Af
     589 rettelser er 476 dømt baerer, 112 delvist og 1 baerer-ikke. 20 er taget ud før fletningen (1 baerer-ikke, 17 delvist og 2 baerer), fordi
     citatet var et andet organs vilkår eller handlede om et andet dokument, eller fordi beviset kun var en JSON-rute fra en sides script; de 569
-    øvrige er lagt ind, og ingen blev afvist. 466 felter er blevet verificeret (134 adgang, 105 licens og 227 opdatering), og 56 er gået fra ukendt
-    til sandsynlig; i 503 af de 569 er indholdet ændret. En rettelse flettes ind i det gamle felt; af de 42 gamle nøgler, der blev stående på
-    felter, som steg, er 28 beholdt (alle regel) og 14 fjernet (13 licens.hjemmel og 1 adgang.kilde_note). De beholdte regel-nøgler har en bivirkning:
-    populate.py (rule) tager feltet med færrest kilder som skabelon for en ny node, og for reglerne ophavsret-9-vejledninger, retsinformation-adgang-vejledninger
-    og retsinformation-opdatering-vejledninger er det nu et felt med tekst om én bestemt vejledning; det skal rettes i værktøjet, før en ny vejledning
-    flettes ind. 68 fund på 63 noder (28 sites) viser vilkår eller robots.txt, der begrænser genbrug, maskinel hentning eller tekst- og datamining:
-    på 32 noder står vilkårene i licens, og på 31 er de set, uden at licens er rettet; 15 begrundelser under ingest siger det nu. ingest.vaerdi
-    er ikke ændret. 64 tekster og værdier, der gengav det gamle indhold som gældende, er rettet i hånden (noter, begrundelser, kantbeskrivelser,
-    fire ikrafttrædelsesdatoer på kanter og huller). 544 felter er stadig ikke verificeret: 340 kan ikke have en værdi, fordi sitet ikke har en
-    side, der viser det (Findes ikke), 103 er højst sandsynlige (95 dømt delvist, 8 godkendt på en kilde, der ikke er officiel), 61 er blokeret,
-    fordi sitet svarede 403, 429 eller bot-tjek eller afviser i robots.txt (mest eur-lex.europa.eu og domstol.dk; det er ikke omgået), 20 står
-    uden belæg, og 20 er taget ud. Fire nye huller er meldt, og to er lagt sammen med huller, der fandtes. Registry''et har uændret 1.081 noder
-    og 2.519 kanter (2.315 verificeret, 203 sandsynlig og 1 ukendt) og gik fra 340 til 342 huller; nodernes sikkerhedsmærker gik fra 6.122 til
-    6.588 verificeret, fra 783 til 617 sandsynlig og fra 732 til 432 ukendt. Filerne er raw/populate/2026-12-23-bloede-*; det, der stadig er åbent,
-    står i 2026-12-23-bloede-rest.json, vilkårene i 2026-12-23-bloede-vilkaar.json og det, agenterne fandt forkert uden for deres felter, i 2026-12-23-bloede-run-noter.json
-    (ikke kontrolleret).'
+    øvrige er lagt ind, og ingen blev afvist. 464 felter er blevet verificeret (133 adgang, 104 licens og 227 opdatering), og 57 er gået fra ukendt
+    til sandsynlig; i 503 af de 569 er indholdet ændret. En rettelse flettes ind i det gamle felt; 44 gamle nøgler, der blev stående, er fjernet
+    (30 regel, 13 licens.hjemmel og 1 adgang.kilde_note). populate.py fjerner nu selv regel, når en rettelse giver feltet en ny værdi, og har
+    reglens tekst liggende, når ingen node har den længere. 83 fund på 78 noder (39 sites) viser vilkår eller robots.txt, der begrænser genbrug,
+    maskinel hentning eller tekst- og datamining: på 47 noder står vilkårene i licens, og på 31 er de set, uden at licens er rettet; 28 begrundelser
+    under ingest siger det nu. ingest.vaerdi er ikke ændret. 64 tekster og værdier, der gengav det gamle indhold som gældende, er rettet i hånden
+    (noter, begrundelser, kantbeskrivelser, fire ikrafttrædelsesdatoer på kanter og huller). Blinde reviews af runden gav derefter 69 fund:
+    2 felter er sat tilbage til sandsynlig (vejl-indsatsprogrammer.licens og naevn-museumsnaevnet.adgang), og ord og værdier, som citaterne ikke
+    viser, er taget ud; ingen sikkerhed er hævet. Grunden står som efter_review i .kontrol.json, og ændringerne har batch efter-review i 2026-12-23-bloede-anvendt.json.
+    546 felter er stadig ikke verificeret: 340 kan ikke have en værdi, fordi sitet ikke har en side, der viser det (Findes ikke), 103 er højst
+    sandsynlige (95 dømt delvist, 8 godkendt på en kilde, der ikke er officiel), 61 er blokeret, fordi sitet svarede 403, 429 eller bot-tjek eller
+    afviser i robots.txt (mest eur-lex.europa.eu og domstol.dk; det er ikke omgået), 20 står uden belæg, 20 er taget ud, og 2 er sænket efter
+    review. Fire nye huller er meldt, og to er lagt sammen med huller, der fandtes. Registry''et har uændret 1.081 noder og 2.519 kanter (2.315
+    verificeret, 203 sandsynlig og 1 ukendt) og gik fra 340 til 342 huller; nodernes sikkerhedsmærker gik fra 6.122 til 6.586 verificeret, fra
+    783 til 619 sandsynlig og fra 732 til 432 ukendt. Filerne er raw/populate/2026-12-23-bloede-*; det, der stadig er åbent, står i 2026-12-23-bloede-rest.json,
+    vilkårene i 2026-12-23-bloede-vilkaar.json og det, agenterne fandt forkert uden for deres felter, i 2026-12-23-bloede-run-noter.json (ikke
+    kontrolleret).'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -15046,7 +15047,7 @@ nodes:
     - https://bfa-ba.dk/branchevejledning-om-brolaegning/
     sikkerhed: verificeret
   opdatering:
-    frekvens: nye og reviderede vejledninger flere gange om året, fx nyhedsbreve 16/01/2025, 23/05/2025 og 27/11/2025
+    frekvens: Nyhedsbreve om nye og reviderede vejledninger, fx 16/01/2025, 23/05/2025 og 27/11/2025
     versionshistorik: materialerne bærer udgivelsesmåned, fx februar 2023, august 2025 og januar 2026
     kilder:
     - https://bfa-ba.dk/nyhedsbrev/
@@ -15350,7 +15351,7 @@ nodes:
     - https://molio.dk/support/vaerktojer/anvisninger-dk-sbi/anvisninger-dk-abonnement/
     sikkerhed: verificeret
   opdatering:
-    frekvens: 'løbende: kataloget opdateres ifølge siden hele tiden'
+    frekvens: kataloget opdateres ifølge siden hele tiden
     versionshistorik: Oversigten dækker udgivelsesår 1958–2026 og viser nyeste udgave; tidligere udgaver findes på anvisningens egen side.
     kilder:
     - https://www.anvisninger.dk/priser
@@ -15362,7 +15363,8 @@ nodes:
   ingest:
     vaerdi: 2
     besvaer: 5
-    begrundelse: Kun metadata. Ofte henvist i BR18-vejledninger.
+    begrundelse: Kun metadata. Ofte henvist i BR18-vejledninger. Molios salgsbetingelser, som anvisninger.dk linker til, forbyder gengivelse og
+      tekst- og datamining.
   note: AAU har bl.a. et projekt 'SBi-anvisning om BR18' (vbn.aau.dk).
 - id: bv-tekniq-vejledninger
   navn: TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)
@@ -25868,8 +25870,9 @@ nodes:
     - https://ast.dk/publikationer/arsberetning-2024-arbejdsmiljoklagenaevnet/@@download/publication
     - https://ast.dk/publikationer/arsberetning-2023-arbejdsmiljoklagenaevnet/@@download/publication
     - https://cdn2.gopublic.dk/ankestyrelsen/Media/638809239445844925/arbejdsmiljoeklagenaevnet-aarsberetning-2024-webtilgaengelig.pdf
+    - https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf
     sikkerhed: verificeret
-    note: 'Kun PDF set: årsberetninger (2004–2024) og nyhedsbreve (ældste set fra 2000, også 2024). Webtilgængeligt spejl på cdn2.gopublic.dk/ankestyrelsen.
+    note: 'Kun PDF set: årsberetninger (2004–2025) og nyhedsbreve (ældste set fra 2000, også 2024). Webtilgængeligt spejl på cdn2.gopublic.dk/ankestyrelsen.
       url er et eksempeldokument; nyhedsbrevsserien har stier som /publikationer/arbejdsmiljoklagenaevnet-nyhedsbrev-nr-3-2013/@@download/publication'
   identifikatorer:
     andet: Nyhedsbrev nr. X/ÅÅÅÅ; Årsberetning ÅÅÅÅ. Nyhedsbrevene angiver hver afgørelse med journalnr., der kan søges på retsinformation.dk.
@@ -25883,8 +25886,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Nyhedsbreve flere gange om året (seks i 2025; nr. 1-3 vist for 2026); årsberetning pr. år
-    versionshistorik: nyhedsbrevssiden går tilbage til 2022; årsberetninger for 2021-2025 på nævnets side
+    frekvens: Seks nyhedsbreve i 2025; nr. 1-3 vist for 2026
+    versionshistorik: nævnets nuværende sider viser nyhedsbreve fra 2022 og årsberetninger for 2021-2025; ældre PDF'er er set, se adgang
     kilder:
     - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve
     - https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf
@@ -25898,7 +25901,7 @@ nodes:
     besvaer: 4
     begrundelse: Praksislaget for påbud og autorisationer. Afgørelserne findes kun som anonymiserede referater i årlige PDF-serier på ast.dk og
       en CDN; ingen database eller API.
-  note: Udgivelser fra 2019–2024 er observeret; den tidligere angivelse 'de nyeste observerede udgivelser er fra 2013' var forkert.
+  note: Udgivelser fra 2000–2026 er set; den tidligere angivelse 'de nyeste observerede udgivelser er fra 2013' var forkert.
 - id: kilde-ast-principmeddelelser
   navn: Ankestyrelsens principmeddelelser og tilsynsudtalelser
   type: dokumentkilde
@@ -26130,7 +26133,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: Løbende nyheder (fx 15.12.2026 og 16.12.2026)
+    frekvens: Nyheder, fx 15.12.2026 og 16.12.2026
     versionshistorik: 'December 2025: nye AT-vejledninger; de ca. 180 tidligere vejledninger er reduceret til 25'
     kilder:
     - https://at.dk/nyheder/2026/12/produktregisteret-bliver-nedlagt/
@@ -26933,7 +26936,7 @@ nodes:
     note: 'Søgeportalen er gratis; der kan ikke søges på partsnavne. API-adgang tildeles efter ansøgning til Domstolsstyrelsen (BEK 2708/2021):
       tekniske krav, et ''værdigt formål'' (retsinformationelle eller forskningsmæssige formål, bredere offentlig interesse, produkt på rimelige
       og ikke-diskriminerende vilkår), udelukkelse ved visse straffedomme; adgang gives for 5 år ad gangen, kan forlænges, betinges og tilbagekaldes.
-      Den tekniske API-dokumentation og Domsdatabasens egen URL er ikke set.'
+      Den tekniske API-dokumentation er ikke set.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/2708/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5
@@ -27228,8 +27231,8 @@ nodes:
     - API
     - PDF
     - betalingsmur
-    note: Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto. Værktøjet Tjek Energimærke giver download af energimærkningsrapporten
-      som PDF.
+    note: Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto. ens.dk nævner download af energimærkningsrapporten som PDF i
+      resultatlisten under fleradressesøgning.
     kilder:
     - https://www.emoweb.dk/
     - https://ens.dk/analyser-og-statistik/energimaerkningsdata
@@ -27324,7 +27327,8 @@ nodes:
   ingest:
     vaerdi: 1
     besvaer: 1
-    begrundelse: Åbent API, men ingen regeltekst og derfor lav værdi for en regulerings-RAG.
+    begrundelse: Åbent API, men ingen regeltekst og derfor lav værdi for en regulerings-RAG. Day-Ahead Prices, Elspot Prices, Imbalance Price,
+      Gas Daily Balancing Price og Gas Monthly Neutral Price er undtaget fra CC BY 4.0.
   note: Data, ikke regler. Kan berige korpusset, men indgår ikke i hjemmelskæder. URL, API og licens er verificeret af verifikator.
 - id: kilde-ens-dk
   navn: ens.dk (Energistyrelsens website)
@@ -28941,8 +28945,7 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Enkelte PDF'er set under /miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/<år>/; portalens forside er ikke set som
-      URL.
+    note: Enkelte PDF'er set under /miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/<år>/; portalens forside er https://jura.ku.dk/miljoeretlig-forskningsportal/.
     kilder:
     - https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2023/MRF_2023.278.pdf
     - https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2023/MRF_2023.24.pdf
@@ -29733,8 +29736,9 @@ nodes:
     - https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturarv/Bygningsfredning/Fredninger/Dokumenter/KUM_Afgoerelse_Processionsgangen__Ribe.pdf
     sikkerhed: verificeret
   licens:
-    tekst: 'slks.dk: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi
-      og print til privat brug." Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.'
+    tekst: 'slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og
+      fotos: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug."'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
@@ -40382,7 +40386,8 @@ nodes:
   ingest:
     vaerdi: 2
     besvaer: 3
-    begrundelse: Selve retsakterne hentes fra Retsinformation. Ministeriets site rummer kun politik og pressemeddelelser.
+    begrundelse: Selve retsakterne hentes fra Retsinformation. Ministeriets site rummer politik, nyheder og publikationer, bl.a. juridiske vejledninger
+      som PDF.
   note: 'Minister pr. 2026-10-28: Jacob Mark (SF), børne-, ældre- og boligminister. Scope: byggeloven og bygningsreglementet (BR18), certificering,
     byggeskadeforsikring, byggevareregler og ladestandere i bygninger (de to sidste sandsynlig). Desuden almene boliger, ældre-, studie-, ungdoms-
     og friplejeboliger, Landsbyggefonden (sandsynlig), privat udlejning, andelsboliger og ejerlejligheder (sandsynlig) samt byfornyelse. Ministeriet
@@ -40440,10 +40445,11 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     - type: landsplandirektiv (udstedt som bekendtgørelse efter planloven, fx landsplandirektiv 2025 for udviklingsområder i kystnærhedszonen,
-        i kraft 1/10/2025)
+        i kraft 2/10/2025)
       bindende: bindende
     kilder:
     - https://lovguiden.dk/det-offentlige/plan-og-landdistriktsstyrelsen/2025-09-30-to-landsplandirektiver-traeder-i-kraft
+    - https://www.retsinformation.dk/eli/lta/2025/1153
     sikkerhed: verificeret
   url:
     vaerdi: https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt
@@ -41250,7 +41256,7 @@ nodes:
     - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: Pressemeddelelser udsendes løbende til abonnenter; en nyhed er publiceret 21-12-2026.
+    frekvens: Pressemeddelelser kan fås tilsendt på mail, så snart de bliver udsendt; en nyhed er publiceret 21-12-2026.
     versionshistorik: ukendt
     kilder:
     - https://www.kefm.dk/aktuelt/tilmeld-nyheder
@@ -42434,7 +42440,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - bulk
     note: Informationssider på kk.dk. Afgørelser om lejens størrelse findes samlet i årlige Excel-ark, der kan hentes på statistiksiden.
     kilder:
@@ -42625,7 +42630,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: 'Nyhedsbreve flere gange om året (2026: nr. 1-3; 2025: nr. 1-6) og årsberetninger'
+    frekvens: 'Nyhedsbreve (2026: nr. 1-3; 2025: nr. 1-6) og årsberetninger'
     versionshistorik: Nyhedsbreve fra 2022 og årsberetninger for 2021-2025 er listet
     kilder:
     - https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve
@@ -44798,7 +44803,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: løbende (kataloget over SBi-anvisninger opdateres hele tiden)
+    frekvens: kataloget over SBi-anvisninger opdateres ifølge anvisninger.dk hele tiden
     versionshistorik: anvisningerne udkommer i udgaver (fx 1. udgave 2024); SBi-anvisninger har eksisteret i 75 år
     kilder:
     - https://www.anvisninger.dk/
@@ -45438,6 +45443,7 @@ nodes:
     vaerdi: 3
     besvaer: 3
     begrundelse: Tekniske forskrifter er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst.
+      robots.txt på energinet.dk afviser bl.a. ClaudeBot og CCBot og tager forbehold mod AI-træning og efter DSM-direktivets art. 4.
   note: Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand. Den nye bestyrelse tiltrådte 15/8/2026. | Baseline-id (org-energinet
     bibeholdt, type offentlig-virksomhed). Selvejende offentlig virksomhed og TSO for el og gas. Ministeren udpegede i juli 2026 Tommy Ahlers
     som bestyrelsesformand, og den nye bestyrelse tiltrådte 15/8/2026 (baseline). Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager
@@ -46336,7 +46342,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: en årsrapport pr. år
+    frekvens: seneste årsrapport er for 2025
     versionshistorik: årsrapporter 2015-2025
     kilder:
     - https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader
@@ -46562,7 +46568,7 @@ nodes:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: Enkeltstående bekendtgørelse udstedt 11/12/2018.
+    frekvens: Udstedt 11/12/2018.
     versionshistorik: I kraft 1/1/2019; ophævede BEK nr. 769 af 19/06/2017.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2018/1488
@@ -47749,7 +47755,7 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: Planerne gælder for en periode, fx Langeland 2025-2037 og Norddjurs 2024-2034.
-    versionshistorik: En ny plan erstatter den tidligere; Langelands plan 2025-2037 erstatter planen 2011-2023 med Tillæg 1.
+    versionshistorik: Langelands plan 2025-2037 erstatter planen 2011-2023 med Tillæg 1.
     kilder:
     - https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf
     - https://norddjurs.cowiplan.dk/media/3455/vandforsyningsplan-2024-2034.pdf
@@ -48127,8 +48133,9 @@ nodes:
     sikkerhed: verificeret
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.«'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: sandsynlig
@@ -48145,7 +48152,8 @@ nodes:
   ingest:
     vaerdi: 2
     besvaer: 3
-    begrundelse: 'Referater som PDF. Vilkårene på slks.dk begrænser indhentning: materialet må ikke kopieres i digital form eller anvendes kommercielt.'
+    begrundelse: 'Referater som PDF. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det
+      er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.'
   note: 'Rådgivende organ med vetolignende indflydelse ved fredning og nedrivning (§ 23). Afgav indstillinger i 2026. | Vetovirkning: ministeren
     kan ikke frede eller tillade nedrivning mod rådets indstilling; klage i disse sager er begrænset til sagsbehandlingsfejl. Afgav indstillinger
     i 2026 (baseline).'
@@ -49821,7 +49829,8 @@ nodes:
     vaerdi: 3
     besvaer: 4
     begrundelse: EN-teksterne kun som metadata (betalt). De frie DK NA-PDF'er indeholder de danske nationale valg og er et led i kæden BR18 →
-      vejledning → Eurocode.
+      vejledning → Eurocode. Dansk Standards AI-vilkår kræver licens for at bruge danske standarder i AI-værktøjer og tillader kun et lukket,
+      internt miljø.
   note: De danske nationale annekser udarbejdes og høres af Social- og Boligstyrelsen og offentliggøres på bygningsreglementet.dk; DS/EN-teksterne
     udgives af Dansk Standard. DK NA for træ (EN 1995-1-1) knytter brugen af kontrolklasse til BR18 §§ 24-27 og § 16, stk. 1 (2019-revisionen;
     om den er gældende, er ikke efterprøvet).
@@ -51207,7 +51216,8 @@ nodes:
     journalnr: Geodatastyrelsen, j.nr. 121-3110 (eksempel fra bekendtgørelsen om udstykningskontrollen)
   licens:
     tekst: Matriklens data er frit til rådighed for alle via Datafordeleren; matrikelkortet kan frit anvendes, også kommercielt. Geodatastyrelsen
-      har ophavsretten til søkort.
+      har ophavsretten til søkort. Geodatastyrelsens tilladelse kræves, inden et eksemplar af et søkort udbydes til salg, udlejes, udlånes eller
+      på anden måde spredes til almenheden.
     kilder:
     - https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen
     - https://gst.dk/data-og-kort
@@ -51228,7 +51238,8 @@ nodes:
   ingest:
     vaerdi: 3
     besvaer: 3
-    begrundelse: Få offentliggjorte afgørelser; data via Datafordeleren.
+    begrundelse: Få offentliggjorte afgørelser; data via Datafordeleren. Søkort kræver Geodatastyrelsens tilladelse, inden eksemplarer spredes
+      til almenheden.
   note: Matrikelmyndighed efter udstykningsloven (LBK 53/2024). Er ikke en del af sammenlægningen af DMI og Klimadatastyrelsen. | Geodatastyrelsens
     afgørelser efter udstykningsloven kan ikke påklages til anden administrativ myndighed (baseline, verificeret). Ikke omfattet af sammenlægningen
     DMI/Klimadatastyrelsen 1/12/2026 (baseline).
@@ -51959,9 +51970,10 @@ nodes:
     - https://mst.dk/media/dlwpx0os/2026-37050-afgoerelse.pdf
     sikkerhed: verificeret
   licens:
-    tekst: 'Miljøstyrelsens vejledning nr. 56 (februar 2022): »Må citeres med kildeangivelse.«'
+    tekst: 'Kolofonen i Miljøstyrelsens vejledning nr. 56 (februar 2022, senere afløst af VEJ nr. 10010 af 3/10/2025): »Må citeres med kildeangivelse.«'
     kilder:
     - https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10010
     sikkerhed: verificeret
   opdatering:
     frekvens: 'Seneste vejledninger: nr. 92 dateret 14. december 2026 og nr. 93 dateret 2. december 2026.'
@@ -52646,10 +52658,11 @@ nodes:
     sikkerhed: verificeret
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Særskilt for Kulturarvskortet
-      (Fredede Bygninger og Fund og Fortidsminder): »Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering
-      - IkkeKommerciel - IngenBearbejdelse 4.0 International«. For Museernes Samlinger er museerne ansvarlige for billeder og data.'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.« Særskilt for Kulturarvskortet (Fredede Bygninger og Fund og Fortidsminder): »Al dokumentation, herunder fotos, er udgivet
+      under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International«. For Museernes Samlinger er museerne
+      ansvarlige for billeder og data.'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     - https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/
@@ -52669,8 +52682,8 @@ nodes:
   ingest:
     vaerdi: 3
     besvaer: 4
-    begrundelse: 'Spredte PDF''er uden indeks/API. Vilkårene på slks.dk begrænser indhentning: materialet må ikke kopieres i digital form eller
-      anvendes kommercielt.'
+    begrundelse: 'Spredte PDF''er uden indeks/API. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse,
+      og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.'
   note: Fredningsmyndighed efter bygningsfredningsloven (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn. Afgørelser
     kan indbringes for kulturministeren. | Fredningsmyndighed (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn
     (baseline). Klagefrist 4 uger; klagen sendes via SLKS til kulturministeren. url-feltet peger nu på en SLKS-HTML-side (guiden 'Lokalplaner
@@ -52784,7 +52797,7 @@ nodes:
     - https://www.sbst.dk/om-os/organisation/om-sbstdk
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende; 71 udgivelser i 2026 på udgivelsessiden
+    frekvens: Nyhedsbreve udsendes løbende; 71 udgivelser i 2026 på udgivelsessiden
     versionshistorik: Udgivelsessiden kan filtreres pr. år fra 2017 samt '2016 og ældre'.
     kilder:
     - https://www.sbst.dk/om-os/nyhedsbreve
@@ -52799,9 +52812,9 @@ nodes:
   ingest:
     vaerdi: 5
     besvaer: 3
-    begrundelse: Central udsteder af fortolkende vejledninger; mange findes kun som PDF / Udsteder BR18-ændringer, vejledninger og Q&A, som er
+    begrundelse: 'Central udsteder af fortolkende vejledninger; mange findes kun som PDF / Udsteder BR18-ændringer, vejledninger og Q&A, som er
       kerneled i kæden byggelov → BR18 → vejledning. Dokumenterne findes som HTML/PDF, og der er ikke fundet API. / Udgiver BR18 og vejledninger
-      på bygningsreglementet.dk (HTML/PDF).
+      på bygningsreglementet.dk (HTML/PDF). Vilkårene på sbst.dk: teksten er beskyttet af ophavsret og kan citeres med kildeangivelse.'
   note: 'Ligger organisatorisk under min-social (organisationsdiagrammer pr. 3/6/2026 og 1/7/2026), men administrerer bolig- og byggeriregler
     for min-boern-aeldre-og-bolig; BEK 734/2026 er registreret under ''Børne-, Ældre- og Boligmin., Social- og Boligstyrelsen''. Ifølge Byens
     Ejendom flytter byggeridelen, og lex.dk skriver, at styrelsen ''forventes opdelt'' (uafklaret baseline-konflikt). Pr. 28/10/2026 er der ikke
@@ -54761,7 +54774,6 @@ nodes:
     kilder:
     - https://ens.dk/om-os/datapolitik
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: ad hoc
     versionshistorik: Nyhedsbrevene om energimærkning af bygninger ligger dateret i et arkiv over tidligere nyhedsbreve på nyhedsbrev.ens.dk og
@@ -55297,28 +55309,21 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - ELI
-    - HTML
     - PDF
-    note: Den konsoliderede udgave af 3. april 2025 er PDF på mst.dk. Den nyere vejledning VEJ nr. 10254 ligger som tekst på Retsinformation,
-      som udstiller ELI.
+    note: Den konsoliderede udgave af 3. april 2025 er PDF på mst.dk.
     kilder:
     - https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf
-    - https://www.retsinformation.dk/eli/retsinfo/2025/10254
-    - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     kilder:
     - https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf
     sikkerhed: verificeret
   licens:
-    tekst: 'Retsinformations udgave (VEJ nr. 10254): Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation;
-      data kan bl.a. kopieres, distribueres og offentliggøres.'
+    tekst: Formentlig ikke omfattet af ophavsret, jf. ophavsretslovens § 9, stk. 1 (administrative forskrifter og lignende offentlige aktstykker).
+      Selvstændige bidrag er undtaget (§ 9, stk. 2).
     kilder:
-    - https://www.retsinformation.dk/static/api.html
-    - https://www.retsinformation.dk/eli/retsinfo/2025/10254
-    sikkerhed: verificeret
+    - https://www.lovguiden.dk/loven/ophavsretsloven/6-9
+    sikkerhed: sandsynlig
   opdatering:
     frekvens: Revideres sammen med reglerne; konsolideret udgave 3. april 2025, ny vejledning dateret 18/12/2025.
     versionshistorik: mst.dk-PDF'en er VEJ nr. 9210 af 18/04/2024, konsolideret 3. april 2025. VEJ nr. 10254 erstatter vejledningen fra 2024.
@@ -55430,26 +55435,26 @@ nodes:
     andet: Netguiden »Lokalplaner og kulturarv - en guide«, opdateret 23. juli 2019.
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.«'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: guidens forside viser »Opdateret 23. juli 2019«
     versionshistorik: ukendt
     kilder:
     - https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre:
   - Lokalplaner og kulturarv – en guide
   ingest:
     vaerdi: 3
     besvaer: 2
-    begrundelse: 'HTML-guide på slks.dk; nyttig bro mellem kulturarv og lokalplanlægning. Vilkårene på slks.dk begrænser indhentning: materialet
-      må ikke kopieres i digital form eller anvendes kommercielt.'
+    begrundelse: 'HTML-guide på slks.dk; nyttig bro mellem kulturarv og lokalplanlægning. Vilkårene på slks.dk begrænser indhentning: genbrug
+      af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos
+      og videoer.'
   note: Guidens forside bekræfter titlen og viser »Opdateret 23. juli 2019«; kapitel 7 (arkitekturpolitik og kulturarv) er set. Guiden forbinder
     bygningsfredningsloven (bevaringsværdige bygninger) og planloven (bevarende lokalplaner).
 - id: vejl-lokalplanlaegning
@@ -55710,7 +55715,6 @@ nodes:
     - https://www.retsinformation.dk/static/api.html
     - https://www.retsinformation.dk/api/pdf/241446
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: Ingen fast frekvens angivet. Gældende udgave er VEJ nr. 9094 af 21/02/2024.
     versionshistorik: VEJ nr. 9094 af 21/02/2024 afløser som gældende udgave vejledning nr. 9664 af 18. juni 2006, der bortfalder.
@@ -55774,11 +55778,11 @@ nodes:
     - https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf
     sikkerhed: verificeret
   licens:
-    tekst: 'Vilkår står i den enkelte udgivelse, fx vejledning nr. 56 (februar 2022): »Må citeres med kildeangivelse.«'
+    tekst: 'Kolofonen i vejledning nr. 56 (februar 2022, senere afløst af VEJ nr. 10010 af 3/10/2025): »Må citeres med kildeangivelse.«'
     kilder:
     - https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10010
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: Uregelmæssig (ad hoc); ældre vejledninger suppleres ofte med tillæg i stedet for at blive erstattet
     versionshistorik: Fx støjvejledning nr. 5/1984 med tillæg 2007 og tillæg om transformationsområder (VEJ 10010 af 03/10/2025); vejledning om
@@ -56085,7 +56089,6 @@ nodes:
     - https://www.retsinformation.dk/static/api.html
     - https://www.retsinformation.dk/eli/retsinfo/2019/10076/pdf
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: ad hoc. Ældre vejledninger (2009, 2018) står fortsat som gældende, mens Plan- og Landdistriktsstyrelsen har udsendt nye temavejledninger
       i 2024 og 2025.
@@ -56225,14 +56228,13 @@ nodes:
     andet: ISBN 978-87-91298-77-6 (Kulturarvsstyrelsen 2011).
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Publikationens kolofon:
-      »Kort: Copyright Kort & Matrikelstyrelsen«.'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.« Publikationens kolofon: »Kort: Copyright Kort & Matrikelstyrelsen«.'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     - https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: 'sjældent: to udgaver (1997 og 2011)'
     versionshistorik: 2011-udgaven (Kulturarvsstyrelsen) er en opdateret og delvist omarbejdet version af SAVE-vejledningen fra 1997
@@ -56411,7 +56413,6 @@ nodes:
     kilder:
     - https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     kilder:
     - https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf
@@ -56657,8 +56658,9 @@ nodes:
   ingest:
     vaerdi: 2
     besvaer: 3
-    begrundelse: Gratis og frit til opslag. Nyttig som ordbog kortnavn ↔ lov (registeret) og som model for §-ankre. Teksten er uofficiel og uden
-      version og dækker kun love; Retsinformation er den primære kilde til selve teksten. Kun HTML, og domænet skal tillades i miljøet.
+    begrundelse: 'Gratis og frit til opslag. Nyttig som ordbog kortnavn ↔ lov (registeret) og som model for §-ankre. Teksten er uofficiel og uden
+      version og dækker kun love; Retsinformation er den primære kilde til selve teksten. Kun HTML, og domænet skal tillades i miljøet. Vilkårene
+      på danskelove.dk begrænser indhentning: anden benyttelse, end lovgivningen tillader, kræver forudgående tilladelse.'
   note: Peget på af brugeren 2026-11-02 som indeks.
 - id: kilde-jurabibliotek
   navn: Jurabibliotek (Djøf Forlag; jurabibliotek.dk / jurabibliotek.ai)
@@ -57154,7 +57156,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - PDF
     kilder:
     - https://adst.dk/om-styrelsen/vores-opgaver
@@ -57207,7 +57208,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - PDF
     kilder:
     - https://skatteankestyrelsen.dk/klagebehandling/saadan-behandler-vi-din-klage
@@ -57627,7 +57627,8 @@ nodes:
     - https://itti.dk/media/5h5ptz40/arlig-redegoerelse-2025.pdf
     - https://itti.dk/publikationer/arsrapport-2021
     sikkerhed: verificeret
-    note: Udgivelser har egne sider på itti.dk/publikationer med pdf, set tilbage til Årsrapport 2021; oversigten udfyldes af script.
+    note: Udgivelser har egne sider på itti.dk/publikationer med pdf, set tilbage til Årsrapport 2021; oversigten viser kun »Henter data...« i
+      den hentede side.
   identifikatorer:
     kilder:
     - https://itti.dk/om-it-tilsynet/kontakt/cvr-og-ean
@@ -58845,6 +58846,7 @@ nodes:
     vaerdi: 5
     besvaer: 5
     begrundelse: Skatteforvaltningens samlede, bindende fortolkning af skattelovgivningen; ingen API, men stabil URL-struktur (oid) og versionering.
+      robots.txt på info.skat.dk udelukker PDF-filer.
   note: Har cirkulærestatus. Officiel formulering om bindende virkning findes under 'Bindende virkning' (oid=80437). Spillemyndigheden har en
     selvstændig vejledning om spil, som ikke er en del af Den juridiske vejledning.
 - id: kilde-skm-databasen
@@ -58912,7 +58914,8 @@ nodes:
   ingest:
     vaerdi: 5
     besvaer: 5
-    begrundelse: 'Praksiskilden for skatteretten: domme, Landsskatteret, Skatterådets bindende svar og styresignaler med stabilt nummersystem.'
+    begrundelse: 'Praksiskilden for skatteretten: domme, Landsskatteret, Skatterådets bindende svar og styresignaler med stabilt nummersystem.
+      robots.txt på info.skat.dk udelukker PDF-filer.'
   note: Retningsgivende afgørelser offentliggøres her; ikke alle afgørelser (fx ankenævnsafgørelser) får SKM-nummer. Ombudsmandens notat om afgørelser
     uden SKM-nummer er ikke gennemgået.
 - id: kilde-afgoerelsesdatabasen
@@ -59428,9 +59431,9 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: seneste afgørelser på stpk.dk 21/12/2026 og 16/12/2026
-    versionshistorik: afgørelser tilbage til mindst 16/12/2000 (offentliggørelsesdato); afgørelser med navn ligger på siden i to år; årsberetninger
-      2017 og 2020-2025
+    frekvens: seneste afgørelser på stpk.dk's samlede liste 21/12/2026, 17/12/2026 og 16/12/2026 (ikke opdelt på nævn)
+    versionshistorik: ældste sete afgørelse er offentliggjort 16/12/2000 og er truffet af forgængeren Patientklagenævnet; afgørelser med navn
+      ligger på siden i to år; årsberetninger 2017 og 2020-2025
     kilder:
     - https://www.stpk.dk/afgorelser-og-domme/
     - https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/
@@ -61495,7 +61498,7 @@ nodes:
   ingest:
     vaerdi: 2
     besvaer: 2
-    begrundelse: Rapporter har 3 års levetid; lav korpusværdi, men et tilsynsspor.
+    begrundelse: Rapporter har 3 års levetid; lav korpusværdi, men et tilsynsspor. robots.txt på stps.dk afviser CCBot på tilsynsrapporterne.
   note: ''
 - id: sty-finanstilsynet
   navn: Finanstilsynet
@@ -62037,7 +62040,7 @@ nodes:
     vaerdi: 4
     besvaer: 4
     begrundelse: Største samlede praksissamling om forbrugerklager over banker, realkredit og fonde; en afgørelse er bindende for virksomheden,
-      medmindre den inden 30 kalenderdage skriftligt meddeler, at den ikke vil være bundet.
+      medmindre den inden 30 kalenderdage skriftligt meddeler, at den ikke vil være bundet. fanke.dk er mærket »Alle rettigheder forbeholdes«.
   note: Siderne på fanke.dk bærer forbeholdet 'Alle rettigheder forbeholdes'; særskilte genbrugsvilkår er ikke fundet. Dækker klager over private
     kundeforhold (også fra erhvervsdrivende, når klagen ikke adskiller sig væsentligt fra en privatkundes) og klager om basal erhvervskonto fra
     erhvervsdrivende og foreninger med hjemsted i Danmark; virksomheden kan inden 30 kalenderdage meddele, at den ikke vil være bundet af afgørelsen.
@@ -63152,7 +63155,7 @@ nodes:
     - https://us.dk/media/pj1a4jkj/rwanda-situation-for-non-rwandan-nationals.pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: seneste publikation 09.12.2026, seneste nyheder 30.11.2026 og 23.11.2026
+    frekvens: seneste publikation 09.12.2026, seneste nyheder 09.12.2026 og 30.11.2026
     versionshistorik: publikationsarkiv med årsvalg 1997-2026
     kilder:
     - https://us.dk/nyheder/
@@ -63211,8 +63214,8 @@ nodes:
     - https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption
     - https://siri.dk/publikationer/
     sikkerhed: verificeret
-    note: Praksis omtales i nyheder på SIRI's portal nyidanmark.dk med praksisnotatet som PDF; siri.dk har en publikationsside med bl.a. årsrapport
-      og kontrolresultater.
+    note: Praksis omtales i nyheder på nyidanmark.dk, Udlændingestyrelsens og SIRI's fælles portal, med praksisnotatet som PDF; siri.dk har en
+      publikationsside med bl.a. årsrapport og kontrolresultater.
   identifikatorer:
     kilder: []
     sikkerhed: ukendt
@@ -65141,6 +65144,7 @@ nodes:
     vaerdi: 2
     besvaer: 2
     begrundelse: Register over tilbud og plejefamilier, ikke retskilde; relevant for tilsynskæden, men uden fund af API eller tilsynsrapporter.
+      robots.txt på tilbudsportalen.dk udelukker /tilbudsregister/ og plejefamiliesøgningen.
   note: 'Hjemmel: servicelovens § 14 og lov om socialtilsyn § 22 (socialtilsynet registrerer godkendelser og resultater af tilsyn). Driften er
     hos Erhvervsstyrelsen for Social- og Boligstyrelsen.'
 - id: sty-star
@@ -68775,7 +68779,7 @@ nodes:
     - https://www.foedevarestyrelsen.dk/lovstof/vejledninger
     - https://www.foedevarestyrelsen.dk/lovstof/vejledninger/offentliggoerelsesvejledning
     sikkerhed: verificeret
-    note: Lovstof, vejledninger og nyheder er sider på foedevarestyrelsen.dk; en vejledning kan hentes samlet som PDF.
+    note: Lovstof, vejledninger og nyheder er sider på foedevarestyrelsen.dk; siden med offentliggørelsesvejledningen linker til en samlet PDF-version.
   identifikatorer:
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2025/9700
@@ -69584,7 +69588,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: 'nogle få publikationer om året: 2 i 2026, 5 i 2025 og 9 i 2024'
+    frekvens: 2 publikationer i 2026, 5 i 2025 og 9 i 2024
     versionshistorik: publikationer tilbage til mindst 1992
     kilder:
     - https://www.detdyreetiskeraad.dk/publikationer
@@ -70133,7 +70137,7 @@ nodes:
     vaerdi: 4
     besvaer: 4
     begrundelse: Bærer de tekniske krav til skibe; krydsrefereres med bogstav. Serien er under afløsning af emnebekendtgørelser (fx SOLAS-bekendtgørelsen
-      BEK 472/2026), så B og A kan være erstattet.
+      BEK 472/2026); B og A gælder stadig på Retsinformation (kontrolleret 2026-12-22).
   note: 'url peger kun på del B (BEK nr. 1512 af 08/12/2016), ikke på hele serien. De øvrige dele har egne bekendtgørelser: A (BEK nr. 1246 af
     11/12/2009), E (BEK nr. 1459 af 14/12/2010) og F (BEK nr. 1460 af 14/12/2010). En aktuel oversigtsside for serien er ikke fundet.'
 - id: bek-meddelelser-a
@@ -73889,7 +73893,8 @@ nodes:
   ingest:
     vaerdi: 3
     besvaer: 3
-    begrundelse: Statistik og udvalgte sager; enkeltafgørelser offentliggøres ikke her (se huller).
+    begrundelse: Statistik og udvalgte sager; enkeltafgørelser offentliggøres ikke her (se huller). Sidefoden på politiklagemyndigheden.dk er
+      mærket »All Rights Reserved«.
   note: ''
 - id: lov-arbejdsretsloven
   navn: Lov om Arbejdsretten og faglige voldgiftsretter (arbejdsretsloven)
@@ -74996,7 +75001,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - PDF
     kilder:
     - https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/
@@ -75015,7 +75019,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: I 2025 behandlet 18 sager på møder og 11 på skriftligt grundlag; årsberetning pr. år.
+    frekvens: I 2025 behandlet 18 sager på møder og 11 på skriftligt grundlag.
     versionshistorik: Årsberetninger 2019-2025.
     kilder:
     - https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf
@@ -78512,7 +78516,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - PDF
     kilder:
     - https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/vejledning/
@@ -79124,9 +79127,10 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: årlig
-    versionshistorik: beretning for 2024 offentliggjort 11.09.2025
+    versionshistorik: tilsynsberetninger for 2019-2025; beretningen for 2024 offentliggjort 11.09.2025
     kilder:
     - https://uvm.dk/aktuelt/nyheder/2025/september/251109-styrelsen-for-undervisning-og-kvalitet-offentliggoer-sin-tilsynsberetning-for-2024/
+    - https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/
     sikkerhed: verificeret
   krydsref_moenstre: []
   note: ''
@@ -79244,7 +79248,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: få afgørelser om året (én for hvert af årene 2023, 2024 og 2025)
+    frekvens: 'offentliggjorte afgørelser pr. år: én i hvert af årene 2023, 2024 og 2025, fire i 2022'
     versionshistorik: 'årsfilter: 2016-2025 enkeltvis samt ''2015 og ældre'' (418)'
     kilder:
     - https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser
@@ -80502,7 +80506,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: 'Få afgørelser: tre sager afgjort i 2025.'
+    frekvens: Tre sager afgjort i 2025.
     versionshistorik: Årsberetninger 2019-2025.
     kilder:
     - https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf
@@ -80657,7 +80661,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: 'Få afgørelser: tre sager afgjort i 2025.'
+    frekvens: Tre sager afgjort i 2025.
     versionshistorik: ukendt
     kilder:
     - https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf
@@ -81538,7 +81542,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: Årsberetning hvert år; nyheder om kendelser løbende dateret, fx 16.09.2026 og 01.10.2026.
+    frekvens: Årsberetning hvert år; nyheder om kendelser, fx 16.09.2026 og 01.10.2026.
     versionshistorik: Årsberetninger 1999–2025.
     kilder:
     - https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/
@@ -83809,8 +83813,9 @@ nodes:
     andet: Nævnets udtalelser bærer et journalnummer, fx Jour. nr. 26/05025-7.
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.«'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
@@ -83872,13 +83877,14 @@ nodes:
     andet: Nævnets kendelser betegnes med fortløbende sagsnummer, fx Sag nr. 133.
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.«'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
   opdatering:
-    frekvens: 'seneste poster på listen: sag nr. 133 (06.05.2026) og sag nr. 131 (27.11.2025)'
+    frekvens: 'seneste kendelser på listen: sag nr. 133 (06.05.2026) og sag nr. 130 (09.01.2026)'
     versionshistorik: kendelser fra 1965 til nu
     kilder:
     - https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet
@@ -83923,7 +83929,7 @@ nodes:
     - https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d
     - https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf
     sikkerhed: verificeret
-    note: Kendelserne hentes som PDF fra nævnets side på kum.dk, ordnet efter år tilbage til 2016.
+    note: Kendelserne hentes som PDF fra nævnets side på kum.dk, ordnet efter år.
   identifikatorer:
     kilder:
     - https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d
@@ -83934,7 +83940,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: få kendelser; nyeste på siden er sag nr. 2025-48 af 30. maj 2025
+    frekvens: nyeste på siden er sag nr. 2025-48 af 30. maj 2025
     versionshistorik: kendelser på siden fra 2016 og frem
     kilder:
     - https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf
@@ -84481,7 +84487,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: få (én offentliggjort i 2025); bl.a. afgørelse af 25/02/2026
+    frekvens: én afgørelse offentliggjort i 2025; bl.a. afgørelse af 25/02/2026
     versionshistorik: listen går mindst tilbage til 2024
     kilder:
     - https://www.ast.dk/Media/639117793110511645/ankenaevnet-for-statens-uddannelsesstoerreordninger-aarsrapport-2025.pdf
@@ -84636,7 +84642,7 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: Høringssvar offentliggøres lejlighedsvis; seneste poster 11. november 2026 og 29. juni 2026.
+    frekvens: Høringssvar; seneste poster 11. november 2026 og 29. juni 2026.
     versionshistorik: Høringssvarsiden har poster tilbage til 31. januar 2024; øvrigt ukendt.
     kilder:
     - https://danskretursystem.dk/om-os/hoeringssvar/
@@ -84896,7 +84902,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   licens:
-    tekst: 'Billeder og videoer fra billedarkivet: fri brug uden vederlag med kreditering af Sund & Bælt; ikke kommercielt uden aftale.'
+    tekst: 'Billeder og videoer fra billedarkivet: fri brug uden vederlag med kreditering af Sund & Bælt; ikke kommercielt uden aftale; manipulation
+      og videresalg er ikke tilladt.'
     kilder:
     - https://sundogbaelt.dk/nyheder-presse/presserum/
     sikkerhed: verificeret
@@ -85540,7 +85547,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2024/9518
     - https://www.retsinformation.dk/api/pdf/244355
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2024/9518
     lovtidende: VEJ nr. 9518 af 11/07/2024
@@ -85556,7 +85562,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: udgave af 11/07/2024
     versionshistorik: VEJ nr. 9518 af 11/07/2024 (gældende) erstatter vejledningen om udlejning af almene boliger m.v. med tillæg af juli 1998
@@ -85565,7 +85570,6 @@ nodes:
     - https://www.retsinformation.dk/api/pdf/244355
     - https://www.retsinformation.dk/eli/retsinfo/2024/9518
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: Retsinformation fører vejledningen under Social- og Boligministeriet (ressortnavn før 3/6/2026) og som gældende pr. 22/12/2026; den knytter
     sig til BEK 977/2024 om udlejning af almene boliger. SBST's PDF fra 2/7/2024 er et tidligere udkast eller en tidligere udgave.
@@ -86196,7 +86200,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2018/9632
     - https://www.retsinformation.dk/eli/retsinfo/2018/9632/pdf
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2018/9632
     lovtidende: VEJ nr. 9632 af 10/08/2018
@@ -86212,14 +86215,12 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: ukendt; VEJ 9632 er dateret 10/08/2018
     versionshistorik: VEJ 9632 af 10/08/2018; øvrige versioner ukendt
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2018/9632
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: Udarbejdet af et udvalg nedsat af klima-, energi- og bygningsministeren (betænkning nr. 1570, 21/6/2018); udgivet på Retsinformation af
     Trafik-, Bygge- og Boligstyrelsen. Retsinformations ministeriefelt viser stadig Social- og Boligministeriet; området hører efter ressortoverførslen
@@ -86262,7 +86263,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2019/9021
     - https://www.retsinformation.dk/eli/retsinfo/2019/9021/pdf
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2019/9021
     lovtidende: VEJ nr. 9021 af 09/01/2019
@@ -86278,7 +86278,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: ukendt; VEJ 9021 er dateret 09/01/2019
     versionshistorik: ABR 18 offentliggjort 10/08/2018; VEJ 9021 retter redaktionelle fejl og erstatter VEJ 9633 af 10/08/2018, der blev ophævet
@@ -86286,7 +86285,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2019/9021
     sikkerhed: sandsynlig
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: Udarbejdet af et udvalg nedsat af klima-, energi- og bygningsministeren (betænkning nr. 1570, 21/6/2018); udgivet på Retsinformation af
     Trafik-, Bygge- og Boligstyrelsen. Retsinformations ministeriefelt viser stadig Social- og Boligministeriet; området hører efter ressortoverførslen
@@ -86329,7 +86327,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2019/9022
     - https://www.retsinformation.dk/eli/retsinfo/2019/9022/pdf
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2019/9022
     lovtidende: VEJ nr. 9022 af 09/01/2019
@@ -86345,7 +86342,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: ukendt; VEJ 9022 er dateret 09/01/2019
     versionshistorik: ABT 18 offentliggjort 10/08/2018; VEJ 9022 retter redaktionelle fejl og erstatter VEJ 9634 af 10/08/2018, der blev ophævet
@@ -86353,7 +86349,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2019/9022
     sikkerhed: sandsynlig
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: Udarbejdet af et udvalg nedsat af klima-, energi- og bygningsministeren (betænkning nr. 1570, 21/6/2018); udgivet på Retsinformation af
     Trafik-, Bygge- og Boligstyrelsen. Retsinformations ministeriefelt viser stadig Social- og Boligministeriet; området hører efter ressortoverførslen
@@ -88359,7 +88354,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9572
     - https://www.retsinformation.dk/api/pdf/256658
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2026/9572
     lovtidende: VEJ nr. 9572 af 10/06/2026
@@ -88375,7 +88369,6 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: udgave af 10/06/2026
     versionshistorik: VEJ nr. 9572 af 10/06/2026 (gældende) erstatter vejledning nr. 9256 af 20/03/2019.
@@ -88383,7 +88376,6 @@ nodes:
     - https://www.retsinformation.dk/api/pdf/256658
     - https://www.retsinformation.dk/eli/retsinfo/2026/9572
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: ''
   katalog_id: retsinfo-2026-9572
@@ -88655,7 +88647,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: 'Listen på tsreg.blkm.dk er mærket ''Opdateret: 22-12-2026 08:00''.'
-    versionshistorik: Det digitale register blev lanceret i 2018 (nyhed af 21-11-2018); der ses årsregnskaber for 2019-2025.
+    versionshistorik: Det digitale register blev lanceret i 2018 (nyhed af 21-11-2018); der ses årsregnskaber for 2018-2025.
     kilder:
     - https://tsreg.blkm.dk
     - https://blkm.dk/nyheder/2018/det-digitale-trossamfundsregister-er-klar-for-baade-trossamfund-og-offentlighed
@@ -89274,8 +89266,9 @@ nodes:
     - https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser
     sikkerhed: verificeret
   licens:
-    tekst: 'slks.dk: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi
-      og print til privat brug." Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.'
+    tekst: 'slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og
+      fotos: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug."'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: sandsynlig
@@ -89328,8 +89321,9 @@ nodes:
     sikkerhed: verificeret
     andet: 'Afgørelser bærer journalnummer, fx Jour.nr.: 25/06105.'
   licens:
-    tekst: 'slks.dk: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi
-      og print til privat brug." Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.'
+    tekst: 'slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og
+      fotos: "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug."'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
@@ -89470,7 +89464,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2019/9139
     - https://www.retsinformation.dk/api/pdf/207372
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2019/9139
     lovtidende: VEJ nr. 9139 af 25/02/2019
@@ -89486,14 +89479,12 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: udgave af 25/02/2019
     versionshistorik: VEJ nr. 9139 af 25/02/2019, gældende på Retsinformation.
     kilder:
     - https://www.retsinformation.dk/api/pdf/207372
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: ''
   katalog_id: retsinfo-2019-9139
@@ -90002,7 +89993,6 @@ nodes:
     - https://www.retsinformation.dk/eli/retsinfo/2025/10010/pdf
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: retsinformation-adgang-vejledninger
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2025/10010
     lovtidende: VEJ nr. 10010 af 03/10/2025
@@ -90017,14 +90007,12 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/static/api.html
     sikkerhed: verificeret
-    regel: ophavsret-9-vejledninger
   opdatering:
     frekvens: enkeltdokument udstedt 3/10/2025
     versionshistorik: Afløser vejledning nr. 56 fra februar 2022.
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2025/10010
     sikkerhed: verificeret
-    regel: retsinformation-opdatering-vejledninger
   krydsref_moenstre: []
   note: ''
   katalog_id: retsinfo-2025-10010
@@ -92328,7 +92316,6 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - HTML
     - PDF
     kilder:
     - https://www.ld.dk/lonmodtagernes-feriemidler/om-lonmodtagernes-feriemidler/
@@ -92984,15 +92971,16 @@ nodes:
     - HTML
     kilder:
     - https://slks.dk/omraader/kulturinstitutioner/museer/information-og-vejledning-til-statsanerkendte-museer/museumsnaevnet/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
     note: Nævnets side på slks.dk beskriver opgaverne som tekst og linker til vejledninger til ansøgning.
   identifikatorer:
     kilder: []
     sikkerhed: ukendt
   licens:
     tekst: 'slks.dk''s copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold
-      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere
-      materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«'
+      til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og
+      fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print
+      til privat brug.«'
     kilder:
     - https://slks.dk/om-styrelsen/om-slksdk/
     sikkerhed: verificeret
@@ -95742,9 +95730,10 @@ edges:
 - type: henviser_til
   from: vejl-udstykningskontrol
   to: bek-udstykningskontrol
-  beskrivelse: Vejledningen (ajourført 16/6/2021) knytter sig til bekendtgørelsen om udstykningskontrollen i 2018-udgaven (BEK 1447), som BEK
-    601/2025 § 4 har ophævet. Henvisningen til BEK 601/2025 er derfor kun indirekte.
+  beskrivelse: Den gældende webudgave på gst.dk knytter sig til BEK nr. 601 af 28/5/2025. PDF'en pr. 17/6/2021 knyttede sig til 2018-udgaven (BEK
+    1447), som BEK 601/2025 § 4 har ophævet.
   kilder:
+  - https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen
   - https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf
   - https://www.retsinformation.dk/eli/lta/2025/601
   - https://www.retsinformation.dk/eli/lta/2025/601/pdf
@@ -120145,10 +120134,11 @@ huller:
   type: ingen-api
   beskrivelse: 'Domsdatabasen er gratis og pseudonymiseret (åbnet 6/1/2022), men har ingen fri API- eller bulk-adgang: efter BEK 2708/2021 § 4
     kan Domstolsstyrelsen tildele API-adgang i 5 år ad gangen efter ansøgning med anerkendelsesværdigt formål (fx forskning eller retsinformation).
-    Ikke fundet: om et RAG-korpus opfylder formålskravet, tekniske krav, API-dokumentation og ansøgningsformular, og om BEK 2708/2021 er ændret.
-    Dækningen (instanser, bagudrettet periode) er ukendt, herunder antallet af boligretsdomme og plandomme (planlovens § 62); enkelte boligretsdomme
-    ligger som PDF på domstol.dk. Vilkårene er fundet i runde 11 (2026-12-23): API-adgangen må ikke gøres tilgængelig for andre og må kun bruges
-    til det godkendte formål.'
+    Domstolsstyrelsens vejledning om API-adgang (v1.3, 22/1/2024) beskriver ansøgningsskemaet, som sendes i e-Boks, og hovedtrækkene i et REST-API
+    (download af sager og af ændringer). Databasen har offentliggjort afgørelser siden januar 2022; domme fra de overordnede retter prioriteres,
+    og fra byretterne kommer kun et mindre udvalg. Ikke fundet: om et RAG-korpus opfylder formålskravet, den fulde API-dokumentation, antallet
+    af boligretsdomme og plandomme (planlovens § 62), og om BEK 2708/2021 er ændret; enkelte boligretsdomme ligger som PDF på domstol.dk. Vilkårene
+    er fundet i runde 11 (2026-12-23): API-adgangen må ikke gøres tilgængelig for andre og må kun bruges til det godkendte formål.'
   noder:
   - dom-boligretten
   - kilde-domsdatabasen
@@ -120163,6 +120153,9 @@ huller:
   - https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law/dk_en?member=1
   - https://domsdatabasen.dk/spoergsmaal-og-svar/
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5
+  - https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf
+  - https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/
+  - https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/
   domaener:
   - bolig
   - klage-tilsyn-praksis
@@ -120178,13 +120171,15 @@ huller:
   - 'Domsdatabasen: URL og API-dokumentation'
 - emne: 'Energimærkedata (EMO): ingen offentlig adgang'
   type: ingen-api
-  beskrivelse: 'Energimærkningsdata hentes via EMOData-API''er, som kræver brugerkonto, og Tjek Energimærke giver download af den enkelte rapport
-    som PDF; siden er mærket »Alle rettigheder forbeholdes« (runde 11, 2026-12-23). Åbent: hvem der kan få en konto, og på hvilke vilkår data
-    må genbruges. Åben adgang uden konto er ikke fundet.'
+  beskrivelse: 'Energimærkningsdata hentes via EMOData-API''er, som kræver brugerkonto, og ens.dk nævner download af energimærkningsrapporten
+    som PDF i resultatlisten under fleradressesøgning; emoweb.dk er mærket »Alle rettigheder forbeholdes« (runde 11, 2026-12-23). Åbent: hvem
+    der kan få en konto, og på hvilke vilkår data må genbruges. Åben adgang uden konto er ikke fundet.'
   noder:
   - kilde-emo
   kilder:
   - https://www.ens.dk:443/sites/ens.dk/files/Energimaerke/nyhedsbrev_nr._29_15._april_2019.pdf
+  - https://www.emoweb.dk/
+  - https://ens.dk/analyser-og-statistik/energimaerkningsdata
   domaener:
   - energi
   oprindelige_emner:
@@ -124625,8 +124620,8 @@ huller:
   type: uklart
   beskrivelse: 'Side fundet: foedevarestyrelsen.dk/lovstof med fanen /lovstof/vejledninger (gammel adresse /regler-og-vejledninger er død). Vejledningerne
     har nummer i Retsinformation og journalnummer. Åbent: genbrugsvilkår for vejledningerne, og om vejledningerne er vejledende (bindende sat
-    til ukendt). PDF''en om offentliggørelse af kontrolresultater (december 2023) kunne ikke hentes (død adresse); sidens egen vejledningsside
-    /lovstof/vejledninger/offentliggoerelsesvejledning blev åbnet.'
+    til ukendt). Vejledningen om offentliggørelse af kontrolresultater (december 2023) står på /lovstof/vejledninger/offentliggoerelsesvejledning,
+    som linker til en samlet PDF-version (runde 11, 2026-12-23); den PDF-adresse, der tidligere er prøvet, var død.'
   noder:
   - sty-foedevarestyrelsen
   kilder:
@@ -125726,8 +125721,9 @@ huller:
 - emne: Ophavsretslicensnævnets egen hjemmeside og afgørelsesdatabase
   type: uklart
   beskrivelse: 'Nævnets side på slks.dk (sekretariat i Slots- og Kulturstyrelsen siden 1. juli 2025) og kum.dk lister kendelser fra 1965 med sagsnummer;
-    leveret som dokumentkilde. Vilkår og format er fundet i runde 11 (2026-12-23): slks.dk tillader citat, men ikke digital kopiering eller kommerciel
-    brug, og kendelserne kan hentes som PDF.'
+    leveret som dokumentkilde. Vilkår og format er fundet i runde 11 (2026-12-23): slks.dk tillader citat, kræver tilladelse til genbrug af hele
+    tekster og har efter et afsnit om videoer og fotos et forbud mod digital kopiering og kommerciel brug; kendelser kan hentes som PDF, fx sag
+    nr. 130 på kum.dk.'
   noder:
   - naevn-ophavsretslicensnaevnet
   kilder:
@@ -126520,7 +126516,8 @@ huller:
 - emne: slks.dk forbyder digital kopiering og kommerciel brug
   type: andet
   beskrivelse: Copyright-teksten på slks.dk tillader ikke at kopiere materialet i digital form eller anvende det kommercielt (kun privat kopi
-    og print). Indhentning til korpus kræver afklaring med Slots- og Kulturstyrelsen.
+    og print). Forbuddet står efter et afsnit om videoer og fotos, så det er uklart, om det også gælder tekster; om dem siger siden, at de kan
+    citeres, og at genbrug af hele tekster kræver forfatterens tilladelse. Indhentning til korpus kræver afklaring med Slots- og Kulturstyrelsen.
   noder:
   - sty-slots-og-kulturstyrelsen
   - naevn-museumsnaevnet

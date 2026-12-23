@@ -73,6 +73,13 @@ EMPTY = {
     "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
 }
 RULES = {"adgang": "retsinformation-adgang", "licens": "ophavsret-9-forskrifter", "opdatering": "retsinformation-opdatering"}
+RULE_TEXT = {"retsinformation-opdatering-vejledninger": {
+    "frekvens": "uregelmæssig (efter behov hos udstedende myndighed)",
+    "versionshistorik": "Der er ingen fast opdateringsfrekvens. Vejledninger revideres af den udstedende myndighed efter behov, typisk ved udsendelse "
+                        "af en ny vejledning. For vejledninger på Retsinformation sker optagelse ved myndighedens indberetning, og Retsinformation "
+                        "opdateres dagligt.",
+    "kilder": ["https://sprogressource.digst.govcloud.dk/dataset/retsinformation", "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
+    "sikkerhed": "sandsynlig", "regel": "retsinformation-opdatering-vejledninger"}}
 RI_TYPES = {"lov", "bekendtgørelse", "cirkulære", "vejledning"}
 DOC_KINDS = {"Lov": "LOV", "Lovbekendtgørelse": "LBK", "Bekendtgørelse": "BEK", "Anordning": "AND", "Cirkulære": "CIR", "Vejledning": "VEJ"}
 PUBLIC = B.INSTANCE_TYPES - {"privat-organisation", "standardiseringsorgan"}
@@ -539,7 +546,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         return {**{k: v for k, v in val.items() if k not in ("belaeg", "id", "felt")}, "kilder": kilder, "sikkerhed": s}
 
     def rule(field: str, name: str) -> dict:
-        return copy.deepcopy(min((n[field] for n in reg["nodes"] if n[field].get("regel") == name), key=lambda x: len(x.get("kilder", []))))
+        pool = [n[field] for n in reg["nodes"] if n[field].get("regel") == name] or [RULE_TEXT[name]]
+        return copy.deepcopy(min(pool, key=lambda x: len(x.get("kilder", []))))
 
     def from_meta(nid: str, felt: str, val: dict, meta: dict, agent) -> dict:
         journal.append({"hvor": f"{nid}.{felt}", "sikkerhed": "verificeret", "dom": None, "metadata": meta, "agent": agent, "belaeg": []})
@@ -643,7 +651,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
             continue
         vals = {k: v for k, v in new.items() if k not in ("kilder", "sikkerhed")}
         same = all(old.get(k) == v for k, v in vals.items())
-        node[r["felt"]] = {**old, **new, "kilder": list(dict.fromkeys(new["kilder"] + (old["kilder"] if same else [])))}
+        kept = {k: v for k, v in old.items() if same or k != "regel"}
+        node[r["felt"]] = {**kept, **new, "kilder": list(dict.fromkeys(new["kilder"] + (old["kilder"] if same else [])))}
     for h in f.get("huller", []):
         reg["huller"].append({"emne": h["emne"], "type": h["type"], "beskrivelse": h["beskrivelse"], "noder": h.get("noder", []),
                               "kilder": [k for k in h.get("kilder", []) if B.URL_RE.match(str(k))], "domaener": [omr],
@@ -989,6 +998,15 @@ def selftest() -> None:
             "edges": [], "huller": []}
     merge({"omraade": "x", "noder": [{**law, "id": "vejl-x", "type": "vejledning"}]}, regv, {}, set())
     assert {c: regv["nodes"][2][c] for c in vejl} == {c: {"regel": r, "kilder": ["generel"]} for c, r in vejl.items()}
+    regv["nodes"].pop()
+    for n in regv["nodes"]:
+        n["opdatering"].update(sikkerhed="ukendt", frekvens="løbende")
+    egen = [{"id": i, "felt": "opdatering", "frekvens": tekst, "belaeg": []} for i, tekst in (("v1", "udstedt én gang"), ("v2", "løbende"))]
+    merge({"omraade": "x", "rettelser": egen}, regv, {}, set())
+    assert ["regel" in n["opdatering"] for n in regv["nodes"]] == [False, True]
+    merge({"omraade": "x", "rettelser": [{**egen[0], "id": "v2"}]}, regv, {}, set())
+    merge({"omraade": "x", "noder": [{**law, "id": "vejl-x", "type": "vejledning"}]}, regv, {}, set())
+    assert regv["nodes"][2]["opdatering"] == RULE_TEXT[vejl["opdatering"]]
 
     def put(target: str, body: str) -> None:
         (CACHE / (hashlib.sha1(target.encode()).hexdigest() + ".raw")).write_bytes(body.encode())

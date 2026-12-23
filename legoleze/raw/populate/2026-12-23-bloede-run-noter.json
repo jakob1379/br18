@@ -1186,5 +1186,14 @@
    "batch": "b48",
    "note": "domstol.dk svarer 403 med Cloudflare-botcheck (ikke omgået); ungdomskriminalitetsnaevnet.dk svarer ikke (502 i curl, timeout i WebFetch). Før botchecket blev set, hentede jeg også robots.txt, sitemap og PDF-adresser på domstol.dk; intet derfra er brugt. 'populate.py tekst' viser kun 'ukendt: 0 træf' ved 403, så en blokering ligner en tom side. Ingen .dom.json skrevet (kontrollantens opgave)."
   }
- ]
+ ],
+ "efter-review": {
+  "registry_fejl": [
+   "vejl-indsatsprogrammer: noden beskriver den konsoliderede udgave af 3. april 2025. Den nyere vejledning er VEJ nr. 10254 på Retsinformation; om noden skal flyttes dertil, er ikke afgjort.",
+   "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad: url står som ikke fundet, men shw.dk er rådets eget site og er kilde på andre af nodens felter."
+  ],
+  "problemer": [
+   "Om HTML skal tælle som adgangsform, når kun oversigten over dokumenter er en webside og selve dokumenterne er PDF, er et spørgsmål om konvention (JGA-591); intet er ændret."
+  ]
+ }
 }

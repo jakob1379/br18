@@ -698,5 +698,1176 @@
   ],
   "grund": "Trin 6: de tre dokumentkilder på slks.dk har samme vilkår i licens.",
   "batch": "b38"
+ },
+ {
+  "element": "vejl-ens-energivejledninger",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-indsatsprogrammer",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-lokalplaner-og-kulturarv",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-lokalplaner-og-kulturarv",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-miljoevurdering-planer",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-mst-vejledninger",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-planloven-vejledninger",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-save",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-udstykningskontrol",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-almen-udlejning",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-almen-udlejning",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-almen-udlejning",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-ab18",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-ab18",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-ab18",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abr18",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abr18",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abt18",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abt18",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-stoej-transformationsomraader",
+  "felt": "adgang.regel",
+  "fra": "retsinformation-adgang-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-stoej-transformationsomraader",
+  "felt": "licens.regel",
+  "fra": "ophavsret-9-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-stoej-transformationsomraader",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abr18",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-abt18",
+  "felt": "opdatering.regel",
+  "fra": "retsinformation-opdatering-vejledninger",
+  "til": null,
+  "grund": "Feltet har nodens egen værdi. Med nøglen brugte populate.py (rule) den som skabelon for nye noder (review af runde 11).",
+  "batch": "efter-review"
+ },
+ {
+  "element": "min-klima-energi-og-forsyning",
+  "felt": "opdatering.frekvens",
+  "fra": "Pressemeddelelser udsendes løbende til abonnenter; en nyhed er publiceret 21-12-2026.",
+  "til": "Pressemeddelelser kan fås tilsendt på mail, så snart de bliver udsendt; en nyhed er publiceret 21-12-2026.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-at-dk",
+  "felt": "opdatering.frekvens",
+  "fra": "Løbende nyheder (fx 15.12.2026 og 16.12.2026)",
+  "til": "Nyheder, fx 15.12.2026 og 16.12.2026",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "bv-bfa-branchevejledninger",
+  "felt": "opdatering.frekvens",
+  "fra": "nye og reviderede vejledninger flere gange om året, fx nyhedsbreve 16/01/2025, 23/05/2025 og 27/11/2025",
+  "til": "Nyhedsbreve om nye og reviderede vejledninger, fx 16/01/2025, 23/05/2025 og 27/11/2025",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-advokatnaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "Årsberetning hvert år; nyheder om kendelser løbende dateret, fx 16.09.2026 og 01.10.2026.",
+  "til": "Årsberetning hvert år; nyheder om kendelser, fx 16.09.2026 og 01.10.2026.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-teleklagenaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "Få afgørelser: tre sager afgjort i 2025.",
+  "til": "Tre sager afgjort i 2025.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "opdatering.frekvens",
+  "fra": "Få afgørelser: tre sager afgjort i 2025.",
+  "til": "Tre sager afgjort i 2025.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-arbejdsmiljoeklagenaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "Nyhedsbreve flere gange om året (2026: nr. 1-3; 2025: nr. 1-6) og årsberetninger",
+  "til": "Nyhedsbreve (2026: nr. 1-3; 2025: nr. 1-6) og årsberetninger",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-adoptionsnaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "få afgørelser om året (én for hvert af årene 2023, 2024 og 2025)",
+  "til": "offentliggjorte afgørelser pr. år: én i hvert af årene 2023, 2024 og 2025, fire i 2022",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-ankenaevnet-for-su",
+  "felt": "opdatering.frekvens",
+  "fra": "få (én offentliggjort i 2025); bl.a. afgørelse af 25/02/2026",
+  "til": "én afgørelse offentliggjort i 2025; bl.a. afgørelse af 25/02/2026",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "få kendelser; nyeste på siden er sag nr. 2025-48 af 30. maj 2025",
+  "til": "nyeste på siden er sag nr. 2025-48 af 30. maj 2025",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "org-dansk-retursystem",
+  "felt": "opdatering.frekvens",
+  "fra": "Høringssvar offentliggøres lejlighedsvis; seneste poster 11. november 2026 og 29. juni 2026.",
+  "til": "Høringssvar; seneste poster 11. november 2026 og 29. juni 2026.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "org-udbetaling-danmark",
+  "felt": "opdatering.frekvens",
+  "fra": "en årsrapport pr. år",
+  "til": "seneste årsrapport er for 2025",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "raad-det-dyreetiske-raad",
+  "felt": "opdatering.frekvens",
+  "fra": "nogle få publikationer om året: 2 i 2026, 5 i 2025 og 9 i 2024",
+  "til": "2 publikationer i 2026, 5 i 2025 og 9 i 2024",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-tvistighedsnaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "I 2025 behandlet 18 sager på møder og 11 på skriftligt grundlag; årsberetning pr. år.",
+  "til": "I 2025 behandlet 18 sager på møder og 11 på skriftligt grundlag.",
+  "grund": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-social-og-boligstyrelsen",
+  "felt": "opdatering.frekvens",
+  "fra": "løbende; 71 udgivelser i 2026 på udgivelsessiden",
+  "til": "Nyhedsbreve udsendes løbende; 71 udgivelser i 2026 på udgivelsessiden",
+  "grund": "»Løbende« er på siden sagt om nyhedsbrevene, ikke om udgivelserne.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "bv-sbi-anvisninger",
+  "felt": "opdatering.frekvens",
+  "fra": "løbende: kataloget opdateres ifølge siden hele tiden",
+  "til": "kataloget opdateres ifølge siden hele tiden",
+  "grund": "»Løbende« gentog bare sidens »hele tiden«; ordet er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "org-build-aau",
+  "felt": "opdatering.frekvens",
+  "fra": "løbende (kataloget over SBi-anvisninger opdateres hele tiden)",
+  "til": "kataloget over SBi-anvisninger opdateres ifølge anvisninger.dk hele tiden",
+  "grund": "Oplysningen er fra anvisninger.dk om kataloget, ikke instituttets egen hyppighed; det står nu i teksten.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "plan-detailhandel-hovedstadsomraadet",
+  "felt": "opdatering.frekvens",
+  "fra": "Enkeltstående bekendtgørelse udstedt 11/12/2018.",
+  "til": "Udstedt 11/12/2018.",
+  "grund": "»Enkeltstående« er ikke vist i citaterne.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "plan-vandforsyningsplan",
+  "felt": "opdatering.versionshistorik",
+  "fra": "En ny plan erstatter den tidligere; Langelands plan 2025-2037 erstatter planen 2011-2023 med Tillæg 1.",
+  "til": "Langelands plan 2025-2037 erstatter planen 2011-2023 med Tillæg 1.",
+  "grund": "Den generelle sætning er ikke vist; kun Langelands plan er.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-indsatsprogrammer",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "ELI",
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "VEJ nr. 10254 er et andet dokument (den senere udgave), så dens ELI, HTML og vilkår kan ikke bære feltet for den konsoliderede udgave af 3. april 2025.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-indsatsprogrammer",
+  "felt": "adgang.note",
+  "fra": "Den konsoliderede udgave af 3. april 2025 er PDF på mst.dk. Den nyere vejledning VEJ nr. 10254 ligger som tekst på Retsinformation, som udstiller ELI.",
+  "til": "Den konsoliderede udgave af 3. april 2025 er PDF på mst.dk.",
+  "grund": "VEJ nr. 10254 er et andet dokument (den senere udgave), så dens ELI, HTML og vilkår kan ikke bære feltet for den konsoliderede udgave af 3. april 2025.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-indsatsprogrammer",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+   "https://www.retsinformation.dk/static/api.html"
+  ],
+  "til": [
+   "https://mst.dk/media/5i0p5pz1/konsolideret-udgave-af-vejledning-til-bekendtgoerelse-om-indsatsprogrammer-udgivet-den-3-april-2025.pdf"
+  ],
+  "grund": "VEJ nr. 10254 er et andet dokument (den senere udgave), så dens ELI, HTML og vilkår kan ikke bære feltet for den konsoliderede udgave af 3. april 2025.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-indsatsprogrammer",
+  "felt": "licens",
+  "fra": {
+   "tekst": "Retsinformations udgave (VEJ nr. 10254): Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation; data kan bl.a. kopieres, distribueres og offentliggøres.",
+   "kilder": [
+    "https://www.retsinformation.dk/static/api.html",
+    "https://www.retsinformation.dk/eli/retsinfo/2025/10254"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "tekst": "Formentlig ikke omfattet af ophavsret, jf. ophavsretslovens § 9, stk. 1 (administrative forskrifter og lignende offentlige aktstykker). Selvstændige bidrag er undtaget (§ 9, stk. 2).",
+   "kilder": [
+    "https://www.lovguiden.dk/loven/ophavsretsloven/6-9"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "grund": "VEJ nr. 10254 er et andet dokument (den senere udgave), så dens ELI, HTML og vilkår kan ikke bære feltet for den konsoliderede udgave af 3. april 2025. Den gamle værdi og sikkerhed er sat tilbage.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-administrations-og-servicestyrelsen",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-ankenaevn-koebenhavn",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "bulk"
+  ],
+  "til": [
+   "bulk"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-tvistighedsnaevnet",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-skatteankestyrelsen",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "fond-loenmodtagernes-feriemidler",
+  "felt": "adgang.vaerdier",
+  "fra": [
+   "HTML",
+   "PDF"
+  ],
+  "til": [
+   "PDF"
+  ],
+  "grund": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-museumsnaevnet",
+  "felt": "adgang.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Siden beskriver nævnets opgaver og linker til ansøgningsvejledninger; den viser ingen afgørelser, så HTML er ikke belagt som adgangsform. Sat til sandsynlig.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "org-energinet",
+  "felt": "ingest.begrundelse",
+  "fra": "Tekniske forskrifter er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst.",
+  "til": "Tekniske forskrifter er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst. robots.txt på energinet.dk afviser bl.a. ClaudeBot og CCBot og tager forbehold mod AI-træning og efter DSM-direktivets art. 4.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-juridisk-vejledning",
+  "felt": "ingest.begrundelse",
+  "fra": "Skatteforvaltningens samlede, bindende fortolkning af skattelovgivningen; ingen API, men stabil URL-struktur (oid) og versionering.",
+  "til": "Skatteforvaltningens samlede, bindende fortolkning af skattelovgivningen; ingen API, men stabil URL-struktur (oid) og versionering. robots.txt på info.skat.dk udelukker PDF-filer.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-skm-databasen",
+  "felt": "ingest.begrundelse",
+  "fra": "Praksiskilden for skatteretten: domme, Landsskatteret, Skatterådets bindende svar og styresignaler med stabilt nummersystem.",
+  "til": "Praksiskilden for skatteretten: domme, Landsskatteret, Skatterådets bindende svar og styresignaler med stabilt nummersystem. robots.txt på info.skat.dk udelukker PDF-filer.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-stps-tilsynsrapporter",
+  "felt": "ingest.begrundelse",
+  "fra": "Rapporter har 3 års levetid; lav korpusværdi, men et tilsynsspor.",
+  "til": "Rapporter har 3 års levetid; lav korpusværdi, men et tilsynsspor. robots.txt på stps.dk afviser CCBot på tilsynsrapporterne.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-tilbudsportalen",
+  "felt": "ingest.begrundelse",
+  "fra": "Register over tilbud og plejefamilier, ikke retskilde; relevant for tilsynskæden, men uden fund af API eller tilsynsrapporter.",
+  "til": "Register over tilbud og plejefamilier, ikke retskilde; relevant for tilsynskæden, men uden fund af API eller tilsynsrapporter. robots.txt på tilbudsportalen.dk udelukker /tilbudsregister/ og plejefamiliesøgningen.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "bv-sbi-anvisninger",
+  "felt": "ingest.begrundelse",
+  "fra": "Kun metadata. Ofte henvist i BR18-vejledninger.",
+  "til": "Kun metadata. Ofte henvist i BR18-vejledninger. Molios salgsbetingelser, som anvisninger.dk linker til, forbyder gengivelse og tekst- og datamining.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "std-eurocodes",
+  "felt": "ingest.begrundelse",
+  "fra": "EN-teksterne kun som metadata (betalt). De frie DK NA-PDF'er indeholder de danske nationale valg og er et led i kæden BR18 → vejledning → Eurocode.",
+  "til": "EN-teksterne kun som metadata (betalt). De frie DK NA-PDF'er indeholder de danske nationale valg og er et led i kæden BR18 → vejledning → Eurocode. Dansk Standards AI-vilkår kræver licens for at bruge danske standarder i AI-værktøjer og tillader kun et lukket, internt miljø.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-energidataservice",
+  "felt": "ingest.begrundelse",
+  "fra": "Åbent API, men ingen regeltekst og derfor lav værdi for en regulerings-RAG.",
+  "til": "Åbent API, men ingen regeltekst og derfor lav værdi for en regulerings-RAG. Day-Ahead Prices, Elspot Prices, Imbalance Price, Gas Daily Balancing Price og Gas Monthly Neutral Price er undtaget fra CC BY 4.0.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-danskelove",
+  "felt": "ingest.begrundelse",
+  "fra": "Gratis og frit til opslag. Nyttig som ordbog kortnavn ↔ lov (registeret) og som model for §-ankre. Teksten er uofficiel og uden version og dækker kun love; Retsinformation er den primære kilde til selve teksten. Kun HTML, og domænet skal tillades i miljøet.",
+  "til": "Gratis og frit til opslag. Nyttig som ordbog kortnavn ↔ lov (registeret) og som model for §-ankre. Teksten er uofficiel og uden version og dækker kun love; Retsinformation er den primære kilde til selve teksten. Kun HTML, og domænet skal tillades i miljøet. Vilkårene på danskelove.dk begrænser indhentning: anden benyttelse, end lovgivningen tillader, kræver forudgående tilladelse.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-dfa-afgoerelser",
+  "felt": "ingest.begrundelse",
+  "fra": "Største samlede praksissamling om forbrugerklager over banker, realkredit og fonde; en afgørelse er bindende for virksomheden, medmindre den inden 30 kalenderdage skriftligt meddeler, at den ikke vil være bundet.",
+  "til": "Største samlede praksissamling om forbrugerklager over banker, realkredit og fonde; en afgørelse er bindende for virksomheden, medmindre den inden 30 kalenderdage skriftligt meddeler, at den ikke vil være bundet. fanke.dk er mærket »Alle rettigheder forbeholdes«.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-politiklagemyndigheden-udgivelser",
+  "felt": "ingest.begrundelse",
+  "fra": "Statistik og udvalgte sager; enkeltafgørelser offentliggøres ikke her (se huller).",
+  "til": "Statistik og udvalgte sager; enkeltafgørelser offentliggøres ikke her (se huller). Sidefoden på politiklagemyndigheden.dk er mærket »All Rights Reserved«.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-social-og-boligstyrelsen",
+  "felt": "ingest.begrundelse",
+  "fra": "Central udsteder af fortolkende vejledninger; mange findes kun som PDF / Udsteder BR18-ændringer, vejledninger og Q&A, som er kerneled i kæden byggelov → BR18 → vejledning. Dokumenterne findes som HTML/PDF, og der er ikke fundet API. / Udgiver BR18 og vejledninger på bygningsreglementet.dk (HTML/PDF).",
+  "til": "Central udsteder af fortolkende vejledninger; mange findes kun som PDF / Udsteder BR18-ændringer, vejledninger og Q&A, som er kerneled i kæden byggelov → BR18 → vejledning. Dokumenterne findes som HTML/PDF, og der er ikke fundet API. / Udgiver BR18 og vejledninger på bygningsreglementet.dk (HTML/PDF). Vilkårene på sbst.dk: teksten er beskyttet af ophavsret og kan citeres med kildeangivelse.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-geodatastyrelsen",
+  "felt": "ingest.begrundelse",
+  "fra": "Få offentliggjorte afgørelser; data via Datafordeleren.",
+  "til": "Få offentliggjorte afgørelser; data via Datafordeleren. Søkort kræver Geodatastyrelsens tilladelse, inden eksemplarer spredes til almenheden.",
+  "grund": "Vilkår eller robots.txt, som runden fandt (vilkaar.json), stod ikke i begrundelsen; ingest.vaerdi er ikke ændret.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-geodatastyrelsen",
+  "felt": "licens.tekst",
+  "fra": "Matriklens data er frit til rådighed for alle via Datafordeleren; matrikelkortet kan frit anvendes, også kommercielt. Geodatastyrelsen har ophavsretten til søkort.",
+  "til": "Matriklens data er frit til rådighed for alle via Datafordeleren; matrikelkortet kan frit anvendes, også kommercielt. Geodatastyrelsen har ophavsretten til søkort. Geodatastyrelsens tilladelse kræves, inden et eksemplar af et søkort udbydes til salg, udlejes, udlånes eller på anden måde spredes til almenheden.",
+  "grund": "Kravet om tilladelse, som følger lige efter citatet på siden, manglede.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "adgang.note",
+  "fra": "Kendelserne hentes som PDF fra nævnets side på kum.dk, ordnet efter år tilbage til 2016.",
+  "til": "Kendelserne hentes som PDF fra nævnets side på kum.dk, ordnet efter år.",
+  "grund": "Året 2016 er ikke vist i feltets citater.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-mst-vejledninger",
+  "felt": "licens.tekst",
+  "fra": "Vilkår står i den enkelte udgivelse, fx vejledning nr. 56 (februar 2022): »Må citeres med kildeangivelse.«",
+  "til": "Kolofonen i vejledning nr. 56 (februar 2022, senere afløst af VEJ nr. 10010 af 3/10/2025): »Må citeres med kildeangivelse.«",
+  "grund": "Citatet er kolofonen i én vejledning, som siden er afløst; det står nu i teksten.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-mst-vejledninger",
+  "felt": "licens.kilder",
+  "fra": [
+   "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf"
+  ],
+  "til": [
+   "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10010"
+  ],
+  "grund": "Citatet er kolofonen i én vejledning, som siden er afløst; det står nu i teksten.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-miljoestyrelsen",
+  "felt": "licens.tekst",
+  "fra": "Miljøstyrelsens vejledning nr. 56 (februar 2022): »Må citeres med kildeangivelse.«",
+  "til": "Kolofonen i Miljøstyrelsens vejledning nr. 56 (februar 2022, senere afløst af VEJ nr. 10010 af 3/10/2025): »Må citeres med kildeangivelse.«",
+  "grund": "Citatet er kolofonen i én vejledning, som siden er afløst; det står nu i teksten.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-miljoestyrelsen",
+  "felt": "licens.kilder",
+  "fra": [
+   "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf"
+  ],
+  "til": [
+   "https://www2.mst.dk/Udgiv/publikationer/2022/02/978-87-7038-392-9.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10010"
+  ],
+  "grund": "Citatet er kolofonen i én vejledning, som siden er afløst; det står nu i teksten.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-trossamfundsregistret",
+  "felt": "opdatering.versionshistorik",
+  "fra": "Det digitale register blev lanceret i 2018 (nyhed af 21-11-2018); der ses årsregnskaber for 2019-2025.",
+  "til": "Det digitale register blev lanceret i 2018 (nyhed af 21-11-2018); der ses årsregnskaber for 2018-2025.",
+  "grund": "Siden viser også årsregnskaber for 2018.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "tilsyn-it-tilsynet",
+  "felt": "adgang.note",
+  "fra": "Udgivelser har egne sider på itti.dk/publikationer med pdf, set tilbage til Årsrapport 2021; oversigten udfyldes af script.",
+  "til": "Udgivelser har egne sider på itti.dk/publikationer med pdf, set tilbage til Årsrapport 2021; oversigten viser kun »Henter data...« i den hentede side.",
+  "grund": "At oversigten udfyldes af script er en slutning; det, der er set, står nu i stedet.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Domsdatabasen: API-adgang, vilkår og dækning",
+  "felt": "beskrivelse",
+  "fra": "Domsdatabasen er gratis og pseudonymiseret (åbnet 6/1/2022), men har ingen fri API- eller bulk-adgang: efter BEK 2708/2021 § 4 kan Domstolsstyrelsen tildele API-adgang i 5 år ad gangen efter ansøgning med anerkendelsesværdigt formål (fx forskning eller retsinformation). Ikke fundet: om et RAG-korpus opfylder formålskravet, tekniske krav, API-dokumentation og ansøgningsformular, og om BEK 2708/2021 er ændret. Dækningen (instanser, bagudrettet periode) er ukendt, herunder antallet af boligretsdomme og plandomme (planlovens § 62); enkelte boligretsdomme ligger som PDF på domstol.dk. Vilkårene er fundet i runde 11 (2026-12-23): API-adgangen må ikke gøres tilgængelig for andre og må kun bruges til det godkendte formål.",
+  "til": "Domsdatabasen er gratis og pseudonymiseret (åbnet 6/1/2022), men har ingen fri API- eller bulk-adgang: efter BEK 2708/2021 § 4 kan Domstolsstyrelsen tildele API-adgang i 5 år ad gangen efter ansøgning med anerkendelsesværdigt formål (fx forskning eller retsinformation). Domstolsstyrelsens vejledning om API-adgang (v1.3, 22/1/2024) beskriver ansøgningsskemaet, som sendes i e-Boks, og hovedtrækkene i et REST-API (download af sager og af ændringer). Databasen har offentliggjort afgørelser siden januar 2022; domme fra de overordnede retter prioriteres, og fra byretterne kommer kun et mindre udvalg. Ikke fundet: om et RAG-korpus opfylder formålskravet, den fulde API-dokumentation, antallet af boligretsdomme og plandomme (planlovens § 62), og om BEK 2708/2021 er ændret; enkelte boligretsdomme ligger som PDF på domstol.dk. Vilkårene er fundet i runde 11 (2026-12-23): API-adgangen må ikke gøres tilgængelig for andre og må kun bruges til det godkendte formål.",
+  "grund": "Vejledningen om API-adgang og Domsdatabasens egne sider er set i runden; hullet og noten stod stadig med det gamle.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Domsdatabasen: API-adgang, vilkår og dækning",
+  "felt": "kilder",
+  "fra": [
+   "https://www.domstol.dk/media/p5lnqzot/6570-byrettens-anonymiserede-dom.pdf",
+   "https://www.retsinformation.dk/eli/lta/2021/2708/pdf",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law/dk_en?member=1",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5"
+  ],
+  "til": [
+   "https://www.domstol.dk/media/p5lnqzot/6570-byrettens-anonymiserede-dom.pdf",
+   "https://www.retsinformation.dk/eli/lta/2021/2708/pdf",
+   "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+   "https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law/dk_en?member=1",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-domsdatabasen/5",
+   "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+   "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+   "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/"
+  ],
+  "grund": "Vejledningen om API-adgang og Domsdatabasens egne sider er set i runden; hullet og noten stod stadig med det gamle.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-domsdatabasen",
+  "felt": "adgang.note",
+  "fra": "Søgeportalen er gratis; der kan ikke søges på partsnavne. API-adgang tildeles efter ansøgning til Domstolsstyrelsen (BEK 2708/2021): tekniske krav, et 'værdigt formål' (retsinformationelle eller forskningsmæssige formål, bredere offentlig interesse, produkt på rimelige og ikke-diskriminerende vilkår), udelukkelse ved visse straffedomme; adgang gives for 5 år ad gangen, kan forlænges, betinges og tilbagekaldes. Den tekniske API-dokumentation og Domsdatabasens egen URL er ikke set.",
+  "til": "Søgeportalen er gratis; der kan ikke søges på partsnavne. API-adgang tildeles efter ansøgning til Domstolsstyrelsen (BEK 2708/2021): tekniske krav, et 'værdigt formål' (retsinformationelle eller forskningsmæssige formål, bredere offentlig interesse, produkt på rimelige og ikke-diskriminerende vilkår), udelukkelse ved visse straffedomme; adgang gives for 5 år ad gangen, kan forlænges, betinges og tilbagekaldes. Den tekniske API-dokumentation er ikke set.",
+  "grund": "Vejledningen om API-adgang og Domsdatabasens egne sider er set i runden; hullet og noten stod stadig med det gamle.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "opdatering.frekvens",
+  "fra": "seneste afgørelser på stpk.dk 21/12/2026 og 16/12/2026",
+  "til": "seneste afgørelser på stpk.dk's samlede liste 21/12/2026, 17/12/2026 og 16/12/2026 (ikke opdelt på nævn)",
+  "grund": "Datoerne er fra stpk.dk's samlede liste og er ikke opdelt på nævn, og afgørelsen fra 16/12/2000 er Patientklagenævnets.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "opdatering.versionshistorik",
+  "fra": "afgørelser tilbage til mindst 16/12/2000 (offentliggørelsesdato); afgørelser med navn ligger på siden i to år; årsberetninger 2017 og 2020-2025",
+  "til": "ældste sete afgørelse er offentliggjort 16/12/2000 og er truffet af forgængeren Patientklagenævnet; afgørelser med navn ligger på siden i to år; årsberetninger 2017 og 2020-2025",
+  "grund": "Datoerne er fra stpk.dk's samlede liste og er ikke opdelt på nævn, og afgørelsen fra 16/12/2000 er Patientklagenævnets.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-emo",
+  "felt": "adgang.note",
+  "fra": "Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto. Værktøjet Tjek Energimærke giver download af energimærkningsrapporten som PDF.",
+  "til": "Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto. ens.dk nævner download af energimærkningsrapporten som PDF i resultatlisten under fleradressesøgning.",
+  "grund": "Siden på ens.dk nævner download i resultatlisten under fleradressesøgning, men ikke værktøjets navn.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Energimærkedata (EMO): ingen offentlig adgang",
+  "felt": "beskrivelse",
+  "fra": "Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto, og Tjek Energimærke giver download af den enkelte rapport som PDF; siden er mærket »Alle rettigheder forbeholdes« (runde 11, 2026-12-23). Åbent: hvem der kan få en konto, og på hvilke vilkår data må genbruges. Åben adgang uden konto er ikke fundet.",
+  "til": "Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto, og ens.dk nævner download af energimærkningsrapporten som PDF i resultatlisten under fleradressesøgning; emoweb.dk er mærket »Alle rettigheder forbeholdes« (runde 11, 2026-12-23). Åbent: hvem der kan få en konto, og på hvilke vilkår data må genbruges. Åben adgang uden konto er ikke fundet.",
+  "grund": "Siden på ens.dk nævner download i resultatlisten under fleradressesøgning, men ikke værktøjets navn.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Energimærkedata (EMO): ingen offentlig adgang",
+  "felt": "kilder",
+  "fra": [
+   "https://www.ens.dk:443/sites/ens.dk/files/Energimaerke/nyhedsbrev_nr._29_15._april_2019.pdf"
+  ],
+  "til": [
+   "https://www.ens.dk:443/sites/ens.dk/files/Energimaerke/nyhedsbrev_nr._29_15._april_2019.pdf",
+   "https://www.emoweb.dk/",
+   "https://ens.dk/analyser-og-statistik/energimaerkningsdata"
+  ],
+  "grund": "Siden på ens.dk nævner download i resultatlisten under fleradressesøgning, men ikke værktøjets navn.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-siri",
+  "felt": "adgang.note",
+  "fra": "Praksis omtales i nyheder på SIRI's portal nyidanmark.dk med praksisnotatet som PDF; siri.dk har en publikationsside med bl.a. årsrapport og kontrolresultater.",
+  "til": "Praksis omtales i nyheder på nyidanmark.dk, Udlændingestyrelsens og SIRI's fælles portal, med praksisnotatet som PDF; siri.dk har en publikationsside med bl.a. årsrapport og kontrolresultater.",
+  "grund": "nyidanmark.dk er de to styrelsers fælles portal, ikke kun SIRI's.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "ingest.begrundelse",
+  "fra": "Bærer de tekniske krav til skibe; krydsrefereres med bogstav. Serien er under afløsning af emnebekendtgørelser (fx SOLAS-bekendtgørelsen BEK 472/2026), så B og A kan være erstattet.",
+  "til": "Bærer de tekniske krav til skibe; krydsrefereres med bogstav. Serien er under afløsning af emnebekendtgørelser (fx SOLAS-bekendtgørelsen BEK 472/2026); B og A gælder stadig på Retsinformation (kontrolleret 2026-12-22).",
+  "grund": "Meddelelser B og A gælder stadig; begrundelsen sagde, at de kunne være erstattet.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-foedevarestyrelsen",
+  "felt": "adgang.note",
+  "fra": "Lovstof, vejledninger og nyheder er sider på foedevarestyrelsen.dk; en vejledning kan hentes samlet som PDF.",
+  "til": "Lovstof, vejledninger og nyheder er sider på foedevarestyrelsen.dk; siden med offentliggørelsesvejledningen linker til en samlet PDF-version.",
+  "grund": "Vejledningssiden linker til en samlet PDF-version; det er linket, der er set, ikke selve filen.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Fødevarestyrelsens vejledninger og regelsamling som dokumentkilde",
+  "felt": "beskrivelse",
+  "fra": "Side fundet: foedevarestyrelsen.dk/lovstof med fanen /lovstof/vejledninger (gammel adresse /regler-og-vejledninger er død). Vejledningerne har nummer i Retsinformation og journalnummer. Åbent: genbrugsvilkår for vejledningerne, og om vejledningerne er vejledende (bindende sat til ukendt). PDF'en om offentliggørelse af kontrolresultater (december 2023) kunne ikke hentes (død adresse); sidens egen vejledningsside /lovstof/vejledninger/offentliggoerelsesvejledning blev åbnet.",
+  "til": "Side fundet: foedevarestyrelsen.dk/lovstof med fanen /lovstof/vejledninger (gammel adresse /regler-og-vejledninger er død). Vejledningerne har nummer i Retsinformation og journalnummer. Åbent: genbrugsvilkår for vejledningerne, og om vejledningerne er vejledende (bindende sat til ukendt). Vejledningen om offentliggørelse af kontrolresultater (december 2023) står på /lovstof/vejledninger/offentliggoerelsesvejledning, som linker til en samlet PDF-version (runde 11, 2026-12-23); den PDF-adresse, der tidligere er prøvet, var død.",
+  "grund": "Vejledningssiden linker til en samlet PDF-version; det er linket, der er set, ikke selve filen.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "opdatering.frekvens",
+  "fra": "Nyhedsbreve flere gange om året (seks i 2025; nr. 1-3 vist for 2026); årsberetning pr. år",
+  "til": "Seks nyhedsbreve i 2025; nr. 1-3 vist for 2026",
+  "grund": "Nyhedsbreve og årsberetninger er beskrevet efter det, nævnets sider viser; hyppighedsordene er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "opdatering.versionshistorik",
+  "fra": "nyhedsbrevssiden går tilbage til 2022; årsberetninger for 2021-2025 på nævnets side",
+  "til": "nævnets nuværende sider viser nyhedsbreve fra 2022 og årsberetninger for 2021-2025; ældre PDF'er er set, se adgang",
+  "grund": "Nyhedsbreve og årsberetninger er beskrevet efter det, nævnets sider viser; hyppighedsordene er taget ud.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "adgang.note",
+  "fra": "Kun PDF set: årsberetninger (2004–2024) og nyhedsbreve (ældste set fra 2000, også 2024). Webtilgængeligt spejl på cdn2.gopublic.dk/ankestyrelsen. url er et eksempeldokument; nyhedsbrevsserien har stier som /publikationer/arbejdsmiljoklagenaevnet-nyhedsbrev-nr-3-2013/@@download/publication",
+  "til": "Kun PDF set: årsberetninger (2004–2025) og nyhedsbreve (ældste set fra 2000, også 2024). Webtilgængeligt spejl på cdn2.gopublic.dk/ankestyrelsen. url er et eksempeldokument; nyhedsbrevsserien har stier som /publikationer/arbejdsmiljoklagenaevnet-nyhedsbrev-nr-3-2013/@@download/publication",
+  "grund": "Årsberetningen for 2025 er set i runden.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://ast.dk/publikationer/arsberetning-2024-arbejdsmiljoklagenaevnet/@@download/publication",
+   "https://ast.dk/publikationer/arsberetning-2023-arbejdsmiljoklagenaevnet/@@download/publication",
+   "https://cdn2.gopublic.dk/ankestyrelsen/Media/638809239445844925/arbejdsmiljoeklagenaevnet-aarsberetning-2024-webtilgaengelig.pdf"
+  ],
+  "til": [
+   "https://ast.dk/publikationer/arsberetning-2024-arbejdsmiljoklagenaevnet/@@download/publication",
+   "https://ast.dk/publikationer/arsberetning-2023-arbejdsmiljoklagenaevnet/@@download/publication",
+   "https://cdn2.gopublic.dk/ankestyrelsen/Media/638809239445844925/arbejdsmiljoeklagenaevnet-aarsberetning-2024-webtilgaengelig.pdf",
+   "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf"
+  ],
+  "grund": "Årsberetningen for 2025 er set i runden.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "note",
+  "fra": "Udgivelser fra 2019–2024 er observeret; den tidligere angivelse 'de nyeste observerede udgivelser er fra 2013' var forkert.",
+  "til": "Udgivelser fra 2000–2026 er set; den tidligere angivelse 'de nyeste observerede udgivelser er fra 2013' var forkert.",
+  "grund": "Noten stod med et smallere tidsrum, end adgang og opdatering viser.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-radio-og-tv-naevnets-afgoerelser",
+  "felt": "licens.tekst",
+  "fra": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+  "til": "slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og fotos: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\"",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-slks-fredningsafgoerelser",
+  "felt": "licens.tekst",
+  "fra": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+  "til": "slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og fotos: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\"",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-ophavsretslicensnaevnets-kendelser",
+  "felt": "licens.tekst",
+  "fra": "slks.dk: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\" Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse.",
+  "til": "slks.dk: Tekster kan frit citeres med kilde; genbrug af hele tekster kræver forfatterens tilladelse. Efter et afsnit om videoer og fotos: \"Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.\"",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-museumsnaevnet",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-ophavsretslicensnaevnet",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-radio-og-tv-naevnet",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "raad-det-saerlige-bygningssyn",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-slots-og-kulturstyrelsen",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Særskilt for Kulturarvskortet (Fredede Bygninger og Fund og Fortidsminder): »Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International«. For Museernes Samlinger er museerne ansvarlige for billeder og data.",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Særskilt for Kulturarvskortet (Fredede Bygninger og Fund og Fortidsminder): »Al dokumentation, herunder fotos, er udgivet under Creative Commons licensen: Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International«. For Museernes Samlinger er museerne ansvarlige for billeder og data.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-lokalplaner-og-kulturarv",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-save",
+  "felt": "licens.tekst",
+  "fra": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Publikationens kolofon: »Kort: Copyright Kort & Matrikelstyrelsen«.",
+  "til": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Publikationens kolofon: »Kort: Copyright Kort & Matrikelstyrelsen«.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul slks.dk forbyder digital kopiering og kommerciel brug",
+  "felt": "beskrivelse",
+  "fra": "Copyright-teksten på slks.dk tillader ikke at kopiere materialet i digital form eller anvende det kommercielt (kun privat kopi og print). Indhentning til korpus kræver afklaring med Slots- og Kulturstyrelsen.",
+  "til": "Copyright-teksten på slks.dk tillader ikke at kopiere materialet i digital form eller anvende det kommercielt (kun privat kopi og print). Forbuddet står efter et afsnit om videoer og fotos, så det er uklart, om det også gælder tekster; om dem siger siden, at de kan citeres, og at genbrug af hele tekster kræver forfatterens tilladelse. Indhentning til korpus kræver afklaring med Slots- og Kulturstyrelsen.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Ophavsretslicensnævnets egen hjemmeside og afgørelsesdatabase",
+  "felt": "beskrivelse",
+  "fra": "Nævnets side på slks.dk (sekretariat i Slots- og Kulturstyrelsen siden 1. juli 2025) og kum.dk lister kendelser fra 1965 med sagsnummer; leveret som dokumentkilde. Vilkår og format er fundet i runde 11 (2026-12-23): slks.dk tillader citat, men ikke digital kopiering eller kommerciel brug, og kendelserne kan hentes som PDF.",
+  "til": "Nævnets side på slks.dk (sekretariat i Slots- og Kulturstyrelsen siden 1. juli 2025) og kum.dk lister kendelser fra 1965 med sagsnummer; leveret som dokumentkilde. Vilkår og format er fundet i runde 11 (2026-12-23): slks.dk tillader citat, kræver tilladelse til genbrug af hele tekster og har efter et afsnit om videoer og fotos et forbud mod digital kopiering og kommerciel brug; kendelser kan hentes som PDF, fx sag nr. 130 på kum.dk.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart. PDF er set for sag nr. 130 på kum.dk.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "raad-det-saerlige-bygningssyn",
+  "felt": "ingest.begrundelse",
+  "fra": "Referater som PDF. Vilkårene på slks.dk begrænser indhentning: materialet må ikke kopieres i digital form eller anvendes kommercielt.",
+  "til": "Referater som PDF. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-slots-og-kulturstyrelsen",
+  "felt": "ingest.begrundelse",
+  "fra": "Spredte PDF'er uden indeks/API. Vilkårene på slks.dk begrænser indhentning: materialet må ikke kopieres i digital form eller anvendes kommercielt.",
+  "til": "Spredte PDF'er uden indeks/API. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "vejl-lokalplaner-og-kulturarv",
+  "felt": "ingest.begrundelse",
+  "fra": "HTML-guide på slks.dk; nyttig bro mellem kulturarv og lokalplanlægning. Vilkårene på slks.dk begrænser indhentning: materialet må ikke kopieres i digital form eller anvendes kommercielt.",
+  "til": "HTML-guide på slks.dk; nyttig bro mellem kulturarv og lokalplanlægning. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "org-sund-og-baelt-holding",
+  "felt": "licens.tekst",
+  "fra": "Billeder og videoer fra billedarkivet: fri brug uden vederlag med kreditering af Sund & Bælt; ikke kommercielt uden aftale.",
+  "til": "Billeder og videoer fra billedarkivet: fri brug uden vederlag med kreditering af Sund & Bælt; ikke kommercielt uden aftale; manipulation og videresalg er ikke tilladt.",
+  "grund": "Siden forbyder også manipulation og videresalg.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-mrf",
+  "felt": "adgang.note",
+  "fra": "Enkelte PDF'er set under /miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/<år>/; portalens forside er ikke set som URL.",
+  "til": "Enkelte PDF'er set under /miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/<år>/; portalens forside er https://jura.ku.dk/miljoeretlig-forskningsportal/.",
+  "grund": "Forsidens adresse er set i runden.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-stuk-tilsynsberetninger",
+  "felt": "opdatering.versionshistorik",
+  "fra": "beretning for 2024 offentliggjort 11.09.2025",
+  "til": "tilsynsberetninger for 2019-2025; beretningen for 2024 offentliggjort 11.09.2025",
+  "grund": "Tilsynsberetninger for 2019-2025 er listet på stukuvm.dk; feltet nævnte kun beretningen for 2024.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kilde-stuk-tilsynsberetninger",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://uvm.dk/aktuelt/nyheder/2025/september/251109-styrelsen-for-undervisning-og-kvalitet-offentliggoer-sin-tilsynsberetning-for-2024/"
+  ],
+  "til": [
+   "https://uvm.dk/aktuelt/nyheder/2025/september/251109-styrelsen-for-undervisning-og-kvalitet-offentliggoer-sin-tilsynsberetning-for-2024/",
+   "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/"
+  ],
+  "grund": "Tilsynsberetninger for 2019-2025 er listet på stukuvm.dk; feltet nævnte kun beretningen for 2024.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "min-by-land-og-kirke",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "landsplandirektiv (udstedt som bekendtgørelse efter planloven, fx landsplandirektiv 2025 for udviklingsområder i kystnærhedszonen, i kraft 1/10/2025)",
+    "bindende": "bindende"
+   }
+  ],
+  "til": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "landsplandirektiv (udstedt som bekendtgørelse efter planloven, fx landsplandirektiv 2025 for udviklingsområder i kystnærhedszonen, i kraft 2/10/2025)",
+    "bindende": "bindende"
+   }
+  ],
+  "grund": "BEK nr. 1153 af 2025 trådte i kraft 2/10/2025; datoen er rettet andre steder i runden.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "min-by-land-og-kirke",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://lovguiden.dk/det-offentlige/plan-og-landdistriktsstyrelsen/2025-09-30-to-landsplandirektiver-traeder-i-kraft"
+  ],
+  "til": [
+   "https://lovguiden.dk/det-offentlige/plan-og-landdistriktsstyrelsen/2025-09-30-to-landsplandirektiver-traeder-i-kraft",
+   "https://www.retsinformation.dk/eli/lta/2025/1153"
+  ],
+  "grund": "BEK nr. 1153 af 2025 trådte i kraft 2/10/2025; datoen er rettet andre steder i runden.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "naevn-ophavsretslicensnaevnet",
+  "felt": "opdatering.frekvens",
+  "fra": "seneste poster på listen: sag nr. 133 (06.05.2026) og sag nr. 131 (27.11.2025)",
+  "til": "seneste kendelser på listen: sag nr. 133 (06.05.2026) og sag nr. 130 (09.01.2026)",
+  "grund": "Sag nr. 130 (09.01.2026) er nyere end sag nr. 131 (27.11.2025), som stod som den næstnyeste.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kant vejl-udstykningskontrol|henviser_til|bek-udstykningskontrol",
+  "felt": "beskrivelse",
+  "fra": "Vejledningen (ajourført 16/6/2021) knytter sig til bekendtgørelsen om udstykningskontrollen i 2018-udgaven (BEK 1447), som BEK 601/2025 § 4 har ophævet. Henvisningen til BEK 601/2025 er derfor kun indirekte.",
+  "til": "Den gældende webudgave på gst.dk knytter sig til BEK nr. 601 af 28/5/2025. PDF'en pr. 17/6/2021 knyttede sig til 2018-udgaven (BEK 1447), som BEK 601/2025 § 4 har ophævet.",
+  "grund": "Den gældende webudgave på gst.dk knytter sig direkte til BEK 601/2025; beskrivelsen gjaldt den gamle PDF.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "kant vejl-udstykningskontrol|henviser_til|bek-udstykningskontrol",
+  "felt": "kilder",
+  "fra": [
+   "https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/601",
+   "https://www.retsinformation.dk/eli/lta/2025/601/pdf"
+  ],
+  "til": [
+   "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+   "https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/601",
+   "https://www.retsinformation.dk/eli/lta/2025/601/pdf"
+  ],
+  "grund": "Den gældende webudgave på gst.dk knytter sig direkte til BEK 601/2025; beskrivelsen gjaldt den gamle PDF.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "min-boern-aeldre-og-bolig",
+  "felt": "ingest.begrundelse",
+  "fra": "Selve retsakterne hentes fra Retsinformation. Ministeriets site rummer kun politik og pressemeddelelser.",
+  "til": "Selve retsakterne hentes fra Retsinformation. Ministeriets site rummer politik, nyheder og publikationer, bl.a. juridiske vejledninger som PDF.",
+  "grund": "Runden fandt juridiske vejledninger som PDF på ministeriets site.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "sty-udlaendingestyrelsen",
+  "felt": "opdatering.frekvens",
+  "fra": "seneste publikation 09.12.2026, seneste nyheder 30.11.2026 og 23.11.2026",
+  "til": "seneste publikation 09.12.2026, seneste nyheder 09.12.2026 og 30.11.2026",
+  "grund": "Nyhedslisten viser en nyhed af 09.12.2026, som er nyere end de to, der stod.",
+  "batch": "efter-review"
+ },
+ {
+  "element": "hul Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen",
+  "felt": "oprindelige_emner",
+  "fra": [
+   "Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen"
+  ],
+  "til": [
+   "Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen",
+   "Åben JSON-adgang til Afgørelsesdatabasen"
+  ],
+  "grund": "Trin 6: det nye hul \"Åben JSON-adgang til Afgørelsesdatabasen\" er lagt ind her.",
+  "batch": "b01"
+ },
+ {
+  "element": "hul Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser",
+  "felt": "oprindelige_emner",
+  "fra": [
+   "Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser"
+  ],
+  "til": [
+   "Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser",
+   "Politiklagemyndighedens referatsamling under Afgørelser"
+  ],
+  "grund": "Trin 6: det nye hul \"Politiklagemyndighedens referatsamling under Afgørelser\" er lagt ind her.",
+  "batch": "b32"
+ },
+ {
+  "element": "hul Vilkår for genbrug af Politiklagemyndighedens udgivelser og offentliggørelse af enkeltafgørelser",
+  "felt": "kilder",
+  "fra": [
+   "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+   "https://politiklagemyndigheden.dk/",
+   "https://politiklagemyndigheden.dk/afgoerelser/",
+   "https://politiklagemyndigheden.dk/om-hjemmesiden/"
+  ],
+  "til": [
+   "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+   "https://politiklagemyndigheden.dk/",
+   "https://politiklagemyndigheden.dk/afgoerelser/",
+   "https://politiklagemyndigheden.dk/om-hjemmesiden/",
+   "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/"
+  ],
+  "grund": "Trin 6: det nye hul \"Politiklagemyndighedens referatsamling under Afgørelser\" er lagt ind her.",
+  "batch": "b32"
  }
 ]

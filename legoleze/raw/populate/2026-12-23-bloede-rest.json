@@ -445,7 +445,7 @@
   "felt": "opdatering",
   "sikkerhed": "sandsynlig",
   "udfald": "delvist",
-  "grund": "Anden kontrollant: Årsregnskabernes spænd angives som 2019-2025, men konteksten viser også Årsregnskab 2018."
+  "grund": "Anden kontrollant: Årsregnskabernes spænd angives som 2019-2025, men konteksten viser også Årsregnskab 2018. Efter review er spændet rettet til 2018-2025. Sikkerheden er ikke hævet."
  },
  {
   "node": "raad-arbejdsmarkedsraadet",
@@ -837,7 +837,7 @@
   "felt": "adgang",
   "sikkerhed": "sandsynlig",
   "udfald": "delvist",
-  "grund": "API og brugerkonto bekræftes, men betalingsmur fremgår ikke, og værktøjet Tjek Energimærke er ikke nævnt i belægget."
+  "grund": "API og brugerkonto bekræftes, men betalingsmur fremgår ikke, og værktøjet Tjek Energimærke er ikke nævnt i belægget. Efter review er værktøjets navn taget ud; at brugerkonto er skrevet som betalingsmur, står. Sikkerheden er ikke hævet."
  },
  {
   "node": "naevn-ankenaevnet-paa-energiomraadet",
@@ -1911,6 +1911,13 @@
   "grund": "Datoerne for nr. 92 og 93 står, men ikke at de er de seneste vejledninger."
  },
  {
+  "node": "vejl-indsatsprogrammer",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "saenket",
+  "grund": "Vilkåret gælder Retsinformations udgave af VEJ nr. 10254, som er et andet dokument end den konsoliderede udgave af 3. april 2025, noden beskriver; den gamle værdi og sikkerhed er sat tilbage efter review."
+ },
+ {
   "node": "vejl-vindmoeller",
   "felt": "opdatering",
   "sikkerhed": "sandsynlig",
@@ -2640,6 +2647,13 @@
  },
  {
   "node": "naevn-museumsnaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "saenket",
+  "grund": "Siden på slks.dk beskriver nævnets opgaver og viser ingen afgørelser; HTML er derfor ikke belagt som adgangsform. Sat til sandsynlig efter review."
+ },
+ {
+  "node": "naevn-museumsnaevnet",
   "felt": "opdatering",
   "sikkerhed": "ukendt",
   "udfald": "findes-ikke",
@@ -2650,7 +2664,7 @@
   "felt": "opdatering",
   "sikkerhed": "sandsynlig",
   "udfald": "delvist",
-  "grund": "Anden kontrollant: Listen viser sag 130 dateret 09.01.2026, nyere end sag 131 (27.11.2025); 131 er ikke blandt de seneste poster."
+  "grund": "Anden kontrollant: Listen viser sag 130 dateret 09.01.2026, nyere end sag 131 (27.11.2025); 131 er ikke blandt de seneste poster. Efter review er sag nr. 130 sat ind i stedet for nr. 131. Sikkerheden er ikke hævet."
  },
  {
   "node": "org-statsanerkendte-museer",
@@ -2937,7 +2951,7 @@
   "felt": "opdatering",
   "sikkerhed": "sandsynlig",
   "udfald": "delvist",
-  "grund": "Siden viser 21/12 og 17/12-afgørelser; 16/12 er ikke de to seneste datoer, og nævnet isoleres ikke fra øvrige afgørelser."
+  "grund": "Siden viser 21/12 og 17/12-afgørelser; 16/12 er ikke de to seneste datoer, og nævnet isoleres ikke fra øvrige afgørelser. Efter review er 17/12 med, og feltet siger, at listen ikke er opdelt på nævn. Sikkerheden er ikke hævet."
  },
  {
   "node": "naevn-tvangsbehandlingsnaevnet",
@@ -3140,7 +3154,7 @@
   "felt": "opdatering",
   "sikkerhed": "sandsynlig",
   "udfald": "delvist",
-  "grund": "Anden kontrollant: Nyhedssidens kontekst viser en nyhed 09.12.2026 om Rwanda-rapporten; 30.11 og 23.11 er ikke de seneste nyheder."
+  "grund": "Anden kontrollant: Nyhedssidens kontekst viser en nyhed 09.12.2026 om Rwanda-rapporten; 30.11 og 23.11 er ikke de seneste nyheder. Efter review er nyheden af 09.12.2026 sat ind. Sikkerheden er ikke hævet."
  },
  {
   "node": "min-undervisning",
