@@ -304,6 +304,7 @@ UDGAAEDE_ID = {
     "bek-stoej": "støjbekendtgørelsen",
     "eu-dir-1989-665": "direktiv 89/665",
     "eu-dir-1992-13": "direktiv 92/13",
+    "lov-matrikelloven-node": "node for matrikelloven",
     "naevn-fredningsnaevnene": "det gamle id for Fredningsnævnene",
     "org-evida": "Evida",
 }
