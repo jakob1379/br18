@@ -3,6 +3,7 @@ from __future__ import annotations
 import re
 import unittest
 from collections import Counter
+from collections.abc import Callable
 from pathlib import Path
 
 import yaml
@@ -29,6 +30,13 @@ LEJELOVEN = "lta-2022-341"
 
 def dansk_dato(iso: str) -> str:
     return "-".join(reversed(iso.split("-")))
+
+
+def ret_register(data: Path, ret: Callable[[dict], object]) -> None:
+    fil = data / "dk-regulering/registry.yaml"
+    register = yaml.safe_load(fil.read_text(encoding="utf-8"))
+    ret(register)
+    fil.write_text(yaml.safe_dump(register, allow_unicode=True, sort_keys=False), encoding="utf-8")
 
 
 def filer(rod: Path) -> dict[str, bytes]:
@@ -153,6 +161,17 @@ class BygTest(unittest.TestCase):
         self.assertFalse((ud / "site/dok" / id).exists())
         self.assertNotIn(f"dok/{id}/", {p["location"] for p in soegeindeks(ud)})
 
+    def test_ophaevet_lov_i_registeret_smitter_ikke_af_paa_afloeseren(self) -> None:
+        def ret(register: dict) -> None:
+            gammel = next(n for n in register["nodes"] if n["status"] == "ophævet" and n.get("katalog_id") == LEJELOVEN)
+            kant = next(k for k in register["edges"] if k["type"] == "ressortansvar" and k["from"] == self.dokumenter[LEJELOVEN]["ministerium"]["vaerdi"])
+            register["edges"].insert(0, {**kant, "to": gammel["id"], "sikkerhed": "ukendt"})
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        self.assertEqual(artikel(ud, f"dok/{LEJELOVEN}"), artikel(bygget(), f"dok/{LEJELOVEN}"))
+
     def test_dokument_uden_dato_og_ressort_kan_bygges(self) -> None:
         id = "ltc-1936-10"
         self.assertNotIn("ministerium", self.dokumenter[id])
@@ -164,10 +183,6 @@ class BygTest(unittest.TestCase):
         self.assertNotIn("1753", synlig)
 
     def test_fejl_i_data_stopper_bygget_og_navngiver_aarsagen(self) -> None:
-        def register(data: Path) -> None:
-            fil = data / "dk-regulering/registry.yaml"
-            fil.write_text(fil.read_text(encoding="utf-8").replace("status: aktiv", "status: sovende", 1), encoding="utf-8")
-
         pointer = "version https://git-lfs.github.com/spec/v1\noid sha256:0\nsize 1\n"
         lov = self.dokumenter[LEJELOVEN]
         udsteder = {**lov["udstedt_af"], "metode": "gætteri"}
@@ -177,7 +192,8 @@ class BygTest(unittest.TestCase):
             "manglende fil": (lambda d: (d / KATALOG / "kanter.jsonl").unlink(), "kanter.jsonl"),
             "tom fil": (lambda d: (d / "dashboard/omraader.json").write_text(""), "omraader.json"),
             "manglende tekst": (lambda d: next(d.glob("intermediate/corpus/xml/lta/2022-341.*")).unlink(), "2022-341.xml"),
-            "ugyldigt register": (register, "sovende"),
+            "ugyldigt register": (lambda d: ret_register(d, lambda r: r["nodes"][0].update(status="sovende")), "sovende"),
+            "ukendt domæne": (lambda d: ret_register(d, lambda r: r["nodes"][0].update(domaener=["trolddom"])), "trolddom"),
             "ukendt type": (lambda d: ret_dokument(d, dom, type="orakelsvar"), "orakelsvar"),
             "ukendt etiket": (lambda d: ret_dokument(d, LEJELOVEN, udstedt_af=udsteder), "gætteri"),
             "ukendt emne": (lambda d: ret_dokument(d, LEJELOVEN, retsomraade="magi"), "magi"),

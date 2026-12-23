@@ -7,11 +7,11 @@ from functools import cached_property
 from pathlib import Path
 
 import md
-from etiketter import etiket
+from etiketter import emner_af_domaene, etiket
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "dk-regulering" / "scripts"))
 
-import build  # noqa: E402
+import build
 
 SAMLINGER = ("lta", "ltb", "ltc", "mt", "ft", "fob", "retsinfo")
 SAMLINGER_MED_KALDENAVN = ("lta", "ltb", "ltc", "mt", "retsinfo")
@@ -126,7 +126,11 @@ def indlaes(rod: Path) -> Data:
                     post = json.loads(linje)
                     if post["PopulærTitel"].strip():
                         kaldenavne[post["ACCN"]] = md.titel(post["PopulærTitel"])
-    return Data(rod, register, katalog, kaldenavne, json.loads(omraader.read_text(encoding="utf-8")))
+    data = Data(rod, register, katalog, kaldenavne, json.loads(omraader.read_text(encoding="utf-8")))
+    for post in [*register["nodes"], *register["edges"], *register["huller"]]:
+        for domaene in post.get("domaener") or []:
+            emner_af_domaene(domaene, data.emner)
+    return data
 
 
 class Data:
@@ -141,7 +145,12 @@ class Data:
         self.emner = {o["omraade"]: o for o in omraader}
         self._kaldenavne = kaldenavne
         self._katalogkanter = katalog["edges"]
-        self._dokument_for = {n["id"]: n["katalog_id"] for n in register["nodes"] if n.get("katalog_id")}
+        # katalog_id på en ophævet retskilde kan pege på afløseren, som er en anden lov.
+        self._dokument_for = {
+            n["id"]: n["katalog_id"]
+            for n in register["nodes"]
+            if n.get("katalog_id") and not (n["status"] == "ophævet" and n["katalog_id"] in self.gaeldende)
+        }
 
     def lag(self, dok: dict) -> str:
         noegle = (samling(dok), dok["type"])
@@ -159,6 +168,11 @@ class Data:
         return etiket("lag", lag)
 
     def nummer(self, dok: dict) -> str:
+        if dok["type"] in EU_TYPER:
+            aar_, nummer = dok["id"].split("-")[2:]
+            if dok["type"] == "eu-forordning" and int(aar_) < 2015:
+                return f"{nummer}/{aar_}"
+            return f"{aar_[2:] if int(aar_) < 1999 else aar_}/{nummer}"
         if lovtidende := dok["identifikatorer"].get("lovtidende"):
             return lovtidende
         _, aar_, nummer = (dok["id"] + "-").split("-")[:3]
@@ -171,8 +185,11 @@ class Data:
         return folketingsaar
 
     def navn(self, id: str) -> str:
-        post = self.noder.get(id) or self.dokumenter.get(id)
-        return md.titel(post["navn"]) if post else id
+        if post := self.noder.get(id) or self.dokumenter.get(id):
+            return md.titel(post["navn"])
+        if eu := self.eu.get(id):
+            return f"{etiket('nodetype', eu['type'])} {self.nummer(eu)} (CELEX {eu['identifikatorer']['celex']})"
+        return id
 
     def kaldenavn(self, id: str) -> str:
         dok = self.dokumenter.get(id)
