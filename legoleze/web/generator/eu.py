@@ -57,35 +57,22 @@ def side(data: Data, id: str, post: dict, fra: str) -> str:
     linje = [
         " ".join(filter(None, [etiket("nodetype", post["type"]), "" if nummer == celex else nummer])),
         f"CELEX {celex}" if celex else "",
-        f"{etiket('nodestatus', node['status'])} ifølge registeret" if node and node["status"] != "aktiv" else "",
     ]
     dele = [
         md.forside(navn, "EU"),
         md.broedkrumme("[EU-retsakter](index.md)", GRUPPER[post["type"]][0]),
         md.esc(" · ".join(filter(None, linje))),
         f"# {md.esc(navn)} {md.SKJUL}",
-        data.prosa(node.get("note") or "", fra) if node else "",
-        celex_belaeg(indeks, fra) if celex and not egen else "",
-        *(fra_registeret(data, node, fra) if node else uden_titel(post, fra)),
+        register.statusboks(node) if node else uden_titel(post, fra),
         relationer.sektioner(data, id, fra),
+        register.fra_registeret(data, [node], id, fra, celex_belaeg(indeks, fra) if celex and not egen else "") if node else "",
     ]
     return "\n\n".join(filter(None, dele)) + "\n"
 
 
-def uden_titel(post: dict, fra: str) -> list[str]:
-    return [
-        "Data indeholder ingen titel på retsakten. Den er derfor kun navngivet med type og nummer.",
-        celex_belaeg(post["identifikatorer"], fra),
-    ]
+def uden_titel(post: dict, fra: str) -> str:
+    return f"Data indeholder ingen titel på retsakten. Den er derfor kun navngivet med type og nummer.\n\n{celex_belaeg(post['identifikatorer'], fra)}"
 
 
 def celex_belaeg(ident: dict, fra: str) -> str:
     return f"CELEX-nummeret er {md.sikkerhed(ident['sikkerhed'], fra)}. {md.esc(ident.get('kilde_note', ''))} Kilde: {md.kilder(ident['kilder'])}."
-
-
-def fra_registeret(data: Data, node: dict, fra: str) -> list[str]:
-    dele = [register.paastande(data, node, fra)]
-    if huller := lister.huller(data, node["id"], fra):
-        dele.append(f"### Kendte huller {md.SKJUL}\n\n{huller}")
-    dele = list(filter(None, dele))
-    return [f"## Fra registeret {md.SKJUL}", *dele] if dele else []

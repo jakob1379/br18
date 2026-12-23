@@ -12,6 +12,9 @@ from data import Data
 
 MAKS_TEGN = 2_000_000
 OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
+IKKE_HENTET = "Teksten er ikke hentet."
+FOR_LANG = "Teksten er for lang til at blive vist her."
+FODNOTER_HER = "///Footnotes Go Here///"
 UDEN_MARKERING = set(
     "Dokument DokumentIndhold TitelGruppe ParagrafGruppe TekstGruppe BilagIndhold Indledning Resume Hymne Praeambel Index "
     "Aendring AendringAktion AendringDefinition Bemaerkninger BemaerkningIndhold AlmindeligeBemaerkninger "
@@ -32,8 +35,12 @@ def afsnit(data: Data, id: str) -> str:
     tekst = omsaet(data.rod / post["xml"], id) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
-    grund = "Teksten er for lang til at blive vist her." if tekst else "Teksten er ikke hentet."
+    grund = FOR_LANG if tekst else IKKE_HENTET
     return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(data.dokumenter[id]['kilder'][0], 'Retsinformation')}."
+
+
+def er_vist(afsnit_: str) -> bool:
+    return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
 
 
 def omsaet(fil: Path, id: str) -> str:
@@ -44,7 +51,7 @@ def omsaet(fil: Path, id: str) -> str:
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
-    return "\n\n".join([*filter(None, blokke), *noter])
+    return "\n\n".join([*filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
 
 
 def ren(tekst: str | None) -> str:

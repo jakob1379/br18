@@ -55,8 +55,8 @@ def nav(data: Data, slug: str, navn: str, ids_i_lag: dict[str, list[str]], kilde
     dele = [
         md.forside(navn, "Emner"),
         md.broedkrumme("[Emner](../index.md)", md.esc(navn)),
+        md.h1(navn),
         MASKINELT,
-        f"# {md.esc(navn)} {md.SKJUL}",
     ]
     love = [id for id in ids_i_lag.get("regler", []) if data.gaeldende[id]["type"] in LOVTYPER]
     antal = {id: n for id in love if (n := henvisninger(data, id))}

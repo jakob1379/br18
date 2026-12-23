@@ -4,7 +4,9 @@ import html
 import json
 import posixpath
 import re
-from urllib.parse import quote, urlsplit
+from collections import Counter
+from collections.abc import Iterable
+from urllib.parse import quote, unquote, urlsplit
 
 from etiketter import etiket
 
@@ -17,6 +19,7 @@ STOR_ENTITET = re.compile(r"&([A-Z])([A-Z]+;)")
 USYNLIG = re.compile(r"[\u00ad\u200b]")
 MARKUP = re.compile(r"([\\`*_{}\[\]#|])")
 LISTESTART = re.compile(r"^(\d*)([-+.)])")
+MAKS_KILDENAVN = 40
 
 
 def titel(tekst: str) -> str:
@@ -44,6 +47,11 @@ def broedkrumme(*dele: str) -> str:
     return " › ".join(dele) + "\n{ .broedkrumme data-search-exclude }"
 
 
+def h1(titel: str) -> str:
+    """En overskrift som rå HTML, så teksten under den hører til sidens eget søgeresultat."""
+    return f"<h1 data-search-exclude>{html.escape(titel, quote=False)}</h1>"
+
+
 def relativ(sti: str, fra: str) -> str:
     fil, _, anker = sti.partition("#")
     return posixpath.relpath(fil, posixpath.dirname(fra) or ".") + (f"#{anker}" if anker else "")
@@ -61,14 +69,39 @@ def tal(antal: int) -> str:
     return f"{antal:,}".replace(",", ".")
 
 
+def fra_retsinformation(url: str) -> bool:
+    return urlsplit(url).hostname in ("www.retsinformation.dk", "retsinformation.dk")
+
+
+def adresse(url: str) -> str:
+    return url.removesuffix("/xml") if fra_retsinformation(url) else url
+
+
+def vaert(url: str) -> str:
+    return "Retsinformation" if fra_retsinformation(url) else urlsplit(url).hostname.removeprefix("www.")
+
+
 def kilde(url: str, tekst: str | None = None) -> str:
-    dele = urlsplit(url)
-    if dele.hostname in ("www.retsinformation.dk", "retsinformation.dk"):
-        url = url.removesuffix("/xml")
-        tekst = tekst or "Retsinformation"
-    url = re.sub(r"[()<>\"\\\[\]*`|{}]", lambda m: quote(m[0], safe=""), url)
-    return f"[{esc(tekst or dele.hostname.removeprefix('www.'))}]({url})"
+    maal = re.sub(r"[()<>\"\\\[\]*`|{}]", lambda m: quote(m[0], safe=""), adresse(url))
+    return f"[{esc(tekst or vaert(url))}]({maal})"
 
 
-def kilder(urler: list[str]) -> str:
-    return ", ".join(kilde(u) for u in dict.fromkeys(urler)) or "kilde ikke angivet"
+def kildelinks(urler: Iterable[str]) -> list[str]:
+    """Et link pr. adresse. Flere adresser hos samme vært får det med, der skiller dem ad."""
+    urler = list(dict.fromkeys(map(adresse, urler)))
+    antal = Counter(map(vaert, urler))
+    navne = [f"{vaert(u)} ({sidenavn(u)})" if antal[vaert(u)] > 1 else vaert(u) for u in urler]
+    ens = Counter(navne)
+    return [kilde(u, f"{navn} nr. {navne[:i].count(navn) + 1}" if ens[navn] > 1 else navn) for i, (u, navn) in enumerate(zip(urler, navne))]
+
+
+def sidenavn(url: str) -> str:
+    dele = [del_ for del_ in unquote(urlsplit(url).path).split("/") if del_]
+    if fra_retsinformation(url) and dele[:1] == ["eli"]:
+        return "/".join(dele[1:])
+    navn = " ".join(re.split(r"[-_\s]+", dele[-1])).strip() if dele else ""
+    return f"{navn[:MAKS_KILDENAVN].rstrip()}…" if len(navn) > MAKS_KILDENAVN else navn or "forside"
+
+
+def kilder(urler: Iterable[str]) -> str:
+    return ", ".join(kildelinks(urler)) or "kilde ikke angivet"

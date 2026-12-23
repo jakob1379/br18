@@ -36,6 +36,7 @@ OVERSKRIFT = {
     "licens": "Licens",
     "opdatering": "Opdatering",
 }
+NOTEFELTER = ("note", "katalog_note", "kilde_note")
 
 
 def findes(ud: Path, sti: str) -> bool:
@@ -61,7 +62,14 @@ def underafsnit(html_: str) -> dict[str, str]:
     afsnit = {}
     for overskrift, indhold in re.findall(r"(?s)<h3\b[^>]*>(.*?)</h3>(.*?)(?=<h[1-3]\b|</article>)", html_):
         afsnit.setdefault(tekst(overskrift), indhold)
+    for punkt in re.findall(r"(?s)<li>(.*?)</li>", html_.partition(">Fra registeret")[2].partition("<h3")[0]):
+        afsnit.setdefault(tekst(punkt).partition(":")[0], punkt)
     return afsnit
+
+
+def arbejdsnoter(html_: str) -> str:
+    fundet = re.search(r"(?s)<details class=\"note\">\s*<summary>Arbejdsnoter fra registeret.*?</details>", html_)
+    return fundet[0] if fundet else ""
 
 
 def vaerdier(noegle: str, v) -> tuple[list[str], list[str]]:
@@ -103,7 +111,7 @@ class RegisterTest(unittest.TestCase):
         if not paastand["kilder"]:
             self.assertIn("kilde ikke angivet", tekst(html_))
         for noegle, v in paastand.items():
-            if noegle in ("kilder", "sikkerhed", "regel", "navn") or v in (None, "", []):
+            if noegle in ("kilder", "sikkerhed", "regel", "navn", *NOTEFELTER) or v in (None, "", []):
                 continue
             synlige, klikbare = vaerdier(noegle, v)
             for s in synlige:
@@ -123,6 +131,8 @@ class RegisterTest(unittest.TestCase):
                 for felt, overskrift in OVERSKRIFT.items():
                     with self.subTest(felt):
                         self.paastand(afsnit[overskrift], node[felt])
+                        for notefelt in NOTEFELTER:
+                            self.vist(arbejdsnoter(indhold), node[felt].get(notefelt) or "")
                 if navne := node.get("tidligere_navne"):
                     punkter = re.findall(r"(?s)<li>.*?</li>", afsnit["Tidligere navne"])
                     self.assertEqual(len(punkter), len(navne))
@@ -130,10 +140,10 @@ class RegisterTest(unittest.TestCase):
                         self.vist(punkt, navn["navn"])
                         self.paastand(punkt, navn)
                 if note := node.get("note"):
-                    self.vist(indhold, note)
+                    self.vist(arbejdsnoter(indhold), note)
                 for hul in REGISTER["huller"]:
                     if id in (hul.get("noder") or []):
-                        self.vist(indhold, hul["beskrivelse"])
+                        self.vist(arbejdsnoter(indhold), hul["beskrivelse"])
         for node in uden_side:
             dok = dokumenter().get(node.get("katalog_id"))
             self.assertTrue(node["status"] == "ophævet" or (dok and dok["status"]["vaerdi"] != "gældende"), node["id"])
@@ -172,7 +182,7 @@ class RegisterTest(unittest.TestCase):
         grupper = re.findall(r"(?s)<h2\b[^>]*>(.*?)</h2>", oversigt)
         self.assertTrue(tekst(grupper[0]).startswith("Datakilde"))
 
-    def test_navn_tidligere_navne_og_note_kan_soeges_men_ikke_paastandene(self) -> None:
+    def test_navn_og_tidligere_navne_kan_soeges_men_ikke_paastande_og_arbejdsnoter(self) -> None:
         indeks = soegeindeks(bygget())
         for id, node in NODER.items():
             s = sted(node)
@@ -183,8 +193,7 @@ class RegisterTest(unittest.TestCase):
                 self.assertEqual(len(punkter), 1)
                 self.assertEqual(punkter[0]["title"], node["navn"])
                 self.assertNotIn("Sikkerhed:", tekst(punkter[0]["text"]))
-                if note := node.get("note"):
-                    self.vist(punkter[0]["text"], note)
+                self.assertNotIn("Noterne er skrevet", tekst(punkter[0]["text"]))
                 maerke = "Myndigheder" if s.startswith("myndigheder/") else "Kilder"
                 for navn in node.get("tidligere_navne") or []:
                     traef, _ = soeg(bygget(), navn["navn"], maerke)

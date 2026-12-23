@@ -34,7 +34,7 @@ DOKUMENTER = dokumenter()
 GAELDENDE = {id for id, d in DOKUMENTER.items() if d["status"]["vaerdi"] == "gældende"}
 LEJELOVEN = "lta-2022-341"
 SKABELON = "lta-2013-1604"
-UDEN_EGNE_REGLER = {50: "lta-2003-89", 51: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
+UDEN_EGNE_REGLER = {10: "lta-2003-89", 11: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 REGLER = "Regler udstedt med hjemmel i denne"
 OVERSKRIFTER = {
     "delegation": ("Har delegeret til", "Har fået delegeret opgaver fra"),
@@ -79,6 +79,12 @@ def sektion(ud: Path, sti: str, titel: str) -> tuple[int, str] | None:
     return (int(fundet[1].replace(".", "")), fundet[2]) if fundet else None
 
 
+def ressortfelt(ud: Path, sti: str) -> str | None:
+    """Et enkelt ressort står i dokumentets oplysninger i stedet for i sit eget afsnit."""
+    fundet = re.search(r"(?s)<td[^>]*>Ressort</td>\s*<td[^>]*>(.*?)</td>", artikel(ud, sti))
+    return fundet[1] if fundet else None
+
+
 def raekker(html_: str) -> list[str]:
     return re.findall(r"(?s)<li>(.*?)</li>", html_)
 
@@ -99,7 +105,7 @@ def viser(raekke: str, sti: str, id: str) -> bool:
 
 @cache
 def aendret() -> tuple[Path, list[str]]:
-    """Grupper på 50, 51, 500 og 501 rækker og de kanter, fixturen ikke har."""
+    """Grupper på 10, 11, 500 og 501 rækker og de kanter, fixturen ikke har."""
     nye = []
 
     def ret(data: Path) -> None:
@@ -129,6 +135,8 @@ class RelationerTest(unittest.TestCase):
 
     def raekke(self, ud: Path, sti: str, titel: str, id: str) -> str:
         fundet = sektion(ud, sti, titel)
+        if titel == "Ressort" and not fundet and (felt := ressortfelt(ud, sti)):
+            return felt
         self.assertIsNotNone(fundet, f"{titel} mangler på {sti}")
         self.assertEqual(fundet[0], len(raekker(fundet[1])))
         fundne = [r for r in raekker(fundet[1]) if viser(r, sti, id)]
@@ -151,17 +159,19 @@ class RelationerTest(unittest.TestCase):
                     raekke = self.raekke(bygget(), sti, titel, anden)
                     vist += 1
                     maerke = f"om#{ens[0]['sikkerhed']}"
-                    if fra_register or ens[0]["sikkerhed"] != "verificeret":
+                    if fra_register or ens[0]["sikkerhed"] != "verificeret" or raekke == ressortfelt(bygget(), sti):
                         self.assertIn(maerke, maal(raekke, sti))
                     else:
                         self.assertFalse([m for m in maal(raekke, sti) if m.startswith("om#")])
-                        self.assertIn("En række uden markering er verificeret.", tekst(sektion(bygget(), sti, titel)[1]))
+                        self.assertIn("En række uden markering er verificeret.", tekst(artikel(bygget(), sti)))
                     for kilde in kilder if fra_register else kilder - egne:
                         self.assertIn(kilde, [html.unescape(h) for h in re.findall(r'href="([^"]*)"', raekke)])
                     if not kilder:
                         self.assertIn("kilde ikke angivet", tekst(raekke))
+                    elif not fra_register and raekke == ressortfelt(bygget(), sti) and kilder <= egne:
+                        self.assertIn("oplyst af Retsinformation", tekst(raekke))
                     elif not fra_register and kilder <= egne:
-                        self.assertIn("En række uden kilde bygger på dokumentets egen side", tekst(sektion(bygget(), sti, titel)[1]))
+                        self.assertIn("En række uden kilde bygger på dokumentets egen side", tekst(artikel(bygget(), sti)))
         self.assertGreater(vist, len(samlet))
 
     def test_ophaevet_hjemmel_vises_med_gaeldende_udgave_naar_den_kendes(self) -> None:
@@ -269,15 +279,15 @@ class RelationerTest(unittest.TestCase):
             for punkt in soegeindeks(ud):
                 self.assertNotRegex(punkt["text"], r"fra registeret, |En række uden|er ikke vist")
 
-    def test_store_grupper_foldes_sammen_over_50_og_deles_efter_aar_over_500(self) -> None:
+    def test_store_grupper_foldes_sammen_over_10_og_deles_efter_aar_over_500(self) -> None:
         ud, nye = aendret()
-        for antal in (50, 51, 500):
+        for antal in (10, 11, 500):
             sti = f"dok/{UDEN_EGNE_REGLER[antal]}"
             with self.subTest(antal):
                 fundet, indhold = sektion(ud, sti, REGLER)
                 self.assertEqual(fundet, antal)
                 self.assertEqual({m for r in raekker(indhold) for m in maal(r, sti) if m.startswith("dok/")}, {f"dok/{id}" for id in nye[:antal]})
-                self.assertEqual(re.findall(r"<details\b[^>]*>", indhold), [] if antal == 50 else ['<details class="note">'])
+                self.assertEqual(re.findall(r"<details\b[^>]*>", indhold), [] if antal == 10 else ['<details class="note">'])
                 self.assertEqual([f.name for f in (ud / "site" / sti).iterdir()], ["index.html"])
 
         sti = f"dok/{UDEN_EGNE_REGLER[501]}"
