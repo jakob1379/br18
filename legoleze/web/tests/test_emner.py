@@ -103,7 +103,8 @@ class EmnerTest(unittest.TestCase):
             self.assertIn(f"{self.emner[slug]['navn']} ({antal[slug]})", synlig)
         self.assertIn(f"Uden emne ({uden_emne})", synlig)
         grupper = list(dict.fromkeys(self.emner[s]["gruppe"] for s in ventet))
-        self.assertEqual([tekst(h) for h in re.findall(r"(?s)<h2\b[^>]*>(.*?)</h2>", html)], grupper)
+        self.assertEqual([tekst(h) for h in re.findall(r"(?s)<h2\b[^>]*>(.*?)</h2>", html)], [*grupper, "Øvrige"])
+        self.assertTrue(tekst(html.split("</h2>")[-1]).startswith(f"Uden emne ({uden_emne})"))
 
     def test_saetningen_om_maskinel_inddeling_staar_paa_hvert_emne(self) -> None:
         for hub in emnesider(bygget()):
@@ -119,8 +120,12 @@ class EmnerTest(unittest.TestCase):
                 ]
                 vist = mest_henviste(bygget(), slug)
 
-                self.assertEqual(dict(vist), {id: henvisninger(FIXTURE, id) for id in love})
+                self.assertEqual(dict(vist), {id: n for id in love if (n := henvisninger(FIXTURE, id))})
                 self.assertEqual([n for _, n in vist], sorted((n for _, n in vist), reverse=True))
+
+    def test_love_uden_henvisninger_staar_ikke_som_mest_henviste(self) -> None:
+        self.assertEqual(henvisninger(FIXTURE, "lta-2018-1142"), 0)
+        self.assertNotIn('id="mest-henviste"', artikel(bygget(), "emner/arbejdsmarked"))
 
     def test_en_kilde_staar_paa_emnet_for_sine_domaener(self) -> None:
         for slug in ("bolig", "beredskab-brand"):
@@ -136,7 +141,10 @@ class EmnerTest(unittest.TestCase):
 
     def test_over_500_dokumenter_i_et_emne_deles_efter_aar(self) -> None:
         def ret(data: Path) -> None:
-            tilfoej_dokumenter(data, "lta-2013-1604", 501, retsomraade="udlaendinge")
+            love = tilfoej_dokumenter(data, "lta-2013-1604", 501, retsomraade="udlaendinge")
+            kant = {"from": LEJELOVEN, "type": "henviser_til", "beskrivelse": "", "kilder": [], "sikkerhed": "sandsynlig", "metode": "haiku-klassifikation"}
+            with (data / "dk-regulering/katalog/kanter.jsonl").open("a", encoding="utf-8") as fh:
+                fh.writelines(json.dumps({**kant, "to": id}) + "\n" for id in love[:30])
             tilfoej_dokumenter(data, "retsinfo-2025-9886", 500, retsomraade="udlaendinge")
             ret_dokument(data, "ft-202114L00485", status={**self.dokumenter["ft-202114L00485"]["status"], "vaerdi": "historisk"})
 

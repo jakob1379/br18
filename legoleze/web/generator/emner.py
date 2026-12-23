@@ -46,7 +46,7 @@ def oversigt(data: Data, navne: dict[str, str], antal: dict[str, int]) -> str:
     for gruppe, slugs in groupby((s for s in navne if s != UDEN_EMNE), key=lambda s: data.emner[s]["gruppe"]):
         dele += [f"## {md.esc(gruppe)} {md.SKJUL}", "\n".join(f"- {punkt(slug)}" for slug in slugs)]
     if UDEN_EMNE in navne:
-        dele.append(f"{punkt(UDEN_EMNE)}: dokumenter, der ikke har fået et emne.")
+        dele += [f"## Øvrige {md.SKJUL}", f"{punkt(UDEN_EMNE)}: dokumenter, der ikke har fået et emne."]
     return "\n\n".join(dele) + "\n"
 
 
@@ -58,14 +58,15 @@ def nav(data: Data, slug: str, navn: str, ids_i_lag: dict[str, list[str]], kilde
         MASKINELT,
         f"# {md.esc(navn)} {md.SKJUL}",
     ]
-    antal = {id: henvisninger(data, id) for id in ids_i_lag.get("regler", []) if data.gaeldende[id]["type"] in LOVTYPER}
+    love = [id for id in ids_i_lag.get("regler", []) if data.gaeldende[id]["type"] in LOVTYPER]
+    antal = {id: n for id in love if (n := henvisninger(data, id))}
     if antal:
         love = sorted(lister.sorter(data, list(antal)), key=antal.get, reverse=True)[:MAKS_HENVISTE]
         dele += [
             f"## Mest henviste {md.SKJUL}",
             (
-                "Rækkefølgen viser, hvor mange henvisninger hver lov og lovbekendtgørelse har fra gældende dokumenter: "
-                "flest står øverst. Den siger ikke, hvad der er vigtigst."
+                "Rækkefølgen viser, hvor mange henvisninger hver lov og lovbekendtgørelse har fra gældende dokumenter "
+                "og fra kilderne i registeret: flest står øverst. Den siger ikke, hvad der er vigtigst."
             ),
             "\n".join(f"- {lister.raekke(data, id, fra)}: {md.tal(antal[id])} {'henvisning' if antal[id] == 1 else 'henvisninger'}" for id in love),
         ]
