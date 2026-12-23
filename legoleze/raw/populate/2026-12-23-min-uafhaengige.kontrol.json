@@ -1,0 +1,376 @@
+[
+ {
+  "hvor": "sty-politiets-efterretningstjeneste.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "sty-politiets-efterretningstjeneste.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://pet.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://pet.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://pet.dk/publikationer/aarlige-redegoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "sty-politiets-efterretningstjeneste.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://pet.dk/om-pet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-det-etiske-raad.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "9909",
+   "DocumentTitle": "Lov om Det Etiske Råd",
+   "Year": "2004",
+   "DiesSigni": "2004-06-09",
+   "Status": "Valid",
+   "Number": "440",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-det-etiske-raad.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "9909",
+   "DocumentTitle": "Lov om Det Etiske Råd",
+   "Year": "2004",
+   "DiesSigni": "2004-06-09",
+   "Status": "Valid",
+   "Number": "440",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-det-etiske-raad.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "9909",
+   "DocumentTitle": "Lov om Det Etiske Råd",
+   "Year": "2004",
+   "DiesSigni": "2004-06-09",
+   "Status": "Valid",
+   "Number": "440",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-det-etiske-raad.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "9909",
+   "DocumentTitle": "Lov om Det Etiske Råd",
+   "Year": "2004",
+   "DiesSigni": "2004-06-09",
+   "Status": "Valid",
+   "Number": "440",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2004/440",
+   "lovtidende": "LOV nr. 440 af 09/06/2004"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "raad-det-etiske-raad.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-det-etiske-raad.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-dataetisk-raad.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-dataetisk-raad.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-pet-loven|hjemmel_for|tilsyn-efterretningstjenesterne",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|sty-politiets-efterretningstjeneste",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://pet.dk/om-pet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-pet-loven|hjemmel_for|sty-politiets-efterretningstjeneste",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant tilsyn-efterretningstjenesterne|tilsyn|sty-politiets-efterretningstjeneste",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-det-etiske-raad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-det-etiske-raad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-det-etiske-raad|hjemmel_for|raad-det-etiske-raad",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant raad-dataetisk-raad|udsteder|kilde-dataetisk-raad-pressemeddelelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

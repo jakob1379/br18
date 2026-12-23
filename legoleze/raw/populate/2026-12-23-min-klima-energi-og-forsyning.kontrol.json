@@ -1,0 +1,885 @@
+[
+ {
+  "hvor": "org-dansk-producentansvar.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-dansk-producentansvar.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/produkter-og-ansvar/registrering/afgoerelse/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://producentansvar.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-dansk-producentansvar.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-geus.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-geus.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.geus.dk/om-geus",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-geus.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.geus.dk/om-geus",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.miljomaerkning.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eudp.dk/om-eudp",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-geus.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "13116",
+   "DocumentTitle": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+   "Year": "2007",
+   "DiesSigni": "2007-06-06",
+   "Status": "Valid",
+   "Number": "536",
+   "PopularTitle": "GEUS-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-geus.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "13116",
+   "DocumentTitle": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+   "Year": "2007",
+   "DiesSigni": "2007-06-06",
+   "Status": "Valid",
+   "Number": "536",
+   "PopularTitle": "GEUS-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-geus.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "13116",
+   "DocumentTitle": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+   "Year": "2007",
+   "DiesSigni": "2007-06-06",
+   "Status": "Valid",
+   "Number": "536",
+   "PopularTitle": "GEUS-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-geus.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Lov",
+   "UniqueDocumentId": "13116",
+   "DocumentTitle": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland",
+   "Year": "2007",
+   "DiesSigni": "2007-06-06",
+   "Status": "Valid",
+   "Number": "536",
+   "PopularTitle": "GEUS-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2007/536",
+   "lovtidende": "LOV nr. 536 af 06/06/2007"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-eudp.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "251799",
+   "DocumentTitle": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet",
+   "Year": "2025",
+   "DiesSigni": "2025-10-24",
+   "Status": "Valid",
+   "Number": "1269",
+   "PopularTitle": "EUDP-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-eudp.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "251799",
+   "DocumentTitle": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet",
+   "Year": "2025",
+   "DiesSigni": "2025-10-24",
+   "Status": "Valid",
+   "Number": "1269",
+   "PopularTitle": "EUDP-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-eudp.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "251799",
+   "DocumentTitle": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet",
+   "Year": "2025",
+   "DiesSigni": "2025-10-24",
+   "Status": "Valid",
+   "Number": "1269",
+   "PopularTitle": "EUDP-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-eudp.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "251799",
+   "DocumentTitle": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet",
+   "Year": "2025",
+   "DiesSigni": "2025-10-24",
+   "Status": "Valid",
+   "Number": "1269",
+   "PopularTitle": "EUDP-loven",
+   "Ministry": "Klima-, Energi- og Forsyningsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1269",
+   "lovtidende": "LBK nr. 1269 af 24/10/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-miljoemaerke.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-miljoemaerke.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "223846",
+   "DocumentTitle": "Bekendtgørelse om det europæiske og det nordiske miljømærke",
+   "Year": "2021",
+   "DiesSigni": "2021-06-06",
+   "Status": "Valid",
+   "Number": "1277",
+   "PopularTitle": "Miljømærkebekendtgørelsen",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-miljoemaerke.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "223846",
+   "DocumentTitle": "Bekendtgørelse om det europæiske og det nordiske miljømærke",
+   "Year": "2021",
+   "DiesSigni": "2021-06-06",
+   "Status": "Valid",
+   "Number": "1277",
+   "PopularTitle": "Miljømærkebekendtgørelsen",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-miljoemaerke.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "223846",
+   "DocumentTitle": "Bekendtgørelse om det europæiske og det nordiske miljømærke",
+   "Year": "2021",
+   "DiesSigni": "2021-06-06",
+   "Status": "Valid",
+   "Number": "1277",
+   "PopularTitle": "Miljømærkebekendtgørelsen",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2021/1277",
+   "lovtidende": "BEK nr. 1277 af 06/06/2021"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://producentansvar.dk/wp-content/uploads/2022/04/imb-vejledning-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-dansk-producentansvar",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-geus",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.geus.dk/om-geus",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-geus",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.geus.dk/om-geus",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-miljoemaerkning-danmark",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-miljoemaerke",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-eudp-bestyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-eudp",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|org-dansk-producentansvar",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|klageinstans|org-dansk-producentansvar",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant org-dansk-producentansvar|udsteder|kilde-dpa-dokumenter",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-geus|hjemmel_for|org-geus",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-miljoemaerke|hjemmel_for|org-miljoemaerkning-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-miljoemaerke|hjemmel_for|naevn-miljoemaerkenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-miljoemaerkenaevnet|klageinstans|org-miljoemaerkning-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-miljoemaerke",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-eudp|hjemmel_for|naevn-eudp-bestyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|naevn-eudp-bestyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-effektiv-energianvendelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-energimaerkningsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-varmeforsyningsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-klimaloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/914",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kefm.dk/klima/klimalov",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-landinspektoerloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-landinspektoernaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-landinspektoernaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-ve-taksationsmyndigheden",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.taksationsmyndigheden.dk/information/om-taksationsmyndigheden-og-sekretariatet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-miljoemaerkenaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

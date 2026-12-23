@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 85 · kanter: 168
+Noder: 99 · kanter: 192
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,7 @@ flowchart LR
     eu_reg_2024_1991["Naturgenopretningsforordningen – forordning (EU) 2024/1991 af 24. juni 2024"]:::eu
     eu_dir_2000_60["Vandrammedirektivet – direktiv 2000/60/EF af 23. oktober 2000"]:::eu
     org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
+    fond_den_danske_klimaskovfond["Den Danske Klimaskovfond"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
     tilsyn_dyreforsoegstilsynet["Dyreforsøgstilsynet og Rådet for Dyreforsøg"]:::instans
     sty_energistyrelsen["Energistyrelsen"]:::instans
@@ -36,7 +37,10 @@ flowchart LR
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
+    raad_skovraadet["Skovrådet"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
+    raad_udvalget_for_forsoegsdyr_og_alternativer["Udvalget for Forsøgsdyr og Alternativer"]:::instans
+    raad_vildtforvaltningsraadet["Vildtforvaltningsrådet"]:::instans
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
     kilde_miljoeportal["Danmarks Miljøportal (miljoeportal.dk, DKjord, Danmarks Arealinformation)"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
@@ -44,7 +48,12 @@ flowchart LR
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
+    kilde_skovraadet_udtalelser["Skovrådets udtalelser og referater"]:::kilde
+    kilde_udvalget_forsoegsdyr_udtalelser["Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer"]:::kilde
+    kilde_vildtforvaltningsraadet_referater["Vildtforvaltningsrådets referater og mødematerialer"]:::kilde
     naevn_fredningsnaevn["Fredningsnævnene"]:::klage
+    naevn_hegnsyn["Hegnsyn (kommunale)"]:::klage
+    naevn_jordfordelingskommissionerne["Jordfordelingskommissionerne"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
     naevn_taksationskommissionen["Taksationskommissionen (naturbeskyttelsesloven)"]:::klage
@@ -55,7 +64,9 @@ flowchart LR
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
+    bek_forretningsorden_udvalget_forsoegsdyr["Bekendtgørelse om forretningsorden for Udvalget for Forsøgsdyr og Alternativer (BEK nr. 556 af 30/05/2013)"]:::retsakt
     bek_fredningsnaevn_forretningsorden["Bekendtgørelse om forretningsorden for fredningsnævn"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
     bek_husdyrgodkendelse["Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug (husdyrgodkendelsesbekendtgørelsen), BEK nr. 443 af 2023, ændret ved BEK nr. 300 af 2024"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_indsatsprogrammer["Bekendtgørelse om indsatsprogrammer for vandområdedistrikter"]:::retsakt
@@ -71,14 +82,17 @@ flowchart LR
     bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
     vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
+    lov_hegnsloven["Hegnsloven (bekendtgørelse af lov om hegn)"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
     reg_vandloebsregulativer["Kommunale vandløbsregulativer"]:::retsakt
+    lov_den_danske_klimaskovfond["Lov om Den Danske Klimaskovfond"]:::retsakt
     lov_landbrugsstoetteloven["Lov om administration af EU-forordninger om den fælles landbrugspolitik (landbrugsstøtteloven)"]:::retsakt
     lov_havmiljoeloven["Lov om beskyttelse af havmiljøet (havmiljøloven)"]:::retsakt
     lov_dyreforsoegsloven["Lov om dyreforsøg"]:::retsakt
     lov_dyrevelfaerdsloven["Lov om dyrevelfærd (dyrevelfærdsloven)"]:::retsakt
     lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
     lov_jagtloven["Lov om jagt og vildtforvaltning (jagt- og vildtforvaltningsloven)"]:::retsakt
+    lov_jordfordelingsloven["Lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"]:::retsakt
     lov_kystbeskyttelsesloven["Lov om kystbeskyttelse (kystbeskyttelsesloven)"]:::retsakt
     lov_landbrugsejendomme["Lov om landbrugsejendomme"]:::retsakt
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
@@ -99,7 +113,7 @@ flowchart LR
     vejl_miljoevurdering_planer["Vejledning om miljøvurdering af planer og programmer"]:::retsakt
     vejl_indsatsprogrammer["Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter (VEJ nr. 10254 af 18/12/2025)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
-    min_natur_og_dyrevelfaerd -.->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
+    min_natur_og_dyrevelfaerd -->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -.->|delegation| sty_naturstyrelsen
     bek_fredningsnaevn_forretningsorden -->|henviser_til| naevn_fredningsnaevn
     bek_indsatsprogrammer -->|henviser_til| plan_vandomraadeplaner
@@ -175,7 +189,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_skovloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_vandloebsloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_vandplanlaegningsloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_fredningsnaevn
+    min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_landbrugsstyrelsen
@@ -193,7 +207,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyrevelfaerdsloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
     min_natur_og_dyrevelfaerd -.->|ressortansvar| tilsyn_dyreforsoegstilsynet
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_dyreforsoegsloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyreforsoegsloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsstoetteloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsejendomme
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
@@ -251,7 +265,7 @@ flowchart LR
     lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
     min_natur_og_dyrevelfaerd -->|ressortansvar| org_danmarks_miljoeportal
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_jagtloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_jagtloven
     lov_naturbeskyttelsesloven -->|hjemmel_for| bek_naturgenopretningsplan
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_naturgenopretningsplan
     bek_naturgenopretningsplan -->|henviser_til| eu_reg_2024_1991
@@ -261,12 +275,36 @@ flowchart LR
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal_overfladevand_grundvand
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal
     sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| vejl_indsatsprogrammer
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_hegnsloven
+    lov_hegnsloven -->|hjemmel_for| naevn_hegnsyn
+    min_natur_og_dyrevelfaerd -->|ressortansvar| raad_vildtforvaltningsraadet
+    lov_jagtloven -->|hjemmel_for| raad_vildtforvaltningsraadet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| raad_skovraadet
+    lov_skovloven -->|hjemmel_for| raad_skovraadet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| fond_den_danske_klimaskovfond
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_den_danske_klimaskovfond
+    lov_den_danske_klimaskovfond -->|hjemmel_for| fond_den_danske_klimaskovfond
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_jordfordelingsloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_jordfordelingskommissionerne
+    lov_jordfordelingsloven -->|hjemmel_for| naevn_jordfordelingskommissionerne
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_udvalget_for_forsoegsdyr_og_alternativer
+    lov_dyreforsoegsloven -->|hjemmel_for| bek_forretningsorden_udvalget_forsoegsdyr
+    bek_forretningsorden_udvalget_forsoegsdyr -->|hjemmel_for| raad_udvalget_for_forsoegsdyr_og_alternativer
+    raad_vildtforvaltningsraadet -->|udsteder| kilde_vildtforvaltningsraadet_referater
+    raad_skovraadet -->|udsteder| kilde_skovraadet_udtalelser
+    raad_udvalget_for_forsoegsdyr_og_alternativer -->|udsteder| kilde_udvalget_forsoegsdyr_udtalelser
+    bek_indsatsprogrammer -->|hjemmel_for| vejl_indsatsprogrammer
+    lov_miljoevurderingsloven -->|hjemmel_for| vejl_miljoevurdering_planer
+    vejl_miljoevurdering_planer -->|implementerer_EU| eu_dir_2001_42
+    lov_den_danske_klimaskovfond -.->|hjemmel_for| bek_delegation_miljoestyrelsen
+    bek_miljoemaal_overfladevand_grundvand -->|implementerer_EU| eu_dir_2008_105
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
     bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
+    bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
 ```
 
 [← Overblik](oversigt.md)

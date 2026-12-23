@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 112 · kanter: 255
+Noder: 120 · kanter: 267
 
 ```mermaid
 flowchart LR
@@ -31,7 +31,10 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     fond_landsbyggefonden["Landsbyggefonden"]:::instans
     sty_naevnenes_hus["Nævnenes Hus"]:::instans
+    raad_aldersvenligt_danmark["Rådet for et aldersvenligt Danmark"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
+    raad_aeldreraad["Ældreråd (kommunale)"]:::instans
+    tilsyn_aeldretilsynet["Ældretilsynet (tværkommunalt: Ældretilsyn Nord, Syd og Øst)"]:::instans
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     org_almene_boligorganisationer["Almene boligorganisationer og afdelinger"]:::kilde
     bv_build_anvisning_213["BUILD-anvisning 213 Bygningers energibehov (tidl. SBi-anvisning 213; beregningsprogrammet Be18)"]:::kilde
@@ -61,6 +64,7 @@ flowchart LR
     kilde_bygningsreglementet_dk["bygningsreglementet.dk"]:::kilde
     naevn_ankenaevn_koebenhavn["Ankenævnet for huslejenævnene i Københavns Kommune"]:::klage
     naevn_beboerklagenaevn["Beboerklagenævn (kommunale)"]:::klage
+    naevn_boligkommissioner["Boligkommissioner (kommunale)"]:::klage
     dom_boligretten["Boligretten (ved byretterne)"]:::klage
     naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
@@ -99,6 +103,7 @@ flowchart LR
     bek_sideaktiviteter_almene["Bekendtgørelse om sideaktiviteter i almene boligorganisationer m.v. (BEK nr. 953 af 26/06/2025)"]:::retsakt
     bek_almen_udlejning["Bekendtgørelse om udlejning af almene boliger m.v."]:::retsakt
     bek_vedligeholdelsesplaner["Bekendtgørelse om vedligeholdelsesplaner for private udlejningsejendomme (BEK nr. 752 af 30/05/2022)"]:::retsakt
+    bek_aeldretilsyn["Bekendtgørelse om ældretilsyn (BEK nr. 416 af 28/04/2025)"]:::retsakt
     bek_ressortoverfoersel_bolig_2026["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 514 af 8. juni 2026)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     bek_brandsyn["Brandsynsbekendtgørelsen (bekendtgørelse om brandsyn), BEK nr. 2341 af 09/12/2021"]:::retsakt
@@ -107,6 +112,7 @@ flowchart LR
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     reg_byggesagsgebyr["Kommunale gebyrer for byggesagsbehandling (gebyrinstruks/takstblad)"]:::retsakt
     reg_lbf_regulativer["Landsbyggefondens regulativer (samling)"]:::retsakt
+    lov_danmarks_statistik["Lov om Danmarks Statistik"]:::retsakt
     lov_almenboligloven["Lov om almene boliger m.v. (almenboligloven)"]:::retsakt
     lov_andelsboligloven["Lov om andelsboligforeninger og andre boligfællesskaber (andelsboligloven)"]:::retsakt
     lov_boligforholdsloven["Lov om boligforhold"]:::retsakt
@@ -118,6 +124,7 @@ flowchart LR
     lov_almenlejeloven["Lov om leje af almene boliger (almenlejeloven)"]:::retsakt
     lov_erhvervslejeloven["Lov om leje af erhvervslokaler m.v. (erhvervslejeloven)"]:::retsakt
     lov_offentlighedsloven["Lov om offentlighed i forvaltningen (offentlighedsloven)"]:::retsakt
+    lov_aeldretilsynsloven["Lov om ældretilsyn (ældretilsynsloven)"]:::retsakt
     bek_skorstensfejer["Skorstensfejerbekendtgørelsen (brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg)"]:::retsakt
     bek_almen_stoette["Støttebekendtgørelsen (bekendtgørelse om støtte til almene boliger m.v.)"]:::retsakt
     vejl_individuel_maaling["Vejledning om individuel måling (VEJ nr. 9880 af 03/12/2020)"]:::retsakt
@@ -126,6 +133,7 @@ flowchart LR
     vejl_almen_udlejning["Vejledning om udlejning af almene boliger (VEJ nr. 9518 af 11/07/2024)"]:::retsakt
     vejl_almen_vejledninger["Vejledninger på almenområdet fra Social- og Boligstyrelsen og forgængere (samling)"]:::retsakt
     vejl_br18_brandvejledninger["Vejledninger til BR18 kapitel 5 Brand (brandvejledningerne: præaccepterede løsninger, brandklasser, certificerede brandrådgivere, brandteknisk dimensionering, kontrol)"]:::retsakt
+    lov_aeldreloven["Ældreloven"]:::retsakt
     min_boern_aeldre_og_bolig -->|delegation| sty_social_og_boligstyrelsen
     bek_almen_stoette -.->|henviser_til| bek_bsf_eftersyn
     bek_br18 -->|henviser_til| bek_certificering
@@ -263,7 +271,7 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_br18
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_bsf_eftersyn
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggesagsgebyr
-    min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggevarer_cpr2011
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggevarer_cpr2011
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggevarer_cpr2024
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_certificering
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_danak_byggevarer
@@ -357,7 +365,7 @@ flowchart LR
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
     sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
     kommune_alle -->|tilsyn| bek_skorstensfejer
-    min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggeskadeforsikring
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_byggeskadeforsikring
     lov_byggeloven -->|hjemmel_for| bek_byggeskadeforsikring
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_ab18
     sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
@@ -381,6 +389,18 @@ flowchart LR
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_andelsboligloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_ejerlejlighedsloven
     bek_faste_arbejdssteder -->|henviser_til| bek_br18
+    min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldreloven
+    lov_aeldreloven -->|hjemmel_for| raad_aeldreraad
+    lov_byfornyelsesloven -->|hjemmel_for| naevn_boligkommissioner
+    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aeldreraad
+    min_boern_aeldre_og_bolig -->|ressortansvar| tilsyn_aeldretilsynet
+    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aldersvenligt_danmark
+    min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldretilsynsloven
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_aeldretilsyn
+    lov_aeldretilsynsloven -->|hjemmel_for| tilsyn_aeldretilsynet
+    lov_aeldretilsynsloven -->|hjemmel_for| bek_aeldretilsyn
+    bek_aeldretilsyn -->|hjemmel_for| tilsyn_aeldretilsynet
+    lov_danmarks_statistik -->|hjemmel_for| bek_andelsbolig_oplysningspligt
 ```
 
 [← Overblik](oversigt.md)

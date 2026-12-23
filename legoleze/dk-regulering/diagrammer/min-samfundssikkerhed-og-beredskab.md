@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 45 · kanter: 84
+Noder: 53 · kanter: 98
 
 ```mermaid
 flowchart LR
@@ -19,14 +19,20 @@ flowchart LR
     eu_dir_2022_2555["Europa-Parlamentets og Rådets direktiv (EU) 2022/2555 (NIS 2-direktivet)"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
+    raad_cybersikkerhedsraadet["Cybersikkerhedsrådet"]:::instans
+    org_danpilot["DanPilot"]:::instans
+    org_dansk_dekommissionering["Dansk Dekommissionering"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
+    sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
+    naevn_ankenaevnet_disciplinaersager_redningsberedskabet["Ankenævnet for disciplinarsager i redningsberedskabet"]:::klage
+    naevn_disciplinaernaevnet_redningsberedskabet["Disciplinarnævnet i redningsberedskabet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     bek_driftsmaessige_forskrifter["Driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker (BEK nr. 212 af 27/03/2008), ophævet 1/1/2022 (ophævet)"]:::nedlagt
     sty_styrelsen_for_forsyningssikkerhed["Styrelsen for Forsyningssikkerhed (nedlagt)"]:::nedlagt
@@ -48,8 +54,10 @@ flowchart LR
     bek_brandsyn["Brandsynsbekendtgørelsen (bekendtgørelse om brandsyn), BEK nr. 2341 af 09/12/2021"]:::retsakt
     lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
     lov_lodsloven["Lodsloven (Bekendtgørelse af lodslov)"]:::retsakt
+    lov_danpilot["Lov om Danpilot"]:::retsakt
     lov_dis_loven["Lov om Dansk Internationalt Skibsregister (DIS-loven)"]:::retsakt
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad["Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"]:::retsakt
+    lov_ferieloven["Lov om ferie (ferieloven)"]:::retsakt
     lov_nis2["Lov om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven)"]:::retsakt
     lov_cer_loven["Lov om kritiske enheders modstandsdygtighed (CER-loven)"]:::retsakt
     lov_telesektoren_sikkerhed["Lov om sikkerhed og beredskab i telesektoren"]:::retsakt
@@ -141,6 +149,20 @@ flowchart LR
     bek_delegation_cer_samsik -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_cer_loven
     bek_delegation_cer_samsik -->|henviser_til| lov_cer_loven
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_danpilot
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_dansk_dekommissionering
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_danpilot
+    lov_danpilot -->|hjemmel_for| org_danpilot
+    lov_lodsloven -->|hjemmel_for| org_danpilot
+    lov_beredskabsloven -->|hjemmel_for| naevn_disciplinaernaevnet_redningsberedskabet
+    lov_beredskabsloven -->|hjemmel_for| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
+    naevn_ankenaevnet_disciplinaersager_redningsberedskabet -->|klageinstans| naevn_disciplinaernaevnet_redningsberedskabet
+    sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
+    sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
+    lov_ferieloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```

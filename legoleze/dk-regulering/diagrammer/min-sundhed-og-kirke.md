@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 63 · kanter: 128
+Noder: 87 · kanter: 173
 
 ```mermaid
 flowchart LR
@@ -16,8 +16,15 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_sundhed_og_kirke["Sundheds- og Kirkeministeriet"]:::ministerium
     tilsyn_biskopperne["Biskopperne"]:::instans
+    org_dansk_dekommissionering["Dansk Dekommissionering"]:::instans
+    raad_det_etiske_raad["Det Etiske Råd"]:::instans
     org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark"]:::instans
     raad_raadgivende_udvalg_trossamfund["Det Rådgivende Udvalg vedrørende Trossamfund"]:::instans
+    raad_det_mellemkirkelige_raad["Det mellemkirkelige Råd"]:::instans
+    raad_epidemikommissionen["Epidemikommissionen"]:::instans
+    org_folkekirkens_enhed_for_middelalderkirker["Folkekirkens Enhed for Middelalderkirker (FEM)"]:::instans
+    org_folkekirkens_uddannelses_og_videnscenter["Folkekirkens Uddannelses- og Videnscenter (FUV)"]:::instans
+    org_folkekirkens_kirkemusikskoler["Folkekirkens kirkemusikskoler"]:::instans
     raad_kirkegaardsbestyrelser["Kirkegårdsbestyrelser"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     raad_laegemiddelnaevnet["Lægemiddelnævnet"]:::instans
@@ -26,18 +33,22 @@ flowchart LR
     tilsyn_provstiudvalgene["Provstiudvalgene"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
     sty_statens_serum_institut["Statens Serum Institut"]:::instans
+    raad_stiftsraadene["Stiftsrådene"]:::instans
     tilsyn_stiftsoevrighederne["Stiftsøvrighederne"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
     sty_styrelsen_for_patientsikkerhed["Styrelsen for Patientsikkerhed"]:::instans
     sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
+    org_veterancentret["Veterancentret"]:::instans
     kilde_stpk_klageafgoerelser["Afgørelser fra Styrelsen for Patientklager (stpk.dk)"]:::kilde
     kilde_stpk_disciplinaernaevn_afgoerelser["Afgørelser fra Sundhedsvæsenets Disciplinærnævn (stpk.dk)"]:::kilde
     kilde_stpk_erstatningsdomme["Domme fra erstatningsområdet (stpk.dk)"]:::kilde
+    kilde_epidemikommissionens_indstillinger["Indstillinger fra Epidemikommissionen (skim.dk)"]:::kilde
     org_patienterstatningen["Patienterstatningen"]:::kilde
     kilde_patienterstatningen_afgoerelser["Patienterstatningens arkiv over tidligere afgørelser"]:::kilde
     kilde_stpk_publikationer["Publikationer, årsrapporter og praksissammenfatninger (stpk.dk)"]:::kilde
+    kilde_medicintilskudsnaevnet_referater["Referater fra Medicintilskudsnævnet (laegemiddelstyrelsen.dk)"]:::kilde
     kilde_stpk_abortankenaevnet_resumeer["Resuméer af afgørelser fra Abortankenævnet (stpk.dk)"]:::kilde
     kilde_stps_tilsynsrapporter["Tilsynsrapporter (Styrelsen for Patientsikkerhed)"]:::kilde
     kilde_trossamfundsregistret["Trossamfundsregistret (liste over anerkendte trossamfund og menigheder)"]:::kilde
@@ -46,35 +57,48 @@ flowchart LR
     naevn_ankenaevnet_for_besoegsrestriktioner["Ankenævnet for Besøgsrestriktioner"]:::klage
     naevn_ankenaevnet_for_patienterstatningen["Ankenævnet for Patienterstatningen"]:::klage
     naevn_ankenaevnet_for_tilsynsafgoerelser["Ankenævnet for Tilsynsafgørelser"]:::klage
+    naevn_videnskabsetiske_medicinske_komiteer["De Videnskabsetiske Medicinske Komitéer"]:::klage
+    naevn_regionale_videnskabsetiske_komiteer["De regionale videnskabsetiske komitéer"]:::klage
     naevn_det_psykiatriske_ankenaevn["Det Psykiatriske Ankenævn"]:::klage
     naevn_det_psykiatriske_patientklagenaevn["Det Psykiatriske Patientklagenævn"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
+    naevn_medicintilskudsnaevnet["Medicintilskudsnævnet"]:::klage
+    naevn_national_videnskabsetisk_komite["National Videnskabsetisk Komité (NVK)"]:::klage
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
+    bek_folkekirkens_enhed_for_middelalderkirker["Bekendtgørelse om Folkekirkens Enhed for Middelalderkirker"]:::retsakt
+    bek_folkekirkens_uddannelses_og_videnscenter["Bekendtgørelse om Folkekirkens Uddannelses- og Videnscenter"]:::retsakt
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
     bek_klageadgang_ansaettelse_praester_provster["Bekendtgørelse om afskæring af klageadgang for visse afgørelser i ansættelses- og personalesager for folkekirkens præster og provster"]:::retsakt
+    bek_mellemkirkeligt_arbejde["Bekendtgørelse om folkekirkens deltagelse i mellemkirkeligt arbejde"]:::retsakt
     bek_forretningsorden_abortankenaevnet["Bekendtgørelse om forretningsorden for Abortankenævnet (BEK nr. 553 af 26/05/2025)"]:::retsakt
     bek_forretningsorden_abortnaevnet["Bekendtgørelse om forretningsorden for Abortnævnet (BEK nr. 552 af 26/05/2025)"]:::retsakt
     bek_forretningsorden_ankenaevnet_for_patienterstatningen["Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen"]:::retsakt
     bek_forretningsorden_psykiatriske_ankenaevn["Bekendtgørelse om forretningsorden for Det Psykiatriske Ankenævn"]:::retsakt
     bek_forretningsorden_psykiatriske_patientklagenaevn["Bekendtgørelse om forretningsorden for Det Psykiatriske Patientklagenævn"]:::retsakt
+    bek_forretningsorden_epidemikommissionen["Bekendtgørelse om forretningsorden for Epidemikommissionen"]:::retsakt
     bek_forretningsorden_laegemiddelnaevnet["Bekendtgørelse om forretningsorden for Lægemiddelnævnet"]:::retsakt
+    bek_forretningsorden_medicintilskudsnaevnet["Bekendtgørelse om forretningsorden for Medicintilskudsnævnet"]:::retsakt
     bek_forretningsorden_disciplinaernaevn["Bekendtgørelse om forretningsorden for Sundhedsvæsenets Disciplinærnævn"]:::retsakt
     bek_forretningsorden_tvangsbehandlingsnaevnet["Bekendtgørelse om forretningsorden for Tvangsbehandlingsnævnet"]:::retsakt
     bek_ikke_autoriserede_persongrupper_disciplinaernaevn["Bekendtgørelse om ikke-autoriserede persongrupper, der er omfattet af Sundhedsvæsenets Disciplinærnævns virksomhed"]:::retsakt
     bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed["Bekendtgørelse om provstiudvalgenes og budgetudvalgenes virksomhed"]:::retsakt
     bek_vedtaegter_patienterstatningen["Bekendtgørelse om vedtægter for Patienterstatningen"]:::retsakt
+    lov_komiteloven["Komitéloven (lov om videnskabsetisk behandling af sundhedsvidenskabelige og sundhedsdatavidenskabelige forskningsprojekter)"]:::retsakt
+    lov_det_etiske_raad["Lov om Det Etiske Råd"]:::retsakt
     lov_digital_sundhed_danmark["Lov om Digital Sundhed Danmark"]:::retsakt
     lov_ansaettelse_i_stillinger_i_folkekirken["Lov om ansættelse i stillinger i folkekirken m.v."]:::retsakt
     lov_psykiatriloven["Lov om anvendelse af tvang i psykiatrien m.v. (psykiatriloven)"]:::retsakt
     lov_autorisation_sundhedspersoner["Lov om autorisation af sundhedspersoner og om sundhedsfaglig virksomhed (autorisationsloven)"]:::retsakt
     lov_bestyrelse_og_brug_af_folkekirkens_kirker["Lov om bestyrelse og brug af folkekirkens kirker m.m."]:::retsakt
+    lov_epidemiloven["Lov om epidemier m.v. (epidemiloven)"]:::retsakt
     lov_folkekirkens_kirkebygninger_og_kirkegaarde["Lov om folkekirkens kirkebygninger og kirkegårde"]:::retsakt
     lov_folkekirkens_oekonomi["Lov om folkekirkens økonomi"]:::retsakt
     lov_klage_og_erstatningsloven["Lov om klage- og erstatningsadgang inden for sundhedsvæsenet"]:::retsakt
     lov_laegemiddelloven["Lov om lægemidler (lægemiddelloven)"]:::retsakt
     lov_menighedsraadsloven["Lov om menighedsråd"]:::retsakt
+    lov_videnskabsetik_medicinsk_udstyr["Lov om videnskabsetisk behandling af kliniske afprøvninger af medicinsk udstyr og undersøgelser af ydeevne af medicinsk udstyr til in vitro-diagnostik m.v."]:::retsakt
     lov_sundhedsloven["Sundhedsloven"]:::retsakt
     lov_trossamfundsloven["Trossamfundsloven (lov om trossamfund uden for folkekirken)"]:::retsakt
     min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsstyrelsen
@@ -83,19 +107,19 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| sty_laegemiddelstyrelsen
     min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsdatastyrelsen
     min_sundhed_og_kirke -->|ressortansvar| sty_statens_serum_institut
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
+    min_sundhed_og_kirke -->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_sundhedsvaesenets_disciplinaernaevn
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_patienterstatningen
+    min_sundhed_og_kirke -->|ressortansvar| naevn_ankenaevnet_for_patienterstatningen
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_ankenaevnet_for_patienterstatningen
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_tvangsbehandlingsnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_tvangsbehandlingsnaevnet
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_tvangsbehandlingsnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_tilsynsafgoerelser
+    min_sundhed_og_kirke -->|ressortansvar| naevn_ankenaevnet_for_tilsynsafgoerelser
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_ankenaevnet_for_tilsynsafgoerelser
     lov_klage_og_erstatningsloven -->|hjemmel_for| org_patienterstatningen
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_det_psykiatriske_ankenaevn
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_det_psykiatriske_patientklagenaevn
+    min_sundhed_og_kirke -->|ressortansvar| naevn_det_psykiatriske_ankenaevn
+    min_sundhed_og_kirke -->|ressortansvar| naevn_det_psykiatriske_patientklagenaevn
     min_sundhed_og_kirke -->|ressortansvar| raad_laegemiddelnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| org_patienterstatningen
+    min_sundhed_og_kirke -->|ressortansvar| org_patienterstatningen
     min_sundhed_og_kirke -->|ressortansvar| lov_sundhedsloven
     min_sundhed_og_kirke -->|ressortansvar| lov_autorisation_sundhedspersoner
     min_sundhed_og_kirke -->|ressortansvar| lov_klage_og_erstatningsloven
@@ -205,6 +229,51 @@ flowchart LR
     min_sundhed_og_kirke -.->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
     lov_digital_sundhed_danmark -->|hjemmel_for| org_det_forberedende_digital_sundhed_danmark
     lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| raad_kirkegaardsbestyrelser
+    sty_styrelsen_for_patientklager -->|klageinstans| org_veterancentret
+    min_sundhed_og_kirke -->|ressortansvar| lov_komiteloven
+    min_sundhed_og_kirke -->|ressortansvar| naevn_national_videnskabsetisk_komite
+    lov_komiteloven -->|hjemmel_for| naevn_regionale_videnskabsetiske_komiteer
+    lov_komiteloven -->|hjemmel_for| naevn_national_videnskabsetisk_komite
+    naevn_national_videnskabsetisk_komite -.->|klageinstans| naevn_regionale_videnskabsetiske_komiteer
+    min_sundhed_og_kirke -->|klageinstans| naevn_national_videnskabsetisk_komite
+    min_sundhed_og_kirke -.->|ressortansvar| lov_det_etiske_raad
+    min_sundhed_og_kirke -.->|ressortansvar| raad_det_etiske_raad
+    lov_det_etiske_raad -.->|hjemmel_for| raad_det_etiske_raad
+    sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
+    min_sundhed_og_kirke -.->|ressortansvar| lov_videnskabsetik_medicinsk_udstyr
+    min_sundhed_og_kirke -.->|ressortansvar| lov_epidemiloven
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_medicintilskudsnaevnet
+    min_sundhed_og_kirke -.->|ressortansvar| bek_forretningsorden_epidemikommissionen
+    min_sundhed_og_kirke -.->|ressortansvar| bek_mellemkirkeligt_arbejde
+    min_sundhed_og_kirke -.->|ressortansvar| bek_folkekirkens_uddannelses_og_videnscenter
+    min_sundhed_og_kirke -->|ressortansvar| bek_folkekirkens_enhed_for_middelalderkirker
+    min_sundhed_og_kirke -.->|ressortansvar| naevn_videnskabsetiske_medicinske_komiteer
+    lov_videnskabsetik_medicinsk_udstyr -->|hjemmel_for| naevn_videnskabsetiske_medicinske_komiteer
+    naevn_national_videnskabsetisk_komite -->|klageinstans| naevn_videnskabsetiske_medicinske_komiteer
+    min_sundhed_og_kirke -.->|ressortansvar| naevn_medicintilskudsnaevnet
+    lov_sundhedsloven -->|hjemmel_for| naevn_medicintilskudsnaevnet
+    lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_medicintilskudsnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| raad_epidemikommissionen
+    lov_epidemiloven -->|hjemmel_for| raad_epidemikommissionen
+    lov_epidemiloven -->|hjemmel_for| bek_forretningsorden_epidemikommissionen
+    lov_epidemiloven -->|hjemmel_for| naevn_ankenaevnet_for_besoegsrestriktioner
+    min_sundhed_og_kirke -->|ressortansvar| raad_stiftsraadene
+    lov_folkekirkens_oekonomi -->|hjemmel_for| raad_stiftsraadene
+    min_sundhed_og_kirke -->|ressortansvar| raad_det_mellemkirkelige_raad
+    lov_folkekirkens_oekonomi -->|hjemmel_for| bek_mellemkirkeligt_arbejde
+    bek_mellemkirkeligt_arbejde -->|hjemmel_for| raad_det_mellemkirkelige_raad
+    min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_uddannelses_og_videnscenter
+    bek_folkekirkens_uddannelses_og_videnscenter -->|hjemmel_for| org_folkekirkens_uddannelses_og_videnscenter
+    min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_enhed_for_middelalderkirker
+    bek_folkekirkens_enhed_for_middelalderkirker -->|hjemmel_for| org_folkekirkens_enhed_for_middelalderkirker
+    lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
+    min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_kirkemusikskoler
+    naevn_medicintilskudsnaevnet -->|udsteder| kilde_medicintilskudsnaevnet_referater
+    raad_epidemikommissionen -->|udsteder| kilde_epidemikommissionens_indstillinger
+    lov_folkekirkens_oekonomi -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
+    lov_folkekirkens_oekonomi -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
+    lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
+    lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
 ```
 
 [← Overblik](oversigt.md)

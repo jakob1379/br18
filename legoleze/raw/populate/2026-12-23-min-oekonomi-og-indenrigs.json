@@ -1,0 +1,1767 @@
+{
+ "omraade": "oekonomi-og-indenrigs",
+ "noder": [
+  {
+   "id": "naevn-valgnaevnet",
+   "navn": "Valgnævnet",
+   "type": "nævn",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Folketingsvalglovens § 17: økonomi- og indenrigsministeren nedsætter nævnet, der bl.a. afgør sager om optagelse på valglisten og om afsættelse og suspension af borgmestre og regionsrådsformænd (stk. 1). Afgørelserne kan ikke indbringes for anden administrativ myndighed (stk. 5).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Økonomi- og indenrigsministeren nedsætter et valgnævn, der træffer afgørelse om 1) optagelse på valglisten efter § 16, stk. 2, og § 16 a, stk. 2"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "afsættelse og suspension af en borgmester eller anden tilsvarende indehaver af et kommunalt hverv eller en regionsrådsformand efter reglerne i §§ 66 a-66 c i lov om kommunernes styrelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Valgnævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "optagelse på valglisten, partinavne samt afsættelse og suspension af borgmestre og regionsrådsformænd"
+     },
+     {
+      "type": "beretning",
+      "bindende": "ukendt",
+      "note": "beskriver nævnets praksis"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet",
+      "citat": "Valgnævnet er et uafhængigt organ, der træffer afgørelse i visse sager om optagelse på valglisten til folketingsvalg, folkeafstemninger og Europa-Parlamentsvalg."
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet",
+      "citat": "Nævnet behandler også ansøgninger om godkendelse af partinavne på nye partier, der ønsker at deltage i folketingsvalg eller Europa-Parlamentsvalg."
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet",
+      "citat": "Valgnævnet træffer endvidere afgørelse om afsættelse og suspension af borgmestre, andre tilsvarende indehavere af et kommunalt hverv og regionsrådsformænd."
+     },
+     {
+      "url": "https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf",
+      "citat": "Beretningen indeholder en gennemgang af de retsregler, hvorefter Valgnævnet træffer afgørelse, samt en beskrivelse af nævnets praksis og forskellige talmæssige oplysninger om nævnets virksomhed i beretningsperioden."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.valg.im.dk/valg/valgnaevnet",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet",
+      "citat": "Valgnævnet er et uafhængigt organ, der træffer afgørelse i visse sager om optagelse på valglisten til folketingsvalg, folkeafstemninger og Europa-Parlamentsvalg."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Valgnævnets afgørelse af [dato]",
+    "det valgnævn, der er nedsat i medfør af lov om valg til Folketinget"
+   ],
+   "note": "Uafhængigt nævn; sekretariatet er medarbejdere i ministeriet. Kommunestyrelseslovens § 66 a omtaler nævnet som »det valgnævn, der er nedsat i medfør af lov om valg til Folketinget«."
+  },
+  {
+   "id": "lov-folketingsvalgloven",
+   "navn": "Folketingsvalgloven (bekendtgørelse af lov om valg til Folketinget)",
+   "type": "lov",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Herved bekendtgøres lov om valg til Folketinget, jf. lovbekendtgørelse nr. 1137 af 22. september 2025, med de ændringer, der følger af lov nr. 1756 af 29. december 2025."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/805",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Herved bekendtgøres lov om valg til Folketinget, jf. lovbekendtgørelse nr. 1137 af 22. september 2025, med de ændringer, der følger af lov nr. 1756 af 29. december 2025."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Herved bekendtgøres lov om valg til Folketinget, jf. lovbekendtgørelse nr. 1137 af 22. september 2025, med de ændringer, der følger af lov nr. 1756 af 29. december 2025."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/805",
+    "lovtidende": "LBK nr. 805 af 11/09/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+      "citat": "Herved bekendtgøres lov om valg til Folketinget, jf. lovbekendtgørelse nr. 1137 af 22. september 2025, med de ændringer, der følger af lov nr. 1756 af 29. december 2025."
+     }
+    ]
+   },
+   "note": "Nedsætter Valgnævnet (§ 17). Klager over folketingsvalg stiles til Folketinget og sendes til økonomi- og indenrigsministeren (§ 88)."
+  },
+  {
+   "id": "lov-europaparlamentsvalgloven",
+   "navn": "Europa-Parlamentsvalgloven (bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet)",
+   "type": "lov",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+      "citat": "Bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1136",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+      "citat": "Bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+      "citat": "Bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1136",
+    "lovtidende": "LBK nr. 1136 af 22/09/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+      "citat": "Bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet"
+     }
+    ]
+   },
+   "note": "Giver Valgnævnet opgaver ved Europa-Parlamentsvalg: partinavne (§§ 10 a og 11), udelukkelse fra indsamling af vælgererklæringer (§ 11 a) og optagelse på valglisten (§ 14 b)."
+  },
+  {
+   "id": "bek-valgnaevnet-forretningsorden",
+   "navn": "Bekendtgørelse om forretningsorden for Valgnævnet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Folketingsvalglovens § 17, stk. 7",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+      "citat": "I medfør af § 17, stk. 7, i lov om valg til Folketinget, jf. lovbekendtgørelse nr. 294 af 7. marts 2022, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/794",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+      "citat": "Bekendtgørelse om forretningsorden for Valgnævnet"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+      "citat": "Bekendtgørelse om forretningsorden for Valgnævnet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/794",
+    "lovtidende": "BEK nr. 794 af 02/06/2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+      "citat": "Bekendtgørelse om forretningsorden for Valgnævnet"
+     }
+    ]
+   },
+   "note": "Udstedt af det daværende Indenrigs- og Boligministerium. Fastsætter sammensætning, beslutningsdygtighed, formandens kompetence og sekretariatets stilling."
+  },
+  {
+   "id": "kilde-valgnaevnet-meddelelser",
+   "navn": "Meddelelser fra Valgnævnet (beretninger og udvalgte afgørelser)",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "beretning",
+      "bindende": "ukendt",
+      "note": "gennemgår retsregler og nævnets praksis"
+     },
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "enkelte afgørelser"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "Valgnævnet har udsendt en ny beretning om nævnets virksomhed i perioden 2014-2020."
+     },
+     {
+      "url": "https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf",
+      "citat": "Beretningen indeholder en gennemgang af de retsregler, hvorefter Valgnævnet træffer afgørelse, samt en beskrivelse af nævnets praksis og forskellige talmæssige oplysninger om nævnets virksomhed i beretningsperioden."
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "Læs Valgnævnets afgørelse til Stram Kurs her."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "Valgnævnet har udsendt en ny beretning om nævnets virksomhed i perioden 2014-2020. Beretningen kan findes her"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Korte meddelelser som tekst på siden; beretning og afgørelser er PDF-filer.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "Valgnævnet har udsendt en ny beretning om nævnets virksomhed i perioden 2014-2020. Beretningen kan findes her"
+     },
+     {
+      "url": "https://www.valg.im.dk/media/18873/afgoerelse-af-30-marts-2020.pdf",
+      "citat": "Sagsnr. 2019 - 9301 Doknr. 196368 Dato 30. marts 2020 Valgnævnet"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Siden viser meddelelser fra bl.a. 18. februar 2022, 31. marts 2020, 6. februar 2020 og 11. december 2019.",
+    "versionshistorik": "Beretningen for 2014-2020 henviser til beretninger for 2007-2013, 2000-2006, 1993-1999 og 1985-1992.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "18. februar 2022: Valgnævnet har afgivet en ny beretning"
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "31. marts 2020: Afgørelse fra Valgnævnet om udelukkelse og annullation af partiet Stram Kurs’ indsamling af vælgererklæringer"
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "6. februar 2020: Udsættelse af Valgnævnets stillingtagen til Stram Kurs’ sag"
+     },
+     {
+      "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+      "citat": "11. december 2019: Afgørelse fra Valgnævnet om midlertidig udelukkelse af partiet Stram Kurs"
+     },
+     {
+      "url": "https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf",
+      "citat": "kan henvises til nævnets beretninger for henholdsvis 2007-2013, 2000-2006, 1993-1999 og 1985-1992"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Få dokumenter, men beretningen beskriver nævnets praksis om valgret og partinavne."
+   },
+   "note": "Ikke en fuld samling af nævnets afgørelser."
+  },
+  {
+   "id": "kilde-partinavneregistret",
+   "navn": "Valgnævnets fortegnelser over godkendte partinavne (Partinavneregistret)",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "fortegnelse over godkendte partinavne",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+      "citat": "Her finder du en oversigt over de partinavne, som er godkendt af Valgnævnet i henhold til folketingsvalglovens § 12, stk. 2."
+     },
+     {
+      "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+      "citat": "Her finder du den samlede fortegnelse over alle godkendte partinavne og opstillingsberettigede partier"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+      "citat": "Her finder du en oversigt over de partinavne, som er godkendt af Valgnævnet i henhold til folketingsvalglovens § 12, stk. 2."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Fortegnelserne findes både som webside og som PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/alfabetisk-fortegnelse-over-partinavne-webtilgaengelig",
+      "citat": "Samlet fortegnelse over partinavne (alfabetisk rækkefølge), der er omfattet af folketingsvalglovens § 13, stk. 1, nr. 1-7"
+     },
+     {
+      "url": "https://www.valg.im.dk/Media/639332010822254260/godkendte-partinavne-kronologisk-18122026.pdf",
+      "citat": "Oversigt (i kronologisk rækkefølge efter godkendelses- og udløbsdato) over partinavne, der er godkendt i henhold til folketingsvalglovens § 12, stk. 2"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "Fortegnelsen er dateret; den viste er pr. 18. december 2026.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf",
+      "citat": "Partinavneregistret ajourføres løbende af Valgnævnets sekretariat"
+     },
+     {
+      "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/alfabetisk-fortegnelse-over-partinavne-webtilgaengelig",
+      "citat": "Samlet fortegnelse over partinavne pr. 18. december 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 2,
+    "begrundelse": "Navnelister uden begrundelser; til opslag, ikke praksis."
+   },
+   "note": "En godkendelse gælder i 3 år (folketingsvalglovens § 12, stk. 2)."
+  },
+  {
+   "id": "lov-kommunal-og-regionalvalgloven",
+   "navn": "Kommunal- og regionalvalgloven (bekendtgørelse af lov om kommunale og regionale valg)",
+   "type": "lov",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+      "citat": "Bekendtgørelse af lov om kommunale og regionale valg"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1135",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+      "citat": "Bekendtgørelse af lov om kommunale og regionale valg"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+      "citat": "Bekendtgørelse af lov om kommunale og regionale valg"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1135",
+    "lovtidende": "LBK nr. 1135 af 22/09/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+      "citat": "Bekendtgørelse af lov om kommunale og regionale valg"
+     }
+    ]
+   },
+   "note": "Bærer klagevejen for kommunale og regionale valg: klage til kommunalbestyrelsen eller regionsrådet (§ 93) og videre til ministeren (§ 94). Loven nævner indenrigs- og sundhedsministeren; ministeriets valgside viser, at opgaven i dag ligger hos Økonomi- og Indenrigsministeriet. § 19, stk. 3, ændres 1. januar 2027."
+  },
+  {
+   "id": "kilde-resumedatabasen",
+   "navn": "Resumédatabasen (ministeriets afgørelser og udtalelser om kommunale og regionale forhold)",
+   "type": "praksissamling",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "notat",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.resumedatabase.im.dk/",
+      "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.resumedatabase.im.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.resumedatabase.im.dk/",
+      "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Et kort resumé pr. brev på siden med link til den fulde tekst som PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.resumedatabase.im.dk/",
+      "citat": "Brevene gengives normalt i et kort resumé med link til udtalelsens fulde tekst."
+     },
+     {
+      "url": "https://www.resumedatabase.im.dk/resumedatabasen/2026/2683-spoergsmaal-om-tilbagebetaling-af-ejendomsbidrag-ved-flere-ejere",
+      "citat": "26.8.3. Spørgsmål om tilbagebetaling af ejendomsbidrag ved flere ejere"
+     },
+     {
+      "url": "https://www.resumedatabase.im.dk/Media/639286946762936540/2683-oekonomi-og-indenrigsministeriets-skrivelse-af-19-oktober-2026-til-en-kommune-center-for-demokrati-jnr-2026-4179.pdf",
+      "citat": "Svar på henvendelse om tilbagebetaling af ejendomsbidrag efter gebyrloven"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Resuméerne har et tredelt nummer, fx 26.8.3 (2026, »8. Andre udtalelser og afgørelser«) og 26.5.4 (2026, »5. Vederlag, godtgørelse mv.«).",
+    "belaeg": [
+     {
+      "url": "https://www.resumedatabase.im.dk/resumedatabasen/2026/2683-spoergsmaal-om-tilbagebetaling-af-ejendomsbidrag-ved-flere-ejere",
+      "citat": "26.8.3. Spørgsmål om tilbagebetaling af ejendomsbidrag ved flere ejere 19-10-2026 8. Andre udtalelser og afgørelser"
+     },
+     {
+      "url": "https://www.resumedatabase.im.dk/resumedatabasen/2026/2654-om-en-raadmands-ret-til-eftervederlag-afskaeres-ved-efterfoelgende-valg-til-raadmandborgmester",
+      "citat": "26.5.4. Om en rådmands ret til eftervederlag afskæres ved efterfølgende valg til rådmand/borgmester 04-02-2026 5. Vederlag, godtgørelse mv."
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "Afgørelser og udtalelser fra 1961 til og med 2002 er udkommet i årlige hæfter; senere breve lægges i databasen.",
+    "belaeg": [
+     {
+      "url": "https://www.resumedatabase.im.dk/",
+      "citat": "Afgørelser og udtalelser afgivet efter 2002 er ikke udgivet i hæfteform, men lægges løbende her i databasen."
+     },
+     {
+      "url": "https://www.resumedatabase.im.dk/",
+      "citat": "Ministeriets afgørelser og udtalelser fra 1961 til og med 2002 er udkommet i et årligt hæfteform."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Resumédatabasen nr. ÅÅ.N.N",
+    "Økonomi- og Indenrigsministeriets skrivelse af [dato]"
+   ],
+   "ingest": {
+    "vaerdi": 5,
+    "besvaer": 2,
+    "begrundelse": "Ministeriets praksis om kommunale og regionale forhold samlet ét sted, som tekst og PDF."
+   },
+   "note": "Vigtig praksiskilde til kommunalret ved siden af Ankestyrelsens tilsynsudtalelser. Brevene kan være afgivet af tidligere indenrigsministerier."
+  },
+  {
+   "id": "kilde-valg-generelle-skrivelser",
+   "navn": "Ministeriets generelle skrivelser og udtalelser om valg og folkeafstemninger",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "skrivelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+      "citat": "Her finder du skrivelser og udtalelser fra Økonomi- og Indenrigsministeriet, der omhandler forskellige spørgsmål om valg og folkeafstemninger generelt."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+      "citat": "Her finder du skrivelser og udtalelser fra Økonomi- og Indenrigsministeriet, der omhandler forskellige spørgsmål om valg og folkeafstemninger generelt."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Liste med links; brevene er PDF-filer.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/Media/639270520605879872/Brev%20af%207.%20oktober%202026%20om%20brugen%20af%20periodisering%20i%20partiregnskaber.pdf",
+      "citat": "Brev til partier om brugen af periodisering i partiregnskaber"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Siden viser bl.a. breve af 7. oktober 2026 og 13. december 2024.",
+    "belaeg": [
+     {
+      "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+      "citat": "Brev af 7. oktober 2026 om brugen af periodisering i partiregnskaber"
+     },
+     {
+      "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+      "citat": "Brev af 13. december 2024 om brevstemmeafgivning i krisecentre og visse botilbud"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Ministeriets udtalelser om valglovene; få dokumenter."
+   }
+  },
+  {
+   "id": "naevn-kommunernes-loenningsnaevn",
+   "navn": "Kommunernes Lønningsnævn",
+   "type": "nævn",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Kommunestyrelseslovens § 67: bestemmelser om løn- og øvrige ansættelsesforhold for personale i kommunal tjeneste skal godkendes af Kommunernes Lønningsnævn (stk. 1 og 2). Efter § 4 i bekendtgørelsen om nævnet skal nævnet godkende forhandlingsresultater om overenskomster og aftaler.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+      "citat": "Bestemmelser om løn- og øvrige ansættelsesforhold for personale i kommunal tjeneste skal godkendes af det i stk. 2 nævnte lønningsnævn."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+      "citat": "Kommunernes Lønningsnævn består af 8 medlemmer og stedfortrædere for disse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+      "citat": "Lønningsnævnet skal godkende forhandlingsresultater vedrørende indgåelse af overenskomster og aftaler om løn- og ansættelsesvilkår"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "godkendelse af forhandlingsresultat",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt",
+      "note": "til andre tilsynsmyndigheder om personalets løn- og ansættelsesvilkår"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/godkendte-forhandlingsresultater",
+      "citat": "Resultatet af forhandlinger mellem KL og personaleorganisationerne skal godkendes af Kommunernes Lønningsnævn, for at de aftalte ændrede løn- og ansættelsesvilkår kan sættes i kraft."
+     },
+     {
+      "url": "https://www.lnaevn.dk/",
+      "citat": "Endvidere afgiver nævnet udtalelser om personalets løn- og ansættelsesvilkår til andre kommunale tilsynsmyndigheder."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.lnaevn.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/",
+      "citat": "Kommunernes Lønningsnævn fastlægger retningslinjer for indgåelse af aftaler og overenskomster for kommunalt ansat personale"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Kommunernes Lønningsnævns udtalelse",
+    "KLN[nummer]"
+   ],
+   "note": "Selvstændig offentlig myndighed med eget sekretariat. Nævnets egen side omtaler stadig indenrigs- og boligministeren; ressorten følger indenrigsområdet."
+  },
+  {
+   "id": "bek-kommunernes-loenningsnaevn",
+   "navn": "Bekendtgørelse om Kommunernes Lønningsnævn",
+   "type": "bekendtgørelse",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Kommunestyrelseslovens § 67, stk. 1 og 4",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+      "citat": "I medfør af § 67, stk. 1 og 4, i lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 47 af 15. januar 2019, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/648",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+      "citat": "Bekendtgørelse om Kommunernes Lønningsnævn"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+      "citat": "Bekendtgørelse om Kommunernes Lønningsnævn"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/648",
+    "lovtidende": "BEK nr. 648 af 17/05/2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+      "citat": "Bekendtgørelse om Kommunernes Lønningsnævn"
+     }
+    ]
+   },
+   "note": "Udstedt af det daværende Indenrigs- og Boligministerium. Fastsætter, hvilket personale godkendelsen omfatter (§ 1), kravet om godkendelse (§ 4) og adgangen til at delegere til KL (§ 6, stk. 2)."
+  },
+  {
+   "id": "kilde-kommunernes-loenningsnaevn-udtalelser",
+   "navn": "Kommunernes Lønningsnævns tilsynsudtalelser",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse til tilsynsmyndighed",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+      "citat": "Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.lnaevn.dk/tilsynsudtalelser",
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+      "citat": "Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Liste med titel og dato; udtalelserne er PDF-filer.",
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/sites/default/files/inline-files/Medarbejderobligationer-KLN147.pdf",
+      "citat": "har Statsforvaltningen ved brev af 10. juni 2008 anmodet Kommunernes Lønningsnævn om en vejledende udtalelse vedrørende en sådan ordnings eventuelle godkendelse"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Listen viser bl.a. udtalelser af 06.07.2018 og 24.02.2012.",
+    "belaeg": [
+     {
+      "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+      "citat": "Uhjemlet fratrædelsesgodtgørelse (06.07.2018)"
+     },
+     {
+      "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+      "citat": "Uhjemlet direktørløn (24.02.2012)"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Praksis om hjemmel for kommunal løn; få dokumenter."
+   },
+   "note": "Godkendte forhandlingsresultater ligger på nævnets side som årslister med PDF-filer."
+  },
+  {
+   "id": "raad-de-oekonomiske-raad",
+   "navn": "De Økonomiske Råd (Det Økonomiske Råd og Det Miljøøkonomiske Råd)",
+   "type": "råd",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd: § 1 opretter Det Økonomiske Råd, og § 1 a opretter Det Miljøøkonomiske Råd. Formandskabet har efter § 3, stk. 6, der er indsat ved en senere ændringslov, rollen som uafhængig finanspolitisk institution.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "hvis opgave er at følge landets økonomiske udvikling og belyse de langsigtede udviklingsperspektiver samt at bidrage til at samordne de forskellige økonomiske interesser"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "hvis opgave er at belyse samspillet mellem økonomi og miljø samt effektiviteten i miljøindsatsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+      "citat": "Stk. 6. Formandskabet har rollen som uafhængig finanspolitisk institution."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1790",
+      "citat": "I § 3 indsættes efter stk. 5 som nyt stykke"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vismandsrapport",
+      "bindende": "ukendt",
+      "note": "formandskabets analyser og vurderinger"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://dors.dk/raad-vismaend",
+      "citat": "Analyser og vurderinger, som formandskabet foretager, præsenteres for rådene og offentligheden i de såkaldte \"vismandsrapporter\"."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dors.dk/raad-vismaend",
+    "belaeg": [
+     {
+      "url": "https://dors.dk/raad-vismaend",
+      "citat": "De Økonomiske Råd består af Det Økonomiske Råd og Det Miljøøkonomiske Råd"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Dansk Økonomi, [forår/efterår] ÅÅÅÅ",
+    "Økonomi og Miljø ÅÅÅÅ",
+    "vismandsrapport"
+   ],
+   "note": "De to råd har fælles formandskab (»vismændene«), som alene står for rapporterne."
+  },
+  {
+   "id": "lov-de-oekonomiske-raad",
+   "navn": "Lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd (lovbekendtgørelse)",
+   "type": "lov",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "Bekendtgørelse af lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1768",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "Bekendtgørelse af lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "Bekendtgørelse af lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1768",
+    "lovtidende": "LBK nr. 1768 af 31/08/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+      "citat": "Bekendtgørelse af lov om Det Økonomiske Råd og Det Miljøøkonomiske Råd"
+     }
+    ]
+   },
+   "note": "Ændret ved lov nr. 1790 af 29/12/2025, i kraft 31. december 2025: formandskabet har rollen som uafhængig finanspolitisk institution (§ 3, stk. 6)."
+  },
+  {
+   "id": "kilde-dors-rapporter",
+   "navn": "De Økonomiske Råds vismandsrapporter",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vismandsrapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://dors.dk/vismandsrapporter",
+      "citat": "Hvert år publicerer De Økonomiske Råds formandskab tre rapporter. To for Det Økonomiske Råd og én for Det Miljøøkonomiske Råd. Her finder du alle rapporterne."
+     },
+     {
+      "url": "https://dors.dk/raad-vismaend",
+      "citat": "præsenteres for rådene og offentligheden i de såkaldte \"vismandsrapporter\""
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dors.dk/vismandsrapporter",
+    "belaeg": [
+     {
+      "url": "https://dors.dk/vismandsrapporter",
+      "citat": "Hvert år publicerer De Økonomiske Råds formandskab tre rapporter. To for Det Økonomiske Råd og én for Det Miljøøkonomiske Råd. Her finder du alle rapporterne."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF",
+     "RSS"
+    ],
+    "note": "Hele rapporten hentes som PDF; RSS-feed for nye rapporter.",
+    "belaeg": [
+     {
+      "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+      "citat": "Publikationen kan elektronisk hentes på De Økonomiske Råds hjemmeside"
+     },
+     {
+      "url": "https://dors.dk/sekretariatet/kontakt/nyhedsbrev-rss-feed",
+      "citat": "Ønsker du at modtage nyheder som et klassisk RSS Feed, har vi etableret disse feeds: Nye rapporter"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Rapporten fra efteråret 2026 har ISBN 978-87-93948-23-5 og ISSN 0419-9480.",
+    "belaeg": [
+     {
+      "url": "https://dors.dk/files/media/_E26_Rapport.pdf",
+      "citat": "978-87-93948-23-5 0419-9480"
+     },
+     {
+      "url": "https://dors.dk/vismandsrapporter/dansk-oekonomi-efteraar-2026",
+      "citat": "Download Hele rapporten"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "tre rapporter om året",
+    "belaeg": [
+     {
+      "url": "https://dors.dk/vismandsrapporter",
+      "citat": "Hvert år publicerer De Økonomiske Råds formandskab tre rapporter. To for Det Økonomiske Råd og én for Det Miljøøkonomiske Råd. Her finder du alle rapporterne."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Økonomiske analyser, ikke retskilder; relevante ved finanspolitiske rammer."
+   }
+  },
+  {
+   "id": "org-vive",
+   "navn": "VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Det Nationale Forsknings- og Analysecenter for Velfærd: § 1 etablerer centeret som uafhængig statslig institution, og efter § 2 udarbejder og formidler det anvendelsesorienteret forskning og analyse om velfærdssamfundet og rådgiver offentlige myndigheder.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Der etableres et center med navnet Det Nationale Forsknings- og Analysecenter for Velfærd med det formål at udvikle og formidle viden om velfærdsområderne"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Centeret er en uafhængig statslig institution."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Centeret udarbejder og formidler anvendelsesorienteret forskning og analyse i relation til velfærdssamfundets udvikling"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Centeret skal rådgive offentlige myndigheder inden for centerets virke"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rapport",
+      "bindende": "ukendt",
+      "note": "analyser, evalueringer og litteraturreviews"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/om-vive/ydelser-og-produkter/",
+      "citat": "VIVE udarbejder og formidler analyser, litteraturreviews, evalueringer, benchmarking og meget andet."
+     },
+     {
+      "url": "https://www.vive.dk/da/udgivelser/",
+      "citat": "Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE. Du kan fritekstsøge og afgrænse mængden af udgivelser på listen"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.vive.dk/da/om-vive/",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/om-vive/",
+      "citat": "VIVE er en uafhængig statslig institution under Økonomi- og Indenrigsministeriet."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "VIVE-rapport"
+   ],
+   "note": "Uafhængig statslig institution; leverer analyser."
+  },
+  {
+   "id": "lov-vive",
+   "navn": "Lov om Det Nationale Forsknings- og Analysecenter for Velfærd (lovbekendtgørelse)",
+   "type": "lov",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Bekendtgørelse af lov om Det Nationale Forsknings- og Analysecenter for Velfærd"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/948",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Bekendtgørelse af lov om Det Nationale Forsknings- og Analysecenter for Velfærd"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Bekendtgørelse af lov om Det Nationale Forsknings- og Analysecenter for Velfærd"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/948",
+    "lovtidende": "LBK nr. 948 af 06/07/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+      "citat": "Bekendtgørelse af lov om Det Nationale Forsknings- og Analysecenter for Velfærd"
+     }
+    ]
+   },
+   "note": "Opretter VIVE (§ 1), fastsætter opgaverne (§ 2) og økonomi- og indenrigsministerens udpegning af bestyrelsen (§ 6) og godkendelse af vedtægter, årsprogram, budget og regnskab (§ 9)."
+  },
+  {
+   "id": "kilde-vive-udgivelser",
+   "navn": "VIVEs udgivelser",
+   "type": "dokumentkilde",
+   "ministerium": "min-oekonomi-og-indenrigs",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rapport",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "videnskabelig artikel",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/udgivelser/",
+      "citat": "Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE. Du kan fritekstsøge og afgrænse mængden af udgivelser på listen"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.vive.dk/da/udgivelser/",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/udgivelser/",
+      "citat": "Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE. Du kan fritekstsøge og afgrænse mængden af udgivelser på listen"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Søgbar liste; udgivelserne hentes som PDF fra udgivelsens side.",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/udgivelser/brugertilfredshed-i-hjemmeplejen-og-paa-plejehjem-kx082o5z/",
+      "citat": "Download udgivelsen + tilhørende materialer"
+     },
+     {
+      "url": "https://www.vive.dk/media/pure/kx082o5z/32318334",
+      "citat": "VIVEs publikationer kan frit citeres med tydelig kildeangivelse."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Rapporten om brugertilfredshed i hjemmeplejen og på plejehjem har e-ISBN 978-87-7582-657-5 og projektnummer 303467.",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/media/pure/kx082o5z/32318334",
+      "citat": "e-ISBN: 978-87-7582-657-5 Projekt: 303467"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "»VIVEs publikationer kan frit citeres med tydelig kildeangivelse.« (kolofonen i en rapport)",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/media/pure/kx082o5z/32318334",
+      "citat": "VIVEs publikationer kan frit citeres med tydelig kildeangivelse."
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Listen viser bl.a. en rapport af 18. december 2026.",
+    "belaeg": [
+     {
+      "url": "https://www.vive.dk/da/udgivelser/",
+      "citat": "Rapport 18. DEC 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Evalueringer og analyser af velfærdsområdet, ikke retskilder."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Valgnævnet hører under Økonomi- og Indenrigsministeriet: ministeren udpeger medlemmerne, og ministeriet er sekretariat.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet",
+     "citat": "Valgnævnets medlemmer udpeges af økonomi- og indenrigsministeren"
+    },
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet",
+     "citat": "Økonomi- og Indenrigsministeriet stiller sekretariatsbetjening til rådighed for Valgnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-folketingsvalgloven",
+   "beskrivelse": "Folketingsvalg og folkeafstemninger hører under Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/",
+     "citat": "Økonomi- og Indenrigsministeriet varetager opgaver vedrørende folketingsvalg, folkeafstemninger, valg til kommunalbestyrelser og regionsråd samt valg af danske medlemmer til Europa-Parlamentet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+     "citat": "Økonomi- og indenrigsministeren nedsætter et valgnævn, der træffer afgørelse om 1) optagelse på valglisten efter § 16, stk. 2, og § 16 a, stk. 2"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-europaparlamentsvalgloven",
+   "beskrivelse": "Valg af danske medlemmer til Europa-Parlamentet hører under Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/",
+     "citat": "Økonomi- og Indenrigsministeriet varetager opgaver vedrørende folketingsvalg, folkeafstemninger, valg til kommunalbestyrelser og regionsråd samt valg af danske medlemmer til Europa-Parlamentet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+     "citat": "Bekendtgørelse af lov om valg af danske medlemmer til Europa-Parlamentet"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-kommunal-og-regionalvalgloven",
+   "beskrivelse": "Valg til kommunalbestyrelser og regionsråd hører under Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/",
+     "citat": "Økonomi- og Indenrigsministeriet varetager opgaver vedrørende folketingsvalg, folkeafstemninger, valg til kommunalbestyrelser og regionsråd samt valg af danske medlemmer til Europa-Parlamentet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+     "citat": "Bekendtgørelse af lov om kommunale og regionale valg"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "bek-valgnaevnet-forretningsorden",
+   "beskrivelse": "Ministeriets side om Valgnævnet oplyser, at nævnets forretningsorden er fastsat af økonomi- og indenrigsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet",
+     "citat": "Nævnets virksomhed er nærmere reguleret i nævnets forretningsorden, som er fastsat af økonomi- og indenrigsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "Bekendtgørelse om forretningsorden for Valgnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "naevn-kommunernes-loenningsnaevn",
+   "beskrivelse": "Nævnet er fastsat i kommunestyrelseslovens § 67 på indenrigsområdet, som er overført til Økonomi- og Indenrigsministeriet ved BEK nr. 514/2026, § 10. Nævnet finansieres over ministeriets paragraf (§ 10) på finanslovsforslaget for 2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Økonomiministeriet omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende indenrigs-området, inklusive de til området hørende institutioner mv., herunder VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd"
+    },
+    {
+     "url": "https://fm.dk/media/jxznmui0/10-oekonomi-og-indenrigsministeriet.pdf",
+     "citat": "§ 10. Økonomi- og Indenrigsministeriet"
+    },
+    {
+     "url": "https://fm.dk/media/jxznmui0/10-oekonomi-og-indenrigsministeriet.pdf",
+     "citat": "På kontoen er der afsat 6,1 mio. kr. (2011-pl) årligt fra 2011 og frem til finansiering af henholdsvis Regionernes Lønnings- og Takstnævn og Kommunernes Lønningsnævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Bestemmelser om løn- og øvrige ansættelsesforhold for personale i kommunal tjeneste skal godkendes af det i stk. 2 nævnte lønningsnævn."
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "bek-kommunernes-loenningsnaevn",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter kommunestyrelseslovens § 67 på indenrigsområdet, som er overført til Økonomi- og Indenrigsministeriet ved BEK nr. 514/2026, § 10.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+     "citat": "I medfør af § 67, stk. 1 og 4, i lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 47 af 15. januar 2019, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Økonomiministeriet omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende indenrigs-området, inklusive de til området hørende institutioner mv., herunder VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "raad-de-oekonomiske-raad",
+   "beskrivelse": "De Økonomiske Råd ligger organisatorisk under Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://dors.dk/raad-vismaend",
+     "citat": "De Økonomiske Råd ligger organisatorisk under Økonomi- og Indenrigsministeriet."
+    },
+    {
+     "url": "https://www.oim.dk/ministeriet",
+     "citat": "Herudover varetager ministeriet sager vedrørende De Økonomiske Råd"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-de-oekonomiske-raad",
+   "beskrivelse": "Økonomi- og Indenrigsministeriet varetager sager vedrørende De Økonomiske Råd.",
+   "belaeg": [
+    {
+     "url": "https://www.oim.dk/ministeriet",
+     "citat": "Herudover varetager ministeriet sager vedrørende De Økonomiske Råd"
+    },
+    {
+     "url": "https://dors.dk/raad-vismaend",
+     "citat": "De Økonomiske Råd ligger organisatorisk under Økonomi- og Indenrigsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "org-vive",
+   "beskrivelse": "VIVE er en uafhængig statslig institution under Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.vive.dk/da/om-vive/",
+     "citat": "VIVE er en uafhængig statslig institution under Økonomi- og Indenrigsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende indenrigs-området, inklusive de til området hørende institutioner mv., herunder VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "ressortansvar",
+   "to": "lov-vive",
+   "beskrivelse": "Ressortansvaret for indenrigsområdet, herunder VIVE, er overført til Økonomi- og Indenrigsministeriet ved BEK nr. 514/2026, § 10.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Økonomiministeriet omdannes til et Økonomi- og Indenrigsministerium, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende indenrigs-området, inklusive de til området hørende institutioner mv., herunder VIVE – Det Nationale Forsknings- og Analysecenter for Velfærd"
+    }
+   ]
+  },
+  {
+   "from": "lov-folketingsvalgloven",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Folketingsvalglovens § 17, stk. 1: økonomi- og indenrigsministeren nedsætter Valgnævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+     "citat": "Økonomi- og indenrigsministeren nedsætter et valgnævn, der træffer afgørelse om 1) optagelse på valglisten efter § 16, stk. 2, og § 16 a, stk. 2"
+    }
+   ]
+  },
+  {
+   "from": "lov-folketingsvalgloven",
+   "type": "hjemmel_for",
+   "to": "bek-valgnaevnet-forretningsorden",
+   "beskrivelse": "Udstedt i medfør af folketingsvalglovens § 17, stk. 7.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "I medfør af § 17, stk. 7, i lov om valg til Folketinget, jf. lovbekendtgørelse nr. 294 af 7. marts 2022, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+     "citat": "Økonomi- og indenrigsministeren fastsætter Valgnævnets forretningsorden, herunder regler om indkaldelse af stedfortrædere."
+    }
+   ]
+  },
+  {
+   "from": "lov-europaparlamentsvalgloven",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "§ 11, stk. 2: et nyt partis navn skal godkendes af Valgnævnet, før partiet begynder at indsamle vælgererklæringer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1136",
+     "citat": "skal partiets navn godkendes af det valgnævn, der er nedsat i henhold til § 17 i lov om valg til Folketinget"
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "§ 66 a, stk. 1: Valgnævnet træffer efter kommunalbestyrelsens indstilling afgørelse om, at en borgmester afsættes.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Kommunalbestyrelsen indgiver en begrundet indstilling herom til det valgnævn, der er nedsat i medfør af lov om valg til Folketinget. Finder nævnet, at betingelserne herfor er opfyldt, træffer nævnet afgørelse om, at borgmesteren afsættes."
+    }
+   ]
+  },
+  {
+   "from": "lov-regionsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Regionslovens § 38: kommunestyrelseslovens §§ 66-66 d om borgmesterens afsættelse eller suspension gælder tilsvarende for regionerne, så Valgnævnet også afgør sager om regionsrådsformænd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "§§ 66-66 d om borgmesterens afsættelse eller suspension, § 68 om udbud af kommunens faste ejendomme og § 69 om nødstyre finder tilsvarende anvendelse for regionerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "afsættelse og suspension af en borgmester eller anden tilsvarende indehaver af et kommunalt hverv eller en regionsrådsformand, jf. §§ 66 a-66 c i lov om kommunernes styrelse og, for så vidt angår regionsrådsformænd, tillige regionslovens § 38."
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-kommunernes-loenningsnaevn",
+   "beskrivelse": "§ 67, stk. 1 og 2: løn- og ansættelsesforhold for personale i kommunal tjeneste skal godkendes af Kommunernes Lønningsnævn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Bestemmelser om løn- og øvrige ansættelsesforhold for personale i kommunal tjeneste skal godkendes af det i stk. 2 nævnte lønningsnævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Kommunernes Lønningsnævn består af 8 medlemmer og stedfortrædere for disse"
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-kommunernes-loenningsnaevn",
+   "beskrivelse": "Udstedt i medfør af kommunestyrelseslovens § 67, stk. 1 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+     "citat": "I medfør af § 67, stk. 1 og 4, i lov om kommunernes styrelse, jf. lovbekendtgørelse nr. 47 af 15. januar 2019, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-kommunernes-loenningsnaevn",
+   "type": "hjemmel_for",
+   "to": "naevn-kommunernes-loenningsnaevn",
+   "beskrivelse": "§ 4, stk. 1: nævnet skal godkende forhandlingsresultater om overenskomster og aftaler om løn- og ansættelsesvilkår.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+     "citat": "Lønningsnævnet skal godkende forhandlingsresultater vedrørende indgåelse af overenskomster og aftaler om løn- og ansættelsesvilkår"
+    }
+   ]
+  },
+  {
+   "from": "naevn-valgnaevnet",
+   "type": "udsteder",
+   "to": "kilde-valgnaevnet-meddelelser",
+   "beskrivelse": "Valgnævnet udsender beretningen og træffer de afgørelser, siden viser.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+     "citat": "Valgnævnet har udsendt en ny beretning om nævnets virksomhed i perioden 2014-2020."
+    },
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+     "citat": "Læs Valgnævnets afgørelse til Stram Kurs her."
+    }
+   ]
+  },
+  {
+   "from": "naevn-valgnaevnet",
+   "type": "udsteder",
+   "to": "kilde-partinavneregistret",
+   "beskrivelse": "Valgnævnet godkender partinavnene, og nævnets sekretariat ajourfører registret.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+     "citat": "Her finder du en oversigt over de partinavne, som er godkendt af Valgnævnet i henhold til folketingsvalglovens § 12, stk. 2."
+    },
+    {
+     "url": "https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf",
+     "citat": "Partinavneregistret ajourføres løbende af Valgnævnets sekretariat"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "udsteder",
+   "to": "kilde-resumedatabasen",
+   "beskrivelse": "Økonomi- og Indenrigsministeriet udgiver databasen med ministeriets afgørelser, udtalelser og notater om kommunale og regionale forhold.",
+   "belaeg": [
+    {
+     "url": "https://www.resumedatabase.im.dk/nyhedsmail",
+     "citat": "Økonomi- og Indenrigsministeriets Resumedatabase udkommer med nyhedsbrev om nye afgørelser, udtalelser og notater fra ministeriet om kommunale og regionale forhold"
+    },
+    {
+     "url": "https://www.resumedatabase.im.dk/",
+     "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "udsteder",
+   "to": "kilde-valg-generelle-skrivelser",
+   "beskrivelse": "Skrivelserne og udtalelserne er fra Økonomi- og Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+     "citat": "Her finder du skrivelser og udtalelser fra Økonomi- og Indenrigsministeriet, der omhandler forskellige spørgsmål om valg og folkeafstemninger generelt."
+    }
+   ]
+  },
+  {
+   "from": "naevn-kommunernes-loenningsnaevn",
+   "type": "udsteder",
+   "to": "kilde-kommunernes-loenningsnaevn-udtalelser",
+   "beskrivelse": "Nævnet afgiver udtalelserne til andre tilsynsmyndigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.lnaevn.dk/tilsynsudtalelser",
+     "citat": "Nævnet afgiver udtalelser til andre tilsynsmyndigheder, når der opstår spørgsmål om hjemmel for kommunalt ansat personales løn- og ansættelsesvilkår."
+    },
+    {
+     "url": "https://www.lnaevn.dk/",
+     "citat": "Endvidere afgiver nævnet udtalelser om personalets løn- og ansættelsesvilkår til andre kommunale tilsynsmyndigheder."
+    }
+   ]
+  },
+  {
+   "from": "raad-de-oekonomiske-raad",
+   "type": "udsteder",
+   "to": "kilde-dors-rapporter",
+   "beskrivelse": "De Økonomiske Råds formandskab udgiver tre rapporter om året.",
+   "belaeg": [
+    {
+     "url": "https://dors.dk/vismandsrapporter",
+     "citat": "Hvert år publicerer De Økonomiske Råds formandskab tre rapporter. To for Det Økonomiske Råd og én for Det Miljøøkonomiske Råd. Her finder du alle rapporterne."
+    }
+   ]
+  },
+  {
+   "from": "org-vive",
+   "type": "udsteder",
+   "to": "kilde-vive-udgivelser",
+   "beskrivelse": "VIVE udgiver rapporter, videnskabelige artikler og andre udgivelser.",
+   "belaeg": [
+    {
+     "url": "https://www.vive.dk/da/udgivelser/",
+     "citat": "Find rapporter, videnskabelige artikler og andre udgivelser fra VIVE. Du kan fritekstsøge og afgrænse mængden af udgivelser på listen"
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsens afgørelser om valgklager ved kommunalvalg kan indbringes for Økonomi- og Indenrigsministeriet senest 14 dage efter, at afgørelsen er meddelt klageren (kommunal- og regionalvalglovens § 94).",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/vaelgere/hvordan-klager-jeg-over-et-valg",
+     "citat": "Kommunalbestyrelsens og regionsrådets afgørelser om valgklager kan efterfølgende indbringes for Økonomi- og Indenrigsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+     "citat": "Afgørelser efter § 93, stk. 1, kan indbringes for indenrigs- og sundhedsministeren af enhver vælger i kommunen henholdsvis regionen senest 14 dage efter, at afgørelsen er meddelt klageren."
+    }
+   ]
+  },
+  {
+   "from": "min-oekonomi-og-indenrigs",
+   "type": "klageinstans",
+   "to": "region-alle",
+   "beskrivelse": "Regionsrådets afgørelser om valgklager ved regionalvalg kan indbringes for Økonomi- og Indenrigsministeriet senest 14 dage efter, at afgørelsen er meddelt klageren (kommunal- og regionalvalglovens § 94).",
+   "belaeg": [
+    {
+     "url": "https://www.valg.im.dk/vaelgere/hvordan-klager-jeg-over-et-valg",
+     "citat": "Kommunalbestyrelsens og regionsrådets afgørelser om valgklager kan efterfølgende indbringes for Økonomi- og Indenrigsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1135",
+     "citat": "Afgørelser efter § 93, stk. 1, kan indbringes for indenrigs- og sundhedsministeren af enhver vælger i kommunen henholdsvis regionen senest 14 dage efter, at afgørelsen er meddelt klageren."
+    }
+   ]
+  },
+  {
+   "from": "naevn-valgnaevnet",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "En borgmester, som kommunalbestyrelsen har afsat, kan indbringe lovligheden af vedtagelsen for Valgnævnet; fristen er 14 dage (kommunestyrelseslovens § 66 c, stk. 6). Nævnets afgørelse kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Den afsatte borgmester kan indbringe lovligheden af kommunalbestyrelsens vedtagelse efter stk. 1 for Valgnævnet. Klage skal indgives til nævnet senest 14 dage efter kommunalbestyrelsens 2. behandling af forslag om afsættelse."
+    },
+    {
+     "url": "https://www.valg.im.dk/valg/valgnaevnet",
+     "citat": "Valgnævnets afgørelser er endelige og kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "tilsyn",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Folketingets Ombudsmands virksomhed omfatter Valgnævnet (folketingsvalglovens § 17, stk. 9).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/805",
+     "citat": "Folketingets Ombudsmands virksomhed omfatter Valgnævnet."
+    }
+   ]
+  },
+  {
+   "from": "naevn-kommunernes-loenningsnaevn",
+   "type": "delegation",
+   "to": "org-kl",
+   "beskrivelse": "Nævnet har givet KL stående bemyndigelser efter § 6, stk. 2, i bekendtgørelsen om Kommunernes Lønningsnævn.",
+   "belaeg": [
+    {
+     "url": "https://www.lnaevn.dk/delegation",
+     "citat": "De stående bemyndigelser, der således er givet KL og kommunerne siden løntilsynsreformen i 1990 findes nedenfor."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+     "citat": "Lønningsnævnet kan delegere beføjelser til at afgøre sager efter retningslinjer, der fastlægges af nævnet, til KL."
+    }
+   ]
+  },
+  {
+   "from": "lov-de-oekonomiske-raad",
+   "type": "hjemmel_for",
+   "to": "raad-de-oekonomiske-raad",
+   "beskrivelse": "§§ 1 og 1 a opretter Det Økonomiske Råd og Det Miljøøkonomiske Råd og fastsætter deres opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+     "citat": "hvis opgave er at følge landets økonomiske udvikling og belyse de langsigtede udviklingsperspektiver samt at bidrage til at samordne de forskellige økonomiske interesser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1768",
+     "citat": "hvis opgave er at belyse samspillet mellem økonomi og miljø samt effektiviteten i miljøindsatsen"
+    }
+   ]
+  },
+  {
+   "from": "lov-vive",
+   "type": "hjemmel_for",
+   "to": "org-vive",
+   "beskrivelse": "§ 1, stk. 1, etablerer Det Nationale Forsknings- og Analysecenter for Velfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/948",
+     "citat": "Der etableres et center med navnet Det Nationale Forsknings- og Analysecenter for Velfærd med det formål at udvikle og formidle viden om velfærdsområderne"
+    }
+   ]
+  },
+  {
+   "from": "min-indenrigs-og-bolig",
+   "type": "udsteder",
+   "to": "bek-valgnaevnet-forretningsorden",
+   "beskrivelse": "Bekendtgørelsen er udstedt af det daværende Indenrigs- og Boligministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "Christian Rabjerg Madsen Christine Boeskov Indenrigs- og Boligministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-indenrigs-og-bolig",
+   "type": "udsteder",
+   "to": "bek-kommunernes-loenningsnaevn",
+   "beskrivelse": "Bekendtgørelsen er udstedt af det daværende Indenrigs- og Boligministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/648",
+     "citat": "Christian Rabjerg Madsen Mette Kryger Gram Indenrigs- og Boligministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Ministeriets egen liste over institutioner, råd og nævn",
+   "type": "ikke-fundet",
+   "beskrivelse": "oim.dk har ikke en side, der samler ministeriets institutioner, råd og nævn. Kredsen er derfor sat sammen af finanslovsforslaget for 2027, § 10, BEK nr. 514 af 08/06/2026, § 10, og ministeriets valgsider.",
+   "noder": [
+    "min-oekonomi-og-indenrigs"
+   ],
+   "kilder": [
+    "https://www.oim.dk/ministeriet",
+    "https://fm.dk/media/jxznmui0/10-oekonomi-og-indenrigsministeriet.pdf",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ]
+  },
+  {
+   "emne": "Regionernes Lønnings- og Takstnævn: ressort",
+   "type": "uklart",
+   "beskrivelse": "Nævnet finansieres over Økonomi- og Indenrigsministeriets paragraf (§ 10.71.06) på finanslovsforslaget for 2027, men bekendtgørelsen om nævnet (BEK nr. 1369 af 12/12/2006) er udstedt af Finansministeriet, som Retsinformation også angiver som ministerium. Nævnet er ikke tilføjet, før ressorten er afklaret.",
+   "noder": [
+    "min-oekonomi-og-indenrigs",
+    "min-finans",
+    "lov-regionsloven"
+   ],
+   "kilder": [
+    "https://fm.dk/media/jxznmui0/10-oekonomi-og-indenrigsministeriet.pdf",
+    "https://www.retsinformation.dk/eli/lta/2006/1369",
+    "https://www.retsinformation.dk/eli/lta/2025/1031"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug af ministeriets databaser og valgsider",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke set vilkår for genbrug på resumedatabase.im.dk eller valg.im.dk.",
+   "noder": [
+    "kilde-resumedatabasen",
+    "kilde-valgnaevnet-meddelelser",
+    "kilde-partinavneregistret",
+    "kilde-valg-generelle-skrivelser"
+   ],
+   "kilder": [
+    "https://www.resumedatabase.im.dk/",
+    "https://www.valg.im.dk/"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug hos Kommunernes Lønningsnævn og De Økonomiske Råd",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke set vilkår for genbrug på lnaevn.dk eller dors.dk.",
+   "noder": [
+    "kilde-kommunernes-loenningsnaevn-udtalelser",
+    "kilde-dors-rapporter"
+   ],
+   "kilder": [
+    "https://www.lnaevn.dk/",
+    "https://dors.dk/vismandsrapporter"
+   ]
+  },
+  {
+   "emne": "Valgnævnets afgørelser: samlet offentliggørelse",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er kun set enkelte afgørelser og en beretning for 2014-2020 på ministeriets valgside, ikke en samlet database. En senere beretning er ikke set.",
+   "noder": [
+    "naevn-valgnaevnet",
+    "kilde-valgnaevnet-meddelelser"
+   ],
+   "kilder": [
+    "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet"
+   ]
+  },
+  {
+   "emne": "Nummersystem for Valgnævnets og Lønningsnævnets afgørelser og udtalelser og for ministeriets valgskrivelser",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet en side, der beskriver nummereringen. Partinavneregistret og valgskrivelserne er kun set identificeret ved navn og dato.",
+   "noder": [
+    "kilde-valgnaevnet-meddelelser",
+    "kilde-partinavneregistret",
+    "kilde-valg-generelle-skrivelser",
+    "kilde-kommunernes-loenningsnaevn-udtalelser"
+   ],
+   "kilder": [
+    "https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet",
+    "https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser",
+    "https://www.lnaevn.dk/tilsynsudtalelser"
+   ]
+  }
+ ],
+ "noter": "Ministeriet har ingen egen liste over sine institutioner på oim.dk (forsiden, /ministeriet, /ministeriet/organisation, /ministeriet/kontorer og /arbejdsomraader er set). Som erstatning er brugt finanslovsforslaget for 2027, § 10 (https://fm.dk/media/jxznmui0/10-oekonomi-og-indenrigsministeriet.pdf), BEK nr. 514 af 08/06/2026, § 10, og ministeriets valgsider. De nævner: De Økonomiske Råd, VIVE, Valgnævnet, Kommunernes Lønningsnævn, Regionernes Lønnings- og Takstnævn, Det Kommunale og Regionale Løndatakontor, Benchmarkingenheden og Finansieringsudvalget. De fire første er tilføjet. Ikke tilføjet: (1) Regionernes Lønnings- og Takstnævn: ressorten er uklar mellem ministeriet og Finansministeriet (se huller); regionslovens § 37, stk. 2-4, får desuden virkning 1. januar 2027. (2) Det Kommunale og Regionale Løndatakontor (krl.dk): selvejende institution, leverer lønstatistik. (3) Benchmarkingenheden: nedlagt med virkning fra 1. oktober 2025 ifølge https://www.oim.dk/arbejdsomraader/benchmarking. (4) Finansieringsudvalget: stående embedsmandsudvalg uden fundet lovhjemmel (https://www.oim.dk/arbejdsomraader/kommunal-og-regionaloekonomi/finansieringsudvalget). Organisationsplanen fra oktober 2026 nævner et »Sekretariat for forebyggelsesfond (SFF)«; en lov om fonden er ikke fundet. Danmarks Statistik står ikke under § 10; Retsinformations ministeriefelt peger på Forsknings-, Uddannelses- og Digitaliseringsministeriet. Mulige senere kilder: ministeriets udtalelser om momsrefusionsordningen (https://www.oim.dk/arbejdsomraader/kommunal-og-regionaloekonomi/momsrefusion/udtalelser-vedr-momsrefusionsordningen) samt partistøtteloven og partiregnskabsloven. Ankestyrelsens kommunaltilsyn findes allerede i registret. Kommunernes Lønningsnævns egen side omtaler stadig indenrigs- og boligministeren.\n\nIntegration af runde 12 (23/12/2026): kanten bek-valgnaevnet-forretningsorden|hjemmel_for|naevn-valgnaevnet er fjernet: kontrollanten finder ikke relationen eller organet i belægget (Anden kontrollant: § 7 regulerer kun stemmeflertal; bestemmelsen hverken opretter nævnet eller giver det en opgave.); kanten naevn-kommunernes-loenningsnaevn|tilsyn|kommune-alle er fjernet: kontrollanten finder ikke relationen eller organet i belægget (Anden kontrollant: Citaterne viser godkendelseskompetence og udtalelser til andre tilsynsmyndigheder, ikke at nævnet fører tilsyn med kommunerne.)."
+}

@@ -1,0 +1,2254 @@
+{
+ "omraade": "finans",
+ "noder": [
+  {
+   "id": "sty-oekonomistyrelsen",
+   "navn": "Økonomistyrelsen",
+   "type": "styrelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Regnskabsbekendtgørelsen (BEK nr. 830 af 25/09/2026) § 6: Økonomistyrelsen opstiller statsregnskabet (stk. 3), fastsætter de konkrete regnskabsregler, herunder statens kontoplan (stk. 4), og fastsætter rammerne for den statslige betalingsformidling (stk. 5).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Økonomistyrelsen forestår tilrettelæggelsen af regnskabsaflæggelsen og indsamling af oplysninger mv. til brug for statsregnskabets opstilling. Økonomistyrelsen opstiller statsregnskabet efter Finansministeriets retningslinjer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Økonomistyrelsen fastsætter med udgangspunkt i de generelle regnskabsregler og bevillingslovene de konkrete regnskabsregler, herunder regler for indregning, måling og klassifikation af oplysninger, der skal indgå i statsregnskabet, statens kontoplan"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Økonomistyrelsen fastsætter rammerne for den statslige betalingsformidling"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Bekendtgørelse om statens regnskabsvæsen mv. 2026 2026-09-25"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "konkrete regnskabsregler for staten, herunder statens kontoplan",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "statsregnskab",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "vejledning på regnskabsområdet",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "retningslinjer for udformning af instrukser",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Økonomistyrelsen fastsætter med udgangspunkt i de generelle regnskabsregler og bevillingslovene de konkrete regnskabsregler, herunder regler for indregning, måling og klassifikation af oplysninger, der skal indgå i statsregnskabet, statens kontoplan"
+     },
+     {
+      "url": "https://oes.dk/statsregnskab/statens-regnskaber/",
+      "citat": "Økonomistyrelsen sørger for at sammenstille det samlede statsregnskab."
+     },
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+      "citat": "Økonomistyrelsen har her samlet de gældende vejledninger på regnskabsområdet."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Økonomistyrelsen fastsætter retningslinjer for udformning af instrukser."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://oes.dk/om-os/",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/om-os/",
+      "citat": "I Økonomistyrelsen har vi hele staten som arbejdsplads. Vi udvikler og driver fælles løsninger"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Økonomistyrelsen",
+    "Økonomistyrelsens vejledning om"
+   ],
+   "note": "Fravigelser fra regnskabsbekendtgørelsens regler kræver tilladelse fra Finansministeriet (§ 47). oes.dk skriver, at anmodningen sendes til Økonomistyrelsen, men siden henviser stadig til § 50 i den tidligere bekendtgørelse."
+  },
+  {
+   "id": "lov-statsregnskabsloven",
+   "navn": "Lov om statens regnskabsvæsen m.v. (statsregnskabsloven)",
+   "type": "lov",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1984/131",
+      "citat": "Lov om statens regnskabsvæsen m.v. 1984 1984-03-28"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1984/131",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1984/131",
+      "citat": "Lov om statens regnskabsvæsen m.v. 1984 1984-03-28"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1984/131",
+    "lovtidende": "LOV nr. 131 af 28/03/1984",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1984/131",
+      "citat": "Lov om statens regnskabsvæsen m.v. 1984 1984-03-28"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "statsregnskabsloven",
+    "lov nr. 131 af 28. marts 1984",
+    "lov om statens regnskabsvæsen"
+   ],
+   "note": "Bemyndigelseslov; de nærmere regler står i regnskabsbekendtgørelsen. Den hentede tekst fra Retsinformation indeholder kun metadata, ikke lovens paragraffer."
+  },
+  {
+   "id": "bek-statens-regnskabsvaesen",
+   "navn": "Bekendtgørelse om statens regnskabsvæsen mv. (regnskabsbekendtgørelsen, BEK nr. 830 af 25/09/2026)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov nr. 131 af 28/03/1984 om statens regnskabsvæsen m.v. § 2, stk. 2, og § 3",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "I medfør af § 2, stk. 2, og § 3 i lov nr. 131 af 28. marts 1984 om statens regnskabsvæsen m.v. fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/830",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Bekendtgørelse om statens regnskabsvæsen mv. 2026 2026-09-25"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/830",
+    "lovtidende": "BEK nr. 830 af 25/09/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Bekendtgørelse om statens regnskabsvæsen mv. 2026 2026-09-25"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "regnskabsbekendtgørelsen",
+    "bekendtgørelse nr. 830 af 25. september 2026"
+   ],
+   "note": "Trådte i kraft den 1. oktober 2026 og ophævede BEK nr. 116 af 19/02/2018 (§ 48)."
+  },
+  {
+   "id": "kilde-oeav",
+   "navn": "Økonomisk Administrativ Vejledning (ØAV)",
+   "type": "dokumentkilde",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning på regnskabsområdet",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "uddybende beskrivelse af regelsættet på økonomi- og regnskabsområdet",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "Statens Kontoplan",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+      "citat": "ØAV indeholder det formelle regelsæt på økonomi- og regnskabsområdet i form af love, bekendtgørelser og cirkulærer og dels uddybende beskrivelser af regelsættet. ØAV indeholder endvidere Statens Kontoplan."
+     },
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+      "citat": "Økonomistyrelsen har her samlet de gældende vejledninger på regnskabsområdet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+      "citat": "Økonomisk Administrativ Vejledning (ØAV) er et opslagsværk, der er specifikt orienteret mod økonomi- og regnskabsmedarbejdere i institutionernes økonomifunktioner."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Reglerne beskrives på websider; vejledningerne ligger som PDF.",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/grundlaeggende-regulering-og-organisering/regnskabsbekendtgoerelsen/",
+      "citat": "I regnskabsbekendtgørelsen er udmøntet de nærmere regler på regnskabsområdet, både i relation til bogføring og i relation til regnskabsaflæggelse."
+     },
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+      "citat": "Bilag til vejledningen indeholder støttende materiale til brug i de forskellige dele af institutionens prisfastsættelse. PDF, udgivet marts 2026"
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Vejledningerne er mærket med udgivelsestidspunkt, fx marts 2026 og november 2025.",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+      "citat": "prisfastsættelse. PDF, udgivet marts 2026"
+     },
+     {
+      "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+      "citat": "Budgetvejledningen. PDF, udgivet november 2025"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Samlet indgang til statens regnskabsregler: websider og PDF-vejledninger; reglerne selv ligger på Retsinformation."
+   },
+   "note": "Nogle af siderne henviser endnu til paragraffer i den regnskabsbekendtgørelse, der blev afløst den 1. oktober 2026."
+  },
+  {
+   "id": "sty-medarbejder-og-kompetencestyrelsen",
+   "navn": "Medarbejder- og Kompetencestyrelsen",
+   "type": "styrelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Cirkulære om Medarbejder- og Kompetencestyrelsen (CIR1H nr. 9475 af 10/06/2023) §§ 1-3: styrelsen varetager finansministerens opgaver som statslig arbejdsgiver og efter bl.a. lov om tjenestemænd og lov om tjenestemandspension og træffer afgørelse på finansministerens vegne.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver som statslig arbejdsgiver vedrørende overenskomstforhandlinger, løn- og ansættelsesvilkår, pension, ledelse, personale m.v."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver efter følgende love: 1) Lov om tjenestemænd. 2) Lov om tjenestemandspension."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne. Styrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Cirkulære om Medarbejder- og Kompetencestyrelsen 2023 2023-06-10"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse på finansministerens vegne om løn- og ansættelsesvilkår",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "pensionsretlig udtalelse før uansøgt afsked",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "overenskomst og aftale på det statslige område",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne. Styrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+     },
+     {
+      "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+      "citat": "De opgaver, der knytter sig til Finansministeriets kompetence i sager om løn- og ansættelsesvilkår, varetages af Medarbejder- og Kompetencestyrelsen"
+     },
+     {
+      "url": "https://medst.dk/viden-og-vaerktoejer/regler-og-rammer/tjenestemandspension/pensionsretlige-udtalelser-ved-uansoegt-afsked/",
+      "citat": "For tjenestemænd m.fl. skal der før uansøgt afsked indhentes en pensionsretlig udtalelse fra Medarbejder- og Kompetencestyrelsen."
+     },
+     {
+      "url": "https://medst.dk/om-styrelsen/vores-opgaver/",
+      "citat": "Medarbejder- og Kompetencestyrelsens opgave er at varetage statens arbejdsgiverfunktioner, herunder at forberede forhandlinger og indgå overenskomster og aftaler på det statslige område"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://medst.dk/om-styrelsen/",
+    "belaeg": [
+     {
+      "url": "https://medst.dk/om-styrelsen/",
+      "citat": "Medarbejder- og Kompetencestyrelsen beskæftiger cirka 100 medarbejdere og hører under Finansministeriets koncern."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Medarbejder- og Kompetencestyrelsen"
+   ],
+   "note": "Styrelsens afgørelser om løn- og ansættelsesvilkår træffes på finansministerens vegne og kan efter cirkulærets § 3 ikke indbringes for anden administrativ myndighed; derfor er der ingen klageinstans-kant. Styrelsen er også sekretariat for Lønningsrådet og Omflytningsnævnet (§ 2, stk. 2)."
+  },
+  {
+   "id": "cirk-medarbejder-og-kompetencestyrelsen",
+   "navn": "Cirkulære om Medarbejder- og Kompetencestyrelsen (CIR1H nr. 9475 af 10/06/2023)",
+   "type": "cirkulære",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Cirkulære om Medarbejder- og Kompetencestyrelsen 2023 2023-06-10"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+    "andet": "CIR1H nr. 9475 af 10/06/2023; Perst Nr. 012-23",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+      "citat": "Cirkulære om Medarbejder- og Kompetencestyrelsen 2023 2023-06-10"
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/2023/juni/012-23-medarbejder-og-kompetencestyrelsen/",
+      "citat": "Se CIR1H nr 9475 af 10/06/2023 på Retsinformation"
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/2023/juni/012-23-medarbejder-og-kompetencestyrelsen/",
+      "citat": "012-23 Medarbejder- og Kompetencestyrelsen"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "cirkulære om Medarbejder- og Kompetencestyrelsen"
+   ],
+   "note": "§ 2 opregner de love, styrelsen administrerer for finansministeren."
+  },
+  {
+   "id": "lov-tjenestemandsloven",
+   "navn": "Lov om tjenestemænd (tjenestemandsloven)",
+   "type": "lov",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Hermed bekendtgøres lov om tjenestemænd, jf. lovbekendtgørelse nr. 488 af 6. maj 2010"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/511",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Hermed bekendtgøres lov om tjenestemænd, jf. lovbekendtgørelse nr. 488 af 6. maj 2010"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/511",
+    "lovtidende": "LBK nr. 511 af 18/05/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Bekendtgørelse af lov om tjenestemænd 2017 2017-05-18"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "tjenestemandsloven",
+    "lov om tjenestemænd"
+   ],
+   "note": "Loven nævner ministeren for offentlig innovation; PAV beskriver opgaven som finansministerens. Lovbekendtgørelsen er senere ændret ved lov nr. 663 af 11/06/2024 og lov nr. 304 af 24/02/2026."
+  },
+  {
+   "id": "kilde-pav",
+   "navn": "Personale Administrativ Vejledning (PAV)",
+   "type": "dokumentkilde",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "oversigt over reglerne om løn- og ansættelsesvilkår i staten",
+      "bindende": "ukendt",
+      "note": "kapitler med beskrivelse af regler og praksis og en bilags- og henvisningsoversigt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://pav.medst.dk/pav/om-pav/",
+      "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+     },
+     {
+      "url": "https://pav.medst.dk/pav/om-pav/",
+      "citat": "Hvert kapitel består af en beskrivelse af regler og praksis på det pågældende område samt en bilags- og henvisningsoversigt med de relevante regelsæt."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://pav.medst.dk/pav/",
+    "belaeg": [
+     {
+      "url": "https://pav.medst.dk/pav/",
+      "citat": "find relevante regler for løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte m.fl. i staten"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Hvert kapitel er en webside. Adgangen er fri og kræver ikke password.",
+    "belaeg": [
+     {
+      "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+      "citat": "Finansministeriet er den centrale myndighed for behandlingen af sager om løn- og andre ansættelsesvilkår for personale i staten og folkekirken mv."
+     },
+     {
+      "url": "https://pav.medst.dk/pav/om-pav/",
+      "citat": "PAV er frit tilgængelig på internettet, og det er således ikke nødvendigt at tegne abonnement. Adgang til teksten kræver ikke password."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Siden Nyt om PAV viser, hvortil teksten er opdateret: 15. december 2026, delvis 1. oktober 2025 og 1. december 2024.",
+    "belaeg": [
+     {
+      "url": "https://pav.medst.dk/pav/nyt-om-pav/",
+      "citat": "PAV er opdateret til og med 15. december 2026"
+     },
+     {
+      "url": "https://pav.medst.dk/pav/nyt-om-pav/",
+      "citat": "PAV er delvis opdateret til og med 1. oktober 2025"
+     },
+     {
+      "url": "https://pav.medst.dk/pav/nyt-om-pav/",
+      "citat": "PAV er opdateret til og med 1. december 2024"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 2,
+    "begrundelse": "Samlet beskrivelse af regler og praksis for personale i staten med henvisninger til retsgrundlaget; frit tilgængelige websider."
+   }
+  },
+  {
+   "id": "kilde-medst-cirkulaerer",
+   "navn": "Regler, aftaler og cirkulærer på statens område (cirkulaere.medst.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "cirkulære",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "overenskomst, organisationsaftale og anden aftale",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "gengivelse af love og bekendtgørelser på statens område",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+      "citat": "Her kan du finde de fleste af de love, bekendtgørelser, cirkulærer og andre regelsæt, der gælder på statens område."
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+      "citat": "kan du finde overenskomster og aftaler mv., som Finansministeriet er part i, herunder bl.a. hovedaftaler, fællesoverenskomster, organisationsaftaler, overenskomster og lønaftaler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+    "belaeg": [
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+      "citat": "Her kan du finde de fleste af de love, bekendtgørelser, cirkulærer og andre regelsæt, der gælder på statens område."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Et cirkulære har sin egen webside med status og kan hentes som PDF.",
+    "belaeg": [
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/2023/juni/012-23-medarbejder-og-kompetencestyrelsen/",
+      "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver som statslig arbejdsgiver vedrørende overenskomstforhandlinger, løn- og ansættelsesvilkår, pension, ledelse, personale m.v."
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/2023/juni/012-23-medarbejder-og-kompetencestyrelsen/",
+      "citat": "Download cirkulære som PDF"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Perst Nr. med løbenummer og årstal, fx 091-26, 092-26 og 090-26.",
+    "belaeg": [
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+      "citat": "Perst Nr: 091-26 Status: Gældende"
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+      "citat": "Perst Nr: 092-26 Status: Gældende"
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+      "citat": "Perst Nr: 090-26 Status: Gældende"
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "Den kronologiske oversigt rummer både gældende og historiske cirkulærer, og cirkulærerne er mærket med status.",
+    "belaeg": [
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+      "citat": "Oversigten rummer både gældende og historiske cirkulærer."
+     },
+     {
+      "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+      "citat": "Perst Nr: 091-26 Status: Gældende"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 4,
+    "besvaer": 2,
+    "begrundelse": "Overenskomst- og aftalecirkulærer for staten med status og PDF."
+   }
+  },
+  {
+   "id": "kilde-medst-domme-og-kendelser",
+   "navn": "Domme og kendelser om ansættelsesforhold i staten (medst.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "omtale af kendelse fra faglig voldgift",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "omtale af dom",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://medst.dk/domme-og-kendelser/",
+      "citat": "En faglig voldgift har afsagt kendelse i en sag om, hvorvidt der er sket brud på to aftaler om ansættelse af chefer ved institutioner inden for undervisning og uddannelse"
+     },
+     {
+      "url": "https://medst.dk/domme-og-kendelser/2025/oktober/koebenhavns-byret-afsagt-dom-den-30-juni-2025/",
+      "citat": "Københavns Byret har i en dom fra den 30. juni 2025 frikendt Medarbejder- og Kompetencestyrelsen for påstand om ret til ægtefællepension i en konkret sag."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://medst.dk/domme-og-kendelser/",
+    "belaeg": [
+     {
+      "url": "https://medst.dk/domme-og-kendelser/",
+      "citat": "Voldgiftsretten giver Medarbejder- og Kompetencestyrelsen medhold i, at der ikke er sket brud på aftale om ansættelse af chefer"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "En sag har en webside med omtale og link til dommen.",
+    "belaeg": [
+     {
+      "url": "https://medst.dk/domme-og-kendelser/2025/oktober/koebenhavns-byret-afsagt-dom-den-30-juni-2025/",
+      "citat": "Københavns Byret har i en dom fra den 30. juni 2025 frikendt Medarbejder- og Kompetencestyrelsen for påstand om ret til ægtefællepension i en konkret sag."
+     }
+    ]
+   },
+   "opdatering": {
+    "versionshistorik": "De tre nyeste omtaler er dateret 12.06.2026, 20.10.2025 og 26.08.2025.",
+    "belaeg": [
+     {
+      "url": "https://medst.dk/domme-og-kendelser/",
+      "citat": "Publiceret 12.06.2026 Forside Domme og kendelser"
+     },
+     {
+      "url": "https://medst.dk/domme-og-kendelser/",
+      "citat": "Københavns byret afsagt dom den 30. juni 2025 Publiceret 20.10.2025"
+     },
+     {
+      "url": "https://medst.dk/domme-og-kendelser/",
+      "citat": "tåle flytning af arbejdssted Publiceret 26.08.2025"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Udvalgte afgørelser om ansættelse i staten; kort omtale og link til dommen."
+   },
+   "note": "Arbejdsrettens og de faglige voldgiftsretters egen samling er kilde-arbejdsretten-afgoerelser."
+  },
+  {
+   "id": "dom-tjenestemandsretten",
+   "navn": "Tjenestemandsretten",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tjenestemandsloven (LBK nr. 511 af 18/05/2017) § 52 (rettens sammensætning) og § 53 (sager om overtrædelse eller fortolkning af aftaler og om kollektiv overtrædelse af lovens § 10).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Tjenestemandsretten, der nedsættes af ministeren for offentlig innovation, består af en formand og en stedfortræder for denne og 10 andre dommere og stedfortrædere for disse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Tjenestemandsretten behandler sager om 1) overtrædelse eller fortolkning af indgåede aftaler eller bestemmelser, som efter §§ 46-47 træder i stedet for aftaler"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "2) kollektiv overtrædelse af § 10, der er begået af tjenestemænd omfattet af en eller flere af de i § 49 nævnte centralorganisationer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Bekendtgørelse af lov om tjenestemænd 2017 2017-05-18"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "bindende",
+      "note": "kan ikke indbringes for anden retsinstans"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://pav.medst.dk/pav/kapitel-4-arbejdsretlige-forhold-herunder-overtraedelse-og-fortolkning-af-aftaler-paa-tjenestemandsomraadet/",
+      "citat": "Tjenestemandsrettens afgørelser er bindende og kan ikke indbringes for anden retsinstans."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Tjenestemandsrettens domme kan fuldbyrdes efter retsplejelovens regler om tvangsfuldbyrdelse af domme."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://arbejdsretten.dk/tjenestemandsretterne",
+    "belaeg": [
+     {
+      "url": "https://arbejdsretten.dk/tjenestemandsretterne",
+      "citat": "Tjenestemandsretten behandler sager om fortolkning eller overtrædelse af aftaler vedrørende løn- og andre ansættelsesvilkår for statslige tjenestemænd m.v. eller bestemmelser, der træder i stedet for sådanne"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Tjenestemandsretten",
+    "Tjenestemandsrettens dom"
+   ],
+   "note": "Sager, der hører under Tjenestemandsretten, kan ikke indbringes for de almindelige domstole; en tjenestemand kan dog selv anlægge sag dér, hvis centralorganisationen ikke agter at indbringe sagen (tjenestemandslovens § 53, stk. 3). Den Kommunale og Regionale Tjenestemandsret er en anden ret med egen lov."
+  },
+  {
+   "id": "bek-tjenestemandsrettens-kompetence",
+   "navn": "Bekendtgørelse om Tjenestemandsrettens kompetence (BEK nr. 942 af 04/07/2017)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tjenestemandsloven (LBK nr. 511 af 18/05/2017) § 53, stk. 5",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+      "citat": "I medfør af § 53, stk. 5, i lov om tjenestemænd, jf. lovbekendtgørelse nr. 511 af 18. maj 2017, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/942",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+      "citat": "Bekendtgørelsen vedrører Tjenestemandsrettens kompetence til at behandle sager om kollektiv overtrædelse af bestemmelser svarende til § 10 i lov om tjenestemænd"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/942",
+    "lovtidende": "BEK nr. 942 af 04/07/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+      "citat": "Bekendtgørelse om Tjenestemandsrettens kompetence 2017 2017-07-04"
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-helbredsnaevnet",
+   "navn": "Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet)",
+   "type": "nævn",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 504 af 23/05/2024 § 1 (nævnets sammensætning) og § 2 (skøn om helbredsmæssige spørgsmål ved ansættelse og afskedigelse af tjenestemænd), udstedt efter tjenestemandspensionslovens § 31, stk. 3.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) består af 5 lægefaglige medlemmer og 2 administrative medlemmer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Nævnet afgiver skøn om helbredsmæssige spørgsmål, der opstår ved ansættelse og afskedigelse af tjenestemænd samt under tjenestemandsansættelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "I medfør af § 31, stk. 3, i lov om tjenestemandspension, jf. lovbekendtgørelse nr. 510 af 18. maj 2017, fastsættes"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Bekendtgørelse om Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) 2024 2024-05-23"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "skøn eller udtalelse om helbredsmæssige spørgsmål i tjenestemandssager",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Nævnet afgiver skøn om helbredsmæssige spørgsmål, der opstår ved ansættelse og afskedigelse af tjenestemænd samt under tjenestemandsansættelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Nævnet afgiver udtalelser efter anmodning fra ministerier, statslige styrelser, kommuner"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://naevneneshus.dk/naevnsoversigt/helbredsnaevnet",
+    "belaeg": [
+     {
+      "url": "https://naevneneshus.dk/naevnsoversigt/helbredsnaevnet",
+      "citat": "Nævnet foretager lægefaglige vurderinger i sager om sygdomsbegrundet tjenestemandspension fra staten, regionerne og kommunerne."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Helbredsnævnet",
+    "Nævnet for Helbredsbedømmelser i Tjenestemandssager"
+   ],
+   "note": "Nævnet sekretariatsbetjenes af Nævnenes Hus."
+  },
+  {
+   "id": "bek-helbredsnaevnet",
+   "navn": "Bekendtgørelse om Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) (BEK nr. 504 af 23/05/2024)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tjenestemandspensionsloven (LBK nr. 510 af 18/05/2017) § 31, stk. 3",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "I medfør af § 31, stk. 3, i lov om tjenestemandspension, jf. lovbekendtgørelse nr. 510 af 18. maj 2017, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/504",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Bekendtgørelse om Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) 2024 2024-05-23"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/504",
+    "lovtidende": "BEK nr. 504 af 23/05/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+      "citat": "Bekendtgørelse om Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) 2024 2024-05-23"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-tjenestemandspensionsloven",
+   "navn": "Lov om tjenestemandspension (tjenestemandspensionsloven)",
+   "type": "lov",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/510",
+      "citat": "Herved bekendtgøres lov om tjenestemandspension, jf. lovbekendtgørelse nr. 489"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/510",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/510",
+      "citat": "Herved bekendtgøres lov om tjenestemandspension, jf. lovbekendtgørelse nr. 489"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/510",
+    "lovtidende": "LBK nr. 510 af 18/05/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/510",
+      "citat": "Bekendtgørelse af lov om tjenestemandspension 2017 2017-05-18"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "tjenestemandspensionsloven",
+    "lov om tjenestemandspension"
+   ],
+   "note": "Loven nævner ministeren for offentlig innovation; medst.dk beskriver ansvaret for tjenestemandspension som Medarbejder- og Kompetencestyrelsens."
+  },
+  {
+   "id": "raad-loenningsraadet",
+   "navn": "Lønningsrådet",
+   "type": "råd",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tjenestemandsloven (LBK nr. 511 af 18/05/2017) § 50 (udtalelser om spørgsmål, der opstår i medfør af loven) og § 51 (rådets sammensætning).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Ministeren for offentlig innovation kan anmode Lønningsrådet om en udtalelse om ethvert spørgsmål, der opstår i medfør af nærværende lov."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Lønningsrådet består af en formand, en næstformand og et af ministeren for offentlig innovation fastsat antal medlemmer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+      "citat": "Bekendtgørelse af lov om tjenestemænd 2017 2017-05-18"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse til finansministeren på tjenestemandsområdet",
+      "bindende": "vejledende",
+      "note": "rådet træffer ikke afgørelser"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+      "citat": "Lønningsrådet afgiver på denne baggrund vejledende udtalelser til finansministeren om en række spørgsmål på tjenestemandsområdet."
+     },
+     {
+      "url": "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+      "citat": "rådet ikke træffer afgørelser, men alene afgiver vejledende udtalelser til brug for Finansministeren"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://medst.dk/publikationer/2023/juli/loenningsraadet-2023/",
+    "belaeg": [
+     {
+      "url": "https://medst.dk/publikationer/2023/juli/loenningsraadet-2023/",
+      "citat": "Denne publikation beskriver Lønningsrådets sammensætning, opgaver, sagsbehandling mv."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Lønningsrådet",
+    "Lønningsrådets udtalelse"
+   ],
+   "note": "Rådet har ingen egen hjemmeside; adressen er Medarbejder- og Kompetencestyrelsens side om rådet. Publikationen dér er fra 2023."
+  },
+  {
+   "id": "raad-statens-it-raad",
+   "navn": "Statens It-råd",
+   "type": "råd",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "tidligere_navne": [
+    {
+     "navn": "Statens It-projektråd",
+     "periode": "2011 – november 2017",
+     "belaeg": [
+      {
+       "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/",
+       "citat": "Rådet skiftede i november 2017 navn fra Statens It-projektråd til Statens It-råd som følge af 'Strategi for it-styring i staten'."
+      },
+      {
+       "url": "https://oes.dk/nyheder/nyhedsarkiv/2026/september/medlemmer-til-statens-it-raad-udpeget-for-en-ny-periode/",
+       "citat": "Statens It-råd har siden 2011 risikovurderet statens store it-projekter"
+      }
+     ]
+    }
+   ],
+   "hjemmel": {
+    "tekst": "Cirkulære om Statens It-råd (CIR1H nr. 10064 af 30/10/2025) §§ 2-4: rådet rådgiver om statslige it-projekter gennem risikovurdering og review, og medlemmerne udpeges af finansministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "Statens It-råd yder rådgivning for statslige it-projekter, it-anskaffelser og drift og vedligehold af it-systemer gennem risikovurdering og review."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "Medlemmerne af Statens It-råd udpeges af finansministeren."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "§ 4. Statens It-råd foretager risikovurderinger af og yder vejledning om statslige it-projekter."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "Cirkulære om Statens It-råd 2025 2025-10-30"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "risikovurdering af statsligt it-projekt",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "review af it-systemporteføljestyring",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "brev med råd og anbefalinger til myndigheden",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/raadets-opgaver/",
+      "citat": "It-rådet foretager systematiske risikovurderinger af alle statslige it-projekter over 50 mio. kr."
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/raadets-opgaver/",
+      "citat": "Statens It-råd foretager desuden reviews af it-systemporteføljestyringen hos statslige myndigheder"
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/raadets-opgaver/",
+      "citat": "På baggrund af risikovurdering og review modtager myndigheden et brev fra It-rådet med en række konkrete råd og anbefalinger til myndighedens it-projekt eller it-styring."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/",
+      "citat": "It-rådet yder professionel og kompetent rådgivning for it-projekter og it-systemstyring gennem risikovurderinger og reviews."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Statens It-råd",
+    "It-rådet"
+   ]
+  },
+  {
+   "id": "cirk-statens-it-raad",
+   "navn": "Cirkulære om Statens It-råd (CIR1H nr. 10064 af 30/10/2025)",
+   "type": "cirkulære",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "Cirkulære om Statens It-råd 2025 2025-10-30"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+    "andet": "CIR1H nr. 10064 af 30/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+      "citat": "CIR1H#LOKDOK11 C C20251006409 AE003385 252166 Cirkulære om Statens It-råd 2025 2025-10-30 2025-10-31 2025-10-31 Valid 10064"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "cirkulære om Statens It-råd"
+   ],
+   "note": "Uddyber Budgetvejledningens pkt. 2.2.18 om it. Risikovurdering er obligatorisk for it-projekter på 50 mio. kr. eller derover (§ 4)."
+  },
+  {
+   "id": "kilde-statens-it-raad-statusrapporter",
+   "navn": "Statens It-råds statusrapporter og publikationer",
+   "type": "dokumentkilde",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "statusrapport om statslige it-projekter",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "bilagsrapport for it-projekter",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statens It-råd følger halvårligt fremdriften for alle igangværende, risikovurderede it-projekter i staten."
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Bilagsrapport for it-projekter 2. halvår 2024 (pdf)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statens It-råd gør status på it-projekter og it-systemporteføljestyring i staten."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statusrapportering 1. halvår 2025 (pdf)"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "halvårlig opfølgning på it-projekterne",
+    "versionshistorik": "Seneste rapport på siden er for 1. halvår 2025; tidligere rapporter ligger efter år, fx 2024 og 2023.",
+    "belaeg": [
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statens It-råd følger halvårligt fremdriften for alle igangværende, risikovurderede it-projekter i staten."
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Hent seneste statusrapport Statusrapportering 1. halvår 2025 (pdf)"
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statusrapport 2024 (pdf)"
+     },
+     {
+      "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+      "citat": "Statusrapportering 1. halvår 2023 (pdf)"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Status på it-projekter, ikke regler eller afgørelser; få PDF-filer om året."
+   }
+  },
+  {
+   "id": "bek-leveringspligt-faellesstatslige-ydelser",
+   "navn": "Bekendtgørelse om leveringspligt for fællesstatslige ydelser og systemer (BEK nr. 990 af 20/08/2024)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tekstanmærkning nr. 133, stk. 1-4, til § 7 på finansloven for 2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "I medfør af tekstanmærkning nr. 133, stk. 1-4, til § 7 på finansloven for 2024 fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/990",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "Bekendtgørelse om leveringspligt for fællesstatslige ydelser og systemer 2024 2024-08-20"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/990",
+    "lovtidende": "BEK nr. 990 af 20/08/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "Bekendtgørelse om leveringspligt for fællesstatslige ydelser og systemer 2024 2024-08-20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sty-statens-administration",
+   "navn": "Statens Administration",
+   "type": "styrelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 990 af 20/08/2024 § 1: Statens Administration skal levere regnskabs- og lønadministrative ydelser til statsfinansierede selvejende institutioner inden for uddannelse og undervisning. BEK nr. 2270 af 29/12/2020 § 15: Statens Administration administrerer den statslige fleksjobordning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "§ 1. Statens Administration pålægges at levere fællesstatslige regnskabs- og lønadministrative ydelser til statsfinansierede selvejende institutioner inden for uddannelse og undervisning"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "Bekendtgørelse om leveringspligt for fællesstatslige ydelser og systemer 2024 2024-08-20"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "§ 15. Fleksjobordningen administreres af Statens Administration, der kan fastsætte nærmere retningslinjer for ordningen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "Bekendtgørelse om den statslige fleksjobordning 2020 2020-12-29"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om refusion og om dispensation fra indberetningsfristerne i den statslige fleksjobordning",
+      "bindende": "ukendt",
+      "note": "kan indbringes for Finansministeriets departement"
+     },
+     {
+      "type": "retningslinjer for den statslige fleksjobordning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "regnskabserklæring til de institutioner, styrelsen fører regnskab for",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "Statens Administrations afgørelser om udbetaling af refusion og om dispensation fra indberetningsfristerne kan indbringes for Finansministeriets departement."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "§ 15. Fleksjobordningen administreres af Statens Administration, der kan fastsætte nærmere retningslinjer for ordningen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+      "citat": "Regnskabsførende institutioner og virksomheder, som er serviceret af Statens Administration, skal foretage godkendelsen af deres årlige regnskab efter stk. 1 og 2 på grundlag af Statens Administrations regnskabserklæringer"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://statens-adm.dk/om-os/om-statens-administration/kerneopgaver/",
+    "belaeg": [
+     {
+      "url": "https://statens-adm.dk/om-os/om-statens-administration/kerneopgaver/",
+      "citat": "Statens Administration er en styrelse i Finansministeriet, der arbejder med fornyelse og effektivisering af den offentlige sektor."
+     },
+     {
+      "url": "https://statens-adm.dk/om-os/om-statens-administration/kerneopgaver/",
+      "citat": "Statens Administrations kerneopgaver er varetagelse af løn- og regnskabsadministrationen for statslige kunder."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Statens Administration"
+   ],
+   "note": "Fælles løn- og regnskabscenter for staten."
+  },
+  {
+   "id": "bek-statslig-fleksjobordning",
+   "navn": "Bekendtgørelse om den statslige fleksjobordning (BEK nr. 2270 af 29/12/2020)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tekstanmærkning nr. 105 ad 07.14.01. og 07.14.38. til § 7 på finansloven for finansåret 2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "I medfør af tekstanmærkning nr. 105 ad 07.14.01. og 07.14.38. til § 7 på finansloven for finansåret 2021 fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/2270",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "Bekendtgørelse om den statslige fleksjobordning 2020 2020-12-29"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/2270",
+    "lovtidende": "BEK nr. 2270 af 29/12/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+      "citat": "Bekendtgørelse om den statslige fleksjobordning 2020 2020-12-29"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "den statslige fleksjobordning"
+   ]
+  },
+  {
+   "id": "bek-barselsfonden",
+   "navn": "Bekendtgørelse om Barselsfonden (BEK nr. 2271 af 29/12/2020)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Tekstanmærkning nr. 106 ad 07.14.01. og 07.14.39. til § 7 på finansloven for finansåret 2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+      "citat": "I medfør af tekstanmærkning nr. 106 ad 07.14.01. og 07.14.39. til § 7 på finansloven for finansåret 2021 fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/2271",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+      "citat": "Bekendtgørelse om Barselsfonden 2020 2020-12-29"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/2271",
+    "lovtidende": "BEK nr. 2271 af 29/12/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+      "citat": "Bekendtgørelse om Barselsfonden 2020 2020-12-29"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Den statslige Barselsfond",
+    "bekendtgørelse om Barselsfonden"
+   ],
+   "note": "Statens Administrations afgørelser om udbetaling af refusion kan indbringes for Finansministeriets departement (§ 15)."
+  },
+  {
+   "id": "sty-statens-it",
+   "navn": "Statens It",
+   "type": "styrelse",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 990 af 20/08/2024 § 2: Statens It skal levere ydelser vedrørende basal it-drift til statsfinansierede selvejende institutioner inden for uddannelse og undervisning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "§ 2. Statens It pålægges at levere fællesstatslige ydelser vedrørende basal it-drift til statsfinansierede selvejende institutioner inden for uddannelse og undervisning"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "Bekendtgørelse om leveringspligt for fællesstatslige ydelser og systemer 2024 2024-08-20"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "betingelser og vilkår for leveringen af fællesstatslig it-drift",
+      "bindende": "ukendt",
+      "note": "fastsættes af Økonomistyrelsen og offentliggøres på Statens It's hjemmeside"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+      "citat": "Leveringsforpligtelsen gælder for de fællesstatslige ydelser vedrørende basal it-drift og på de betingelser og vilkår, som fastsættes af Økonomistyrelsen og offentliggøres på Statens It’s hjemmeside."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://statens-it.dk/om-os/om-statens-it/",
+    "belaeg": [
+     {
+      "url": "https://statens-it.dk/om-os/om-statens-it/",
+      "citat": "Statens It leverer it-drift og services til statslige ministerier, styrelser og selvejende uddannelsesinstitutioner."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Statens It"
+   ],
+   "note": "Statens fælles it-driftsafdeling, oprettet 1. januar 2010."
+  },
+  {
+   "id": "org-dream",
+   "navn": "DREAM (Danish Research Institute for Economic Analysis and Modelling)",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "nationaløkonomisk analyse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+      "citat": "DREAMgruppen leverer uafhængige og fagligt velfunderede nationaløkonomiske analyser af den danske økonomi."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dreamgruppen.dk/om-os",
+    "belaeg": [
+     {
+      "url": "https://dreamgruppen.dk/om-os",
+      "citat": "DREAM er en uafhængig institution med egen bestyrelse."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "DREAM-gruppen",
+    "DREAMgruppen"
+   ],
+   "note": "Uafhængig statslig institution med egen bestyrelse. Der er ikke fundet en lov eller bekendtgørelse, der opretter den."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "sty-oekonomistyrelsen",
+   "beskrivelse": "Økonomistyrelsen er en del af Finansministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+     "citat": "Finansministeriet består af departementet, en række styrelser og DREAM, som du kan læse mere om her."
+    },
+    {
+     "url": "https://oes.dk/om-os/vores-kerneopgaver/",
+     "citat": "Økonomistyrelsen er en del af Finansministeriets koncern og arbejder derfor inden for rammerne af Finansministeriets overordnede mission og vision"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "tilsyn",
+   "to": "sty-oekonomistyrelsen",
+   "beskrivelse": "Departementets Kontor for Revision og Tilsyn fører tilsyn i koncernen med henblik på hensigtsmæssig økonomi, forvaltning og it; tilsynet omfatter Økonomistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Kontor for Revision og Tilsyn varetager Finansministeriets departementale tilsyn med henblik på at understøtte hensigtsmæssig økonomi, forvaltning og it i Finansministeriets koncern."
+    },
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Tilsynet omfatter dele af departementet, Økonomistyrelsen (herunder de koncernfælles funktioner), Medarbejder- og Kompetencestyrelsen, Statens It og Statens Administration."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "lov-statsregnskabsloven",
+   "beskrivelse": "Loven bemyndiger finansministeren til at fastsætte regnskabsreglerne, og Finansministeriet udstedte i september 2026 den gældende bekendtgørelse efter loven.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/grundlaeggende-regulering-og-organisering/statsregnskabsloven/",
+     "citat": "Statsregnskabsloven (Lov nr. 131 af 28. marts 1984 om statens regnskabsvæsen m.v.) er en kortfattet bemyndigelseslov, der giver Finansministeren mulighed for at fastsætte de nærmere regler på regnskabsområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "I medfør af § 2, stk. 2, og § 3 i lov nr. 131 af 28. marts 1984 om statens regnskabsvæsen m.v. fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Lov om statens regnskabsvæsen m.v. Nej Peter Hummelgaard Line Nørbæk Finansministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Bekendtgørelse om statens regnskabsvæsen mv. 2026 2026-09-25"
+    }
+   ]
+  },
+  {
+   "from": "lov-statsregnskabsloven",
+   "type": "hjemmel_for",
+   "to": "bek-statens-regnskabsvaesen",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter lovens § 2, stk. 2, og § 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "I medfør af § 2, stk. 2, og § 3 i lov nr. 131 af 28. marts 1984 om statens regnskabsvæsen m.v. fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-statens-regnskabsvaesen",
+   "type": "hjemmel_for",
+   "to": "sty-oekonomistyrelsen",
+   "beskrivelse": "§ 6 lægger opstillingen af statsregnskabet, de konkrete regnskabsregler, rammerne for betalingsformidlingen og de fælles systemer hos Økonomistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Økonomistyrelsen forestår tilrettelæggelsen af regnskabsaflæggelsen og indsamling af oplysninger mv. til brug for statsregnskabets opstilling. Økonomistyrelsen opstiller statsregnskabet efter Finansministeriets retningslinjer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Økonomistyrelsen fastsætter med udgangspunkt i de generelle regnskabsregler og bevillingslovene de konkrete regnskabsregler, herunder regler for indregning, måling og klassifikation af oplysninger, der skal indgå i statsregnskabet, statens kontoplan"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Økonomistyrelsen fastsætter rammerne for den statslige betalingsformidling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Økonomistyrelsen stiller de i § 11, stk. 1-5, omhandlede systemer til rådighed og har ansvaret for systemernes drift og sikkerhed"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "bek-statens-regnskabsvaesen",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet i september 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Lov om statens regnskabsvæsen m.v. Nej Peter Hummelgaard Line Nørbæk Finansministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Bekendtgørelse om statens regnskabsvæsen mv. 2026 2026-09-25"
+    },
+    {
+     "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/grundlaeggende-regulering-og-organisering/regnskabsbekendtgoerelsen/",
+     "citat": "Finansministeriet har udstedt en ny bekendtgørelse om statens regnskabsvæsen mv., som træder i kraft den 1. oktober 2026."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-statens-regnskabsvaesen",
+   "beskrivelse": "Finansministeriet har udstedt bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/grundlaeggende-regulering-og-organisering/regnskabsbekendtgoerelsen/",
+     "citat": "Finansministeriet har udstedt en ny bekendtgørelse om statens regnskabsvæsen mv., som træder i kraft den 1. oktober 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+     "citat": "Lov om statens regnskabsvæsen m.v. Nej Peter Hummelgaard Line Nørbæk Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-oekonomistyrelsen",
+   "type": "udsteder",
+   "to": "kilde-oeav",
+   "beskrivelse": "Økonomistyrelsen samler de gældende vejledninger på regnskabsområdet i ØAV.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+     "citat": "Økonomistyrelsen har her samlet de gældende vejledninger på regnskabsområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "sty-medarbejder-og-kompetencestyrelsen",
+   "beskrivelse": "Styrelsen hører under Finansministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/om-styrelsen/",
+     "citat": "Medarbejder- og Kompetencestyrelsen beskæftiger cirka 100 medarbejdere og hører under Finansministeriets koncern."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "delegation",
+   "to": "sty-medarbejder-og-kompetencestyrelsen",
+   "beskrivelse": "Styrelsen varetager Finansministeriets kompetence i sager om løn- og ansættelsesvilkår og træffer afgørelse på finansministerens vegne.",
+   "belaeg": [
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "De opgaver, der knytter sig til Finansministeriets kompetence i sager om løn- og ansættelsesvilkår, varetages af Medarbejder- og Kompetencestyrelsen"
+    },
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på vegne af finansministeren. Styrelsens afgørelser kan derfor ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne. Styrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "cirk-medarbejder-og-kompetencestyrelsen",
+   "type": "hjemmel_for",
+   "to": "sty-medarbejder-og-kompetencestyrelsen",
+   "beskrivelse": "§§ 1-3 fastlægger styrelsens opgaver og dens kompetence til at træffe afgørelse på finansministerens vegne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver som statslig arbejdsgiver vedrørende overenskomstforhandlinger, løn- og ansættelsesvilkår, pension, ledelse, personale m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver efter følgende love: 1) Lov om tjenestemænd. 2) Lov om tjenestemandspension."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne. Styrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "cirk-medarbejder-og-kompetencestyrelsen",
+   "beskrivelse": "Cirkulæret er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Nej Morten Bødskov Peter Stensgaard Mørch Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "tilsyn",
+   "to": "sty-medarbejder-og-kompetencestyrelsen",
+   "beskrivelse": "Departementets Kontor for Revision og Tilsyn fører tilsyn i koncernen med henblik på hensigtsmæssig økonomi, forvaltning og it; tilsynet omfatter Medarbejder- og Kompetencestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Kontor for Revision og Tilsyn varetager Finansministeriets departementale tilsyn med henblik på at understøtte hensigtsmæssig økonomi, forvaltning og it i Finansministeriets koncern."
+    },
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Tilsynet omfatter dele af departementet, Økonomistyrelsen (herunder de koncernfælles funktioner), Medarbejder- og Kompetencestyrelsen, Statens It og Statens Administration."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "lov-tjenestemandsloven",
+   "beskrivelse": "Finansministeriet er den centrale myndighed for løn- og ansættelsesvilkår i staten, og finansministeren indgår aftalerne med tjenestemændenes centralorganisationer.",
+   "belaeg": [
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "Finansministeriet er den centrale myndighed for behandlingen af sager om løn- og andre ansættelsesvilkår for personale i staten og folkekirken mv."
+    },
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "løn- og andre ansættelsesvilkår fastsættes ved aftale mellem finansministeren og tjenestemændenes centralorganisationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver efter følgende love: 1) Lov om tjenestemænd. 2) Lov om tjenestemandspension."
+    }
+   ]
+  },
+  {
+   "from": "sty-medarbejder-og-kompetencestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-pav",
+   "beskrivelse": "PAV ligger på styrelsens eget websted, og styrelsen varetager opgaverne på det område, PAV beskriver.",
+   "belaeg": [
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "De opgaver, der knytter sig til Finansministeriets kompetence i sager om løn- og ansættelsesvilkår, varetages af Medarbejder- og Kompetencestyrelsen"
+    },
+    {
+     "url": "https://pav.medst.dk/pav/om-pav/",
+     "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+    },
+    {
+     "url": "https://pav.medst.dk/pav/nyt-om-pav/2026/december/pav-er-opdateret-til-og-med-15-december-2026/",
+     "citat": "Cirkulærer vil løbende blive offentliggjort på Medarbejder- og Kompetencestyrelsens hjemmeside."
+    }
+   ]
+  },
+  {
+   "from": "sty-medarbejder-og-kompetencestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-medst-cirkulaerer",
+   "beskrivelse": "Styrelsen indgår overenskomster og aftaler for staten og offentliggør cirkulærerne på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+     "citat": "Her kan du finde de fleste af de love, bekendtgørelser, cirkulærer og andre regelsæt, der gælder på statens område."
+    },
+    {
+     "url": "https://medst.dk/om-styrelsen/vores-opgaver/",
+     "citat": "Medarbejder- og Kompetencestyrelsens opgave er at varetage statens arbejdsgiverfunktioner, herunder at forberede forhandlinger og indgå overenskomster og aftaler på det statslige område"
+    },
+    {
+     "url": "https://pav.medst.dk/pav/nyt-om-pav/2026/december/pav-er-opdateret-til-og-med-15-december-2026/",
+     "citat": "Cirkulærer vil løbende blive offentliggjort på Medarbejder- og Kompetencestyrelsens hjemmeside."
+    }
+   ]
+  },
+  {
+   "from": "sty-medarbejder-og-kompetencestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-medst-domme-og-kendelser",
+   "beskrivelse": "Styrelsen offentliggør omtaler af domme og kendelser på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/domme-og-kendelser/",
+     "citat": "Voldgiftsretten giver Medarbejder- og Kompetencestyrelsen medhold i, at der ikke er sket brud på aftale om ansættelse af chefer"
+    },
+    {
+     "url": "https://medst.dk/domme-og-kendelser/2025/oktober/koebenhavns-byret-afsagt-dom-den-30-juni-2025/",
+     "citat": "Københavns Byret har i en dom fra den 30. juni 2025 frikendt Medarbejder- og Kompetencestyrelsen for påstand om ret til ægtefællepension i en konkret sag."
+    }
+   ]
+  },
+  {
+   "from": "lov-tjenestemandsloven",
+   "type": "hjemmel_for",
+   "to": "dom-tjenestemandsretten",
+   "beskrivelse": "Lovens §§ 52 og 53 regulerer rettens nedsættelse og fastlægger dens sager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+     "citat": "Tjenestemandsretten, der nedsættes af ministeren for offentlig innovation, består af en formand og en stedfortræder for denne og 10 andre dommere og stedfortrædere for disse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+     "citat": "Tjenestemandsretten behandler sager om 1) overtrædelse eller fortolkning af indgåede aftaler eller bestemmelser, som efter §§ 46-47 træder i stedet for aftaler"
+    }
+   ]
+  },
+  {
+   "from": "lov-tjenestemandsloven",
+   "type": "hjemmel_for",
+   "to": "bek-tjenestemandsrettens-kompetence",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter lovens § 53, stk. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+     "citat": "I medfør af § 53, stk. 5, i lov om tjenestemænd, jf. lovbekendtgørelse nr. 511 af 18. maj 2017, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-tjenestemandsrettens-kompetence",
+   "type": "hjemmel_for",
+   "to": "dom-tjenestemandsretten",
+   "beskrivelse": "§ 2 udvider rettens sager til kollektiv overtrædelse begået af visse tjenestemandslignende ansatte.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+     "citat": "Tjenestemandsretten behandler sager om kollektiv overtrædelse som nævnt i § 1, der er begået af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+     "citat": "der er begået af visse tjenestemandslignende ansatte m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-tjenestemandsrettens-kompetence",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/942",
+     "citat": "Bekendtgørelse af lov om tjenestemænd Nej Sophie Løhde Jesper Schaumburg-Müller Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "dom-tjenestemandsretten",
+   "type": "udsteder",
+   "to": "kilde-arbejdsretten-afgoerelser",
+   "beskrivelse": "Tjenestemandsretternes domme offentliggøres på Arbejdsrettens hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Tjenestemandsretternes domme offentliggøres på Arbejdsrettens hjemmeside www.arbejdsretten.dk."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "naevn-helbredsnaevnet",
+   "beskrivelse": "Nævnet ligger i Medarbejder- og Kompetencestyrelsen, som hører under Finansministeriets koncern, og medlemmerne beskikkes af finansministeren.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/helbredsnaevnet/om-naevnet/",
+     "citat": "Nævnet ligger i Medarbejder- og Kompetencestyrelsen og sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://medst.dk/om-styrelsen/",
+     "citat": "Medarbejder- og Kompetencestyrelsen beskæftiger cirka 100 medarbejdere og hører under Finansministeriets koncern."
+    },
+    {
+     "url": "https://medst.dk/viden-og-vaerktoejer/regler-og-rammer/tjenestemandspension/pensionsretlige-udtalelser-pga-helbred/om-helbredsnaevnet/",
+     "citat": "Medlemmerne beskikkes af finansministeren."
+    }
+   ]
+  },
+  {
+   "from": "bek-helbredsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-helbredsnaevnet",
+   "beskrivelse": "§§ 1 og 2 fastsætter nævnets sammensætning og opgave.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+     "citat": "Nævnet for Helbredsbedømmelser i Tjenestemandssager (Helbredsnævnet) består af 5 lægefaglige medlemmer og 2 administrative medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+     "citat": "Nævnet afgiver skøn om helbredsmæssige spørgsmål, der opstår ved ansættelse og afskedigelse af tjenestemænd samt under tjenestemandsansættelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-helbredsnaevnet",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+     "citat": "Bekendtgørelse af lov om tjenestemandspension Nej Nicolai Wammen Kirsten Stensgaard Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "lov-tjenestemandspensionsloven",
+   "beskrivelse": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver efter loven og hører under Finansministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen varetager finansministerens opgaver efter følgende love: 1) Lov om tjenestemænd. 2) Lov om tjenestemandspension."
+    },
+    {
+     "url": "https://medst.dk/om-styrelsen/vores-opgaver/",
+     "citat": "Styrelsen har også ansvar for bl.a. tjenestemandspension og helbredssager vedrørende tjenestemænd."
+    },
+    {
+     "url": "https://medst.dk/om-styrelsen/",
+     "citat": "Medarbejder- og Kompetencestyrelsen beskæftiger cirka 100 medarbejdere og hører under Finansministeriets koncern."
+    }
+   ]
+  },
+  {
+   "from": "lov-tjenestemandspensionsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-helbredsnaevnet",
+   "beskrivelse": "Lovens § 31, stk. 2, kræver udtalelse fra nævnet i sager, der beror på en helbredsbedømmelse; efter stk. 3 fastsætter ministeren sammensætning og virkeområde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/510",
+     "citat": "Afgørelser, som efter denne lov beror på en helbredsbedømmelse, træffes efter indhentet udtalelse fra et nævn, Nævnet for Helbredsbedømmelser i Tjenestemandssager."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/510",
+     "citat": "Ministeren for offentlig innovation træffer nærmere bestemmelse om sammensætningen af det i stk. 2 omhandlede nævn og om dettes virkeområde."
+    }
+   ]
+  },
+  {
+   "from": "lov-tjenestemandspensionsloven",
+   "type": "hjemmel_for",
+   "to": "bek-helbredsnaevnet",
+   "beskrivelse": "Bekendtgørelsen er udstedt efter lovens § 31, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/504",
+     "citat": "I medfør af § 31, stk. 3, i lov om tjenestemandspension, jf. lovbekendtgørelse nr. 510 af 18. maj 2017, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "raad-loenningsraadet",
+   "beskrivelse": "Rådet afgiver udtalelser til finansministeren, og dets sekretariat ligger i Medarbejder- og Kompetencestyrelsen, som hører under Finansministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+     "citat": "Lønningsrådet afgiver på denne baggrund vejledende udtalelser til finansministeren om en række spørgsmål på tjenestemandsområdet."
+    },
+    {
+     "url": "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+     "citat": "rettes til rådets sekretariat i Medarbejder- og Kompetencestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+     "citat": "Medarbejder- og Kompetencestyrelsen sekretariatsbetjener: 1) Lønningsrådet."
+    },
+    {
+     "url": "https://medst.dk/om-styrelsen/",
+     "citat": "Medarbejder- og Kompetencestyrelsen beskæftiger cirka 100 medarbejdere og hører under Finansministeriets koncern."
+    },
+    {
+     "url": "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/",
+     "citat": "løn- og andre ansættelsesvilkår fastsættes ved aftale mellem finansministeren og tjenestemændenes centralorganisationer"
+    }
+   ]
+  },
+  {
+   "from": "lov-tjenestemandsloven",
+   "type": "hjemmel_for",
+   "to": "raad-loenningsraadet",
+   "beskrivelse": "Lovens §§ 50 og 51 fastsætter rådets opgave og sammensætning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+     "citat": "Ministeren for offentlig innovation kan anmode Lønningsrådet om en udtalelse om ethvert spørgsmål, der opstår i medfør af nærværende lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/511",
+     "citat": "Lønningsrådet består af en formand, en næstformand og et af ministeren for offentlig innovation fastsat antal medlemmer."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "raad-statens-it-raad",
+   "beskrivelse": "Rådets sekretariat ligger i Økonomistyrelsen, som er en del af Finansministeriets koncern.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/",
+     "citat": "Sekretariatet for It-rådet er placeret i Kontor for it-styring i Økonomistyrelsen."
+    },
+    {
+     "url": "https://oes.dk/om-os/vores-kerneopgaver/",
+     "citat": "Økonomistyrelsen er en del af Finansministeriets koncern og arbejder derfor inden for rammerne af Finansministeriets overordnede mission og vision"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+     "citat": "Medlemmerne af Statens It-råd udpeges af finansministeren."
+    }
+   ]
+  },
+  {
+   "from": "cirk-statens-it-raad",
+   "type": "hjemmel_for",
+   "to": "raad-statens-it-raad",
+   "beskrivelse": "§§ 2-4 fastlægger rådets opgaver og udpegningen af medlemmerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+     "citat": "Statens It-råd yder rådgivning for statslige it-projekter, it-anskaffelser og drift og vedligehold af it-systemer gennem risikovurdering og review."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+     "citat": "Medlemmerne af Statens It-råd udpeges af finansministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+     "citat": "§ 4. Statens It-råd foretager risikovurderinger af og yder vejledning om statslige it-projekter."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "cirk-statens-it-raad",
+   "beskrivelse": "Cirkulæret er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+     "citat": "Nej Nicolai Wammen Line Nørbæk Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "raad-statens-it-raad",
+   "type": "udsteder",
+   "to": "kilde-statens-it-raad-statusrapporter",
+   "beskrivelse": "Rådet gør status på statens it-projekter i rapporterne.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+     "citat": "Statens It-råd gør status på it-projekter og it-systemporteføljestyring i staten."
+    },
+    {
+     "url": "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+     "citat": "Statusrapportering 1. halvår 2025 (pdf)"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-leveringspligt-faellesstatslige-ydelser",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+     "citat": "Nej Nicolai Wammen Maria Schack Vindum Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "bek-leveringspligt-faellesstatslige-ydelser",
+   "type": "hjemmel_for",
+   "to": "sty-oekonomistyrelsen",
+   "beskrivelse": "§ 3 pålægger Økonomistyrelsen at levere fællesstatslige systemer til selvejende uddannelsesinstitutioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+     "citat": "§ 3. Økonomistyrelsen pålægges at levere fællesstatslige systemer til statsfinansierede selvejende institutioner inden for uddannelse og undervisning"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "sty-statens-administration",
+   "beskrivelse": "Statens Administration er en styrelse i Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://statens-adm.dk/om-os/om-statens-administration/kerneopgaver/",
+     "citat": "Statens Administration er en styrelse i Finansministeriet, der arbejder med fornyelse og effektivisering af den offentlige sektor."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "tilsyn",
+   "to": "sty-statens-administration",
+   "beskrivelse": "Departementets Kontor for Revision og Tilsyn fører tilsyn i koncernen med henblik på hensigtsmæssig økonomi, forvaltning og it; tilsynet omfatter Statens Administration.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Kontor for Revision og Tilsyn varetager Finansministeriets departementale tilsyn med henblik på at understøtte hensigtsmæssig økonomi, forvaltning og it i Finansministeriets koncern."
+    },
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Tilsynet omfatter dele af departementet, Økonomistyrelsen (herunder de koncernfælles funktioner), Medarbejder- og Kompetencestyrelsen, Statens It og Statens Administration."
+    },
+    {
+     "url": "https://statens-adm.dk/om-os/om-statens-administration/status-paa-tilsynet/",
+     "citat": "Kontor for Revision og Tilsyn (KRT) fører tilsyn med opgavevaretagelsen på vegne af departementet og deler resultaterne af tilsynet med Statens Administrations kunder."
+    }
+   ]
+  },
+  {
+   "from": "bek-leveringspligt-faellesstatslige-ydelser",
+   "type": "hjemmel_for",
+   "to": "sty-statens-administration",
+   "beskrivelse": "§ 1 pålægger Statens Administration at levere regnskabs- og lønadministrative ydelser til selvejende uddannelsesinstitutioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+     "citat": "§ 1. Statens Administration pålægges at levere fællesstatslige regnskabs- og lønadministrative ydelser til statsfinansierede selvejende institutioner inden for uddannelse og undervisning"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-statslig-fleksjobordning",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "Nej Morten Bødskov Per Helmer Roos Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "bek-statslig-fleksjobordning",
+   "type": "hjemmel_for",
+   "to": "sty-statens-administration",
+   "beskrivelse": "§ 15 lader Statens Administration administrere fleksjobordningen og fastsætte nærmere retningslinjer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "§ 15. Fleksjobordningen administreres af Statens Administration, der kan fastsætte nærmere retningslinjer for ordningen."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "klageinstans",
+   "to": "sty-statens-administration",
+   "beskrivelse": "Statens Administrations afgørelser om udbetaling af refusion og om dispensation fra indberetningsfristerne i den statslige fleksjobordning (BEK nr. 2270 af 29/12/2020 § 17, stk. 2) og Barselsfonden (BEK nr. 2271 af 29/12/2020 § 15) kan indbringes for Finansministeriets departement; klagen skal være modtaget senest 4 uger efter, at afgørelsen er meddelt institutionen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+     "citat": "Klageadgang § 15. Statens Administrations afgørelser om udbetaling af refusion og om dispensation fra indberetningsfristerne kan indbringes for Finansministeriets departement."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+     "citat": "Bekendtgørelse om Barselsfonden 2020 2020-12-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "Statens Administrations afgørelser om udbetaling af refusion og om dispensation fra indberetningsfristerne kan indbringes for Finansministeriets departement."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "Klagen skal være modtaget af Statens Administration senest 4 uger efter, at afgørelsen er meddelt institutionen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "Bekendtgørelse om den statslige fleksjobordning 2020 2020-12-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2270",
+     "citat": "Klageadgang § 17. De omfattede institutioner kan klage over afgørelser truffet af tilskudsyder"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "udsteder",
+   "to": "bek-barselsfonden",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+     "citat": "Nej Morten Bødskov Per Helmer Roos Finansministeriet"
+    }
+   ]
+  },
+  {
+   "from": "bek-barselsfonden",
+   "type": "hjemmel_for",
+   "to": "sty-statens-administration",
+   "beskrivelse": "Bekendtgørelsen lægger sagerne om refusion hos Statens Administration, der kan kræve dokumentation før udbetaling (§ 13), og regulerer klagen over dens afgørelser (§ 15).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+     "citat": "§ 13. Statens Administration kan, som betingelse for udbetaling af refusion, kræve relevant dokumentation til sikring af korrekt udbetaling."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2271",
+     "citat": "Klageadgang § 15. Statens Administrations afgørelser om udbetaling af refusion og om dispensation fra indberetningsfristerne kan indbringes for Finansministeriets departement."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "sty-statens-it",
+   "beskrivelse": "Statens It hører til Finansministeriets koncern og blev oprettet som en styrelse under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+     "citat": "Finansministeriet består af departementet, en række styrelser og DREAM, som du kan læse mere om her."
+    },
+    {
+     "url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+     "citat": "Statens It er sat i verden for at levere bedre, billigere og mere sikker it-drift og service til den danske stat."
+    },
+    {
+     "url": "https://statens-it.dk/om-os/om-statens-it/",
+     "citat": "Statens It blev oprettet 1. januar 2010 som en styrelse under Finansministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "tilsyn",
+   "to": "sty-statens-it",
+   "beskrivelse": "Departementets Kontor for Revision og Tilsyn fører tilsyn i koncernen med henblik på hensigtsmæssig økonomi, forvaltning og it; tilsynet omfatter Statens It.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Kontor for Revision og Tilsyn varetager Finansministeriets departementale tilsyn med henblik på at understøtte hensigtsmæssig økonomi, forvaltning og it i Finansministeriets koncern."
+    },
+    {
+     "url": "https://fm.dk/ministeriet/organisation/revision-og-tilsyn/",
+     "citat": "Tilsynet omfatter dele af departementet, Økonomistyrelsen (herunder de koncernfælles funktioner), Medarbejder- og Kompetencestyrelsen, Statens It og Statens Administration."
+    }
+   ]
+  },
+  {
+   "from": "bek-leveringspligt-faellesstatslige-ydelser",
+   "type": "hjemmel_for",
+   "to": "sty-statens-it",
+   "beskrivelse": "§ 2 pålægger Statens It at levere basal it-drift til selvejende uddannelsesinstitutioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/990",
+     "citat": "§ 2. Statens It pålægges at levere fællesstatslige ydelser vedrørende basal it-drift til statsfinansierede selvejende institutioner inden for uddannelse og undervisning"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "org-dream",
+   "beskrivelse": "Finansministeriet regner DREAM med til ministeriet og yder hovedparten af finansieringen; institutionen er uafhængig og ledes af en bestyrelse.",
+   "belaeg": [
+    {
+     "url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+     "citat": "Finansministeriet består af departementet, en række styrelser og DREAM, som du kan læse mere om her."
+    },
+    {
+     "url": "https://dreamgruppen.dk/om-os/organisation",
+     "citat": "DREAMgruppen finansieres hovedsageligt ved finansieringsbidrag fra Finansministeriet."
+    },
+    {
+     "url": "https://dreamgruppen.dk/om-os/organisation",
+     "citat": "DREAM er en uafhængig statslig institution, der ledes af bestyrelse."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug af Finansministeriets samlinger",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug på de åbnede sider for ØAV, PAV, cirkulæresiden, domme og kendelser hos Medarbejder- og Kompetencestyrelsen og statusrapporterne fra Statens It-råd. PAV skriver kun, at adgangen er fri og ikke kræver password.",
+   "noder": [
+    "kilde-oeav",
+    "kilde-pav",
+    "kilde-medst-cirkulaerer",
+    "kilde-medst-domme-og-kendelser",
+    "kilde-statens-it-raad-statusrapporter"
+   ],
+   "kilder": [
+    "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+    "https://pav.medst.dk/pav/om-pav/",
+    "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+    "https://medst.dk/domme-og-kendelser/",
+    "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/"
+   ]
+  },
+  {
+   "emne": "Retsgrundlaget for DREAM",
+   "type": "ikke-fundet",
+   "beskrivelse": "DREAM betegner sig som en uafhængig statslig institution med egen bestyrelse. Der er ikke fundet en lov, bekendtgørelse eller vedtægt, der opretter institutionen.",
+   "noder": [
+    "org-dream"
+   ],
+   "kilder": [
+    "https://dreamgruppen.dk/om-os/organisation",
+    "https://dreamgruppen.dk/om-os"
+   ]
+  },
+  {
+   "emne": "Finansministeriets finanslovsdatabase",
+   "type": "uklart",
+   "beskrivelse": "fm.dk omtaler en online database med finanslove og tillægsbevillingslove. Databasens websted svarede ikke inden for tidsfristen, så den er ikke tilføjet som dokumentkilde.",
+   "noder": [
+    "min-finans"
+   ],
+   "kilder": [
+    "https://fm.dk/ministeriet/finansministeriets-lovarbejde/"
+   ]
+  },
+  {
+   "emne": "Statsregnskabslovens paragraffer",
+   "type": "uklart",
+   "beskrivelse": "Den hentede tekst fra Retsinformation for lov nr. 131 af 28/03/1984 indeholder kun metadata. Lovens indhold er belagt med oes.dk og med indledningen til regnskabsbekendtgørelsen.",
+   "noder": [
+    "lov-statsregnskabsloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/1984/131",
+    "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/grundlaeggende-regulering-og-organisering/statsregnskabsloven/"
+   ]
+  },
+  {
+   "emne": "Statusrapporter fra Statens It-råd efter 1. halvår 2025",
+   "type": "uklart",
+   "beskrivelse": "Siden viser statusrapporten for 1. halvår 2025 som den seneste. Cirkulæret fra oktober 2025 taler om en årlig statusrapport, så rytmen kan være ændret.",
+   "noder": [
+    "kilde-statens-it-raad-statusrapporter"
+   ],
+   "kilder": [
+    "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/",
+    "https://www.retsinformation.dk/eli/retsinfo/2025/10064"
+   ]
+  }
+ ],
+ "noter": "Ministeriets egen liste er https://fm.dk/ministeriet/organisation/finansministeriets-koncern/ (fem instanser: Økonomistyrelsen, Medarbejder- og Kompetencestyrelsen, Statens Administration, Statens It og DREAM). Ingen af de fem fandtes i registry'et; alle er tilføjet. Tjenestemandsretten, Helbredsnævnet, Lønningsrådet og Statens It-råd står ikke på listen, men er fundet i tjenestemandsloven, tjenestemandspensionsloven og på styrelsernes sider. Ikke tilføjet: Omflytningsnævnet (tjenestemandslovens § 13; efter PAV kapitel 32 har nævnet endnu ikke været i funktion); Den Statslige Kompetencefond og Kompetencesekretariatet (partsfælles ordning, https://medst.dk/viden-og-vaerktoejer/kompetenceudvikling/kompetencesekretariatet-og-den-statslige-kompetencefond/); Den Kommunale og Regionale Tjenestemandsret (egen lov uden for Finansministeriets område, omtalt på https://arbejdsretten.dk/tjenestemandsretterne); de statslige selskaber, ministeriet ejer andele i. Tjenestemandsretten har ministerium 'ingen' som dom-arbejdsretten. Der er ikke lagt domstolsproevelse-kanter: Tjenestemandsretten er første og eneste instans i egne sager og prøver ikke en myndigheds afgørelse. Der er ingen klageinstans-kant til Medarbejder- og Kompetencestyrelsen, fordi dens afgørelser ikke kan indbringes for anden administrativ myndighed. Tjenestemandspensionslovens § 31, stk. 5, giver klage over Udbetaling Danmark til ministeren, men stk. 7 lader ministeren afskære klagen ved regler; det er ikke undersøgt, om det er sket, så kanten er ikke lagt. Cirkulære nr. 9995 af 07/12/2023 om Økonomistyrelsen ophæver kun ældre cirkulærer og beskriver ingen opgaver; derfor hviler styrelsens hjemmel på regnskabsbekendtgørelsen og BEK nr. 990 af 20/08/2024. Flere sider i ØAV henviser til paragraffer i den gamle regnskabsbekendtgørelse (dispensation: § 50 på siden, § 47 i den gældende)."
+}

@@ -1,0 +1,807 @@
+{
+ "omraade": "klima-energi-og-forsyning",
+ "noder": [
+  {
+   "id": "org-dansk-producentansvar",
+   "navn": "Dansk Producentansvar (DPA)",
+   "type": "privat-organisation",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Miljøbeskyttelseslovens § 9 ø: ministeren kan henlægge kompetence til en privat organisation, bl.a. at oprette og drive et producentregister og træffe afgørelse om, hvem der er omfattet. Engangsplastbekendtgørelsen (BEK 852/2026) gør Dansk Producentansvar registeransvarlig og giver det afgørelseskompetence.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "Klima-, energi- og forsyningsministeren kan til en privat organisation, jf. stk. 2, henlægge kompetencen til at 1) administrere tildelingsordninger"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+      "citat": "oprette og drive et producentregister, herunder træffe afgørelse om, hvilke producenter, importører og repræsentanter der er omfattet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+      "citat": "Dansk Producentansvar fører som registeransvarlig et digitalt producentregister over"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+      "citat": "Dansk Producentansvar træffer på anmodning fra en virksomhed, som kan være omfattet af producentansvar"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "bindende",
+      "note": "om en virksomhed og dens produkter er omfattet af udvidet producentansvar"
+     },
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://producentansvar.dk/produkter-og-ansvar/registrering/afgoerelse/",
+      "citat": "Afgørelsen er bindende og vil altid omfatte"
+     },
+     {
+      "url": "https://producentansvar.dk/om-os/",
+      "citat": "DPA er en selvejende, non-profit organisation med delegerede opgaver fra Klima-, Energi- og Forsyningsministeriet, herunder vejledning og afgørelser om producentansvar."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://producentansvar.dk/om-os/",
+    "belaeg": [
+     {
+      "url": "https://producentansvar.dk/om-os/",
+      "citat": "DPA er en selvejende, non-profit organisation med delegerede opgaver fra Klima-, Energi- og Forsyningsministeriet, herunder vejledning og afgørelser om producentansvar."
+     }
+    ]
+   },
+   "note": "Selvejende organisation med delegeret myndighedskompetence efter miljøbeskyttelseslovens § 9 ø. DPA's egen side om afgørelser angiver endnu Miljøstyrelsen som klageinstans; BEK 852/2026 § 30 angiver Energistyrelsen."
+  },
+  {
+   "id": "org-geus",
+   "navn": "De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS)",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "GEUS-loven (lov nr. 536 af 6/6/2007) §§ 2-4 fastlægger formål og overordnede opgaver; GEUS er en statsvirksomhed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+      "citat": "GEUS’ formål og overordnede opgaver er fastlagt i lov om GEUS §§ 2-4."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+      "citat": "Denne vedtægt er fastsat med hjemmel i lov nr. 536 af 6. juni 2007 om GEUS, § 10"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+      "citat": "GEUS er en statsvirksomhed, og til gennemførelse af GEUS’ opgaver stilles der midler til rådighed over den årlige finanslov."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning, rapporter og geologiske data",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.geus.dk/om-geus",
+      "citat": "rådgiver myndigheder og erhverv, kortlægger undergrunden og ressourcerne, samt stiller data og viden til rådighed."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.geus.dk/om-geus",
+    "belaeg": [
+     {
+      "url": "https://www.geus.dk/om-geus",
+      "citat": "GEUS er en selvstændig og uafhængig forsknings- og rådgivningsinstitution i Klima-, Energi- og Forsyningsministeriet."
+     }
+    ]
+   },
+   "note": "Geologisk datacenter; driver bl.a. boringsdatabasen Jupiter og den geofysiske database GERDA. Træffer ikke afgørelser i klagekæden."
+  },
+  {
+   "id": "org-miljoemaerkning-danmark",
+   "navn": "Miljømærkning Danmark",
+   "type": "privat-organisation",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 1277 af 2021 § 4: ansvarligt organ for tildeling af og kontrol med miljømærkerne; aktivitetsområde i Dansk Standard (§ 6).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Miljømærkning Danmark er ansvarlig for udførelsen af opgaver i forbindelse med tildeling af EU-miljømærket og for kontrol med overholdelse af Europa-Parlamentets og Rådets forordning om EU-miljømærket."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Miljøministeren indgår en resultatkontrakt med Dansk Standard om drift af Miljømærkning Danmark, som et særskilt aktivitetsområde i Dansk Standard."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "efter bekendtgørelsen og de europæiske og nordiske regler; kan indbringes for Miljømærkenævnet"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Miljømærkning Danmarks afgørelser efter denne bekendtgørelse og efter de europæiske og nordiske regler kan indbringes for Miljømærkenævnet af afgørelsens adressat."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.miljomaerkning.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.miljomaerkning.dk/",
+      "citat": "Vi har ansvaret for Svanemærket og EU Ecolabel i Danmark"
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-eudp-bestyrelsen",
+   "navn": "Bestyrelsen for Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP)",
+   "type": "nævn",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "EUDP-loven (LBK 1269/2025) § 3: uafhængig bestyrelse; § 4: træffer beslutning om alle forhold vedrørende EUDP og Green Labs DK, herunder udmøntning af tilskud.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "EUDP og Green Labs DK-programmet ledes af en uafhængig bestyrelse, der består af en formand og 6 medlemmer. Formanden og medlemmerne udpeges af klima-, energi- og forsyningsministeren"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Bestyrelsen træffer beslutning om alle forhold vedrørende EUDP og Green Labs DK-programmet, herunder om prioritering og udmøntning af tilskudsmidler."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om tilskud",
+      "bindende": "ukendt",
+      "note": "kan kun påklages for retlige spørgsmål, til Energiklagenævnet"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Bestyrelsen træffer beslutning om alle forhold vedrørende EUDP og Green Labs DK-programmet, herunder om prioritering og udmøntning af tilskudsmidler."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Bestyrelsens afgørelser efter denne lov eller regler udstedt i henhold til loven kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://eudp.dk/om-eudp",
+    "belaeg": [
+     {
+      "url": "https://eudp.dk/om-eudp",
+      "citat": "EUDP’s bestyrelse har fastlagt en strategi for EUDP og GreenLabs DK frem mod 2030"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-geus",
+   "navn": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS-loven)",
+   "type": "lov",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/536",
+      "citat": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/536",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/536",
+      "citat": "Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/536",
+    "lovtidende": "LOV nr. 536 af 06/06/2007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+      "citat": "lov nr. 536 af 6. juni 2007 om De Nationale Geologiske Undersøgelser for Danmark og Grønland"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-eudp",
+   "navn": "Lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet (EUDP-loven)",
+   "type": "lov",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Der oprettes et Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP), som skal virke for udvikling, demonstration og markedsintroduktion af ny energiteknologi."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1269",
+    "lovtidende": "LBK nr. 1269 af 24/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+      "citat": "Bekendtgørelse af lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet 2025 2025-10-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-miljoemaerke",
+   "navn": "Bekendtgørelse om det europæiske og det nordiske miljømærke",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Miljøbeskyttelseslovens § 8, stk. 1-3 og 6, § 8 a, stk. 2, § 8 b m.fl.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "I medfør af § 8, stk. 1-3 og 6, § 8 a, stk. 2, § 8 b, § 67, § 79 e, § 88, stk. 3, § 89 a, stk. 1-3, og § 110, stk. 3, i lov om miljøbeskyttelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Bekendtgørelse om det europæiske og det nordiske miljømærke"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1277",
+    "lovtidende": "BEK nr. 1277 af 06/06/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+      "citat": "Bekendtgørelse om det europæiske og det nordiske miljømærke 2021 2021-06-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-dpa-dokumenter",
+   "navn": "Dansk Producentansvars dokumentsamling",
+   "type": "dokumentkilde",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://producentansvar.dk/dokumenter/",
+    "belaeg": [
+     {
+      "url": "https://producentansvar.dk/dokumenter/",
+      "citat": "Vi har her oprettet en samling med relevante dokumenter og artikler, hvor du kan fremsøge mere detaljeret information."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "procedure og vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://producentansvar.dk/dokumenter/",
+      "citat": "Søg eksempelvis efter procedurer og vejledninger, myndighedsskrivelser og lovtekster"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Søgeside med dokumenter til download.",
+    "belaeg": [
+     {
+      "url": "https://producentansvar.dk/dokumenter/",
+      "citat": "Dette dokument beskriver de procedurer, beregningsformler og øvrige kriterier, som DPA anvender til at beregne den enkelte producents andel af elektronikaffald"
+     },
+     {
+      "url": "https://producentansvar.dk/wp-content/uploads/2022/04/imb-vejledning-2026.pdf",
+      "citat": "Vejledningen beskriver, hvad der skal indberettes, og hvad formålet er"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Praksisnære vejledninger om producentansvar; lille samling uden API."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "org-dansk-producentansvar",
+   "beskrivelse": "DPA har delegerede opgaver fra Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://producentansvar.dk/om-os/",
+     "citat": "DPA er en selvejende, non-profit organisation med delegerede opgaver fra Klima-, Energi- og Forsyningsministeriet, herunder vejledning og afgørelser om producentansvar."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "org-geus",
+   "beskrivelse": "Forsknings- og rådgivningsinstitution i Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.geus.dk/om-geus",
+     "citat": "GEUS er en selvstændig og uafhængig forsknings- og rådgivningsinstitution i Klima-, Energi- og Forsyningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-geus",
+   "beskrivelse": "GEUS-loven er GEUS' lov, og GEUS hører under Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+     "citat": "Denne vedtægt er fastsat med hjemmel i lov nr. 536 af 6. juni 2007 om GEUS, § 10"
+    },
+    {
+     "url": "https://www.geus.dk/om-geus",
+     "citat": "GEUS er en selvstændig og uafhængig forsknings- og rådgivningsinstitution i Klima-, Energi- og Forsyningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "org-miljoemaerkning-danmark",
+   "beskrivelse": "Miljømærkerne blev ved kgl. resolution af 3. juni flyttet til klima-, energi- og forsyningsministerens område.",
+   "belaeg": [
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-miljoemaerke",
+   "beskrivelse": "Bekendtgørelsens område (miljømærkerne) blev ved kgl. resolution af 3. juni flyttet til klima-, energi- og forsyningsministeren; Retsinformations felt på bekendtgørelsen fra 2021 viser endnu Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-eudp-bestyrelsen",
+   "beskrivelse": "Ministeriet administrerer midlerne, og ministeren udpeger bestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+     "citat": "Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP) fremmer ny klimavenlig energiteknologi, der øger forsyningssikkerheden"
+    },
+    {
+     "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+     "citat": "ligesom vi administrerer midler til forskning, udvikling og demonstration, der løbende gøres tilgængelige for vidensinstitutioner og virksomheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "EUDP og Green Labs DK-programmet ledes af en uafhængig bestyrelse, der består af en formand og 6 medlemmer. Formanden og medlemmerne udpeges af klima-, energi- og forsyningsministeren"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-eudp",
+   "beskrivelse": "Programmet efter loven hører til ministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+     "citat": "Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP) fremmer ny klimavenlig energiteknologi, der øger forsyningssikkerheden"
+    },
+    {
+     "url": "https://www.kefm.dk/energi/forskning-og-udvikling",
+     "citat": "ligesom vi administrerer midler til forskning, udvikling og demonstration, der løbende gøres tilgængelige for vidensinstitutioner og virksomheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "EUDP og Green Labs DK-programmet ledes af en uafhængig bestyrelse, der består af en formand og 6 medlemmer. Formanden og medlemmerne udpeges af klima-, energi- og forsyningsministeren"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "org-dansk-producentansvar",
+   "beskrivelse": "§ 9 ø: kompetence kan henlægges til en privat organisation; Dansk Producentansvar er registeransvarlig.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Klima-, energi- og forsyningsministeren kan til en privat organisation, jf. stk. 2, henlægge kompetencen til at 1) administrere tildelingsordninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "oprette og drive et producentregister, herunder træffe afgørelse om, hvilke producenter, importører og repræsentanter der er omfattet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+     "citat": "Dansk Producentansvar fører som registeransvarlig et digitalt producentregister over"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "klageinstans",
+   "to": "org-dansk-producentansvar",
+   "beskrivelse": "BEK 852/2026 § 30, jf. miljøbeskyttelseslovens § 9 ø, stk. 3: afgørelser efter engangsplastbekendtgørelsen kan påklages til Energistyrelsen inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+     "citat": "Afgørelser truffet af Dansk Producentansvar kan påklages til Energistyrelsen, jf. lovens § 9 ø, stk. 3. Klagefristen er 4 uger fra den dag, afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/852",
+     "citat": "Energistyrelsens afgørelser efter denne bekendtgørelse kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "org-dansk-producentansvar",
+   "type": "udsteder",
+   "to": "kilde-dpa-dokumenter",
+   "beskrivelse": "DPA driver dokumentsamlingen.",
+   "belaeg": [
+    {
+     "url": "https://producentansvar.dk/dokumenter/",
+     "citat": "I Dansk Producentansvar (DPA) har vi til formål at udvikle og drive det lovpligtige, nationale producentansvarsregister. Vi har her oprettet en samling med relevante dokumenter og artikler"
+    }
+   ]
+  },
+  {
+   "from": "lov-geus",
+   "type": "hjemmel_for",
+   "to": "org-geus",
+   "beskrivelse": "GEUS-lovens §§ 2-4 fastlægger GEUS' formål og opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+     "citat": "GEUS’ formål og overordnede opgaver er fastlagt i lov om GEUS §§ 2-4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/105",
+     "citat": "Denne vedtægt er fastsat med hjemmel i lov nr. 536 af 6. juni 2007 om GEUS, § 10"
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoemaerke",
+   "type": "hjemmel_for",
+   "to": "org-miljoemaerkning-danmark",
+   "beskrivelse": "§ 4: ansvarligt organ for tildeling og kontrol.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Miljømærkning Danmark er ansvarlig for udførelsen af opgaver i forbindelse med tildeling af EU-miljømærket og for kontrol med overholdelse af Europa-Parlamentets og Rådets forordning om EU-miljømærket."
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoemaerke",
+   "type": "hjemmel_for",
+   "to": "naevn-miljoemaerkenaevnet",
+   "beskrivelse": "§ 8: ministeren nedsætter et miljømærkenævn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Miljøministeren nedsætter et miljømærkenævn."
+    }
+   ]
+  },
+  {
+   "from": "naevn-miljoemaerkenaevnet",
+   "type": "klageinstans",
+   "to": "org-miljoemaerkning-danmark",
+   "beskrivelse": "BEK 1277/2021 §§ 18-19: klage inden 4 uger; nævnets afgørelse kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Miljømærkning Danmarks afgørelser efter denne bekendtgørelse og efter de europæiske og nordiske regler kan indbringes for Miljømærkenævnet af afgørelsens adressat."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Klage indgives skriftligt til Miljømærkning Danmark inden 4 uger fra meddelelsen af afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "Afgørelser truffet af Miljømærkenævnet kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-miljoemaerke",
+   "beskrivelse": "Udstedt i medfør af bl.a. miljøbeskyttelseslovens § 8.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "I medfør af § 8, stk. 1-3 og 6, § 8 a, stk. 2, § 8 b, § 67, § 79 e, § 88, stk. 3, § 89 a, stk. 1-3, og § 110, stk. 3, i lov om miljøbeskyttelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-eudp",
+   "type": "hjemmel_for",
+   "to": "naevn-eudp-bestyrelsen",
+   "beskrivelse": "§ 3 opretter bestyrelsen; § 4 giver beslutningskompetencen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "EUDP og Green Labs DK-programmet ledes af en uafhængig bestyrelse, der består af en formand og 6 medlemmer. Formanden og medlemmerne udpeges af klima-, energi- og forsyningsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "Bestyrelsen træffer beslutning om alle forhold vedrørende EUDP og Green Labs DK-programmet, herunder om prioritering og udmøntning af tilskudsmidler."
+    }
+   ]
+  },
+  {
+   "from": "naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "to": "naevn-eudp-bestyrelsen",
+   "beskrivelse": "EUDP-lovens § 16: kun retlige spørgsmål kan påklages til Energiklagenævnet, skriftligt inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "Klager over retlige spørgsmål i forbindelse med bestyrelsens afgørelser efter denne lov eller regler udstedt i henhold til loven kan indbringes for Energiklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1269",
+     "citat": "Klage efter stk. 2 skal være indgivet skriftligt inden 4 uger efter, at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 13, stk. 2, i lov om miljøvenligt design af energirelaterede produkter, jf. lovbekendtgørelse nr. 2166 af 29. november 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-effektiv-energianvendelse",
+   "beskrivelse": "Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 19 og § 20, stk. 4, nr. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-energimaerkningsloven",
+   "beskrivelse": "Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 29, stk. 4, nr. 2, og § 31, stk. 1, i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-varmeforsyningsloven",
+   "beskrivelse": "Klima-, Energi- og Forsyningsministeriet har i 2026 udstedt bekendtgørelser med hjemmel i loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/779",
+     "citat": "§ 30, stk. 5, nr. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "§ 24 b, stk. 1, og § 26 a, nr. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-klimaloven",
+   "beskrivelse": "Klima-, energi- og forsyningsministeren har kompetencerne efter klimaloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/914",
+     "citat": "I medfør af § 12, stk. 5, i lov om klima, jf lovbekendtgørelse nr. 2580 af 13. december 2021, fastsættes"
+    },
+    {
+     "url": "https://www.kefm.dk/klima/klimalov",
+     "citat": "Klima-, energi- og forsyningsministeren fastsætter mindst hvert femte år en national klimamålsætning med et 10-årigt perspektiv."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-landinspektoerloven",
+   "beskrivelse": "Nævnet efter landinspektørloven udpeges af klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+     "citat": "Landinspektørnævnet er et uafhængigt klagenævn, som er nedsat af miljøministeren efter reglerne i landinspektørloven."
+    },
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+     "citat": "Er udpeget af klima-, energi- og forsyningsministeren efter indstilling fra Periode for udnævnelse Formand: Landsdommer Christian Hesthaven, Vestre Landsret Justitsministeriet 01.10.2026 - 30.09.2034"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-landinspektoernaevnet",
+   "beskrivelse": "Nævnets medlemmer udpeges af klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+     "citat": "Er udpeget af klima-, energi- og forsyningsministeren efter indstilling fra Periode for udnævnelse Formand: Landsdommer Christian Hesthaven, Vestre Landsret Justitsministeriet 01.10.2026 - 30.09.2034"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "bek-landinspektoernaevnet",
+   "beskrivelse": "Ministeren efter bekendtgørelsen er klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+     "citat": "Er udpeget af klima-, energi- og forsyningsministeren efter indstilling fra Periode for udnævnelse Formand: Landsdommer Christian Hesthaven, Vestre Landsret Justitsministeriet 01.10.2026 - 30.09.2034"
+    },
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoernaevnet",
+     "citat": "Landinspektørnævnet er et uafhængigt klagenævn, som er nedsat af miljøministeren efter reglerne i landinspektørloven."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-ve-taksationsmyndigheden",
+   "beskrivelse": "Uafhængig myndighed nedsat af klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.taksationsmyndigheden.dk/information/om-taksationsmyndigheden-og-sekretariatet",
+     "citat": "Taksationsmyndigheden er en uafhængig myndighed nedsat af Klima-, Energi- og Forsyningsministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-miljoemaerkenaevnet",
+   "beskrivelse": "Miljømærkerne blev ved kgl. resolution af 3. juni flyttet til klima-, energi- og forsyningsministerens område.",
+   "belaeg": [
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug af Dansk Producentansvars dokumenter",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet vilkår eller ophavsretstekst på dokumentsiden.",
+   "noder": [
+    "kilde-dpa-dokumenter"
+   ],
+   "kilder": [
+    "https://producentansvar.dk/dokumenter/"
+   ]
+  },
+  {
+   "emne": "Ressort for PCB-bekendtgørelsen",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen kilde fra 3/6/2026 eller senere viser ministeriet for BEK 1144/2024.",
+   "noder": [
+    "bek-pcb"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1144"
+   ]
+  },
+  {
+   "emne": "Kommissionens tilsyn med ministeriet",
+   "type": "uklart",
+   "beskrivelse": "Kommissionens side af 16/12/2026 nævner Danmark, ikke ministeriet; kanten til ministeriet er modellering og er ikke leveret igen.",
+   "noder": [
+    "eu-kommissionen",
+    "min-klima-energi-og-forsyning"
+   ],
+   "kilder": [
+    "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste: https://www.kefm.dk/kontakt (Energistyrelsen, Geodatastyrelsen, Klimadatastyrelsen, DMI, GEUS, Energinet, Forsyningstilsynet, Klimarådet); siden er ikke opdateret efter sammenlægningen til DMI, Kort og Grunddata. Ikke tilføjet, fordi de ikke står på listen og ikke træffer afgørelser: Ungeklimarådet (https://www.kefm.dk/klima/ungeklimaraadet), NEKST, Klimatiltagsudvalget. Nordsøfonden og Nordsøenheden hører efter https://nordsoefonden.dk/om/organisation og LBK 126/2023 under erhvervsministeren (erhvervs-batchen). Mulige dokumentkilder uden node: Taksationsmyndighedens afgørelser (https://www.taksationsmyndigheden.dk/afgoerelser), GEUS' databaser Jupiter og GERDA. BEK 1439/2026 (Energistyrelsens opgaver) træder i kraft 1/1/2027 og afløser BEK 244/2026 (bek-ens-opgaver)."
+}

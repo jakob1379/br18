@@ -1,0 +1,1574 @@
+{
+ "omraade": "domstole",
+ "noder": [
+  {
+   "id": "dom-rigsretten",
+   "navn": "Rigsretten",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Grundlovens § 59 og rigsretslovens §§ 2, 5 og 6 fastlægger, hvem der er medlemmer: de 15 ældste højesteretsdommere efter anciennitet og 15 personer valgt af Folketinget for 6 år. Rigsretten henviser desuden til grundlovens §§ 16 og 60; § 16 angår Folketingets tiltale mod en minister for dennes embedsførelse.",
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/media/ptspb10n/notat-om-rigsrettens-sammensaetning.pdf",
+      "citat": "Reglerne om, hvem der er medlemmer af Rigsretten, og om konsekvenserne af, at et medlem er forhindret i at deltage i en konkret sag på grund af lovligt forfald eller inhabilitet, findes i grundlovens § 59 og rigsretslovens § 2, § 5 og § 6"
+     },
+     {
+      "url": "https://rigsretten.dk/media/ptspb10n/notat-om-rigsrettens-sammensaetning.pdf",
+      "citat": "Rigsrettens medlemmer er de 15 anciennitetsmæssigt ældste højesteretsdommere og 15 personer, som vælges af Folketinget efter forholdstal for 6 år"
+     },
+     {
+      "url": "https://rigsretten.dk/rigsretssagen-mod-fhv-minister-inger-stoejberg/love-af-betydning-for-rigsretten/",
+      "citat": "Love af betydning for Rigsretten Grundloven (se navnlig §§ 16, 59 og 60) Rigsretsloven Ministeransvarlighedsloven"
+     },
+     {
+      "url": "https://rigsretten.dk/media/of4lp4dn/rigsrettens-dom-af-13-december-2021.pdf",
+      "citat": "Når Folketinget har besluttet at rejse tiltale mod en minister for dennes embedsførelse, jf. grundlovens § 16, tilkommer det ikke Rigsretten at afgøre, om en politisk reaktion ville have været tilstrækkelig"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "kendelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Dom af 13. december 2021 Læs dommen her"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Kendelse om anklageskriftet af 29. juni 2021 Læs kendelsen om anklageskriftet her"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://rigsretten.dk/",
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/alle-emner/om-rigsretten/",
+      "citat": "Rigsretten består af de anciennitetsmæssigt 15 ældste højesteretsdommere og et tilsvarende antal af Folketinget efter forholdstal for seks år valgte medlemmer"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Rigsrettens dom af",
+    "Rigsrettens kendelse af",
+    "rigsretssag"
+   ],
+   "note": "Særlig domstol for sager mod ministre; den står ikke blandt de almindelige domstole i retsplejelovens § 1. Sekretariatsfunktionen udføres i Højesteret (rigsretten.dk). Retsinformations XML af grundloven har kun metadata, så §§ 59 og 60 er ikke citeret ordret; hjemlen hviler på Rigsrettens egne sider."
+  },
+  {
+   "id": "naevn-bibeskaeftigelsesnaevnet",
+   "navn": "Bibeskæftigelsesnævnet",
+   "type": "nævn",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelovens § 47 a, stk. 1: en dommer må kun have fast indtægtsgivende bibeskæftigelse, hvis hvervet ved lov skal varetages af en dommer, eller Bibeskæftigelsesnævnet tillader det. § 47 e, stk. 1: nævnet består af 7 medlemmer med Højesterets præsident som formand. § 47 f, stk. 1 og 3: nævnet fastsætter selv sin forretningsorden, og Højesteret varetager sekretariatsopgaverne.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "En dommer må kun have fast indtægtsgivende bibeskæftigelse, hvis det ved lov er bestemt, at det pågældende hverv skal varetages af en dommer, eller hvis dommerens varetagelse af hvervet tillades af Bibeskæftigelsesnævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnet består af 7 medlemmer: Præsidenten for Højesteret (formand)"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnets sekretariatsopgaver varetages af Højesteret"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse om tilladelse til bibeskæftigelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årlig oversigt over tilladelser og godkendte hverv",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årlig redegørelse for nævnets virksomhed",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "eller hvis dommerens varetagelse af hvervet tillades af Bibeskæftigelsesnævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnet offentliggør årligt en oversigt over de tilladelser, som nævnet har givet i medfør af stk. 1, og de hverv, som nævnet i medfør af stk. 2 har bestemt kan varetages af højesteretsdommere, landsdommere eller præsidenten eller en vicepræsident i Sø- og Handelsretten"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnet offentliggør hvert år en redegørelse for sin virksomhed"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Bibeskæftigelsesnævnet",
+    "retsplejelovens § 47 a"
+   ],
+   "note": "Nævnets egen side ligger på domstol.dk, som afviser automatiske opslag (HTTP 403); url er derfor Justitsministeriets side om nævnet.",
+   "url": {
+    "vaerdi": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+    "belaeg": [
+     {
+      "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+      "citat": "Bibeskæftigelsesnævnet varetager en række opgaver vedrørende dommeres bibeskæftigelse"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dom-groenlands-landsret",
+   "navn": "Grønlands Landsret",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 1: Grønlands Landsret er en af de almindelige domstole. § 7, stk. 1: retten består af 2 landsdommere, heraf 1 administrerende landsdommer. § 494, stk. 1: domme fra en kredsret eller Retten i Grønland kan ankes til landsretten.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Grønlands Landsret består af 2 landsdommere, heraf 1 administrerende landsdommer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Domme, der er afsagt af en kredsret eller af Retten i Grønland, kan ankes til Grønlands Landsret af en part, der ved dommen ikke har fået fuldt medhold i sin påstand"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Domme, der er afsagt af Grønlands Landsret som 2. instans, kan ikke ankes"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Grønlands Landsrets dom af"
+   ],
+   "note": "Appelinstans i Grønland. Rettens side ligger på domstol.dk, som afviser automatiske opslag (HTTP 403)."
+  },
+  {
+   "id": "dom-retten-i-groenland",
+   "navn": "Retten i Grønland",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 1: Retten i Grønland er en af de almindelige domstole. § 5, stk. 1: retten består af 2 dommere, heraf 1 administrerende dommer. § 57, stk. 3: retten behandler som 1. instans de sager, som kredsretterne henviser efter § 56. § 57, stk. 1: retten er 1. instans for bl.a. civile retssager og prøvelse af administrativt bestemt frihedsberøvelse.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Retten i Grønland består af 2 dommere, heraf 1 administrerende dommer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Retten i Grønland behandler endvidere de sager, som i medfør af § 56 er henvist fra kredsretterne til Retten i Grønland som 1. instans"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Retten i Grønland er 1. instans for civile retssager, jf. § 54, nr. 1, sager om prøvelse af administrativt bestemt frihedsberøvelse"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Domme, der er afsagt af en kredsret eller Retten i Grønland, kan ankes til Grønlands Landsret af tiltalte eller af anklagemyndigheden"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Retten i Grønlands dom af"
+   ],
+   "note": "Første instans ved siden af kredsretterne; efter § 6 har retten tingsted i Nuuk. Den gengivne ordlyd af § 57, stk. 1, trådte i kraft den 15. november 2026 (BEK nr. 921 af 27/10/2026). Rettens side ligger på domstol.dk, som afviser automatiske opslag (HTTP 403)."
+  },
+  {
+   "id": "dom-kredsretterne-i-groenland",
+   "navn": "Kredsretterne i Grønland",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 1: kredsretterne er en del af de almindelige domstole. § 2, stk. 1: Grønland inddeles i 4 retskredse. § 3, stk. 1: hver kredsret består af en eller flere kredsdommere, som efter indstilling af Dommerrådet udnævnes af Domstolsstyrelsen. § 55: kredsretterne er 1. instans for bl.a. kriminalsager, skiftesager og sager om umyndiggørelse og værgemål.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Grønland inddeles i 4 retskredse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Hver kredsret består af en eller flere kredsdommere, som efter indstilling af Dommerrådet udnævnes af Domstolsstyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Kredsretterne er 1. instans for kriminalsager, jf. § 54, nr. 2, skiftesager, jf. § 54, nr. 3, sager om umyndiggørelse og værgemål"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Domme, der er afsagt af en kredsret eller Retten i Grønland, kan ankes til Grønlands Landsret af tiltalte eller af anklagemyndigheden"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "kredsret",
+    "kredsdommer"
+   ],
+   "note": "Samlenode for kredsretterne. Kredsdommeren skal henvise vanskelige eller principielle sager til Retten i Grønland (§ 56). Den gengivne ordlyd af § 55 trådte i kraft den 15. november 2026 (BEK nr. 921 af 27/10/2026)."
+  },
+  {
+   "id": "raad-dommerraadet-i-groenland",
+   "navn": "Dommerrådet (Grønland)",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Grønland § 10, stk. 1: der oprettes et dommerråd, som træffer afgørelse om ansættelse af kandidater til kredsdommerstillinger, afgiver indstilling til Domstolsstyrelsen om udnævnelse af kredsdommere, træffer afgørelse om tilladelse til kredsdommeres bierhverv og som domstol afgør sager om kredsdommeres suspension og afsked.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Der oprettes et dommerråd, som 1) træffer afgørelse om ansættelse af kandidater til kredsdommerstillinger"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "afgiver indstilling til Domstolsstyrelsen om udnævnelse af kredsdommere, jf. § 12, 3) træffer afgørelse om tilladelse til kredsdommeres bierhverv"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "behandler og som domstol afgør sager vedrørende kredsdommere om uansøgt ændring af tjenestested, disciplinærforfølgning, suspension og afsked"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "indstilling om udnævnelse af kredsdommere",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "træffer afgørelse om tilladelse til kredsdommeres bierhverv"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Indstillinger efter stk. 1, nr. 2, skal være begrundede"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Dommerrådet"
+   ],
+   "note": "Formand er den administrerende landsdommer ved Grønlands Landsret (§ 11). Rådet handler både som forvaltningsorgan og som domstol; typen råd følger lovens navn."
+  },
+  {
+   "id": "dom-retten-paa-faeroeerne",
+   "navn": "Retten på Færøerne",
+   "type": "domstol",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Færøerne § 1, stk. 1: Retten på Færøerne er en af de almindelige domstole. § 6: Færøerne udgør en retskreds under Østre Landsrets kreds, og retten består af 1 sorenskriver (præsident) og mindst 1 anden dommer. § 8, stk. 1: retten behandler og påkender retssager i 1. instans.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "De almindelige domstole er Højesteret, Østre Landsret og Retten på Færøerne samt Sø- og Handelsretten"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Færøerne udgør en retskreds under Østre Landsrets kreds. Stk. 2. Retten på Færøerne består af 1 sorenskriver (præsident) og mindst 1 anden dommer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Retten på Færøernes virkekreds omfatter behandling og påkendelse af retssager i 1. instans"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Domme afsagt af Retten på Færøerne kan af parterne ankes til Østre Landsret"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Retten på Færøernes dom af",
+    "sorenskriver"
+   ],
+   "note": "Første instans på Færøerne. En egen side uden for domstol.dk er ikke fundet; domstol.dk afviser automatiske opslag (HTTP 403)."
+  },
+  {
+   "id": "raad-dommerudnaevnelsesraadet-for-faeroeerne",
+   "navn": "Dommerudnævnelsesrådet for Færøerne",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelov for Færøerne § 58, stk. 1: rådet afgiver indstilling til justitsministeren om besættelse af dommerstillinger ved Retten på Færøerne. § 59, stk. 1: rådet består af 6 medlemmer med en højesteretsdommer som formand. § 60, stk. 1: rådet fastsætter selv sin forretningsorden. § 61, stk. 2: Domstolsstyrelsen varetager sekretariatsopgaverne.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Dommerudnævnelsesrådet for Færøerne afgiver indstilling til justitsministeren om besættelse af stillinger ved Retten på Færøerne"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Dommerudnævnelsesrådet for Færøerne består af 6 medlemmer, 1 højesteretsdommer (formand)"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Dommerudnævnelsesrådet for Færøerne fastsætter selv sin forretningsorden"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Rådets sekretariatsopgaver varetages af Domstolsstyrelsen"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årlig redegørelse for virksomheden",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Rådets indstillinger skal være begrundede"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Dommerudnævnelsesrådet for Færøerne offentliggør hvert år en redegørelse for sin virksomhed, i det omfang rådet har afgivet indstilling"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Dommerudnævnelsesrådet for Færøerne"
+   ],
+   "note": "Et særskilt råd ved siden af raad-dommerudnaevnelsesraadet. For Grønland medvirker i stedet særlige medlemmer i Dommerudnævnelsesrådet (retsplejelov for Grønland § 13, stk. 3). Rådet indstiller; det udnævner ikke."
+  },
+  {
+   "id": "lov-rigsretsloven",
+   "navn": "Lov om rigsretten (rigsretsloven)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1986/641",
+      "citat": "Bekendtgørelse af lov om rigsretten 1986"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1986/641",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1986/641",
+      "citat": "Bekendtgørelse af lov om rigsretten 1986"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1986/641",
+    "lovtidende": "LBK nr. 641 af 17/09/1986",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1986/641",
+      "citat": "Bekendtgørelse af lov om rigsretten 1986"
+     }
+    ]
+   },
+   "note": "Regulerer behandlingen af rigsretssager. Retsinformations XML har kun metadata for lovbekendtgørelsen, ikke teksten."
+  },
+  {
+   "id": "lov-retsplejeloven-for-groenland",
+   "navn": "Retsplejelov for Grønland",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Herved bekendtgøres retsplejelov for Grønland, jf. lovbekendtgørelse nr. 1186 af 18. september 2023"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Herved bekendtgøres retsplejelov for Grønland, jf. lovbekendtgørelse nr. 1186 af 18. september 2023"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1007",
+    "lovtidende": "LBK nr. 1007 af 27/06/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+      "citat": "Herved bekendtgøres retsplejelov for Grønland, jf. lovbekendtgørelse nr. 1186 af 18. september 2023"
+     }
+    ]
+   },
+   "note": "Bærer domstolsordningen i Grønland: kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret (§ 1). Lovbekendtgørelsens indledning nævner bestemmelser, hvis gengivne ordlyd først træder i kraft senere (bl.a. § 9 a). §§ 55, 57, stk. 1, 128, stk. 1, og 270 er sat i kraft den 15. november 2026 ved BEK nr. 921 af 27/10/2026.",
+   "krydsref_moenstre": [
+    "retsplejelov for Grønland §"
+   ]
+  },
+  {
+   "id": "lov-retsplejeloven-for-faeroeerne",
+   "navn": "Retsplejelov for Færøerne",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Herved bekendtgøres retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/457",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Herved bekendtgøres retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/457",
+    "lovtidende": "LBK nr. 457 af 27/04/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+      "citat": "Herved bekendtgøres retsplejelov for Færøerne, lov nr. 964 af 26. juni 2020"
+     }
+    ]
+   },
+   "note": "Bærer domstolsordningen på Færøerne: Retten på Færøerne, Østre Landsret, Sø- og Handelsretten og Højesteret (§ 1).",
+   "krydsref_moenstre": [
+    "retsplejelov for Færøerne §"
+   ]
+  },
+  {
+   "id": "lov-tinglysningsloven",
+   "navn": "Lov om tinglysning (tinglysningsloven)",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Herved bekendtgøres lov om tinglysning, jf. lovbekendtgørelse nr. 1075 af 30. september 2014"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/285",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Herved bekendtgøres lov om tinglysning, jf. lovbekendtgørelse nr. 1075 af 30. september 2014"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/285",
+    "lovtidende": "LBK nr. 285 af 31/01/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Herved bekendtgøres lov om tinglysning, jf. lovbekendtgørelse nr. 1075 af 30. september 2014"
+     }
+    ]
+   },
+   "note": "Bærer tinglysningen: tingbogen (§ 7), kære af rettens afgørelser inden 2 uger (§ 36), videregivelse af registeroplysninger (§ 50 c) og Domstolsstyrelsens tilsyn med registrene (§ 50 d).",
+   "krydsref_moenstre": [
+    "tinglysningslovens §"
+   ]
+  },
+  {
+   "id": "bek-tinglysningssystemet-adgang",
+   "navn": "Bekendtgørelse om adgang til tinglysningssystemet og om tinglysningsmåden",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af bl.a. § 7, stk. 5, § 14, stk. 3, og § 50, stk. 1, i lov om tinglysning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "I medfør af § 7, stk. 5, § 8, stk. 3, § 14, stk. 3, § 42 f, stk. 4, § 42 l, stk. 4, § 45, stk. 2, § 49 b, stk. 5 og 6, § 49 c, stk. 5, § 49 d, stk. 5, 2. pkt., og stk. 6, § 50, stk. 1, og § 50 f, stk. 2, i lov om tinglysning"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2009/763",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Bekendtgørelse om adgang til tinglysningssystemet og om tinglysningsmåden"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2009/763",
+    "lovtidende": "BEK nr. 763 af 20/07/2009",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Bekendtgørelse om adgang til tinglysningssystemet og om tinglysningsmåden"
+     }
+    ]
+   },
+   "note": "Fastlægger, hvad tinglysningssystemet består af (§ 1), og adgangen til oplysningerne (§ 35). Ændret senest ved BEK nr. 1641 af 29/06/2021."
+  },
+  {
+   "id": "bek-tinglysningssystemet-tekniske-krav",
+   "navn": "Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 7, stk. 4, § 50, stk. 1, og § 50 d, stk. 1 og 3, i lov om tinglysning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+      "citat": "I medfør af § 7, stk. 4, § 50, stk. 1, og § 50 d, stk. 1 og 3, i lov om tinglysning"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1634",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+      "citat": "Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1634",
+    "lovtidende": "BEK nr. 1634 af 29/06/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+      "citat": "Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet"
+     }
+    ]
+   },
+   "note": "Fastlægger kravet om digital signatur ved opslag (§ 1, stk. 2) og de tekniske krav til dokumenter."
+  },
+  {
+   "id": "bek-bibeskaeftigelsesnaevnet-forretningsorden",
+   "navn": "Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsplejelovens § 47 f, stk. 1: nævnet fastsætter selv sin forretningsorden.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+      "citat": "Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+      "citat": "Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/138",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+      "citat": "Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/138",
+    "lovtidende": "BEK nr. 138 af 13/02/2007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+      "citat": "Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet"
+     }
+    ]
+   },
+   "note": "Retsinformations XML har kun metadata, ikke teksten; indholdet er derfor ikke beskrevet."
+  },
+  {
+   "id": "kilde-rigsretten-afgoerelser",
+   "navn": "Rigsrettens afgørelser (rigsretten.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Her findes afgørelser i rigsretssagen mod fhv. minister Inger Støjberg"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "dom",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "kendelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "retsbog",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Dom af 13. december 2021 Læs dommen her"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Kendelse om inhabilitet af 19. februar 2021 Læs kendelsen om inhabilitet her"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Retsbog fra retsmødet den 25. juni 2021 Læs retsbogen her"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Siden er en liste med links til afgørelserne. Retsbøger og dom i samme sag kan også læses i den digitale version af Rigsretstidende.",
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/media/of4lp4dn/rigsrettens-dom-af-13-december-2021.pdf",
+      "citat": "UDSKRIFT AF RIGSRETTENS DOMBOG RIGSRETTENS DOM afsagt mandag den 13. december 2021"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Dom af 13. december 2021 Læs dommen her"
+     },
+     {
+      "url": "https://rigsretten.dk/aktuelt/2023/9/rigsretstidende-digital/",
+      "citat": "Retsbøger og dom i sagen mod fhv. minister Inger Støjberg kan nu læses i den digitale version af Rigsretstidende"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "siden er sidst opdateret 13. december 2021",
+    "versionshistorik": "afgørelser fra 19. februar 2021 til 13. december 2021",
+    "belaeg": [
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Læs dommen her Sidst opdateret: 13. december 2021"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Kendelse om inhabilitet af 19. februar 2021"
+     },
+     {
+      "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+      "citat": "Dom af 13. december 2021 Læs dommen her"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Rigsrettens dom af",
+    "Rigsretstidende"
+   ],
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 1,
+    "begrundelse": "Seks dokumenter i én sag; frit tilgængelige PDF-filer."
+   },
+   "note": "Siden dækker sagen mod Inger Støjberg; ældre rigsretssager er ikke set dér."
+  },
+  {
+   "id": "kilde-tinglysningssystemet",
+   "navn": "Tinglysningssystemet: tingbogen, bilbogen, andelsboligbogen og personbogen (tinglysning.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 763 af 20/07/2009 § 1, stk. 1: tinglysningssystemet består af tingbogen, bilbogen, andelsboligbogen og personbogen, som føres elektronisk ved Tinglysningsretten.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Tinglysningssystemet består af tingbogen, bilbogen, andelsboligbogen og personbogen, som føres elektronisk ved Tinglysningsretten"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.tinglysning.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.tinglysning.dk/",
+      "citat": "Tinglysning.dk Loading... Siden loadede ikke som den skulle"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "opnås via Tinglysningsrettens internetportal eller ved brug af en systemopkobling godkendt af retten"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "tinglyst dokument vedrørende fast ejendom",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "tinglyst dokument vedrørende biler mv.",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "tinglyst dokument vedrørende andelsboliger mv.",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Dokumenter vedrørende fast ejendom tinglyses i tingbogen, dokumenter vedrørende biler mv. i bilbogen, dokumenter vedrørende andelsboliger mv. i andelsboligbogen"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "betalingsmur"
+    ],
+    "note": "Oplysningerne er offentligt tilgængelige, bortset fra personnumre (BEK 763/2009 § 35, stk. 1). Opslag i tingbogen og andelsboligbogen kræver digital signatur; udvalgte summariske oplysninger kan ses uden (BEK 1634/2021 § 1, stk. 2). Værdien betalingsmur betegner her kravet om log-in.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+      "citat": "Den digitale signatur skal endvidere anvendes ved adgang til oplysninger om tidligere foretagne tinglysninger, anmeldelser, opslag mv. (funktionen ”mine tinglysninger”), ved opslag i tingbogen og andelsboligbogen samt ved forespørgsel med personnummer og navn i personbogen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+      "citat": "kan der opnås adgang til udvalgte summariske oplysninger i tingbogen og andelsboligbogen uden anvendelse af digital signatur"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Oplysningerne i tinglysningssystemet er offentligt tilgængelige, jf. dog stk. 4. Dette gælder dog ikke oplysninger om personnumre"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Et tinglyst dokument forsynes med modtagelsestidspunkt og løbenummer (tinglysningslovens § 16, stk. 2).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Når dokumentet er tinglyst, forsynes det med oplysning om, at det er tinglyst, om modtagelsestidspunkt, samt om løbenummer"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Tinglysningslovens § 50 c, stk. 9: oplysninger, der videregives fra edb-registrene, må ikke anvendes med henblik på at skaffe nye kunder eller i øvrigt med henblik på andre formål end overdragelse, forsikring, retsforfølgning og retsforhold i øvrigt, belåning af fast ejendom og løsøre, kreditvurdering, fysisk råden over fast ejendom samt rådgivning i forbindelse med disse formål.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Oplysninger, der videregives fra edb-registrene, må ikke anvendes med henblik på at skaffe nye kunder eller i øvrigt med henblik på andre formål end overdragelse, forsikring, retsforfølgning og retsforhold i øvrigt, belåning af fast ejendom og løsøre, kreditvurdering, fysisk råden over fast ejendom samt rådgivning i forbindelse med disse formål"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "ved modtagelsen: dokumenter, der anmeldes til tinglysning, indføres i tingbogen ved modtagelsen (tinglysningslovens § 14, stk. 1)",
+    "versionshistorik": "Hver bog har et register over aktuelle dokumenter og et historisk register over slettede og aflyste dokumenter (BEK 763/2009 § 1, stk. 2).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+      "citat": "Dokumenter, der anmeldes til tinglysning, indføres ved modtagelsen i tingbogen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+      "citat": "Hver bog består af et register over aktuelle dokumenter og et historisk register over slettede og aflyste dokumenter"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "tingbogen",
+    "tinglyst servitut"
+   ],
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 5,
+    "begrundelse": "Oplysninger om enkelte ejendomme, ikke retspraksis; log-in og formålsbegrænsning i loven."
+   },
+   "note": "Register over rettigheder, ikke en samling af retspraksis. Tinglysningsrettens egne domme og kendelser er ikke fundet samlet et sted."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-grundloven",
+   "type": "hjemmel_for",
+   "to": "dom-rigsretten",
+   "beskrivelse": "Grundlovens § 59 har reglerne om, hvem der er medlemmer af Rigsretten. Rigsretten peger selv på grundlovens §§ 16, 59 og 60.",
+   "belaeg": [
+    {
+     "url": "https://rigsretten.dk/media/ptspb10n/notat-om-rigsrettens-sammensaetning.pdf",
+     "citat": "Reglerne om, hvem der er medlemmer af Rigsretten, og om konsekvenserne af, at et medlem er forhindret i at deltage i en konkret sag på grund af lovligt forfald eller inhabilitet, findes i grundlovens § 59 og rigsretslovens § 2, § 5 og § 6"
+    },
+    {
+     "url": "https://rigsretten.dk/rigsretssagen-mod-fhv-minister-inger-stoejberg/love-af-betydning-for-rigsretten/",
+     "citat": "Love af betydning for Rigsretten Grundloven (se navnlig §§ 16, 59 og 60) Rigsretsloven Ministeransvarlighedsloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-rigsretsloven",
+   "type": "hjemmel_for",
+   "to": "dom-rigsretten",
+   "beskrivelse": "Rigsretsloven regulerer sammen med retsplejeloven proceduren for behandling af en rigsretssag.",
+   "belaeg": [
+    {
+     "url": "https://rigsretten.dk/alle-emner/om-rigsretten/",
+     "citat": "Proceduren for behandling af en rigsretssag er reguleret i rigsretsloven og retsplejeloven"
+    },
+    {
+     "url": "https://rigsretten.dk/media/ptspb10n/notat-om-rigsrettens-sammensaetning.pdf",
+     "citat": "Reglerne om, hvem der er medlemmer af Rigsretten, og om konsekvenserne af, at et medlem er forhindret i at deltage i en konkret sag på grund af lovligt forfald eller inhabilitet, findes i grundlovens § 59 og rigsretslovens § 2, § 5 og § 6"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-rigsretsloven",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1986/641",
+     "citat": "Justitsmin. j.nr. L.A. 1986-512-7 Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "dom-rigsretten",
+   "type": "udsteder",
+   "to": "kilde-rigsretten-afgoerelser",
+   "beskrivelse": "Rigsretten offentliggør afgørelser på sin egen hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/",
+     "citat": "Rigsrettens afgørelser Her findes afgørelser i rigsretssagen mod fhv. minister Inger Støjberg"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-bibeskaeftigelsesnaevnet",
+   "beskrivelse": "Nævnet er et af de råd, nævn og udvalg, som Justitsministeriet oplyser hører under ministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+     "citat": "Bibeskæftigelsesnævnet varetager en række opgaver vedrørende dommeres bibeskæftigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "naevn-bibeskaeftigelsesnaevnet",
+   "beskrivelse": "§ 47 a giver nævnet kompetencen til at tillade fast indtægtsgivende bibeskæftigelse; § 47 e fastlægger sammensætningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "eller hvis dommerens varetagelse af hvervet tillades af Bibeskæftigelsesnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bibeskæftigelsesnævnet består af 7 medlemmer: Præsidenten for Højesteret (formand)"
+    }
+   ]
+  },
+  {
+   "from": "naevn-bibeskaeftigelsesnaevnet",
+   "type": "udsteder",
+   "to": "bek-bibeskaeftigelsesnaevnet-forretningsorden",
+   "beskrivelse": "Nævnet fastsætter selv sin forretningsorden (retsplejelovens § 47 f, stk. 1), og Retsinformation angiver Bibeskæftigelsesnævnet ved underskriften.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+     "citat": "Torben Melchior Bibeskæftigelsesnævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "bek-bibeskaeftigelsesnaevnet-forretningsorden",
+   "beskrivelse": "§ 47 f, stk. 1: Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+     "citat": "Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-bibeskaeftigelsesnaevnet-forretningsorden",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/138",
+     "citat": "Bibeskæftigelsesnævnet, j.nr. BN-2007-04-1 Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-retsplejeloven-for-groenland",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for loven, og ministeriet satte dele af en ændringslov til den i kraft ved BEK nr. 921 af 27/10/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Justitsmin., j.nr. 2025-05794 Justitsministeriet Bekendtgørelse af retsplejelov for Grønland"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/921",
+     "citat": "Nicolai Wammen Lennart Houmann Justitsministeriet Justitsmin., j.nr. 2024-02620 Justitsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/921",
+     "citat": "§ 1. § 2, nr. 4, 6 og 8, og §§ 5 og 6 i lov nr. 414 af 25. april 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "dom-groenlands-landsret",
+   "beskrivelse": "§ 1 gør Grønlands Landsret til en af de almindelige domstole; § 7, stk. 1, fastlægger sammensætningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Grønlands Landsret består af 2 landsdommere, heraf 1 administrerende landsdommer"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "dom-retten-i-groenland",
+   "beskrivelse": "§ 1 gør Retten i Grønland til en af de almindelige domstole; § 5, stk. 1, fastlægger sammensætningen og § 57 sagsområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Retten i Grønland består af 2 dommere, heraf 1 administrerende dommer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Retten i Grønland er 1. instans for civile retssager, jf. § 54, nr. 1, sager om prøvelse af administrativt bestemt frihedsberøvelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/414",
+     "citat": "I § 55 og § 57, stk. 1, indsættes efter »lovgivningen«: », herunder arveloven, lov om skifte af dødsboer og lov om ægtefælleskifte m.v.,«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/921",
+     "citat": "§ 1. § 2, nr. 4, 6 og 8, og §§ 5 og 6 i lov nr. 414 af 25. april 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "dom-kredsretterne-i-groenland",
+   "beskrivelse": "§ 1 gør kredsretterne til en del af de almindelige domstole; § 3, stk. 1, fastlægger sammensætningen og § 55 sagsområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "De almindelige domstole er kredsretterne, Retten i Grønland, Grønlands Landsret og Højesteret"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Hver kredsret består af en eller flere kredsdommere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Kredsretterne er 1. instans for kriminalsager, jf. § 54, nr. 2, skiftesager, jf. § 54, nr. 3, sager om umyndiggørelse og værgemål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/414",
+     "citat": "I § 55 og § 57, stk. 1, indsættes efter »lovgivningen«: », herunder arveloven, lov om skifte af dødsboer og lov om ægtefælleskifte m.v.,«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/921",
+     "citat": "§ 1. § 2, nr. 4, 6 og 8, og §§ 5 og 6 i lov nr. 414 af 25. april 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-groenland",
+   "type": "hjemmel_for",
+   "to": "raad-dommerraadet-i-groenland",
+   "beskrivelse": "§ 10, stk. 1, opretter Dommerrådet og fastlægger dets opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Der oprettes et dommerråd, som 1) træffer afgørelse om ansættelse af kandidater til kredsdommerstillinger"
+    }
+   ]
+  },
+  {
+   "from": "dom-groenlands-landsret",
+   "type": "klageinstans",
+   "to": "dom-kredsretterne-i-groenland",
+   "beskrivelse": "Retsplejelov for Grønland § 494, stk. 1 (civile sager), og § 534, stk. 1 (kriminalsager): domme fra en kredsret kan ankes til Grønlands Landsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Domme, der er afsagt af en kredsret eller af Retten i Grønland, kan ankes til Grønlands Landsret af en part, der ved dommen ikke har fået fuldt medhold i sin påstand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Domme, der er afsagt af en kredsret eller Retten i Grønland, kan ankes til Grønlands Landsret af tiltalte eller af anklagemyndigheden"
+    }
+   ]
+  },
+  {
+   "from": "dom-groenlands-landsret",
+   "type": "klageinstans",
+   "to": "dom-retten-i-groenland",
+   "beskrivelse": "Retsplejelov for Grønland § 494, stk. 1 (civile sager), og § 534, stk. 1 (kriminalsager): domme fra Retten i Grønland kan ankes til Grønlands Landsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Domme, der er afsagt af en kredsret eller af Retten i Grønland, kan ankes til Grønlands Landsret af en part, der ved dommen ikke har fået fuldt medhold i sin påstand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Domme, der er afsagt af en kredsret eller Retten i Grønland, kan ankes til Grønlands Landsret af tiltalte eller af anklagemyndigheden"
+    }
+   ]
+  },
+  {
+   "from": "dom-hoejesteret",
+   "type": "klageinstans",
+   "to": "dom-groenlands-landsret",
+   "beskrivelse": "Retsplejelov for Grønland § 60: Højesteret behandler sager, som Grønlands Landsret har afgjort som 2. instans, med Procesbevillingsnævnets tilladelse, og sager, som landsretten har afgjort som 1. instans.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Højesteret behandler de sager, som er afgjort af Grønlands Landsret som 2. instans, og som med Procesbevillingsnævnets tilladelse kan indbringes for Højesteret som 3. instans"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1007",
+     "citat": "Højesteret behandler endvidere de sager, som er afgjort af Grønlands Landsret som 1. instans"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-retsplejeloven-for-faeroeerne",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for loven, og ministeriet udstedte BEK nr. 552 af 15/06/2026 i medfør af den.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Justitsmin., j.nr. 2025-02451 Justitsministeriet Bekendtgørelse af retsplejelov for Færøerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/552",
+     "citat": "I medfør af § 1097 i retsplejelov for Færøerne, jf. lovbekendtgørelse nr. 457 af 27. april 2025, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/552",
+     "citat": "Nicolai Wammen Niels Dam Dengsøe Petersen Justitsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-faeroeerne",
+   "type": "hjemmel_for",
+   "to": "dom-retten-paa-faeroeerne",
+   "beskrivelse": "§ 6 fastlægger retskredsen og rettens sammensætning, og § 8, stk. 1, dens virkekreds.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Færøerne udgør en retskreds under Østre Landsrets kreds. Stk. 2. Retten på Færøerne består af 1 sorenskriver (præsident) og mindst 1 anden dommer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Retten på Færøernes virkekreds omfatter behandling og påkendelse af retssager i 1. instans"
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven-for-faeroeerne",
+   "type": "hjemmel_for",
+   "to": "raad-dommerudnaevnelsesraadet-for-faeroeerne",
+   "beskrivelse": "§ 58, stk. 1, giver rådet opgaven med at indstille til dommerstillinger ved Retten på Færøerne; § 59 fastlægger sammensætningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Dommerudnævnelsesrådet for Færøerne afgiver indstilling til justitsministeren om besættelse af stillinger ved Retten på Færøerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Dommerudnævnelsesrådet for Færøerne består af 6 medlemmer"
+    }
+   ]
+  },
+  {
+   "from": "dom-landsretterne",
+   "type": "klageinstans",
+   "to": "dom-retten-paa-faeroeerne",
+   "beskrivelse": "Østre Landsret er ankeinstans: retsplejelov for Færøerne § 402, stk. 1 (borgerlige sager; krav på højst 20.000 kr. kræver Procesbevillingsnævnets tilladelse), og § 951 (straffesager).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Domme afsagt af Retten på Færøerne kan af parterne ankes til Østre Landsret. Angår sagen krav, der efter påstanden har en økonomisk værdi af højst 20.000 kr., kan dommen kun ankes med Procesbevillingsnævnets tilladelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/457",
+     "citat": "Retten på Færøernes domme i straffesager kan ankes til Østre Landsret af anklagemyndigheden eller af tiltalte"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-tinglysningsloven",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+     "citat": "Justitsministeriet Bekendtgørelse af lov om tinglysning Herved bekendtgøres lov om tinglysning"
+    }
+   ]
+  },
+  {
+   "from": "lov-tinglysningsloven",
+   "type": "hjemmel_for",
+   "to": "dom-tinglysningsretten",
+   "beskrivelse": "§ 49 d, stk. 1: Tinglysningsretten meddeler autorisation som anmelder. § 50 c, stk. 10: ansøgning om ekstern terminaladgang indgives til Tinglysningsretten.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+     "citat": "Autorisation som anmelder meddeles af Tinglysningsretten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+     "citat": "Ansøgning om tilladelse til at etablere ekstern terminaladgang indgives til Tinglysningsretten"
+    }
+   ]
+  },
+  {
+   "from": "lov-tinglysningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-tinglysningssystemet-adgang",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af bl.a. § 7, stk. 5, § 14, stk. 3, og § 50, stk. 1, i lov om tinglysning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+     "citat": "I medfør af § 7, stk. 5, § 8, stk. 3, § 14, stk. 3, § 42 f, stk. 4, § 42 l, stk. 4, § 45, stk. 2, § 49 b, stk. 5 og 6, § 49 c, stk. 5, § 49 d, stk. 5, 2. pkt., og stk. 6, § 50, stk. 1, og § 50 f, stk. 2, i lov om tinglysning"
+    }
+   ]
+  },
+  {
+   "from": "lov-tinglysningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-tinglysningssystemet-tekniske-krav",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 7, stk. 4, § 50, stk. 1, og § 50 d, stk. 1 og 3, i lov om tinglysning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+     "citat": "I medfør af § 7, stk. 4, § 50, stk. 1, og § 50 d, stk. 1 og 3, i lov om tinglysning"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-tinglysningssystemet-adgang",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+     "citat": "Justitsministeriet Justitsmin.,\nLovafdelingen, j.nr. 2009-7010-0103 Justitsministeriet Bekendtgørelse om adgang til tinglysningssystemet og om tinglysningsmåden"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-tinglysningssystemet-tekniske-krav",
+   "beskrivelse": "Retsinformation fører Justitsministeriet som ministerium for bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1634",
+     "citat": "Justitsmin., j.nr. 2021-708-0002 Justitsministeriet Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet"
+    }
+   ]
+  },
+  {
+   "from": "bek-tinglysningssystemet-adgang",
+   "type": "hjemmel_for",
+   "to": "kilde-tinglysningssystemet",
+   "beskrivelse": "§ 1, stk. 1, fastlægger, hvad tinglysningssystemet består af; § 35 regulerer adgangen til oplysningerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+     "citat": "Tinglysningssystemet består af tingbogen, bilbogen, andelsboligbogen og personbogen, som føres elektronisk ved Tinglysningsretten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+     "citat": "Oplysningerne i tinglysningssystemet er offentligt tilgængelige, jf. dog stk. 4"
+    }
+   ]
+  },
+  {
+   "from": "dom-tinglysningsretten",
+   "type": "udsteder",
+   "to": "kilde-tinglysningssystemet",
+   "beskrivelse": "Tinglysningsretten fører tingbogen, bilbogen, andelsboligbogen og personbogen elektronisk (BEK nr. 763 af 20/07/2009 § 1, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/763",
+     "citat": "Tinglysningssystemet består af tingbogen, bilbogen, andelsboligbogen og personbogen, som føres elektronisk ved Tinglysningsretten"
+    }
+   ]
+  },
+  {
+   "from": "sty-domstolsstyrelsen",
+   "type": "tilsyn",
+   "to": "kilde-tinglysningssystemet",
+   "beskrivelse": "Tinglysningslovens § 50 d, stk. 2: Domstolsstyrelsen fører tilsyn med tinglysningsregistrene, og styrelsens afgørelser er endelige.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/285",
+     "citat": "Domstolsstyrelsen fører tilsyn med tinglysningsregistrene. Domstolsstyrelsens afgørelser er endelige"
+    }
+   ]
+  },
+  {
+   "from": "naevn-procesbevillingsnaevnet",
+   "type": "klageinstans",
+   "to": "sty-civilstyrelsen",
+   "beskrivelse": "Retsplejelovens § 22, stk. 2, og § 328, stk. 6: Civilstyrelsens afslag på fri proces kan påklages til Procesbevillingsnævnet inden 4 uger. Nævnets afgørelse kan ikke påklages til en højere myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fri-proces/ofte-stillede-spoergsmaal/klage-over-civilstyrelsens-afgoerelser",
+     "citat": "Du kan klage over Civilstyrelsens afslag på fri proces til Procesbevillingsnævnet"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fri-proces/ofte-stillede-spoergsmaal/klage-over-civilstyrelsens-afgoerelser",
+     "citat": "Du kan ikke klage over Procesbevillingsnævnets afgørelser til en højere myndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Afslås fri proces, kan afslaget påklages til Procesbevillingsnævnet inden 4 uger efter, at ansøgeren har fået meddelelse om afslaget"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Procesbevillingsnævnet behandler endvidere klager over afslag på fri proces efter regler i denne lov"
+    }
+   ]
+  },
+  {
+   "from": "dom-den-saerlige-klageret",
+   "type": "klageinstans",
+   "to": "dom-domstolene",
+   "beskrivelse": "Retsplejelovens § 48 a, stk. 1: en advarsel, som retspræsidenten har meddelt en dommer efter § 48, kan påklages til Den Særlige Klageret inden 4 uger. § 737: afgørelser om at afvise en valgt forsvarer kan påkæres til klageretten inden en uge, og klagerettens afgørelse om forsvareren kan ikke appelleres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "En advarsel meddelt efter § 48, stk. 1, kan påklages til Den Særlige Klageret af den dommer, som advarslen er rettet mod. Klagen skal være indgivet, inden 4 uger efter at dommeren er blevet meddelt advarslen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Sager efter stk. 1 behandles af rettens præsident"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Afgørelse om at afvise en valgt forsvarer i medfør af § 730, stk. 3, 1. pkt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "kan påkæres til Den Særlige Klageret inden en uge efter, at afgørelsen er meddelt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Den Særlige Klagerets afgørelse kan ikke appelleres"
+    }
+   ]
+  },
+  {
+   "from": "dom-hoejesteret",
+   "type": "klageinstans",
+   "to": "dom-den-saerlige-klageret",
+   "beskrivelse": "Retsplejelovens § 48 a, stk. 6: stadfæster eller ændrer klageretten en advarsel, kan afgørelsen indbringes for Højesteret efter reglerne om kære i borgerlige sager.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Lyder klagerettens afgørelse på stadfæstelse eller ændring af advarslen, kan afgørelsen indbringes for Højesteret efter reglerne om kære i borgerlige sager"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-dommerudnaevnelsesraadet",
+   "beskrivelse": "Rådet er et af de råd, nævn og udvalg, som Justitsministeriet oplyser hører under ministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dommerudnaevnelsesraadet/",
+     "citat": "Dommerudnævnelsesrådet afgiver indstilling til justitsministeren om besættelse af stillinger som højesteretsdommer"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-procesbevillingsnaevnet",
+   "beskrivelse": "Nævnet er et af de råd, nævn og udvalg, som Justitsministeriet oplyser hører under ministeriets område. Det er et uafhængigt organ og hører bevillingsmæssigt og administrativt under Domstolsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/",
+     "citat": "Du finder på siden her en liste med råd, nævn og udvalg, som hører under Justitsministeriets område"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/procesbevillingsnaevnet/",
+     "citat": "Procesbevillingsnævnet er et uafhængigt organ, der hverken er en del af domstolssystemet eller en forvaltningsmyndighed"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/procesbevillingsnaevnet/",
+     "citat": "Bevillingsmæssigt og administrativt hører Procesbevillingsnævnet under Domstolsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "dom-soe-og-handelsretten",
+   "type": "udsteder",
+   "to": "kilde-domsdatabasen",
+   "beskrivelse": "Domme fra Sø- og Handelsretten offentliggøres i Domsdatabasen, hvor de er prioriteret sammen med domme fra Højesteret og landsretterne.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter, det vil sige domme fra Højesteret, landsretterne og Sø- og Handelsretten"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-procesbevillingsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens kapitel 1 a. § 22, stk. 1: nævnet behandler ansøgninger om anden- og tredjeinstansbevilling. § 22, stk. 2: nævnet behandler klager over afslag på fri proces og afslag på retshjælp efter lov om retshjælp til indgivelse og førelse af klagesager for internationale klageorganer. § 23, stk. 1: nævnet består af 5 medlemmer med en højesteretsdommer som formand. § 26, stk. 3: Domstolsstyrelsen varetager nævnets bevillingsmæssige og administrative forhold.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Procesbevillingsnævnet behandler ansøgninger om meddelelse af anden- og tredjeinstansbevilling efter regler i denne lov og anden lovgivning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Procesbevillingsnævnet behandler endvidere klager over afslag på fri proces efter regler i denne lov og afslag på retshjælp efter lov om retshjælp til indgivelse og førelse af klagesager for internationale klageorganer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Nævnet består af 5 medlemmer, en højesteretsdommer (formand), en landsdommer, en byretsdommer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Domstolsstyrelsen varetager Procesbevillingsnævnets bevillingsmæssige og administrative forhold"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Egne sider for domstole og nævn på domstol.dk",
+   "type": "andet",
+   "beskrivelse": "domstol.dk svarer HTTP 403 på automatiske opslag. Adressen (url) er derfor ikke udfyldt for de grønlandske retter, Dommerrådet i Grønland, Retten på Færøerne og Dommerudnævnelsesrådet for Færøerne, og den står fortsat som ikke fundet for Sø- og Handelsretten, Tinglysningsretten, Den Særlige Klageret og Dommerudnævnelsesrådet. www.procesbevillingsnaevnet.dk viderestiller også til domstol.dk. For Bibeskæftigelsesnævnet er Justitsministeriets side om nævnet brugt som url.",
+   "noder": [
+    "naevn-bibeskaeftigelsesnaevnet",
+    "dom-groenlands-landsret",
+    "dom-retten-i-groenland",
+    "dom-kredsretterne-i-groenland",
+    "raad-dommerraadet-i-groenland",
+    "dom-retten-paa-faeroeerne",
+    "raad-dommerudnaevnelsesraadet-for-faeroeerne",
+    "dom-soe-og-handelsretten",
+    "dom-tinglysningsretten",
+    "dom-den-saerlige-klageret",
+    "raad-dommerudnaevnelsesraadet",
+    "naevn-procesbevillingsnaevnet"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/procesbevillingsnaevnet/"
+   ]
+  },
+  {
+   "emne": "Afgørelsessamlinger på domstol.dk",
+   "type": "ikke-fundet",
+   "beskrivelse": "En søgning viser årsberetninger fra Procesbevillingsnævnet og Bibeskæftigelsesnævnet og enkelte kendelser fra Den Særlige Klageret som PDF på domstol.dk. Siderne er ikke åbnet, fordi domstol.dk svarer HTTP 403, så samlingerne er ikke oprettet som dokumentkilder.",
+   "noder": [
+    "naevn-procesbevillingsnaevnet",
+    "naevn-bibeskaeftigelsesnaevnet",
+    "dom-den-saerlige-klageret"
+   ],
+   "kilder": []
+  },
+  {
+   "emne": "Genbrugsvilkår og nummersystem for Rigsrettens afgørelser",
+   "type": "uklart",
+   "beskrivelse": "rigsretten.dk viser ingen vilkår for genbrug på de sider, der er åbnet, og siden angiver kun afgørelserne med type og dato.",
+   "noder": [
+    "kilde-rigsretten-afgoerelser"
+   ],
+   "kilder": [
+    "https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/"
+   ]
+  },
+  {
+   "emne": "Afgift for opslag i tinglysningssystemet",
+   "type": "uklart",
+   "beskrivelse": "BEK nr. 763 af 20/07/2009 § 35, stk. 2, henviser til de afgifter, der er fastsat i retsafgiftsloven. Det er ikke undersøgt, om opslag koster noget efter den gældende lov om retsafgifter.",
+   "noder": [
+    "kilde-tinglysningssystemet"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2009/763"
+   ]
+  },
+  {
+   "emne": "Ressort for Dommerrådet i Grønland og Dommerudnævnelsesrådet for Færøerne",
+   "type": "uklart",
+   "beskrivelse": "Justitsministeriets liste over råd og nævn nævner ingen af de to råd; ministerium er derfor sat til ingen.",
+   "noder": [
+    "raad-dommerraadet-i-groenland",
+    "raad-dommerudnaevnelsesraadet-for-faeroeerne"
+   ],
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/"
+   ]
+  }
+ ],
+ "noter": "Listen over instanser er retsplejeloven (LBK nr. 1330 af 15/12/2026): § 1 (de almindelige domstole), § 1 a (Den Særlige Klageret), kapitel 1 a (Procesbevillingsnævnet), § 43 a (Dommerudnævnelsesrådet) og § 47 e (Bibeskæftigelsesnævnet), samt lov om Domstolsstyrelsen. Justitsministeriets liste over råd, nævn og udvalg (https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/) er brugt til ressort. Registry'et havde allerede alle de instanser, opgaven nævner; kun Bibeskæftigelsesnævnet manglede fra retsplejeloven. De øvrige nye instanser er Rigsretten og domstolene og dommerrådene i Grønland og på Færøerne.\n\nIkke oprettet, og hvorfor: (1) Dommerudnævnelsesrådet vedrørende internationale dommerstillinger, Rådet for Grønlands Retsvæsen (retsplejelov for Grønland § 742), Retsplejerådet, Konkursrådet og de øvrige råd på ministeriets liste overlades til batchen justits, så de ikke oprettes to gange. Bibeskæftigelsesnævnet kan også være leveret dér (id her: naevn-bibeskaeftigelsesnaevnet). (2) Familieretten, fogedretten og skifteretten er funktioner i byretten; registry'et fører i forvejen familierettens prøvelse på dom-byretterne. (3) Den fælles patentdomstol er en international domstol. (4) Forretningsordenerne for Procesbevillingsnævnet (BEK nr. 294 af 25/03/2019) og Dommerudnævnelsesrådet (BEK nr. 589 af 21/06/1999) er enkeltbekendtgørelser for instanser, der findes i forvejen. (5) Tjenestemandsretten er ikke undersøgt.\n\nForslag til eksisterende noder: raad-dommerudnaevnelsesraadet har ministerium ingen; ministeriets egen liste bærer nu min-justits (se ressortkanten). Kanterne fra dom-byretterne, dom-landsretterne og dom-hoejesteret til kilde-domsdatabasen (udsteder) er kun sandsynlige; siden https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/ nævner dem udtrykkeligt. svage_kanter i batchfilen er tom, så de er ikke leveret igen.\n\nRessort: for lov-tinglysningsloven, de to bekendtgørelser om tinglysningssystemet, lov-rigsretsloven og Bibeskæftigelsesnævnets forretningsorden hviler ressortkanten på ministeriet i Retsinformations metadata. Dokumenterne er ældre end regeringen af 3. juni 2026, og der er ikke fundet en nyere kilde for netop dem.\n\nIntegration af runde 12 (23/12/2026): feltet naevn-bibeskaeftigelsesnaevnet.url er hentet fra batchen justits med citater og dom (baerer); noten på naevn-bibeskaeftigelsesnaevnet er rettet til, så den passer med de øvrige batches; hullet om domstol.dk nævner nu, at Bibeskæftigelsesnævnet har Justitsministeriets side som url."
+}

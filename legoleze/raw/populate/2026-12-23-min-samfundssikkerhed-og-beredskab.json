@@ -1,0 +1,465 @@
+{
+ "omraade": "samfundssikkerhed-og-beredskab",
+ "noder": [
+  {
+   "id": "org-danpilot",
+   "navn": "DanPilot",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Danpilot § 1: Danpilot etableres som en selvstændig offentlig virksomhed; § 2: formålet er at foretage lodsninger som bestemt i lodsloven.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+      "citat": "Danpilot etableres som en selvstændig offentlig virksomhed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+      "citat": "Virksomhedens formål er at foretage lodsninger som bestemt i lodsloven."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.danpilot.dk/da-dk",
+    "belaeg": [
+     {
+      "url": "https://www.danpilot.dk/da-dk",
+      "citat": "DanPilot er hele Danmarks lodseri"
+     }
+    ]
+   },
+   "note": "Statens lodseri. Lov om Danpilot §§ 4 og 12 nævner stadig erhvervs- og vækstministeren som ejer og tilsyn; ministeriets egen side fører virksomheden under Ministeriet for Samfundssikkerhed og Beredskab."
+  },
+  {
+   "id": "org-dansk-dekommissionering",
+   "navn": "Dansk Dekommissionering",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Statslig virksomhed, etableret i 2003; virket er fastlagt bl.a. gennem folketingsbeslutning B 48 (2003) og B 90 (2018).",
+    "belaeg": [
+     {
+      "url": "https://dekom.dk/organisationen/",
+      "citat": "DD er en statslig virksomhed, etableret i 2003, som nu hører under ministeriet for Samfundssikkerhed og Beredskab."
+     },
+     {
+      "url": "https://dekom.dk/organisationen/",
+      "citat": "Folketingsbeslutning B 48 (2003)"
+     },
+     {
+      "url": "https://dekom.dk/organisationen/",
+      "citat": "Folketingsbeslutning B 90 (2018)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://dekom.dk/organisationen/",
+    "belaeg": [
+     {
+      "url": "https://dekom.dk/organisationen/",
+      "citat": "DD er en statslig virksomhed, etableret i 2003, som nu hører under ministeriet for Samfundssikkerhed og Beredskab."
+     }
+    ]
+   },
+   "note": "Demonterer de nukleare anlæg på Risø og modtager og opbevarer radioaktivt affald."
+  },
+  {
+   "id": "raad-cybersikkerhedsraadet",
+   "navn": "Cybersikkerhedsrådet",
+   "type": "råd",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Nedsat efter politisk aftale i 2019 og videreført ved aftalen fra juni 2021 (ikke ved lov). Rådet rådgiver regeringen om digital sikkerhed.",
+    "belaeg": [
+     {
+      "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+      "citat": "besluttede parterne bag forsvarsforliget i 2019 at nedsætte et offentlig-privat Cybersikkerhedsråd"
+     },
+     {
+      "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+      "citat": "besluttede regeringen og forsvarsforligskredsen at videreføre Cybersikkerhedsrådet"
+     },
+     {
+      "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+      "citat": "Cybersikkerhedsrådet rådgiver regeringen om, hvordan den digitale sikkerhed styrkes og bidrager til videndeling mellem myndigheder, erhvervsliv og forskningsverden."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "anbefaling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+      "citat": "Komme med anbefalinger til regeringen og erhvervslivet, som skal bidrage til et generelt løft af den digitale sikkerhed i dansk erhvervsliv"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+    "belaeg": [
+     {
+      "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+      "citat": "Cybersikkerhedsrådet rådgiver regeringen om, hvordan den digitale sikkerhed styrkes og bidrager til videndeling mellem myndigheder, erhvervsliv og forskningsverden."
+     }
+    ]
+   },
+   "note": "Et nyt råd nedsættes for perioden fra 2027 (meddelt 17/12/2026). Sekretariat i Styrelsen for Samfundssikkerhed."
+  },
+  {
+   "id": "naevn-disciplinaernaevnet-redningsberedskabet",
+   "navn": "Disciplinarnævnet i redningsberedskabet",
+   "type": "nævn",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Beredskabslovens § 65, stk. 1 og 3: afgør sager om pålagte disciplinarmidler; dommer som formand og to andre medlemmer.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Den, der er blevet pålagt et disciplinarmiddel, kan forlange sagen forelagt for et disciplinarnævn til afgørelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Disciplinarnævnet består af en dommer som formand samt to andre medlemmer"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Den, der er blevet pålagt et disciplinarmiddel, kan forlange sagen forelagt for et disciplinarnævn til afgørelse."
+     }
+    ]
+   },
+   "note": "Loven giver ikke nævnet et egennavn. Ingen egen side fundet. Gælder efter § 67 også befalingsmænd og kontraktansatte menige."
+  },
+  {
+   "id": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+   "navn": "Ankenævnet for disciplinarsager i redningsberedskabet",
+   "type": "klagenævn",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Beredskabslovens § 65, stk. 2 og 4: ankenævn over disciplinarnævnet, oprettet af ministeren for samfundssikkerhed og beredskab, med en landsdommer som formand.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Disciplinarnævnets afgørelse kan såvel af den, der er blevet pålagt et disciplinarmiddel, som af den, der har pålagt disciplinarmidlet, forlanges forelagt et ankenævn til afgørelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Ankenævnet, der oprettes af ministeren for samfundssikkerhed og beredskab, består af en formand og to andre medlemmer. Formanden skal være landsdommer."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "Kan ikke indbringes for domstolene eller ministeren (§ 65, stk. 2)."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Disciplinarnævnets afgørelse kan såvel af den, der er blevet pålagt et disciplinarmiddel, som af den, der har pålagt disciplinarmidlet, forlanges forelagt et ankenævn til afgørelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+      "citat": "Ankenævnets afgørelse kan ikke indbringes for domstolene eller ministeren for samfundssikkerhed og beredskab."
+     }
+    ]
+   },
+   "note": "Loven giver ikke nævnet et egennavn. Ingen egen side fundet."
+  },
+  {
+   "id": "lov-danpilot",
+   "navn": "Lov om Danpilot",
+   "type": "lov",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+      "citat": "Lov om Danpilot VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/600",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+      "citat": "Lov om Danpilot VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/600",
+    "lovtidende": "LOV nr. 600 af 12/06/2013",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+      "citat": "Lov om Danpilot 2013 2013-06-12 2013-06-12 2026-02-20 Valid 600 Lovtidende A 2013-06-12"
+     }
+    ]
+   },
+   "note": "Ændret bl.a. ved lov nr. 725 af 25/06/2014."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "org-danpilot",
+   "beskrivelse": "Selvstændig offentlig virksomhed under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Der henhører ud over de to styrelser to virksomheder under ministeriet: Den statslige virksomhed, Dansk Dekommissionering, og den selvstændige, offentlige virksomhed, DanPilot."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "org-dansk-dekommissionering",
+   "beskrivelse": "Statslig virksomhed under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Der henhører ud over de to styrelser to virksomheder under ministeriet: Den statslige virksomhed, Dansk Dekommissionering, og den selvstændige, offentlige virksomhed, DanPilot."
+    },
+    {
+     "url": "https://dekom.dk/organisationen/",
+     "citat": "DD er en statslig virksomhed, etableret i 2003, som nu hører under ministeriet for Samfundssikkerhed og Beredskab."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "raad-cybersikkerhedsraadet",
+   "beskrivelse": "Rådet sekretariatsbetjenes af Styrelsen for Samfundssikkerhed, som er en styrelse under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+     "citat": "Rådet sekretariatsbetjenes af medarbejdere fra Styrelsen for Samfundssikkerhed."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "naevn-disciplinaernaevnet-redningsberedskabet",
+   "beskrivelse": "Nævn for redningsberedskabet, som hører under ministeriets område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Den, der er blevet pålagt et disciplinarmiddel, kan forlange sagen forelagt for et disciplinarnævn til afgørelse."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Beredskabsstyrelsen har ansvar for det statslige redningsberedskab og fører tilsyn med, rådgiver og assisterer de kommunale beredskaber."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+   "beskrivelse": "Ankenævnet oprettes af ministeren for samfundssikkerhed og beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Ankenævnet, der oprettes af ministeren for samfundssikkerhed og beredskab, består af en formand og to andre medlemmer. Formanden skal være landsdommer."
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/beredskabsstyrelsen/",
+     "citat": "Beredskabsstyrelsen har ansvar for det statslige redningsberedskab og fører tilsyn med, rådgiver og assisterer de kommunale beredskaber."
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-danpilot",
+   "beskrivelse": "Loven om DanPilot; virksomheden hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+     "citat": "Lov om Danpilot VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Der henhører ud over de to styrelser to virksomheder under ministeriet: Den statslige virksomhed, Dansk Dekommissionering, og den selvstændige, offentlige virksomhed, DanPilot."
+    }
+   ]
+  },
+  {
+   "from": "lov-danpilot",
+   "type": "hjemmel_for",
+   "to": "org-danpilot",
+   "beskrivelse": "§ 1 etablerer virksomheden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/600",
+     "citat": "Danpilot etableres som en selvstændig offentlig virksomhed."
+    }
+   ]
+  },
+  {
+   "from": "lov-lodsloven",
+   "type": "hjemmel_for",
+   "to": "org-danpilot",
+   "beskrivelse": "Lodslovens § 19 pålægger DanPilot at stille lods til rådighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+     "citat": "forpligtet til at stille lods til rådighed for skibe, som ønsker det, eller som er omfattet af lodspligt"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-disciplinaernaevnet-redningsberedskabet",
+   "beskrivelse": "§ 65, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Den, der er blevet pålagt et disciplinarmiddel, kan forlange sagen forelagt for et disciplinarnævn til afgørelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+   "beskrivelse": "§ 65, stk. 2 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Disciplinarnævnets afgørelse kan såvel af den, der er blevet pålagt et disciplinarmiddel, som af den, der har pålagt disciplinarmidlet, forlanges forelagt et ankenævn til afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Ankenævnet, der oprettes af ministeren for samfundssikkerhed og beredskab, består af en formand og to andre medlemmer. Formanden skal være landsdommer."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+   "type": "klageinstans",
+   "to": "naevn-disciplinaernaevnet-redningsberedskabet",
+   "beskrivelse": "Beredskabslovens § 65, stk. 2: disciplinarnævnets afgørelse kan forelægges ankenævnet; frist 4 uger (§ 66, stk. 2); ankenævnets afgørelse kan ikke indbringes for domstolene eller ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Disciplinarnævnets afgørelse kan såvel af den, der er blevet pålagt et disciplinarmiddel, som af den, der har pålagt disciplinarmidlet, forlanges forelagt et ankenævn til afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Et disciplinarmiddel skal indbringes for disciplinarnævnet eller ankenævnet inden 4 uger efter, at klageren har fået meddelelse om disciplinarmidlet henholdsvis om disciplinarnævnets afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Ankenævnets afgørelse kan ikke indbringes for domstolene eller ministeren for samfundssikkerhed og beredskab."
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-dansk-dekommissionering",
+   "beskrivelse": "Virksomheden er underlagt tilsyn fra Beredskabsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/organisationen/",
+     "citat": "Vi er underlagt tilsyn fra Sundhedsstyrelsen, Strålebeskyttelse og fra Beredskabsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "sty-sundhedsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-dansk-dekommissionering",
+   "beskrivelse": "Virksomheden er underlagt tilsyn fra Sundhedsstyrelsen, Strålebeskyttelse.",
+   "belaeg": [
+    {
+     "url": "https://dekom.dk/organisationen/",
+     "citat": "Vi er underlagt tilsyn fra Sundhedsstyrelsen, Strålebeskyttelse og fra Beredskabsstyrelsen."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Myndighed på lodsområdet efter ressortændringen",
+   "type": "uklart",
+   "beskrivelse": "Lodsloven (LBK nr. 346 af 29/03/2023) lægger opgaverne hos Søfartsstyrelsen, mens Retsinformation fører loven under Ministeriet for Samfundssikkerhed og Beredskab, og ministeriets side nævner lodsområdet under Beredskabsstyrelsen. Der er ikke fundet en bestemmelse, som overfører lodslovens beføjelser til Beredskabsstyrelsen.",
+   "noder": [
+    "lov-lodsloven",
+    "sty-beredskabsstyrelsen",
+    "sty-soefartsstyrelsen"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2023/346",
+    "https://mssb.dk/ministeriet/beredskabsstyrelsen/"
+   ]
+  },
+  {
+   "emne": "Dokumenttyper fra DanPilot og Dansk Dekommissionering",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet afgørelser, regler eller vejledninger udstedt af de to virksomheder, og dokumenttyper er derfor ikke udfyldt.",
+   "noder": [
+    "org-danpilot",
+    "org-dansk-dekommissionering"
+   ],
+   "kilder": [
+    "https://www.danpilot.dk/da-dk",
+    "https://dekom.dk/organisationen/"
+   ]
+  },
+  {
+   "emne": "Disciplinarnævnene i redningsberedskabet: bekendtgørelse og praksis",
+   "type": "uklart",
+   "beskrivelse": "BEK nr. 472 af 20/09/1976 om disciplinarnævn og ankenævn for værnepligtige i civilforsvaret står som gældende på Retsinformation, men teksten kan ikke læses dér ud over metadata. Der er ikke fundet offentliggjorte afgørelser fra nævnene.",
+   "noder": [
+    "naevn-disciplinaernaevnet-redningsberedskabet",
+    "naevn-ankenaevnet-disciplinaersager-redningsberedskabet"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/1976/472"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste (https://mssb.dk/ministeriet/) nævner SAMSIK, Beredskabsstyrelsen, Dansk Dekommissionering og DanPilot; alle fire har nu en node. Ikke tilføjet: Redningsberedskabets data- og vidensudvalg (permanent udvalg nedsat 2021, https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-data--og-vidensudvalg/); BEK nr. 472 af 20/09/1976 (disciplinarnævn i civilforsvaret); BEK nr. 634 af 06/06/2025 (beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen). WebSearch var opbrugt for kørslen; råd og nævn uden for ministeriets liste er kun søgt i beredskabsloven og på brs.dk og samsik.dk. Lov om Danpilot § 12: ministeren fører tilsyn med DanPilot (ingen kant, da tilsyn ikke går fra et ministerium)."
+}
