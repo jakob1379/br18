@@ -1,0 +1,214 @@
+[
+ {
+  "hvor": "bek-forretningsorden-abortnaevnet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-forretningsorden-abortnaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249901",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortnævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "552",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-forretningsorden-abortnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249901",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortnævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "552",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-forretningsorden-abortnaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249901",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortnævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "552",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/552",
+   "lovtidende": "BEK nr. 552 af 26/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-forretningsorden-abortankenaevnet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-forretningsorden-abortankenaevnet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249902",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortankenævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "553",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-forretningsorden-abortankenaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249902",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortankenævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "553",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-forretningsorden-abortankenaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "249902",
+   "DocumentTitle": "Bekendtgørelse om forretningsorden for Abortankenævnet",
+   "Year": "2025",
+   "DiesSigni": "2025-05-26",
+   "Status": "Valid",
+   "Number": "553",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/553",
+   "lovtidende": "BEK nr. 553 af 26/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|bek-forretningsorden-abortnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "efter_review": "Kanten er verificeret på Retsinformations ministeriefelt, selv om dommen er delvist: ministeriet fik sit navn ved regeringsdannelsen 3/6/2026, og bekendtgørelsen er udstedt før, så feltet er skrevet efter den. Det er metadatareglen i populate.py (ressort()); citaterne alene viser det ikke."
+ },
+ {
+  "hvor": "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/552",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|bek-forretningsorden-abortankenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "efter_review": "Kanten er verificeret på Retsinformations ministeriefelt, selv om dommen er delvist: ministeriet fik sit navn ved regeringsdannelsen 3/6/2026, og bekendtgørelsen er udstedt før, så feltet er skrevet efter den. Det er metadatareglen i populate.py (ressort()); citaterne alene viser det ikke."
+ },
+ {
+  "hvor": "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortankenaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-erstatningsnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.erstatningsnaevnet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-tvangsbehandlingsnaevnet.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://stpk.dk/om-os/naevn/tvangsbehandlingsnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 110 · kanter: 247
+Noder: 111 · kanter: 255
 
 ```mermaid
 flowchart LR
@@ -78,12 +78,12 @@ flowchart LR
     vejl_ab18["AB 18 – Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed"]:::retsakt
     vejl_abr18["ABR 18 – Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed"]:::retsakt
     vejl_abt18["ABT 18 – Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed"]:::retsakt
-    bek_ressortoverfoersel_bolig_2026["Bekendtgørelse nr. 514 af 8. juni 2026 om ressortoverførsel (kgl. resolution): bolig- og byggeområdet overføres fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet"]:::retsakt
     bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
     bek_sbst_opgaver["Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet (BEK nr. 519/2023)"]:::retsakt
     bek_administration_private_udlejningsejendomme["Bekendtgørelse om administration af private udlejningsejendomme efter § 25 i lov om boligforhold (BEK nr. 750 af 30/05/2022)"]:::retsakt
     bek_byggeskadeforsikring["Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
+    bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_bsf_eftersyn["Bekendtgørelse om eftersyn under Byggeskadefonden (BEK nr. 2137 af 21/12/2020)"]:::retsakt
@@ -94,10 +94,11 @@ flowchart LR
     bek_byggevarer_cpr2011["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer (efter forordning 305/2011)"]:::retsakt
     bek_byggevarer_cpr2024["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer efter den reviderede byggevareforordning"]:::retsakt
     bek_drikkevand_byggevarer["Bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand (GDV-ordningen)"]:::retsakt
-    bek_andelsbolig_oplysningspligt["Bekendtgørelse om oplysningspligt ved salg af andelsboliger m.v. (BEK nr. 1333 af 11/06/2021) inkl. nøgleoplysningsskema og indberetning til andelsboliginfo.dk"]:::retsakt
+    bek_andelsbolig_oplysningspligt["Bekendtgørelse om oplysningspligt ved salg af andelsboliger m.v. (BEK nr. 336 af 20/03/2025) inkl. nøgleoplysningsskema og indberetning til andelsboliginfo.dk"]:::retsakt
     bek_sideaktiviteter_almene["Bekendtgørelse om sideaktiviteter i almene boligorganisationer m.v. (BEK nr. 953 af 26/06/2025)"]:::retsakt
     bek_almen_udlejning["Bekendtgørelse om udlejning af almene boliger m.v."]:::retsakt
     bek_vedligeholdelsesplaner["Bekendtgørelse om vedligeholdelsesplaner for private udlejningsejendomme (BEK nr. 752 af 30/05/2022)"]:::retsakt
+    bek_ressortoverfoersel_bolig_2026["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 514 af 8. juni 2026)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     bek_brandsyn["Brandsynsbekendtgørelsen (bekendtgørelse om brandsyn), BEK nr. 2341 af 09/12/2021"]:::retsakt
     lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
@@ -371,6 +372,14 @@ flowchart LR
     lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
     lov_almenlejeloven -.->|henviser_til| lov_boligforholdsloven
     sty_social_og_boligstyrelsen -.->|udsteder| kilde_huslejenaevn_dk
+    sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
+    sty_erhvervsstyrelsen -->|tilsyn| bek_byggevarer_cpr2011
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_midlertidige_arrangementer
+    lov_byggeloven -->|hjemmel_for| bek_midlertidige_arrangementer
+    sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
+    bek_br18 -->|henviser_til| bek_midlertidige_arrangementer
+    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_andelsboligloven
+    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_ejerlejlighedsloven
 ```
 
 [← Overblik](oversigt.md)

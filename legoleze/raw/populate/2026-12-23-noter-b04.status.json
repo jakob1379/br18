@@ -1,0 +1,85 @@
+[
+ {
+  "id": "n071",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-br18.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1228 af 03/12/2026 ændrer BR18; lovtidende og andet er rettet."
+ },
+ {
+  "id": "n072",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Præamblen citerer BEK 1197/2018; hullet omskrives."
+ },
+ {
+  "id": "n177",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Ingen af de 19 tekster (BEK 1399/2019 og 18 ændringer) nævner skorstensfejerbekendtgørelsen; kanten foreslås fjernet."
+ },
+ {
+  "id": "n186",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2,
+   3
+  ],
+  "begrundelse": "L 77 er vedtaget som LOV 1284 af 15/12/2026; note og hul rettes."
+ },
+ {
+  "id": "n188",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-br18.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Samme rettelse som n071."
+ },
+ {
+  "id": "n193",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "Konvention: om indirekte gennemførelse (henvisninger til 2010/31 i den ophævede udgave) skal være en implementerer_EU-kant. BR18's fodnote nævner kun 2010/31. Forældet sætning på BR18-kanten foreslås rettet."
+ },
+ {
+  "id": "n190",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-midlertidige-arrangementer.hjemmel",
+   "bek-midlertidige-arrangementer.url",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-midlertidige-arrangementer",
+   "kant lov-byggeloven|hjemmel_for|bek-midlertidige-arrangementer",
+   "kant sty-social-og-boligstyrelsen|udsteder|bek-midlertidige-arrangementer",
+   "kant bek-br18|henviser_til|bek-midlertidige-arrangementer"
+  ],
+  "forslag": [],
+  "begrundelse": "Node for BEK 1320/2026 med kanter; i kraft 1/1/2027."
+ },
+ {
+  "id": "n312",
+  "udfald": "rettet",
+  "paastande": [
+   "sty-dmi-kort-og-grunddata.hjemmel",
+   "sty-dmi-kort-og-grunddata.url",
+   "kant min-klima-energi-og-forsyning|ressortansvar|sty-dmi-kort-og-grunddata"
+  ],
+  "forslag": [
+   5,
+   6
+  ],
+  "begrundelse": "Ny node oprettet; Klimadatastyrelsen foreslås sat til nedlagt efter sammenlægningen 1/12/2026."
+ }
+]

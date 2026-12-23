@@ -1,0 +1,85 @@
+[
+ {
+  "id": "n040",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Portalen findes allerede som kilde-dkbb-afgoerelser med url; hulteksten rettes."
+ },
+ {
+  "id": "n115",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "LOV 1273/2026 § 31 ophæver lov 1532/2010 fra 1/7/2028; noterne suppleres."
+ },
+ {
+  "id": "n091",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "Direktiv 2024/3019 art. 32, stk. 1, ophæver 91/271/EØF med virkning fra 1/8/2027."
+ },
+ {
+  "id": "n253",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-det-systemiske-risikoraad.url"
+  ],
+  "forslag": [],
+  "begrundelse": "risikoraad.dk er rådets egen side."
+ },
+ {
+  "id": "n264",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "http://www.hoejesteret.dk/ omdirigerer til https://domstol.dk/hoejesteret, men domstol.dk svarer 403, så intet citat kan hentes. Kræver adgang til siden i browser."
+ },
+ {
+  "id": "n007",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-vandloebsloven.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "lovtidende skåret ned til LBK-betegnelsen; ændringslovene står allerede i senere_aendringer."
+ },
+ {
+  "id": "n008",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5
+  ],
+  "begrundelse": "Vandløbshullet rettet. MFKN-loven: nodens tekst om manglende konsolideret LBK er i orden; ingen hultekst fundet, der kræver ændring."
+ },
+ {
+  "id": "n272",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-vandloebsloven.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmel-kilden skiftet til LBK 1217/2019; teksten ændret, så de gamle kilder ikke flettes ind."
+ },
+ {
+  "id": "n265",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-affald.hjemmel"
+  ],
+  "forslag": [
+   6
+  ],
+  "begrundelse": "Indledningen nævner LBK 1742/2025, ikke LBK 842/2026 som noten; paragrafferne er citeret derfra."
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "std-en-13501",
+   "type": "henviser_til",
+   "to": "eu-reg-2016-364",
+   "beskrivelse": "EN 13501-1:2018 giver i anneks A baggrundsoplysninger om Kommissionens delegerede forordning 2016/364 om klassificering af byggevarers reaktion ved brand.",
+   "belaeg": [
+    {
+     "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+     "citat": "Background information on the Commission Delegated Regulation (2016/364) regarding the classification of the reaction to fire performance of construction products is given in Annex A."
+    },
+    {
+     "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+     "citat": "Annex A (informative) Background information for the application of the Commission delegated regulation 2016/364 on classification of reaction to fire performance of construction products"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-eksplosionsfarlige-omraader",
+   "felt": "identifikatorer",
+   "andet": "Udstedt af Indenrigs- og Sundhedsministeriet. Beredskabsstyrelsens vejledning om klassifikation er af 30/06/2003. I kraft 30/06/2003; virksomheder taget i brug inden denne dato skal først have klassificeret og afmærket eksplosionsfarlige områder inden 30/06/2006, medmindre de inden da foretager udvidelser, ombygninger eller ændringer.",
+   "belaeg": [
+    {
+     "url": "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+     "citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt"
+    },
+    {
+     "url": "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+     "citat": "Vejledning om klassifikation af eksplosionsfarlige områder Beredskabsstyrelsen 30. juni 2003"
+    },
+    {
+     "url": "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+     "citat": "Virksomheder, der er taget i brug på tidspunktet for bekendtgørelsernes ikrafttræden, d.v.s. inden den 30. juni 2003, er omfattet af en overgangsordning."
+    },
+    {
+     "url": "https://brs.dk/link/a03d6c4ddb3e48449f421edcf742a1fb.aspx",
+     "citat": "Disse virksomheder er således først forpligtet til at foretage den påbudte klassifikation og afmærkning af eksplosionsfarlige områder og have udarbejdet den udvidede arbejdspladsvurdering inden den 30. juni 2006, medmindre de inden denne dato foretager udvidelser, ombygninger eller ændringer på virksomheden."
+    }
+   ]
+  },
+  {
+   "id": "bek-risiko",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelsesloven § 7, stk. 1, nr. 1, 2, 7 og 9, § 7 a, stk. 1, m.fl.; arbejdsmiljøloven § 74, stk. 1, § 78 a, stk. 3, og § 80; beredskabsloven § 33, stk. 1-4 og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4. Indledningen nævner desuden lov om fyrværkeri og andre pyrotekniske artikler, lov om våben og eksplosivstoffer § 1, stk. 6, og lov om politiets virksomhed § 23, stk. 1 og 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "I medfør af § 7, stk. 1, nr. 1, 2, 7 og 9, § 7 a, stk. 1, § 33, stk. 3, § 35, stk. 2, § 35 d, § 39, stk. 3 og 4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 74, stk. 1, § 78 a, stk. 3, og § 80 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1072 af 7. september 2010"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 33, stk. 1-4, og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4, i beredskabsloven, jf. lovbekendtgørelse nr. 660 af 10. juni 2009"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 3, nr. 1, 6, 7, 11, 12 og 13, § 3 a, stk. 4, og § 7, stk. 2, i lov om fyrværkeri og andre pyrotekniske artikler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 1, stk. 6, i lov om våben og eksplosivstoffer, jf. lovbekendtgørelse nr. 1005 af 22. oktober 2012, og § 23, stk. 1 og 3, i lov om politiets virksomhed"
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Lov om Planklagenævnet, LOV nr. 1658 af 20/12/2016, i kraft 1/2/2017. Retsinformation viser selve loven som gældende; den er ændret ved love af 25/4/2023, 28/12/2023 og 11/6/2024. § 1: nævnet er klageinstans for administrative afgørelser, i det omfang det fastsættes ved lov eller i henhold til lov, og er uafhængigt af instruktioner om den enkelte sags behandling og afgørelse. § 2: nævnet nedsættes af erhvervs- og vækstministeren (lovtekstens betegnelse). § 10, stk. 2: nævnet sekretariatsbetjenes af Nævnenes Hus.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Lov om Planklagenævnet 2016 2016-12-20 2016-12-20 2026-12-03 Valid 1658 Lovtidende A 2016-12-20"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Loven træder i kraft den 1. februar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "2023-04-25 Lov om ændring af lov om planlægning, lov om Planklagenævnet og lov om Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "2023-12-28 Lov om ændring af lov om planlægning og forskellige andre love (Opfølgning på evaluering af planloven m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "2024-06-11 Lov om ændring af lov om Miljø- og Fødevareklagenævnet, lov om Planklagenævnet, lov om fremme af vedvarende energi og forskellige andre love"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "§ 1. Planklagenævnet er klageinstans for administrative afgørelser, i det omfang det fastsættes ved lov eller i henhold til lov. Stk. 2. Nævnet er uafhængigt af instruktioner om den enkelte sags behandling og afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "§ 2. Planklagenævnet nedsættes af erhvervs- og vækstministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Stk. 2. Planklagenævnet sekretariatsbetjenes af Nævnenes Hus."
+    }
+   ]
+  },
+  {
+   "id": "kilde-mfkn-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://mfkn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/ofte-stillede-spoergsmaal-og-nyttig-information-om-klageportalen/",
+     "citat": "I kan finde Miljø- og Fødevareklagenævnets praksis for genoptagelse på nævnets afgørelsesportal https://mfkn.naevneneshus.dk/"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se forslag og status. n178: kanten vendt; kilden er Slovakiets standardiseringskontors forhåndsvisning."
+}

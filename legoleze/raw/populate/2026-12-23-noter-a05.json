@@ -1,0 +1,61 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "lov-vandloebsloven",
+   "felt": "identifikatorer",
+   "lovtidende": "LBK nr. 1217 af 25/11/2019",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Bekendtgørelse af lov om vandløb 2019 2019-11-25 2019-11-28 2026-12-19 Valid 1217 Vandløbsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Herved bekendtgøres lov om vandløb, jf. lovbekendtgørelse nr. 127 af 26. januar 2017, med de ændringer, der følger af § 6 i lov nr. 720 af 8. juni 2018."
+    }
+   ]
+  },
+  {
+   "id": "lov-vandloebsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (lov; gældende lovbekendtgørelse er LBK nr. 1217 af 25/11/2019)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Bekendtgørelse af lov om vandløb 2019 2019-11-25 2019-11-28 2026-12-19 Valid 1217 Vandløbsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+     "citat": "Herved bekendtgøres lov om vandløb, jf. lovbekendtgørelse nr. 127 af 26. januar 2017, med de ændringer, der følger af § 6 i lov nr. 720 af 8. juni 2018."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-systemiske-risikoraad",
+   "felt": "url",
+   "vaerdi": "https://risikoraad.dk/",
+   "belaeg": [
+    {
+     "url": "https://risikoraad.dk/",
+     "citat": "Det Systemiske Risikoråd Vi er et rådgivende organ, som skal forebygge og reducere systemiske finansielle risici"
+    }
+   ]
+  },
+  {
+   "id": "bek-affald",
+   "felt": "hjemmel",
+   "tekst": "§ 44, stk. 1 og 8, § 45, stk. 2, § 45 b, § 46 a, stk. 2, § 47, stk. 2 og 3, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. LBK nr. 1742 af 22/12/2025",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "I medfør af § 44, stk. 1 og 8, § 45, stk. 2, § 45 b, § 46 a, stk. 2, § 47, stk. 2 og 3, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1742 af 22. december 2025, fastsættes"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "n264: domstol.dk svarer 403 til både værktøj og WebFetch; http://www.hoejesteret.dk/ omdirigerer (302) til https://domstol.dk/hoejesteret. risikoraad.dk nævner Skatte- og Vækstministeriet blandt rådets økonomiske ministerier (kan lukke ressortforbeholdet i nodens note). BEK nr. 1439 af 08/12/2026 under LBK 1217/2019 er ikke gennemgået (kan belyse vandløbslovens ressort)."
+}

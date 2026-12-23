@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 80 · kanter: 154
+Noder: 84 · kanter: 164
 
 ```mermaid
 flowchart LR
@@ -24,6 +24,7 @@ flowchart LR
     eu_dir_1992_43["Direktiv 92/43/EØF om bevaring af naturtyper samt vilde dyr og planter (habitatdirektivet)"]:::eu
     eu_dir_2008_105["Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008"]:::eu
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
+    eu_reg_2024_1991["Naturgenopretningsforordningen – forordning (EU) 2024/1991 af 24. juni 2024"]:::eu
     eu_dir_2000_60["Vandrammedirektivet – direktiv 2000/60/EF af 23. oktober 2000"]:::eu
     org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
@@ -33,6 +34,7 @@ flowchart LR
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
     sty_groen_arealomlaegning_og_vandmiljoe["Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"]:::instans
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
@@ -64,6 +66,8 @@ flowchart LR
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_vandloebsregulativer["Bekendtgørelse om regulativer for offentlige vandløb (BEK nr. 919 af 27/06/2016)"]:::retsakt
+    bek_naturgenopretningsplan["Bekendtgørelse om tilvejebringelse af og klage over den nationale naturgenopretningsplan efter EU-forordning 2024/1991 om naturgenopretning"]:::retsakt
+    bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
     vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
     plan_affaldsplan["Kommunal affaldsplan (fx Affaldsplan 2025-2036)"]:::retsakt
@@ -149,6 +153,7 @@ flowchart LR
     bek_habitat -->|implementerer_EU| eu_dir_2009_147
     bek_miljoemaal -->|implementerer_EU| eu_dir_2000_60
     bek_miljoevurdering -->|implementerer_EU| eu_dir_2011_92
+    lov_jagtloven -->|implementerer_EU| eu_dir_2009_147
     lov_miljoemaalsloven -->|implementerer_EU| eu_dir_1992_43
     lov_miljoemaalsloven -->|implementerer_EU| eu_dir_2009_147
     lov_miljoevurderingsloven -->|implementerer_EU| eu_dir_2001_42
@@ -201,6 +206,8 @@ flowchart LR
     lov_husdyrbrugloven -->|implementerer_EU| eu_dir_2004_35
     lov_husdyrbrugloven -->|implementerer_EU| eu_dir_2010_75
     lov_husdyrbrugloven -->|implementerer_EU| eu_dir_2011_92
+    lov_jagtloven -->|implementerer_EU| eu_dir_1992_43
+    lov_jagtloven -->|implementerer_EU| eu_dir_2004_35
     lov_naturbeskyttelsesloven -->|implementerer_EU| eu_dir_2004_35
     lov_skovloven -->|implementerer_EU| eu_dir_1992_43
     lov_skovloven -->|implementerer_EU| eu_dir_2004_35
@@ -229,6 +236,8 @@ flowchart LR
     bek_indsatsprogrammer -->|implementerer_EU| eu_dir_2008_105
     bek_miljoemaal -->|implementerer_EU| eu_dir_2008_105
     lov_husdyrbrugloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
+    lov_jagtloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_jagtloven -->|hjemmel_for| bek_delegation_naturstyrelsen
     lov_kystbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
     lov_miljoemaalsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
@@ -243,11 +252,16 @@ flowchart LR
     lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
     min_natur_og_dyrevelfaerd -->|ressortansvar| org_danmarks_miljoeportal
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_jagtloven
+    lov_naturbeskyttelsesloven -->|hjemmel_for| bek_naturgenopretningsplan
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_naturgenopretningsplan
+    bek_naturgenopretningsplan -->|henviser_til| eu_reg_2024_1991
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
+    bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

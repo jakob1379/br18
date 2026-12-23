@@ -1,0 +1,151 @@
+[
+ {
+  "note": "n072",
+  "element": "BR18 og byggevarebekendtgørelserne: hjemmels-§§ og EU-note",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Hjemmelsparagrafferne er ikke set i søgeuddrag, så kanterne er 'sandsynlig'. Det er ikke set, om BEK 1399/2019 i en fodnote angiver at gennemføre direktiv 2010/31/EU (kun BR10 er set med en sådan note), præamblens konkrete byggelovs-§§ er ikke set, og nummeret på 2018-delegationsbekendtgørelsen (formentlig BEK 982/2018) er ikke bekræftet. Forsøgt lukket 2026-12-22: 3 af 4 påstande blev verificeret, heraf 2 om kanter, der i forvejen stod som verificeret.",
+  "til": "BR18: præamblen i BEK 1399/2019 citerer byggelovens §§ og § 18 i BEK nr. 1197 af 28/09/2018, og fodnoten angiver, at bekendtgørelsen gennemfører dele af bl.a. direktiv 2010/31/EU. Åbent: byggevarebekendtgørelsernes hjemmels-§§.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "I medfør af § 2, stk. 4, § 3, § 4 B, stk. 1, § 4 C, § 5, § 6, stk. 1, litra a-d, f, g, j og k"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "efter bemyndigelse i henhold til § 18 i bekendtgørelse nr. 1197 af 28. september 2018 om Trafik-, Bygge- og Boligstyrelsens opgaver"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "dele af Europa- Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   }
+  ],
+  "begrundelse": "Delegationen er BEK 1197/2018, ikke 982/2018; hjemmels-§§ og EU-fodnote er nu set."
+ },
+ {
+  "note": "n177",
+  "element": "bek-br18|henviser_til|bek-skorstensfejer",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "BR18 krydsrefererer skorstensfejerbekendtgørelsen (xref-laws.toml), formentlig ved fyringsanlæg/skorstene.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "Der henvises til bestemmelserne i §§ 105-107 i forhold til risikoen for en brands opståen og spredning og § 323 i forhold til aftrækssystemets overfladetemperatur."
+   }
+  ],
+  "begrundelse": "Hverken BEK 1399/2019 eller dens 18 ændringsbekendtgørelser nævner skorstensfejerbekendtgørelsen (søgt i alle 19 tekster); aftræksbestemmelserne henviser kun internt."
+ },
+ {
+  "note": "n186",
+  "element": "lov-byggeloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Byggeskadeforsikringen foreslås udfaset pr. 1/1/2027 ved L 77 (2026-27), som står som fremsat af børne-, ældre- og boligministeren på Folketingets lovforslagsliste.",
+  "til": "L 77 (2026-27) er vedtaget som LOV nr. 1284 af 15/12/2026, der ophæver byggelovens kapitel 4 A om byggeskadeforsikring og træder i kraft 1/1/2027.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+    "citat": "2026-10-21 2026-11-05 2026-11-24 2026-12-03 1284 Af børne-, ældre- og boligminister"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+    "citat": "Forslaget er vedtaget. For stemte 110"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+    "citat": "4. Kapitel 4 A ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1284",
+    "citat": "§ 2 Stk. 1. Loven træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Lovforslaget er vedtaget og kundgjort."
+ },
+ {
+  "note": "n186",
+  "element": "Byggeskadeforsikring: bekendtgørelser og udfasning (L 77, 2026-27)",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: lovens nummer og ophævelse af BEK 1292/2007 er ikke set (kataloget når kun til 11/11/2026; lovforslaget nævner ikke ophævelse).",
+  "til": "Loven er LOV nr. 1284 af 15/12/2026. Åbent: ophævelse af BEK 1292/2007 er ikke set.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+    "citat": "2026-10-21 2026-11-05 2026-11-24 2026-12-03 1284 Af børne-, ældre- og boligminister"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00077",
+    "citat": "Forslaget er vedtaget. For stemte 110"
+   }
+  ],
+  "begrundelse": "Lovens nummer er nu kendt."
+ },
+ {
+  "note": "n193",
+  "element": "bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Den egentlige BR18-ændring efter 2024/1275 (høring med frist 17/3/2026, planlagt 29/5/2026) er ikke udstedt pr. 28/10/2026; seneste ændring set er BEK 1485/2025",
+  "til": "BEK 1399/2019's fodnote nævner direktiv 2010/31/EU. Seneste ændringsbekendtgørelse er BEK 1228 af 03/12/2026 (i kraft 1/1/2027)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "dele af Europa- Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18), som senest ændret ved bekendtgørelse nr. 1485 af 1. december 2025, foretages følgende ændringer:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "citat": "Bekendtgørelse om ændring af bekendtgørelse om bygningsreglement 2018 (BR18) 2026 2026-12-03 2026-12-09 2026-12-10 Valid 1228"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1228",
+    "citat": "§ 2 Stk. 1. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Sætningen om seneste ændring (BEK 1485/2025) er forældet. Om kanten skal bestå, er et valg af konvention."
+ },
+ {
+  "note": "n312",
+  "element": "sty-klimadatastyrelsen",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "aktiv",
+  "til": "nedlagt",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Sammenlægningen træder i kraft den 1. december 2026, og den nye styrelse DMI, Kort og Grunddata vil have over 600 medarbejdere."
+   }
+  ],
+  "begrundelse": "Styrelsen er lagt sammen med DMI 1/12/2026."
+ },
+ {
+  "note": "n312",
+  "element": "sty-klimadatastyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Driver grunddata og Datafordeleren. Lægges 1/12/2026 sammen med DMI til den nye styrelse 'DMI, Kort og Grunddata', som endnu ikke har eget id. Matrikelmyndighed er sty-geodatastyrelsen. | Lægges 1/12/2026 sammen med DMI til 'DMI, Kort og Grunddata' (baseline); ændrer status efter cut-off. Ældre grunddata-dokumenter og licensvilkår kan bære navnet SDFE. | Lægges 1/12/2026 sammen med DMI til 'DMI, Kort og Grunddata' (verificeret, baseline). Den nye styrelse har endnu intet id.",
+  "til": "Drev grunddata og Datafordeleren. Lagt sammen med DMI 1/12/2026 til DMI, Kort og Grunddata (sty-dmi-kort-og-grunddata). Ældre grunddata-dokumenter og licensvilkår kan bære navnet SDFE. Matrikelmyndighed er sty-geodatastyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+   },
+   {
+    "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+    "citat": "Sammenlægningen træder i kraft den 1. december 2026, og den nye styrelse DMI, Kort og Grunddata vil have over 600 medarbejdere."
+   }
+  ],
+  "begrundelse": "Efterfølgeren har nu et id."
+ }
+]

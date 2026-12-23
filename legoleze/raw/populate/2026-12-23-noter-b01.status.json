@@ -1,0 +1,101 @@
+[
+ {
+  "id": "n139",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "BEK 583/2026 står to gange; dubletten foreslås fjernet (613 ophæver 583)."
+ },
+ {
+  "id": "n140",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-graensevaerdier-kemiske-agenser.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Præamblen i BEK 613/2026 angiver §§ 39, stk. 1, nr. 1 og 2, 49 og 84."
+ },
+ {
+  "id": "n144",
+  "udfald": "rettet",
+  "paastande": [
+   "kant bek-kemiske-agenser|henviser_til|bek-graensevaerdier-kemiske-agenser"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "BEK 581 § 5, stk. 3, henviser til grænseværdierne; BEK 613 henviser ikke tilbage. Kanten vendes."
+ },
+ {
+  "id": "n147",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-graensevaerdier-kemiske-agenser.hjemmel",
+   "rettelse bek-graensevaerdier-kemiske-agenser.url",
+   "rettelse bek-graensevaerdier-kemiske-agenser.identifikatorer"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "BEK 613 gælder til 1/1/2027 og afløses af BEK 1129/2026; url og hjemmel rettet til Retsinformation."
+ },
+ {
+  "id": "n141",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-faste-arbejdssteder.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Indledningen i BEK 607/2026 angiver §§ 20, stk. 2, 43, 44 og 84."
+ },
+ {
+  "id": "n142",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-personlige-vaernemidler.hjemmel",
+   "rettelse bek-udvinding-mineralske-materialer.hjemmel",
+   "rettelse bek-udvinding-mineralske-materialer.url",
+   "rettelse bek-udvinding-mineralske-materialer.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmelsparagrafferne citeret fra BEK 612 og 603; udvindingsnodens url sat til ELI 2026/603."
+ },
+ {
+  "id": "n148",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-skiftende-arbejdssteder.hjemmel",
+   "rettelse bek-skiftende-arbejdssteder.url",
+   "rettelse bek-skiftende-arbejdssteder.identifikatorer"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "BEK 618/2026 ophæver 602; hjemmel citeret fra indledningen."
+ },
+ {
+  "id": "n149",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-trykbaerende-udstyr.url"
+  ],
+  "forslag": [],
+  "begrundelse": "ELI 2015/190 åbnet og viser bekendtgørelsen. BEK 959/2026 sætter kun produktlovens § 40 i kraft."
+ },
+ {
+  "id": "n154",
+  "udfald": "rettet",
+  "paastande": [
+   "kant lov-produktloven|hjemmel_for|bek-elevatorer",
+   "rettelse bek-elevatorer.hjemmel"
+  ],
+  "forslag": [
+   4,
+   5,
+   6
+  ],
+  "begrundelse": "BEK 491/2026 har affattet indledningen på ny med produktlovens bestemmelser; gammel kant foreslås fjernet."
+ }
+]

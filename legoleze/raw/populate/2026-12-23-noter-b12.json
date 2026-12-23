@@ -1,0 +1,189 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-barnets-lov",
+   "type": "hjemmel_for",
+   "to": "org-dukh",
+   "beskrivelse": "Barnets lov § 163: en uvildig konsulentordning yder gratis rådgivning og vejledning om hjælp til børn og unge med nedsat funktionsniveau og deres familier; DUKH er etableret med udgangspunkt bl.a. heri.",
+   "domaener": [
+    "social"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "§ 163. En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til børn og unge med nedsat fysisk eller psykisk funktionsniveau og deres familier."
+    },
+    {
+     "url": "https://www.dukh.dk/Om-DUKH/Hvem-er-DUKH",
+     "citat": "Den Uvildige Konsulentordning på Handicapområdet (DUKH) er etableret i 2002 med udgangspunkt i servicelovens § 15"
+    },
+    {
+     "url": "https://www.dukh.dk/Om-DUKH/Hvem-er-DUKH",
+     "citat": "og barnets lov § 163: En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til børn og unge med nedsat fysisk eller psykisk funktionsniveau og deres familier."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "bek-forretningsorden-laegemiddelnaevnet",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen fra 2013 om Lægemiddelnævnets forretningsorden under Sundheds- og Kirkeministeriet.",
+   "domaener": [
+    "sundhed"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1214",
+     "citat": "I medfør af § 99 i lov om lægemidler, jf. lovbekendtgørelse nr. 506 af 20. april 2013, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "tilsyn",
+   "to": "kommune-alle",
+   "beskrivelse": "Sundhedslovens § 213, stk. 2: løbende tilsyn med udvalgte behandlingssteder, herunder kommunale, fx en kommunes hjemmesygepleje.",
+   "domaener": [
+    "sundhed"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed gennemfører løbende tilsyn med udvalgte behandlingssteder nævnt i § 213 c, stk. 1, ud fra en løbende vurdering af, hvor der kan være størst risiko for patientsikkerheden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sygehusenheder, klinikker, praksisser, plejecentre, plejehjem, bosteder, sundheds- eller genoptræningssteder og andre behandlingssteder, hvor sundhedspersoner udøver behandling, skal lade sig registrere"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/paabud-til-behandlingssteder/paabud/2026/jul/hjemmesygeplejen-halsnaes-kommune",
+     "citat": "Styrelsen for Patientsikkerhed har påbudt Hjemmesygeplejen, Halsnæs Kommune, at sikre"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/paabud-til-behandlingssteder/paabud/2026/jul/hjemmesygeplejen-halsnaes-kommune",
+     "citat": "Styrelsen for Patientsikkerhed gennemførte den 29. april 2026 et varslet, reaktivt tilsyn med Hjemmesygeplejen, Halsnæs Kommune."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Sundhedslovens § 213, stk. 2: løbende tilsyn med udvalgte behandlingssteder, herunder sygehusenheder; regionsrådet betaler gebyr for tilsynet med regionens sygehusenheder (§ 213 d).",
+   "domaener": [
+    "sundhed"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed gennemfører løbende tilsyn med udvalgte behandlingssteder nævnt i § 213 c, stk. 1, ud fra en løbende vurdering af, hvor der kan være størst risiko for patientsikkerheden."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sygehusenheder, klinikker, praksisser, plejecentre, plejehjem, bosteder, sundheds- eller genoptræningssteder og andre behandlingssteder, hvor sundhedspersoner udøver behandling, skal lade sig registrere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Til dækning af styrelsens udgifter til registreringsordningen efter § 213 c, stk. 1 og 2, og tilsynet efter § 213, stk. 1 og 2, opkræver Styrelsen for Patientsikkerhed et årligt gebyr hos de behandlingssteder, der er registreret efter § 213 c, stk. 1, og et samlet årligt gebyr hos regionsrådet for regionens sygehusenheder"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "org-dukh",
+   "felt": "hjemmel",
+   "tekst": "Servicelovens § 15 og barnets lov § 163: en uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer, herunder børn og unge og deres familier, med nedsat fysisk eller psykisk funktionsniveau.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+     "citat": "§ 15. En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til personer med nedsat fysisk eller psykisk funktionsniveau."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "§ 163. En uvildig konsulentordning yder gratis rådgivning og vejledning i sager om hjælp til børn og unge med nedsat fysisk eller psykisk funktionsniveau og deres familier."
+    }
+   ]
+  },
+  {
+   "id": "naevn-det-psykiatriske-patientklagenaevn",
+   "felt": "hjemmel",
+   "tekst": "Psykiatrilovens §§ 34-38: patientklagenævn ved Styrelsen for Patientklager behandler klager over tvangsindlæggelse, tvangsbehandling m.v.; visse afgørelser kan påklages til Det Psykiatriske Ankenævn (§ 38), andre indbringes for retten efter retsplejelovens kapitel 43 a (§ 37). Klagefrister (§ 35, stk. 2 og 3, indsat ved LOV nr. 306 af 2026, i kraft 1. marts 2026): senest 2 år efter, at patienten var eller burde have været bekendt med forholdet, og senest 5 år efter forholdet; dispensation ved særlige grunde; fristerne løber tidligst fra patientens fyldte 15. år.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "§ 34. Ved Styrelsen for Patientklager oprettes et psykiatrisk patientklagenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "§ 35. Sygehusmyndigheden skal efter anmodning fra patienten eller patientrådgiveren indbringe klager over tvangsindlæggelse, tvangstilbageholdelse, tilbageførsel, tvangsbehandling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "indbringe sine afgørelser vedrørende tvangsindlæggelse, tvangstilbageholdelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "for retten efter reglerne i retsplejelovens kapitel 43 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1045",
+     "citat": "personlig skærmning, der uafbrudt varer mere end 24 timer, samt aflåsning af patientstue på Sikringsafdelingen under Retspsykiatrisk afdeling, Region Sjælland, kan påklages til Det Psykiatriske Ankenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/306",
+     "citat": "skal være indgivet af patienten eller patientrådgiveren inden 2 år efter det tidspunkt, hvor patienten var eller burde have været bekendt med det forhold, der klages over. Klager skal dog senest indgives 5 år efter den dag, hvor klageforholdet har fundet sted. Der kan dispenseres fra de nævnte klagefrister, når særlige grunde taler herfor."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/306",
+     "citat": "Stk. 3. Klagefristerne løber fra den dag, patienten er fyldt 15 år, hvis patienten var under 15 år på tidspunktet, hvor klageforholdet fandt sted. § 2 Loven træder i kraft den 1. marts 2026."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientsikkerhed",
+   "felt": "hjemmel",
+   "tekst": "Sundhedslovens § 213, stk. 1: overordnet tilsyn med sundhedsforholdene og den sundhedsfaglige virksomhed. Autorisationslovens § 5: tilsyn med autoriserede sundhedspersoner; §§ 9, 9 b og 10 c: midlertidig fratagelse af autorisation, forbud og suspension.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "§ 213. Styrelsen for Patientsikkerhed fører det overordnede tilsyn med sundhedsforholdene og den sundhedsfaglige virksomhed på sundhedsområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1008",
+     "citat": "§ 5. Styrelsen for Patientsikkerhed fører tilsyn med faglig virksomhed, der udøves af autoriserede sundhedspersoner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1008",
+     "citat": "§ 9. Styrelsen for Patientsikkerhed kan midlertidigt fratage en autoriseret sundhedsperson dennes autorisation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1008",
+     "citat": "§ 9 b. Styrelsen for Patientsikkerhed kan give en autoriseret sundhedsperson forbud mod helt eller delvis at udøve sin faglige virksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1008",
+     "citat": "Bliver Styrelsen for Patientsikkerhed som led i tilsyn bekendt med, at en autoriseret sundhedsperson ophører med at udøve faglig virksomhed i Danmark på grund af sygdom, udrejse, pension el.lign., kan styrelsen suspendere"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027",
+   "type": "andet",
+   "beskrivelse": "BEK 1182/2026 træder i kraft 1. januar 2027 og ophæver BEK 169/2026. Fra den dato skal navn, hjemmel, kantkilder og paragrafnumre (kundgørelse §§ 18-20, klage kap. 4) ajourføres for bekendtgørelsen, Trafikstyrelsen og BL/BJ-kilden.",
+   "noder": [
+    "bek-trafikstyrelsen-opgaver",
+    "sty-trafikstyrelsen",
+    "kilde-trafikstyrelsen-bl-bj"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1182"
+   ]
+  }
+ ],
+ "noter": "BEK 169/2026 gælder til 31/12/2026; ajour har sat url/identifikatorer til BEK 1182/2026 før ikrafttrædelsen (Retsinformation markerer 169 historisk fra 7/12/2026). psykiatriloven: LOV 305/2026 og LOV 719/2025 § 12 (Region Østdanmark) ændrer ordlyd i §§ 35 og 38."
+}

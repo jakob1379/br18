@@ -1,0 +1,311 @@
+[
+ {
+  "note": "n002",
+  "element": "lov-ecodesignloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Sikkerhedsstyrelsen er markedsovervågningsmyndighed for ecodesign- og energimærkningskrav til energirelaterede produkter (§ 6 i 2021-loven).",
+  "til": "Lovens § 10 lægger kontrollen hos erhvervsministeren eller den, ministeren bemyndiger hertil; § 6 i BEK 1321/2021 lagde den hos Sikkerhedsstyrelsen, der nu er afdelingen Markedsovervågning i Erhvervsstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "eller den, ministeren bemyndiger hertil, fører kontrol med overholdelse af loven, regler fastsat i medfør af loven og gennemførelsesforanstaltninger."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "Ved kongelig resolution af 22. juni 2018 blev ressortansvaret for markedsovervågning af miljøvenligt design af energirelaterede produkter overført fra klima-, energi- og forsyningsministeren til erhvervsministeren"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1321",
+    "citat": "Sikkerhedsstyrelsen fører kontrol med, at energirelaterede produkter, som bringes i omsætning eller ibrugtages her i landet, er i overensstemmelse med regler om ecodesign."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+   }
+  ],
+  "begrundelse": "Lovens § 6 er en mærkningsbemyndigelse; kontrol står i § 10, og '§ 6' var bekendtgørelsens."
+ },
+ {
+  "note": "n002",
+  "element": "lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Efter lovens § 6 førte Sikkerhedsstyrelsen kontrol med, at energirelaterede produkter opfylder ecodesignkravene, og den var også markedsovervågningsmyndighed for energimærkning af produkter (kilder fra 2018–2021). Sikkerhedsstyrelsen blev fusioneret ind i Erhvervsstyrelsen 1/1/2026 (baseline), så kompetencen ligger sandsynligvis nu hos Erhvervsstyrelsen, afd. Markedsovervågning. En lovændring eller ny bekendtgørelse om dette er ikke set.",
+  "til": "Lovens § 10 lægger kontrollen hos erhvervsministeren eller den, ministeren bemyndiger hertil. Erhvervsstyrelsen er i dag kontrolmyndighed for ecodesign og energimærkning; Sikkerhedsstyrelsens opgaver er gået over til styrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "eller den, ministeren bemyndiger hertil, fører kontrol med overholdelse af loven, regler fastsat i medfør af loven og gennemførelsesforanstaltninger."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "Ved kongelig resolution af 22. juni 2018 blev ressortansvaret for markedsovervågning af miljøvenligt design af energirelaterede produkter overført fra klima-, energi- og forsyningsministeren til erhvervsministeren"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "citat": "Erhvervsstyrelsen er kontrolmyndighed for ecodesign og energimærkning."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+   }
+  ],
+  "begrundelse": "Kontrolhjemlen er § 10, ikke § 6; Erhvervsstyrelsen siger selv, at den er kontrolmyndighed."
+ },
+ {
+  "note": "n002",
+  "element": "lov-ecodesignloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "og førte kontrol efter lovens § 6.",
+  "til": "og førte kontrol efter § 6 i BEK 1321/2021. Lovens kontrolbestemmelse er § 10; § 6 i loven er en mærkningsbemyndigelse.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "eller den, ministeren bemyndiger hertil, fører kontrol med overholdelse af loven, regler fastsat i medfør af loven og gennemførelsesforanstaltninger."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1321",
+    "citat": "Sikkerhedsstyrelsen fører kontrol med, at energirelaterede produkter, som bringes i omsætning eller ibrugtages her i landet, er i overensstemmelse med regler om ecodesign."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "citat": "at energirelaterede produkter skal mærkes på nærmere fastsat måde, til angivelse af at produktet overholder de krav, der er fastsat i medfør af § 5."
+   }
+  ],
+  "begrundelse": "Retter paragrafhenvisningen."
+ },
+ {
+  "note": "n028",
+  "element": "min-miljoe|udsteder|bek-affaldstilsyn",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 1221 af 22/11/2024 er underskrevet af Miljø- og Ligestillingsministeriet (forgængeren for Miljøministeriet). Om ressortet for affaldstilsyn er flyttet til KEFM i 2026, er ikke afklaret.",
+  "til": "BEK 1221 af 22/11/2024 er underskrevet af Miljø- og Ligestillingsministeriet (forgængeren for Miljøministeriet). Ressortansvaret for sager vedrørende affald er siden overført til Klima-, Energi- og Forsyningsministeriet (BEK 514/2026 § 16).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Ressortansvaret for sager vedrørende affald er generelt overført til klima-, energi- og forsyningsministeren, jf. § 16 i bekendtgørelse nr. 514 af 8. juni 2026"
+   }
+  ],
+  "begrundelse": "Spørgsmålet om ressort er afklaret."
+ },
+ {
+  "note": "n028",
+  "element": "bek-affaldstilsyn",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "min-miljoe",
+  "til": "min-klima-energi-og-forsyning",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1221",
+    "citat": "Bekendtgørelse om affaldstilsyn"
+   }
+  ],
+  "begrundelse": "BEK 514/2026 § 16; Retsinformations ministeriefelt for BEK 1221/2024 er KEFM."
+ },
+ {
+  "note": "n028",
+  "element": "bek-affaldstilsyn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om denne del er omfattet af affaldsoverførslen til KEFM 3/6/2026, er uafklaret (baseline-konflikt), så ministeriumfeltet min-miljoe er kun sandsynligt.",
+  "til": "Ressortansvaret for sager vedrørende affald blev ved BEK 514/2026 § 16 overført til KEFM.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   }
+  ],
+  "begrundelse": "Uafklaret-sætningen er ikke længere rigtig."
+ },
+ {
+  "note": "n100",
+  "element": "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Delegationsbekendtgørelsen BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver og beføjelser (bek-ens-opgaver; i kraft 6/2/2026) henlægger ministerens beføjelser til Energistyrelsen, for så vidt de ikke er delegeret til Forsyningstilsynet. Det gælder bl.a. el-, gas-, VE-, fjernvarme-, energieffektivitets-, undergrunds-, vandsektor- og CO2-lovgivningen samt energiberedskab. Visse tilladelser, regeludstedelse og strategiske beslutninger forbliver hos ministeren. Fra juni 2026 er styrelsen desuden administrerende myndighed for affaldsbekendtgørelsen BEK 810/2026. Om delegationsbekendtgørelsen er ændret efter 3/6/2026, er ikke set.",
+  "til": "Delegationsbekendtgørelsen BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver og beføjelser (bek-ens-opgaver; i kraft 6/2/2026) henlægger ministerens beføjelser til Energistyrelsen, for så vidt de ikke er delegeret til Forsyningstilsynet. Det gælder bl.a. el-, gas-, VE-, fjernvarme-, energieffektivitets-, undergrunds-, vandsektor- og CO2-lovgivningen samt energiberedskab. Visse tilladelser, regeludstedelse og strategiske beslutninger forbliver hos ministeren. Fra juni 2026 er styrelsen desuden administrerende myndighed for affaldsbekendtgørelsen BEK 810/2026. BEK 244/2026 afløses 1/1/2027 af BEK nr. 1439 af 08/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 244 af 3. februar 2026 om Energistyrelsens opgaver og beføjelser ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "Bekendtgørelse om Energistyrelsens opgaver og beføjelser 2026 2026-12-08"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+    "citat": "2026-12-18 2026-12-19 Valid 1439"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "citat": "Bekendtgørelsen træder i kraft den 6. februar 2026."
+   }
+  ],
+  "begrundelse": "BEK 1439/2026 ophæver BEK 244/2026 fra 1/1/2027."
+ },
+ {
+  "note": "n282",
+  "element": "min-miljoe|udsteder|bek-jordflytning",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Gældende BEK 1452/2015; nyt udkast fra MST i høring 2026",
+  "til": "BEK 1452 af 07/12/2015 gælder til og med 31/12/2026; den ophæves 1/1/2027 af BEK nr. 1040 af 24/11/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "2026 2026-11-24 2026-11-24 2026-11-25 Valid 1040"
+   }
+  ],
+  "begrundelse": "Ny bekendtgørelse er udstedt; udkastet er ikke længere aktuelt."
+ },
+ {
+  "note": "n282",
+  "element": "bek-jordflytning",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Gældende pr. udskrift 19/12/2025. Omfatter bl.a. flytning af forurenet jord, jord fra kortlagte og områdeklassificerede arealer og jord fra offentlige veje. Miljøstyrelsen har udgivet en vejledende udtalelse om jordflytning (april 2025, uden retsvirkning). Kommunerne modtager anmeldelser (typisk via jordWeb) og opkræver gebyr (fx Gribskov 2026). Miljøstyrelsen sendte i 2026 udkast til en ny bekendtgørelse i høring (planlagt ikrafttræden 1/1/2027) om dokumentation af prøvetagning og orientering af modtagekommuner.",
+  "til": "BEK 1452/2015 gælder til og med 31/12/2026; BEK 1040 af 24/11/2026 træder i kraft 1/1/2027. Omfatter bl.a. flytning af forurenet jord, jord fra kortlagte og områdeklassificerede arealer og jord fra offentlige veje. Miljøstyrelsen har udgivet en vejledende udtalelse om jordflytning (april 2025, uden retsvirkning). Kommunerne modtager anmeldelser (typisk via jordWeb) og opkræver gebyr (fx Gribskov 2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1452 af 7. december 2015"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "2026 2026-11-24 2026-11-24 2026-11-25 Valid 1040"
+   }
+  ],
+  "begrundelse": "Udkast og 2025-udskrift er forældet."
+ },
+ {
+  "note": "n287",
+  "element": "bek-restprodukter",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "min-miljoe",
+  "til": "min-klima-energi-og-forsyning",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1672",
+    "citat": "Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald"
+   }
+  ],
+  "begrundelse": "BEK 514/2026 § 16; Retsinformations ministeriefelt er KEFM."
+ },
+ {
+  "note": "n287",
+  "element": "bek-restprodukter",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministeriumfeltet min-miljoe bygger på, at Miljøstyrelsen forestod revisionen i 2025/26. Om bekendtgørelsen er omfattet af affaldsoverførslen til KEFM 3/6/2026, er uafklaret (baseline-konflikt om affaldssnitfladen).",
+  "til": "Ressortansvaret for sager vedrørende affald blev ved BEK 514/2026 § 16 overført til KEFM.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   }
+  ],
+  "begrundelse": "Uafklaret-sætningen er ikke længere rigtig."
+ },
+ {
+  "note": "n288",
+  "element": "min-miljoe|ressortansvar|lov-miljoebeskyttelsesloven",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "LBK 842/2026 genbekendtgjort af Miljøministeriet 11/9/2026. Affaldsområdet administreres siden 3/6/2026 af min-klima-energi-og-forsyning/Energistyrelsen (BEK 810/2026), men snitfladen for lovens affaldskapitel er uafklaret (baseline-konflikt).",
+  "til": "LBK 842/2026 genbekendtgjort af Miljøministeriet 11/9/2026. Delt ressort: ressortansvaret for sager vedrørende affald er generelt overført til klima-, energi- og forsyningsministeren (BEK 514/2026 § 16).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Ressortansvaret for sager vedrørende affald er generelt overført til klima-, energi- og forsyningsministeren, jf. § 16 i bekendtgørelse nr. 514 af 8. juni 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Miljøministeren kan fastsætte regler om varetagelse af landskabelige hensyn ved administration af loven"
+   }
+  ],
+  "begrundelse": "Snitfladen er afklaret i LBK 842/2026."
+ },
+ {
+  "note": "n231",
+  "element": "bek-co2-forskningslagring",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 974 af 22/06/2022)",
+  "til": "Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+    "citat": "Bekendtgørelsen træder i kraft den 15. februar 2026. Stk. 2. Bekendtgørelse nr. 974 af 22. juni 2022"
+   }
+  ],
+  "begrundelse": "BEK 261/2026 ophævede BEK 974/2022."
+ },
+ {
+  "note": "n231",
+  "element": "bek-co2-forskningslagring",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ophævet",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+    "citat": "Bekendtgørelsen træder i kraft den 15. februar 2026. Stk. 2. Bekendtgørelse nr. 974 af 22. juni 2022"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026"
+   }
+  ],
+  "begrundelse": "BEK 261/2026 gælder til og med 31/12/2026."
+ },
+ {
+  "note": "n231",
+  "element": "bek-co2-forskningslagring",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om den stadig er gældende, er ikke kontrolleret. | status rettet fra 'aktiv' til 'ophævet' ved verifikation (BEK nr 261 af 09/02/2026 om samme emne ophæver BEK 974/2022 (§ 9, stk. 2). Ikrafttræden er 15/2/2026 (et udkast angiver 1/2/2026). To uafhængige sekundærkilder belægger det: Naturvårdsverkets kopi af )",
+  "til": "BEK 261/2026 (i kraft 15/2/2026) ophævede BEK 974/2022 og ophæves selv 1/1/2027 af BEK 1263 af 04/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/261",
+    "citat": "Bekendtgørelsen træder i kraft den 15. februar 2026. Stk. 2. Bekendtgørelse nr. 974 af 22. juni 2022"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 261 af 9. februar 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1263",
+    "citat": "2026 2026-12-04 2026-12-14 2026-12-15 Valid 1263"
+   }
+  ],
+  "begrundelse": "Noten beskrev den ophævede BEK 974/2022."
+ }
+]

@@ -1,0 +1,123 @@
+[
+ {
+  "note": "n040",
+  "element": "Afgørelsesportal for beskikkede bygningssagkyndige",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Nævnenes Hus nævner en portal, men dens adresse, nummersystem og indhold er ikke kortlagt; derfor ingen dokumentkilde-node.",
+  "til": "Portalen ligger på https://dkbb.naevneneshus.dk/ og er oprettet som kilde-dkbb-afgoerelser.",
+  "belaeg": [
+   {
+    "url": "https://dkbb.naevneneshus.dk/api/sitesettings",
+    "citat": "\"external_link_text\":\"Disciplinær- og klagenævnet for beskikkede bygningssagkyndige\""
+   },
+   {
+    "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+    "citat": "Nævnenes Hus afgørelsesportaler: Forbrugerklagenævnet Planklagenævnet Miljø og Fødevareklagenævnet Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"
+   }
+  ],
+  "begrundelse": "Kilde-noden findes allerede med url; hulteksten er overhalet. Hele hullet kan slettes."
+ },
+ {
+  "note": "n115",
+  "element": "naevn-bygningssagkyndige",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Retsinformation fører loven og bekendtgørelsen under Erhvervsministeriet. Lovens tekst nævner stadig Økonomi- og erhvervsministeren og Erhvervs- og Byggestyrelsen som sekretariat; Nævnenes Hus har portal for nævnet. Sikkerhedsstyrelsen er fra januar 2026 en del af Erhvervsstyrelsen.",
+  "til": "Retsinformation fører loven og bekendtgørelsen under Erhvervsministeriet. Lovens tekst nævner stadig Økonomi- og erhvervsministeren og Erhvervs- og Byggestyrelsen som sekretariat; Nævnenes Hus har portal for nævnet. Sikkerhedsstyrelsen er fra januar 2026 en del af Erhvervsstyrelsen. LOV nr. 1273 af 15/12/2026 ophæver lov om beskikkede bygningssagkyndige m.v. (§ 31, i kraft 1/7/2028); klager over tilstandsrapporter udarbejdet før 1/7/2028 skal efter § 30 behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 29. Loven træder i kraft den 1. januar 2027. Stk. 2. § 31 træder i kraft den 1. juli 2028."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "Klager over tilstandsrapporter, der er udarbejdet før den 1. juli 2028, skal behandles af Klagenævnet for Tilstandsrapporter efter de hidtil gældende regler."
+   }
+  ],
+  "begrundelse": "Nævnets hjemmelslov ophæves; noten nævner det ikke."
+ },
+ {
+  "note": "n115",
+  "element": "lov-beskikkede-bygningssagkyndige",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "",
+  "til": "Ophæves ved § 31 i LOV nr. 1273 af 15/12/2026, der træder i kraft 1/7/2028.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 31. Lov nr. 1532 af 21. december 2010 om beskikkede bygningssagkyndige m.v. ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1273",
+    "citat": "§ 29. Loven træder i kraft den 1. januar 2027. Stk. 2. § 31 træder i kraft den 1. juli 2028."
+   }
+  ],
+  "begrundelse": "Tom note; ophævelsen har senere virkning, så status forbliver aktiv."
+ },
+ {
+  "note": "n091",
+  "element": "eu-dir-1991-271",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Status 'aktiv' pr. 28/10/2026: omarbejdningen 2024/3019 ophæver direktivet efter art. 32 med overgangsbestemmelser; omarbejdningens gennemførelsesfrist er 31/7/2027 og de delvise anvendelsesdatoer er 1/8/2027 og 31/12/2030 (EU Monitor), så 91/271/EØF har fortsat virkning (sandsynlig).",
+  "til": "Status 'aktiv': omarbejdningen 2024/3019, art. 32, stk. 1, ophæver 91/271/EØF med virkning fra 1/8/2027; omarbejdningens gennemførelsesfrist er 31/7/2027 (EU Monitor).",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "Directive 91/271/EEC, as amended by the acts listed in Part A of Annex VII to this Directive, is repealed with effect from 1 August 2027"
+   }
+  ],
+  "begrundelse": "Ophævelsesdatoen står i art. 32, stk. 1."
+ },
+ {
+  "note": "n091",
+  "element": "eu-dir-2024-3019|henviser_til|eu-dir-1991-271",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Omarbejdningen afløser direktiv 91/271/EØF; art. 32 indeholder ophævelse og overgangsbestemmelser (ophævelsesdatoen er ikke set).",
+  "til": "Omarbejdningen afløser direktiv 91/271/EØF; art. 32, stk. 1, ophæver det med virkning fra 1/8/2027.",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019",
+    "citat": "Directive 91/271/EEC, as amended by the acts listed in Part A of Annex VII to this Directive, is repealed with effect from 1 August 2027"
+   }
+  ],
+  "begrundelse": "Ophævelsesdatoen er nu set."
+ },
+ {
+  "note": "n008",
+  "element": "Vandløbsloven: ressort og gældende LBK",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Seneste sete LBK er 1217/2019 (ændret ved LOV 322/2024); gældende LBK og ELI er ikke fundet.",
+  "til": "Gældende LBK er nr. 1217 af 25/11/2019 (eli/lta/2019/1217).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1217",
+    "citat": "Bekendtgørelse af lov om vandløb 2019 2019-11-25 2019-11-28 2026-12-19 Valid 1217 Vandløbsloven"
+   }
+  ],
+  "begrundelse": "Retsinformation markerer LBK 1217/2019 som Valid. Ressortdelen af hullet er ikke vurderet."
+ },
+ {
+  "note": "n265",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-affald",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Affaldskapitlet (faglig slutning; paragraffer ikke set)",
+  "til": "BEK 810/2026 er udstedt i medfør af bl.a. §§ 44, 45, 46 a, 47 og 67 i lov om miljøbeskyttelse, jf. LBK nr. 1742 af 22/12/2025.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "I medfør af § 44, stk. 1 og 8, § 45, stk. 2, § 45 b, § 46 a, stk. 2, § 47, stk. 2 og 3, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1742 af 22. december 2025, fastsættes"
+   }
+  ],
+  "begrundelse": "Paragrafferne står i bekendtgørelsens indledning."
+ }
+]

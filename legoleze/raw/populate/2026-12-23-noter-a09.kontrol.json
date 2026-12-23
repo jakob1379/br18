@@ -1,0 +1,31 @@
+[
+ {
+  "hvor": "rettelse org-sund-og-baelt-holding.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sundogbaelt.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sundogbaelt.dk/om-os/organisering-og-ledelse/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-for-su.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

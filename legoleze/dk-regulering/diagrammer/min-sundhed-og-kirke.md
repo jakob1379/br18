@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 58 · kanter: 119
+Noder: 60 · kanter: 123
 
 ```mermaid
 flowchart LR
@@ -52,6 +52,8 @@ flowchart LR
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
     bek_klageadgang_ansaettelse_praester_provster["Bekendtgørelse om afskæring af klageadgang for visse afgørelser i ansættelses- og personalesager for folkekirkens præster og provster"]:::retsakt
+    bek_forretningsorden_abortankenaevnet["Bekendtgørelse om forretningsorden for Abortankenævnet (BEK nr. 553 af 26/05/2025)"]:::retsakt
+    bek_forretningsorden_abortnaevnet["Bekendtgørelse om forretningsorden for Abortnævnet (BEK nr. 552 af 26/05/2025)"]:::retsakt
     bek_forretningsorden_ankenaevnet_for_patienterstatningen["Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen"]:::retsakt
     bek_forretningsorden_psykiatriske_ankenaevn["Bekendtgørelse om forretningsorden for Det Psykiatriske Ankenævn"]:::retsakt
     bek_forretningsorden_psykiatriske_patientklagenaevn["Bekendtgørelse om forretningsorden for Det Psykiatriske Patientklagenævn"]:::retsakt
@@ -141,8 +143,8 @@ flowchart LR
     naevn_ankenaevnet_for_patienterstatningen -.->|udsteder| kilde_stpk_erstatningsdomme
     sty_styrelsen_for_patientklager -->|udsteder| kilde_stpk_publikationer
     sty_styrelsen_for_patientsikkerhed -->|udsteder| kilde_stps_tilsynsrapporter
-    sty_styrelsen_for_patientsikkerhed -.->|tilsyn| region_alle
-    sty_styrelsen_for_patientsikkerhed -.->|tilsyn| kommune_alle
+    sty_styrelsen_for_patientsikkerhed -->|tilsyn| region_alle
+    sty_styrelsen_for_patientsikkerhed -->|tilsyn| kommune_alle
     sty_sundhedsdatastyrelsen -->|tilsyn| region_alle
     min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
     min_sundhed_og_kirke -->|ressortansvar| raad_kirkegaardsbestyrelser
@@ -191,6 +193,10 @@ flowchart LR
     ombud_folketingets_ombudsmand -->|tilsyn| raad_kirkegaardsbestyrelser
     ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_stiftsoevrighederne
     org_patienterstatningen -->|udsteder| kilde_patienterstatningen_afgoerelser
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_abortnaevnet
+    lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_abortankenaevnet
+    lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortankenaevnet
 ```
 
 [← Overblik](oversigt.md)

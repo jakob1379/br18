@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 101 · kanter: 175
+Noder: 97 · kanter: 171
 
 ```mermaid
 flowchart LR
@@ -54,17 +54,15 @@ flowchart LR
     vejl_ab18["AB 18 – Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed"]:::retsakt
     vejl_abr18["ABR 18 – Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed"]:::retsakt
     vejl_abt18["ABT 18 – Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed"]:::retsakt
-    bek_klagenaevn_sagsbehandlingslofter["Bekendtgørelse om (mål for) sagsbehandlingslofter i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet (BEK nr. 1555 af 2025; præcis titel ikke set)"]:::retsakt
     bek_banedanmark_opgaver["Bekendtgørelse om Banedanmarks opgaver og beføjelser (BEK nr. 855 af 2023)"]:::retsakt
     bek_faerdselsstyrelsen_opgaver["Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (BEK nr. 787 af 2025)"]:::retsakt
     bek_jernbanenaevnet["Bekendtgørelse om Jernbanenævnet (BEK nr. 2424 af 2021)"]:::retsakt
     bek_plandata["Bekendtgørelse om Plandata.dk (BEK nr. 508 af 16/05/2025)"]:::retsakt
     bek_trafikstyrelsen_opgaver["Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 169 af 2026)"]:::retsakt
     bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
+    bek_planlov_habitat["Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
-    bek_pkn_forretningsorden["Bekendtgørelse om forretningsorden for Planklagenævnet (BEK nr. 20 af 11/01/2024)"]:::retsakt
-    bek_pkn_gebyr["Bekendtgørelse om gebyr for indbringelse af klager for Planklagenævnet (BEK nr. 108 af 28/01/2017)"]:::retsakt
     bek_projektbekendtgoerelsen["Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg (projektbekendtgørelsen)"]:::retsakt
     bek_plst_henlaeggelse["Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen (BEK nr. 470/2023)"]:::retsakt
     bek_vindmoeller["Bekendtgørelse om planlægning for og tilladelse til opstilling af vindmøller (BEK nr. 923 af 06/09/2019)"]:::retsakt
@@ -87,7 +85,6 @@ flowchart LR
     plan_lokalplan["Lokalplan (inkl. byplanvedtægter)"]:::retsakt
     vejl_lokalplaner_og_kulturarv["Lokalplaner og kulturarv – en guide (Slots- og Kulturstyrelsen)"]:::retsakt
     lov_landdistriktsfonden["Lov om Landdistriktsfonden (lov nr. 114 af 6. februar 2020)"]:::retsakt
-    lov_planklagenaevnsloven["Lov om Planklagenævnet"]:::retsakt
     lov_buskoerselsloven["Lov om buskørsel"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
     lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
@@ -106,7 +103,6 @@ flowchart LR
     lov_sommerhusloven["Lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v. (sommerhusloven)"]:::retsakt
     lov_luftfartsloven["Luftfartsloven"]:::retsakt
     vejl_nationale_interesser["Oversigt over nationale interesser i kommuneplanlægning (1. oktober 2025)"]:::retsakt
-    bek_planlov_habitat["Planlovens habitatbekendtgørelse – bekendtgørelse om planmyndighedernes administration i og ved internationale naturbeskyttelsesområder (BEK nr. 1383/2016; præcis titel ikke set)"]:::retsakt
     lov_postloven["Postloven"]:::retsakt
     lov_taxiloven["Taxiloven"]:::retsakt
     vejl_fingerplan_2019["Vejledning om Fingerplan 2019 (VEJ nr. 9281 af 27/03/2019)"]:::retsakt
@@ -144,9 +140,6 @@ flowchart LR
     lov_afi_loven -->|hjemmel_for| sty_faerdselsstyrelsen
     lov_ekspropriationsprocesloven -->|hjemmel_for| naevn_ekspropriationskommissionerne
     lov_kolonihaveloven -->|hjemmel_for| bek_plst_henlaeggelse
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_pkn_forretningsorden
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_pkn_gebyr
-    lov_planklagenaevnsloven -->|hjemmel_for| naevn_planklagenaevnet
     lov_planloven -->|hjemmel_for| bek_plandata
     lov_planloven -->|hjemmel_for| bek_planlov_habitat
     lov_planloven -->|hjemmel_for| bek_plst_henlaeggelse
@@ -247,7 +240,6 @@ flowchart LR
     min_by_land_og_transport -->|klageinstans| sty_banedanmark
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_campingreglement
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_klagenaevn_sagsbehandlingslofter
     lov_forvaltningsloven -->|hjemmel_for| bek_lag
     lov_landdistriktsfonden -->|hjemmel_for| bek_plst_henlaeggelse
     lov_jernbaneloven -->|hjemmel_for| bek_vd_opgaver

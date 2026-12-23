@@ -1,0 +1,115 @@
+[
+ {
+  "note": "n049",
+  "element": "bek-brs-henlaeggelse",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+    "citat": "2015-12-15 2016-01-09 2026-02-20 Valid 1913 Lovtidende A"
+   }
+  ],
+  "begrundelse": "Retsinformation viser bekendtgørelsen som gældende (Valid), ikke historisk."
+ },
+ {
+  "note": "n049",
+  "element": "bek-brs-henlaeggelse",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Status pr. 2026 er sat til 'ukendt', fordi det ikke er set, om 2015-bekendtgørelsen er afløst af en MSSB-bekendtgørelse.",
+  "til": "Retsinformation viser 2015-bekendtgørelsen som gældende (Valid) pr. 22/12/2026 under Ministeriet for Samfundssikkerhed og Beredskab.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+    "citat": "2015-12-15 2016-01-09 2026-02-20 Valid 1913 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+    "citat": "Forsvarsmin., j.nr. 2015/006473 Ministeriet for Samfundssikkerhed og Beredskab"
+   }
+  ],
+  "begrundelse": "Forbeholdet er overhalet af Retsinformations status."
+ },
+ {
+  "note": "n178",
+  "element": "eu-reg-2016-364|henviser_til|std-en-13501",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "eu-reg-2016-364|henviser_til|std-en-13501",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://normy.normoff.gov.sk/norma/128447/nahlad/",
+    "citat": "Background information on the Commission Delegated Regulation (2016/364) regarding the classification of the reaction to fire performance of construction products is given in Annex A."
+   }
+  ],
+  "begrundelse": "Henvisningen går fra standarden til forordningen; forordningsteksten nævner ikke 13501. Vendt kant ligger i fundet."
+ },
+ {
+  "note": "n079",
+  "element": "Kommissionens CC BY 4.0-licens (afgørelse 2019/1372)",
+  "aendring": "hul",
+  "felt": "navn",
+  "fra": "Kommissionens CC BY 4.0-licens (afgørelse 2019/1372)",
+  "til": "Kommissionens CC BY 4.0-licens",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/eli/dec_impl/2019/1372/oj",
+    "citat": "Commission Implementing Decision (EU) 2019/1372 of 19 August 2019 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards monitoring and reporting"
+   }
+  ],
+  "begrundelse": "2019/1372 er en INSPIRE-gennemførelsesafgørelse. Ret hullets emne."
+ },
+ {
+  "note": "n202",
+  "element": "eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Principielt også relevant for hEN under CPR. Selve sagen angik andre harmoniserede standarder.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+    "citat": "they asked the Commission to grant them access to technical standards harmonised at EU level concerning the safety of toys."
+   }
+  ],
+  "begrundelse": "Dommen angik legetøjsstandarder; dommens tekst nævner hverken byggevareforordningen eller hEN under den."
+ },
+ {
+  "note": "n306",
+  "element": "sty-miljoestyrelsen|tilsyn|kommune-alle",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "sty-miljoestyrelsen|tilsyn|kommune-alle",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+    "citat": "Fremsættelse af indsigelse over for et forslag til kommuneplan og ændringer til en kommuneplan, der ikke er i overensstemmelse med de nationale interesser vedrørende miljøbeskyttelse og klimabeskyttelse, som miljøministeren varetager, jf. § 29, stk. 1."
+   }
+  ],
+  "begrundelse": "Brevet delegerer indsigelse efter planlovens § 29, stk. 1, ikke tilsyn med kommunerne."
+ },
+ {
+  "note": "n306",
+  "element": "min-miljoe|delegation|sty-miljoestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Delegationsbekendtgørelsen (eli/lta/2021/1514) delegerer visse af miljøministerens opgaver og beføjelser efter bl.a. VVM-loven (nr. 18 i § 1) til Miljøstyrelsen.",
+  "til": "Delegationsbekendtgørelsen (eli/lta/2021/1514) delegerer visse af miljøministerens opgaver og beføjelser efter bl.a. VVM-loven (nr. 18 i § 1) til Miljøstyrelsen. Ved delegationsbrev har miljøministeren desuden delegeret indsigelse mod kommuneplanforslag efter planlovens § 29, stk. 1 (miljø- og klimabeskyttelse) til Miljøstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+    "citat": "I henhold til lov om planlægning delegeres herved nedenstående opgave og beføjelse fra miljøministeren til Miljøstyrelsen"
+   },
+   {
+    "url": "https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf",
+    "citat": "Fremsættelse af indsigelse over for et forslag til kommuneplan og ændringer til en kommuneplan, der ikke er i overensstemmelse med de nationale interesser vedrørende miljøbeskyttelse og klimabeskyttelse, som miljøministeren varetager, jf. § 29, stk. 1."
+   }
+  ],
+  "begrundelse": "Bevarer indholdet fra den fjernede tilsynskant på den rigtige kanttype."
+ }
+]
