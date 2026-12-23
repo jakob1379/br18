@@ -766,7 +766,7 @@ meta:
     hullet om arveloven og noten på raad-retslaegeraadet). 50 rettelser er lavet efter anmodninger i statusfilerne, især døde kildeadresser, og
     21 tekster og kilder, der modsagde rettelserne, er rettet i hånden; nogle af dem er forslag, kontrollanten afviste, mens den gamle adresse
     endnu stod i feltet. Bekendtgørelsen om Energistyrelsens opgaver står igen på BEK 244/2026, som gælder til 1/1/2027. Blinde reviews af runden
-    gav 218 ændringer mere: 28 af de 30 afviste rettelser og 10 af de 13 afviste kanter er lagt ind i hånden uden de enkeltheder, kontrollanten
+    gav 219 ændringer mere: 28 af de 30 afviste rettelser og 10 af de 13 afviste kanter er lagt ind i hånden uden de enkeltheder, kontrollanten
     ikke fandt i citaterne; tekster, der stadig gav den gamle værdi som gældende, og døde kildeadresser er rettet; syv felter er sænket, fordi
     belægget ikke bar dem; en kant, der førte klager over fredningsnævnet uden om Miljø- og Fødevareklagenævnet, er fjernet, og hullet om Rådet
     for El- og Gasteknisk Sikkerhed er lukket. Af de 203 noter er 168 rettet, 3 var ikke fejl, og 32 er stadig åbne, helt eller delvist (8 af
@@ -29766,8 +29766,7 @@ nodes:
     - https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/WEB-Brahesborgvej_29__Assens__Afgoerelse_om_delvis_ophaevelse_af_fredning.pdf
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: 'Eksempel: https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturarv/Bygningsfredning/Fredninger/Dokumenter/Afgoerelse_fra_KUM_Sandvej_7_Als_-_stadfaester_SLKS_afgoerelse_om_fastholdelse_af_fredning.pdf.
-    I sager om nyfredning, ændret fredningsomfang og nedrivning har Det Særlige Bygningssyn reelt vetoret. Her kan der kun klages over sagsbehandlingsfejl.'
+  note: 'Eksempel: https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturarv/Bygningsfredning/Fredninger/Dokumenter/Afgoerelse_fra_KUM_Sandvej_7_Als_-_stadfaester_SLKS_afgoerelse_om_fastholdelse_af_fredning.pdf.'
 - id: kilde-statstidende
   navn: Statstidende
   type: dokumentkilde
