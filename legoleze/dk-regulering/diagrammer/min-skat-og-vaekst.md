@@ -37,7 +37,7 @@ flowchart LR
     sty_toldstyrelsen["Toldstyrelsen"]:::instans
     sty_udviklings_og_forenklingsstyrelsen["Udviklings- og Forenklingsstyrelsen"]:::instans
     sty_vurderingsstyrelsen["Vurderingsstyrelsen"]:::instans
-    kilde_afgoerelsesdatabasen["Afgørelsesdatabasen (Landsskatterettens afgørelser)"]:::kilde
+    kilde_afgoerelsesdatabasen["Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser)"]:::kilde
     kilde_juridisk_vejledning["Den juridiske vejledning (info.skat.dk)"]:::kilde
     kilde_finanstilsynet_lovsamling["Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger)"]:::kilde
     kilde_finanstilsynet_tilsynsreaktioner["Finanstilsynets inspektionsredegørelser og tilsynsreaktioner"]:::kilde

@@ -193,7 +193,7 @@ flowchart LR
     naevn_ve_taksationsmyndigheden["Taksationsmyndigheden (VE-lovens værditabs- og salgsoptionsordning)"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     tilsyn_it_tilsynet["Tilsynet med told- og skatteforvaltningens it-område (It-tilsynet)"]:::instans
-    raad_tilsynsraadet["Tilsynsrådet (STAR)"]:::instans
+    raad_tilsynsraadet["Tilsynsrådet (STAR) (nedlagt)"]:::nedlagt
     naevn_tipsungdomsnaevnet["Tipsungdomsnævnet"]:::klage
     sty_toldstyrelsen["Toldstyrelsen"]:::instans
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans

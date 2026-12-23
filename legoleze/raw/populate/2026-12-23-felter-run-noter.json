@@ -589,5 +589,14 @@
    "org-sund-og-baelt-holding: noten nævner ikke afgørelser om vejafgift (LBK 647/2025) eller delegationen efter vejloven kap. 2 a (BEK 45/2023). Kanter for disse bør kontrolleres."
   ],
   "problemer": "WebSearch-kvoten (200 pr. tur, delt) var opbrugt: 2 kald blev afvist, så trin 5 (to søgninger) er ikke udført for det felt, der står som staar. populate.py tekst/grep med brede kontekstmønstre fejler i ugrep ('exceeds complexity limits'). Årsrapport-PDF hos Havarikommissionen kræver cdn.havarikommissionen.dk, som hosts-kommandoen ikke viser. Kontrollantens dom er ikke kørt; to vurderinger kan blive udfordret: Havarikommissionens 'vejledende' (citatet siger kun 'anbefalinger') og Trafikstyrelsens 'bindende' på BL, BJ og afgørelser (citaterne siger ikke ordet)."
+ },
+ "efter-review": {
+  "registry_fejl": [
+   "bek-affaldsvarmeprisloft: identifikatorer og kanter er sat af populate.py ajour til BEK 1131/2026, som først træder i kraft 1/1/2027, fordi Retsinformation har markeret BEK 1479/2025 som Historic. Samme fejl kan ramme andre noder, hvis afløser træder i kraft 1/1/2027. url og hjemmel skal følge med 1131, når den gælder.",
+   "lov-retsplejeloven: gældende er LBK 1330/2026, men katalog_id er lta-2025-1298, og en række noder, kanter og huller har stadig LBK 1298/2025 som kilde. Paragrafferne er ikke læst igen i LBK 1330/2026.",
+   "lov-organisering-beskaeftigelsesindsatsen: noten nævner stadig kapitel 3 a (§ 22 a-d) som gældende; det er ikke undersøgt, om det overlevede nyaffattelsen af afsnit III ved lov nr. 1656 af 30/12/2024.",
+   "hul 'Tilsynsrådets skæbne efter 1. januar 2027': noden er nu sat til nedlagt; hullet kan formentlig lukkes."
+  ],
+  "problemer": []
  }
 }

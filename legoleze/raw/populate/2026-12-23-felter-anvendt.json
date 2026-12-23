@@ -746,5 +746,1236 @@
   "til": "LOV nr. 1272 af 15/12/2026 § 219, stk. 3, ophæver LOB (LBK 254/2024), der oprettede Tilsynsrådet (§ 26 a), pr. 1/1/2027. Bestemmelserne om rådet udgik allerede 1/3/2025, da afsnit III blev nyaffattet ved lov nr. 1656 af 30/12/2024 (nodens hjemmel, sandsynlig). Ingen bestemmelse, der viderefører rådet, er fundet; star.dk's side om rådet svarer ikke længere.",
   "grund": "hjemmel: afsnit III i LOB blev nyaffattet uden Tilsynsrådet pr. 1/3/2025",
   "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "bek-affaldsvarmeprisloft",
+  "felt": "url",
+  "fra": {
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/1131",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1131"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "vaerdi": "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14",
+   "kilder": [
+    "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtgørelsen/14",
+    "https://www.lovguiden.dk/loven/affaldsvarmeprisloftbekendtg%C3%B8relsen/7-9",
+    "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "grund": "efter de blinde kontroller: BEK 1131/2026 træder først i kraft 1/1/2027; til og med 31/12/2026 gælder BEK 1479/2025",
+  "batch": "energi-forsyning"
+ },
+ {
+  "element": "bek-affaldsvarmeprisloft",
+  "felt": "hjemmel",
+  "fra": {
+   "tekst": "§ 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 465 af 7. maj 2026",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1131",
+    "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "tekst": "§ 20, stk. 4, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024",
+   "kilder": [
+    "https://forsyningstilsynet.dk/Media/639015831518825683/Bilag%201%20-%20Retsgrundlag.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "grund": "efter de blinde kontroller: BEK 1131/2026 træder først i kraft 1/1/2027; til og med 31/12/2026 gælder BEK 1479/2025",
+  "batch": "energi-forsyning"
+ },
+ {
+  "element": "bek-affaldsvarmeprisloft",
+  "felt": "note",
+  "fra": "url og identifikatorer er BEK nr. 1131 af 01/12/2026, som træder i kraft 1/1/2027 og da ophæver BEK nr. 1479 af 02/12/2025 (§ 13). Til og med 31/12/2026 gælder BEK nr. 1479, som afløste BEK nr. 1066 af 27/09/2024. Forsyningstilsynet fastsætter prisloftet årligt i kr./GJ. Bekendtgørelsen dækker affaldsdelen af KEFM's ressort.",
+  "til": "identifikatorer er BEK nr. 1131 af 01/12/2026, som træder i kraft 1/1/2027 og da ophæver BEK nr. 1479 af 02/12/2025 (§ 13). Til og med 31/12/2026 gælder BEK nr. 1479, som afløste BEK nr. 1066 af 27/09/2024. Forsyningstilsynet fastsætter prisloftet årligt i kr./GJ. Bekendtgørelsen dækker affaldsdelen af KEFM's ressort.",
+  "grund": "efter de blinde kontroller: BEK 1131/2026 træder først i kraft 1/1/2027; til og med 31/12/2026 gælder BEK 1479/2025",
+  "batch": "energi-forsyning"
+ },
+ {
+  "element": "bek-affaldsvarmeprisloft",
+  "felt": "identifikatorer.katalog_note",
+  "fra": "Tidligere registreret version BEK nr. 1479 af 02/12/2025 er historisk (2026-12-03); gældende version er læst hos Retsinformation (2026-12-20).",
+  "til": "Tidligere registreret version BEK nr. 1479 af 02/12/2025 er historisk (2026-12-03); afløseren er læst hos Retsinformation (2026-12-20) og træder i kraft 1/1/2027; til da gælder BEK nr. 1479.",
+  "grund": "efter de blinde kontroller: BEK 1131/2026 træder først i kraft 1/1/2027; til og med 31/12/2026 gælder BEK 1479/2025",
+  "batch": "energi-forsyning"
+ },
+ {
+  "element": "min-klima-energi-og-forsyning|ressortansvar|bek-affaldsvarmeprisloft",
+  "felt": "beskrivelse",
+  "fra": "KEFM udstedte BEK 1131/2026 (afløser BEK 1479/2025, ikrafttræden 1/1/2027). Sikkerheden hviler nu på Retsinformations ministerfelt for det gældende dokument, kontrolleret 2026-12-20.",
+  "til": "KEFM udstedte BEK 1131/2026 (afløser BEK 1479/2025, ikrafttræden 1/1/2027). Sikkerheden hviler nu på Retsinformations ministerfelt for BEK 1131/2026, kontrolleret 2026-12-20.",
+  "grund": "efter de blinde kontroller: BEK 1131/2026 træder først i kraft 1/1/2027; til og med 31/12/2026 gælder BEK 1479/2025",
+  "batch": "energi-forsyning"
+ },
+ {
+  "element": "raad-tilsynsraadet",
+  "felt": "status",
+  "fra": "aktiv",
+  "til": "nedlagt",
+  "grund": "efter de blinde kontroller: bestemmelserne om rådet udgik 1/3/2025",
+  "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "raad-tilsynsraadet",
+  "felt": "dokumenttyper.liste.rådgivning til ministeren.note",
+  "fra": null,
+  "til": "historisk: indtil 1/3/2025",
+  "grund": "efter de blinde kontroller: bestemmelserne om rådet udgik 1/3/2025",
+  "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "raad-tilsynsraadet",
+  "felt": "hjemmel.tekst",
+  "fra": "Ingen gældende hjemmel: Tilsynsrådet havde hjemmel i afsnit III (§§ 26 a-26 c) i LBK nr. 254 af 01/03/2024. Afsnit III blev nyaffattet uden Tilsynsrådet ved § 1, nr. 9, i lov nr. 1656 af 30. december 2024, i kraft 1. marts 2025 (BEK nr. 218 af 26/02/2025).",
+  "til": "Ingen gældende hjemmel: Tilsynsrådet havde hjemmel i § 26 a i LBK nr. 254/2024. Afsnit III blev nyaffattet uden Tilsynsrådet ved § 1, nr. 9, i lov nr. 1656 af 30. december 2024, i kraft 1. marts 2025 (BEK nr. 218 af 26/02/2025).",
+  "grund": "efter de blinde kontroller: §§ 26 b-26 c og datoerne 01/03/2024 og 26/02/2025 står hverken i citater eller kontekst",
+  "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "raad-tilsynsraadet",
+  "felt": "hjemmel.tekst",
+  "fra": "Ingen gældende hjemmel: Tilsynsrådet havde hjemmel i § 26 a i LBK nr. 254/2024. Afsnit III blev nyaffattet uden Tilsynsrådet ved § 1, nr. 9, i lov nr. 1656 af 30. december 2024, i kraft 1. marts 2025 (BEK nr. 218 af 26/02/2025).",
+  "til": "Ingen gældende hjemmel: Tilsynsrådet havde hjemmel i § 26 a i LBK nr. 254/2024. Afsnit III blev nyaffattet uden Tilsynsrådet ved § 1, nr. 9, i lov nr. 1656 af 30. december 2024, i kraft 1. marts 2025 (BEK nr. 218/2025).",
+  "grund": "efter de blinde kontroller: §§ 26 b-26 c og datoerne 01/03/2024 og 26/02/2025 står hverken i citater eller kontekst",
+  "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "lov-organisering-beskaeftigelsesindsatsen",
+  "felt": "note",
+  "fra": "Kapitel 3 a (skærpet tilsyn med kommunerne, § 22 a-d) og kapitel 4 a (Tilsynsrådet, § 26 a-c). Lov nr. 1750/2025 ændrer loven; ikke alle ændringer er indarbejdet.",
+  "til": "Kapitel 3 a (skærpet tilsyn med kommunerne, § 22 a-d) og kapitel 4 a (Tilsynsrådet, § 26 a-c; udgået 1/3/2025). Lov nr. 1750/2025 ændrer loven; ikke alle ændringer er indarbejdet.",
+  "grund": "efter de blinde kontroller: bestemmelserne om rådet udgik 1/3/2025",
+  "batch": "arbejdsmarked-3"
+ },
+ {
+  "element": "naevn-miljoemaerkenaevnet",
+  "felt": "dokumenttyper.liste.afgørelse i klager over Miljømærkning Danmarks afgørelser.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: 'bindende' står ikke i citaterne; sat til ukendt.",
+  "batch": "miljoe-1"
+ },
+ {
+  "element": "dom-arbejdsretten",
+  "felt": "dokumenttyper.liste.dom.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: 'bindende' står ikke i citaterne; sat til ukendt.",
+  "batch": "arbejdsmarked-1"
+ },
+ {
+  "element": "eu-dir-2022-2555",
+  "felt": "dokumenttyper.liste.direktiv.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: 'bindende' står ikke i citaterne; sat til ukendt.",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "eu-dir-2008-105",
+  "felt": "dokumenttyper.liste.direktiv.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: 'bindende' står ikke i citaterne; sat til ukendt.",
+  "batch": "natur-vand-kyst"
+ },
+ {
+  "element": "plan-stoejhandlingsplaner",
+  "felt": "dokumenttyper.liste.plan.bindende",
+  "fra": "vejledende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: 'vejledende' bygger på én kommunes plan og kan ikke siges om alle; sat til ukendt.",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "plan-stoejhandlingsplaner",
+  "felt": "note",
+  "fra": "Bindende-klassifikationen 'vejledende' er faglig slutning: støjhandlingsplaner har ingen direkte retsvirkning for borgerne (i modsætning til fx lokalplaner). | Vejdirektoratet, Sund & Bælt og Banedanmark udarbejder parallelle planer.",
+  "til": "Planernes retsvirkning er ikke belagt; det er en faglig slutning, at støjhandlingsplaner har ingen direkte retsvirkning for borgerne (i modsætning til fx lokalplaner). | Vejdirektoratet, Sund & Bælt og Banedanmark udarbejder parallelle planer.",
+  "grund": "efter de blinde kontroller: bindende er sat til ukendt",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "plan-stoejhandlingsplaner",
+  "felt": "ingest.begrundelse",
+  "fra": "Konkrete planer; lav værdi for hjemmelskæder / Vejledende og perifer for byggeri.",
+  "til": "Konkrete planer; lav værdi for hjemmelskæder / Perifer for byggeri.",
+  "grund": "efter de blinde kontroller: bindende er sat til ukendt",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "sty-sundhedsdatastyrelsen",
+  "felt": "note",
+  "fra": "Ingen hjemmel fundet; Sundhedsdatastyrelsens egne sider kunne ikke efterprøves. Ikke led i klage- eller tilsynskæden, men registerholder (bl.a. Lægemiddelstatistikregisteret).",
+  "til": "Ingen hjemmel fundet; styrelsens websted opdateres ikke længere og lukker 1/1/2027, og indholdet er flyttet til Digital Sundhed Danmarks websted. Ikke led i klage- eller tilsynskæden, men registerholder (bl.a. Lægemiddelstatistikregisteret).",
+  "grund": "efter de blinde kontroller: styrelsens side er læst 2026-12-23",
+  "batch": "sundhed-3"
+ },
+ {
+  "element": "hul: Ministeriebelæg for Sundhedsstyrelsen, Patientklager og Sundhedsdatastyrelsen",
+  "felt": "beskrivelse",
+  "fra": "Sundhedsstyrelsen og Styrelsen for Patientklager er i sundhedsloven (LBK 896/2026, § 212 og § 212 b) styrelser under sundhedsministeren; Sundheds- og Kirkeministeriets egen side lister alle tre. Sundhedsdatastyrelsen har kun linklisten som belæg. Egne om-os-sider kunne ikke læses 2026-12-22 (sst.dk 429, ism.dk 400, stpk.dk om-os nævner intet ministerium, sundhedsdatastyrelsen.dk om-os 404). Ingen omdøbning fundet.",
+  "til": "Sundhedsstyrelsen og Styrelsen for Patientklager er i sundhedsloven (LBK 896/2026, § 212 og § 212 b) styrelser under sundhedsministeren; Sundheds- og Kirkeministeriets egen side lister alle tre. Sundhedsdatastyrelsen har kun linklisten som belæg. Egne om-os-sider kunne ikke læses 2026-12-22 (sst.dk 429, ism.dk 400, stpk.dk om-os nævner intet ministerium). sundhedsdatastyrelsen.dk/om-os er læst 2026-12-23; det læste nævner intet ministerium. Ingen omdøbning fundet.",
+  "grund": "efter de blinde kontroller: siden er læst",
+  "batch": "sundhed-3"
+ },
+ {
+  "element": "hul: Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+  "felt": "beskrivelse",
+  "fra": "Energistyrelsen er belagt på nævnets side, og Digitaliseringsstyrelsen efter frekvensloven § 47 stk. 1. Åbent: klager over Digitaliseringsstyrelsens afgørelser om numre; teleloven § 69 nævner kun Erhvervsstyrelsen. Søgt 2026-12-22 i teleloven og nævnets side.",
+  "til": "Energistyrelsen er belagt på nævnets side, og Digitaliseringsstyrelsen efter frekvensloven § 47 stk. 1. Åbent: klager over Digitaliseringsstyrelsens afgørelser om numre; teleloven § 69 nævner kun Erhvervsstyrelsen. Søgt 2026-12-22 i teleloven og nævnets side. Styrelsens brev af 27/4/2026, der afslutter et tilsyn med filtrering af SMS-beskeder, angiver Teleklagenævnet som klageinstans (runde 9).",
+  "grund": "lagt sammen med det nye hul 'Klageadgang over Digitaliseringsstyrelsens afgørelser mangler som kant'; ændringen blev lavet ved fletningen, men ikke ført her",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "hul: Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+  "felt": "kilder",
+  "fra": [
+   "https://naevneneshus.dk/start-din-klage/teleklagenaevnet/",
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "https://www.retsinformation.dk/eli/lta/2026/119"
+  ],
+  "til": [
+   "https://naevneneshus.dk/start-din-klage/teleklagenaevnet/",
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "https://www.retsinformation.dk/eli/lta/2026/119",
+   "https://digst.dk/media/jhahuo2q/hi3g-afslutning-af-tilsyn-vedr-filtrering-af-sms-beskeder-wcag.pdf"
+  ],
+  "grund": "lagt sammen med det nye hul 'Klageadgang over Digitaliseringsstyrelsens afgørelser mangler som kant'; ændringen blev lavet ved fletningen, men ikke ført her",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "hul: Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+  "felt": "oprindelige_emner",
+  "fra": [
+   "Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen"
+  ],
+  "til": [
+   "Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+   "Klageadgang over Digitaliseringsstyrelsens afgørelser mangler som kant"
+  ],
+  "grund": "lagt sammen med det nye hul 'Klageadgang over Digitaliseringsstyrelsens afgørelser mangler som kant'; ændringen blev lavet ved fletningen, men ikke ført her",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "lov-retsplejeloven",
+  "felt": "note",
+  "fra": "Instansfølgen er byret → landsret → Højesteret (domstol.dk). At ressorten ligger hos Justitsministeriet, er faglig viden. Den gældende LBK pr. 28/10/2026 er ikke bekræftet; LBK 1160/2024 er den senest citerede grundtekst (i ændringslov 2025/733). | Retsinformation-opslag 2026-11-13 via katalogposten: LBK nr. 1298 af 07/11/2025 er gældende (lta/2025/1298). Ældre forbehold i noden om manglende ELI eller ubekræftet version er dermed overhalet.",
+  "til": "Instansfølgen er byret → landsret → Højesteret (domstol.dk). At ressorten ligger hos Justitsministeriet, er faglig viden. Den gældende LBK er nr. 1330 af 15/12/2026, som afløste LBK nr. 1298 af 07/11/2025.",
+  "grund": "efter de blinde kontroller: LBK nr. 1330 af 15/12/2026 er den gældende",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven",
+  "felt": "identifikatorer.andet",
+  "fra": "Lovguiden markerer LBK 1298/2025 (Justitsministeriet) som gældende. Den afløser LBK 1160/2024. ELI for LBK 1298/2025 er ikke set. En ældre rigsadvokatmeddelelse fra april 2026 citerer stadig LBK 1835/2021 og er forældet.",
+  "til": "LBK 1330/2026 afløste LBK 1298/2025, som afløste LBK 1160/2024. En ældre rigsadvokatmeddelelse fra april 2026 citerer stadig LBK 1835/2021 og er forældet.",
+  "grund": "efter de blinde kontroller: LBK nr. 1330 af 15/12/2026 er den gældende",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven|hjemmel_for|dom-byretterne",
+  "felt": "beskrivelse",
+  "fra": "Retsplejeloven (gældende LBK nr. 1298 af 07/11/2025) § 9: landet er inddelt i 24 retskredse med hver sin byret. § 224: borgerlige sager behandles i 1. instans ved byretterne, medmindre andet er bestemt.",
+  "til": "Retsplejeloven (gældende LBK nr. 1330 af 15/12/2026) § 9: landet er inddelt i 24 retskredse med hver sin byret. § 224: borgerlige sager behandles i 1. instans ved byretterne, medmindre andet er bestemt.",
+  "grund": "efter de blinde kontroller: LBK nr. 1330 af 15/12/2026 er den gældende; §§ 2, 9 og 224 er læst i den",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven|hjemmel_for|dom-byretterne",
+  "felt": "kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/retsplejeloven/9",
+   "https://www.lovguiden.dk/loven/retsplejeloven/kapitel-21-23-24-38",
+   "https://www.retsinformation.dk/eli/lta/2024/250/pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://www.lovguiden.dk/loven/retsplejeloven/9",
+   "https://www.lovguiden.dk/loven/retsplejeloven/kapitel-21-23-24-38",
+   "https://www.retsinformation.dk/eli/lta/2024/250/pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven|hjemmel_for|dom-hoejesteret",
+  "felt": "beskrivelse",
+  "fra": "Retsplejelovens kap. 1 (gældende LBK nr. 1298 af 07/11/2025) regulerer Højesteret som almindelig domstol og dens sammensætning (præsident og 17 andre dommere efter LBK 250/2024) og sagsbehandling.",
+  "til": "Retsplejelovens kap. 1 (gældende LBK nr. 1330 af 15/12/2026) regulerer Højesteret som almindelig domstol og dens sammensætning (præsident og 17 andre dommere efter LBK 250/2024) og sagsbehandling.",
+  "grund": "efter de blinde kontroller: LBK nr. 1330 af 15/12/2026 er den gældende; §§ 2, 9 og 224 er læst i den",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven|hjemmel_for|dom-hoejesteret",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2024/250/pdf",
+   "https://www.retsinformation.dk/eli/lta/2007/1261/pdf",
+   "https://www.lovguiden.dk/loven/retsplejeloven/9"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://www.retsinformation.dk/eli/lta/2024/250/pdf",
+   "https://www.retsinformation.dk/eli/lta/2007/1261/pdf",
+   "https://www.lovguiden.dk/loven/retsplejeloven/9"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "lov-retsplejeloven|hjemmel_for|dom-hoejesteret",
+  "felt": "beskrivelse",
+  "fra": "Retsplejelovens kap. 1 (gældende LBK nr. 1330 af 15/12/2026) regulerer Højesteret som almindelig domstol og dens sammensætning (præsident og 17 andre dommere efter LBK 250/2024) og sagsbehandling.",
+  "til": "Retsplejelovens kap. 1 (gældende LBK nr. 1330 af 15/12/2026) regulerer Højesteret som almindelig domstol og dens sammensætning (præsident og 17 andre højesteretsdommere, § 2) og sagsbehandling.",
+  "grund": "efter de blinde kontroller: § 2 er læst i LBK 1330/2026",
+  "batch": "klage-tilsyn-praksis"
+ },
+ {
+  "element": "reg-affaldsregulativer",
+  "felt": "adgang.note",
+  "fra": "Kun kommunale websites (PDF). En national regulativdatabase er ikke fundet.",
+  "til": "PDF på kommunernes websites; kommunerne indberetter også regulativerne til den nationale regulativdatabase (nstar.ens.dk, BEK nr. 1743/2024 § 3, stk. 4). Databasens formater er ikke undersøgt.",
+  "grund": "efter de blinde kontroller: BEK 1743/2024 § 3, stk. 4: regulativerne offentliggøres i den nationale regulativdatabase",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "reg-affaldsregulativer",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf",
+   "https://fredensborg.dk/p/Affald/Fredensborg-Husholdningsaffaldsregulativ-2025.pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.hvidovre.dk/Media/639076256246302229/Hvidovre%20Husholdningregulativ%202026.pdf",
+   "https://fredensborg.dk/p/Affald/Fredensborg-Husholdningsaffaldsregulativ-2025.pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede note",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "reg-affaldsregulativer",
+  "felt": "ingest.begrundelse",
+  "fra": "98 kommuner, PDF; lav generel værdi / Bindende lokale regler, men 98 separate PDF'er uden central adgang.",
+  "til": "98 kommuner, PDF; lav generel værdi / Bindende lokale regler, men 98 separate PDF'er; adgangen gennem den nationale database (nstar.ens.dk) er ikke undersøgt.",
+  "grund": "efter de blinde kontroller: BEK 1743/2024 § 3, stk. 4: regulativerne offentliggøres i den nationale regulativdatabase",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "hul: Kommunale planer, regulativer og afgørelser: PDF uden fælles indeks",
+  "felt": "beskrivelse",
+  "fra": "Spildevands-, affalds-, vandforsynings-, indsats-, risikostyrings-, støjhandlings- og dimensioneringsplaner, vandløbs- og affaldsregulativer, projektgodkendelser og tilslutningspålæg efter varmeforsyningsloven, redegørelser for styringsdialog og administrationsgrundlag ligger som PDF på 98 kommunale websites og i dagsordensbilag uden fælles identifikatorer, indeks eller API; kun planlovsplaner indberettes til Plandata (som evt. kan give metadata). Dagsordenssystemerne er fragmenterede (dagsordener.<kommune>.dk med uuid-PDF'er, regionh eDagsorden, egne løsninger), og bilagene indeholder persondata. En national regulativdatabase og klageadgang over affaldsregulativer er ikke fundet.",
+  "til": "Spildevands-, affalds-, vandforsynings-, indsats-, risikostyrings-, støjhandlings- og dimensioneringsplaner, vandløbs- og affaldsregulativer, projektgodkendelser og tilslutningspålæg efter varmeforsyningsloven, redegørelser for styringsdialog og administrationsgrundlag ligger som PDF på 98 kommunale websites og i dagsordensbilag uden fælles identifikatorer, indeks eller API; kun planlovsplaner indberettes til Plandata (som evt. kan give metadata). Dagsordenssystemerne er fragmenterede (dagsordener.<kommune>.dk med uuid-PDF'er, regionh eDagsorden, egne løsninger), og bilagene indeholder persondata. Undtaget er affaldsregulativerne, som indberettes til den nationale regulativdatabase (nstar.ens.dk, BEK nr. 1743/2024 § 3, stk. 4); klageadgang over dem er ikke fundet.",
+  "grund": "efter de blinde kontroller: BEK 1743/2024 § 3, stk. 4: regulativerne offentliggøres i den nationale regulativdatabase",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "hul: Kommunale planer, regulativer og afgørelser: PDF uden fælles indeks",
+  "felt": "kilder",
+  "fra": [
+   "https://www.svendborg.dk/media/0gunbfgd/projektgodkendelse-svendborg-fjernvarme-nye-produktionsenheder.pdf",
+   "https://www.kk.dk/sites/default/files/agenda/fed073cf-ab9b-43c7-84ee-9acbc25baccb/f7464739-710f-41d5-a83f-7815359acb03-bilag-3.pdf",
+   "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+   "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/508/pdf",
+   "https://dagsordener.randers.dk/vis/pdf/dagsorden/2afa446a-aa33-419a-b03f-0b50fb55af7b",
+   "https://edagsorden.regionh.dk/cms/HtmlPublication-8817/enclosures/3.pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2024/1743",
+   "https://www.svendborg.dk/media/0gunbfgd/projektgodkendelse-svendborg-fjernvarme-nye-produktionsenheder.pdf",
+   "https://www.kk.dk/sites/default/files/agenda/fed073cf-ab9b-43c7-84ee-9acbc25baccb/f7464739-710f-41d5-a83f-7815359acb03-bilag-3.pdf",
+   "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+   "https://www.frederiksberg.dk/media/ut1jrq5e/frederiksberg-husholdning-27-04-2026-webtilgaengeligt.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/508/pdf",
+   "https://dagsordener.randers.dk/vis/pdf/dagsorden/2afa446a-aa33-419a-b03f-0b50fb55af7b",
+   "https://edagsorden.regionh.dk/cms/HtmlPublication-8817/enclosures/3.pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "kommunalt-2"
+ },
+ {
+  "element": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "adgang.note",
+  "fra": "Søgeside med filtre (år, kategori, juridisk tema, speciale, faggruppe, behandlingssted); resultater indlæses dynamisk, så ingen listning kunne læses. Kun udvalgte afgørelser; ingen API fundet. Nummersystem ikke fundet.",
+  "til": "Søgeside med filtre (år, kategori, juridisk tema, speciale, faggruppe, behandlingssted); resultater indlæses dynamisk, så ingen listning kunne læses. Kun udvalgte afgørelser; ingen API fundet.",
+  "grund": "efter de blinde kontroller: sagsnummeret er set og står i identifikatorer",
+  "batch": "sundhed-1"
+ },
+ {
+  "element": "kilde-stpk-klageafgoerelser",
+  "felt": "adgang.note",
+  "fra": "Søgeside med filtre; dynamisk indlæsning. Samme opbygning på stpk.dk for Det Psykiatriske Ankenævn, Abortnævnet, Abortankenævnet og Ankenævnet for Tilsynsafgørelser (resuméer). Nummersystem ikke fundet.",
+  "til": "Søgeside med filtre; dynamisk indlæsning. Samme opbygning på stpk.dk for Det Psykiatriske Ankenævn, Abortnævnet, Abortankenævnet og Ankenævnet for Tilsynsafgørelser (resuméer).",
+  "grund": "efter de blinde kontroller: sagsnummeret er set og står i identifikatorer",
+  "batch": "sundhed-1"
+ },
+ {
+  "element": "hul: Nummersystem og bulkadgang for stpk.dk-afgørelser",
+  "felt": "beskrivelse",
+  "fra": "Afgørelsessiderne indlæser resultater dynamisk; hverken afgørelsesnumre, antal, startår, genbrugsvilkår eller API er fundet.",
+  "til": "Afgørelsessiderne indlæser resultater dynamisk; afgørelserne fra Disciplinærnævnet og Styrelsen for Patientklager har sagsnummer (fx 22DNU11 og 22SFP39), men hverken antal, startår, genbrugsvilkår eller API er fundet.",
+  "grund": "efter de blinde kontroller: sagsnumrene er set",
+  "batch": "sundhed-1"
+ },
+ {
+  "element": "sty-digitaliseringsstyrelsen",
+  "felt": "dokumenttyper.liste.afgørelse.note",
+  "fra": "Bl.a. påbud; kan påklages til Teleklagenævnet.",
+  "til": "Bl.a. påbud; afgørelser om international roaming kan påklages til Teleklagenævnet.",
+  "grund": "efter de blinde kontroller: citatet angår kun roaming",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "sty-digitaliseringsstyrelsen",
+  "felt": "note",
+  "fra": "Tele- og bredbåndsopgaver flyttet fra SDFI til Digitaliseringsstyrelsen pr. 29/8/2024 (teleloven, kongelig resolution). Teleloven § 20 og frekvensloven § 41 giver tilsynet. Teleloven § 69 og § 70 (klage til Teleklagenævnet) gælder Erhvervsstyrelsens afgørelser; Erhvervsstyrelsen har kapitel 11-14 og 16-18. Digitaliseringsstyrelsen er også kompetent myndighed for DNS- og topdomæneudbydere under NIS 2 (BEK 620/2025 § 6), se hul. Ikke set: klageinstans for Digitaliseringsstyrelsens egne afgørelser.",
+  "til": "Tele- og bredbåndsopgaver flyttet fra SDFI til Digitaliseringsstyrelsen pr. 29/8/2024 (teleloven, kongelig resolution). Teleloven § 20 og frekvensloven § 41 giver tilsynet. Teleloven § 69 og § 70 (klage til Teleklagenævnet) gælder Erhvervsstyrelsens afgørelser; Erhvervsstyrelsen har kapitel 11-14 og 16-18. Digitaliseringsstyrelsen er også kompetent myndighed for DNS- og topdomæneudbydere under NIS 2 (BEK 620/2025 § 6), se hul. Klage: afgørelser efter frekvensloven (§ 47, stk. 1) og om international roaming går til Teleklagenævnet; klageinstansen for styrelsens øvrige afgørelser er ikke set, se hul.",
+  "grund": "efter de blinde kontroller: klageinstansen er set for to af områderne",
+  "batch": "digitalisering-tele"
+ },
+ {
+  "element": "sty-naturstyrelsen",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "tilladelse til aktiviteter på styrelsens arealer",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "Natura 2000-plejeplan for styrelsens arealer",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "projektbeskrivelse og forvaltningsplan for naturnationalpark",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "høringsnotat",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "mål- og resultatplan og årsrapport",
+    "bindende": "ukendt"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse efter henlæggelsesbekendtgørelsens §§ 12-18",
+    "bindende": "ukendt",
+    "note": "kan påklages til Miljø- og Fødevareklagenævnet eller en taksationskommission i det omfang, det fremgår af loven (BEK nr. 269 af 06/03/2020 § 28)"
+   },
+   {
+    "type": "tilladelse til aktiviteter på styrelsens arealer",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "Natura 2000-plejeplan for styrelsens arealer",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "projektbeskrivelse og forvaltningsplan for naturnationalpark",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "høringsnotat",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "mål- og resultatplan og årsrapport",
+    "bindende": "ukendt"
+   }
+  ],
+  "grund": "efter de blinde kontroller: den gamle liste havde afgørelse, og BEK 269/2020 § 28 nævner styrelsens afgørelser",
+  "batch": "miljoe-2"
+ },
+ {
+  "element": "sty-naturstyrelsen",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://naturstyrelsen.dk/regler-og-tilladelser/aktiviteter-og-tilladelser-paa-naturstyrelsens-arealer",
+   "https://naturstyrelsen.dk/media/hcddoztw/generelt_hoeringsnotat_plejeplaner.pdf",
+   "https://naturstyrelsen.dk/media/usrcjh0k/projektbeskrivelse-og-forvaltningsplan-for-naturnationalpark-ulvshale.pdf",
+   "https://naturstyrelsen.dk/om-naturstyrelsen/strategi-maal-og-resultater"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://naturstyrelsen.dk/regler-og-tilladelser/aktiviteter-og-tilladelser-paa-naturstyrelsens-arealer",
+   "https://naturstyrelsen.dk/media/hcddoztw/generelt_hoeringsnotat_plejeplaner.pdf",
+   "https://naturstyrelsen.dk/media/usrcjh0k/projektbeskrivelse-og-forvaltningsplan-for-naturnationalpark-ulvshale.pdf",
+   "https://naturstyrelsen.dk/om-naturstyrelsen/strategi-maal-og-resultater"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den tilføjede type",
+  "batch": "miljoe-2"
+ },
+ {
+  "element": "sty-finanstilsynet",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "påbud",
+    "bindende": "bindende",
+    "note": "pålægger virksomheden at bringe forholdet i orden"
+   },
+   {
+    "type": "påtale",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "risikooplysning",
+    "bindende": "vejledende",
+    "note": "ikke en lovovertrædelse; virksomheden bør ændre adfærd"
+   },
+   {
+    "type": "administrativt bødeforelæg",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "inspektionsredegørelse",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "regler udstedt efter delegation",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "ukendt"
+   }
+  ],
+  "til": [
+   {
+    "type": "afgørelse",
+    "bindende": "ukendt",
+    "note": "kan påklages til Erhvervsankenævnet inden 4 uger, jf. lov om finansiel virksomhed § 372, stk. 1"
+   },
+   {
+    "type": "påbud",
+    "bindende": "bindende",
+    "note": "pålægger virksomheden at bringe forholdet i orden"
+   },
+   {
+    "type": "påtale",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "risikooplysning",
+    "bindende": "vejledende",
+    "note": "ikke en lovovertrædelse; virksomheden bør ændre adfærd"
+   },
+   {
+    "type": "administrativt bødeforelæg",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "inspektionsredegørelse",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "regler udstedt efter delegation",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "ukendt"
+   }
+  ],
+  "grund": "efter de blinde kontroller: den gamle liste havde afgørelse, og klagevejen i § 372, stk. 1, er læst i LBK 432/2026",
+  "batch": "finansiel-2"
+ },
+ {
+  "element": "naevn-indsamlingsnaevnet",
+  "felt": "note",
+  "fra": "Ministerium er sat til min-justits med ressortkant, der er belagt med BEK 895/2014: Justitsministeriet stiller sekretariatsbistand til rådighed for nævnet. Klagevej og domstolsprøvelse er ikke belagt; WebSearch-resultater nævnte uafhængighed, men de kunne ikke citeres verbatim.",
+  "til": "Ministerium er sat til min-justits med ressortkant, der er belagt med BEK 895/2014: Justitsministeriet stiller sekretariatsbistand til rådighed for nævnet. Afgørelserne kan ikke indbringes for anden administrativ myndighed (indsamlingslovens § 9, stk. 4), og søgsmål skal anlægges inden 6 måneder (§ 13 a).",
+  "grund": "efter de blinde kontroller: begge regler er læst i LBK 867/2026",
+  "batch": "retspleje-2"
+ },
+ {
+  "element": "kilde-ast-principmeddelelser",
+  "felt": "hjemmel.tekst",
+  "fra": "Principafgørelser: retssikkerhedslovens §§ 70 og 76 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen (BEK nr. 1366 af 28/11/2023): afgørelser af principiel eller generel betydning offentliggøres anonymiseret. Tilsynsudtalelser: kommunestyrelseslovens § 50 (LBK nr. 13 af 05/01/2026).",
+  "til": "Principafgørelser: retssikkerhedslovens § 70 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen (BEK nr. 1366 af 28/11/2023): afgørelser af principiel eller generel betydning offentliggøres anonymiseret. Tilsynsudtalelser: kommunestyrelseslovens § 50 (LBK nr. 13 af 05/01/2026).",
+  "grund": "efter de blinde kontroller: § 76 handler ikke om offentliggørelse af principafgørelser",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "kilde-ast-principmeddelelser",
+  "felt": "note",
+  "fra": "Typen er dokumentkilde (id-konventionen kilde-). Principmeddelelserne markeres som gældende eller historiske på Retsinformation. Hjemlen er retssikkerhedslovens §§ 70 og 76 (LBK nr. 680 af 03/08/2026).",
+  "til": "Typen er dokumentkilde (id-konventionen kilde-). Principmeddelelserne markeres som gældende eller historiske på Retsinformation. Hjemlen er retssikkerhedslovens § 70 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen.",
+  "grund": "efter de blinde kontroller: § 76 handler ikke om offentliggørelse af principafgørelser",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "kilde-huslejenaevn-dk",
+  "felt": "opdatering.frekvens",
+  "fra": "Historisk: frivillig indberetning, hvor ministeriet lagde afgørelserne op, efterhånden som de kom ind (2015). Nyt system under udvikling: indberetningen sker i første omgang manuelt og automatiseres senere.",
+  "til": "Historisk: frivillig indberetning, hvor ministeriet lagde afgørelserne op, efterhånden som de kom ind (2015). Det nye Huslejenævn.dk er i drift (siden Om os, opdateret 24/9/2026); hvordan indberetningen sker i dag, er ikke belagt.",
+  "grund": "efter de blinde kontroller: det nye websted er i drift",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "naevn-ankenaevn-koebenhavn",
+  "felt": "identifikatorer.andet",
+  "fra": "Afgørelsesregistret på huslejenaevn.dk omfatter ankenævn og viser for hver afgørelse Publicerings-nr., Sags-nr. og Afgørelses-nr.",
+  "til": "Afgørelsesregistret på huslejenaevn.dk har Ankenævn som nævnstype og viser for hver afgørelse Publicerings-nr., Sags-nr. og Afgørelses-nr.",
+  "grund": "efter de blinde kontroller: registerets kode viser nævnstypen Ankenævn, ikke nogen afgørelse fra dette nævn",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "naevn-ankenaevn-koebenhavn",
+  "felt": "adgang.note",
+  "fra": "kk.dk har informationssider om indbringelse og nævnsstruktur (otte huslejenævn og ét ankenævn). Der blev ikke fundet nogen offentlig afgørelsesdatabase. Udvalgte ankenævnsafgørelser refereres på Lovguiden (kommerciel), og principielle huslejenævnsafgørelser er historisk indberettet frivilligt til huslejenævn.dk.",
+  "til": "kk.dk har informationssider om indbringelse og nævnsstruktur (otte huslejenævn og ét ankenævn). Afgørelsesregistret på huslejenaevn.dk har Ankenævn som nævnstype, men en afgørelse fra dette nævn er ikke set i det. Udvalgte ankenævnsafgørelser refereres på Lovguiden (kommerciel), og principielle huslejenævnsafgørelser er historisk indberettet frivilligt til huslejenævn.dk.",
+  "grund": "efter de blinde kontroller: registerets kode viser nævnstypen Ankenævn, ikke nogen afgørelse fra dette nævn",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "naevn-ankenaevn-koebenhavn",
+  "felt": "ingest.begrundelse",
+  "fra": "Afgørelserne er ikke fundet offentliggjort",
+  "til": "Afgørelsesregistret på huslejenaevn.dk har nævnstypen, men ingen afgørelse fra nævnet er set",
+  "grund": "efter de blinde kontroller: registerets kode viser nævnstypen Ankenævn, ikke nogen afgørelse fra dette nævn",
+  "batch": "bolig-1"
+ },
+ {
+  "element": "std-ds-en-1717",
+  "felt": "opdatering.versionshistorik",
+  "fra": "DS/EN 1717:2001 → DS/EN 1717:2002 (2. udgave, IDT EN 1717:2000); EN 1717:2025 og EN 1717:2025+A1:2026 udgivet på CEN-niveau, dansk udgave ikke bekræftet",
+  "til": "DS/EN 1717:2001 → DS/EN 1717:2002 (2. udgave, IDT EN 1717:2000) → DS/EN 1717:2025 (tilbagetrukket) → DS/EN 1717:2025+A1:2026",
+  "grund": "efter de blinde kontroller: de danske udgaver er set hos Dansk Standard",
+  "batch": "el-gas-vvs"
+ },
+ {
+  "element": "std-ds-en-1717",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://molio.dk/media/pgpowlck/dsen1717_preview.pdf",
+   "https://genorma.com/en/standards/en-1717-2025-a1-2026",
+   "https://genorma.com/en/standards/en-1717-2000"
+  ],
+  "til": [
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+   "https://molio.dk/media/pgpowlck/dsen1717_preview.pdf",
+   "https://genorma.com/en/standards/en-1717-2025-a1-2026",
+   "https://genorma.com/en/standards/en-1717-2000"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "el-gas-vvs"
+ },
+ {
+  "element": "std-ds-en-50110",
+  "felt": "opdatering.versionshistorik",
+  "fra": "DS/EN 50110-1:2013 (IDT EN 50110-1:2013) → EN 50110-1:2023 (CENELEC; dansk udgave ikke set); ændring prA1:2026 i udkast",
+  "til": "DS/EN 50110-1:2013 (IDT EN 50110-1:2013) → DS/EN 50110-1:2023; ændring prA1:2026 i udkast",
+  "grund": "efter de blinde kontroller: den danske udgave er set hos Dansk Standard",
+  "batch": "el-gas-vvs"
+ },
+ {
+  "element": "std-ds-en-50110",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://webstore.ansi.org/preview-pages/DS/preview_M260531CUR.pdf",
+   "https://www.nek.no/wp-content/uploads/2023/08/Preview_NEK-EN-50110-12023no_final2.pdf",
+   "https://www.dinmedia.de/en/draft-standard/din-en-50110-1-a1/405744614"
+  ],
+  "til": [
+   "https://www.ds.dk/da/fagomraader/elektroteknik-og-elinstallationer/elektriske-installationer",
+   "https://webstore.ansi.org/preview-pages/DS/preview_M260531CUR.pdf",
+   "https://www.nek.no/wp-content/uploads/2023/08/Preview_NEK-EN-50110-12023no_final2.pdf",
+   "https://www.dinmedia.de/en/draft-standard/din-en-50110-1-a1/405744614"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "el-gas-vvs"
+ },
+ {
+  "element": "vejl-forvaltningsloven",
+  "felt": "adgang.note",
+  "fra": "Vejledningen står i Retsinformation (Justitsministeriets ministerieindgang), hvor dokumenter udstilles via ELI som PDF, HTML og XML. Selve ELI-linket for denne vejledning er ikke set.",
+  "til": "Vejledningen står i Retsinformation (Justitsministeriets ministerieindgang), hvor dokumenter udstilles via ELI som PDF, HTML og XML.",
+  "grund": "efter de blinde kontroller: url er ELI-linket",
+  "batch": "klage-praksis-kilder-eu"
+ },
+ {
+  "element": "hul: Instanserne fra JGA-544 har kun hjemmel",
+  "felt": "beskrivelse",
+  "fra": "De otte instanser, der er tilføjet for navne i klage- og tilsynssætninger (JGA-544), var først kun belagt med lovteksten på Retsinformation. Alle otte har nu url og dokumenttyper (dokumenttyper kun sandsynlige for naevn-ankenaevnet-for-besoegsrestriktioner og org-dansk-retursystem). Åbent: offentliggørelse af afgørelser er ikke undersøgt, og det nuværende ministerium er kun læst af lovteksten.",
+  "til": "De otte instanser, der er tilføjet for navne i klage- og tilsynssætninger (JGA-544), var først kun belagt med lovteksten på Retsinformation. Alle otte har nu url og dokumenttyper (dokumenttyper kun sandsynlige for naevn-ankenaevnet-for-besoegsrestriktioner og org-dansk-retursystem). Byfornyelsesnævnene og Tipsungdomsnævnet offentliggør afgørelser (byf.naevneneshus.dk og tipsungdomsnaevnet.dk/afgoerelser). Åbent: offentliggørelsen er ikke undersøgt for de øvrige, og det nuværende ministerium er kun læst af lovteksten.",
+  "grund": "efter de blinde kontroller: afgørelserne er set",
+  "batch": "kultur-medier-1"
+ },
+ {
+  "element": "kilde-afgoerelsesdatabasen",
+  "felt": "navn",
+  "fra": "Afgørelsesdatabasen (Landsskatterettens afgørelser)",
+  "til": "Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser)",
+  "grund": "efter de blinde kontroller: info.skat.dk: Afgørelsesdatabasen For Landskatteretten og Skatterådet",
+  "batch": "skat-1"
+ },
+ {
+  "element": "kilde-afgoerelsesdatabasen",
+  "felt": "ingest.begrundelse",
+  "fra": "Landsskatterettens samlede afgørelsesbestand, men webappen er JavaScript-baseret, og adgangsform, nummersystem og vilkår er ikke verificeret.",
+  "til": "Landsskatterettens og Skatterådets afgørelser, men webappen er JavaScript-baseret, og adgangsform, nummersystem og vilkår er ikke verificeret.",
+  "grund": "efter de blinde kontroller: info.skat.dk: Afgørelsesdatabasen For Landskatteretten og Skatterådet",
+  "batch": "skat-1"
+ },
+ {
+  "element": "eu-dir-2024-1711",
+  "felt": "note",
+  "fra": "EUR-Lex-siden kunne ikke læses 2026-12-23; url er derfor ikke sat.",
+  "til": "",
+  "grund": "efter de blinde kontroller: url er sat og verificeret",
+  "batch": "energi-1"
+ },
+ {
+  "element": "org-molio",
+  "felt": "adgang.note",
+  "fra": "Molio Byggedata (lovstof, standarder, SBi-anvisninger, DBI-vejledninger; over 3.000 dokumenter, fuldtekstindekseret, metadata gældende/historisk) kræver abonnement med brugernavn/kodeord; 7 dages gratis prøve. Tillægsabonnementer (SBi, DBI) kræver DRM-programmet Locklizard. Molio driver anvisninger.dk og distribuerer SBi-anvisninger. Forside-URL ikke set i søgeresultater (kun prod.molio.dk), derfor ingen url-opdatering.",
+  "til": "Molio Byggedata (lovstof, standarder, SBi-anvisninger, DBI-vejledninger; over 3.000 dokumenter, fuldtekstindekseret, metadata gældende/historisk) kræver abonnement med brugernavn/kodeord; 7 dages gratis prøve. Tillægsabonnementer (SBi, DBI) kræver DRM-programmet Locklizard. Molio driver anvisninger.dk og distribuerer SBi-anvisninger.",
+  "grund": "efter de blinde kontroller: url er sat og verificeret",
+  "batch": "datakilder-standarder-2"
+ },
+ {
+  "element": "raad-laegemiddelnaevnet",
+  "felt": "note",
+  "fra": "Auditsporet antog en klagefunktion: forkert, Lægemiddelnævnet er rådgivende. Forretningsorden BEK 1214/2013 (§ 99 giver nu Lægemiddelstyrelsen kompetencen; bekendtgørelsen nævner stadig ministeren for sundhed og forebyggelse). Egen side på laegemiddelstyrelsen.dk ikke åbnet.",
+  "til": "Auditsporet antog en klagefunktion: forkert, Lægemiddelnævnet er rådgivende. Forretningsorden BEK 1214/2013 (§ 99 giver nu Lægemiddelstyrelsen kompetencen; bekendtgørelsen nævner stadig ministeren for sundhed og forebyggelse).",
+  "grund": "efter de blinde kontroller: url er nævnets side",
+  "batch": "sundhed-3"
+ },
+ {
+  "element": "sty-skatteankestyrelsen",
+  "felt": "identifikatorer.andet",
+  "fra": "SKM-nummer med endelsen SANST og et sagsnummer, fx SKM2020.17.SANST, sagsnummer 18-0002556.",
+  "til": "Ældre offentliggjorte afgørelser har SKM-nummer med endelsen SANST og et sagsnummer, fx SKM2020.17.SANST, sagsnummer 18-0002556. Den nuværende form er ikke set.",
+  "grund": "efter de blinde kontroller: eksemplet er fra 2020; den nuværende form er ikke set",
+  "batch": "skat-2"
+ },
+ {
+  "element": "naevn-ekspropriationskommissionerne",
+  "felt": "note",
+  "fra": "Adskiller sig fra naevn-taksationsmyndighederne (vejlovens kommunale ordning) og fra naevn-taksationskommissionen (naturbeskyttelsesloven). Taksationsspørgsmål om statsveje behandles efter ekspropriationsprocesloven.",
+  "til": "Adskiller sig fra naevn-taksationsmyndighederne (vejlovens kommunale ordning) og fra naevn-taksationskommissionen (naturbeskyttelsesloven). Taksationsspørgsmål om statsveje behandles efter ekspropriationsprocesloven. url er Det Jyske Kommissariats side; en fælles side for alle ekspropriations- og taksationskommissionerne er ikke fundet.",
+  "grund": "efter de blinde kontroller: siden dækker kun den ene af landsdelene",
+  "batch": "plan-kultur-kommunalt"
+ },
+ {
+  "element": "min-udlaendinge-og-integration",
+  "felt": "identifikatorer.andet",
+  "fra": "CVR-nr. 36 97 71 91; EAN-nr. 5798 000080188 (UIM Drift) og 5798 000080195 (UIM Tilskud/Puljer). Journalnumre har formen 'j.nr. ÅÅÅÅ-NNN', fx 2026-257.",
+  "til": "CVR-nr. 36 97 71 91; EAN-nr. 5798 000080188 (UIM Drift) og 5798 000080195 (UIM Tilskud/Puljer). Journalnumre er årstal og løbenummer af varierende længde, fx 2026-257 og 2025-2878.",
+  "grund": "efter de blinde kontroller: ministeriet bruger også løbenumre med flere cifre",
+  "batch": "baseline"
+ },
+ {
+  "element": "min-sundhed-og-kirke",
+  "felt": "identifikatorer.andet",
+  "fra": "CVR-nr. 12 18 86 68; EAN-nr. 5798000362055. Journalnumre har formen 'j.nr. ÅÅÅÅ-NNNN', fx 2026-3277.",
+  "til": "CVR-nr. 12 18 86 68; EAN-nr. 5798000362055. Journalnumre er årstal og løbenummer af varierende længde, fx 2026-3277 og 2025-10234.",
+  "grund": "efter de blinde kontroller: ministeriet bruger også løbenumre med flere cifre",
+  "batch": "baseline"
+ },
+ {
+  "element": "min-sundhed-og-kirke",
+  "felt": "licens.tekst",
+  "fra": "Offentlige aktstykker, som ministeriet udsteder (love, bekendtgørelser, cirkulærer o.l.), er ikke genstand for ophavsret (ophavsretslovens § 9, stk. 1; LBK nr. 1093/2023 fundet, men en nyere LBK er ikke efterprøvet). Selvstændige bidrag kan være beskyttet (§ 9, stk. 2). Vilkår for øvrigt indhold på sum.dk er ikke fundet.",
+  "til": "Offentlige aktstykker, som ministeriet udsteder (love, bekendtgørelser, cirkulærer o.l.), er ikke genstand for ophavsret (ophavsretslovens § 9, stk. 1; LBK nr. 1093/2023 fundet, men en nyere LBK er ikke efterprøvet). Selvstændige bidrag kan være beskyttet (§ 9, stk. 2). Vilkår for øvrigt indhold på ministeriets websted er ikke fundet.",
+  "grund": "efter de blinde kontroller: ministeriets websted er skim.dk",
+  "batch": "baseline"
+ },
+ {
+  "element": "min-forskning-uddannelse-og-digitalisering",
+  "felt": "adgang.note",
+  "fra": "Pressemeddelelser som HTML på ufm.dk/aktuelt/pressemeddelelser med årsarkiver (fx /2026/). Fra okt. 2026 ses også sider på fudm.dk. PDF, API og RSS er ikke set.",
+  "til": "Pressemeddelelser som HTML på fudm.dk under aktuelt/pressemeddelelser med årsarkiver (fx /2026/); ufm.dk viderestiller til fudm.dk. PDF, API og RSS er ikke set.",
+  "grund": "efter de blinde kontroller: ufm.dk viderestiller nu til fudm.dk",
+  "batch": "baseline"
+ },
+ {
+  "element": "plan-natura2000-planer",
+  "felt": "adgang.note",
+  "fra": "Én PDF pr. Natura 2000-område under sgavmst.dk/media/ (fx n203, n254, n88). En samlet indgangsside er ikke set.",
+  "til": "Én PDF pr. Natura 2000-område under sgavmst.dk/media/ (fx n203, n254, n88). url er den samlede indgangsside.",
+  "grund": "efter de blinde kontroller: url er indgangssiden",
+  "batch": "natur-vand-kyst"
+ },
+ {
+  "element": "sty-sundhedsstyrelsen",
+  "felt": "note",
+  "fra": "Ministeriet hed Indenrigs- og Sundhedsministeriet før regeringsskiftet 3/6/2026; sundhedsloven (LBK 275/2025) bruger endnu det gamle navn. Sundhedsstyrelsens egen om-os-side kunne ikke åbnes (HTTP 429), så ministeriet er belagt via skim.dk. Vejledninger udgives på Retsinformation som VEJ (ikke efterprøvet her).",
+  "til": "Ministeriet hed Indenrigs- og Sundhedsministeriet før regeringsskiftet 3/6/2026. Sundhedsstyrelsens egen om-os-side kunne ikke åbnes (HTTP 429), så ministeriet er belagt via skim.dk. Vejledninger udgives på Retsinformation som VEJ (ikke efterprøvet her).",
+  "grund": "efter de blinde kontroller: den gældende sundhedslov er LBK 896/2026, som skriver sundhedsministeren",
+  "batch": "sundhed-3"
+ },
+ {
+  "element": "bek-kontrol-risiko-stoerre-uheld",
+  "felt": "identifikatorer.andet",
+  "fra": "En sammenskrevet BEK nr. 600 af 29/06/2026 kunne ikke findes ved målrettet søgning. Den er hverken be- eller afkræftet. Miljøstyrelsens modstykke er BEK nr. 372 af 25/04/2016 (risikobekendtgørelsen).",
+  "til": "Miljøstyrelsens modstykke er BEK nr. 372 af 25/04/2016 (risikobekendtgørelsen).",
+  "grund": "efter de blinde kontroller: bekendtgørelsen er BEK nr. 600 af 29/06/2026, læst hos Retsinformation",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "bek-kontrol-risiko-stoerre-uheld",
+  "felt": "note",
+  "fra": "Arbejdsmiljødelen af reglerne for risikovirksomheder (Seveso III, 2012/18/EU – faglig slutning). Nummeret er nu fundet på Retsinformation (BEK 370/2016); Lovguidens AT-historik (AI-genereret) bruges ikke længere som kilde for nummeret.",
+  "til": "Arbejdsmiljødelen af reglerne for risikovirksomheder (Seveso III, 2012/18/EU – faglig slutning). Bekendtgørelsen er BEK 600/2026, som afløste BEK 370/2016; Lovguidens AT-historik (AI-genereret) bruges ikke længere som kilde for nummeret.",
+  "grund": "efter de blinde kontroller: bekendtgørelsen er BEK nr. 600 af 29/06/2026, læst hos Retsinformation",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "bek-kontrol-risiko-stoerre-uheld",
+  "felt": "note",
+  "fra": "Arbejdsmiljødelen af reglerne for risikovirksomheder (Seveso III, 2012/18/EU – faglig slutning). Bekendtgørelsen er BEK 600/2026, som afløste BEK 370/2016; Lovguidens AT-historik (AI-genereret) bruges ikke længere som kilde for nummeret.",
+  "til": "Arbejdsmiljødelen af reglerne for risikovirksomheder (Seveso III, 2012/18/EU, jf. fodnoten til titlen). Bekendtgørelsen er BEK 600/2026, som afløste BEK 370/2016; Lovguidens AT-historik (AI-genereret) bruges ikke længere som kilde for nummeret.",
+  "grund": "efter de blinde kontroller: fodnoten er læst",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-kontrol-risiko-stoerre-uheld",
+  "felt": "beskrivelse",
+  "fra": "Paragrafferne er ikke efterprøvet",
+  "til": "Præamblen til BEK 600/2026: § 6, § 6 d, stk. 4, § 6 e, § 7, stk. 3, § 7 a, stk. 3, § 7 b, § 22, stk. 1, § 35, stk. 1, § 39, § 40, § 43, stk. 1, § 46, § 49, stk. 1, § 74, stk. 1 og 2, og § 84.",
+  "grund": "efter de blinde kontroller: præamblen er læst",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "sty-arbejdstilsynet|udsteder|bek-kontrol-risiko-stoerre-uheld",
+  "felt": "beskrivelse",
+  "fra": "BEK 370/2016 betegnes som Arbejdstilsynets bekendtgørelse (i kraft 1/5/2016). Ændret ved BEK 1865/2023. At den indgår blandt de 19 sammenskrevne bekendtgørelser 1/7/2026, er ikke belagt.",
+  "til": "BEK 600/2026 er udstedt af Arbejdstilsynet (j.nr. 2025-142269) og afløste BEK 370/2016, som var ændret ved BEK 1865/2023.",
+  "grund": "efter de blinde kontroller: bekendtgørelsen er BEK nr. 600 af 29/06/2026, læst hos Retsinformation",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "sty-arbejdstilsynet|udsteder|bek-kontrol-risiko-stoerre-uheld",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2016/370/pdf",
+   "https://www.retsinformation.dk/eli/lta/2016/372/pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1865/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-kontrol-med-arbejdsmiljøet-ved-risiko-for-større-uheld-med-farlige-stoffer",
+   "https://www.lovguiden.dk/oekonomi/arbejdstilsynet/historik"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/600",
+   "https://www.retsinformation.dk/eli/lta/2016/370/pdf",
+   "https://www.retsinformation.dk/eli/lta/2016/372/pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1865/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-kontrol-med-arbejdsmiljøet-ved-risiko-for-større-uheld-med-farlige-stoffer",
+   "https://www.lovguiden.dk/oekonomi/arbejdstilsynet/historik"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "bek-kontrol-risiko-stoerre-uheld|implementerer_EU|eu-dir-2012-18",
+  "felt": "beskrivelse",
+  "fra": "Arbejdsmiljødelen af Seveso III (slutning ud fra titel; EU-note ikke set).",
+  "til": "Arbejdsmiljødelen af Seveso III (fodnoten til titlen: gennemfører dele af direktivet).",
+  "grund": "efter de blinde kontroller: fodnoten er læst",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "lov-arbejdsmiljoeloven|hjemmel_for|bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "beskrivelse",
+  "fra": "§ 78 a i lov om arbejdsmiljø (set for forgængeren BEK 877/2024; præamblen i BEK 611/2026 ikke set)",
+  "til": "§ 78 a i lov om arbejdsmiljø (præamblen til BEK 611/2026)",
+  "grund": "efter de blinde kontroller: præamblen er læst",
+  "batch": "arbejdsmiljoe-1"
+ },
+ {
+  "element": "bek-vibrationer",
+  "felt": "note",
+  "fra": "Grundbekendtgørelsens nummer er ikke entydigt bekræftet (søgeresultat angav nr. 682 af 30/06/2005). URL er til ændringsbekendtgørelsen fra AT.",
+  "til": "url er hovedbekendtgørelsen BEK nr. 682 af 30/06/2005, som er ændret ved BEK nr. 1882 af 19/12/2023.",
+  "grund": "efter de blinde kontroller: url peger nu på hovedbekendtgørelsen",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "bek-vibrationer",
+  "felt": "identifikatorer.eli",
+  "fra": "https://www.retsinformation.dk/eli/lta/2023/1882",
+  "til": "https://www.retsinformation.dk/eli/lta/2005/682",
+  "grund": "efter de blinde kontroller: ELI for hovedbekendtgørelsen, som url peger på",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "bek-vibrationer",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2023/1882",
+   "https://www.retsinformation.dk/eli/lta/2023/1882/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-beskyttelse-mod-udsættelse-for-vibrationer-i-forbindelse-med-arbejdet/1"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2005/682",
+   "https://www.retsinformation.dk/eli/lta/2023/1882",
+   "https://www.retsinformation.dk/eli/lta/2023/1882/pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-beskyttelse-mod-udsættelse-for-vibrationer-i-forbindelse-med-arbejdet/1"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede ELI",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "note",
+  "fra": "Listen pr. 1/12/2025 er udgivet af Social- og Boligministeriet: 5 parallelsamfund og 5 omdannelsesområder. Listen pr. 1/12/2026 udgives sandsynligvis af Børne-, Ældre- og Boligministeriet efter BEK 514/2026.",
+  "til": "Listen pr. 1/12/2025 er udgivet af Social- og Boligministeriet: 5 parallelsamfund og 5 omdannelsesområder. Listen over parallelsamfund pr. 1/12/2026 er udgivet af Børne-, Ældre- og Boligministeriet; listen over omdannelsesområder for 2026 er ikke set.",
+  "grund": "efter de blinde kontroller: listen pr. 1/12/2026 er udgivet og læst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "opdatering.versionshistorik",
+  "fra": "Tidligere års lister forbliver online som separate PDF'er (fx pr. 1/12/2023 på socialstyrelsen.dk og 2024 og 2025 på sm.dk). Listen pr. 1/12/2025 havde 5 parallelsamfund (mod 8 året før) og 5 omdannelsesområder. Listen pr. 1/12/2026 var ikke udkommet pr. 28/10/2026.",
+  "til": "Tidligere års lister forbliver online som separate PDF'er (fx pr. 1/12/2023 på socialstyrelsen.dk og 2024 og 2025 på sm.dk). Listen pr. 1/12/2025 havde 5 parallelsamfund (mod 8 året før) og 5 omdannelsesområder. Listen over parallelsamfund pr. 1/12/2026 er udgivet.",
+  "grund": "efter de blinde kontroller: listen pr. 1/12/2026 er udgivet og læst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+   "https://sm.dk/Media/638684861233209042/Liste%20over%20omdannelsesomr%c3%a5der.pdf"
+  ],
+  "til": [
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+   "https://sm.dk/Media/638684861233209042/Liste%20over%20omdannelsesomr%c3%a5der.pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "url",
+  "fra": {
+   "vaerdi": "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+   "kilder": [
+    "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+    "https://www.sm.dk/Media/639002910837125194/Liste%20over%20parallelsamfund%202025_UA.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "vaerdi": "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "kilder": [
+    "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "grund": "efter de blinde kontroller: listen pr. 1/12/2026 er udgivet og læst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "adgang.note",
+  "fra": "Listerne offentliggøres som PDF på ministeriets side (sm.dk) i både standardversion og tilgængelighedsversion (_UA.pdf). Listen over omdannelsesområder pr. 1/12/2025 er også lagt på sbst.dk. Tidligere års lister ligger fortsat online (fx 2023 på socialstyrelsen.dk, 2024 på sm.dk). Ingen strukturerede data eller API er fundet.",
+  "til": "Listerne offentliggøres som PDF på ministeriets side (til og med 2025 sm.dk, fra 2026 cdn.baebm.dk) i både standardversion og tilgængelighedsversion (_UA.pdf). Listen over omdannelsesområder pr. 1/12/2025 er også lagt på sbst.dk. Tidligere års lister ligger fortsat online (fx 2023 på socialstyrelsen.dk, 2024 på sm.dk). Ingen strukturerede data eller API er fundet.",
+  "grund": "efter de blinde kontroller: listen pr. 1/12/2026 er udgivet og læst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+   "https://www.sm.dk/Media/639002910837125194/Liste%20over%20parallelsamfund%202025_UA.pdf",
+   "https://www.sm.dk/Media/639002910831300529/Liste%20over%20omdannelsesomrder%202025_UA.pdf"
+  ],
+  "til": [
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "https://www.sm.dk/Media/639000077319611342/Liste%20over%20parallelsamfund%20pr.%201.%20december%202025.pdf",
+   "https://www.sm.dk/Media/639002910837125194/Liste%20over%20parallelsamfund%202025_UA.pdf",
+   "https://www.sm.dk/Media/639002910831300529/Liste%20over%20omdannelsesomrder%202025_UA.pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede note",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "liste over parallelsamfund (offentliggøres årligt 1. december)",
+    "bindende": "ukendt"
+   }
+  ],
+  "til": [
+   {
+    "type": "liste over parallelsamfund (offentliggøres årligt 1. december)",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "liste over omdannelsesområder",
+    "bindende": "ukendt"
+   }
+  ],
+  "grund": "efter de blinde kontroller: noden dækker begge lister",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "kilde-parallelsamfundslister",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf"
+  ],
+  "til": [
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "https://www.sm.dk/Media/639002910831300529/Liste%20over%20omdannelsesomrder%202025_UA.pdf"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den tilføjede type",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "min-boern-aeldre-og-bolig|ressortansvar|kilde-parallelsamfundslister",
+  "felt": "beskrivelse",
+  "fra": "Ved BEK nr. 514 af 8/6/2026 blev ressortansvaret for bl.a. almene boliger overført fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet (tidligere Ældreministeriet). Ministeriet fremsatte 25/6/2026 L 18 (2025-26, 2. samling) om ændring af almenboligloven. Listen pr. 1/12/2026 efter almenboligloven § 61 a udgives derfor af dette ministerium; den var ikke udkommet pr. 28/10/2026.",
+  "til": "Ved BEK nr. 514 af 8/6/2026 blev ressortansvaret for bl.a. almene boliger overført fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet (tidligere Ældreministeriet). Ministeriet fremsatte 25/6/2026 L 18 (2025-26, 2. samling) om ændring af almenboligloven. Listen pr. 1/12/2026 efter almenboligloven § 61 a er udgivet af dette ministerium.",
+  "grund": "efter de blinde kontroller: listen pr. 1/12/2026 er udgivet og læst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "min-boern-aeldre-og-bolig|ressortansvar|kilde-parallelsamfundslister",
+  "felt": "kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11",
+   "https://www.folketingstidende.dk/samling/20252/lovforslag/L18/20252_L18_som_fremsat.pdf",
+   "https://www.altinget.dk/by/artikel/jacob-mark-bliver-minister-for-boern-og-aeldre"
+  ],
+  "til": [
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11",
+   "https://www.folketingstidende.dk/samling/20252/lovforslag/L18/20252_L18_som_fremsat.pdf",
+   "https://www.altinget.dk/by/artikel/jacob-mark-bliver-minister-for-boern-og-aeldre"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "blandet-1"
+ },
+ {
+  "element": "org-energinet",
+  "felt": "ingest.begrundelse",
+  "fra": "Tekniske forskrifter er bindende for netbrugere, men de er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst.",
+  "til": "Tekniske forskrifter er PDF'er uden kortlagt liste (som tf-energinet-forskrifter). Et data-API er ikke set og vedrører ikke regeltekst.",
+  "grund": "efter de blinde kontroller: bindende er sat til ukendt",
+  "batch": "energi-2"
+ },
+ {
+  "element": "plan-affaldsplan",
+  "felt": "licens.tekst",
+  "fra": "ukendt. Planen er vejledende og ofte udarbejdet med konsulentbistand, så det er ikke givet, at den er undtaget ophavsret efter ophavsretslovens § 9, stk. 1; selvstændige bidrag bevarer ophavsretten (§ 9, stk. 2). Juridisk vurdering, ikke efterprøvet.",
+  "til": "ukendt. Planen er ofte udarbejdet med konsulentbistand, så det er ikke givet, at den er undtaget ophavsret efter ophavsretslovens § 9, stk. 1; selvstændige bidrag bevarer ophavsretten (§ 9, stk. 2). Juridisk vurdering, ikke efterprøvet.",
+  "grund": "efter de blinde kontroller: bindende er sat til ukendt",
+  "batch": "kommunalt-1"
+ },
+ {
+  "element": "plan-affaldsplan",
+  "felt": "ingest.begrundelse",
+  "fra": "Vejledende og lokalt; lav værdi for hjemmelskæder.",
+  "til": "Lokal plan; lav værdi for hjemmelskæder.",
+  "grund": "efter de blinde kontroller: bindende er sat til ukendt",
+  "batch": "kommunalt-1"
+ },
+ {
+  "element": "plan-affaldsplan",
+  "felt": "opdatering.versionshistorik",
+  "fra": "Kommunerne vedtager 12-årige planer, og den aktuelle generation dækker typisk 2025-2036. En revideret plan skal indsendes til Miljøstyrelsen (affaldsbekendtgørelsen § 13).",
+  "til": "Kommunerne vedtager 12-årige planer, og den aktuelle generation dækker typisk 2025-2036. En revideret plan skal indsendes til Energistyrelsen (affaldsbekendtgørelsen § 13, stk. 6).",
+  "grund": "efter de blinde kontroller: BEK 810/2026 § 13, stk. 6",
+  "batch": "kommunalt-1"
+ },
+ {
+  "element": "plan-affaldsplan",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/affaldsbekendtgørelsen/13",
+   "https://www.lovguiden.dk/loven/affaldsbekendtgørelsen/kapitel-5"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.lovguiden.dk/loven/affaldsbekendtgørelsen/13",
+   "https://www.lovguiden.dk/loven/affaldsbekendtgørelsen/kapitel-5"
+  ],
+  "grund": "efter de blinde kontroller: kilde til den rettede tekst",
+  "batch": "kommunalt-1"
+ },
+ {
+  "element": "tilsyn-it-tilsynet",
+  "felt": "note",
+  "fra": "Kun it-tilsyn; ingen klage- eller afgørelseskompetence over for borgere. Nævnt i skatteforvaltningslovens § 35 som en af myndighederne med digital kommunikation. Eget website ikke fundet.",
+  "til": "Kun it-tilsyn; ingen klage- eller afgørelseskompetence over for borgere. Nævnt i skatteforvaltningslovens § 35 som en af myndighederne med digital kommunikation.",
+  "grund": "efter de blinde kontroller: url er sat og verificeret",
+  "batch": "skat-3"
+ },
+ {
+  "element": "hul: It-tilsynets egen hjemmeside og tilsynsudtalelser",
+  "felt": "beskrivelse",
+  "fra": "Ingen officiel adresse for It-tilsynets årsredegørelser og udtalelser fundet. Forsøgt lukket 2026-12-22: 1 af 2 påstande blev verificeret.",
+  "til": "It-tilsynets årlige redegørelser, årsrapporter og tilsynsplaner ligger på itti.dk/publikationer. Åbent: om udtalelserne til Skatteforvaltningen bliver offentliggjort, er ikke set. Forsøgt lukket 2026-12-22: 1 af 2 påstande blev verificeret.",
+  "grund": "efter de blinde kontroller: publikationerne er læst på itti.dk",
+  "batch": "skat-3"
+ },
+ {
+  "element": "kilde-edpb-oss-register",
+  "felt": "hjemmel.tekst",
+  "fra": "Databeskyttelsesforordningens art. 70, stk. 1, litra y: Databeskyttelsesrådet fører et offentligt tilgængeligt elektronisk register over afgørelser truffet af tilsynsmyndigheder og domstole om spørgsmål behandlet i sammenhængsmekanismen.",
+  "til": "Databeskyttelsesforordningens art. 70, stk. 1, litra y: Databeskyttelsesrådet fører et offentligt tilgængeligt elektronisk register over afgørelser truffet af tilsynsmyndigheder og domstole om spørgsmål behandlet i sammenhængsmekanismen. At one-stop-shop-registret føres efter denne bestemmelse, er ikke vist.",
+  "grund": "efter de blinde kontroller: citatet angår registret over sammenhængsmekanismen; at one-stop-shop-registret føres efter den bestemmelse, er ikke vist",
+  "batch": "persondata"
+ },
+ {
+  "element": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "dokumenttyper",
+  "fra": {
+   "liste": [
+    {
+     "type": "BL (Bestemmelser for Civil Luftfart)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "BJ (Bestemmelser for Jernbane)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "love, bekendtgørelser og vejledninger (filtreret på branche)",
+     "bindende": "ukendt"
+    }
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/169",
+    "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "liste": [
+    {
+     "type": "BL (Bestemmelser for Civil Luftfart)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "BJ (Bestemmelser for Jernbane)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "love, bekendtgørelser og vejledninger (filtreret på branche)",
+     "bindende": "blandet"
+    }
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/169"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "grund": "efter de blinde kontroller: Retsinformation viser BEK nr. 169 af 27/01/2026, som rettelsen hviler på, som Historic; den gælder til 1/1/2027",
+  "batch": "transport-1"
+ },
+ {
+  "element": "sty-politikredsene",
+  "felt": "dokumenttyper.liste.afgørelse (forvaltning og påtale i 1. instans).note",
+  "fra": "klage over strafforfølgning til statsadvokaten (§ 101, stk. 2); klagesager behandles af rigspolitichefen (§ 109, stk. 2)",
+  "til": "klage over strafforfølgning til statsadvokaten (§ 101, stk. 2); klage over øvrige afgørelser til rigspolitichefen (§ 109, stk. 2)",
+  "grund": "efter de blinde kontroller: § 109, stk. 2, handler om klager over andre afgørelser end strafforfølgning",
+  "batch": "strafferet-politi-2"
+ },
+ {
+  "element": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "note",
+  "fra": "Klagefrist (forældelse) 5 år. LBK 510/2021 er ikke ajourført med lov 733/2023 om skærpede sanktioner; sanktionsniveauet kan derfor være højere i dag.",
+  "til": "Klagefrist (forældelse) 5 år. LBK 510/2021 er ikke ajourført med lov 733/2023 om skærpede sanktioner; det nuværende sanktionsniveau efter lov 733/2023 står i dokumenttyper.",
+  "grund": "efter de blinde kontroller: dokumenttyper har nu niveauet fra lov 733/2023",
+  "batch": "erhvervsret-2"
+ },
+ {
+  "element": "naevn-revisornaevnet",
+  "felt": "krydsref_moenstre",
+  "fra": [
+   "Revisornævnets kendelse af [dato]",
+   "sag nr. NNN/ÅÅÅÅ"
+  ],
+  "til": [
+   "Revisornævnets kendelse af [dato]",
+   "sag nr. NNN/ÅÅÅÅ",
+   "sag NNN-ÅÅÅÅ"
+  ],
+  "grund": "efter de blinde kontroller: sagsnumrene i årsberetningen har bindestreg",
+  "batch": "erhvervsret-2"
+ },
+ {
+  "element": "kilde-fkn-afgoerelser",
+  "felt": "krydsref_moenstre",
+  "fra": [
+   "Forbrugerklagenævnets afgørelse af \\d{1,2}\\. [a-zæøå]+ \\d{4}",
+   "Forbrugerklagenævnet j\\.nr\\.",
+   "sagsnummer \\d{2}-\\d{4,6}"
+  ],
+  "til": [
+   "Forbrugerklagenævnets afgørelse af \\d{1,2}\\. [a-zæøå]+ \\d{4}",
+   "Forbrugerklagenævnet j\\.nr\\.",
+   "sagsnummer \\d{2}-\\d{4,6}",
+   "\\d{2}/\\d{5}(-\\d+)?"
+  ],
+  "grund": "efter de blinde kontroller: mønsteret fanger 23/01132-8",
+  "batch": "forbruger-konkurrence"
+ },
+ {
+  "element": "kilde-fkn-afgoerelser",
+  "felt": "hjemmel.tekst",
+  "fra": "BEK nr. 65 af 16/01/2019 § 23: Nævnenes Hus offentliggør information om forbrugerklageområdet, herunder nævnets afgørelser, elektronisk, jf. forbrugerklagelovens § 40.",
+  "til": "BEK nr. 65/2019 § 23: Nævnenes Hus offentliggør information om forbrugerklageområdet, herunder nævnets afgørelser, elektronisk, jf. forbrugerklagelovens § 40.",
+  "grund": "efter de blinde kontroller: datoen 16/01/2019 står hverken i citat eller kontekst",
+  "batch": "forbruger-konkurrence"
+ },
+ {
+  "element": "ombud-forbrugerombudsmanden",
+  "felt": "dokumenttyper.liste.sagsresumé.bindende",
+  "fra": "vejledende",
+  "til": "ukendt",
+  "grund": "efter de blinde kontroller: kilde-forbrugerombudsmanden-sager har ukendt for samme type",
+  "batch": "forbruger-konkurrence"
+ },
+ {
+  "element": "naevn-ve-taksationsmyndigheden",
+  "felt": "identifikatorer.andet",
+  "fra": "Afgørelser forsynes med sagsnummer, fx sagsnr. 11/2377 (afgørelse om værditab truffet 21. august 2012).",
+  "til": "En afgørelse om værditab truffet 21. august 2012 har sagsnr. 11/2377; den nuværende form er ikke set.",
+  "grund": "efter de blinde kontroller: én afgørelse fra 2012 viser ikke, at afgørelser generelt og i dag har sagsnummer",
+  "batch": "energi-2"
+ },
+ {
+  "element": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "identifikatorer.andet",
+  "fra": "Afgørelser betegnes med sagsnummer (nr.år), fx sag 03.2014 (afgørelse af 14. oktober 2014).",
+  "til": "En afgørelse af 14. oktober 2014 fra Ankenævnet vedrørende Praktikvirksomheder (det tidligere navn) er betegnet sag 03.2014; den nuværende form er ikke set.",
+  "grund": "efter de blinde kontroller: det eneste eksempel er fra forgængernævnet i 2014",
+  "batch": "undervisning"
+ },
+ {
+  "element": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "hjemmel.tekst",
+  "fra": "Vedrører notifikationspligten efter Informationsproceduredirektivet (EU) 2015/1535, gennemført ved BEK nr. 1087 af 08/07/2016.",
+  "til": "Vedrører notifikationspligten efter Informationsproceduredirektivet (EU) 2015/1535, gennemført ved BEK nr. 1087/2016.",
+  "grund": "efter de blinde kontroller: datoen 08/07/2016 står hverken i citat eller kontekst",
+  "batch": "datakilder-standarder-3"
+ },
+ {
+  "element": "std-en-13501",
+  "felt": "dokumenttyper.liste.standard.note",
+  "fra": "Klassifikationsgrundlag for reaktion på brand (del 1) og brandmodstand (del 2) i BR18-vejledningen til kapitel 5",
+  "til": "Klassifikationsgrundlag for reaktion på brand (del 1) og brandmodstand (del 2) i vejledningen til BR18 om sikkerhed ved brand (kapitel 1)",
+  "grund": "efter de blinde kontroller: kilden er kapitel 1 i BR18-vejledningerne om brand; kapitel 5 står hverken i citat eller kontekst",
+  "batch": "brand"
  }
 ]

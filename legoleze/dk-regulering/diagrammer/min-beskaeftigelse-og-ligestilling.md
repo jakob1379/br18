@@ -50,7 +50,6 @@ flowchart LR
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_star["Styrelsen for Arbejdsmarked og Rekruttering (STAR)"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
-    raad_tilsynsraadet["Tilsynsrådet (STAR)"]:::instans
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
     kilde_aes_love_og_praksis["AES: Love og praksis"]:::kilde
     org_a_kasser["Anerkendte arbejdsløshedskasser (a-kasser)"]:::kilde
@@ -71,6 +70,7 @@ flowchart LR
     naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     raad_arbejdsmiljoeraadet["Arbejdsmiljørådet (nedlagt)"]:::nedlagt
+    raad_tilsynsraadet["Tilsynsrådet (STAR) (nedlagt)"]:::nedlagt
     vejl_at_bygge_og_anlaeg["AT-vejledning om bygge- og anlægsarbejde"]:::retsakt
     vejl_at_bygherrens_pligter["AT-vejledning om bygherrens pligter"]:::retsakt
     vejl_at_vejledninger["AT-vejledninger (samling)"]:::retsakt

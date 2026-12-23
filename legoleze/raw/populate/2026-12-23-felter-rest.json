@@ -1921,8 +1921,8 @@
   "node": "kilde-trafikstyrelsen-bl-bj",
   "felt": "dokumenttyper",
   "sikkerhed": "sandsynlig",
-  "udfald": "delvist",
-  "grund": "BL og BJ nævnes som forskrifttyper, men belægget siger intet om, at de er bindende."
+  "udfald": "fjernet",
+  "grund": "Sat tilbage til den gamle værdi efter de blinde kontroller: Retsinformation viser BEK nr. 169 af 27/01/2026, som rettelsen hviler på, som Historic; den gælder til 1/1/2027."
  },
  {
   "node": "org-sund-og-baelt-holding",
@@ -2105,5 +2105,12 @@
   "sikkerhed": "ukendt",
   "udfald": "findes-ikke",
   "grund": "Findes ikke: hverken BEK 1210/2025 eller stukuvm.dk's sider om tilsyn viser et nummersystem; beretninger navngives kun efter år."
+ },
+ {
+  "node": "bek-affaldsvarmeprisloft",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Sat tilbage til den gamle værdi efter de blinde kontroller: BEK nr. 1131 af 01/12/2026 træder først i kraft 1/1/2027; til da gælder BEK nr. 1479 af 02/12/2025."
  }
 ]
