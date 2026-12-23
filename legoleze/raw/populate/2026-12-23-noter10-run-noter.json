@@ -235,5 +235,18 @@
    "n398, restpunkt: ressortkanten min-erhverv til lov-erhvervslejeloven har ingen kilde fra efter 3/6/2026 og bør forblive sandsynlig"
   ],
   "problemer": "erhvervsstyrelsen.dk gav 403 i WebFetch og intet i populate.py tekst; ikke omgået. Forslag 1 (fjern udsteder-kanten fra Energistyrelsen) bygger på XML-metadataens underskriftsfelter og bør blindtjekkes nøje. Forslag 6 (n144) hviler på et fravær, som ikke kan citeres, og var afvist i en tidligere runde. Forslag 4 (n475) er kun nødvendigt, hvis apply ikke hæver kanten."
+ },
+ "efter-review": {
+  "registry_fejl": [
+   "kyst.dk er lagt om til mst.dk/erhverv/kyster-og-klimatilpasning, og de gamle filer på kyst.dk/media svarer HTTP 404 (kontrolleret for 2026-11873-afgoerelse.pdf og 2025-5174-afgoerelse.pdf). Adresser på kyst.dk er stadig kilde på sty-kystdirektoratet.baseline, sty-miljoestyrelsen (adgang og identifikatorer), fem kanter og tre huller.",
+   "region-alle.dokumenttyper og kanten region-alle|udsteder|plan-jordforurening-indsatsplaner har stadig Region Nordjyllands Indsatsplan 2022 (PDF) som kilde; den svarer HTTP 404.",
+   "fond-landsbyggefonden.dokumenttyper og hullet \"Landsbyggefonden og SBST-vejledninger kun som PDF\" har stadig vejledningen lbf.dk/media/cjghnapw som kilde; den svarer HTTP 404.",
+   "Adresser af formen www.ens.dk:443/sites/ens.dk/files/... er stadig kilde på tre kanter fra sty-energistyrelsen (til org-energimaerkningsfirmaer, kilde-emo og vejl-ens-energivejledninger); den ene adresse af samme form, der er prøvet, svarer ikke.",
+   "lov-sundhedsloven (hjemmel, url og identifikatorer) har stadig den historiske LBK 275/2025 blandt kilderne ved siden af LBK 896/2026.",
+   "BEK 987/2024 (ophævet af BEK 1791/2025) er stadig kilde på naevn-landinspektoernaevnet.hjemmel, to kanter og hullet \"Landinspektørloven og Landinspektørnævnet pr. 2026\"; om BEK 1791/2025 siger det samme på de punkter, er ikke undersøgt."
+  ],
+  "problemer": [
+   "Fuldtekstsøgning kan vise, at en henvisning mangler, men et fravær kan ikke citeres; seks henviser_til-kanter er derfor fjernet i hånden og ikke gennem populate.py."
+  ]
  }
 }

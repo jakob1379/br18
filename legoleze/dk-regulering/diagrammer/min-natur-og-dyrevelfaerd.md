@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 85 · kanter: 169
+Noder: 85 · kanter: 168
 
 ```mermaid
 flowchart LR
@@ -113,7 +113,6 @@ flowchart LR
     kilde_pkn_afgoerelser -->|henviser_til| lov_miljoevurderingsloven
     lov_kystbeskyttelsesloven -->|henviser_til| lov_naturbeskyttelsesloven
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
-    lov_planloven -.->|henviser_til| lov_miljoevurderingsloven
     plan_affaldsplan -->|henviser_til| lov_miljoevurderingsloven
     plan_natura2000_planer -.->|henviser_til| eu_dir_1992_43
     plan_natura2000_planer -.->|henviser_til| eu_dir_2009_147

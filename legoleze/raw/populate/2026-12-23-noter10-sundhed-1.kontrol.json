@@ -75,7 +75,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilde er lagt ind i hånden efter review; populate.py havde afvist kanten, fordi sikkerheden var den samme."
  },
  {
   "hvor": "kant lov-sundhedsloven|hjemmel_for|sty-styrelsen-for-patientsikkerhed",
@@ -88,6 +89,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilde er lagt ind i hånden efter review; populate.py havde afvist kanten, fordi sikkerheden var den samme."
  }
 ]

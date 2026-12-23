@@ -1,20 +1,5 @@
 [
  {
-  "id": "n372",
-  "runde": "felter",
-  "batch": "arbejdsmarked-1",
-  "noter10": "arbejdsmarked",
-  "note": "fond-loenmodtagernes-garantifond: dokumenttypen 'afgørelse om finansieringsbidrag' hører muligvis til ATP. LBK 1244/2024 § 9, stk. 3: ATP forestår opkrævning og inddrivelse.",
-  "elementer": [
-   "fond-loenmodtagernes-garantifond",
-   "org-atp"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse org-atp.dokumenttyper (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Afvist af populate.py: kant naevn-ankenaevn-atp|klageinstans|org-atp (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Kanten til org-atp er omskrevet i hånden med LG-loven og BEK 1665/2023.",
-  "agent": "BEK 1665/2023 § 13 (gældende til 31/12/2026): ATP træffer afgørelserne om finansieringsbidrag. Dokumenttypen flyttet til org-atp; klagekanten til LG bør fjernes."
- },
- {
   "id": "n647",
   "runde": "felter-efter-review",
   "batch": "",
@@ -39,7 +24,7 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Afvist af populate.py: kant naevn-ankenaevn-atp|klageinstans|org-atp (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Åbent: FerieKonto (ferielovens § 39) har ingen node.",
+  "grund": "Kanten naevn-ankenaevn-atp|klageinstans|org-atp er omskrevet i hånden, så den nævner lovene. Åbent: FerieKonto (ferielovens § 39) har ingen node.",
   "agent": "Kanter leveret, AUB og feriemiddelfonden oprettet. Ferielovens § 39 (FerieKonto) har ingen node og ingen kant."
  },
  {
@@ -85,35 +70,6 @@
   "grund": "Datapolitikken gav HTTP 429 (botværn) to gange; ikke åbnet. Søgeresultat bekræfter forbud uden skriftlig aftale, API/MCP-vilkår findes. Afgøres ved at læse lovguiden.dk/information/datapolitik i browser."
  },
  {
-  "id": "n148",
-  "runde": "kanter-rest",
-  "batch": "arbejdsmiljoe-2",
-  "noter10": "arbejdsmiljoe-1",
-  "note": "bek-skiftende-arbejdssteder: gældende er BEK 618/2026 (afløste 602), underskrevet i ministeriet; hjemmel § 17, stk. 3, § 39, stk. 1, § 43 og § 84.",
-  "elementer": [
-   "bek-skiftende-arbejdssteder"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse bek-skiftende-arbejdssteder.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Indledningen i BEK 618/2026 citeret direkte fra Retsinformation."
- },
- {
-  "id": "n176",
-  "runde": "kanter-rest",
-  "batch": "bolig-2",
-  "noter10": "arbejdsmiljoe-2",
-  "note": "naevn-huslejenaevn og naevn-beboerklagenaevn: ombudsmandskanterne kan være for brede, da ombudsmandslovens § 7, stk. 3, undtager klager over nævn, der afgør tvister mellem private",
-  "elementer": [
-   "ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn",
-   "ombud-folketingets-ombudsmand|tilsyn|naevn-beboerklagenaevn"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Taget ud før fletningen: kant ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn (dom baerer-ikke).",
-  "agent": "Ombudsmandens vejledning nævner huslejenævn som undtaget fra klager (§ 7, stk. 3). Beboerklagenævn nævnes ikke; kantens forbehold står allerede."
- },
- {
   "id": "n203",
   "runde": "kanter-rest",
   "batch": "datakilder-standarder-1",
@@ -125,48 +81,6 @@
   "udfald": "staar",
   "delvist_rettet": false,
   "grund": "Konvention: må henviser_til bære ren overlappende dækning? Ingen krydshenvisning fundet på domsdatabasen.dk (forside, spørgsmål og svar) eller lex.dk, og intet citat viser kanten forkert."
- },
- {
-  "id": "n348",
-  "runde": "kanter-rest",
-  "batch": "udlaendinge-2",
-  "noter10": "baseline",
-  "note": "min-udlaendinge-og-integration: hjemmel nævner kun overførslen af parallelsamfundsområdet (BEK 514/2026 § 20) og siger intet om udlændingeområdet.",
-  "elementer": [
-   "min-udlaendinge-og-integration"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse min-udlaendinge-og-integration.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Ministeriets om os-side bærer udlændinge- og integrationsområdet; § 20 i BEK 514/2026 bevaret."
- },
- {
-  "id": "n031",
-  "runde": "huller-rest",
-  "batch": "digitalisering-tele",
-  "noter10": "baseline",
-  "note": "sty-styrelsen-for-samfundssikkerhed: hjemmel-teksten placerer tilsyn og håndhævelse i lov 435/2025 kapitel 4 og §§ 20-23, men det står i kapitel 7 (§§ 17-22); kapitel 4 er påbud i beredskabssituationer.",
-  "elementer": [
-   "sty-styrelsen-for-samfundssikkerhed"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Tilsyn og håndhævelse står i kapitel 7 (fra § 17, håndhævelse §§ 20 og 23), ikke §§ 17-22 alene. Etableringsteksten udgår af hjemmel; datoen står i opdatering.versionshistorik."
- },
- {
-  "id": "n499",
-  "runde": "felter",
-  "batch": "baseline",
-  "noter10": "baseline",
-  "note": "sty-styrelsen-for-samfundssikkerhed: noten 'Opgaver og oprettelsesdato er ikke efterprøvet' er forældet i forhold til det verificerede hjemmel-felt. BEK 936 af 27/10/2026 (delegation af CER-lovens beføjelser til styrelsen, i kraft 1/11/2026) mangler muligvis som hjemmel og kant.",
-  "elementer": [
-   "sty-styrelsen-for-samfundssikkerhed"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget topfelt på sty-styrelsen-for-samfundssikkerhed (note) er ikke anvendt (dom holder-ikke): Citatet viser kun opgaverne, ikke oprettelsesdatoen. Årsrapport 2025 (hjemmels kilde) har 'Den 29. januar 2025 blev Styrelsen ... etableret'; med det citat holder fjernelsen.",
-  "agent": "BEK 936/2026 er i kraft; node, kanter og hjemmel leveret; forældet notesætning foreslås slettet."
  },
  {
   "id": "n476",
@@ -183,48 +97,6 @@
   "agent": "Noden er en persongruppe efter revisorlovens § 1 a; url sættes til 'ikke relevant' som andre persongruppe-noder."
  },
  {
-  "id": "n478",
-  "runde": "felter",
-  "batch": "finansiel-2",
-  "noter10": "blandet-2",
-  "note": "org-finansiel-stabilitet: note siger, at bestemmelsen, der etablerer selskabet, ikke er fundet, men det verificerede hjemmel-felt citerer restruktureringslovens §§ 60 og 63. Noten er forældet.",
-  "elementer": [
-   "org-finansiel-stabilitet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget topfelt på org-finansiel-stabilitet (note) er ikke anvendt (dom holder-ikke): § 60 står ikke i noget citat; kun § 63 er citeret. Siden bekræfter § 60, så tilføj det citat og prøv igen.",
-  "agent": "fs.dk og restruktureringslovens § 63 viser, at selskabet er en selvstændig offentlig virksomhed; sætningen slettes og erstattes."
- },
- {
-  "id": "n477",
-  "runde": "felter",
-  "batch": "erhvervsret-2",
-  "noter10": "blandet-3",
-  "note": "naevn-bygningssagkyndige: BEK 20/2011 er ændret ved BEK 211/2011 (§ 1, stk. 2, og § 3, stk. 4). Det bør nævnes, hvor bekendtgørelsen citeres.",
-  "elementer": [
-   "naevn-bygningssagkyndige"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse naevn-bygningssagkyndige.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 211/2011 ændrer § 1, stk. 2, og § 3, stk. 4; tilføjet i hjemmel."
- },
- {
-  "id": "n255",
-  "runde": "kanter-rest",
-  "batch": "foedevarer",
-  "noter10": "blandet-5",
-  "note": "sty-foedevarestyrelsen: hjemmelsteksten siger, at det ikke er bekræftet, om BEK 1721/2020 stadig gælder. BEK 1188/2026 og 1189/2026 (3/12/2026) er udstedt efter bemyndigelse i den.",
-  "elementer": [
-   "sty-foedevarestyrelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse sty-foedevarestyrelsen.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 1188 og 1189/2026 er udstedt efter bemyndigelse i BEK 1721/2020 § 7, nr. 3; forbeholdet fjernet."
- },
- {
   "id": "n518",
   "runde": "felter",
   "batch": "kirke",
@@ -235,22 +107,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Taget ud før fletningen: kant lov-menighedsraadsloven|hjemmel_for|raad-kirkegaardsbestyrelser (dom delvist: citatet viser ikke, at bestemmelsen er hjemmel for kirkegårdsbestyrelserne). Forslaget topfelt på raad-kirkegaardsbestyrelser (note) er ikke anvendt (dom holder-ikke): Citaterne modsiger ikke den gamle sætning; FOB-eksemplet er netop et fælles organ for menighedsråd. Kommunalt bestyrede kirkegårde siger intet om kirkegårdsbestyrelser.",
+  "grund": "Hjemmelsteksten siger nu, at det ikke er vist, at menighedsrådslovens § 20 a er grundlaget for kirkegårdsbestyrelser, og kanten fra loven er taget ud før fletningen (dom delvist). Forslaget om noten er ikke anvendt: citaterne modsiger ikke, at bestyrelserne er fælles organer (FOB 2025-1 er et eksempel). Åbent: hvilken bestemmelse der er grundlaget.",
   "agent": "Afgrænsningen rettet: menighedsråd eller kommune bestyrer; fælles udvalg efter § 20 a er supplerende hjemmel."
- },
- {
-  "id": "n396",
-  "runde": "felter",
-  "batch": "blandet-1",
-  "noter10": "blandet-6",
-  "note": "bek-vibrationer: navn og note er forældede. Grundbekendtgørelsen er bekræftet som BEK 682/2005, og note siger stadig, at url er til ændringsbekendtgørelsen. Verificeret hjemmel nævner ingen paragraffer, og Retsinformation henviser nu til LBK 442/2026.",
-  "elementer": [
-   "bek-vibrationer"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse bek-vibrationer.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Paragrafferne står i BEK 1882/2023. Navn og note passer allerede; 1882 er eneste senere ændring."
  },
  {
   "id": "n487",
@@ -267,20 +125,6 @@
   "agent": "LBK 199/2024 er gældende med ny titel."
  },
  {
-  "id": "n022",
-  "runde": "huller-rest",
-  "batch": "bolig-1",
-  "noter10": "bolig",
-  "note": "lov-almenboligloven: identifikatorer.andet siger stadig at vedtagelse af L 18 ikke er set; den er LOV 724/2026",
-  "elementer": [
-   "lov-almenboligloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse lov-almenboligloven.identifikatorer (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "L 18 er vedtaget 27/8/2026 og udstedt som LOV 724. identifikatorer.andet omskrevet til kun belagte oplysninger; ældre LBK'er står allerede i opdatering.versionshistorik."
- },
- {
   "id": "n422",
   "runde": "felter",
   "batch": "bolig-1",
@@ -290,23 +134,9 @@
    "fond-blandede-byer"
   ],
   "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget topfelt på fond-blandede-byer (note) er ikke anvendt (dom holder-ikke): Citaterne viser konto og puljer, men ikke at fonden ingen egne afgørelser har. Sidste sætning om registrets typer er en konventionsbeslutning.",
+  "delvist_rettet": true,
+  "grund": "Noten siger nu, at Landsbyggefonden kalder fonden en lovbestemt konto og administrerer puljer under den. Åbent: om den er en selvstændig retlig enhed, og om typen fond er rigtig.",
   "agent": "Landsbyggefonden kalder den 'den lovbestemte konto'. Noten rettet; typen fond beholdt, da ingen type passer bedre."
- },
- {
-  "id": "n435",
-  "runde": "felter",
-  "batch": "bolig-2",
-  "noter10": "bolig",
-  "note": "naevn-huslejenaevn: den verificerede hjemmel siger, at oprettelsesparagraffen ikke er set. Det er § 78 i lov om boligforhold (LOV 342/2022): 'I alle kommuner nedsættes et eller flere huslejenævn'.",
-  "elementer": [
-   "naevn-huslejenaevn"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse naevn-huslejenaevn.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "§ 78 i lov om boligforhold nedsætter huslejenævnene; forbeholdet slettet. Ingen af de senere ændringslove, der blev søgt, ændrer § 78."
  },
  {
   "id": "n431",
@@ -322,163 +152,6 @@
   "grund": "DS' webshop og forhandlersider giver ingen læsbar tekst (JavaScript/403), så DS-årstal og url kan ikke citeres. Kræver en DS-side eller officielt dokument, der viser udgaverne, læsbart maskinelt."
  },
  {
-  "id": "n178",
-  "runde": "kanter-rest",
-  "batch": "brand-1",
-  "noter10": "brand",
-  "note": "eu-reg-2016-364|henviser_til|std-en-13501: forordningens tekst (spansk EUT-udgave) nævner ikke EN 13501, så retningen ser omvendt ud. Standardens anneks er bag betalingsmur.",
-  "elementer": [
-   "eu-reg-2016-364|henviser_til|std-en-13501",
-   "std-en-13501|henviser_til|eu-reg-2016-364"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på eu-reg-2016-364|henviser_til|std-en-13501 er ikke anvendt (dom holder-ikke): Citaterne viser klassifikation efter eget bilag, men modsiger ikke en henvisning. Fraværet af 13501 kan ikke citeres, selv om søgningen gav 0 træf.",
-  "agent": "Forordningsteksten nævner ikke EN 13501 (0 træf i fuldtekst); den omvendte kant findes allerede."
- },
- {
-  "id": "n177",
-  "runde": "kanter-rest",
-  "batch": "brand-1",
-  "noter10": "byggeri",
-  "note": "bek-br18|henviser_til|bek-skorstensfejer: BEK 1399/2019 og dens 18 ændringsbekendtgørelser nævner ikke skorstensfejerbekendtgørelsen (kun vejledningen til BR18 kap. 12 gør). Overvej at fjerne kanten.",
-  "elementer": [
-   "bek-br18|henviser_til|bek-skorstensfejer"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på bek-br18|henviser_til|bek-skorstensfejer er ikke anvendt (dom holder-ikke): Citatet modsiger ikke kanten; det viser en henvisning i BR18-vejledningen. Fraværet i BEK-teksten kan ikke citeres.",
-  "agent": "BEK 1399/2019 og ændringerne nævner ikke skorstensfejerbekendtgørelsen; kun BR18-vejledningen gør, og den kant findes allerede fra vejl-br18-vejledninger."
- },
- {
-  "id": "n411",
-  "runde": "felter",
-  "batch": "byggeri",
-  "noter10": "byggeri",
-  "note": "kilde-danskelove: note siger, at domænet er blokeret og kun vurderet ud fra søgeresultater; forsiden, vilkår og lovsider kunne nu hentes.",
-  "elementer": [
-   "kilde-danskelove"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse kilde-danskelove.adgang (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget topfelt på kilde-danskelove (note) er ikke anvendt (dom holder-ikke): Citatet viser kun vilkårssidens tekst, ikke at forside og lovsider er hentet direkte 23/12/2026.",
-  "agent": "Forside, vilkår, register og lovsider hentet direkte 23/12/2026."
- },
- {
-  "id": "n457",
-  "runde": "felter",
-  "batch": "datakilder-standarder-1",
-  "noter10": "datakilder-standarder-1",
-  "note": "kilde-ens-dk: ens.dk-PDF'en for nyhedsbrev 17 (kilde for det verificerede dokumenttyper-felt) og PDF'en for nyhedsbrev 33 gav begge 'død' ved hentning.",
-  "elementer": [
-   "kilde-ens-dk"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse kilde-ens-dk.adgang (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Afvist af populate.py: rettelse kilde-ens-dk.opdatering (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Døde PDF'er erstattet af levende sider, også i opdatering. bindende sat til ukendt, da ingen kilde siger vejledende."
- },
- {
-  "id": "n366",
-  "runde": "felter",
-  "batch": "datakilder-standarder-3",
-  "noter10": "datakilder-standarder-2",
-  "note": "sty-plan-og-landdistriktsstyrelsen: BEK 470/2023 § 2 still delegates powers of the 'minister for landdistrikter', including § 29 stk. 1 objections. LOV 203/2025 changed planlovens § 29 stk. 1 to 'En minister', so the scope of PLST's objection power should be re-checked.",
-  "elementer": [
-   "sty-plan-og-landdistriktsstyrelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse sty-plan-og-landdistriktsstyrelsen.dokumenttyper (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Efter lov 203/2025 fremsætter hver minister selv indsigelse; PLST kun for de nationale interesser, styrelsen har tilsyn med. Dokumenttypen afgrænset; BEK 470/2023 § 2 uændret."
- },
- {
-  "id": "n305",
-  "runde": "kanter-rest",
-  "batch": "plan",
-  "noter10": "datakilder-standarder-2",
-  "note": "lov-planloven|henviser_til|lov-miljoevurderingsloven: søgning i LBK 572/2024 og senere ændringslove finder ingen henvisning; den omvendte kant findes allerede. Kanten bør fjernes.",
-  "elementer": [
-   "lov-planloven|henviser_til|lov-miljoevurderingsloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på lov-planloven|henviser_til|lov-miljoevurderingsloven er ikke anvendt (dom holder-ikke): Citatet (miljøvurderingsloven § 8) modsiger ikke kanten, det støtter indholdet. At planloven ikke henviser, er et fravær, der ikke kan citeres.",
-  "agent": "LBK 572/2024 og senere ændringer af planloven henviser ikke til miljøvurderingsloven (fuldtekstsøgning); pligten står i miljøvurderingslovens § 8, og modsat kant findes."
- },
- {
-  "id": "n202",
-  "runde": "kanter-rest",
-  "batch": "datakilder-standarder-1",
-  "noter10": "datakilder-standarder-2",
-  "note": "eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr: ingen kilde fundet, der knytter dommen til byggevarestandarder (dommen angik legetøjs- og kemikaliestandarder); kanten hviler på en slutning, overvej at fjerne den.",
-  "elementer": [
-   "eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr er ikke anvendt (dom holder-ikke): Citatet modsiger ikke kanten, der selv siger at sagen angik andre standarder; fjernelsen hviler på et fravær.",
-  "agent": "Dommen angik legetøjs- og kemikaliestandarder og nævner kun byggeri via James Elliott; ingen kilde fundet, der knytter dommen til CPR-standarder."
- },
- {
-  "id": "n454",
-  "runde": "felter",
-  "batch": "digitalisering-tele",
-  "noter10": "digitalisering-tele",
-  "note": "sty-digitaliseringsstyrelsen: den nye hjemmel udelader cookie-tilsyn og dataansvar for Digital Post, som jeg ikke har citeret. Noten om § 69/§ 70 bør rettes sammen med klagekanten.",
-  "elementer": [
-   "sty-digitaliseringsstyrelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse sty-digitaliseringsstyrelsen.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Cookietilsyn (digst.dk) og dataansvar for Digital Post (LBK 686/2021 § 2 a) tilføjet; ikrafttrædelse af § 2 a skete ved BEK 2011/2021."
- },
- {
-  "id": "n439",
-  "runde": "felter",
-  "batch": "el-gas-vvs",
-  "noter10": "ekstra-1",
-  "note": "lov-radioudstyrsloven: Retsinformations metadata nævner Klimadatastyrelsen som udsteder af LBK 958/2022 (mulig myndighed, ikke efterprøvet).",
-  "elementer": [
-   "lov-radioudstyrsloven",
-   "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-radioudstyrsloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Forslaget topfelt på lov-radioudstyrsloven (note) er ikke anvendt (dom holder): To forslag ændrer samme felt forskelligt (ekstra-1#3 og el-gas-vvs#0); ingen af dem er anvendt. Forslaget hul på Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed er ikke anvendt (dom holder): To forslag ændrer samme felt forskelligt (ekstra-1#4 og el-gas-vvs#1); ingen af dem er anvendt. Den sætning i noten og hullet, der modsagde ressortkanten, er rettet i hånden.",
-  "agent": "Ressortkanten holder. Også kontrolmyndigheden er afklaret: § 32 udpeger Sikkerhedsstyrelsen. Klimadatastyrelsen i metadata er ikke efterprøvet som myndighed."
- },
- {
-  "id": "n601",
-  "runde": "felter",
-  "batch": "soefart",
-  "noter10": "ekstra-1",
-  "note": "raad-skibstilsynsraadet: forretningsordenen BEK nr. 883 af 1996 (Valid) findes og er linket fra Søfartsstyrelsens råds-side; den er ikke nævnt på noden.",
-  "elementer": [
-   "raad-skibstilsynsraadet",
-   "bek-skibstilsynsraadet-forretningsorden"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Taget ud før fletningen: kant bek-skibstilsynsraadet-forretningsorden|hjemmel_for|raad-skibstilsynsraadet (dom delvist: titlen viser en forretningsorden for rådet, ikke at den er rådets hjemmel).",
-  "agent": "BEK 883/1996 er Valid og er rådets forretningsorden; kanten manglede. Retsinformation viser kun titel og metadata, ikke brødtekst."
- },
- {
-  "id": "n409",
-  "runde": "felter",
-  "batch": "arbejdsmiljoe-3",
-  "noter10": "ekstra-1",
-  "note": "naevn-arbejdsmiljoeklagenaevnet: note siger, at url ikke er genfundet (nu genfundet). Nævnets side viser desuden Årsberetning 2025, mens felterne kun bygger på 2024.",
-  "elementer": [
-   "naevn-arbejdsmiljoeklagenaevnet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse naevn-arbejdsmiljoeklagenaevnet.adgang (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Årsberetning 2025 findes (02/09/2026). Adgang og opdatering ajourført; dokumenttypens 2024-tal er historisk korrekt og ikke ændret."
- },
- {
   "id": "n501",
   "runde": "felter",
   "batch": "energi-3",
@@ -490,79 +163,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse bek-systemansvar.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Afvist af populate.py: rettelse bek-systemansvar.dokumenttyper (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget fjern-kant på sty-energistyrelsen|udsteder|bek-systemansvar er ikke anvendt (dom holder-ikke): Konvention: om underskrivende ministerium (P.M.V.) eller administrerende styrelse (journalnummer) er udsteder, er et valg. BEK 1206/2025 er stadig kilde på bek-systemansvar (hjemmel, dokumenttyper, url og identifikatorer) og fire kanter.",
+  "grund": "Konvention: om den underskrivende minister (P.M.V.) eller den administrerende styrelse (journalnummeret) er udsteder. Kanten sty-energistyrelsen|udsteder|bek-systemansvar er derfor uændret og har stadig den ophævede BEK 1206/2025 som kilde. Alt andet er flyttet til BEK 895/2026.",
   "agent": "BEK 895/2026 er gældende. Hjemmel rettet; udsteder-kanten fjernes, da 895 er underskrevet i ministeriets navn. Nøglen adgang peger stadig på 1206-PDF."
- },
- {
-  "id": "n527",
-  "runde": "felter",
-  "batch": "klage-praksis-kilder-eu",
-  "noter10": "ekstra-2",
-  "note": "vejl-forvaltningsloven: the note says replacement is unknown; Retsinformation shows VEJ 11740 of 04/12/1986 with status Valid, so url is now set.",
-  "elementer": [
-   "vejl-forvaltningsloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget topfelt på vejl-forvaltningsloven (note) er ikke anvendt (dom holder-ikke): VEJ 9533/2018 er Historisk (PDF'en siger det selv) og afløst af VEJ 9292 af 20/2/2026. Sætningen skal nævne 9292 (eli/retsinfo/2026/9292).",
-  "agent": "Retsinformation viser Valid; VEJ 9533/2018 siger, at den ikke ophæver 1986-vejledningen."
- },
- {
-  "id": "n144",
-  "runde": "kanter-rest",
-  "batch": "arbejdsmiljoe-1",
-  "noter10": "ekstra-2",
-  "note": "bek-kemiske-agenser: mangler kant henviser_til bek-graensevaerdier-kemiske-agenser (BEK 581/2026 § 5, stk. 3); den registrerede kant 1 går den modsatte vej uden belæg",
-  "elementer": [
-   "bek-graensevaerdier-kemiske-agenser|henviser_til|bek-kemiske-agenser"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på bek-graensevaerdier-kemiske-agenser|henviser_til|bek-kemiske-agenser er ikke anvendt (dom holder-ikke): Citaterne modsiger ikke kanten; fjernelsen hviler på, at ingen henvisning er fundet i BEK 613 og 1129.",
-  "agent": "BEK 613 og 1129 nævner ikke kemiske agenser-bekendtgørelsen (fuldtekstsøgning). Fravær kan ikke citeres; den modsatte kant er allerede verificeret."
- },
- {
-  "id": "n252",
-  "runde": "kanter-rest",
-  "batch": "finansiel-2",
-  "noter10": "el-gas-vvs",
-  "note": "naevn-erhvervsankenaevnet: hjemmel siger, at nyere konsolideringer ikke er set; `lov` viser LBK 1374/2013 som gældende, med senere ændringer ved LOV 665/2017 § 15 og LOV 1400/2022 § 19, som hjemmelteksten bør tage højde for",
-  "elementer": [
-   "naevn-erhvervsankenaevnet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse naevn-erhvervsankenaevnet.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Hjemmel nævner nu ændringerne ved LOV 712/2014, 665/2017 og 1400/2022; forbeholdet er fjernet. LBK 1374/2013 er fortsat gældende."
- },
- {
-  "id": "n438",
-  "runde": "felter",
-  "batch": "el-gas-vvs",
-  "noter10": "el-gas-vvs",
-  "note": "lov-radioudstyrsloven: noten er forældet. Retsinformation viser nu ressort Forsknings-, Uddannelses- og Digitaliseringsministeriet, så ressortkanten kan undersøges. BEK nr 1037 af 23/11/2026 står blandt bekendtgørelser til loven og bør ses.",
-  "elementer": [
-   "lov-radioudstyrsloven",
-   "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-radioudstyrsloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Forslaget topfelt på lov-radioudstyrsloven (note) er ikke anvendt (dom holder): To forslag ændrer samme felt forskelligt (el-gas-vvs#0 og ekstra-1#3); ingen af dem er anvendt. Forslaget hul på Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed er ikke anvendt (dom holder): To forslag ændrer samme felt forskelligt (el-gas-vvs#1 og ekstra-1#4); ingen af dem er anvendt. Den sætning i noten og hullet, der modsagde ressortkanten, er rettet i hånden.",
-  "agent": "Noten og hullet om ressort er forældede. BEK 1037/2026 gælder først fra 1/1/2027."
- },
- {
-  "id": "n441",
-  "runde": "felter",
-  "batch": "el-gas-vvs",
-  "noter10": "el-gas-vvs",
-  "note": "std-ds-en-1717: dokumenttyper har 'bindende' med henvisning til Rørcenter-anvisning 015 og DS/EN 1717 uden udgave. Dansk Standard fører nu 2025+A1:2026, så det bør tjekkes, hvilken udgave BR18 henviser til.",
-  "elementer": [
-   "std-ds-en-1717"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse std-ds-en-1717.dokumenttyper (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BR18 § 407, stk. 3, nævner ingen udgave; standardboksen på bygningsreglementet.dk angiver DS/EN 1717:2002."
  },
  {
   "id": "n009",
@@ -576,48 +178,6 @@
   "udfald": "staar",
   "delvist_rettet": false,
   "grund": "Ingen rådsside fundet (to nye søgninger; gammel sik.dk-adresse omdirigerer til ansvarsområdesiden). Høringsportalen 71438: rådet nedlægges ved ophævelsen 1/1/2027, så en ny side er usandsynlig."
- },
- {
-  "id": "n084",
-  "runde": "huller-rest",
-  "batch": "eu",
-  "noter10": "energi-1",
-  "note": "lov-forsyningstilsynsloven -> eu-dir-2024-1788 ligger stadig som sandsynlig uden lovnummer",
-  "elementer": [
-   "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget omskriv-kant på lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788 (beskrivelse) er ikke anvendt (dom holder-ikke): LOV 1300 træder i kraft 1/1/2027 (§ 3). 'Ændrer og giver nye opgaver' uden ikrafttrædelsesdato fremstiller 2027-retten som gældende.",
-  "agent": "LOV 1300/2026 er gennemførelsesloven; kantens forældede beskrivelse omskrives. Kanten bevares via 2009/73/EF, stadig sandsynlig."
- },
- {
-  "id": "n236",
-  "runde": "kanter-rest",
-  "batch": "energi-forsyning",
-  "noter10": "energi-1",
-  "note": "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788: tvivlsom; gaspakkeloven ændrer ikke lov om Forsyningstilsynet",
-  "elementer": [
-   "lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget omskriv-kant på lov-forsyningstilsynsloven|implementerer_EU|eu-dir-2024-1788 (beskrivelse) er ikke anvendt (dom holder-ikke): LOV 1300 træder i kraft 1/1/2027 (§ 3). 'Ændrer og giver nye opgaver' uden ikrafttrædelsesdato fremstiller 2027-retten som gældende.",
-  "agent": "Samme omskrivning som n084. Kanten fjernes ikke: loven gennemfører 2009/73/EF, forgængeren til 2024/1788."
- },
- {
-  "id": "n222",
-  "runde": "kanter-rest",
-  "batch": "energi-1",
-  "noter10": "energi-2",
-  "note": "bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen: BEK 1179-teksten nævner kun 'projektgodkendelsen', ikke projektbekendtgørelsen. Kanten står som uafklaret.",
-  "elementer": [
-   "bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen er ikke anvendt (dom holder-ikke): Citaterne modsiger ikke kanten; fjernelsen hviler på fravær. 'Projektgodkendelsen' peger snarere på sammenhæng.",
-  "agent": "Fuld tekst søgt: ingen henvisning til projektbekendtgørelsen, kun 'projektgodkendelsen' i § 8, stk. 2. Kanten foreslås fjernet; fraværet efterprøves med populate.py tekst på 'projekt'."
  },
  {
   "id": "n264",
@@ -643,36 +203,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget hul på Fredningsnævnene: antal, sekretariat og afgørelser er ikke anvendt (dom holder-ikke): Citatet viser kun Fyns c/o-adresse, ikke sekretariat, og ét nævn bærer ikke 'det enkelte nævns side'. Siden nævner en sekretær; citér det og afgræns til Fyn.",
+  "grund": "Hullet siger nu, at fredningsnaevn.dk har en side pr. nævn med adresse og sekretær (set for Fyn). Åbent: et fælles sekretariat og en central maskinlæsbar kilde til kendelserne.",
   "agent": "13 nævn og side pr. nævn bekræftet; note og hul foreslået rettet."
- },
- {
-  "id": "n535",
-  "runde": "felter",
-  "batch": "kommunalt-2",
-  "noter10": "kommunalt",
-  "note": "reg-affaldsregulativer: hjemmel nævner BEK 539/2024; gældende affaldsaktørbekendtgørelse er BEK 1743 af 30/12/2024 (status Valid).",
-  "elementer": [
-   "reg-affaldsregulativer"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse reg-affaldsregulativer.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 1743/2024 er gældende. Uciteret 'én gang årligt' er udeladt."
- },
- {
-  "id": "n537",
-  "runde": "felter",
-  "batch": "kommunalt-2",
-  "noter10": "kommunalt",
-  "note": "plan-vandforsyningsplan: hjemmel siger, at det ikke er efterprøvet, om BEK 831/2016 er afløst; Retsinformation viser den gældende (Valid). 'Order No. 1450' er en ældre bekendtgørelse fra 2007 og bør udgå.",
-  "elementer": [
-   "plan-vandforsyningsplan"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse plan-vandforsyningsplan.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 831/2016 er Valid; forbeholdet og Order No. 1450 fjernet (kilder erstattes ved ny værdi)."
  },
  {
   "id": "n545",
@@ -684,81 +216,9 @@
    "kilde-byg-og-miljoe"
   ],
   "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Forslaget topfelt på kilde-byg-og-miljoe (note) er ikke anvendt (dom holder-ikke): 22/6/2026 og genudbuddet står ikke i citaterne. 'KOMBIT prioriterer' beskriver en foreløbig model for fremtidig kontrakt, ikke dagens rolle.",
+  "delvist_rettet": true,
+  "grund": "Noten siger nu, at kilderne er uenige: Københavns Kommunes FAQ skriver, at platformen administreres af KL, mens KOMBITs egne sider viser KOMBIT som driver. Åbent: hvem der har hvilken rolle.",
   "agent": "Uenighed mellem kilder indarbejdet som forbehold i noten; ingen kant tilføjet. FAQ'en er udateret, KOMBIT-materialet viser fortsat KOMBIT-rolle."
- },
- {
-  "id": "n267",
-  "runde": "kanter-rest",
-  "batch": "kommunalt-1",
-  "noter10": "kommunalt",
-  "note": "plan-risikostyringsplaner: hjemmel calls the reference to the kystbeskyttelsesloven historical; LBK 245/2025 § 1, stk. 2, still carries the EU authority. BEK 894/2016 § 11 still names Natur- og Miljøklagenævnet.",
-  "elementer": [
-   "plan-risikostyringsplaner"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse plan-risikostyringsplaner.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "§ 1, stk. 2, i LBK 245/2025 bærer EU-bemyndigelsen; § 11 i BEK 894 nævner stadig NMKN."
- },
- {
-  "id": "n538",
-  "runde": "felter",
-  "batch": "kommunalt-2",
-  "noter10": "kommunalt",
-  "note": "plan-spildevandsplan: hjemmel bygger kapitelnummeret på den historiske BEK 866/2025; BEK 1446/2025 er gældende.",
-  "elementer": [
-   "plan-spildevandsplan"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse plan-spildevandsplan.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Kap. 3 belagt i BEK 1446/2025. Samtidig rettet § 32, stk. 3 til stk. 4 (LBK 842/2026)."
- },
- {
-  "id": "n276",
-  "runde": "kanter-rest",
-  "batch": "kultur-medier",
-  "noter10": "kultur-medier",
-  "note": "naevn-radio-og-tv-naevnet: hjemmel skriver 'kulturbidragsloven stk. 3' uden paragrafnummer",
-  "elementer": [
-   "naevn-radio-og-tv-naevnet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse naevn-radio-og-tv-naevnet.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Bestemmelsen er kulturbidragslovens § 10, stk. 3."
- },
- {
-  "id": "n041",
-  "runde": "huller-rest",
-  "batch": "kultur-medier",
-  "noter10": "kultur-medier",
-  "note": "naevn-biblioteksafgiftsnaevnet: noten siger førsteinstansen er Styrelsen for Bibliotek og Medier og efterfølgeren ikke fastlagt. BEK nr. 1262 af 02/12/2026 § 26 viser Slots- og Kulturstyrelsen som førsteinstans.",
-  "elementer": [
-   "naevn-biblioteksafgiftsnaevnet",
-   "naevn-biblioteksafgiftsnaevnet|klageinstans|sty-slots-og-kulturstyrelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse naevn-biblioteksafgiftsnaevnet.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget omskriv-kant på naevn-biblioteksafgiftsnaevnet|klageinstans|sty-slots-og-kulturstyrelsen (beskrivelse) er ikke anvendt (dom holder-ikke): Konvention: føring af udstedt, ikke ikrafttrådt bekendtgørelse. Faktisk gælder BEK 1448 § 24 til 1/1/2027, og gammel tekst mangler datoen. Hjemmel siger stadig BEK 1262/2026 § 26, som først gælder fra 1/1/2027.",
-  "agent": "BEK 1448/2017 § 24 gælder til 31/12/2026; BEK 1262/2026 fra 1/1/2027. Note, hjemmel og kant rettet."
- },
- {
-  "id": "n552",
-  "runde": "felter",
-  "batch": "miljoe-1",
-  "noter10": "miljoe-1",
-  "note": "sty-kystdirektoratet: noten og hjemmel siger, at delegationsbekendtgørelsen ikke er fundet, men BEK 580/2013 om Kystdirektoratets opgaver og beføjelser står som Valid (ændret ved BEK 797/2016), Retsinformations ministerium Miljøministeriet. BEK 580 § 1 kalder direktoratet en styrelse under Transportministeriet, så teksten er organisatorisk forældet.",
-  "elementer": [
-   "sty-kystdirektoratet",
-   "min-miljoe|delegation|sty-kystdirektoratet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse sty-kystdirektoratet.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Delvist anderledes end noten: delegationen er BEK 269/2020; BEK 580's § 1 og §§ 3-6 blev ophævet ved BEK 797/2016."
  },
  {
   "id": "n274",
@@ -771,50 +231,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": false,
-  "grund": "Forslaget fjern-kant på sty-kystdirektoratet|tilsyn|kommune-alle er ikke anvendt (dom holder-ikke): Konvention: om KDI's rolle efter BEK 894 (modtager planer, afgør ændringer) er tilsyn. Kystbeskyttelseslovens tilsynsregel modsiger ikke den rolle. Forslaget topfelt på sty-kystdirektoratet (note) er ikke anvendt (dom holder-ikke): Citaterne viser indsendelse og tvistafgørelse, men ikke 'det er ikke et tilsyn med kommunerne'; uciteret klassifikation. Uden den halvsætning holder resten.",
+  "grund": "Konvention: om Kystdirektoratets rolle efter BEK 894/2016 (modtager planerne og afgør uenighed om ændringer) er et tilsyn. Forslaget om at fjerne kanten og den tilhørende sætning i noten er derfor ikke anvendt.",
   "agent": "Ingen tilsynsbestemmelse i BEK 894/2016; LBK 245/2025 § 19 lægger tilsynet hos kommunalbestyrelsen, og BEK 269/2020 giver kun KDI statens snævre tilsyn."
- },
- {
-  "id": "n551",
-  "runde": "felter",
-  "batch": "miljoe-1",
-  "noter10": "miljoe-2",
-  "note": "sty-kystdirektoratet: den verificerede url på kyst.dk omdirigerer (301) til mst.dk/erhverv/kyster-og-klimatilpasning/...; målet svarede 404 i mit HEAD-kald. kyst.dk/media-PDF'erne i dokumenttyper og identifikatorer er døde.",
-  "elementer": [
-   "sty-kystdirektoratet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse sty-kystdirektoratet.url (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Døde kyst.dk-kilder erstattet med mst.dk. Ingen om-side findes; url er KDI's sagsside. identifikatorer-kilden (mst.dk) svarer 200. adgang.note er erstattet."
- },
- {
-  "id": "n553",
-  "runde": "felter",
-  "batch": "miljoe-1",
-  "noter10": "miljoe-2",
-  "note": "plan-jordforurening-indsatsplaner: den verificerede url (rn.dk, Indsatsplan 2022 PDF) giver nu 302 til /Forside/Fejl/404.",
-  "elementer": [
-   "plan-jordforurening-indsatsplaner"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse plan-jordforurening-indsatsplaner.url (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "rn.dk er omlagt; nye levende adresser. versionshistorik omskrevet (udkastet fra Region Hovedstaden udeladt, ikke belagt)."
- },
- {
-  "id": "n290",
-  "runde": "kanter-rest",
-  "batch": "miljoe-2",
-  "noter10": "miljoe-2",
-  "note": "bek-miljoeaktiviteter: hjemmel siger 'paragraffer ikke set'; præamblen i BEK 844/2017 opregner dem (§ 7, stk. 1, nr. 10, § 7 b, § 16 m.fl.)",
-  "elementer": [
-   "bek-miljoeaktiviteter"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse bek-miljoeaktiviteter.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Paragrafferne står i indledningen til BEK 844/2017."
  },
  {
   "id": "n053",
@@ -830,35 +248,6 @@
   "grund": "ungdomskriminalitetsnaevnet.dk svarer fortsat ikke (502 og timeout), domstol.dk-folderen giver 403. Kræver at siden kan åbnes fra et andet net."
  },
  {
-  "id": "n639",
-  "runde": "felter",
-  "batch": "strafferet-politi-1",
-  "noter10": "strafferet-politi",
-  "note": "kilde-vidensbasen: adgang, opdatering and url rest on a FAQ PDF dated 20 November 2019; anklagemyndigheden.dk/forside/vidensbasen/ is a current official page.",
-  "elementer": [
-   "kilde-vidensbasen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse kilde-vidensbasen.url (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Vejledningssiden bærer url, adgang og versionshistorik. Fjern ikke noget; opdatering.frekvens 'løbende' står ikke på siden og hviler fortsat på FAQ-PDF'en."
- },
- {
-  "id": "n620",
-  "runde": "felter",
-  "batch": "sundhed-3",
-  "noter10": "sundhed-1",
-  "note": "sty-sundhedsstyrelsen: noten henviser til LBK 275/2025, som er historisk. Gældende sundhedslov er LBK 896 af 05/10/2026, og § 212 omfatter nu også ældreområdet under ældreministeren. Kanter eller noter, der bygger på LBK 275/2025, bør tjekkes.",
-  "elementer": [
-   "lov-sundhedsloven",
-   "sty-sundhedsstyrelsen"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Afvist af populate.py: kant lov-sundhedsloven|hjemmel_for|sty-sundhedsstyrelsen (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Afvist af populate.py: kant lov-sundhedsloven|hjemmel_for|sty-styrelsen-for-patientsikkerhed (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). De to kanter fra sundhedsloven har stadig LBK 275/2025 som kilde.",
-  "agent": "LBK 896/2026 er gældende. Noten rettet, og de to kanter, der kun byggede på LBK 275/2025, er belagt på ny."
- },
- {
   "id": "n359",
   "runde": "felter",
   "batch": "sundhed-1",
@@ -870,20 +259,6 @@
   "udfald": "staar",
   "delvist_rettet": true,
   "grund": "URL giver fortsat 404 og ingen erstatningsside i sitemap; ingen afløser fundet. Status aktiv holder. Fjern nøglen vaerdi på kilde-stpk-erstatningsdomme.url: siden findes ikke. En oversigtsside fra stpk.dk ville afgøre det. Udført: url er sat til \"ikke fundet\" (ukendt). Åbent: en samlet oversigtsside."
- },
- {
-  "id": "n603",
-  "runde": "felter",
-  "batch": "sundhed-2",
-  "noter10": "sundhed-2",
-  "note": "naevn-abortnaevnet: den verificerede dokumenttyper mangler årsberetningen (BEK 552/2025 § 20: offentliggøres på Styrelsen for Patientklagers hjemmeside)",
-  "elementer": [
-   "naevn-abortnaevnet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": false,
-  "grund": "Afvist af populate.py: rettelse naevn-abortnaevnet.dokumenttyper (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 552/2025 § 20 pålægger en årsberetning, offentliggjort hos Styrelsen for Patientklager."
  },
  {
   "id": "n404",
@@ -957,20 +332,6 @@
   "agent": "Citerede §§ er indholdsmæssigt uændrede i LBK 1330; forkert henvisning rettet. Udestår manuelt: skift 1298-kilder til 1330. katalog_id kan ikke sættes, kataloget mangler 1330."
  },
  {
-  "id": "n580",
-  "runde": "felter",
-  "batch": "plan-2",
-  "noter10": "plan",
-  "note": "vejl-miljoevurdering-planer: url (markeret verificeret, mim.dk-PDF) giver HTTP 404. Gældende dokument er VEJ 9094 af 21/02/2024 (https://www.retsinformation.dk/eli/retsinfo/2024/9094).",
-  "elementer": [
-   "vejl-miljoevurdering-planer"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "url er rettet. Åbent: den døde PDF på mim.dk er stadig kilde til dokumenttyper, adgang og opdatering og til kanten til lov-miljoevurderingsloven.",
-  "agent": "mim.dk-PDF er død; VEJ 9094 står som Valid på Retsinformation."
- },
- {
   "id": "n410",
   "runde": "felter",
   "batch": "byggeri",
@@ -983,5 +344,161 @@
   "delvist_rettet": true,
   "grund": "Den døde Hedensted-PDF er fjernet fra kilde-bke-afgoerelser og kanten til bek-br18. Åbent: den er stadig kilde på naevn-byggeklageenheden (hjemmel og dokumenttyper), otte kanter og hullet \"Domstolsled efter byggelovens § 25\".",
   "agent": "Hedensted-PDF'en giver 404. Ny kilde til hjemmel. Ingen kilde siger 'bindende', så dokumenttyper er ikke genleveret; fjern den døde URL dér (øvrige kilder består)."
+ },
+ {
+  "id": "n381",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-2",
+  "noter10": "strafferet-politi",
+  "note": "dom-domstolene: hjemmel byggede på LBK 1298/2025, der er historisk siden 16/12/2026 (gældende LBK 1330 af 15/12/2026). Andre noder og kanter med eli/lta/2025/1298 bør efterses.",
+  "elementer": [
+   "sty-rigspolitiet",
+   "sty-politikredsene",
+   "sty-statsadvokaterne",
+   "sty-politiklagemyndigheden",
+   "org-advokatsamfundet",
+   "raad-advokatraadet",
+   "dom-soe-og-handelsretten",
+   "dom-tinglysningsretten",
+   "dom-den-saerlige-klageret",
+   "raad-dommerudnaevnelsesraadet",
+   "bek-advokatnaevnets-virksomhed",
+   "kilde-advokatnaevnet-afgoerelser",
+   "tilsyn-bevismiddeltilsynet",
+   "min-justits|ressortansvar|sty-rigspolitiet",
+   "min-justits|ressortansvar|sty-politikredsene",
+   "min-justits|ressortansvar|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-rigspolitiet",
+   "lov-retsplejeloven|hjemmel_for|sty-politikredsene",
+   "lov-retsplejeloven|hjemmel_for|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-politiklagemyndigheden",
+   "sty-rigspolitiet|klageinstans|sty-politikredsene",
+   "sty-statsadvokaterne|klageinstans|sty-politikredsene",
+   "sty-rigsadvokaten|klageinstans|sty-statsadvokaterne",
+   "sty-rigspolitiet|tilsyn|sty-politikredsene",
+   "sty-statsadvokaterne|tilsyn|sty-politikredsene",
+   "sty-rigsadvokaten|tilsyn|sty-statsadvokaterne",
+   "dom-byretterne|domstolsproevelse|sty-familieretshuset",
+   "lov-retsplejeloven|hjemmel_for|org-advokatsamfundet",
+   "lov-retsplejeloven|hjemmel_for|raad-advokatraadet",
+   "lov-retsplejeloven|hjemmel_for|naevn-advokatnaevnet",
+   "lov-retsplejeloven|hjemmel_for|dom-soe-og-handelsretten",
+   "lov-retsplejeloven|hjemmel_for|dom-tinglysningsretten",
+   "lov-retsplejeloven|hjemmel_for|raad-dommerudnaevnelsesraadet",
+   "lov-retsplejeloven|hjemmel_for|dom-den-saerlige-klageret",
+   "dom-landsretterne|klageinstans|dom-soe-og-handelsretten",
+   "dom-hoejesteret|klageinstans|dom-soe-og-handelsretten",
+   "dom-landsretterne|klageinstans|dom-tinglysningsretten",
+   "naevn-advokatnaevnet|udsteder|kilde-advokatnaevnet-afgoerelser",
+   "lov-retsplejeloven|hjemmel_for|bek-advokatnaevnets-virksomhed",
+   "min-justits|ressortansvar|tilsyn-bevismiddeltilsynet",
+   "lov-retsplejeloven|hjemmel_for|tilsyn-bevismiddeltilsynet",
+   "lov-beredskabsloven|hjemmel_for|sty-politikredsene",
+   "bek-risiko|hjemmel_for|sty-politikredsene"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Konvention: om en beskrivelse skal nævne lovbekendtgørelsens nummer. Kilden er på alle kanterne flyttet fra LBK 1298/2025 til LBK 1330/2026, men 21 forslag om at skrive nummeret ind i teksten (strafferet-politi#2-5, 8-11, 14-17, 20-23 og 25-29) er ikke anvendt: sætningerne er rigtige i forvejen.",
+  "agent": "Bestemmelserne er ordret uændrede i LBK 1330/2026. Noder rettet via rettelser, kanter via forslag (kilden skal udskiftes i hånden). bindende er ukendt, hvor kun endelighed er belagt."
+ },
+ {
+  "id": "n569",
+  "runde": "felter",
+  "batch": "plan-kultur-kommunalt",
+  "noter10": "blandet-4",
+  "note": "lov-masteloven: ministerium er 'ingen' og noten siger uafklaret ressort, men Retsinformations ministeriefelt for LBK 420/2021 er Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+  "elementer": [
+   "lov-masteloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Ressort er rettet i noten, ministeriet er sat, og ressortkanten er oprettet. Forslaget om at slette sætningen 'LBK nr. 420 af 10/03/2021 er gældende' er ikke anvendt: loven ophæves først 1/1/2027.",
+  "agent": "LOV 1274/2026 viser ressort; loven ophæves først 1/1/2027."
+ },
+ {
+  "id": "n564",
+  "runde": "felter",
+  "batch": "retspleje-1",
+  "noter10": "retspleje",
+  "note": "kilde-advokatnaevnet-afgoerelser: note siger, at adgang og nummersystem ikke er belagt. Siderne /afgorelser/2025/ og /2026/ viste ingen afgørelser i den hentede HTML. Nævnet har desuden en praksissamling (/advokatnaevnets-praksissamling/) og årsberetninger (/advokatnaevnets-arbejde/aarsberetninger/), som noden ikke beskriver.",
+  "elementer": [
+   "kilde-advokatnaevnet-afgoerelser"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Adgang, nummersystem og retningslinje er lagt ind i felterne. Forslaget til en ny note er ikke anvendt i sin ordlyd: intet citat viser, at HTML-siderne er uden afgørelser, eller at listen hentes som JSON.",
+  "agent": "Praksissamling og årsberetninger beskrevet. /afgorelser/-siderne er tomme i HTML, fordi listen hentes som JSON; 2025 har afgørelser, 2026 ingen."
+ },
+ {
+  "id": "n559",
+  "runde": "felter",
+  "batch": "natur-vand-kyst",
+  "noter10": "blandet-5",
+  "note": "plan-vandomraadeplaner: kilden https://sgavmst.dk/media/vlidiqp0/vandomraadeplanerne-2021-2027-efter-genbesoeget.pdf giver nu 404; den står også i kilder for det verificerede felt dokumenttyper.",
+  "elementer": [
+   "plan-vandomraadeplaner"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Den døde PDF er fjernet, og revisionen i april 2026 er skrevet ind. Afvist af populate.py: rettelse plan-vandomraadeplaner.dokumenttyper; kilden siger, at planen er et informationsredskab, men viser ikke værdien 'blandet', så noten på dokumenttypen er ikke lagt ind.",
+  "agent": "PDF'en giver 404; afløst af -justeret.pdf. Integratoren udskifter/fjerner den døde adresse i kilder for dokumenttyper, adgang, opdatering og kanterne fra bek-indsatsprogrammer og min-natur-og-dyrevelfaerd."
+ },
+ {
+  "id": "n166",
+  "runde": "kanter-rest",
+  "batch": "blandet",
+  "noter10": "digitalisering-tele",
+  "note": "naevn-teleklagenaevnet: ressorten (min-erhverv) bygger på resolutionen af 2016 og nævnets side; intet dokument efter 3/6/2026 nævner den, og teleloven står under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+  "elementer": [
+   "naevn-teleklagenaevnet",
+   "min-erhverv|ressortansvar|naevn-teleklagenaevnet"
+  ],
+  "udfald": "ikke-fejl",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|naevn-teleklagenaevnet (sandsynlig som før). Overførslen i 2016 og udpegningen af medlemmerne er vist; et dokument efter 3/6/2026, der nævner ressorten, er ikke fundet.",
+  "agent": "Nævnets side i dag: 'Medlemmerne af Teleklagenævnet udpeges af Erhvervsministeren.' Resolutionen af 3/6/2026 nævner ikke nævnet; overførslen i 2016 står i LBK 681/2025."
+ },
+ {
+  "id": "n475",
+  "runde": "felter",
+  "batch": "erhvervsret-2",
+  "noter10": "ekstra-2",
+  "note": "naevn-disciplinaernaevnet-ejendomsmaeglere: lov nr. 733 ændrer § 51, så Nævnenes Hus træder i stedet for Erhvervsstyrelsen. BEK 1258/2014 nævner stadig Erhvervsstyrelsen, bl.a. som den, der udpeger formand og medlemmer.",
+  "elementer": [
+   "min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "naevn-disciplinaernaevnet-ejendomsmaeglere"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere (sandsynlig som før). Nævnenes Hus udpeger nævnet og hører under Erhvervsministeriet, men ressorten er udledt og ikke sagt.",
+  "agent": "§ 51, stk. 1, 3. pkt. ændret til Nævnenes Hus ved lov 733/2023, i kraft 1/1/2024."
+ },
+ {
+  "id": "n269",
+  "runde": "kanter-rest",
+  "batch": "kommunalt-1",
+  "noter10": "miljoe-2",
+  "note": "lov-miljoevurderingsloven: the edge description still carries a disputed-by-critic text; BEK 1171/2026 from Ministeriet for Natur og Dyrevelfærd settles it. BEK 1341/2026 (Energistyrelsen) still refers to authorisation from 'miljøministeren' under § 43.",
+  "elementer": [
+   "min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven (sandsynlig som før). Citaterne viser bemyndigelsen i BEK 1171/2026, ikke ministeriets ressort.",
+  "agent": "BEK 1171/2026 og Retsinformations ministeriefelt viser Ministeriet for Natur og Dyrevelfærd; ny beskrivelse uden bestridt-tekst."
+ },
+ {
+  "id": "n405",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-3",
+  "noter10": "arbejdsmiljoe-2",
+  "note": "org-autoriserede-arbejdsmiljoeraadgivere: kant fra BEK 1842/2023 (påbud om undersøgelse af det psykiske arbejdsmiljø) bør overvejes; kanterne er ikke undersøgt.",
+  "elementer": [
+   "org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Kanten fra BEK 1842/2023 er fjernet efter review: § 4 pålægger arbejdsgiveren at bruge en autoriseret rådgiver, men er ikke hjemmel for rådgiverne, og henviser_til kan kun gå mellem dokumenter. Oplysningen står i nodens note. Åbent: om registry'et skal have en kanttype til den slags pligt.",
+  "agent": "BEK 1842/2023 oprettet som node; § 4 bærer kanten til rådgiverne."
  }
 ]

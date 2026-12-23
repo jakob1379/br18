@@ -155,5 +155,45 @@
   "vaerdi": "Hverdage kl. 04.00 som PDF-fil, undtagen mandage og dagen efter 2. påskedag, 2. pinsedag og 2. juledag (BEK 349/2014 § 2, stk. 2).",
   "handling": "beholdt",
   "grund": "Teksten citerer selv BEK 349/2014 § 2, stk. 2, og feltet var verificeret; bekendtgørelsen er sat tilbage blandt kilderne, fordi fletningen havde fjernet den."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "sik.dk lukkede 18/12/2026",
+  "handling": "felt-saenket",
+  "grund": "En lukkedato er ikke en identifikator; feltet har ingen værdi og er derfor ukendt (n403)."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "url",
+  "noegle": "vaerdi",
+  "vaerdi": "https://www.stpk.dk/afgorelser-og-domme/domme-fra-erstatningsomradet/",
+  "handling": "felt-saenket",
+  "grund": "Siden svarer HTTP 404, og ingen afløser er fundet; feltet er derfor ukendt (n359)."
+ },
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "url",
+  "noegle": "vaerdi",
+  "vaerdi": "https://kyst.dk/om-kystdirektoratet/job-og-uddannelse/kystdirektoratet-som-arbejdsplads/kystdirektoratet-en-del-af-miljoeministeriet",
+  "handling": "felt-saenket",
+  "grund": "Siden svarer HTTP 404. kyst.dk videresender til mst.dk/erhverv/kyster-og-klimatilpasning, som er Miljøstyrelsens side og ikke nævner direktoratet."
+ },
+ {
+  "node": "plan-jordforurening-indsatsplaner",
+  "felt": "url",
+  "noegle": "vaerdi",
+  "vaerdi": "https://rn.dk/-/media/Rn_dk/Regional-Udvikling/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2022_tilgaengelig.pdf",
+  "handling": "felt-saenket",
+  "grund": "PDF-filen svarer HTTP 404. Den nye adresse er kun Region Nordjyllands oversigt, ikke en fælles side for de regionale planer."
+ },
+ {
+  "node": "kilde-ens-dk",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "Løbende",
+  "handling": "felt-saenket",
+  "grund": "Den citerede PDF svarer ikke længere, og den nye kilde (hbemo.dk) handler om energimærkningsordningens nyhedsbreve, ikke om ens.dk som helhed."
  }
 ]

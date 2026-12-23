@@ -28,7 +28,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Den gamle adresse på kyst.dk svarer ikke længere; https://kyst.dk/ videresender til denne side på mst.dk. Siden er Miljøstyrelsens og nævner ikke direktoratet, så feltet er sat til sandsynlig efter review."
  },
  {
   "hvor": "rettelse sty-kystdirektoratet.dokumenttyper",
@@ -60,7 +61,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Citatet viser dokumenttypen, men ikke at den er bindende; bindende er sat til 'ukendt' efter review."
  },
  {
   "hvor": "rettelse sty-kystdirektoratet.adgang",
@@ -90,7 +92,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Indsatsplan 2022 svarer HTTP 404. Region Nordjyllands side med strategier og planer er lagt ind i hånden; den er ét eksempel og ikke en fælles side for alle regioner, så feltet er sat til sandsynlig efter review."
  },
  {
   "hvor": "rettelse plan-jordforurening-indsatsplaner.dokumenttyper",
@@ -159,6 +162,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden bekendtgørelsens dato, som kontrollanten ikke så i citaterne; resten står på citaterne."
  }
 ]

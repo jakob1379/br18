@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 126 · kanter: 226
+Noder: 126 · kanter: 224
 
 ```mermaid
 flowchart LR
@@ -142,7 +142,6 @@ flowchart LR
     vejl_boligstoette_satser["Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 9336 af 24/03/2026)"]:::retsakt
     min_beskaeftigelse_og_ligestilling -->|delegation| sty_arbejdstilsynet
     bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
-    bek_graensevaerdier_kemiske_agenser -.->|henviser_til| bek_kemiske_agenser
     bek_skiftende_arbejdssteder -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| kilde_at_dk
@@ -361,7 +360,6 @@ flowchart LR
     bek_personlige_vaernemidler -->|implementerer_EU| eu_dir_1989_656
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_paabud_psykisk_arbejdsmiljoe
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_paabud_psykisk_arbejdsmiljoe
-    bek_paabud_psykisk_arbejdsmiljoe -->|hjemmel_for| org_autoriserede_arbejdsmiljoeraadgivere
     naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18

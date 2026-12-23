@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 167 · kanter: 350
+Noder: 167 · kanter: 349
 
 ```mermaid
 flowchart LR
@@ -193,7 +193,6 @@ flowchart LR
     bek_haandbog_energikonsulenter -->|henviser_til| bv_build_anvisning_213
     bek_haandbog_energikonsulenter -->|henviser_til| std_ds_418
     bek_projektbekendtgoerelsen -->|henviser_til| kilde_plandata
-    bek_tilslutning_varme -.->|henviser_til| bek_projektbekendtgoerelsen
     bek_varme_prisregulering_indberetning -->|henviser_til| tilsyn_forsyningstilsynet
     bv_videncentret_selektiv_nedrivning -->|henviser_til| bek_selektiv_nedrivning
     kilde_ekn_afgoerelser -->|henviser_til| lov_energimaerkningsloven
