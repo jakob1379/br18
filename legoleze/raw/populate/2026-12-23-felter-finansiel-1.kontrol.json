@@ -1,0 +1,217 @@
+[
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.fanke.dk/afgoerelser/afgoerelse/?VerdictId=0e80e74c-56d7-4d99-a5dc-a5d2d30f1aa9&Mark=&siteid=1",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dfa-afgoerelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.fanke.dk/soeg-i-afgoerelser/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2009-138.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32009L0138",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32009L0138",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2013-36.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32013L0036",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32013L0036",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2014-65.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32014L0065",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32014L0065",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2015-849.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32015L0849",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32015L0849",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

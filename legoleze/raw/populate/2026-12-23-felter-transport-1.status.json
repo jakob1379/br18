@@ -1,0 +1,100 @@
+[
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uændret adresse; nu belagt på selve siden."
+ },
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer fra afgørelsesside."
+ },
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; vedtægternes § 29."
+ },
+ {
+  "node": "kilde-havarikommissionen-undersoegelsesresultater",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnumre fra søgesiden."
+ },
+ {
+  "node": "kilde-havarikommissionen-undersoegelsesresultater",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; luftfartsloven §§ 134, 134 a, 142."
+ },
+ {
+  "node": "kilde-havarikommissionen-undersoegelsesresultater",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Samme fem typer; 'vejledende' var uden belæg, nu 'ukendt'."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uændret adresse; belagt på selve siden."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; j.nr. fra årsberetning 2025."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 2424/2021 § 15, stk. 3."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Årsberetningens 'vejledende' var uden belæg, nu 'ukendt'."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uændret adresse; belagt på selve siden."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; BEK 169/2026 §§ 18-19, gælder til 1/1-2027."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tredje types 'blandet' var uden belæg, nu 'ukendt'."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; j.nr. fra årsberetning 2025."
+ }
+]

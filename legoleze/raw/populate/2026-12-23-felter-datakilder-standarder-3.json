@@ -1,0 +1,233 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "identifikatorer",
+   "andet": "Standarder har en betegnelse, fx DS 475:2012, der viser version og godkendelsestidspunkt. DS = dansk standard; EN/ETS = europæisk; ISO/IEC = international; DS/EN (udviklet af CEN og CENELEC) og DS/EN ISO.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards",
+     "citat": "Standards are given a designation and a title, e.g. DS 475:2012, Code of Practice for trenching for underground pipes and cables. The designation of the standard will also show which version we are dealing with and when the standard was approved."
+    },
+    {
+     "url": "https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards",
+     "citat": "European standards are designated by the letters EN or ETS, and international standards by ISO or IEC. All European standards have to be approved as a Danish standard. They are designated DS/EN, if they were developed by CEN and CENELEC"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards",
+     "citat": "the designation is DS/EN ISO."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 6 E (indsat ved lov nr. 1560 af 12/12/2023): tekniske specifikationer, der henvises til i regler udstedt efter loven, kan undtages fra indførelse i Lovtidende. BR18 (BEK nr. 1399 af 12/12/2019) stiller krav ved henvisning, fx § 421 til DS 447.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1560",
+     "citat": "Lov om ændring af byggeloven (Undtagelse fra kundgørelse af tekniske specifikationer i Lovtidende m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1560",
+     "citat": "kan fastsætte regler om, at nærmere angivne tekniske specifikationer, der henvises til i regler fastsat i medfør af denne lov, ikke indføres i Lovtidende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bekendtgørelse om bygningsreglement 2018 (BR18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Ventilationssystemer skal projekteres og udføres i overensstemmelse med: 1) DS 447 Ventilation i bygninger – Mekaniske, naturlige og hybride ventilationssystemer."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "blandet",
+     "note": "som udgangspunkt frivillig; bindende, når love eller direktiver påbyder det, fx ved BR18's henvisning"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/om-standarder/hvad-er-en-standard",
+     "citat": "Det er som udgangspunkt frivilligt at benytte en standard. Der er dog enkelte undtagelser, hvor man skal efterleve en standard."
+    },
+    {
+     "url": "https://www.ds.dk/da/om-standarder/hvad-er-en-standard",
+     "citat": "når love eller direktiver påbyder, at bestemte standarder skal følges."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Ventilationssystemer skal projekteres og udføres i overensstemmelse med: 1) DS 447 Ventilation i bygninger – Mekaniske, naturlige og hybride ventilationssystemer."
+    }
+   ]
+  },
+  {
+   "id": "std-cen",
+   "felt": "identifikatorer",
+   "andet": "Europæiske standarder betegnes EN med nummer og årstal, fx EN 15157:2006 (EN ISO ved ISO-identiske, fx EN ISO 17142:2016); tekniske komitéer betegnes CEN/TC med nummer, fx CEN/TC 250.",
+   "belaeg": [
+    {
+     "url": "https://experts.cen.eu/media/Experts/Trainings/2022/03b_cen_understanding_standardization_process.pdf",
+     "citat": "Identical publication of EN ISO 17142:2016 (ISO 17142:2014) - EN ISO 17142:2016 supersedes EN 15157:2006"
+    },
+    {
+     "url": "https://www.cencenelec.eu/areas-of-work/cen-sectors/construction/",
+     "citat": "CEN/TC 247 - Building Automation, Controls and Building Management CEN/TC 250 - Structural Eurocodes"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 1815 9104 (bruges ved alle nye aftaler med DMI, Kort og Grunddata)",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/kontakt",
+     "citat": "Alle nye aftaler skal indgås med DMI, Kort og Grunddata med følgende. CVR: 1815 9104"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "prognose og varsel",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "data (vejr, klima, geografiske data og grunddata)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning (fx om geografi i lovgivningen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+     "citat": "DMI, Kort og Grunddata leverer prognoser, varsling, viden og data om vejr, vand, geografiske data og grunddata."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Vejledning om geografi i lovgivningen Formålet med vejledningen er at løfte kvaliteten af stedbestemmelser i lovgivningen (retsgeografi)"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 42125741",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/kontakt",
+     "citat": "E-mail: plst@plst.dk CVR-nummer: 42125741"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "publikation og vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "oversigt over nationale interesser i kommuneplanlægning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "datasæt (Plandata.dk)",
+     "bindende": "blandet"
+    },
+    {
+     "type": "indsigelse mod kommuneplanforslag (planlovens § 29, stk. 1)",
+     "bindende": "bindende",
+     "note": "planforslaget kan ikke vedtages endeligt, før der er enighed (planlovens § 28); henlagt ved BEK nr. 470/2023"
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "efter BEK nr. 470/2023 §§ 2-11 kan de ikke påklages til ministeren"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "Her kan du søge i publikationer og vejledninger om planlov, planlægning og Plandata.dk."
+    },
+    {
+     "url": "https://www.plst.dk/landsplanlaegning/nationale-interesser",
+     "citat": "Plan- og Landdistriktsstyrelsen har offentliggjort Oversigt over nationale interesser i kommuneplanlægning den 1. oktober 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Plan- og Landdistriktsstyrelsen fører Plandata.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Registeret indeholder dels de i stk. 1 nævnte planer, afgørelser og beslutninger m.v., der har retsvirkning efter planloven, og dels registrerede oplysninger af vejledende karakter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Fremsætte indsigelse over for forslag til en kommuneplan og ændringer til en kommuneplan, jf. lovens § 29, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Afgørelser truffet af Plan- og Landdistriktsstyrelsen efter §§ 2-11 kan ikke påklages til ministeren for landdistrikter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Et planforslag kan ikke vedtages endeligt, hvis en myndighed efter reglerne i §§ 29, 29 a, 29 b eller 29 c har modsat sig dette skriftligt over for kommunalbestyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "felt": "identifikatorer",
+   "andet": "Version 2, senest opdateret 25/01/2025 (version 1: 17/12/2021)",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Version 2 Se seneste ændringer"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Senest opdateret 25. januar 2025 Abonnér på versionsændringer Version 2 25. januar 2025"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Der er ikke foretaget betydningsbærende ændringer i vejledningens indhold. Version 1 17. december 2021"
+    }
+   ]
+  },
+  {
+   "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "felt": "hjemmel",
+   "tekst": "Vedrører notifikationspligten efter Informationsproceduredirektivet (EU) 2015/1535, gennemført ved BEK nr. 1087 af 08/07/2016.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "notifikationspligten for nye krav til varer og informationssamfundstjenester, som følger af Informationsproceduredirektivet (EU) 2015/1535."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1087",
+     "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2015/1535/EU af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "DS-webshoppen er JavaScript-renderet; url kan ikke belægges. dmikg.dk/lovstof bruger stadig navnet Klimadatastyrelsen."
+}

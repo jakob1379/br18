@@ -1,0 +1,228 @@
+[
+ {
+  "hvor": "rettelse kilde-aes-love-og-praksis.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-arbejdsretten-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-arbejdsretten-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/17742/afskesdigelsesnaevnets-kendelse-af-16-april-2021-i-sag-20201111-anonymiseret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-arbejdsretten-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ligebehandlingsnaevnet-afgoerelser.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-star-love-og-regler.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://star.dk/om-styrelsen/love-og-regler",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tvistighedsnaevnet-kendelser.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/start-din-klage/tvistighedsnaevnet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tvistighedsnaevnet-kendelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse dom-arbejdsretten.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse dom-arbejdsretten.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse dom-arbejdsretten.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/arbejdsretten/sagsbehandling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Konkurs-og-ophoer/LG-hvis-din-arbejdsgiver-er-konkurs",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,153 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "identifikatorer",
+   "andet": "BFE-nummer (officiel nøgle for faste ejendomme, bl.a. i matriklen, tingbogen og BBR); objekter i fx DAR_Adresse og BBR_Bygning har feltet id_lokalId.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+     "citat": "Et BFE-nummer er den officielle nøgle, som entydigt identificerer alle faste ejendomme."
+    },
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen/bfe-nummer",
+     "citat": "BFE-nummeret gør det muligt at genfinde og sammenkæde oplysninger om den samme ejendom på tværs af centrale registre"
+    },
+    {
+     "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+     "citat": "Hent de første 100 datapunkter fra entiteten DAR_Adresse fra version 1 af DAR"
+    },
+    {
+     "url": "https://datafordeler.dk/media/unppjisf/transitionsguide-graphql.pdf",
+     "citat": "specifikt kun for 3 kolonner (angivet i ”nodes”): id_lokalId, kommunekode og virkningsaktoer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "hjemmel",
+   "tekst": "Udsprunget af en fællesoffentlig digitaliseringsstrategi og implementeret via Grunddataprogrammet. Registermyndighederne har ansvaret for data og vilkår for adgang, og adgangen skal ske efter gældende lovgivning, fx adresseloven og lov om stedbestemt information.",
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "Datafordeleren er udsprunget af en fællesoffentlig digitaliseringsstrategi, implementeret via Grunddataprogrammet"
+    },
+    {
+     "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+     "citat": "Registermyndighederne har ansvaret for data og vilkår for adgang, når de leverer data til Datafordeleren."
+    },
+    {
+     "url": "https://datafordeler.dk/media/1049/datafordeler_adgang_og_ansvar.pdf",
+     "citat": "For eksempel persondatalovgivningen, lov om stedbestemt information, adresseloven og øvrig særlovgivning."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "identifikatorer",
+   "andet": "Håndbog for Energikonsulenter betegnes med årstal; den gældende, HB2023, er udstedt som bekendtgørelse (BEK nr. 548 af 15/05/2023).",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Håndbog for Energikonsulenter (HB2023) Find den digitale Håndbog for Energikonsulenter på HBemo.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Bekendtgørelse om Håndbog for Energikonsulenter (HB2023)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-folketingstidende",
+   "felt": "hjemmel",
+   "tekst": "Forretningsorden for Folketinget (nr. 9299 af 04/03/2026): betænkninger og referat af Folketingets forhandlinger offentliggøres på en af Folketingets hjemmesider.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Forretningsorden for Folketinget 2026 2026-03-04 2026-03-05 2026-03-05 Valid 9299"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Der udarbejdes referat af Folketingets forhandlinger, som offentliggøres på en af Folketingets hjemmesider"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "tillægsbetænkning (eventuelt tilføjelse til betænkning eller tilføjelse til tillægsbetænkning), der offentliggøres på en af Folketingets hjemmesider"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mfkn-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Forretningsordenen for Miljø- og Fødevareklagenævnet (BEK nr. 131 af 30/01/2017) § 15, udstedt i medfør af lov nr. 1715 af 27/12/2016: nævnet offentliggør løbende sine afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Nævnet offentliggør løbende nævnets afgørelser og redegør herunder særskilt for nævnets principielle afgørelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "I medfør af § 7, stk. 2, § 13 og § 22 i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/131",
+     "citat": "Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-miljoeportal",
+   "felt": "hjemmel",
+   "tekst": "For DKjord: bekendtgørelse nr. 658 af 18/06/2014 om indberetning og registrering af jordforureningsdata, udstedt i medfør af bl.a. § 14, stk. 4, i lov om forurenet jord. DKjord er den fælles offentlige database på jordforureningsområdet under Danmarks Miljøportal.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger under Danmarks"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mst-dk",
+   "felt": "identifikatorer",
+   "andet": "Miljøstyrelsens vejledninger har nummer, udgivelsesmåned/-år og ISBN, fx 'Vejledning, nr. 79 September, 2025', ISBN 978-87-7564-043-0.",
+   "belaeg": [
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+     "citat": "Vejledning om tilskud til vandforsyningers beskyttelse mod PFAS i drikkevand Vejledning, nr. 79 September, 2025"
+    },
+    {
+     "url": "https://www2.mst.dk/Udgiv/publikationer/2025/09/978-87-7564-043-0.pdf",
+     "citat": "www.mst.dk ISBN: 978-87-7564-043-0"
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "identifikatorer",
+   "andet": "Planid: unikt id, som Plandata.dk tildeler automatisk, første gang en plankladde gemmes; det kan ikke ændres og følger planen. Desuden angives et plannummer.",
+   "belaeg": [
+    {
+     "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+     "citat": "Første gang kladden gemmes, tildeles den automatisk et unikt planid, Figur 4, C. Planid’et kan ikke ændres, og det vil følge planen i hele dens livsforløb."
+    },
+    {
+     "url": "https://plst.dk/Media/637913944588386575/vejledning_-_indberetning_af_en_lokalplan_i_plandata.dk_.pdf",
+     "citat": "Der skal angives et ”Plannummer”, et ”Plannavn” og eventuelt et ”Plandistrikt” for lokalplanen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "ft.dk og folketingstidende.dk svarede 403; Folketingstidende selv nævnes ikke i forretningsordenen. retsinfo/2025/9860 (tidligere kilde) er historisk."
+}

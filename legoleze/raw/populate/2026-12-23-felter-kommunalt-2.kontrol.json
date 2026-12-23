@@ -1,0 +1,182 @@
+[
+ {
+  "hvor": "rettelse plan-risikostyringsplaner.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.okolariet.dk/media/clrj0xlr/sammenfatning-risikostyringsplan-for-oversvømmelse-2021-2027.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dragoer.dk/media/grnhq5is/risikostyringsplan-2021-dragoer-kommune_w.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-spildevandsplan.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-spildevandsplan.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-stoejhandlingsplaner.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-06/handlingsplan-for-vejstj-2024-2029-_2879.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-06/handlingsplan-for-vejstj-2024-2029-_2879.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-vandforsyningsplan.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1149",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/saadan-opsaetter-du-et-kollektivt-varmeforsyningsanlaeg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/saadan-opsaetter-du-et-kollektivt-varmeforsyningsanlaeg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ast-tilsynsudtalelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse reg-affaldsregulativer.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nstar.ens.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse reg-vandloebsregulativer.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/919",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.faxekommune.dk/sites/default/files/2024-07/Godkendelse%20af%20nyt%20vandl%C3%B8bsregulativ%20for%20Lille%C3%A5.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

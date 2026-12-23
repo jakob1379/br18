@@ -1,0 +1,160 @@
+[
+ {
+  "hvor": "rettelse kilde-k-meddelelser-specialundervisning.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/998",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/998",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevn-oplaeringsvirksomheder.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2014/9804",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevn-oplaeringsvirksomheder.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/om-naevnet/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-for-su.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger/afgoerelser-fra-ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/10269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/10269",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-for-su.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/for-fagpersoner",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-stil.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

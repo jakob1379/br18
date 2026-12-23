@@ -1,0 +1,79 @@
+[
+ {
+  "node": "kilde-findsmiley",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Smileydatafilen viser et nummer pr. virksomhed, som indgår i findsmiley.dk-adressen."
+ },
+ {
+  "node": "kilde-foedevarestyrelsen-lovstof",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Fodervejledningens side viser nummer i Retsinformation."
+ },
+ {
+  "node": "kilde-foedevarestyrelsen-lovstof",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: siderne foedevarestyrelsen.dk/lovstof og /lovstof/vejledninger nævner ingen bestemmelse, der opretter samlingen."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Rådets egen side manglede."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Citat tilføjet; ubelagt bemærkning om dyrevelfærdsloven udeladt."
+ },
+ {
+  "node": "raad-det-veterinaere-sundhedsraad",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Rådets egen side manglede."
+ },
+ {
+  "node": "raad-det-veterinaere-sundhedsraad",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Vejledende nu belagt: udtalelserne er ikke afgørelser."
+ },
+ {
+  "node": "sty-foedevarestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Journalnummer på styrelsens vejledning i Retsinformation."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilsynets egen side manglede."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Citater for alle led; § 13 om klage udeladt som ikke hjemmel."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bindende nu belagt med straf for tilsidesættelse af vilkår og påbud."
+ }
+]

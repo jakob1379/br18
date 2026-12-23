@@ -1,0 +1,143 @@
+{
+ "omraade": "retspleje",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets afgørelser har et sagsnummer, fx sag nr. 26-730-00034.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9647",
+     "citat": "Indsamlingsnævnets afgørelse i sag nr. 26-730-00034"
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Indsamlingsloven (LBK nr. 867 af 02/10/2026) § 9: til varetagelse af opgaver efter loven oprettes et indsamlingsnævn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Bekendtgørelse af lov om indsamling m.v. 2026 2026-10-02 2026-10-07 2026-10-27 Valid 867 Indsamlingsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Til varetagelse af opgaver efter denne lov oprettes der et indsamlingsnævn bestående af 1 formand og yderligere 5 medlemmer"
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilladelse til indsamling",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse om afslag på eller tilbagekaldelse af tilladelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed"
+    },
+    {
+     "type": "udtalelse om kritik efter reglerne om god indsamlingsskik",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "En indsamling kan først iværksættes, når Indsamlingsnævnet har givet tilladelse til indsamlingen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnet offentliggør på nævnets hjemmeside afgørelser om afslag på ansøgninger om tilladelser efter § 3, stk. 2, 1. pkt., og om tilbagekaldelser af tilladelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/867",
+     "citat": "Indsamlingsnævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+    }
+   ]
+  },
+  {
+   "id": "org-advokatsamfundet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "de advokatetiske regler",
+     "bindende": "vejledende",
+     "note": "udtrykker på uafklarede områder Advokatrådets opfattelse til vejledning"
+    },
+    {
+     "type": "responsum (afgives af Advokatrådet)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "høringssvar (afgives af Advokatrådet)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "beretning om Advokatrådets og Advokatnævnets virksomhed",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1631",
+     "citat": "udtrykker de advokatetiske regler Advokatrådets opfattelse af god advokatskik til vejledning for advokater og offentlighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1631",
+     "citat": "På begæring af en advokat eller et advokatselskab kan Advokatrådet afgive responsum om god advokatskik"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/horingssvar/",
+     "citat": "udarbejder rådet hvert år mange høringssvar med fokus på retssikkerheden for borgere og virksomheder"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+     "citat": "Hvert andet år udgives beretninger om Advokatrådets, Advokatnævnets og fondenes virksomhed"
+    }
+   ]
+  },
+  {
+   "id": "raad-advokatraadet",
+   "felt": "identifikatorer",
+   "andet": "Rådets høringssvar bærer et sagsnummer på formen ÅÅÅÅ - NNNN, fx SAGSNR.: 2016 - 2280.",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/media/nqcncrlj/2016-advokatr%C3%A5dets-h%C3%B8ringssvar-25-august.pdf",
+     "citat": "SAGSNR.: 2016 - 2280"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/nqcncrlj/2016-advokatr%C3%A5dets-h%C3%B8ringssvar-25-august.pdf",
+     "citat": "Forslaget giver Advokatrådet anledning til følgende bemærkninger"
+    }
+   ]
+  },
+  {
+   "id": "raad-dommerudnaevnelsesraadet",
+   "felt": "hjemmel",
+   "tekst": "Retsplejeloven (LBK nr. 1330 af 15/12/2026) § 43 a, stk. 1: der oprettes et dommerudnævnelsesråd, som afgiver indstilling til justitsministeren om besættelse af dommerstillinger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje 2026 2026-12-15 2026-12-16 2026-12-17 Valid 1330 Retsplejeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Der oprettes et dommerudnævnelsesråd, som afgiver indstilling til justitsministeren om besættelse af stillinger som 1) højesteretsdommer"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "LBK 1298/2025 (retsplejeloven) er historisk siden 16/12/2026; gældende er LBK 1330 af 15/12/2026. domstol.dk svarede 403, så Dommerudnævnelsesrådets side er ikke åbnet. WebSearch-kvoten var opbrugt."
+}

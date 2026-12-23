@@ -1,0 +1,249 @@
+{
+ "omraade": "skat",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "url",
+   "vaerdi": "https://sktst.dk/",
+   "belaeg": [
+    {
+     "url": "https://sktst.dk/",
+     "citat": "Skattestyrelsens opgave er at sikre, at borgere og virksomheder betaler korrekte skatter og afgifter til tiden."
+    }
+   ]
+  },
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte meddelelser har SKM-nummer, for Skattestyrelsen med suffikset SKTST, fx SKM2026.603.SKTST (sagsnummer 22-0693376). SE-nr. 39 91 41 58; EAN-nr. 5798000060081.",
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468019&vid=0",
+     "citat": "SKM-nummer SKM2026.603.SKTST Myndighed Skatteforvaltningen Ansvarlig styrelse Skattestyrelsen Sagsnummer 22-0693376 Dokument type Styresignal"
+    },
+    {
+     "url": "https://sktst.dk/udbud-cvr-og-ean",
+     "citat": "SE-nr. 39 91 41 58 EAN-nr. 5798000060081"
+    }
+   ]
+  },
+  {
+   "id": "sty-skattestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "styresignal",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468019&vid=0",
+     "citat": "SKM-nummer SKM2026.603.SKTST Myndighed Skatteforvaltningen Ansvarlig styrelse Skattestyrelsen Sagsnummer 22-0693376 Dokument type Styresignal"
+    },
+    {
+     "url": "https://sktst.dk/om-os",
+     "citat": "Skattestyrelsens årsrapporter Se seneste årsrapporter"
+    }
+   ]
+  },
+  {
+   "id": "sty-spillemyndigheden",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 34730415; EAN 5798000033962.",
+   "belaeg": [
+    {
+     "url": "https://spillemyndigheden.dk/om-os",
+     "citat": "Lerchesgade 35, 6 - 5000 Odense C | CVR: 34730415 | EAN: 5798000033962"
+    }
+   ]
+  },
+  {
+   "id": "sty-spillemyndigheden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bødevedtagelser, afgørelser efter hvidvaskloven)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+     "citat": "Spillemyndigheden offentliggør bødevedtagelser, fældende domme og delvis fældende domme for overtrædelse af spillelovgivningen. Spillemyndigheden offentliggør alle afgørelser efter hvidvaskloven."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=71002",
+     "citat": "Jura Vejledninger Spil 2026-2"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://toldst.dk/",
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+     "citat": "Toldstyrelsen er en del af Skatteforvaltningen"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Toldstyrelsens se-nummer 39 90 85 14 og EAN-nummer 5798000056060.",
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/om-styrelsen/kontakt/udbud-cvr-og-ean",
+     "citat": "Toldstyrelsens se-nummer 39 90 85 14 Toldstyrelsens EAN-nummer 5798000056060"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du",
+     "citat": "Hvis du er utilfreds med en afgørelse om told eller med selve sagsbehandlingen, kan du enten klage over afgørelsen"
+    },
+    {
+     "url": "https://toldst.dk/erhverv/toldbevillinger/systemvejledninger",
+     "citat": "Herunder kan du finde vejledning til at søge toldbevillinger via Toldbevillingssystemet."
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+     "citat": "Her kan du se de seneste årsrapporter."
+    }
+   ]
+  },
+  {
+   "id": "sty-udviklings-og-forenklingsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://ufst.dk/",
+   "belaeg": [
+    {
+     "url": "https://ufst.dk/om-styrelsen/vejledninger",
+     "citat": "Udviklings- og Forenklingsstyrelsen er en del af Skatteforvaltningen"
+    }
+   ]
+  },
+  {
+   "id": "sty-udviklings-og-forenklingsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "SE-nr. 39906996; EAN-nr. 5798000050051.",
+   "belaeg": [
+    {
+     "url": "https://ufst.dk/udbud-cvr-og-ean",
+     "citat": "SE-nr. 39906996 EAN-nr. 5798000050051"
+    }
+   ]
+  },
+  {
+   "id": "sty-udviklings-og-forenklingsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://ufst.dk/om-styrelsen/vejledninger",
+     "citat": "Her kan du finde Udviklings- og Forenklingsstyrelsens aktuelle vejledninger."
+    },
+    {
+     "url": "https://ufst.dk/om-styrelsen/vores-opgaver/arsrapport",
+     "citat": "På denne side finder du Udviklings- og Forenklingsstyrelsens årsrapporter."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-it-tilsynet",
+   "felt": "identifikatorer",
+   "andet": "CVR-nummer 41824328; EAN-nummer 5798000034280. Udgivelser betegnes med type og årstal, fx 'Årlig redegørelse 2025'.",
+   "belaeg": [
+    {
+     "url": "https://itti.dk/om-it-tilsynet/kontakt/cvr-og-ean",
+     "citat": "It-tilsynets CVR-nummer 41824328 It-tilsynets EAN-nummer 5798000034280"
+    },
+    {
+     "url": "https://itti.dk/publikationer/arlig-redegoerelse-2025",
+     "citat": "Årlig redegørelse 2025"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-it-tilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årlig redegørelse til skatteministeren",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "udtalelse til told- og skatteforvaltningen",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tilsynsplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+     "citat": "Tilsynet afgiver en årlig redegørelse om sin virksomhed til skatteministeren. Redegørelsen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2187",
+     "citat": "Tilsynet kan som led i sin virksomhed afgive udtalelser til told- og skatteforvaltningen."
+    },
+    {
+     "url": "https://itti.dk/publikationer/tilsynsplan-2026",
+     "citat": "Tilsynsplanen introducerer It-tilsynet, dets arbejde og planlagte aktiviteter for året."
+    },
+    {
+     "url": "https://itti.dk/publikationer/arsrapport-2025",
+     "citat": "Årsrapporten giver et retvisende billede af It-tilsynets økonomiske og faglige resultater for 2025."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch-budgettet var opbrugt; intet er søgt på nettet. Skattestyrelsens og Toldstyrelsens afgørelser/vejledninger bør efterses; 'afgørelse' er ikke citeret for Skattestyrelsen. Spillemyndighedens lister indlæses med JavaScript."
+}

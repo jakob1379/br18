@@ -1,0 +1,93 @@
+[
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nedsættes kommunevis (§ 96 ifølge nodens hjemmel); hverken denne eller websøgning viser et fælles nummersystem."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: LOV 342/2022 § 78 nedsætter nævn i hver kommune; intet fælles nummersystem vist i loven eller ved websøgning. 'Kommunale journalnumre' er ubelagt."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. ATP's side om Udbetaling Danmark præsenterer myndigheden."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet og citeret. Udeladt: tilsyn (§ 19) og SU-ændringsloven."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlebetegnelse for mange organisationer (LBK 207/2026 § 1); ingen fælles officiel side."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Driftsbekendtgørelsens regnskabsskemaer viser numrene."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Præciseret til § 1; driftsbekendtgørelsen udeladt (BEK 1642/2023)."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme type, nu citeret fra § 12."
+ },
+ {
+  "node": "org-bl",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "CVR citeret fra bl.dk; registreringsdatoen fra Krak/Proff udeladt."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Det nævnte renoveringsregulativ (2023) er væk fra lbf.dk (404); eksemplet er skiftet."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "§ 95, stk. 1, citeret; tilføjet at andre regulativer har egen hjemmel."
+ },
+ {
+  "node": "sty-social-og-boligstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til delegationsbekendtgørelsen (Valid); ressortflytning og byggevarer udeladt."
+ },
+ {
+  "node": "vejl-almen-udlejning",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Vejledningen siger ikke, om den binder."
+ }
+]

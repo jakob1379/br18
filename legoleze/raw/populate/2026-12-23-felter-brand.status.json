@@ -1,0 +1,114 @@
+[
+ {
+  "node": "bek-eksplosionsfarlige-omraader",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Indledningen ikke fundet: Retsinformation viser kun metadata (beredskabsloven under vedrørende love), Lovguiden har botmur, BRS-vejledningerne citerer ikke hjemlen."
+ },
+ {
+  "node": "kilde-bygningsreglementet-dk",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede bestemmelse: BEK 519/2023 § 12 delegerer byggelovsbeføjelser til Social- og Boligstyrelsen, der er ansvarlig for webstedet."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af selvstændige beredskaber uden fælles side; hverken ekspertpanelets rapport eller websøgning viser en."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Antal 32 nu belagt af ekspertpanelets rapport; ubelagte eksempler skåret væk. Gruppen har intet nummersystem."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lokal vejledning fjernet (ikke belagt); plan og vedtægt nu bindende ukendt."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe-node uden egen side; DANAKs og bygningsreglementets sider viser ingen fælles side."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "DANAKs register kræver søgning; intet akkrediteringsnummer fundet på DANAKs, Rambølls sider eller via websøgning."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme grundlag, nu citeret og forkortet. BEK 1255/2026 ændrer bekendtgørelsen fra 01/01/2027."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet akkrediterings- eller registreringsnummer på Rambølls sider; DANAKs opslag kræver nummer eller formularsøgning; websøgning uden resultat."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af private virksomheder uden fælles side; bekendtgørelsen og vejledningen viser ingen."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken BEK 541/2017 eller vejledningen om skorstensfejerordningen nævner et nummersystem."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Citeret BEK 541/2017 § 1; uddannelseskrav tilføjet, ubelagt sekundæroplysning om anerkendelse fjernet."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Afgørelse' var forkert: §§ 18-19 giver meddelelser og indstillinger til kommunalbestyrelsen."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "DS' webshop (standard M316960, M351766) kræver JavaScript; citat kan ikke genfindes maskinelt."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Blandet' var ubelagt; nu ukendt. BR18-vejledningen kap. 1 (ver. 3.0) citeret."
+ },
+ {
+  "node": "vejl-brs-vejledninger",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede: BRS' side med meddelelser og anden vejledning om brandtekniske regler og brandsyn."
+ }
+]

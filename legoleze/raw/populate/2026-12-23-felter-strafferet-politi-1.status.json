@@ -1,0 +1,79 @@
+[
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt. Journalnummerskema med eksempel fra bekendtgørelsens hoved."
+ },
+ {
+  "node": "kilde-erstatningsnaevnet-konkrete-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen bestemmelse om offentliggørelse set i BEK 772/2021, offererstatningsloven eller på Civilstyrelsens side."
+ },
+ {
+  "node": "kilde-politiklagemyndigheden-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: afgørelsessiden nævner ingen hjemmel; retsplejelovens § 118 f dækker kun årsberetningen."
+ },
+ {
+  "node": "kilde-politiklagemyndigheden-udgivelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. § 118 f hjemler årsberetningen; ikke årsrapporten."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Titelidentifikation var ubelagt; AM-nr. manglede. RM-, RI- og AM-nr. citeret fra FAQ."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken Vidensbasens FAQ eller anklagemyndigheden.dk/forside/vidensbasen nævner en hjemmel for databasen."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'blandet'/'vejledende' var ubelagt; ingen side siger noget om bindende virkning. Vejledninger og notater tilføjet."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummerskema set på Civilstyrelsens nævnssider, resumésiden eller FOB 2021-29. WebSearch ikke muligt (budget opbrugt)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "ungdomskriminalitetsnaevnet.dk (med og uden www) svarer ikke; ingen anden officiel nævnsside fundet. WebSearch ikke muligt."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummerskema set i loven, BEK 1195/2022 eller vejledningerne 9911/9912. Nævnets side svarer ikke."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indhold uændret i substans; nu citeret fra gældende LBK 1492/2026 i stedet for LOV 1705/2018."
+ }
+]

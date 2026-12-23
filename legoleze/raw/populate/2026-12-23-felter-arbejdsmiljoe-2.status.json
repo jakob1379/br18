@@ -1,0 +1,72 @@
+[
+ {
+  "node": "bek-udvinding-mineralske-materialer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien var rigtig; nu citeret fra præamblen, tilføjet LBK 442/2026."
+ },
+ {
+  "node": "bv-bfa-branchevejledninger",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt; trykte vejledninger har ISBN og varenummer."
+ },
+ {
+  "node": "bv-bfa-branchevejledninger",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Nu § 14 og § 14 a i LBK 442 samt BEK 209 § 9; uciterede påstande om partsaftale og bindende virkning udeladt."
+ },
+ {
+  "node": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme bestemmelse, nu fra gældende LBK 1330/2026. Meddelelsens egen hjemmelsangivelse er ikke fundet."
+ },
+ {
+  "node": "kilde-domsdatabasen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forkert at ECLI ikke ses anvendt; Domsdatabasen viser ECLI-sagsnummer."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: privat hjemmeside; intet viser en lovhjemmel. Søgeresultat angiver Lovguiden AI ApS; siden kunne ikke hentes."
+ },
+ {
+  "node": "dom-domstolene",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel værdi var tidsskriftcitater (U, MRF), ikke domstolenes egen nummerering."
+ },
+ {
+  "node": "dom-domstolene",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Byggede på historisk LBK 1298; nu LBK 1330 § 1. Grundlovens § 63 (tekst kunne ikke hentes) og sektorfrister udeladt."
+ },
+ {
+  "node": "eu-dir-2014-33",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Art. 114 bekræftet i EUR-Lex; bemærkning om ændringsdirektivet udeladt."
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ikke behandlet: agenten afleverede intet udfald for feltet (tilføjet af orkestratoren)."
+ }
+]

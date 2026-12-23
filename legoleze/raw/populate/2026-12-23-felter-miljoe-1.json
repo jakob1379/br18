@@ -1,0 +1,120 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bv-videncentret-selektiv-nedrivning",
+   "felt": "identifikatorer",
+   "andet": "Værdibyg Vejledning 56 'Selektiv nedrivning', 2026.",
+   "belaeg": [
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Værdibyg Vejledning 56 Selektiv nedrivning Denne vejledning er udarbejdet og udgivet af brancheinitiativet Værdibyg"
+    },
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Miljøkortlægning og nedrivning. Værdibyg, 2026"
+    }
+   ]
+  },
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "identifikatorer",
+   "andet": "Journalnummer af formen J.nr. ÅÅÅÅ - løbenummer, fx Kystdirektoratets J.nr. 2025 - 15784.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/hyxngrsv/2025-15784-afgoerelse-maalestationer.pdf",
+     "citat": "Kystdirektoratet Kystzoneforvaltningen J.nr. 2025 - 15784"
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoevurderingsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/4",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+     "citat": "Bekendtgørelse af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+   "belaeg": [
+    {
+     "url": "https://www.miljomaerkning.dk/miljomaerkenaevnet",
+     "citat": "Miljømærkenævnet består af repræsentanter fra handels-, industri-, miljø- og forbrugerorganisationer."
+    }
+   ]
+  },
+  {
+   "id": "naevn-miljoemaerkenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i klager over Miljømærkning Danmarks afgørelser",
+     "bindende": "bindende"
+    },
+    {
+     "type": "indstilling til Miljømærkning Danmark om gebyrer",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "behandle og træffe endelig afgørelse i klager over Miljømærkning Danmarks afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "behandle og afgive indstilling til Miljømærkning Danmark vedrørende fastsættelse af gebyrer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1277",
+     "citat": "afgive en årlig beretning om arbejdet med miljømærkerne"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-retursystem",
+   "felt": "url",
+   "vaerdi": "https://danskretursystem.dk/om-os/",
+   "belaeg": [
+    {
+     "url": "https://danskretursystem.dk/om-os/",
+     "citat": "Dansk Retursystem driver det danske pant- og retursystem"
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-retursystem",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse efter pantbekendtgørelsen",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/853",
+     "citat": "Dansk Retursystem A/S træffer efter ansøgning afgørelse om, hvorvidt butikker i fællesskab kan opfylde returtagningspligten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/853",
+     "citat": "Dansk Retursystem A/S kan efter ansøgning, jf. stk. 1, træffe afgørelse om fritagelse fra returtagningspligten"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "kyst.dk omdirigerer nu til mst.dk. Miljømærkerne er ifølge nævnets årsberetning 2025 flyttet til Energistyrelsen ved kgl. res. 3. juni. Indsatsplanens url (rn.dk) giver 404."
+}

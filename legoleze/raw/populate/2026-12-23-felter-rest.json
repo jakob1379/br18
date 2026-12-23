@@ -1,0 +1,2109 @@
+[
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken aes.dk/love-og-praksis eller undersiden angiver en bestemmelse for samlingen; arbejdsskadesikringslovens træf på 'offentliggør' angår ikke den."
+ },
+ {
+  "node": "kilde-ligebehandlingsnaevnet-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citat og kontekst viser § 9, stk. 2 om \"Nævnet\", men ikke at dokumentet er ligebehandlingsnævnsloven."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: henvisningssiden star.dk/om-styrelsen/love-og-regler angiver ingen bestemmelse, der pålægger eller hjemler den."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kendelses-PDF ligger på tvist-domænet, men forsiden tvist.naevneneshus.dk/ er ikke belagt; naevneneshus-siden nævner kun afgørelser."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken erhvervsuddannelsesloven (LBK 2026/381), nævnsbekendtgørelsen (2023/1318) eller ændringen (2026/166) gav træf på en regel om offentliggørelse."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken LG's sider på Virk, borger.dk eller en websøgning viste en nummerserie for LG's afgørelser."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at afgørelserne om udbetaling eller finansieringsbidrag er bindende; kun klage- og søgsmålsveje fremgår."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Journalnummer 26-71233 står på Retsinformation, men KEN-nummer fremgår ikke af belægget for afgørelsen."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet på aes.dk (love-og-praksis, selvbetjening, sagsforløb), Retsinformation-katalog eller websøgning; formularer har et AES-sagsnummer uden beskrevet format."
+ },
+ {
+  "node": "org-atp",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem for ATP's egne afgørelser fundet (atp.dk forside og sitemap, borger.dk, katalog); J. nr. hos atp-anke.dk er ankenævnets."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen egen side fundet. Kun ATP's side atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension (kalder den 'Seniorpension') og borger.dk-selvbetjening."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet på atp.dk, borger.dk (inkl. kontaktside) eller ved websøgning; afgørelser offentliggøres tilsyneladende ikke."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en kategori af private foreninger uden fælles hjemmeside; intet viser en. STAR's statistik nævner dem kun enkeltvis."
+ },
+ {
+  "node": "org-afskedigelsesnaevnet",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side fundet; arbejdsretten.dk/afgoerelser nævner ikke nævnet i sidens tekst. Forretningsordenen ligger kun som PDF på fho.dk."
+ },
+ {
+  "node": "org-afskedigelsesnaevnet",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://fho.dk/wp-content/uploads/lo/2017/05/2217-afskednaevnetforretningsorden-2006.pdf."
+ },
+ {
+  "node": "raad-tilsynsraadet",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådet er nedlagt 1/3/2025 (lov 1656/2024, BEK 218/2025)."
+ },
+ {
+  "node": "raad-tilsynsraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådet er nedlagt; hverken LBK 254/2024 eller websøgning viste et nummersystem."
+ },
+ {
+  "node": "raad-tilsynsraadet",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: § 26 c og datoerne 01/03/2024 og 26/02/2025 fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "sty-forligsinstitutionen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forligsinstitutionen.dk/meddelelser viser kun dato og titel; om- og organisationssiderne viser intet nummersystem."
+ },
+ {
+  "node": "sty-star",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Datoen 22/09/2026 for LBK nr. 808 fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "sty-star",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at afgørelser er bindende; kun at direktøren kan ændre a-kassers afgørelser og udstede pålæg."
+ },
+ {
+  "node": "bek-graensevaerdier-kemiske-agenser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen var delvist, fordi konteksten viser BEK nr. 613 af 29/06/2026 som Historic."
+ },
+ {
+  "node": "bek-graensevaerdier-kemiske-agenser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen var delvist, fordi konteksten viser BEK nr. 613 af 29/06/2026 som Historic."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at bekendtgørelsen er bindende; kun titel, hjemmelsindledning og Arbejdstilsynets offentliggørelse."
+ },
+ {
+  "node": "bek-ophaevelse-maskiner",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: BEK 961/2026 har ingen 'I medfør af'-indledning; teksten er kun § 1 og § 2 (eli/lta/2026/961)."
+ },
+ {
+  "node": "bv-bfa-branchevejledninger",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Hverken citat eller kontekst viser lovbekendtgørelsens nummer 442; det kan kun udledes af URL'en."
+ },
+ {
+  "node": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Kun Rigsadvokatens generelle bemyndigelse vises; intet citat knytter meddelelsens arbejdsmiljøafsnit til § 99, stk. 2."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: privat hjemmeside; intet viser en lovhjemmel. Søgeresultat angiver Lovguiden AI ApS; siden kunne ikke hentes."
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Ikke behandlet: agenten afleverede intet udfald for feltet (tilføjet af orkestratoren)."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: BEK 1867/2023 indfører intet autorisationsnummer; Arbejdstilsynets findeside viser heller ingen."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget siger, at en rådgivningsvirksomhed udarbejder redegørelsen; det fremgår ikke, at den er en autoriseret arbejdsmiljørådgiver."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat viser, at autorisationer og godkendelser er bindende; kun at styrelsen udsteder dem."
+ },
+ {
+  "node": "vejl-at-vejledninger",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Siden er en ændringsoversigt over nye og ophævede vejledninger fra december 2025, ikke vejledningsseriens egen side."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Cirkulæreskrivelse-belægget viser dokumenttypen, men ikke at Sundheds- og Kirkeministeriet står bag den."
+ },
+ {
+  "node": "bek-hvileperiode",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser kun at AT-vejledninger ikke er bindende; AT-meddelelsers status udledes ved analogi."
+ },
+ {
+  "node": "bek-andelsbolig-oplysningspligt",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Bekendtgørelsens dato 20/03/2025 fremgår hverken af citat eller kontekst; hjemmelsparagrafferne er ellers vist."
+ },
+ {
+  "node": "bek-naturgenopretningsplan",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser dokumenttypen bekendtgørelse, men ikke at den er bindende."
+ },
+ {
+  "node": "bek-ve-tilladelsesproces",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser dokumenttypen bekendtgørelse, men ikke at den er bindende."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "www.eu.dk, eu.dk/ og ft.dk-sider svarede 403; forsiden kunne ikke åbnes. Søgning viser kun dybe PDF-adresser."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: lovsamlingssiden https://familieretshuset.dk/lovsamling/ viser intet eget nummersystem."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: en webside med lovoversigt; hverken siden eller søgningen viser en bestemmelse om den."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side på familieretshuset.dk eller ast.dk; søgninger viser kun omtale."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken BEK 296/2019 (forretningsorden) eller søgninger viser et nummersystem."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: klageskemaet nævner 'Sagsnummer' på breve, men intet format eller eksempel er offentliggjort."
+ },
+ {
+  "node": "kilde-ast-principmeddelelser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "§20 forretningsorden bærer kernen; §70 henviser kun til forretningsorden, §76 handler om koordinering."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: § 90 giver ministeren adgang til sagsoplysninger fra huslejenævn; intet belæg knytter bestemmelsen til registret eller dets offentliggørelse."
+ },
+ {
+  "node": "dom-boligretten",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "domstol.dk gav HTTP 403 (værktøj og WebFetch), så ingen side kunne åbnes. Søgning viser /alle-emner/boligret/."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fonden er en lovbestemt konto uden egen side, jf. lbf.dk/selvbetjeninger/grundkoebslaan."
+ },
+ {
+  "node": "kommune-alle",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fælles-id for 98 selvstændige kommunalbestyrelser uden fælles officiel side; kl.dk er foreningen KL's side."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nedsættes kommunevis (§ 96 ifølge nodens hjemmel); hverken denne eller websøgning viser et fælles nummersystem."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: LOV 342/2022 § 78 nedsætter nævn i hver kommune; intet fælles nummersystem vist i loven eller ved websøgning. 'Kommunale journalnumre' er ubelagt."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlebetegnelse for mange organisationer (LBK 207/2026 § 1); ingen fælles officiel side."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at vedtægterne er bindende; kun krav til indholdet og normalvedtægternes subsidiære anvendelse vises."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Titel og dato vises, men siden viser også nummeret 01/10, og 'uden numre' fremgår ikke."
+ },
+ {
+  "node": "bek-eksplosionsfarlige-omraader",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Indledningen ikke fundet: Retsinformation viser kun metadata (beredskabsloven under vedrørende love), Lovguiden har botmur, BRS-vejledningerne citerer ikke hjemlen."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af selvstændige beredskaber uden fælles side; hverken ekspertpanelets rapport eller websøgning viser en."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe-node uden egen side; DANAKs og bygningsreglementets sider viser ingen fælles side."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "DANAKs register kræver søgning; intet akkrediteringsnummer fundet på DANAKs, Rambølls sider eller via websøgning."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet akkrediterings- eller registreringsnummer på Rambølls sider; DANAKs opslag kræver nummer eller formularsøgning; websøgning uden resultat."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af private virksomheder uden fælles side; bekendtgørelsen og vejledningen viser ingen."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken BEK 541/2017 eller vejledningen om skorstensfejerordningen nævner et nummersystem."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "DS' webshop (standard M316960, M351766) kræver JavaScript; citat kan ikke genfindes maskinelt."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Hverken citat eller kontekst viser 'kapitel 5'; kilde-URL'en nævner kun kapitel 1."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæggene viser kun dybe afgørelses-URL'er under byg.naevneneshus.dk; selve portalens rodadresse står ikke i noget belæg."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://danskelove.dk/hvidvaskloven, https://danskelove.dk/hvidvaskloven/46d."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://danskelove.dk/hvidvaskloven, https://danskelove.dk/vilkår."
+ },
+ {
+  "node": "std-ds-en-iso-iec-17024",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "iso.org giver 403; webshop.ds.dk-siden linket fra BR18-vejledningen er tom uden JavaScript. Ingen side kunne åbnes og citeres."
+ },
+ {
+  "node": "kilde-folketingstidende",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Hverken citater eller kontekst nævner Folketingstidende; de viser kun offentliggørelse på en af Folketingets hjemmesider."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kun én vejledning (nr. 79) vises; påstanden generaliserer til alle Miljøstyrelsens vejledninger."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: en hjemmeside har ingen oprettende bestemmelse; intet fundet viser en. Miljøbeskyttelsesloven er kun hjemmel for formidlede regler."
+ },
+ {
+  "node": "kilde-statstidende",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://ownr.dk/statstidende."
+ },
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "webshop.ds.dk er JavaScript-renderet uden læsbar tekst; intet citat kan hentes fra domænet. Værdien ser rigtig ud."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Prognoser og data belagt. Vejledningen vises på dmikg.dk, men kontekst nævner Justitsministeriet; udsteder er ikke belagt."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Datoen 08/07/2016 for BEK nr. 1087 fremgår hverken af citat eller kontekst."
+ },
+ {
+  "node": "vejl-henvisning-standarder",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: siden angiver ingen udstedelseshjemmel; under Lovgrundlag nævnes kun Vejledning om lovkvalitet."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger bindende, kun endelig administrativ afgørelse, og det er fra BEK 383/2011 under en ældre telelov."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, ikke en organisation med egen side; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, uden eget nummersystem; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, der ikke udsteder dokumenter som sådan; BEK 620/2025 § 6 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, ikke en organisation med egen side; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, uden eget nummersystem; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlebetegnelse for en gruppe virksomheder, der ikke udsteder dokumenter som sådan; teleloven § 10 og § 20 nævner kun kategorien."
+ },
+ {
+  "node": "bv-tekniq-vejledninger",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken TEKNIQs EMC-side eller websøgning viser et nummersystem for TEKNIQs vejledninger; de benævnes ved titel."
+ },
+ {
+  "node": "kilde-ean-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Datoen 13/10/2017 for BEK nr. 1135 fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "saenket",
+  "grund": "Konteksten viser lov nr. 401 af 28/04/2014, § 44 i lov nr. 525/2015 og § 34 i lov nr. 61/2018, men ikke L 35 eller den formodede ændring pr. 01/07/2024."
+ },
+ {
+  "node": "lov-radioudstyrsloven",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "ELI 2022/958 ses i url, men LBK-dato 22/06/2022 fremgår ikke af belægget."
+ },
+ {
+  "node": "org-dansk-fjernvarme",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: danskfjernvarme.dk/viden-vaerktoejer/vejledninger viser intet nummersystem. Ældre henvisning til 'Vejledning nr. 9' (søgeresultat) ikke efterprøvet."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "DS' side er webshop.ds.dk/standard/M361285/ds-en-50110-1-2023, men værktøjet får tom tekst, så intet citat kan efterprøves."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://www.ds.dk/da/fagomraader/elektroteknik-og-elinstallationer/elektriske-installationer."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: erhvervsstyrelsen.dk/vejledninger viser vejledninger ved titel uden numre; websøgning fandt intet nummersystem."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen samlet hjemmel for vejledningerne; 'vejled' i LBK 30/2019 og 57/2026 giver ingen bestemmelse om at udstede dem."
+ },
+ {
+  "node": "bv-build-anvisning-213",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "§ 251 stk. 1 fremgår ikke af konteksten; kun sidens URL (251_256) og stk. 2-placeringen antyder det."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Sitet viser afgørelser, tilkendegivelser, vejledning, analyser og årsrapport; påbud som dokumenttype fremgår ikke, kun § 87 om straf."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Direktiv og adressater er vist, men intet citat siger, at det er bindende; undtagelsen gælder kun love og bekendtgørelser."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "saenket",
+  "grund": "Konteksten viser lov nr. 412 af 04/04/2022 og lov nr. 334 af 09/04/2024, men ikke L 105, lov nr. 1537 af 19/12/2017 eller BEK nr. 787 af 18/06/2025."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Én afgørelse fra 2012 viser et sagsnummer, ikke at afgørelser generelt og i dag forsynes med sagsnummer."
+ },
+ {
+  "node": "org-energinet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Paragrafhenvisninger forkerte: teknisk og markedsforskrift er i § 8, måleforskrift i § 9."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode for mange selskaber; intet websted dækker kategorien."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode uden eget nummersystem; ingen kilde viser et."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samle-node for mange private firmaer uden fælles side; BEK 549 § 23 nævner kun Energistyrelsens register."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet firmanummersystem fundet i BEK 549, HB2023 eller websøgning; energimærkningsnummeret (§ 9) gælder mærket, ikke firmaet."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samle-node for private operatører; fstyr.dk/erhverv/afir/idro-registrering lister dem kun enkeltvis."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: private operatører udsteder ingen dokumenter i retskæden; hverken LBK 1043 eller fstyr.dk viser nogen."
+ },
+ {
+  "node": "tf-energinet-forskrifter",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "energinet.dk/regler/el/nettilslutning/ lister forskrifterne (kun el), men sidens tekst er JavaScript og kan ikke citeres."
+ },
+ {
+  "node": "tf-energinet-forskrifter",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "El-delen bæres af § 8. Gasdelen: § 36 a nævner transmissionsselskaber, ikke Energinet; koblingen fremgår ikke."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "ens.dk-siden dækker kun energimærkning, ikke varmeforsyning, VE og energieffektivitet; ingen samlet vejledningsside fundet."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode uden fælles nummersystem; lovgivningssiden viser ingen numre, og gamle nyhedsbrevslinks er døde."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode for administrative vejledninger; ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning angiver intet hjemmelsgrundlag for dem."
+ },
+ {
+  "node": "bek-ekn-gebyr",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Titel viser bekendtgørelse; 'bindende' fremgår ikke af belægget."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at kendelser er bindende; kun at de ikke kan indbringes for højere administrativ myndighed."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at kendelser er bindende; kun at de ikke kan indbringes for anden administrativ myndighed."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at kendelser er bindende; kun at afgørelser ikke kan indbringes for anden administrativ myndighed."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at kendelser er bindende; kun at de ikke kan indbringes for højere administrativ myndighed."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Sanktionerne er dækket; 'kendelse' og 'bindende' fremgår ikke, kun at afgørelser kan indbringes for domstolene."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Sanktionstyperne er dækket og 'kendelser' nævnes; 'bindende' fremgår ikke, kun fristen for indbringelse for domstolene."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en persongruppe, ikke én organisation. Erhvervsstyrelsens registreringsvejledning beskriver gruppen, men er ikke dens egen side."
+ },
+ {
+  "node": "kilde-finanstilsynet-lovsamling",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken finanstilsynet.dk/lovgivning/dansk-lovsamling eller to websøgninger viser en bestemmelse, der opretter eller kræver lovsamlingen."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Konteksten viser § 354 a, men ikke at sætningen står i stk. 1."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: meddelelser på fs.dk/nyheder/meddelelser er unummererede; intet nummersystem vist på om os eller klagevejledning."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at afviklingsafgørelsen er bindende; overdragelse uden samtykke fra ejere fastslår det ikke direkte."
+ },
+ {
+  "node": "kilde-findsmiley",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://pub.fvst.dk/publikationer/Smileydata.xml."
+ },
+ {
+  "node": "kilde-foedevarestyrelsen-lovstof",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: siderne foedevarestyrelsen.dk/lovstof og /lovstof/vejledninger nævner ingen bestemmelse, der opretter samlingen."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Datoen 16/01/2019 fremgår hverken af citaterne eller konteksten; indholdet og § 23 er vist."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode uden eget nummersystem; Nævnenes Hus' oversigt nummererer ikke nævnene (kun tre afsnit), og hvert nævn har egne sagsnumre."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: listen på https://tsreg.blkm.dk viser navn, adresse og anerkendelsesår, intet registernummer; BEK 1592/2025 fastsætter ingen nummerering, kun CVR-nr. til login."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kategori af lokale organer uden fælles side; søgt på folkekirken.dk og blkm.dk, hvor blkm.dk/…/kirkegaarde kun omtaler emnet."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet nummersystem vist i BEK 1813/2025, LBK 1156/2016 eller på blkm.dk's kirkegårdsside."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser tilladelser fra kirkegårdsbestyrelsen, men ikke at listen med én type er udtømmende."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken folkekirken.dk's menighedsrådsside eller menighedsrådsloven viser et eget nummersystem for menighedsråd eller deres afgørelser."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: blkm.dk's anerkendelsesside og BEK 1046/2018 viser ingen nummerering af udvalgets indstillinger."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: folkekirken.dk's stiftsside viser intet fælles nummersystem; websøgning fandt ingen nummereret afgørelsesdatabase."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: folkekirken.dk's provstiside viser intet nummersystem for udvalgets afgørelser; websøgning fandt ingen database."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: blkm.dk's organisationsside viser intet nummersystem; websøgning fandt ingen nummereret afgørelsesdatabase."
+ },
+ {
+  "node": "cirk-retsinformation-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Retsinformation viser kun metadata for CIR 85/1988; Civilstyrelsen nævner cirkulæret uden hjemmel. Lovguiden svarede 429."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Dom/kendelse bindende ikke belagt for kendelse; belæg 2 gælder præjudicielle afgørelser, belæg 3 kun generaladvokatens forslag."
+ },
+ {
+  "node": "vejl-fob-myndighedsguiden",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken guidens side eller Beretning 2025 nævner en bestemmelse; beretningen omtaler kun guiden som middel til at forebygge fejl."
+ },
+ {
+  "node": "dom-hoejesteret",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://homannlaw.dk/fileadmin/docs/BS-31573-2025-HJR.pdf."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side; sgavmst.dk og borger.dk omtaler kun kommissionen (sgavmst.dk giver sekretariatsadresse). Søgt på nettet."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet nummersystem vist på sgavmst.dk, borger.dk, i kendelsen fra 1990 eller MRF 2025.120."
+ },
+ {
+  "node": "lov-retsplejeloven",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser, at dokumentet er en lovbekendtgørelse, men ikke at typen er bindende."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: § 16, stk. 3 nævner kun kommunens digitale løsning; intet citat eller kontekst viser, at løsningen er Byg og Miljø."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hver kommune og region har egen side (fx dagsordener.randers.dk); søgning viser ingen national portal."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hver kommunalbestyrelse har sin egen plan (BEK 810/2026 § 13); ingen national adresse vist ved søgning."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kun ét eksempel (Sønderborg); belægget viser ikke, at planer generelt navngives efter planperiode."
+ },
+ {
+  "node": "plan-indsatsplan-grundvand",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: planerne udarbejdes kommunalt (vandforsyningsloven § 13); to søgninger og vejledning 27/2018 viser ingen national adresse."
+ },
+ {
+  "node": "plan-indsatsplan-grundvand",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://albertslund.dk/media/r35huteo/mst_2018a_vejledning-om-indsatsplaner-vejledning-nr-27-fra-2018.pdf."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: planlægningen har intet eget nummersystem (indgår i kommune- og lokalplaner, planloven §§ 11 a og 15). Nuværende værdi er udkast og lovforslag."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citat og kontekst for § 11 a viser ikke, at det er kommuneplanen, der skal indeholde retningslinjerne."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Årstallet 2022 for vejledningen fremgår hverken af citat eller kontekst, kun af URL'en."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hvert regionsråd udarbejder sin egen plan (råstofloven § 5 a); søgning viser ingen fælles adresse."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kun ét eksempel (Region Hovedstaden); belægget viser ikke, at råstofplaner generelt navngives efter år."
+ },
+ {
+  "node": "plan-spildevandsplan",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Vejledning om spildevandstilladelser; planen er kun ét afsnit (4.4), ikke kilden til planen."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side; BEK 831/2016 § 6 lader hver kommune offentliggøre sin plan, evt. kun på egen hjemmeside. Søgt på mst.dk/mim.dk."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Vejledning om etablering af varmeanlæg; varmeplanlægning nævnes kun som forudsætning, ikke som kilde."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Datoen 08/09/2025 for BEK nr. 1091 fremgår hverken af citat eller kontekst; resten er vist."
+ },
+ {
+  "node": "region-alle",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden dækker fem regionsråd med hver sit websted; regioner.dk er Danske Regioners. Søgning gav ingen fælles officiel side."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: BEK 919/2016 §§ 5 og 7 henviser til den enkelte vandløbsmyndigheds hjemmeside. Ingen national database fundet."
+ },
+ {
+  "node": "bek-pressenaevn-forretningsorden",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Kun lovens bemyndigelse vises; intet citat fra forretningsordenens egen indledning viser, at den er udstedt efter § 52."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at afgørelserne er bindende; 'blandet' hviler på slutning. Citaterne viser kun manglende administrativ klage og en ikke-bindende undtagelse."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Typer og 'ikke indbringes' belagt; 'bindende' for afgørelser fremgår ikke af belægget."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "ECHA's sider svarer 403, EUR-Lex gav ingen tekst, boa.echa.europa.eu er tom uden JavaScript. Ingen kontrollerbar kilde til nummerformat."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken https://www.miljomaerkning.dk/miljomaerkenaevnet, årsberetningen 2025 eller BEK 1277/2021 viser et nummersystem."
+ },
+ {
+  "node": "plan-jordforurening-indsatsplaner",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet viser et nummersystem; planerne betegnes ved region og år. Nodens rn.dk-PDF giver nu 404."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: https://danskretursystem.dk/om-os/ viser intet nummersystem for dokumenter, kun selskabets CVR-nr."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Afgørelsesbeføjelsen ses i § 6 og § 8, men belægget navngiver ikke bekendtgørelsen som pantbekendtgørelsen."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: VEJ 9139 angiver ingen bemyndigelse; Retsinformation fører ingen hjemmelshenvisning. Søgt i teksten, lov-opslag og to websøgninger."
+ },
+ {
+  "node": "kilde-kgl-res-2026-06-03",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget er en bekendtgørelse, der nævner kgl. resolution af 3. juni 2026. Kongelig resolution som dokumenttype og 'bindende' fremgår ikke."
+ },
+ {
+  "node": "vejl-naturbeskyttelse-vejledninger",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: VEJ 10226/2019 og VEJ 9159/2023 har ingen 'I medfør af'-indledning; de beskriver administrationen af §§ 3 og 16-19. Nuværende værdi er korrekt."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: et direktiv udgiver ingen dokumenter; op.europa.eu-siden for retsakten viser kun selve teksten."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: en forordning udgiver ingen dokumenter; op.europa.eu-siden for retsakten viser kun selve teksten."
+ },
+ {
+  "node": "eu-edpb",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Værdien nævner art. 65, men hverken citaterne eller deres kontekst viser den artikel."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Udtalelser som vejledende hviler kun på én historisk udtalelse fra 2017 under tidligere lov."
+ },
+ {
+  "node": "kilde-edpb-oss-register",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet angår register for sammenhængsmekanismen; intet belæg knytter det til one-stop-shop-registret."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådets side (datatilsynet.dk/om-datatilsynet/dataraadet) viser intet eget nummersystem; afgørelserne er Datatilsynets."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Udtalelse vejledende kun vist ved historisk 2017-udtalelse; intet citat siger, at tilladelser er bindende."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen officiel side fundet: vejdirektoratet.dk og bltm.dk forsider viste intet link; taksationsmyndigheden.dk er VE-loven. Websøgning ikke mulig (budget opbrugt)."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Citat og kontekst viser BEK nr. 1413 af 27/11/2015 om taksationskommissioner og overtaksationskommissioner; belægget nævner ikke taksationsmyndighederne."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken BEK 63/2016 søgt på nummer eller Geodatastyrelsens Landinspektørregister (firmanavne og adresser) viser en nummerordning."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: Slots- og Kulturstyrelsens side om statsanerkendte museer viser intet fælles nummersystem; museerne er ikke nummereret dér."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Citat viser, at kulturhistorisk museum med arkæologisk ansvar udarbejder budget; belægget siger ikke, at det er statsanerkendt."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen officiel side med nummer fundet: vurdst.dk (kontakt, deklarationer, klage), Retsinformation-kataloget, websøgning; ft.dk gav 403."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: guidens forside (slks.dk, lokalplaner-og-kulturarv-en-guide) angiver ingen bestemmelse, den er udstedt efter."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: VEJ 9094 (api/pdf/241446) har ingen indledning med hjemmel til udstedelsen."
+ },
+ {
+  "node": "vejl-planloven-vejledninger",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlenode for flere vejledninger; VEJ 10076 (retsinfo/2019/10076) angiver ingen udstedelseshjemmel."
+ },
+ {
+  "node": "bek-vd-opgaver",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Retsinformation: historisk. Afløses af BEK nr. 1181 af 02/12/2026, i kraft 1/1/2027; BEK 845 gælder indtil da."
+ },
+ {
+  "node": "lov-masteloven",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "LBK 420/2021 står som historisk; lov nr. 1274 af 15/12/2026 ophæver loven pr. 1/1/2027."
+ },
+ {
+  "node": "lov-privatvejsloven",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser LBK nr. 422 af 2023, ikke LBK nr. 1050 af 17/09/2024; datoen står ikke i citat eller kontekst."
+ },
+ {
+  "node": "naevn-ekspropriationskommissionerne",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Siden er Kommissariatets, sekretariat for statsekspropriationskommissionen, ikke selve nævnet."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: SLKS' SAVE-PDF nævner hverken planloven, bygningsfredningsloven eller nogen paragraf som hjemmel for metoden."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Vejledningens PDF siger intet om, hvorvidt den binder; søgt på bindende, vejledende og formål. Ingen udgave i det lokale katalog."
+ },
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem vist på afgørelsessider, praksissamlingens emneside, beretning 2025 (mønstersøgning) eller BEK 1630/2024; én websøgning uden officielt eksempel."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; ingen anden officiel side for klageretten fundet (én websøgning gav kun PDF-afgørelser)."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; afgørelses-PDF'er kunne ikke læses, så nummerformatet kan ikke citeres."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; websøgebudget opbrugt; ingen anden officiel side fundet."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; domsdatabasen.dk giver ingen tekst uden JavaScript."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; tinglysning.dk viser ingen tekst uden JavaScript og nævner ikke retten."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk gav 403 på forsider og sitemap; domsdatabasen.dk giver ingen tekst uden JavaScript."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem vist på nævnets sider, beretning 2025 (mønstersøgning) eller BEK 1630/2024."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem for samfundet vist på dets sider eller i vedtægten (BEK 1631/2024). Rådets sagsnumre står på raad-advokatraadet."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Kun ét høringssvar fra 2016; viser ikke, at rådets høringssvar generelt eller i dag bærer sagsnummer på den form."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "domstol.dk svarede 403 (botværn); ingen egen side kunne åbnes. WebSearch-kvoten opbrugt."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem i § 43 a-d eller BEK 589/1999-metadata; domstol.dk (redegørelser) svarede 403."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet sagsnummerformat på Civilstyrelsens sider om rådet eller i BEK 1068/2001; årsberetningernes PDF kunne ikke læses."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Siden er en JavaScript-skal uden tekst eller titel, så adressen kan ikke belægges med citat fra egen side. info.skat.dk og skatteankestyrelsen.dk henviser til den."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Databasens sider kan ikke læses (JavaScript). BEK 2373 viser kun, at journalnummer bevares, ikke databasens nummerering. Ingen websøgning tilbage."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger \"bindende\"; § 35 f viser kun, at afgørelsen ikke kan indbringes for anden administrativ myndighed."
+ },
+ {
+  "node": "kilde-juridisk-vejledning",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: 'Om Den juridiske vejledning' (info.skat.dk oid=80433) angiver cirkulærestatus, men ingen bestemmelse, der opretter eller bemyndiger vejledningen."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Gennemgået skatteforvaltningsloven (søgning på offentliggørelse), forretningsordenen for Landsskatteretten og info.skat.dk; ingen bestemmelse om SKM-databasen fundet."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Afgørelseslisten indlæses med JavaScript ('Henter data...'); intet nummersystem kan læses. Ingen websøgning tilbage."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger \"bindende\"; § 35 f viser kun, at afgørelsen ikke kan indbringes for anden administrativ myndighed."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger \"bindende\"; § 35 f viser kun, at afgørelsen ikke kan indbringes for anden administrativ myndighed."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Ingen bestemmelse siger ordret, at afgørelserne binder. Søgt i skatteforvaltningsloven, BEK 2289/2021, BEK 2372/2021 og ankenævnssiderne."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken adst.dk, /om-styrelsen/vores-opgaver eller de gennemsete info.skat.dk-sider viser dokumenter eller nummersystem. WebSearch utilgængelig."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken adst.dk, /om-styrelsen/vores-opgaver eller de gennemsete info.skat.dk-sider viser dokumenter eller nummersystem. WebSearch utilgængelig."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Vejledning-belægget er en info.skat.dk-side om spil, ikke Spillemyndighedens egne publikationer."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser klage over afgørelser, ikke at Toldstyrelsen offentliggør afgørelser som dokumenttype."
+ },
+ {
+  "node": "kilde-tilbudsportalen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken https://tilbudsportalen.dk/tilbudssoegning/artikel/om-tilbudsportalen eller BEK 519/2026 viser et eget nummersystem; bilaget kræver blot CVR- og p-nummer."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kommunalt udvalg i hver kommune (retssikkerhedslovens § 18); ingen fælles side er vist. WebSearch ikke tilgængelig."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken retssikkerhedslovens § 18 ff. eller barnets lov § 142 ff. viser et nummersystem, og udvalget har ingen fælles side."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citat og kontekst viser § 18 og udvalget, men intet viser, at dokumentet (lta/2026/680) er retssikkerhedsloven."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at børne- og ungeudvalgets afgørelser er bindende; kun klageadgangen til Ankestyrelsen fremgår."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken familieretshuset.dk/emner/det-socialfaglige-naevn/ eller BEK 1413/2024 viser et nummersystem."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: dukh.dk viser kun CVR-nummer 26643058, intet nummersystem for dokumenter."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: boerneraadet.dk, årsberetningssiden og BEK 580/2022 viser intet nummersystem."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: dch.dk (om rådet, årsberetninger) og BEK 580/2022 viser intet nummersystem."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: socialtilsyn.dk og lov om socialtilsyn viser intet nummersystem."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Ingen officiel serieside fundet hos Søfartsstyrelsen (regler-, cirkulære- og publikationssider åbnet; WebSearch opbrugt). Nuværende adresse er kun del B."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: § 3 giver regelbemyndigelse, men intet belæg viser, at Meddelelserne er udstedt efter den; ingen præambel citeret."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet link i lov, BEK 1357/2018 eller Søfartsstyrelsens sider; WebSearch opbrugt. Adresse gættes ikke."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen nummerserie i lov 389/2020 eller BEK 1357/2018; rådets eget websted ikke åbnet."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken lovens § 26 eller siden om råd, nævn og udvalg viser en nummerserie; rådet har ingen egen side."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen egen side; Søfartsstyrelsens registreringssider og shipregistration.dma.dk præsenterer ikke skibsregistrator."
+ },
+ {
+  "node": "kilde-erstatningsnaevnet-konkrete-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen bestemmelse om offentliggørelse set i BEK 772/2021, offererstatningsloven eller på Civilstyrelsens side."
+ },
+ {
+  "node": "kilde-politiklagemyndigheden-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: afgørelsessiden nævner ingen hjemmel; retsplejelovens § 118 f dækker kun årsberetningen."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken Vidensbasens FAQ eller anklagemyndigheden.dk/forside/vidensbasen nævner en hjemmel for databasen."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummerskema set på Civilstyrelsens nævnssider, resumésiden eller FOB 2021-29. WebSearch ikke muligt (budget opbrugt)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "url",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "ungdomskriminalitetsnaevnet.dk (med og uden www) svarer ikke; ingen anden officiel nævnsside fundet. WebSearch ikke muligt."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummerskema set i loven, BEK 1195/2022 eller vejledningerne 9911/9912. Nævnets side svarer ikke."
+ },
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citaterne viser Rigsadvokatens bemyndigelse, men ingen nævner Rigsadvokatmeddelelsen eller angiver bestemmelserne som dens hjemmel."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet fælles nummersystem fundet på politi.dk (forside, rigspolitiet), i retsplejeloven-uddrag eller kataloget; websøgning ikke mulig."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser politidirektørers afgørelser om strafforfølgning, ikke forvaltningsafgørelser eller politikredsene selv."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Siden er anklagemyndighedens samlede om-os-side; citatet om regionale statsadvokater viser ikke, at adressen er statsadvokaternes."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet journalnummereksempel fundet på anklagemyndigheden.dk (forside, om os, kontakt, Vidensbasen) eller i kataloget; websøgning ikke mulig."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummer fundet på bevismiddeltilsynet.dk (tilsyn, orienteringssager, kontakt) eller i årsberetning 2022-2025 og årsrapport 2025; websøgning ikke mulig."
+ },
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen bestemmelse om arkivet fundet på arkivsiden eller ved søgning i klage- og erstatningsloven."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Klage- og erstatningsloven og BEK 1109/2015 gav ingen bestemmelse om styrelsens offentliggørelse; BEK 1109 gælder kun Disciplinærnævnet."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: publikationssiden viser kun titler med type og år, intet nummersystem."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen samlet hjemmel; loven pålægger enkelte nævn årsberetninger, ikke styrelsens publikationssamling."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side på stpk.dk viser intet nummersystem, og sitemap har ingen afgørelser fra nævnet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citaterne viser, at afgørelsen er endelig administrativt, men intet citat siger, at den er bindende."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-patienterstatningen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet: stpk.dk, sitemap, forretningsorden 921/2024 og årsberetning 2025 gennemgået; ingen offentliggjorte afgørelser med sagsnummer fundet."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet viser en oversigt over udvalgte afgørelser hos STPK, ikke nævnets egen præsentationsside."
+ },
+ {
+  "node": "naevn-det-psykiatriske-patientklagenaevn",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet: stpk.dk-sitemap har ingen afgørelsessider for nævnet; forretningsorden 171/2023 og psykiatriloven nævner intet."
+ },
+ {
+  "node": "naevn-tvangsbehandlingsnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet: stpk.dk-sitemap har ingen afgørelsessider for nævnet; forretningsorden 979/2018 og klageloven nævner intet."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem vist på om-os, afgørelsesarkiv eller forretningsorden (arkivet kræver JavaScript). Kun CVR-nummer. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem på nævnets side eller referatsiden. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem fundet på om-os, organisation eller udgivelser; kun CVR. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Afgørelse-typen står kun implicit: loven nævner styrelsens afgørelser, ikke at de publiceres som dokumenttype."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Styrelsens afgørelsesliste var tom uden JavaScript; sagsnummeret 26DNM50 hører til Disciplinærnævnet. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem på om-os eller udgivelsessiden; kun CVR. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Siden oplyser, at indholdet er flyttet til Digital Sundhed Danmark, og at hjemmesiden ikke opdateres og lukker 1. januar 2027."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Intet nummersystem på styrelsens sider. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen gældende bestemmelse fundet: apotekerlovens § 11 blev fra 2026 ændret til Digital Sundhed Danmark (lov 1760/2025); sundhedsloven nævner ikke styrelsen."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Ingen dokumentoversigt på det frosne websted; ingen vejledninger fra styrelsen i kataloget."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "sst.dk svarede HTTP 429 to gange; egen side kunne ikke åbnes."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Egen side utilgængelig (HTTP 429); intet nummersystem belagt. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Siden er nævnets generelle dokumentliste; hverken citat eller kontekst viser, at afgørelserne findes på den."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser kun, at afgørelser er bindende; årsberetning som dokumenttype fremgår ikke."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "url",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Siden er styrelsens generelle lovliste; hverken citat eller kontekst viser, at BL eller BJ findes på den."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen var delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "BL og BJ nævnes som forskrifttyper, men belægget siger intet om, at de er bindende."
+ },
+ {
+  "node": "org-sund-og-baelt-holding",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, kontaktside og publikationer viser intet nummersystem for dokumenter; kun CVR 15694688 på sundogbaelt.dk/kontakt-os/."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at Banedanmarks afgørelser er bindende; § 19 viser kun klageadgang til transportministeren."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat siger, at rapporter og anbefalinger er vejledende; fravær af skyldplacering fastslår ikke dette."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen var delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen var delvist, fordi konteksten viser BEK nr. 169 af 27/01/2026 som Historic."
+ },
+ {
+  "node": "kilde-fln-aarsrapporter",
+  "felt": "hjemmel",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Siden henviser for perioden fra 1. august 2020 til Hjemrejsestyrelsens publikationer; at rapporten stadig udgives årligt, er ikke sikkert vist."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsiden og Om-siden viser intet nummersystem; nyheder angives kun med dato og titel (https://www.nyidanmark.dk/da)."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet viser en hjemmel; Om-siden nævner ingen, og udlændingeloven har intet træf på nyidanmark, internetportal eller hjemmeside. WebSearch utilgængelig."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "'Afgørelse' og 'bindende' ikke belagt; kun 'endelige' (§ 56, stk. 8). Resuméer, baggrundsmateriale og beretning belagt."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet nummersystem vist på udln.dk, resuméside (vau202579), forretningsorden eller årsberetning 2025; resuméer har kun adressekoder."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Publiceret afgørelse og 'bindende' ikke belagt; kun 'endelige' (§ 52 a, stk. 8). Øvrige typer belagt."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: intet nummersystem vist på praksissiderne eller resuméerne vau202579 og vau202518; kun adressekoder."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken hjemst.dk (forside, om os, publikationer) eller hjemrejseloven viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "'Afgørelse' som publiceret dokumenttype ikke belagt; årsrapport og mål- og resultatplan fremgår."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken siri.dk (forside, om os, publikationer) eller udlændingeloven § 46 viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "'Afgørelse' som publiceret dokumenttype ikke belagt; øvrige typer fremgår af siri.dk."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken us.dk (forside, om os, opgaver, publikationer) eller udlændingeloven § 46 viste et nummersystem for styrelsens dokumenter."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "'Afgørelse' som publiceret dokumenttype ikke belagt; landerapport og statistik fremgår."
+ },
+ {
+  "node": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken BEK 1517/2007, erhvervsuddannelseslovens § 47 eller nævnets sider på naevneneshus.dk nævner pligt til eller bemyndigelse for årsberetninger."
+ },
+ {
+  "node": "kilde-stuk-tilsynsberetninger",
+  "felt": "hjemmel",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: stukuvm.dk's side om tilsynsplaner og -beretninger anfører ingen hjemmel, og BEK 1210/2025 nævner hverken tilsynsplan eller beretning."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Ét eksempel fra forgængernævnet (Praktikvirksomheder) viser formatet; konventionen står ikke."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæg viser, at nævnet kan tilsidesætte udvalg og er endeligt, men ikke at afgørelser er 'bindende'."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæg viser, at nævnets afgørelse erstatter kommunens, men ikke at afgørelser er bindende som dokumenttype."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: stil.dk's forside, organisationsside og formål-og-opgaver-side viser intet nummersystem."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæg beskriver STILs ansvarsområder (it, data), ikke dokumenttypen 'data og it-løsninger'."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "identifikatorer",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken BEK 1210/2025 eller stukuvm.dk's sider om tilsyn viser et nummersystem; beretninger navngives kun efter år."
+ }
+]

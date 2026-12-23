@@ -1,0 +1,99 @@
+{
+ "omraade": "klage-praksis-kilder-eu",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-curia",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom/kendelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "forslag til afgørelse (generaladvokat)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Brugerne kan ved hjælp af den opdaterede søgemaskine finde alt fra domme, forslag til afgørelse og kendelser til processkrifter, sagsresuméer og pressemeddelelser."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+     "citat": "i overensstemmelse med Domstolens eller Rettens afgørelse, som på tilsvarende måde er bindende for andre nationale retter"
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+     "citat": "Generaladvokatens forslag til afgørelse er ikke bindende for Domstolen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-eu-tidende",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retsakt (L-serien)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "meddelelser og oplysninger (C-serien)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/content/help/oj/series-and-subseries.html",
+     "citat": "Since January 1968 the Official Journal has been composed of two series: L – Legislation C – Information and notices"
+    }
+   ]
+  },
+  {
+   "id": "lov-klagenaevn-for-udbud-loven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Bekendtgørelse af lov om Klagenævnet for Udbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Herved bekendtgøres lov om Klagenævnet for Udbud, jf. lovbekendtgørelse nr. 593 af 2. juni 2016"
+    }
+   ]
+  },
+  {
+   "id": "raad-konkurrenceraadet",
+   "felt": "identifikatorer",
+   "andet": "Rådets afgørelser bærer et journalnummer, fx Journal nr. 23/04575 (afgørelse af 28. februar 2024).",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/media/u3xddvkw/20240228-norlys-telia.pdf",
+     "citat": "Journal nr. 23/04575 / TKH, SAM, PMO, JKR, JAFE & KSH"
+    }
+   ]
+  },
+  {
+   "id": "vejl-forvaltningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/1986/11740",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1986/11740",
+     "citat": "Vejledning om forvaltningsloven"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Cirk. 85/1988 har kun metadata på Retsinformation; lovguiden.dk svarede 429."
+}

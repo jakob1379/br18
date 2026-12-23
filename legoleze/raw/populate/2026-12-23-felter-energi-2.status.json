@@ -1,0 +1,107 @@
+[
+ {
+  "node": "lov-ecodesignloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument; ELI-adresse i stedet for PDF, nu med citat."
+ },
+ {
+  "node": "lov-effektiv-energianvendelse",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument; ELI-adresse i stedet for PDF, nu med citat."
+ },
+ {
+  "node": "lov-effektiv-energianvendelse",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer og dato bekræftet; uciteret tekst fjernet, senere ændringer står i senere_aendringer."
+ },
+ {
+  "node": "lov-energinetloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument; ELI-adresse i stedet for PDF, nu med citat."
+ },
+ {
+  "node": "lov-energinetloven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer og dato bekræftet; uciteret tekst fjernet, senere ændringer står i senere_aendringer."
+ },
+ {
+  "node": "lov-ve-loven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme dokument; ELI-adresse i stedet for PDF, nu med citat."
+ },
+ {
+  "node": "lov-ve-loven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer og dato bekræftet; uciteret tekst fjernet, senere ændringer står i senere_aendringer."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som 'ikke fundet'; myndigheden har eget websted."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; sagsnummer set i en offentliggjort afgørelse fra 2012. Nyere format ikke kontrolleret."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom; afgørelser offentliggøres. Ingen tekst siger ordret, at de binder."
+ },
+ {
+  "node": "org-energinet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forskrifters 'bindende' og planens 'vejledende' var uciteret; måleforskrift tilføjet; systemplan afløst af udviklingsplan. Gasvilkår ikke medtaget."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode for mange selskaber; intet websted dækker kategorien."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlenode uden eget nummersystem; ingen kilde viser et."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Tilføjet paragraffer og gældende LBK'er; kilden LBK 690/2018 var forældet. Elhandlere ikke særskilt dækket."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'blandet' havde intet belæg; sat til ukendt."
+ }
+]

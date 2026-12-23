@@ -1,0 +1,93 @@
+[
+ {
+  "node": "bek-forretningsorden-flygtningenaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet i bekendtgørelsens indledning og gældende udlændingelovs § 56, stk. 9."
+ },
+ {
+  "node": "bek-forretningsorden-udlaendingenaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet i bekendtgørelsens indledning og gældende udlændingelovs § 52 a, stk. 10."
+ },
+ {
+  "node": "kilde-fln-aarsrapporter",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; nævnets side henviser til finanslovsbevillingen."
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; land og bilagsnummer."
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; forretningsordenens §§ 25-26."
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; typer fra oversigtssiden."
+ },
+ {
+  "node": "kilde-fln-beretninger",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; forretningsordenens § 16."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsiden og Om-siden viser intet nummersystem; nyheder angives kun med dato og titel (https://www.nyidanmark.dk/da)."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet viser en hjemmel; Om-siden nævner ingen, og udlændingeloven har intet træf på nyidanmark, internetportal eller hjemmeside. WebSearch utilgængelig."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; portalinformation og nyheder."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; årstal og løbenummer."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; forretningsordenens § 21."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tomt; årsberetning."
+ }
+]

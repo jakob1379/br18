@@ -1,0 +1,93 @@
+[
+ {
+  "node": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken BEK 1517/2007, erhvervsuddannelseslovens § 47 eller nævnets sider på naevneneshus.dk nævner pligt til eller bemyndigelse for årsberetninger."
+ },
+ {
+  "node": "kilde-k-meddelelser-specialundervisning",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. BEK 998/2014 § 15 giver adgang til at offentliggøre praksisoversigter; K-meddelelser nævnes ikke ved navn."
+ },
+ {
+  "node": "kilde-stuk-tilsynsberetninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: stukuvm.dk's side om tilsynsplaner og -beretninger anfører ingen hjemmel, og BEK 1210/2025 nævner hverken tilsynsplan eller beretning."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Sagsnummer nr.år vist ved afgørelse på Retsinformation; nyeste eksempel fundet er fra gammelt navn."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Afgørelse bindende nu belagt via nævnets side og lovens § 47; årsberetning tilføjet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-su",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Afgørelser søges på journalnr. og KEN nr."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-su",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Afgørelser (bindende for førsteinstansen) og årsrapporter."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. K-meddelelser er nummererede."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kortet til oprettelsesbestemmelsen; klageadgang og frister udeladt."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer; bindende nu belagt med vejledning til kommuner."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: stil.dk's forside, organisationsside og formål-og-opgaver-side viser intet nummersystem."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Eksempler og ubelagt note om afgørelser udeladt; it-løsninger og data citeret."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken BEK 1210/2025 eller stukuvm.dk's sider om tilsyn viser et nummersystem; beretninger navngives kun efter år."
+ }
+]

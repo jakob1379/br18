@@ -1,0 +1,115 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens § 99, stk. 2, jf. § 98, stk. 2 (LBK nr. 1330 af 15/12/2026): Rigsadvokaten er de øvrige offentlige anklagere overordnet og kan fastsætte bestemmelser om udførelsen af deres opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Rigsadvokaten er de øvrige offentlige anklagere overordnet og fører tilsyn med disse. Rigsadvokaten kan fastsætte bestemmelser og meddele pålæg efter regler svarende til § 98, stk. 2 og stk. 3, 1. pkt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Justitsministeren kan fastsætte bestemmelser om de offentlige anklageres udførelse af deres opgaver."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "cirkulære (afsnit i Rigsadvokatmeddelelsen)",
+     "bindende": "ukendt",
+     "note": "Rigsadvokatens retningslinjer om sagsbehandlingen i anklagemyndigheden"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Rigsadvokatmeddelelsen er Rigsadvokatens retningslinjer om sagsbehandlingen i anklagemyndigheden."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Rigsadvokatmeddelelsen har status af cirkulære."
+    }
+   ]
+  },
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "identifikatorer",
+   "andet": "Sager har journalnummer, fx 'j.nr. 333-136-22' på en adfærdsklagesag omtalt i Politiklagemyndighedens årsberetning 2024.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+     "citat": "sager er afgjort med kritik (j.nr. 333-136-22)"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+     "citat": "Årsberetning 2024 1 Referater Indhold"
+    }
+   ]
+  },
+  {
+   "id": "sty-politikredsene",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (forvaltning og påtale i 1. instans)",
+     "bindende": "ukendt",
+     "note": "klage over strafforfølgning til statsadvokaten (§ 101, stk. 2); klagesager behandles af rigspolitichefen (§ 109, stk. 2)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "behandler klager over afgørelser truffet af politidirektørerne vedrørende strafforfølgning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Rigspolitichefens afgørelser i klagesager over afgørelser truffet af politidirektørerne kan ikke påklages til justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigspolitiet",
+   "felt": "identifikatorer",
+   "andet": "Rigspolitiets dokumenter har journalnummer, fx 'Rigspolitiet, j.nr. 2023-128848' på et cirkulære af 16/05/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9454",
+     "citat": "j.nr. 2023-128848 Justitsministeriet Rigspolitiet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9454",
+     "citat": "Cirkulære om aftale om klassificering af lederstillinger for polititjenestemænd"
+    }
+   ]
+  },
+  {
+   "id": "sty-statsadvokaterne",
+   "felt": "url",
+   "vaerdi": "https://anklagemyndigheden.dk/om-os/",
+   "belaeg": [
+    {
+     "url": "https://anklagemyndigheden.dk/om-os/",
+     "citat": "Statsadvokaten i Viborg dækker politikredsene i Vestdanmark, mens Statsadvokaten i København dækker politikredsene i Østdanmark"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var opbrugt for hele forløbet; kun navigation på officielle sider og det lokale katalog."
+}

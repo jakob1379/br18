@@ -1,0 +1,189 @@
+{
+ "omraade": "klage-tilsyn-praksis",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "dom-hoejesteret",
+   "felt": "identifikatorer",
+   "andet": "Højesterets sager har sagsnumre som 'BS-31573/2025-HJR'.",
+   "belaeg": [
+    {
+     "url": "https://homannlaw.dk/fileadmin/docs/BS-31573-2025-HJR.pdf",
+     "citat": "afsagt fredag den 17. april 2026 Sag BS-31573/2025-HJR (1. afdeling)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-for-udbud",
+   "felt": "identifikatorer",
+   "journalnr": "Kendelser har journalnumre i formen 'J.nr.: 25/01603' og 'J.nr.: 26/03796'.",
+   "belaeg": [
+    {
+     "url": "https://klfu.naevneneshus.dk/media/documents/IBM_Danmark_ApS_mod_Region_Sj%C3%A6lland.pdf",
+     "citat": "Klagenævnet for Udbud J.nr.: 25/01603 23. januar 2026"
+    },
+    {
+     "url": "https://klfu.naevneneshus.dk/media/documents/NCC_Danmark_AS_mod_Biofos_AS.pdf",
+     "citat": "Klagenævnet for Udbud J.nr.: 26/03796 7. maj 2026"
+    }
+   ]
+  },
+  {
+   "id": "naevn-konkurrenceankenaevnet",
+   "felt": "identifikatorer",
+   "journalnr": "Sagsnumre i formen 'sag nr. KL-3-2022' og 'sag nr. VFL-4-2018' (sidstnævnte i en vandsektorsag).",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/media/kggpjynu/kl-3-2022-%C3%B8nskeb%C3%B8rn-as-kendelse-af-22-december-2022.pdf",
+     "citat": "KENDELSE afsagt af Konkurrenceankenævnet den 22. december 2022 i sag nr. KL-3-2022"
+    },
+    {
+     "url": "https://www.kfst.dk/media/54428/vfl-4-2018-nfs-spildevand-as-kendelse-af-6-maj-2019.pdf",
+     "citat": "KENDELSE afsagt af Konkurrenceankenævnet den 6. maj 2019 i sag nr. VFL-4-2018"
+    }
+   ]
+  },
+  {
+   "id": "lov-retsplejeloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "naevn-fredningsnaevn",
+   "felt": "url",
+   "vaerdi": "https://fredningsnaevn.dk/",
+   "belaeg": [
+    {
+     "url": "https://fredningsnaevn.dk/",
+     "citat": "Velkommen til Fredningsnævn i Danmark"
+    }
+   ]
+  },
+  {
+   "id": "naevn-fredningsnaevn",
+   "felt": "identifikatorer",
+   "journalnr": "Sagsnumre i formen 'FN-VSJ-017-2023' (Vestsjælland) og 'FN-ØSJ-10-2020' (Østsjælland).",
+   "belaeg": [
+    {
+     "url": "https://www.odsherred.dk/media/guhpnr42/afgoerelse-vedr-plejeplan-for-klintebjerg-og-fladvandet.pdf",
+     "citat": "FN-VSJ-017-2023 Den 21. januar 2024 Odsherred Kommune har ved mail af 20. marts 2023 anmodet fredningsnævnet om at træffe afgørelse"
+    },
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2022/MRF_2022.213.pdf",
+     "citat": "Fredningsnævnet for Østsjælland (FN-ØSJ-10-2020"
+    }
+   ]
+  },
+  {
+   "id": "org-voldgiftsnaevnet-byggeri",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "voldgiftskendelse",
+     "bindende": "bindende",
+     "note": "for sagens parter"
+    },
+    {
+     "type": "hurtig afgørelse (opmandsafgørelse)",
+     "bindende": "bindende",
+     "note": "for sagens parter; kan indbringes for voldgift"
+    },
+    {
+     "type": "beslutning om stillet sikkerhed",
+     "bindende": "bindende",
+     "note": "for sagens parter; kan indbringes for voldgift"
+    },
+    {
+     "type": "skønserklæring (syn og skøn)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "forligsforslag ved mægling",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning og praksisnotat",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-hurtig-afgoerelse-2018.pdf",
+     "citat": "En hurtig afgørelse har som en voldgiftskendelse bindende virkning for sagens parter."
+    },
+    {
+     "url": "https://voldgift.dk/wp-content/uploads/2024/12/AB18.pdf",
+     "citat": "En beslutning om stillet sikkerhed har som en voldgiftskendelse bindende virkning for sagens parter."
+    },
+    {
+     "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-syn-og-skoen-2018.pdf",
+     "citat": "En part kan inden 10 arbejdsdage efter modtagelsen af skønserklæringen anmode Voldgiftsnævnet om, at skønsmanden retter regnefejl"
+    },
+    {
+     "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-mediation-og-maegling-2018.pdf",
+     "citat": "Mægler kan fremsætte forligsforslag."
+    },
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Dette sker gennem offentliggørelse af voldgiftskendelser i annonymiseret form, ligesom der udarbejdes vejledninger og praksisnotater."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-rigsrevisionen",
+   "felt": "url",
+   "vaerdi": "https://www.rigsrevisionen.dk/om-os",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/om-os",
+     "citat": "Om Rigsrevisionen I Rigsrevisionen fører vi kontrol med regeringen på vegne af Folketinget."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-rigsrevisionen",
+   "felt": "identifikatorer",
+   "andet": "Beretninger nummereres nummer/år, fx 'beretning nr. 19/2025'.",
+   "belaeg": [
+    {
+     "url": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/639225601758766023/sr1925.pdf",
+     "citat": "der fremgår af denne beretning nr. 19/2025 om revisionen af statsregnskabet for 2025"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-rigsrevisionen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "beretning til Statsrevisorerne",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "notat",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager",
+     "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "naevn-taksationskommissionen: sgavmst.dk oplyser sekretariatsadresse og e-mail; noten siger, at sekretariatet ikke er fundet. domstol.dk svarede HTTP 403 til værktøjet."
+}

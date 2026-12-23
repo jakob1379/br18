@@ -1,0 +1,79 @@
+[
+ {
+  "node": "bek-affaldsvarmeprisloft",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden-side erstattet af gældende BEK 1131/2026 på Retsinformation."
+ },
+ {
+  "node": "bek-ekn-gebyr",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme bekendtgørelse, nu officiel adresse i stedet for Lovguiden."
+ },
+ {
+  "node": "bek-ekn-gebyr",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer og dato bekræftet; ELI tilføjet."
+ },
+ {
+  "node": "bek-ekn-gebyr",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Forkert paragraf: § 12, stk. 2, ikke § 6, stk. 2."
+ },
+ {
+  "node": "bek-ekn-gebyr",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet på Retsinformation."
+ },
+ {
+  "node": "bek-indtaegtsrammer-el",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Indledningens paragraffer var ikke set; nu citeret fra BEK 168/2026."
+ },
+ {
+  "node": "bek-varme-prisregulering-indberetning",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "URL pegede på ændringsbekendtgørelsen 852/2025; nu hovedbekendtgørelsen 951/2022."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme LBK; ELI-adresse uden /pdf."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Nummer og ELI uændret; ubelagt andet-tekst fjernet. Ændringslove føres af værktøjet."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "For love er hjemmel 'ikke relevant'; den lange historik var ikke en hjemmel."
+ },
+ {
+  "node": "vejl-forsyningstilsynet-vejledninger",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Enkelt 2023-vejledning erstattet af tilsynets oversigtsside for vejledninger."
+ }
+]

@@ -1,0 +1,129 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "identifikatorer",
+   "andet": "Dokumenter bærer journalnummer (j.nr.); fx Styrelsen for Danmarks Fængsler, j.nr. 26-61-0003, på anbringelses- og overførselsbekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/202",
+     "citat": "Styrelsen for Danmarks Fængsler, j.nr. 26-61-0003"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/202",
+     "citat": "Bekendtgørelse om anbringelse og overførsel af personer, som skal udstå fængselsstraf eller forvaring (anbringelses- og overførselsbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-udgivelser",
+   "felt": "hjemmel",
+   "tekst": "Retsplejelovens § 118 f: Politiklagemyndigheden afgiver en årlig beretning om sin virksomhed til Folketinget og justitsministeren; beretningerne offentliggøres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Politiklagemyndigheden og Bevismiddeltilsynet afgiver hver en årlig beretning om deres virksomhed til Folketinget og justitsministeren. Beretningerne offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "kilde-vidensbasen",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har et AM-nr., fx AM2016.01.20Ø. Ældre rigsadvokatmeddelelser havde RM-nr. (under udfasning), fx RM 4-2002; Rigsadvokaten Informerer RI-nr., fx RI 9-2004.",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Afgørelserne i Vidensbasen har et AM.nr., f.eks. AM2016.01.20Ø."
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "RM-numre er under udfasning. Da mange stadig husker de gamle RM-numre, er det dog indtil videre muligt at søge på et RM-nr. ved at skrive det i søgefeltet, f.eks. RM 4-2002."
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Det er stadig muligt at søge på RI-nr. ved at skrive det i søgefeltet, f.eks. RI 9-2004."
+    }
+   ]
+  },
+  {
+   "id": "kilde-vidensbasen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "Rigsadvokatmeddelelsen (Rigsadvokatens retningslinjer for sagsbehandlingen i anklagemyndigheden)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "udvalgte afgørelser på strafferetsområdet",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledninger, notater og redegørelser",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "praksisoversigter og videnspakker",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "I Vidensbasen finder du bl.a. Rigsadvokatmeddelelsen, der er Rigsadvokatens retningslinjer for sagsbehandlingen i anklagemyndigheden."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Vidensbasen indeholder udvalgte afgørelser på strafferetsområdet."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Vidensbasen indeholder også vejledninger, notater, redegørelser mv."
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Vidensbasen indeholder blandt andet også praksisoversigter, videnspakker og redegørelser inden for anklagemyndighedens sagsområder."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ungdomskriminalitetsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Lov om bekæmpelse af ungdomskriminalitet (LBK nr. 1492 af 17/12/2026) § 1 og § 3, stk. 3: forebyggelse ved et Ungdomskriminalitetsnævn, sat i hver politikreds; § 12, stk. 1, og § 13, stk. 1: straksreaktion og forbedringsforløb; § 55: visse afgørelser kan indbringes for Ankestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Bekendtgørelse af lov om bekæmpelse af ungdomskriminalitet 2026 2026-12-17 2026-12-22 2026-12-23 Valid 1492"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Formålet med loven er at forebygge ungdomskriminalitet ved et Ungdomskriminalitetsnævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Stk. 3. Ungdomskriminalitetsnævnet sættes i hver politikreds."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Ungdomskriminalitetsnævnet kan pålægge barnet eller den unge en straksreaktion"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Ungdomskriminalitetsnævnet kan fastsætte et forbedringsforløb i form af en handleplan"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Følgende afgørelser kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ungdomskriminalitetsloven har ny lovbekendtgørelse nr. 1492 af 17/12/2026 (erstatter LOV 1705/2018 som gældende version); § 1 siger nu 'et ungetilsyn' i stedet for 'en ungekriminalforsorg'. Retsplejeloven er nu LBK 1330 af 15/12/2026. WebSearch-budgettet var brugt op."
+}

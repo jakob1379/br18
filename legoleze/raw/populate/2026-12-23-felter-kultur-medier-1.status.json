@@ -1,0 +1,93 @@
+[
+ {
+  "node": "bek-pressenaevn-forretningsorden",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet var rigtigt; nu belagt med lovens ordlyd. Bekendtgørelsens egen tekst findes ikke som tekst på Retsinformation."
+ },
+ {
+  "node": "kilde-ophavsretslicensnaevnets-kendelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-pressenaevnet-kendelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-pressenaevnet-kendelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-pressenaevnet-kendelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Ingen kilde siger ordret, at kendelser binder."
+ },
+ {
+  "node": "kilde-radio-og-tv-naevnets-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-radio-og-tv-naevnets-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-retskrivningsordbogen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom. Retskrivningslovens tekst (lov 332/1997) findes ikke som tekst, så bindende er ukendt."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Nævnets egen side i stedet for Kulturministeriets omtale."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom."
+ }
+]

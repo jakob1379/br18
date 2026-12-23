@@ -1,0 +1,248 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-patienterstatningen",
+   "felt": "hjemmel",
+   "tekst": "Klage- og erstatningslovens § 32, stk. 1, og § 33, stk. 1 (LBK nr. 1250 af 28/10/2025): forsikringsselskaber og selvforsikrende regionsråd og kommunalbestyrelser opretter foreningen Patienterstatningen, som modtager, oplyser og afgør alle erstatningssager efter kapitlet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Bekendtgørelse af lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "opretter i fællesskab en forening ved navn Patienterstatningen og vælger en bestyrelse for foreningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Patienterstatningen modtager, oplyser og afgør alle erstatningssager efter dette kapitel."
+    }
+   ]
+  },
+  {
+   "id": "org-patienterstatningen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "udtalelse",
+     "bindende": "vejledende",
+     "note": "til Erstatningsnævnet og Udlændingestyrelsen"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/om-os",
+     "citat": "Afgørelserne træffer vi på baggrund af lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os",
+     "citat": "Vi leverer samtidig vejledende udtalelser til Erstatningsnævnet og Udlændingestyrelsen om varigt mén og erhvervsevnetab"
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+     "citat": "Her kan du finde Patienterstatningens årstal og årsrapporter."
+    }
+   ]
+  },
+  {
+   "id": "raad-laegemiddelnaevnet",
+   "felt": "url",
+   "vaerdi": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/",
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/",
+     "citat": "Lægemiddelnævnet har i indeværende medlemsperiode følgende medlemmer"
+    }
+   ]
+  },
+  {
+   "id": "raad-laegemiddelnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Lægemiddellovens § 96, stk. 1 (LBK nr. 339 af 15/03/2023): Lægemiddelstyrelsen kan rådføre sig med Lægemiddelnævnet i sager om lægemidler til mennesker og dyr.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Bekendtgørelse af lov om lægemidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Lægemiddelstyrelsen kan i sager, der vedrører lægemidler til mennesker og dyr, rådføre sig med Lægemiddelnævnet om:"
+    }
+   ]
+  },
+  {
+   "id": "raad-laegemiddelnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "referat",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "dagsorden",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/",
+     "citat": "Der skal laves et referat fra hvert nævnsmøde."
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/",
+     "citat": "Mødeindkaldelser skal indeholde en dagsorden."
+    }
+   ]
+  },
+  {
+   "id": "sty-laegemiddelstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Lægemiddelloven (LBK nr. 339 af 15/03/2023): § 8, stk. 1, styrelsen udsteder markedsføringstilladelser; § 44, stk. 1, styrelsen kontrollerer overholdelsen af lovens krav; § 103 c, der kan fastsættes regler om klage over styrelsens afgørelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Bekendtgørelse af lov om lægemidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Lægemiddelstyrelsen udsteder efter ansøgning markedsføringstilladelse til et lægemiddel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Lægemiddelstyrelsen kontrollerer overholdelsen af krav fastsat i denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Sundhedsministeren kan fastsætte regler om klage over Lægemiddelstyrelsens afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "sty-laegemiddelstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "udgives på Retsinformation som VEJ"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/339",
+     "citat": "Sundhedsministeren kan fastsætte regler om klage over Lægemiddelstyrelsens afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9285",
+     "citat": "Vejledning til optagelse af danskfremstillede produkter på Lægemiddelstyrelsens liste over cannabismellemprodukter og cannabisudgangsprodukter"
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "url",
+   "vaerdi": "https://www.stpk.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/",
+     "citat": "skal derfor fremadrettet indgives til Styrelsen for Patientklager"
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "hjemmel",
+   "tekst": "Klage- og erstatningslovens § 1, stk. 1, og § 11, stk. 3 (LBK nr. 1250 af 28/10/2025): styrelsen behandler patienters klager over behandlingssteders sundhedsfaglige virksomhed; afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Bekendtgørelse af lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "behandler klager fra patienter over behandlingssteders sundhedsfaglige virksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Styrelsen for Patientklagers afgørelser efter kapitel 1 kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "udvalgte klageafgørelser"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "praksissammenfatning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger."
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Find årsrapporter og andre publikationer nedenfor."
+    },
+    {
+     "url": "https://www.stpk.dk/viden/praksissammenfatninger/",
+     "citat": "Her på siden finder du forskellig praksissammenfatninger"
+    }
+   ]
+  },
+  {
+   "id": "sty-sundhedsdatastyrelsen",
+   "felt": "url",
+   "vaerdi": "https://sundhedsdatastyrelsen.dk/",
+   "belaeg": [
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/om-os",
+     "citat": "I Sundhedsdatastyrelsen arbejder vi for at sikre bedre sundhed for de danske borgere gennem brug af data"
+    }
+   ]
+  },
+  {
+   "id": "sty-sundhedsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Sundhedslovens § 212, stk. 1 (LBK nr. 896 af 05/10/2026): styrelsen bistår sundhedsministeren og ældreministeren med den centrale forvaltning af sundhedsmæssige anliggender og af social- og plejefaglige indsatser på ældreområdet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Bekendtgørelse af sundhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsstyrelsen er en styrelse under sundhedsministeren, der bistår henholdsvis sundhedsministeren og ældreministeren med den centrale forvaltning af sundhedsmæssige anliggender og af social- og plejefaglige indsatser på ældreområdet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sty-sundhedsdatastyrelsen ophører som selvstændig organisation 31/12/2026 (Digital Sundhed Danmark); lov nr. 1760 af 29/12/2025 § 2 erstatter allerede navnet i apotekerlovens § 11. sty-sundhedsstyrelsen: LBK 275/2025 er historisk, gældende er LBK 896/2026."
+}

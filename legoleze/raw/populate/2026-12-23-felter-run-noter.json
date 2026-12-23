@@ -1,0 +1,593 @@
+{
+ "arbejdsmiljoe-1": {
+  "registry_fejl": [
+   "bek-kontrol-risiko-stoerre-uheld: identifikatorer.andet (verificeret) siger, at en sammenskrevet BEK nr. 600 af 29/06/2026 ikke kunne findes. Det modsiger feltets egne eli/lovtidende; Retsinformation viser BEK 600 som Valid.",
+   "bek-tekniske-hjaelpemidler-indretning: identifikatorer angiver 'Lovtidende A 30/06/2026', men Retsinformations metadata for BEK 595/2026 viser Lovtidende-dato 2026-09-22 (offentliggjort 2026-09-23). Muligvis genoffentliggørelse; ikke undersøgt.",
+   "bek-offentliggoerelse-arbejdsmiljoe: note siger 'datoen er ikke set direkte'. Forældet; datoen 29/06/2026 står i Retsinformations metadata.",
+   "bek-personlige-vaernemidler: note siger, at direktiv 89/656/EØF 'formentlig' gennemføres. Retsinformations metadata for BEK 612 viser 31989L0656, 32010L0032 og 32019L1832.",
+   "bek-faste-arbejdssteder: note siger, at snitfladen til bygningsreglementet ikke er efterprøvet. BEK 607 §§ 60-61 gør bygningsreglementet på indretnings- eller ombygningstidspunktet til mindstekrav. Kandidat til note eller henviser_til-kant.",
+   "bek-graensevaerdier-kemiske-agenser: Retsinformation markerer BEK 613 som Historic (2026-12-03), men BEK 1129 § 5 ophæver den først 1/1/2027. Statusautomatik må ikke markere noden ophævet før da."
+  ],
+  "problemer": "Ingen værktøjsproblemer. Rettelserne af identifikatorer for 611 (og evt. 607 og 612) indeholder ikke senere_aendringer og aendringer_kontrolleret; kør ændringskontrollen igen efter apply. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-1.json, .status.json og .review.json."
+ },
+ "sundhed-1": {
+  "registry_fejl": [
+   "kilde-stpk-erstatningsdomme: the url field is marked verificeret, but https://www.stpk.dk/afgorelser-og-domme/domme-fra-erstatningsomradet/ returns HTTP 404 on 2026-12-23 and the sitemap has no such page. The node may need status nedlagt or removal.",
+   "kilde-stps-tilsynsrapporter: BEK 519/2025 is historic. BEK 1057/2026 (in force 1/12/2026, amended by BEK 1159/2026 from 1/1/2027) is current, so any other node or edge citing 519/2025 should be updated.",
+   "BEK 604/2016 is historic and replaced by BEK 996/2026, but the local catalog still lists 604 as gældende.",
+   "kilde-patienterstatningen-afgoerelser: the note says no number system was found. That is now wrong, because the decisions carry a Sagsnummer (e.g. 21-7605).",
+   "naevn-abortankenaevnet: stpk.dk also has a source of decision summaries (/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/). I did not check whether the registry has a node for it."
+  ],
+  "problemer": "No tool failures. The stpk.dk decision list pages load their entries by script (\"Vi fandt desværre ingen resultater\" in the raw HTML), so individual decisions had to be found through sitemap.xml. I wrote the findings, status and review files but did not judge the claims; no apply and no commit."
+ },
+ "datakilder-standarder-3": {
+  "registry_fejl": [
+   "std-ds-standarder-br18: note says the examples are unverified. DS 447 and DS 428 are confirmed in BR18 § 421 (BEK 1399/2019, original wording).",
+   "std-ds-standarder-br18: url https://webshop.ds.dk/ looks right but is JavaScript-only, so no quote can be fetched from it.",
+   "sty-plan-og-landdistriktsstyrelsen: BEK 470/2023 § 2 still delegates powers of the 'minister for landdistrikter', including § 29 stk. 1 objections. LOV 203/2025 changed planlovens § 29 stk. 1 to 'En minister', so the scope of PLST's objection power should be re-checked.",
+   "sty-plan-og-landdistriktsstyrelsen: the verified url is the 'nationale interesser' subpage, not the agency's front page (https://www.plst.dk/).",
+   "sty-dmi-kort-og-grunddata: BEK 1459/2026 is not in force until 2027-01-01. dmikg.dk/lovstof and vilkaar-og-priser still name Klimadatastyrelsen.",
+   "vejl-erhvervsstyrelsen-notifikation-informationsprocedure: the guidance text cites BEK 1087/2016. An edge from that order is worth checking; edges were not reviewed."
+  ],
+  "problemer": "No tool failures. populate.py tekst returns no readable text for webshop.ds.dk, and bygningsreglementet.dk krav pages do not contain the provision text in raw HTML. $TMPDIR appears shared with other agents, so I used my own subfolder. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-datakilder-standarder-3 .json, .status.json and .review.json). No apply and no commit."
+ },
+ "arbejdsmarked-1": {
+  "registry_fejl": [
+   "kilde-ligebehandlingsnaevnet-afgoerelser: ministerium er min-social, men Retsinformations ministeriefelt for LBK 1779/2024 (lov om Ligebehandlingsnævnet) er Beskæftigelses- og Ligestillingsministeriet. Tjek nævnets ressort.",
+   "fond-loenmodtagernes-garantifond: noten siger, at lg.dk ikke er åbnet. lg.dk viderestiller til atp.dk/kontakt/kundeservice-og-selvbetjening.",
+   "fond-loenmodtagernes-garantifond: dokumenttypen 'afgørelse om finansieringsbidrag' hører muligvis til ATP. LBK 1244/2024 § 9, stk. 3: ATP forestår opkrævning og inddrivelse.",
+   "fond-loenmodtagernes-garantifond: Retsinformation lister BEK 1399 af 17/12/2026 og BEK 1187 af 03/12/2026 under LG-loven. De er ikke undersøgt.",
+   "kilde-aes-love-og-praksis: aes.dk oplyser, at ESUA fra 1. januar 2027 behandler arbejdsskader for statsligt udsendte. ESUA er ikke tjekket i registry."
+  ],
+  "problemer": "populate.py tekst gav 0 træf på aes.dk uden www (viderestilling til www.aes.dk, som skal stå i allowed_domains). tvist.naevneneshus.dk er en JavaScript-side med kun titlen 'Afgørelsesportal', så url er belagt med en PDF på samme domæne og nævnets henvisning. De 4 'staar' er søgt i de nævnte sider og retsakter, ikke i al lovgivning. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-1.json, .status.json og .review.json."
+ },
+ "arbejdsmarked-3": {
+  "registry_fejl": [
+   "raad-tilsynsraadet: nedlagt pr. 1/3/2025 (lov 1656/2024 § 1, nr. 9, nyaffattede LOB's afsnit III uden rådet; BEK 218/2025). Status bør være nedlagt. Det verificerede dokumenttyper-felt ('rådgivning til ministeren', kilde LBK 254/2024) og kanterne skal gennemgås.",
+   "raad-tilsynsraadet: noten om at rådet behandler STAR-direktørens rapporter (LOB § 26 c) er ikke længere gældende ret.",
+   "LBK 254/2024 (LOB) og LBK 280/2024 (LAB) vises som Historic på Retsinformation, men ophæves først 1/1/2027 ved lov nr. 1272 af 15/12/2026 § 219. Noder og kilder, der bygger på dem, bør tjekkes.",
+   "sty-star: ALFL ændres pr. 1/1/2027 (bl.a. lov nr. 1280 af 15/12/2026). Nodens note siger, at BEK 34/2026 og VEJ 10078/2018 ikke er efterprøvet; jeg har heller ikke efterprøvet dem.",
+   "org-afskedigelsesnaevnet: url'en arbejdsretten.dk/afgoerelser nævner ikke nævnet i sidens tekst og bør overvejes fjernet.",
+   "sty-forligsinstitutionen: institutionens om-side henviser stadig til den gamle LBK 192/1997; gældende er LBK 1290/2025."
+  ],
+  "problemer": "Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-3.json, .status.json og .review.json. Alle 23 citater er genfundet. Tilsynsrådets hjemmel er en negativ påstand: den bygger på, at det gamle afsnit III nyaffattes uden rådet, ikke på en tekst der ordret nedlægger det, og den citerer bevidst den historiske LBK 254/2024. Den strenge dommer kan derfor give delvist. Afskedigelsesnævnets forretningsorden er 2006-udgaven; en nyere er ikke fundet."
+ },
+ "arbejdsmiljoe-2": {
+  "registry_fejl": [
+   "dom-domstolene: hjemmel byggede på LBK 1298/2025, der er historisk siden 16/12/2026 (gældende LBK 1330 af 15/12/2026). Andre noder og kanter med eli/lta/2025/1298 bør efterses.",
+   "dom-domstolene: identifikatorer var tidsskrifternes citationsformer (U., MRF), ikke domstolenes sagsnumre.",
+   "kilde-domsdatabasen: identifikatorer sagde, at ECLI ikke ses anvendt; domsdatabasen.dk's Spørgsmål og svar viser, at ECLI-sagsnummer vises på sagen.",
+   "kilde-lovguiden: ifølge søgeresultat (siden ikke hentet) drives den af Lovguiden AI ApS, CVR 46562747, og datapolitikken forbyder scraping og crawling uden skriftlig aftale. Det bør efterses i licens/adgang og i vores egen brug."
+  ],
+  "problemer": "populate.py tekst kunne ikke hente www.domstol.dk, ft.dk og www.lovguiden.dk (status ukendt; WebFetch gav 429 på lovguiden). Grundlovens tekst på eli/lta/1953/169 gav kun metadata, så § 63 er udeladt af dom-domstolene.hjemmel. dom-domstolene.identifikatorer leveres uden eksempelnummer, fordi ingen side med et eksempel kunne hentes. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmiljoe-2.json, .status.json og .review.json. Kontrollantens dom er ikke kørt."
+ },
+ "arbejdsmarked-2": {
+  "registry_fejl": [
+   "naevn-ankenaevn-atp: noten 'Hjemmeside ikke fundet' er forkert; nævnets side er https://atp-anke.dk/.",
+   "naevn-ankenaevn-atp: https://atp-anke.dk/om-ankenaevnet-for-atp-mm nævner også klagekompetence efter AUB-loven § 27, feriemidler-loven § 26 (LFTF), barselsudligningsloven § 6, stk. 3-4, og ferieloven §§ 35 og 39 (FerieKonto). Registrets klageinstans-kanter går kun til org-atp, fond-loenmodtagernes-garantifond og AES; øvrige kanter bør overvejes.",
+   "naevn-ankenaevn-atp: samme side siger, at nævnet organisatorisk hører under Beskæftigelsesministeriet, som yder sekretariatsbistand. Siden bruger det ældre ministerienavn.",
+   "naevn-ligebehandlingsnaevnet: ministerium=min-social. LBK 1779/2024 står i Retsinformation under Beskæftigelses- og Ligestillingsministeriet, mens afgørelser fra 2026 (KEN 9954, 9919) står under Socialministeriet. Uklarheden består.",
+   "org-arbejdsmarkedets-erhvervssikring: det gamle hjemmel-felt brugte arbejdsskadesikringsloven § 44 som belæg for, at AES træffer afgørelser; § 44 (LBK 2026/667) handler om klageadgang til Ankestyrelsen.",
+   "org-seniorpensionsenheden: ATP's side kalder myndigheden 'Seniorpension' og siger, den hører under ATP-koncernen (https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension); noten kalder den selvejende institution uden at nævne ATP.",
+   "lov-atp: LOV nr. 1280 af 15/12/2026 § 11 ændrer LBK 976/2026 (§§ 2 a og 17 s; §§ 1, 20 og 28 er ikke berørt)."
+  ],
+  "problemer": "populate.py tekst og curl mod aes.dk omdirigerer til www.aes.dk, som sandboxen afviste, når værten ikke var tilladt; tekst skrev da kun 'ukendt: 0 træf'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-arbejdsmarked-2.json, .status.json og .review.json. 'populate.py hosts' blev kørt; alle 11 citater er genfundet."
+ },
+ "blandet-1": {
+  "registry_fejl": [
+   "kilde-parallelsamfundslister: url (verificeret) og note gælder listen pr. 1/12/2025. Listen pr. 1/12/2026 er udgivet af Børne-, Ældre- og Boligministeriet (4 parallelsamfund): https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf",
+   "kilde-parallelsamfundslister: hjemmel siger 'boligministeren'; 2026-listen siger 'børne-, ældre- og boligministeren'. Gældende almenboliglov er LBK 207/2026, hvis § 61 a, stk. 5, stadig skriver 'Social- og boligministeren'.",
+   "bek-personlige-vaernemidler-indretning: hjemmel (verificeret) bygger på lov 155/2013, som Retsinformation viser som historisk. Retsinformations henvisning for bekendtgørelsen går nu til LBK 22/2026 (produkter og markedsovervågning). Bør efterprøves.",
+   "bek-biologiske-agenser: note ('gældende konsolideret udgave ikke set') er forældet. Hjemmelslovbekendtgørelsen 2062/2021 i preamblen er siden afløst; Retsinformation henviser nu til LBK 442/2026.",
+   "bek-vibrationer: navn og note er forældede. Grundbekendtgørelsen er bekræftet som BEK 682/2005, og note siger stadig, at url er til ændringsbekendtgørelsen. Verificeret hjemmel nævner ingen paragraffer, og Retsinformation henviser nu til LBK 442/2026.",
+   "bek-ressortoverfoersel-bolig-2026: note ('udstederen er en slutning') er forældet; Retsinformations ministeriefelt viser Statsministeriet.",
+   "lov-erhvervslejeloven: note ('den viste URL er den historiske LBK fra 2018', nummer ikke set, ressort ikke verificeret) er forældet. Gældende er LBK 1446/2022 under Erhvervsministeriet ifølge Retsinformation."
+  ],
+  "problemer": "Alle 11 felter er leveret med citater, der genfindes på siden; check gav OK. Svagest er bek-hvileperiode.dokumenttyper: at AT-meddelelserne er vejledende, hviler på Arbejdstilsynets engelske side om WEA Guidelines, som nævner At-meddelelser som ældre publikationer af samme art, ikke på meddelelsen selv. kilde-parallelsamfundslister har fået bindende=ukendt i stedet for 'blandet', så apply kan afvise rettelsen, hvis den vurderes lavere. regler.at.dk's vejledningsadresser videresender nu til Retsinformation. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-blandet-1.json, .status.json og .review.json."
+ },
+ "blandet-2": {
+  "registry_fejl": [
+   "naevn-adoptionsnaevnet: note siger 'Egen hjemmeside ikke fundet', men noden har verificeret url; ast.dk viderestiller nu til https://www.ast.dk/naevn/adoptionsnaevnet",
+   "naevn-adoptionsnaevnet: dokumenttype 'afgørelse i klagesager' leveres med bindende=ukendt (før 'bindende'); ingen citerbar tekst om bindende virkning fundet",
+   "naevn-adoptionssamraadet: BEK 296 af 20/03/2019 (forretningsorden for et adoptionssamråd) står som Valid på Retsinformation; noden nævner den ikke"
+  ],
+  "problemer": "www.eu.dk, eu.dk/ og de prøvede ft.dk-sider svarede 403, så kilde-eu-dk.url står. ast.dk-PDF'er viderestiller til cdn.ast.dk, som måtte tillades særskilt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-blandet-2.json, .status.json og .review.json i samme mappe. Kontrollant-bedømmelse er ikke kørt; identifikatoren for Adoptionsnævnet hviler på ét eksempel (2024-1)."
+ },
+ "arbejdsmiljoe-3": {
+  "registry_fejl": [
+   "sty-erhvervsstyrelsen: url (/markedsovervaagning, markeret verificeret) videresender nu til https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed.",
+   "sty-erhvervsstyrelsen: identifikatorer.andet ('sik.dk lukkede 18/12/2026') er ikke en identifikator.",
+   "org-autoriserede-arbejdsmiljoeraadgivere: note og krydsref_moenstre bygger på en 2013-kilde. BEK 1867/2023 er gældende og har 5 autorisationsområder; 'emnearbejdsmiljørådgiver' er ikke set i den. Kompetencepåbud bortfaldt 1/2/2024 (at.dk nyhed 01.02.2024).",
+   "org-autoriserede-arbejdsmiljoeraadgivere: kant fra BEK 1842/2023 (påbud om undersøgelse af det psykiske arbejdsmiljø) bør overvejes; kanterne er ikke undersøgt.",
+   "sty-civilstyrelsen: note siger, at ressort kun er sandsynlig, og at url-sikkerhed er 'ukendt'. https://www.civilstyrelsen.dk/om-os siger i dag, at styrelsen er en del af Justitsministeriet.",
+   "vejl-at-vejledninger: note taler om 14 nye vejledninger; at.dk's oversigt siger, at ca. 180 nu er reduceret til 25.",
+   "org-bfa-bygge-og-anlaeg: note siger 'Typen råd er det nærmeste match' og at navn/struktur ikke er efterprøvet; typen er privat-organisation, og bfa-ba.dk bekræfter navnet.",
+   "naevn-arbejdsmiljoeklagenaevnet: note siger, at url ikke er genfundet (nu genfundet). Nævnets side viser desuden Årsberetning 2025, mens felterne kun bygger på 2024."
+  ],
+  "problemer": "Alle 10 citater blev genfundet. Svage punkter for kontrollanten: url for autoriserede rådgivere bæres kun af sidetitlen, fordi listen indlæses med JavaScript; 'bekendtgørelse' hos Erhvervsstyrelsen bæres af en dual-use-bekendtgørelse uden for domænet; vejledninger står som bindende 'ukendt', da intet citat om bindende virkning blev fundet. populate.py hjælper ikke med at finde links, så navigationen blev lavet med curl mod de samme værter. Kun populate.py check og review er kørt; intet er applied eller committet."
+ },
+ "byggeri": {
+  "registry_fejl": [
+   "kilde-bke-afgoerelser: en kilde til de verificerede felter hjemmel og dokumenttyper (hedensted.dk ... Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf) svarer nu 'død' i hentningen.",
+   "kilde-danskelove: note siger, at domænet er blokeret og kun vurderet ud fra søgeresultater; forsiden, vilkår og lovsider kunne nu hentes.",
+   "std-ds-en-iso-iec-17024: note siger, at det ikke er set, om BEK 1693/2023 nævner standarden; det gør § 3.",
+   "std-ds-en-iso-iec-17024: søgeresultat (ikke efterprøvet på officiel side) siger, at ISO/IEC 17024:2026 er udkommet; BR18-vejledningen linker til 2012-udgaven.",
+   "std-ds-en-iso-iec-17024: BEK 1693/2023 ændres af BEK nr. 1255 af 02/12/2026 fra 1/1/2027; intet træf på 17024 i ændringsbekendtgørelsen."
+  ],
+  "problemer": "Uafklaret: std-ds-en-iso-iec-17024 url (iso.org svarer 403; webshop.ds.dk giver tom side uden JavaScript). byg.naevneneshus.dk er en JavaScript-side, hvor kun titlen 'Afgørelsesportal' kan læses, så url-citaterne kommer fra naevneneshus.dk og et KK-notat; en streng dommer kan sænke den. sty-naevnenes-hus hjemmel viser kun sekretariatsopgaven, ikke en oprettelse. Ændringslovene til de to nævnslove er ikke gennemgået for ændringer af § 10/§ 14. 'populate.py tekst' gentager samme kontekstvindue mange gange og giver meget lang output. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-byggeri.json, .status.json og .review.json."
+ },
+ "datakilder-standarder-2": {
+  "registry_fejl": [
+   "kilde-statstidende: noten kalder datoen for ren digital udgivelse uafklaret. e-justice.europa.eu/pdf-export/1456_da siger: elektronisk siden 2000, kun elektronisk fra 15/10/2005.",
+   "org-tekniq: url er verificeret, men har stadig kilde_note 'Ingen kanonisk URL fundet'.",
+   "org-tekniq: noden dækker to juridiske enheder, TEKNIQ (CVR 45093522) og TEKNIQ Arbejdsgiverne (CVR 26349842).",
+   "org-teknologisk-institut: verificeret hjemmel nævner 'uddannelses- og forskningsministeren' og Uddannelses- og Forskningsministeriet, altså navne fra før 3/6/2026. Ikke efterprøvet her.",
+   "org-danmarks-miljoeportal: noten siger selv, at url er en nyhedsoversigt, ikke indgangen. Ikke efterprøvet, da miljoeportal.dk svarer 403."
+  ],
+  "problemer": "miljoeportal.dk (Cloudflare-challenge, 403) kunne ikke hentes med curl eller WebFetch, så miljøportalens hjemmel hviler på årsrapport 2019 hos mim.dk. Statstidendes nummerformat har kun en privat aggregator (ownr.dk) som kilde, så forvent højst 'sandsynlig'. statstidende.dk er en JavaScript-app uden tekst til værktøjet."
+ },
+ "bolig-1": {
+  "registry_fejl": [
+   "kilde-huslejenaevn-dk: note og tidligere værdier er forældede (2011-2015, 'planlagt'). Afgørelsesregister og Huslejeregister er i drift og har ifølge siderne 'huslejer' og 'afgoerelser' også API-adgang; feltet adgang bør efterses.",
+   "kilde-huslejenaevn-dk: sidens om-os-tekst siger, at Social- og Boligstyrelsen driver webstedet og hører til Social- og Boligministeriets koncern (gammelt ministerienavn). Tjek at udsteder-kanten fra styrelsen findes.",
+   "fond-blandede-byer: lbf.dk kalder den 'den lovbestemte konto, Fonden for blandede byer'. Typen fond og noten om uafklaret status bør revurderes.",
+   "kilde-ast-principmeddelelser: noten nævner § 76 og ældre konsolidering som hjemmel. Offentliggørelsen står i retssikkerhedslovens § 70 og forretningsordenens § 20 (gældende LBK 680/2026).",
+   "naevn-byfornyelsesnaevnet: nævnets side siger, at afgørelser kan indbringes for boligretten inden 4 uger. Tjek at der er en domstolsproevelse-kant fra dom-boligretten."
+  ],
+  "problemer": "domstol.dk svarer HTTP 403 til både værktøjet og WebFetch, så url for dom-boligretten står. Kandidaten er https://www.domstol.dk/alle-emner/boligret/, som ikke er åbnet.\n\nSvage belæg, som kontrollanten kan forventes at underkende:\n- identifikatorer for huslejenævnsdatabasen og ankenævnet hviler på feltnavne i registerets JavaScript-fil, uden eksempelnummer.\n- dom-boligrettens eksempel BS-30534/2023-KBH er en byretssag, ikke en boligretssag (aendret=false, formatet er som før).\n- dokumenttyper for huslejenaevn.dk citerer rå JSON med unicode-escapes, fordi værktøjet ikke afkoder dem.\n\nfond-blandede-byer dokumenttyper er indsnævret til tilsagn om grundkøbslån. 'Aftaler med kommuner' og 'statusopgørelse' blev ikke citeret og er udeladt.\n\nFor byfornyelsesnævnets journalnummer brugte jeg afgørelsesportalens eget API (/api/search med POST, derefter /api/publication/<id>). Ruterne står i sidens kode.\n\nFiler i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/:\n2026-12-23-felter-bolig-1.json, .status.json og .review.json."
+ },
+ "brand": {
+  "registry_fejl": [
+   "org-certificeringsorganer: BEK 1255 af 02/12/2026 ændrer BEK 1693/2023 (ny titel, ny § 1) og træder i kraft 01/01/2027; hjemmel og navn skal ses efter da.",
+   "org-certificeringsorganer: noten om recertificering bygger på et søgeuddrag; BEK 286/2024 ændrer 'femte' til 'tiende' i §§ 31, 32, 34 og 35, så den kan sikkert belægges derfra.",
+   "kommune-redningsberedskaber: noten siger, at antal ikke er efterprøvet; ekspertpanelets rapport (mssb.dk) giver 32 pr. 1/1/2026.",
+   "vejl-brs-vejledninger: BRS' oversigt går til meddelelse nr. 26 (12/6/2026). dokumenttyper-noten nævner nr. 13/2015, 19/2016 og 24/2020; på oversigten hedder nr. 19 'lukket flaskeautomat med F-gas' (31/10/2016), nr. 13 'flaskeautomat med F-gas' (26/6/2015), og nr. 24 handler om brandsyn af driftsmæssige forhold.",
+   "org-skorstensfejere: noten om afkræftet eneret holder (vejledningen: frit valg). BEK 541/2017 er ændret ved BEK 1245/2023 (Social- og Boligstyrelsen erstatter Trafik-, Bygge- og Boligstyrelsen).",
+   "kilde-bygningsreglementet-dk: BEK 519/2023 og Retsinformations ministeriefelt for den bruger stadig 'Social- og Boligministeriet'.",
+   "std-en-13501: DS' webshop viser DS/EN 13501-1:2018 og DS/EN 13501-2:2023 (M316960, M351766); siderne kan ikke citeres maskinelt, fordi indholdet kræver JavaScript."
+  ],
+  "problemer": "populate.py tekst giver 'ukendt' på webshop.ds.dk (klientrenderet) og lovguiden.dk (429 og Vercel-botkontrol, ikke omgået). Retsinformations XML for BEK 590/2003 indeholder kun metadata, så dens indledning kan ikke citeres. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-brand{.json,.status.json,.review.json}."
+ },
+ "bolig-2": {
+  "registry_fejl": [
+   "reg-lbf-regulativer: den verificerede url (lbf.dk/media/rgaiajyv/regulativ-renovering-november-2023.pdf) svarer 404. lbf.dk's regelside viser kun det historiske opretningsregulativ. url bør rettes eller nedgraderes.",
+   "reg-lbf-regulativer: dokumenttyper-noten handler kun om opretningsregulativet, som siden nu viser som historisk; samlingen har bl.a. regulativer af 01/10 2025, 01/07 2024, 01/01 2024 og 01/12 2023.",
+   "reg-lbf-regulativer: LBF Orienterer 1018 siger, at regulativer og vejledninger opdateres som følge af en lovændring, der træder i kraft 1/1/2027.",
+   "naevn-huslejenaevn: den verificerede hjemmel siger, at oprettelsesparagraffen ikke er set. Det er § 78 i lov om boligforhold (LOV 342/2022): 'I alle kommuner nedsættes et eller flere huslejenævn'.",
+   "org-udbetaling-danmark: Retsinformation viser senere ændringer til LBK 975/2026 ved LOV 1072 af 28/11/2026 § 19 og LOV 1280 af 15/12/2026 § 10. Noten nævner dem ikke.",
+   "sty-social-og-boligstyrelsen: BEK 519/2023 er stadig Valid, men dens tekst taler om social- og boligministeren. De delegerede beføjelser efter almen- og lejelovgivningen ligger efter ressortflytningen hos en anden minister."
+  ],
+  "problemer": "populate.py tekst meldte den døde lbf.dk-PDF som 'død: 0 træf' uden HTTP-kode; curl viste 404. virk.dk-siden om Udbetaling Danmark er en JavaScript-skal uden tekst. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-bolig-2.{json,status.json,review.json}. Ikke kørt: apply og commit."
+ },
+ "el-gas-vvs": {
+  "registry_fejl": [
+   "lov-radioudstyrsloven: noten er forældet. Retsinformation viser nu ressort Forsknings-, Uddannelses- og Digitaliseringsministeriet, så ressortkanten kan undersøges. BEK nr 1037 af 23/11/2026 står blandt bekendtgørelser til loven og bør ses.",
+   "lov-radioudstyrsloven: Retsinformations metadata nævner Klimadatastyrelsen som udsteder af LBK 958/2022 (mulig myndighed, ikke efterprøvet).",
+   "lov-autorisationsloven: noten om, at opgaven ligger hos Erhvervsstyrelsen, står ikke i lovteksten; LBK 30/2019 nævner fortsat Sikkerhedsstyrelsen. Retsinformation viser ingen senere ændringer.",
+   "std-ds-en-1717: dokumenttyper har 'bindende' med henvisning til Rørcenter-anvisning 015 og DS/EN 1717 uden udgave. Dansk Standard fører nu 2025+A1:2026, så det bør tjekkes, hvilken udgave BR18 henviser til.",
+   "std-ds-en-50110: dokumenttyper-noten bygger på BEK 1608/2017 og EN 50110-1 uden udgave; DS' gældende udgave er 2023.",
+   "vejl-sik-vejledninger: dokumenttyper-kilderne ligger på sik.dk, som ifølge erhvervsstyrelsen.dk lukkede 18/12/2026; de er døde eller bliver det.",
+   "kilde-ean-afgoerelser: LBK 1374/2013 er ændret ved LOV 665/2017 § 15 og LOV 1400/2022 § 19 (§ 3), og BEK 1135/2017 ved BEK 1430/2022 (§ 4)."
+  ],
+  "problemer": "populate.py læser webshop.ds.dk som tom side (indholdet ligger i JSON i siden), så DS' standardsider kan ikke bruges som belæg. Derfor står std-ds-en-50110.url, og std-ds-en-1717.url peger på DS' temaside med den ældre titel, som en streng dommer kan afvise. Ingen gennemgang ved dommer og ingen apply er kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-el-gas-vvs.json, .status.json og .review.json."
+ },
+ "energi-1": {
+  "registry_fejl": [
+   "bv-build-anvisning-213: noten 'Kun metadata, bygger på faglig viden' er forældet, når url og dokumenttyper er belagt.",
+   "bv-build-anvisning-213: bygningsreglementet.dk's linkboks under § 251 omtaler stadig Be15, mens anvisninger.dk angiver Be18.",
+   "eu-dir-2024-1711: noten 'EUR-Lex-siden kunne ikke læses' er forældet; siden kunne hentes i dag.",
+   "lov-afi-loven: Retsinformation viser BEK nr. 1136 af 02/12/2026 under LBK 1043/2024; jeg har ikke undersøgt, om den bør have en node eller kant."
+  ],
+  "problemer": "check er OK, og alle citater blev genfundet. populate.py tekst gav 'død' eller 'ukendt' for afg.forsyningstilsynet.dk, vbn.aau.dk og kolofonsiden; ingen af dem bruges som belæg. Med vilje udeladt som ikke nødvendigt: Elspotprices-oplysningen på kilde-energidataservice, udgavenummer på anvisning 213 og lov om Forsyningstilsynet i hjemmelfeltet. Dommerrisiko: 'bindende' på EU-direktivet hviler på 'This Directive is addressed to the Member States', og 'påbud bindende' på straffebestemmelsen i elforsyningsloven."
+ },
+ "digitalisering-tele": {
+  "registry_fejl": [
+   "naevn-teleklagenaevnet / sty-digitaliseringsstyrelsen: Digitaliseringsstyrelsens afgørelser kan påklages til Teleklagenævnet (klagevejledning i https://digst.dk/media/jhahuo2q/hi3g-afslutning-af-tilsyn-vedr-filtrering-af-sms-beskeder-wcag.pdf), men noten siger, at klageinstansen ikke er set. Kontroller, om kanten mangler. Teleloven § 76, stk. 1, i LBK 681/2025 nævner kun Erhvervsstyrelsens afgørelser.",
+   "naevn-teleklagenaevnet: nævnets afgørelse 26/02382 (10/6 2026) siger, at Erhvervsstyrelsens teleopgaver nu ligger hos Konkurrence- og Forbrugerstyrelsen efter ressortomlægning. Nævnets forside, noten, teleloven-kanter og navne bør tjekkes mod det.",
+   "kilde-teleklagenaevn-afgoerelser: noten siger, at url ikke er belagt, og at adgangsform og sagsnummer ikke er læst. Det er forældet. Portalen har /api/search, /api/sitesettings og /api/publication/ID (JSON, 207 publikationer ved kaldet), så adgang bør omfatte API.",
+   "naevn-teleankenaevnet: forsiden kalder det et 'godkendt forbrugerklagenævn', og 'Om TA' angiver stiftelse 25/7 2003. Afgørelser for sager indkommet og afgjort efter 1/1 2025 offentliggøres alle.",
+   "org-dns-topdomaeneudbydere: BEK 620/2025 ændres af BEK 1465/2026 fra 1/1 2027. Ændringen rører kun §§ 2 og 4, ikke § 6.",
+   "sty-digitaliseringsstyrelsen: den nye hjemmel udelader cookie-tilsyn og dataansvar for Digital Post, som jeg ikke har citeret. Noten om § 69/§ 70 bør rettes sammen med klagekanten."
+  ],
+  "problemer": "Ingen blokerende. check, hosts og review kørte, og alle citater blev genfundet. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ som 2026-12-23-felter-digitalisering-tele.json, .status.json og .review.json. Jeg kaldte /api/search på tele.naevneneshus.dk med tom JSON-body; ruten står i registry'et. Svagest belagt: Teleankenævnets 'nummer i parentes', som ingen side kalder et sagsnummer. Vejledningers bindende virkning står som ukendt. Dommeren har ikke set påstandene endnu."
+ },
+ "datakilder-standarder-1": {
+  "registry_fejl": [
+   "kilde-datafordeleren: url (verificeret) er en PDF fra 2017, der nævner SDFE som operatør; aktuel side er https://datafordeler.dk/vejledning/om-datafordeleren/ (DMI, Kort og Grunddata).",
+   "kilde-datafordeleren: hjemmel-kilden digst.dk delaftale-7 PDF er død.",
+   "kilde-ens-dk: ens.dk-PDF'en for nyhedsbrev 17 (kilde for det verificerede dokumenttyper-felt) og PDF'en for nyhedsbrev 33 gav begge 'død' ved hentning.",
+   "kilde-folketingstidende: gammel hjemmel-kilde retsinfo/2025/9860 er historisk; gældende forretningsorden er retsinfo/2026/9299, som ikke nævner Folketingstidende.",
+   "kilde-miljoeportal: BEK 658/2014 §§ (indberetning til DKjord) er en manglende bekendtgørelsesnode/hjemmel_for-kant. BEK'ens definition nævner Miljøministeriet, og LBK 964/2026 står under Miljøministeriet; nodens ministerium (min-natur-og-dyrevelfaerd) er ikke efterprøvet her.",
+   "kilde-mst-dk: identifikator-påstanden 'vejledninger nummereres pr. år' er ikke belagt (nr. 79 i september 2025)."
+  ],
+  "problemer": "ft.dk, folketingstidende.dk og miljoeportal.dk-PDF'en svarede 403 (WebFetch), og populate.py tekst fik intet indhold; de er ikke omgået. plst.dk omdirigerer til www.plst.dk og cdn.plst.dk, som begge skulle med i allowed_domains. populate.py hosts foreslår den meningsløse vært www.www2.mst.dk. Datafordelerens hjemmel beskriver grundlaget, men ingen opretter-bestemmelse er fundet. Miljøportalens hjemmel dækker kun DKjord. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-datakilder-standarder-1.{json,status.json,review.json}"
+ },
+ "erhvervsret-1": {
+  "registry_fejl": [
+   "naevn-ankenaevnet-patenter-varemaerker: BEK 1114 af 30/11/2026 ændrer BEK 892/2009 § 2, stk. 1 (direktøren for Nævnenes Hus i stedet for ministeren) fra 1/1/2027; bør noteres. § 5 er uberørt.",
+   "kilde-apv-afgoerelser: de tidligere værdier 'resumé vejledende' og 'dom bindende' havde intet citat og er foreslået sat til ukendt."
+  ],
+  "problemer": "populate.py tekst fejler ikke, men en efterfølgende grep med lange kontekstmønstre rammer ugreps kompleksitetsgrænse; ellers ingen. Hvor 'bindende' på kendelser hviler på, at de ikke kan indbringes for anden/højere administrativ myndighed, kan den strenge dommer give 'delvist'."
+ },
+ "finansiel-1": {
+  "registry_fejl": [
+   "kilde-dfa-afgoerelser (note): 'afgørelser er vejledende for virksomhederne' er forkert. Vedtægternes §§ 20-21: en afgørelse kan tvangsfuldbyrdes over for virksomheden, medmindre den inden 30 kalenderdage skriftligt siger fra.",
+   "kilde-dfa-afgoerelser (note): 'Dækker kun private kunders klager' er for snævert. Forsiden siger, at ankenævnet også behandler klager fra erhvervsdrivende og foreninger om Basal erhvervskonto, og søgningen har kategorien 'Basal erhverskonto'.",
+   "kilde-dfa-afgoerelser (licens): fanke.dk's sider slutter med '© 2026 Det finansielle ankenævn. Alle rettigheder forbeholdes.' Feltet står som 'ikke undersøgt'.",
+   "kilde-finanstilsynet-tilsynsreaktioner (note): lov nr. 764 af 2026 ændrer også FIL § 354 a, stk. 1, 2. pkt. ('eller anden regulering'). Ændringen rører ikke den leverede hjemmel."
+  ],
+  "problemer": "Ingen. populate.py tekst giver meget lange, gentagne uddrag på sider med mange træf."
+ },
+ "energi-2": {
+  "registry_fejl": [
+   "naevn-ve-taksationsmyndigheden: noten 'ikke en fast myndighed med egen adresse' er forkert eller forældet. Myndigheden har eget websted (taksationsmyndigheden.dk) og sekretariat i Esbjerg, og webstedet kalder den 'en uafhængig myndighed nedsat af Klima-, Energi- og Forsyningsministeren'.",
+   "org-energiforsyningsvirksomheder: den gamle hjemmelskilde eli/lta/2018/690 er en gammel udgave. Gældende er LBK 544/2026 (el), 1286/2025 (gas) og 465/2026 (varme).",
+   "org-energiforsyningsvirksomheder: elloven er ændret ved LOV 762, 866, 1000 og 1298 af 2026, og gasloven ved LOV 1300/2026. Jeg har ikke kontrolleret, om ændringerne rører §§ 19, 73 a, 10 og 36 a.",
+   "org-energinet: BEK 1206/2025, som optræder blandt kilderne på lov-energinetloven, er afløst af BEK 895/2026.",
+   "org-energinet: BEK 1194/2025 (gas) står som Historic hos Retsinformation, men ophæves først 1/1/2027 af BEK 1333/2026 § 43. Gasvilkår er ikke ført på noden og bør tilføjes efter 1/1/2027.",
+   "lov-energinetloven: noten om Retsinformation-id 213035 og LBK 997/2018 er forældet; LBK 271/2023 er bekræftet som gældende version.",
+   "lov-effektiv-energianvendelse: den gamle 'andet'-tekst udelod LOV 468/2025 blandt senere ændringer; den er nu erstattet."
+  ],
+  "problemer": "Alle 12 rettelser med citat blev genfundet (13 felter i status svarer til 13 rettelser). Svage punkter, som kontrollanten bør se på: (1) Taksationsmyndighedens identifikatorer bygger på én afgørelse fra 2012 på cdn2.gopublic.dk, så den bliver formentlig kun 'sandsynlig', og nyere nummerformat er ikke kontrolleret. (2) 'bindende' er sat til 'ukendt' på Energinets forskrifter og forsyningsselskabernes tariffer, hvor registret før sagde 'bindende' eller 'blandet'; jeg fandt ingen tekst, der siger det ordret, men søgte ikke de gamle forskrift-PDF'er igennem. (3) Elhandlere er ikke særskilt dækket af hjemlen. Værktøj: check afviser adresser med mellemrum, så PDF-adressen er procentkodet. Siderne under energinet.dk/regler er JavaScript og gav ingen tekst."
+ },
+ "erhvervsret-2": {
+  "registry_fejl": [
+   "naevn-disciplinaernaevnet-ejendomsmaeglere: noten er bekræftet. Lov nr. 733 (i kraft 1/1/2024, dog § 1 nr. 19 fra 1/1/2025) tilføjer kritik og betinget frakendelse; nævnets egen side angiver virksomhedsbøde op til 750.000 kr. Noten kan skrives konkret i stedet for 'kan være højere'.",
+   "naevn-disciplinaernaevnet-ejendomsmaeglere: lov nr. 733 ændrer § 51, så Nævnenes Hus træder i stedet for Erhvervsstyrelsen. BEK 1258/2014 nævner stadig Erhvervsstyrelsen, bl.a. som den, der udpeger formand og medlemmer.",
+   "org-godkendte-revisorer: url står som teksten 'ikke fundet'. Noden er en persongruppe, så feltet kan ikke få en værdi.",
+   "naevn-bygningssagkyndige: BEK 20/2011 er ændret ved BEK 211/2011 (§ 1, stk. 2, og § 3, stk. 4). Det bør nævnes, hvor bekendtgørelsen citeres."
+  ],
+  "problemer": "Alle 30 citater blev genfundet. Svage punkter for den strenge dommer: (1) 'bindende' for ejendomsmægler- og revisornævnet hviler kun på, at afgørelsen ikke kan indbringes for anden administrativ myndighed. (2) 'bindende' for PVS-afgørelser er nedsat til 'ukendt', fordi intet citat siger det. (3) PVS-identifikatorerne dækker kun varemærkenumre (VA), ikke patent, brugsmodel eller design. (4) Sagsnummerformaterne er udledt af eksempler i årsberetninger. Afgørelsesportalerne er JavaScript-sider og blev ikke læst. Ikke committet, og apply er ikke kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-erhvervsret-2.json (samt .status.json og .review.json)."
+ },
+ "finansiel-2": {
+  "registry_fejl": [
+   "org-finansiel-stabilitet: note siger, at bestemmelsen, der etablerer selskabet, ikke er fundet, men det verificerede hjemmel-felt citerer restruktureringslovens §§ 60 og 63. Noten er forældet.",
+   "org-det-finansielle-ankenaevn: afgørelser stod som vejledende, men vedtægterne siger, at de kan tvangsfuldbyrdes, medmindre virksomheden afviser at være bundet. Tjek, om views eller kanter bygger på 'vejledende'.",
+   "eu-reg-2013-575: EUR-Lex viser en nyere konsolideret udgave (26/06/2026). Noden peger på grundretsakten.",
+   "raad-det-systemiske-risikoraad og sty-finanstilsynet: LBK 432/2026 har senere ændringslove (senest LOV 1276 af 15/12/2026). §§ 343 s, 344 og 345 er citeret fra LBK; ændringslovene er kun tjekket med en mønstersøgning."
+  ],
+  "problemer": "WebFetch på https://fs.dk/om-os/selskabsforhold meldte, at sideteksten indeholdt en indlejret instruktion om formatering af citater og svar. Den blev ikke fulgt, og siden er ikke brugt som belæg. FS identifikatorer står (ingen nummerordning set; CVR-nummer blev ikke set på de åbnede sider). Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-finansiel-2.json, .status.json og .review.json."
+ },
+ "energi-forsyning": {
+  "registry_fejl": [
+   "bek-affaldsvarmeprisloft: navn og note nævner stadig BEK 1479 af 02/12/2025, som er historisk; gældende er BEK 1131 af 01/12/2026.",
+   "bek-affaldsvarmeprisloft: det verificerede hjemmel-felt henviser til LBK 124 af 02/02/2024; indledningen til BEK 1131/2026 siger § 20, stk. 4, jf. LBK 465 af 07/05/2026.",
+   "bek-ekn-gebyr: noten siger 'Teksten er ikke set på retsinformation.dk'; den er nu læst (Valid, i kraft 01/08/2026). Notens påstand om øvrige gebyrer i forretningsordenen er ikke kontrolleret.",
+   "bek-indtaegtsrammer-el: noten siger, at gældende version ikke er bekræftet, men BEK 168/2026 er Valid. Retsinformation viser LBK 544 af 16/06/2026 som den lov, den vedrører.",
+   "bek-varme-prisregulering-indberetning: note ('Hovedbekendtgørelsens nummer blev ikke fundet') og det verificerede identifikatorer-felt (eli peger på ændringsbekendtgørelsen 852/2025) er forkerte. Hovedbekendtgørelsen er BEK 951 af 22/06/2022, ELI https://www.retsinformation.dk/eli/lta/2022/951.",
+   "lov-kontinentalsokkelloven: navn siger LBK 1189 af 21/09/2018; gældende er LBK 199 af 27/02/2024, og lovens titel er nu 'lov om kontinentalsoklen og visse aktiviteter på søterritoriet'. Noten er forældet.",
+   "lov-kontinentalsokkelloven: LOV 1299 af 15/12/2026 § 2 ændrer loven fra 01/01/2027."
+  ],
+  "problemer": "Ingen problemer med værktøjerne. Kanter på noderne er ikke kontrolleret. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-energi-forsyning.json, .status.json og .review.json. Ingen apply eller commit."
+ },
+ "forbruger-konkurrence": {
+  "registry_fejl": [
+   "naevn-forbrugerklagenaevnet (note): 'før 2025 var mediationen i KFST, jf. LOV 558/2025 § 3' ser forkert ud. Skiftet fra Konkurrence- og Forbrugerstyrelsen til Nævnenes Hus står i LOV 640/2024 § 6, i kraft 1/7/2024.",
+   "org-godkendte-private-ankenaevn (note): § 7 omtales med Konkurrence- og Forbrugerstyrelsen som sekretariat. LOV 640/2024 § 6 har nyaffattet § 7: Nævnenes Hus kan være sekretariat, KFST kun for Ankenævnet på Energiområdet.",
+   "kilde-fkn-afgoerelser (navn og note): portalen kalder sig 'principielle afgørelser' (API'et talte 876 poster), så den er næppe komplet. 'Nummersystem ikke fundet' i note er forældet.",
+   "org-byggeriets-ankenaevn (note): publicering er nu fundet. Vedtægternes § 31 giver udvalgte afgørelser på hjemmesiden, og /til-forbrugere/ linker ikke-fulgte kendelser som PDF. Note og huller bør ajourføres.",
+   "naevn-forbrugerklagenaevnet (note): BEK 1117/2026 ændrer BEK 65/2019 §§ 8 og 16 pr. 1/1/2027 (udnævnelser flyttes til direktøren for Nævnenes Hus)."
+  ],
+  "problemer": "fkn.naevneneshus.dk er en JavaScript-skal med kun titlen 'Afgørelsesportal'. url og dokumenttyper er derfor belagt med GET /api/sitesettings på samme domæne (ruten står i sidens main.js) og en offentliggjort afgørelses-PDF. Jeg kaldte også POST /api/search for at se posterne; det bruges ikke som belæg. Hjemlen for oversigten over godkendte ankenævn dækker kun godkendelsesordningen. Jeg fandt ingen bestemmelse, der pålægger Nævnenes Hus at føre selve siden."
+ },
+ "baseline": {
+  "registry_fejl": [
+   "min-oekonomi-og-indenrigs: den verificerede url https://oem.dk/ og noten 'Domæne: oem.dk' er forældede. Siden videresender nu til https://www.oim.dk/ (mail er stadig oem@oem.dk). Et gammelt nyhedslink under oem.dk gav 'død: 0 træf', så andre oem.dk-kilder på noden kan være døde.",
+   "min-oekonomi-og-indenrigs: www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse skriver stadig, at Indenrigs- og Sundhedsministeriet er øverste tilsynsmyndighed (forældet navn på ministeriets egen side).",
+   "min-forskning-uddannelse-og-digitalisering: ufm.dk videresender nu til fudm.dk. Noten siger, at placeringen af Digitaliseringsstyrelsen ikke er efterprøvet (ikke undersøgt her).",
+   "min-sundhed-og-kirke: den gamle identifikatorværdi nævnte domænet sum.dk og en sommerflytning. Officiel kontaktside er skim.dk med Holbergsgade 6; adressen er udeladt af det nye felt.",
+   "min-udenrigs: identifikatorer (verificeret) indeholder kun domæne og pressevagt-mail. um.dk viser CVR-nr. 43271911, som ville være en reel identifikator.",
+   "sty-styrelsen-for-samfundssikkerhed: noten 'Opgaver og oprettelsesdato er ikke efterprøvet' er forældet i forhold til det verificerede hjemmel-felt. BEK 936 af 27/10/2026 (delegation af CER-lovens beføjelser til styrelsen, i kraft 1/11/2026) mangler muligvis som hjemmel og kant."
+  ],
+  "problemer": "Alle 9 felter er rettet, check giver OK, og alle 23 citater blev genfundet. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-baseline.json, .status.json og .review.json. Svage punkter for kontrollanten: ministeriernes dokumenttyper er eksempler på det, der udgives, ikke udtømmende lister (fx ingen lovforslag for OEM og SKIM). Kun bekendtgørelser og påbud har bindende-angivelse, resten er 'ukendt'. CVR og EAN er brugt som identifikatorer. Værktøj: review viste kun fremdriftstekst på stderr; ingen fejl ud over at www.oim.dk måtte tilføjes til allowed_domains."
+ },
+ "energi-3": {
+  "registry_fejl": [
+   "org-energimaerkningsfirmaer (note): 'klage går først til firmaet (frist ca. 1 år efter Energiklagenævnets praksis)'. BEK 549/2023 selv regulerer klagevejen (§§ 38-40: firma, så Energistyrelsen inden 4 uger, så Energiklagenævnet), og § 39 har en 1-årsfrist for uvildige eksperter. Noten bør belægges med bekendtgørelsen.",
+   "tf-energinet-forskrifter (hjemmel/note): registry bygger på BEK 1206/2025, som BEK 895 af 09/10/2026 ophævede fra 19/10/2026. Kanter og huller om systemansvarsbekendtgørelsen bør tjekkes.",
+   "tf-energinet-forskrifter (dokumenttyper, verificeret): 'Betingelser for Gastransport' bygger på BEK 1194/2025, der afløses af BEK 1333 af 15/12/2026 fra 01/01/2027. Den nye bekendtgørelse bruger ikke den betegnelse i opremsningen af vilkårene.",
+   "org-ladepunktsoperatoerer / sty-faerdselsstyrelsen: BEK 1456/2025 (databestemmelser, ID-koder) afløses fra 01/01/2027 af BEK 1136 af 02/12/2026. Retsinformation viser allerede 1456 som historisk.",
+   "vejl-ens-energivejledninger (url, adgang, opdatering, dokumenttyper): url dækker kun energimærkning. Flere gamle kilder under www.ens.dk/sites/ens.dk/files/Energimaerke/ er døde (nyhedsbrev 22, 24, 29, 33), også kilder til felter markeret verificeret.",
+   "sty-faerdselsstyrelsen (note): 'url er en emneside om AFIR, ikke styrelsens forside', men url står som verificeret."
+  ],
+  "problemer": "populate.py tekst/review kan ikke læse energinet.dk's regelsider, fordi teksten ligger som JSON i JavaScript. Derfor står url for tf-energinet-forskrifter, selv om siden https://www.energinet.dk/regler/el/nettilslutning/ findes (dækker kun el). Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-energi-3.json, .status.json og .review.json."
+ },
+ "kultur-medier-1": {
+  "registry_fejl": [
+   "naevn-tipsungdomsnaevnet: noten siger, at BEK 711/2003 ikke er læst, og det er den stadig ikke. Nævnets egen side viser en bekendtgørelse udstedt efter lov om visse spil (LBK 287/2002) og nævner undervisningsministeren; kontrollér, hvilken tekst der gælder.",
+   "kilde-retskrivningsordbogen: noten 'Ikke undersøgt udover forsiden' er forældet. Lov om dansk retskrivning (lov nr. 332 af 14/05/1997, Valid) fremgår ikke som node i batchen; kontrollér, om den findes i registry, ellers bør den være hjemmelskilde.",
+   "kilde-ophavsretslicensnaevnets-kendelser: BEK 809/2025 kalder dokumenterne 'afgørelser', ikke 'kendelser'. Ophavsretsloven er ændret ved lov nr. 1302 af 15/12/2026 (ikke læst).",
+   "bek-pressenaevn-forretningsorden: Retsinformations XML har kun metadata, ingen brødtekst, så bekendtgørelsens egen hjemmelsindledning kan ikke citeres."
+  ],
+  "problemer": "Alle 24 citater blev genfundet. Retskrivningslovens (lov 332/1997) og BEK 86/1998's tekst kan ikke læses via Retsinformations XML. Bindende virkning er sat til 'ukendt' for kendelser, ordbog, afgørelser og retningslinjer, fordi intet officielt citat siger det. For Pressenævnet og ophavsret er hjemmel for dokumentkilden valgt som den bestemmelse, der giver afgørelsen eller offentliggørelsen. Siderne blev også hentet med små egne Python-kald for at finde links."
+ },
+ "foedevarer": {
+  "registry_fejl": [
+   "kilde-findsmiley: noten siger, at genbrugsvilkår og opdatering ikke er belagt, men https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata har Excel/XML-download og vilkår (angiv Fødevarestyrelsen som kilde, intet logo); adgang og licens kan udfyldes.",
+   "raad-det-veterinaere-sundhedsraad: noten 'egen webside ikke fundet' er forældet (https://www.detvetsund.dk/). Noten siger, at sekretariatet er overdraget til Justitsministeriet, men rådets sekretariatsside siger, at det er placeret i Fødevarestyrelsen i Glostrup; kontrollér note og ministerium.",
+   "raad-det-dyreetiske-raad: noten 'egen webside ikke fundet' er forældet (https://www.detdyreetiskeraad.dk/; kontakt er på mndv.dk). Forretningsordenen BEK 1260/2015 er udstedt efter dyreværnsloven, men står som gældende, og Retsinformation knytter den til LBK 994/2025.",
+   "tilsyn-dyreforsoegstilsynet: noten 'ministerium er en antagelse / webside ikke fundet' er forældet. BEK 1422 af 03/12/2026 (gebyrer for dyreforsøgstilladelser, i kraft 1/1/2027) har ministeriet Natur og Dyrevelfærd og Styrelsen for Grøn Arealomlægning og Vandmiljø i teksten; tilsynets side henviser til samme styrelses kundecenter. Mulig manglende kant til den styrelse."
+  ],
+  "problemer": "Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-foedevarer.json, .status.json og .review.json. Findsmiley-identifikatoren hviler på en 60 MB XML-fil, der opdateres dagligt: citaterne kan holde op med at matche, og tags strippes, så dommeren ikke ser feltnavnene (risiko for 'delvist'). Citaterne for journalnummer og BEK 1260-nummeret står i Retsinformations metadatahoved. Et WebSearch-resultat for en PDF på foedevarestyrelsen.dk gav 404 og er ikke brugt. populate.py check/review virkede."
+ },
+ "kultur-medier-2": {
+  "registry_fejl": [
+   "naevn-ophavsretslicensnaevnet: LOV nr. 1302 af 15/12/2026 ændrer ophavsretslovens § 47 (kompetence og domstolsadgang) fra 1. januar 2027; hjemmel og note skal ajourføres da.",
+   "naevn-ophavsretslicensnaevnet: noten er forældet. BEK nr. 809 af 19/06/2025 (Valid) om nævnet afløser BEK 25/2004, og slks.dk har nævnets side med kendelser.",
+   "naevn-biblioteksafgiftsnaevnet: KUM's nævnsside viser afgørelser med sagsnumre, så noten 'Ingen egen hjemmeside belagt' kan præciseres. Noten om førsteinstansen er forældet: hjemmel nævner nu Slots- og Kulturstyrelsen.",
+   "naevn-biblioteksafgiftsnaevnet: dokumenttyper (allerede verificeret) citerer BEK 683/2008, mens hjemmel citerer en bekendtgørelse nr. 1262 af 2026 med datoen 02/12/2026; ikke efterprøvet."
+  ],
+  "problemer": "Første 'check' fejlede på et citat under 20 tegn; rettet, og derefter OK. Identifikatorerne for Dansk Sprognævn er skriftseriens numre (udgivelser), ikke sagsnumre. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-kultur-medier-2{.json,.status.json,.review.json}"
+ },
+ "kirke": {
+  "registry_fejl": [
+   "raad-kirkegaardsbestyrelser: noten kalder dem 'fælles organer for flere menighedsråd'. Menighedsrådsloven (LBK 675/2026) § 20 a kalder det fælles organ 'fælles udvalg om kirkegårdsdrift'. blkm.dk's kirkegårdsside og kirkegårdsloven tyder på, at menighedsrådet eller kommunen normalt bestyrer kirkegården, så nodens afgrænsning bør efterses. § 20 a kan også supplere hjemlen."
+  ],
+  "problemer": "All 8 'staar' fields are 'Findes ikke' on the weaker ground that no page I checked shows a numbering scheme or own page, not that a source states there is none. For the identifikatorer fields I used 3 web searches in total, not two wordings per field. The ombudsman PDF (redirects to cdn.ombudsmanden.dk) and a Viborg Stift guide could not be read with populate.py tekst; neither is used in a claim. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-kirke.json, .status.json, .review.json)."
+ },
+ "klage-tilsyn-praksis": {
+  "registry_fejl": [
+   "naevn-taksationskommissionen: note siger 'sekretariat og URL er ikke fundet'. https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet giver sekretariatet (Lerchesgade 35, 5000 Odense C, taksationskommissionen@mgtp.dk) og teknisk bistand fra Styrelsen for Grøn Arealomlægning og Vandmiljø.",
+   "lov-retsplejeloven: note og identifikatorer.andet siger, at LBK 1298/2025 er gældende, mens url og lovtidende viser LBK 1330/2026 (preamblen nævner 1298/2025 som forgænger). Forældet tekst.",
+   "naevn-fredningsnaevn: note 'sekretariatet er ikke fundet' bør ajourføres; fælles side er https://fredningsnaevn.dk/ med sider for de enkelte nævn.",
+   "org-voldgiftsnaevnet-byggeri: voldgift.dk/bibliotek linker nyere dokumenter fra 2026-mappen (Procesregler-samlet_WEB.pdf, praksisnotater), som identifikatorer (statut 2024, regler 2018 og 2010) ikke nævner; indholdet af Procesregler-samlet er ikke læst.",
+   "dom-hoejesteret: hoejesteret.dk kunne ikke læses af værktøjet, og domstol.dk svarer 403; url og kilder på domstol.dk kan ikke genefterprøves maskinelt."
+  ],
+  "problemer": "domstol.dk svarede HTTP 403, så Højesterets sagsnummerformat hviler på et advokatfirmas kopi af en dom (sekundær kilde). Skønserklæring og forligsforslag står som bindende 'ukendt' (før 'vejledende'), fordi intet citat siger det. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-klage-tilsyn-praksis.json, .status.json og .review.json. Intet apply, ingen commit, ingen uafhængig dom endnu."
+ },
+ "klage-praksis-kilder-eu": {
+  "registry_fejl": [
+   "cirk-retsinformation-afgoerelser: hjemmel holds a description of the circular's content, not a legal basis, and rests only on lovguiden.dk. The note says validity is known only from Lovguiden, but Retsinformation shows CIR 85/1988 as Valid and Civilstyrelsen's page points to it as current.",
+   "cirk-retsinformation-afgoerelser: identifikatorer.andet names cirkulære 27 and 28 of 28/02/1996; 28/1996 is amended by CIR 5/1998 and CIR 38/2010, which the node does not mention.",
+   "lov-klagenaevn-for-udbud-loven: the note says the node naevn-klagenaevnet-for-udbud has no hjemmelslov; the edges were not checked, so the note may be stale.",
+   "vejl-forvaltningsloven: the note says replacement is unknown; Retsinformation shows VEJ 11740 of 04/12/1986 with status Valid, so url is now set.",
+   "vejl-fob-myndighedsguiden: hjemmel claims the guide springs from preventive work under ombudsmandsloven; no official page seen ties it to that act."
+  ],
+  "problemer": "lovguiden.dk returned HTTP 429 to WebFetch, and populate.py tekst could not fetch it, so the circular's text was never read. Retsinformation has only metadata for CIR 85/1988. populate.py tekst also could not fetch several PDFs (ombudsmanden.dk FOB2018 and the kommune article, civilstyrelsen.dk guide). The EUT binding values changed from bindende/vejledende to ukendt for lack of a quote; check that apply does not refuse this as lower certainty. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/, prefix 2026-12-23-felter-klage-praksis-kilder-eu (.json, .status.json, .review.json)."
+ },
+ "miljoe-2": {
+  "registry_fejl": [
+   "reg-forskrifter-bygge-anlaeg: the Ringkøbing-Skjern forskrift (an identifier example) cites BEK 639/2012 as its basis; the catalog shows that order as historic.",
+   "sty-groen-arealomlaegning-og-vandmiljoe: sgav.dk and sgavmst.dk give CVR 20814616 and EAN 5798000893016, so the CVR mismatch recorded in the old identifikatorer (25798376 on the Gørløse letterhead) needs no further follow-up.",
+   "sty-naturstyrelsen: naturstyrelsen.dk/om-naturstyrelsen/strategi-maal-og-resultater still says the mål- og resultatplan is agreed with Miljøministeriets departement, which is stale.",
+   "vejl-bygge-anlaegsaffald-2019: a web search surfaced a later order on construction and demolition waste (BEK 496 of 2024, not opened or checked). The guide is still marked Valid, but parts of its rules may be outdated.",
+   "vejl-stoej-transformationsomraader: the text says the addendum replaces 'Vejledning nr. 56' of February 2022 and rests on planlovens § 15 a, stk. 3. A link to planloven may be missing (edges not checked).",
+   "vejl-mst-vejledninger: this collection node's url and hjemmel rest on a single guide (midlertidige aktiviteter 2017)."
+  ],
+  "problemer": "No tool problems. All 18 quotes were found by the review step. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/: 2026-12-23-felter-miljoe-2.json, .status.json and .review.json. Nothing was applied or committed. The blind judge verdicts have not been run."
+ },
+ "kommunalt-2": {
+  "registry_fejl": [
+   "reg-affaldsregulativer: hjemmel nævner BEK 539/2024; gældende affaldsaktørbekendtgørelse er BEK 1743 af 30/12/2024 (status Valid).",
+   "region-alle: identifikatorer kalder LBK 70/2024 den seneste regionslov; kataloget har LBK nr. 1031 af 10/07/2025 (ikke historisk).",
+   "plan-vandforsyningsplan: hjemmel siger, at det ikke er efterprøvet, om BEK 831/2016 er afløst; Retsinformation viser den gældende (Valid). 'Order No. 1450' er en ældre bekendtgørelse fra 2007 og bør udgå.",
+   "plan-spildevandsplan: hjemmel bygger kapitelnummeret på den historiske BEK 866/2025; BEK 1446/2025 er gældende.",
+   "reg-vandloebsregulativer: noten siger, at ministerium er sat til min-natur-og-dyrevelfaerd, men feltet er 'ingen'. Retsinformation fører BEK 919/2016 under Ministeriet for Natur og Dyrevelfærd.",
+   "plan-risikostyringsplaner: den gamle dokumenttype-kilde (Dragørs udkast på dragoer.dk/media/4emjvspg) er død."
+  ],
+  "problemer": "Kontrollant-dom er ikke kørt. To rettelser kan få 'delvist': plan-risikostyringsplaner (bindende 'blandet' hviler på to kommuners egne formuleringer) og plan-vandforsyningsplan. Spildevandsvejledningen (url og dokumenttyper) er fra 2018 og knytter sig til en ældre bekendtgørelse. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-kommunalt-2.json, .status.json og .review.json."
+ },
+ "persondata": {
+  "registry_fejl": [
+   "eu-reg-2016-679 og eu-dir-2016-680: noten 'ingen eur-lex-url / botmur' bør opdateres; op.europa.eu og publications.europa.eu kan hentes.",
+   "tilsyn-datatilsynet: den ny hjemmel udelader klageadgangen (databeskyttelseslovens § 30, stk. 1, og § 39, stk. 2); flyt den til note eller kanter, hvis den ikke allerede står der.",
+   "raad-dataraadet / tilsyn-datatilsynet: retsinformation viser lov 410/2017 i oprindelig ordlyd (§ 37, stk. 2-9, med 6 medlemmer); lov 503/2018 § 1 har ophævet dem. Citér ikke § 37, stk. 3, som gældende.",
+   "raad-dataraadet: Datarådets side angiver i dag, at medlemmer udnævnes af justitsministeren, finansministeren og digitaliseringsministeren; notens formodning om finansministeren bør opdateres."
+  ],
+  "problemer": "EUR-Lex gav tom side i både tekstværktøjet og WebFetch. EDPB's årsberetning 2024 (PDF) kunne ikke hentes. 'vejledende' for EDPB-retningslinjer hviler på formuleringen 'general guidance' på EDPB's opgaveside; ingen side fundet, der ordret siger 'ikke bindende', så den strenge dommer kan give delvist. 'vejledende' for Datatilsynets udtalelser er citeret fra en historisk udtalelse fra 2017; for vejledninger fra 'rådgivning og vejledning' på regler-og-vejledning."
+ },
+ "kommunalt-1": {
+  "registry_fejl": [
+   "kilde-byg-og-miljoe: note siger, at KOMBIT driver portalen, og at KL-kanten er fjernet; Københavns Kommunes BOM-FAQ skriver 'Platformen administreres af KL'. Uafklaret, kanter bør tjekkes.",
+   "kilde-byg-og-miljoe: LOV nr. 1284 af 15/12/2026 ændrer byggeloven fra 1/1/2027 (byggeskadeforsikringen udfases; rører ikke § 16).",
+   "plan-klimatilpasning: note og gamle værdier bygger på L 22 og udkast (PlanAssist/Lovguiden); om L 22 er vedtaget, er ikke efterprøvet. Skal opdateres, når nye regler træder i kraft, forventet 1/1/2027.",
+   "plan-kommuneplan: hjemmel (verificeret) indeholder 'L 22 ... ikke vedtaget pr. 28/10/2026', som er lovforslag og forældet tekst.",
+   "kilde-dk-jord: LOV/LBK-henvisningen var forældet (LBK 282/2017); gældende jordforureningslov er LBK nr. 964 af 19/10/2026. Noten nævner Ministeriet for Natur og Dyrevelfærd som portalpartner, BEK 658/2014 nævner Miljøministeriet."
+  ],
+  "problemer": "Ingen blokerende. rn.dk-PDF'en (Klagevejledning til Råstofplan 2024) kunne ikke længere hentes, så navneeksemplet bygger på et Region Hovedstaden-notat. Citatet for bygogmiljoe.dk er sidens indlæsningstekst (siden er en JavaScript-app), så en streng kontrollant kan give 'delvist'. Citatet for lokalitetsnummeret stammer fra en attest, der ligger hos Tønder Kommune, ikke på miljoeportal.dk."
+ },
+ "miljoe-1": {
+  "registry_fejl": [
+   "naevn-miljoemaerkenaevnet: ministerium min-miljoe ser forældet ud. Årsberetningen 2025 (PDF linket fra miljomaerkning.dk) siger, at miljømærkerne med kgl. res. 3. juni er flyttet fra Miljøstyrelsen til Energistyrelsen under klima-, energi- og forsyningsministeren. Kontrollér også ressortansvar-kanten. Verificeret hjemmel nævner stadig miljøministeren, som er BEK 1277/2021's ordlyd.",
+   "sty-kystdirektoratet: den verificerede url på kyst.dk omdirigerer (301) til mst.dk/erhverv/kyster-og-klimatilpasning/...; målet svarede 404 i mit HEAD-kald. kyst.dk/media-PDF'erne i dokumenttyper og identifikatorer er døde.",
+   "sty-kystdirektoratet: noten og hjemmel siger, at delegationsbekendtgørelsen ikke er fundet, men BEK 580/2013 om Kystdirektoratets opgaver og beføjelser står som Valid (ændret ved BEK 797/2016), Retsinformations ministerium Miljøministeriet. BEK 580 § 1 kalder direktoratet en styrelse under Transportministeriet, så teksten er organisatorisk forældet.",
+   "plan-jordforurening-indsatsplaner: den verificerede url (rn.dk, Indsatsplan 2022 PDF) giver nu 302 til /Forside/Fejl/404.",
+   "lov-miljoevurderingsloven: identifikatorer.senere_aendringer har BEK 1375/2025, som Retsinformation markerer historisk. Listen over afledte forskrifter viser nyere bekendtgørelser fra december 2026 (bl.a. BEK 1341/2026 og 1439/2026), så noten om BEK 1608/2024 bør efterses."
+  ],
+  "problemer": "echa.europa.eu og chesar.echa.europa.eu svarer 403 (både værktøj og WebFetch); eur-lex gav ingen tekst, så eu-echa.identifikatorer står. populate.py tekst melder 'død' for flere kyst.dk- og mst.dk-adresser. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-miljoe-1.json, .status.json og .review.json (samme sti og præfiks). check gav OK, og alle citater blev genfundet. Dommen (.dom.json) er ikke kørt."
+ },
+ "miljoe-natur": {
+  "registry_fejl": [
+   "lov-havmiljoeloven: noten ('URL er ændringsloven 2025') er forkert; URL'en er LBK nr. 147 af 19/02/2024, som Retsinformation viser som gældende, ministerium Miljøministeriet.",
+   "lov-havstrategiloven: noten om uverificeret ressort er forældet; Retsinformation angiver Miljøministeriet for LBK 123/2024.",
+   "lov-jagtloven: noten ('Nyere LBK kan findes', ressort 'sandsynligvis') er forældet; LBK 639/2023 er gældende, ministerium Ministeriet for Natur og Dyrevelfærd.",
+   "lov-havmiljoeloven og lov-jagtloven: identifikatorer-rettelsen indeholder ikke senere_aendringer og aendringer_kontrolleret. Sørg for, at apply ikke sletter dem (ikke undersøgt)."
+  ],
+  "problemer": "Ingen værktøjsfejl. 'aendret' er sat til false for de to lov-hjemler, hvor beskrivende tekst er erstattet af 'ikke relevant' efter briefens format; vurderer dommerne det som lavere sikkerhed, afvises rettelsen. Grundloven § 14 er ikke citeret for bindende-værdien på kongelig resolution; den bygger kun på BEK 514/2026's 'fastsat følgende bestemmelser'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-miljoe-natur.json, .status.json og .review.json."
+ },
+ "natur-vand-kyst": {
+  "registry_fejl": [
+   "plan-vandomraadeplaner: kilden https://sgavmst.dk/media/vlidiqp0/vandomraadeplanerne-2021-2027-efter-genbesoeget.pdf giver nu 404; den står også i kilder for det verificerede felt dokumenttyper.",
+   "plan-vandomraadeplaner: hjemmel nævner BEK 1667/2025; bekendtgørelserne om miljømål og indsatsprogrammer BEK 1668, 1669 og 1670 af 08/12/2025 kan mangle som noder eller kanter (1668 og 1669 bekræftet Valid; 1670 kun set i det lokale katalog).",
+   "bek-oversvoemmelsesrisiko: note/ministerium bør tjekkes. Retsinformation viser Miljøministeriet, status Valid, og henviser nu til kystbeskyttelsesloven LBK 245/2025 (ikke LBK 15/2016).",
+   "eu-dir-2008-105: direktivet er ændret (konsolideret version 10/05/2026 på EUR-Lex); noden bør have en note om ændringsretsakten, som jeg ikke har slået op."
+  ],
+  "problemer": "populate.py afviser citater under 20 tegn (ét rettet før review). Ingen øvrige problemer. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-natur-vand-kyst.{json,status.json,review.json}"
+ },
+ "retspleje-1": {
+  "registry_fejl": [
+   "dom-den-saerlige-klageret, dom-soe-og-handelsretten, dom-tinglysningsretten, naevn-advokatnaevnet, kilde-advokatnaevnet-afgoerelser: de allerede verificerede felter (hjemmel, dokumenttyper) kilder til LBK 1298/2025, som er historisk fra 16/12/2026. Gældende retsplejelov er LBK 1330 af 15/12/2026 (https://www.retsinformation.dk/eli/lta/2026/1330). Det gælder formentlig alle noder og kanter med retsplejeloven som kilde; den lokale katalog viser stadig 1298 som gældende.",
+   "kilde-advokatnaevnet-afgoerelser: note siger, at adgang og nummersystem ikke er belagt. Siderne /afgorelser/2025/ og /2026/ viste ingen afgørelser i den hentede HTML. Nævnet har desuden en praksissamling (/advokatnaevnets-praksissamling/) og årsberetninger (/advokatnaevnets-arbejde/aarsberetninger/), som noden ikke beskriver.",
+   "naevn-advokatnaevnet: note henviser til BEK 1630/2024. Den er gældende, men dens indledning henviser til den ældre LBK 1160/2024.",
+   "kilde-indsamlingsnaevnets-afgoerelser: navn siger Civilstyrelsens hjemmeside, men de fulde afgørelser ligger på Retsinformation (eli/retsinfo/...), som siden linker til."
+  ],
+  "problemer": "domstol.dk svarede 403 på curl og WebFetch (forsider, sitemap, robots.txt), og populate.py tekst fik intet indhold fra domstol.dk-adresser. Jeg omgik det ikke, så de tre domstoles url og sagsnummersystem står uændret. domsdatabasen.dk og tinglysning.dk giver ingen tekst uden JavaScript. Sessionens delte websøgebudget (200) blev opbrugt: 2 af mine 4 kald gav intet resultat. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-retspleje-1.json, .status.json og .review.json."
+ },
+ "plan-kultur-kommunalt": {
+  "registry_fejl": [
+   "bek-vd-opgaver: Retsinformation viser BEK 845/2025 som historisk, men efterfølgeren BEK 1181 af 02/12/2026 (§ 40) træder først i kraft 1/1/2027. 845 gælder derfor i dag; skift til 1181 fra 2027. Navn og note bør følge med.",
+   "lov-masteloven: LBK 420/2021 står som historisk, men lov nr. 1274 af 15/12/2026 (§ 51) ophæver masteloven pr. 1/1/2027, så loven gælder i dag. Sæt status ophævet fra 2027.",
+   "lov-masteloven: ministerium er 'ingen' og noten siger uafklaret ressort, men Retsinformations ministeriefelt for LBK 420/2021 er Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "lov-privatvejsloven: noten 'gældende LBK-nummer er ikke set' er forældet (LBK 1050/2024). Den gamle hjemmel-tekst sagde klage til Vejdirektoratet efter § 87; LBK 1050 § 87 siger transportministeren. Ændringen ved lov 753/2025 og delegationen er ikke kontrolleret.",
+   "vejl-udstykningskontrol: PDF'en (ajourført 16/6/2021) knytter sig til BEK nr. 1447 af 29/11/2018. Lokalkataloget viser BEK 601/2025 som gældende udstykningskontrolbekendtgørelse, så vejledningen er sandsynligvis forældet.",
+   "vejl-save: noten 'Kun sekundære kilder er fundet' er forældet; url er SLKS' egen PDF.",
+   "naevn-ekspropriationskommissionerne: url dækker kun Det Jyske Kommissariat; kommissariatet for Øerne er ikke undersøgt."
+  ],
+  "problemer": "WebSearch-budgettet (200 pr. tur, delt) var opbrugt: begge kald blev afvist. Jeg fandt i stedet siderne ved at følge links med curl og tekst-værktøjet. trm.dk viderestiller til www.bltm.dk. Briefens regel om historiske dokumenter rammer forkert for BEK 845/2025 og masteloven, som gælder til 31/12/2026; jeg har fulgt reglen og sat dem til staar. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-kultur-kommunalt.{json,status.json,review.json}"
+ },
+ "skat-3": {
+  "registry_fejl": [
+   "tilsyn-it-tilsynet: note siger 'Eget website ikke fundet', men url er https://www.itti.dk/.",
+   "tilsyn-it-tilsynet: itti.dk/om-it-tilsynet/organisering siger stadig 'hører under Skatteministeriet' (ældre navn); registry har min-skat-og-vaekst.",
+   "sty-skattestyrelsen: dokumenttypen 'afgørelse' mangler i feltet, fordi den ikke blev citeret. Noten siger førsteinstans, så listen er ufuldstændig.",
+   "sty-toldstyrelsen, sty-udviklings-og-forenklingsstyrelsen, sty-skattestyrelsen, sty-spillemyndigheden: identifikatorer er kun SE-, EAN-, CVR- eller SKM-numre; dokumentnummerering for Toldstyrelsen, UFST og Spillemyndigheden er ikke fundet.",
+   "sty-spillemyndigheden: afgørelsers 'bindende' er sat til ukendt, da ingen citat viser det."
+  ],
+  "problemer": "Both WebSearch calls were refused because the shared search budget (200) was used up, so no web search was done. Spillemyndigheden's lists and several publication pages load by JavaScript and show only 'Henter data...'. One fetch broke the rule against guessed addresses: info.skat.dk/data.aspx?oid=1948686 returned nothing and was not used. All 23 quotes were refound by the review step; the blind judges have not run."
+ },
+ "plan-2": {
+  "registry_fejl": [
+   "sty-geodatastyrelsen: hjemmel (markeret verificeret) bygger på BEK 987/2024, som er historisk. Gældende er BEK 1791 af 29/12/2025 (https://www.retsinformation.dk/eli/lta/2025/1791), som ophæver den.",
+   "vejl-miljoevurdering-planer: url (markeret verificeret, mim.dk-PDF) giver HTTP 404. Gældende dokument er VEJ 9094 af 21/02/2024 (https://www.retsinformation.dk/eli/retsinfo/2024/9094).",
+   "vejl-miljoevurdering-planer: note siger, at afsender og år ikke er set. For VEJ 9094 viser Retsinformation 2024 og Ministeriet for Natur og Dyrevelfærd; journalnummeret er Miljøministeriets.",
+   "vejl-lokalplaner-og-kulturarv: note siger, at titlen er udledt af URL'en. Guidens forside (.../lokalplaner-og-kulturarv-en-guide/) bekræfter titlen og viser 'Opdateret 23. juli 2019'.",
+   "sty-vurderingsstyrelsen: BBR-overdragelsen pr. 1/11/2026 stod i hjemmel-feltet med en pressemeddelelse som kilde. Den er udeladt af den nye hjemmel og står allerede i note."
+  ],
+  "problemer": "WebSearch-budgettet for hele turen (200, delt mellem agenterne) var opbrugt efter mine 3 udførte søgninger; 2 yderligere kald blev afvist. ft.dk og eu.dk gav 403. Derfor står sty-vurderingsstyrelsen.identifikatorer: et søgeuddrag viste 'Vores sagsnr. 25-3117386', men jeg har ikke åbnet en officiel side, der viser det. Ikke undersøgt: om der findes en nyere udgave af oversigten over nationale interesser end 1. oktober 2025. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-2.json, .status.json og .review.json."
+ },
+ "retspleje-2": {
+  "registry_fejl": [
+   "org-advokatsamfundet: hjemmel (verificeret) bygger på LBK 1298/2025, der er historisk siden 16/12/2026; gældende retsplejelov er LBK 1330 af 15/12/2026",
+   "raad-advokatraadet: hjemmel og dokumenttyper bygger på historisk LBK 1298/2025; gældende er LBK 1330/2026",
+   "raad-dommerudnaevnelsesraadet: dokumenttyper (verificeret) bygger på historisk LBK 1298/2025; gældende er LBK 1330/2026",
+   "raad-retslaegeraadet: note og ministerium 'ingen': Civilstyrelsens side om årsberetninger skriver, at rådet siden 2014 har hørt under Civilstyrelsen; det kan bære en ressort- eller sekretariatsoplysning (ikke vurderet)"
+  ],
+  "problemer": "WebSearch-kvoten for hele kørslen var opbrugt: 3 forsøg blev afvist, og ingen søgning blev udført, så dybdekravets to websøgninger er ikke opfyldt for felterne, der står. domstol.dk svarede 403 (botværn), så Dommerudnævnelsesrådets url og redegørelser er ikke set. Årsberetnings-PDF'erne fra Civilstyrelsen kunne ikke læses. raad-advokatraadet.identifikatorer hviler på ét høringssvar fra 2016, så formatet er ikke bekræftet for nyere svar. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-retspleje-2.json, .status.json og .review.json."
+ },
+ "social": {
+  "registry_fejl": [
+   "naevn-socialfaglige-naevn-magtanvendelse: note siger, at klageadgangen ikke er afklaret; https://familieretshuset.dk/emner/det-socialfaglige-naevn/ siger, at der klages til Ankestyrelsen inden fire uger. Tjek hul og klageinstans-kant fra sty-ankestyrelsen.",
+   "org-dukh: note siger, at tilskudsgiver ikke er belagt; servicelovens § 180 og barnets lov § 201 siger, at staten afholder udgifterne til den uvildige konsulentfunktion. CVR 26643058 står på dukh.dk.",
+   "naevn-boerne-og-ungeudvalg: note og hjemmel bygger kun på barnets lov; den oprettende bestemmelse er retssikkerhedslovens § 18 (LBK 680/2026). Tjek om der mangler en hjemmel_for-kant fra retssikkerhedsloven."
+  ],
+  "problemer": "WebSearch var ikke tilgængelig: det delte loft på 200 kald var brugt op, så mine to forsøg blev afvist, og websøgningstrinnet i dybdekravet er sprunget over for alle 8 'staar'-felter. Nogle sider blev hentet med curl for at læse deres egne links. https://dukh.dk omdirigerer til www.dukh.dk, som også skal på værtslisten. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-social.json, .status.json og .review.json."
+ },
+ "skat-1": {
+  "registry_fejl": [
+   "kilde-afgoerelsesdatabasen: navnet siger kun Landsskatterettens afgørelser, men info.skat.dk (oid=2927) beskriver databasen som 'For Landskatteretten og Skatterådet'.",
+   "kilde-afgoerelsesdatabasen: feltet url (sandsynlig) kan ikke løftes, fordi siden er en JavaScript-skal uden tekst.",
+   "kilde-skm-databasen: den gamle identifikatorer-værdi nævner endelserne .HR og .SANST, som ikke er set på de åbnede sider. De er udeladt i rettelsen; det er ikke vist, at de er forkerte.",
+   "kilde-spillemyndigheden-afgoerelser: spilleloven (LBK 1182/2025) har en ændringslov af 15/12/2026 og hvidvaskloven (LBK 433/2026) en af 08/09/2026. Det er ikke kontrolleret, om de ændrer § 63 a eller § 68, eller hvornår de træder i kraft."
+  ],
+  "problemer": "WebSearch var opbrugt (fælles loft på 200 kald); mine to forsøg blev ikke udført, så de felter, der står, er ikke søgt på nettet. $TMPDIR deles mellem agenterne: en anden agent overskrev mit hjælpescript, så jeg flyttede til en egen undermappe. rss.skat.dk fejler på TLS-certifikatet. Spillemyndighedens afgørelsesliste og afgoerelsesdatabasen.dk kræver JavaScript. Alle citater blev genfundet. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ (2026-12-23-felter-skat-1.json, .status.json, .review.json)."
+ },
+ "skat-2": {
+  "registry_fejl": [
+   "naevn-vurderingsankenaevn: dokumenttyper har 'bindende', men hverken skatteforvaltningsloven (LBK 1228/2025), BEK 2289/2021, BEK 2372/2021 eller ankenævnssiderne gav en ordret bestemmelse om bindende virkning."
+  ],
+  "problemer": "WebSearch blev afvist, fordi turens fælles budget på 200 kald var brugt (3 forsøg, 0 udførte søgninger). De to 'Findes ikke' for Administrations- og Servicestyrelsen bygger derfor kun på adst.dk og de gennemsete info.skat.dk-sider, uden websøgning. rss.skat.dk fejlede på TLS-certifikatet og blev ikke brugt. Dokumenttyperne for Gældsstyrelsen og Motorstyrelsen har kun den type, der er set på en side, og er næppe udtømmende. Kontrollantdom (.dom.json) er ikke kørt. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-skat-2.json, .status.json og .review.json."
+ },
+ "udlaendinge-1": {
+  "registry_fejl": [
+   "kilde-fln-baggrundsmateriale, kilde-fln-beretninger: forretningsordenen (bek-forretningsorden-flygtningenaevnet, §§ 16 og 25-26) giver hjemlen; eventuelle hjemmel_for-kanter er ikke kontrolleret eller tilføjet.",
+   "kilde-udln-aarsberetninger: tilsvarende hjemler bek-forretningsorden-udlaendingenaevnet § 21 beretningen; kant ikke kontrolleret eller tilføjet."
+  ],
+  "problemer": "WebSearch kunne ikke bruges: turens fælles budget på 200 kald var opbrugt (2 forsøg afvist, 0 søgninger udført). De to 'Findes ikke'-felter på kilde-nyidanmark bygger derfor kun på nyidanmark.dk's egne sider og et træfløst opslag i udlændingeloven (LBK 2026/953); bekendtgørelser er ikke gennemsøgt, og websøgningen fra brief'ens dybdekrav mangler. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-udlaendinge-1.json, .status.json og .review.json."
+ },
+ "soefart": {
+  "registry_fejl": [
+   "sty-skibsregistrator: kant mangler. Søloven (LBK 776/2025) § 43 lader skibsregistrators afgørelser indbringes for landsretten inden 14 dage (domstolsproevelse dom-landsretterne -> sty-skibsregistrator).",
+   "sty-den-maritime-havarikommission: LOV 457/2011 § 11, stk. 2 giver klage over § 9-afgørelser til Ankenævnet for Søfartsforhold. Ingen klageinstans-kant fra naevn-ankenaevnet-for-soefartsforhold fundet i registry'et.",
+   "kilde-meddelelser-fra-soefartsstyrelsen: url peger kun på del B (BEK 1512/2016), ikke på serien. Meddelelser A (BEK 1246/2009), E (1459/2010) og F (1460/2010) står som Valid.",
+   "raad-skibstilsynsraadet: forretningsordenen BEK nr. 883 af 1996 (Valid) findes og er linket fra Søfartsstyrelsens råds-side; den er ikke nævnt på noden.",
+   "sty-skibsregistrator: type 'styrelse' passer dårligt; noden er ifølge sin egen note en funktion."
+  ],
+  "problemer": "WebSearch gav intet: turens fælles kvote på 200 kald var opbrugt, så alle 4 forsøg blev afvist. HFAV's hjemmeside og en serieside for Meddelelser er derfor ikke søgt på nettet. Feltet url står på de to og på skibsregistrator. dmaib.dk's rapportlister indlæses med JavaScript, så nyere rapporters nummerering er ikke belagt. 'findes_ikke' er kun Skibstilsynsrådets identifikatorer. Filer i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/: 2026-12-23-felter-soefart.json, .status.json og .review.json. check gav OK, og alle 33 citater blev genfundet. Intet apply og ingen commit."
+ },
+ "sundhed-2": {
+  "registry_fejl": [
+   "naevn-abortnaevnet: den verificerede dokumenttyper mangler årsberetningen (BEK 552/2025 § 20: offentliggøres på Styrelsen for Patientklagers hjemmeside)",
+   "naevn-tvangsbehandlingsnaevnet: den gamle hjemmeltekst lod alle afgørelser kunne indbringes for retten; § 16 d gælder kun tvangsindlæggelse, tilbageholdelse og tilbageførsel (rettet i fundet)",
+   "naevn-ankenaevnet-for-patienterstatningen: note nævner kun forretningsorden BEK 921/2024; den er ændret ved BEK 916/2026",
+   "naevn-det-psykiatriske-ankenaevn: note mangler ændringsbekendtgørelse BEK 336/2026 til BEK 1076/2019 (i kraft 1. marts 2026)",
+   "naevn-det-psykiatriske-patientklagenaevn: BEK 171/2023 har senere ændringsbekendtgørelser (bl.a. 2025/1049 og 2026/335, 614, 628, 744); notens udsagn om 'Nævnenes Hus' bør kontrolleres mod dem, det er ikke gjort her"
+  ],
+  "problemer": "WebSearch var opbrugt (fælles loft på 200 pr. tur); to kald blev afvist, og intet er søgt. De tre 'staar' (identifikatorer for Ankenævnet for Patienterstatningen, Det Psykiatriske Patientklagenævn og Tvangsbehandlingsnævnet) bygger derfor kun på stpk.dk, sitemap og retskilder, ikke på websøgning; det er 'ikke fundet', ikke 'findes ikke'. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-sundhed-2.json, .status.json og .review.json."
+ },
+ "strafferet-politi-2": {
+  "registry_fejl": [
+   "sty-politiklagemyndigheden, sty-politikredsene, sty-rigspolitiet, sty-statsadvokaterne, tilsyn-bevismiddeltilsynet: de verificerede hjemmel- og dokumenttyper-felter citerer retsplejeloven som LBK 1298/2025, der er historisk fra 16/12/2026. Gældende er LBK nr. 1330 af 15/12/2026 (https://www.retsinformation.dk/eli/lta/2026/1330).",
+   "sty-statsadvokaterne: noten siger 'Regionale statsadvokater', men anklagemyndigheden.dk viser tre statsadvokaturer (Viborg, København, Særlig Kriminalitet), hvoraf den sidste er sagsområdebaseret.",
+   "kilde-rigsadvokatmeddelelsen og sty-politikredsene: 'bindende' er i mine rettelser sat til ukendt (før 'blandet' og 'bindende'), fordi intet citat siger det. Overvej det før apply."
+  ],
+  "problemer": "WebSearch-budgettet (200 pr. tur, fælles for alle agenter) var opbrugt: alle 3 kald blev afvist uden resultat. De 3 'staar'-felter (identifikatorer for politikredsene, statsadvokaterne og Bevismiddeltilsynet) bygger derfor kun på navigation på officielle sider og det lokale katalog og kan være værd at prøve igen. Et citat med 'Rigspolitiet, j.nr.' blev ikke genfundet af review (siden har et bogstaveligt \\n foran) og er erstattet af et andet ordret udsnit. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-strafferet-politi-2.{json,status.json,review.json}"
+ },
+ "udlaendinge-2": {
+  "registry_fejl": [
+   "naevn-udlaendingenaevnet: note siger 'Sekretariat i Hjemrejsestyrelsen'. BEK 248/2026 § 25 siger, at Udlændingestyrelsen yder sekretariatsbistanden, når Hjemrejsestyrelsen har truffet afgørelse i 1. instans.",
+   "sty-hjemrejsestyrelsen: samme forbehold mangler i noten om Udlændingenævnets sekretariat. LBK 1014/2024 har desuden senere ændringslove (bl.a. 726, 766 og 767 af 2026), som ikke er gennemgået her."
+  ],
+  "problemer": "WebSearch var utilgængelig, fordi turens fælles kvote på 200 kald var brugt: to forsøg blev afvist, ingen søgninger blev udført. De fem 'Findes ikke' (identifikatorer) hviler derfor på de officielle sider og retsakter alene, uden websøgning. udln.dk's praksisliste hentes af JavaScript; jeg brugte ét POST-kald til den API-rute, som sidens eget script angiver (/umbraco/api/DynamicListSearchApi/search), for at finde resumésiderne. Alle citater blev genfundet. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-udlaendinge-2.json, .status.json og .review.json."
+ },
+ "transport-1": {
+  "registry_fejl": [
+   "kilde-trafikstyrelsen-bl-bj: BEK 169/2026, som note, adgang og dokumenttyper bygger på, ophæves 1/1-2027 af BEK 1182/2026 (§ 30). I BEK 1182 står BJ i § 19 og BL i § 20. Retsinformation viser allerede 169 som Historic (7/12-2026). Noden skal opdateres efter 1/1.",
+   "kilde-trafikstyrelsen-bl-bj: BEK 906/2026 (i kraft 23/10-2026) ændrede BEK 169/2026 med et kapitel 4 a om minkloven; det nævnes ikke på noden.",
+   "kilde-abtm-afgoerelser: ankenævnets vedtægter og Om os-side henviser stadig til den gamle lov nr. 456 af 2003 om forbrugerklager som oprettelsesgrundlag. Forbrugerklageloven (LOV 524/2015) er gældende.",
+   "kilde-havarikommissionen-undersoegelsesresultater: dokumenttypernes 'vejledende' havde intet belæg; rettet til 'ukendt'.",
+   "kilde-jernbanenaevnet-afgoerelser: adgang har kun sikkerhed sandsynlig. Årsberetning 2025 ligger som PDF på cdn.trafikstyrelsen.dk, og filnavnet indeholder 'udkast-med-grafik', så det bør kontrolleres, at det er den endelige udgave. naevn-jernbanenaevnet har adgang 'ukendt'."
+  ],
+  "problemer": "Alle 14 felter er rettet, og alle citater blev genfundet. 11 ændret i indhold; de 3 url-felter er uændrede. WebSearch: 1 forsøg blev afvist, fordi den fælles søgekvote var brugt op, så 0 søgninger blev udført. Retsinformation viser BEK 169/2026 som Historic, selv om afløseren først træder i kraft 1/1-2027. Jeg har behandlet 169 som gældende i dag, mod briefets Historic-regel, så orkestratoren bør tage stilling. ABTM-kildens hjemmel er privatretlige vedtægter (§ 29), ikke en lovbestemmelse. Havarikommissionens hjemmel nævner § 142, stk. 3; jernbanelovens § 81 er ikke citeret. j.nr.-eksemplet for Jernbanenævnet stammer fra årsberetningen og ikke fra en afgørelsesside, fordi listen kun vises med JavaScript. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-transport-1.json, .status.json og .review.json."
+ },
+ "sundhed-3": {
+  "registry_fejl": [
+   "sty-sundhedsdatastyrelsen: styrelsen ophører som selvstændig organisation pr. 31/12/2026, og Digital Sundhed Danmark etableres 1/1/2027 (styrelsens egen side). status og navn/efterfølger skal opdateres. Siden https://sundhedsdatastyrelsen.dk/om-os/organisation/digital-sundhed-danmark siger, at enkelte myndighedsopgaver bliver i ministeriets koncern.",
+   "sty-sundhedsdatastyrelsen: lov nr. 1760 af 29/12/2025 § 2 ændrer Sundhedsdatastyrelsen til Digital Sundhed Danmark i apotekerlovens § 11 (ikrafttræden 1/1/2026). Noten om, at styrelsen er registerholder for Lægemiddelstatistikregisteret, er derfor formentlig forældet. BEK 2135/2020 nævner stadig styrelsen.",
+   "sty-sundhedsstyrelsen: noten henviser til LBK 275/2025, som er historisk. Gældende sundhedslov er LBK 896 af 05/10/2026, og § 212 omfatter nu også ældreområdet under ældreministeren. Kanter eller noter, der bygger på LBK 275/2025, bør tjekkes.",
+   "sty-styrelsen-for-patientklager: dokumenttyper havde 'bindende' og 'vejledende' uden citat; sat til ukendt.",
+   "raad-laegemiddelnaevnet: noten siger, at egen side ikke er åbnet. Den findes på https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/."
+  ],
+  "problemer": "WebSearch-budgettet for hele turen (200 kald) var opbrugt: begge mine kald blev afvist, så trin 5 i dybdekravet er ikke udført for nogen 'staar'. sst.dk svarede HTTP 429 (Sundhedsstyrelsens url og identifikatorer står). Afgørelsesarkiverne hos Patienterstatningen og STPK viste ingen afgørelser uden JavaScript. Ændringslovene til lægemiddelloven er ikke gennemgået for ændringer i §§ 8, 44, 96 og 103 c."
+ },
+ "undervisning": {
+  "registry_fejl": [
+   "naevn-ankenaevn-oplaeringsvirksomheder: note siger 'Ingen egen hjemmeside fundet', men noden har en verificeret url på naevneneshus.dk.",
+   "naevn-ankenaevn-oplaeringsvirksomheder: nævnets vejledningsside siger 'Nævnets afgørelser kan indbringes for domstolene'; tjek om noden eller kanterne mangler det.",
+   "naevn-ankenaevnet-for-su: ast.dk siger, at nævnet behandler klager fra Uddannelses- og Forskningsstyrelsen, Udbetaling Danmark og STUK; tjek at klageinstans-kanterne findes (kanter ikke gennemgået).",
+   "naevn-ankenaevnet-for-su: BEK 1272/2013 § 3 nævner Styrelsen for Forskning og Innovation som sekretariat, mens ast.dk viser Ankestyrelsens adresse; bekendtgørelsens sekretariatsangivelse er formentlig forældet.",
+   "kilde-k-meddelelser-specialundervisning: nævnets forside linker nu til /naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet; den verificerede url (meddelelser-om-praksis-...) svarer stadig.",
+   "naevn-klagenaevnet-specialundervisning: BEK 998/2014 § 16 pålægger en årlig rapport, offentliggjort på nævnets hjemmeside; dokumenttypen står ikke på noden."
+  ],
+  "problemer": "WebSearch-budgettet for turen (200 kald, delt mellem alle agenter) var opbrugt, så mit ene kald gav intet resultat. De fire 'staar'-felter er derfor ikke prøvet med to websøgninger, som briefet kræver; de bygger kun på de officielle sider og forskrifter, jeg selv åbnede. Sagsnummer-eksemplet for Ankenævnet vedrørende Oplæringsvirksomheder er fra 2014 (gammelt navn), fordi årsberetningerne for 2024 og 2025 ikke viste numre i mine søgninger i teksten. Filerne ligger i /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/ som 2026-12-23-felter-undervisning.json, .status.json og .review.json."
+ },
+ "plan-1": {
+  "registry_fejl": [
+   "bek-matrikel, bek-udstykningskontrol: bemyndigelsen i BEK 987/2024 står i begge præambler, men registry angiver den afløst af BEK 1791/2025. Noden bek-matrikels note 'Retsinformation-teksten er ikke set' er forældet.",
+   "naevn-landinspektoernaevnet: Geodatastyrelsens side siger, at nævnet er nedsat af miljøministeren. Det er lovens gamle ordlyd, og ressortet er efter registry nu klima-, energi- og forsyningsministeriet.",
+   "org-praktiserende-landinspektoerer: BEK 63 af 18/01/2016 om beskikkelse som landinspektør er gældende ifølge Retsinformation og er en mulig manglende node og hjemmel_for-kant fra landinspektørloven.",
+   "naevn-taksationsmyndighederne: BEK 1413/2015 har hjemmel i den gamle vejlov (lov nr. 1520 af 27/12/2014). Vejloven LBK 435/2024 er senest ændret ved LOV 1274 af 15/12/2026 § 53, som ikke er læst. Hjemmelsteksten siger 'senere ændret bl.a. ved LOV 1787/2025'.",
+   "naevn-taksationsmyndighederne: taksationsmyndigheden.dk, som optræder andetsteds i projektet, er VE-lovens værditabsorgan og må ikke bruges som url for denne node.",
+   "org-statsanerkendte-museer: noten henviser til museumslovens §§ 25/27 ud fra ældre kommunale dokumenter. Paragrafferne er nu bekræftet i LBK 1017/2025 (ændret ved LOV 1747/2025 § 24, der ikke rører dem). Statsanerkendelse gives af Museumsnævnet (§ 13), og der mangler muligvis en kant."
+  ],
+  "problemer": "WebSearch-budgettet for hele turen (200) var brugt op, så alle fire søgninger blev afvist og ingen websøgning blev udført. Søgetrinnet i dybdekravet mangler derfor for felterne med 'staar', især naevn-taksationsmyndighederne url, som bør søges igen. Vejdirektoratets forside gav ingen brugbare links, fordi den tilsyneladende bygges med JavaScript. Filer: /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-plan-1.json (med .status.json og .review.json). check giver OK, og alle citater blev genfundet. Ingen apply eller commit."
+ },
+ "strafferet-politi-1": {
+  "registry_fejl": [
+   "naevn-ungdomskriminalitetsnaevnet: hjemmel/dokumenttyper cite LOV 1705/2018 (eli/lta/2018/1705); current version is LBK 1492 af 17/12/2026. Also check the lov node for this act, if there is one.",
+   "naevn-ungdomskriminalitetsnaevnet: § 1 in LBK 1492/2026 names 'et ungetilsyn' where LOV 1705/2018 said 'en ungekriminalforsorg'; node and edge texts using the old term may be outdated.",
+   "sty-danmarks-faengsler: note says Straffuldbyrdelsesloven is LBK 201/2023 and dokumenttyper is sourced to eli/lta/2023/201; the node's hjemmel already cites the newer LBK 982/2026.",
+   "Retsplejeloven: LBK 1298/2025 is Historic since 2026-12-16; current is LBK 1330 af 15/12/2026. Nodes and edges citing 1298 need updating.",
+   "kilde-vidensbasen: adgang, opdatering and url rest on a FAQ PDF dated 20 November 2019; anklagemyndigheden.dk/forside/vidensbasen/ is a current official page."
+  ],
+  "problemer": "WebSearch budget for the turn was already used up: 2 calls attempted, none performed. ungdomskriminalitetsnaevnet.dk (with and without www) did not answer, so url stays open. populate.py tekst reports 'ukendt: 0 træf' for an unreachable page, which is easy to mistake for a page with no match. Claims were not judged by a blind reviewer yet. Files are in /home/jsg/.t3/worktrees/br18/t3-470b1547-0552d078007abcb8/legoleze/raw/populate/2026-12-23-felter-strafferet-politi-1{.json,.status.json,.review.json}."
+ },
+ "transport-2": {
+  "registry_fejl": [
+   "sty-trafikstyrelsen: BEK 169/2026 (kilde i hjemmel og dokumenttyper) står Historic på Retsinformation, men ophæves først 1/1 2027 af BEK 1182/2026. Efter 1/1 skal felterne og noten flyttes til BEK 1182, hvor paragrafnumrene er forskudt (BL/BJ i §§ 19-20).",
+   "sty-trafikstyrelsen: noten om, at BEK stadig siger 'Transportministeriet', forældes 1/1 2027 (BEK 1182 § 1 siger By-, Land- og Transportministeriet).",
+   "org-ankenaevnet-for-bus-tog-og-metro: noten 'godkendelse efter forbrugerklageloven er ikke belagt' er forældet. abtm.dk/om-os viser godkendelse af erhvervsministeren og optagelse på ATB-listen.",
+   "org-sund-og-baelt-holding: noten nævner ikke afgørelser om vejafgift (LBK 647/2025) eller delegationen efter vejloven kap. 2 a (BEK 45/2023). Kanter for disse bør kontrolleres."
+  ],
+  "problemer": "WebSearch-kvoten (200 pr. tur, delt) var opbrugt: 2 kald blev afvist, så trin 5 (to søgninger) er ikke udført for det felt, der står som staar. populate.py tekst/grep med brede kontekstmønstre fejler i ugrep ('exceeds complexity limits'). Årsrapport-PDF hos Havarikommissionen kræver cdn.havarikommissionen.dk, som hosts-kommandoen ikke viser. Kontrollantens dom er ikke kørt; to vurderinger kan blive udfordret: Havarikommissionens 'vejledende' (citatet siger kun 'anbefalinger') og Trafikstyrelsens 'bindende' på BL, BJ og afgørelser (citaterne siger ikke ordet)."
+ }
+}

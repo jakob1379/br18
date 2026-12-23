@@ -1,0 +1,121 @@
+[
+ {
+  "node": "kilde-dmaib-rapporter",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; lov 457/2011 § 6."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen officiel serieside fundet hos Søfartsstyrelsen (regler-, cirkulære- og publikationssider åbnet; WebSearch opbrugt). Nuværende adresse er kun del B."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Citerede BEK 472/2026, som ikke er en Meddelelse; ældre C udeladt uden belæg."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt."
+ },
+ {
+  "node": "kilde-soefartsstyrelsen-regler",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; kundgørelsesbekendtgørelsen."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; kun journalnummer uden eksempel, ingen afgørelsesportal fundet."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet link i lov, BEK 1357/2018 eller Søfartsstyrelsens sider; WebSearch opbrugt. Adresse gættes ikke."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen nummerserie i lov 389/2020 eller BEK 1357/2018; rådets eget websted ikke åbnet."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; årlig beretning efter BEK 1357/2018 § 3."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken lovens § 26 eller siden om råd, nævn og udvalg viser en nummerserie; rådet har ingen egen side."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede regler om udvælgelse efter § 27, stk. 1."
+ },
+ {
+  "node": "sty-den-maritime-havarikommission",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer på ældre rapport. Nyere rapporters nummerering ikke belagt."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen egen side; Søfartsstyrelsens registreringssider og shipregistration.dma.dk præsenterer ikke skibsregistrator."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; skibsblad og kendingsbogstaver."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; afgørelser og attester."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; journalnummer."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Cirkulærers vejledende karakter var ubelagt (nu ukendt); vejledning manglede."
+ }
+]

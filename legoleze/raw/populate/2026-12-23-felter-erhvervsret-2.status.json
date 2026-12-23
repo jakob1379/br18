@@ -1,0 +1,93 @@
+[
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Sagsnummerform fra nævnets årsberetning 2025."
+ },
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Erstatningsafgørelser manglede (§ 2, stk. 3)."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Fortløbende sagsnummer fra årsberetning 2025."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme grundlag; nu præciseret til § 52 og bekendtgørelsens indledning citeret."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede kritik, begrænsning og virksomhedsbøde op til 750.000 kr."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Sagsnummerform fra årsberetning 2025."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet holder; nu citeret."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en persongruppe, ikke én organisation. Erhvervsstyrelsens registreringsvejledning beskriver gruppen, men er ikke dens egen side."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede: MNE-nummer."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Andre erklæringer med sikkerhed manglede."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede. Kun varemærkeformen er belagt."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kortet til den oprettende bestemmelse; klagehenvisninger udeladt."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bekendtgørelser og vejledninger manglede; afgørelsernes 'bindende' er ikke belagt af noget citat."
+ }
+]

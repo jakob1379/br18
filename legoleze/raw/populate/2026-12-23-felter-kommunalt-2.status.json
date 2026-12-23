@@ -1,0 +1,93 @@
+[
+ {
+  "node": "plan-risikostyringsplaner",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi; nu belagt med Vejles 'bindende' og Dragørs 'redegørende og strategisk'. Ingen generel retskilde om bindende virkning fundet."
+ },
+ {
+  "node": "plan-spildevandsplan",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme adresse, nu citeret. Vejledningen er fra 2018 og knytter sig til ældre bekendtgørelse."
+ },
+ {
+  "node": "plan-spildevandsplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, belagt af spildevandsvejledningen afsnit 4.4."
+ },
+ {
+  "node": "plan-stoejhandlingsplaner",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, belagt af Københavns plan: ingen handlepligt."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen fælles side; BEK 831/2016 § 6 lader hver kommune offentliggøre sin plan, evt. kun på egen hjemmeside. Søgt på mst.dk/mim.dk."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu belagt med lovens § 14 a, stk. 2, og Langelands plan."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme adresse, nu citeret."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme retsgrundlag, forkortet til §§ 3-4 og projektbekendtgørelsen § 3; CIS og klagedetaljer udeladt."
+ },
+ {
+  "node": "kilde-ast-tilsynsudtalelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; databasen findes på ast.dk."
+ },
+ {
+  "node": "region-alle",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden dækker fem regionsråd med hver sit websted; regioner.dk er Danske Regioners. Søgning gav ingen fælles officiel side."
+ },
+ {
+  "node": "reg-affaldsregulativer",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; BEK 1743/2024 udpeger den nationale regulativdatabase NSTAR."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: BEK 919/2016 §§ 5 og 7 henviser til den enkelte vandløbsmyndigheds hjemmeside. Ingen national database fundet."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede; intet nummersystem, regulativet betegnes ved vandløbet."
+ }
+]

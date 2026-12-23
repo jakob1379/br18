@@ -1,0 +1,93 @@
+[
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen er rigtig; nu citeret fra styrelsens egen side."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; SKM-nummer og sagsnummer fra et styresignal."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; styresignal og årsrapport. Afgørelser ikke citeret og udeladt."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; kun CVR og EAN set. Sagsnumre i afgørelseslisten indlæses med JavaScript og ses ikke."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Afgørelsers bindende virkning var uden belæg og er sat til ukendt."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen er rigtig; nu citeret fra styrelsens egen side."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; se- og EAN-nummer fra styrelsens egen side."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; typer fra styrelsens egne sider."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen er rigtig; nu citeret fra styrelsens egen side."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; SE- og EAN-nummer. Intet dokumentnummersystem set."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; vejledninger og årsrapporter."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; CVR, EAN og navngivning efter type og år."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede udtalelser (§ 6), tilsynsplan og årsrapport. Redegørelsens vejledende karakter var uden citat."
+ }
+]

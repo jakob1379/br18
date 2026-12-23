@@ -1,0 +1,93 @@
+[
+ {
+  "node": "kilde-ast-principmeddelelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Offentliggørelsen hviler på § 70 og forretningsordenens § 20, ikke § 76; § 80-omtalen udeladt."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udfyldt fra afgørelsesregistrets feltnavne; intet eksempelnummer set."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gældende bestemmelse er boligforholdslovens § 90; ophævet lovs § 44 a udeladt."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Registrene er i drift, ikke planlagte: Afgørelsesregister og Huslejeregister."
+ },
+ {
+  "node": "dom-boligretten",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav HTTP 403 (værktøj og WebFetch), så ingen side kunne åbnes. Søgning viser /alle-emner/boligret/."
+ },
+ {
+  "node": "dom-boligretten",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme format, nu belagt via domsdatabasen.dk og en byretsdom på kk.dk; eksemplet er ikke en boligretssag."
+ },
+ {
+  "node": "eu-dec-2025-2630",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Præamblen bekræfter art. 106, stk. 3."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fonden er en lovbestemt konto uden egen side, jf. lbf.dk/selvbetjeninger/grundkoebslaan."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kun tilsagn kunne citeres; aftaler med kommuner og statusopgørelse udeladt."
+ },
+ {
+  "node": "naevn-ankenaevn-koebenhavn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udfyldt fra huslejenaevn.dk's afgørelsesregister, der har Ankenævn som nævnstype; intet eksempelnummer."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udfyldt med journalnummer fra afgørelsesportalen."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udfyldt: afgørelser."
+ },
+ {
+  "node": "kommune-alle",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fælles-id for 98 selvstændige kommunalbestyrelser uden fælles officiel side; kl.dk er foreningen KL's side."
+ }
+]

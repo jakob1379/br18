@@ -1,0 +1,93 @@
+{
+ "omraade": "plan",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Geodatastyrelsen, j.nr. 121-3110 (eksempel fra bekendtgørelsen om udstykningskontrollen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/601/pdf",
+     "citat": "Geodatastyrelsen, j.nr. 121-3110"
+    }
+   ]
+  },
+  {
+   "id": "sty-slots-og-kulturstyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Jour. nr.: 25/12489 (eksempel fra fredningsafgørelse af 15. juni 2026)",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturarv/Bygningsfredning/Fredninger/Dokumenter/WEB_Afgoerelse_om_fredning_af_Esken_Vindekilde_Strandvej_41_Odsherred_Kommune.pdf",
+     "citat": "15. juni 2026 Jour. nr.: 25/12489 Fredning af Esken, Vindekilde Strandvej 41, Odsherred Kommune Afgørelse Slots- og Kulturstyrelsen har truffet afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 804 af 20/06/2018 om varetagelsen af told- og skatteforvaltningens opgaver, § 1: Vurderingsstyrelsen indgår i Skatteforvaltningen, der varetager told- og skatteforvaltningens opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Bekendtgørelse om varetagelsen af told- og skatteforvaltningens opgaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "De opgaver, der ved skatteforvaltningslovens § 1 er tillagt told- og skatteforvaltningen, varetages af Skatteforvaltningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "vejl-lokalplaner-og-kulturarv",
+   "felt": "identifikatorer",
+   "andet": "Netguiden »Lokalplaner og kulturarv - en guide«, opdateret 23. juli 2019.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/",
+     "citat": "Lokalplaner og kulturarv - en guide Lokalplanlægningen er et af kommunernes vigtigste redskaber"
+    },
+    {
+     "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/",
+     "citat": "Læs næste kapitel Opdateret 23. juli 2019"
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoevurdering-planer",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2024/9094",
+   "lovtidende": "VEJ nr. 9094 af 21/02/2024",
+   "journalnr": "Miljømin., j.nr. 2023-8718",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241446",
+     "citat": "VEJ nr 9094 af 21/02/2024 (Gældende) Vejledning til lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM) Planer og programmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9094",
+     "citat": "Miljømin., j.nr. 2023-8718"
+    }
+   ]
+  },
+  {
+   "id": "vejl-nationale-interesser",
+   "felt": "identifikatorer",
+   "andet": "Oversigt over nationale interesser i kommuneplanlægning, dateret 1. oktober 2025.",
+   "belaeg": [
+    {
+     "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+     "citat": "Oversigt over nationale interesser i kommuneplanlægning 1. oktober 2025"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sty-geodatastyrelsen: hjemmel henviser til historisk BEK 987/2024; gældende er BEK 1791/2025. vejl-miljoevurdering-planer: mim.dk-url giver 404; gældende dokument er VEJ 9094/2024."
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "node": "bek-naturgenopretningsplan",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uændret værdi; nu belagt med titel og ikrafttrædelsesbestemmelse."
+ },
+ {
+  "node": "bek-ve-tilladelsesproces",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Uændret værdi; nu belagt med titel og ikrafttrædelsesbestemmelse."
+ },
+ {
+  "node": "kilde-cellar",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme systemer, nu med citerede eksempler; CDM- og ELI-bemærkningerne udeladt."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "www.eu.dk, eu.dk/ og ft.dk-sider svarede 403; forsiden kunne ikke åbnes. Søgning viser kun dybe PDF-adresser."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: lovsamlingssiden https://familieretshuset.dk/lovsamling/ viser intet eget nummersystem."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: en webside med lovoversigt; hverken siden eller søgningen viser en bestemmelse om den."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kun én type 'lov' før; siden nævner fire typer. Bindende ukendt, siden siger det ikke."
+ },
+ {
+  "node": "naevn-adoptionsnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; årsberetningen 2024 betegner offentliggjort afgørelse 2024-1."
+ },
+ {
+  "node": "naevn-adoptionsnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udtalelser, henstillinger og årsberetning manglede. Klageafgørelsers bindende virkning er ikke citerbar."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side på familieretshuset.dk eller ast.dk; søgninger viser kun omtale."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken BEK 296/2019 (forretningsorden) eller søgninger viser et nummersystem."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: klageskemaet nævner 'Sagsnummer' på breve, men intet format eller eksempel er offentliggjort."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til § 1, som opretholder kernen; § 2-listen og visitationen udeladt."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer; nu citeret, herunder fuldbyrdelse (§ 38)."
+ }
+]

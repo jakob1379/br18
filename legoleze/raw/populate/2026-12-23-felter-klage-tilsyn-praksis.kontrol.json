@@ -1,0 +1,157 @@
+[
+ {
+  "hvor": "rettelse dom-hoejesteret.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://homannlaw.dk/fileadmin/docs/BS-31573-2025-HJR.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-for-udbud.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/IBM_Danmark_ApS_mod_Region_Sj%C3%A6lland.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://klfu.naevneneshus.dk/media/documents/NCC_Danmark_AS_mod_Biofos_AS.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-konkurrenceankenaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/media/kggpjynu/kl-3-2022-%C3%B8nskeb%C3%B8rn-as-kendelse-af-22-december-2022.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.kfst.dk/media/54428/vfl-4-2018-nfs-spildevand-as-kendelse-af-6-maj-2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-retsplejeloven.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-fredningsnaevn.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fredningsnaevn.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-fredningsnaevn.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.odsherred.dk/media/guhpnr42/afgoerelse-vedr-plejeplan-for-klintebjerg-og-fladvandet.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2022/MRF_2022.213.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-voldgiftsnaevnet-byggeri.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-hurtig-afgoerelse-2018.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2024/12/AB18.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-syn-og-skoen-2018.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/wp-content/uploads/2024/12/Regler-for-mediation-og-maegling-2018.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-rigsrevisionen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.rigsrevisionen.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-rigsrevisionen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.rigsrevisionen.dk/rigsrevisionen/Media/639225601758766023/sr1925.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tilsyn-rigsrevisionen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.rigsrevisionen.dk/revisionssager",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

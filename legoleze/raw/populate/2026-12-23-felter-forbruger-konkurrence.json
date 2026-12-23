@@ -1,0 +1,218 @@
+{
+ "omraade": "forbruger-konkurrence",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://fkn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://fkn.naevneneshus.dk/api/sitesettings",
+     "citat": "\"site_name\":\"Forbrugerklagenævnet\""
+    },
+    {
+     "url": "https://fkn.naevneneshus.dk/media/documents/Afgørelse_af_31._maj_2023_23_01132.pdf",
+     "citat": "Afgørelse fra Forbrugerklagenævnet 23/01132-8 Forbruger: Forbrugeren Erhvervsdrivende: Den erhvervsdrivende"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne bærer nævnets sagsnummer, fx 23/01132-8.",
+   "belaeg": [
+    {
+     "url": "https://fkn.naevneneshus.dk/media/documents/Afgørelse_af_31._maj_2023_23_01132.pdf",
+     "citat": "Afgørelse fra Forbrugerklagenævnet 23/01132-8 Forbruger: Forbrugeren Erhvervsdrivende: Den erhvervsdrivende"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 65 af 16/01/2019 § 23: Nævnenes Hus offentliggør information om forbrugerklageområdet, herunder nævnets afgørelser, elektronisk, jf. forbrugerklagelovens § 40.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "Nævnenes Hus offentliggør information og statistik om forskellige forhold inden for forbrugerklageområdet, herunder nævnets afgørelser, jf. § 40 i forbrugerklageloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "Bekendtgørelse om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet I medfør af § 12, stk. 2"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "blandet",
+     "note": "Portalen viser principielle afgørelser. Den erhvervsdrivende kan inden 30 dage fra forkyndelsen skriftligt meddele ikke at ville være bundet (forbrugerklagelovens § 32)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fkn.naevneneshus.dk/api/sitesettings",
+     "citat": "Her kan du finde Forbrugerklagenævnets principielle afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-retningslinjer",
+   "felt": "hjemmel",
+   "tekst": "Markedsføringsloven (LBK nr. 1420 af 02/12/2024) § 29, stk. 1: Forbrugerombudsmanden udarbejder og offentliggør retningslinjer for markedsføring efter forhandling med forbrugerrepræsentanter og erhvervsorganisationer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Forbrugerombudsmanden søger efter forhandling med repræsentanter for forbrugerne og de relevante erhvervsorganisationer at påvirke de erhvervsdrivendes adfærd gennem udarbejdelse og offentliggørelse af retningslinjer for markedsføring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Bekendtgørelse af lov om markedsføring 2024 2024-12-02 2024-12-09 2026-04-21 Valid 1420"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-sager",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 1249 af 25/11/2014 § 2: Forbrugerombudsmanden skal orientere offentligheden om sager, der er behandlet af ombudsmanden, anklagemyndigheden eller domstolene, og som er af almen interesse eller har betydning for forståelsen af lovgivningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1249",
+     "citat": "Forbrugerombudsmanden skal orientere offentligheden om sager, som er behandlet af Forbrugerombudsmanden, anklagemyndigheden eller domstolene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1249",
+     "citat": "Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed 2014 2014-11-25 2014-11-28 2024-12-10 Valid 1249"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-sager",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "sagsresumé",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager",
+     "citat": "Forbrugerombudsmanden offentliggør jævnligt resuméer af sager, som vi har været involveret i."
+    }
+   ]
+  },
+  {
+   "id": "naevn-forbrugerklagenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Nævnets afgørelser bærer et sagsnummer, fx 23/01132-8.",
+   "belaeg": [
+    {
+     "url": "https://fkn.naevneneshus.dk/media/documents/Afgørelse_af_31._maj_2023_23_01132.pdf",
+     "citat": "Afgørelse fra Forbrugerklagenævnet 23/01132-8 Forbruger: Forbrugeren Erhvervsdrivende: Den erhvervsdrivende"
+    }
+   ]
+  },
+  {
+   "id": "naevn-forbrugerklagenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Forbrugerklageloven (lov nr. 524 af 29/04/2015) § 21, stk. 1: Forbrugerklagenævnet træffer afgørelse i klager, som indbringes for nævnet. § 25, stk. 1: nævnet består af formand, mindst 1 næstformand og repræsentanter for forbruger- og erhvervsinteresser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Forbrugerklagenævnet træffer afgørelse i klager, som indbringes for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Forbrugerklagenævnet består af 1 formand og mindst 1 næstformand og repræsentanter for forbrugerinteresser og erhvervsinteresser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "§ 40 i lov nr. 524 af 29. april 2015 om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven) fastsættes"
+    }
+   ]
+  },
+  {
+   "id": "ombud-forbrugerombudsmanden",
+   "felt": "identifikatorer",
+   "andet": "Forbrugerombudsmandens sager har et sagsnummer, fx 24/05524.",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/miljoe-og-etik/2405524-virksomhed-kunne-ikke-dokumentere-miljoemaessige-udsagn-i-markedsfoeringen-af-blomsterbuketter",
+     "citat": "Oprettet 01. oktober 2026 Sagsnummer 24/05524"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-forsikring",
+   "felt": "hjemmel",
+   "tekst": "Privat ankenævn, godkendt af Erhvervsministeriet (ordningen i forbrugerklagelovens § 6, stk. 1); oprettet i 1975 af Forbrugerrådet og F&P.",
+   "belaeg": [
+    {
+     "url": "https://www.ankeforsikring.dk/",
+     "citat": "Godkendt af Erhvervsministeriet Oprettet i 1975 af Forbrugerrådet og F&P"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer"
+    }
+   ]
+  },
+  {
+   "id": "org-byggeriets-ankenaevn",
+   "felt": "identifikatorer",
+   "andet": "Ankenævnssager har et journalnummer, fx 2025-06-0263 (kendelse af 3. september 2025).",
+   "belaeg": [
+    {
+     "url": "https://www.byggerietsankenaevn.dk/globalassets/kampagnesites/byggeriets-ankenavn/ikke-fulgte-afgorelser/2026-01/2025-06-0263_din-kloakservice-aps.pdf",
+     "citat": "På sit møde den 3. september 2025 har Byggeriets Ankenævn behandlet sagen 2025-06-0263."
+    },
+    {
+     "url": "https://www.byggerietsankenaevn.dk/globalassets/kampagnesites/byggeriets-ankenavn/ikke-fulgte-afgorelser/2026-01/2025-06-0263_din-kloakservice-aps.pdf",
+     "citat": "Ankenævnssag journalnummer 2025-06-0263"
+    }
+   ]
+  },
+  {
+   "id": "org-byggeriets-ankenaevn",
+   "felt": "hjemmel",
+   "tekst": "Privat ankenævn, hvis vedtægter er godkendt af Erhvervsministeriet (ordningen i forbrugerklagelovens § 6, stk. 1); bag nævnet står Forbrugerrådet Tænk, Parcelhusejernes Landsforening og DI Byggeri.",
+   "belaeg": [
+    {
+     "url": "https://www.byggerietsankenaevn.dk/",
+     "citat": "Byggeriets Ankenævn er et privat ankenævn, hvis vedtægter er godkendt af Erhvervsministeriet. Bag ankenævnet står Forbrugerrådet Tænk, Parcelhusejernes Landsforening og DI Byggeri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-godkendte-private-ankenaevn-liste",
+   "felt": "hjemmel",
+   "tekst": "Oversigten viser private tvistløsningsorganer, som erhvervsministeren har godkendt i medfør af forbrugerklagelovens kapitel 3 (§ 6, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1117/2026 (i kraft 1/1/2027) ændrer BEK 65/2019 §§ 8 og 16. BEK 1249/2014 henviser i indledningen til en ældre markedsføringslov, men står som gældende."
+}
