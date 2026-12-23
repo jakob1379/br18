@@ -288,6 +288,20 @@ class RelationerTest(unittest.TestCase):
                     self.assertFalse([p["location"] for p in soegeindeks(bygget()) if p["location"].startswith(f"{sti}/") and stykke in uden_mellemrum(p["text"])])
         self.assertGreater(vist, len(egne_ord))
 
+    def test_raekken_viser_hvornaar_sammenhaengen_gaelder_fra_og_kildens_note(self) -> None:
+        vist = 0
+        for kant in kanter():
+            for felt, ventet in (("gyldig_fra", "gældende fra " + "-".join(reversed(kant.get("gyldig_fra", "").split("-")))), ("kilde_note", kant.get("kilde_note"))):
+                if not kant.get(felt):
+                    continue
+                for egen, anden, titel in ((kant["from"], kant["to"], overskrifter(kant)[0]), (kant["to"], kant["from"], overskrifter(kant)[1])):
+                    if not (sti := sted(bygget(), egen)):
+                        continue
+                    with self.subTest(side=sti, titel=titel, anden=anden, felt=felt):
+                        vist += 1
+                        self.assertIn(uden_mellemrum(ventet), uden_mellemrum(tekst(self.raekke(bygget(), sti, titel, anden))))
+        self.assertGreater(vist, 2)
+
     def test_ressort_i_oplysningerne_har_altid_kilde(self) -> None:
         proevet = 0
         for id, dok in DOKUMENTER.items():
@@ -310,7 +324,7 @@ class RelationerTest(unittest.TestCase):
                 proevet += 1
                 self.assertEqual(html_.count("En række uden markering er verificeret."), 1)
                 relationer = html_[html_.index("En række uden markering") :].split('id="tekst"')[0].split('id="fra-registeret"')[0]
-                self.assertNotRegex(uden_foldede(relationer), r'href="[^"]*om/#verificeret"')
+                self.assertNotRegex(re.sub(r'(?s)<details class="diskret">.*?</details>', " ", relationer), r'href="[^"]*om/#verificeret"')
         self.assertTrue(proevet)
 
     def test_kilde_paa_en_tredje_side_er_et_synligt_link(self) -> None:

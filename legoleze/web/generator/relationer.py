@@ -123,6 +123,7 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
         if steder := kant.get(f"{ende}_bestemmelse"):
             egen = " i dette dokument" if kant[ende] == id else ""
             dele.append(", ".join(bestemmelse(data, kant[ende], sted, fra) for sted in steder) + egen)
+    dele += gyldig_fra(kant)
     ejer = kant["from" if kant["type"] == "hjemmel_for" else "to"]
     if (version := kant.get("gaeldende_version")) and fjern == ejer != id:
         udgave = "gældende udgave" if version in data.gaeldende else "seneste udgave"
@@ -142,10 +143,15 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     return linje + begrundelse(data, kant, fra)
 
 
+def gyldig_fra(kant: dict) -> list[str]:
+    return [f"gældende fra {md.dato(kant['gyldig_fra'])}"] if kant.get("gyldig_fra") else []
+
+
 def begrundelse(data: Data, kant: dict, fra: str) -> str:
-    if not kant["begrundelser"]:
+    tekster = [*kant["begrundelser"], *filter(None, [kant.get("kilde_note")])]
+    if not tekster:
         return ""
-    return md.foldet("Begrundelse", "".join(f"<p>{data.prosa(tekst, fra)}</p>" for tekst in kant["begrundelser"]))
+    return md.foldet("Begrundelse", "".join(f"<p>{data.prosa(tekst, fra)}</p>" for tekst in tekster))
 
 
 def metoder(kant: dict) -> str:

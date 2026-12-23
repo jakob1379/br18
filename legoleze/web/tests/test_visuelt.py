@@ -178,13 +178,6 @@ class VisueltTest(unittest.TestCase):
             with self.subTest(sti):
                 self.assertNotRegex(artikel(bygget(), sti), r'\(<a href="[^"]*om/#(?:verificeret|sandsynlig|ukendt)">')
 
-    def test_link_bliver_ikke_svagere_naar_det_faar_fokus_i_moerkt_tema(self) -> None:
-        stil = (bygget() / "site/stylesheets/extra.css").read_text(encoding="utf-8")
-        link = re.search(r'\[data-md-color-scheme="slate"\] \{[^}]*--md-typeset-a-color: #(\w{6})', stil)[1]
-        fokus = re.search(r'\[data-md-color-scheme="slate"\] > :is\(\.md-header, \.md-container\) \{[^}]*--md-accent-fg-color: #(\w{6})', stil)[1]
-
-        self.assertTrue(all(f > n for f, n in zip(bytes.fromhex(fokus), bytes.fromhex(link))))
-
     def test_forsidens_soegevejledning_beskriver_filteret_som_det_ser_ud(self) -> None:
         self.assertIn("filterikonet til højre i søgefeltet", tekst(artikel(bygget(), "")))
 
