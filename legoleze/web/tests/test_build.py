@@ -145,7 +145,7 @@ class BygTest(unittest.TestCase):
 
     def test_aendret_titel_slaar_igennem_og_vises_ren(self) -> None:
         raa = r"Lov om <B>&QUOT;prøve&QUOT;</B>\nog [mere]_her_ | {med} `tegn` * & 1 < 2 # (*1) (* 2)"
-        ren = 'Lov om "prøve" og [mere]_her_ | {med} `tegn` * & 1 < 2 #'
+        ren = 'Lov om "prøve" og [mere] her | {med} `tegn` * & 1 < 2 #'
         id = "lta-2013-1604"
         resultat, ud = byg_aendret(lambda data: ret_dokument(data, id, navn=raa))
 

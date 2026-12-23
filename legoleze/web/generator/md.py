@@ -20,7 +20,7 @@ LISTESTART = re.compile(r"^(\d*)([-+.)])")
 
 
 def titel(tekst: str) -> str:
-    tekst = html.unescape(tekst.replace("\\n", " "))
+    tekst = html.unescape(tekst.replace("\\n", " ").replace("_", " "))
     tekst = html.unescape(STOR_ENTITET.sub(lambda m: f"&{m[1]}{m[2].lower()}", tekst))
     tekst = FODNOTEMAERKE.sub(" ", TAG.sub(" ", USYNLIG.sub("", tekst)))
     return " ".join(tekst.split()) or "Uden titel"
