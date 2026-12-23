@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 85 · kanter: 169
+Noder: 85 · kanter: 168
 
 ```mermaid
 flowchart LR
@@ -166,7 +166,6 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_groen_arealomlaegning_og_vandmiljoe
     naevn_natur_og_miljoeklagenaevnet -->|klageinstans| naevn_fredningsnaevn
     naevn_naturklagenaevnet -->|klageinstans| naevn_fredningsnaevn
-    naevn_taksationskommissionen -->|klageinstans| naevn_fredningsnaevn
     naevn_taksationskommissionen -->|klageinstans| naevn_miljoe_og_foedevareklagenaevnet
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoemaal
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_husdyrbrugloven

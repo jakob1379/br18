@@ -30,5 +30,108 @@
   "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
   "handling": "beholdt",
   "grund": "Reviewet viser ophavsretslovens § 9."
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "adgang",
+  "noegle": "note",
+  "vaerdi": "Rådsside, rådsmøder (fx 'Rådsmøde 20. marts 2025') og forretningsorden offentliggøres som HTML på sik.dk; ingen selvstændig forside.",
+  "handling": "felt-saenket",
+  "grund": "sik.dk lukkede 18/12/2026, og ingen side om rådet er fundet på erhvervsstyrelsen.dk; adgangsformen er derfor ukendt i dag. (m164, m326, m335)"
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Bekendtgørelser: /bekendtgoerelser/{slug}-{BEK-nr.}/ (fx offentliggoerelse-oplysninger-virksomheders-arbejdsmiljoe-877); sammenskrevne udgaver har suffikset '-sam' (fx arbejdets-udfoerelse-1839-sam). AT-vejledninger: /at-vejledninger/{slug}-{vejledningsnr.}/ (fx indretning-arbejdssteder-a-0-2). Parallelt mønster på at.dk: /regler/bekendtgoerelser/{slug}-{BEK-nr.} (fx arbejdets-udfoerelse-1839)",
+  "handling": "felt-saenket",
+  "grund": "Adressemønstrene stammer fra det tidligere websted; regler.at.dk viser nu en domssamling uden bekendtgørelser og vejledninger. (m029)"
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "url",
+  "noegle": "vaerdi",
+  "vaerdi": "https://www.sik.dk/om-os/raadet-el-og-gasteknisk-sikkerhed/raadet-el-og-gasteknisk-sikkerhed",
+  "handling": "felt-saenket",
+  "grund": "sik.dk er lukket 18/12/2026, og der er ikke fundet en ny side for rådet. (m335)"
+ },
+ {
+  "node": "sty-vejdirektoratet",
+  "felt": "identifikatorer",
+  "noegle": "kilder",
+  "vaerdi": [
+   "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/vejdirektoratet-klageproces-kompetence",
+   "https://www.lovguiden.dk/praksisoversigt/vejdirektoratet/saerlig-raaden-vejareal",
+   "https://www.retsinformation.dk/eli/lta/2025/845/pdf",
+   "https://jobbank.dk/job/3082713/by-land-og-transportministeriet/vil-du-arbejde-med-kompleks-jura-i-internationalt-regi/"
+  ],
+  "handling": "felt-saenket",
+  "grund": "Feltet har ingen værdi, kun kilder; det kan ikke være verificeret. (m234)"
+ },
+ {
+  "node": "reg-byggesagsgebyr",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "årligt",
+  "handling": "fjernet",
+  "grund": "Kilderne viser satser for 2026, ikke at de ændres hvert år; frekvensen er sat til ukendt efter review."
+ },
+ {
+  "node": "plan-raastofplan",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "Revurderes hvert 4. år på grundlag af en redegørelse i offentlig høring, hvorefter regionsrådet beslutter revision eller fortsat gyldighed. Planperioden er mindst 12 år, og der er ingen lovbestemt frist for vedtagelse af en ny plan.",
+  "handling": "fjernet",
+  "grund": "Feltets nye kilder viser ikke frekvensen; revurderingen hvert 4. år og planperioden på mindst 12 år står med kilde i hjemmel. Sætningen om, at der ingen lovbestemt frist er, havde ingen kilde."
+ },
+ {
+  "node": "org-afskedigelsesnaevnet",
+  "felt": "url",
+  "noegle": "vaerdi",
+  "vaerdi": "https://arbejdsretten.dk/afgoerelser",
+  "handling": "felt-saenket",
+  "grund": "Adressen er Arbejdsrettens afgørelsesside, som ikke nævner nævnet, og ingen egen side er fundet. (m383, m325)"
+ },
+ {
+  "node": "kilde-ean-afgoerelser",
+  "felt": "licens",
+  "noegle": "tekst",
+  "vaerdi": "Ophavsretslovens § 9, stk. 1: retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Nævnets afgørelser udsendes som kendelser; at de er omfattet af § 9, stk. 1, er en slutning. Selvstændige bidrag er undtaget (§ 9, stk. 2).",
+  "handling": "felt-saenket",
+  "grund": "At § 9, stk. 1, omfatter kendelserne, er feltets egen slutning; intet citat viser det."
+ },
+ {
+  "node": "naevn-erhvervsankenaevnet",
+  "felt": "licens",
+  "noegle": "tekst",
+  "vaerdi": "Ophavsretslovens § 9, stk. 1: retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Nævnets afgørelser udsendes som kendelser; at de er omfattet, er en slutning. Selvstændige bidrag er undtaget (§ 9, stk. 2). Om årsberetninger og vejledende materiale er omfattet, er uafklaret.",
+  "handling": "felt-saenket",
+  "grund": "At § 9, stk. 1, omfatter kendelserne, er feltets egen slutning; intet citat viser det."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "adgang",
+  "noegle": "note",
+  "vaerdi": "Portalen tele.naevneneshus.dk har et API, der svarer med JSON, fx /api/publication/{id} og /api/sitesettings.",
+  "handling": "felt-saenket",
+  "grund": "Adgangen hvilede på en udokumenteret JSON-rute; årsberetningen viser kun, at afgørelserne kan læses på portalen. (m125)"
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Afgørelserne har journalnummer på formen ÅÅ/NNNNN, fx 26/02382.",
+  "handling": "felt-saenket",
+  "grund": "Journalnummerets form stod kun på den udokumenterede JSON-rute, og årsberetningen viser intet nummersystem. (m125)"
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "adgang",
+  "noegle": "vaerdier",
+  "vaerdi": [
+   "ukendt"
+  ],
+  "handling": "felt-saenket",
+  "grund": "Værdien er ukendt; vejlovens §§ 115 og 118 viser, hvem der får kendelsen, ikke hvordan afgørelser er tilgængelige."
  }
 ]

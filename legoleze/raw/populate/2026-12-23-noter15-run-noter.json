@@ -224,5 +224,17 @@
    "kilde-dkpto-pvsonline (ny): PVSonlines forside siger, at der indtil videre ikke er adgang til designsager, mens vilkårssiden på dkpto.dk nævner design"
   ],
   "problemer": "EUR-Lex svarede med AWS WAF-challenge (HTTP 202) på /eli/reg/2019/942 og /eli/dir/2022/2555 ved direkte opslag. Det blev ikke omgået; ACER-belægget er hentet på ACER's egne sider. Retsinformation-låsen var stærkt belastet: et opslag blev stoppet ved tidsgrænsen og kørt igen. Ingen noter venter på Retsinformation. Digital Sundhed Danmark har status aktiv, men etableres først 1/1/2027. Civilstyrelsens 2014-PDF på fln.dk har ingen læsbar tekst."
+ },
+ "efter-review": {
+  "registry_fejl": [
+   "bek-affald-import-eksport står på BEK 1006/2026 (i kraft 1/1/2027), og noden nævner det ikke; den mangler på listen over noder med bekendtgørelser fra 1/1/2027 (se energi-1 og JGA-591/JGA-593).",
+   "De gamle publikationsadresser ast.dk/publikationer/… svarer ikke længere, men er stadig kilde andre steder end på kilde-ast-amkn (2 noder, 3 kanter, 2 huller; noder: bek-autoriserede-arbejdsmiljoeraadgivere, naevn-arbejdsmiljoeklagenaevnet).",
+   "De gamle adresser under ast.dk/tilsynet/udtalelser/udtalelsesdatabase/_ube_/ svarer ikke længere (to af dem er prøvet), men er stadig kilde (1 noder, 1 kanter, 1 huller; noder: kilde-ast-tilsynsudtalelser).",
+   "tekniq.dk/brancheviden/… viderestiller til /din-virksomhed/…, men er stadig kilde på ATEX-elementerne (4 noder, 8 kanter, 1 huller; noder: bek-atex-produkter, bek-eksplosionsfarlige-omraader, bek-eksplosiv-atmosfaere, eu-dir-1999-92).",
+   "InfoCurias FAQ-side svarer 403, men er stadig kilde på eu-domstolen.identifikatorer (1 noder, 0 kanter, 0 huller; noder: eu-domstolen).",
+   "kilde-huslejenaevn-dk (adgang, dokumenttyper og url) hviler fortsat på den udokumenterede rute cms.huslejenaevn.dk/umbraco/delivery/api (m098); naevn-beboerklagenaevn henviser nu til den node for, at Huslejenævn.dk er i drift.",
+   "Kanten sty-energistyrelsen|udsteder|kilde-emo har stadig lovguiden.dk blandt kilderne; fundet (datakilder-standarder) har nyt belæg fra ens.dk, men kanten blev ikke hævet."
+  ],
+  "problemer": "Set under rettelsen efter de blinde reviews; ikke rettet, fordi runden ikke har skabt det, og fordi det kræver mere research."
  }
 }

@@ -7,11 +7,11 @@ Kortlægningen dækker myndigheder, retsakter, klage- og tilsynsveje, EU-retsakt
 To lag:
 
 - **Registry** (`registry.yaml`): håndkurateret og verificeret graf over myndigheder, centrale retsakter, klage-/tilsynsveje, EU-retsakter og datakilder for de otte domæner.
-- **Katalog** (`katalog/`): én post pr. dokument hos Retsinformation. Lovtidende A (63515) er bygget fra bulk-høsten `Ansvar-Systems/danish-law-mcp` og ført ajour fra Retsinformations søgeeksport 2026-11-23; hver post har Lovtidende-nr., DocumentId, status, datoer, udstedende ministerium og, for gældende dokumenter, nuværende ressortministerium og retsområde. De øvrige samlinger (131080 dokumenter: administrative forskrifter og afgørelser, Ministerialtidende, Lovtidende B og C, Folketingets Ombudsmand og Folketingstidende) kommer direkte fra søgeeksporten og har kun metadata; 49413 af de 89970 ikke-historiske er koblet til den lovgivning, de vedrører, herunder 17842 dokumenter om lovforslag til de 5618 love, de blev til. 349892 kanter (`henviser_til`, `hjemmel_for`, `implementerer_EU`, `ressortansvar` og `udsteder`: 30481 afgørelser og udtalelser er koblet til den myndighed, Retsinformation fører dem under, når den er en instans i registry'et) og 1986 refererede EU-retsakter med CELEX. 473 registry-noder er koblet til deres katalogpost (`katalog_id` ↔ `registry_ids`). **Tekst:** Retsinformations XML er hentet for 6536 dokumenter (de dokumenter, registry'et peger på, gældende dokumenter i de otte domæner og afløserkandidaternes lovtekster, de fleste ophævede; `katalog/tekst.jsonl` og `intermediate/corpus/xml/`); 1739 af dem har ingen tekst i XML-filen, kun metadata. 2292 `hjemmel_for`-kanter har derfra de bestemmelser i loven, forskriftens præambel nævner (`from_bestemmelse`).
+- **Katalog** (`katalog/`): én post pr. dokument hos Retsinformation. Lovtidende A (63515) er bygget fra bulk-høsten `Ansvar-Systems/danish-law-mcp` og ført ajour fra Retsinformations søgeeksport 2026-11-23; hver post har Lovtidende-nr., DocumentId, status, datoer, udstedende ministerium og, for gældende dokumenter, nuværende ressortministerium og retsområde. De øvrige samlinger (131080 dokumenter: administrative forskrifter og afgørelser, Ministerialtidende, Lovtidende B og C, Folketingets Ombudsmand og Folketingstidende) kommer direkte fra søgeeksporten og har kun metadata; 49413 af de 89970 ikke-historiske er koblet til den lovgivning, de vedrører, herunder 17842 dokumenter om lovforslag til de 5618 love, de blev til. 349892 kanter (`henviser_til`, `hjemmel_for`, `implementerer_EU`, `ressortansvar` og `udsteder`: 30481 afgørelser og udtalelser er koblet til den myndighed, Retsinformation fører dem under, når den er en instans i registry'et) og 1986 refererede EU-retsakter med CELEX. 476 registry-noder er koblet til deres katalogpost (`katalog_id` ↔ `registry_ids`). **Tekst:** Retsinformations XML er hentet for 6536 dokumenter (de dokumenter, registry'et peger på, gældende dokumenter i de otte domæner og afløserkandidaternes lovtekster, de fleste ophævede; `katalog/tekst.jsonl` og `intermediate/corpus/xml/`); 1739 af dem har ingen tekst i XML-filen, kun metadata. 2292 `hjemmel_for`-kanter har derfra de bestemmelser i loven, forskriftens præambel nævner (`from_bestemmelse`).
 
 | Fil | Indhold |
 |-----|---------|
-| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1088 noder, 2534 kanter og 348 huller. |
+| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1088 noder, 2533 kanter og 347 huller. |
 | [`diagrammer/oversigt.md`](diagrammer/oversigt.md) | Mermaid-overblik over ministerier og instanser, med ét diagram pr. ministerområde (21 aktive ministerier plus nedlagte/omdøbte). |
 | [`datakilder.md`](datakilder.md) | Datakilder sorteret efter ingest-prioritet (værdi ÷ besvær) i tre tabeller: portaler/databaser, udstedende instanser og retsakter/samlinger. |
 | [`huller.md`](huller.md) | Betalingsmur, kun PDF, intet API, uklare forhold og ikke-fundne kilder. |
@@ -139,7 +139,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - `krydsref_moenstre[]` med typiske henvisningsmønstre i teksten, nyttige som regex ved ingest.
 - `ingest` (værdi og besvær 1-5), `note` og `baseline`.
 
-**Kanter** (hjemmel_for 797, ressortansvar 544, udsteder 336, henviser_til 283, implementerer_EU 269, klageinstans 122, tilsyn 113, domstolsproevelse 48, delegation 22) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
+**Kanter** (hjemmel_for 797, ressortansvar 544, udsteder 336, henviser_til 283, implementerer_EU 269, klageinstans 121, tilsyn 113, domstolsproevelse 48, delegation 22) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
 
 | Kanttype | Betydning |
 |----------|-----------|
@@ -185,7 +185,7 @@ Id'erne er stabile og kan bruges som nøgler i korpusset.
 
 ## Huller (oversigt)
 
-uklart: 165, ikke-fundet: 95, andet: 60, ingen-api: 15, kun-pdf: 8, betalingsmur: 5. De vigtigste er:
+uklart: 164, ikke-fundet: 95, andet: 60, ingen-api: 15, kun-pdf: 8, betalingsmur: 5. De vigtigste er:
 
 - **Standarder og domspraksis står bag betalingsmur.** Det gælder DS/EN og Eurocodes (dog er de danske nationale annekser gratis på bygningsreglementet.dk), UfR/Karnov, BUILD/SBi, Molio og DBI.
 - **Afgørelsesportaler mangler API.** Nævnenes Hus' portaler (MFKN, PKN, EKN, Byggeklageenheden), Arbejdsmiljøklagenævnets afgørelser og Domsdatabasen (API kræver ansøgning) mangler API, bulk eller indeks. Mange afgørelser findes kun som PDF.

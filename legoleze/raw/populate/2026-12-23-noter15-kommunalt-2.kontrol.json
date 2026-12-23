@@ -19,7 +19,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: den gamle frekvens 'årligt' fulgte med op til verificeret uden belæg; den er sat til ukendt."
  },
  {
   "hvor": "rettelse kilde-ast-tilsynsudtalelser.url",
@@ -71,7 +72,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden løbenumrene i filnavnene, som kontrollanten ikke fandt belagt; journalnumrene står på citaterne."
  },
  {
   "hvor": "rettelse plan-indsatsplan-grundvand.adgang",
@@ -152,6 +154,7 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: den gamle frekvens stod uden kilde i det nye felt. Den er erstattet af en henvisning til hjemmel, hvor § 5 a er belagt."
  }
 ]

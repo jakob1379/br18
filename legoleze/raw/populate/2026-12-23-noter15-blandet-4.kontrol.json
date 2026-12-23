@@ -27,7 +27,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilde lagt ind i hånden efter review; kravet bar, men blev afvist, fordi kanten allerede var verificeret."
  },
  {
   "hvor": "kant vejl-indsatsprogrammer|henviser_til|bek-miljoemaal",
@@ -40,7 +41,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilde lagt ind i hånden efter review; kravet bar, men blev afvist, fordi kanten allerede var verificeret."
  },
  {
   "hvor": "rettelse kilde-danskelove.licens",
@@ -83,7 +85,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden sætningen om praksis for opslag og crawl, som kontrollanten ikke fandt i belægget; resten står på citaterne."
  },
  {
   "hvor": "rettelse org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.url",
@@ -130,7 +133,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review. Kontrollanten savnede en label; nummer og dato er dokumentets egne metadata hos Retsinformation."
  },
  {
   "hvor": "rettelse vejl-indsatsprogrammer.opdatering",
@@ -153,6 +157,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden sætningen om, at ingen fast frekvens er angivet, som kontrollanten ikke fandt belagt."
  }
 ]

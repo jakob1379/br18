@@ -149,7 +149,8 @@
    "lovtidende": "LBK nr. 395 af 13/04/2023",
    "andet": "Ændret bl.a. ved lov nr. 761 af 08/09/2026."
   },
-  "belaeg": []
+  "belaeg": [],
+  "efter_review": "Reviewet: LBK 395/2023 kan ikke vise en ændring fra 2026. LOV 761/2026 er føjet til kilderne; dens metadata og titel viser nummer, dato og ændringen af SU-loven."
  },
  {
   "hvor": "kant naevn-adoptionsnaevnet|udsteder|kilde-adoptionsnaevnets-afgoerelser",
@@ -248,7 +249,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig",
+  "efter_review": "Tekst og kilder lagt ind i hånden efter review; kanten er fortsat sandsynlig, fordi delegationerne er fra før ministeriets navn i dag."
  },
  {
   "hvor": "rettelse kilde-teleklagenaevn-afgoerelser.adgang",
@@ -261,7 +263,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review og sænket til sandsynlig: værdien API er taget ud, og adgangsformen er ukendt, fordi belægget ikke viser HTML."
  },
  {
   "hvor": "rettelse kilde-teleklagenaevn-afgoerelser.identifikatorer",
@@ -274,7 +277,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Ikke lagt ind. Den gamle værdi hvilede på en udokumenteret rute og er fjernet efter review; feltet er sænket til ukendt."
  },
  {
   "hvor": "rettelse naevn-ophavsretslicensnaevnet.adgang",
@@ -292,6 +296,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review oven på den gamle tekst: slks.dk-listen har sin egen kilde, og kum.dk er kilden til listen dér og til PDF."
  }
 ]

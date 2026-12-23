@@ -31,7 +31,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: udgivernodens adgang viser også HTML-sider på /afgoerelse/<UUID>. HTML og den kilde er føjet til."
  },
  {
   "hvor": "rettelse std-ds-en-50110.licens",
@@ -59,7 +60,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review; begge kontrollanter fandt kravet belagt."
  },
  {
   "hvor": "rettelse vejl-sik-vejledninger.adgang",
@@ -108,7 +110,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Sænket til sandsynlig efter review: teksten siger selv, at det er en slutning, at kendelserne er omfattet af ophavsretslovens § 9, stk. 1."
  },
  {
   "hvor": "rettelse naevn-erhvervsankenaevnet.licens",
@@ -130,7 +133,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Sænket til sandsynlig efter review: teksten siger selv, at det er en slutning, at kendelserne er omfattet af ophavsretslovens § 9, stk. 1."
  },
  {
   "hvor": "rettelse raad-el-og-gasteknisk-sikkerhed.opdatering",
@@ -185,6 +189,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden datoen for LBK nr. 57/2026, som kontrollanten ikke så; resten står på citaterne."
  }
 ]

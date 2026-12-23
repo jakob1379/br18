@@ -28,7 +28,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilde lagt ind i hånden efter review; kravet bar, men kanten var allerede verificeret."
  },
  {
   "hvor": "rettelse kilde-edpb-retningslinjer.url",
@@ -141,7 +142,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden påstanden om, at hver afgørelse er redigeret, som kontrollanten ikke fandt belagt."
  },
  {
   "hvor": "rettelse kilde-edpb-oss-register.identifikatorer",

@@ -43,7 +43,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilder lagt ind i hånden efter review; kravet bar, men kanten var allerede verificeret."
  },
  {
   "hvor": "kant sty-energistyrelsen|udsteder|kilde-emo",
@@ -79,7 +80,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilder lagt ind i hånden efter review; kravet bar, men kanten var allerede verificeret."
  },
  {
   "hvor": "rettelse bv-sbi-anvisninger.licens",
@@ -144,6 +146,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review. Sætningen om API og bulk er skrevet som ikke belagt, som kontrollanten krævede; resten står på citaterne."
  }
 ]

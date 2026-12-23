@@ -64,7 +64,7 @@ flowchart LR
     org_faglige_voldgiftsretter["Faglige voldgiftsretter"]:::kilde
     kilde_star_love_og_regler["STAR: Love og regler (henvisning til Retsinformation)"]:::kilde
     kilde_at_dk["at.dk (Arbejdstilsynets hjemmeside)"]:::kilde
-    kilde_regler_at_dk["regler.at.dk (Arbejdstilsynets regelportal)"]:::kilde
+    kilde_regler_at_dk["regler.at.dk (Arbejdstilsynets samling af domme)"]:::kilde
     naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
     naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_arbejdsmiljoeklagenaevnet["Arbejdsmiljøklagenævnet"]:::klage
