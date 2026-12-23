@@ -59,7 +59,7 @@ def vaerdi(data: Data, noegle: str, v, fra: str) -> str:
     if noegle == "vaerdier":
         return ", ".join(etiket("adgang", a) for a in v)
     if noegle == "sprog":
-        return ", ".join(SPROG.get(s, md.esc(s)) for s in v)
+        return ", ".join(sprog(s) for s in v)
     if noegle == "senere_aendringer":
         return "; ".join(md.kilde(a["eli"], a["betegnelse"]) if a.get("eli") else data.prosa(a["betegnelse"], fra) for a in v)
     if noegle == "aendringer_kontrolleret":
@@ -72,6 +72,12 @@ def vaerdi(data: Data, noegle: str, v, fra: str) -> str:
     if v.startswith(("http://", "https://")) and " " not in v:
         return md.kilde(v, v)
     return data.prosa(v, fra)
+
+
+def sprog(kode: str) -> str:
+    if kode not in SPROG:
+        raise SystemExit(f"Ukendt sprog: {kode!r} mangler i generator/register.py")
+    return SPROG[kode]
 
 
 def dokumenttype(data: Data, post: dict, fra: str) -> str:
@@ -110,7 +116,7 @@ def oversigt(data: Data, mappe: str, titel: str, ids: list[str]) -> str:
 
 def side(data: Data, node: dict, titel: str, fra: str) -> str:
     id, navn = node["id"], data.navn(node["id"])
-    tidligere = "; ".join(data.prosa(t["navn"], fra) for t in node.get("tidligere_navne") or [])
+    tidligere = "; ".join(f"{data.prosa(t['navn'], fra)} ({md.sikkerhed(t['sikkerhed'], fra)})" for t in node.get("tidligere_navne") or [])
     ministerium = node["ministerium"]
     huller = lister.huller(data, id, fra)
     type_ = etiket("nodetype", node["type"])

@@ -201,6 +201,27 @@ class RegisterTest(unittest.TestCase):
                 if begrundelse := (node.get("ingest") or {}).get("begrundelse"):
                     self.assertNotIn(uden_mellemrum(begrundelse), uden_mellemrum(synlig))
 
+    def test_tidligere_navn_oeverst_paa_siden_har_markering(self) -> None:
+        sider = {s: n for n in NODER.values() if n.get("tidligere_navne") and (s := sted(n)) and s.startswith(("myndigheder/", "kilder/"))}
+
+        self.assertTrue(sider)
+        for s, node in sider.items():
+            with self.subTest(node["id"]):
+                linje = re.search(r"(?s)<p>Tidligere navne: .*?</p>", artikel(bygget(), s))[0]
+                marker = re.findall(r'<a href="[^"]*om/#(\w+)">\1</a>', linje)
+                self.assertEqual(marker, [navn["sikkerhed"] for navn in node["tidligere_navne"]])
+
+    def test_ukendt_sprog_stopper_bygningen(self) -> None:
+        id = next(i for i, n in NODER.items() if (sted(n) or "").startswith("kilder/"))
+
+        def ret(register: dict) -> None:
+            next(n for n in register["nodes"] if n["id"] == id)["adgang"]["sprog"] = ["da", "xx"]
+
+        resultat, _ = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertNotEqual(resultat.returncode, 0)
+        self.assertIn("Ukendt sprog: 'xx'", resultat.stdout + resultat.stderr)
+
     def test_manglende_kilde_og_adresse_er_tekst(self) -> None:
         id = next(i for i, n in NODER.items() if n["type"] == "dokumentkilde" and n["status"] == "aktiv")
 
