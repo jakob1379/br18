@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 167 · kanter: 350
+Noder: 175 · kanter: 370
 
 ```mermaid
 flowchart LR
@@ -48,6 +48,7 @@ flowchart LR
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_dmi_kort_og_grunddata["DMI, Kort og Grunddata"]:::instans
+    org_geus["De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS)"]:::instans
     org_energinet["Energinet"]:::instans
     sty_energistyrelsen["Energistyrelsen"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
@@ -62,6 +63,8 @@ flowchart LR
     bv_build_anvisning_213["BUILD-anvisning 213 Bygningers energibehov (tidl. SBi-anvisning 213; beregningsprogrammet Be18)"]:::kilde
     org_energimaerkningsfirmaer["Certificerede energimærkningsvirksomheder og energikonsulenter"]:::kilde
     std_ds_418["DS 418 Beregning af bygningers varmetab"]:::kilde
+    org_dansk_producentansvar["Dansk Producentansvar (DPA)"]:::kilde
+    kilde_dpa_dokumenter["Dansk Producentansvars dokumentsamling"]:::kilde
     org_dansk_retursystem["Dansk Retursystem A/S"]:::kilde
     kilde_datafordeleren["Datafordeleren"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
@@ -72,10 +75,12 @@ flowchart LR
     kilde_forsyningstilsynet_afgoerelser["Forsyningstilsynets afgørelser og tilsynspublikationer"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
+    org_miljoemaerkning_danmark["Miljømærkning Danmark"]:::kilde
     kilde_plandata["Plandata.dk"]:::kilde
     org_praktiserende_landinspektoerer["Praktiserende (beskikkede) landinspektører"]:::kilde
     bv_videncentret_selektiv_nedrivning["Verdibyg-vejledning om selektiv nedrivning (udgivet via GI)"]:::kilde
     kilde_ens_dk["ens.dk (Energistyrelsens website)"]:::kilde
+    naevn_eudp_bestyrelsen["Bestyrelsen for Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP)"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
@@ -108,6 +113,7 @@ flowchart LR
     bek_betaling_ankenaevnet_energi["Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
+    bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
     bek_energieffektivisering_offentlige["Bekendtgørelse om energieffektivisering i det offentlige"]:::retsakt
     bek_energimaerkning["Bekendtgørelse om energimærkning af bygninger (energimærkningsbekendtgørelsen)"]:::retsakt
     bek_ekn_gebyr["Bekendtgørelse om gebyr ved indbringelse af en klage for Energiklagenævnet (BEK nr 568 af 24/06/2026)"]:::retsakt
@@ -148,6 +154,7 @@ flowchart LR
     reg_affaldsregulativer["Kommunale affaldsregulativer"]:::retsakt
     reg_forskrifter_bygge_anlaeg["Kommunale forskrifter/regulativer for bygge-, anlægs- og nedrivningsaktiviteter"]:::retsakt
     lov_co2_kvoteloven["Lov om CO2-kvoter (CO2-kvoteloven), LOV nr 1767 af 28/12/2023"]:::retsakt
+    lov_geus["Lov om De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS-loven)"]:::retsakt
     lov_energiklagenaevnsloven["Lov om Energiklagenævnet"]:::retsakt
     lov_energinetloven["Lov om Energinet"]:::retsakt
     lov_forsyningstilsynsloven["Lov om Forsyningstilsynet"]:::retsakt
@@ -155,6 +162,7 @@ flowchart LR
     lov_undergrundsloven["Lov om anvendelse af Danmarks undergrund (undergrundsloven), LBK nr 1461 af 29/11/2023"]:::retsakt
     lov_betalingsloven["Lov om betalingsregler for spildevandsforsyningsselskaber m.v. (betalingsloven)"]:::retsakt
     lov_elforsyningsloven["Lov om elforsyning (elforsyningsloven)"]:::retsakt
+    lov_eudp["Lov om et Energiteknologisk Udviklings- og Demonstrationsprogram og om Green Labs DK-programmet (EUDP-loven)"]:::retsakt
     lov_jordforureningsloven["Lov om forurenet jord (jordforureningsloven)"]:::retsakt
     lov_effektiv_energianvendelse["Lov om fremme af effektiv energianvendelse og drivhusgasreduktion"]:::retsakt
     lov_energimaerkningsloven["Lov om fremme af energibesparelser i bygninger"]:::retsakt
@@ -331,15 +339,15 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| lov_adresseloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_betalingsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_co2_kvoteloven
-    min_klima_energi_og_forsyning -.->|ressortansvar| lov_ecodesignloven
-    min_klima_energi_og_forsyning -.->|ressortansvar| lov_effektiv_energianvendelse
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_ecodesignloven
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_effektiv_energianvendelse
     min_klima_energi_og_forsyning -->|ressortansvar| lov_elforsyningsloven
-    min_klima_energi_og_forsyning -.->|ressortansvar| lov_energimaerkningsloven
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_energimaerkningsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_energinetloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_forsyningstilsynsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_gasforsyningsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_inspire_loven
-    min_klima_energi_og_forsyning -.->|ressortansvar| lov_klimaloven
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_klimaloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_kontinentalsokkelloven
     min_klima_energi_og_forsyning -.->|ressortansvar| lov_landinspektoerloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_miljoebeskyttelsesloven
@@ -474,7 +482,7 @@ flowchart LR
     lov_elforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_gasforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_varmeforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
-    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_ve_taksationsmyndigheden
+    min_klima_energi_og_forsyning -->|ressortansvar| naevn_ve_taksationsmyndigheden
     lov_ve_loven -->|hjemmel_for| naevn_ve_taksationsmyndigheden
     dom_domstolene -->|domstolsproevelse| naevn_ve_taksationsmyndigheden
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_ve_tilladelsesproces
@@ -508,6 +516,26 @@ flowchart LR
     min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
     lov_landinspektoerloven -->|hjemmel_for| bek_beskikkelse_landinspektoer
     min_klima_energi_og_forsyning -->|ressortansvar| bek_beskikkelse_landinspektoer
+    min_klima_energi_og_forsyning -->|ressortansvar| org_dansk_producentansvar
+    min_klima_energi_og_forsyning -->|ressortansvar| org_geus
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_geus
+    min_klima_energi_og_forsyning -.->|ressortansvar| org_miljoemaerkning_danmark
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_miljoemaerke
+    min_klima_energi_og_forsyning -->|ressortansvar| naevn_eudp_bestyrelsen
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_eudp
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| org_dansk_producentansvar
+    sty_energistyrelsen -->|klageinstans| org_dansk_producentansvar
+    org_dansk_producentansvar -->|udsteder| kilde_dpa_dokumenter
+    lov_geus -->|hjemmel_for| org_geus
+    bek_miljoemaerke -->|hjemmel_for| org_miljoemaerkning_danmark
+    bek_miljoemaerke -->|hjemmel_for| naevn_miljoemaerkenaevnet
+    naevn_miljoemaerkenaevnet -->|klageinstans| org_miljoemaerkning_danmark
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoemaerke
+    lov_eudp -->|hjemmel_for| naevn_eudp_bestyrelsen
+    naevn_energiklagenaevnet -->|klageinstans| naevn_eudp_bestyrelsen
+    lov_forvaltningsloven -->|hjemmel_for| bek_miljoemaerke
+    bek_beskikkelse_landinspektoer -->|implementerer_EU| eu_dir_2005_36
+    bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

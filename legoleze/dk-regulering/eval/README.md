@@ -33,12 +33,12 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
-| klageinstans pr. forskrift | 18 | 0 | 1 | 100 % | 95 % |
-| afgørende myndighed på klagekanten | 7 | 0 | 6 | 100 % | 54 % |
+| klageinstans pr. forskrift | 19 | 0 | 1 | 100 % | 95 % |
+| afgørende myndighed på klagekanten | 7 | 0 | 7 | 100 % | 50 % |
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
 | tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
-| klageinstans er en node | 23 | 0 | 1 | 100 % | 96 % |
-| klagekant mellem de to noder | 13 | 0 | 3 | 100 % | 81 % |
+| klageinstans er en node | 24 | 0 | 0 | 100 % | 100 % |
+| klagekant mellem de to noder | 13 | 0 | 4 | 100 % | 76 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, nuværende stand)

@@ -1,0 +1,1302 @@
+{
+ "omraade": "folketinget",
+ "noder": [
+  {
+   "id": "tilsyn-statsrevisorerne",
+   "navn": "Statsrevisorerne",
+   "type": "tilsyn",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Folketingsbeslutning om statsrevisorernes valg og virksomhed § 1: Folketinget vælger 6 statsrevisorer for 4 år ad gangen. Rigsrevisorlovens § 18: statsrevisorerne sender rigsrevisors beretninger med deres eventuelle bemærkninger til Folketinget og ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Folketinget vælger 6 statsrevisorer og 6 stedfortrædere for disse. Valget foretages for 4 år ad gangen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Statsrevisorerne fremsender med deres eventuelle bemærkninger de beretninger, der er nævnt i § 17, stk. 1 og 2, til Folketinget og vedkommende minister."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Statsrevisorernes bemærkning",
+    "Statsrevisorernes beretning nr. N/ÅÅÅÅ",
+    "endelig betænkning over statsregnskabet ÅÅÅÅ"
+   ],
+   "note": "Folketingsvalgt organ uden for ministerierne. Kan bede rigsrevisor om undersøgelser (rigsrevisorlovens § 8) og modtager rigsrevisors beretninger (§ 17). Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bemærkninger til Rigsrevisionens beretninger",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "endelig betænkning over statsregnskabet",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Statsrevisorerne afgiver de i § 17, stk. 1 og 2, i lov om revisionen af statens regnskaber m.m. omtalte beretninger til Folketinget med de bemærkninger"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Inden 12 måneder efter et statsregnskabs afgivelse til Folketinget afgiver statsrevisorerne en endelig betænkning over dette."
+     }
+    ]
+   }
+  },
+  {
+   "id": "tilsyn-paragraf-71-tilsynet",
+   "navn": "§ 71-tilsynet (Folketingets Tilsyn i henhold til grundlovens § 71)",
+   "type": "tilsyn",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Grundlovens § 71, stk. 7: behandlingen af personer, der er frihedsberøvet uden for strafferetsplejen, undergives et tilsyn valgt af Folketinget. Forretningsordenens § 7, stk. 7: der vælges 9 medlemmer.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+      "citat": "Behandlingen af de i stk. 6 nævnte personer undergives et af Folketinget valgt tilsyn, hvortil de pågældende skal have adgang til at rette henvendelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+      "citat": "Uden for strafferetsplejen skal lovligheden af en frihedsberøvelse, der ikke er besluttet af en dømmende myndighed"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Endvidere vælges 9 medlemmer til at føre tilsyn med behandlingen af personer, som er underkastet frihedsberøvelse af den i grundlovens § 71, stk. 6, omhandlede art (grl. § 71, stk. 7)."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "§ 71-tilsynet",
+    "Tilsynet i henhold til grundlovens § 71",
+    "§ 71-tilsynet alm. del – svar på spørgsmål N"
+   ],
+   "note": "Tilsynet træffer ikke afgørelse i konkrete sager eller klager, men kan udtale kritik og give anbefalinger og henstillinger. Ombudsmanden skal henvise klager over behandlingen af personer, der er frihedsberøvet uden for strafferetsplejen, til tilsynet (ombudsmandslovens § 15). Årsberetningerne ligger også på Retsinformation (fx eli/ft/20252SS00001). Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsberetning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "tilsynsrapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+      "citat": "Beretning om tilsynets virksomhed i folketingsåret 2025-26"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+      "citat": "De endelige tilsynsrapporter er offentligt tilgængelige på Folketingets hjemmeside."
+     }
+    ]
+   }
+  },
+  {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "navn": "Udvalget vedrørende Efterretningstjenesterne",
+   "type": "tilsyn",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget er oprettet for at have indseende med forsvarets og politiets efterretningstjenester; det nedsættes ved begyndelsen af hver folketingssamling (§ 1, stk. 1, som ændret ved lov nr. 666 af 11/06/2024).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Med det formål at have indseende med forsvarets og politiets efterretningstjenester etableres et udvalg."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+      "citat": "I § 1, stk. 1, ændres »etableres« til: »nedsættes ved begyndelsen af hver folketingssamling«."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+      "citat": "Lovens titel affattes således: Lov om Udvalget vedrørende Efterretningstjenesterne"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Udvalget vedrørende Efterretningstjenesterne"
+   ],
+   "note": "Folketingsudvalg oprettet ved lov. Forskelligt fra Tilsynet med Efterretningstjenesterne, hvis medlemmer justitsministeren udpeger. Medlemmerne har tavshedspligt (§ 5). Udvalget følger Politiets og Forsvarets Efterretningstjeneste (sty-politiets-efterretningstjeneste og sty-forsvarets-efterretningstjeneste); relationen er ikke lagt som kant. Udvalgets egen side er ikke fundet.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "beretning til Folketinget",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-udvalget-for-forretningsordenen",
+   "navn": "Folketingets Udvalg for Forretningsordenen",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 7, stk. 1, nr. 1 (stående udvalg). Rigsrevisorlovens § 18 b: udvalget fastsætter bestemmelser for rigsrevisor på forvaltningslovens og offentlighedslovens område.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Udvalget for Forretningsordenen fastsætter efter forelæggelse for statsrevisorerne bestemmelser for rigsrevisor om sådanne forhold, der for den offentlige forvaltning er reguleret ved forvaltningsloven og lov om offentlighed i forvaltningen"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Folketingets Udvalg for Forretningsordenen",
+    "UFO alm. del"
+   ],
+   "note": "Folketingsudvalg med egen regelkompetence over for Rigsrevisionen. Behandler spørgsmål om ministeransvar (forretningsordenens § 54) og nedsætter Granskningsudvalget (§ 57). Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende",
+      "note": "instruks for rigsrevisor"
+     },
+     {
+      "type": "indstilling til Folketinget",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "Vedtaget af Folketingets Udvalg for Forretningsordenen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Udvalget udarbejder indstillinger til Folketinget om at godkende stedfortrædere for folketingsmedlemmer, godkendelse af valg m.v."
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-folketingets-praesidium",
+   "navn": "Folketingets formand og Præsidium",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 2: Folketinget vælger et præsidium af en formand og indtil 4 næstformænd. § 43: formanden leder Folketingets indre forhold efter forhandling med næstformændene.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Tinget sættes ved, at det vælger et præsidium bestående af en formand og indtil 4 næstformænd."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Formanden leder efter forhandling med næstformændene ordningen af Folketingets indre forhold"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Folketingets formand",
+    "Folketingets Præsidium"
+   ],
+   "note": "Formanden er klageinstans for rigsrevisors afgørelser efter instruksen for rigsrevisor. Rigsrevisionen skriver, at man ikke kan klage til formanden over selve revisionen. Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "regler om adgang til Folketingets skriftlige materiale",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "Rigsrevisors afgørelser i henhold til denne instruks kan indbringes for Folketingets formand, der træffer afgørelse efter forhandling med næstformændene."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Folketingets Præsidium kan fastsætte regler om adgang til Folketingets/Folketingets Administrations og folketingsudvalgenes skriftlige materiale"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-granskningsudvalget",
+   "navn": "Granskningsudvalget",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 57: permanent underudvalg under Udvalget for Forretningsordenen, der undersøger sager med kritisk opmærksomhed i offentligheden eller i Folketinget. § 62, stk. 2: udvalget fastsætter kommissoriet for en granskningskommission.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Udvalget for Forretningsordenen nedsætter et permanent underudvalg, Granskningsudvalget, til at varetage undersøgelse af sager, der påkalder sig kritisk opmærksomhed i offentligheden eller i Folketinget"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Granskningsudvalget fastsætter kommissoriet for en granskningskommission, jf. § 61, stk. 1, nr. 3."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Granskningsudvalgets forundersøgelse",
+    "granskningskommission"
+   ],
+   "note": "Gennemfører selv forundersøgelser (§ 58) og kan indstille en egentlig undersøgelse, fx en granskningskommission (§§ 60 og 61). Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling til Udvalget for Forretningsordenen",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "kommissorium for granskningskommission",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "afslutter Granskningsudvalget denne med afgivelse af en indstilling til Udvalget for Forretningsordenen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Granskningsudvalget fastsætter kommissoriet for en granskningskommission"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-finansudvalget",
+   "navn": "Folketingets Finansudvalg",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 7, stk. 1, nr. 6 (stående udvalg). Bilag 2: udvalget behandler ministrenes ansøgninger om bevillinger (aktstykker) og kontrollerer anvendelsen af midlerne.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Udvalget behandler løbende ansøgninger om bevillinger (aktstykker) fra ministre, og udvalget kontrollerer anvendelsen af midlerne."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Finansudvalgets tiltrædelse",
+    "aktstykke nr. N",
+    "Akt N",
+    "FIU alm. del"
+   ],
+   "note": "Behandler også statsregnskabet og Statsrevisorernes betænkning over det. Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "betænkning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/20252BB00012",
+      "citat": "Betænkning og indstilling afgivet af Finansudvalget den 4. juni 2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-indfoedsretsudvalget",
+   "navn": "Folketingets Indfødsretsudvalg",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 7, stk. 1, nr. 9 (stående udvalg). Bilag 2: udvalget behandler lovforslagene om indfødsrets meddelelse og tager stilling til dispensation fra kravene til dansk statsborgerskab.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Udvalget tager også stilling til, om visse ansøgere kan få dispensation fra et eller flere af kravene, der stilles i forbindelse med at kunne få dansk statsborgerskab."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Det er udvalgets opgave at behandle lovforslagene om, hvem dansk statsborgerskab skal tildeles (lovforslagene om indfødsrets meddelelse)."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Folketingets Indfødsretsudvalg",
+    "IFU alm. del"
+   ],
+   "note": "Folketingsudvalg, der tager stilling til dispensationer i statsborgerskabssager. Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt.",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "betænkning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/ft/202414L01181",
+      "citat": "Betænkning over Forslag til lov om indfødsrets meddelelse"
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-epidemiudvalget",
+   "navn": "Folketingets Epidemiudvalg",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Forretningsordenens § 7, stk. 2: udvalget har 21 medlemmer og fører den parlamentariske kontrol med brugen af bemyndigelserne i epidemilovens kapitel 4.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Ved begyndelsen af hver folketingssamling nedsættes endvidere et Epidemiudvalg bestående af 21 medlemmer til at varetage den parlamentariske kontrol med anvendelsen af bemyndigelsesbestemmelser efter epidemilovens kapitel 4."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Folketingets Epidemiudvalg"
+   ],
+   "note": "Epidemilovens (lov-epidemiloven) regler om udvalget er ikke læst. Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så url er ikke udfyldt."
+  },
+  {
+   "id": "bek-folketingets-forretningsorden",
+   "navn": "Forretningsorden for Folketinget",
+   "type": "bekendtgørelse",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsinformation fører forretningsordenen under Danmarks Riges Grundlov.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "1953-06-05 Danmarks Riges Grundlov (Grundloven)"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+    "lovtidende": "BEK nr. 9299 af 04/03/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+      "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Folketingets forretningsorden § N",
+    "forretningsordenens § N",
+    "FFO § N"
+   ],
+   "note": "Kapitel III (udvalg og tilsyn), kapitel XVII (administrationen og institutionerne under Folketinget) og §§ 54-66 (ministeransvar og Granskningsudvalget) er grundlaget for Folketingets egne organer. Offentliggjort i Retsinformation, ikke i Lovtidende."
+  },
+  {
+   "id": "bek-statsrevisorernes-valg-og-virksomhed",
+   "navn": "Folketingsbeslutning om statsrevisorernes valg og virksomhed",
+   "type": "bekendtgørelse",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Retsinformation fører folketingsbeslutningen under lov om statsrevisorerne.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "1997-01-07 Bekendtgørelse af lov om statsrevisorerne"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Folketingsbeslutning om statsrevisorernes valg og virksomhed (Sammenskrivning af folketingsbeslutning om statsrevisorernes valg og virksomhed som vedtaget den 20. juni 1975"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Folketingsbeslutning om statsrevisorernes valg og virksomhed (Sammenskrivning af folketingsbeslutning om statsrevisorernes valg og virksomhed som vedtaget den 20. juni 1975"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+    "lovtidende": "BEK nr. 9961 af 03/09/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+      "citat": "Folketingsbeslutning om statsrevisorernes valg og virksomhed (Sammenskrivning af folketingsbeslutning om statsrevisorernes valg og virksomhed som vedtaget den 20. juni 1975"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "folketingsbeslutning om statsrevisorernes valg og virksomhed"
+   ],
+   "note": "Sammenskrivning med ændringer til og med 3. september 2026. Offentliggjort i Retsinformation, ikke i Lovtidende."
+  },
+  {
+   "id": "bek-instruks-for-rigsrevisor",
+   "navn": "Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling",
+   "type": "bekendtgørelse",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Rigsrevisorlovens § 18 b.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "I medfør af § 18 b i lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 101 af 19. januar 2012"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2014/96",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2014/96",
+    "lovtidende": "BEK nr. 96 af 24/01/2014",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+      "citat": "Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "instruks for rigsrevisor",
+    "bekendtgørelse nr. 96 af 24. januar 2014"
+   ],
+   "note": "Gør forvaltningsloven og offentlighedsloven gældende for Rigsrevisionen med undtagelser (§§ 1 og 2) og fastsætter klagevejen til Folketingets formand (§ 3)."
+  },
+  {
+   "id": "lov-statsrevisorloven",
+   "navn": "Lov om statsrevisorerne",
+   "type": "lov",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/4",
+      "citat": "Bekendtgørelse af lov om statsrevisorerne"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/4",
+      "citat": "Bekendtgørelse af lov om statsrevisorerne"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1997/4",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/4",
+      "citat": "Bekendtgørelse af lov om statsrevisorerne"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1997/4",
+    "lovtidende": "LBK nr. 4 af 07/01/1997",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1997/4",
+      "citat": "Bekendtgørelse af lov om statsrevisorerne"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "lov om statsrevisorerne § N",
+    "statsrevisorlovens § N"
+   ],
+   "note": "Retsinformation fører loven under Folketinget. Senere ændret ved lov nr. 590 af 13/06/2006 § 2. Retsinformations XML har kun metadata, ikke lovteksten."
+  },
+  {
+   "id": "lov-udvalget-vedroerende-efterretningstjenesterne",
+   "navn": "Lov om Udvalget vedrørende Efterretningstjenesterne",
+   "type": "lov",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Bekendtgørelse af lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Bekendtgørelse af lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Bekendtgørelse af lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "lovtidende": "LBK nr. 937 af 26/08/2014",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+      "citat": "Bekendtgørelse af lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "lov om Udvalget vedrørende Efterretningstjenesterne",
+    "lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+   ],
+   "note": "Loven hed tidligere lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester; titlen er ændret ved lov nr. 666 af 11/06/2024 § 2, nr. 1. Ændringsloven er ikke skrevet ind i en ny lovbekendtgørelse og skal læses sammen med den fra 2014."
+  },
+  {
+   "id": "kilde-rigsrevisionen-beretninger",
+   "navn": "Rigsrevisionens beretninger og notater med Statsrevisorernes bemærkninger",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Rigsrevisorlovens § 17 (rigsrevisors beretninger til statsrevisorerne) og § 18 (statsrevisorerne sender dem med eventuelle bemærkninger til Folketinget og ministeren).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Rigsrevisor afgiver beretning til statsrevisorerne ved afslutningen af sådanne revisionssager"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+      "citat": "Statsrevisorerne fremsender med deres eventuelle bemærkninger de beretninger, der er nævnt i § 17, stk. 1 og 2, til Folketinget og vedkommende minister."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.rigsrevisionen.dk/revisionssager",
+    "belaeg": [
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager",
+      "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "beretning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "notat",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "Statsrevisorernes bemærkning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "ministerredegørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager",
+      "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager",
+      "citat": "Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/sep/beretning-om-forvaltning-af-tilladelser-til-og-tilsyn-med-havbrug",
+      "citat": "Beretning Ministerredegørelse Notat Beretning nr. 22/2025"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Hver sag har en side med resumé og Statsrevisorernes bemærkning som tekst; beretningen er en PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+      "citat": "Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning:"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+      "citat": "Kort fortalt (PDF) Hele beretningen (PDF)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Beretninger har nummer/år, fx nr. 5/2026 og nr. 22/2025.",
+    "belaeg": [
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+      "citat": "04-12-2026 Beretning Beretning nr. 5/2026"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/sep/beretning-om-forvaltning-af-tilladelser-til-og-tilsyn-med-havbrug",
+      "citat": "Beretning Ministerredegørelse Notat Beretning nr. 22/2025"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "28 sager i 2026 og 30 i 2025; fx beretning nr. 5/2026 af 04/12/2026",
+    "versionshistorik": "Beretninger og notater siden 2000",
+    "belaeg": [
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager",
+      "citat": "Vælg år 2026 (28) 2025 (30) 2024 (33)"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+      "citat": "04-12-2026 Beretning Beretning nr. 5/2026"
+     },
+     {
+      "url": "https://www.rigsrevisionen.dk/revisionssager",
+      "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "beretning nr. N/ÅÅÅÅ",
+    "Rigsrevisionens beretning nr. N/ÅÅÅÅ",
+    "Statsrevisorernes bemærkning"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Samlet arkiv siden 2000 med vurderinger af myndigheders forvaltning og tilsyn; sitemap og faste sidetyper, men beretningerne er PDF."
+   },
+   "note": "Statsrevisorernes kritikniveau står i bemærkningen (kritikskalaen ligger på rigsrevisionen.dk/statsrevisorerne/statsrevisorernes-kritikskala). robots.txt tillader alle sider og peger på et sitemap."
+  },
+  {
+   "id": "kilde-ombudsmanden-tilsynsbesoeg",
+   "navn": "Folketingets Ombudsmands tilsynsbesøg (afsluttende breve)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Ombudsmandslovens § 18: ombudsmanden kan undersøge institutioner, virksomheder og tjenestesteder, der hører under hans virksomhed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+      "citat": "Ombudsmanden kan undersøge enhver institution eller virksomhed samt ethvert tjenestested, der hører under ombudsmandens virksomhed."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.ombudsmanden.dk/find-viden/tilsyn",
+    "belaeg": [
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn",
+      "citat": "Inspektionstype Arresthuse Bosteder Børne- og ungehjem Detentioner Døgninstitutioner for børn og unge Fængsler"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afsluttende brev om tilsynsbesøg",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2026/tilsynsbesoeg-i-polititorvets-arrest",
+      "citat": "Læs det afsluttende brev om tilsynet ved at klikke på PDF-linket."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Listen kan afgrænses efter årstal, inspektionstype og område; det afsluttende brev er en PDF.",
+    "belaeg": [
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2026/tilsynsbesoeg-i-polititorvets-arrest",
+      "citat": "Læs det afsluttende brev om tilsynet ved at klikke på PDF-linket."
+     },
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn",
+      "citat": "Inspektionstype Arresthuse Bosteder Børne- og ungehjem Detentioner"
+     },
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn",
+      "citat": "Område Region Nordjylland Region Midtjylland Region Syddanmark"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "journalnr": "Sag nr. ÅÅ/NNNNN, fx 25/07337 og 24/06648",
+    "belaeg": [
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2026/tilsynsbesoeg-i-polititorvets-arrest",
+      "citat": "Region Hovedstaden 2026 Sag nr. 25/07337"
+     },
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2025/tilsynsbesoeg-i-soebysoegaard-faengsel",
+      "citat": "Region Syddanmark 2025 Sag nr. 24/06648"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Listen har årstallene 1995 til 2026",
+    "versionshistorik": "Tilsyn fra 1995 og frem",
+    "belaeg": [
+     {
+      "url": "https://www.ombudsmanden.dk/find-viden/tilsyn",
+      "citat": "Årstal 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "ombudsmandens tilsynsbesøg i [institution]",
+    "sag nr. ÅÅ/NNNNN"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 2,
+    "begrundelse": "Praksis om forhold for frihedsberøvede og anbragte; ensartede sider med sagsnummer, men brevene er PDF."
+   },
+   "note": "Særskilt samling ved siden af udtalelserne (kilde-fob-database). Temarapporter ligger på /arbejdsomraader/tilsyn/temaer-for-tilsyn. Ombudsmanden er også national forebyggelsesmekanisme efter den valgfri protokol til FN's torturkonvention (OPCAT)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-statsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-statsrevisorerne",
+   "beskrivelse": "Lovens § 3 er sammen med rigsrevisorlovens § 18, stk. 1, grundlag for, at Statsrevisorerne sender beretninger med deres bemærkninger til Folketinget og ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/Media/639319837311886536/sr0526.pdf",
+     "citat": "Statsrevisorerne fremsender denne beretning med deres bemærkninger til Folketinget og vedkommende minister, jf. § 3 i lov om statsrevisorerne og § 18, stk. 1, i lov om revisionen af statens regnskaber m.m."
+    }
+   ]
+  },
+  {
+   "from": "lov-rigsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-statsrevisorerne",
+   "beskrivelse": "§ 18: statsrevisorerne sender rigsrevisors beretninger med eventuelle bemærkninger til Folketinget og ministeren. § 8: rigsrevisor undersøger forhold, som statsrevisorerne ønsker belyst.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Statsrevisorerne fremsender med deres eventuelle bemærkninger de beretninger, der er nævnt i § 17, stk. 1 og 2, til Folketinget og vedkommende minister."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Rigsrevisor foretager undersøgelser og afgiver beretning vedrørende forhold, som statsrevisorerne ønsker belyst."
+    }
+   ]
+  },
+  {
+   "from": "bek-statsrevisorernes-valg-og-virksomhed",
+   "type": "hjemmel_for",
+   "to": "tilsyn-statsrevisorerne",
+   "beskrivelse": "§ 1: Folketinget vælger 6 statsrevisorer og 6 stedfortrædere for 4 år ad gangen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+     "citat": "Folketinget vælger 6 statsrevisorer og 6 stedfortrædere for disse. Valget foretages for 4 år ad gangen"
+    }
+   ]
+  },
+  {
+   "from": "lov-statsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "bek-statsrevisorernes-valg-og-virksomhed",
+   "beskrivelse": "Retsinformation fører folketingsbeslutningen under lov om statsrevisorerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+     "citat": "1997-01-07 Bekendtgørelse af lov om statsrevisorerne"
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-statsrevisorerne",
+   "type": "udsteder",
+   "to": "kilde-rigsrevisionen-beretninger",
+   "beskrivelse": "Statsrevisorerne og Rigsrevisionen offentliggør beretningerne efter Statsrevisorernes møde.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/saadan-arbejder-vi/saadan-reviderer-vi-statsregnskabet/afgivelse-til-statsrevisorerne",
+     "citat": "Statsrevisorerne og Rigsrevisionen offentliggør beretningen umiddelbart efter Statsrevisorernes møde ca. kl. 14.00."
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/til-folketinget",
+     "citat": "Det er også Statsrevisorerne, der offentliggør beretningerne."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-rigsrevisionen",
+   "type": "udsteder",
+   "to": "kilde-rigsrevisionen-beretninger",
+   "beskrivelse": "Rigsrevisionen offentliggør sine beretninger og notater på rigsrevisionen.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager",
+     "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-rigsrevisionen",
+   "type": "tilsyn",
+   "to": "region-alle",
+   "beskrivelse": "Rigsrevisorlovens § 4, stk. 1, nr. 1: rigsrevisor kan kræve regionernes regnskaber forelagt til gennemgang.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Rigsrevisor kan direkte eller gennem vedkommende minister kræve forelagt til gennemgang 1) regnskaber fra regionerne"
+    }
+   ]
+  },
+  {
+   "from": "lov-grundloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-paragraf-71-tilsynet",
+   "beskrivelse": "Grundlovens § 71, stk. 7: et tilsyn valgt af Folketinget med behandlingen af personer, der er frihedsberøvet uden for strafferetsplejen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Behandlingen af de i stk. 6 nævnte personer undergives et af Folketinget valgt tilsyn, hvortil de pågældende skal have adgang til at rette henvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Uden for strafferetsplejen skal lovligheden af en frihedsberøvelse, der ikke er besluttet af en dømmende myndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "det af Folketinget i henhold til grundlovens § 71, stk. 7, nedsatte tilsyn"
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "tilsyn-paragraf-71-tilsynet",
+   "beskrivelse": "§ 7, stk. 7: der vælges 9 medlemmer til tilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Endvidere vælges 9 medlemmer til at føre tilsyn med behandlingen af personer, som er underkastet frihedsberøvelse af den i grundlovens § 71, stk. 6, omhandlede art (grl. § 71, stk. 7)."
+    }
+   ]
+  },
+  {
+   "from": "lov-ombudsmandsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-paragraf-71-tilsynet",
+   "beskrivelse": "§ 15: klager over behandlingen af personer, der er frihedsberøvet uden for strafferetsplejen, skal henvises til tilsynet, som kan overdrage ombudsmanden at medvirke ved behandlingen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+     "citat": "Klager over behandlingen af personer, der er berøvet deres personlige frihed uden for strafferetsplejen, skal henvises til det af Folketinget i henhold til grundlovens § 71, stk. 7, nedsatte tilsyn, der kan overdrage ombudsmanden at medvirke ved behandlingen af sådanne klager"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-udvalget-vedroerende-efterretningstjenesterne",
+   "beskrivelse": "Loven hører under Justitsministeriet, som den 25. juni 2026 udstedte en anordning efter lov nr. 666 af 11. juni 2024, der også ændrede denne lov.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "Justitsmin., j.nr. 2013-1904-0038 Justitsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/578",
+     "citat": "2026-06-25 2026-06-25 2026-06-25 Valid 578 Lovtidende A 2026-06-25 Nej FREDERIK R. Nicolai Wammen Givet på Amalienborg Justitsmin., j.nr. 2025-04705 Justitsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/578",
+     "citat": "i lov nr. 666 af 11. juni 2024 om ændring af lov om Politiets Efterretningstjeneste (PET), lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester"
+    }
+   ]
+  },
+  {
+   "from": "lov-udvalget-vedroerende-efterretningstjenesterne",
+   "type": "hjemmel_for",
+   "to": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "beskrivelse": "§ 1: udvalget er oprettet for at have indseende med forsvarets og politiets efterretningstjenester.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "Med det formål at have indseende med forsvarets og politiets efterretningstjenester etableres et udvalg."
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-udvalget-for-forretningsordenen",
+   "beskrivelse": "§ 7, stk. 1, nr. 1: Udvalget for Forretningsordenen er stående udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+    }
+   ]
+  },
+  {
+   "from": "lov-rigsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "raad-udvalget-for-forretningsordenen",
+   "beskrivelse": "§ 18 b: udvalget fastsætter bestemmelser for rigsrevisor på forvaltningslovens og offentlighedslovens område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/101",
+     "citat": "Udvalget for Forretningsordenen fastsætter efter forelæggelse for statsrevisorerne bestemmelser for rigsrevisor om sådanne forhold, der for den offentlige forvaltning er reguleret ved forvaltningsloven og lov om offentlighed i forvaltningen"
+    }
+   ]
+  },
+  {
+   "from": "lov-rigsrevisorloven",
+   "type": "hjemmel_for",
+   "to": "bek-instruks-for-rigsrevisor",
+   "beskrivelse": "Instruksen er udstedt i medfør af rigsrevisorlovens § 18 b.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+     "citat": "I medfør af § 18 b i lov om revisionen af statens regnskaber m.m., jf. lovbekendtgørelse nr. 101 af 19. januar 2012"
+    }
+   ]
+  },
+  {
+   "from": "raad-udvalget-for-forretningsordenen",
+   "type": "udsteder",
+   "to": "bek-instruks-for-rigsrevisor",
+   "beskrivelse": "Instruksen er vedtaget af Folketingets Udvalg for Forretningsordenen den 24. januar 2014.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/saadan-arbejder-vi/lovgrundlag/instruks-for-rigsrevisor",
+     "citat": "Vedtaget af Folketingets Udvalg for Forretningsordenen, den 24. januar 2014 Mogens Lykketoft"
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-folketingets-praesidium",
+   "beskrivelse": "§ 2: Folketinget vælger et præsidium af en formand og indtil 4 næstformænd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Tinget sættes ved, at det vælger et præsidium bestående af en formand og indtil 4 næstformænd."
+    }
+   ]
+  },
+  {
+   "from": "raad-folketingets-praesidium",
+   "type": "klageinstans",
+   "to": "tilsyn-rigsrevisionen",
+   "beskrivelse": "Instruks for rigsrevisor § 3: rigsrevisors afgørelser efter instruksen kan indbringes for Folketingets formand, der træffer afgørelse efter forhandling med næstformændene.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/96",
+     "citat": "Rigsrevisors afgørelser i henhold til denne instruks kan indbringes for Folketingets formand, der træffer afgørelse efter forhandling med næstformændene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Tinget sættes ved, at det vælger et præsidium bestående af en formand og indtil 4 næstformænd."
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-granskningsudvalget",
+   "beskrivelse": "§ 57: Udvalget for Forretningsordenen nedsætter Granskningsudvalget som permanent underudvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Udvalget for Forretningsordenen nedsætter et permanent underudvalg, Granskningsudvalget, til at varetage undersøgelse af sager, der påkalder sig kritisk opmærksomhed i offentligheden eller i Folketinget"
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-finansudvalget",
+   "beskrivelse": "§ 7, stk. 1, nr. 6: Finansudvalget er stående udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-indfoedsretsudvalget",
+   "beskrivelse": "§ 7, stk. 1, nr. 9: Indfødsretsudvalget er stående udvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "raad-epidemiudvalget",
+   "beskrivelse": "§ 7, stk. 2: Epidemiudvalget nedsættes ved begyndelsen af hver folketingssamling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Ved begyndelsen af hver folketingssamling nedsættes endvidere et Epidemiudvalg bestående af 21 medlemmer til at varetage den parlamentariske kontrol med anvendelsen af bemyndigelsesbestemmelser efter epidemilovens kapitel 4."
+    }
+   ]
+  },
+  {
+   "from": "lov-grundloven",
+   "type": "hjemmel_for",
+   "to": "bek-folketingets-forretningsorden",
+   "beskrivelse": "Retsinformation fører forretningsordenen under Danmarks Riges Grundlov.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "1953-06-05 Danmarks Riges Grundlov (Grundloven)"
+    }
+   ]
+  },
+  {
+   "from": "bek-folketingets-forretningsorden",
+   "type": "henviser_til",
+   "to": "lov-rigsrevisorloven",
+   "beskrivelse": "§ 44, stk. 3: Udvalget for Forretningsordenen fastsætter bestemmelser for rigsrevisor, jf. rigsrevisorlovens § 18 b.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Udvalget for Forretningsordenen fastsætter efter forelæggelse for statsrevisorerne almindelige bestemmelser for rigsrevisor"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "jf. § 18 b i lov om revisionen af statens regnskaber m.m."
+    }
+   ]
+  },
+  {
+   "from": "ombud-folketingets-ombudsmand",
+   "type": "udsteder",
+   "to": "kilde-ombudsmanden-tilsynsbesoeg",
+   "beskrivelse": "Ombudsmanden offentliggør de afsluttende breve om sine tilsynsbesøg på ombudsmanden.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/arbejdsomraader/tilsyn",
+     "citat": "Ombudsmandens tilsynsbesøg retter sig imod områder af den offentlige forvaltning, hvor borgere er frihedsberøvede eller på anden måde i en sårbar situation."
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/tilsyn/2026/tilsynsbesoeg-i-polititorvets-arrest",
+     "citat": "Læs det afsluttende brev om tilsynet ved at klikke på PDF-linket."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Folketingets egne sider (ft.dk)",
+   "type": "andet",
+   "beskrivelse": "ft.dk og folketingstidende.dk svarer 403 med botkontrol, også på robots.txt (ft.dk), og statsrevisorerne.dk viderestiller til ft.dk. Folketingsorganernes egne sider er derfor ikke åbnet, og feltet url er tomt på de nye instanser.",
+   "noder": [
+    "tilsyn-statsrevisorerne",
+    "tilsyn-paragraf-71-tilsynet",
+    "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+    "raad-udvalget-for-forretningsordenen",
+    "raad-folketingets-praesidium",
+    "raad-granskningsudvalget",
+    "raad-finansudvalget",
+    "raad-indfoedsretsudvalget",
+    "raad-epidemiudvalget"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/retsinfo/2026/9299"
+   ]
+  },
+  {
+   "emne": "Lovteksten i lov om statsrevisorerne",
+   "type": "uklart",
+   "beskrivelse": "Retsinformations XML for LBK nr. 4 af 07/01/1997 og for ændringsloven (lov nr. 590 af 13/06/2006) har kun metadata. Lovens egne bestemmelser er derfor ikke citeret; § 3 er kun belagt gennem Statsrevisorernes henvisning til den.",
+   "noder": [
+    "lov-statsrevisorloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/1997/4",
+    "https://www.retsinformation.dk/eli/lta/2006/590"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug af Rigsrevisionens beretninger og ombudsmandens tilsynsbreve",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug på de læste sider på rigsrevisionen.dk og ombudsmanden.dk eller i PDF-udgaven af beretning nr. 5/2026.",
+   "noder": [
+    "kilde-rigsrevisionen-beretninger",
+    "kilde-ombudsmanden-tilsynsbesoeg"
+   ],
+   "kilder": [
+    "https://www.rigsrevisionen.dk/revisionssager",
+    "https://www.rigsrevisionen.dk/Media/639319837311886536/sr0526.pdf",
+    "https://www.ombudsmanden.dk/find-viden/tilsyn"
+   ]
+  },
+  {
+   "emne": "§ 71-tilsynets tilsynsrapporter",
+   "type": "ikke-fundet",
+   "beskrivelse": "Tilsynet skriver, at de endelige tilsynsrapporter ligger på Folketingets hjemmeside. Samlingen kan ikke åbnes (botkontrol) og er ikke oprettet som dokumentkilde. Årsberetningerne findes på Retsinformation.",
+   "noder": [
+    "tilsyn-paragraf-71-tilsynet"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/ft/20252SS00001"
+   ]
+  },
+  {
+   "emne": "Epidemiudvalgets dokumenter og rolle efter epidemiloven",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet en åben side med udvalgets dokumenter, og epidemilovens regler om udvalget er ikke læst.",
+   "noder": [
+    "raad-epidemiudvalget"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/retsinfo/2026/9299"
+   ]
+  }
+ ],
+ "noter": "Liste brugt: forretningsorden for Folketinget (BEK nr. 9299 af 04/03/2026, https://www.retsinformation.dk/eli/retsinfo/2026/9299), fordi ft.dk svarer med botkontrol. Den nævner 28 organer: Præsidiet, de 20 stående udvalg (§ 7, stk. 1), Epidemiudvalget (§ 7, stk. 2), § 71-tilsynet (§ 7, stk. 7), Granskningsudvalget (§ 57) og Statsrevisorerne, Rigsrevisionen, Folketingets Ombudsmand og Nordisk Råds danske delegation (§§ 48-51). Registry'et havde to af dem: Rigsrevisionen og Folketingets Ombudsmand. Ikke oprettet (18): Nordisk Råds danske delegation og de 17 stående udvalg, hvor forretningsordenen ikke viser en egen afgørelses-, regel- eller klagekompetence over for andre: Beskæftigelses- og Ligestillingsudvalget, Børne-, Undervisnings- og Forskningsudvalget, Erhvervs- og Digitaliseringsudvalget, Europaudvalget, Færøudvalget, Grønlandsudvalget, Klima-, Energi- og Forsyningsudvalget, Indenrigs-, Bolig- og Landdistriktsudvalget, Kultur- og Kirkeudvalget, Miljø- og Fødevareudvalget, Retsudvalget, Skatteudvalget, Socialudvalget, Sundheds- og Ældreudvalget, Transportudvalget, Udenrigs- og Forsvarsudvalget og Udlændinge- og Integrationsudvalget. Udvalget vedrørende Efterretningstjenesterne er fundet uden for listen; det er oprettet ved egen lov. Overlap med andre batches: Tilsynet med Efterretningstjenesterne og Institut for Menneskerettigheder hører til batchen uafhaengige. Rigsretten og undersøgelses- og granskningskommissioner (LBK nr. 1146 af 28/05/2021) er ikke taget med her. Når Politiets og Forsvarets Efterretningstjeneste er noder, mangler tilsynskanterne fra tilsyn-udvalget-vedroerende-efterretningstjenesterne (lovens § 1). Børnekontoret er en del af ombudsmanden og er ikke oprettet som selvstændig instans. Et lovforslag fremsat 08/10/2026 (eli/ft/202612L00072) vil ændre lov om Udvalget vedrørende Efterretningstjenesterne; det er kun set i kataloget og er ikke gældende ret. lov-ombudsmandsloven har ministerium ingen, men Retsinformation fører den under Justitsministeriet. Det fælles WebSearch-budget var brugt op undervejs.\n\nIntegration af runde 12 (23/12/2026): kanten lov-grundloven|hjemmel_for|tilsyn-statsrevisorerne er fjernet: kontrollanten finder ikke relationen eller organet i belægget (Anden kontrollant: Citatet om statsregnskabets forelæggelse efter § 47, stk. 3 opretter ikke Statsrevisorerne eller giver dem opgaven.); kanten bek-instruks-for-rigsrevisor|hjemmel_for|tilsyn-rigsrevisionen er fjernet: kontrollanten finder ikke relationen eller organet i belægget (Anden kontrollant: § 1 anvender kun forvaltnings- og offentlighedsloven på Rigsrevisionen; den opretter ikke organet eller giver dets opgave.); noten på tilsyn-udvalget-vedroerende-efterretningstjenesterne er rettet til, så den passer med de øvrige batches; noten på raad-epidemiudvalget er rettet til, så den passer med de øvrige batches."
+}

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 61 · kanter: 123
+Noder: 70 · kanter: 137
 
 ```mermaid
 flowchart LR
@@ -25,8 +25,10 @@ flowchart LR
     raad_det_systemiske_risikoraad["Det Systemiske Risikoråd"]:::instans
     org_finansiel_stabilitet["Finansiel Stabilitet"]:::instans
     sty_finanstilsynet["Finanstilsynet"]:::instans
+    fond_garantifonden_for_skadesforsikringsselskaber["Garantifonden for skadesforsikringsselskaber"]:::instans
     sty_gaeldsstyrelsen["Gældsstyrelsen"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    fond_ld_fonde["Lønmodtagernes Dyrtidsfond (LD Fonde)"]:::instans
     sty_motorstyrelsen["Motorstyrelsen"]:::instans
     sty_skatteankestyrelsen["Skatteankestyrelsen"]:::instans
     sty_skatteforvaltningen["Skatteforvaltningen"]:::instans
@@ -34,11 +36,13 @@ flowchart LR
     sty_skattestyrelsen["Skattestyrelsen"]:::instans
     sty_spillemyndigheden["Spillemyndigheden"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
+    raad_terrorforsikringsraadet["Terrorforsikringsrådet"]:::instans
     tilsyn_it_tilsynet["Tilsynet med told- og skatteforvaltningens it-område (It-tilsynet)"]:::instans
     sty_toldstyrelsen["Toldstyrelsen"]:::instans
     sty_udviklings_og_forenklingsstyrelsen["Udviklings- og Forenklingsstyrelsen"]:::instans
     sty_vurderingsstyrelsen["Vurderingsstyrelsen"]:::instans
     kilde_afgoerelsesdatabasen["Afgørelsesdatabasen (Landsskatterettens og Skatterådets afgørelser)"]:::kilde
+    org_ankenaevnet_for_forsikring["Ankenævnet for Forsikring"]:::kilde
     kilde_juridisk_vejledning["Den juridiske vejledning (info.skat.dk)"]:::kilde
     kilde_finanstilsynet_lovsamling["Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger)"]:::kilde
     kilde_finanstilsynet_tilsynsreaktioner["Finanstilsynets inspektionsredegørelser og tilsynsreaktioner"]:::kilde
@@ -54,10 +58,13 @@ flowchart LR
     naevn_vurderingsankenaevn["Vurderingsankenævn"]:::klage
     bek_skatteraadet_forretningsorden["Bekendtgørelse af forretningsorden for Skatterådet (BEK nr. 1035 af 25/10/2005)"]:::retsakt
     bek_skatteankestyrelsen["Bekendtgørelse om Skatteankestyrelsen (BEK nr. 2372 af 10/12/2021)"]:::retsakt
+    bek_terrorforsikringsraadet["Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader (BEK nr. 942 af 2019)"]:::retsakt
+    bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
     bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)"]:::retsakt
     bek_bbr_ajourfoering["Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) (BEK nr. 1010 af 24/10/2012)"]:::retsakt
     bek_bbr_finansiering_kombit["Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)"]:::retsakt
     bek_landsskatteretten_forretningsorden["Bekendtgørelse om forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021)"]:::retsakt
+    bek_finanstilsynets_bestyrelse_forretningsorden["Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet (BEK nr. 877 af 2025)"]:::retsakt
     bek_motorankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for motorankenævn (BEK nr. 1043 af 22/06/2022)"]:::retsakt
     bek_skatteankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for skatteankenævn (BEK nr. 1041 af 22/06/2022)"]:::retsakt
     bek_vurderingsankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for vurderingsankenævn (BEK nr. 2289 af 03/12/2021)"]:::retsakt
@@ -66,7 +73,9 @@ flowchart LR
     lov_it_tilsynsloven["Lov om Tilsynet med told- og skatteforvaltningens it-område"]:::retsakt
     lov_lov_om_betalinger["Lov om betalinger"]:::retsakt
     lov_bbr_loven["Lov om bygnings- og boligregistrering (BBR-loven)"]:::retsakt
+    lov_garantifond_for_skadesforsikringsselskaber["Lov om en garantifond for skadesforsikringsselskaber"]:::retsakt
     lov_indskyder_og_investorgarantiordning["Lov om en indskyder- og investorgarantiordning"]:::retsakt
+    lov_terrorforsikringsordningen["Lov om en terrorforsikringsordning på skadesforsikringsområdet"]:::retsakt
     lov_finansiel_virksomhed["Lov om finansiel virksomhed (FIL)"]:::retsakt
     lov_hvidvaskloven["Lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme (hvidvaskloven)"]:::retsakt
     lov_forsikringsvirksomhed["Lov om forsikringsvirksomhed i tværgående pensionskasser, livsforsikringsselskaber og skadesforsikringsselskaber m.v. (lov om forsikringsvirksomhed)"]:::retsakt
@@ -155,7 +164,7 @@ flowchart LR
     kilde_skm_databasen -.->|henviser_til| kilde_juridisk_vejledning
     min_skat_og_vaekst -->|ressortansvar| sty_finanstilsynet
     min_skat_og_vaekst -->|ressortansvar| org_finansiel_stabilitet
-    min_skat_og_vaekst -.->|ressortansvar| raad_det_systemiske_risikoraad
+    min_skat_og_vaekst -->|ressortansvar| raad_det_systemiske_risikoraad
     min_skat_og_vaekst -->|ressortansvar| lov_finansiel_virksomhed
     min_skat_og_vaekst -->|ressortansvar| lov_hvidvaskloven
     min_skat_og_vaekst -->|ressortansvar| lov_lov_om_betalinger
@@ -198,6 +207,20 @@ flowchart LR
     sty_skatteankestyrelsen -->|klageinstans| sty_gaeldsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| lov_vejafgift
     lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
+    sty_finanstilsynet -->|tilsyn| fond_ld_fonde
+    lov_finansiel_virksomhed -->|hjemmel_for| bek_finanstilsynets_bestyrelse_forretningsorden
+    sty_finanstilsynet -.->|udsteder| bek_finanstilsynets_bestyrelse_forretningsorden
+    min_skat_og_vaekst -->|ressortansvar| bek_finanstilsynets_bestyrelse_forretningsorden
+    min_skat_og_vaekst -.->|ressortansvar| raad_terrorforsikringsraadet
+    min_skat_og_vaekst -.->|ressortansvar| lov_terrorforsikringsordningen
+    min_skat_og_vaekst -.->|ressortansvar| bek_terrorforsikringsraadet
+    lov_terrorforsikringsordningen -->|hjemmel_for| raad_terrorforsikringsraadet
+    lov_terrorforsikringsordningen -->|hjemmel_for| bek_terrorforsikringsraadet
+    min_skat_og_vaekst -.->|ressortansvar| fond_garantifonden_for_skadesforsikringsselskaber
+    min_skat_og_vaekst -.->|ressortansvar| lov_garantifond_for_skadesforsikringsselskaber
+    lov_garantifond_for_skadesforsikringsselskaber -->|hjemmel_for| fond_garantifonden_for_skadesforsikringsselskaber
+    org_ankenaevnet_for_forsikring -->|klageinstans| fond_garantifonden_for_skadesforsikringsselskaber
+    lov_vejafgift -->|hjemmel_for| bek_vd_opgaver
 ```
 
 [← Overblik](oversigt.md)

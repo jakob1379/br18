@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 136 · kanter: 269
+Noder: 153 · kanter: 297
 
 ```mermaid
 flowchart LR
@@ -39,25 +39,38 @@ flowchart LR
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
     org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
+    raad_erhvervsfiskeriudvalget["Det Rådgivende Erhvervsfiskeriudvalg (Udvalget for Erhvervsfiskeri)"]:::instans
+    raad_havnaturfondens_raadgivende_udvalg["Det rådgivende udvalg til Havnaturfonden"]:::instans
+    raad_eu_fiskeriudvalget["EU-fiskeriudvalget"]:::instans
+    raad_kemikalieforum["Kemikalieforum"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    raad_kosmetikraadet["Kosmetikrådet"]:::instans
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
+    raad_miljoeskadeudvalget["Miljøskadeudvalget"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
+    raad_muslingeudvalget["Muslingeudvalget (Udvalget for Muslingeproduktion)"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
+    raad_paragraf_7_udvalget_fiskeri["§ 7-udvalget (Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje)"]:::instans
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     kilde_dk_jord["DK-Jord (kortlægning af jordforurening, V1/V2)"]:::kilde
+    org_dansk_producentansvar["Dansk Producentansvar (DPA)"]:::kilde
     kilde_dma["Digital MiljøAdministration (DMA, dma.mst.dk)"]:::kilde
     kilde_fob_database["Folketingets Ombudsmands udtalelser"]:::kilde
     kilde_kgl_res_2026_06_03["Kongelig resolution af 3. juni 2026 (ressortændringer ved dannelsen af S-SF-M-RV-regeringen)"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
+    org_miljoemaerkning_danmark["Miljømærkning Danmark"]:::kilde
     org_ramboll_certificering["Rambøll, certificering (akkrediteret certificeringsorgan for brandrådgivere)"]:::kilde
     kilde_mst_dk["mst.dk (Miljøstyrelsens hjemmeside)"]:::kilde
+    naevn_mudp_bestyrelsen["Bestyrelsen for Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-bestyrelsen)"]:::klage
+    naevn_bierhvervsfiskernaevnet["Bierhvervsfiskernævnet"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_fredningsnaevn["Fredningsnævnene"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
+    naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
@@ -78,7 +91,9 @@ flowchart LR
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_delegation_danak_drikkevand["Bekendtgørelse om delegation til DANAK Den Danske Akkrediteringsfond af visse bemyndigelser i lov om vandforsyning m.v. (BEK nr. 1062 af 2025)"]:::retsakt
+    bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
     bek_miljoemaal["Bekendtgørelse om fastlæggelse af miljømål for vandløb, søer, overgangsvande, kystvande og grundvand (miljømålsbekendtgørelsen), 2025"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
@@ -111,7 +126,9 @@ flowchart LR
     reg_affaldsregulativer["Kommunale affaldsregulativer"]:::retsakt
     reg_forskrifter_bygge_anlaeg["Kommunale forskrifter/regulativer for bygge-, anlægs- og nedrivningsaktiviteter"]:::retsakt
     plan_risikostyringsplaner["Kommunale risikostyringsplaner for oversvømmelse"]:::retsakt
+    lov_den_danske_klimaskovfond["Lov om Den Danske Klimaskovfond"]:::retsakt
     lov_landdistriktsfonden["Lov om Landdistriktsfonden (lov nr. 114 af 6. februar 2020)"]:::retsakt
+    lov_mudp["Lov om Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-loven)"]:::retsakt
     lov_miljoeoplysningsloven["Lov om aktindsigt i miljøoplysninger (miljøoplysningsloven)"]:::retsakt
     lov_havmiljoeloven["Lov om beskyttelse af havmiljøet (havmiljøloven)"]:::retsakt
     lov_fiskeriloven["Lov om fiskeri og fiskeopdræt (fiskeriloven)"]:::retsakt
@@ -405,10 +422,34 @@ flowchart LR
     lov_fiskeriloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     min_miljoe -->|ressortansvar| lov_havstrategiloven
     lov_vandforsyningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
-    min_miljoe -.->|ressortansvar| bek_jordforureningsdata
+    min_miljoe -->|ressortansvar| bek_jordforureningsdata
     lov_jordforureningsloven -->|hjemmel_for| bek_jordforureningsdata
     bek_jordforureningsdata -->|henviser_til| kilde_dk_jord
     vejl_stoej_transformationsomraader -->|henviser_til| lov_planloven
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| org_dansk_producentansvar
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_miljoemaerke
+    min_miljoe -->|ressortansvar| naevn_bierhvervsfiskernaevnet
+    lov_fiskeriloven -->|hjemmel_for| naevn_bierhvervsfiskernaevnet
+    min_miljoe -->|ressortansvar| raad_erhvervsfiskeriudvalget
+    lov_fiskeriloven -->|hjemmel_for| raad_erhvervsfiskeriudvalget
+    min_miljoe -->|ressortansvar| raad_muslingeudvalget
+    lov_fiskeriloven -->|hjemmel_for| raad_muslingeudvalget
+    min_miljoe -->|ressortansvar| raad_paragraf_7_udvalget_fiskeri
+    lov_fiskeriloven -->|hjemmel_for| raad_paragraf_7_udvalget_fiskeri
+    min_miljoe -->|ressortansvar| raad_eu_fiskeriudvalget
+    lov_fiskeriloven -->|hjemmel_for| raad_eu_fiskeriudvalget
+    min_miljoe -.->|ressortansvar| lov_mudp
+    min_miljoe -.->|ressortansvar| naevn_mudp_bestyrelsen
+    lov_mudp -->|hjemmel_for| naevn_mudp_bestyrelsen
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_mudp_bestyrelsen
+    min_miljoe -.->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
+    lov_havmiljoeloven -->|hjemmel_for| raad_havnaturfondens_raadgivende_udvalg
+    min_miljoe -->|ressortansvar| raad_kemikalieforum
+    min_miljoe -->|ressortansvar| raad_miljoeskadeudvalget
+    min_miljoe -.->|ressortansvar| raad_kosmetikraadet
+    min_miljoe -->|ressortansvar| bek_oversvoemmelsesrisiko
+    lov_mudp -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    lov_den_danske_klimaskovfond -.->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98
@@ -419,6 +460,10 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
     bek_habitat -->|hjemmel_for| vejl_habitatvejledning
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
+    bek_miljoemaerke -->|hjemmel_for| org_miljoemaerkning_danmark
+    bek_miljoemaerke -->|hjemmel_for| naevn_miljoemaerkenaevnet
+    bek_miljoemaal_overfladevand_grundvand -->|implementerer_EU| eu_dir_2008_105
+    bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
 ```
 
 [← Overblik](oversigt.md)

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 104 · kanter: 151
+Noder: 112 · kanter: 166
 
 ```mermaid
 flowchart LR
@@ -26,13 +26,18 @@ flowchart LR
     sty_civilstyrelsen["Civilstyrelsen"]:::instans
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
     tilsyn_socialtilsynene["De fem socialtilsyn"]:::instans
+    fond_den_sociale_investeringsfond["Den Sociale Investeringsfond"]:::instans
     raad_det_centrale_handicapraad["Det Centrale Handicapråd"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     sty_familieretshuset["Familieretshuset"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
+    raad_kommunale_handicapraad["Kommunale handicapråd"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     fond_landsbyggefonden["Landsbyggefonden"]:::instans
+    fond_loenmodtagernes_feriemidler["Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
+    sty_rigsombudsmanden_i_groenland["Rigsombudsmanden i Grønland"]:::instans
+    raad_socialt_udsatte["Rådet for Socialt Udsatte"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     sty_star["Styrelsen for Arbejdsmarked og Rekruttering (STAR)"]:::instans
@@ -73,6 +78,8 @@ flowchart LR
     eu_dec_2012_21["Kommissionens afgørelse 2012/21/EU af 20. december 2011 om SGEI-kompensation (ophævet)"]:::nedlagt
     lov_adoptionsloven["Adoptionsloven"]:::retsakt
     lov_barnets_lov["Barnets lov"]:::retsakt
+    bek_faderskab_groenland["Bekendtgørelse for Grønland om Rigsombudsmandens behandling af sager om faderskab og medmoderskab (BEK nr. 318 af 27/03/2024)"]:::retsakt
+    bek_adoption_groenland["Bekendtgørelse for Grønland om adoption (BEK nr. 555 af 25/03/2021)"]:::retsakt
     bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
     bek_sbst_opgaver["Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet (BEK nr. 519/2023)"]:::retsakt
     bek_tilbudsportalen["Bekendtgørelse om Tilbudsportalen"]:::retsakt
@@ -94,6 +101,7 @@ flowchart LR
     lov_foraeldreansvarsloven["Forældreansvarsloven"]:::retsakt
     reg_byggesagsgebyr["Kommunale gebyrer for byggesagsbehandling (gebyrinstruks/takstblad)"]:::retsakt
     lov_kommunestyrelsesloven["Kommunestyrelsesloven (lov om kommunernes styrelse)"]:::retsakt
+    lov_den_sociale_investeringsfond["Lov om Den Sociale Investeringsfond"]:::retsakt
     lov_familieretshusloven["Lov om Familieretshuset"]:::retsakt
     lov_ligebehandlingsnaevnet["Lov om Ligebehandlingsnævnet"]:::retsakt
     lov_seniorpensionsenheden["Lov om Seniorpensionsenheden"]:::retsakt
@@ -236,7 +244,7 @@ flowchart LR
     min_social -->|ressortansvar| vejl_boernesagkyndige_undersoegelser
     sty_ankestyrelsen -->|tilsyn| tilsyn_socialtilsynene
     min_social -->|ressortansvar| bek_tilbudsportalen
-    lov_serviceloven -.->|hjemmel_for| bek_tilbudsportalen
+    lov_serviceloven -->|hjemmel_for| bek_tilbudsportalen
     lov_socialtilsynsloven -->|hjemmel_for| bek_tilbudsportalen
     lov_serviceloven -->|hjemmel_for| org_dukh
     lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
@@ -251,6 +259,21 @@ flowchart LR
     lov_retssikkerhedsloven_social -->|hjemmel_for| naevn_boerne_og_ungeudvalg
     naevn_adoptionsnaevnet -->|udsteder| kilde_adoptionsnaevnets_afgoerelser
     lov_su_loven -->|hjemmel_for| naevn_ankenaevnet_for_su
+    lov_retssikkerhedsloven_social -->|hjemmel_for| raad_kommunale_handicapraad
+    min_social -.->|ressortansvar| bek_adoption_groenland
+    min_social -.->|ressortansvar| bek_faderskab_groenland
+    bek_adoption_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
+    bek_faderskab_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
+    bek_adoption_groenland -->|henviser_til| lov_adoptionsloven
+    bek_faderskab_groenland -->|henviser_til| lov_boerneloven
+    sty_ankestyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
+    min_social -.->|klageinstans| sty_rigsombudsmanden_i_groenland
+    sty_ankestyrelsen -.->|klageinstans| fond_loenmodtagernes_feriemidler
+    min_social -->|ressortansvar| raad_socialt_udsatte
+    min_social -->|ressortansvar| fond_den_sociale_investeringsfond
+    min_social -->|ressortansvar| lov_den_sociale_investeringsfond
+    lov_den_sociale_investeringsfond -->|hjemmel_for| fond_den_sociale_investeringsfond
+    min_social -->|tilsyn| fond_den_sociale_investeringsfond
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen

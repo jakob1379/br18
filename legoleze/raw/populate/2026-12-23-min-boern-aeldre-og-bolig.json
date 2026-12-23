@@ -1,0 +1,465 @@
+{
+ "omraade": "boern-aeldre-og-bolig",
+ "noder": [
+  {
+   "id": "tilsyn-aeldretilsynet",
+   "navn": "Ældretilsynet (tværkommunalt: Ældretilsyn Nord, Syd og Øst)",
+   "type": "tilsyn",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om ældretilsyn § 3, stk. 1: kommunalbestyrelsen i de kommuner, ældreministeren udpeger, varetager funktionen som ældretilsyn; BEK 416/2025 § 1 udpeger Gentofte, Silkeborg og Hjørring. § 7: tilsyn med kvaliteten i helhedsplejen. § 9: afgørelser, som ikke kan indbringes for anden administrativ myndighed.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "Kommunalbestyrelsen har ansvaret for at varetage funktionen som ældretilsyn efter denne lov i de kommuner, der udpeges af ældreministeren"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+      "citat": "varetages af kommunalbestyrelsen i følgende kommuner: 1) Gentofte Kommune. 2) Silkeborg Kommune. 3) Hjørring Kommune."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "Ældretilsynet fører tilsyn med kvalitet i helhedsplejen, der gives i medfør af ældreloven, i plejeenhederne omfattet af § 2."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "Afgørelser efter stk. 1 kan ikke indbringes for anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse (påbud og forbud)",
+      "bindende": "bindende"
+     },
+     {
+      "type": "skriftlig tilbagemelding på tilsyn",
+      "bindende": "ukendt",
+      "note": "lægges på plejeoversigten"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+      "citat": "Får man som plejeenhed eller leverandør en sanktion fra Ældretilsynet, er man forpligtet til at efterleve den."
+     },
+     {
+      "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+      "citat": "Hvis kvaliteten i helhedsplejen vurderes som bekymrende eller kritisk, kan Ældretilsynet give påbud eller forbud."
+     },
+     {
+      "url": "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+      "citat": "Ældretilsynet lægger tilbagemeldingen på plejeoversigten."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://aeldretilsyn.dk/om-aeldretilsynet/",
+    "belaeg": [
+     {
+      "url": "https://aeldretilsyn.dk/om-aeldretilsynet/",
+      "citat": "Tilsynet arbejder tværkommunalt og består af de tre tilsyn: Ældretilsyn Nord, Ældretilsyn Syd og Ældretilsyn Øst."
+     }
+    ]
+   },
+   "note": "Ældretilsynet erstatter det tidligere kommunale og statslige tilsyn fra 1. juli 2025. Ingen egen afgørelsessamling: tilbagemeldingerne ligger på plejeoversigten (ældrelovens § 27)."
+  },
+  {
+   "id": "raad-aldersvenligt-danmark",
+   "navn": "Rådet for et aldersvenligt Danmark",
+   "type": "råd",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "ukendt",
+   "hjemmel": {
+    "tekst": "Nedsat af regeringen efter kommissorium, ikke ved lov; medlemmerne udpeges af ældreministeren.",
+    "belaeg": [
+     {
+      "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+      "citat": "Regeringen har nedsat Rådet for et aldersvenligt Danmark, som skal komme med forslag til en samlet vision for et mere aldersvenligt samfund."
+     },
+     {
+      "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+      "citat": "Rådets medlemmer udpeges af ældreministeren."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vision med forslag",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+      "citat": "Rådet præsenterer sin vision for et aldersvenligt Danmark i 2. kvartal 2026."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://aldersvenligt.dk/raadet/",
+    "belaeg": [
+     {
+      "url": "https://aldersvenligt.dk/raadet/",
+      "citat": "Regeringen har nedsat Rådet for et aldersvenligt Danmark, som skal komme med forslag til en samlet vision for et mere aldersvenligt samfund."
+     }
+    ]
+   },
+   "note": "Tidsbegrænset rådgivende råd. Ministeriets side omtaler det stadig i nutid, men visionen var varslet til 2. kvartal 2026; om rådet fortsat virker, er ikke afklaret."
+  },
+  {
+   "id": "lov-aeldretilsynsloven",
+   "navn": "Lov om ældretilsyn (ældretilsynsloven)",
+   "type": "lov",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "1653 Ældretilsynsloven Lovtidende A 2024-12-30"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "1653 Ældretilsynsloven Lovtidende A 2024-12-30"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/1653",
+    "lovtidende": "LOV nr. 1653 af 30/12/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+      "citat": "1653 Ældretilsynsloven Lovtidende A 2024-12-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-aeldretilsyn",
+   "navn": "Bekendtgørelse om ældretilsyn (BEK nr. 416 af 28/04/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-boern-aeldre-og-bolig",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 3, stk. 2, § 7, stk. 5, og § 9, stk. 3, i lov nr. 1653 af 30/12/2024 om ældretilsyn.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+      "citat": "I medfør af § 3, stk. 2, § 7, stk. 5, og § 9, stk. 3, i lov nr. 1653 af 30. december 2024 om ældretilsyn fastsættes:"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+      "citat": "Bekendtgørelse om ældretilsyn"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/416",
+    "lovtidende": "BEK nr. 416 af 28/04/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+      "citat": "416 Ældretilsynsbekendtgørelsen Lovtidende A 2025-04-29"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "tilsyn-aeldretilsynet",
+   "beskrivelse": "Ældretilsynet hører fagligt under ministeriets ældreområde; opgaven varetages af tre kommuner.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+     "citat": "Det tværkommunale ældretilsyn er lokaliseret i kommunerne Gentofte, Silkeborg og Hjørring."
+    },
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+     "citat": "arbejder Børne-, Ældre- og Boligministeriet med områder som for eksempel demens, tilsyn og bekæmpelse af ensomhed og laver politikudvikling og lovgivning på ældreområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "raad-aldersvenligt-danmark",
+   "beskrivelse": "Rådet er en del af ministeriets ældreområde.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark",
+     "citat": "Regeringen har nedsat Rådet for et aldersvenligt Danmark"
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+     "citat": "Rådets medlemmer udpeges af ældreministeren."
+    },
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+     "citat": "arbejder Børne-, Ældre- og Boligministeriet med områder som for eksempel demens, tilsyn og bekæmpelse af ensomhed og laver politikudvikling og lovgivning på ældreområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "lov-aeldretilsynsloven",
+   "beskrivelse": "Ældretilsynsloven hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+     "citat": "Reglerne om ældretilsynet findes i ældretilsynsloven og bekendtgørelse om ældretilsyn"
+    },
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+     "citat": "arbejder Børne-, Ældre- og Boligministeriet med områder som for eksempel demens, tilsyn og bekæmpelse af ensomhed og laver politikudvikling og lovgivning på ældreområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-aeldretilsyn",
+   "beskrivelse": "Bekendtgørelsen hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen",
+     "citat": "Reglerne om ældretilsynet findes i ældretilsynsloven og bekendtgørelse om ældretilsyn"
+    },
+    {
+     "url": "https://baebm.dk/arbejdsomraader/aeldreomraadet",
+     "citat": "arbejder Børne-, Ældre- og Boligministeriet med områder som for eksempel demens, tilsyn og bekæmpelse af ensomhed og laver politikudvikling og lovgivning på ældreområdet"
+    }
+   ]
+  },
+  {
+   "from": "lov-aeldretilsynsloven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-aeldretilsynet",
+   "beskrivelse": "§ 3, stk. 1, lægger funktionen som ældretilsyn hos udpegede kommuner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1653",
+     "citat": "Kommunalbestyrelsen har ansvaret for at varetage funktionen som ældretilsyn efter denne lov i de kommuner, der udpeges af ældreministeren"
+    }
+   ]
+  },
+  {
+   "from": "lov-aeldretilsynsloven",
+   "type": "hjemmel_for",
+   "to": "bek-aeldretilsyn",
+   "beskrivelse": "Udstedt efter § 3, stk. 2, § 7, stk. 5, og § 9, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+     "citat": "I medfør af § 3, stk. 2, § 7, stk. 5, og § 9, stk. 3, i lov nr. 1653 af 30. december 2024 om ældretilsyn fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "bek-aeldretilsyn",
+   "type": "hjemmel_for",
+   "to": "tilsyn-aeldretilsynet",
+   "beskrivelse": "§ 1 udpeger Gentofte, Silkeborg og Hjørring Kommuner til at varetage ældretilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/416",
+     "citat": "varetages af kommunalbestyrelsen i følgende kommuner: 1) Gentofte Kommune. 2) Silkeborg Kommune. 3) Hjørring Kommune."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggevarer-cpr2011",
+   "beskrivelse": "Udstedt i medfør af byggeloven; byggeriet, herunder byggeloven, blev ved BEK 514/2026 § 11 overført til ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "bek-byggeskadeforsikring",
+   "beskrivelse": "Udstedt i medfør af byggeloven; byggeriet, herunder byggeloven, blev ved BEK 514/2026 § 11 overført til ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1292",
+     "citat": "I medfør af § 25 B, stk. 7, § 25 C, stk. 5, 25 E, stk. 4 og § 25 F, stk. 4 og 5 i byggeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "vejl-ab18",
+   "beskrivelse": "Retsinformation fører dokumentet under Social- og Boligministeriet; sager om byggeri blev ved BEK 514/2026 § 11 overført derfra til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+     "citat": "Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed (AB 18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr. BS0601-00001 Social- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "vejl-abr18",
+   "beskrivelse": "Retsinformation fører dokumentet under Social- og Boligministeriet; sager om byggeri blev ved BEK 514/2026 § 11 overført derfra til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed (ABR 18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr. BS0601-0001 Social- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "vejl-abt18",
+   "beskrivelse": "Retsinformation fører dokumentet under Social- og Boligministeriet; sager om byggeri blev ved BEK 514/2026 § 11 overført derfra til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed (ABT 18)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen, j.nr. BS0601-00001 Social- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Ministeriets liste over institutioner, råd og nævn",
+   "type": "ikke-fundet",
+   "beskrivelse": "Organisationssiden viser kun departementets kontorer; ingen side på baebm.dk, der samler underliggende institutioner, råd og nævn, er fundet.",
+   "noder": [
+    "min-boern-aeldre-og-bolig"
+   ],
+   "kilder": [
+    "https://baebm.dk/ministeriet/organisation"
+   ]
+  },
+  {
+   "emne": "Dagtilbudsområdet",
+   "type": "andet",
+   "beskrivelse": "Ministeriet fik dagtilbud og private pasningsordninger ved BEK 514/2026 § 11, men dagtilbudsloven (LBK nr. 1038 af 2025) og dens bekendtgørelser er ikke i registret. Kommunens afgørelser kan efter § 97 indbringes for Ankestyrelsen.",
+   "noder": [
+    "min-boern-aeldre-og-bolig"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1038",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ]
+  },
+  {
+   "emne": "Plejeoversigten",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ældretilsynets tilbagemeldinger lægges på plejeoversigten (ældrelovens § 27). Oversigtens egen adresse, adgang og vilkår er ikke undersøgt.",
+   "noder": [
+    "tilsyn-aeldretilsynet"
+   ],
+   "kilder": [
+    "https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/",
+    "https://www.retsinformation.dk/eli/lta/2024/1651"
+   ]
+  },
+  {
+   "emne": "Rådet for et aldersvenligt Danmarks status",
+   "type": "uklart",
+   "beskrivelse": "Visionen var varslet til 2. kvartal 2026, og aldersvenligt.dk oplyser, at opdateringen af siden er sat i bero.",
+   "noder": [
+    "raad-aldersvenligt-danmark"
+   ],
+   "kilder": [
+    "https://aldersvenligt.dk/",
+    "https://baebm.dk/arbejdsomraader/aeldreomraadet/raadet-for-et-aldersvenligt-danmark"
+   ]
+  }
+ ],
+ "noter": "Ikke tilføjet: Nationalt Videnscenter for Demens (omtalt på https://baebm.dk/arbejdsomraader/aeldreomraadet/demens-i-danmark; ikke vist som ministeriets institution). Kanten eu-kommissionen -> ministeriet er ikke genleveret (proceduren er rettet mod Danmark), og ministeriet -> naevn-byggeklageenheden er ikke genleveret (enheden ligger i Nævnenes Hus, og intet citat viser ministeriet). kilde-parallelsamfundslister: BEK 514/2026 § 20 flytter indsatsen mod parallelsamfund til Udlændinge- og Integrationsministeriet, men listen pr. 1/12/2026 siger selv, at børne-, ældre- og boligministeren offentliggør den; kontrollér ved næste runde.\n\nIntegration af runde 12 (23/12/2026): noden lov-aeldreloven er taget ud: samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt; noden raad-aeldreraad er taget ud: samme node fra batchen kommuner-regioner beholdes, fordi dens felter er bedst eller lige så godt belagt; kanten min-boern-aeldre-og-bolig|ressortansvar|raad-aeldreraad er flyttet til batchen kommuner-regioner sammen med sin dom, fordi noden ligger dér; kanten min-boern-aeldre-og-bolig|ressortansvar|lov-aeldreloven er taget ud: samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer); kanten lov-aeldreloven|hjemmel_for|raad-aeldreraad er taget ud: samme kant fra batchen kommuner-regioner beholdes (dom baerer mod baerer); kanten tilsyn-aeldretilsynet|tilsyn|kommune-alle er fjernet: kontrollanten finder ikke relationen eller organet i belægget (Anden kontrollant: Tilsynet føres med plejeenheder og leverandører; citaterne viser ikke, at kommunerne som sådan er under tilsyn.)."
+}

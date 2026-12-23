@@ -1,0 +1,812 @@
+{
+ "omraade": "miljoe",
+ "noder": [
+  {
+   "id": "naevn-bierhvervsfiskernaevnet",
+   "navn": "Bierhvervsfiskernævnet",
+   "type": "nævn",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Fiskerilovens § 19: nævnet træffer endelig administrativ afgørelse af ansøgninger om tilladelse til bierhvervsfiskeri.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Til endelig administrativ afgørelse af ansøgninger om tilladelse til at drive bierhvervsfiskeri, jf. § 17, stk. 1, nr. 2"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/bierhvervsfiskernaevnet",
+      "citat": "Nævnet foretager endelig administrativ afgørelse af ansøgninger om tilladelse til at drive bierhvervsfiskeri"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/bierhvervsfiskernaevnet",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/bierhvervsfiskernaevnet",
+      "citat": "Bierhvervsfiskernævnet er nedsat efter § 19 i Fiskeriloven."
+     }
+    ]
+   },
+   "note": "Lovteksten og Miljøstyrelsens side nævner stadig Ministeriet for Fødevarer, Landbrug og Fiskeri; fiskeriet hører siden juni 2026 under Miljøministeriet."
+  },
+  {
+   "id": "raad-erhvervsfiskeriudvalget",
+   "navn": "Det Rådgivende Erhvervsfiskeriudvalg (Udvalget for Erhvervsfiskeri)",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Fiskerilovens §§ 4 og 6: rådgivende udvalg for ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Erhvervsfiskeri rådgiver ministeren for fødevarer, landbrug og fiskeri om planlægning og udarbejdelse af regler om udøvelse af og regulering af det erhvervsmæssige fiskeri"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Erhvervsfiskeri rådgiver ministeren for fødevarer, landbrug og fiskeri om planlægning og udarbejdelse af regler om udøvelse af og regulering af det erhvervsmæssige fiskeri"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+      "citat": "Det Rådgivende Erhvervsfiskeriudvalg er nedsat efter § 6 i Fiskeriloven."
+     }
+    ]
+   },
+   "note": "Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner fødevareministeren."
+  },
+  {
+   "id": "raad-muslingeudvalget",
+   "navn": "Muslingeudvalget (Udvalget for Muslingeproduktion)",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Fiskerilovens §§ 4 og 6 a: rådgivende udvalg for ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Muslingeproduktion rådgiver ministeren for fødevarer, landbrug og fiskeri om initiativer til fremme af en bæredygtig erhvervsmæssig udvikling af fiskeri og opdræt af muslinger"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Muslingeproduktion rådgiver ministeren for fødevarer, landbrug og fiskeri om initiativer til fremme af en bæredygtig erhvervsmæssig udvikling af fiskeri og opdræt af muslinger"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/muslingeudvalget",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/muslingeudvalget",
+      "citat": "Læs Forretningsorden for Udvalget for Muslingeproduktion"
+     }
+    ]
+   },
+   "note": "Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner fødevareministeren."
+  },
+  {
+   "id": "raad-paragraf-7-udvalget-fiskeri",
+   "navn": "§ 7-udvalget (Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje)",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Fiskerilovens §§ 4 og 7: rådgivende udvalg for ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje rådgiver ministeren for fødevarer, landbrug og fiskeri om fastsættelse af regler"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje rådgiver ministeren for fødevarer, landbrug og fiskeri om fastsættelse af regler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget",
+      "citat": "Udvalget er nedsat efter § 7 i fiskeriloven."
+     }
+    ]
+   },
+   "note": "Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner fødevareministeren."
+  },
+  {
+   "id": "raad-eu-fiskeriudvalget",
+   "navn": "EU-fiskeriudvalget",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Fiskerilovens §§ 4 og 5: rådgivende udvalg for ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "EU-fiskeriudvalget rådgiver ministeren for fødevarer, landbrug og fiskeri om stillingtagen til Den Europæiske Unions fiskeripolitik"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+      "citat": "EU-fiskeriudvalget rådgiver ministeren for fødevarer, landbrug og fiskeri om stillingtagen til Den Europæiske Unions fiskeripolitik"
+     }
+    ]
+   },
+   "note": "Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner fødevareministeren. Udvalget har ikke en egen side under Miljøstyrelsens råd og udvalg."
+  },
+  {
+   "id": "lov-mudp",
+   "navn": "Lov om Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-loven)",
+   "type": "lov",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Bekendtgørelse af lov om Miljøteknologisk Udviklings- og Demonstrationsprogram"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/101",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Bekendtgørelse af lov om Miljøteknologisk Udviklings- og Demonstrationsprogram"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/101",
+    "lovtidende": "LBK nr. 101 af 26/01/2017",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Herved bekendtgøres lov nr. 130 af 10. februar 2015 om Miljøteknologisk Udviklings- og Demonstrationsprogram, med de ændringer, der følger af § 92 i lov nr. 1715"
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-mudp-bestyrelsen",
+   "navn": "Bestyrelsen for Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-bestyrelsen)",
+   "type": "nævn",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "MUDP-lovens §§ 2-3: uafhængig bestyrelse, der leder programmet og træffer beslutning om dets gennemførelse.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Miljøteknologisk Udviklings- og Demonstrationsprogram ledes af en uafhængig bestyrelse, der består af 1 formand og 7 andre medlemmer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Bestyrelsen træffer beslutning om den nærmere gennemførelse af aktiviteterne under Miljøteknologisk Udviklings- og Demonstrationsprogram"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+      "citat": "Bestyrelsens afgørelser efter denne lov eller regler fastsat i medfør heraf kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp",
+    "belaeg": [
+     {
+      "url": "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp",
+      "citat": "Miljøstyrelsen har sekretariatsfunktionen for MUDP"
+     }
+    ]
+   },
+   "note": "Uafhængig bestyrelse; Miljøstyrelsen er sekretariat."
+  },
+  {
+   "id": "raad-havnaturfondens-raadgivende-udvalg",
+   "navn": "Det rådgivende udvalg til Havnaturfonden",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Havmiljølovens § 38 a: uafhængigt udvalg, der rådgiver Havnaturfonden om dens aktiviteter.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/561",
+      "citat": "Miljøministeren nedsætter et uafhængigt udvalg, som skal rådgive Havnaturfonden om dens aktiviteter."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+      "citat": "Miljøministeren nedsætter det rådgivende udvalg til Havnaturfonden som et uafhængigt udvalg"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+      "citat": "Det rådgivende udvalg har til opgave at: 1) Rådgive om placering og udformning af Havnaturfondens aktiviteter"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "belaeg": [
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Det rådgivende udvalg for Havnaturfonden skal bl.a. komme med anbefalinger til de initiativer, som iværksættes."
+     }
+    ]
+   },
+   "note": "Havnaturfonden er selv et sekretariat i Miljøstyrelsen (BEK nr. 597 af 2025 § 1)."
+  },
+  {
+   "id": "raad-kemikalieforum",
+   "navn": "Kemikalieforum",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "belaeg": [
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+     }
+    ]
+   },
+   "note": "Dialogforum for myndigheder, erhverv og organisationer med rullende formandskab; ingen lovhjemmel fundet."
+  },
+  {
+   "id": "raad-miljoeskadeudvalget",
+   "navn": "Miljøskadeudvalget",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Nedsat af miljøministeren i december 2024 til at gennemgå miljøskadereglerne.",
+    "belaeg": [
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Miljøministeren nedsatte i december 2024 miljøskadeudvalget."
+     },
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Miljøskadeudvalget skal gennemgå miljøskadereglerne, inklusiv afgrænsede emner under den øvrige miljølovgivning, og komme med anbefalinger til ændring af reglerne."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "anbefaling",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Miljøskadeudvalget skal gennemgå miljøskadereglerne, inklusiv afgrænsede emner under den øvrige miljølovgivning, og komme med anbefalinger til ændring af reglerne."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+    "belaeg": [
+     {
+      "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+      "citat": "Udvalget skulle så vidt muligt afslutte arbejdet ved udgangen af 2025, men er forlænget til den 30. juni 2027."
+     }
+    ]
+   },
+   "note": "Midlertidigt udvalg nedsat december 2024; forlænget til 30. juni 2027."
+  },
+  {
+   "id": "raad-kosmetikraadet",
+   "navn": "Kosmetikrådet",
+   "type": "råd",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+      "citat": "Kosmetikrådet er et sagkyndigt råd, der rådgiver Miljøstyrelsen i fagspecifikke problemstillinger inden for kosmetikområdet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+    "belaeg": [
+     {
+      "url": "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+      "citat": "Kosmetikrådet er et sagkyndigt råd, der rådgiver Miljøstyrelsen i fagspecifikke problemstillinger inden for kosmetikområdet."
+     }
+    ]
+   },
+   "note": "Sagkyndigt råd; Miljøstyrelsen er sekretariat. Hjemmel ikke fundet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "naevn-bierhvervsfiskernaevnet",
+   "beskrivelse": "Nævn efter fiskeriloven; ressortansvaret for fiskeri ligger i Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri"
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/bierhvervsfiskernaevnet",
+     "citat": "Bierhvervsfiskernævnet er nedsat efter § 19 i Fiskeriloven."
+    }
+   ]
+  },
+  {
+   "from": "lov-fiskeriloven",
+   "type": "hjemmel_for",
+   "to": "naevn-bierhvervsfiskernaevnet",
+   "beskrivelse": "Fiskerilovens § 19 opretter nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til endelig administrativ afgørelse af ansøgninger om tilladelse til at drive bierhvervsfiskeri, jf. § 17, stk. 1, nr. 2"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-erhvervsfiskeriudvalget",
+   "beskrivelse": "Udvalg efter fiskeriloven; ressortansvaret for fiskeri ligger i Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri"
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+     "citat": "Det Rådgivende Erhvervsfiskeriudvalg er nedsat efter § 6 i Fiskeriloven."
+    }
+   ]
+  },
+  {
+   "from": "lov-fiskeriloven",
+   "type": "hjemmel_for",
+   "to": "raad-erhvervsfiskeriudvalget",
+   "beskrivelse": "Fiskerilovens §§ 4 og 6 nedsætter udvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Udvalget for Erhvervsfiskeri rådgiver ministeren for fødevarer, landbrug og fiskeri om planlægning og udarbejdelse af regler om udøvelse af og regulering af det erhvervsmæssige fiskeri"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-muslingeudvalget",
+   "beskrivelse": "Udvalg efter fiskeriloven; ressortansvaret for fiskeri ligger i Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri"
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/muslingeudvalget",
+     "citat": "Læs Forretningsorden for Udvalget for Muslingeproduktion"
+    }
+   ]
+  },
+  {
+   "from": "lov-fiskeriloven",
+   "type": "hjemmel_for",
+   "to": "raad-muslingeudvalget",
+   "beskrivelse": "Fiskerilovens §§ 4 og 6 a nedsætter udvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Udvalget for Muslingeproduktion rådgiver ministeren for fødevarer, landbrug og fiskeri om initiativer til fremme af en bæredygtig erhvervsmæssig udvikling af fiskeri og opdræt af muslinger"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-paragraf-7-udvalget-fiskeri",
+   "beskrivelse": "Udvalg efter fiskeriloven; ressortansvaret for fiskeri ligger i Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri"
+    },
+    {
+     "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget",
+     "citat": "Udvalget er nedsat efter § 7 i fiskeriloven."
+    }
+   ]
+  },
+  {
+   "from": "lov-fiskeriloven",
+   "type": "hjemmel_for",
+   "to": "raad-paragraf-7-udvalget-fiskeri",
+   "beskrivelse": "Fiskerilovens §§ 4 og 7 nedsætter udvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje rådgiver ministeren for fødevarer, landbrug og fiskeri om fastsættelse af regler"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-eu-fiskeriudvalget",
+   "beskrivelse": "Udvalg efter fiskeriloven; ressortansvaret for fiskeri ligger i Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "til Miljøministeriet: ressortansvaret for sager vedrørende fiskeri"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+    }
+   ]
+  },
+  {
+   "from": "lov-fiskeriloven",
+   "type": "hjemmel_for",
+   "to": "raad-eu-fiskeriudvalget",
+   "beskrivelse": "Fiskerilovens §§ 4 og 5 nedsætter udvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "Til rådgivning om gennemførelse af lovens bestemmelser nedsætter ministeren for fødevarer, landbrug og fiskeri følgende udvalg: 1) EU-fiskeriudvalget, jf. § 5. 2) Udvalget for Erhvervsfiskeri, jf. § 6. 3) Udvalget for Rekreativt Fiskeri, Ferskvandsfiskeri og Fiskepleje, jf. § 7. 4) Udvalget for Muslingeproduktion, jf. § 6 a."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+     "citat": "EU-fiskeriudvalget rådgiver ministeren for fødevarer, landbrug og fiskeri om stillingtagen til Den Europæiske Unions fiskeripolitik"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-mudp",
+   "beskrivelse": "Miljøministeren udpeger programmets bestyrelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+     "citat": "Bekendtgørelse af lov om Miljøteknologisk Udviklings- og Demonstrationsprogram"
+    },
+    {
+     "url": "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp",
+     "citat": "Det er miljøministeren, der udpeger MUDP’s bestyrelse"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "naevn-mudp-bestyrelsen",
+   "beskrivelse": "Miljøministeren udpeger bestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp",
+     "citat": "Det er miljøministeren, der udpeger MUDP’s bestyrelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-mudp",
+   "type": "hjemmel_for",
+   "to": "naevn-mudp-bestyrelsen",
+   "beskrivelse": "§ 2 opretter bestyrelsen; § 3 giver den beslutningskompetencen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+     "citat": "Miljøteknologisk Udviklings- og Demonstrationsprogram ledes af en uafhængig bestyrelse, der består af 1 formand og 7 andre medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+     "citat": "Bestyrelsen træffer beslutning om den nærmere gennemførelse af aktiviteterne under Miljøteknologisk Udviklings- og Demonstrationsprogram"
+    }
+   ]
+  },
+  {
+   "from": "naevn-miljoe-og-foedevareklagenaevnet",
+   "type": "klageinstans",
+   "to": "naevn-mudp-bestyrelsen",
+   "beskrivelse": "MUDP-lovens § 19, stk. 2: klage over retlige spørgsmål i afgørelser efter §§ 7-9 og § 13, stk. 1 og 2; i øvrigt ingen administrativ klage (stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+     "citat": "Klage over retlige spørgsmål i forbindelse med afgørelser efter denne lovs §§ 7-9 og § 13, stk. 1 og 2, eller efter regler fastsat i medfør heraf kan indbringes for Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/101",
+     "citat": "Bestyrelsens afgørelser efter denne lov eller regler fastsat i medfør heraf kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-havnaturfondens-raadgivende-udvalg",
+   "beskrivelse": "Udvalg nedsat af miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+     "citat": "Miljøministeren nedsætter det rådgivende udvalg til Havnaturfonden som et uafhængigt udvalg"
+    },
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Her kan du finde en oversigt over de råd og udvalg, der er nedsat under Miljøministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-havmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "raad-havnaturfondens-raadgivende-udvalg",
+   "beskrivelse": "Havmiljølovens § 38 a (indsat ved lov nr. 561 af 2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/561",
+     "citat": "Miljøministeren nedsætter et uafhængigt udvalg, som skal rådgive Havnaturfonden om dens aktiviteter."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/597",
+     "citat": "Miljøministeren nedsætter det rådgivende udvalg til Havnaturfonden som et uafhængigt udvalg, jf. lov om beskyttelse af havmiljøets § 38 a, stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-kemikalieforum",
+   "beskrivelse": "Står på ministeriets liste over råd og udvalg.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Her kan du finde en oversigt over de råd og udvalg, der er nedsat under Miljøministeriet."
+    },
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Kemikalieforum har til formål at sikre videndeling, dialog, og samarbejde på kemikalieområdet."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-miljoeskadeudvalget",
+   "beskrivelse": "Nedsat af miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Her kan du finde en oversigt over de råd og udvalg, der er nedsat under Miljøministeriet."
+    },
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Miljøministeren nedsatte i december 2024 miljøskadeudvalget."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "raad-kosmetikraadet",
+   "beskrivelse": "Medlemmerne udpeges af miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+     "citat": "Rådets medlemmer udpeges af Miljøministeren efter indstilling fra Miljøstyrelsen, og de udpeges for en 4-årig periode."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "lov-miljoeskadeloven",
+   "beskrivelse": "Miljøministeren har nedsat udvalget, der gennemgår miljøskadereglerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/923",
+     "citat": "Bekendtgørelse af lov om undersøgelse, forebyggelse og afhjælpning af miljøskader (miljøskadeloven)"
+    },
+    {
+     "url": "https://mim.dk/om-ministeriet/raad-og-udvalg",
+     "citat": "Miljøministeren nedsatte i december 2024 miljøskadeudvalget. Miljøskadeudvalget skal gennemgå miljøskadereglerne, inklusiv afgrænsede emner under den øvrige miljølovgivning, og komme med anbefalinger til ændring af reglerne."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-jordforureningsdata",
+   "beskrivelse": "Udstedt efter jordforureningsloven, som Miljøministeriet har ansvaret for.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Bekendtgørelse om indberetning og registrering af jordforureningsdata I medfør af § 14, stk. 4, § 59, stk. 1, og § 61, stk. 4, og 6-7, i lov om forurenet jord"
+    },
+    {
+     "url": "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/jordforurening",
+     "citat": "Miljøministeriet har ansvaret for jordforureningsloven."
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-oversvoemmelsesrisiko",
+   "beskrivelse": "Udstedt efter kystbeskyttelsesloven, som Miljøministeriet har ansvaret for.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse"
+    },
+    {
+     "url": "https://mim.dk/miljoe/klimatilpasning/kystbeskyttelse",
+     "citat": "Miljøministeriet har ansvaret for lovgivningen om kystbeskyttelse."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Miljøoplysningslovens ressort efter 3/6/2026",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen side eller dokument fra efter 3. juni 2026 fundet, der placerer miljøoplysningsloven; kun Retsinformations ministeriefelt på LBK nr. 980 af 2017.",
+   "noder": [
+    "lov-miljoeoplysningsloven"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2017/980"
+   ]
+  },
+  {
+   "emne": "Udsteder af ældre miljøbekendtgørelser",
+   "type": "uklart",
+   "beskrivelse": "BEK 844/2017, 1536/2019 og 894/2016 er udstedt under Miljø- og Fødevareministeriet (Miljøstyrelsen hhv. Kystdirektoratet ifølge dokumenthovedet); underskriftslinjen står ikke i den hentede tekst.",
+   "noder": [
+    "bek-miljoeaktiviteter",
+    "bek-miljoetilsyn",
+    "bek-oversvoemmelsesrisiko"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2017/844",
+    "https://www.retsinformation.dk/eli/lta/2019/1536",
+    "https://www.retsinformation.dk/eli/lta/2016/894"
+   ]
+  },
+  {
+   "emne": "Hjemmel for Kosmetikrådet og Kemikalieforum",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen bestemmelse, der opretter rådene, er fundet på siderne eller i det lokale katalog.",
+   "noder": [
+    "raad-kosmetikraadet",
+    "raad-kemikalieforum"
+   ],
+   "kilder": [
+    "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+    "https://mim.dk/om-ministeriet/raad-og-udvalg"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste: departement og Miljøstyrelsen (https://mim.dk/om-ministeriet/organisering) samt råd og udvalg (https://mim.dk/om-ministeriet/raad-og-udvalg). Fiskeriet er overført til Miljøministeriet (BEK nr. 514 af 8/6/2026) og ligger i Miljøstyrelsen (https://www.lfst.dk/). Ikke tilføjet fra https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg: Overvågningsudvalget for EHFF, EHFAF Rådgivende Udvalg, Dialogforum for Natura 2000 og Havstrategi; desuden Overvågningsudvalget for EHFAF (mst.dk/erhverv/fiskeri/fiskeritilskud). Heller ikke: ad hoc-nævnet efter fiskerilovens §§ 79-80, MUDP's fagpaneler og Havnaturfonden (sekretariat i Miljøstyrelsen, hvis afgørelser efter BEK 597/2025 § 15 kan påklages til Miljø- og Fødevareklagenævnet). Naturskaderådet findes ikke i registry'et; det hører efter BEK nr. 849 af 2022 under Erhvervsministeriet (erhvervsbatchen)."
+}

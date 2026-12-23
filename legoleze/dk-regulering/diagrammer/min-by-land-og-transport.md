@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 98 · kanter: 173
+Noder: 117 · kanter: 209
 
 ```mermaid
 flowchart LR
@@ -22,24 +22,37 @@ flowchart LR
     eu_dir_2009_147["Fuglebeskyttelsesdirektivet – direktiv 2009/147/EF af 30. november 2009"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_banedanmark["Banedanmark"]:::instans
+    sty_bygningsstyrelsen["Bygningsstyrelsen"]:::instans
+    org_dsb["DSB"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     sty_faerdselsstyrelsen["Færdselsstyrelsen"]:::instans
+    sty_foedevarestyrelsen["Fødevarestyrelsen"]:::instans
     sty_havarikommissionen["Havarikommissionen for Civil Luftfart og Jernbane"]:::instans
+    sty_kommissarius_jylland["Kommissarius ved Statens Ekspropriationer i Jylland"]:::instans
+    sty_kommissarius_oeerne["Kommissarius ved Statens Ekspropriationer på Øerne"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    org_naviair["Naviair"]:::instans
     sty_plan_og_landdistriktsstyrelsen["Plan- og Landdistriktsstyrelsen"]:::instans
     org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     sty_trafikstyrelsen["Trafikstyrelsen"]:::instans
     sty_vejdirektoratet["Vejdirektoratet"]:::instans
+    org_visitdenmark["VisitDenmark"]:::instans
+    kilde_kommissarius_jylland_protokoller["Besigtigelsesprotokoller fra Kommissarius i Jylland (kommissarius.dk)"]:::kilde
+    kilde_komoe_protokoller["Besigtigelsesprotokoller fra Kommissarius på Øerne (komoe.dk)"]:::kilde
     kilde_havarikommissionen_undersoegelsesresultater["Havarikommissionens undersøgelsesresultater (luftfart og jernbane)"]:::kilde
     kilde_jernbanenaevnet_afgoerelser["Jernbanenævnets afgørelser, beretninger m.v."]:::kilde
     org_ladepunktsoperatoerer["Operatører af offentligt tilgængelige ladepunkter (ladepunktsoperatører)"]:::kilde
     kilde_plandata["Plandata.dk"]:::kilde
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
+    kilde_praksisportalen["Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning)"]:::kilde
     kilde_trafikstyrelsen_bl_bj["Trafikstyrelsens love og regler (BL, BJ og øvrige forskrifter)"]:::kilde
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_ekspropriationskommissionerne["Ekspropriationskommissionerne og taksationskommissionerne (efter ekspropriationsprocesloven)"]:::klage
+    naevn_mink_erstatningskommissioner["Erstatnings- og taksationskommissionerne (mink)"]:::klage
+    naevn_havneklagenaevnet["Havneklagenævnet"]:::klage
     naevn_jernbanenaevnet["Jernbanenævnet"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
+    naevn_mink_overerstatningskommissioner["Overerstatnings- og taksationskommissionerne (mink)"]:::klage
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
     naevn_taksationsmyndighederne["Taksationskommissionerne og overtaksationskommissionerne (efter vejloven)"]:::klage
     min_erhverv["Erhvervsministeriet"]:::ministerium
@@ -63,6 +76,7 @@ flowchart LR
     bek_planlov_habitat["Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
+    bek_mink_erstatningskommissioner["Bekendtgørelse om erstatnings- og taksationskommissioner, overerstatnings- og taksationskommissioner og øvrige kompetente myndigheder i sager om erstatning og kompensation til minkvirksomheder og visse følgeerhverv (BEK nr. 1214 af 10/10/2025)"]:::retsakt
     bek_projektbekendtgoerelsen["Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg (projektbekendtgørelsen)"]:::retsakt
     bek_plst_henlaeggelse["Bekendtgørelse om henlæggelse af visse opgaver og beføjelser til Plan- og Landdistriktsstyrelsen (BEK nr. 470/2023)"]:::retsakt
     bek_vindmoeller["Bekendtgørelse om planlægning for og tilladelse til opstilling af vindmøller (BEK nr. 923 af 06/09/2019)"]:::retsakt
@@ -83,12 +97,17 @@ flowchart LR
     plan_kyst_udviklingsomraader_2025["Landsplandirektiv for udviklingsområder i kystnærhedszonen 2025 (BEK nr. 1153/2025)"]:::retsakt
     plan_lokalplan["Lokalplan (inkl. byplanvedtægter)"]:::retsakt
     vejl_lokalplaner_og_kulturarv["Lokalplaner og kulturarv – en guide (Slots- og Kulturstyrelsen)"]:::retsakt
+    lov_dsb["Lov om DSB"]:::retsakt
     lov_landdistriktsfonden["Lov om Landdistriktsfonden (lov nr. 114 af 6. februar 2020)"]:::retsakt
+    lov_naviair["Lov om Naviair"]:::retsakt
+    lov_visitdenmark["Lov om VisitDenmark"]:::retsakt
+    lov_minkaflivningsloven["Lov om aflivning af og midlertidigt forbud mod hold af mink"]:::retsakt
     lov_buskoerselsloven["Lov om buskørsel"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
     lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
     lov_ekspropriationsprocesloven["Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom (ekspropriationsprocesloven)"]:::retsakt
     lov_godskoerselsloven["Lov om godskørsel"]:::retsakt
+    lov_havneloven["Lov om havne (havneloven)"]:::retsakt
     lov_afi_loven["Lov om infrastruktur for alternative drivmidler til transport (AFI-loven)"]:::retsakt
     lov_kolonihaveloven["Lov om kolonihaver (kolonihaveloven)"]:::retsakt
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
@@ -114,7 +133,7 @@ flowchart LR
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
     min_by_land_og_kirke -->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_faerdselsstyrelsen
-    min_by_land_og_transport -.->|delegation| sty_plan_og_landdistriktsstyrelsen
+    min_by_land_og_transport -->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_vejdirektoratet
     bek_projektbekendtgoerelsen -->|henviser_til| kilde_plandata
     kilde_pkn_afgoerelser -->|henviser_til| lov_planloven
@@ -205,7 +224,7 @@ flowchart LR
     min_by_land_og_kirke -->|udsteder| bek_plst_henlaeggelse
     min_by_land_og_transport -->|ressortansvar| sty_trafikstyrelsen
     min_by_land_og_transport -.->|ressortansvar| sty_banedanmark
-    min_by_land_og_transport -.->|ressortansvar| naevn_jernbanenaevnet
+    min_by_land_og_transport -->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_by_land_og_transport -->|ressortansvar| lov_jernbaneloven
     min_by_land_og_transport -->|ressortansvar| lov_luftfartsloven
@@ -275,12 +294,48 @@ flowchart LR
     lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_planlaegning_risikovirksomheder -->|implementerer_EU| eu_dir_2012_18
     lov_planloven -->|hjemmel_for| bek_planlaegning_risikovirksomheder
-    min_by_land_og_transport -.->|ressortansvar| bek_planlaegning_risikovirksomheder
+    min_by_land_og_transport -->|ressortansvar| bek_planlaegning_risikovirksomheder
     min_by_land_og_transport -->|udsteder| bek_plandata
     lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
     sty_vejdirektoratet -->|klageinstans| org_sund_og_baelt_holding
-    min_by_land_og_transport -.->|delegation| org_sund_og_baelt_holding
+    min_by_land_og_transport -->|delegation| org_sund_og_baelt_holding
     vejl_stoej_transformationsomraader -->|henviser_til| lov_planloven
+    min_by_land_og_transport -->|ressortansvar| lov_havneloven
+    min_by_land_og_transport -->|ressortansvar| lov_minkaflivningsloven
+    lov_minkaflivningsloven -->|hjemmel_for| bek_mink_erstatningskommissioner
+    min_by_land_og_transport -->|ressortansvar| bek_mink_erstatningskommissioner
+    min_by_land_og_transport -->|ressortansvar| lov_dsb
+    min_by_land_og_transport -->|ressortansvar| lov_naviair
+    min_by_land_og_transport -->|ressortansvar| lov_visitdenmark
+    min_by_land_og_transport -.->|ressortansvar| naevn_havneklagenaevnet
+    lov_havneloven -->|hjemmel_for| naevn_havneklagenaevnet
+    min_by_land_og_transport -->|ressortansvar| naevn_mink_erstatningskommissioner
+    bek_mink_erstatningskommissioner -->|hjemmel_for| naevn_mink_erstatningskommissioner
+    min_by_land_og_transport -->|ressortansvar| naevn_mink_overerstatningskommissioner
+    bek_mink_erstatningskommissioner -->|hjemmel_for| naevn_mink_overerstatningskommissioner
+    naevn_mink_overerstatningskommissioner -->|klageinstans| naevn_mink_erstatningskommissioner
+    naevn_mink_overerstatningskommissioner -->|klageinstans| sty_foedevarestyrelsen
+    naevn_mink_overerstatningskommissioner -->|klageinstans| sty_trafikstyrelsen
+    dom_domstolene -->|domstolsproevelse| naevn_mink_overerstatningskommissioner
+    min_by_land_og_transport -->|ressortansvar| sty_kommissarius_jylland
+    lov_ekspropriationsprocesloven -->|hjemmel_for| sty_kommissarius_jylland
+    min_by_land_og_transport -->|ressortansvar| sty_kommissarius_oeerne
+    lov_ekspropriationsprocesloven -->|hjemmel_for| sty_kommissarius_oeerne
+    sty_kommissarius_jylland -->|udsteder| kilde_kommissarius_jylland_protokoller
+    sty_kommissarius_oeerne -->|udsteder| kilde_komoe_protokoller
+    sty_trafikstyrelsen -->|udsteder| kilde_praksisportalen
+    min_by_land_og_transport -->|ressortansvar| sty_bygningsstyrelsen
+    min_by_land_og_transport -->|ressortansvar| org_dsb
+    lov_dsb -->|hjemmel_for| org_dsb
+    min_by_land_og_transport -->|ressortansvar| org_naviair
+    lov_naviair -->|hjemmel_for| org_naviair
+    min_by_land_og_transport -->|ressortansvar| org_visitdenmark
+    lov_visitdenmark -->|hjemmel_for| org_visitdenmark
+    min_by_land_og_transport -->|tilsyn| org_dsb
+    min_by_land_og_transport -->|tilsyn| org_naviair
+    min_by_land_og_transport -->|delegation| org_dsb
+    lov_vejafgift -->|hjemmel_for| bek_vd_opgaver
+    lov_havneloven -->|hjemmel_for| bek_trafikstyrelsen_opgaver
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

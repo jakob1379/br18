@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 126 · kanter: 224
+Noder: 143 · kanter: 255
 
 ```mermaid
 flowchart LR
@@ -40,15 +40,25 @@ flowchart LR
     sty_ankestyrelsen["Ankestyrelsen"]:::instans
     org_arbejdsgivernes_uddannelsesbidrag["Arbejdsgivernes Uddannelsesbidrag (AUB)"]:::instans
     org_arbejdsmarkedets_erhvervssikring["Arbejdsmarkedets Erhvervssikring (AES)"]:::instans
+    fond_arbejdsmarkedets_feriefond["Arbejdsmarkedets Feriefond"]:::instans
+    fond_arbejdsmarkedets_fond_for_udstationerede["Arbejdsmarkedets Fond for Udstationerede (AFU)"]:::instans
     org_atp["Arbejdsmarkedets Tillægspension (ATP)"]:::instans
     raad_arbejdsmarkedsraadet["Arbejdsmarkedsrådet"]:::instans
+    raad_strategiske_arbejdsmiljoeforskningsudvalg["Arbejdsmiljøforskningsfondens strategiske arbejdsmiljøforskningsudvalg (DSU)"]:::instans
+    raad_udvalget_for_udvikling_og_udredning["Arbejdsmiljøforskningsfondens udvalg for udvikling og udredning (UUU)"]:::instans
+    raad_videnskabelige_arbejdsmiljoeforskningsudvalg["Arbejdsmiljøforskningsfondens videnskabelige arbejdsmiljøforskningsudvalg (DVU)"]:::instans
     sty_arbejdstilsynet["Arbejdstilsynet"]:::instans
+    raad_regionale_beskaeftigelsesraad["De regionale beskæftigelsesråd"]:::instans
     org_nfa["Det Nationale Forskningscenter for Arbejdsmiljø (NFA)"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
+    raad_erhvervssygdomsudvalget["Erhvervssygdomsudvalget"]:::instans
+    sty_finanstilsynet["Finanstilsynet"]:::instans
     sty_forligsinstitutionen["Forligsinstitutionen"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    fond_ld_fonde["Lønmodtagernes Dyrtidsfond (LD Fonde)"]:::instans
     fond_loenmodtagernes_feriemidler["Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)"]:::instans
     fond_loenmodtagernes_garantifond["Lønmodtagernes Garantifond (LG)"]:::instans
+    raad_offshoresikkerhedsraadet["Offshoresikkerhedsrådet"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_star["Styrelsen for Arbejdsmarked og Rekruttering (STAR)"]:::instans
@@ -62,11 +72,13 @@ flowchart LR
     org_bfa_bygge_og_anlaeg["BFA Bygge & Anlæg (Branchefællesskabet for arbejdsmiljø i bygge og anlæg)"]:::kilde
     bv_bfa_branchevejledninger["BFA Bygge & Anlæg – branchevejledninger"]:::kilde
     org_faglige_voldgiftsretter["Faglige voldgiftsretter"]:::kilde
+    kilde_erhvervssygdomsudvalget_resumeer["Resuméer af konkrete sager i Erhvervssygdomsudvalget (aes.dk)"]:::kilde
     kilde_star_love_og_regler["STAR: Love og regler (henvisning til Retsinformation)"]:::kilde
     kilde_at_dk["at.dk (Arbejdstilsynets hjemmeside)"]:::kilde
     kilde_regler_at_dk["regler.at.dk (Arbejdstilsynets samling af domme)"]:::kilde
     naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
     naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
+    naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_arbejdsmiljoeklagenaevnet["Arbejdsmiljøklagenævnet"]:::klage
     dom_arbejdsretten["Arbejdsretten"]:::klage
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
@@ -79,6 +91,7 @@ flowchart LR
     vejl_at_bygherrens_pligter["AT-vejledning om bygherrens pligter"]:::retsakt
     vejl_at_vejledninger["AT-vejledninger (samling)"]:::retsakt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
+    bek_arbejdsmiljoeforskningsfonden["Bekendtgørelse om Arbejdsmiljøforskningsfonden (BEK nr. 2266 af 29/12/2020)"]:::retsakt
     bek_at_offshore_opgaver["Bekendtgørelse om Arbejdstilsynets opgaver og beføjelser efter offshoresikkerhedsloven (BEK nr 1354 af 11/12/2019)"]:::retsakt
     bek_personlige_vaernemidler["Bekendtgørelse om anvendelse af personlige værnemidler"]:::retsakt
     bek_tekniske_hjaelpemidler_anvendelse["Bekendtgørelse om anvendelse af tekniske hjælpemidler"]:::retsakt
@@ -100,6 +113,7 @@ flowchart LR
     bek_amkn_forretningsorden["Bekendtgørelse om forretningsorden for Arbejdsmiljøklagenævnet (2026)"]:::retsakt
     bek_kontrolinstanser_kls["Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer for autoriserede og godkendte virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet"]:::retsakt
     bek_graensevaerdier_kemiske_agenser["Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet"]:::retsakt
+    bek_soefartsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v. (BEK nr. 261 af 23/03/2020)"]:::retsakt
     bek_hvileperiode["Bekendtgørelse om hvileperiode og fridøgn m.v."]:::retsakt
     bek_tekniske_hjaelpemidler_indretning["Bekendtgørelse om indretning af tekniske hjælpemidler"]:::retsakt
     bek_elevatorer["Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"]:::retsakt
@@ -115,9 +129,11 @@ flowchart LR
     lov_1656_2024_arbejdsmarkedsraad["Lov nr. 1656 af 30/12/2024 om ændring af lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., lov om arbejdsmiljø og forskellige andre love (Nedlæggelse af Arbejdsmiljørådet og oprettelse af nyt Arbejdsmarkedsråd)"]:::retsakt
     lov_302_2026_arbejdsmiljoe_faengsel["Lov nr. 302 af 24. februar 2026 om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Asbestprøver, fængselsstraf til ledelsen, forhøjelse af bøder)"]:::retsakt
     lov_340_2025_arbejdsmiljoe_boeder["Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)"]:::retsakt
+    lov_arbejdsmarkedets_fond_for_udstationerede["Lov om Arbejdsmarkedets Fond for Udstationerede"]:::retsakt
     lov_atp["Lov om Arbejdsmarkedets Tillægspension (ATP-loven)"]:::retsakt
     lov_arbejdsretsloven["Lov om Arbejdsretten og faglige voldgiftsretter (arbejdsretsloven)"]:::retsakt
     lov_ligebehandlingsnaevnet["Lov om Ligebehandlingsnævnet"]:::retsakt
+    lov_loenmodtagernes_dyrtidsfond["Lov om Lønmodtagernes Dyrtidsfond (LD-loven)"]:::retsakt
     lov_loenmodtagernes_garantifond["Lov om Lønmodtagernes Garantifond"]:::retsakt
     lov_seniorpensionsenheden["Lov om Seniorpensionsenheden"]:::retsakt
     lov_udbetaling_danmark["Lov om Udbetaling Danmark"]:::retsakt
@@ -127,6 +143,7 @@ flowchart LR
     lov_arbejdsskadesikring["Lov om arbejdsskadesikring (arbejdsskadesikringsloven)"]:::retsakt
     lov_aes["Lov om den selvejende institution Arbejdsmarkedets Erhvervssikring"]:::retsakt
     lov_aktiv_beskaeftigelsesindsats["Lov om en aktiv beskæftigelsesindsats (LAB)"]:::retsakt
+    lov_ferieloven["Lov om ferie (ferieloven)"]:::retsakt
     lov_forskelsbehandlingsloven["Lov om forbud mod forskelsbehandling på arbejdsmarkedet m.v. (forskelsbehandlingsloven)"]:::retsakt
     lov_boligstoetteloven["Lov om individuel boligstøtte (boligstøtteloven)"]:::retsakt
     lov_ligebehandlingsloven["Lov om ligebehandling af mænd og kvinder med hensyn til beskæftigelse m.v. (ligebehandlingsloven)"]:::retsakt
@@ -200,7 +217,7 @@ flowchart LR
     bek_eksplosiv_atmosfaere -->|implementerer_EU| eu_dir_1999_92
     bek_elektromagnetiske_felter -->|implementerer_EU| eu_dir_2013_35
     bek_faste_arbejdssteder -->|implementerer_EU| eu_dir_1989_654
-    bek_graensevaerdier_kemiske_agenser -.->|implementerer_EU| eu_dir_1998_24
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_1998_24
     bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2004_37
     bek_hvileperiode -.->|implementerer_EU| eu_dir_2003_88
     bek_kemiske_agenser -->|implementerer_EU| eu_dir_1998_24
@@ -351,7 +368,7 @@ flowchart LR
     sty_arbejdstilsynet -->|tilsyn| bek_kontrol_risiko_stoerre_uheld
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_asbestautorisation
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrolinstanser_kls
-    min_beskaeftigelse_og_ligestilling -.->|udsteder| bek_skiftende_arbejdssteder
+    min_beskaeftigelse_og_ligestilling -->|udsteder| bek_skiftende_arbejdssteder
     bek_kemiske_agenser -->|henviser_til| bek_graensevaerdier_kemiske_agenser
     naevn_ankenaevn_atp -->|klageinstans| org_arbejdsgivernes_uddannelsesbidrag
     naevn_ankenaevn_atp -->|klageinstans| fond_loenmodtagernes_feriemidler
@@ -361,8 +378,39 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_paabud_psykisk_arbejdsmiljoe
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_paabud_psykisk_arbejdsmiljoe
     naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_arbejdsmarkedets_fond_for_udstationerede
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_loenmodtagernes_dyrtidsfond
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_ferieloven
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_arbejdsmiljoeforskningsfonden
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_arbejdsmarkedets_fond_for_udstationerede
+    lov_arbejdsmarkedets_fond_for_udstationerede -->|hjemmel_for| fond_arbejdsmarkedets_fond_for_udstationerede
+    naevn_ankenaevn_atp -->|klageinstans| fond_arbejdsmarkedets_fond_for_udstationerede
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_ld_fonde
+    lov_loenmodtagernes_dyrtidsfond -->|hjemmel_for| fond_ld_fonde
+    sty_finanstilsynet -->|tilsyn| fond_ld_fonde
+    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| fond_arbejdsmarkedets_feriefond
+    lov_ferieloven -->|hjemmel_for| fond_arbejdsmarkedets_feriefond
+    sty_ankestyrelsen -.->|klageinstans| fond_loenmodtagernes_feriemidler
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_erhvervssygdomsudvalget
+    lov_arbejdsskadesikring -->|hjemmel_for| raad_erhvervssygdomsudvalget
+    org_arbejdsmarkedets_erhvervssikring -->|udsteder| kilde_erhvervssygdomsudvalget_resumeer
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_offshoresikkerhedsraadet
+    lov_offshoresikkerhedsloven -->|hjemmel_for| raad_offshoresikkerhedsraadet
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_regionale_beskaeftigelsesraad
+    lov_organisering_beskaeftigelsesindsatsen -.->|hjemmel_for| raad_regionale_beskaeftigelsesraad
+    raad_arbejdsmarkedsraadet -->|klageinstans| raad_regionale_beskaeftigelsesraad
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_strategiske_arbejdsmiljoeforskningsudvalg
+    bek_arbejdsmiljoeforskningsfonden -->|hjemmel_for| raad_strategiske_arbejdsmiljoeforskningsudvalg
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_udvalget_for_udvikling_og_udredning
+    bek_arbejdsmiljoeforskningsfonden -->|hjemmel_for| raad_udvalget_for_udvikling_og_udredning
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_videnskabelige_arbejdsmiljoeforskningsudvalg
+    bek_arbejdsmiljoeforskningsfonden -->|hjemmel_for| raad_videnskabelige_arbejdsmiljoeforskningsudvalg
+    bek_graensevaerdier_kemiske_agenser -->|implementerer_EU| eu_dir_2009_148
+    lov_ferieloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
+    lov_ferieloven -->|implementerer_EU| eu_dir_2003_88
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```
 

@@ -1,0 +1,173 @@
+{
+ "omraade": "efterreview",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-valgnaevnet-forretningsorden",
+   "type": "hjemmel_for",
+   "to": "naevn-valgnaevnet",
+   "beskrivelse": "Forretningsordenen er fastsat af ministeriet efter folketingsvalglovens § 17, stk. 7; efter § 1 nedsætter ministeren nævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/794",
+     "citat": "I medfør af § 17, stk. 7, i lov om valg til Folketinget, jf. lovbekendtgørelse nr. 294 af 7. marts 2022, fastsættes: § 1. Indenrigs- og boligministeren nedsætter et valgnævn"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-medicintilskudsnaevnet",
+   "type": "hjemmel_for",
+   "to": "naevn-medicintilskudsnaevnet",
+   "beskrivelse": "Forretningsordenen er fastsat af ministeriet efter sundhedslovens § 155, stk. 3, og regulerer nævnets arbejde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1565",
+     "citat": "I medfør af § 155, stk. 3, i sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025, fastsættes: Kapitel 1 Formål § 1. Denne forretningsorden har til formål at fastlægge rammerne for arbejdet i Medicintilskudsnævnet"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-epidemikommissionen",
+   "type": "hjemmel_for",
+   "to": "raad-epidemikommissionen",
+   "beskrivelse": "Forretningsordenen er fastsat af ministeriet efter epidemilovens § 7, stk. 5, og regulerer kommissionens arbejde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1295",
+     "citat": "I medfør af § 7, stk. 5, i epidemiloven, lov nr. 285 af 27. februar 2021, fastsættes: Formandens opgaver § 1. Formanden leder Epidemikommissionens møder."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "type": "tilsyn",
+   "to": "sty-politiets-efterretningstjeneste",
+   "beskrivelse": "Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget har indseende med politiets efterretningstjeneste. Den bevillingsmæssige kontrol er ikke omfattet (§ 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "Med det formål at have indseende med forsvarets og politiets efterretningstjenester etableres et udvalg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "§ 4. Den bevillingsmæssige kontrol med efterretningstjenesterne er ikke omfattet af udvalgets indseende."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "type": "tilsyn",
+   "to": "sty-forsvarets-efterretningstjeneste",
+   "beskrivelse": "Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget har indseende med forsvarets efterretningstjeneste. Den bevillingsmæssige kontrol er ikke omfattet (§ 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "Med det formål at have indseende med forsvarets og politiets efterretningstjenester etableres et udvalg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "§ 4. Den bevillingsmæssige kontrol med efterretningstjenesterne er ikke omfattet af udvalgets indseende."
+    }
+   ]
+  },
+  {
+   "from": "sty-siri",
+   "type": "udsteder",
+   "to": "kilde-maerk-publikationer",
+   "beskrivelse": "Nationalt Center mod Æresrelaterede Konflikter (MÆRK), et center i SIRI, udgiver publikationer og materialer på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://nc-maerk.dk/om-os/",
+     "citat": "MÆRK er forankret i Styrelsen for International Rekruttering og Integration (SIRI) under Udlændinge- og Integrationsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-udlaendingestyrelsen",
+   "type": "udsteder",
+   "to": "kilde-cde-forbudsliste",
+   "beskrivelse": "Center for Dokumentation og Indsats mod Ekstremisme (CDE), et center i Udlændingestyrelsen, har ansvaret for listen, som ligger på cde.dk; ministeren afgør, hvem der optages.",
+   "belaeg": [
+    {
+     "url": "https://cde.dk/om-cde/organisation/",
+     "citat": "CDE er organisatorisk en del af Udlændingestyrelsen under Udlændinge- og Integrationsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "BEK nr. 244 af 03/02/2026 § 4, nr. 15: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Lov om miljøvenligt design af energirelaterede produkter"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-effektiv-energianvendelse",
+   "beskrivelse": "BEK nr. 244 af 03/02/2026 § 4, nr. 14: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Lov om fremme af effektiv energianvendelse og drivhusgasreduktion"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-energimaerkningsloven",
+   "beskrivelse": "BEK nr. 244 af 03/02/2026 § 4, nr. 17: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Lov om fremme af energibesparelser i bygninger"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-dff-bevillinger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Oversigten kan ses på siden. API-adgangen er gratis, men man skal anmode fonden om adgang.",
+   "belaeg": [
+    {
+     "url": "https://dff.dk/hvad-har-vi-stoettet/se-oversigt-over-stoettet-forskning/",
+     "citat": "På siden her kan du se alle forskningsprojekter, som Danmarks Frie Forskningsfond har støttet siden 2014."
+    },
+    {
+     "url": "https://dff.dk/hvad-har-vi-stoettet/api-adgang/",
+     "citat": "kan indhente grunddata om fondens bevillinger via en system-til-system-adgang (API)."
+    },
+    {
+     "url": "https://dff.dk/hvad-har-vi-stoettet/api-adgang/",
+     "citat": "Det er gratis at benytte løsningen, men det kræver, at du anmoder om adgang."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Rettelser efter de blinde reviews af runde 12 (JGA-597): de kanter og det felt, der kunne belægges med et citat fra sider, runden allerede havde hentet. Der er ingen kontrollant på filen, så den har ingen .dom.json; populate.py har fundet hvert citat på siden. De kanter, der allerede var verificeret, står som afvist i kontroljournalen, fordi mærket ikke steg; deres tekst og kilder er derefter rettet i registry'et."
+}

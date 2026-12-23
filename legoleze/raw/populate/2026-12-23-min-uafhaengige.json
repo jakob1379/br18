@@ -1,0 +1,445 @@
+{
+ "omraade": "uafhaengige",
+ "noder": [
+  {
+   "id": "sty-politiets-efterretningstjeneste",
+   "navn": "Politiets Efterretningstjeneste (PET)",
+   "type": "styrelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "PET-lovens § 1: PET har bl.a. til opgave at være national sikkerhedsmyndighed og rådgive og bistå offentlige myndigheder og private i sikkerhedsspørgsmål.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+      "citat": "Politiets Efterretningstjeneste har til opgave at"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+      "citat": "være national sikkerhedsmyndighed og rådgive og bistå offentlige myndigheder og private i sikkerhedsspørgsmål, herunder at bistå ved personsikkerhedsundersøgelser"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "trusselsvurdering",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "årlig redegørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://pet.dk/publikationer",
+      "citat": "PET udgiver løbende en række publikationer, vurderinger, analyser og vejledninger."
+     },
+     {
+      "url": "https://pet.dk/publikationer",
+      "citat": "Vurdering af terrortruslen mod Danmark"
+     },
+     {
+      "url": "https://pet.dk/publikationer/aarlige-redegoerelser",
+      "citat": "Årlig redegørelse 2025"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://pet.dk/om-pet",
+    "belaeg": [
+     {
+      "url": "https://pet.dk/om-pet",
+      "citat": "PET er Danmarks nationale efterretnings- og sikkerhedsmyndighed. PET hører under Justitsministeriets ressortområde, og chefen for PET refererer til justitsministeren."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Politiets Efterretningstjeneste",
+    "\\bPET\\b"
+   ],
+   "note": "Kontrolleres af Tilsynet med Efterretningstjenesterne og af Folketingets Udvalg vedrørende Efterretningstjenesterne."
+  },
+  {
+   "id": "lov-det-etiske-raad",
+   "navn": "Lov om Det Etiske Råd",
+   "type": "lov",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+      "citat": "Lov om Det Etiske Råd"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+      "citat": "Lov om Det Etiske Råd"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "lovtidende": "LOV nr. 440 af 09/06/2004",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+      "citat": "Lov om Det Etiske Råd"
+     }
+    ]
+   },
+   "note": "Retsinformations XML for loven rummer kun metadata og ingen lovtekst; ændringslovene kan læses."
+  },
+  {
+   "id": "raad-det-etiske-raad",
+   "navn": "Det Etiske Råd",
+   "type": "råd",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov nr. 440 af 9. juni 2004 om Det Etiske Råd. Rådet er uafhængigt og nedsat af sundhedsministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+      "citat": "I lov nr. 440 af 9. juni 2004 om Det Etiske Råd"
+     },
+     {
+      "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+      "citat": "Det Etiske Råd er et uafhængigt råd nedsat af sundhedsministeren."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rådgivning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+      "citat": "Rådet rådgiver Folketinget, ministre og offentlige myndigheder om etiske spørgsmål inden for rådets virksomhedsområde."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Det Etiske Råds udtalelse"
+   ],
+   "note": "Rådets egen hjemmeside svarede med en botkontrol (HTTP 429), så url er ikke angivet."
+  },
+  {
+   "id": "raad-dataetisk-raad",
+   "navn": "Dataetisk Råd",
+   "type": "råd",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Kommissorium for Dataetisk Råd af 30. januar 2019 (ikke en lov): rådet er uafhængigt af regeringen og har bl.a. til opgave at afgive en årlig redegørelse til regeringen.",
+    "belaeg": [
+     {
+      "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+      "citat": "Kommissorium for Dataetisk Råd"
+     },
+     {
+      "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+      "citat": "Rådet er uafhængigt af regeringen."
+     },
+     {
+      "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+      "citat": "afgive en årlig redegørelse til regeringen om anbefalinger og aktiviteter"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "rapport med anbefalinger",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "høringssvar",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "I den nye rapport ’AI på socialområdet’ giver Dataetisk Råd kommunerne seks anbefalinger om brugen af AI."
+     },
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "To høringssvar fra Dataetisk Råd advarer mod for bred databrug i sundhed og ældrepleje"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Dataetisk Råds (rapport|høringssvar)"
+   ],
+   "note": "Rådets egen hjemmeside svarede med en botkontrol (HTTP 429), så url er ikke angivet. Efter kommissoriet skal rådet ikke tage stilling til enkeltsager. Hvilket ministerium rådet er knyttet til efter den 3. juni 2026, er ikke fastslået; se hullet."
+  },
+  {
+   "id": "kilde-dataetisk-raad-pressemeddelelser",
+   "navn": "Dataetisk Råds pressemeddelelser (Via Ritzau)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+    "belaeg": [
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "Abonner på pressemeddelelser fra Dataetisk Råd"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "pressemeddelelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "Abonner på alle pressemeddelelser fra Dataetisk Råd ved at registrere din e-mail nedenfor."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Meddelelserne vises som tekst i nyhedsrummet; rapporterne selv ligger på rådets egen hjemmeside, som ikke kunne læses.",
+    "belaeg": [
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "I den nye rapport ’AI på socialområdet’ giver Dataetisk Råd kommunerne seks anbefalinger om brugen af AI."
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "Nyhedsrummet viser meddelelser fra bl.a. 25. november, 12. oktober og 11. september 2026.",
+    "belaeg": [
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "når kommunerne bruger AI på socialområdet 25.11.2026"
+     },
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "Genovervej bred hjemmel til offentlig AI 12.10.2026"
+     },
+     {
+      "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+      "citat": "uden at vide det 11.9.2026"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-pet-loven",
+   "type": "hjemmel_for",
+   "to": "tilsyn-efterretningstjenesterne",
+   "beskrivelse": "PET-lovens § 16, stk. 1 (som affattet ved lov nr. 666 af 11. juni 2024), fastsætter tilsynets sammensætning, og § 13 giver det opgaven med at behandle anmodninger om undersøgelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+     "citat": "Tilsynet med Efterretningstjenesterne består af 1 formand og yderligere 4 medlemmer, som udpeges af justitsministeren efter forhandling med forsvarsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+     "citat": "En fysisk eller juridisk person kan anmode Tilsynet med Efterretningstjenesterne, jf. § 16, stk. 1, om at undersøge, hvorvidt tjenesten uberettiget behandler oplysninger om den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-politiets-efterretningstjeneste",
+   "beskrivelse": "PET hører under Justitsministeriets ressortområde.",
+   "belaeg": [
+    {
+     "url": "https://pet.dk/om-pet",
+     "citat": "PET hører under Justitsministeriets ressortområde, og chefen for PET refererer til justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "lov-pet-loven",
+   "type": "hjemmel_for",
+   "to": "sty-politiets-efterretningstjeneste",
+   "beskrivelse": "PET-lovens § 1 fastsætter PET's opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+     "citat": "Politiets Efterretningstjeneste har til opgave at"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+     "citat": "være national sikkerhedsmyndighed og rådgive og bistå offentlige myndigheder og private i sikkerhedsspørgsmål"
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-efterretningstjenesterne",
+   "type": "tilsyn",
+   "to": "sty-politiets-efterretningstjeneste",
+   "beskrivelse": "PET-lovens § 18: tilsynet påser efter klage eller af egen drift, at PET overholder lovens regler om behandling af oplysninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/231",
+     "citat": "Tilsynet påser efter klage eller af egen drift, at Politiets Efterretningstjeneste overholder reglerne i"
+    },
+    {
+     "url": "https://tet.dk/",
+     "citat": "TET afgiver årligt redegørelser om sin virksomhed, som indeholder generel information om karakteren af det tilsyn, der føres med PET, FE og PNR-enheden."
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "lov-det-etiske-raad",
+   "beskrivelse": "Retsakten hører under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+     "citat": "Lov om Det Etiske Råd"
+    }
+   ]
+  },
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "ressortansvar",
+   "to": "raad-det-etiske-raad",
+   "beskrivelse": "Rådet er nedsat af sundhedsministeren og beskrevet på Sundheds- og Kirkeministeriets side; sundhedsministeren er i dag minister i Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+     "citat": "Det Etiske Råd er et uafhængigt råd nedsat af sundhedsministeren."
+    },
+    {
+     "url": "https://www.skim.dk/",
+     "citat": "tiltrådte som sundhedsminister og kirkeminister den 3. juni 2026."
+    }
+   ]
+  },
+  {
+   "from": "lov-det-etiske-raad",
+   "type": "hjemmel_for",
+   "to": "raad-det-etiske-raad",
+   "beskrivelse": "Lov nr. 440 af 9. juni 2004 regulerer rådet; lovens § 10, som affattet i 2012, pålægger sundhedsministeriet at stille sekretariatsbistand til rådighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+     "citat": "Lov om Det Etiske Råd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+     "citat": "I lov nr. 440 af 9. juni 2004 om Det Etiske Råd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/601",
+     "citat": "Ministeriet for Sundhed og Forebyggelse stiller den fornødne sekretariatsbistand til rådighed for Det Etiske Råd."
+    }
+   ]
+  },
+  {
+   "from": "raad-dataetisk-raad",
+   "type": "udsteder",
+   "to": "kilde-dataetisk-raad-pressemeddelelser",
+   "beskrivelse": "Rådet er afsender af meddelelserne; Via Ritzau driver platformen.",
+   "belaeg": [
+    {
+     "url": "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r",
+     "citat": "Abonner på alle pressemeddelelser fra Dataetisk Råd ved at registrere din e-mail nedenfor."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Hjemmesiderne for Det Etiske Råd og Dataetisk Råd",
+   "type": "uklart",
+   "beskrivelse": "etiskraad.dk og dataetiskraad.dk svarer med HTTP 429 og en botkontrol, som ikke er omgået. Adresse, udtalelser, rapporter, vilkår og opdatering er derfor ikke læst.",
+   "noder": [
+    "raad-det-etiske-raad",
+    "raad-dataetisk-raad"
+   ],
+   "kilder": [
+    "https://etiskraad.dk/",
+    "https://dataetiskraad.dk/"
+   ]
+  },
+  {
+   "emne": "Dataetisk Råds ministerium i dag",
+   "type": "uklart",
+   "beskrivelse": "Kommissoriet af 30. januar 2019 deler udpegning og sekretariat mellem flere ministerier. Ingen side, der viser rådets tilknytning efter regeringsdannelsen den 3. juni 2026, er fundet.",
+   "noder": [
+    "raad-dataetisk-raad"
+   ],
+   "kilder": [
+    "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r"
+   ]
+  },
+  {
+   "emne": "Lovteksten til lov om Det Etiske Råd",
+   "type": "ikke-fundet",
+   "beskrivelse": "Retsinformations XML for lov nr. 440 af 9. juni 2004 rummer kun metadata. Bestemmelserne om nedsættelse og opgaver kan derfor ikke citeres fra loven selv.",
+   "noder": [
+    "lov-det-etiske-raad",
+    "raad-det-etiske-raad"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2004/440"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug på tet.dk, menneskeret.dk, ufsn.dk og Dataetisk Råds nyhedsrum",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet vilkår for genbrug af redegørelser, databaser, afgørelser og meddelelser på de sider, der er læst.",
+   "noder": [
+    "kilde-tet-redegoerelser",
+    "kilde-imr-afgoerelsesdatabasen",
+    "kilde-imr-hoeringssvar",
+    "kilde-nvu-afgoerelser",
+    "kilde-dataetisk-raad-pressemeddelelser"
+   ],
+   "kilder": [
+    "https://tet.dk/",
+    "https://menneskeret.dk/viden/afgoerelsesdatabasen",
+    "https://menneskeret.dk/viden/hoeringssvar",
+    "https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/naevnet-for-videnskabelig-uredelighed/afgoerelser/",
+    "https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r"
+   ]
+  },
+  {
+   "emne": "Opdatering af Institut for Menneskerettigheders afgørelsesdatabase",
+   "type": "uklart",
+   "beskrivelse": "Siden angiver ikke, hvor ofte databasen opdateres.",
+   "noder": [
+    "kilde-imr-afgoerelsesdatabasen"
+   ],
+   "kilder": [
+    "https://menneskeret.dk/viden/afgoerelsesdatabasen"
+   ]
+  }
+ ],
+ "noter": "Tværgående batch: der findes ikke én ministerieliste; listen er de 14 organer, der er nævnt i opgaven. Registry havde 6 af dem (org-danmarks-nationalbank, tilsyn-datatilsynet, naevn-ligebehandlingsnaevnet, raad-klimaraadet, sty-politiklagemyndigheden, raad-boerneraadet).\nTilføjet fra listen: Danmarks Statistik, Institut for Menneskerettigheder, Det Etiske Råd, Tilsynet med Efterretningstjenesterne og Dataetisk Råd. Tilføjet som beslægtede organer: PET og FE (tilsynsobjekter for TET) og Nævnet for Videnskabelig Uredelighed.\nIkke leveret her, fordi andre fund i samme runde allerede har dem med samme emne: Rigsarkivet (min-kultur: org-rigsarkivet), Valgnævnet og De Økonomiske Råd (min-oekonomi-og-indenrigs) samt National Videnskabsetisk Komité og de regionale videnskabsetiske komiteer (min-kommuner-regioner). Det sidste fund mangler to ting, som komitéloven (https://www.retsinformation.dk/eli/lta/2024/1268) siger: § 26, stk. 2, om klage over retlige forhold ved den nationale komités afgørelser til Indenrigs- og Sundhedsministeriet, og de videnskabsetiske medicinske komiteer, som den nationale komité også er klageinstans for efter § 26, stk. 1. Lov nr. 1790 af 29. december 2025 har affattet § 3, stk. 3, i loven om De Økonomiske Råd på ny og indsat et nyt stk. 6; citater fra lovbekendtgørelse nr. 1768 af 31. august 2021 om § 3, stk. 3, er forældede.\nRisiko for dubletter: fundene for min-justits, min-forsvar, min-forskning-uddannelse-og-digitalisering, min-sundhed-og-kirke og min-udenrigs var ikke skrevet, da dette blev lavet, og kan levere TET, PET, FE, Danmarks Statistik, Nævnet for Videnskabelig Uredelighed, Det Etiske Råd og Institut for Menneskerettigheder under samme eller andre id'er. Sammenlign på ELI-adresse og navn før apply.\nBeslægtede organer uden node, som ikke er tilføjet: Danmarks Forsknings- og Innovationspolitiske Råd (https://fudm.dk/ministeriet/raad-naevn-udvalg-og-fonde/raad-naevn-og-udvalg/), Danmarks Frie Forskningsfond (nævnt på https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/naevnet-for-videnskabelig-uredelighed/), Rådet for Socialt Udsatte, Folketingets Udvalg vedrørende Efterretningstjenesterne og Politiets PNR-enhed, som TET også kontrollerer.\nLov om Danmarks Statistik § 3, stk. 2, om ministeriets tilsyn er ikke leveret som kant, fordi loven stadig nævner Økonomi- og Indenrigsministeriet. Institut for Menneskerettigheders årsrapport revideres efter lovens § 9, stk. 2, af rigsrevisor; det er heller ikke leveret som tilsynskant.\nDen fælles kvote for WebSearch var brugt op undervejs.\n\nIntegration af runde 12 (23/12/2026): noden kilde-imr-afgoerelsesdatabase er taget ud: samme database fra batchen udenrigs, med flere belagte felter; kanten org-institut-for-menneskerettigheder|udsteder|kilde-imr-afgoerelsesdatabase er taget ud: samme kant som org-institut-for-menneskerettigheder|udsteder|kilde-imr-afgoerelsesdatabasen fra batchen udenrigs, som beholdes; hullet »Vilkår for genbrug på tet.dk, menneskeret.dk, ufsn.dk og Dataetisk Råds nyhedsrum« peger på kilde-imr-afgoerelsesdatabasen i stedet for kilde-imr-afgoerelsesdatabase; hullet »Opdatering af Institut for Menneskerettigheders afgørelsesdatabase« peger på kilde-imr-afgoerelsesdatabasen i stedet for kilde-imr-afgoerelsesdatabase; noden naevn-videnskabelig-uredelighed er taget ud: samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt; noden lov-videnskabelig-uredelighed er taget ud: samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt; noden kilde-nvu-afgoerelser er taget ud: samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt; noden sty-danmarks-statistik er taget ud: samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt; noden lov-danmarks-statistik er taget ud: samme node fra batchen forskning-uddannelse-og-digitalisering beholdes, fordi dens felter er bedst eller lige så godt belagt; noden lov-pet-loven er taget ud: samme node fra batchen justits beholdes, fordi dens felter er bedst eller lige så godt belagt; noden lov-fe-loven er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden sty-forsvarets-efterretningstjeneste er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden kilde-tet-redegoerelser er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden tilsyn-efterretningstjenesterne er taget ud: samme node fra batchen forsvar beholdes, fordi dens felter er bedst eller lige så godt belagt; noden org-institut-for-menneskerettigheder er taget ud: samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt; noden lov-institut-for-menneskerettigheder er taget ud: samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt; noden kilde-imr-hoeringssvar er taget ud: samme node fra batchen udenrigs beholdes, fordi dens felter er bedst eller lige så godt belagt; kanten min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-videnskabelig-uredelighed er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod delvist); kanten lov-videnskabelig-uredelighed|hjemmel_for|naevn-videnskabelig-uredelighed er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer); kanten min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-videnskabelig-uredelighed er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom delvist mod delvist); kanten naevn-videnskabelig-uredelighed|udsteder|kilde-nvu-afgoerelser er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer); kanten min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-danmarks-statistik er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod delvist); kanten lov-danmarks-statistik|hjemmel_for|sty-danmarks-statistik er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer); kanten min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-danmarks-statistik er taget ud: samme kant fra batchen forskning-uddannelse-og-digitalisering beholdes (dom baerer mod baerer); kanten min-forsvar|ressortansvar|lov-fe-loven er taget ud: samme kant fra batchen forsvar beholdes (dom delvist mod delvist); kanten min-forsvar|ressortansvar|sty-forsvarets-efterretningstjeneste er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten lov-fe-loven|hjemmel_for|sty-forsvarets-efterretningstjeneste er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten min-justits|ressortansvar|tilsyn-efterretningstjenesterne er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod delvist); kanten lov-fe-loven|hjemmel_for|tilsyn-efterretningstjenesterne er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten tilsyn-efterretningstjenesterne|tilsyn|sty-forsvarets-efterretningstjeneste er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten tilsyn-efterretningstjenesterne|udsteder|kilde-tet-redegoerelser er taget ud: samme kant fra batchen forsvar beholdes (dom baerer mod baerer); kanten min-justits|ressortansvar|lov-pet-loven er taget ud: samme kant fra batchen justits beholdes (dom baerer mod delvist); kanten min-udenrigs|ressortansvar|lov-institut-for-menneskerettigheder er taget ud: samme kant fra batchen udenrigs beholdes (dom delvist mod delvist); kanten lov-institut-for-menneskerettigheder|hjemmel_for|org-institut-for-menneskerettigheder er taget ud: samme kant fra batchen udenrigs beholdes (dom baerer mod baerer); kanten org-institut-for-menneskerettigheder|udsteder|kilde-imr-hoeringssvar er taget ud: samme kant fra batchen udenrigs beholdes (dom baerer mod baerer)."
+}
