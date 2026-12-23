@@ -1,0 +1,110 @@
+[
+ {
+  "emne": "Klage over regionale V1/V2-kortlægningsafgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Besvaret, men passer ikke i node, kant eller rettelse. LBK 964/2026 § 16: regionsrådets og kommunalbestyrelsens afgørelser efter kapitel 2 (kortlægning) kan ikke påklages til anden administrativ myndighed; der er altså ingen klage til MFKN, selv om § 77 ellers giver klage til MFKN over regionsrådets afgørelser efter loven. Svaret står nu i noten på region-alle. Tilbage er kun, at beskrivelsen af kanten naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle skal følge det.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/964"
+  ],
+  "begrundelse": "Loven læst igen (§§ 16, 25, 38 og 77). Den eksisterende klagekant er allerede verificeret og kan ikke genleveres; en negativ klagevej har ingen påstandsform. Derfor noteforslag."
+ },
+ {
+  "emne": "Klagevej for Energistyrelsens affaldsafgørelser efter 3/6/2026",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK 810/2026 § 72 afskærer administrativ klage over afgørelser efter affaldsbekendtgørelsen. BEK 244/2026 § 4, nr. 26, delegerer ministerens beføjelser efter miljøbeskyttelsesloven til Energistyrelsen, og § 20 afskærer klage til ministeren. For afgørelser truffet direkte efter miljøbeskyttelsesloven gælder § 91 (LBK 842/2026), som giver MFKN for ministerens afgørelser efter bl.a. regler i medfør af kapitel 4-6, men nævner kun miljøministeren; ressortet for affald ligger nu hos klima-, energi- og forsyningsministeren (fodnote 2 til loven). Åbent: ingen kilde siger udtrykkeligt, at MFKN behandler klager over Energistyrelsens afgørelser direkte efter loven. Det kan afgøres af en klagevejledning i en konkret afgørelse eller en ændring af § 91. Søgt 23/12/2026 på Retsinformation.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://www.retsinformation.dk/eli/lta/2026/244",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Læst BEK 810, LBK 842, delegationsbekendtgørelsen BEK 244 og ressortbekendtgørelsen BEK 514. Svaret er negativt og passer ikke i en kant; to noteforslag. Websøgning var ikke mulig (kvote brugt)."
+ },
+ {
+  "emne": "Kystbeskyttelsesloven: kommuner, klagevej og gældende LBK",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-miljoestyrelsen.tidligere_navne[Kystdirektoratet]"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+   "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2026-48405-dispensation-til-minivaadomraade",
+   "https://www.retsinformation.dk/eli/lta/2025/245"
+  ],
+  "begrundelse": "Datoen var det eneste åbne: Miljøstyrelsen meldte 4/9/2026, at hele organisationen fremover optræder som Miljøstyrelsen. Resten er dækket i registeret. En afgørelse fra december bruger stadig det gamle navn; se noteforslag.",
+  "ny_beskrivelse": "LBK 245/2025 er gældende (Miljøministeriet), og § 18 giver klage til Miljø- og Fødevareklagenævnet over retlige spørgsmål. Miljøstyrelsen meldte 4/9/2026, at Kystdirektoratet er en fuldt integreret del af styrelsen, og at hele organisationen fremover optræder som Miljøstyrelsen; en afgørelse af 21/12/2026 bruger stadig det gamle navn. Åbent: om sty-kystdirektoratet skal have status omdøbt og fra hvilken dato. Navnet er ikke sat som tidligere navn på sty-miljoestyrelsen, fordi direktoratet var en del af styrelsen (2026-12-23)."
+ },
+ {
+  "emne": "Miljøvurderingsloven: gældende LBK efter LOV 560/2025 og LOV 355/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|delegation|kommune-alle"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://sgavmst.dk/natur-og-jagt/miljoevurdering/myndighedsoverdragelse",
+   "https://www.retsinformation.dk/eli/lta/2025/430",
+   "https://www.retsinformation.dk/eli/lta/2024/1608",
+   "https://www.retsinformation.dk/eli/lta/2023/4"
+  ],
+  "begrundelse": "Styrelsens egen side nævner § 3, stk. 2, og sig selv som den, der overdrager myndigheden. Dermed er 'styrelsen' bekræftet. LBK 4/2023 er fortsat gældende og står i registeret.",
+  "ny_beskrivelse": "LBK 4/2023 er gældende uden nyere lovbekendtgørelse. 'Styrelsen' i BEK 1608/2024 § 3, stk. 2, er Styrelsen for Grøn Arealomlægning og Vandmiljø: dens egen side beskriver, at den kan overdrage myndigheden til kommunen efter bestemmelsen (står i noten på bek-miljoevurdering). Åbent er kun, at delegationskanten til kommunerne er sandsynlig (2026-12-23)."
+ },
+ {
+  "emne": "Miljøvurderingsloven: ressort, VVM-delegation og klagebestemmelser (bestridt kant)",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-natur-og-dyrevelfaerd|delegation|sty-miljoestyrelsen",
+   "kant min-natur-og-dyrevelfaerd|delegation|sty-groen-arealomlaegning-og-vandmiljoe"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Miljøvurderingsbekendtgørelsen (BEK 1608/2024) hører nu under Ministeriet for Natur og Dyrevelfærd og henlægger opgaver til Miljøstyrelsen (§ 3, stk. 3) og SGAV (§ 3, stk. 1, og § 2, nr. 1). Delegationen fra miljøministeren i BEK 1514/2021 § 31 (havbrug, lovens §§ 21 og 25) er ikke ændret, selv om BEK 1608/2024 § 4, stk. 2, sender ansøgninger om intensivt fiskeopdræt til SGAV. Åbent: en ny delegationsbekendtgørelse, der erstatter eller ophæver § 31; ingen er udstedt pr. 23/12/2026 efter Retsinformation. Se også hullet om delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1608",
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://www.retsinformation.dk/eli/lta/2025/430",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2023/4"
+  ],
+  "begrundelse": "Læst begge bekendtgørelser og ressortbekendtgørelsen. To delegationskanter leveret; § 31 i den gamle delegationsbekendtgørelse er uændret, og en afløser findes ikke. Noteforslag skrevet."
+ },
+ {
+  "emne": "POP-forordningens danske supplerende regler",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Straffen er nu læst, men passer ikke i en påstandsform. BEK 1567/2022 har ingen egen straffebestemmelse. Kemikalieloven (LBK 1200/2025) § 59, stk. 1, nr. 1, straffer overtrædelse af EU-forordninger om stoffer, blandinger og varer med bøde, efter stk. 2 op til 2 års fængsel; miljøbeskyttelsesloven (LBK 842/2026) § 110, stk. 1, nr. 12, og stk. 2 har tilsvarende. Miljøstyrelsens faktaark om POP-stoffer angiver bøde eller fængsel i op til to år. Straffen står nu i noten på eu-reg-2019-1021.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2022/1567",
+   "https://www.retsinformation.dk/eli/lta/2025/1200",
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://mst.dk/erhverv/sikker-kemi/kemikalier/regler-og-handlingsplaner/faktaark-om-kemikaliereglerne/faktaark-persistente-organiske-miljoegifte-pop-stoffer"
+  ],
+  "begrundelse": "Bekendtgørelsen læst i sin helhed, begge loves straffeparagraffer og Miljøstyrelsens faktaark. Spørgsmålet er besvaret, men straf har ingen påstandsform; derfor noteforslag."
+ },
+ {
+  "emne": "Spildevandsbekendtgørelsen: gældende nummer og revision efter direktiv 2024/3019",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lovændring er nødvendig for dele af direktiv 2024/3019: lovprogrammet 2026-2027 har 'Ændring af lov om miljøbeskyttelse og andre love (Implementering af byspildevandsdirektivet)' til fremsættelse Feb II, og december-redegørelsen har den fortsat med. Den reviderede spildevandsbekendtgørelse ventes i kraft 31/7/2027 efter Miljøstyrelsens udkast til afgrænsningsnotat. Åbent: lovforslagets og de nye bekendtgørelsers numre samt implementerer_EU-kanten; de findes ikke før udstedelsen i 2027.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+   "https://stm.dk/media/fnhf1143/december-redegoerelse-2026-2027.pdf",
+   "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+   "https://hoeringsportalen.dk/Hearing/Details/71515",
+   "https://www.retsinformation.dk/eli/lta/2025/1446"
+  ],
+  "begrundelse": "Statsministeriets lovprogram og december-redegørelse samt afgrænsningsnotatet er læst. Spørgsmålet om lovændring er besvaret i noteforslag; kanten må vente på de nye regler."
+ }
+]

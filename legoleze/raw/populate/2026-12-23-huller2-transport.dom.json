@@ -1,0 +1,264 @@
+[
+ {
+  "hvor": "org-parkeringsklagenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-parkeringsklagenaevnet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-parkeringsklagenaevnet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-trafikselskaber.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-trafikselskaber.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Belægget viser trafikselskabets kompetencer (takster, kontrolafgift), ikke dokumenttyper, og intet om bindende status."
+ },
+ {
+  "hvor": "org-metroselskabet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-metroselskabet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-metroselskabet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-metroselskabet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-metroselskabet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-metroselskabet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-metroselskabet.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-raadet-for-sikker-trafik.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-raadet-for-sikker-trafik.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-raadet-for-sikker-trafik.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-chauffoerkvalifikation.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-chauffoerkvalifikation.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-chauffoerkvalifikation.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-chauffoerkvalifikation.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citatet er kun titlen; ELI-nummeret 412/2025 bekræftes, men datoen 25/04/2025 står ikke i belægget."
+ },
+ {
+  "hvor": "org-chauffoeruddannelsescentre.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-chauffoeruddannelsescentre.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-faerdselsloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Oversigten viser godkendelse efter forbrugerklagelovens kapitel 3, ikke at loven opretter nævnet eller giver det opgaven.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|tilsyn|org-parkeringsklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-parkeringsklagenaevnet|udsteder|kilde-parkeringsklagenaevnet-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-trafikselskabsloven|hjemmel_for|org-trafikselskaber",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-metroselskabet|hjemmel_for|org-metroselskabet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-metroselskabet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Kun en bekendtgørelsestekst nævner ministeren; hverken ressortbekendtgørelse, ministeriel side eller dateret ministeriefelt.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|tilsyn|org-raadet-for-sikker-trafik",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|bek-chauffoerkvalifikation",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 2025, altså ældre end 3. juni 2026.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-faerdselsstyrelsen|udsteder|bek-chauffoerkvalifikation",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-godskoerselsloven|hjemmel_for|bek-chauffoerkvalifikation",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-buskoerselsloven|hjemmel_for|bek-chauffoerkvalifikation",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-chauffoerkvalifikation|hjemmel_for|org-chauffoeruddannelsescentre",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-faerdselsstyrelsen|tilsyn|org-chauffoeruddannelsescentre",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-faerdselsstyrelsen|klageinstans|org-chauffoeruddannelsescentre",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-jernbaneloven|hjemmel_for|sty-havarikommissionen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-havarikommissionen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-trafik-bygge-og-boligstyrelsen.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

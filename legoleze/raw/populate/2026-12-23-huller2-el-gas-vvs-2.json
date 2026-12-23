@@ -1,0 +1,900 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [
+  {
+   "id": "org-kontrolorganer-elsikkerhed",
+   "navn": "Bemyndigede kontrolorganer efter elsikkerhedslovens § 24 (andre myndigheder og private virksomheder)",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Elsikkerhedslovens § 24: Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at udføre kontrolopgaver efter § 13, stk. 1, bistå ved kontrollen eller udstede påbud og forbud.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+      "citat": "§ 24. Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at 1) udføre kontrolopgaver"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+      "citat": "Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at 1) udføre kontrolopgaver efter § 13, stk. 1, 2) bistå Erhvervsstyrelsen med gennemførelse af kontrol efter § 13, stk. 1, eller 3) udstede påbud eller forbud efter § 16, § 17 og § 18, stk. 1."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "påbud eller forbud",
+      "bindende": "bindende",
+      "note": "Efter § 16, § 17 og § 18, stk. 1; den, der undlader at efterkomme et påbud eller overtræder et forbud, straffes med bøde"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+      "citat": "Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at 1) udføre kontrolopgaver efter § 13, stk. 1, 2) bistå Erhvervsstyrelsen med gennemførelse af kontrol efter § 13, stk. 1, eller 3) udstede påbud eller forbud efter § 16, § 17 og § 18, stk. 1."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+      "citat": "undlader at efterkomme et påbud eller overtræder et forbud efter § 16, § 17, § 18, stk. 1 og 2, og § 22"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+      "citat": "Medmindre strengere straf er forskyldt efter anden lovgivning, straffes med bøde"
+     }
+    ]
+   },
+   "note": "Samlenode for en rolle i loven, ikke et navngivet organ. En liste over, hvem Erhvervsstyrelsen har bemyndiget, er ikke fundet på styrelsens sider (23/12/2026)."
+  },
+  {
+   "id": "bek-tovbaner",
+   "navn": "Bekendtgørelse om tovbaneanlæg",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs",
+    "arbejdsmiljoe"
+   ],
+   "hjemmel": {
+    "tekst": "Produktlovens (LBK nr. 22 af 8. januar 2026) § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, jf. indledningen som affattet ved BEK nr. 490 af 28. maj 2026.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+      "citat": "I bekendtgørelse nr. 2517 af 14. december 2021 om tovbaneanlæg foretages følgende ændringer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+      "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+      "citat": "Bekendtgørelse om ændring af bekendtgørelse om tovbaneanlæg 2026 2026-05-28 2026-05-28 2026-05-29 Valid 490"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende",
+      "note": "Supplerer forordning (EU) 2016/424 om tovbaneanlæg"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+      "citat": "§ 1. Bekendtgørelsen supplerer Europa-Parlamentets og Rådets forordning (EU) 2016/424 af 9. marts 2016 om tovbaneanlæg og om ophævelse af direktiv 2000/9/EF (tovbaneforordningen)."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/2517",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+      "citat": "§ 2. Bekendtgørelsen finder anvendelse for tovbaneanlæg til personbefordring"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/2517",
+    "lovtidende": "BEK nr. 2517 af 14/12/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+      "citat": "I bekendtgørelse nr. 2517 af 14. december 2021 om tovbaneanlæg foretages følgende ændringer"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "bekendtgørelse om tovbaneanlæg",
+    "tovbanebekendtgørelsen"
+   ],
+   "note": "Ændret ved BEK nr. 490 af 28/05/2026, som retter »Sikkerhedsstyrelsen« til »Erhvervsstyrelsen« overalt og er i kraft fra 30/05/2026. Afløste BEK nr. 211 af 14/03/2018 (§ 14)."
+  },
+  {
+   "id": "org-evida",
+   "navn": "Evida",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-finans",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs",
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Gassikkerhedslovens § 24: gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger og kan udstede påbud eller forbud. Evida er Danmarks gasdistributionsselskab.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+      "citat": "§ 24. Gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger efter regler udstedt i medfør af § 5"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+      "citat": "Gasdistributionsselskaber kan udstede påbud eller forbud efter § 15, stk. 1, § 16, stk. 1, § 16 a, stk. 1, eller § 17, stk. 1."
+     },
+     {
+      "url": "https://evida.dk/om-evida/",
+      "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "påbud eller forbud",
+      "bindende": "bindende",
+      "note": "Gasdistributionsselskabers påbud og forbud; den, der undlader at efterkomme et påbud eller overtræder et forbud, straffes med bøde"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+      "citat": "Gasdistributionsselskaber kan udstede påbud eller forbud efter § 15, stk. 1, § 16, stk. 1, § 16 a, stk. 1, eller § 17, stk. 1."
+     },
+     {
+      "url": "https://evida.dk/om-evida/",
+      "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+      "citat": "undlader at efterkomme et påbud eller overtræder et forbud efter § 15, stk. 1, § 16, stk. 1, § 16 a, stk. 1, § 17, stk. 1 eller 2"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+      "citat": "Medmindre strengere straf er forskyldt efter anden lovgivning, straffes med bøde"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://evida.dk/om-evida/",
+    "belaeg": [
+     {
+      "url": "https://evida.dk/om-evida/",
+      "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Evida"
+   ],
+   "note": "Statsejet gasdistributionsselskab under Finansministeriet. Udfører sikkerhedsteknisk kontrol af gasinstallationer på vegne af Erhvervsstyrelsen."
+  },
+  {
+   "id": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "navn": "Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "el-gas-vvs"
+   ],
+   "hjemmel": {
+    "tekst": "Bl.a. § 30 i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning, jf. indledningen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+      "citat": "Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen I medfør af § 30 i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende",
+      "note": "Henlægger beføjelser efter bl.a. lov om produkter og markedsovervågning, gassikkerhedsloven og elsikkerhedsloven"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+      "citat": "§ 1. Følgende beføjelser i lov om produkter og markedsovervågning er henlagt til Sikkerhedsstyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+      "citat": "§ 2. Følgende beføjelser i henhold til gassikkerhedsloven er henlagt til Sikkerhedsstyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+      "citat": "§ 4. Følgende beføjelser i henhold til elsikkerhedsloven er henlagt til Sikkerhedsstyrelsen"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/1310",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+      "citat": "§ 1. Følgende beføjelser i lov om produkter og markedsovervågning er henlagt til Sikkerhedsstyrelsen"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1310",
+    "lovtidende": "BEK nr. 1310 af 14/06/2021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+      "citat": "efter bemyndigelse i henhold til § 1, nr. 28 i bekendtgørelse nr. 1310 af 14. juni 2021 om henlæggelse af beføjelser til Sikkerhedsstyrelsen, fastsættes"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+   ],
+   "note": "Bruges fortsat efter fusionen: Erhvervsstyrelsen udstedte BEK nr. 959 af 04/11/2026 efter bemyndigelse i § 1, nr. 28. Ingen nyere henlæggelsesbekendtgørelse er set i Retsinformations henvisninger pr. 23/12/2026."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-elsikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "org-kontrolorganer-elsikkerhed",
+   "beskrivelse": "Elsikkerhedslovens § 24: Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at udføre kontrolopgaver og udstede påbud eller forbud.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 24. Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at 1) udføre kontrolopgaver"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Erhvervsstyrelsen kan bemyndige andre myndigheder og private virksomheder til at 1) udføre kontrolopgaver efter § 13, stk. 1, 2) bistå Erhvervsstyrelsen med gennemførelse af kontrol efter § 13, stk. 1, eller 3) udstede påbud eller forbud efter § 16, § 17 og § 18, stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-kontrolorganer-elsikkerhed",
+   "beskrivelse": "Elsikkerhedslovens § 33, stk. 2 og 3: klager over afgørelser truffet af den, som styrelsen har bemyndiget til at udføre kontrol, kan indbringes for Erhvervsstyrelsen inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 33. Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Klager over afgørelser truffet af den, som Erhvervsstyrelsen i medfør af § 24, stk. 1, har bemyndiget til at udføre kontrol, kan indbringes for Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Fristen for indgivelse af klage som nævnt i stk. 2 er 4 uger, fra afgørelsen er meddelt den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Bekendtgørelsens indledning henviser til § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "I bekendtgørelse nr. 2517 af 14. december 2021 om tovbaneanlæg foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet, som også fører hjemmelsloven, lov om produkter og markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "j.nr. EMN-00-02-000044 Erhvervsministeriet Bekendtgørelse om tovbaneanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "j.nr. 00-02-000041 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ikrafttræden af § 40 i lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Sikkerhedsstyrelsen udstedte BEK nr. 2517 af 14. december 2021 om tovbaneanlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "Sikkerhedsstyrelsen, j.nr. EMN-00-02-000044 Erhvervsministeriet Bekendtgørelse om tovbaneanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "I bekendtgørelse nr. 2517 af 14. december 2021 om tovbaneanlæg foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for produktlovens produkter og skal godkende tovbaneanlæg før ibrugtagning.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "Bygherren skal ansøge om godkendelse til ibrugtagning hos Sikkerhedsstyrelsen, før tovbaneanlægget tages i brug."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/490",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-elevatorer",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for produktlovens produkter, herunder elevatorer og sikkerhedskomponenter til elevatorer.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Produktloven gælder blandt andet for disse produktområder:"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Elevatorer og sikkerhedskomponenter til elevatorer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "Overalt i bekendtgørelsen ændres »Arbejdstilsynet« til: »Erhvervsstyrelsen«."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-dir-2014-33",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for elevatorer og sikkerhedskomponenter til elevatorer, som er omfattet af elevatordirektivet 2014/33/EU.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Produktloven gælder blandt andet for disse produktområder:"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Elevatorer og sikkerhedskomponenter til elevatorer"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/behandling-af-personoplysninger-i-forbindelse-med-elevatorer",
+     "citat": "Elevatordirektivet 2014/33/EU"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bilaget er gengivet Europa-Parlamentet og Rådets direktiv 2014/33/EU af 26. februar 2014"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-trykbaerende-udstyr",
+   "beskrivelse": "Erhvervsstyrelsen er markedsovervågningsmyndighed for produktlovens produkter, herunder trykbærende udstyr.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "I Danmark er Erhvervsstyrelsen markedsovervågningsmyndighed (kontrolmyndighed) for produkterne i produktloven."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Produktloven gælder blandt andet for disse produktområder:"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+     "citat": "Trykbærende udstyr, transportabelt trykbærende udstyr og simple trykbeholdere"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-elevatorer",
+   "beskrivelse": "Arbejdstilsynet udstedte BEK nr. 1540 af 10. december 2015.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "j.nr. 20155000141 Erhvervsministeriet Arbejdstilsynet Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "Arbejdstilsynet, j.nr. 20155000141"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-elevatorer",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet, som også fører hjemmelsloven, lov om produkter og markedsovervågning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "j.nr. 20155000141 Erhvervsministeriet Arbejdstilsynet Bekendtgørelse om indretning m.v. af elevatorer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "j.nr. 00-02-000041 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ikrafttræden af § 40 i lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "lov-radioudstyrsloven",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Lovens § 32: Sikkerhedsstyrelsen, der fra januar 2026 er en del af Erhvervsstyrelsen, er kontrolmyndighed, medmindre andet følger af loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "§ 32. Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-radioudstyrsloven",
+   "beskrivelse": "Erhvervsstyrelsens afdeling Markedsovervågning udfører de opgaver, som Sikkerhedsstyrelsen hidtil har varetaget, herunder som kontrolmyndighed efter lovens § 32. Styrelsen behandler i dag sager om EMC og RED.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "§ 32. Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/behandling-af-personoplysninger-i-forbindelse-med-emc-og-red",
+     "citat": "Vi behandler dine personoplysninger til følgende formål: At behandle en sag om EMC og RED"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/behandling-af-personoplysninger-i-forbindelse-med-emc-og-red",
+     "citat": "Lovbekendtgørelse om radioudstyr og elektromagnetiske forhold (LBKG 2022-06-22 nr. 958)."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-elsikkerhedsloven",
+   "beskrivelse": "Elsikkerhedslovens § 13: Erhvervsstyrelsen fører kontrol med, at loven og regler fastsat i medfør heraf overholdes.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 13. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-gassikkerhedsloven",
+   "beskrivelse": "Gassikkerhedslovens § 12: Erhvervsstyrelsen fører kontrol med, at loven og regler fastsat i medfør heraf overholdes. Styrelsen har det samlede ansvar for kontrollen med gasinstallationer, gasanlæg og rørledninger til gas.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "§ 12. Erhvervsstyrelsen fører kontrol med, at denne lov og regler fastsat i medfør heraf overholdes."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg",
+     "citat": "Erhvervsstyrelsen har det samlede ansvar for kontrollen med gasinstallationer, gasanlæg og rørledninger til gas."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-autorisationsloven",
+   "beskrivelse": "Autorisationslovens § 26: Sikkerhedsstyrelsen, der fra januar 2026 er en del af Erhvervsstyrelsen, fører tilsyn med, at loven og regler fastsat i medfør af den overholdes.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/30",
+     "citat": "§ 26. Sikkerhedsstyrelsen fører tilsyn med, at denne lov og regler fastsat i medfør af denne lov overholdes."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "bek-br18",
+   "beskrivelse": "Byggelovens § 16 C: kommunalbestyrelsen er bygningsmyndighed, påser, at påbud efter loven eller regler fastsat i medfør heraf efterkommes, og skal søge ulovlige forhold lovliggjort. Bygningsreglementet stiller krav til vand- og afløbsinstallationer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "§ 16 C. Kommunalbestyrelsen er bygningsmyndighed. Stk. 2. Kommunalbestyrelsen påser, at påbud efter loven eller regler fastsat i medfør heraf efterkommes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Bliver kommunalbestyrelsen opmærksom på et ulovligt forhold, skal den søge forholdet lovliggjort, medmindre det er af ganske underordnet betydning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Projektering, udførelse, drift og vedligehold af afløbsinstallationer skal ske under hensyn til"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Projektering, udførelse, drift og vedligehold af vandinstallationer skal ske under hensyn til"
+    }
+   ]
+  },
+  {
+   "from": "min-finans",
+   "type": "ressortansvar",
+   "to": "org-evida",
+   "beskrivelse": "Evida er et statsejet selskab under Finansministeriet.",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/om-evida/organisation/",
+     "citat": "Evida er et selskab under Finansministeriet."
+    },
+    {
+     "url": "https://evida.dk/om-evida/opgaver/",
+     "citat": "Evida er en statsejet og offentligt reguleret virksomhed og ejes af Finansministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "org-evida",
+   "beskrivelse": "Gassikkerhedslovens § 24: gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger. Evida er Danmarks gasdistributionsselskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "§ 24. Gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger efter regler udstedt i medfør af § 5"
+    },
+    {
+     "url": "https://evida.dk/om-evida/",
+     "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+    }
+   ]
+  },
+  {
+   "from": "org-evida",
+   "type": "tilsyn",
+   "to": "lov-gassikkerhedsloven",
+   "beskrivelse": "Gassikkerhedslovens § 24: gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger efter regler udstedt i medfør af loven. Evida udfører sikkerhedsteknisk kontrol af kundernes gasinstallationer på vegne af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "§ 24. Gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger efter regler udstedt i medfør af § 5"
+    },
+    {
+     "url": "https://evida.dk/om-evida/",
+     "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+    },
+    {
+     "url": "https://evida.dk/om-evida/opgaver/",
+     "citat": "Vi udfører myndighedsopgaver på vegne af Erhvervsstyrelsen, herunder sikkerhedsteknisk kontrol af kundernes gasinstallationer."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-evida",
+   "beskrivelse": "Klager over et gasdistributionsselskabs afgørelser efter gassikkerhedslovens § 24, stk. 1, kan indbringes for Erhvervsstyrelsen inden 4 uger. Evida er Danmarks gasdistributionsselskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "Klager over afgørelser truffet af et gasdistributionsselskab, jf. § 24, stk. 1, kan indbringes for Erhvervsstyrelsen. Stk. 3. Fristen for indgivelse af klage som nævnt i stk. 2 er 4 uger, fra afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+     "citat": "§ 24. Gasdistributionsselskaber skal føre kontrol med gasanlæg, gasinstallationer og rørledninger efter regler udstedt i medfør af § 5"
+    },
+    {
+     "url": "https://evida.dk/om-evida/",
+     "citat": "Vi er som Danmarks gasdistributionsselskab en del af den kritiske infrastruktur"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg",
+     "citat": "En afgørelse fra et gasdistributionsselskab kan du klage over til Erhvervsstyrelsen. Fristen er 4 uger, fra du har fået afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-forsyningstilsynet",
+   "type": "tilsyn",
+   "to": "org-evida",
+   "beskrivelse": "Forsyningstilsynet fører tilsyn med Evidas priser og vilkår.",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/om-evida/okonomisk-regulering/",
+     "citat": "Forsyningstilsynet fører tilsyn med vores priser og vilkår, mens Energistyrelsen fører tilsyn med bl.a. driftsmæssige forhold."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "tilsyn",
+   "to": "org-evida",
+   "beskrivelse": "Energistyrelsen fører tilsyn med bl.a. driftsmæssige forhold hos Evida.",
+   "belaeg": [
+    {
+     "url": "https://evida.dk/om-evida/okonomisk-regulering/",
+     "citat": "Forsyningstilsynet fører tilsyn med vores priser og vilkår, mens Energistyrelsen fører tilsyn med bl.a. driftsmæssige forhold."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet; BEK nr. 959, som er udstedt under Erhvervsministeriet, henviser til den som bemyndigelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "j.nr. EMN-00-02-000016 Erhvervsministeriet Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "j.nr. 00-02-000041 Erhvervsministeriet Erhvervsministeriet Bekendtgørelse om ikrafttræden af § 40 i lov om produkter og markedsovervågning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "efter bemyndigelse i henhold til § 1, nr. 28 i bekendtgørelse nr. 1310 af 14. juni 2021 om henlæggelse af beføjelser til Sikkerhedsstyrelsen, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "Valid 959 A20260002229 2026-01-08 Bekendtgørelse af lov om produkter og markedsovervågning Lovtidende A 2026-11-04"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "udsteder",
+   "to": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "beskrivelse": "Erhvervsministeriet udstedte bekendtgørelsen om henlæggelse af beføjelser til Sikkerhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "j.nr. EMN-00-02-000016 Erhvervsministeriet Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "beskrivelse": "Produktlovens § 30: erhvervsministeren kan henlægge sine beføjelser efter loven; bekendtgørelsen er udstedt i medfør af bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 30. Erhvervsministeren kan henlægge sine beføjelser efter denne lov til Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen I medfør af § 30 i lov nr. 799 af 9. juni 2020 om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "Bekendtgørelsens § 1 henlægger beføjelser efter lov om produkter og markedsovervågning til Sikkerhedsstyrelsen, som fra januar 2026 er en del af Erhvervsstyrelsen. Erhvervsstyrelsen har udstedt BEK nr. 959 af 4. november 2026 efter bemyndigelse i § 1, nr. 28.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "§ 1. Følgende beføjelser i lov om produkter og markedsovervågning er henlagt til Sikkerhedsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "efter bemyndigelse i henhold til § 1, nr. 28 i bekendtgørelse nr. 1310 af 14. juni 2021 om henlæggelse af beføjelser til Sikkerhedsstyrelsen, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "Erhvervsstyrelsen, j.nr. 00-02-000041 Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "Valid 959 A20260002229 2026-01-08 Bekendtgørelse af lov om produkter og markedsovervågning Lovtidende A 2026-11-04"
+    }
+   ]
+  },
+  {
+   "from": "lov-erhvervsankenaevnsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-erhvervsankenaevnet",
+   "beskrivelse": "Nævnets lovgrundlag er lov nr. 858 af 23. december 1987. Efter § 1 er Erhvervsankenævnet klageinstans for administrative afgørelser i det omfang, det fastsættes ved lov eller i henhold til lov.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Herved bekendtgøres lov nr. 858 af 23. december 1987 om Erhvervsankenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "§ 1. Erhvervsankenævnet er klageinstans for administrative afgørelser i det omfang, det fastsættes ved lov eller i henhold til lov."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-visse-produkter",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter. Den ophæves af § 40 i lov om produkter og markedsovervågning, som er sat i kraft fra den 1. januar 2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 40. Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "bek-elevatorer",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/1540",
+   "lovtidende": "BEK nr. 1540 af 10/12/2015",
+   "andet": "Ændret ved bekendtgørelse af 28. maj 2026. Gennemfører direktiv 2014/33/EU.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/491",
+     "citat": "I bekendtgørelse nr. 1540 af 10. december 2015 om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "2026-05-28 Bekendtgørelse om ændring af bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+     "citat": "Denne bekendtgørelse gennemfører Europa-Parlamentets og Rådets direktiv 2014/33/EU om harmonisering af medlemsstaternes love om elevatorer og sikkerhedskomponenter til elevatorer."
+    }
+   ]
+  },
+  {
+   "id": "lov-erhvervsankenaevnsloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om Industriministeriets Erhvervsankenævn (lov nr. 858 af 23. december 1987)",
+   "periode": "fra 23. december 1987",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/858",
+     "citat": "Lov om Industriministeriets Erhvervsankenævn 1987 1987-12-23"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Herved bekendtgøres lov nr. 858 af 23. december 1987 om Erhvervsankenævnet"
+    }
+   ]
+  },
+  {
+   "id": "naevn-erhvervsankenaevnet",
+   "felt": "tidligere_navne",
+   "navn": "Industriministeriets Erhvervsankenævn",
+   "periode": "1987",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/858",
+     "citat": "Lov om Industriministeriets Erhvervsankenævn 1987 1987-12-23"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+     "citat": "Herved bekendtgøres lov nr. 858 af 23. december 1987 om Erhvervsankenævnet"
+    }
+   ]
+  },
+  {
+   "id": "naevn-erhvervsankenaevnet",
+   "felt": "tidligere_navne",
+   "navn": "Erhvervsministeriets Erhvervsankenævn",
+   "periode": "1994",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/1154",
+     "citat": "Bekendtgørelse om Erhvervsministeriets Erhvervsankenævn (* 1) 1994 1994-12-18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/1154",
+     "citat": "2014-12-15 Bekendtgørelse om ændring af bekendtgørelse om Erhvervsankenævnet"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Bekendtgørelserne om gasanlæg og rørledninger til gas afløses 1/1/2027",
+   "type": "andet",
+   "beskrivelse": "BEK 1702/2025 om sikkerhed for gasanlæg ophæves 1/1/2027 af BEK 1251 af 07/12/2026 (§ 131), og BEK 1703/2025 om rørledninger til gas afløses samme dag af BEK 1252 af 07/12/2026 (§ 123). De nye er udstedt, men ikke i kraft. Retsinformation mærker allerede de gamle som historiske. Fra 1/1/2027 skal url, identifikatorer og hjemmel på de to noder skifte til de nye bekendtgørelser.",
+   "noder": [
+    "bek-gasanlaeg",
+    "bek-roerledninger-gas"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/1251",
+    "https://www.retsinformation.dk/eli/lta/2026/1252"
+   ]
+  }
+ ],
+ "noter": "Batch energi-3 leverer også noden org-evida samt kanterne min-finans ressortansvar, tilsyn-forsyningstilsynet tilsyn, sty-energistyrelsen tilsyn og sty-erhvervsstyrelsen klageinstans til den. Flet den ene og drop dubletterne; kanterne lov-gassikkerhedsloven hjemmel_for org-evida og org-evida tilsyn lov-gassikkerhedsloven findes kun her. lov-visse-produkter har status ophævet, men loven ophæves først 1/1/2027 (BEK 959/2026); status kan ikke rettes med en rettelse. bek-elevatorer har status ukendt, men Retsinformation viser den som gældende. Forordning (EU) 2016/424 om tovbaneanlæg har ingen node; bek-tovbaner mangler derfor sin EU-kant. WebSearch blev afvist (budgettet for sessionen er opbrugt), så der er kun brugt sidernes egne links, sitemap og Retsinformation.\nOrkestrator 2026-12-23: kant sty-erhvervsstyrelsen|udsteder|bek-tovbaner fjernet: Anden kontrollant: Hviler på journalnummer og omtale; kun ændringsbekendtgørelsen, ingen underskrift vist.\nOrkestrator 2026-12-23: kant sty-erhvervsstyrelsen|udsteder|bek-elevatorer fjernet: Anden kontrollant: Hviler på journalnummer og omtale; gælder kun ændringsbekendtgørelsen, ikke BEK 1540."
+}

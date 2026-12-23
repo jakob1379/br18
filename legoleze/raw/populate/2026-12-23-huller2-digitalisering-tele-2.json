@@ -1,0 +1,365 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [
+  {
+   "id": "kilde-digst-frekvenstilladelser",
+   "navn": "Digitaliseringsstyrelsens side med frekvenstilladelser udstedt efter auktion eller udbud",
+   "type": "dokumentkilde",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "belaeg": [
+     {
+      "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+      "citat": "Find tilladelser, som er udstedt efter auktion eller udbud, her:"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "frekvenstilladelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "tillæg til frekvenstilladelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+      "citat": "700-900 MHz-tilladelser TDC NET A/S' 700-900 MHz-tilladelse Tillæg nr. 1 til TDC NET A/S' 700-900 MHZ-tilladelse"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "PDF"
+    ],
+    "note": "Siden er en liste med links; tilladelserne og tillæggene ligger som PDF på digst.dk.",
+    "belaeg": [
+     {
+      "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+      "citat": "Find tilladelser, som er udstedt efter auktion eller udbud, her:"
+     },
+     {
+      "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+      "citat": "Tillæg nr. 4 til tilladelse H101693 til anvendelse af frekvenser i frekvensbåndene"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Tilladelserne har et tilladelsesnummer, fx H101693 (TDC NET A/S, 26. april 2019).",
+    "belaeg": [
+     {
+      "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+      "citat": "I TDC NET A/S’ tilladelse H101693 af 26. april 2019 foretages som følge af Styrelsen for Dataforsyning og Infrastrukturs afgørelse af 20. september 2023 følgende ændring"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "tilladelse H[0-9]{6}"
+   ],
+   "note": "Kun tilladelser udstedt efter auktion eller udbud. Oplysninger om de øvrige tilladelser slås op i Frekvensregistret (kilde-frekvensregistret)."
+  },
+  {
+   "id": "kilde-frekvensregistret",
+   "navn": "Frekvensregistret",
+   "type": "dokumentkilde",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://frekvensregistret.dk/Search/Search.aspx",
+    "belaeg": [
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Udstedelsesmetode: Digitaliseringsstyrelsen anvender følgende forskellige udstedelsesmetoder: Først-til-mølle, auktion og udbud."
+     },
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Ved søgning kun på udløbsdato kan der komme mange resultater."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "registeroplysninger om frekvenstilladelser",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Udløbsdato: Der kan søges efter tilladelser på udløbsdato."
+     },
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Tilladelsesgruppe: De forskellige tilladelsestyper er inddelt i 6 grupper"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Søgeformular på en webside.",
+    "belaeg": [
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Udløbsdato: Der kan søges efter tilladelser på udløbsdato. Der kan søges i et interval eller på en specifik dato."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Tilladelsesnummer på formen Xxxxxxx-xx: ét bogstav og derefter tal; de to cifre efter bindestregen er positionsnumre.",
+    "belaeg": [
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "Tilladelsesnummer: Et entydigt nummer på formen Xxxxxxx-xx (1 karakter er et bogstav, de øvrige karakterer er tal)."
+     },
+     {
+      "url": "https://frekvensregistret.dk/Search/Search.aspx",
+      "citat": "de sidste 2 karakterer (efter bindestregen) beskriver eventuelle positionsnumre"
+     }
+    ]
+   },
+   "krydsref_moenstre": [],
+   "note": "Registeret viser data om tilladelserne; det er ikke set, at det viser selve tilladelsesdokumentet."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-digitaliseringsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-digst-frekvenstilladelser",
+   "beskrivelse": "Digitaliseringsstyrelsen offentliggør på digst.dk de frekvenstilladelser, der er udstedt efter auktion eller udbud.",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+     "citat": "Find tilladelser, som er udstedt efter auktion eller udbud, her:"
+    },
+    {
+     "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+     "citat": "Digitaliseringsstyrelsen Landgreven 4 1301 København K"
+    }
+   ]
+  },
+  {
+   "from": "sty-digitaliseringsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-frekvensregistret",
+   "beskrivelse": "Frekvensregistret er Digitaliseringsstyrelsens register over frekvenstilladelser.",
+   "belaeg": [
+    {
+     "url": "https://frekvensregistret.dk/Search/Search.aspx",
+     "citat": "Udstedelsesmetode: Digitaliseringsstyrelsen anvender følgende forskellige udstedelsesmetoder: Først-til-mølle, auktion og udbud."
+    },
+    {
+     "url": "https://frekvensregistret.dk/Search/Search.aspx",
+     "citat": "Digitaliseringsstyrelsen, Landgreven 4, 1301 København K."
+    },
+    {
+     "url": "https://frekvensregistret.dk/Search/Search.aspx",
+     "citat": "Digitaliseringsstyrelsen > Frekvensregistret > Søgning"
+    }
+   ]
+  },
+  {
+   "from": "sty-digitaliseringsstyrelsen",
+   "type": "klageinstans",
+   "to": "kommune-alle",
+   "beskrivelse": "MitID til privatpersoner, BEK nr. 1778/2021 § 10: afgørelser efter bekendtgørelsen kan påklages til Digitaliseringsstyrelsen. Kommunalbestyrelsen kan efter § 1, stk. 2, træffe afgørelse som registreringsenhed om udstedelse, suspension, genåbning og spærring af MitID. Klagen kan sendes til den Borgerservice, der har truffet afgørelsen, eller direkte til styrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1778",
+     "citat": "Klageadgang § 10. Afgørelser efter denne bekendtgørelse kan påklages til Digitaliseringsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1778",
+     "citat": "Kommunalbestyrelsen, pengeinstitutter, andre offentlige myndigheder og juridiske enheder kan af Digitaliseringsstyrelsen bemyndiges til at varetage rollen som registreringsenhed og træffe afgørelse om udstedelse, suspension, genåbning og spærring af MitID til privatpersoner efter reglerne i denne bekendtgørelse."
+    },
+    {
+     "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+     "citat": "kan du klage direkte til den Borgerservice, bank eller anden myndighed, som har truffet afgørelsen. Pågældende myndighed er herefter forpligtet til at videreformidle din klage til Digitaliseringsstyrelsen. Du kan også selv klage direkte til Digitaliseringsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "klageinstans",
+   "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "MitID: klager over styrelsens egen supportorganisation, Borger- og virksomhedssupport. Fastholder styrelsen afgørelsen, videresender den klagen til ministeriet. Styrelsens klagevejledning bruger det tidligere navn Digitaliseringsministeriet; styrelsen hører i dag under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+     "citat": "Du kan klage over Digitaliseringsstyrelsens egen supportorganisation, Borger- og virksomhedssupport, efter samme procedure som ovenfor."
+    },
+    {
+     "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+     "citat": "Hvis Digitaliseringsstyrelsen fastholder afgørelsen, vil styrelsen videresende din klage til Digitaliseringsministeriet."
+    },
+    {
+     "url": "https://digst.dk/om-os/organisation/",
+     "citat": "Digitaliseringsstyrelsen blev etableret i 2011 og hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-nis2",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "NIS 2-lovens § 20, stk. 1: ministeren for samfundssikkerhed og beredskab fastsætter regler om, hvilken myndighed der er kompetent myndighed. BEK nr. 620/2025, udstedt i medfør af § 20, stk. 1 og 2, og § 31, gør Styrelsen for Samfundssikkerhed til kompetent myndighed for kommunerne og for offentlige forvaltningsenheder under den centrale forvaltning med undtagelser (§ 1) og for bl.a. udbydere af internetudvekslingspunkter og enheder i kemikaliesektoren (§ 12). Styrelsen skriver selv, at den som koordinerende myndighed skal facilitere samarbejdet mellem de sektoransvarlige myndigheder. Efter § 20, stk. 3, kan ministeren fastsætte regler om koordinering mellem de kompetente myndigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "Kapitel 6 Tilsyn og håndhævelse § 20. Ministeren for samfundssikkerhed og beredskab fastsætter efter forhandling med vedkommende minister regler om, hvilken myndighed der skal varetage funktionen som kompetent myndighed inden for en given sektor eller delsektor"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+     "citat": "I medfør af § 20, stk. 1 og 2, og § 31, i lov nr. 434 af 6. maj 2025 om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+     "citat": "§ 1. Styrelsen for Samfundssikkerhed er kompetent myndighed for følgende: 1) Kommunerne. 2) Offentlige forvaltningsenheder under den centrale forvaltning, jf. NIS 2-lovens bilag 1, pkt. 10, jf. dog § 2, nr. 2, og § 7, nr. 4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+     "citat": "§ 12. Styrelsen for Samfundssikkerhed er kompetent myndighed for følgende enheder: 1) Enheder, der udgør operatører af skibstrafiktjenester, jf. NIS 2-lovens bilag 1, pkt. 2, litra c. 2) Enheder, der udgør udbydere af internetudvekslingspunkter, jf. NIS 2-lovens bilag 1, pkt. 8. 3) Enheder, der opererer inden for sektoren for fremstilling, produktion og distribution af kemikalier"
+    },
+    {
+     "url": "https://samsik.dk/wp-content/uploads/2026/10/61026_OFFENTLIGE-FORVALTNINGS-ENHEDER-UNDER-DEN-CENTRALE-FORVALTNING.pdf",
+     "citat": "Styrelsen for Samfundssikkerhed har som koordinerende myndighed til opgave at facilitere et tæt samarbejde mellem de sektoransvarlige myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "Stk. 3. Ministeren for samfundssikkerhed og beredskab kan fastsætte regler om koordinering, ansvar, fordeling af opgaver og udveksling af oplysninger mellem henholdsvis de kompetente myndigheder og de kompetente myndigheder og CSIRT’en"
+    }
+   ]
+  },
+  {
+   "from": "sty-sundhedsdatastyrelsen",
+   "type": "tilsyn",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "NIS 2: Sundhedsdatastyrelsen er kompetent myndighed for Ministeriet for Samfundssikkerhed og Beredskab og Styrelsen for Samfundssikkerhed (BEK nr. 620/2025 § 2, nr. 2, jf. NIS 2-lovens § 20, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+     "citat": "§ 2. Sundhedsdatastyrelsen er kompetent myndighed for følgende: 1) Regionerne, jf. NIS 2-lovens bilag 1, pkt. 10. 2) Ministeriet for Samfundssikkerhed og Beredskab og Styrelsen for Samfundssikkerhed, jf. NIS 2-lovens § 20, stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "Stk. 2. For at sikre operationel uafhængighed ved tilsyn med den offentlige forvaltning kan ministeren for samfundssikkerhed og beredskab efter forhandling med en anden minister fastsætte regler om, at tilsyn med Ministeriet for Samfundssikkerhed og Beredskab, herunder underliggende myndigheder, helt eller delvis overlades til den pågældende minister."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "De kompetente myndigheder fører på deres respektive områder tilsyn med væsentlige enheders overholdelse af denne lov og regler udstedt i medfør af loven."
+    }
+   ]
+  },
+  {
+   "from": "lov-radioudstyrsloven",
+   "type": "hjemmel_for",
+   "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "LBK nr. 958/2022 § 42: styrelsen kan nedlægge forbud mod anvendelse af apparater, faste anlæg og radioudstyr i strid med reglerne. § 45, stk. 1: styrelsens afgørelser efter loven kan påklages til Teleklagenævnet, jf. dog stk. 2. Loven nævner Styrelsen for Dataforsyning og Infrastruktur; tilsynet med apparater og radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "kan Styrelsen for Dataforsyning og Infrastruktur over for den pågældende nedlægge forbud mod, at apparatet, det faste anlæg eller radioudstyret anvendes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+    },
+    {
+     "url": "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med apparater og radioudstyr (og faste anlæg), når de er taget i brug"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-styrelsen-for-samfundssikkerhed",
+   "felt": "hjemmel",
+   "tekst": "Etableret 29/1/2025 under Ministeriet for Samfundssikkerhed og Beredskab ved at samle enheder fra forskellige ministerområder. Styrelsen varetager beredskabsplanlægning, koordination af den nationale krisestyring (herunder NOST) og generel forsyningssikkerhed. Lov nr. 435/2025 om sikkerhed og beredskab i telesektoren: i beredskabssituationer og andre ekstraordinære situationer (kapitel 4) kan styrelsen påbyde væsentlige teleudbydere at prioritere retablering af infrastruktur (§ 13). Efter kapitel 7 fører styrelsen tilsyn med loven (§ 17); den kan påbyde væsentlige og vigtige teleudbydere at inddrage bestemte områder og trusler i deres sikkerhedsforanstaltninger og, når det er af væsentlig samfundsmæssig betydning, at træffe konkrete foranstaltninger (§ 18); den kan anvende håndhævelsesforanstaltninger over for væsentlige (§ 20) og vigtige teleudbydere (§ 23). Er foranstaltningerne efter § 20 utilstrækkelige, og overholdes en fastsat frist ikke, kan styrelsen midlertidigt suspendere en certificering eller godkendelse eller forbyde ledelsespersoner hos en væsentlig teleudbyder at udøve ledelsesfunktioner (§ 21). Efter BEK nr. 936/2026, i kraft 1/11/2026, udøver styrelsen desuden ministerens beføjelser efter CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt.",
+   "belaeg": [
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "Den 29. januar 2025 blev Styrelsen for Samfundssikkerhed (herefter ”styrelsen”) etableret under Ministeriet for Samfundssikkerhed og Beredskab ved at samle en række enheder fra forskellige ministerområder."
+    },
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "Dertil varetager styrelsen beredskabsplanlægning og opgaver vedrørende koordination af den nationale krisestyring."
+    },
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "Opgaver vedr. koordination af national krisestyring, herunder Den Nationale Operative Stab (NOST)"
+    },
+    {
+     "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+     "citat": "Generel forsyningssikkerhed, herunder rådgivning, analyse af kritiske ressourcer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Kapitel 4 Beredskabssituationer og andre ekstraordinære situationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "I beredskabssituationer og i andre ekstraordinære situationer skal væsentlige teleudbydere efter påbud fra Styrelsen for Samfundssikkerhed prioritere retablering af nærmere angivne dele af udbyderens beskadigede infrastruktur."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Kapitel 7 Tilsyn og håndhævelse § 17. Styrelsen for Samfundssikkerhed fører tilsyn med overholdelse af denne lov og regler, der er udstedt i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "§ 18. Styrelsen for Samfundssikkerhed kan påbyde væsentlige og vigtige teleudbydere at inddrage nærmere angivne områder af deres virksomhed og nærmere angivne trusler mod sikkerheden i net- og informationssystemer i deres foranstaltninger efter § 5, stk. 1. Stk. 2. Er det af væsentlig samfundsmæssig betydning, kan Styrelsen for Samfundssikkerhed påbyde væsentlige og vigtige teleudbydere at træffe konkrete foranstaltninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Styrelsen for Samfundssikkerhed kan anvende følgende håndhævelsesforanstaltninger over for en væsentlig teleudbyder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "§ 21. Har en eller flere af de håndhævelsesforanstaltninger, der er pålagt i medfør af § 20, nr. 1-8, vist sig at være utilstrækkelige, kan Styrelsen for Samfundssikkerhed fastsætte en frist, inden for hvilken den væsentlige teleudbyder skal foretage de nødvendige tiltag"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "ikke opfyldt inden for den fastsatte frist, kan Styrelsen for Samfundssikkerhed træffe afgørelse om følgende: 1) Midlertidigt at suspendere en certificering eller godkendelse vedrørende dele af eller alle de relevante tjenester, som teleudbyderen leverer, eller aktiviteter, der udføres af teleudbyderen. 2) Midlertidigt at forbyde enhver fysisk person med ledelsesansvar"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+     "citat": "Styrelsen for Samfundssikkerhed kan anvende følgende håndhævelsesforanstaltninger over for en vigtig teleudbyder:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Bekendtgørelsen træder i kraft den 1. november 2026."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Frekvensregistret og digst.dk's frekvenstilladelser: vilkår for genbrug og opdatering",
+   "type": "uklart",
+   "beskrivelse": "Søgesiden i Frekvensregistret og siden med frekvenstilladelser på digst.dk viser ingen vilkår for genbrug af indholdet og ingen opdateringsfrekvens (set 2026-12-23 på de to sider; sitenes øvrige sider er ikke gennemgået for vilkår).",
+   "noder": [
+    "kilde-frekvensregistret",
+    "kilde-digst-frekvenstilladelser"
+   ],
+   "kilder": [
+    "https://frekvensregistret.dk/Search/Search.aspx",
+    "https://digst.dk/tele/frekvenser/auktioner-og-udbud/"
+   ]
+  }
+ ],
+ "noter": "sty-styrelsen-for-samfundssikkerhed.hjemmel: rettelsen erstatter den gamle tekst. Sætningen 'Oprettelsen var administrativ; en særskilt oprettelseslov er ikke set' er udeladt, fordi den ikke kan citeres; bevar den i noden's note, hvis den skal blive. sty-digitaliseringsstyrelsen.url (https://digst.dk/om-os/om-digitaliseringsstyrelsen/) svarer nu 301 til https://digst.dk/om-os/vores-ansvarsomraader/, og kilderne til ressortansvar-kanten bør skiftes til https://digst.dk/om-os/organisation/. sty-digitaliseringsstyrelsen.note siger, at klageinstansen for øvrige afgørelser ikke er set; de nye klageinstans-kanter for MitID ændrer det. Henvisningen til den nedlagte Styrelse for Forsyningssikkerhed er udeladt af hjemmel, fordi den står belagt i tidligere_navne. WebSearch var opbrugt for hele kørslen, så ingen websøgning er udført. naevn-teleklagenaevnet|klageinstans|sty-digitaliseringsstyrelsen: beskrivelsens sætning 'Kun frekvensloven er set angive ruten' er forkert. Radioudstyrslovens (LBK 958/2022) § 45, stk. 1, har samme rute; kanten er verificeret og kan derfor ikke genleveres, så teksten bør rettes i hånden. Det kan også afgøre den åbne post om Teleklagenævnet over Klimadatastyrelsen i meta."
+}

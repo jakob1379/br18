@@ -1,0 +1,144 @@
+[
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/may-infringement-package-key-decisions-energy-2025-05-07_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://commission.europa.eu/legal-notice_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://commission.europa.eu/legal-notice_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-kom-traktatbrudsregister.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/member-state-infringement-cases",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant eu-kommissionen|udsteder|kilde-kom-traktatbrudsregister",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/implementing-eu-law/home",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

@@ -1,0 +1,898 @@
+{
+ "omraade": "energi",
+ "noder": [
+  {
+   "id": "lov-fjernkoelingsloven",
+   "navn": "Lov om fjernkøling (fjernkølingsloven)",
+   "type": "lov",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+      "citat": "Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, med de ændringer, der følger af § 27 i lov nr. 468 af 14. maj 2025 og § 2 i lov nr. 736 af 20. juni 2025."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+      "citat": "Herved bekendtgøres lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, med de ændringer, der følger af § 27 i lov nr. 468 af 14. maj 2025 og § 2 i lov nr. 736 af 20. juni 2025."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+      "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse af lov om fjernkøling"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/428",
+    "lovtidende": "LBK nr. 428 af 16/04/2026",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+      "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse af lov om fjernkøling"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "fjernkølingslovens? §",
+    "lov om fjernkøling"
+   ]
+  },
+  {
+   "id": "bek-fjernkoelingsprojekter",
+   "navn": "Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg (kølebekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om fjernkøling § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+      "citat": "I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+      "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+      "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1090",
+    "lovtidende": "BEK nr. 1090 af 08/09/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+      "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "kølebekendtgørelsens? §"
+   ]
+  },
+  {
+   "id": "bek-finansielle-energirenoveringer",
+   "navn": "Bekendtgørelse om krav til offentlige finansielle aktiviteter, som målrettes energirenoveringer, samt om prioritering af lavindkomsthusholdninger med en vis energibyrde ved visse aktiviteter til fremme af energieffektivitet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om fremme af energibesparelser i bygninger § 2 b og lov om fremme af effektiv energianvendelse og drivhusgasreduktion § 14 c, stk. 1 og 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+      "citat": "I medfør af § 2 b i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025, § 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 4 i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+      "citat": "Bekendtgørelse om krav til offentlige finansielle aktiviteter, som målrettes energirenoveringer, samt om prioritering af lavindkomsthusholdninger med en vis energibyrde ved visse aktiviteter til fremme af energieffektivitet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1346",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+      "citat": "Bekendtgørelse om krav til offentlige finansielle aktiviteter, som målrettes energirenoveringer, samt om prioritering af lavindkomsthusholdninger med en vis energibyrde ved visse aktiviteter til fremme af energieffektivitet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1346",
+    "lovtidende": "BEK nr. 1346 af 20/11/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+      "citat": "Bekendtgørelse om krav til offentlige finansielle aktiviteter, som målrettes energirenoveringer, samt om prioritering af lavindkomsthusholdninger med en vis energibyrde ved visse aktiviteter til fremme af energieffektivitet"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-cost-benefit-overskudsvarme",
+   "navn": "Bekendtgørelse om udarbejdelse og godkendelse af cost-benefit-analyser for industrianlæg, servicefaciliteter og datacentre (cost-benefit-analysebekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om fjernkøling § 1 a, § 4 b og § 9, stk. 2, og lov om varmeforsyning § 2 a, § 23 q, § 23 r og § 34, stk. 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+      "citat": "I medfør af § 1 a, § 4 b og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, og § 2 a, § 23 q, § 23 r og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+      "citat": "Bekendtgørelse om udarbejdelse og godkendelse af cost-benefit-analyser for industrianlæg, servicefaciliteter og datacentre"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1167",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+      "citat": "Bekendtgørelse om udarbejdelse og godkendelse af cost-benefit-analyser for industrianlæg, servicefaciliteter og datacentre"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1167",
+    "lovtidende": "BEK nr. 1167 af 02/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+      "citat": "Bekendtgørelse om udarbejdelse og godkendelse af cost-benefit-analyser for industrianlæg, servicefaciliteter og datacentre"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-kontraktrettigheder-varme-koeling",
+   "navn": "Bekendtgørelse om grundlæggende kontraktmæssige rettigheder på varme- og køleområdet (kontraktbekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om varmeforsyning § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2; lov om fjernkøling § 1 a, § 6 a, stk. 1, 2. pkt., og stk. 3, og § 9, stk. 2; lov om fremme af effektiv energianvendelse og drivhusgasreduktion § 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+      "citat": "I medfør af § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, § 1 a, § 6 a stk. 1, 2. pkt., og stk. 3, og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+      "citat": "§ 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+      "citat": "Bekendtgørelse om grundlæggende kontraktmæssige rettigheder på varme- og køleområdet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1169",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+      "citat": "Bekendtgørelse om grundlæggende kontraktmæssige rettigheder på varme- og køleområdet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1169",
+    "lovtidende": "BEK nr. 1169 af 02/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+      "citat": "Bekendtgørelse om grundlæggende kontraktmæssige rettigheder på varme- og køleområdet"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-datacentre-energi",
+   "navn": "Bekendtgørelse om indberetning og offentliggørelse af oplysninger vedrørende datacentres energimæssige ydeevne",
+   "type": "bekendtgørelse",
+   "ministerium": "min-klima-energi-og-forsyning",
+   "status": "aktiv",
+   "domaener": [
+    "energi"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om fremme af effektiv energianvendelse og drivhusgasreduktion § 14 a, § 18 a, § 20, stk. 4, nr. 1, § 21, stk. 2, og § 22, stk. 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+      "citat": "I medfør af § 14 a, § 18 a, § 20, stk. 4, nr. 1, § 21, stk. 2, og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 296 af 17. marts 2023, som ændret ved lov nr. 1555 af 12. december 2023, fastsættes efter bemyndigelse"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+      "citat": "Bekendtgørelse om indberetning og offentliggørelse af oplysninger vedrørende datacentres energimæssige ydeevne"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/926",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+      "citat": "Bekendtgørelse om indberetning og offentliggørelse af oplysninger vedrørende datacentres energimæssige ydeevne"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/926",
+    "lovtidende": "BEK nr. 926 af 09/07/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+      "citat": "Bekendtgørelse om indberetning og offentliggørelse af oplysninger vedrørende datacentres energimæssige ydeevne"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-fjernkoelingsloven",
+   "beskrivelse": "Lov om fjernkøling hører under Klima-, Energi- og Forsyningsministeriet; Energistyrelsen udøver ministerens beføjelser efter loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse af lov om fjernkøling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "7) Lov om varmeforsyning. 8) Lov om fjernkøling."
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Lovens fodnote angiver, at loven gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+     "citat": "Bekendtgørelse af lov om fjernkøling 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "Lovens fodnote angiver, at loven gennemfører dele af direktiv (EU) 2018/2001 om vedvarende energi.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+     "citat": "Bekendtgørelse af lov om fjernkøling 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/2001 af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "§ 7: Energiklagenævnet behandler klager over afgørelser truffet efter loven eller regler udstedt i medfør af loven. Klagen skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/428",
+     "citat": "§ 7. Energiklagenævnet behandler klager over afgørelser truffet efter denne lov eller regler udstedt i medfør af loven. Stk. 2. Klage til Energiklagenævnet skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "hjemmel_for",
+   "to": "bek-fjernkoelingsprojekter",
+   "beskrivelse": "BEK 1090/2025 er udstedt i medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+     "citat": "I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "hjemmel_for",
+   "to": "bek-cost-benefit-overskudsvarme",
+   "beskrivelse": "BEK 1167/2025 er udstedt i medfør af bl.a. § 1 a, § 4 b og § 9, stk. 2, i lov om fjernkøling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+     "citat": "I medfør af § 1 a, § 4 b og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, og § 2 a, § 23 q, § 23 r og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-cost-benefit-overskudsvarme",
+   "beskrivelse": "BEK 1167/2025 er udstedt i medfør af bl.a. § 2 a, § 23 q, § 23 r og § 34, stk. 2, i lov om varmeforsyning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+     "citat": "I medfør af § 1 a, § 4 b og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, og § 2 a, § 23 q, § 23 r og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-fjernkoelingsloven",
+   "type": "hjemmel_for",
+   "to": "bek-kontraktrettigheder-varme-koeling",
+   "beskrivelse": "BEK 1169/2025 er udstedt i medfør af bl.a. § 1 a, § 6 a og § 9, stk. 2, i lov om fjernkøling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "I medfør af § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, § 1 a, § 6 a stk. 1, 2. pkt., og stk. 3, og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-kontraktrettigheder-varme-koeling",
+   "beskrivelse": "BEK 1169/2025 er udstedt i medfør af bl.a. § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2, i lov om varmeforsyning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "I medfør af § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, § 1 a, § 6 a stk. 1, 2. pkt., og stk. 3, og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023"
+    }
+   ]
+  },
+  {
+   "from": "lov-effektiv-energianvendelse",
+   "type": "hjemmel_for",
+   "to": "bek-kontraktrettigheder-varme-koeling",
+   "beskrivelse": "BEK 1169/2025 er udstedt i medfør af bl.a. § 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "I medfør af § 2 a, § 20 d, stk. 2, § 24 c, stk. 2 og 3, og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, § 1 a, § 6 a stk. 1, 2. pkt., og stk. 3, og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "§ 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-effektiv-energianvendelse",
+   "type": "hjemmel_for",
+   "to": "bek-finansielle-energirenoveringer",
+   "beskrivelse": "BEK 1346/2025 er udstedt i medfør af bl.a. § 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "I medfør af § 2 b i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025, § 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 4 i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-energimaerkningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-finansielle-energirenoveringer",
+   "beskrivelse": "BEK 1346/2025 er udstedt i medfør af bl.a. § 2 b i lov om fremme af energibesparelser i bygninger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "I medfør af § 2 b i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025, § 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 4 i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "lov-effektiv-energianvendelse",
+   "type": "hjemmel_for",
+   "to": "bek-datacentre-energi",
+   "beskrivelse": "BEK 926/2024 er udstedt i medfør af § 14 a, § 18 a, § 20, stk. 4, nr. 1, § 21, stk. 2, og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+     "citat": "I medfør af § 14 a, § 18 a, § 20, stk. 4, nr. 1, § 21, stk. 2, og § 22, stk. 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 296 af 17. marts 2023, som ændret ved lov nr. 1555 af 12. december 2023, fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "bek-fjernkoelingsprojekter",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/2001/EU af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning), EU-Tidende 2018, nr. L 328, side 82, og Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "bek-fjernkoelingsprojekter",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-2001",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2018/2001 om vedvarende energi.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/2001/EU af 11. december 2018 om fremme af anvendelsen af energi fra vedvarende energikilder (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "bek-finansielle-energirenoveringer",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018 om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne og direktiv 2012/27/EU om energieffektivitet, EU-Tidende 2018, nr. L 156, side 75-91 samt dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/955 (omarbejdning)"
+    }
+   ]
+  },
+  {
+   "from": "bek-finansielle-energirenoveringer",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2018-844",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2018/844.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018 om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne"
+    }
+   ]
+  },
+  {
+   "from": "bek-cost-benefit-overskudsvarme",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet"
+    }
+   ]
+  },
+  {
+   "from": "bek-kontraktrettigheder-varme-koeling",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2023/1791 af 13. september 2023 om energieffektivitet"
+    }
+   ]
+  },
+  {
+   "from": "bek-datacentre-energi",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Bekendtgørelsens fodnote angiver, at den gennemfører dele af direktiv (EU) 2023/1791 om energieffektivitet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+     "citat": "1) Bekendtgørelsen gennemfører dele af Europa-Parlamentets og Rådets direktiv 2023/1791/EU af 13. september 2023 om energieffektivitet"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-fjernkoelingsprojekter",
+   "beskrivelse": "Energistyrelsen har udstedt BEK 1090/2025 efter bemyndigelse i bekendtgørelsen om Energistyrelsens opgaver og beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1090",
+     "citat": "I medfør af § 1 b, stk. 2 og 3, § 4 a, § 6, § 8 d og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-finansielle-energirenoveringer",
+   "beskrivelse": "Energistyrelsen har udstedt BEK 1346/2025 efter bemyndigelse i bekendtgørelsen om Energistyrelsens opgaver og beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om krav til offentlige finansielle aktiviteter, som målrettes energirenoveringer, samt om prioritering af lavindkomsthusholdninger med en vis energibyrde ved visse aktiviteter til fremme af energieffektivitet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1346",
+     "citat": "I medfør af § 2 b i lov om fremme af energibesparelser i bygninger, jf. lovbekendtgørelse nr. 1253 af 22. oktober 2025, § 14 c, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 4 i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-cost-benefit-overskudsvarme",
+   "beskrivelse": "Energistyrelsen har udstedt BEK 1167/2025 efter bemyndigelse i bekendtgørelsen om Energistyrelsens opgaver og beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om udarbejdelse og godkendelse af cost-benefit-analyser for industrianlæg, servicefaciliteter og datacentre"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1167",
+     "citat": "I medfør af § 1 a, § 4 b og § 9, stk. 2, i lov om fjernkøling, jf. lovbekendtgørelse nr. 221 af 6. marts 2023, som ændret ved lov nr. 736 af 20. juni 2025, og § 2 a, § 23 q, § 23 r og § 34, stk. 2, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "bek-kontraktrettigheder-varme-koeling",
+   "beskrivelse": "Energistyrelsen har udstedt BEK 1169/2025 efter bemyndigelse i bekendtgørelsen om Energistyrelsens opgaver og beføjelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om grundlæggende kontraktmæssige rettigheder på varme- og køleområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "§ 2 a, § 6, stk. 3, og § 21 a, stk. 1 og 2, i lov om fremme af effektiv energianvendelse og drivhusgasreduktion, jf. lovbekendtgørelse nr. 1036 af 12. september 2024, som ændret ved lov nr. 736 af 20. juni 2025, fastsættes efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "tilsyn",
+   "to": "bek-kontraktrettigheder-varme-koeling",
+   "beskrivelse": "§ 14: Energistyrelsen fører tilsyn med bygningsejeres, fjernkølingsvirksomheders og varmedistributionsvirksomheders overholdelse af nærmere angivne bestemmelser i bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1169",
+     "citat": "Energistyrelsen fører tilsyn med: 1) Bygningsejeres overholdelse af § 7 og § 11, stk. 2. 2) Fjernkølingsvirksomheders overholdelse af § 3, stk. 1-5 og stk. 7, §§ 4-6, § 8, § 10, stk. 1, § 11, stk. 1, § 12, stk. 1, og § 13. 3) Varmedistributionsvirksomheders overholdelse af"
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "tilsyn",
+   "to": "bek-datacentre-energi",
+   "beskrivelse": "§ 8: Energistyrelsen fører tilsyn med overholdelse af kravene om indberetning i §§ 6 og 7.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/926",
+     "citat": "Energistyrelsen fører tilsyn med overholdelse af de krav om indberetning, der følger af §§ 6 og 7"
+    }
+   ]
+  },
+  {
+   "from": "lov-lejeloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1275",
+   "beskrivelse": "LOV 1641/2025 § 1 (i kraft 1/1/2026) indsætter en fodnote i lejeloven om, at loven gennemfører dele af direktiv (EU) 2024/1275, og en § 144 a om lejerens ret til at etablere et ladepunkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 1 I lov nr. 341 af 22. marts 2022 om leje, som ændret bl.a. ved § 6 i lov nr. 482 af 12. maj 2023 og senest ved § 1 i lov nr. 1793 af 28. december 2023, foretages følgende ændringer: 1. Som fodnote til lovens titel indsættes: 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 144 a. Har lejeren en eksklusiv rettighed til en specifik parkeringsplads omfattet af lejekontrakten, som er beliggende på samme ejendom som lejemålet, jf. §§ 8 og 9, er lejeren berettiget til at etablere et ladepunkt på denne parkeringsplads"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 5 Loven træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "lov-almenlejeloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1275",
+   "beskrivelse": "LOV 1641/2025 § 2 (i kraft 1/1/2026) indsætter en fodnote i almenlejeloven om, at loven gennemfører dele af direktiv (EU) 2024/1275, og en § 42 a om lejerens ret til at etablere et ladepunkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 2 I lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, som ændret senest ved § 2 i lov nr. 681 af 11. juni 2024, foretages følgende ændringer: 1. Som fodnote til lovens titel indsættes: 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 42 a. Har lejeren en eksklusiv rettighed til en specifik parkeringsplads omfattet af lejekontrakten, og er denne placeret på ejendommen, er lejeren berettiget til at etablere et ladepunkt på denne parkeringsplads"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 5 Loven træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "lov-ejerlejlighedsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1275",
+   "beskrivelse": "LOV 1641/2025 § 3 (i kraft 1/1/2026) indsætter en fodnote i ejerlejlighedsloven om, at loven gennemfører dele af direktiv (EU) 2024/1275, og en § 4 a om ejerens ret til at opsætte et ladepunkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 3 I lov nr. 908 af 18. juni 2020 om ejerlejligheder foretages følgende ændringer: 1. Som fodnote til lovens titel indsættes: 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 4 a. Har ejeren af en ejerlejlighed en eksklusiv rettighed til en specifik parkeringsplads, og er denne placeret på ejendommen, er ejeren berettiget til at opsætte et ladepunkt på denne parkeringsplads"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 5 Loven træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "lov-andelsboligloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2024-1275",
+   "beskrivelse": "LOV 1641/2025 § 4 (i kraft 1/1/2026) indsætter en fodnote i andelsboligloven om, at loven gennemfører dele af direktiv (EU) 2024/1275, og en § 7 j om andelshaverens ret til at opsætte et ladepunkt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 4 I lov om andelsboligforeninger og andre boligfællesskaber, jf. lovbekendtgørelse nr. 1281 af 28. august 2020, som ændret ved § 6 i lov nr. 344 af 22. marts 2022 og lov nr. 330 af 9. april 2024, foretages følgende ændringer: 1. Som fodnote til lovens titel indsættes: 1) Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 7 j. Har andelshaveren i henhold til vedtægterne eller anden aftale med andelsboligforeningen en eksklusiv rettighed til en specifik parkeringsplads, og er denne placeret på ejendommen, er andelshaveren berettiget til at opsætte et ladepunkt på denne parkeringsplads"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+     "citat": "§ 5 Loven træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "eu-reg-2024-1781",
+   "beskrivelse": "Erhvervsstyrelsens afdeling Markedsovervågning fører kontrol med, at ecodesignreguleringen overholdes. Ecodesignproduktlovens § 6 nævner Sikkerhedsstyrelsen som kontrolmyndighed for ecodesignforordningen; Sikkerhedsstyrelsen har siden januar 2026 været en del af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+     "citat": "Markedsovervågningen i Erhvervsstyrelsen fører kontrol med, at gældende ecodesign- og energimærkningsregulering overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "§ 6. Sikkerhedsstyrelsen fører kontrol med overholdelsen af denne lov og regler fastsat i medfør af denne lov, ecodesignforordningen og dertilhørende delegerede retsakter og gennemførelsesretsakter og markedsovervågningsforordningen, jf. dog stk. 2 og 3."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-ecodesignproduktloven",
+   "beskrivelse": "Ecodesignproduktlovens § 6 lægger kontrollen med loven hos Sikkerhedsstyrelsen, der siden januar 2026 er afdelingen Markedsovervågning i Erhvervsstyrelsen og udfører de samme opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "§ 6. Sikkerhedsstyrelsen fører kontrol med overholdelsen af denne lov og regler fastsat i medfør af denne lov, ecodesignforordningen og dertilhørende delegerede retsakter og gennemførelsesretsakter og markedsovervågningsforordningen, jf. dog stk. 2 og 3."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+     "citat": "Markedsovervågningen i Erhvervsstyrelsen fører kontrol med, at gældende ecodesign- og energimærkningsregulering overholdes."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "Erhvervsstyrelsen er kontrolmyndighed for ecodesign og kontrollerer, at energirelaterede produkter overholder ecodesignreglerne og de danske regler; styrelsens vejledning angiver loven om miljøvenligt design af energirelaterede produkter som lovgrundlag.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Erhvervsstyrelsen er kontrolmyndighed for ecodesign og energimærkning. Vi kontrollerer, at energirelaterede produkter, der bringes i omsætning eller tages i brug i Danmark, er i overensstemmelse med energimærkningsforordningen, ecodesignreglerne, de delegerede retsakter og gennemførelsesforanstaltningerne for de enkelte produktgrupper og de danske regler."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+     "citat": "Bekendtgørelse af lov om miljøvenligt design af energirelaterede produkter på retsinformation.dk"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignproduktloven",
+   "beskrivelse": "Klima-, Energi- og Forsyningsministeriet er overordnet ansvarlig for ecodesignforordningen; ecodesignproduktloven supplerer forordningen.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+     "citat": "Klima-, Energi- og Forsyningsministeriet er overordnet ansvarlig for ecodesigndirektivet, ecodesignforordningen og energimærkningsforordningen."
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+     "citat": "Der er fastsat supplerende regler til ecodesignforordningen i ecodesignproduktloven, jf. lov nr. 431 af 6. maj 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/431",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Lov om supplerende bestemmelser til forordning om fastlæggelse af en ramme for fastsættelse af krav til miljøvenligt design for bæredygtige produkter m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-ecodesignloven",
+   "beskrivelse": "Klima-, Energi- og Forsyningsministeriet er overordnet ansvarlig for ecodesigndirektivet, og Energistyrelsen udøver ministerens beføjelser efter loven om miljøvenligt design af energirelaterede produkter.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+     "citat": "Klima-, Energi- og Forsyningsministeriet er overordnet ansvarlig for ecodesigndirektivet, ecodesignforordningen og energimærkningsforordningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1439",
+     "citat": "15) Lov om miljøvenligt design af energirelaterede produkter."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-afi-loven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1043",
+   "lovtidende": "LBK nr. 1043 af 17/09/2024",
+   "andet": "Bekendtgør lov nr. 412 af 4. april 2022 med de ændringer, der følger af lov nr. 334 af 9. april 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Herved bekendtgøres lov nr. 412 af 4. april 2022 om infrastruktur for alternative drivmidler til transport med de ændringer, der følger af lov nr. 334 af 9. april 2024."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Energioplysningsbekendtgørelsen (oplysninger om energiforbrug og fakturering) skifter 1/1/2027",
+   "type": "uklart",
+   "beskrivelse": "BEK 1168/2025 om energivirksomheders og bygningsejeres oplysningsforpligtelser gælder til og med 31/12/2026, men er allerede markeret historisk hos Retsinformation. BEK 1337/2026 træder i kraft 1/1/2027 og ophæver den. Der er ingen node. Opret noden på BEK 1337/2026 efter 1/1/2027 med kanter fra lov-varmeforsyningsloven, lov-fjernkoelingsloven og lov-effektiv-energianvendelse, når hjemlen er læst.",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1168",
+    "https://www.retsinformation.dk/eli/lta/2026/1337"
+   ],
+   "domaener": [
+    "energi"
+   ],
+   "noder": [
+    "lov-fjernkoelingsloven",
+    "lov-varmeforsyningsloven",
+    "lov-effektiv-energianvendelse",
+    "eu-dir-2023-1791"
+   ]
+  }
+ ],
+ "noter": "bek-ens-opgaver peger på BEK 1439/2026 som gældende, men den træder først i kraft 1/1/2027; BEK 244/2026 gælder i dag. BEK 1439/2026 bruges her kun som belæg for, hvilket ministerium der pr. december 2026 har lovene. Noten på eu-dir-2024-1275 siger, at ingen vedtaget dansk retsakt gennemfører direktivet; LOV 1641/2025 gør det for ladepunkter siden 1/1/2026. Rettelsen til lov-afi-loven erstatter et langt 'andet'-felt med detaljer, der ikke stod i ét citat (L 105, LOV 1537/2017, delegationen i BEK 787/2025).\nOrkestrator 2026-12-23: krydsref_moenstre på lov-fjernkoelingsloven og bek-fjernkoelingsprojekter er ført over fra kommunalt\nOrkestrator 2026-12-23: kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369 fjernet: samme kant leveres i datakilder-standarder-3"
+}

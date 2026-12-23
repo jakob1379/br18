@@ -1,0 +1,110 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-finanstilsynet",
+   "type": "tilsyn",
+   "to": "org-atp",
+   "beskrivelse": "ATP-loven § 27 a, stk. 1: Finanstilsynet skal undersøge de af ATP's forhold, som det fører tilsyn med efter § 27, stk. 1, herunder ved gennemgang af løbende indberetninger og ved inspektioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Finanstilsynet skal undersøge de af Arbejdsmarkedets Tillægspensions forhold, som Finanstilsynet fører tilsyn med, jf. § 27, stk. 1, herunder ved gennemgang af løbende indberetninger og ved inspektioner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Finanstilsynet påser overholdelsen af § 23, stk. 7-10, § 23 b, stk. 1, §§ 23 c, 23 d og 24 a"
+    }
+   ]
+  },
+  {
+   "from": "sty-finanstilsynet",
+   "type": "tilsyn",
+   "to": "org-arbejdsmarkedets-erhvervssikring",
+   "beskrivelse": "Lov om Arbejdsmarkedets Erhvervssikring § 4, stk. 5: Finanstilsynet påser overholdelsen af § 4, stk. 1-3. Efter stk. 1 skal Arbejdsmarkedets Erhvervssikring have en ordning, hvor ansatte kan indberette overtrædelser af den finansielle regulering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Finanstilsynet påser overholdelsen af stk. 1-3. Finanstilsynet kan i særlige tilfælde, hvor Finanstilsynet vurderer, at det vil være formålsløst, at der oprettes en ordning, dispensere fra kravet i stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "kan indberette overtrædelser eller potentielle overtrædelser af den finansielle regulering begået af Arbejdsmarkedets Erhvervssikring"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-finanstilsynet-tilsynsreaktioner",
+   "felt": "identifikatorer",
+   "andet": "Adressen er /tilsyn/inspektionsredegoerelser-og-afgoerelser/<år>/<måned>/<slug>, fx .../2026/jun/danske_bank_290626 og .../1984/sep/lbs-mv-53-a-stk-1-id938. Den enkelte side viser titel og dato (dd-mm-åååå).",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/sitemap.xml",
+     "citat": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/sitemap.xml",
+     "citat": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/1984/sep/lbs-mv-53-a-stk-1-id938"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626",
+     "citat": "Redegørelse om inspektion af Danske Bank A/S’ erhvervseksponeringer i Finland 29-06-2026"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/1984/sep/lbs-mv-53-a-stk-1-id938",
+     "citat": "Om videregivelse af oplysninger til Sø- og Handelsretten 11-09-1984"
+    }
+   ]
+  },
+  {
+   "id": "kilde-finanstilsynet-lovsamling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "Forpligter Finanstilsynet og vejleder virksomhederne; offentliggøres på Retsinformation og står i lovsamlingen med VEJ-nummer."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+     "citat": "Lovgivning forpligter både virksomhederne og Finanstilsynet. Det kan f.eks. være love, bekendtgørelser og EU-forordninger."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+     "citat": "En vejledning er en ikke juridisk bindende regulering, der har til formål, at orientere om reglers indhold og baggrund."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+     "citat": "Vejledninger og spørgsmål & svar forpligter Finanstilsynet og vejleder virksomhederne."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+     "citat": "Vejledninger offentliggøres på Retsinformation og omtales i en sektornyhed."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+     "citat": "VEJ nr 9971 af 23/09/2016 - Til bekendtgørelse nr. 330 af 7. april 2016 om god skik for finansielle virksomheder"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+     "citat": "Her finder du love, bekendtgørelser, regnskabsbestemmelser og vejledninger på kapitalmarkedsområdet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Formatsiden (finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis) siger, at praksis er bindende for Finanstilsynet, at virksomhederne kan støtte ret på den, og at vejledninger forpligter Finanstilsynet og vejleder virksomhederne. Den kan også bruges til dokumenttyper på sty-finanstilsynet og kilde-finanstilsynet-tilsynsreaktioner, hvor 'bindende' står som ukendt; ikke leveret, da batchens huller ikke spørger om det. Noten på org-finansiel-stabilitet om manglende klagevej kan erstattes af noteforslagene. WebSearch-kvoten var opbrugt ved første kald.\nOrkestrator 2026-12-23: rettelse kilde-ean-afgoerelser.adgang fjernet: samme felt rettes i miljoe-1; sætningen om årsberetningen for 2024 og dens belæg er ført over dertil"
+}

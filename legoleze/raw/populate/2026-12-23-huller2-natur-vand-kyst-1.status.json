@@ -1,0 +1,122 @@
+[
+ {
+  "emne": "Retsinformation: høst-API, bulk og genbrugsvilkår",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Civilstyrelsens betingelser giver fri brugsret og nævner to kanaler: høsteservicen (api.retsinformation.dk) og ELI channels. Set 23/12/2026: høsteservicen virker som beskrevet, men dens dokumentmodel har kun id, accessionsnummer, ændringsgrund, dato, type og adresse, ikke titel; sitemappet har dokumenter til og med LTA 2026/1504. Åbent: (1) ELI Atom-feedets adresse. Betingelserne henviser til www.retsinformation.dk/eli/technicaldocumentation/eli-channels, som kræver JavaScript og er tom for værktøjet; den skal læses i en browser. (2) Teksten, som den gjaldt på en given dato, er ikke fundet som tjeneste. (3) En dokumenteret API for at.dk eller regler.at.dk er ikke fundet; robots.txt viser kun sitemaps. (4) Kendt begrænsning i egen kode, ikke et kildespørgsmål: en delvis hentning (eksport.py hent SAMLING ÅR) ajourfører kun de hentede års dokumenter, så en ældre lovversion uden tidslinje kan stå som gældende ved siden af den nyere.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://www.retsinformation.dk/static/api.html",
+   "https://api.retsinformation.dk/swagger/v1/swagger.json",
+   "https://www.retsinformation.dk/sitemap.xml",
+   "https://www.retsinformation.dk/robots.txt",
+   "https://at.dk/robots.txt",
+   "https://regler.at.dk/robots.txt"
+  ],
+  "begrundelse": "Læste betingelser, swagger, sitemap og robots.txt og kaldte høsteservicen. ELI channels-siden er en JavaScript-skal. EU's ELI-register svarede tomt. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "emne": "Klimatilpasning: spredt lovgivning og nyt lovforslag",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse plan-klimatilpasning.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lovforslag L 22 (fremsat 7/10/2026) er vedtaget ved 3. behandling 17/12/2026 og træder i kraft 1/1/2027 (Retsinformation, lovforslaget som vedtaget). Det ændrer planloven, naturbeskyttelsesloven, byggeloven og husdyrbrugloven. Åbent pr. 23/12/2026: lovens nummer i Lovtidende (høsteservicens nye dokumenter 17.–23/12 har kun ændringslov 2026/1491, som er en anden lov, og Retsinformation fører den ikke som ændring til LBK 572/2024) og nummeret på bekendtgørelsen om klimatilpasning i kommuneplaner. Plan- og Landdistriktsstyrelsen offentliggør den endelige vejledning i uge 1 2027. Slå 'Senere ændringer' til LBK 572/2024 op efter 1/1/2027.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/ft/202613L00022",
+   "https://www.retsinformation.dk/eli/ft/202612L00022",
+   "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+   "https://hoeringsportalen.dk/Hearing/55ae0959-db94-40e3-ae36-5f910d8cd824/Documents/214281/Udkast%20til%20vejledning.pdf",
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.retsinformation.dk/eli/lta/2026/1491"
+  ],
+  "begrundelse": "Fandt L 22 som vedtaget via Retsinformations sitemap. Læste lovtekst, PLST's nyhed og vejledningsudkast. Loven er endnu ikke kundgjort. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "emne": "Kystdirektoratets navneudfasning",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ingen officiel side daterer navneudfasningen (set 23/12/2026). Miljøstyrelsens organisationsdiagram gældende pr. 1/12/2026 har ingen enhed med navnet Kystdirektoratet; området hedder Kyster og klimatilpasning med bl.a. Kystteknik, Kystzoneforvaltning og Kystbeskyttelse og opmåling. I oktober 2024 var Kystdirektoratet en særskilt enhed under direktionen, og årsrapporten for 2025 bruger navnet. mst.dk's side om dispensation fra strandbeskyttelse skriver stadig Kystdirektoratet. kyst.dk fører til Miljøstyrelsens side om kyster. Hullet lukkes kun af en meddelelse om navneskiftet eller en ny henlæggelsesbekendtgørelse i stedet for BEK 269/2020, som stadig er gældende.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+   "https://mst.dk/media/2cjieopo/web_organisationsdiagram_mst_december_2026.pdf",
+   "https://mst.dk/erhverv/kyster-og-klimatilpasning/kystzonen/strandbeskyttelse/ansoeg-om-dispensation",
+   "https://kyst.dk/",
+   "https://mst.dk/nyheder/2024/oktober/ny-organisation-i-miljoestyrelsen-er-paa-plads",
+   "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2020/269"
+  ],
+  "begrundelse": "Læste organisationsdiagram, kontorchefliste, årsrapport 2025, dispensationsside og nyhed fra 2024, og slog BEK 269/2020 op. Ingen dato. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "emne": "Ressort for nævnslovene og nævnene i Nævnenes Hus efter 3/6/2026",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|naevn-miljoe-og-foedevareklagenaevnet",
+   "kant min-erhverv|ressortansvar|naevn-planklagenaevnet",
+   "kant min-erhverv|ressortansvar|naevn-energiklagenaevnet",
+   "kant min-erhverv|ressortansvar|lov-mfkn-loven",
+   "kant min-erhverv|ressortansvar|lov-planklagenaevnsloven",
+   "kant min-erhverv|ressortansvar|lov-energiklagenaevnsloven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Nævnene og deres love er leveret med kilder efter 3/6/2026: em.dk opregner Nævnenes Hus blandt styrelserne under Erhvervsministeriet, og BEK 1103 af 30/11/2026 fra Erhvervsministeriet angiver erhvervs- og konkurrencekraftsministeren som indehaver af beføjelserne efter de tre nævnslove. BEK 514/2026 flytter ingen nævn, og BEK 806/2026 og 958/2026 vedrører andre områder. Åbent: Byggeklageenheden, hvor registry'et bruger det faglige ressort (min-boern-aeldre-og-bolig) og ikke det organisatoriske (Nævnenes Hus, min-erhverv). Det er et valg af konvention, ikke et ubelagt faktum.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://em.dk/ministeriet/organisation/koncernens-organisation",
+   "https://www.retsinformation.dk/eli/lta/2026/1103",
+   "https://www.retsinformation.dk/eli/lta/2016/1715",
+   "https://www.retsinformation.dk/eli/lta/2016/1658",
+   "https://www.retsinformation.dk/eli/lta/2025/468",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2026/806",
+   "https://www.retsinformation.dk/eli/lta/2026/958",
+   "https://www.retsinformation.dk/eli/lta/2026/567"
+  ],
+  "begrundelse": "Læste ressortbekendtgørelserne fra 2026, em.dk's koncernside, nævnslovene og BEK 1103/2026. Resten er konvention for Byggeklageenheden."
+ },
+ {
+  "emne": "Strandbeskyttelse og naturbeskyttelseslovens ressort (bestridt kant)",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-miljoe|delegation|sty-kystdirektoratet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kompetent minister efter § 65 b er miljøministeren: LBK 927/2024 nævner ham, og bemærkningerne til L 22 (oktober 2026) skelner mellem ministeren for natur og dyrevelfærds afgørelser efter § 65 og miljøministerens afgørelser efter §§ 65 b og 69. BEK 269/2020 § 25, nr. 8, henlægger beføjelsen til Kystdirektoratet og er gældende pr. 23/12/2026; Retsinformation viser ingen afløser. Loven som helhed føres under Ministeriet for Natur og Dyrevelfærd.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://www.retsinformation.dk/eli/ft/202612L00022",
+   "https://www.retsinformation.dk/eli/ft/202613L00022",
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://mst.dk/erhverv/kyster-og-klimatilpasning/kystzonen/strandbeskyttelse/love-og-bekendtgoerelser",
+   "https://mst.dk/erhverv/kyster-og-klimatilpasning/kystzonen/strandbeskyttelse/ansoeg-om-dispensation"
+  ],
+  "begrundelse": "Søgte i lovteksten, L 22 som fremsat og vedtaget, BEK 1005/2024, BEK 269/2020 og BEK 1514/2021. Minister og delegation fremgår; BEK 269/2020 er ikke afløst."
+ },
+ {
+  "emne": "Supplerende EU-direktiver i vandkæden",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-dir-2006-118.identifikatorer",
+   "kant bek-miljoemaal|implementerer_EU|eu-dir-2006-118",
+   "kant bek-miljoemaal-overfladevand-grundvand|implementerer_EU|eu-dir-2006-118",
+   "kant lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Grundvandsdirektivet 2006/118/EF gennemføres i bekendtgørelser under vandplanlægningsloven (BEK 1668/2025 og BEK 1670/2025), ikke i lovene selv.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1668",
+   "https://www.retsinformation.dk/eli/lta/2025/1670",
+   "https://www.retsinformation.dk/eli/lta/2023/792",
+   "https://www.retsinformation.dk/eli/lta/2017/126",
+   "https://www.retsinformation.dk/eli/lta/2024/1149"
+  ],
+  "begrundelse": "Slog bekendtgørelserne under vandplanlægningsloven op med lov og tekst: indledningerne nævner direktivet. EUR-Lex svarede med en tom side."
+ }
+]

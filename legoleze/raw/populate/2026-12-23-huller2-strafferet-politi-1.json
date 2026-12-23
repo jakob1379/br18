@@ -1,0 +1,179 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-rigspolitiet",
+   "type": "klageinstans",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Klage over en politikreds' afgørelse i sager uden for strafferetsplejen, fx afgørelser om tilladelser efter våbenloven, indgives til Rigspolitiet som overordnet myndighed. Rigspolitichefens afgørelse i klagesagen kan ikke påklages til justitsministeren (retsplejelovens § 109, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/virksomheden/saadan-klager-du-over-politiet/politiets-dispositioner",
+     "citat": "En eventuel klage over politikredsens afgørelse i sager uden for strafferetsplejen skal indgives til Rigspolitiet som overordnet myndighed. Rigspolitiets afgørelser kan ikke påklages til Justitsministeriet."
+    },
+    {
+     "url": "https://politi.dk/virksomheden/saadan-klager-du-over-politiet/politiets-dispositioner",
+     "citat": "Klager over politiets almindelige ordenshåndhævelse uden for strafferetsplejen kan fx handle om"
+    },
+    {
+     "url": "https://politi.dk/virksomheden/saadan-klager-du-over-politiet/politiets-dispositioner",
+     "citat": "afgørelser om tilladelser i medfør af våbenloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Rigspolitichefens afgørelser i klagesager over afgørelser truffet af politidirektørerne kan ikke påklages til justitsministeren."
+    }
+   ]
+  },
+  {
+   "from": "sty-danmarks-faengsler",
+   "type": "klageinstans",
+   "to": "sty-politikredsene",
+   "beskrivelse": "BEK 275/2026 § 15: politiets afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde, kan påklages til Styrelsen for Danmarks Fængsler inden to måneder efter, at afgørelsen er meddelt den dømte.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+     "citat": "Følgende afgørelser, der er truffet af politiet, kan påklages til Styrelsen for Danmarks Fængsler: 1) Afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+     "citat": "Klage til Styrelsen for Danmarks Fængsler skal iværksættes inden to måneder efter, at afgørelsen er meddelt den dømte."
+    },
+    {
+     "url": "https://politi.dk/kontakt-politiet/politiets-administrative-center/boeder",
+     "citat": "Afdelingen opkræver bøder og sagsomkostninger for hele politiet"
+    },
+    {
+     "url": "https://politi.dk/kontakt-politiet/politiets-administrative-center/boeder",
+     "citat": "Midt- og Vestjyllands Politi"
+    }
+   ]
+  },
+  {
+   "from": "sty-danmarks-faengsler",
+   "type": "klageinstans",
+   "to": "sty-gaeldsstyrelsen",
+   "beskrivelse": "BEK 414/2015 §§ 1 og 2: restanceinddrivelsesmyndighedens (Gældsstyrelsens) afgørelser om eftergivelse af offerbidrag, sagsomkostninger samt bøde- og konfiskationsbeløb kan indbringes for Direktoratet for Kriminalforsorgen (nu Styrelsen for Danmarks Fængsler) inden to måneder efter, at afgørelsen er meddelt skyldneren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/414",
+     "citat": "Restanceinddrivelsesmyndighedens afgørelser om eftergivelse af offerbidrag, sagsomkostninger samt bøde- og konfiskationsbeløb efter § 33, stk. 1, 1. pkt., i Skatteministeriets bekendtgørelse om inddrivelse af gæld til det offentlige, kan indbringes for Direktoratet for Kriminalforsorgen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/414",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder efter, at afgørelsen er meddelt skyldneren."
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=1949210",
+     "citat": "Gældsstyrelsen varetager opgaven som restanceinddrivelsesmyndighed i Skatteforvaltningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "hjemmel",
+   "tekst": "Straffuldbyrdelseslovens § 111, stk. 1 og 3: afgørelser fra en myndighed inden for Danmarks Fængsler kan ikke påklages til højere administrativ myndighed, men justitsministeren kan fastsætte regler om, at fængselskredsenes afgørelser kan påklages til Styrelsen for Danmarks Fængsler (før 1. november 2025 Direktoratet for Kriminalforsorgen), herunder om klagefrist. Klagefristen er to måneder efter BEK 202/2026 § 28 (anbringelse og overførsel), BEK 269/2026 § 110 (udgang), BEK 272/2026 § 37 (prøveløsladelse), BEK 903/2025 § 20 (fællesskab), BEK 900/2025 § 97 (varetægt), BEK 905/2025 § 13 (brevveksling), BEK 904/2025 § 12 (undersøgelse), BEK 1129/2023 § 10 (disciplinærstraf), BEK 1022/2022 § 26 (besøg) og BEK 429/2015 § 23 (udelukkelse fra fællesskab). § 112: de endelige administrative afgørelser, bestemmelsen opregner, kan inden 4 uger efter meddelelsen kræves indbragt for retten.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Afgørelser, der træffes af en myndighed inden for Danmarks Fængsler, kan ikke påklages til højere administrativ myndighed, jf. dog stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Justitsministeren kan fastsætte regler om, at afgørelser, der er truffet af fængselskredsene, jf. stk. 1, eller af andre myndigheder end Danmarks Fængslers myndigheder, jf. stk. 2, kan påklages til Styrelsen for Danmarks Fængsler. Justitsministeren kan i den forbindelse fastsætte regler om klagefrist"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Endelige administrative afgørelser kan inden 4 uger efter, at afgørelsen er meddelt den dømte, af denne kræves indbragt til prøvelse for retten, hvis der er tale om"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/202",
+     "citat": "Klage til Styrelsen for Danmarks Fængsler skal iværksættes inden to måneder efter, at afgørelsen er meddelt den dømte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/269",
+     "citat": "Klage til Styrelsen for Danmarks Fængsler skal iværksættes inden 2 måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/272",
+     "citat": "Klage til Styrelsen for Danmarks Fængsler skal iværksættes inden to måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/903",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder. Fristen for klage over afgørelser omfattet af stk. 1 regnes fra"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/900",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/905",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/904",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1129",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden to måneder efter, at afgørelsen er meddelt den indsatte."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1022",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal iværksættes inden 2 måneder efter, at afgørelsen er meddelt parterne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/429",
+     "citat": "Klage til Direktoratet for Kriminalforsorgen skal være iværksat inden to måneder efter, at indgrebet er ophørt."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ungdomskriminalitetsnaevnet",
+   "felt": "url",
+   "vaerdi": "http://ungdomskriminalitetsnaevnet.dk",
+   "belaeg": [
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/wp-content/uploads/2026/09/naar-du-er-indkald-til-moede-i-ungdomskriminalitetsnaevnet.pdf",
+     "citat": "Du kan læse mere om Ungdomskriminalitetsnævnet på ungdomskriminalitetsnaevnet.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "licens",
+   "tekst": "Afsnittene, som de udkommer på Retsinformation: Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation; data kan kopieres, distribueres og offentliggøres, ændres og sammensættes med andet materiale og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Retsinformation indeholder en stor mængde dokumenter, der er gjort frit tilgængelige for offentligheden. Civilstyrelsen stiller disse dokumenter til rådighed som åbne data"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation. Data kan bl.a.: kopieres, distribueres og offentliggøres ændres og sammensættes med andet materiale bruges kommercielt og ikke-kommercielt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9478",
+     "citat": "Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch-budgettet var opbrugt af andre agenter, før første kald her; intet websøgt. sty-rigspolitiet.note siger stadig, at tilladelsernes klageveje ikke er kortlagt: forældet, hvis kanten sty-rigspolitiet|klageinstans|sty-politikredsene hæves. sty-danmarks-faengsler: navneskiftet er dateret 1. november 2025 i LBK 982/2026 (fodnote til § 2); registry'et har 'efteråret 2025' fra Altinget. Danmarks Fængslers side 'Manglende klageadgang' siger, at styrelsens personaleretlige afgørelser i 1. instans kan påklages til Justitsministeriet (straffuldbyrdelseslovens § 2, stk. 6); den kant findes ikke og er uden for hullerne her. http://ungdomskriminalitetsnaevnet.dk viderestiller til https://www.domstol.dk/ungdomskriminalitetsnaevnet/ (set i en browserfane, da adressen fra Danmarks Fængslers folder blev åbnet). domstol.dk svarer 403 på automatiske hentninger, så siden er ikke læst eller citeret."
+}

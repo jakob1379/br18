@@ -1,0 +1,129 @@
+[
+ {
+  "hvor": "kant sty-ankestyrelsen|klageinstans|sty-sundhedsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/580",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|sty-sundhedsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1254",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-erhvervslejeloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://boligejer.dk/regler-erhvervsleje",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://boligejer.dk/regler-erhvervsleje",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse fond-landsbyggefonden.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/selvbetjeninger/det-almene-datavarehus",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/selvbetjeninger/det-almene-datavarehus",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/media/0bonnqbv/lbf-egnedataud-api.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-domsdatabasen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

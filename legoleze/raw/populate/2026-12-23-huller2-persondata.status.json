@@ -1,0 +1,131 @@
+[
+ {
+  "emne": "Vilkår for genbrug af Datatilsynets afgørelser og vejledninger",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Vejledningerne om cloud (2022) og cookies (2025) samt årsberetningen for 2025 tillader i kolofonen eftertryk med kildeangivelse. For afgørelserne og for webstedet som helhed er der ingen vilkårstekst: set 2026-12-22 og 2026-12-23 på forsiden, afgørelsessiden, en afgørelse fra december 2026, 'Om hjemmesiden' og i webstedets sitemap, som ikke har nogen side om vilkår eller ophavsret. Kun et svar fra Datatilsynet eller en ny vilkårsside kan afgøre det.",
+  "kilder": [
+   "https://www.datatilsynet.dk/",
+   "https://www.datatilsynet.dk/afgoerelser",
+   "https://www.datatilsynet.dk/om-hjemmesiden",
+   "https://www.datatilsynet.dk/sitemap.xml",
+   "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/dec/kommuner-skal-sikre-databeskyttelsesraadgiverens-uafhaengighed",
+   "https://cdn.datatilsynet.dk/datatilsynet/Media/639105380237831502/Datatilsynets%20%C3%A5rsberetning%202025.pdf"
+  ],
+  "begrundelse": "Læste sider, sitemap og årsberetning. Siden med vilkår findes ikke. Noteforslag om årsberetningens kolofon. Websøgning var ikke mulig (budget opbrugt)."
+ },
+ {
+  "emne": "eur-lex-url og artikeltekst for GDPR og direktiv 2016/680",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "eu-reg-2016-679",
+   "eu-dir-2016-680"
+  ],
+  "kilder": [
+   "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/182703d1-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1"
+  ],
+  "begrundelse": "Begge noder har verificeret url på op.europa.eu, CELEX og Cellar-adresser. Den danske artikeltekst blev hentet derfra i dag (art. 1, 41 og 51). En eur-lex-adresse er ikke nødvendig."
+ },
+ {
+  "emne": "Tilsynet med cookiereglerne",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|bek-cookiebekendtgoerelsen",
+   "kant sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2011/1148",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://digst.dk/tilsyn/sporingsteknologiomraadet/cookievejledningen/",
+   "https://digst.dk/tilsyn/sporingsteknologiomraadet/"
+  ],
+  "begrundelse": "Retsinformations ministeriefelt for BEK 1148/2011 viser i dag Forsknings-, Uddannelses- og Digitaliseringsministeriet; BEK 514/2026 §§ 4-5 forklarer overførslen. Tilsynskanten har nu ordret citat fra begge tilsyn."
+ },
+ {
+  "emne": "Antal vejledninger og bekendtgørelser under databeskyttelsesloven",
+  "udfald": "delvist",
+  "paastande": [
+   "bek-personoplysninger-opbevaring-her-i-landet.hjemmel",
+   "bek-personoplysninger-opbevaring-her-i-landet.dokumenttyper",
+   "bek-personoplysninger-opbevaring-her-i-landet.url",
+   "bek-personoplysninger-opbevaring-her-i-landet.identifikatorer",
+   "bek-tilbagemelding-helbredsmaessige-fund-forskning.hjemmel",
+   "bek-tilbagemelding-helbredsmaessige-fund-forskning.dokumenttyper",
+   "bek-tilbagemelding-helbredsmaessige-fund-forskning.url",
+   "bek-tilbagemelding-helbredsmaessige-fund-forskning.identifikatorer",
+   "bek-videregivelse-personoplysninger-forskning.hjemmel",
+   "bek-videregivelse-personoplysninger-forskning.dokumenttyper",
+   "bek-videregivelse-personoplysninger-forskning.url",
+   "bek-videregivelse-personoplysninger-forskning.identifikatorer",
+   "bek-personoplysninger-forsvarets-internationale-virke.hjemmel",
+   "bek-personoplysninger-forsvarets-internationale-virke.dokumenttyper",
+   "bek-personoplysninger-forsvarets-internationale-virke.url",
+   "bek-personoplysninger-forsvarets-internationale-virke.identifikatorer",
+   "bek-personoplysninger-politisamarbejde-eu-schengen.hjemmel",
+   "bek-personoplysninger-politisamarbejde-eu-schengen.dokumenttyper",
+   "bek-personoplysninger-politisamarbejde-eu-schengen.url",
+   "bek-personoplysninger-politisamarbejde-eu-schengen.identifikatorer",
+   "bek-pengeinstitutters-kreditoplysninger.dokumenttyper",
+   "bek-pengeinstitutters-kreditoplysninger.url",
+   "bek-pengeinstitutters-kreditoplysninger.identifikatorer",
+   "vejl-personoplysninger-rocker-bandeindsats.dokumenttyper",
+   "vejl-personoplysninger-rocker-bandeindsats.url",
+   "vejl-personoplysninger-rocker-bandeindsats.identifikatorer",
+   "kant min-justits|ressortansvar|bek-personoplysninger-opbevaring-her-i-landet",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-opbevaring-her-i-landet",
+   "kant lov-retshaandhaevelsesloven|hjemmel_for|bek-personoplysninger-opbevaring-her-i-landet",
+   "kant min-sundhed-og-kirke|ressortansvar|bek-tilbagemelding-helbredsmaessige-fund-forskning",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-tilbagemelding-helbredsmaessige-fund-forskning",
+   "kant lov-sundhedsloven|hjemmel_for|bek-tilbagemelding-helbredsmaessige-fund-forskning",
+   "kant min-justits|ressortansvar|bek-videregivelse-personoplysninger-forskning",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-videregivelse-personoplysninger-forskning",
+   "kant tilsyn-datatilsynet|udsteder|bek-videregivelse-personoplysninger-forskning",
+   "kant min-forsvar|ressortansvar|bek-personoplysninger-forsvarets-internationale-virke",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-forsvarets-internationale-virke",
+   "kant min-justits|ressortansvar|bek-personoplysninger-politisamarbejde-eu-schengen",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-politisamarbejde-eu-schengen",
+   "kant min-justits|ressortansvar|bek-pengeinstitutters-kreditoplysninger",
+   "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
+   "kant min-justits|ressortansvar|vejl-personoplysninger-rocker-bandeindsats",
+   "kant vejl-personoplysninger-rocker-bandeindsats|henviser_til|lov-retshaandhaevelsesloven"
+  ],
+  "daekket_af": [],
+  "ny_type": "andet",
+  "ny_beskrivelse": "Bekendtgørelser: Retsinformation fører 7 BEK, 1 VEJ og 2 SKR under LBK 289/2024 (set 2026-12-23); alle 7 BEK og VEJ 9607/2017 har nu en node. Vejledninger: Bilag 1 til Datatilsynets årsberetning for 2025 lister 51 punkter med Datatilsynets egne vejledninger mv. (uden underpunkter), heraf 31 med titlen 'Vejledning …', og 10 fra Justitsministeriet. Tallene er optalt i bilaget og er pr. årsberetningen for 2025. De passer ikke i nogen påstandsform; der er ikke mere at undersøge.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/289",
+   "https://www.retsinformation.dk/eli/lta/2025/291",
+   "https://www.retsinformation.dk/eli/lta/2022/736",
+   "https://www.retsinformation.dk/eli/lta/2019/1509",
+   "https://www.retsinformation.dk/eli/lta/2018/594",
+   "https://www.retsinformation.dk/eli/lta/2010/1287",
+   "https://www.retsinformation.dk/eli/lta/2000/531",
+   "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+   "https://cdn.datatilsynet.dk/datatilsynet/Media/639105380237831502/Datatilsynets%20%C3%A5rsberetning%202025.pdf"
+  ],
+  "begrundelse": "Manglende bekendtgørelser er oprettet som noder. Antallet af vejledninger er optalt i årsberetningens bilag 1; et antal kan kun stå i en note."
+ },
+ {
+  "emne": "Ministerium for Datatilsynet efter 3. juni 2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-justits|ressortansvar|tilsyn-datatilsynet"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+   "https://www.justitsministeriet.dk/wp-content/uploads/2026/04/Organisationsdiagram-justitsvaesenet.pdf",
+   "https://cdn.datatilsynet.dk/datatilsynet/Media/639098498457632708/%C3%85rsrapport%202025%20for%20Datatilsynet%20og%20Tilsynet%20med%20Efterretningstjenesterne.pdf",
+   "https://cdn.datatilsynet.dk/datatilsynet/Media/639105380237831502/Datatilsynets%20%C3%A5rsberetning%202025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "begrundelse": "Ministeriets side, læst 2026-12-23, præsenterer Datatilsynet blandt 'de forskellige myndigheder på Justitsministeriets område'. BEK 514/2026 nævner ikke Datatilsynet."
+ }
+]

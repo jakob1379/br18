@@ -1,0 +1,117 @@
+[
+ {
+  "emne": "Retsprøvelse af nævnenes afgørelser",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "dom-byretterne|domstolsproevelse|naevn-udlaendingenaevnet",
+   "dom-byretterne|domstolsproevelse|lov-udlaendingeloven",
+   "lov-grundloven"
+  ],
+  "ny_beskrivelse": "De særlige veje til domstolene findes som kanter. Almindelig prøvelse efter grundlovens § 63 er efter briefen ikke en kant; for begge nævn er den nu belagt på nævnenes egne sider og foreslået som note.",
+  "kilder": [
+   "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+   "https://fln.dk/om_os/opgaver_og_kompetencer/",
+   "https://www.retsinformation.dk/eli/lta/2026/953"
+  ],
+  "begrundelse": "De særlige veje er kanter i forvejen, og § 63 er efter briefen ikke en kantform. Nævnenes egen omtale af prøvelsen er leveret som to noteforslag."
+ },
+ {
+  "emne": "Politiet og Rigspolitichefen i klagekæden",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-udlaendingenaevnet|klageinstans|sty-politikredsene"
+  ],
+  "daekket_af": [
+   "sty-rigspolitiet|klageinstans|sty-politikredsene",
+   "min-justits|ressortansvar|sty-rigspolitiet",
+   "min-justits|ressortansvar|sty-politikredsene"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/953",
+   "https://www.retsinformation.dk/eli/lta/2024/1014"
+  ],
+  "begrundelse": "Politinoderne og deres ministerium findes nu. Den manglende klagekant er leveret fra lovteksterne; Rigspolitichefens særlige kompetence er et noteforslag."
+ },
+ {
+  "emne": "Praksis-nummersystem i Udlændingenævnets nye praksisarkiv",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-udln-praksis.identifikatorer",
+   "rettelse naevn-udlaendingenaevnet.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9896",
+   "https://udln.dk/da/prakis/"
+  ],
+  "begrundelse": "Årsberetningen 2025 henviser til de offentliggjorte afgørelser med kode, fx FAM/2025/58. Praksissidernes statiske tekst viser fortsat ingen koder."
+ },
+ {
+  "emne": "Vilkår for genbrug af nævnenes praksis og baggrundsmateriale",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ingen vilkår for genbrug er offentliggjort på de åbnede sider. Åbnet 2026-12-23 uden vilkår: fln.dk (forside, sitemap, cookies, persondata, presse, baggrundsmateriale og siden om baggrundsmaterialet) og kolofonen i beretningen for 2025; udln.dk (forside, 190 praksissider, lovgivning, årsberetning 2025); nyidanmark.dk (om siden, om internetportalen, cookies, presse). Kun et skriftligt svar fra Flygtningenævnet, Udlændingenævnet, Udlændingestyrelsen og SIRI kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://fln.dk/",
+   "https://fln.dk/baggrundsmateriale/",
+   "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+   "https://udln.dk/",
+   "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+   "https://www.nyidanmark.dk/da"
+  ],
+  "begrundelse": "Myndighedernes sider, sitemaps og kolofoner er gennemgået uden vilkår. Websøgning var ikke mulig (kvoten var brugt)."
+ },
+ {
+  "emne": "Integrationsloven, repatrieringsloven og indfødsretsloven",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-repatrieringsloven.hjemmel",
+   "lov-repatrieringsloven.url",
+   "lov-repatrieringsloven.identifikatorer",
+   "lov-indfoedsretsloven.hjemmel",
+   "lov-indfoedsretsloven.url",
+   "lov-indfoedsretsloven.identifikatorer",
+   "kant min-udlaendinge-og-integration|ressortansvar|lov-repatrieringsloven",
+   "kant lov-repatrieringsloven|hjemmel_for|sty-ankestyrelsen",
+   "kant min-udlaendinge-og-integration|ressortansvar|lov-indfoedsretsloven",
+   "kant dom-byretterne|domstolsproevelse|lov-indfoedsretsloven"
+  ],
+  "daekket_af": [
+   "lov-integrationsloven"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1021",
+   "https://www.retsinformation.dk/eli/lta/2022/1656",
+   "https://www.retsinformation.dk/eli/lta/2026/453",
+   "https://www.retsinformation.dk/eli/lta/2026/767",
+   "https://www.retsinformation.dk/eli/lta/2026/709"
+  ],
+  "begrundelse": "Begge manglende love er leveret som noder med ressort og klage- eller domstolsvej fra lovteksterne. Integrationslovens § 53, stk. 2, er et noteforslag."
+ },
+ {
+  "emne": "Tidligere navne og stiftelsesdatoer for Udlændingestyrelsen, SIRI og Hjemrejsestyrelsen",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse sty-udlaendingestyrelsen.tidligere_navne[Udlændingeservice]",
+   "rettelse sty-udlaendingestyrelsen.tidligere_navne[Direktoratet for Udlændinge]"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fundet: Udlændingestyrelsen skiftede navn til Udlændingeservice 1. juli 2006 og blev ved ressortændringen i oktober 2011 delt i Udlændingestyrelsen og Styrelsen for Fastholdelse og Rekruttering; styrelsen hed i april 1993 Direktoratet for Udlændinge. Hjemrejsestyrelsen er oprettet 1. august 2020 (årsrapport 2021; står i styrelsens note); SIRI er efter forrige runde en ny styrelse fra 2015. Åbent: den præcise dag Udlændingeservice blev til Udlændingestyrelsen, hvornår Direktoratet for Udlændinge blev oprettet, og hvornår det skiftede navn (et cirkulære af 23. august 1995 bruger direktoratsnavnet, BEK nr. 795 af 27/09/1995 styrelsesnavnet). Søgt 2026-12-23 i us.dk's årsrapporter og Tal og fakta fra 2002, 2005-2008, 2011-2013 og 2015 samt Flygtningenævnets beretninger 1992-2000, 2006, 2007, 2011 og 2012; flere er scanninger uden tekst.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://fln.dk/media/01un3i4u/beretning2006340.pdf",
+   "https://us.dk/media/dshjj3xw/tal_og_fakta_2011.pdf",
+   "https://fln.dk/media/p1hnwz0m/7_beretning_1998.pdf",
+   "https://hjemst.dk/media/sqwh203v/aarsrapport-hjemrejsestyrelsen-2021.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/1995/10571"
+  ],
+  "begrundelse": "To tidligere navne er leveret, og Hjemrejsestyrelsens oprettelse er et noteforslag. Eksakte dage for skiftene i 1995 og 2011 samt direktoratets oprettelse blev ikke fundet i de læsbare rapporter."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 69 · kanter: 108
+Noder: 75 · kanter: 119
 
 ```mermaid
 flowchart LR
@@ -16,9 +16,11 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_kultur["Kulturministeriet"]:::ministerium
     org_anti_doping_danmark["Anti Doping Danmark"]:::instans
+    tilsyn_biskopperne["Biskopperne"]:::instans
     org_dr["DR"]:::instans
     raad_dansk_sprognaevn["Dansk Sprognævn"]:::instans
     raad_dansk_tegnsprogsraad["Dansk Tegnsprogsråd"]:::instans
+    org_regionale_tv2_virksomheder["De regionale TV 2-virksomheder"]:::instans
     org_det_danske_filminstitut["Det Danske Filminstitut"]:::instans
     org_det_kgl_bibliotek["Det Kgl. Bibliotek"]:::instans
     raad_det_saerlige_bygningssyn["Det Særlige Bygningssyn"]:::instans
@@ -31,11 +33,13 @@ flowchart LR
     sty_slots_og_kulturstyrelsen["Slots- og Kulturstyrelsen"]:::instans
     fond_statens_kunstfond["Statens Kunstfond"]:::instans
     raad_stednavneudvalget["Stednavneudvalget"]:::instans
+    org_tv2_danmark["TV 2/DANMARK A/S"]:::instans
     org_team_danmark["Team Danmark"]:::instans
     kilde_autoriserede_stednavne["Autoriserede stednavne i Danmark (Stednavneudvalgets liste)"]:::kilde
     kilde_biblioteksafgiftsnaevnets_kendelser["Biblioteksafgiftsnævnets kendelser (kum.dk)"]:::kilde
     kilde_dfi_stoettetildelinger["Det Danske Filminstituts støttetildelinger"]:::kilde
     kilde_fbb["FBB – Fredede og Bevaringsværdige Bygninger (register, inkl. SAVE-registreringer)"]:::kilde
+    kilde_kulturarvskortet["Kulturarvskortet (fredede bygninger, fund og fortidsminder)"]:::kilde
     kilde_kulturvaerdiudvalgets_aarsberetninger["Kulturværdiudvalgets årsberetninger og statistik"]:::kilde
     kilde_medienaevnets_aarsrapporter["Medienævnets årsrapporter med oversigt over tildelte tilskud (slks.dk)"]:::kilde
     kilde_medieraadets_filmvurderinger["Medierådets filmdatabase (aldersvurderinger af film)"]:::kilde
@@ -65,6 +69,7 @@ flowchart LR
     lov_radio_og_fjernsynsloven["Bekendtgørelse af lov om radio- og fjernsynsvirksomhed m.v."]:::retsakt
     bek_dansk_sprognaevns_virksomhed["Bekendtgørelse om Dansk Sprognævns virksomhed og sammensætning (BEK nr. 1059 af 22/09/2024)"]:::retsakt
     bek_medieraadet_boern_unge["Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold (BEK nr. 978 af 18/06/2020)"]:::retsakt
+    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_slks_henlaeggelse["Bekendtgørelse om henlæggelse af kulturministerens opgaver efter bygningsfredningsloven til Slots- og Kulturstyrelsen (BEK nr. 1566 af 09/12/2024)"]:::retsakt
     bek_bygningsfredning_arbejder["Bekendtgørelse om visse typer af bygningsarbejder vedrørende fredede bygninger, der ikke kræver forudgående tilladelse (Underretningsbekendtgørelsen) (BEK nr. 1565 af 09/12/2024)"]:::retsakt
     lov_folkeoplysningsloven["Folkeoplysningsloven"]:::retsakt
@@ -74,6 +79,7 @@ flowchart LR
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
     lov_dansk_retskrivning["Lov om dansk retskrivning (retskrivningsloven, lov nr. 332 af 14/05/1997)"]:::retsakt
     lov_eliteidraetsloven["Lov om eliteidræt (eliteidrætsloven)"]:::retsakt
+    lov_folkekirkens_kirkebygninger_og_kirkegaarde["Lov om folkekirkens kirkebygninger og kirkegårde"]:::retsakt
     lov_integritet_i_idraetten["Lov om fremme af integritet i idrætten"]:::retsakt
     lov_mediestoetteloven["Lov om mediestøtte"]:::retsakt
     lov_ophavsretsloven["Lov om ophavsret (ophavsretsloven)"]:::retsakt
@@ -106,7 +112,7 @@ flowchart LR
     min_kultur -->|ressortansvar| sty_kulturstyrelsen
     min_kultur -->|ressortansvar| sty_slots_og_kulturstyrelsen
     min_kultur -->|udsteder| bek_slks_henlaeggelse
-    sty_slots_og_kulturstyrelsen -.->|udsteder| kilde_fbb
+    sty_slots_og_kulturstyrelsen -->|udsteder| kilde_fbb
     sty_slots_og_kulturstyrelsen -->|udsteder| kilde_slks_fredningsafgoerelser
     sty_slots_og_kulturstyrelsen -->|udsteder| vejl_lokalplaner_og_kulturarv
     min_kultur -->|ressortansvar| lov_radio_og_fjernsynsloven
@@ -191,6 +197,17 @@ flowchart LR
     lov_sydslesvigloven -->|hjemmel_for| naevn_sydslesvigudvalget
     min_kultur -->|ressortansvar| naevn_europa_naevnet
     lov_folkeoplysningsloven -->|hjemmel_for| naevn_europa_naevnet
+    bek_br18 -->|henviser_til| lov_bygningsfredningsloven
+    tilsyn_biskopperne -->|klageinstans| org_nationalmuseet
+    lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| org_nationalmuseet
+    sty_slots_og_kulturstyrelsen -->|udsteder| kilde_kulturarvskortet
+    kilde_fbb -->|henviser_til| kilde_kulturarvskortet
+    naevn_pressenaevnet -->|klageinstans| org_tv2_danmark
+    naevn_pressenaevnet -->|klageinstans| org_regionale_tv2_virksomheder
+    lov_radio_og_fjernsynsloven -->|hjemmel_for| org_tv2_danmark
+    lov_radio_og_fjernsynsloven -->|hjemmel_for| org_regionale_tv2_virksomheder
+    min_kultur -->|ressortansvar| org_tv2_danmark
+    min_kultur -->|ressortansvar| org_regionale_tv2_virksomheder
 ```
 
 [← Overblik](oversigt.md)

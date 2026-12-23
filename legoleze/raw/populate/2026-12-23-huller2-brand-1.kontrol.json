@@ -1,0 +1,319 @@
+[
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "51920",
+   "DocumentTitle": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen ",
+   "Year": "1994",
+   "DiesSigni": "1994-01-14",
+   "Status": "Valid",
+   "Number": "27",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "51920",
+   "DocumentTitle": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen ",
+   "Year": "1994",
+   "DiesSigni": "1994-01-14",
+   "Status": "Valid",
+   "Number": "27",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/1994/27",
+   "lovtidende": "BEK nr. 27 af 14/01/1994"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250355",
+   "DocumentTitle": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang",
+   "Year": "2025",
+   "DiesSigni": "2025-06-06",
+   "Status": "Valid",
+   "Number": "634",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250355",
+   "DocumentTitle": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang",
+   "Year": "2025",
+   "DiesSigni": "2025-06-06",
+   "Status": "Valid",
+   "Number": "634",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/634",
+   "lovtidende": "BEK nr. 634 af 06/06/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-tilsyn-henlaeggelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-tilsyn-henlaeggelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-brs-tilsyn-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/201512L00167",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-soesikkerhed-henlaeggelse",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-brs-soesikkerhed-henlaeggelse",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-brs-soesikkerhed-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri-krav",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse bek-eksplosiv-atmosfaere.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/forretningsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-dbi.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://brandogsikring.dk/forretningsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/robots.txt",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/sitemap.xml",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2026/brandsynsvejledning2/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2026/-brandsynsvejledning-af-26.-maj-2026-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-brs-vejledninger.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

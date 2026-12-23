@@ -6,7 +6,7 @@
 - Øvrige samlinger: **131080** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)
 - Seneste udstedelsesdato i datasættet: 2026-11-20
 - Status høstet: 2026-11-12 – 2026-11-23
-- Kanter: 349895 · EU-retsakter refereret: 1986 · koblet til registry-noder: 629
+- Kanter: 350081 · EU-retsakter refereret: 1986 · koblet til registry-noder: 719
 
 ## Dokumenttyper
 
@@ -158,7 +158,7 @@
 | klageinstans | 0 | 557 | 0 |
 | ressortansvar | 19613 | 10460 | 247 |
 | tilsyn | 0 | 585 | 0 |
-| udsteder | 29816 | 665 | 0 |
+| udsteder | 29816 | 851 | 0 |
 
 Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 535 af 1260. 18 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 794 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 100 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 9 kanter fra dokumentets egne bestemmelser i 7 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
 

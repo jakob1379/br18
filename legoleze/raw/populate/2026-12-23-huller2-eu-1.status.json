@@ -1,0 +1,81 @@
+[
+ {
+  "emne": "Dansk gennemførelse af gasdirektivet (EU) 2024/1788",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-gas-certificering-tredjelande|implementerer_EU|eu-dir-2024-1788",
+   "kant bek-gasforordningen-supplerende|implementerer_EU|eu-dir-2024-1788",
+   "kant bek-gas-intern-overvaagning|implementerer_EU|eu-dir-2024-1788",
+   "kant bek-gas-fakturering|implementerer_EU|eu-dir-2024-1788"
+  ],
+  "daekket_af": [
+   "lov-gasforsyningsloven|implementerer_EU|eu-dir-2024-1788"
+  ],
+  "ny_beskrivelse": "Direktivet gennemføres i dag i BEK 347/2025 og BEK 631, 632, 633 og 638/2026 (de fire sidste i kraft 5/8/2026). LOV nr. 1300 af 15/12/2026 ændrer gasforsyningsloven og træder i kraft 1/1/2027. Retsinformation fører desuden BEK 1332, 1333, 1335, 1337, 1338, 1339 og 1341 af 15/12/2026 som gennemførelse af direktivet. Kommissionen sendte 25/9/2026 Danmark en åbningsskrivelse; sagens INFR-nummer hører til hullet om traktatbrudsregisteret. Åbent er kun de påstande her, der ikke blev verificeret.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1300",
+   "https://www.retsinformation.dk/eli/lta/2026/631",
+   "https://www.retsinformation.dk/eli/lta/2026/632",
+   "https://www.retsinformation.dk/eli/lta/2026/633",
+   "https://www.retsinformation.dk/eli/lta/2026/638",
+   "https://www.retsinformation.dk/eli/lta/2025/347",
+   "https://energy.ec.europa.eu/news/commission-takes-action-ensure-complete-and-timely-transposition-eu-directives-key-decisions-energy-2026-09-25_en"
+  ],
+  "begrundelse": "Retsinformations liste over forskrifter til 32024L1788 gav retsakterne; fodnoter og ikrafttræden læst. Kanten fra gasforsyningsloven er allerede verificeret. Websøgning var opbrugt."
+ },
+ {
+  "emne": "NIM-dækning og -kvalitet for Danmark",
+  "udfald": "delvist",
+  "paastande": [
+   "kant kilde-eurlex-nim|henviser_til|kilde-retsinformation"
+  ],
+  "daekket_af": [],
+  "ny_type": "andet",
+  "ny_beskrivelse": "NIM-posterne kan læses via Cellars SPARQL-endpoint, selv om EUR-Lex' egne sider ikke giver tekst. Pr. 23/12/2026 er der 9.907 danske poster; 560 har et link til Retsinformation, næsten alle meddelt fra 2023 og frem, og 3.431 har et nummer i en officiel tidende. Dækningen er ujævn: Danmark har ingen poster til gasdirektivet 2024/1788 eller bygningsdirektivet 2024/1275, mens Retsinformation fører 22 forskrifter til 2024/1788. Til 2023/2413 er der 31 danske poster, bl.a. BR18, som Retsinformation ikke fører under direktivet. De to kilder supplerer altså hinanden. Tallene passer ikke i en påstandsform og står i noten på kilde-eurlex-nim. Åbent: en samlet afstemning af NIM mod Retsinformation direktiv for direktiv; det er en dataopgave, ikke et opslag.",
+  "kilder": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark_i_alt%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%7D&format=text%2Fcsv",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Faar%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark%29%20%28count%28distinct%20%3Fx%29%20as%20%3Fmed_nummer_i_officiel_tidende%29%20%28count%28distinct%20%3Fz%29%20as%20%3Fmed_link_til_retsinformation%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%3B%20cdm%3Ameasure_national_implementing_date_notification%20%3Fd%20.%20bind%28year%28%3Fd%29%20as%20%3Faar%29%20filter%28%3Faar%20%3E%202020%29%20optional%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_number_official_journal%20%3Fj%20.%20bind%28%3Fw%20as%20%3Fx%29%20%7D%20optional%20%7B%20%7B%20%3Fw%20cdm%3Aeli%20%3Fl%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_national_website_link%20%3Fl%20%7D%20filter%28contains%28str%28%3Fl%29%2C%20%22retsinformation.dk%22%29%29%20bind%28%3Fw%20as%20%3Fz%29%20%7D%20%7D%20group%20by%20%3Faar%20order%20by%20desc%28%3Faar%29&format=text%2Fcsv",
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+   "https://eur-lex.europa.eu/collection/n-law/mne.html?locale=en"
+  ],
+  "begrundelse": "EUR-Lex-siderne er stadig tomme. Cellars dokumenterede SPARQL-endpoint gav dækning, felter og links for Danmark; resultatet er foreslået til noten."
+ },
+ {
+  "emne": "Planlovens habitatbekendtgørelse (BEK 1383/2016) og bestridt hjemmelskant",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-planlov-habitat",
+   "lov-planloven|hjemmel_for|bek-planlov-habitat",
+   "min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+   "bek-planlov-habitat|implementerer_EU|eu-dir-1992-43",
+   "bek-planlov-habitat|implementerer_EU|eu-dir-2009-147"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1383"
+  ],
+  "begrundelse": "Noden har nu status aktiv, officiel titel og verificeret hjemmelskant fra planloven. Den bestridte kant lov-planloven til bek-habitat findes ikke og mangler ikke."
+ },
+ {
+  "emne": "RED III: accelerationsområder og VE i bygninger",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-br18|implementerer_EU|eu-dir-2023-2413"
+  ],
+  "daekket_af": [
+   "bek-ve-tilladelsesproces|implementerer_EU|eu-dir-2023-2413",
+   "lov-ve-loven|hjemmel_for|bek-ve-tilladelsesproces"
+  ],
+  "ny_beskrivelse": "Danmark meddelte 21/5/2025 Kommissionen BR18 (BEK 1399/2019) som gennemførelsesforanstaltning til RED III (NIM-post 72023L2413DNK_202502860); BR18's egen fodnote nævner ikke direktivet, og ændringen BEK 1228/2026 gør det heller ikke. Posten siger ikke, hvilken artikel BR18 gennemfører; §§ 293 og 298 har regler om vedvarende energi i bygninger. Accelerationsområder hviler på VE-lovens § 3 og BEK 487/2025 §§ 22-24; planloven (LBK 572/2024) nævner dem ikke. BEK 835/2026 udpeger Energizone Midtthy.",
+  "kilder": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fp%20%3Fo%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F72023L2413DNK_202502860%3E%20.%20%7B%20%3Fw%20%3Fp%20%3Fo%20%7D%20union%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implements_resource_legal%20%3Fd%20.%20%3Fd%20%3Fp%20%3Fo%20.%20filter%28%3Fp%20%3D%20cdm%3Aresource_legal_id_celex%29%20%7D%20%7D%20order%20by%20%3Fp&format=text%2Fcsv",
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2026/1228",
+   "https://www.retsinformation.dk/eli/lta/2025/487",
+   "https://www.retsinformation.dk/eli/lta/2026/835",
+   "https://www.retsinformation.dk/eli/lta/2024/1031",
+   "https://www.retsinformation.dk/eli/lta/2024/572"
+  ],
+  "begrundelse": "Cellars NIM-post viser, at BR18 er meddelt for direktivet. Teksterne til BR18, BEK 1228/2026, VE-loven, planloven og BEK 487 og 835 er gennemsøgt."
+ }
+]

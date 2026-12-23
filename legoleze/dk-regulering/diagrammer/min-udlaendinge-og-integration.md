@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 31 · kanter: 54
+Noder: 34 · kanter: 59
 
 ```mermaid
 flowchart LR
@@ -19,6 +19,7 @@ flowchart LR
     raad_det_nationale_integrationsraad["Det Nationale Integrationsråd (DNIR)"]:::instans
     sty_hjemrejsestyrelsen["Hjemrejsestyrelsen"]:::instans
     sty_nationalt_id_center["Nationalt ID-center (NIDC)"]:::instans
+    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_siri["Styrelsen for International Rekruttering og Integration (SIRI)"]:::instans
     sty_udlaendingestyrelsen["Udlændingestyrelsen"]:::instans
     kilde_cde_landerapporter["CDE's udgivelser (landerapporter)"]:::kilde
@@ -42,8 +43,10 @@ flowchart LR
     bek_forretningsorden_udlaendingenaevnet["Bekendtgørelse om forretningsorden for Udlændingenævnet"]:::retsakt
     bek_nidc_myndigheder["Bekendtgørelse om offentlige myndigheder, som Nationalt ID-center skal kunne betjene (BEK nr. 1212 af 13/10/2025)"]:::retsakt
     lov_hjemrejseloven["Hjemrejseloven (lov om hjemrejse for udlændinge uden lovligt ophold)"]:::retsakt
+    lov_indfoedsretsloven["Indfødsretsloven (lov om dansk indfødsret)"]:::retsakt
     lov_integrationsloven["Integrationsloven (lov om integration af udlændinge i Danmark)"]:::retsakt
     lov_forbudsliste_donationer["Lov om forbud mod modtagelse af donationer fra visse fysiske og juridiske personer"]:::retsakt
+    lov_repatrieringsloven["Repatrieringsloven"]:::retsakt
     lov_udlaendingeloven["Udlændingeloven"]:::retsakt
     min_udlaendinge_og_integration -->|ressortansvar| sty_udlaendingestyrelsen
     min_udlaendinge_og_integration -->|ressortansvar| sty_siri
@@ -51,7 +54,7 @@ flowchart LR
     min_udlaendinge_og_integration -->|ressortansvar| naevn_udlaendingenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| naevn_flygtningenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| lov_udlaendingeloven
-    min_udlaendinge_og_integration -.->|ressortansvar| lov_hjemrejseloven
+    min_udlaendinge_og_integration -->|ressortansvar| lov_hjemrejseloven
     min_udlaendinge_og_integration -->|ressortansvar| bek_forretningsorden_udlaendingenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| bek_forretningsorden_flygtningenaevnet
     lov_udlaendingeloven -->|hjemmel_for| naevn_udlaendingenaevnet
@@ -99,6 +102,11 @@ flowchart LR
     sty_siri -->|udsteder| kilde_maerk_publikationer
     min_udlaendinge_og_integration -.->|ressortansvar| raad_det_nationale_integrationsraad
     lov_integrationsloven -->|hjemmel_for| raad_det_nationale_integrationsraad
+    naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
+    min_udlaendinge_og_integration -->|ressortansvar| lov_repatrieringsloven
+    lov_repatrieringsloven -->|hjemmel_for| sty_ankestyrelsen
+    min_udlaendinge_og_integration -->|ressortansvar| lov_indfoedsretsloven
+    dom_byretterne -->|domstolsproevelse| lov_indfoedsretsloven
 ```
 
 [← Overblik](oversigt.md)

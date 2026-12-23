@@ -1,0 +1,263 @@
+[
+ {
+  "hvor": "kilde-kulturarvskortet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.adgang",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: HTML mangler belæg: citaterne viser offentlig søgeadgang og WMS/WFS, ikke en side der viser registret som tekst.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-kulturarvskortet.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-geofa.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-geofa.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-geofa.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-geofa.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-geofa.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-fjernkoelingsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-koelebekendtgoerelsen.identifikatorer",
+  "dom": "delvist",
+  "grund": "Nr. 1090 og dato bekræftes af vejledningen; ELI-adressen fremgår ikke af belægget."
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "vejl-koelebekendtgoerelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-kulturarvskortet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kilde-fbb|henviser_til|kilde-kulturarvskortet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kommune-alle|udsteder|kilde-geofa",
+  "dom": "delvist",
+  "grund": "GeoFA drives af GeoDanmark; kommunerne indgår via samarbejdet, ikke som direkte udsteder."
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ingen kilde viser loven under Miljøministeriet i dag; klimatilpasning går på tværs af love, og ministeriefeltet er fra 2024.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "dom": "delvist",
+  "grund": "Retsinformation viser Miljøministeriet, men underskriften er Miljø- og Fødevareministeriet (2016)."
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Belægget er, at ministeriet har udstedt en bekendtgørelse efter loven; det viser ikke ressortansvaret for selve loven.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-fjernkoelingsprojekter",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|hjemmel_for|bek-fjernkoelingsprojekter",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-fjernkoelingsloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-fjernkoelingsprojekter|implementerer_EU|eu-dir-2023-1791",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-fjernkoelingsprojekter|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-fjernkoelingsprojekter",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|vejl-koelebekendtgoerelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant vejl-koelebekendtgoerelsen|henviser_til|bek-fjernkoelingsprojekter",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|henviser_til|lov-beredskabsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-almenlejeloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-fbb.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-fbb.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Siden er Beredskabsstyrelsens oversigtskort med links, ikke redningsberedskabernes egen side.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kommune-redningsberedskaber.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-beboerklagenaevn.hjemmel",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Datoen 04/09/2019 for lovbekendtgørelsen fremgår hverken af citater eller kontekst.",
+  "dom1": "baerer"
+ }
+]

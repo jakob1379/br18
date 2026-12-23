@@ -1,0 +1,120 @@
+[
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.hjemmel",
+  "dom": "delvist",
+  "grund": "Viser kun relation til Bekendtgørelse af beredskabsloven (2025-12-19); hjemmel og LBK nr. 1741 fremgår ikke."
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-tilsyn-henlaeggelse.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-brs-soesikkerhed-henlaeggelse.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-tilsyn-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 1994; det viser ikke ressortfordelingen efter 3. juni 2026.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-tilsyn-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Viser kun relation til konsolideret beredskabslov (2025-12-19); retning hjemmel_for og LBK nr. 1741 fremgår ikke."
+ },
+ {
+  "hvor": "kant bek-brs-tilsyn-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-soesikkerhed-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefelt og ministertitel stammer fra en bekendtgørelse fra 2025, før ressortændringerne 3. juni 2026.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-brs-soesikkerhed-henlaeggelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-brs-soesikkerhed-henlaeggelse|hjemmel_for|sty-beredskabsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-fyrvaerkeri-krav",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 2021; det viser ikke dagens ressortministerium.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-eksplosiv-atmosfaere.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bv-dbi-vejledninger.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse org-dbi.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-brs-dk.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse vejl-brs-vejledninger.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

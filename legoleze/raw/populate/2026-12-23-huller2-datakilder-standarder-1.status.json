@@ -1,0 +1,107 @@
+[
+ {
+  "emne": "Lokalplaner, ældre Lovtidende og vejledninger primært som PDF",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afklaret 2026-12-23: Lokalplaner i Plandata.dk skal vedlægges som én samlet OCR-læsbar pdf (BEK 508/2025, § 3, stk. 1). AT-vejledninger har egen tekst på Retsinformation og kræver ikke pdf fra at.dk. Lovtidende er elektronisk fra 1/1/2008; for en stikprøve, anordning nr. 38 af 23/02/1924, gav Retsinformations XML kun metadata og ingen brødtekst. Åbent: om planer indberettet før OCR-kravet er scannede billeder, og hvor stor en del af vejledningerne på mst.dk, brs.dk og ens.dk der kun findes som pdf. Det kan kun afgøres ved at tælle filerne; ingen officiel side opgør det.",
+  "ny_type": "kun-pdf",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/508",
+   "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+   "https://www.retsinformation.dk/eli/lta/1924/38",
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/"
+  ],
+  "begrundelse": "Tekstopslag i BEK 508/2025, Civilstyrelsens side, katalog og stikprøve på Retsinformation. mst.dk, brs.dk og ens.dk er ikke gennemgået. WebSearch var opbrugt. Notatforslag til kilde-plandata."
+ },
+ {
+  "emne": "Arbejdstilsynets vejledningsstruktur efter reformen 1/7/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant kilde-at-dk|henviser_til|kilde-retsinformation",
+   "rettelse kilde-at-dk.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10233",
+   "https://www.retsinformation.dk/eli/retsinfo/2007/10820",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10135"
+  ],
+  "begrundelse": "at.dk linker til skrivelse 10233/2025 på Retsinformation, som opregner de bortfaldne vejledninger; A.1.1 ligger der fortsat som historisk. Katalog, tekst og at.dk læst."
+ },
+ {
+  "emne": "Ministerialtidende: ophør og efterfølger",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-ministerialtidende.url",
+   "rettelse kilde-ministerialtidende.adgang",
+   "kant vejl-administrative-forskrifter|henviser_til|kilde-ministerialtidende"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+   "https://www.ministerialtidende.dk/",
+   "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+   "https://www.retsinformation.dk/eli/mt/2012/93",
+   "https://op.europa.eu/en/web/forum/denmark-oj"
+  ],
+  "begrundelse": "Civilstyrelsens Lovtidende-side angiver placeringen af årgangene 1871-2007 og 2008-2012; VEJ 9594/2021 pkt. 8.2 siger, at cirkulærer nu indlægges i Retsinformation.",
+  "ny_beskrivelse": "Ministerialtidende ophørte 1/1/2013 ved lov 1245/2012 (§ 2 og § 5, stk. 1). Årgangene 2008-2012 ligger på ministerialtidende.dk, og 1871-2007 findes kun på tryk. Cirkulærer indlægges nu i Retsinformation (VEJ 9594/2021, pkt. 8.2). Åbent er kun, at nodens adgangsform er sandsynlig (2026-12-23)."
+ },
+ {
+  "emne": "Ophævelsesstatus for forordning 305/2011 og direktiv 91/271/EØF",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "eu-reg-2024-3110|henviser_til|eu-reg-2011-305",
+   "eu-dir-2024-3019|henviser_til|eu-dir-1991-271",
+   "eu-reg-2011-305",
+   "eu-dir-1991-271"
+  ],
+  "kilder": [
+   "https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf"
+  ],
+  "begrundelse": "Begge ophævelsesdatoer står i verificerede kanter, og noden for 305/2011 forklarer status 'aktiv'. Art. 94 er læst i dag: 8/1/2026 og 8/1/2040. Statusværdien 'delvist ophævet' er en skemakonvention."
+ },
+ {
+  "emne": "Udpegning af nationalt standardiseringsorgan (erhvervsfremmeloven kap. 8)",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-erhvervsfremmeloven",
+   "lov-erhvervsfremmeloven|hjemmel_for|std-dansk-standard",
+   "lov-erhvervsfremmeloven|henviser_til|eu-reg-2012-1025"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/230",
+   "https://www.retsinformation.dk/eli/lta/2024/85"
+  ],
+  "begrundelse": "Lov-noden, kap. 8 § 16 og udpegningen er verificeret i registry'et. BEK 85/2024 § 1 er læst igen og leveret som rettelse af std-dansk-standard.hjemmel."
+ },
+ {
+  "emne": "Dansk notifikationsmyndighed efter direktiv 2015/1535 (TRIS)",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-informationsprocedure-tekniske-forskrifter|hjemmel_for|sty-erhvervsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1087",
+   "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester"
+  ],
+  "begrundelse": "BEK 1087/2016 § 4 lægger administrationen af informationsproceduren hos Erhvervsstyrelsen; vejledningen bekræfter rollen som nationalt kontaktpunkt."
+ },
+ {
+  "emne": "Folketingets Åbne Data: endpoint og licens",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Læst 2026-12-23: Folketingets side for åben data ligger på https://oda.ft.dk/. Forsiden oplyser, at der er vilkår, som gælder for enhver brug af dataene, og kræver, at brugeren accepterer dem, før man kommer videre. Vilkårene ligger på www.ft.dk, som svarer HTTP 403, så vilkårsteksten (herunder kildeangivelse) er fortsat uefterprøvet. Åbent: selve API-adressen og protokollen (OData) samt vilkårenes ordlyd. Det kræver, at et menneske åbner vilkårene i en browser og tager stilling til at acceptere dem.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://oda.ft.dk/"
+  ],
+  "begrundelse": "oda.ft.dk åbnet; vilkårene er ikke accepteret, og API'et er ikke kaldt. ft.dk svarer stadig 403 og er ikke omgået. WebSearch var opbrugt. Notatforslag skrevet."
+ }
+]

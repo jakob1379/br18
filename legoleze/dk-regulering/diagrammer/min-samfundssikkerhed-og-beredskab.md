@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 53 · kanter: 98
+Noder: 60 · kanter: 121
 
 ```mermaid
 flowchart LR
@@ -15,6 +15,7 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
+    eu_dir_2018_1972["Direktiv (EU) 2018/1972 om oprettelse af en europæisk kodeks for elektronisk kommunikation"]:::eu
     eu_dir_1999_92["Direktiv 1999/92/EF om minimumsforskrifter for sikkerhed og sundhed for arbejdstagere, som kan udsættes for risiko for eksplosiv atmosfære (ATEX-brugerdirektivet)"]:::eu
     eu_dir_2022_2555["Europa-Parlamentets og Rådets direktiv (EU) 2022/2555 (NIS 2-direktivet)"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
@@ -26,6 +27,7 @@ flowchart LR
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
+    sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
@@ -34,6 +36,7 @@ flowchart LR
     naevn_ankenaevnet_disciplinaersager_redningsberedskabet["Ankenævnet for disciplinarsager i redningsberedskabet"]:::klage
     naevn_disciplinaernaevnet_redningsberedskabet["Disciplinarnævnet i redningsberedskabet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
+    bek_brand_telte_campingomraader["Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 1382 af 15/12/2014), ophævet 1/7/2016 (ophævet)"]:::nedlagt
     bek_driftsmaessige_forskrifter["Driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker (BEK nr. 212 af 27/03/2008), ophævet 1/1/2022 (ophævet)"]:::nedlagt
     sty_styrelsen_for_forsyningssikkerhed["Styrelsen for Forsyningssikkerhed (nedlagt)"]:::nedlagt
     tf_brandfarlig_virksomhed_og_oplag["Tekniske forskrifter for visse brandfarlige virksomheder og oplag (TF-visse, 1990) (ophævet)"]:::nedlagt
@@ -41,14 +44,18 @@ flowchart LR
     tf_brandfarlige_vaesker["Bekendtgørelse om brandfarlige og brændbare væsker (BEK nr. 1639 af 06/12/2016), tidligere 'tekniske forskrifter for brandfarlige væsker'"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_delegation_cer_samsik["Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"]:::retsakt
+    bek_fritidsfartoejer_personlige_fartoejer["Bekendtgørelse om fritidsfartøjer og personlige fartøjer"]:::retsakt
     bek_brs_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1913 af 2015)"]:::retsakt
+    bek_brs_soesikkerhed_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang (BEK nr. 634 af 06/06/2025)"]:::retsakt
     bek_soefartsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v. (BEK nr. 261 af 23/03/2020)"]:::retsakt
     bek_eksplosionsfarlige_omraader["Bekendtgørelse om klassifikation af eksplosionsfarlige områder (BEK nr. 590 af 26/06/2003)"]:::retsakt
     bek_brs_ophaevelse_2021["Bekendtgørelse om ophævelse af visse bekendtgørelser på Beredskabsstyrelsens område (BEK nr 2340 af 2021)"]:::retsakt
     bek_risikobaseret_dimensionering["Bekendtgørelse om risikobaseret dimensionering og planer for det kommunale redningsberedskab (dimensioneringsbekendtgørelsen)"]:::retsakt
+    bek_fritidsfartoejer_sejladssikkerhed["Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"]:::retsakt
     tf_braendbare_faste_stoffer["Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer (BEK nr. 1070 af 29/06/2020)"]:::retsakt
     tf_gasser["Bekendtgørelse om tekniske forskrifter for gasser (BEK nr. 1444 af 15/12/2010), herunder F-gas (flaskegas)"]:::retsakt
     bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
+    bek_brs_tilsyn_henlaeggelse["Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen (BEK nr. 27 af 14/01/1994)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     vejl_brs_vejledninger["Beredskabsstyrelsens vejledninger og meddelelser (bl.a. om brandsyn, tekniske forskrifter, eksplosionsfarlige områder og risikobaseret dimensionering)"]:::retsakt
     bek_brandsyn["Brandsynsbekendtgørelsen (bekendtgørelse om brandsyn), BEK nr. 2341 af 09/12/2021"]:::retsakt
@@ -73,7 +80,7 @@ flowchart LR
     bek_brandsyn -->|henviser_til| lov_byggeloven
     bek_brs_ophaevelse_2021 -->|henviser_til| bek_driftsmaessige_forskrifter
     bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
-    bek_risiko -.->|henviser_til| lov_beredskabsloven
+    bek_risiko -->|henviser_til| lov_beredskabsloven
     vejl_brs_vejledninger -->|henviser_til| bek_brandsyn
     vejl_brs_vejledninger -.->|henviser_til| bek_driftsmaessige_forskrifter
     vejl_brs_vejledninger -->|henviser_til| bek_eksplosionsfarlige_omraader
@@ -123,7 +130,7 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_brandfarlige_vaesker
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_lodsloven
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_lodsloven
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
     lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
@@ -141,7 +148,7 @@ flowchart LR
     lov_telesektoren_sikkerhed -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2022_2555
     tf_braendbare_faste_stoffer -->|henviser_til| tf_brandfarlig_virksomhed_og_oplag
-    lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
+    lov_beredskabsloven -->|hjemmel_for| sty_politikredsene
     sty_styrelsen_for_samfundssikkerhed -->|tilsyn| org_teleudbydere
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_delegation_cer_samsik
@@ -163,8 +170,31 @@ flowchart LR
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     lov_ferieloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_tilsyn_henlaeggelse
+    lov_beredskabsloven -->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
+    bek_brs_tilsyn_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_soesikkerhed_henlaeggelse
+    lov_sikkerhed_til_soes -->|hjemmel_for| bek_brs_soesikkerhed_henlaeggelse
+    bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
+    sty_beredskabsstyrelsen -->|tilsyn| bek_risiko
+    lov_beredskabsloven -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
+    vejl_brs_vejledninger -->|henviser_til| tf_braendbare_faste_stoffer
+    tf_braendbare_faste_stoffer -->|henviser_til| bek_eksplosionsfarlige_omraader
+    tf_brandfarlige_vaesker -->|henviser_til| bek_eksplosionsfarlige_omraader
+    tf_gasser -->|henviser_til| bek_eksplosionsfarlige_omraader
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brand_telte_campingomraader
+    lov_beredskabsloven -->|hjemmel_for| bek_brand_telte_campingomraader
+    sty_beredskabsstyrelsen -->|udsteder| bek_brand_telte_campingomraader
+    lov_nis2 -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
+    sty_sundhedsdatastyrelsen -->|tilsyn| sty_styrelsen_for_samfundssikkerhed
+    lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen
+    lov_telesektoren_sikkerhed -->|implementerer_EU| eu_dir_2018_1972
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_risiko -.->|hjemmel_for| sty_politikredsene
+    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -->|hjemmel_for| kommune_alle
 ```
 
 [← Overblik](oversigt.md)

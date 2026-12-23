@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 61 · kanter: 109
+Noder: 66 · kanter: 122
 
 ```mermaid
 flowchart LR
@@ -15,6 +15,7 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_forskning_uddannelse_og_digitalisering["Forsknings-, Uddannelses- og Digitaliseringsministeriet"]:::ministerium
+    eu_dir_2018_1972["Direktiv (EU) 2018/1972 om oprettelse af en europæisk kodeks for elektronisk kommunikation"]:::eu
     eu_dir_2019_1024["Direktiv (EU) 2019/1024 om åbne data og videreanvendelse af den offentlige sektors informationer"]:::eu
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
@@ -28,6 +29,7 @@ flowchart LR
     raad_ruvu["Det rådgivende udvalg for vurdering af udbud af videregående uddannelser (RUVU)"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
     org_erhvervsakademierne["Erhvervsakademierne"]:::instans
+    sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     org_professionshoejskolerne["Professionshøjskolerne"]:::instans
     sty_rigsombudsmanden_paa_faeroeerne["Rigsombudsmanden på Færøerne"]:::instans
@@ -39,6 +41,8 @@ flowchart LR
     kilde_akkrediteringsraadet_afgoerelser["Akkrediteringsrådets database over afgørelser og akkrediteringsrapporter"]:::kilde
     org_dns_topdomaeneudbydere["DNS-tjenesteudbydere og topdomænenavneadministratorer"]:::kilde
     kilde_dff_bevillinger["Danmarks Frie Forskningsfonds oversigt over støttet forskning (dff.dk)"]:::kilde
+    kilde_digst_frekvenstilladelser["Digitaliseringsstyrelsens side med frekvenstilladelser udstedt efter auktion eller udbud"]:::kilde
+    kilde_frekvensregistret["Frekvensregistret"]:::kilde
     kilde_cpr_orienteringsbreve["Orienteringsbreve til kommunerne om folkeregistrering (cpr.dk)"]:::kilde
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
@@ -50,6 +54,7 @@ flowchart LR
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
+    bek_kvalifikationsnaevnet["Bekendtgørelse om Kvalifikationsnævnet"]:::retsakt
     bek_teleklagenaevnets_virksomhed["Bekendtgørelse om Teleklagenævnets virksomhed"]:::retsakt
     bek_delegation_uddannelses_og_forskningsstyrelsen["Bekendtgørelse om delegation af uddannelses- og forskningsministerens beføjelser til Uddannelses- og Forskningsstyrelsen og om regulering af klageadgang"]:::retsakt
     bek_cookiebekendtgoerelsen["Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr (cookiebekendtgørelsen)"]:::retsakt
@@ -99,7 +104,7 @@ flowchart LR
     naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
-    sty_digitaliseringsstyrelsen -.->|tilsyn| bek_cookiebekendtgoerelsen
+    sty_digitaliseringsstyrelsen -->|tilsyn| bek_cookiebekendtgoerelsen
     min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| lov_masteloven
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen
@@ -184,6 +189,19 @@ flowchart LR
     lov_danmarks_innovationsfond -->|hjemmel_for| bek_delegation_uddannelses_og_forskningsstyrelsen
     lov_danmarks_grundforskningsfond -->|hjemmel_for| bek_delegation_uddannelses_og_forskningsstyrelsen
     lov_akkrediteringsloven -->|hjemmel_for| bek_delegation_uddannelses_og_forskningsstyrelsen
+    sty_digitaliseringsstyrelsen -->|udsteder| kilde_digst_frekvenstilladelser
+    sty_digitaliseringsstyrelsen -->|udsteder| kilde_frekvensregistret
+    sty_digitaliseringsstyrelsen -->|klageinstans| kommune_alle
+    min_forskning_uddannelse_og_digitalisering -->|klageinstans| sty_digitaliseringsstyrelsen
+    lov_radioudstyrsloven -.->|hjemmel_for| sty_digitaliseringsstyrelsen
+    lov_radioudstyrsloven -->|hjemmel_for| sty_erhvervsstyrelsen
+    sty_erhvervsstyrelsen -->|tilsyn| lov_radioudstyrsloven
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_cookiebekendtgoerelsen
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_kvalifikationsnaevnet
+    lov_vurdering_af_udenlandske_uddannelseskvalifikationer -->|hjemmel_for| bek_kvalifikationsnaevnet
+    lov_masteloven -->|implementerer_EU| eu_dir_2018_1972
+    lov_teleloven -->|implementerer_EU| eu_dir_2018_1972
+    lov_radiofrekvenser -->|implementerer_EU| eu_dir_2018_1972
 ```
 
 [← Overblik](oversigt.md)

@@ -1,0 +1,153 @@
+[
+ {
+  "emne": "Forbruger Europa",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Forbruger Europa er en del af Konkurrence- og Forbrugerstyrelsen og det danske center i ECC-Net; det hjælper gratis forbrugere med klager over virksomheder i andre europæiske lande og kan efter sin egen side ikke træffe afgørelser (forbrugereuropa.dk/om-forbruger-europa, læst 2026-12-23). Åbent er kun, om en rådgivende enhed uden afgørelseskompetence skal være en node; faktum står nu i noten på sty-konkurrence-og-forbrugerstyrelsen.",
+  "kilder": [
+   "https://forbrugereuropa.dk/om-forbruger-europa",
+   "https://forbrugereuropa.dk/menu/disclaimer"
+  ],
+  "begrundelse": "Konvention: enhed i en styrelse uden afgørelseskompetence. Fakta er læst på dens egen side og foreslået som note."
+ },
+ {
+  "emne": "Forbrugerklagenævnets afgørelser: nummersystem og vilkår",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Nummersystemet er kendt (nævnets sagsnummer, fx 23/01132-8). Vilkår for genbrug og en dokumenteret API findes ikke: naevneneshus.dk (privatlivspolitik, sitemap og siden om tidligere afgørelser) har ingen sådan tekst, og portalens HTML er en scriptskal med kun forside, lovområder, søgetips, kontakt og søgning i sitemappet (læst 2026-12-23). Kun et svar fra Nævnenes Hus eller en ny vilkårsside kan afgøre det.",
+  "kilder": [
+   "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://fkn.naevneneshus.dk/sitemap.xml"
+  ],
+  "begrundelse": "Portal, begge sitemaps og Nævnenes Hus' informationssider gennemgået; ingen vilkår eller API. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Forbrugerombudsmandens sager og retningslinjer: licens",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Ingen tekst om ophavsret eller vilkår for genbrug er fundet: Om hjemmesiden og find-sager (læst 2026-12-22 og 2026-12-23), hjemmesidens sitemap og kolofonen i årsberetningerne for 2022 og 2025, som kun har udgivelsesmåned og ISBN (2022 også oplag og trykkeri), læst 2026-12-23. Kun et svar fra Forbrugerombudsmanden eller en ny vilkårsside kan afgøre det.",
+  "kilder": [
+   "https://forbrugerombudsmanden.dk/om-os/om-hjemmesiden",
+   "https://forbrugerombudsmanden.dk/find-sager",
+   "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+   "https://forbrugerombudsmanden.dk/media/l3xbby3o/20260813-forbrugerombudsmandens-aarsberetning-2025.pdf",
+   "https://forbrugerombudsmanden.dk/media/r4kcusu3/forbrugerombudsmandens-aarsberetning-2022.pdf",
+   "https://kfst.dk/om-os/styrelsen-paa-nettet"
+  ],
+  "begrundelse": "Siderne, sitemappet, kolofoner i årsberetninger og kfst.dk læst; intet vilkår. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Listen over godkendte private ankenævn: opdatering og licens",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-godkendte-private-ankenaevn-liste.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Siden er senest ændret 9/9/2026 ifølge sitemappet på naevneneshus.dk, og et nævn registreres på listen ved godkendelsen, der gives for 3 år (BEK 1151/2015 § 3). Stadig ikke fundet: en fast opdateringsfrekvens og vilkår for genbrug; hverken siden, dens fodlinks (læst 2026-12-22), sitemappet, forbrugerklagelovens § 4, stk. 3, eller BEK 1151/2015 nævner dem (søgt 2026-12-23).",
+  "kilder": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://naevneneshus.dk/sitemap.xml",
+   "https://www.retsinformation.dk/eli/lta/2015/524",
+   "https://www.retsinformation.dk/eli/lta/2015/1151"
+  ],
+  "begrundelse": "Sitemap gav ændringsdato; lov og bekendtgørelse søgt med tekst. Vilkår for genbrug findes ikke på siden."
+ },
+ {
+  "emne": "Hvilken domstol Forbrugerombudsmandens sager føres ved",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "ombud-forbrugerombudsmanden",
+   "dom-domstolene|domstolsproevelse|ombud-forbrugerombudsmanden"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "Værnetingsreglen i retsplejelovens § 225, stk. 2, nr. 3, står i nodens note, og prøvelsen af påbud er en kant. § 225 genlæst i LBK 1330/2026."
+ },
+ {
+  "emne": "Ministerium for forbrugeraftaleloven og købeloven efter 3/6/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-justits|ressortansvar|lov-koebeloven"
+  ],
+  "daekket_af": [
+   "min-justits|ressortansvar|lov-forbrugeraftaleloven"
+  ],
+  "kilder": [
+   "https://www.justitsministeriet.dk/ministeriet/departementet/civil-og-internationalafdeling/",
+   "https://www.retsinformation.dk/eli/lta/2025/1184",
+   "https://www.retsinformation.dk/eli/lta/2026/723"
+  ],
+  "begrundelse": "Justitsministeriets egen side fører begge love under Formueretskontoret. Kanten til forbrugeraftaleloven blev verificeret i registry'et i dag af en anden batch; kanten til købeloven leveres her."
+ },
+ {
+  "emne": "Afgørelsesdatabaser for Ankenævnet for Forsikring og Byggeriets Ankenævn",
+  "udfald": "delvist",
+  "paastande": [
+   "org-ankenaevn-for-biler.hjemmel",
+   "org-ankenaevn-for-biler.dokumenttyper",
+   "org-ankenaevn-for-biler.url",
+   "org-ankenaevn-for-biler.adgang",
+   "org-ankenaevn-for-biler.identifikatorer",
+   "org-ankenaevnet-for-feriehusudlejning.hjemmel",
+   "org-ankenaevnet-for-feriehusudlejning.dokumenttyper",
+   "org-ankenaevnet-for-hotel-restaurant-og-turisme.hjemmel",
+   "org-ankenaevnet-for-hotel-restaurant-og-turisme.dokumenttyper",
+   "org-ankenaevnet-for-hotel-restaurant-og-turisme.url",
+   "org-ankenaevnet-for-hotel-restaurant-og-turisme.adgang",
+   "org-ankenaevnet-for-hotel-restaurant-og-turisme.identifikatorer",
+   "org-ankenaevnet-for-tekniske-installationer.hjemmel",
+   "org-ankenaevnet-for-tekniske-installationer.dokumenttyper",
+   "org-ankenaevnet-for-tekniske-installationer.url",
+   "org-ankenaevnet-for-tekniske-installationer.adgang",
+   "org-klagenaevnet-for-ejendomsformidling.hjemmel",
+   "org-klagenaevnet-for-ejendomsformidling.dokumenttyper",
+   "org-klagenaevnet-for-ejendomsformidling.url",
+   "org-klagenaevnet-for-ejendomsformidling.adgang",
+   "org-klagenaevnet-for-ejendomsformidling.identifikatorer",
+   "org-pakkerejse-ankenaevnet.hjemmel",
+   "org-pakkerejse-ankenaevnet.dokumenttyper",
+   "org-pakkerejse-ankenaevnet.url",
+   "org-pakkerejse-ankenaevnet.adgang",
+   "org-pakkerejse-ankenaevnet.identifikatorer",
+   "org-parkeringsklagenaevnet.hjemmel",
+   "org-parkeringsklagenaevnet.dokumenttyper",
+   "org-parkeringsklagenaevnet.url",
+   "org-parkeringsklagenaevnet.adgang",
+   "org-parkeringsklagenaevnet.licens",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevn-for-biler",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-feriehusudlejning",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-hotel-restaurant-og-turisme",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-tekniske-installationer",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-klagenaevnet-for-ejendomsformidling",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-pakkerejse-ankenaevnet",
+   "kant lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet",
+   "kant lov-faerdselsloven|hjemmel_for|org-parkeringsklagenaevnet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Alle 14 private nævn på Nævnenes Hus' liste er nu oprettet som noder; de sidste syv leveres i denne runde. Vilkår for genbrug er ikke fundet for Ankenævnet for Forsikring (forside, kendelsessøgning og årsberetning 2025) eller Byggeriets Ankenævn (forside), læst 2026-12-23. For Byggeriets Ankenævn er ingen samlet kendelsesdatabase fundet; vedtægternes § 31 nævner udvalgte afgørelser på hjemmesiden, og ikke-fulgte afgørelser er linket fra /til-forbrugere/ (§ 32). Kun et svar fra nævnene kan afgøre vilkårene.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://ankeforsikring.dk/",
+   "https://ankeforsikring.dk/kendelser",
+   "https://ankeforsikring.dk/om-ankeforsikring/Aarsberetning/Aarsberetning-2025.pdf",
+   "https://www.byggerietsankenaevn.dk/",
+   "https://www.bilklage.dk/",
+   "https://hrt-ankenaevn.dk/",
+   "https://el-vvs-anke.dk/",
+   "https://www.ejendomsmaeglernaevnet.dk/",
+   "https://pakkerejseankenaevnet.dk/",
+   "https://www.parkeringsklagenaevnet.dk/"
+  ],
+  "begrundelse": "Syv manglende nævn kortlagt på egne sider og Nævnenes Hus' liste; vilkår for genbrug findes ikke hos de to nævn."
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "emne": "Plan- og Landdistriktsstyrelsens delegationsbekendtgørelse",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "bek-plst-henlaeggelse"
+  ],
+  "ny_beskrivelse": "BEK nr. 470 af 08/05/2023 er gældende hos Retsinformation 23/12/2026 uden senere ændringer, altså heller ikke efter L 116 (lov nr. 203/2025) eller 3/6/2026. Statussen er metadata og kan ikke citeres.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/470"
+  ],
+  "begrundelse": "Noden har senere_aendringer: [] kontrolleret 22/12/2026; genbekræftet i dag med lov-kommandoen (Valid, ingen senere ændringer). Hjemmelsparagrafferne er desuden leveret som rettelse."
+ },
+ {
+  "emne": "Planlovens EU-fodnote og mulige EU-koblinger",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-planloven|implementerer_EU|eu-dir-2018-1972",
+   "kant lov-maritim-fysisk-planlaegning|implementerer_EU|eu-dir-2014-89"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Planlovens fodnote (LBK 572/2024) nævner kun 92/43/EØF, 2009/147/EF og 2018/1972/EU. De otte senere ændringslove til og med lov nr. 1274/2026 og BEK 508/2025 om Plandata.dk er gennemsøgt 23/12/2026: ingen fodnote om planloven eller Plandata føjer et direktiv til. 2014/89/EU gennemføres i lov om maritim fysisk planlægning (LBK 400/2020), INSPIRE i lov-inspire-loven og RED III bl.a. i lov-ve-loven og bek-ve-tilladelsesproces. Kanterne for 2018/1972 og 2014/89 er leveret, men ikke alle er verificeret.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.retsinformation.dk/eli/lta/2020/400",
+   "https://www.retsinformation.dk/eli/lta/2024/614",
+   "https://www.retsinformation.dk/eli/lta/2024/1678",
+   "https://www.retsinformation.dk/eli/lta/2025/203",
+   "https://www.retsinformation.dk/eli/lta/2025/343",
+   "https://www.retsinformation.dk/eli/lta/2025/719",
+   "https://www.retsinformation.dk/eli/lta/2025/1761",
+   "https://www.retsinformation.dk/eli/lta/2026/356",
+   "https://www.retsinformation.dk/eli/lta/2026/1274",
+   "https://www.retsinformation.dk/eli/lta/2025/508"
+  ],
+  "begrundelse": "Titelfodnoter gennemsøgt i planloven, otte ændringslove, BEK 508/2025 og havplanloven. INSPIRE og RED III har allerede kanter fra lov-inspire-loven, lov-ve-loven og bek-ve-tilladelsesproces."
+ },
+ {
+  "emne": "Sommerhusloven og kolonihaveloven: ressort, ELI og klageveje",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-kolonihaveloven|hjemmel_for|naevn-planklagenaevnet"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kun klagevejen efter kolonihaveloven var åben. Den er fundet: § 9 (affattet ved lov nr. 1658/2016 § 17) sender kommunalbestyrelsens afgørelser efter § 4 til Planklagenævnet, og § 11 (affattet ved lov nr. 1790/2023 § 6) sætter fristen til 4 uger. Retsinformations XML for LBK 790/2007 har ingen lovtekst, så søgning dér giver intet.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2007/790",
+   "https://www.retsinformation.dk/eli/lta/2010/484",
+   "https://www.retsinformation.dk/eli/lta/2012/580",
+   "https://www.retsinformation.dk/eli/lta/2014/86",
+   "https://www.retsinformation.dk/eli/lta/2016/1658",
+   "https://www.retsinformation.dk/eli/lta/2023/1790",
+   "https://www.retsinformation.dk/eli/lta/2023/470",
+   "https://www.retsinformation.dk/eli/lta/2024/400"
+  ],
+  "begrundelse": "Den tidligere søgning ramte et dokument uden lovtekst. Klagereglerne er læst i ændringslovene. Sommerhuslovens klagekant til styrelsen er samtidig belagt på Retsinformation."
+ },
+ {
+  "emne": "Seks retsakter er historiske hos Retsinformation uden afløser i registry'et",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "andet",
+  "ny_beskrivelse": "De seks retsakter gælder alle endnu 23/12/2026, selv om Retsinformation har mærket dem historiske, så noderne er rigtige i dag. De ophæves sådan: BEK nr. 845/2025 (bek-vd-opgaver) 1/1/2027 ved BEK nr. 1181/2026 § 40, stk. 2; LBK nr. 420/2021 (lov-masteloven) 1/1/2027 ved teleinfrastrukturloven, lov nr. 1274/2026 § 51, stk. 2; LBK nr. 280/2024 og LBK nr. 254/2024 (lov-aktiv-beskaeftigelsesindsats og lov-organisering-beskaeftigelsesindsatsen) 1/1/2027 ved lov nr. 1272/2026 § 219; LBK nr. 1410/2007 (lov-tilbudsloven) først 1/7/2027 ved lov nr. 1290/2026 § 3, jf. § 4, stk. 3; lov nr. 1532/2010 (lov-beskikkede-bygningssagkyndige) først 1/7/2028 ved lov nr. 1273/2026 § 31, jf. § 29, stk. 2. Åbent er kun arbejdet: fra 1/1/2027 skal BEK 1181/2026, lov 1274/2026 og lov 1272/2026 have noder, og navn, hjemmel, kanter og status på de fire første føres over. Tilbudsloven har ingen afløser med samme emne; den ophæves af en ændringslov.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/1181",
+   "https://www.retsinformation.dk/eli/lta/2026/1274",
+   "https://www.retsinformation.dk/eli/lta/2026/1290",
+   "https://www.retsinformation.dk/eli/lta/2026/1272",
+   "https://www.retsinformation.dk/eli/lta/2026/1273"
+  ],
+  "begrundelse": "Konvention: registry'et viser gældende ret, så afløserne kan først lægges ind, når de træder i kraft. Ikrafttrædelses- og ophævelsesbestemmelserne er læst i alle fem dokumenter."
+ },
+ {
+  "emne": "Kombit-bemyndigelsens nuværende varighed og BBR-driftsansvar",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse bek-bbr-finansiering-kombit.identifikatorer",
+   "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Bemyndigelsen til Kombit A/S udløber 30/6/2027: BEK 836/2017 § 2, stk. 1, siger 30/6/2021, og årstallet er ændret til 2023 (BEK 925/2021), 2024 (BEK 878/2023), 2025 (BEK 751/2024) og 2027 (BEK 673/2025). Boligejer.dk oplyser, at DMI, Kort og Grunddata er BBR-myndighed siden ressortflytningen 1/11/2026, og at drift og udvikling ligger hos KOMBIT A/S. Bekendtgørelsens tekst nævner fortsat Skatteforvaltningen (§§ 4 og 11); en delegationsbekendtgørelse fra klima-, energi- og forsyningsministeren om BBR er ikke fundet (BEK 1459/2026 nævner ikke BBR).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/836",
+   "https://www.retsinformation.dk/eli/lta/2021/925",
+   "https://www.retsinformation.dk/eli/lta/2023/878",
+   "https://www.retsinformation.dk/eli/lta/2024/751",
+   "https://www.retsinformation.dk/eli/lta/2025/673",
+   "https://www.retsinformation.dk/eli/lta/2026/1459",
+   "https://boligejer.dk/bbr-bygnings-og-boligregistret"
+  ],
+  "begrundelse": "Alle fire ændringsbekendtgørelser er læst; udløbet er 30/6/2027. Rollefordelingen er belagt på boligejer.dk (Erhvervsstyrelsen)."
+ },
+ {
+  "emne": "BBR-lovens ressort efter 1/11/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "bek-ressortoverfoersel-bbr-2026.hjemmel",
+   "bek-ressortoverfoersel-bbr-2026.dokumenttyper",
+   "bek-ressortoverfoersel-bbr-2026.url",
+   "bek-ressortoverfoersel-bbr-2026.identifikatorer",
+   "kant min-statsministeriet|udsteder|bek-ressortoverfoersel-bbr-2026",
+   "kant bek-ressortoverfoersel-bbr-2026|henviser_til|lov-bbr-loven"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ressortbekendtgørelsen er fundet: BEK nr. 958 af 03/11/2026 § 1 (kgl. resolution af 27/10/2026) overfører ressortansvaret for BBR-loven fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1/11/2026. Tilbage er kun at flytte lov-bbr-loven.ministerium og gøre kanten fra min-skat-og-vaekst historisk; Retsinformations ministeriefelt på LBK 797/2019 er ikke ført over.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/958",
+   "https://www.retsinformation.dk/eli/lta/2026/806",
+   "https://www.retsinformation.dk/eli/lta/2019/797",
+   "https://boligejer.dk/bbr-bygnings-og-boligregistret"
+  ],
+  "begrundelse": "BEK 958/2026 fundet i det lokale katalog og læst. Ressortkanten til Klima-, Energi- og Forsyningsministeriet er også leveret, men værktøjet sænker den til sandsynlig på grund af det gamle ministeriefelt."
+ }
+]
