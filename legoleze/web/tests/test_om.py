@@ -7,7 +7,7 @@ from urllib.parse import urljoin, urlsplit
 
 import yaml
 
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, soeg, tekst, tilfoej_dokumenter
+from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, ret_register, soeg, tekst, tilfoej_dokumenter
 
 LAGSIDER = ("regler", "vejledning", "praksis", "forarbejder")
 MARKERINGER = ("verificeret", "sandsynlig", "ukendt")
@@ -27,6 +27,10 @@ def links(html_: str) -> set[str]:
 
 def adresse(url: str) -> str:
     return url.removesuffix("/xml") if "retsinformation.dk" in url else url
+
+
+def uden_links(html_: str) -> str:
+    return tekst(re.sub(r"(?s)<a\b.*?</a>", " ", html_))
 
 
 def afsnit(artikel_: str) -> dict[str, str]:
@@ -56,7 +60,11 @@ class OmTest(unittest.TestCase):
         synlig = tekst(forside)
 
         self.assertIn("ikke en officiel kilde. Retsinformation er den autoritative kilde", synlig)
-        self.assertIn(dato(max(d["status"]["pr"] for d in self.gaeldende.values())), synlig)
+        datoer = sorted(d["status"]["pr"] for d in self.gaeldende.values())
+        periode = f"opgjort mellem {dato(datoer[0])} og {dato(datoer[-1])}"
+        self.assertNotEqual(datoer[0], datoer[-1])
+        self.assertIn(periode, synlig)
+        self.assertIn(periode, tekst(artikel(self.ud, "om")))
         self.assertIn("Lovteksten kan ikke søges", synlig)
         med_side = self.sider("dok")
         med_tekst = [t for t in laes_linjer(FIXTURE / "dk-regulering/katalog/tekst.jsonl") if t["n_tegn"] and t["id"] in med_side]
@@ -98,8 +106,8 @@ class OmTest(unittest.TestCase):
                     navne = (self.navne[node], alle[dok]["navn"] if (dok := self.dokument_for.get(node)) else self.navne[node])
                     self.assertTrue(any(navn in tekst(sektion) for navn in navne), node)
         for konflikt in self.register["uafklarede_konflikter"]:
-            # Id'er og markeringer bliver til links, så det længste stykke uden dem søges.
-            stykke = max(re.split(r"\(?[a-z0-9]+(?:-[a-z0-9]+)+\)?|\(\w+\)", konflikt), key=len).strip()
+            # Id'er, feltnavne og markeringer bliver skrevet om, så det længste stykke uden dem søges.
+            stykke = max(re.split(r"\(?[a-z0-9]+(?:-[a-z0-9]+)+\)?|\(\w+\)|\w+_\w+=?", konflikt), key=len).strip()
             self.assertTrue(any(stykke in tekst(d) for d in sektioner.values()), stykke)
 
     def test_soegning_paa_et_ord_i_et_hul_aabner_hullet(self) -> None:
@@ -128,6 +136,7 @@ class OmTest(unittest.TestCase):
                 for id in re.findall(r"min-[a-z-]+", aendring[felt]):
                     if id in self.navne:
                         self.assertIn(self.navne[id], tekst(raekke))
+                        self.assertIn(f"../../myndigheder/{id}/", links(raekke))
 
     def test_om_forklarer_markeringerne_og_de_ophoerte_retskilder(self) -> None:
         om = artikel(self.ud, "om")
@@ -152,10 +161,27 @@ class OmTest(unittest.TestCase):
                 self.assertEqual((maal.path, maal.fragment), ("/om/", markering), side_)
                 fundet += 1
         self.assertTrue(fundet)
+        for sti in ("om/huller", "om/regeringen"):
+            with self.subTest(sti):
+                self.assertNotRegex(uden_links(artikel(self.ud, sti)), rf"\([^()]*\b({'|'.join(MARKERINGER[:2])})\b")
+
+    def test_registerets_noter_vises_uden_datakoder_og_med_markeringer_som_links(self) -> None:
+        note = (
+            "Sat ud fra henviser_til-kanter (lex.dk, sandsynlig), (verificeret kant) og (ukendt). "
+            "Haiku-agenter gættede, og Opus rettede. Se katalog/retsinformation_ft.jsonl."
+        )
+        resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse=note)))
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        [sektion] = [d for d in afsnit(artikel(ud, "om/huller")).values() if "Sat ud fra" in tekst(d)]
+
+        self.assertIn("»henviser til«-kanter", tekst(sektion))
+        self.assertIn("sprogmodel-agenter gættede, og en sprogmodel rettede", tekst(sektion))
+        self.assertIn("katalog/retsinformation_ft.jsonl", tekst(sektion))
+        self.assertLessEqual({f"../#{m}" for m in MARKERINGER}, links(sektion))
 
     def test_ingen_id_er_eller_datakoder_er_synlige(self) -> None:
         koder = [*self.navne, "ingen-api", "kun-pdf", "ikke-fundet"]
-        forbudt = re.compile(rf"(?<![\w/.-])(?:{'|'.join(map(re.escape, koder))})(?![\w/]|-\w)")
+        forbudt = re.compile(rf"(?<![\w/.-])(?:{'|'.join(map(re.escape, koder))}|min-[a-z-]+|[a-z]+_[a-z]+)(?![\w/]|-\w)")
         for sti in ("", "om", "om/huller", "om/regeringen"):
             with self.subTest(sti):
                 self.assertIsNone(forbudt.search(tekst(artikel(self.ud, sti))))

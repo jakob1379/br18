@@ -6,12 +6,15 @@ from collections.abc import Iterator
 
 import emner
 import md
-from data import Data, gaeldende, mappe
+from data import ID_I_TEKST, Data, gaeldende, mappe
 from etiketter import etiket
 from lister import dokumenter
 
 EMNEHUB = re.compile(r"emner/(?!uden-emne/)[^/]+/index\.md")
-MARKERING_I_TEKST = re.compile(r"\((verificeret|sandsynlig|ukendt)\)")
+# "ukendt" er også et almindeligt ord, så det er kun en markering, når det står alene.
+PARENTES_ELLER_MARKERING = re.compile(r"[()]|(?<![\w/#-])(?:verificeret|sandsynlig)(?![\w-])|(?:(?<=\()|(?<=[,;] ))ukendt(?=[),;])")
+MODELNAVN = re.compile(r"\b(?:Haiku|Opus|Sonnet)\b(-?)")
+FELTNAVN = re.compile(r"(?<![\w/.-])[a-z]+(?:_[A-Za-z]+)+(?![\w/]|\.\w)")
 ID_I_PARENTES = re.compile(r" \([a-z0-9]+(?:-[a-z0-9]+)+\)")
 MARKERINGER = {
     "verificeret": "Oplysningen er fundet i en officiel eller primær kilde. I dele af registeret er den kun set i et uddrag fra en søgning, ikke på selve siden.",
@@ -20,14 +23,16 @@ MARKERINGER = {
 }
 PLACERING = {
     "regler": "Alt fra Lovtidende A, B og C samt de administrative forskrifter hos Retsinformation, der fastsætter regler.",
-    "vejledning": "Ministerialtidende og de andre administrative forskrifter hos Retsinformation, fx vejledninger og cirkulærer.",
-    "praksis": "Domme, afgørelser og udtalelser, herunder fra Folketingets Ombudsmand. De er ikke regler.",
+    "vejledning": "Vejledninger, cirkulærer og skrivelser fra Ministerialtidende og de andre administrative forskrifter hos Retsinformation.",
+    "praksis": ("Domme, afgørelser og udtalelser, herunder endelige administrative afgørelser fra Ministerialtidende og udtalelser fra "
+                "Folketingets Ombudsmand. De er ikke regler."),
     "forarbejder": "Dokumenter fra Folketingstidende, fx lovforslag og betænkninger. De er ikke regler.",
 }
 
 
 def sider(data: Data) -> Iterator[tuple[str, str]]:
-    pr = md.dato(max(d["status"]["pr"] for d in data.gaeldende.values()))
+    datoer = sorted({d["status"]["pr"] for d in data.gaeldende.values()})
+    pr = f"pr. {md.dato(datoer[0])}" if len(datoer) == 1 else f"mellem {md.dato(datoer[0])} og {md.dato(datoer[-1])}"
     yield "index.md", forsiden(data, pr)
     yield md.LEGENDE, om_data(data, pr)
     yield "om/huller.md", huller(data)
@@ -38,8 +43,28 @@ def antal(n: int, ental: str, flertal: str) -> str:
     return f"{md.tal(n)} {ental if n == 1 else flertal}"
 
 
+def dansk(data: Data, tekst: str) -> str:
+    tekst = ID_I_TEKST.sub(
+        lambda m: "et ministerium, der ikke er i registeret" if m[0].startswith("min-") and m[0] not in data.noder else m[0], tekst
+    )
+    tekst = MODELNAVN.sub(lambda m: "sprogmodel-" if m[1] else "en sprogmodel", tekst)
+    return FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", tekst)
+
+
 def prosa(data: Data, tekst: str, fra: str) -> str:
-    return MARKERING_I_TEKST.sub(lambda m: f"({md.sikkerhed(m[1], fra)})", data.prosa(tekst, fra))
+    dybde = 0
+
+    def ret(m: re.Match[str]) -> str:
+        nonlocal dybde
+        if m[0] == "(":
+            dybde += 1
+        elif m[0] == ")":
+            dybde = max(dybde - 1, 0)
+        elif dybde:
+            return md.sikkerhed(m[0], fra)
+        return m[0]
+
+    return PARENTES_ELLER_MARKERING.sub(ret, data.prosa(dansk(data, tekst), fra))
 
 
 def lagtal(data: Data) -> Counter[str]:
@@ -94,7 +119,7 @@ def forsiden(data: Data, pr: str) -> str:
         "# Gældende dansk ret",
         "En oversigt over dansk ret og de myndigheder, der står bag: love, bekendtgørelser, vejledninger, afgørelser og lovforslag.",
         (f'!!! warning "Uofficiel oversigt"\n\n    Siden er ikke en officiel kilde. Retsinformation er den autoritative kilde. '
-         f"Oplysningerne er fra pr. {pr} og kan være ændret siden."),
+         f"Dokumenternes status er opgjort {pr} og kan være ændret siden."),
         '<div class="grid cards" markdown>',
         *(f"-   **{titel}**\n\n    ---\n\n    {tekst}" for titel, tekst in kort),
         "</div>",
@@ -155,7 +180,7 @@ def om_data(data: Data, pr: str) -> str:
         "Sådan er oversigten lavet, og det skal du vide, før du bruger den.",
         f"## Metode {md.SKJUL}",
         "\n".join([
-            f"- **Dokumenter:** oplysninger fra Retsinformation om {dokumenter(len(data.gaeldende))}, som ikke var markeret historiske pr. {pr}.",
+            f"- **Dokumenter:** oplysninger fra Retsinformation om {dokumenter(len(data.gaeldende))}, som ikke var markeret historiske, da status blev opgjort {pr}.",
             (f"- **Register:** {md.tal(len(data.noder))} opslag om myndigheder, kilder og centrale regler og "
              f"{antal(len(data.register['edges']), 'sammenhæng', 'sammenhænge')} mellem dem. Registeret er bygget op med hjælp fra "
              "sprogmodeller. Oplysningerne står med kilde og markering."),
