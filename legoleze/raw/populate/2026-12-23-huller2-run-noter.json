@@ -637,7 +637,9 @@
    "Kanter af typen hjemmel_for fra ajour er verificeret på 'Retsinformation fører den første som lovgivning, den anden vedrører', også for vejledninger, hvor 'vedrører' ikke viser en hjemmel (15 kanter til 12 nye vejledninger og 4 om støj). Det er reglen i populate.py; en rettelse hører til dér.",
    "lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader er verificeret, men præamblen til BEK nr. 590 af 2003 er ikke læst; kun Retsinformations felt for den lov, bekendtgørelsen vedrører, siger det.",
    "16 felter og 5 kanter uden for kilde-lovguiden hviler kun på lovguiden.dk (hullet 'Lovguiden som eneste kilde til mange numre' nævner kanterne).",
-   "vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning og vejl-planloven-vejledninger: navnet svarer ikke til det dokument, adressen peger på."
+   "vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning og vejl-planloven-vejledninger: navnet svarer ikke til det dokument, adressen peger på.",
+   "naevn-tvistighedsnaevnet: noten siger, at § 65's adgang til domstolene ikke er læst, men kanten dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet gengiver § 65, stk. 4. Stod sådan før runden.",
+   "sty-energistyrelsen|udsteder|bek-affald: kantens egen tekst siger, at styrelsen er administrerende myndighed, ikke udsteder, og kanten fra min-klima-energi-og-forsyning er verificeret. Kataloget har Energistyrelsen som udsteder. Stod sådan før runden."
   ],
   "problemer": [
    "Commitbeskeden for runden skriver 58 huller, som agenten kaldte lukket, og som står åbne; to af dem var fjernet i hånden bagefter, så det var 56."

@@ -821,11 +821,12 @@ meta:
     flyttede én; alle seks er sat tilbage til den version, der gælder i dag. To blinde gennemsyn bagefter så på 175 huller og meldte 167 fund.
     17 fjernede huller er lagt tilbage med det, der stadig er åbent, 3 er fjernet, og 93 andre er rettet; 66 af de 175 er ikke ændret, fordi udsagnene
     kan læses i de gemte lovtekster, i kataloget eller i registry. 16 kanter er fjernet, 1 er ny, og seks bekendtgørelser mere peger igen på den
-    udgave, der gælder i dag. Registry''et gik fra 1.474 til 1.654 noder, fra 3.273 til 3.822 kanter (verificeret 2.909 til 3.415, sandsynlig
-    364 til 407) og fra 465 til 390 huller; organerne gik fra 442 til 466. Nodernes sikkerhedsmærker gik fra 8.179 til 9.015 verificeret, fra
-    947 til 1.087 sandsynlig og fra 1.262 til 1.546 ukendt. Filerne er raw/populate/2026-12-23-huller2-*; de fjernede påstande, de afviste lukninger,
-    forslagene, der ikke er anvendt, og det, der er rettet i hånden og efter gennemsynene (efter_review), står i 2026-12-23-huller2-rest.json,
-    og det, agenterne så af fejl i registry''et, i 2026-12-23-huller2-run-noter.json (ikke kontrolleret).'
+    udgave, der gælder i dag. En kontrol af rettelsen fandt, at syv huller havde fået begrundelsen i stedet for hullets tekst; de spørger igen
+    om det, der er åbent, og fire noter og to kanter er rettet. Registry''et gik fra 1.474 til 1.654 noder, fra 3.273 til 3.822 kanter (verificeret
+    2.909 til 3.415, sandsynlig 364 til 407) og fra 465 til 390 huller; organerne gik fra 442 til 466. Nodernes sikkerhedsmærker gik fra 8.179
+    til 9.015 verificeret, fra 947 til 1.087 sandsynlig og fra 1.262 til 1.546 ukendt. Filerne er raw/populate/2026-12-23-huller2-*; de fjernede
+    påstande, de afviste lukninger, forslagene, der ikke er anvendt, og det, der er rettet i hånden og efter gennemsynene (efter_review), står
+    i 2026-12-23-huller2-rest.json, og det, agenterne så af fejl i registry''et, i 2026-12-23-huller2-run-noter.json (ikke kontrolleret).'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -4344,7 +4345,7 @@ nodes:
     – og myndigheden kan foretage stikprøvekontrol og indkøb under skjult identitet. BEK 10/2026 ændrede myndigheden til Erhvervsstyrelsen fra
     9/1/2026. Nummeret 1832 er nu bekræftet af ændringsbekendtgørelsens egen tekst (den tidligere note om at holde nummeret på ''sandsynlig''
     er udgået). BEK 1465/2021 er ophævet af BEK 1832/2025 (§ 10, stk. 2). Ressort under BÆBM er en slutning (baseline). | Retsinformation-opslag
-    2026-11-12 via katalogposten: BEK nr. 1832 af 22/12/2025 er gældende (lta/2025/1832). Efter § 8, stk. 2, kan Social- og Boligstyrelsens afgørelser
+    2026-11-12 via katalogposten: BEK nr. 1832 af 22/12/2025 er gældende (lta/2025/1832). Efter § 8, stk. 2, kan Erhvervsstyrelsens afgørelser
     efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre-
     og boligministeren).'
   katalog_id: lta-2025-1832
@@ -4446,9 +4447,9 @@ nodes:
     BEK 1832/2025 (bek-byggevarer-cpr2011). BEK 11/2026 ændrer overalt i BEK 1831/2025 ''Sikkerhedsstyrelsen'' til ''Erhvervsstyrelsen'' med virkning
     fra 9/1/2026. BEK 1465/2021 er ophævet af BEK 1832/2025 (§ 10, stk. 2). Regelressort BÆBM er en slutning (baseline). | VERIFIKATION 28/10/2026:
     Hjemmels-§§ og udsteder (SBST) set i Retsinformation-PDF''en. TRIS-notifikation 2025/0520/DK vedrører ikke denne bekendtgørelse, men søsterbekendtgørelsen
-    BEK 1832/2025: udkastet undtager byggevarer omfattet af bekendtgørelsen efter den reviderede byggevareforordning. Efter § 8, stk. 2, kan Social-
-    og Boligstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren;
-    i dag børne-, ældre- og boligministeren).'
+    BEK 1832/2025: udkastet undtager byggevarer omfattet af bekendtgørelsen efter den reviderede byggevareforordning. Efter § 8, stk. 2, kan Erhvervsstyrelsens
+    afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-,
+    ældre- og boligministeren).'
   katalog_id: lta-2025-1831
 - id: bek-bygherrens-pligter
   navn: Bekendtgørelse om bygherrens pligter
@@ -17612,7 +17613,7 @@ nodes:
   - zone 0/1/2
   note: Gennemført ved Arbejdstilsynets BEK nr. 478 af 10/06/2003 om arbejde i forbindelse med eksplosiv atmosfære og BEK nr. 590 af 26/06/2003
     om klassifikation af eksplosionsfarlige områder (bek-eksplosionsfarlige-omraader). Kilden er TEKNIQ (én sekundærkilde). Begge er fra 2003.
-    BEK 478/2003 er ikke afløst. CELEX er ikke slået op. | CELEX er udledt.
+    BEK 478/2003 står som gældende hos Retsinformation; en afløser pr. 1/7/2026 er ikke fundet. CELEX er ikke slået op. | CELEX er udledt.
 - id: eu-dir-2000-54
   navn: Direktiv 2000/54/EF om beskyttelse af arbejdstagerne mod risici i forbindelse med at være udsat for biologiske agenser under arbejdet
   type: eu-direktiv
@@ -127110,8 +127111,9 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Virksomheder registreres i dag hos Landbrugs- og Fiskeristyrelsen (BEK nr. 550 af 26/05/2025 § 3). Fra 1/1/2027 afløses bekendtgørelsen
-    af BEK nr. 1041 af 24/11/2026, hvor "styrelsen" er Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7).
+  note: BEK nr. 550 af 26/05/2025 § 3 siger, at virksomheder skal registreres hos Landbrugs- og Fiskeristyrelsen, som ikke findes mere (se noten
+    på sty-foedevarestyrelsen); hvem der har overtaget registreringen, er ikke belagt. Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1041 af
+    24/11/2026, hvor "styrelsen" er Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7).
   katalog_id: lta-2025-550
 - id: kilde-det-veterinaere-sundhedsraads-sagsarkiv
   navn: Det Veterinære Sundhedsråds sagsarkiv og årsberetninger
@@ -139211,8 +139213,8 @@ edges:
 - type: implementerer_EU
   from: bek-eksplosiv-atmosfaere
   to: eu-dir-1999-92
-  beskrivelse: Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003) gennemfører ATEX-brugerdirektivet
-    sammen med BEK 590/2003 (TEKNIQ). Kanten erstatter den tidligere kant fra arbejdsmiljøloven.
+  beskrivelse: Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003; en afløser er ikke fundet) gennemfører
+    ATEX-brugerdirektivet sammen med BEK 590/2003 (TEKNIQ). Kanten erstatter den tidligere kant fra arbejdsmiljøloven.
   kilder:
   - https://www.tekniq.dk/brancheviden/fagomraaderne/produktion/maskiner-og-maskinsikkerhed/atex-eksplosionssikring/atex-direktiverne
   - https://co-industri.d9.prod.combell.peytz.dk/sites/default/files/2020-02/ATEX.pdf
@@ -145946,7 +145948,7 @@ edges:
 - type: udsteder
   from: sty-arbejdstilsynet
   to: bek-eksplosiv-atmosfaere
-  beskrivelse: Arbejdstilsynets BEK 478/2003
+  beskrivelse: Arbejdstilsynets BEK 478/2003 (en afløser er ikke fundet)
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1878/pdf
   - https://at.dk/arbejdsmiljoe/maskiner-teknik/atex-eksplosionsfarlig-atmosfaere/regler
@@ -174033,8 +174035,12 @@ huller:
   - AB 18/ABR 18/ABT 18 (udgiver, status, eventuelt cirkulære om statslig anvendelse)
 - emne: Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald
   type: ikke-fundet
-  beskrivelse: BEK 1006/2026 gælder først fra 1/1/2027; i dag gælder BEK 1365/2024, udstedt af Miljøstyrelsen. Snitfladen og de senere ændringer
-    hviler på sandsynlige påstande.
+  beskrivelse: 'Affaldsaktører: BEK 1743/2024 er gældende og udstedt af Klima-, Energi- og Forsyningsministeriet. Import og eksport: BEK 1365/2024,
+    udstedt af Miljøstyrelsen, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder
+    i kraft 1/1/2027. Retsinformation fører ingen ændringer til BEK 1743/2024 og kun BEK 1006/2026, som ophæver den, til BEK 1365/2024 (slået
+    op 2026-12-23). Åbent: snitfladen mellem Miljøstyrelsen og Energistyrelsen; ens.dk skriver kun, at Miljøstyrelsens Center for cirkulær økonomi
+    overflyttes. Desuden åbent, om Energistyrelsen eller ministeriet skal stå som udsteder af affaldsbekendtgørelsen (BEK 810/2026); kanten fra
+    styrelsen er kun sandsynlig.'
   noder:
   - bek-affaldsaktoer
   - sty-energistyrelsen
@@ -174162,7 +174168,9 @@ huller:
   - 'Brandsynsbekendtgørelsen: gældende nummer, ELI og udsteder'
 - emne: Byggeriets Evaluerings Center (BEC)
   type: ikke-fundet
-  beskrivelse: Ingen af de nye udsagn (VEJ 69/2008, 1/11/2015, den lukkede side) havde belæg, så hullet er tilbage ved det, der er kendt.
+  beskrivelse: 'Alle nøgletalsbekendtgørelser for statsligt og alment byggeri er historiske (fx BEK 675/2010, historisk 13/10/2015); BEC er kun
+    set i sekundære kilder. Åbent: centrets rolle, om det findes i dag, og hvem der har overtaget dets data. Ingen officiel side, der svarer på
+    det, er fundet 2026-12-23; et opslag i CVR kan vise, om centret findes.'
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/675
@@ -176218,8 +176226,13 @@ huller:
   - 'Tvistighedsnævnets portal: opdatering og licens'
 - emne: Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene
   type: uklart
-  beskrivelse: Domstolsvejen for Ligebehandlingsnævnet er kun sandsynlig, og §§ 30 og 33, pkt. 13 og "nævner ingen anke" havde intet belæg. §
-    34 og bm.dk står i noten på org-afskedigelsesnaevnet.
+  beskrivelse: 'Ligebehandlingsnævnet: lov om Ligebehandlingsnævnet § 12 nævner domstolene, men kanten fra domstolene til nævnet er kun sandsynlig.
+    Tvistighedsnævnet: erhvervsuddannelseslovens § 65, stk. 4, giver parterne 8 uger til at indbringe sagen for domstolene, men det gemte citat
+    siger kun "nævnet", så kanten fra domstolene er sandsynlig (runde 13). Afskedigelsesnævnet: arbejdsretslovens § 34 lader afskedigelsesnævns
+    afgørelser fuldbyrde som domme, og bm.dk skriver, at faglige voldgiftskendelser normalt ikke kan ankes. Efter arbejdsretslovens § 30 kan tre
+    medlemmer af Arbejdsrettens formandskab undtagelsesvis tillade, at en sag afgjort af en faglig voldgiftsret genoptages. Åbent: om § 30 også
+    gælder Afskedigelsesnævnet, og om nævnets afgørelser ellers kan genoptages eller indbringes for Arbejdsretten eller domstolene; hvad Hovedaftalen
+    og forretningsordenen siger om det, er ikke belagt med citat.'
   noder:
   - naevn-tvistighedsnaevnet
   - naevn-ligebehandlingsnaevnet
@@ -176868,8 +176881,10 @@ huller:
   - Klage over trossamfundsloven-afgørelser (anerkendelse og tilbagekaldelse)
 - emne: Kirkeministerens egne afgørelser i disse sager
   type: andet
-  beskrivelse: Kilden er enkelte nyhedssider fra 2023, ikke en samling af ministerens afgørelser i klagesager, og adressen på kilden er sat til
-    "ikke fundet". Hullet samler nu de tre, der spurgte om det samme.
+  beskrivelse: 'Ministeren er lagt som klageinstans over stiftsøvrighederne og biskopperne. Åbent: ministerens egne afgørelser i klagesagerne
+    er ikke kortlagt. Kun fire afgørelser er set, to om Vor Frue Kirke og to om biskoppen over Aarhus Stift, på enkelte nyhedssider fra 2023.
+    En samlet oversigt med en fast adresse er ikke fundet, og siden Om hjemmesiden på skim.dk har ingen vilkår for genbrug eller ophavsret (2026-12-23).
+    Ministeriet kan oplyse, om afgørelserne offentliggøres samlet, og hvordan de må genbruges.'
   noder:
   - tilsyn-biskopperne
   - tilsyn-stiftsoevrighederne
@@ -177234,7 +177249,10 @@ huller:
   - eu
 - emne: Instansnavne i gennemgående navneskift, som registry'et ikke kender
   type: uklart
-  beskrivelse: Navnene er nu ført, men det sidste led hviler på en sandsynlig påstand, og teksten sagde ikke, hvad der er åbent.
+  beskrivelse: 'Alle fire navne er nu ført som tidligere navne: ''Styrelsen for Vand- og Naturforvaltning'' (på sty-miljoestyrelsen), ''Udlændinge-,
+    Integrations- og Boligministeriet'' (på min-udlaendinge-og-integration), ''FødevareErhverv'' og ''Direktoratet for FødevareErhverv'' (på sty-landbrugsstyrelsen;
+    BEK 889/2008 ændrer navnet til ''FødevareErhverv'', og BEK 952/2011 § 13 ophæver FødevareErhvervs opgavebekendtgørelse fra 1/10/2011). Åbent:
+    efterfølgerleddet fra de to sidste navne til Landbrugsstyrelsen er kun sandsynligt og mangler en officiel kilde.'
   noder:
   - sty-miljoestyrelsen
   - sty-landbrugsstyrelsen
@@ -177518,7 +177536,10 @@ huller:
   - Ombudsmandens kompetence over for husleje- og beboerklagenævn
 - emne: Vejledning om elsikkerhedsloven efter lukningen af sik.dk
   type: ikke-fundet
-  beskrivelse: Emnefilterets tal, sitemappet og VEJ 9578/2018 havde intet belæg som svar på spørgsmålet.
+  beskrivelse: sik.dk lukkede 18/12/2026. En gældende dansk vejledning fra Erhvervsstyrelsen, der fortolker elsikkerhedsloven, er ikke fundet
+    på erhvervsstyrelsen.dk 2026-12-23; styrelsen skriver, at nogle vejledninger fra sik.dk endnu ikke er på siden og offentliggøres løbende.
+    Den engelske side danishbusinessauthority.dk har uofficielle oversættelser af loven og bekendtgørelsen om elektriske installationer, men ingen
+    fortolkning er set. Hullet kan lukkes, når styrelsen udgiver en vejledning om elsikkerhed.
   noder:
   - vejl-sik-vejledninger
   - lov-elsikkerhedsloven
@@ -179678,7 +179699,9 @@ huller:
   - Provstiudvalget som klageinstans for menighedsrådets afgørelser om kirkegårde
 - emne: DR's egen klagevejledning som kilde
   type: andet
-  beskrivelse: DR's url står allerede verificeret på noden med www.dr.dk som kilde.
+  beskrivelse: 'DR''s url er belagt på org-dr. Åbent: DR''s egen klagevejledning er ikke belagt fra www.dr.dk, fordi DR''s robots.txt udelukker
+    en række navngivne AI-hentere, og DR forbeholder sig retten til tekst- og datamining. Klagevejen selv er belagt i medieansvarsloven, radio-
+    og fjernsynsloven og Pressenævnets vejledning. Et menneske kan slå DR''s vejledning op.'
   noder:
   - org-dr
   kilder:
@@ -179987,7 +180010,7 @@ huller:
   oprindelige_emner:
   - Krydskobling til miljøvurderingsloven
 - emne: 'Plandata.dk: API-endpoints, driftsansvar og licens'
-  type: uklart
+  type: ingen-api
   beskrivelse: 'Delvist lukket 2026-12-23: WFS, REST-vejledningen, download, plan-id, licens (CC BY 4.0) og driftsansvar er belagt på kilde-plandata.
     Åbent: INSPIRE-metadata og Atom-feedet på inspire.plandata.dk er kun set via et tredjeparts QGIS-plugin og ikke åbnet.'
   noder:

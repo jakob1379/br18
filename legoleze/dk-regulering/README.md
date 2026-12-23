@@ -185,7 +185,7 @@ Id'erne er stabile og kan bruges som nøgler i korpusset.
 
 ## Huller (oversigt)
 
-ikke-fundet: 164, uklart: 133, andet: 70, ingen-api: 10, betalingsmur: 7, kun-pdf: 6. De vigtigste er:
+ikke-fundet: 164, uklart: 132, andet: 70, ingen-api: 11, betalingsmur: 7, kun-pdf: 6. De vigtigste er:
 
 - **Standarder og domspraksis står bag betalingsmur.** Det gælder DS/EN og Eurocodes (dog er de danske nationale annekser gratis på bygningsreglementet.dk), UfR/Karnov, BUILD/SBi, Molio og DBI.
 - **Afgørelsesportaler mangler API.** Nævnenes Hus' portaler (MFKN, PKN, EKN, Byggeklageenheden), Arbejdsmiljøklagenævnets afgørelser og Domsdatabasen (API kræver ansøgning) mangler API, bulk eller indeks. Mange afgørelser findes kun som PDF.

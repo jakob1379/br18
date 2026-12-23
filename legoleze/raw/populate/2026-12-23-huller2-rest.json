@@ -3025,7 +3025,7 @@
     "handling": "sat",
     "grund": "BEK 1041/2026 gælder først fra 1/1/2027",
     "foer": "I bekendtgørelsen er \"styrelsen\" Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7).",
-    "efter": "Virksomheder registreres i dag hos Landbrugs- og Fiskeristyrelsen (BEK nr. 550 af 26/05/2025 § 3). Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1041 af 24/11/2026, hvor \"styrelsen\" er Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7)."
+    "efter": "BEK nr. 550 af 26/05/2025 § 3 siger, at virksomheder skal registreres hos Landbrugs- og Fiskeristyrelsen, som ikke findes mere (se noten på sty-foedevarestyrelsen); hvem der har overtaget registreringen, er ikke belagt. Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1041 af 24/11/2026, hvor \"styrelsen\" er Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7)."
    },
    {
     "hvad": "kant lov-plantesundhedsloven|hjemmel_for|bek-import-af-planter",
@@ -3901,16 +3901,16 @@
    {
     "hvad": "bek-byggevarer-cpr2024.note",
     "handling": "rettet",
-    "grund": "ministertitlen er fra 2025",
+    "grund": "ministertitlen er fra 2025; myndigheden er Erhvervsstyrelsen efter BEK 10 og 11/2026",
     "foer": "Efter § 8, stk. 2, kan styrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for social- og boligministeren.",
-    "efter": "Efter § 8, stk. 2, kan Social- og Boligstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren)."
+    "efter": "Efter § 8, stk. 2, kan Erhvervsstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren)."
    },
    {
     "hvad": "bek-byggevarer-cpr2011.note",
     "handling": "rettet",
-    "grund": "ministertitlen er fra 2025",
+    "grund": "ministertitlen er fra 2025; myndigheden er Erhvervsstyrelsen efter BEK 10 og 11/2026",
     "foer": "Efter § 8, stk. 2, kan styrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for social- og boligministeren.",
-    "efter": "Efter § 8, stk. 2, kan Social- og Boligstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren)."
+    "efter": "Efter § 8, stk. 2, kan Erhvervsstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren)."
    },
    {
     "hvad": "bek-byggevarer-cpr2011.note",
@@ -5315,36 +5315,36 @@
    {
     "hvad": "eu-dir-1999-92.note",
     "handling": "rettet",
-    "grund": "afklaret i hullet om BEK 478/2003",
+    "grund": "Retsinformation viser BEK 478/2003 som gældende, og en afløser er ikke fundet (hullet om ATEX)",
     "foer": "AT-bekendtgørelsen kan være afløst ved Arbejdstilsynets nye hovedbekendtgørelser 1/7/2026 (baseline).",
-    "efter": "BEK 478/2003 er ikke afløst."
+    "efter": "BEK 478/2003 står som gældende hos Retsinformation; en afløser pr. 1/7/2026 er ikke fundet."
    },
    {
     "hvad": "kant sty-arbejdstilsynet|udsteder|bek-eksplosiv-atmosfaere",
     "handling": "rettet",
-    "grund": "BEK 478/2003 er ikke afløst",
+    "grund": "Retsinformation viser BEK 478/2003 som gældende, og en afløser er ikke fundet (hullet om ATEX)",
     "foer": {
      "beskrivelse": "Arbejdstilsynets BEK 478/2003 (kan være afløst)"
     },
     "efter": {
-     "beskrivelse": "Arbejdstilsynets BEK 478/2003"
+     "beskrivelse": "Arbejdstilsynets BEK 478/2003 (en afløser er ikke fundet)"
     }
    },
    {
     "hvad": "kant bek-eksplosiv-atmosfaere|implementerer_EU|eu-dir-1999-92",
     "handling": "rettet",
-    "grund": "BEK 478/2003 er ikke afløst",
+    "grund": "Retsinformation viser BEK 478/2003 som gældende, og en afløser er ikke fundet (hullet om ATEX)",
     "foer": {
      "beskrivelse": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003 eller dens afløser) gennemfører ATEX-brugerdirektivet sammen med BEK 590/2003 (TEKNIQ). Kanten erstatter den tidligere kant fra arbejdsmiljøloven."
     },
     "efter": {
-     "beskrivelse": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003) gennemfører ATEX-brugerdirektivet sammen med BEK 590/2003 (TEKNIQ). Kanten erstatter den tidligere kant fra arbejdsmiljøloven."
+     "beskrivelse": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003; en afløser er ikke fundet) gennemfører ATEX-brugerdirektivet sammen med BEK 590/2003 (TEKNIQ). Kanten erstatter den tidligere kant fra arbejdsmiljøloven."
     }
    },
    {
     "hvad": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
     "handling": "rettet",
-    "grund": "BEK 478/2003 er ikke afløst",
+    "grund": "Retsinformation viser BEK 478/2003 som gældende, og en afløser er ikke fundet (hullet om ATEX)",
     "foer": {
      "beskrivelse": "Anvendelsesområdet er knyttet til virksomheder, der er omfattet af Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (dengang BEK 478/2003). Om bek-eksplosiv-atmosfaere er 2003-versionen eller en afløser fra 1/7/2026, er ikke afstemt."
     },
@@ -5618,7 +5618,7 @@
    {
     "emne": "Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene",
     "handling": "omskrevet",
-    "grund": "Ligebehandlingsnævnet: lov om Ligebehandlingsnævnet § 12 nævner domstolene, men kanten dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet er kun sandsynlig. Tvistighedsnævnet: erhvervsuddannelseslovens § 65, stk. 4, giver 8 uger, men det gemte citat siger kun \"nævnet\", så kanten fra domstolene er sandsynlig (runde 13). Afskedigelsesnævnet: arbejdsretslovens § 34 gør afskedigelsesnævns afgørelser fuldbyrdelige som domme, og bm.dk skriver, at faglige voldgiftskendelser normalt ikke kan ankes. Åbent: om en afgørelse fra Afskedigelsesnævnet kan genoptages eller indbringes for faglig voldgift, Arbejdsretten eller domstolene; det er ikke læst i Hovedaftalen eller forretningsordenen."
+    "grund": "Domstolsvejen for Ligebehandlingsnævnet er kun sandsynlig, og \"nævner ingen anke\" havde intet belæg. § 34 og bm.dk står i noten på org-afskedigelsesnaevnet; § 30 er efterset i den gemte tekst til LBK 705/2026."
    },
    {
     "emne": "Ligebehandlingsnævnets ressortministerium",
@@ -5748,7 +5748,7 @@
    {
     "emne": "Byggeriets Evaluerings Center (BEC)",
     "handling": "omskrevet",
-    "grund": "Alle nøgletalsbekendtgørelser for statsligt og alment byggeri er historiske (fx BEK 675/2010 historisk 13/10/2015); BEC er kun set i sekundære kilder. Åbent: centrets rolle, om det findes i dag, og hvem der har overtaget dets data. Ingen officiel side om BEC er fundet 2026-12-23; et opslag i CVR eller et svar fra BUILD, Aalborg Universitet, kan afgøre det."
+    "grund": "Udsagnene om VEJ 69/2008, bortfaldet 1/11/2015 og den lukkede side havde intet belæg. Hullet spørger igen om det, der er åbent."
    },
    {
     "emne": "Grænseflader fra byggeri til BBR/Datafordeleren og bygningsfredning",
@@ -5818,7 +5818,7 @@
    {
     "emne": "Vejledning om elsikkerhedsloven efter lukningen af sik.dk",
     "handling": "omskrevet",
-    "grund": "sik.dk lukkede 18/12/2026. En gældende dansk vejledning fra Erhvervsstyrelsen, der fortolker elsikkerhedsloven, er ikke fundet på erhvervsstyrelsen.dk 2026-12-23; styrelsen skriver, at nogle vejledninger fra sik.dk endnu ikke er på siden. Den engelske side danishbusinessauthority.dk har uofficielle oversættelser af loven og bekendtgørelserne, men ingen fortolkning er set. Hullet kan lukkes, når styrelsen udgiver en vejledning om elsikkerhed."
+    "grund": "Emnefilterets tal, sitemappet og VEJ 9578/2018 havde intet belæg som svar på spørgsmålet."
    },
    {
     "emne": "Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur",
@@ -5928,7 +5928,7 @@
    {
     "emne": "Kirkeministerens egne afgørelser i disse sager",
     "handling": "omskrevet",
-    "grund": "Ministeren er lagt som klageinstans over stiftsøvrighederne og biskopperne. Åbent: ministerens egne afgørelser i klagesagerne er ikke kortlagt. Kun fire afgørelser er set, to om Vor Frue Kirke og to om biskoppen over Aarhus Stift, på enkelte nyhedssider fra 2023; en samlet oversigt, en fast adresse og vilkår for genbrug er ikke fundet på skim.dk eller blkm.dk (2026-12-23). Kun ministeriet kan oplyse, om afgørelserne offentliggøres samlet."
+    "grund": "Kilden er enkelte nyhedssider fra 2023, ikke en samling af ministerens afgørelser i klagesager, og adressen på kilden er sat til \"ikke fundet\". Hullet samler nu de tre, der spurgte om det samme."
    },
    {
     "emne": "Kirkeministeriets offentliggjorte afgørelser: licens og samlet oversigt",
@@ -6003,7 +6003,7 @@
    {
     "emne": "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald",
     "handling": "omskrevet",
-    "grund": "Affaldsaktører: BEK 1743/2024 er gældende. Import og eksport: BEK 1365/2024, udstedt af Miljøstyrelsen, gælder til og med 31/12/2026; BEK 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3), træder i kraft 1/1/2027 og er ført i noten på bek-affald-import-eksport. Åbent: om nogen af de to gældende bekendtgørelser er ændret siden udstedelsen; snitfladen mellem Miljøstyrelsens Center for cirkulær økonomi og Energistyrelsen, som er sandsynlig (centret overflyttes, ens.dk); og hvem der har udstedt affalds- og affaldsaktørbekendtgørelsen, hvor Energistyrelsen kun er sandsynlig."
+    "grund": "BEK 1006/2026 gælder først fra 1/1/2027; i dag gælder BEK 1365/2024, udstedt af Miljøstyrelsen. Snitfladen hviler på en sandsynlig påstand."
    },
    {
     "emne": "Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen",
@@ -6013,7 +6013,7 @@
    {
     "emne": "Instansnavne i gennemgående navneskift, som registry'et ikke kender",
     "handling": "omskrevet",
-    "grund": "Alle fire navne er nu ført som tidligere navne: 'Styrelsen for Vand- og Naturforvaltning', 'FødevareErhverv', 'Udlændinge-, Integrations- og Boligministeriet' (på min-udlaendinge-og-integration) og 'Direktoratet for FødevareErhverv' (på sty-landbrugsstyrelsen; BEK 889/2008 ændrer navnet til 'FødevareErhverv', og BEK 952/2011 § 13 afløser FødevareErhvervs opgavebekendtgørelse med NaturErhvervstyrelsens fra 1/10/2011). Åbent: efterfølgerleddet fra FødevareErhverv til Landbrugsstyrelsen er kun sandsynligt."
+    "grund": "Navnene er ført, men det sidste led hviler på en sandsynlig påstand, og teksten sagde ikke, hvad der er åbent."
    },
    {
     "emne": "Retsinformation: høst-API, bulk og genbrugsvilkår",
@@ -6169,7 +6169,7 @@
    {
     "emne": "DR's egen hjemmeside som kilde (url og klagevejledning)",
     "handling": "omskrevet",
-    "grund": "DR's url er belagt på org-dr. Åbent: DR's egen klagevejledning er ikke læst, fordi DR's robots.txt udelukker en række navngivne AI-hentere. Klagevejen selv er belagt i medieansvarsloven, radio- og fjernsynsloven og Pressenævnets vejledning. Et menneske kan slå DR's vejledning op."
+    "grund": "DR's url står allerede verificeret på noden med www.dr.dk som kilde."
    },
    {
     "emne": "DR's egen hjemmeside som kilde (url og klagevejledning)",
@@ -6488,6 +6488,40 @@
     "hvad": "paragraf- og datohenvisninger i 60 notesætninger",
     "grund": "Numrene står i de gemte lovtekster eller i Retsinformations metadata for den adresse, sætningen har som belæg."
    }
-  ]
+  ],
+  "kontrol_af_rettelsen": {
+   "om": "En blind kontrol af rettelsen 2026-12-23 fandt seks fejl. Alle er rettet samme dag.",
+   "rettet": [
+    {
+     "hvad": "syv omskrevne huller",
+     "emner": [
+      "Byggeriets Evaluerings Center (BEC)",
+      "Vejledning om elsikkerhedsloven efter lukningen af sik.dk",
+      "Instansnavne i gennemgående navneskift, som registry'et ikke kender",
+      "DR's egen klagevejledning som kilde",
+      "Kirkeministerens egne afgørelser i disse sager",
+      "Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene",
+      "Affaldsaktørbekendtgørelsen og bekendtgørelsen om import/eksport af affald"
+     ],
+     "grund": "Rettelsen skrev begrundelsen i hullet og hullets tekst i journalen. Kontrollen nævnte seks; hullet om affaldsaktørbekendtgørelsen havde samme fejl. Teksterne er efterset mod registry og de gemte sider, før de er sat ind."
+    },
+    {
+     "hvad": "bek-byggevarer-cpr2011.note og bek-byggevarer-cpr2024.note",
+     "grund": "§ 8, stk. 2, gælder Erhvervsstyrelsens afgørelser (Sikkerhedsstyrelsen i teksten, ændret ved BEK 10 og 11/2026), ikke Social- og Boligstyrelsens."
+    },
+    {
+     "hvad": "bek-import-af-planter.note",
+     "grund": "BEK 550/2025 § 3 nævner Landbrugs- og Fiskeristyrelsen, som er nedlagt."
+    },
+    {
+     "hvad": "eu-dir-1999-92.note og to kanter om BEK 478/2003",
+     "grund": "Retsinformation viser BEK 478/2003 som gældende, og en afløser er ikke fundet (hullet om ATEX)"
+    },
+    {
+     "hvad": "hul Plandata.dk: API-endpoints, driftsansvar og licens",
+     "grund": "Typen er igen ingen-api som før runden."
+    }
+   ]
+  }
  }
 }
