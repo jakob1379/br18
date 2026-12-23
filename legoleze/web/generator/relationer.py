@@ -1,13 +1,161 @@
 from __future__ import annotations
 
+import re
+from collections import defaultdict
 from collections.abc import Iterator
+from functools import cache
+from itertools import product
 
-from data import Data
+import lister
+import lovtekst
+import md
+from data import EU_TYPER, Data, mappe, samling
+from etiketter import etiket
+
+MAKS_AABNE_RAEKKER = 50
+RAEKKEFOELGE = [
+    ("hjemmel_for", "ind"),
+    ("hjemmel_for", "ud"),
+    *product(
+        ("klageinstans", "tilsyn", "domstolsproevelse", "implementerer_EU", "udsteder", "ressortansvar", "delegation", "henviser_til"),
+        ("ud", "ind"),
+    ),
+]
+REGELNODER = {"lov", "bekendtgørelse", "regulativ", "teknisk-forskrift", *EU_TYPER}
+ANKER = re.compile(r'(?:\{ ?#|\bid=")(p\d[\w-]*)')
+PARAGRAF = re.compile(r"§§?\s*(\d+(?:\s?[a-zæøå](?![a-zæøå]))?)", re.IGNORECASE)
+STYKKE = re.compile(r"stk\.\s*(\d+)")
+NUMMER = re.compile(r"nr\.\s*(\d+(?:\s?[a-zæøå](?![a-zæøå]))?)")
 
 
 def sektioner(data: Data, id: str, fra: str) -> str:
-    return ""
+    return "\n\n".join(sektion(data, id, fra, *gruppe) for gruppe in grupper(data, id))
 
 
 def sider(data: Data) -> Iterator[tuple[str, str]]:
-    return iter(())
+    ejere = [id for id, dok in data.gaeldende.items() if data.har_side(dok)]
+    for mappe_ in ("myndigheder", "kilder", "eu"):
+        ejere += data.ids_i_mappe(mappe_)
+    for id in ejere:
+        for titel, kanter, _ in grupper(data, id):
+            indledning = forklaring(data, kanter)
+            for sti, tekst in fordel(data, id, data.sti(id), titel, kanter)[1]:
+                yield sti, tekst.replace("\n\n- ", f"\n\n{indledning}\n\n- ", 1) if indledning else tekst
+
+
+def grupper(data: Data, id: str) -> Iterator[tuple[str, dict[str, dict], int]]:
+    """Overskrift, kanter efter dokumentet i den anden ende og antal udeladte kanter."""
+    for (type_, retning), kanter in sorted(data.kanter(id).items(), key=lambda par: RAEKKEFOELGE.index(par[0])):
+        fjern = "to" if retning == "ud" else "from"
+        delt = defaultdict(dict)
+        for kant in kanter:
+            delt[overskrift(data, kant, retning)][kant[fjern]] = kant
+        for titel in sorted(delt, key=lambda t: t != etiket(f"kant {retning}", type_)):
+            alle = delt[titel]
+            viste = {i: k for i, k in alle.items() if data.sti(i)} if (type_, retning) == ("henviser_til", "ind") else alle
+            yield titel, viste, len(alle) - len(viste)
+
+
+def overskrift(data: Data, kant: dict, retning: str) -> str:
+    if kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt":
+        return "Nævnt sammen med"
+    # Uden for Lovtidende A er hjemmel_for kun "lovgivning, dokumentet vedrører" hos Retsinformation.
+    if kant["type"] == "hjemmel_for" and not er_regel(data, kant["to"]):
+        if retning == "ud":
+            return "Andet, der hører under denne"
+        if kant["to"] in data.dokumenter:
+            return "Lovgivning, dokumentet vedrører"
+    return etiket(f"kant {retning}", kant["type"])
+
+
+def er_regel(data: Data, id: str) -> bool:
+    dok = data.dokumenter.get(id)
+    return samling(dok) == "lta" if dok else data.noder[id]["type"] in REGELNODER
+
+
+def sektion(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict], udeladt: int) -> str:
+    indhold, _ = fordel(data, id, fra, titel, kanter)
+    if MAKS_AABNE_RAEKKER < len(kanter) <= lister.MAKS_RAEKKER:
+        indhold = "\n".join([f'??? note "Vis alle {len(kanter)}"', "", *(f"    {linje}" for linje in indhold.splitlines())])
+    henvisninger = "henvisning" if udeladt == 1 else "henvisninger"
+    dele = [
+        f"## {titel} ({md.tal(len(kanter))}) {md.SKJUL}",
+        forklaring(data, kanter),
+        f"{md.tal(udeladt)} {henvisninger} fra dokumenter, der ikke er gældende, er ikke vist." if udeladt else "",
+        indhold,
+    ]
+    return "\n\n".join(filter(None, dele))
+
+
+def fordel(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict]) -> tuple[str, Iterator[tuple[str, str]]]:
+    sti = f"{data.sti(id).removesuffix('.md')}/{re.sub(r'[^a-z]+', '-', mappe(titel.lower()))}"
+    navn = data.kaldenavn(id) or data.navn(id)
+    return lister.liste(data, list(kanter), sti, f"{navn} – {titel}", fra, lambda _, fjern, side: raekke(data, id, fjern, kanter[fjern], side))
+
+
+def forklaring(data: Data, kanter: dict[str, dict]) -> str:
+    dele = []
+    if any(not vis_maerke(k) for k in kanter.values()):
+        dele.append("En række uden markering er verificeret.")
+    if any(k["kilder"] and not kilder(data, k) for k in kanter.values()):
+        dele.append("En række uden kilde bygger på dokumentets egen side på Retsinformation.")
+    return " ".join(dele)
+
+
+def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
+    dele = [lister.raekke(data, fjern, fra)]
+    for ende in ("from", "to"):
+        if steder := kant.get(f"{ende}_bestemmelse"):
+            egen = " i dette dokument" if kant[ende] == id else ""
+            dele.append(", ".join(bestemmelse(data, kant[ende], sted, fra) for sted in steder) + egen)
+    ejer = kant["from" if kant["type"] == "hjemmel_for" else "to"]
+    if (version := kant.get("gaeldende_version")) and fjern == ejer != id:
+        udgave = "gældende udgave" if version in data.gaeldende else "seneste udgave"
+        dele.append(f"{udgave}: {'dette dokument' if version == id else lister.raekke(data, version, fra)}")
+    if senere := kant.get("senere_aendret_ved"):
+        dele.append(f"dokumentet er senere ændret ved {'; '.join(lister.raekke(data, i, fra) for i in senere)}")
+    if vis_maerke(kant):
+        metoder = dict.fromkeys(etiket("metode", metode) for metode in kant["metoder"])
+        dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)}, {', også '.join(metoder)}")
+    if links := kilder(data, kant):
+        dele.append(f"{'kilde' if len(links) == 1 else 'kilder'}: {', '.join(links)}")
+    elif not kant["kilder"]:
+        dele.append(md.kilder([]))
+    return " · ".join(dele)
+
+
+def vis_maerke(kant: dict) -> bool:
+    return kant["sikkerhed"] != "verificeret" or "registry" in kant["metoder"]
+
+
+def kilder(data: Data, kant: dict) -> list[str]:
+    """Links til kilderne. Uden for registeret udelades siderne for de to dokumenter, kanten forbinder."""
+    links = dict.fromkeys(md.kilde(url) for url in kant["kilder"])
+    if "registry" in kant["metoder"]:
+        return list(links)
+    egne = {md.kilde(url) for ende in ("from", "to") if (dok := data.dokumenter.get(kant[ende])) for url in dok["kilder"]}
+    return [link for link in links if link not in egne]
+
+
+def bestemmelse(data: Data, id: str, sted: str, fra: str) -> str:
+    tekst = md.esc(sted)
+    if not (paragraf := PARAGRAF.match(sted)):
+        return tekst
+    anker = hel = f"p{ankerdel(paragraf[1])}"
+    stykke, nummer = STYKKE.search(sted), NUMMER.search(sted)
+    if stykke or nummer:
+        anker += f"-stk{stykke[1] if stykke else 1}"
+    if nummer:
+        anker += f"-nr{ankerdel(nummer[1])}"
+    fundet = next((a for a in (anker, hel) if a in ankre(data, id)), None)
+    return f"[{tekst}]({md.relativ(f'{data.sti(id)}#{fundet}', fra)})" if fundet else tekst
+
+
+def ankerdel(nummer: str) -> str:
+    return nummer.lower().replace(" ", "")
+
+
+@cache
+def ankre(data: Data, id: str) -> set[str]:
+    dok = data.gaeldende.get(id)
+    return set(ANKER.findall(lovtekst.afsnit(data, id))) if dok and id in data.tekst and data.har_side(dok) else set()

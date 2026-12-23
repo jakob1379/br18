@@ -1,0 +1,306 @@
+from __future__ import annotations
+
+import html
+import json
+import re
+import subprocess
+import sys
+import unittest
+from collections import Counter
+from functools import cache
+from pathlib import Path
+from urllib.parse import unquote, urljoin
+
+import yaml
+from byg import (
+    FIXTURE,
+    WEB,
+    artikel,
+    byg_aendret,
+    bygget,
+    dokumenter,
+    laes_linjer,
+    ret_linjer,
+    side,
+    soegeindeks,
+    tekst,
+    tilfoej_dokumenter,
+)
+
+KANTER = "dk-regulering/katalog/kanter.jsonl"
+REGISTER = yaml.safe_load((FIXTURE / "dk-regulering/registry.yaml").read_text(encoding="utf-8"))
+NODER = {n["id"]: n for n in REGISTER["nodes"]}
+DOKUMENTER = dokumenter()
+GAELDENDE = {id for id, d in DOKUMENTER.items() if d["status"]["vaerdi"] == "gældende"}
+LEJELOVEN = "lta-2022-341"
+SKABELON = "lta-2013-1604"
+UDEN_EGNE_REGLER = {50: "lta-2003-89", 51: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
+REGLER = "Regler udstedt med hjemmel i denne"
+OVERSKRIFTER = {
+    "delegation": ("Har delegeret til", "Har fået delegeret opgaver fra"),
+    "domstolsproevelse": ("Prøver afgørelser efter eller fra", "Domstolsprøvelse"),
+    "henviser_til": ("Henviser til", "Henvist til af"),
+    "implementerer_EU": ("Gennemfører EU-ret", "Gennemført i dansk ret ved"),
+    "klageinstans": ("Behandler klager efter eller over", "Klageinstans"),
+    "ressortansvar": ("Har ressortansvar for", "Ressort"),
+    "tilsyn": ("Fører tilsyn efter eller med", "Tilsyn"),
+    "udsteder": ("Har udstedt", "Udstedt af"),
+}
+
+
+def dokument_for(id: str) -> str:
+    node = NODER.get(id, {})
+    maal = node.get("katalog_id")
+    return maal if maal and not (node["status"] == "ophævet" and maal in GAELDENDE) else id
+
+
+def overskrifter(kant: dict) -> tuple[str, str]:
+    til = kant["to"]
+    if kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt":
+        return "Nævnt sammen med", "Nævnt sammen med"
+    if kant["type"] != "hjemmel_for":
+        return OVERSKRIFTER[kant["type"]]
+    if til.startswith("lta-") or NODER.get(til, {}).get("type") in ("lov", "bekendtgørelse"):
+        return REGLER, "Hjemmel"
+    return "Andet, der hører under denne", "Lovgivning, dokumentet vedrører" if til in DOKUMENTER else "Hjemmel"
+
+
+def kanter() -> list[dict]:
+    alle = [{"metode": "registry", **k} for k in REGISTER["edges"]] + laes_linjer(FIXTURE / KANTER)
+    return [{**k, "from": dokument_for(k["from"]), "to": dokument_for(k["to"])} for k in alle]
+
+
+def sted(ud: Path, id: str) -> str | None:
+    return next((s for s in (f"{mappe}/{id}" for mappe in ("dok", "myndigheder", "kilder", "eu")) if (ud / "site" / s / "index.html").is_file()), None)
+
+
+def sektion(ud: Path, sti: str, titel: str) -> tuple[int, str] | None:
+    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)} \(([\d.]+)\).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
+    return (int(fundet[1].replace(".", "")), fundet[2]) if fundet else None
+
+
+def raekker(html_: str) -> list[str]:
+    return re.findall(r"(?s)<li>(.*?)</li>", html_)
+
+
+def maal(raekke: str, sti: str) -> list[str]:
+    """Adresserne på de links, rækken har, uden skråstreg til sidst."""
+    adresser = (urljoin(f"/{sti}/", html.unescape(h)) for h in re.findall(r'href="([^"]*)"', raekke))
+    return [unquote(a.removeprefix("/").replace("/#", "#").rstrip("/")) for a in adresser]
+
+
+def viser(raekke: str, sti: str, id: str) -> bool:
+    foerste = raekke.split(" · ")[0]
+    if id not in GAELDENDE and id in DOKUMENTER:
+        kilde = DOKUMENTER[id]["kilder"][0].removesuffix("/xml")
+        return kilde in maal(foerste, sti) and "(ikke gældende)" in tekst(foerste)
+    return maal(foerste, sti)[:1] == [sted(bygget(), id)] or any(m.endswith(f"#{id}") for m in maal(foerste, sti)[:1])
+
+
+@cache
+def aendret() -> tuple[Path, list[str]]:
+    """Grupper på 50, 51, 500 og 501 rækker og de kanter, fixturen ikke har."""
+    nye = []
+
+    def ret(data: Path) -> None:
+        nye.extend(tilfoej_dokumenter(data, SKABELON, 501))
+        skabelon = next(k for k in laes_linjer(data / KANTER) if k["from"] == SKABELON and k["type"] == "hjemmel_for")
+        henvisning = next(k for k in laes_linjer(data / KANTER) if k["type"] == "henviser_til" and k["sikkerhed"] == "verificeret")
+        ekstra = [{**skabelon, "from": lov, "to": id, "kilder": DOKUMENTER[lov]["kilder"]} for antal, lov in UDEN_EGNE_REGLER.items() for id in nye[:antal]]
+        ekstra += [
+            {**skabelon, "from": "lta-1938-247", "to": "lta-1974-252"},
+            {**skabelon, "from": LEJELOVEN, "to": "lta-2017-472", "from_bestemmelse": ["§ 9999, stk. 1", "§ 2"], "kilder": ["https://example.org/tredje-side"]},
+            {**skabelon, "from": "lta-2018-1142", "to": "lta-2017-472", "from_bestemmelse": ["§ 2"], "kilder": [], "sikkerhed": "sandsynlig"},
+            {**henvisning, "from": "lta-2018-1518", "to": "lta-2023-1558"},
+            {**henvisning, "from": "lta-1983-365", "to": "lta-2017-472"},
+        ]
+        with (data / KANTER).open("a", encoding="utf-8") as fh:
+            fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
+        ret_linjer(data / KANTER, lambda k: k.update(kilder=[*k["kilder"], "https://example.org/note"]) if k["metode"] == "fodnote" else None)
+
+    resultat, ud = byg_aendret(ret)
+    if resultat.returncode or "No issues found" not in resultat.stdout + resultat.stderr:
+        raise AssertionError(resultat.stdout + resultat.stderr)
+    return ud, nye
+
+
+class RelationerTest(unittest.TestCase):
+    maxDiff = None
+
+    def raekke(self, ud: Path, sti: str, titel: str, id: str) -> str:
+        fundet = sektion(ud, sti, titel)
+        self.assertIsNotNone(fundet, f"{titel} mangler på {sti}")
+        self.assertEqual(fundet[0], len(raekker(fundet[1])))
+        fundne = [r for r in raekker(fundet[1]) if viser(r, sti, id)]
+        self.assertEqual(len(fundne), 1, f"{id} under {titel} på {sti}")
+        return fundne[0]
+
+    def test_hver_relation_staar_paa_begge_sider_med_maerke_og_kilder(self) -> None:
+        samlet: dict[tuple, list[dict]] = {}
+        for kant in kanter():
+            samlet.setdefault((kant["from"], kant["to"], kant["type"]), []).append(kant)
+        vist = 0
+        for (fra, til, type_), ens in samlet.items():
+            fra_register = [k for k in ens if k["metode"] == "registry"]
+            egne = {k for e in (fra, til) if e in DOKUMENTER for k in (DOKUMENTER[e]["kilder"][0].removesuffix("/xml"),)}
+            kilder = {k.removesuffix("/xml") if "retsinformation.dk" in k else k for kant in ens for k in kant["kilder"]}
+            for egen, anden, titel in ((fra, til, overskrifter(ens[0])[0]), (til, fra, overskrifter(ens[0])[1])):
+                if not (sti := sted(bygget(), egen)) or (type_ == "henviser_til" and egen == til and anden in DOKUMENTER and anden not in GAELDENDE):
+                    continue
+                with self.subTest(side=sti, titel=titel, anden=anden):
+                    raekke = self.raekke(bygget(), sti, titel, anden)
+                    vist += 1
+                    maerke = f"om#{ens[0]['sikkerhed']}"
+                    if fra_register or ens[0]["sikkerhed"] != "verificeret":
+                        self.assertIn(maerke, maal(raekke, sti))
+                    else:
+                        self.assertFalse([m for m in maal(raekke, sti) if m.startswith("om#")])
+                        self.assertIn("En række uden markering er verificeret.", tekst(sektion(bygget(), sti, titel)[1]))
+                    for kilde in kilder if fra_register else kilder - egne:
+                        self.assertIn(kilde, [html.unescape(h) for h in re.findall(r'href="([^"]*)"', raekke)])
+                    if not kilder:
+                        self.assertIn("kilde ikke angivet", tekst(raekke))
+                    elif not fra_register and kilder <= egne:
+                        self.assertIn("En række uden kilde bygger på dokumentets egen side", tekst(sektion(bygget(), sti, titel)[1]))
+        self.assertGreater(vist, len(samlet))
+
+    def test_ophaevet_hjemmel_vises_med_gaeldende_udgave_naar_den_kendes(self) -> None:
+        med_udgave = Counter()
+        for kant in kanter():
+            if kant["type"] != "hjemmel_for" or kant["from"] in GAELDENDE or kant["from"] not in DOKUMENTER or kant["to"] not in GAELDENDE:
+                continue
+            sti, lov = f"dok/{kant['to']}", DOKUMENTER[kant["from"]]
+            raekke = self.raekke(bygget(), sti, "Hjemmel", kant["from"])
+            self.assertIn(lov["identifikatorer"]["lovtidende"], tekst(raekke))
+            udgave = kant.get("gaeldende_version")
+            med_udgave[bool(udgave)] += 1
+            self.assertEqual("gældende udgave:" in tekst(raekke), bool(udgave))
+            if udgave:
+                self.assertIn(f"dok/{udgave}", maal(raekke, sti))
+        self.assertTrue(med_udgave[True] and med_udgave[False])
+
+    def test_relation_i_register_og_katalog_er_en_raekke_med_registerets_maerke(self) -> None:
+        registeret = {(k["from"], k["to"], k["type"]): k for k in kanter() if k["metode"] == "registry" and "domaener" in k}
+        faelles = [
+            (registeret[n], k)
+            for k in laes_linjer(FIXTURE / KANTER)
+            if (n := (k["from"], k["to"], k["type"])) in registeret and k["sikkerhed"] != registeret[n]["sikkerhed"] and k["metode"] != "registry"
+        ]
+        self.assertTrue(faelles)
+        for fra_register, fra_katalog in faelles:
+            sti = sted(bygget(), fra_register["to"])
+            raekke = self.raekke(bygget(), sti, overskrifter(fra_register)[1], fra_register["from"])
+            maerker = [m for m in maal(raekke, sti) if m.startswith("om#")]
+            self.assertEqual(maerker, [f"om#{fra_register['sikkerhed']}"])
+            self.assertNotIn(fra_katalog["sikkerhed"], tekst(raekke))
+            self.assertIn("fra registeret, også ", tekst(raekke))
+
+    def test_ministeriets_side_har_dokumenter_der_kun_har_det_i_feltet(self) -> None:
+        med_kant = {(k["from"], k["to"]) for k in kanter() if k["type"] == "ressortansvar"}
+        uden = [(m, id) for id in sorted(GAELDENDE) if (m := (DOKUMENTER[id].get("ministerium") or {}).get("vaerdi")) in NODER and (m, id) not in med_kant]
+        self.assertTrue(uden)
+        for ministerium, id in uden:
+            with self.subTest(id):
+                self.raekke(bygget(), f"myndigheder/{ministerium}", "Har ressortansvar for", id)
+
+    def test_paragraf_linker_kun_naar_siden_har_ankeret(self) -> None:
+        ankre = set(re.findall(r'\bid="([^"]*)"', side(bygget(), f"dok/{LEJELOVEN}")))
+        for sti, titel, id, paragraf, anker in (
+            ("dok/lta-2022-752", "Hjemmel", LEJELOVEN, "§ 113, stk. 4", "p113-stk4"),
+            (f"dok/{LEJELOVEN}", REGLER, "lta-2022-752", "§ 113, stk. 4 i dette dokument", "p113-stk4"),
+            ("myndigheder/naevn-huslejenaevn", "Behandler klager efter eller over", LEJELOVEN, "§ 123", "p123"),
+        ):
+            raekke = self.raekke(bygget(), sti, titel, id)
+            self.assertIn(paragraf, tekst(raekke))
+            self.assertEqual(f"dok/{LEJELOVEN}#{anker}" in maal(raekke, sti), anker in ankre)
+
+        ud, _ = aendret()
+        raekke = self.raekke(ud, "dok/lta-2017-472", "Hjemmel", LEJELOVEN)
+        self.assertIn("§ 9999, stk. 1", tekst(raekke))
+        self.assertNotIn("p9999", raekke)
+        self.assertEqual(f"dok/{LEJELOVEN}#p2" in maal(raekke, "dok/lta-2017-472"), "p2" in ankre)
+        uden_tekst = self.raekke(ud, "dok/lta-2017-472", "Hjemmel", "lta-2018-1142")
+        self.assertIn("§ 2", tekst(uden_tekst))
+        self.assertNotIn("#p", uden_tekst)
+
+    def test_senere_aendringer_og_dokumentets_status_vises(self) -> None:
+        aendrede = [k for k in kanter() if k.get("senere_aendret_ved")]
+        self.assertEqual({"dokumentstatus" in k for k in aendrede}, {True, False})
+        for kant in aendrede:
+            sti = sted(bygget(), kant["from"])
+            raekke = self.raekke(bygget(), sti, overskrifter(kant)[0], kant["to"])
+            self.assertIn("dokumentet er senere ændret ved", tekst(raekke))
+            for id in kant["senere_aendret_ved"]:
+                self.assertIn(f"dok/{id}", maal(raekke, sti))
+            self.assertEqual("(ikke gældende)" in tekst(raekke), "dokumentstatus" in kant)
+
+    def test_kilde_paa_en_tredje_side_er_et_synligt_link(self) -> None:
+        ud, _ = aendret()
+        for sti, titel, id, kilde in (
+            ("dok/lta-2017-472", "Hjemmel", LEJELOVEN, "https://example.org/tredje-side"),
+            (f"dok/{LEJELOVEN}", REGLER, "lta-2017-472", "https://example.org/tredje-side"),
+            ("dok/lta-2015-1369", "Gennemfører EU-ret", "eu-dir-2004-42", "https://example.org/note"),
+        ):
+            raekke = self.raekke(ud, sti, titel, id)
+            self.assertRegex(raekke, rf'<a href="{re.escape(kilde)}">example\.org</a>')
+        self.assertIn("kilde ikke angivet", tekst(self.raekke(ud, "dok/lta-2017-472", "Hjemmel", "lta-2018-1142")))
+
+    def test_gaeldende_staar_foerst_selv_om_det_er_aeldre(self) -> None:
+        ud, _ = aendret()
+        sti = "dok/lta-1974-252"
+        foerste, anden = raekker(sektion(ud, sti, "Hjemmel")[1])
+
+        self.assertTrue(viser(foerste, sti, "lta-1938-247"))
+        self.assertIn("(ikke gældende)", tekst(anden))
+
+    def test_kun_henvisninger_fra_dokumenter_der_ikke_gaelder_udelades_og_taelles(self) -> None:
+        ud, _ = aendret()
+        udeladt = "1 henvisning fra dokumenter, der ikke er gældende, er ikke vist."
+        antal, indhold = sektion(ud, "dok/lta-2023-1558", "Henvist til af")
+        self.assertEqual(antal, sektion(bygget(), "dok/lta-2023-1558", "Henvist til af")[0])
+        self.assertIn(udeladt, tekst(indhold))
+        self.assertNotIn("Lov om erhvervsfremme", tekst(indhold))
+
+        antal, indhold = sektion(ud, "dok/lta-2017-472", "Henvist til af")
+        self.assertEqual((antal, tekst(indhold)), (0, udeladt))
+
+    def test_relationerne_er_ikke_i_soegeindekset(self) -> None:
+        for ud in (bygget(), aendret()[0]):
+            for punkt in soegeindeks(ud):
+                self.assertNotRegex(punkt["text"], r"fra registeret, |En række uden|er ikke vist")
+
+    def test_store_grupper_foldes_sammen_over_50_og_deles_efter_aar_over_500(self) -> None:
+        ud, nye = aendret()
+        for antal in (50, 51, 500):
+            sti = f"dok/{UDEN_EGNE_REGLER[antal]}"
+            with self.subTest(antal):
+                fundet, indhold = sektion(ud, sti, REGLER)
+                self.assertEqual(fundet, antal)
+                self.assertEqual({m for r in raekker(indhold) for m in maal(r, sti) if m.startswith("dok/")}, {f"dok/{id}" for id in nye[:antal]})
+                self.assertEqual(re.findall(r"<details\b[^>]*>", indhold), [] if antal == 50 else ['<details class="note">'])
+                self.assertEqual([f.name for f in (ud / "site" / sti).iterdir()], ["index.html"])
+
+        sti = f"dok/{UDEN_EGNE_REGLER[501]}"
+        fundet, indhold = sektion(ud, sti, REGLER)
+        self.assertEqual(fundet, 501)
+        aarssider = maal(indhold, sti)
+        self.assertEqual(sorted(aarssider), [f"{sti}/regler-udstedt-med-hjemmel-i-denne/{aar}" for aar in range(2000, 2010)])
+        fordelt = Counter()
+        for aarsside in aarssider:
+            html_ = artikel(ud, aarsside)
+            self.assertIn(sti, maal(html_, aarsside))
+            self.assertIn("En række uden markering er verificeret. En række uden kilde bygger på", tekst(html_))
+            for raekke in raekker(html_):
+                fordelt.update(m for m in maal(raekke, aarsside) if m.startswith("dok/"))
+                self.assertIn(f"af {aarsside[-4:]}", tekst(raekke))
+        self.assertEqual(fordelt, Counter(f"dok/{id}" for id in nye))
+        self.assertFalse([p["location"] for p in soegeindeks(ud) if p["location"].rstrip("/") in aarssider])
+
+        kontrol = subprocess.run(
+            [sys.executable, str(WEB / "tests/kontrol.py"), str(ud / "site"), str(ud.parent / "data")], check=False, capture_output=True, text=True, timeout=300
+        )
+        self.assertEqual(kontrol.returncode, 0, kontrol.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()
