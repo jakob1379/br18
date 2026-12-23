@@ -1,0 +1,86 @@
+[
+ {
+  "node": "dom-hoejesteret",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Format bekræftet i kopi af højesteretsdom hos advokatfirma; domstol.dk svarede 403."
+ },
+ {
+  "node": "naevn-klagenaevnet-for-udbud",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Formatet var angivet som ikke set; nu vist i to kendelser fra 2026."
+ },
+ {
+  "node": "naevn-konkurrenceankenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Versaler rettet (VFL, ikke VfL); citeret fra to kendelser."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side; sgavmst.dk og borger.dk omtaler kun kommissionen (sgavmst.dk giver sekretariatsadresse). Søgt på nettet."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: intet nummersystem vist på sgavmst.dk, borger.dk, i kendelsen fra 1990 eller MRF 2025.120."
+ },
+ {
+  "node": "lov-retsplejeloven",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi, nu citeret fra gældende LBK 1330/2026."
+ },
+ {
+  "node": "naevn-fredningsnaevn",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'; nævnenes fælles side er fredningsnaevn.dk."
+ },
+ {
+  "node": "naevn-fredningsnaevn",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme format med citat; ældre format og reg.nr. udeladt."
+ },
+ {
+  "node": "org-voldgiftsnaevnet-byggeri",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Hurtig afgørelse er bindende, ikke blandet; sikkerhedsbeslutning og praksisnotater manglede; bindende for skøn og forligsforslag er ukendt."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; beretninger nummereres nr./år."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; beretninger og notater."
+ }
+]

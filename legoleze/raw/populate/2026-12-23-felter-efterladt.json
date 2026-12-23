@@ -1,0 +1,408 @@
+[
+ {
+  "node": "bek-biologiske-agenser",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "bek-biologiske-agenser",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "bek-oversvoemmelsesrisiko",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Udstedt af Miljø- og Fødevareministeriet ved Kystdirektoratet. Kommunale dokumenter (Halsnæs 2024) citerer den som grundlag for Kystdirektoratets udpegning af risikoområder, herunder revurderingen i 3. planperiode 2022-2027. Status på Retsinformation pr. 28/10/2026 er ikke set, og ingen ændrings- eller afløsnings-BEK er fundet.",
+  "handling": "fjernet",
+  "grund": "Teksten siger, at status hos Retsinformation ikke er set; konteksten i review-filen viser bekendtgørelsen med status Valid (2026-11-24). Resten er en arbejdsbemærkning om, hvem der citerer den."
+ },
+ {
+  "node": "bek-oversvoemmelsesrisiko",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "bek-oversvoemmelsesrisiko",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "kilde-ast-tilsynsudtalelser",
+  "felt": "url",
+  "noegle": "kilde_note",
+  "vaerdi": "Tidligere angivet URL (https://ast.dk/tilsynet/udtalelser/udtalelsesdatabase) optrådte ikke i noget søgeresultat og er fjernet.",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "url",
+  "noegle": "kilde_note",
+  "vaerdi": "Tidligere angivet URL (https://bygogmiljoe.dk) optrådte ikke i noget søgeresultat og er fjernet.",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "identifikatorer",
+  "noegle": "kilde_note",
+  "vaerdi": "Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Bekendtgør LOV nr. 412 af 04/04/2022 med ændringerne fra LOV nr. 334 af 09/04/2024 (L 105, 2023-24, fremsat 7/2/2024 af transportministeren for at gennemføre AFIR (EU) 2023/1804). Den oprindelige AFI-lov var LOV nr. 1537 af 19/12/2017 (L 27, 2017-18). Efter BEK nr. 787 af 18/06/2025 udøver Færdselsstyrelsen transportministerens beføjelser efter §§ 11, 12, 12 a, 14, 15, 16, 17 og 18. Der er ikke fundet en nyere LBK.",
+  "handling": "felt-saenket",
+  "grund": "Konteksten viser lov nr. 412 af 04/04/2022 og lov nr. 334 af 09/04/2024, men ikke L 105, lov nr. 1537 af 19/12/2017 eller BEK nr. 787 af 18/06/2025."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-afi-loven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Grundlov LOV nr. 401 af 28/04/2014 (L 35, 2013-14), ændret ved § 44 i lov 525/2015 og § 34 i lov 61/2018. Lovguidens indholdsfortegnelse har en ikrafttrædelsesbestemmelse pr. 1/7/2024, så loven er formentlig ændret i 2024 uden genbekendtgørelse (ikke set). Ingen nyere LBK fundet.",
+  "handling": "felt-saenket",
+  "grund": "Konteksten viser lov nr. 401 af 28/04/2014, § 44 i lov nr. 525/2015 og § 34 i lov nr. 61/2018, men ikke L 35 eller den formodede ændring pr. 01/07/2024."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-effektiv-energianvendelse",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 1647 af 30/12/2024 § 31",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/1647"
+   },
+   {
+    "betegnelse": "LOV nr 468 af 14/05/2025 § 28",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/468"
+   },
+   {
+    "betegnelse": "LOV nr 736 af 20/06/2025 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/736"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-effektiv-energianvendelse",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-energinetloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 612 af 11/06/2024 § 35",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/612"
+   },
+   {
+    "betegnelse": "LOV nr 673 af 11/06/2024 § 6",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/673"
+   },
+   {
+    "betegnelse": "LOV nr 258 af 06/03/2025 § 44",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/258"
+   },
+   {
+    "betegnelse": "LOV nr 341 af 03/04/2025 § 2",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/341"
+   },
+   {
+    "betegnelse": "LOV nr 468 af 14/05/2025 § 29",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/468"
+   },
+   {
+    "betegnelse": "LOV nr 1768 af 29/12/2025 § 2",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1768"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-energinetloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-havmiljoeloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 463 af 15/05/2017 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2017/463"
+   },
+   {
+    "betegnelse": "LOV nr 322 af 02/04/2024 § 4",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/322"
+   },
+   {
+    "betegnelse": "LOV nr 267 af 11/03/2025",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/267"
+   },
+   {
+    "betegnelse": "LOV nr 560 af 27/05/2025 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/560"
+   },
+   {
+    "betegnelse": "LOV nr 561 af 27/05/2025 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/561"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-havmiljoeloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-jagtloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 322 af 02/04/2024 § 12",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/322"
+   },
+   {
+    "betegnelse": "LOV nr 654 af 11/06/2024 § 3",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/654"
+   },
+   {
+    "betegnelse": "LOV nr 263 af 11/02/2026 § 5",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/263"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-jagtloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Afløste LBK nr 1189 af 21/09/2018. Efter konsolideringen ændret ved § 19 i lov nr. 468 af 14/05/2025 og ved lov nr. 560 af 27/05/2025 (iflg. Lovguiden). En nyere LBK efter 2025-ændringerne er ikke set.",
+  "handling": "beholdt",
+  "grund": "Citatet viser, at loven afløste LBK nr. 1189 af 21/09/2018; de to ændringslove står i konteksten og med paragraf i senere_aendringer, som værktøjet har læst hos Retsinformation."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 468 af 14/05/2025 § 19",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/468"
+   },
+   {
+    "betegnelse": "LOV nr 560 af 27/05/2025 § 9",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/560"
+   },
+   {
+    "betegnelse": "LOV nr 1299 af 15/12/2026 § 2",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1299"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-kontinentalsokkelloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-ve-loven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 1705 af 23/12/2016 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2016/1705"
+   },
+   {
+    "betegnelse": "LOV nr 328 af 28/03/2023",
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/328"
+   },
+   {
+    "betegnelse": "LOV nr 1676 af 30/12/2024 § 2",
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/1676"
+   },
+   {
+    "betegnelse": "LOV nr 468 af 14/05/2025 § 21",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/468"
+   },
+   {
+    "betegnelse": "LOV nr 499 af 20/05/2025 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/499"
+   },
+   {
+    "betegnelse": "LOV nr 505 af 20/05/2025",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/505"
+   },
+   {
+    "betegnelse": "LOV nr 560 af 27/05/2025 § 5",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/560"
+   },
+   {
+    "betegnelse": "LOV nr 1640 af 16/12/2025",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1640"
+   },
+   {
+    "betegnelse": "LOV nr 866 af 07/10/2026 § 2",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/866"
+   },
+   {
+    "betegnelse": "LOV nr 1298 af 15/12/2026 § 1",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1298"
+   }
+  ],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "lov-ve-loven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne henvisninger."
+ },
+ {
+  "node": "naevn-ankenaevnet-paa-energiomraadet",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Engelsk navn i EU's ADR-liste: 'Appeals Board for the Energy Sector'. krak.dk-id 67112813 er Kraks interne firma-id.",
+  "handling": "fjernet",
+  "grund": "Arbejdsbemærkning: et engelsk navn og et tal, som teksten selv kalder Kraks interne firma-id; ingen af dem er nævnets identifikator."
+ },
+ {
+  "node": "org-molio",
+  "felt": "url",
+  "noegle": "kilde_note",
+  "vaerdi": "Ingen kanonisk URL fundet; de angivne kilder omtaler noden, men er ikke dens kanoniske side.",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "plan-risikobaseret-dimensionering",
+  "felt": "dokumenttyper",
+  "noegle": "kilde_note",
+  "vaerdi": "Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "identifikatorer",
+  "noegle": "kilde_note",
+  "vaerdi": "Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "identifikatorer",
+  "noegle": "andet",
+  "vaerdi": "Sandsynligvis identisk med VEJ nr. 9094 af 21/02/2024, vejledning om miljøvurdering af planer og programmer (Miljø- og Ligestillingsministeriet), der står som gældende på Retsinformation (udskrift 28/12/2025; retsinformation api/pdf/241446). Sidestykke: VEJ nr. 9093 af 21/02/2024 om konkrete projekter. At mim.dk-PDF'en er samme dokument, er ikke bekræftet.",
+  "handling": "fjernet",
+  "grund": "Gammel formodning om, at vejledningen er VEJ nr. 9094 af 21/02/2024; det er nu feltets citerede værdi."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "url",
+  "noegle": "kilde_note",
+  "vaerdi": "Forsiden optrådte ikke selv i søgeresultaterne; undersider gjorde. Domænet er blokeret i sessionen.",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilden eller adressen manglede eller var fjernet; feltet er nu belagt med et citat."
+ }
+]

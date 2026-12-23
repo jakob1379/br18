@@ -1,0 +1,158 @@
+[
+ {
+  "hvor": "rettelse org-sund-og-baelt-holding.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-bus-tog-og-metro.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://abtm.dk/afgorelse/26-0069",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-bus-tog-og-metro.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://abtm.dk/om-os",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-banedanmark.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.bane.dk/Leverandoer/Adgang/Det-elektriske-anlaeg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-banedanmark.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/855",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler/Orientering-om-BN_systemet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bane.dk/Jernbanevirksomhed/Sikkerhed/Trafikale-regler",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-havarikommissionen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://havarikommissionen.dk/undersoegelsesresultater/soeg-i-jernbane",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-havarikommissionen.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://havarikommissionen.dk/jernbane/undersoegelsesresultater",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-trafikstyrelsen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9427",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

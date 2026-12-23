@@ -1,0 +1,138 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-ankenaevn-atp",
+   "felt": "url",
+   "vaerdi": "https://atp-anke.dk/",
+   "belaeg": [
+    {
+     "url": "https://atp-anke.dk/",
+     "citat": "Ankenævn for ATP mm. Holmens Kanal 20 1060 København K"
+    },
+    {
+     "url": "https://atp-anke.dk/om-ankenaevnet-for-atp-mm",
+     "citat": "Ankenævnet er nedsat i henhold til ATP-lovens § 28 med henblik på at behandle klager over afgørelser, som er truffet af ATP"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-atp",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har journalnummer på formen år-løbenummer, fx J. nr. 2025-92.",
+   "belaeg": [
+    {
+     "url": "https://atp-anke.dk/afgoerelser/2026/2025-92-samlever-efter-afdoed-havde-krav-paa-udbetaling-af-engangsbeloeb-fra-atp-da-kravet-til-samliv-i-mindst-2-aar-foer-doedsfaldet-ansaas-for-opfyldt",
+     "citat": "Afgørelse / J. nr. 2025-92 / 26-02-2026"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-atp",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://atp-anke.dk/afgoerelser",
+     "citat": "Her finder du ankenævnets afgørelser."
+    },
+    {
+     "url": "https://atp-anke.dk/beretninger",
+     "citat": "Her finder du ankenævnets årsberetninger."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ligebehandlingsnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har journalnummer (fx J.nr. 26-71233) og findes på Retsinformation med KEN-nummer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9954",
+     "citat": "J.nr. 26-71233 En kvinde (klager) anmodede om genoptagelse af sin sag"
+    },
+    {
+     "url": "https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet",
+     "citat": "Søg tekst, journalnr., emneord, KEN nr."
+    }
+   ]
+  },
+  {
+   "id": "naevn-tvistighedsnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Kendelser betegnes med sagsnummer på formen løbenummer.år, fx sag 36.2025.",
+   "belaeg": [
+    {
+     "url": "https://tvist.naevneneshus.dk/media/documents/Kendelse_cw97B4O.pdf",
+     "citat": "Afsagt af Tvistighedsnævnet den 15. januar 2026 i sag 36.2025"
+    }
+   ]
+  },
+  {
+   "id": "org-arbejdsmarkedets-erhvervssikring",
+   "felt": "hjemmel",
+   "tekst": "Lov om den selvejende institution Arbejdsmarkedets Erhvervssikring § 1, stk. 1: AES oprettes som selvejende institution; § 2: varetager opgaver efter denne lov og bl.a. lov om arbejdsskadesikring.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Bekendtgørelse af lov om den selvejende institution Arbejdsmarkedets Erhvervssikring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Med denne lov oprettes Arbejdsmarkedets Erhvervssikring som en selvejende institution."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/668",
+     "citat": "Arbejdsmarkedets Erhvervssikring varetager de opgaver, der tillægges Arbejdsmarkedets Erhvervssikring i henhold til denne lov og til følgende love: 1) Lov om arbejdsskadesikring."
+    }
+   ]
+  },
+  {
+   "id": "org-atp",
+   "felt": "hjemmel",
+   "tekst": "ATP-loven § 1, stk. 1-2: ATP oprettes for at udbetale tillægspension og kan varetage administration af ordninger og opgaver henlagt ved anden lov; § 20, stk. 2: beskæftigelsesministeren fastsætter vedtægterne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Bekendtgørelse af lov om Arbejdsmarkedets Tillægspension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Med det formål at udbetale lønmodtagere m.fl. tillægspension i overensstemmelse med denne lov oprettes Arbejdsmarkedets Tillægspension."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Arbejdsmarkedets Tillægspension kan derudover varetage administration af ordninger og opgaver henlagt ved anden lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Beskæftigelsesministeren fastsætter vedtægterne for Arbejdsmarkedets Tillægspension."
+    }
+   ]
+  },
+  {
+   "id": "org-a-kasser",
+   "felt": "identifikatorer",
+   "andet": "STAR betegner a-kasserne med D-koder, fx Akademikernes A-kasse (D86).",
+   "belaeg": [
+    {
+     "url": "https://www.star.dk/media/t40dk5lb/januar-2026-a-kassernes-afregning-af-medlemsbidrag.pdf",
+     "citat": "fusioneret og videreført under navnet Akademikernes A-kasse (D86)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se statusfilen. atp-anke.dk er ankenævnets egen side (noden siger, at ingen findes)."
+}

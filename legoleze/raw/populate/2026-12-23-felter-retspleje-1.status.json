@@ -1,0 +1,100 @@
+[
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme adresse, nu citeret fra siden selv. Årssiderne viste ingen afgørelser i hentet HTML."
+ },
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem vist på afgørelsessider, praksissamlingens emneside, beretning 2025 (mønstersøgning) eller BEK 1630/2024; én websøgning uden officielt eksempel."
+ },
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som 'ikke undersøgt'; nu §§ 147 c, stk. 11, og 145 a."
+ },
+ {
+  "node": "kilde-indsamlingsnaevnets-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer fremgår af afgørelse på Retsinformation."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; ingen anden officiel side for klageretten fundet (én websøgning gav kun PDF-afgørelser)."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; afgørelses-PDF'er kunne ikke læses, så nummerformatet kan ikke citeres."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; websøgebudget opbrugt; ingen anden officiel side fundet."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; domsdatabasen.dk giver ingen tekst uden JavaScript."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, forkortet; kilden LBK 1298/2025 er historisk, nu LBK 1330/2026."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; tinglysning.dk viser ingen tekst uden JavaScript og nævner ikke retten."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "domstol.dk gav 403 på forsider og sitemap; domsdatabasen.dk giver ingen tekst uden JavaScript."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; kilden LBK 1298/2025 er historisk, nu LBK 1330/2026."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem vist på nævnets sider, beretning 2025 (mønstersøgning) eller BEK 1630/2024."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til oprettelsesbestemmelsen; kilden nu gældende LBK 1330/2026."
+ }
+]

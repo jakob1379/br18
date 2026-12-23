@@ -1,0 +1,149 @@
+[
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; arkivets afgørelser har sagsnummer."
+ },
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen bestemmelse om arkivet fundet på arkivsiden eller ved søgning i klage- og erstatningsloven."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer står på afgørelsessiden."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; lovens § 17 og BEK 1109/2015."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; udvalgte afgørelser."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden svarer 404 pr. 23/12/2026; ingen erstatningsside i sitemap og intet fundet ved søgning."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; sagsnummer står på afgørelsessiden."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Klage- og erstatningsloven og BEK 1109/2015 gav ingen bestemmelse om styrelsens offentliggørelse; BEK 1109 gælder kun Disciplinærnævnet."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; udvalgte afgørelser."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: publikationssiden viser kun titler med type og år, intet nummersystem."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen samlet hjemmel; loven pålægger enkelte nævn årsberetninger, ikke styrelsens publikationssamling."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; typerne står på siden."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; rapporterne har Sagsnr."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; § 213 b og BEK 1057/2026, der har afløst BEK 519/2025."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; tilsynsrapporter."
+ },
+ {
+  "node": "naevn-abortankenaevnet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; resuméer har sagsnummer."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var \"ikke fundet\"; nævnets side ligger på stpk.dk."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets side på stpk.dk viser intet nummersystem, og sitemap har ingen afgørelser fra nævnet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; nævnet træffer afgørelser, der ikke kan indbringes administrativt."
+ }
+]

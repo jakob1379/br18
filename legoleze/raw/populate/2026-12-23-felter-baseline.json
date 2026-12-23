@@ -1,0 +1,237 @@
+{
+ "omraade": "baseline",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "min-forskning-uddannelse-og-digitalisering",
+   "felt": "url",
+   "vaerdi": "https://fudm.dk/",
+   "belaeg": [
+    {
+     "url": "https://fudm.dk/",
+     "citat": "Forside — Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+    }
+   ]
+  },
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 43725874; EAN 5798000984004. Journalnumre har formen 'j.nr. ÅÅÅÅ-NNNNN', fx 2025-10585.",
+   "belaeg": [
+    {
+     "url": "https://www.oim.dk/",
+     "citat": "Mail oem@oem.dk CVR: 43725874 EAN: 5798000984004"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+     "citat": "Økonomi- og Indenrigsmin., j.nr. 2025-10585"
+    }
+   ]
+  },
+  {
+   "id": "min-oekonomi-og-indenrigs",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "Økonomisk Redegørelse (publikation)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/948",
+     "citat": "Økonomi- og Indenrigsministeriet Bekendtgørelse om momsrefusionsordning for kommuner og regioner"
+    },
+    {
+     "url": "https://www.oim.dk/ministeriet",
+     "citat": "Ministeriet varetager overvågning og vurdering af dansk økonomi og udgiver Økonomisk Redegørelse"
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 12 18 86 68; EAN-nr. 5798000362055. Journalnumre har formen 'j.nr. ÅÅÅÅ-NNNN', fx 2026-3277.",
+   "belaeg": [
+    {
+     "url": "https://www.skim.dk/ministeriet/kontakt-ministeriet",
+     "citat": "CVR: 12 18 86 68 EAN-nr. 5798000362055"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9898",
+     "citat": "Sundheds- og Kirkemin., j.nr. 2026-3277"
+    }
+   ]
+  },
+  {
+   "id": "min-sundhed-og-kirke",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "cirkulære",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "cirkulæreskrivelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "publikation",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1013",
+     "citat": "Sundheds- og Kirkeministeriet Bekendtgørelse om patient- og pårørendeudvalg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9898",
+     "citat": "Sundheds- og Kirkeministeriet Cirkulære om ændring af cirkulære om fællesinstruks for folkekirkens konsulenter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10265",
+     "citat": "Cirkulæreskrivelse om regulering for 2027 af godtgørelse til forældre, der har mistet et barn"
+    },
+    {
+     "url": "https://www.skim.dk/publikationer",
+     "citat": "Gå til publikationer for sundhedsområdet Gå til publikationer for indenrigsområdet Seneste publikationer på sundhedsområdet"
+    }
+   ]
+  },
+  {
+   "id": "min-udenrigs",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "rejsevejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1225",
+     "citat": "Udenrigsministeriet Bekendtgørelse om betaling for tjenestehandlinger i udenrigstjenesten"
+    },
+    {
+     "url": "https://um.dk/",
+     "citat": "Find Udenrigsministeriets rejsevejledning for dit rejsemål"
+    }
+   ]
+  },
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 36 97 71 91; EAN-nr. 5798 000080188 (UIM Drift) og 5798 000080195 (UIM Tilskud/Puljer). Journalnumre har formen 'j.nr. ÅÅÅÅ-NNN', fx 2026-257.",
+   "belaeg": [
+    {
+     "url": "https://uim.dk/kontakt/",
+     "citat": "CVR-nr.: 36 97 71 91 EAN-nr.: 5798 000080188 (UIM Drift) og 5798 000080195 (UIM Tilskud/Puljer)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/888",
+     "citat": "Udlændinge- og Integrationsmin., j.nr. 2026-257"
+    }
+   ]
+  },
+  {
+   "id": "min-udlaendinge-og-integration",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "lovforslag",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "publikation (rapport, notat)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/888",
+     "citat": "Udlændinge- og Integrationsministeriet Bekendtgørelse om elektronisk kontrol (GPS-fodlænke)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9586",
+     "citat": "Udlændinge- og Integrationsministeriet Vejledning om anvendelse af national lovgivning og EU’s pagt om migration og asyl"
+    },
+    {
+     "url": "https://uim.dk/",
+     "citat": "Lovforslag og bekendtgørelser i høring"
+    },
+    {
+     "url": "https://uim.dk/publikationer/",
+     "citat": "Find alt fra rapporter til notater"
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-samfundssikkerhed",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "påbud til teleudbydere",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "trusselsvurdering",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1069",
+     "citat": "Styrelsen for Samfundssikkerhed kan påbyde væsentlige og vigtige teleudbydere skriftligt at afgive oplysninger"
+    },
+    {
+     "url": "https://samsik.dk/publikationer/",
+     "citat": "Styrelsen for Samfundssikkerhed har udarbejdet en vejledning, der skal hjælpe de kritiske enheder med at efterleve dette krav"
+    },
+    {
+     "url": "https://samsik.dk/publikationer/",
+     "citat": "Det vurderer SAMSIK i den nyeste vurdering af cybertruslen mod Danmark"
+    },
+    {
+     "url": "https://samsik.dk/om-os/",
+     "citat": "Mål- og resultatplan for Styrelsen for Samfundssikkerhed 2025 (pdf) Årsrapport 2025 (pdf)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "oem.dk videresender nu til www.oim.dk; ufm.dk videresender til fudm.dk."
+}

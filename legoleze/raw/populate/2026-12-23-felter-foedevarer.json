@@ -1,0 +1,172 @@
+{
+ "omraade": "foedevarer",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-findsmiley",
+   "felt": "identifikatorer",
+   "andet": "Smileydatafilen (XML) opregner virksomhederne med et nummer og en adresse på formen findsmiley.dk/<nummer>, fx nummer 19677 med adressen https://findsmiley.dk/19677.",
+   "belaeg": [
+    {
+     "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+     "citat": "19677 35954716 1003224783 Slagtere og slagterafdelinger DD.47.22.00 Specialforretning - Slagter m.v."
+    },
+    {
+     "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+     "citat": "05/16/2024 https://findsmiley.dk/19677 0 19692 27763227"
+    }
+   ]
+  },
+  {
+   "id": "kilde-foedevarestyrelsen-lovstof",
+   "felt": "identifikatorer",
+   "andet": "Vejledningerne har et nummer i Retsinformation, fx Fodervejledningen: nr. 9006.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger/fodervejledningen",
+     "citat": "(Fodervejledningen) er senest opdateret den 10. januar 2023. Vejledningen har nummer 9006 i Retsinformation."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-dyreetiske-raad",
+   "felt": "url",
+   "vaerdi": "https://www.detdyreetiskeraad.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.detdyreetiskeraad.dk/om-raadet",
+     "citat": "Det Dyreetiske Råd er nedsat i medfør af dyrevelfærdslovens § 38"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-dyreetiske-raad",
+   "felt": "identifikatorer",
+   "andet": "Forretningsorden: BEK nr. 1260 af 16/11/2015, udstedt i medfør af § 25, stk. 6, i dyreværnsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1260",
+     "citat": "Bekendtgørelse om forretningsorden for Det Dyreetiske Råd I medfør af § 25, stk. 6, i dyreværnsloven, jf. lovbekendtgørelse nr. 1150 af 12. september 2015, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1260",
+     "citat": "Bekendtgørelse om forretningsorden for Det Dyreetiske Råd 2015 2015-11-16 2015-11-19 2025-07-08 Valid 1260 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-veterinaere-sundhedsraad",
+   "felt": "url",
+   "vaerdi": "https://www.detvetsund.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.detvetsund.dk/",
+     "citat": "Det Veterinære Sundhedsråd afgiver udtalelser om veterinære spørgsmål på begæring af en offentlig myndighed eller af parter i en straffesag."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-veterinaere-sundhedsraad",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udtalelse",
+     "bindende": "vejledende",
+     "note": "veterinærfaglige udtalelser; ikke afgørelser og kan ikke påklages; også til politi og anklagemyndighed i straffesager"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.detvetsund.dk/vejledninger/klagevejledning",
+     "citat": "Rådets veterinærfaglige udtalelser er ikke afgørelser, og de kan derfor ikke påklages."
+    },
+    {
+     "url": "https://www.detvetsund.dk/om-raadet/raadets-historie",
+     "citat": "Det Veterinære Sundhedsråd skulle fortsat varetage sine opgaver som et uafhængigt rådgivende organ for domstole og offentlige myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1711",
+     "citat": "Rådet afgiver på anmodning fra politi og anklagemyndighed udtalelser om konkrete veterinærfaglige spørgsmål i straffesager."
+    }
+   ]
+  },
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Styrelsens vejledninger bærer et journalnummer, fx Fødevarestyrelsen, j.nr. 2025-01019 (Vejledning om fødevarehygiejne).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9700",
+     "citat": "Fødevarestyrelsen, j.nr. 2025-01019 Ministeriet for Fødevarer, Landbrug og Fiskeri Fødevarestyrelsen Vejledning om fødevarehygiejne"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-dyreforsoegstilsynet",
+   "felt": "url",
+   "vaerdi": "https://www.dyreforsoegstilsynet.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/",
+     "citat": "Dyreforsøgstilsynet behandler ansøgninger om dyreforsøg og foretager inspektioner af alle dyreforsøgsfaciliteter i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-dyreforsoegstilsynet",
+   "felt": "hjemmel",
+   "tekst": "Dyreforsøgslovens (LBK nr. 63 af 19/01/2024) § 10, stk. 1: Dyreforsøgstilsynet ledes af Rådet for Dyreforsøg; § 1, stk. 1: dyreforsøg må kun ske med tilladelse fra Dyreforsøgstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "Bekendtgørelse af lov om dyreforsøg 2024 2024-01-19 2024-01-23 2026-12-19 Valid 63 Dyreforsøgsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "Dyreforsøgstilsynet ledes af Rådet for Dyreforsøg, der består af en formand, der skal være dommer, og 10 andre medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "og levende blæksprutter til dyreforsøg må kun ske med tilladelse fra Dyreforsøgstilsynet."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-dyreforsoegstilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilladelse",
+     "bindende": "bindende",
+     "note": "tilladelse til dyreforsøg og godkendelse af virksomheder; tilsidesættelse af vilkår straffes"
+    },
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "gives af Rådet for Dyreforsøg efter § 12"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "og levende blæksprutter til dyreforsøg må kun ske med tilladelse fra Dyreforsøgstilsynet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "Rådet kan give påbud om forsøgenes udførelse, dyrenes anvendelse, opstaldning og pasning og forsøgslokalernes indretning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "2) tilsidesætter vilkår for en tilladelse, eller 3) tilsidesætter et påbud efter § 12."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/63",
+     "citat": "Godkendelse efter stk. 1 gives, hvis virksomheden eller institutionen opfylder kravene i denne lov"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se statusfilen. Dyrevelfærdsloven m.v.: gebyrbekendtgørelse BEK 1422 af 03/12/2026 (dyreforsøg) træder i kraft 1/1/2027."
+}

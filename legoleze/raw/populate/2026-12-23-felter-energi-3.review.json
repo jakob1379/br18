@@ -1,0 +1,176 @@
+[
+ {
+  "hvor": "rettelse org-energimaerkningsfirmaer.hjemmel",
+  "paastand": "org-energimaerkningsfirmaer: hjemmel = {\"tekst\": \"Lov om fremme af energibesparelser i bygninger (LBK nr. 1253 af 22/10/2025) § 24 om certificeringsordninger og BEK nr. 549 af 15/05/2023 om energimærkning af bygninger § 21: certificerede energimærkningsfirmaer kan udføre energimærkning.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+    "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger",
+    "genfundet": true,
+    "kontekst": "LBK H#LOKDOK03 A A20250125329 DB001244 251940 Bekendtgørelse af lov om fremme af energibesparelser i bygninger 2025 2025-10-22 2025-10-31 2026-12-19 Valid 1253 Lovtidende A 2025-10-31 32018L2001 32023L1791 32005L0036 32010L0031 Nej Iben Møller Søndergård Sarah Videbæk Hundebøl Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2024-11230 Klima-, Energi- og Forsyningsministeriet Energ"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+    "citat": "kan fastsætte regler om registrerings-, godkendelses- eller beskikkelsesordninger eller ordninger for akkreditering eller akkrediteret certificering for 1) virksomheder eller personer, der er berettigede til at udarbejde energimærkninger",
+    "genfundet": true,
+    "kontekst": " § 21, stk. 4, som ændret ved lov nr. 389 af 2. maj 2012, at disse regler også gælder for bygninger, som det offentlige bruger/lejer. Kapitel 9 Godkendelse m.v. af energikonsulenter, tekniske eller uvildige eksperter og virksomheder, der beskæftiger dem § 24. Klima-, energi- og forsyningsministeren kan fastsætte regler om registrerings-, godkendelses- eller beskikkelsesordninger eller ordninger for akkreditering eller akkrediteret certificering for 1) virksomheder eller personer, der er berettigede til at udarbejde energimærkninger i medfør af denne lov eller regler udstedt i medfør heraf, 2) tekniske eksperter, der udfører kontrol, eftersyn og vedligeholdelse af tekniske anlæg efter reglerne i kapitel 7, samt virksomheder, der beskæftiger sådanne tekniske eksperter. Stk. 2. Klima-, energi- og forsyningsministeren kan i forbi",
+    "paragraf": "§ 24"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "citat": "Bekendtgørelse om energimærkning af bygninger",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20230054905 DB000686 237232 Bekendtgørelse om energimærkning af bygninger 2023 2023-05-15 2023-05-24 2025-11-01 Valid 549 Lovtidende A 2023-05-24 32005L0036 32006L0123 32010L0031 32012L0027 32017R1369 A20140043329 2014-04-22 Bekendtgørelse af forvaltningsloven A20250125329 2025-10-22 Bekendtgørelse af lov om fremme af energibesparelser i bygninger Energimærkning Nej Stin"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "citat": "Virksomheder, der er certificeret som energimærkningsfirma af et certificerende organ, jf. § 28, kan udføre energimærkning af bygninger efter denne bekendtgørelse.",
+    "genfundet": true,
+    "kontekst": "m skal energimærkes efter § 18, skal efter anmodning levere den fornødne dokumentation for skjulte konstruktioner og tekniske anlæg til det certificerede energimærkningsfirma, der har indgået aftale med ejeren om udarbejdelse af energimærkningen. Kapitel 6 Certificerede energimærkningsfirmaer § 21. Virksomheder, der er certificeret som energimærkningsfirma af et certificerende organ, jf. § 28, kan udføre energimærkning af bygninger efter denne bekendtgørelse. Stk. 2. Certificering af energimærkningsfirmaer skal ske i henhold til \"DS/EN ISO 9001 om kvalitetsstyringssystemer - systemkrav\" og Supplerende krav til virksomheder, der udfører energimærkning, jf. bilag 1. ISO standard \"DS/EN ISO 9001\" kundgøres ikke i Lovtidende, men kundgøres ved, at de pågæl",
+    "paragraf": "§ 21"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-energimaerkningsfirmaer.dokumenttyper",
+  "paastand": "org-energimaerkningsfirmaer: dokumenttyper = {\"liste\": [{\"type\": \"energimærkning (energimærkningsrapport)\", \"bindende\": \"ukendt\"}, {\"type\": \"afgørelse af klage over energimærkning\", \"bindende\": \"ukendt\", \"note\": \"kan påklages til Energistyrelsen inden 4 uger (BEK 549/2023 § 38, stk. 4)\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "citat": "Det certificerede energimærkningsfirma er ansvarligt for udarbejdelse og indberetning af energimærkningen.",
+    "genfundet": true,
+    "kontekst": "nvendelseskode. Det er endvidere et krav, at enhederne anvendes til udlejning, jf. § 7 i lov om fremme af energibesparelser i bygninger, har samme ejer, samme opvarmningsform og ensartet klimaskærm. § 7. Energimærkning af bygninger udføres af certificerede energimærkningsfirmaer, jf. dog kapitel 9. Det certificerede energimærkningsfirma er ansvarligt for udarbejdelse og indberetning af energimærkningen. § 8. Det certificerede energimærkningsfirma skal udarbejde energimærkningen i overensstemmelse med de retningslinjer, som er fastsat i medfør af §§ 11 og 12 og på grundlag af en bygningsgennemgang, jf. dog stk. 2. Stk. 2. Enfamiliehuse (110, 120, 130, 131 og 132), hvor færdigmelding af byggeriet e",
+    "paragraf": "§ 7"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "citat": "Energistyrelsen derefter har sendt energimærkningsrapporten med energimærkningsnummer til det certificerede energimærkningsfirma",
+    "genfundet": true,
+    "kontekst": "rkningsfirma skal i elektronisk form indberette de oplysninger, der indgår i en energimærkning til Energistyrelsen. Stk. 3. En energimærkning får gyldighed, når det certificerede energimærkningsfirma efter stk. 2 har indberettet de oplysninger, der indgår i energimærkningen, til Energistyrelsen, og Energistyrelsen derefter har sendt energimærkningsrapporten med energimærkningsnummer til det certificerede energimærkningsfirma. Energistyrelsen kan afvise indberetningen og afslå tildeling af et energimærkningsnummer, hvis energimærkningen ikke opfylder Energistyrelsens retningslinjer, jf. §§ 11 og 12. Stk. 4. Det certificerede energimærkningsfirma skal opbevare dokumentation for den gennemførte energimærkning i energimærk",
+    "paragraf": "§ 9"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "citat": "Inden 4 uger efter at det certificerede energimærkningsfirma har meddelt sin afgørelse af en klage, jf. stk. 3, kan denne afgørelse påklages til Energistyrelsen",
+    "genfundet": true,
+    "kontekst": " Stk. 2. Klage over forhold omfattet af stk. 1 kan indgives på et skema, som udarbejdes af Energistyrelsen. Stk. 3. Det certificerede energimærkningsfirma behandler klagen og meddeler skriftligt sin afgørelse af klagen efter Energistyrelsens retningslinjer, jf. § 21, stk. 2 og § 22, stk. 2. Stk. 4. Inden 4 uger efter at det certificerede energimærkningsfirma har meddelt sin afgørelse af en klage, jf. stk. 3, kan denne afgørelse påklages til Energistyrelsen, der behandler og afgør klagen. § 39. Klager over faglige og kvalitetsmæssige forhold vedrørende energimærkninger og andre ydelser udført af uvildige eksperter omfattet af kapitel 9 behandles af Energistyrelsen. Klagen skal være modtaget i Energistyrelsen senest 1 år efter indberetningen af energim",
+    "paragraf": "§ 38"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ladepunktsoperatoerer.identifikatorer",
+  "paastand": "org-ladepunktsoperatoerer: identifikatorer = {\"andet\": \"Færdselsstyrelsen tildeler operatører en ID-kode (CPO-ID) med 3 tegn efter DK-, fx DK-505.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/erhverv/afir/idro-registrering",
+    "citat": "Ønsket 3-cifret CPO-ID efter DK-",
+    "genfundet": true,
+    "kontekst": "afmelde eller ansøge om ID-kode cvr-nummer * Virksomhedsnavn Kontaktperson * Til spørgsmål under Færdselsstyrelsens behandling af din ansøgning om unik ID-kode, angiv gerne kontakt til den specifikke medarbejder, vi skal kontakte omkring ID-koden. E-mail * Vej og nummer * Post-nr. og by * (Valgfri) Ønsket 3-cifret CPO-ID efter DK- Ved at søge blandt tildelte ID-koder, kan du se, om din ønskede ID-kode er ledig. Tildeling af ID-koden forudsætter, at ID-koden er ledig. I det tilfælde hvor ID-koden er optaget, tildeler Færdselsstyrelsen en anden ID-kode. Færdselsstyrelsen gør opmærksom på, at tildelte ID-koder ikke kan ændres,"
+   },
+   {
+    "url": "https://www.fstyr.dk/erhverv/afir/idro-registrering",
+    "citat": "Tildelte ID-koder Nedenfor kan du se allerede registrerede ID-koder, og herudfra se, om din ønskede kode er ledig. cvr/company number Virksomhed/Company CPO-ID MSP-ID 46268008 50five Denmark ApS DK-505 DK-505",
+    "genfundet": true,
+    "kontekst": "n en anden ID-kode. Færdselsstyrelsen gør opmærksom på, at tildelte ID-koder ikke kan ændres, medmindre der foreligger særlige omstændigheder, der taler herfor. (Valgfri) Ønsket 3-cifret MSP-ID efter DK- Angiv ønsket ID-kode, hvis du er mobilitetstjenesteudbyder Indsend Felter med (*) skal udfyldes Tildelte ID-koder Nedenfor kan du se allerede registrerede ID-koder, og herudfra se, om din ønskede kode er ledig. cvr/company number Virksomhed/Company CPO-ID MSP-ID 46268008 50five Denmark ApS DK-505 DK-505 89847710 AG ELECTRIC A/S DK-340 DK-340 40068562 Allego Denmark ApS DK-ALL 43542338 AmpGo ApS DK-AMP 19055108 APCOA PARKING Danmark A/S DK-APC 42048054 Base2Charge ApS DK-B2C DK-B2C 41896175 Bilkraft ApS c/o Eviny DK-EVI 40547746 Bolt Rides DK ApS DK-BLT DK-BLT 28142412 CIRCLE K Danmark A/S DK-CKE 3"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ladepunktsoperatoerer.hjemmel",
+  "paastand": "org-ladepunktsoperatoerer: hjemmel = {\"tekst\": \"Reguleret af forordning (EU) 2023/1804 (AFI-forordningen) og lov om infrastruktur for alternative drivmidler til transport (LBK nr. 1043 af 17/09/2024), jf. § 1 a og § 18.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "citat": "Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport",
+    "genfundet": true,
+    "kontekst": "LBK H#LOKDOK03 A A20240104329 DG000925 244959 Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport 2024 2024-09-17 2024-09-19 2026-12-04 Valid 1043 Lovtidende A 2024-09-19 32023R1804 Nej Thomas Danielsen Mette Langhoff Transportministeriet Transportmin., j.nr. 2024-3432 By-, Land- og Transportministeriet Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport 1) I loven e"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "citat": "Loven supplerer Europa-Parlamentets og Rådets forordning (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler",
+    "genfundet": true,
+    "kontekst": "depunkter til elektriske køretøjer. 2) Tankstationer til køretøjer og fartøjer. 3) Strømforsyning fra land til fartøjer. 4) Køretøjsmanualer, der knytter sig til køretøjer, der er bragt i omsætning første gang før den 13. april 2024. Stk. 2. § 12, stk. 3, finder anvendelse for bilimportører. § 1 a. Loven supplerer Europa-Parlamentets og Rådets forordning (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler og om ophævelse af direktiv 2014/94/EU og dertilhørende delegerede retsakter og gennemførelsesretsakter. § 2. I denne lov forstås ved: 1) AFI-forordningen: Europa-Parlamentets og Rådets forordning (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler og om o",
+    "paragraf": "§ 1 a"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+    "citat": "som operatør af offentligt tilgængelige ladepunkter ikke overholder sine forpligtelser i henhold til AFI-forordningens artikel 5, stk. 1, 1.-4. pkt.",
+    "genfundet": true,
+    "kontekst": "ansportministeren kan fastsætte regler om påbud om lovliggørelse ved manglende overholdelse af denne lov, de regler, som er fastsat i medfør heraf, AFI-forordningen og de dertilhørende delegerede retsakter og gennemførelsesretsakter. Kapitel 8 Straffebestemmelser § 18. Med bøde straffes den, der 1) som operatør af offentligt tilgængelige ladepunkter ikke overholder sine forpligtelser i henhold til AFI-forordningens artikel 5, stk. 1, 1.-4. pkt., stk. 2, stk. 3, 1. eller 2. pkt., stk. 4, 1. eller 3.-5. pkt., eller stk. 7, 8 eller 10, 2) som udbyder af mobilitetstjenester til offentligt tilgængelige ladepunkter ikke overholder sine forpligtelser i henhold til AFI-forordningens artikel 5, stk. 5, 3) som ejer af offentligt tilgængelige ladep",
+    "paragraf": "§ 18"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-faerdselsstyrelsen.dokumenttyper",
+  "paastand": "sty-faerdselsstyrelsen: dokumenttyper = {\"liste\": [{\"type\": \"vejledning\", \"bindende\": \"ukendt\"}, {\"type\": \"afgørelse/påbud\", \"bindende\": \"bindende\", \"note\": \"fx påbud efter BEK 990/2025 § 13; klage til transportministeren inden 4 uger (§ 12)\"}, {\"type\": \"bekendtgørelse\", \"bindende\": \"bindende\", \"note\": \"fx BEK nr. 990 af 04/07/2025 om infrastruktur for alternative drivmidler\"}]}",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/publikationer/afir-ocpi-vejledning",
+    "citat": "Vejledning til operatører af ladepunkter 28-08-2025 Denne vejledning indeholder en gennemgang af de bestemmelser for data",
+    "genfundet": true,
+    "kontekst": "annelsessted Taxi-kvalifikationsuddannelsen Varebilsuddannelser Kørelæreruddannelsen Gods- og busuddannelser Syn og kontrol For synsvirksomheder Vejsidesyn Statistik for syn Partikelfiltre til tunge køretøjer Gå til Erhverv Du er her: Forside Publikationer AFIR OCPI vejledning Gå tilbage Vejledning Vejledning til operatører af ladepunkter 28-08-2025 Denne vejledning indeholder en gennemgang af de bestemmelser for data, som ”EUROPA-PARLAMENTETS OG RÅDETS FORORDNING (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler og om ophævelse af direktiv 2014/94/EU” (i det følgende omtalt som AFI-forordningen) fastlægger. Vejledningen henvender sig primært til de relevante aktører "
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+    "citat": "kan styrelsen give ejere og operatører af drivmiddelinfrastruktur, udbydere af mobilitetstjenester, fabrikanter og distributører påbud om lovliggørelse",
+    "genfundet": true,
+    "kontekst": "an bruges ved Færdselsstyrelsens tilsyn efter stk. 1. Klageadgang § 12. Færdselsstyrelsens afgørelser efter denne bekendtgørelse kan påklages til transportministeren. Stk. 2. Klagefristen er 4 uger fra den dag, afgørelsen er meddelt. Påbud § 13. Konstaterer Færdselsstyrelsen et af følgende forhold, kan styrelsen give ejere og operatører af drivmiddelinfrastruktur, udbydere af mobilitetstjenester, fabrikanter og distributører påbud om lovliggørelse: 1) Opsætning af et prissammenligningsskilt er ikke i overensstemmelse med §§ 4 og 5. 2) Indberetning af prisdata er ikke i overensstemmelse med § 7. 3) Betalingsløsning er ikke i overensstemmelse med AFI-forordningens artikel 5, stk. 1. 4) Betalingsinstrument eller betalingstjeneste er ikke i over",
+    "paragraf": "§ 13 / § 17"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+    "citat": "undlader at efterkomme påbud efter § 13",
+    "genfundet": true,
+    "kontekst": "rtræder gennemførelsesforordning om specifikationer og procedurer vedrørende tilgængelighed af og adgang til data artikel 1 og 2 eller artikel 3, stk. 1 og 2, 3) overtræder delegeret retsakt om fælles tekniske krav til en fælles applikationsprogrammeringsgrænseflade artikel 1, stk. 1 og 2, eller 4) undlader at efterkomme påbud efter § 13. Stk. 2. Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel. Ikrafttrædelses- og overgangsbestemmelser samt relaterede straffebestemmelser § 15. Bekendtgørelsen træder i kraft den 8. juli 2025. Stk. 2. Bekendtgørelse nr. 841 af 25. juni 2025 o",
+    "paragraf": "§ 14"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+    "citat": "Færdselsstyrelsen Bekendtgørelse om krav til offentligt tilgængelig infrastruktur for alternative drivmidler m.v.",
+    "genfundet": true,
+    "kontekst": "3 Valid 990 Lovtidende A 2025-07-04 32023R1804 A20240104329 2024-09-17 Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport Nej Jacob Karkov Buch Jeppe Jul Elnegaard Færdselsstyrelsen Transportmin.,\\nFærdselsstyrelsen, j.nr. 2025-1269968 By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om krav til offentligt tilgængelig infrastruktur for alternative drivmidler m.v. I medfør af § 11, § 15, stk. 2, § 16, § 17 og § 18, stk. 2-4, i lov om infrastruktur for alternative drivmidler til transport, jf. lovbekendtgørelse nr. 1043 af 17. september 2024, og § 2, stk. 6, i lov nr. 334 af 9. april 2024 om ændring af lov om infrastruktur for alternative drivmidler til tran"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse tf-energinet-forskrifter.hjemmel",
+  "paastand": "tf-energinet-forskrifter: hjemmel = {\"tekst\": \"El: § 8 i BEK nr. 895 af 09/10/2026: Energinet udarbejder forskrifter for det kollektive elforsyningsnet, herunder tekniske forskrifter og markedsforskrifter; markedsforskrifterne metodegodkendes af Forsyningstilsynet. Gas: gasforsyningslovens § 36 a (LBK nr. 1286 af 03/11/2025): vilkår og betingelser fastsættes efter metoder godkendt af Forsyningstilsynet.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v.",
+    "genfundet": true,
+    "kontekst": "BEK H#LOKDOK04 B B20260089505 DB001400 258106 Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. 2026 2026-10-09 2026-10-15 2026-10-16 Valid 895 Lovtidende A 2026-10-15 32019L0944 32018L2001 32023L1791 32019R0943 A20230027129 2023-03-09 Bekendtgørelse af lov om Energinet A20240103129 2024-09-06 Bekendtgørelse af lov om fremme af vedvarende energi A20260054429 2026-06-16 Bekendtgørelse af lov "
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet",
+    "genfundet": true,
+    "kontekst": "ilsluttes som et eller flere anlæg. Stk. 2. Energinets afgørelser i henhold til stk. 1 kan påklages til Forsyningstilsynet. Stk. 3. Klage over en afgørelse efter stk. 1 skal være indgivet til Forsyningstilsynet senest 4 uger efter, at afgørelsen er meddelt den pågældende. Kapitel 4 Forskrifter § 8. Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet, som er nødvendige for, at Energinet kan varetage sine opgaver. Forskrifterne skal indeholde følgende: 1) Tekniske forskrifter for tilslutning af elproduktionsanlæg til det kollektive elforsyningsnet. 2) Tekniske forskrifter for tilslutning af elforbrugsanlæg til transmissionsnettet. 3) Forskrifter",
+    "paragraf": "§ 8"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Markedsforskrifter, jf. stk. 1, nr. 3 og 4, skal metodegodkendes af Forsyningstilsynet i overensstemmelse med § 73 a i lov om elforsyning.",
+    "genfundet": true,
+    "kontekst": "riminerende og tage rimelig hensyn til de enkelte kategorier af aktørernes tekniske formåen. Forskrifterne skal være offentligt tilgængelige i overensstemmelse med § 60. Historiske forskrifter skal på tilsvarende måde være offentligt tilgængelige. Forskrifterne skal anmeldes til Forsyningstilsynet. Markedsforskrifter, jf. stk. 1, nr. 3 og 4, skal metodegodkendes af Forsyningstilsynet i overensstemmelse med § 73 a i lov om elforsyning. Tekniske forskrifter, jf. stk. 1, nr. 1 og 2, skal ikke metodegodkendes. Stk. 3. Forsyningstilsynet fører tilsyn med, at forskrifter, som Energinet fastsætter efter stk. 1, er i overensstemmelse med kravene til forskrifter som anført i stk. 2. Forsyningstilsynet kan give pålæg om ændring af forskr",
+    "paragraf": "§ 8"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "citat": "Bekendtgørelse af lov om gasforsyning",
+    "genfundet": true,
+    "kontekst": "LBK H#LOKDOK03 A A20250128629 DB001246 251981 Bekendtgørelse af lov om gasforsyning 2025 2025-11-03 2025-11-11 2026-12-19 Valid 1286 Gasforsyningsloven Lovtidende A 2025-11-11 32009L0073 32015L1513 32018L2001 32023L1791 A20110046630 2011-05-18 Lov om ændring af lov om elforsyning, lov om naturgasforsyning, lov om varmeforsyning, lov om Energinet.dk og lov om fremme af vedvarende e"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+    "citat": "Priser, vilkår og betingelser for anvendelse af transmissionssystemer og distributionssystemer samt LNG-faciliteter fastsættes af transmissionsselskaber",
+    "genfundet": true,
+    "kontekst": "etingelser for udstedelse, overførsel og annullering af oprindelsesgarantier, 2) oplysninger, som oprindelsesgarantier skal indeholde, og 3) betaling og opkrævning af beløb til dækning af nødvendige omkostninger efter stk. 1. Kapitel 7 Gasselskabernes tariffer, priser, vilkår og betingelser § 36 a. Priser, vilkår og betingelser for anvendelse af transmissionssystemer og distributionssystemer samt LNG-faciliteter fastsættes af transmissionsselskaber, transmissionssystemejere, systemoperatører og, distributions- og LNG-selskaber efter offentliggjorte metoder, som er godkendt af Forsyningstilsynet. Stk. 2. Klima-, energi- og forsyningsministeren kan fastsætte nærmere regler om indholdet af de metoder, der anvendes til at beregne eller fastsætte ",
+    "paragraf": "§ 36 a"
+   }
+  ]
+ }
+]

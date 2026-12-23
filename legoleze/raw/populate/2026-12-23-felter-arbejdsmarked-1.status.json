@@ -1,0 +1,121 @@
+[
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt. Praksisdokumenter listes på undersiden efter emne og titel."
+ },
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken aes.dk/love-og-praksis eller undersiden angiver en bestemmelse for samlingen; arbejdsskadesikringslovens træf på 'offentliggør' angår ikke den."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen holder; nu belagt med citat fra selve siden."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme ordninger; eksempler taget fra siderne, ciffermønstre udeladt."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt. Bestemmelsen dækker kun voldgiftskendelser; ingen regel fundet om offentliggørelse af domme."
+ },
+ {
+  "node": "kilde-ligebehandlingsnaevnet-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt. Siden henviser til Retsinformation."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: henvisningssiden star.dk/om-styrelsen/love-og-regler angiver ingen bestemmelse, der pålægger eller hjemler den."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen holder. Portalen er en JavaScript-side med kun titlen 'Afgørelsesportal'; belagt med PDF på samme domæne og nævnets henvisning."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Ubelagt tolkning af nummerets dele og filnavnemønster udeladt."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken erhvervsuddannelsesloven (LBK 2026/381), nævnsbekendtgørelsen (2023/1318) eller ændringen (2026/166) gav træf på en regel om offentliggørelse."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen holder; forsiden viser Arbejdsrettens egne domme."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt."
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Note kortet: udeblivelsesdom og retsformandens enekompetence udeladt; fuldbyrdelse tilføjet."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Adressen holder; lg.dk viderestiller til ATP's kundeserviceside."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken LG's sider på Virk, borger.dk eller en websøgning viste en nummerserie for LG's afgørelser."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer; tilføjet at ATP opkræver bidraget, og at LG-afgørelser kun kan prøves ved domstolene."
+ }
+]

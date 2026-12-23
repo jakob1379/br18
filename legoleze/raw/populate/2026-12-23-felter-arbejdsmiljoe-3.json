@@ -1,0 +1,133 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "url",
+   "vaerdi": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+     "citat": "Arbejdsmiljøklagenævnet behandler klager over afgørelser, der er truffet af Arbejdstilsynet. Nævnet er en uafhængig forvaltningsmyndighed."
+    }
+   ]
+  },
+  {
+   "id": "org-autoriserede-arbejdsmiljoeraadgivere",
+   "felt": "url",
+   "vaerdi": "https://at.dk/kend-din-rolle/arbejdsmiljoeorganisationen/loes-et-arbejdsmiljoeproblem/find-en-arbejdsmiljoeraadgiver/",
+   "belaeg": [
+    {
+     "url": "https://at.dk/kend-din-rolle/arbejdsmiljoeorganisationen/loes-et-arbejdsmiljoeproblem/find-en-arbejdsmiljoeraadgiver/",
+     "citat": "Find en autoriseret arbejdsmiljørådgiver | Arbejdstilsynet"
+    }
+   ]
+  },
+  {
+   "id": "org-autoriserede-arbejdsmiljoeraadgivere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "redegørelse for, hvordan et påbud om undersøgelse af det psykiske arbejdsmiljø er efterkommet",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Det skal indgå i aftalen, at rådgivningsvirksomheden foretager undersøgelsen og udarbejder en redegørelse med beskrivelse af, hvordan påbuddet om undersøgelse af det psykiske arbejdsmiljø er efterkommet."
+    }
+   ]
+  },
+  {
+   "id": "org-bfa-bygge-og-anlaeg",
+   "felt": "identifikatorer",
+   "andet": "Udgivelser har varenummer og ISBN, fx håndbogen 'Arbejdsmiljø i Bygge og Anlæg' (2025): varenummer 132332, ISBN 978-87-7952-398-2.",
+   "belaeg": [
+    {
+     "url": "https://bfa-ba.dk/wp-content/uploads/2019/05/Haandbogen-Arbejdsmiljoe-i-Bygge-og-Anlaeg-2025.pdf",
+     "citat": "© 2025 Branchefællesskabet for Arbejdsmiljø i Bygge & Anlæg Varenummer: 132332 ISBN: 978-87-7952-398-2"
+    }
+   ]
+  },
+  {
+   "id": "sty-civilstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://www.civilstyrelsen.dk/om-os",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    }
+   ]
+  },
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bl.a. påbud og forbud)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "autorisation og godkendelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx om kontrol med eksport af produkter med dobbelt anvendelse"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Erhvervsstyrelsens afgørelser truffet efter denne lov eller regler udstedt i medfør heraf kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "undlader at efterkomme et påbud eller overtræder et forbud efter § 16, § 17, § 18, stk. 1 og 2, og § 22."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/365",
+     "citat": "Erhvervsstyrelsen Bekendtgørelse om kontrol med eksport m.v. af produkter og teknologi med dobbelt anvendelse"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledninger",
+     "citat": "Få overblik over Erhvervsstyrelsens vejledninger."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+   "belaeg": [
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Overblik over nye og ophævede AT-vejledninger – find gældende regler"
+    },
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Arbejdstilsynet udkom i december 2025 med nye AT-vejledninger, der skal gøre det tydeligt for virksomheder, hvad de juridiske krav er."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sty-erhvervsstyrelsen: hjemmel/note bør gennemgås for BEK udstedt af styrelsen; i domænet fandtes kun BEK fra Erhvervsministeriet (fx 2026/484)."
+}

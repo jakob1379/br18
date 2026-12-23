@@ -1,0 +1,51 @@
+[
+ {
+  "node": "cirk-retsinformation-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Retsinformation viser kun metadata for CIR 85/1988; Civilstyrelsen nævner cirkulæret uden hjemmel. Lovguiden svarede 429."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer og virkning; nu citeret fra curia.europa.eu."
+ },
+ {
+  "node": "kilde-eu-tidende",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende/vejledende pr. serie var uden belæg; sat til ukendt. L og C bekræftet på EUR-Lex."
+ },
+ {
+  "node": "lov-klagenaevn-for-udbud-loven",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Bekræftet af lovbekendtgørelsens titel og indledning."
+ },
+ {
+  "node": "raad-konkurrenceraadet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet havde ingen værdi; journalnummer citeret fra rådsafgørelse på kfst.dk."
+ },
+ {
+  "node": "vejl-fob-myndighedsguiden",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken guidens side eller Beretning 2025 nævner en bestemmelse; beretningen omtaler kun guiden som middel til at forebygge fejl."
+ },
+ {
+  "node": "vejl-forvaltningsloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'; Retsinformations side for VEJ 11740 (status Valid)."
+ }
+]

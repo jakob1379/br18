@@ -1,0 +1,219 @@
+[
+ {
+  "hvor": "rettelse kilde-abtm-afgoerelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/afgorelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-abtm-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/afgorelse/26-0185",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-abtm-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/assets/files/vedtaegter-for-private-tvistlosningsorganer-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-havarikommissionen-undersoegelsesresultater.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://havarikommissionen.dk/undersoegelsesresultater/soeg-i-luftfart",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-havarikommissionen-undersoegelsesresultater.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-havarikommissionen-undersoegelsesresultater.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://havarikommissionen.dk/undersoegelsesresultater",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.jernbanenaevnet.dk/lister/publikationlisteside",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-jernbanenaevnet-afgoerelser.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2424",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-trafikstyrelsen-bl-bj.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/lovlisteside",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.trafikstyrelsen.dk/lovlisteside",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-trafikstyrelsen-bl-bj.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.trafikstyrelsen.dk/lovlisteside/luftfart-love-og-regler",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Sat tilbage til den gamle værdi: Retsinformation viser BEK nr. 169 af 27/01/2026, som rettelsen hviler på, som Historic; den gælder til 1/1/2027."
+ },
+ {
+  "hvor": "rettelse naevn-jernbanenaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.trafikstyrelsen.dk/trafikstyrelsen/Media/639154841503731023/jernbanenaevnets-aarsberetning-2025-udkast-med-grafik-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

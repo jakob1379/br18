@@ -1,0 +1,114 @@
+[
+ {
+  "node": "kilde-tilbudsportalen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken https://tilbudsportalen.dk/tilbudssoegning/artikel/om-tilbudsportalen eller BEK 519/2026 viser et eget nummersystem; bilaget kræver blot CVR- og p-nummer."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kommunalt udvalg i hver kommune (retssikkerhedslovens § 18); ingen fælles side er vist. WebSearch ikke tilgængelig."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken retssikkerhedslovens § 18 ff. eller barnets lov § 142 ff. viser et nummersystem, og udvalget har ingen fælles side."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede den oprettende bestemmelse, retssikkerhedslovens § 18."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet indstilling om adoption uden samtykke."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken familieretshuset.dk/emner/det-socialfaglige-naevn/ eller BEK 1413/2024 viser et nummersystem."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Vejledende' for principiel udtalelse var ubelagt (nu ukendt); årsberetning tilføjet."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: dukh.dk viser kun CVR-nummer 26643058, intet nummersystem for dokumenter."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu med citater."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: boerneraadet.dk, årsberetningssiden og BEK 580/2022 viser intet nummersystem."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Udtalelse præciseret til høringssvar; årsrapport og årsberetning tilføjet."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: dch.dk (om rådet, årsberetninger) og BEK 580/2022 viser intet nummersystem."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Tilføjet anbefalinger samt årsberetning og årsrapport."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Fælles side for de fem socialtilsyn fundet."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: socialtilsyn.dk og lov om socialtilsyn viser intet nummersystem."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Årsrapport (§ 9) tilføjet; påklage sker efter § 19."
+ }
+]

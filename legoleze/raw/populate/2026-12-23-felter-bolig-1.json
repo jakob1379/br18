@@ -1,0 +1,211 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "hjemmel",
+   "tekst": "Principafgørelser: retssikkerhedslovens §§ 70 og 76 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen (BEK nr. 1366 af 28/11/2023): afgørelser af principiel eller generel betydning offentliggøres anonymiseret. Tilsynsudtalelser: kommunestyrelseslovens § 50 (LBK nr. 13 af 05/01/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Bekendtgørelse af lov om retssikkerhed og administration på det sociale område"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Afgørelserne offentliggøres efter regler, der fastsættes i Ankestyrelsens og Beskæftigelsesudvalgets forretningsordener."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Ankestyrelsen har pligt til på landsplan at koordinere, at afgørelser, som kan indbringes for Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg, træffes i overensstemmelse med lovgivningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "Bekendtgørelse om forretningsorden for Ankestyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "afgørelser, der har principiel eller generel betydning, og som er egnet som vejledning om"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Bekendtgørelse af lov om kommunernes styrelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Ankestyrelsen kan udtale sig om lovligheden af kommunale dispositioner eller undladelser."
+    }
+   ]
+  },
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "identifikatorer",
+   "andet": "Afgørelsesregistret på huslejenaevn.dk viser for hver afgørelse Publicerings-nr., Sags-nr. og Afgørelses-nr.",
+   "belaeg": [
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Publicerings-nr.`,children:Vh(e.publishingIdentifier)"
+    },
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Sags-nr.`,children:Vh(e.caseIdentifier)"
+    },
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Afgørelses-nr.`,children:Vh(e.decisionIdentifier)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "hjemmel",
+   "tekst": "Lov om boligforhold § 90 (LOV nr. 342 af 22/03/2022): ministeren kan fra huslejenævnene indhente og videregive oplysninger om de sager, der behandles i nævnene.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "Lov om boligforhold 2022 2022-03-22"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+     "citat": "kan fra huslejenævnene indhente og videregive oplysninger om de sager, der bliver behandlet i nævnene"
+    }
+   ]
+  },
+  {
+   "id": "kilde-huslejenaevn-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (anonymiseret afgørelse fra husleje- eller beboerklagenævn i Afgørelsesregistret)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse om huslejeniveau (huslejenævn, i Huslejeregistret)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/afgoerelser",
+     "citat": "Afg\\u00F8relsesregistret indeholder de anonymiserede afg\\u00F8relser"
+    },
+    {
+     "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/huslejer",
+     "citat": "I huslejeregistret kan du frems\\u00F8ge afg\\u00F8relser om huslejeniveauer truffet af landets huslejen\\u00E6vn."
+    }
+   ]
+  },
+  {
+   "id": "dom-boligretten",
+   "felt": "identifikatorer",
+   "andet": "Ingen egen nummerserie set: rettens sagsnummer er det løbenummer, sagen får ved den ret, hvor den er afsagt, fx i byretten BS-30534/2023-KBH. Boligretssag er en sagstype i Domsdatabasen.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+     "citat": "Rettens sagsnummer er det løbenummer, som sager får ude ved den ret, hvor sagen er afsagt."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+     "citat": "Sagstyper angiver enten sagens overordnede tema fx en boligretssag"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/agenda/53f64bf9-25d1-49b1-b675-96eda4908278/71924241-3a3f-4e7c-8949-0ab0f1a64a17-bilag-6.pdf",
+     "citat": "afsagt den 7. januar 2025 Sag BS-30534/2023-KBH"
+    }
+   ]
+  },
+  {
+   "id": "eu-dec-2025-2630",
+   "felt": "hjemmel",
+   "tekst": "TEUF artikel 106, stk. 3 (afgørelsens præambel). Afgørelsen angår anvendelsen af artikel 106, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "COMMISSION DECISION (EU) 2025/2630 of 16 December 2025 on the application of Article 106(2) of the Treaty"
+    }
+   ]
+  },
+  {
+   "id": "fond-blandede-byer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilsagn om grundkøbslån (givet af Landsbyggefonden med midler under fonden)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/nyheder/lbf-orienterer/lbf-orienterer-919-grundkoebslaan-til-etablering-af-almene-boliger",
+     "citat": "Der er afsat 1.778 mio. kr. under Fonden for blandede byer"
+    },
+    {
+     "url": "https://lbf.dk/nyheder/lbf-orienterer/lbf-orienterer-919-grundkoebslaan-til-etablering-af-almene-boliger",
+     "citat": "Det er Landsbyggefonden, der giver tilsagn og udbetaler midlerne"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-koebenhavn",
+   "felt": "identifikatorer",
+   "andet": "Afgørelsesregistret på huslejenaevn.dk omfatter ankenævn og viser for hver afgørelse Publicerings-nr., Sags-nr. og Afgørelses-nr.",
+   "belaeg": [
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "APPEAL_BOARD:`Ankenævn`,NOT_SET:`Ikke oplyst`,RENT_BOARD:`Huslejenævn`"
+    },
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Publicerings-nr.`,children:Vh(e.publishingIdentifier)"
+    },
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Sags-nr.`,children:Vh(e.caseIdentifier)"
+    },
+    {
+     "url": "https://afgoerelse.huslejenaevn.dk/assets/index-BPTaCQqE.js",
+     "citat": "heading:`Afgørelses-nr.`,children:Vh(e.decisionIdentifier)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-byfornyelsesnaevnet",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser i Byfornyelsesnævnenes afgørelsesportal har journalnummer på formen ÅÅ/NNNNN, fx 26/04380.",
+   "belaeg": [
+    {
+     "url": "https://byf.naevneneshus.dk/api/publication/8f0c30fd-285b-46d7-bb33-0c024e4d6602",
+     "citat": "\"jnr\":[\"26/04380 og 26/04425\"],\"title\":\"Afgørelse i klagesag om Morsø Kommunes afgørelse om afslag på ophævelse af kondemnering"
+    },
+    {
+     "url": "https://byf.naevneneshus.dk/api/publication/8f0c30fd-285b-46d7-bb33-0c024e4d6602",
+     "citat": "\"authority\":\"Byfornyelsesnævnene\""
+    }
+   ]
+  },
+  {
+   "id": "naevn-byfornyelsesnaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "kan indbringes for boligretten senest 4 uger efter orientering"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byfornyelsesnaevnene/om-naevnet/",
+     "citat": "kan indbringe Byfornyelsesnævnenes afgørelser for boligretten efter reglerne i lov om leje. Indbringelsen skal ske senest 4 uger efter"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "domstol.dk svarer 403 til værktøjet og WebFetch. Kandidat til url for dom-boligretten (ikke åbnet): https://www.domstol.dk/alle-emner/boligret/"
+}

@@ -1,0 +1,156 @@
+[
+ {
+  "node": "org-patienterstatningen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem vist på om-os, afgørelsesarkiv eller forretningsorden (arkivet kræver JavaScript). Kun CVR-nummer. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; nu citeret og med stk.-angivelse."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom; afgørelser, vejledende udtalelser og årsrapporter fundet."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var styrelsens forside; nævnet har egen side."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem på nævnets side eller referatsiden. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til § 96, stk. 1; emneliste og 'ikke klageinstans' udeladt."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom; referater og dagsordener."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem fundet på om-os, organisation eller udgivelser; kun CVR. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Indholdet uændret; præciseret med §§ 8 og 44."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Listen var tom; afgørelser og vejledninger."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kilden var skim.dk; nu styrelsens egen forside."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Styrelsens afgørelsesliste var tom uden JavaScript; sagsnummeret 26DNM50 hører til Disciplinærnævnet. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Sekretariatsparagraffer udeladt; kerne uændret."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'bindende'/'vejledende' havde intet citat; sat til ukendt."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem på om-os eller udgivelsessiden; kun CVR. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "/da viderestiller til forsiden. Siden opdateres ikke længere og lukker 1/1/2027."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Intet nummersystem på styrelsens sider. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen gældende bestemmelse fundet: apotekerlovens § 11 blev fra 2026 ændret til Digital Sundhed Danmark (lov 1760/2025); sundhedsloven nævner ikke styrelsen."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen dokumentoversigt på det frosne websted; ingen vejledninger fra styrelsen i kataloget."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "sst.dk svarede HTTP 429 to gange; egen side kunne ikke åbnes."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Egen side utilgængelig (HTTP 429); intet nummersystem belagt. WebSearch-budgettet var opbrugt."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "LBK 275/2025 er historisk; § 212 omfatter nu også ældreområdet."
+ }
+]

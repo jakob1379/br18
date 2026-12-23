@@ -1,0 +1,93 @@
+[
+ {
+  "node": "bv-tekniq-vejledninger",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken TEKNIQs EMC-side eller websøgning viser et nummersystem for TEKNIQs vejledninger; de benævnes ved titel."
+ },
+ {
+  "node": "kilde-ean-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede § 1. Påstanden om, at ingen offentliggørelsesregel findes, var forkert: BEK 1135 § 3, stk. 3."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "ELI-adressen i stedet for PDF; samme dokument, nu med citat."
+ },
+ {
+  "node": "lov-autorisationsloven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme LBK. Gætværk om uset 2024-ændring er fjernet; Retsinformation viser ingen senere ændringer."
+ },
+ {
+  "node": "lov-radioudstyrsloven",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme LBK, gældende hos Retsinformation. Uverificeret fritekst fjernet."
+ },
+ {
+  "node": "org-dansk-fjernvarme",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: danskfjernvarme.dk/viden-vaerktoejer/vejledninger viser intet nummersystem. Ældre henvisning til 'Vejledning nr. 9' (søgeresultat) ikke efterprøvet."
+ },
+ {
+  "node": "std-ds-en-1717",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'. DS' temaside om standarden; den gengiver den ældre titel. Webshopsider kan ikke læses af værktøjet."
+ },
+ {
+  "node": "std-ds-en-1717",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "2002-udgaven er forældet; DS fører nu 2025+A1:2026."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "DS' side er webshop.ds.dk/standard/M361285/ds-en-50110-1-2023, men værktøjet får tom tekst, så intet citat kan efterprøves."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "2013-udgaven var angivet; DS viser nu DS/EN 50110-1:2023."
+ },
+ {
+  "node": "std-ds-hd-60364",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'. DS' side om DS/HD 60364-serien."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: erhvervsstyrelsen.dk/vejledninger viser vejledninger ved titel uden numre; websøgning fandt intet nummersystem."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen samlet hjemmel for vejledningerne; 'vejled' i LBK 30/2019 og 57/2026 giver ingen bestemmelse om at udstede dem."
+ }
+]

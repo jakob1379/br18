@@ -1,0 +1,401 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "eu-reg-2013-575",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forordning",
+     "bindende": "bindende",
+     "note": "bindende i alle enkeltheder og gælder umiddelbart"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/HTML/?uri=CELEX:32013R0575",
+     "citat": "Denne forordning er bindende i alle enkeltheder og gælder umiddelbart i hver medlemsstat."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "url",
+   "vaerdi": "https://www.nationalbanken.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/om-os",
+     "citat": "Nationalbanken er Danmarks centralbank. Nationalbankens tre overordnede formål er at bidrage til stabile priser, sikre betalinger og stabilitet i det finansielle system."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "identifikatorer",
+   "andet": "Publikationen Analyse udgives med nummer, fx Nr. 3 af 26. marts 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/media/1mjl3dfc/fornyet-global-usikkerhed-og-neutral-pengepolitik.pdf",
+     "citat": "ANALYSE | Monetære og finansielle tendenser 26. marts 2026 | Nr. 3 Fornyet global usikkerhed og neutral pengepolitik"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-nationalbank",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "analyse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "rapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistiknyhed",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "høringssvar",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder/publikationer-og-taler",
+     "citat": "Nationalbanken udgiver løbende analyser, rapporter, statistiknyheder og flere andre publikationer."
+    },
+    {
+     "url": "https://www.nationalbanken.dk/da/viden-og-nyheder",
+     "citat": "Nationalbanken kommer med sin vurdering af lovforslag i høringssvar"
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om afviklingsforanstaltning",
+     "bindende": "bindende",
+     "note": "restruktureringslovens § 12; overdragelse kan ske uden samtykke"
+    },
+    {
+     "type": "afgørelse på vegne af Garantiformuen",
+     "bindende": "ukendt",
+     "note": "kan indbringes for Erhvervsankenævnet inden 4 uger, garantilovens § 23 b"
+    },
+    {
+     "type": "delårsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Den dag, hvor Finansiel Stabilitet træffer beslutning i medfør af § 12 om at iværksætte en afviklingsforanstaltning over for en virksomhed eller en enhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "En overdragelse efter stk. 1 kan ske uden samtykke fra kapitalejerne i virksomheden eller enheden under afvikling eller fra anden tredjemand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+     "citat": "Afgørelser truffet af Finansiel Stabilitet på vegne af Garantiformuen i henhold til loven eller regler udstedt i medfør af loven kan af den, som afgørelsen retter sig imod, indbringes for Erhvervsankenævnet, senest 4 uger efter at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://fs.dk/nyheder/meddelelser",
+     "citat": "Delårsrapport for 1. halvår 2026 for Finansiel Stabilitet"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har sagsnummer på formen nummer/år, fx sag nr. 2/2006.",
+   "belaeg": [
+    {
+     "url": "https://fanke.dk/ankenaevnet-for-fondsmaeglerselskaber/afgoerelser-fra-ankenaevnet-for-fondsmaeglerselskaber/",
+     "citat": "Download afgørelse i sag nr. 2/2006"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "hjemmel",
+   "tekst": "Forbrugerklageloven (lov nr. 524 af 29/04/2015) § 6: private tvistløsningsorganer kan godkendes; ankenævnet er godkendt efter § 6 til at behandle klager (fondsmæglerselskaber).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven) 2015 2015-04-29 2015-04-29 2026-12-03 Valid 524"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://fanke.dk/media/1565/aff_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Ankenævnet er i medfør af § 6 i lov om forbrugerklager godkendt af erhvervsministeren til at behandle klager i overensstemmelse med § 2 i sine vedtægter."
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-fondsmaeglerselskaber",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (ankenævnskendelse)",
+     "bindende": "blandet",
+     "note": "kan tvangsfuldbyrdes, medmindre virksomheden skriftligt har meddelt, at den ikke vil være bundet"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fanke.dk/media/1565/aff_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Ankenævnets afgørelse kan tvangsfuldbyrdes over for fondsmæglerselskabet efter udløbet af fristerne i § 20, stk. 4 og § 24, stk. 2, medmindre fondsmæglerselskabet forinden har givet skriftlig meddelelse til Ankenævnet om, at fondsmæglerselskabet ikke ønsker at være bundet af afgørelsen."
+    },
+    {
+     "url": "https://fanke.dk/media/1565/aff_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Ankenævnet for Fondsmæglerselskaber Amaliegade 7, 1256 København K, Tlf. 3543 6333 ÅRSBERETNING for 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har sagsnummer på formen nummer/år, fx 529/2024 (afgørelse af 10. april 2025).",
+   "belaeg": [
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "529/2024 - Afgørelse af 10. april 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "hjemmel",
+   "tekst": "Forbrugerklageloven (lov nr. 524 af 29/04/2015) § 6: godkendt privat ankenævn efter § 6, stk. 1; behandler klager over pengeinstitutter, realkreditinstitutter og investeringsfonde.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven) 2015 2015-04-29 2015-04-29 2026-12-03 Valid 524"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    },
+    {
+     "url": "https://www.fanke.dk/det-finansielle-ankenaevn/",
+     "citat": "Det finansielle ankenævn er efter § 6, stk. 1, i lov om forbrugerklager et godkendt privat ankenævn og behandler klager over pengeinstitutter, realkreditinstitutter og investeringsfonde"
+    }
+   ]
+  },
+  {
+   "id": "org-det-finansielle-ankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (ankenævnskendelse)",
+     "bindende": "blandet",
+     "note": "kan tvangsfuldbyrdes, medmindre virksomheden skriftligt har meddelt, at den ikke vil være bundet"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Ankenævnets afgørelse kan tvangsfuldbyrdes over for den finansielle virksomhed efter udløbet af fristerne i § 20, stk. 4 og § 24, stk. 2, medmindre den finansielle virksomhed forinden har givet skriftlig meddelelse til Ankenævnet om, at den finansielle virksomhed ikke ønsker at være bundet af afgørelsen."
+    },
+    {
+     "url": "https://fanke.dk/media/1564/dfa_%C3%A5rsberetning-2025_endelig-version.pdf",
+     "citat": "Det finansielle ankenævn Amaliegade 7 • DK-1256 København K sek@fanke.dk • www.fanke.dk • Tlf. (+45) 3543 6333 ÅRSBERETNING for 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-systemiske-risikoraad",
+   "felt": "identifikatorer",
+   "andet": "Rådets møder er nummererede, og pressemeddelelser udsendes efter møderne, fx efter 55. møde (15. december 2026).",
+   "belaeg": [
+    {
+     "url": "https://risikoraad.dk/",
+     "citat": "Pressemeddelelse efter 55. møde 15. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-systemiske-risikoraad",
+   "felt": "hjemmel",
+   "tekst": "Lov om finansiel virksomhed (LBK nr. 432 af 16/04/2026) § 343 s: ministeren nedsætter Det Systemiske Risikoråd med 10 medlemmer; rådet er rådgivende og overvåger systemiske finansielle risici.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Bekendtgørelse af lov om finansiel virksomhed 2026 2026-04-16 2026-04-20 2026-12-16 Valid 432 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "nedsætter Det Systemiske Risikoråd, som består af 10 medlemmer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Det Systemiske Risikoråd er et rådgivende råd, som har til opgave at 1) identificere og overvåge systemiske finansielle risici i Danmark"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-systemiske-risikoraad",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "observation",
+     "bindende": "vejledende",
+     "note": "ingen handlepligt"
+    },
+    {
+     "type": "advarsel",
+     "bindende": "vejledende",
+     "note": "adressat skal inden 3 måneder afgive en redegørelse"
+    },
+    {
+     "type": "henstilling",
+     "bindende": "vejledende",
+     "note": "adressat skal inden 3 måneder følge den eller forklare hvorfor ikke"
+    },
+    {
+     "type": "pressemeddelelse",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://risikoraad.dk/meddelelser/observationer",
+     "citat": "Observationer er ikke nødvendigvis rettet mod specifikke offentlige myndigheder og udløser ikke en handlepligt hos modtagerne."
+    },
+    {
+     "url": "https://risikoraad.dk/meddelelser/advarsler",
+     "citat": "Hvis den er specifikt rettet mod en modtager, vil modtagerne inden for en periode på 3 måneder være forpligtet til at afgive en redegørelse, hvori advarslen adresseres"
+    },
+    {
+     "url": "https://risikoraad.dk/meddelelser/henstillinger",
+     "citat": "modtagerne vil inden for en periode på tre måneder være forpligtet til enten at gennemføre henstillingen eller at afgive en redegørelse"
+    },
+    {
+     "url": "https://risikoraad.dk/",
+     "citat": "Vi er et rådgivende organ, som skal forebygge og reducere systemiske finansielle risici"
+    },
+    {
+     "url": "https://risikoraad.dk/",
+     "citat": "Pressemeddelelse efter 55. møde 15. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser bærer journalnummer (J.nr.), fx J.nr. 23-000522 på påbud til Danske Bank A/S af 27. september 2023.",
+   "belaeg": [
+    {
+     "url": "https://cdn.finanstilsynet.dk/finanstilsynet/media/12407/PbudDanskeBank_041023.pdf",
+     "citat": "27. september 2023 1 Til Danske Bank A/S Att.: Bestyrelse og direktion Cc.: Intern og ekstern revision Ref. SBP J.nr. 23-000522 FINANSTILSYNET"
+    }
+   ]
+  },
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "hjemmel",
+   "tekst": "Lov om finansiel virksomhed (LBK nr. 432 af 16/04/2026) § 344, stk. 1: Finanstilsynet påser overholdelsen af bl.a. CRR; § 345: ministeren udpeger bestyrelse og direktør, og bestyrelsen træffer beslutning om principielle reaktioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Bekendtgørelse af lov om finansiel virksomhed 2026 2026-04-16 2026-04-20 2026-12-16 Valid 432 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "§ 344. Finanstilsynet påser overholdelsen af Europa-Parlamentets og Rådets forordning (EU) nr. 575/2013 om tilsynsmæssige krav til kreditinstitutter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "udpeger en bestyrelse og en direktør for Finanstilsynet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "træffer beslutning om reaktioner i sager af principiel karakter og i sager, der har videregående betydelige følger"
+    }
+   ]
+  },
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "pålægger virksomheden at bringe forholdet i orden"
+    },
+    {
+     "type": "påtale",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "risikooplysning",
+     "bindende": "vejledende",
+     "note": "ikke en lovovertrædelse; virksomheden bør ændre adfærd"
+    },
+    {
+     "type": "administrativt bødeforelæg",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "inspektionsredegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "regler udstedt efter delegation",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Påbuddet pålægger virksomheden at ophøre med den ulovlige adfærd eller at foretage handlinger, som vil bringe forholdet i overensstemmelse med loven."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Finanstilsynet kan påtale et forhold, hvis en virksomhed har begået en væsentlig lovovertrædelse, som nu er ophørt."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Virksomheden bør ændre adfærd, så den ikke udsætter sig selv, sine kunder eller den finansielle stabilitet for en forhøjet risiko"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Finanstilsynet kan give administrativt bødeforelæg for visse overtrædelser"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser",
+     "citat": "Her finder du et samlet arkiv med Finanstilsynets inspektionsredegørelser og tilsynsreaktioner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "godkender regler og vejledninger, som Finanstilsynet er tillagt kompetence til at udstede"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Forbrugerklageloven og FIL nævner ældre ministerbetegnelser; ministernavn er udeladt i hjemmelfelterne. FIL er ændret efter LBK 432/2026 (senest LOV 1276 af 15/12/2026); §§ 343 s, 344 og 345 er kun citeret fra LBK."
+}

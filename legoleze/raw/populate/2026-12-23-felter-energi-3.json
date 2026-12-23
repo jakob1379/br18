@@ -1,0 +1,160 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-energimaerkningsfirmaer",
+   "felt": "hjemmel",
+   "tekst": "Lov om fremme af energibesparelser i bygninger (LBK nr. 1253 af 22/10/2025) § 24 om certificeringsordninger og BEK nr. 549 af 15/05/2023 om energimærkning af bygninger § 21: certificerede energimærkningsfirmaer kan udføre energimærkning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "Bekendtgørelse af lov om fremme af energibesparelser i bygninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1253",
+     "citat": "kan fastsætte regler om registrerings-, godkendelses- eller beskikkelsesordninger eller ordninger for akkreditering eller akkrediteret certificering for 1) virksomheder eller personer, der er berettigede til at udarbejde energimærkninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Bekendtgørelse om energimærkning af bygninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Virksomheder, der er certificeret som energimærkningsfirma af et certificerende organ, jf. § 28, kan udføre energimærkning af bygninger efter denne bekendtgørelse."
+    }
+   ]
+  },
+  {
+   "id": "org-energimaerkningsfirmaer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "energimærkning (energimærkningsrapport)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse af klage over energimærkning",
+     "bindende": "ukendt",
+     "note": "kan påklages til Energistyrelsen inden 4 uger (BEK 549/2023 § 38, stk. 4)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Det certificerede energimærkningsfirma er ansvarligt for udarbejdelse og indberetning af energimærkningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Energistyrelsen derefter har sendt energimærkningsrapporten med energimærkningsnummer til det certificerede energimærkningsfirma"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Inden 4 uger efter at det certificerede energimærkningsfirma har meddelt sin afgørelse af en klage, jf. stk. 3, kan denne afgørelse påklages til Energistyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "org-ladepunktsoperatoerer",
+   "felt": "identifikatorer",
+   "andet": "Færdselsstyrelsen tildeler operatører en ID-kode (CPO-ID) med 3 tegn efter DK-, fx DK-505.",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/idro-registrering",
+     "citat": "Ønsket 3-cifret CPO-ID efter DK-"
+    },
+    {
+     "url": "https://www.fstyr.dk/erhverv/afir/idro-registrering",
+     "citat": "Tildelte ID-koder Nedenfor kan du se allerede registrerede ID-koder, og herudfra se, om din ønskede kode er ledig. cvr/company number Virksomhed/Company CPO-ID MSP-ID 46268008 50five Denmark ApS DK-505 DK-505"
+    }
+   ]
+  },
+  {
+   "id": "org-ladepunktsoperatoerer",
+   "felt": "hjemmel",
+   "tekst": "Reguleret af forordning (EU) 2023/1804 (AFI-forordningen) og lov om infrastruktur for alternative drivmidler til transport (LBK nr. 1043 af 17/09/2024), jf. § 1 a og § 18.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Bekendtgørelse af lov om infrastruktur for alternative drivmidler til transport"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "Loven supplerer Europa-Parlamentets og Rådets forordning (EU) 2023/1804 af 13. september 2023 om etablering af infrastruktur for alternative drivmidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1043",
+     "citat": "som operatør af offentligt tilgængelige ladepunkter ikke overholder sine forpligtelser i henhold til AFI-forordningens artikel 5, stk. 1, 1.-4. pkt."
+    }
+   ]
+  },
+  {
+   "id": "sty-faerdselsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "afgørelse/påbud",
+     "bindende": "bindende",
+     "note": "fx påbud efter BEK 990/2025 § 13; klage til transportministeren inden 4 uger (§ 12)"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx BEK nr. 990 af 04/07/2025 om infrastruktur for alternative drivmidler"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/publikationer/afir-ocpi-vejledning",
+     "citat": "Vejledning til operatører af ladepunkter 28-08-2025 Denne vejledning indeholder en gennemgang af de bestemmelser for data"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+     "citat": "kan styrelsen give ejere og operatører af drivmiddelinfrastruktur, udbydere af mobilitetstjenester, fabrikanter og distributører påbud om lovliggørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+     "citat": "undlader at efterkomme påbud efter § 13"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/990",
+     "citat": "Færdselsstyrelsen Bekendtgørelse om krav til offentligt tilgængelig infrastruktur for alternative drivmidler m.v."
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "hjemmel",
+   "tekst": "El: § 8 i BEK nr. 895 af 09/10/2026: Energinet udarbejder forskrifter for det kollektive elforsyningsnet, herunder tekniske forskrifter og markedsforskrifter; markedsforskrifterne metodegodkendes af Forsyningstilsynet. Gas: gasforsyningslovens § 36 a (LBK nr. 1286 af 03/11/2025): vilkår og betingelser fastsættes efter metoder godkendt af Forsyningstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Markedsforskrifter, jf. stk. 1, nr. 3 og 4, skal metodegodkendes af Forsyningstilsynet i overensstemmelse med § 73 a i lov om elforsyning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Bekendtgørelse af lov om gasforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "Priser, vilkår og betingelser for anvendelse af transmissionssystemer og distributionssystemer samt LNG-faciliteter fastsættes af transmissionsselskaber"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "BEK 1194/2025 (gas) og BEK 1456/2025 (data, ladepunkter) står allerede som historiske på Retsinformation; afløsere BEK 1333/2026 og BEK 1136/2026 træder i kraft 01/01/2027. tf-energinet-forskrifter url: Energinets side https://www.energinet.dk/regler/el/nettilslutning/ lister de gældende tekniske forskrifter (kun el), men teksten ligger i JSON/JavaScript, så citatkontrollen kan ikke læse den."
+}

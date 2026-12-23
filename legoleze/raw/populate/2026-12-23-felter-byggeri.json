@@ -1,0 +1,193 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-bke-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://byg.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenhedens afgørelsesportal Her finder du afgørelser fra Byggeklageenheden."
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf",
+     "citat": "https://byg.naevneneshus.dk/afgoerelse/490fd38b-ca9a-47ef-a136-76164f765371"
+    }
+   ]
+  },
+  {
+   "id": "kilde-bke-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har sagsnummer, klagenummer og dato, fx Sagsnummer 25/08400, Klagenummer 1078004 (29. april 2026). På portalen har en afgørelse adressen byg.naevneneshus.dk/afgoerelse/<UUID>.",
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf",
+     "citat": "Dato: 29. april 2026 Sagsnummer: 25/08400 Klagenummer: 1078004 Byggeklageenheden AFGØRELSE i klagesag"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf",
+     "citat": "https://byg.naevneneshus.dk/afgoerelse/490fd38b-ca9a-47ef-a136-76164f765371"
+    }
+   ]
+  },
+  {
+   "id": "kilde-danskelove",
+   "felt": "url",
+   "vaerdi": "https://danskelove.dk/",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/",
+     "citat": "Danske Love Register A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Æ Ø Å Register – Vilkår for brug"
+    }
+   ]
+  },
+  {
+   "id": "kilde-danskelove",
+   "felt": "identifikatorer",
+   "andet": "Love identificeres ved kortnavn: adressen er kortnavnet med små bogstaver (fx danskelove.dk/hvidvaskloven), og en paragraf har egen side med titlen \"<Kortnavn> § N\" (fx /hvidvaskloven/46d).",
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/hvidvaskloven",
+     "citat": "Forside › Hvidvaskloven Hvidvaskloven Lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme"
+    },
+    {
+     "url": "https://danskelove.dk/hvidvaskloven/46d",
+     "citat": "Forside › Hvidvaskloven › § 46 d Hvidvaskloven § 46 d"
+    }
+   ]
+  },
+  {
+   "id": "kilde-danskelove",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende",
+     "note": "Uofficiel gengivelse; siden garanterer ikke, at indholdet er korrekt eller gældende ret"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://danskelove.dk/hvidvaskloven",
+     "citat": "Hvidvaskloven Lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme Kapitel 1"
+    },
+    {
+     "url": "https://danskelove.dk/vilkår",
+     "citat": "Danske Love tilstræber, at indholdet er ajour, men kan ikke garantere, at indholdet er komplet, korrekt eller udtryk for gældende ret."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-iso-iec-17024",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standard",
+     "bindende": "bindende",
+     "note": "Bindende for akkreditering af certificeringsorganer efter BEK nr. 1693 af 12/12/2023 § 3"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet 2023 2023-12-12"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Akkreditering af certificeringsorganer, der kan certificere personer efter denne bekendtgørelse, skal ske i henhold til DS/EN ISO/IEC 17024"
+    }
+   ]
+  },
+  {
+   "id": "sty-naevnenes-hus",
+   "felt": "hjemmel",
+   "tekst": "Opgaver henlagt ved lov, bl.a. lov nr. 1658 af 20/12/2016 om Planklagenævnet § 10, stk. 2, og lov nr. 1715 af 27/12/2016 om Miljø- og Fødevareklagenævnet § 14: nævnene sekretariatsbetjenes af Nævnenes Hus.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Lov om Planklagenævnet 2016 2016-12-20 2016-12-20 2026-12-03 Valid 1658"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Planklagenævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Lov om Miljø- og Fødevareklagenævnet 2016 2016-12-27 2016-12-27 2026-12-03 Valid 1715"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Nævnet sekretariatsbetjenes af Nævnenes Hus."
+    }
+   ]
+  },
+  {
+   "id": "vejl-ab18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standardvilkår",
+     "bindende": "blandet",
+     "note": "Udgivet som VEJ; finder anvendelse, når aftalens parter har vedtaget dem"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+     "citat": "Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed (AB 18) 2018 2018-08-10"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+     "citat": "Betingelserne finder anvendelse, når de er vedtaget af aftalens parter."
+    }
+   ]
+  },
+  {
+   "id": "vejl-abr18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standardvilkår",
+     "bindende": "blandet",
+     "note": "Udgivet som VEJ; finder anvendelse, når aftalens parter har vedtaget dem"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "Almindelige betingelser for rådgivning og bistand i bygge- og anlægsvirksomhed (ABR 18) 2019 2019-01-09"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "Betingelserne finder anvendelse, når de er vedtaget af aftalens parter."
+    }
+   ]
+  },
+  {
+   "id": "vejl-abt18",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "standardvilkår",
+     "bindende": "blandet",
+     "note": "Udgivet som VEJ; finder anvendelse, når aftalens parter har vedtaget dem"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "Almindelige betingelser for totalentreprise i bygge- og anlægsvirksomhed (ABT 18) 2019 2019-01-09"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "Betingelserne finder anvendelse, når de er vedtaget af aftalens parter."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "std-ds-en-iso-iec-17024 url: iso.org svarer 403, webshop.ds.dk (link i BR18-vejledningen) giver tom side."
+}

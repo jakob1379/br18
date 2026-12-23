@@ -1,0 +1,51 @@
+[
+ {
+  "node": "reg-forskrifter-bygge-anlaeg",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Kortet til kommune, titel og vedtagelsesdato med citater. Udeladt uciterede eksempler (Kalundborg) og påstanden om ingen national identifikator."
+ },
+ {
+  "node": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "CVR 20814616 står på styrelsens egen forside med EAN. Registerkilder, slutning og uafklaret MST-nummer udgår."
+ },
+ {
+  "node": "sty-naturstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Feltet var tomt. CVR og EAN fra styrelsens egen side."
+ },
+ {
+  "node": "sty-naturstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Ingen kilde viser bindende virkning, så alle er ukendt (før bindende/blandet/vejledende). 'Afgørelse' indsnævret til tilladelser; 'høringsbrev' udeladt."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: VEJ 9139 angiver ingen bemyndigelse; Retsinformation fører ingen hjemmelshenvisning. Søgt i teksten, lov-opslag og to websøgninger."
+ },
+ {
+  "node": "vejl-mst-vejledninger",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu citeret fra 2017-vejledningen; uciteret 'ingen selvstændig hjemmel' og dato udeladt."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'. Ingen formel bemyndigelse; tillægget har ophæng i planlovsændringerne 2017/2024 og bemærkningerne til § 15 a, stk. 3."
+ }
+]

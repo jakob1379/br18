@@ -1,0 +1,86 @@
+[
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "url",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "webshop.ds.dk er JavaScript-renderet uden læsbar tekst; intet citat kan hentes fra domænet. Værdien ser rigtig ud."
+ },
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Havde kun uofficielle eksempler; nu DS FAQ. DS/ISO og DS Håndbog udeladt, da siden ikke viser nummerform."
+ },
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede bestemmelse; nu byggelovens § 6 E og BR18 § 421. Præaccept via vejledninger udeladt uden citat."
+ },
+ {
+  "node": "std-ds-standarder-br18",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdi; nu belagt af DS og BR18 § 421."
+ },
+ {
+  "node": "std-cen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme nummerform, nu med eksempler fra CEN-sider; [-N] udeladt."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; CVR fra kontaktsiden."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; udfyldt fra om-os og lovstof. Binding ukendt."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "CVR bekræftet på kontaktsiden; årsrapporthenvisningen udeladt."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Bindende for vejledning, oversigt og afgørelse sat til ukendt uden citat; landdistriktspulje-eksempler udeladt."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; version og dato fra siden. Intet journalnummer angivet."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; direktivet og BEK 1087/2016."
+ },
+ {
+  "node": "vejl-henvisning-standarder",
+  "felt": "hjemmel",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: siden angiver ingen udstedelseshjemmel; under Lovgrundlag nævnes kun Vejledning om lovkvalitet."
+ }
+]

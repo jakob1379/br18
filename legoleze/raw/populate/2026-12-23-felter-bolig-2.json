@@ -1,0 +1,187 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-udbetaling-danmark",
+   "felt": "url",
+   "vaerdi": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/udbetaling-danmark",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/udbetaling-danmark",
+     "citat": "Udbetaling Danmark er en offentlig myndighed, der hører under ATP Koncernen, og har ansvar for en række offentlige ydelser"
+    }
+   ]
+  },
+  {
+   "id": "org-udbetaling-danmark",
+   "felt": "hjemmel",
+   "tekst": "Lov om Udbetaling Danmark (LBK nr. 975 af 05/11/2026), § 1: Udbetaling Danmark varetager de opgaver, der tillægges den efter loven og de love, § 1 opregner. Institutionen er etableret ved lov nr. 1594 af 22/12/2010.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+     "citat": "Bekendtgørelse af lov om Udbetaling Danmark"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+     "citat": "§ 1. Udbetaling Danmark varetager de opgaver, der tillægges Udbetaling Danmark i henhold til denne lov og til: 1) Lov om social pension."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+     "citat": "i lov nr. 1594 af 22. december 2010 om etablering af den selvejende institution Udbetaling Danmark ophæves den 15. april 2012"
+    }
+   ]
+  },
+  {
+   "id": "org-almene-boligorganisationer",
+   "felt": "identifikatorer",
+   "andet": "Boligorganisationsnr., LBF's afdelingsnr. (for afdelinger) og CVR-nr., jf. regnskabsskemaerne i bilag 1 og 2 til driftsbekendtgørelsen (BEK nr. 1642 af 07/12/2023).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Bekendtgørelse om drift af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Boligorganisation Evt. Administrator Tilsynsførende kommune Boligorganisationsnr. Evt. Administratornr. Kommunenr."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
+     "citat": "Boligorganisation Afdeling Tilsynsførende kommune Boligorganisationsnr. LBF’s afdelingsnr. Kommunenr."
+    }
+   ]
+  },
+  {
+   "id": "org-almene-boligorganisationer",
+   "felt": "hjemmel",
+   "tekst": "Lov om almene boliger m.v. (LBK nr. 207 af 25/01/2026), § 1: en almen boligorganisation er bl.a. en boligorganisation, som kommunalbestyrelsen har godkendt til at udøve almen boligvirksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bekendtgørelse af lov om almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "En almen boligorganisation er: 1) En boligorganisation, der i medfør af denne lov er godkendt af kommunalbestyrelsen til at udøve almen boligvirksomhed."
+    }
+   ]
+  },
+  {
+   "id": "org-almene-boligorganisationer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vedtægter",
+     "bindende": "bindende",
+     "note": "Skal opfylde lovens regler (§ 12); normalvedtægterne gælder, medmindre andet er fastsat i vedtægterne"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "En almen boligorganisations vedtægter skal indeholde bestemmelser om: 1) Boligorganisationens navn og hjemsted."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bestemmelserne i normalvedtægterne finder anvendelse, medmindre andet er fastsat i boligorganisationens vedtægter."
+    }
+   ]
+  },
+  {
+   "id": "org-bl",
+   "felt": "identifikatorer",
+   "andet": "CVR 31447410; domæne bl.dk",
+   "belaeg": [
+    {
+     "url": "https://bl.dk/",
+     "citat": "Studiestræde 50, 1554 København V Mariane Thomsens Gade 2F, 6.1, 8000 Aarhus C T +45 33 76 20 00 E bl@bl.dk CVR 31447410"
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "identifikatorer",
+   "andet": "Regulativerne opføres uden numre, med dato og titel, fx 'Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv.'",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+     "citat": "Oversigt over regulativer Regulativ 01/10 2025 Indbetaling til landsdispositionsfonden og nybyggerifonden mv. Regulativ 01/07 2024 Tilskud til midlertidig huslejenedsættelse"
+    }
+   ]
+  },
+  {
+   "id": "reg-lbf-regulativer",
+   "felt": "hjemmel",
+   "tekst": "Lov om almene boliger m.v. (LBK nr. 207 af 25/01/2026), § 95, stk. 1: Landsbyggefondens bestyrelse fastsætter nærmere regler om støtte efter §§ 90-92, 92 b, 92 c, 93 og 94; reglerne godkendes af ministeren. Andre regulativer har egen hjemmel, fx indbetalingsregulativet (§ 82, stk. 5).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bekendtgørelse af lov om almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Landsbyggefondens bestyrelse fastsætter nærmere regler om omfanget af og vilkårene for ydelse af støtte i henhold til §§ 90-92, §§ 92 b og 92 c og §§ 93 og 94. Reglerne godkendes af social- og boligministeren."
+    },
+    {
+     "url": "https://lbf.dk/media/xsvhycoy/regulativ-om-indbetaling-til-landsdispositionsfonden-og-nybyggerifonden-samt-afvikling-af-grundkapitallaan.pdf",
+     "citat": "I medfør af § 82, stk. 5, i lov om almene boliger, §§ 41, 45 og 46 i bekendtgørelse nr. 1642 af 7. december 2023 om drift af almene boliger m.v."
+    }
+   ]
+  },
+  {
+   "id": "sty-social-og-boligstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 519 af 16/05/2023 om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet, § 1: styrelsen varetager administration og regulering på de delegerede dele af bolig- og byggeområdet. Udstedt bl.a. i medfør af § 184 a i lov om almene boliger m.v.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "I medfør af § 184 a i lov om almene boliger m.v., jf. lovbekendtgørelse nr. 1877 af 27. september 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+     "citat": "§ 1. Social- og Boligstyrelsen varetager administration og regulering på de i kapitel 2 delegerede dele af boligområdet og de i kapitel 6 delegerede dele af byggeområdet."
+    }
+   ]
+  },
+  {
+   "id": "vejl-almen-udlejning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Skal understøtte kommunernes tilsyn og boligorganisationernes administration"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Vejledning om udlejning af almene boliger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+     "citat": "Formålet med vejledningen er at understøtte kommunerne i forbindelse med deres tilsyn med de almene boligorganisationer og boligorganisationerne i deres administration."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Landsbyggefondens gældende renoveringsregulativ",
+   "type": "ikke-fundet",
+   "beskrivelse": "lbf.dk/om-landsbyggefonden/regler-og-satser viser kun det historiske opretningsregulativ; november 2023-PDF'en (nodens url) svarer 404. Et gældende renoveringsregulativ er ikke fundet.",
+   "noder": [
+    "reg-lbf-regulativer"
+   ],
+   "kilder": [
+    "https://lbf.dk/om-landsbyggefonden/regler-og-satser"
+   ]
+  }
+ ],
+ "noter": "reg-lbf-regulativer: verificeret url er død (404). naevn-huslejenaevn: hjemlen mangler § 78 i lov om boligforhold (LOV 342/2022)."
+}

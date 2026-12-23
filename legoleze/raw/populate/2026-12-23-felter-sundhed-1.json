@@ -1,0 +1,232 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-patienterstatningen-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne i arkivet har et sagsnummer, fx Sagsnummer 21-7605.",
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2021/dec/afslag-paa-aktindsigt-og-indsigt-i-afgoerelse",
+     "citat": "Sagsnummer 21-7605 Afslag på aktindsigt og indsigt i afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har et sagsnummer, fx 22DNU11.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/22dnu11/",
+     "citat": "Sagsnummer: 22DNU11 Offentliggørelsesdato"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "hjemmel",
+   "tekst": "Klage- og erstatningslovens § 17 (LBK nr. 1250 af 28/10/2025) og bekendtgørelse nr. 1109 af 11/09/2015 § 1: Sundhedsvæsenets Disciplinærnævn offentliggør afgørelser med kritik for alvorlig eller gentagen forsømmelse eller i forbindelse med kosmetisk behandling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "Bekendtgørelse af lov om klage- og erstatningsadgang inden for sundhedsvæsenet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1250",
+     "citat": "kan fastsætte regler om, at der gives offentligheden adgang til oplysninger om Sundhedsvæsenets Disciplinærnævns afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1109",
+     "citat": "Bekendtgørelse om offentliggørelse af afgørelser m.v. i klagesager på sundhedsområdet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1109",
+     "citat": "§ 1. Sundhedsvæsenets Disciplinærnævn offentliggør, jf. dog stk. 2 og 3, uden anonymisering af oplysninger om vedkommende sundhedsperson afgørelser i klagesager"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "udvalgte afgørelser af klager over konkrete sundhedspersoner"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+     "citat": "Se udvalgte afgørelser af klager over konkrete sundhedspersoner."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har et sagsnummer, fx 22SFP39.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/22sfp39/",
+     "citat": "Sagsnummer: 22SFP39 Offentliggørelsesdato"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "udvalgte afgørelser af klager over sundhedsfaglige behandlinger"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-publikationer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "redegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "praksissammenfatning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Find årsrapporter og andre publikationer nedenfor."
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Årsberetning 2025 fra Ankenævnet for Tilsynsafgørelser"
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Læs redegørelse om klager over Udbetaling Danmarks afgørelser"
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Find alle styrelsens praksissammenfatninger."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stps-tilsynsrapporter",
+   "felt": "identifikatorer",
+   "andet": "Tilsynsrapporterne har et sagsnummer, fx Sagsnr. 35-2011-17722.",
+   "belaeg": [
+    {
+     "url": "https://cdn.stps.dk/stps/Media/638621613854516328/CBA%20-%20Botilbuddet%20J%C3%A6gervej.pdf",
+     "citat": "Sagsnr.: 35-2011-17722"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stps-tilsynsrapporter",
+   "felt": "hjemmel",
+   "tekst": "Sundhedslovens § 213 b (LBK nr. 896 af 05/10/2026) og bekendtgørelse nr. 1057 af 26/11/2026 § 26: Styrelsen for Patientsikkerhed offentliggør tilsynsrapporten fra det senest gennemførte tilsyn inden for hver type af tilsyn.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Bekendtgørelse af sundhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed fastsætter regler om offentliggørelse af tilsynsrapporter og sammenfatninger, jf. stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1057",
+     "citat": "Bekendtgørelse om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1057",
+     "citat": "§ 26. Styrelsen for Patientsikkerhed offentliggør på sin hjemmeside tilsynsrapport fra det senest gennemførte tilsyn indenfor hver type af tilsyn"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stps-tilsynsrapporter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilsynsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/tilsynsrapporter",
+     "citat": "Find tilsynsrapporter for vores årlige tilsyn med behandlingssteder."
+    }
+   ]
+  },
+  {
+   "id": "naevn-abortankenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Resuméerne af nævnets afgørelser har et sagsnummer, fx 26AN13.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+     "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-besoegsrestriktioner",
+   "felt": "url",
+   "vaerdi": "https://www.stpk.dk/om-os/naevn/besogsrestriktioner/",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/om-os/naevn/besogsrestriktioner/",
+     "citat": "Du kan klage til Ankenævnet for Besøgsrestriktioner, hvis du er uenig i et påbud om restriktioner"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-besoegsrestriktioner",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "endelig administrativt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/om-os/naevn/besogsrestriktioner/",
+     "citat": "Ankenævnet kontrollerer, om betingelserne for påbuddet er opfyldt, og om implementeringen heraf er i overensstemmelse med påbuddet. Ankenævnet kan enten: afvise sagen uden realitetsbehandling tiltræde påbuddet omgøre påbuddet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/285",
+     "citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Siden for kilde-stpk-erstatningsdomme (verificeret url) svarer 404 pr. 23/12/2026. BEK 519/2025 er afløst af BEK 1057/2026."
+}

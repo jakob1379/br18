@@ -1,0 +1,135 @@
+[
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'; Publikationskontorets side for direktivet (eur-lex er bag botmur)."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme nummer og CELEX, nu citeret; ELI tilføjet."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: et direktiv udgiver ingen dokumenter; op.europa.eu-siden for retsakten viser kun selve teksten."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke fundet'; Publikationskontorets side for forordningen."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme nummer og CELEX, nu citeret; ELI tilføjet."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "dokumenttyper",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: en forordning udgiver ingen dokumenter; op.europa.eu-siden for retsakten viser kun selve teksten."
+ },
+ {
+  "node": "eu-edpb",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; nummerering pr. type og år."
+ },
+ {
+  "node": "eu-edpb",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer, nu citeret fra EDPB's opgaveside."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; § 33 om offentliggørelse."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer, nu citeret."
+ },
+ {
+  "node": "kilde-datatilsynet-vejledninger",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; GDPR art. 57 og § 27."
+ },
+ {
+  "node": "kilde-edpb-oss-register",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; art. 70, stk. 1, litra y."
+ },
+ {
+  "node": "kilde-edpb-retningslinjer",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke undersøgt'; art. 70, stk. 1, litra e, og stk. 3."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "url",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme adresse, nu citeret fra selve siden."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "identifikatorer",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: rådets side (datatilsynet.dk/om-datatilsynet/dataraadet) viser intet eget nummersystem; afgørelserne er Datatilsynets."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme type, nu citeret."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "identifikatorer",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var tom; journalnummerformat."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "hjemmel",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Forkortet til oprettende bestemmelser; klageadgang udeladt."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "dokumenttyper",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme typer, nu citeret."
+ }
+]
