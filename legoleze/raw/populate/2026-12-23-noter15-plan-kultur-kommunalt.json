@@ -1,0 +1,258 @@
+{
+ "omraade": "plan-kultur-kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-vejdirektoratet",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser (ophæves 1/1/2027 ved BEK nr. 1181 af 02/12/2026): §§ 3 og 5 henlægger transportministerens beføjelser efter vejlovens § 132 og privatvejslovens § 87 til Vejdirektoratet, dog ikke klager, hvor direktoratet selv er part. Kommunalbestyrelsens afgørelser efter vejloven kan efter § 132 påklages for så vidt angår retlige spørgsmål.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "Klager i medfør af § 87 i lov om private fællesveje, hvor Vejdirektoratet er part i sagen, afgøres af Transportministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+     "citat": "Kommunalbestyrelsernes afgørelser efter denne lov kan påklages til transportministeren, for så vidt angår retlige spørgsmål, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-vejdirektoratet",
+   "felt": "opdatering",
+   "frekvens": "Ingen frekvens angivet. Vejdirektoratets orientering om ændringerne i vejloven og privatvejsloven er dateret 3. juli 2025. Bekendtgørelsen om direktoratets opgaver (BEK nr. 845 af 2025) afløses 1. januar 2027.",
+   "versionshistorik": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://api.vejdirektoratet.dk/sites/default/files/2025-12/Orientering_nye_aendringer_vejloven_og_privatvejsloven.pdf",
+     "citat": "Dato 3. juli 2025 Orientering om de nye ændringer i vejloven og privatvejsloven Til de kommunale vejmyndigheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+    }
+   ]
+  },
+  {
+   "id": "vejl-vindmoeller",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "Vejledning om planlægning for og tilladelse til opstilling af vindmøller"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "VEJ nr 9317 af 26/01/2022 (Gældende) Vejledning om planlægning for og tilladelse til opstilling af vindmøller"
+    }
+   ]
+  },
+  {
+   "id": "vejl-vindmoeller",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Retsinformations PDF (api/pdf/229524). Den tidligere PDF på mst.dk svarede 404 den 23/12/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "VEJ nr 9317 af 26/01/2022 (Gældende) Vejledning om planlægning for og tilladelse til opstilling af vindmøller"
+    }
+   ]
+  },
+  {
+   "id": "vejl-vindmoeller",
+   "felt": "hjemmel",
+   "tekst": "Vejledning om kommunernes planlægning for landvindmøller, som ifølge indledningen er reguleret i medfør af planloven (LBK nr. 1157 af 1. juli 2020) og BEK nr. 923 af 6. september 2019.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "reguleret i medfør af både planloven (lovbekendtgørelse nr. 1157 af 1. juli 2020) og bekendtgørelse om planlægning for og tilladelse til opstilling af vindmøller (bekendtgørelse nr. 923 af 6. september 2019)"
+    }
+   ]
+  },
+  {
+   "id": "vejl-vindmoeller",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/229524",
+     "citat": "Vejledningen er ikke juridisk bindende, men udelukkende retningsgivende for forståelsen af den praksis og de juridisk bindende bestemmelser, den omhandler."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturarvsstyrelsen",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret (ophavsretslovens § 9, stk. 1); at reglen gælder styrelsens afgørelser, er en slutning. slks.dk, hvor styrelsens publikationer ligger: »Tekster på slks.dk kan frit citeres.« og »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturstyrelsen",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret (ophavsretslovens § 9, stk. 1); at reglen gælder styrelsens afgørelser, er en slutning. slks.dk, hvor styrelsens publikationer ligger: »Tekster på slks.dk kan frit citeres.« og »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    }
+   ]
+  },
+  {
+   "id": "vejl-udstykningskontrol",
+   "felt": "url",
+   "vaerdi": "https://cdn1.gopublic.dk/geodatastyrelsen/Media/638878133609782154/Vejledning%20om%20udstykningskontrollen%20pr.%2007-07-2025.pdf",
+   "belaeg": [
+    {
+     "url": "https://cdn1.gopublic.dk/geodatastyrelsen/Media/638878133609782154/Vejledning%20om%20udstykningskontrollen%20pr.%2007-07-2025.pdf",
+     "citat": "Version 7. juli 2025 Vejledning om udstykningskontrollen Vejledningen knytter sig til reglerne i bekendtgørelse nr. 601 af 28. maj 2025 om udstykningskontrollen"
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "PDF-version af den gældende vejledning kan hentes her"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Det Jyske Kommissariat (kommissarius.dk) og Kommissariatet på Øerne (komoe.dk): indkaldelser og lister på siderne, udskrifter af ekspropriationskommissionernes forhandlingsprotokoller som PDF. Taksationskommissionerne: Taksationssekretariatet henviser til Praksisportalen med fri adgang til kendelser.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/indkaldelser/",
+     "citat": "Indkaldelser 16/ 12/ 2026 Rute 26 Sallingsund"
+    },
+    {
+     "url": "https://kommissarius.dk/wp-content/uploads/2026/12/M-86-Besigtigelsesforretningen-den-26.10.2026-1.-haefte.pdf",
+     "citat": "UDSKRIFT AF FORHANDLINGSPROTOKOLLEN FOR STATSEKSPROPRIATIONSKOMMISSIONEN FOR JYLLAND"
+    },
+    {
+     "url": "https://komoe.dk/besigtigelsesprotokoller/",
+     "citat": "Besigtigelsesprotokoller Titel Forretningstype Dato"
+    },
+    {
+     "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+     "citat": "Udskrift af forhandlingsprotokollen for ekspropriationskommissionen vedrørende etablering af højspændingsstation på Bornholm"
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/",
+     "citat": "Er du nysgerrig efter at se eksempler på kendelser, der er behandlet af kommissionerne, har du fri adgang til dem på ”Praksisportalen”"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "licens",
+   "tekst": "Sidefoden på kommissarius.dk: »Copyright © kommissarius.dk«. Sidefoden på komoe.dk: »Copyright © komoe.dk«.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+     "citat": "Copyright © kommissarius.dk"
+    },
+    {
+     "url": "https://komoe.dk/",
+     "citat": "Copyright © komoe.dk"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ekspropriationskommissionerne",
+   "felt": "opdatering",
+   "frekvens": "Løbende. Det Jyske Kommissariat har protokoller lagt op 21/12 2026; Øernes liste har forretninger dateret frem til 2027; Praksisportalen (taksationssager) opdateres løbende med nye afgørelser.",
+   "versionshistorik": "Det Jyske Kommissariat: protokoller mindst tilbage til april 2022. Øerne: mindst tilbage til januar 2017. Praksisportalen: ved lanceringen i 2024 mere end 300 sager fra de seneste tre år.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+     "citat": "Besigtigelsesprotokoller 21/ 12/ 2026 150 kV Dybvad st."
+    },
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/page/15/",
+     "citat": "19/ 04/ 2022 Elektrificering af jernbanestrækningen Aarhus – Randers, besigtigelsesforretningen den 19. april 2022"
+    },
+    {
+     "url": "https://komoe.dk/besigtigelsesprotokoller/",
+     "citat": "Etablering af højspændingsstation på Bornholm den 28. januar 2027 – Arealfortegnelse nr. 1"
+    },
+    {
+     "url": "https://komoe.dk/besigtigelsesprotokoller/",
+     "citat": "Elektrificering af jernbanestrækningen Køge Nord – Næstved den 17. og 18. januar 2017 Ekspropriationsforretning"
+    },
+    {
+     "url": "https://www.taksationssekretariatet.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-taksation",
+     "citat": "Mere end 300 ekspropriationssager fra de seneste tre år er indtil videre blevet anonymiseret og offentliggjort, og siden vil løbende blive opdateret med nye afgørelser."
+    }
+   ]
+  },
+  {
+   "id": "lov-masteloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2021/420",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/420",
+     "citat": "Bekendtgørelse af lov om etablering og fælles udnyttelse af master til radiokommunikationsformål"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Praksisportalens vilkår for taksationskendelser",
+   "type": "uklart",
+   "beskrivelse": "Praksisportalen, som Taksationssekretariatet henviser til for kendelser, viser ingen tekst uden script; vilkår for genbrug er ikke læst.",
+   "noder": [
+    "naevn-ekspropriationskommissionerne"
+   ],
+   "kilder": [
+    "https://www.taksationssekretariatet.dk/"
+   ]
+  }
+ ],
+ "noter": "Integrator: (1) Fjern lovguiden.dk-kilderne fra sty-vejdirektoratet.dokumenttyper (4 andre kilder bliver) og fjern hele feltet sty-vejdirektoratet.identifikatorer (ingen værdinøgler, kilder lovguiden/jobbank/BEK). (2) Føj sty-kulturarvsstyrelsen og sty-kulturstyrelsen til noder på hullet 'slks.dk forbyder digital kopiering og kommerciel brug'. (3) Hvis rettelser lægger gamle kilder til, skal lovguiden.dk og mst.dk-PDF'en fjernes."
+}

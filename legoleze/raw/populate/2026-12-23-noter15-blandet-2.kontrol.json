@@ -1,0 +1,462 @@
+[
+ {
+  "hvor": "lov-digital-sundhed-danmark.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "254544",
+   "DocumentTitle": "Lov om Digital Sundhed Danmark",
+   "Year": "2025",
+   "DiesSigni": "2025-12-29",
+   "Status": "Valid",
+   "Number": "1758",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-digital-sundhed-danmark.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "254544",
+   "DocumentTitle": "Lov om Digital Sundhed Danmark",
+   "Year": "2025",
+   "DiesSigni": "2025-12-29",
+   "Status": "Valid",
+   "Number": "1758",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-digital-sundhed-danmark.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "254544",
+   "DocumentTitle": "Lov om Digital Sundhed Danmark",
+   "Year": "2025",
+   "DiesSigni": "2025-12-29",
+   "Status": "Valid",
+   "Number": "1758",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-digital-sundhed-danmark.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "254544",
+   "DocumentTitle": "Lov om Digital Sundhed Danmark",
+   "Year": "2025",
+   "DiesSigni": "2025-12-29",
+   "Status": "Valid",
+   "Number": "1758",
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1758",
+   "lovtidende": "LOV nr. 1758 af 29/12/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dkpto.dk/lovstof/tidender",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/lovstof/tidender",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/lovstof/tidender",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-digital-sundhed-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Sundheds- og Kirkeministeriet"
+  }
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|org-det-forberedende-digital-sundhed-danmark",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-digital-sundhed-danmark|hjemmel_for|org-det-forberedende-digital-sundhed-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-pvsonline",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-tidender",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|raad-kirkegaardsbestyrelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-kirkegaardsbestyrelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-acer.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.acer.europa.eu/the-agency/our-mission",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.acer.europa.eu/the-agency/our-mission",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-acer.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-105.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32008L0105",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2022-2555.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/dan",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-motorstyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468059&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://motorst.dk/bindende-svar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/media/0wkonuni/aarsrapport2002.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

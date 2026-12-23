@@ -1,0 +1,126 @@
+[
+ {
+  "note": "m144",
+  "element": "min-natur-og-dyrevelfaerd",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Domænet mgtp.dk stammer fra før omdøbningen.",
+  "til": "Ministeriets hjemmeside er www.mndv.dk; det tidligere domæne mgtp.dk viderestiller dertil.",
+  "belaeg": [
+   {
+    "url": "https://www.mndv.dk/",
+    "citat": "Forside - Ministeriet for Natur og Dyrevelfærd"
+   }
+  ],
+  "begrundelse": "mgtp.dk viderestiller med 301 til www.mndv.dk (kontrolleret 2026-12-23)."
+ },
+ {
+  "note": "m144",
+  "element": "min-natur-og-dyrevelfaerd",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "URL'en er på Grøn Trepart-domænet mgtp.dk; ministeriets nyheder ligger nu på mndv.dk.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.mndv.dk/",
+    "citat": "Forside - Ministeriet for Natur og Dyrevelfærd"
+   }
+  ],
+  "begrundelse": "Sætningen er forældet, når url rettes."
+ },
+ {
+  "note": "m298",
+  "element": "sty-kystdirektoratet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ifølge Naturmonitor (sept. 2026) udgår navnet, men det er ikke bekræftet: Miljøstyrelsens jobopslag med frist i oktober 2026 bruger stadig 'Kystdirektoratets arbejde med kystbeskyttelse, opmåling og data' (Lemvig).",
+  "til": "Navnet er delvis udfaset, men ophørsdatoen er ikke fundet: en afgørelse af 28/10/2026 bruger 'Miljøstyrelsen (tidl. Kystdirektoratet)', mens en afgørelse af 21/12/2026 stadig bruger 'Kystdirektoratet'. Naturmonitor (sept. 2026) skriver, at navnet udgår.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/oktober/2026-113854-afslag-paa-lovliggoerende-dispensation-til-omregistrering-af-ejendom",
+    "citat": "Miljøstyrelsen (tidl. Kystdirektoratet) giver afslag efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15, til det ansøgte."
+   },
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2026-48405-dispensation-til-minivaadomraade",
+    "citat": "Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15, til det ansøgte."
+   }
+  ],
+  "begrundelse": "Begge former bruges på mst.dk; status ændres ikke."
+ },
+ {
+  "note": "m298",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-kystdirektoratet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Navnet Kystdirektoratet bruges stadig i okt. 2026,",
+  "til": "Navnet Kystdirektoratet bruges stadig i dec. 2026,",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2026-48405-dispensation-til-minivaadomraade",
+    "citat": "Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15, til det ansøgte."
+   }
+  ],
+  "begrundelse": "Nyere belæg for navnebrugen."
+ },
+ {
+  "note": "m316",
+  "element": "lov-naturbeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Afgørelserne offentliggøres på mst.dk og kyst.dk, fx 2026-37050, 2026-41243 og 2026-50160.",
+  "til": "Afgørelserne offentliggøres på mst.dk, fx 2026-37050 og 2026-41243.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/dlwpx0os/2026-37050-afgoerelse.pdf",
+    "citat": "Kystdirektoratet giver afslag efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15, til det ansøgte."
+   }
+  ],
+  "begrundelse": "kyst.dk/media svarer 404; 2026-50160 lå kun dér."
+ },
+ {
+  "note": "m316",
+  "element": "lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "publiceres i 2025-2026 på kyst.dk og mst.dk.",
+  "til": "publiceres på mst.dk.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/ntzbum1i/2025-12405-tilladelse-til-etablering-af-fortoejningsboeje-ud-for-varnaesvej-69-hostrupskov-aabenraa-kommune.pdf",
+    "citat": "Kystdirektoratet giver hermed tilladelse til at etablere en fortøjningsbøje, ud for Varnæsvej 69, Hostrupskov, Aabenraa Kommune."
+   }
+  ],
+  "begrundelse": "kyst.dk/media svarer 404."
+ },
+ {
+  "note": "m316",
+  "element": "min-miljoe|ressortansvar|sty-kystdirektoratet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "blev overført organisatorisk til Miljøstyrelsen 29/8/2024 (kyst.dk).",
+  "til": "overgik med ressortændringen i 2024 organisatorisk fra Naturstyrelsen til Miljøstyrelsen (Miljøstyrelsens årsrapport 2024).",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+    "citat": "Med ændringen overgik Kystdirektoratet ligeledes fra Natur- til Miljøstyrelsen"
+   }
+  ],
+  "begrundelse": "kyst.dk-siden svarer 404; officiel erstatningskilde."
+ },
+ {
+  "note": "m011",
+  "element": "bv-videncentret-selektiv-nedrivning",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Verdibyg-vejledning om selektiv nedrivning (udgivet via GI)",
+  "til": "Værdibyg Vejledning 56 om selektiv nedrivning",
+  "belaeg": [
+   {
+    "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+    "citat": "Denne vejledning er udarbejdet og udgivet af brancheinitiativet Værdibyg med støtte fra Grundejernes Investeringsfond."
+   }
+  ],
+  "begrundelse": "Udgiveren er Værdibyg; GI støtter."
+ }
+]

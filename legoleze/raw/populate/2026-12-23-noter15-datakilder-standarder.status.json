@@ -1,0 +1,40 @@
+[
+ {
+  "id": "m288",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-kultur|ressortansvar|naevn-biblioteksafgiftsnaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "kum.dk's liste over nævn under Kulturministeriet (opdateret 14/4/2026) nævner Biblioteksafgiftsnævnet."
+ },
+ {
+  "id": "m025",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bv-sbi-anvisninger.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Molios salgsbetingelser forbyder gengivelse og tekst- og datamining; anvisninger.dk linker til dem."
+ },
+ {
+  "id": "m088",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse eu-domstolen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "FAQ-siden svarer 403 (ikke omgået); ingen anden kilde for 'dagligt' fundet, så ordet er fjernet. FAQ-siden står fortsat som kilde på eu-domstolen.identifikatorer."
+ },
+ {
+  "id": "m319",
+  "udfald": "rettet",
+  "paastande": [
+   "kant sty-energistyrelsen|tilsyn|org-energimaerkningsfirmaer",
+   "kant sty-energistyrelsen|udsteder|kilde-emo",
+   "kant sty-energistyrelsen|udsteder|vejl-ens-energivejledninger"
+  ],
+  "forslag": [],
+  "begrundelse": "Begge adresser giver 404. Integrator: fjern alle www.ens.dk:443-kilder på de tre kanter og i hullet 'Energimærkedata (EMO): ingen offentlig adgang'; sæt fundets belæg-adresser ind som kilder (apply hæver ikke verificerede kanter)."
+ }
+]

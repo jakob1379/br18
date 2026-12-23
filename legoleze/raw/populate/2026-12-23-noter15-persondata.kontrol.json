@@ -1,0 +1,163 @@
+[
+ {
+  "hvor": "kant eu-edpb|udsteder|kilde-edpb-retningslinjer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/documents_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant eu-edpb|udsteder|kilde-edpb-oss-register",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-edpb-retningslinjer.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/documents_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/documents_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-retningslinjer.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/public-consultations_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/documents_en?page=1",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/documents_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-retningslinjer.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/about-edpb/what-we-do/tasks-and-duties_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-oss-register.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-oss-register.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-edpb-oss-register.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-edpb-oss-register.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 25 · kanter: 29
+Noder: 26 · kanter: 32
 
 ```mermaid
 flowchart LR
@@ -38,6 +38,7 @@ flowchart LR
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_radiofrekvenser["Lov om radiofrekvenser (frekvensloven)"]:::retsakt
     lov_radioudstyrsloven["Lov om radioudstyr og elektromagnetiske forhold"]:::retsakt
+    lov_su_loven["Lov om statens uddannelsesstøtte (SU-loven), LBK nr 395 af 13/04/2023 med senere ændringer"]:::retsakt
     lov_videreanvendelsesloven["Lov om videreanvendelse af den offentlige sektors informationer (PSI-loven)"]:::retsakt
     bv_tekniq_vejledninger -->|henviser_til| lov_radioudstyrsloven
     lov_masteloven -->|henviser_til| lov_planloven
@@ -68,6 +69,9 @@ flowchart LR
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen
     lov_radioudstyrsloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_su_loven
+    lov_su_loven -->|hjemmel_for| naevn_ankenaevnet_for_su
+    lov_su_loven -->|hjemmel_for| sty_uddannelses_og_forskningsstyrelsen
 ```
 
 [← Overblik](oversigt.md)

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 85 · kanter: 168
+Noder: 85 · kanter: 169
 
 ```mermaid
 flowchart LR
@@ -97,7 +97,7 @@ flowchart LR
     plan_spildevandsplan["Spildevandsplan (inkl. tillæg)"]:::retsakt
     plan_vandomraadeplaner["Vandområdeplaner (3. planperiode 2021-2027)"]:::retsakt
     vejl_miljoevurdering_planer["Vejledning om miljøvurdering af planer og programmer"]:::retsakt
-    vejl_indsatsprogrammer["Vejledning til bekendtgørelse om indsatsprogrammer (konsolideret udgave af 3. april 2025)"]:::retsakt
+    vejl_indsatsprogrammer["Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter (VEJ nr. 10254 af 18/12/2025)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
     min_natur_og_dyrevelfaerd -.->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -.->|delegation| sty_naturstyrelsen
@@ -261,6 +261,7 @@ flowchart LR
     lov_vandforsyningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal_overfladevand_grundvand
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal
+    sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| vejl_indsatsprogrammer
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4

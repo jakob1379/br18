@@ -1,0 +1,119 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-arbejdsgivernes-uddannelsesbidrag",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "Kan inden 4 uger indbringes for ankenævnet efter ATP-lovens § 28 (AUB-loven § 27)."
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Bekendtgørelser om de ordninger, som AUB administrerer, fx om tilskud til befordringsudgifter."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+     "citat": "Klager over Arbejdsgivernes Uddannelsesbidrags eller Arbejdsmarkedets Tillægspensions afgørelser efter denne lov kan, inden for en frist på 4 uger fra den dag, hvor afgørelsen er meddelt, indbringes for det i henhold til lov om Arbejdsmarkedets Tillægspension § 28 nedsatte ankenævn."
+    },
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+     "citat": "AUB udsteder bekendtgørelser om de ordninger, der administreres af AUB."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1698",
+     "citat": "Bestyrelsen for Arbejdsgivernes Uddannelsesbidrag, j.nr. AUB-01-02-"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om udbetaling fra fonden",
+     "bindende": "ukendt",
+     "note": "Intet ankenævn; sag kan anlægges mod LG ved retten i Hillerød. Fonden kan henvise lønmodtageren til domstolene (§ 6)."
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Bl.a. vejledning om LG's dækning ved konkurs, ophør, død eller rekonstruktion (PDF) og en klagevejledning på virk.dk."
+    },
+    {
+     "type": "nyhedsbrev",
+     "bindende": "ukendt",
+     "note": "Nyhedsbreve på virk.dk til kuratorer og bobestyrere."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+     "citat": "Hvis du fortsat ikke mener, at vores afgørelse er korrekt, kan du anlægge sag mod LG ved retten i Hillerød. LG har ikke noget ankenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "kan fonden henvise lønmodtageren til at søge kravet fastslået ved domstolene."
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+     "citat": "Vejledning om LG´s dækning ved konkurs, ophør, død eller rekonstruktion (PDF)"
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+     "citat": "Her kan I finde lovgivning, klagevejledning og information om, hvordan LG behandler personoplysninger."
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+     "citat": "Tilmeld jer nyhedsbreve fra Lønmodtagernes Garantifond Se nyhedsbreve fra LG Nyhedsbrev april 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om seniorpension",
+     "bindende": "ukendt",
+     "note": "Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64)."
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "Årsrapporter for Seniorpension 2021-2025 ligger på atp.dk."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Afgørelser, der træffes af Seniorpensionsenheden, kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. § 59 a, af den person, som afgørelsen vedrører"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Årsrapport for Seniorpension 2025 Årsrapport for Seniorpension 2024 Årsrapport for Seniorpension 2023 Årsrapport for Seniorpension 2022 Årsrapport for Seniorpension 2021"
+    }
+   ]
+  },
+  {
+   "id": "org-afskedigelsesnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Forretningsordenen (med ændringer pr. 1. maj 2010): Afskedigelsesnævnet er det permanente nævn, der er nedsat i henhold til § 4, stk. 3, i Hovedaftalen af 1973 med senere ændringer.",
+   "belaeg": [
+    {
+     "url": "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+     "citat": "Forretningsorden med ændringer pr. 1. maj 2010 for det i henhold til § 4, stk. 3, i Hovedaftalen af 1973 med senere ændringer nedsatte permanente nævn, Afskedigelsesnævnet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m325: fjern url.vaerdi på org-afskedigelsesnaevnet, se statusfilen."
+}

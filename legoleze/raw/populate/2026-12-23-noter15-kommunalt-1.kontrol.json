@@ -1,0 +1,98 @@
+[
+ {
+  "hvor": "kant kommune-alle|udsteder|plan-indsatsplan-grundvand",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://gladsaxe.dk/politik/planer-politikker-og-visioner/miljoe-og-klima/indsatsplan-for-grundvandsbeskyttelse",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gladsaxe.dk/p/BMF-Filer/Hoeringsportal/Indsatsplan-for-grundvandsbeskyttelse_-2023-2026_-07032023-a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant region-alle|udsteder|plan-jordforurening-indsatsplaner",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2026_tilgaengelig.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-dma.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://dma.mst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dma.mst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse plan-risikobaseret-dimensionering.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/da/nyheder/2025/ny-dimensioneringsbekendtgorelse/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/faktaark/-vejledning-om-risikobaseret-dimensionering-og-plan-for-det-kommunale-redningsberedskab---oktober-2025-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

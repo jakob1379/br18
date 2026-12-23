@@ -1,0 +1,94 @@
+[
+ {
+  "note": "m264",
+  "element": "kilde-danskelove",
+  "aendring": "topfelt",
+  "felt": "dokumenttyper.note",
+  "fra": "Kun love (også enkelte ophævede, fx persondataloven). Ingen bekendtgørelser, cirkulærer, vejledninger, afgørelser eller forarbejder set i søgeresultaterne. Uofficiel gengivelse uden synligt LBK-nummer eller versionsdato.",
+  "til": "Kun love (også enkelte ophævede, fx persondataloven); bekendtgørelser, cirkulærer, vejledninger, afgørelser og forarbejder er ikke set på sitet. Uofficiel gengivelse uden synligt LBK-nummer eller versionsdato.",
+  "belaeg": [
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "citat": "Danske Love er en gratis hjemmeside, hvor du kan læse den danske lovgivning."
+   }
+  ],
+  "begrundelse": "Henvisningen til søgeresultater udgår; værktøjet tillader ikke note i en rettelse af dokumenttyper."
+ },
+ {
+  "note": "m264",
+  "element": "kilde-danskelove",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Kun HTML, og domænet skal tillades i miljøet.",
+  "til": "Kun HTML.",
+  "belaeg": [
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "citat": "Enhver anden benyttelse kræver forudgående tilladelse fra Danske Love."
+   }
+  ],
+  "begrundelse": "Miljøoplysning, ikke et faktum om kilden. Kun den citerede sætning udskiftes; resten af begrundelsen står."
+ },
+ {
+  "note": "m022",
+  "element": "raad-retslaegeraadet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Lovens og forretningsordenens bestemmelser er ikke tilgængelige i Retsinformations XML; kun metadata kunne hentes, og det er ikke belagt, hvad rådet afgiver eller hvordan det er sammensat. Klagevej og domstolsprøvelse er ikke belagt. Rådet har siden 2014 hørt under Civilstyrelsen (Justitsministeriet), som yder sekretariatsbetjening.",
+  "til": "Lov om retslægerådet og forretningsordenen (BEK 1068/2001, som ændret ved BEK 442/2024) er gengivet i rådets årsberetning 2025 på civilstyrelsen.dk; gengivelsen har ikke ændringen ved BEK 267/2026. Rådet afgiver lægevidenskabelige og farmaceutiske skøn til offentlige myndigheder (lovens § 1), består af indtil 12 læger (§ 2) og afgiver en årlig beretning til justitsministeren (forretningsordenens § 11). Klagevej og domstolsprøvelse er ikke belagt. Rådet har siden 2014 hørt under Civilstyrelsen (Justitsministeriet), som yder sekretariatsbetjening.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Retslægerådets opgave er at afgive lægevidenskabelige og farmaceutiske skøn til offentlige myndigheder i sager om enkeltpersoners retsforhold."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Rådet består af indtil 12 læger."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Rådet afgiver en årlig beretning om sin virksomhed til justitsministeren."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Bekendtgørelse nr. 1068 af 17. december 2001 om forretningsorden for Retslægerådet, som ændret ved bekendtgørelse nr. 442 af 29. april 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/267",
+    "citat": "I bekendtgørelse nr. 1068 af 17. december 2001 om forretningsorden for Retslægerådet, som ændret ved bekendtgørelse nr. 442 af 29. april 2024, foretages følgende ændringer"
+   }
+  ],
+  "begrundelse": "Årsberetningen 2025 gengiver lov og forretningsorden."
+ },
+ {
+  "note": "m022",
+  "element": "Lovtekst for Retslægerådet og dets forretningsorden",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Retsinformations tekst for LOV 60/1961 og BEK 1068/2001 er stadig kun metadata (også /pdf, søgt 2026-12-22). Civilstyrelsens side Om Retslægerådet har afsnit om organisation og sammensætning og relevant lovgivning, ikke læst i denne kørsel. Operative bestemmelser mangler.",
+  "til": "23/12/2026: Rådets årsberetning 2025 på civilstyrelsen.dk gengiver LOV 60/1961 og forretningsordenen BEK 1068/2001 som ændret ved BEK 442/2024. Ændringen ved BEK 267/2026 er ikke indarbejdet dér, men kan læses på Retsinformation. Retsinformations tekst for LOV 60/1961 er kun metadata. En samlet gældende forretningsorden er ikke fundet.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Retslægerådets opgave er at afgive lægevidenskabelige og farmaceutiske skøn til offentlige myndigheder i sager om enkeltpersoners retsforhold."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Rådet består af indtil 12 læger."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Rådet afgiver en årlig beretning om sin virksomhed til justitsministeren."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "citat": "Bekendtgørelse nr. 1068 af 17. december 2001 om forretningsorden for Retslægerådet, som ændret ved bekendtgørelse nr. 442 af 29. april 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/267",
+    "citat": "I bekendtgørelse nr. 1068 af 17. december 2001 om forretningsorden for Retslægerådet, som ændret ved bekendtgørelse nr. 442 af 29. april 2024, foretages følgende ændringer"
+   }
+  ],
+  "begrundelse": "Operative bestemmelser er nu fundet, bortset fra en konsolideret forretningsorden."
+ }
+]

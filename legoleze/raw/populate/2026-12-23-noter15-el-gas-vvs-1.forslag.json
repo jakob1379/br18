@@ -1,0 +1,94 @@
+[
+ {
+  "note": "m284",
+  "element": "raad-el-og-gasteknisk-sikkerhed",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om rådet videreføres efter 2026, er ukendt.",
+  "til": "Høringen over udkastet til ophævelsesbekendtgørelsen oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027).",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Ophævelsen vil medføre, at rådet nedlægges."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Bekendtgørelsen foreslås at træde i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Høringsportalen siger, at rådet nedlægges."
+ },
+ {
+  "note": "m284",
+  "element": "raad-el-og-gasteknisk-sikkerhed",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "; elsikkerhedslovens § 25 er en kan-bestemmelse, og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.",
+  "til": ".",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Ophævelsen vil medføre, at rådet nedlægges."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Bekendtgørelsen foreslås at træde i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Nedlæggelsen er nu belagt; forbeholdet udgår."
+ },
+ {
+  "note": "m284",
+  "element": "Rådet for El- og Gasteknisk Sikkerhed efter 1. januar 2027",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "uden begrundelse; elsikkerhedslovens § 25 er stadig en kan-bestemmelse. Ingen kilde fundet pr. 22/12/2026 om nedlæggelse eller videreførelse.",
+  "til": "Høringen over udkastet (hoeringsportalen.dk/Hearing/Details/71438) oplyser, at rådet nedlægges, fordi behovet for interessentinddragelse i et fast etableret format ikke længere vurderes at være på samme niveau. Hullet kan lukkes.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Ophævelsen vil medføre, at rådet nedlægges."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "Bekendtgørelsen foreslås at træde i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+    "citat": "behovet for interessentinddragelse i et fast etableret format ikke længere vurderes at være på samme niveau som tidligere"
+   }
+  ],
+  "begrundelse": "Spørgsmålet er besvaret; hullet bør fjernes."
+ },
+ {
+  "note": "m297",
+  "element": "min-miljoe|delegation|sty-kystdirektoratet",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.retsinformation.dk/eli/lta/2013/580/pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+    "citat": "§ 1, §§ 3 - 6, § 10, stk. 2, og § 14 ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+    "citat": "Trafik- og Byggestyrelsen rådgiver transport- og bygningsministeren og varetager myndighedsopgaver inden for havne."
+   }
+  ],
+  "begrundelse": "BEK 797/2016 ophævede BEK 580's kystbeføjelser (§§ 3-6); fjern kilden."
+ }
+]

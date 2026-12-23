@@ -83,7 +83,7 @@ flowchart LR
     naevn_radio_og_tv_naevnet -->|klageinstans| sty_slots_og_kulturstyrelsen
     min_kultur -.->|ressortansvar| naevn_ophavsretslicensnaevnet
     lov_ophavsretsloven -->|hjemmel_for| naevn_ophavsretslicensnaevnet
-    min_kultur -.->|ressortansvar| naevn_biblioteksafgiftsnaevnet
+    min_kultur -->|ressortansvar| naevn_biblioteksafgiftsnaevnet
     min_kultur -.->|ressortansvar| lov_dansk_sprognaevn
     min_kultur -->|ressortansvar| raad_dansk_sprognaevn
     lov_dansk_sprognaevn -->|hjemmel_for| raad_dansk_sprognaevn

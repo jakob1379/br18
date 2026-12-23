@@ -1,0 +1,180 @@
+[
+ {
+  "hvor": "lov-digital-sundhed-danmark.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-digital-sundhed-danmark.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-digital-sundhed-danmark.identifikatorer",
+  "dom": "delvist",
+  "grund": "Bekendtgørelsen nævner lov nr. 1758 af 29.12.2025, men ikke ELI-adressen."
+ },
+ {
+  "hvor": "org-digital-sundhed-danmark.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-digital-sundhed-danmark.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.licens",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-pvsonline.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.url",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citatet om årsregistre viser ikke, at siden er det digitale arkivs egen side; hverken Tidender eller styrelsen nævnes.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-digital-sundhed-danmark",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse udstedt efter loven, ikke på loven selv; det viser ikke lovens ressort direkte.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|org-digital-sundhed-danmark",
+  "dom": "delvist",
+  "grund": "Institutionen etableres først 1.1.2027; bekendtgørelsen viser kun ministeriets udstedelse, ikke at den hører under i dag."
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|org-det-forberedende-digital-sundhed-danmark",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Bekendtgørelsen om etablering af Digital Sundhed Danmark viser ikke, hvilket ministerium det forberedende organ hører under i dag.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-digital-sundhed-danmark|hjemmel_for|org-digital-sundhed-danmark",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-digital-sundhed-danmark|hjemmel_for|org-det-forberedende-digital-sundhed-danmark",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-pvsonline",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-patent-og-varemaerkestyrelsen|udsteder|kilde-dkpto-tidender",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|raad-kirkegaardsbestyrelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse raad-kirkegaardsbestyrelser.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse eu-acer.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse eu-acer.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse eu-dir-2008-105.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse eu-dir-2022-2555.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-motorstyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 102 · kanter: 149
+Noder: 104 · kanter: 151
 
 ```mermaid
 flowchart LR
@@ -40,6 +40,7 @@ flowchart LR
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
     sty_uddannelses_og_forskningsstyrelsen["Uddannelses- og Forskningsstyrelsen"]:::instans
     sty_udlaendingestyrelsen["Udlændingestyrelsen"]:::instans
+    kilde_adoptionsnaevnets_afgoerelser["Adoptionsnævnets afgørelser (ast.dk)"]:::kilde
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     org_almene_boligorganisationer["Almene boligorganisationer og afdelinger"]:::kilde
     kilde_ast_amkn["Ankestyrelsen – Arbejdsmiljøklagenævnets publikationer (ast.dk)"]:::kilde
@@ -105,6 +106,7 @@ flowchart LR
     lov_retssikkerhedsloven_social["Lov om retssikkerhed og administration på det sociale område (retssikkerhedsloven)"]:::retsakt
     lov_serviceloven["Lov om social service (serviceloven)"]:::retsakt
     lov_socialtilsynsloven["Lov om socialtilsyn"]:::retsakt
+    lov_su_loven["Lov om statens uddannelsesstøtte (SU-loven), LBK nr 395 af 13/04/2023 med senere ændringer"]:::retsakt
     lov_sygedagpenge["Lov om sygedagpenge (sygedagpengeloven)"]:::retsakt
     lov_voksenansvarsloven["Lov om voksenansvar for anbragte børn og unge (voksenansvarsloven)"]:::retsakt
     lov_aegteskabsloven["Lov om ægteskabs indgåelse og opløsning"]:::retsakt
@@ -247,6 +249,8 @@ flowchart LR
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
     naevn_ankenaevnet_for_su -->|klageinstans| sty_stuk
     lov_retssikkerhedsloven_social -->|hjemmel_for| naevn_boerne_og_ungeudvalg
+    naevn_adoptionsnaevnet -->|udsteder| kilde_adoptionsnaevnets_afgoerelser
+    lov_su_loven -->|hjemmel_for| naevn_ankenaevnet_for_su
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen

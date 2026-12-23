@@ -1,0 +1,60 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "adgang",
+   "vaerdier": [
+    "ikke-relevant"
+   ],
+   "note": "sik.dk, hvor rådets sider lå, lukkede 18/12/2026; indholdet derfra er samlet i vejledninger på erhvervsstyrelsen.dk.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger"
+    }
+   ]
+  },
+  {
+   "id": "bv-tekniq-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+     "citat": "ECM – elektronisk sameksistens Opdateret: 29. maj 2026 Elektriske apparater kan påvirke hinanden."
+    }
+   ]
+  },
+  {
+   "id": "bv-tekniq-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Vejledningssiderne er offentligt tilgængelige som HTML under stien /din-virksomhed/fagomraaderne/. Medlemmer af TEKNIQ kan anmelde en overtrædelse af autorisationsloven til TEKNIQ, som først henvender sig til den indklagede og derefter vurderer, om sagen skal anmeldes til Markedsovervågningen.",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+     "citat": "ECM – elektronisk sameksistens Opdateret: 29. maj 2026 Elektriske apparater kan påvirke hinanden."
+    },
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+     "citat": "Som medlem af TEKNIQ kan du anonymt anmelde en overtrædelse til TEKNIQ."
+    },
+    {
+     "url": "https://www.tekniq.dk/din-virksomhed/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven/",
+     "citat": "TEKNIQ henvender sig først direkte til den indklagede. Herefter vil vi vurdere, om der er grundlag for at anmelde sagen til Markedsovervågningen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Fletningen: kilde-ean-afgoerelser.url er taget ud; el-gas-vvs-2 leverer samme felt med dommen baerer (denne var delvist). Fletningen: kilde-ean-afgoerelser.adgang er taget ud; el-gas-vvs-2 leverer samme felt med dommen baerer (denne var delvist)."
+}

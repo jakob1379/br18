@@ -1,0 +1,573 @@
+[
+ {
+  "note": "m049",
+  "element": "vejl-brs-vejledninger",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Hvilken brs.dk-link-URL der er den aktuelle brandsynsvejledning, er ikke afgjort (hul).",
+  "til": "Den aktuelle brandsynsvejledning er udgaven af 26/5/2026 (brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx); udgaven af 9/10/2025 er mærket historisk.",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "citat": "Brandsynsvejledning (2026) 26. maj 2026 Brandsynsvejledning (2025) 9. oktober 2025 HISTORISK"
+   },
+   {
+    "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+    "citat": "Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn"
+   },
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2025/brandsynsvejledning2/",
+    "citat": "Brandsynsvejledningen blev opdateret i 2026"
+   }
+  ],
+  "begrundelse": "Meddelelsessiden og publikationssiderne viser, hvilken udgave der gælder."
+ },
+ {
+  "note": "m049",
+  "element": "brs.dk: uigennemsigtige link-URL'er og ukendt versionshistorik",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "det kan ikke afgøres, hvilken URL der er hvilken version, eller om tidligere versioner bevares",
+  "til": "URL'en viser ikke selv, hvilken version den er (brandsynsvejledningens tidligere udgaver er dog bevaret og mærket HISTORISK på publikationssiderne)",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+    "citat": "Brandsynsvejledning (2026) 26. maj 2026 Brandsynsvejledning (2025) 9. oktober 2025 HISTORISK"
+   },
+   {
+    "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+    "citat": "Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn"
+   },
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2025/brandsynsvejledning2/",
+    "citat": "Brandsynsvejledningen blev opdateret i 2026"
+   }
+  ],
+  "begrundelse": "Tidligere udgaver står på meddelelsessiden, mærket HISTORISK."
+ },
+ {
+  "note": "m019",
+  "element": "vejl-br18-brandvejledninger.hjemmel",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "citat": "Version 3.0 10-05-2022 Bygningsreglementets vejledning til kapitel 5 - Brand Kapitel 1: Generelt om sikkerhed ved brand"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme version 3.0 ligger på -a-adressen."
+ },
+ {
+  "note": "m019",
+  "element": "vejl-br18-brandvejledninger.identifikatorer",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "citat": "Version 3.0 10-05-2022 Bygningsreglementets vejledning til kapitel 5 - Brand Kapitel 1: Generelt om sikkerhed ved brand"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme version 3.0 ligger på -a-adressen."
+ },
+ {
+  "note": "m019",
+  "element": "vejl-br18-brandvejledninger|henviser_til|bek-br18",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/qldj55mo/kapitel-1-generelt-om-sikkerhed-ved-brand-ver3020220510-a.pdf",
+    "citat": "Version 3.0 10-05-2022 Bygningsreglementets vejledning til kapitel 5 - Brand Kapitel 1: Generelt om sikkerhed ved brand"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme version 3.0 ligger på -a-adressen."
+ },
+ {
+  "note": "m020",
+  "element": "vejl-br18-brandvejledninger.hjemmel",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+    "citat": "denne vejledning er i overensstemmelse med bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, bek. nr. 1693 af 12. december 2023"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme vejledning af 22/01/2024 ligger på -a-adressen."
+ },
+ {
+  "note": "m020",
+  "element": "vejl-br18-brandvejledninger.dokumenttyper",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+    "citat": "denne vejledning er i overensstemmelse med bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, bek. nr. 1693 af 12. december 2023"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme vejledning af 22/01/2024 ligger på -a-adressen."
+ },
+ {
+  "note": "m020",
+  "element": "vejl-br18-vejledninger.hjemmel",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+    "citat": "denne vejledning er i overensstemmelse med bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, bek. nr. 1693 af 12. december 2023"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme vejledning af 22/01/2024 ligger på -a-adressen."
+ },
+ {
+  "note": "m020",
+  "element": "vejl-br18-brandvejledninger|henviser_til|bek-certificering",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+    "citat": "denne vejledning er i overensstemmelse med bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet, bek. nr. 1693 af 12. december 2023"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme vejledning af 22/01/2024 ligger på -a-adressen."
+ },
+ {
+  "note": "m020",
+  "element": "bek-certificering|hjemmel_for|org-certificeringsorganer",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024.pdf",
+  "til": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/media/zl4jkn1r/vejledning-om-certificering-af-statikere-og-brandraadgivere-22-01-2024-a.pdf",
+    "citat": "Certificeringsordningerne omfatter endvidere krav til certificeringsorganets vurdering af dokumentation af kvalifikationer"
+   }
+  ],
+  "begrundelse": "Gammel adresse giver 404; samme vejledning af 22/01/2024 ligger på -a-adressen."
+ },
+ {
+  "note": "m344",
+  "element": "naevn-byggeklageenheden.hjemmel",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "Kommunalbestyrelsens afgørelser truffet i henhold til denne lov eller regler fastsat i medfør heraf kan, for så vidt angår retlige spørgsmål, påklages til statsforvaltningen"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "naevn-byggeklageenheden.dokumenttyper",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf",
+    "citat": "Byggeklageenheden har truffet afgørelse i en klagesag vedrørende forvaltningens afgørelse"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "kilde-bke-afgoerelser|henviser_til|lov-byggeloven",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf",
+    "citat": "Byggeklageenheden har truffet afgørelse i en klagesag vedrørende forvaltningens afgørelse"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "lov-byggeloven|hjemmel_for|kommune-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "https://www.retsinformation.dk/eli/lta/2016/1178",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "Kommunalbestyrelsens afgørelser truffet i henhold til denne lov eller regler fastsat i medfør heraf kan, for så vidt angår retlige spørgsmål, påklages til statsforvaltningen"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "lov-byggeloven|hjemmel_for|naevn-byggeklageenheden",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "skal anlægges inden 6 måneder efter den dag, beslutningen er meddelt den pågældende"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "dom-domstolene|domstolsproevelse|naevn-byggeklageenheden",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "skal anlægges inden 6 måneder efter den dag, beslutningen er meddelt den pågældende"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "naevn-byggeklageenheden|klageinstans|kommune-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "https://www.retsinformation.dk/eli/lta/2016/1178",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "Kommunalbestyrelsens afgørelser truffet i henhold til denne lov eller regler fastsat i medfør heraf kan, for så vidt angår retlige spørgsmål, påklages til statsforvaltningen"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/sites/default/files/2026-05/08.05.26%20-%20Notat%20om%20afg%C3%B8relse%20fra%20Byggeklageenheden%20i%20sag%20om%20etablering%20af%20parkeringspladser%2C%20Jagtvej.pdf",
+    "citat": "Byggeklageenheden har truffet afgørelse i en klagesag vedrørende forvaltningens afgørelse"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "naevn-byggeklageenheden|udsteder|kilde-naevneneshus-afgoerelser",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-ejere",
+    "citat": "Du må gerne udnytte en byggetilladelse, selvom den er påklaget til Byggeklageenheden."
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "sty-naevnenes-hus|udsteder|kilde-bke-afgoerelser",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-ejere",
+    "citat": "Du må gerne udnytte en byggetilladelse, selvom den er påklaget til Byggeklageenheden."
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m344",
+  "element": "Domstolsled efter byggelovens § 25",
+  "aendring": "hul",
+  "felt": "kilder",
+  "fra": "https://www.hedensted.dk/hedensted_data/dagsorden/Udvalget_for_Teknik_/06-03-2024/ID4251/Bilag/Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "citat": "skal anlægges inden 6 måneder efter den dag, beslutningen er meddelt den pågældende"
+   }
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernes eller erstattes; citatet viser, at påstanden fortsat er belagt."
+ },
+ {
+  "note": "m255",
+  "element": "lov-kommunestyrelsesloven.url",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Herved bekendtgøres lov om kommunernes styrelse"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "lov-kommunestyrelsesloven.identifikatorer",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Herved bekendtgøres lov om kommunernes styrelse"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "lov-kommunestyrelsesloven.opdatering",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71479",
+    "citat": "Høringsfrist 12-10-2026 Arkiveringsdato 12-12-2026 Ikrafttrædelsesdato 01-07-2027"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "sty-ankestyrelsen.hjemmel",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "sty-ankestyrelsen.baseline",
+  "aendring": "topfelt",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "lov-kommunestyrelsesloven|hjemmel_for|sty-ankestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "lov-regionsloven|hjemmel_for|region-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+    "citat": "De nærmere regler om regionernes styrelse fastsættes i en styrelsesvedtægt"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "lov-regionsloven|hjemmel_for|sty-ankestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "https://www.retsinformation.dk/eli/lta/2025/1031",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+    "citat": "Tilsynet med regionerne varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-oekonomi-og-indenrigs|ressortansvar|lov-kommunestyrelsesloven",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "ressortansvaret for sager vedrørende indenrigsområdet, inklusive de til området hørende institutioner mv."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-oekonomi-og-indenrigs|ressortansvar|lov-regionsloven",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/71479",
+    "citat": "Myndighed Økonomi- og Indenrigsministeriet"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-social|ressortansvar|sty-ankestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "citat": "Ministeriets tilknyttede styrelser, råd og institutioner: Ankestyrelsen"
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-oekonomi-og-indenrigs|tilsyn|kommune-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "https://www.retsinformation.dk/eli/lta/2026/13",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-oekonomi-og-indenrigs|tilsyn|region-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "ressortansvaret for sager vedrørende indenrigsområdet, inklusive de til området hørende institutioner mv."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "min-oekonomi-og-indenrigs|tilsyn|sty-ankestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "https://www.retsinformation.dk/eli/lta/2026/13",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Ankestyrelsen er i udøvelsen af tilsynet ikke undergivet indenrigs- og sundhedsministerens instruktioner."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "sty-ankestyrelsen|tilsyn|kommune-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ },
+ {
+  "note": "m255",
+  "element": "sty-ankestyrelsen|tilsyn|region-alle",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://oem.dk/nyheder/nyhedsarkiv/2026/september/nyt-lovforslag-skal-sikre-et-mere-effektivt-og-haandfast-tilsyn-med-kommuner-og-regioner/",
+  "til": "https://www.retsinformation.dk/eli/lta/2025/1031",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+    "citat": "Tilsynet med regionerne varetages af Ankestyrelsen."
+   }
+  ],
+  "begrundelse": "oem.dk-adressen videresender til oim.dk og giver 404. Citatet viser en virkende kilde."
+ }
+]

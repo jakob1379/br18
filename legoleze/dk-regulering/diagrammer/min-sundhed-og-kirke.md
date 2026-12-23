@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 61 · kanter: 124
+Noder: 63 · kanter: 128
 
 ```mermaid
 flowchart LR
@@ -16,6 +16,7 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_sundhed_og_kirke["Sundheds- og Kirkeministeriet"]:::ministerium
     tilsyn_biskopperne["Biskopperne"]:::instans
+    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark"]:::instans
     raad_raadgivende_udvalg_trossamfund["Det Rådgivende Udvalg vedrørende Trossamfund"]:::instans
     raad_kirkegaardsbestyrelser["Kirkegårdsbestyrelser"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
@@ -64,6 +65,7 @@ flowchart LR
     bek_ikke_autoriserede_persongrupper_disciplinaernaevn["Bekendtgørelse om ikke-autoriserede persongrupper, der er omfattet af Sundhedsvæsenets Disciplinærnævns virksomhed"]:::retsakt
     bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed["Bekendtgørelse om provstiudvalgenes og budgetudvalgenes virksomhed"]:::retsakt
     bek_vedtaegter_patienterstatningen["Bekendtgørelse om vedtægter for Patienterstatningen"]:::retsakt
+    lov_digital_sundhed_danmark["Lov om Digital Sundhed Danmark"]:::retsakt
     lov_ansaettelse_i_stillinger_i_folkekirken["Lov om ansættelse i stillinger i folkekirken m.v."]:::retsakt
     lov_psykiatriloven["Lov om anvendelse af tvang i psykiatrien m.v. (psykiatriloven)"]:::retsakt
     lov_autorisation_sundhedspersoner["Lov om autorisation af sundhedspersoner og om sundhedsfaglig virksomhed (autorisationsloven)"]:::retsakt
@@ -199,6 +201,10 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_abortankenaevnet
     lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortankenaevnet
     naevn_abortankenaevnet -.->|udsteder| kilde_stpk_abortankenaevnet_resumeer
+    min_sundhed_og_kirke -->|ressortansvar| lov_digital_sundhed_danmark
+    min_sundhed_og_kirke -.->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
+    lov_digital_sundhed_danmark -->|hjemmel_for| org_det_forberedende_digital_sundhed_danmark
+    lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| raad_kirkegaardsbestyrelser
 ```
 
 [← Overblik](oversigt.md)

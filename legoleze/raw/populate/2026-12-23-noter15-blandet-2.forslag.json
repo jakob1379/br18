@@ -1,0 +1,71 @@
+[
+ {
+  "note": "m330",
+  "element": "raad-kirkegaardsbestyrelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kirkegårdsbestyrelser er fælles organer for flere menighedsråd.",
+  "til": "En kirkegårdsbestyrelse efter vedtægt bestyrer en kirkegård, som flere kirker ejer i fællesskab, eller et begravelsesvæsen, der er udskilt fra kirkens bestyrelse. Ellers bestyrer menighedsrådet normalt kirkegården selv (menighedsrådsloven § 2, stk. 4).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "citat": "Ejes en kirkegård af flere kirker i fællesskab, udfærdiges en vedtægt med regler for kirkegårdens bestyrelse."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/330",
+    "citat": "Kirkeministeren kan tillade, at begravelsesvæsenet udskilles fra kirkens bestyrelse. Regler om begravelsesvæsenets bestyrelse fastsættes i så fald i en vedtægt, der godkendes af kirkeministeren."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "citat": "Menighedsrådet bestyrer kirken, kirkegården og øvrige faste ejendomme"
+   }
+  ],
+  "begrundelse": "Bestyrelserne opstår ikke kun som fælles organer for menighedsråd; udskilt begravelsesvæsen er også grundlag."
+ },
+ {
+  "note": "m090",
+  "element": "kilde-fln-aarsrapporter",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Flygtningenævnets årsrapporter",
+  "til": "Årsrapporter og finansielle regnskaber om Flygtningenævnet (fln.dk)",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "citat": "årsrapporterne hedder i denne periode Finansielt regnskab for xxxx"
+   },
+   {
+    "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+    "citat": "Årsrapport 2024 Hjemrejsestyrelsen"
+   },
+   {
+    "url": "https://fln.dk/media/3etimsqm/finansielt-regnskab-2019-for-departementet.pdf",
+    "citat": "Finansielt regnskab for 2019 Udlændinge- og Integrationsministeriets departement"
+   }
+  ],
+  "begrundelse": "Listen rummer også departementets regnskaber og Hjemrejsestyrelsens årsrapporter."
+ },
+ {
+  "note": "m090",
+  "element": "naevn-flygtningenaevnet|udsteder|kilde-fln-aarsrapporter",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Flygtningenævnet udgiver årsrapporterne.",
+  "til": "Flygtningenævnet udgiver rapporten over nævnets regnskabsmæssige nøgletal og listen på fln.dk; nogle rapporter på listen er departementets eller Hjemrejsestyrelsens.",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "citat": "Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed"
+   },
+   {
+    "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+    "citat": "Årsrapport 2024 Hjemrejsestyrelsen"
+   },
+   {
+    "url": "https://fln.dk/media/3etimsqm/finansielt-regnskab-2019-for-departementet.pdf",
+    "citat": "Finansielt regnskab for 2019 Udlændinge- og Integrationsministeriets departement"
+   }
+  ],
+  "begrundelse": "Ikke alle rapporter på listen er nævnets egne."
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "id": "m234",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-vejdirektoratet.hjemmel",
+   "rettelse sty-vejdirektoratet.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmel og opdatering belagt på Retsinformation/vd.dk. Fjern lovguiden-kilden fra dokumenttyper og fjern feltet identifikatorer (ingen værdinøgler) på sty-vejdirektoratet."
+ },
+ {
+  "id": "m136",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-vindmoeller.url",
+   "rettelse vejl-vindmoeller.adgang",
+   "rettelse vejl-vindmoeller.hjemmel",
+   "rettelse vejl-vindmoeller.dokumenttyper"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "mst.dk-PDF'en er død; url, adgang, hjemmel og dokumenttyper flyttet til Retsinformation. Fjern mst.dk-kilden, hvis den bliver hængende."
+ },
+ {
+  "id": "m192",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-kulturarvsstyrelsen.licens",
+   "rettelse sty-kulturstyrelsen.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "slks.dk's vilkår indsat i licens. Føj begge noder til hullet 'slks.dk forbyder digital kopiering og kommerciel brug' (forslagsformatet har intet felt for noder)."
+ },
+ {
+  "id": "m006",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-udstykningskontrol.url"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "gst.dk's gældende PDF er version 7. juli 2025; url, navn og note flyttet."
+ },
+ {
+  "id": "m116",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-ekspropriationskommissionerne.adgang",
+   "rettelse naevn-ekspropriationskommissionerne.licens",
+   "rettelse naevn-ekspropriationskommissionerne.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Dækker nu også komoe.dk (Øerne) og Taksationssekretariatet/Praksisportalen. Portalens vilkår er ikke læst (nyt hul)."
+ },
+ {
+  "id": "m193",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "slks.dk's vilkår forbyder digital kopiering; efter at have læst dem hentes ikke flere slks.dk-sider. Afklaring med styrelsen eller et allerede tilladt slks.dk-citat om arkivets omfang vil afgøre versionshistorik."
+ },
+ {
+  "id": "m260",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-masteloven.url"
+  ],
+  "forslag": [],
+  "begrundelse": "url sat til ELI for LBK 420/2021. Retsinformation markerer den historisk; ophævelsen 1/1/2027 står allerede i katalog_note og note."
+ }
+]

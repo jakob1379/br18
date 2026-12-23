@@ -1,0 +1,34 @@
+[
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "adgang",
+  "noegle": "kilde_note",
+  "vaerdi": "Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).",
+  "handling": "fjernet",
+  "grund": "Nøglen sagde, at kilderne mangler; feltet har nu bekendtgjort lovtekst som kilde."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "licens",
+  "noegle": "kilde_note",
+  "vaerdi": "Vilkårsordlyden er givet af brugeren 2026-11-02 og stemmer med vilkårssiden i søgeresultaterne; §§ 9, 11 b og 71 er læst i ophavsretsloven (LBK nr. 1093 af 20/08/2023, gældende pr. 2026-06-12) i katalog-laget.",
+  "handling": "fjernet",
+  "grund": "Nøglen sagde, at vilkårene var gengivet på anden hånd; de er nu læst direkte på siden (m263)."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "løbende (decentralt)",
+  "handling": "saenket",
+  "grund": "Reviewet viser kun, at et udvalg af principielle afgørelser fra større byers nævn offentliggøres, ikke hvor ofte; feltet er sat til sandsynlig."
+ },
+ {
+  "node": "vejl-fob-myndighedsguiden",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "beholdt",
+  "grund": "Reviewet viser ophavsretslovens § 9."
+ }
+]

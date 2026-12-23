@@ -1,0 +1,177 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-ean-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://ean.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+     "citat": "Afgørelsesportal: https://ean.naevneneshus.dk/"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ean-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Nævnets afgørelsesportal er https://ean.naevneneshus.dk/. Kendelser ligger som PDF under ean.naevneneshus.dk/media/documents/ (set fra 2021–2024, delvis anonymiseret). Årsberetninger ligger som PDF på naevneneshus.dk. Portalens søgefunktion og eventuelt API er ikke undersøgt.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+     "citat": "Afgørelsesportal: https://ean.naevneneshus.dk/"
+    },
+    {
+     "url": "https://ean.naevneneshus.dk/media/documents/20-09890a_Kendelse_af_22._juni_2021.pdf",
+     "citat": "Kendelse af 22. juni 2021 – j.nr. 20/09890"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-50110",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Dansk Standards AI-vilkår: brug af standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute, kun i et internt, lukket AI-miljø og ikke til træning af offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "This is not the case. A standard in the Copyright Act, terminology, is a literary work."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD)"
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag"
+    }
+   ]
+  },
+  {
+   "id": "vejl-sik-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "sik.dk lukkede 18/12/2026; vejledningerne findes som sider på erhvervsstyrelsen.dk/vejledninger, nogle med bilag som PDF (fx gasreglementets afsnit). Nogle vejledninger fra sik.dk er endnu ikke offentliggjort der.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikdk-er-lukket",
+     "citat": "Sikkerhedsstyrelsens hjemmeside, sik.dk, lukkede den 18. december 2026. Fremover finder du vejledning og information på erhvervsstyrelsen.dk."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-gasreglementet-regler-gasinstallationer-udfoert-foer-2019",
+     "citat": "Gasinstallationer udført efter regler i gasreglementet er dog stadig lovlige. Se her, hvilke gasreglementer der stadig er gældende."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sites/default/files/2026-12/Gasreglementets-afsnit-A-jun1991_U.pdf",
+     "citat": "Gasreglementets afsnit A er fastsat i henhold til §15 i lov nr. 206 af 27. marts 2000"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ean-afgoerelser",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1: retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Nævnets afgørelser udsendes som kendelser; at de er omfattet af § 9, stk. 1, er en slutning. Selvstændige bidrag er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/",
+     "citat": "Når ankenævnets afgørelse foreligger, udsendes denne i form af en kendelse til klageren og den indklagede myndighed."
+    }
+   ]
+  },
+  {
+   "id": "naevn-erhvervsankenaevnet",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1: retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. Nævnets afgørelser udsendes som kendelser; at de er omfattet, er en slutning. Selvstændige bidrag er undtaget (§ 9, stk. 2). Om årsberetninger og vejledende materiale er omfattet, er uafklaret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/vejledning/",
+     "citat": "Når ankenævnets afgørelse foreligger, udsendes denne i form af en kendelse til klageren og den indklagede myndighed."
+    }
+   ]
+  },
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "opdatering",
+   "frekvens": "ikke angivet; rådet fik ny sammensætning fra 1. januar 2025, og medlemmerne udpeges for op til 2 år ad gangen",
+   "versionshistorik": "Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves 1. januar 2027 ved BEK 962/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+     "citat": "Rådets medlemmer udpeges for en periode af op til 2 års varighed."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/14232311/radet-for-el-og-gasteknisk-sikkerhed-oger-fokus-pa-den-gronne-omstilling?publisherId=90703",
+     "citat": "Rådet for El- og Gasteknisk Sikkerhed fra 1. januar 2025 får en ny sammensætning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "raad-el-og-gasteknisk-sikkerhed",
+   "felt": "identifikatorer",
+   "andet": "Hjemmel: elsikkerhedslovens § 25 (LBK nr. 57 af 19/01/2026). 7 medlemmer inkl. forperson, udpeget for op til 2 år (BEK 1170/2024 § 3); rådet fik ny sammensætning fra 1. januar 2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+     "citat": "Rådet består af 7 medlemmer, hvoraf et medlem udpeges som forperson."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1170/pdf",
+     "citat": "Rådets medlemmer udpeges for en periode af op til 2 års varighed."
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/14232311/radet-for-el-og-gasteknisk-sikkerhed-oger-fokus-pa-den-gronne-omstilling?publisherId=90703",
+     "citat": "Rådet for El- og Gasteknisk Sikkerhed fra 1. januar 2025 får en ny sammensætning"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m313 løses kun via forslag (kanten er allerede verificeret, så apply ville afvise en genlevering). Fletningen: std-en-13501.licens er taget ud; værktøjet afviser den (kun ét sekundært site, ds.dk), mens rettelsen i brand-2 har to uafhængige; AI-vilkårene er derfor ikke kommet med på denne node."
+}

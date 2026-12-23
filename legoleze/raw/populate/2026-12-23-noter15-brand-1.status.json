@@ -1,0 +1,96 @@
+[
+ {
+  "id": "m023",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-br18-brandvejledninger.licens",
+   "rettelse vejl-br18-vejledninger.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Licens kilder nu § 9 i LBK 1093/2023; ændringsloven 1302/2026 gælder først fra 2027. lovguiden/themis udgår."
+ },
+ {
+  "id": "m255",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "begrundelse": "oem.dk-artiklen giver 404. Fjernet eller erstattet i fem nodefelter og elleve kanter; oem.dk har ingen virkende udgave af adressen."
+ },
+ {
+  "id": "m344",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "begrundelse": "Hedensted-PDF'en giver 404. Fjernet eller erstattet med byggeloven i to nodefelter, otte kanter og ét hul."
+ },
+ {
+  "id": "m049",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "Udgaven af 26/5/2026 er gældende (/link/f209...); 2025-udgaven er historisk. Note og hul rettes."
+ },
+ {
+  "id": "m019",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2,
+   3,
+   4
+  ],
+  "begrundelse": "404 bekræftet; -a-adressen har version 3.0. Også kanten til bek-br18 brugte den døde adresse."
+ },
+ {
+  "id": "m020",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "begrundelse": "404 bekræftet; -a-adressen har samme vejledning. Fem forekomster rettes."
+ },
+ {
+  "id": "m362",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Ingen officiel side med DS-udgavens årstal fundet (to søgninger). ds.dk-webshoppens produktside med maskinlæsbar tekst eller officielt dokument med 'DS/EN 13501-1:ÅÅÅÅ' afgør det."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 279 · kanter: 482
+Noder: 281 · kanter: 485
 
 ```mermaid
 flowchart LR
@@ -111,11 +111,13 @@ flowchart LR
     kilde_mrf["Miljøretlig Forskningsportal (MRF), Københavns Universitet"]:::kilde
     kilde_naevneneshus_afgoerelser["Nævnenes Hus – afgørelser fra øvrige nævn (Energiklagenævnet, Byggeklageenheden, Erhvervsankenævnet m.fl.)"]:::kilde
     kilde_godkendte_private_ankenaevn_liste["Nævnenes Hus: oversigt over godkendte private ankenævn (naevneneshus.dk)"]:::kilde
+    kilde_dkpto_pvsonline["PVSonline"]:::kilde
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
     kilde_rn_kendelser["Revisornævnets kendelser (rn.naevneneshus.dk)"]:::kilde
     kilde_soefartsstyrelsen_regler["Søfartsstyrelsens regler og bekendtgørelser (soefartsstyrelsen.dk)"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     kilde_teleklagenaevn_afgoerelser["Teleklagenævnets afgørelsesportal"]:::kilde
+    kilde_dkpto_tidender["Tidender (Patent- og Varemærkestyrelsens digitale arkiv)"]:::kilde
     kilde_tvistighedsnaevnet_kendelser["Tvistighedsnævnets afgørelsesportal (tvist.naevneneshus.dk)"]:::kilde
     kilde_sik_dk["sik.dk (Sikkerhedsstyrelsens site, nu Erhvervsstyrelsen)"]:::kilde
     kilde_virk_nye_regler["virk.dk – Nye regler (oversigt over nye erhvervsrettede regler)"]:::kilde
@@ -769,6 +771,9 @@ flowchart LR
     vejl_erhvervsstyrelsen_notifikation_informationsprocedure -->|henviser_til| bek_informationsprocedure_tekniske_forskrifter
     naevn_teleklagenaevnet -->|klageinstans| sty_konkurrence_og_forbrugerstyrelsen
     lov_radioudstyrsloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| kilde_dkpto_pvsonline
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| kilde_dkpto_tidender
+    lov_konkurrenceloven -->|hjemmel_for| naevn_konkurrenceankenaevnet
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

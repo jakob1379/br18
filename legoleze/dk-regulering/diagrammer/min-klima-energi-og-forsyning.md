@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 167 · kanter: 349
+Noder: 167 · kanter: 350
 
 ```mermaid
 flowchart LR
@@ -180,7 +180,7 @@ flowchart LR
     plan_spildevandsplan["Spildevandsplan (inkl. tillæg)"]:::retsakt
     plan_stoejhandlingsplaner["Støjkortlægning og støjhandlingsplaner (kommuner, infrastrukturejere)"]:::retsakt
     vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
-    vejl_udstykningskontrol["Vejledning om udstykningskontrollen (Geodatastyrelsen, pr. 17.6.2021)"]:::retsakt
+    vejl_udstykningskontrol["Vejledning om udstykningskontrollen (Geodatastyrelsen, version 7. juli 2025)"]:::retsakt
     min_klima_energi_og_forsyning -->|delegation| sty_energistyrelsen
     min_klima_energi_og_forsyning -->|delegation| sty_geodatastyrelsen
     bek_affald -->|henviser_til| bek_selektiv_nedrivning
@@ -507,6 +507,7 @@ flowchart LR
     sty_dmi_kort_og_grunddata -->|tilsyn| kommune_alle
     min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
     lov_landinspektoerloven -->|hjemmel_for| bek_beskikkelse_landinspektoer
+    min_klima_energi_og_forsyning -->|ressortansvar| bek_beskikkelse_landinspektoer
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
