@@ -1,0 +1,3810 @@
+[
+ {
+  "node": "org-build-aau",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: citatet er Molios salgsbetingelser på molio.dk, ikke instituttets egne vilkår"
+ },
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, afgørelsesliste, om-os, privatlivspolitik og webtilgængelighed har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, om-os, privatlivspolitik og webtilgængelighed har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, privatlivspolitik, aktiv information og klageside har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: HTML og PDF er belagt, men notens påstand om, at listerne fyldes ud med script, fremgår ikke af citater eller kontekst."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: persondata-, cookie-, handelsbetingelses- og biblioteksside har ingen genbrugsvilkår; kun © i enkelte publikationer."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: eneste belæg er JSON-ruten /umbraco/api/content-list fra sidens script"
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: HTML og PDF er belagt, men notens påstand om, at listerne fyldes ud med script, fremgår ikke af citater eller kontekst."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: Advokatrådets, persondata-, cookie- og handelsbetingelsessiden har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: love-og-praksis, vejledningslisten, privatlivspolitik, tilgængelighed og RSS-siden har ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, privatlivspolitik, tilgængelighed, RSS-side (kun om feedet) og sitemap har ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: eneste belæg er JSON-ruter fra sidens script"
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsidens felter og Skatteankestyrelsens afgørelsesside har ingen vilkår; søgevejledningen (PDF) gav 502; websøgning gav intet."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: eneste belæg er JSON-ruter fra sidens script"
+ },
+ {
+  "node": "org-ankenaevnet-for-forsikring",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på forside, søgeside, FAQ, vejledninger, privatlivspolitik, vedtægter eller websøgning."
+ },
+ {
+  "node": "sty-rigsadvokaten",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår i privatlivspolitik, cookiepolitik, Vidensbase-siden, FAQ-PDF eller websøgning."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-os, kontakt, Vidensbase-siden, sitemap og websøgning viser ingen samling af statsadvokaternes afgørelser."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på om-os, privatlivspolitik, cookiepolitik eller websøgning."
+ },
+ {
+  "node": "sty-statsadvokaterne",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen offentliggjorte statsadvokatafgørelser eller hyppighed på om-os, sitemap, Vidensbase-siden eller websøgning."
+ },
+ {
+  "node": "kilde-rigsadvokatmeddelelsen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på Vidensbase-siden, FAQ-PDF, brugervejledning, privatlivspolitik eller websøgning; selve Vidensbasen er script."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på Vidensbase-siden, FAQ-PDF, brugervejledning, privatlivspolitik eller websøgning."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: \"løbende\" er sagt om Rigsadvokatmeddelelsen, ikke om hele Vidensbasen"
+ },
+ {
+  "node": "dom-arbejdsretten",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på forside, afgørelsesside, privatlivspolitik, årsberetning 2025 eller websøgning."
+ },
+ {
+  "node": "kilde-arbejdsretten-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på forside, afgørelsesside, privatlivspolitik, årsberetning 2025 eller websøgning."
+ },
+ {
+  "node": "org-afskedigelsesnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, afgørelser, privatlivspolitik og årsberetning 2025 på arbejdsretten.dk har ingen genbrugsvilkår; websøgning gav intet. 'Ikke relevant' er ukildet."
+ },
+ {
+  "node": "org-faglige-voldgiftsretter",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, afgørelser, privatlivspolitik og årsberetning 2025 på arbejdsretten.dk har ingen genbrugsvilkår; websøgning gav intet. 'Ikke relevant' er ukildet."
+ },
+ {
+  "node": "kilde-ast-amkn",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "kilde-ast-principmeddelelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet. Nuværende værdi er en egen juridisk slutning."
+ },
+ {
+  "node": "kilde-ast-tilsynsudtalelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet. Nuværende værdi er en egen slutning med lovguiden-kilde."
+ },
+ {
+  "node": "kilde-k-meddelelser-specialundervisning",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "kilde-ligebehandlingsnaevnet-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "naevn-adoptionsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet. 'Ikke relevant' er ukildet."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-su",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nodens sider, persondatapolitik, cookies og sitemap på ast.dk har ingen genbrugsvilkår; websøgning gav intet. 'Ikke relevant' er ukildet."
+ },
+ {
+  "node": "naevn-arbejdsmiljoeklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-klagenaevnet-specialundervisning",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning)."
+ },
+ {
+  "node": "naevn-ligebehandlingsnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet viser én afgørelse dateret 27/08/2026, men intet viser, at den er den seneste viste."
+ },
+ {
+  "node": "sty-ankestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på ast.dk (forside, om-ankestyrelsen, cookies, persondatapolitik, sitemap; websøgning). Nuværende § 9-tekst bygger på ophavsretsloven, ikke ast.dk."
+ },
+ {
+  "node": "kilde-at-dk",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Findesiden har listen indlejret til script; synlig tekst viser ingen poster. 'ikke-relevant' ser forkert ud, men kan ikke citeres."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "org-autoriserede-arbejdsmiljoeraadgivere",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: find-en-arbejdsmiljoeraadgiver-siden viser hverken frekvens eller dato."
+ },
+ {
+  "node": "sty-arbejdstilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning)."
+ },
+ {
+  "node": "vejl-at-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på at.dk (forside, om-hjemmesiden, tilgængelighed, cookies, sitemap; websøgning). Retsinformation-vejledningen 2025/10207 nævner heller ikke ophavsret."
+ },
+ {
+  "node": "kilde-regler-at-dk",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på regler.at.dk-forsiden eller at.dk (om-hjemmesiden, sitemap, websøgning)."
+ },
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på /afgoerelser, /beretninger, om-siden eller privatlivspolitikken; websøgning gav intet."
+ },
+ {
+  "node": "org-atp",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Hent-links vises, men filformatet PDF fremgår ikke; kun HTML-nyhedssiden er bekræftet."
+ },
+ {
+  "node": "org-atp",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forsiden, nyheds-, rapport-, cookie- eller persondatasiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Intet belæg viser, at årsrapporterne er PDF; kun HTML-siden og rapporttitler er bekræftet."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på seniorpensionssiden, rapportsiderne, cookie- eller persondatasiden på atp.dk eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: ATP's side viser årsrapporter for ydelsen Seniorpension, men knytter dem ikke til Seniorpensionsenheden."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Intet belæg viser, at årsrapporterne er PDF; kun HTML-siden og rapporttitler er bekræftet."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på UDK-siden, rapportsiderne, cookie- eller persondatasiden på atp.dk eller i sitemap."
+ },
+ {
+  "node": "min-boern-aeldre-og-bolig",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Værdien angiver årene 2016-2026 i nyhedsarkivet, men arkivets årsliste mangler 2018."
+ },
+ {
+  "node": "kilde-parallelsamfundslister",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår i 2026-listen (PDF), på nyhedssiden, lovstof- eller tilgængelighedssiden på baebm.dk; websøgning gav intet."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten siger, at pressemeddelelser er HTML, men hverken citater eller kontekst viser nogen pressemeddelelser."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten siger, at årsberetninger er PDF, men intet belæg viser en årsberetning som PDF."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: indstillinger ses ikke offentliggjort; så på udvalgets side, blkm.dk's sitemap og søgte."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på blkm.dk (cookies, persondatabeskyttelse, sitemap, søgning)."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: blkm.dk's sider om stift og stiftsøvrighed viser ingen afgørelser; to søgninger gav ingen afgørelsesliste."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på blkm.dk (cookies, persondatabeskyttelse, sitemap, søgning)."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: blkm.dk's stiftsøvrighedsside og publikationen fra 2005 siger intet om hyppighed."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: tsreg.blkm.dk, blkm.dk's registersider, cookies og persondatabeskyttelse har ingen vilkår; søgt."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Årsregnskabernes spænd angives som 2019-2025, men konteksten viser også Årsregnskab 2018."
+ },
+ {
+  "node": "raad-arbejdsmarkedsraadet",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådets side, bm.dk/privatlivspolitik og cookiesiden har ingen vilkår; søgt."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, presserum, cookie- og privatlivspolitik, to PDF'er og søgning viser ingen vilkår."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "borger.dk og kk.dk viser vejledning, ingen afgørelser. huslejenaevn.dk fyldes af script (egen node). Lovguiden ikke hentet."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: borger.dk-siden og kk.dk's indbringelsesside har ingen vilkår for nævnsafgørelser."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: borger.dk-siden og kk.dk's indbringelsesside siger intet om, hvor ofte afgørelser offentliggøres."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: borger.dk-siden viser ingen afgørelser; huslejenaevn.dk, dens robots.txt og sitemap.xml giver kun script-skal. Udokumenteret rute ikke kaldt."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: borger.dk-siden og huslejenaevn.dk (kun script-skal) har ingen læsbare vilkår for nævnenes afgørelser. Websøgning gav intet."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: borger.dk-siden siger intet om hyppighed eller arkiv for afgørelser; huslejenaevn.dk kan ikke læses råt."
+ },
+ {
+  "node": "bv-dbi-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet siger, at man er velkommen til at kontakte DBI ved tvivl, ikke at man skal."
+ },
+ {
+  "node": "org-dbi",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet siger, at man er velkommen til at kontakte DBI ved tvivl, ikke at man skal."
+ },
+ {
+  "node": "plan-risikobaseret-dimensionering",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: brs.dk's dimensioneringsside og sitemap har ingen vilkårsside; planerne udgives af hvert beredskab uden fælles vilkår."
+ },
+ {
+  "node": "sty-beredskabsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: brs.dk's forside for lovgrundlag, cookiepolitik og sitemap har ingen ophavsretsside; websøgning gav intet."
+ },
+ {
+  "node": "vejl-brs-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: meddelelsessiden, sitemap og seks vejlednings-PDF'er har ingen vilkår eller eftertryksklausul."
+ },
+ {
+  "node": "fond-byggeskadefonden",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Sitemap viser kun URL for 2025-årsberetningen, ikke HTML-format; 'årligt' er udledt af '15. årlige'."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, til-forbrugere, om-siden, vedtægter og sitemap har ingen ophavsrets- eller genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "kilde-bygningsreglementet-dk",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på bygningsreglementet.dk (forside, krav- og gebyrside, vejlednings-PDF'er, websøgning); kun tilgængelighedserklæring. robots.txt og sitemap.xml giver 404. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "reg-byggesagsgebyr",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken gebyrsiden eller gebyrvejledningen på bygningsreglementet.dk har genbrugsvilkår. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "vejl-br18-brandvejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på bygningsreglementet.dk, brandoversigtssiden eller de åbnede brand-PDF'er. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "vejl-br18-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på bygningsreglementet.dk, i oversigts-PDF'en eller de åbnede vejlednings-PDF'er. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæg viser API-snitflade og OCES-krav, men intet om betalingsmur."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på bygogmiljoe.dk (script-skal), KOMBITs løsningsside eller dokumentbibliotek; vilkårslinks der gælder abonnement og kommunesamarbejde."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: portalen udgiver ingen dokumentsamling; bygogmiljoe.dk, KOMBITs løsningsside og dokumentbibliotek siger intet om opdateringsfrekvens."
+ },
+ {
+  "node": "kilde-erstatningsnaevnet-konkrete-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "kilde-indsamlingsnaevnets-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "kilde-indsamlingsnaevnets-afgoerelser",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Begge datoer står på siden, men ikke at de er de seneste afgørelser."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Begge datoer står på siden, men ikke at de er de seneste afgørelser."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "sty-civilstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på om-os, cookies, sitemap eller ved websøgning."
+ },
+ {
+  "node": "fond-danak",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, tilgængelighed, sitemap, AB18- og AMF07-PDF samt websøgning uden vilkår; kun Plones eget CMS-mærke."
+ },
+ {
+  "node": "kilde-danskelove",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://danskelove.dk/vilk%C3%A5r."
+ },
+ {
+  "node": "org-dansk-fjernvarme",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, cookie- og persondatapolitik, sitemap, en vejlednings-PDF og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "org-dansk-retursystem",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-os, privatliv- og cookiepolitik, leveringsbetingelser og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "org-danva",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: ©-linjen er vist, men \"kun\" hævder, at andre vilkår ikke findes; et fravær kan citatet ikke vise."
+ },
+ {
+  "node": "kilde-datatilsynet-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-hjemmesiden, afgørelsessiderne, sitemap og websøgning uden vilkår for afgørelserne."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat eller kontekst viser, at listen over principielle sager udfyldes af script."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-hjemmesiden, Datarådets side, afgørelsessiderne og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-dataraadet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoerne står på enkeltafgørelser; ingen viser, at de er de seneste Datarådssager."
+ },
+ {
+  "node": "tilsyn-datatilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-hjemmesiden, afgørelsessiderne, nyhedsbrevssiden og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: PDF-citatet er generelt; intet viser, at årsberetninger og årsrapporter hentes som PDF."
+ },
+ {
+  "node": "raad-det-centrale-handicapraad",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: persondatapolitik, tilgængelighedssiden, om-rådet og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-dyreetiske-raad",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: publikationer, om-rådet, cookies, nyhedssiden og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "raad-det-veterinaere-sundhedsraad",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsiden, persondata, vejledninger, nyhedsbreve og sitemap.xml har ingen vilkår for genbrug. Den gamle tekst 'ikke relevant' er ubelagt."
+ },
+ {
+  "node": "sty-digitaliseringsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om digst.dk, privatlivspolitik, cookies og sitemap.xml har ingen vilkår for sidens indhold; licenssiden under /data/ er en anbefaling til myndigheders åbne data."
+ },
+ {
+  "node": "sty-patent-og-varemaerkestyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoerne står på enkeltartikler; ingen viser, at de er de seneste nyheder."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Intet citat eller kontekst viser nyheder på dmikg.dk, som noten hævder står som tekst."
+ },
+ {
+  "node": "sty-dmi-kort-og-grunddata",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoen står på én enkeltartikel; ikke at den er den seneste nyhed."
+ },
+ {
+  "node": "sty-domstolsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarer 403 med botcheck (forside og robots.txt); ikke omgået."
+ },
+ {
+  "node": "sty-domstolsstyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarer 403 med botcheck; ikke omgået."
+ },
+ {
+  "node": "kilde-ds-webshop",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Frekvensen 'Ikke angivet' er en påstand om fravær, som citater ikke kan vise; øvrige oplysninger er belagt."
+ },
+ {
+  "node": "std-dansk-standard",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Frekvensen 'Ikke angivet' er en påstand om fravær, som citater ikke kan vise; øvrige oplysninger er belagt."
+ },
+ {
+  "node": "std-ds-en-1717",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Temasiden viser ingen udgavehistorik. Videre hentning på ds.dk stoppet efter AI-vilkårene, så VVS-pakken m.fl. er ikke åbnet."
+ },
+ {
+  "node": "std-ds-418",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Webshopsiden fyldes af script uden udgavehistorik i sidens tekst. Videre hentning på ds.dk stoppet efter AI-vilkårene; nyhedssiden ikke åbnet."
+ },
+ {
+  "node": "org-dukh",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, Guides og Praksisnyt, persondatapolitik, tilgængelighedserklæring (tom skabelon), sitemap og websøgning uden vilkår eller ophavsretstekst."
+ },
+ {
+  "node": "tilsyn-dyreforsoegstilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, Om, Lovgivning, Cookies, sitemap og websøgning uden vilkår eller ophavsretstekst; persondatasiden ligger hos Fødevarestyrelsen."
+ },
+ {
+  "node": "kilde-emo",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "API og brugerkonto bekræftes, men betalingsmur fremgår ikke, og værktøjet Tjek Energimærke er ikke nævnt i belægget."
+ },
+ {
+  "node": "naevn-ankenaevnet-paa-energiomraadet",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, Om ankenævnet, Privatlivspolitik, Cookies, Presse, sitemap og websøgning uden vilkår eller ophavsretstekst."
+ },
+ {
+  "node": "org-energinet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "energinet.dk/robots.txt forbyder ClaudeBot og anthropic-ai; hentning stoppet. Forside /Om-os/, robots og sitemap set."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: dokumenterne ligger på kommunale sites uden fælles vilkår. Så ens.dk-vejledningssiden og datapolitikken (dækker kun ens.dk); søgt på nettet."
+ },
+ {
+  "node": "plan-varmeplanlaegning",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: hverken ens.dk-siden om kollektiv varmeforsyning eller websøgning angiver frekvens for godkendelser eller varmeplaner."
+ },
+ {
+  "node": "sty-energistyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Arkiv og API-ansøgning belægges; HTML og PDF som adgangsformat fremgår ikke."
+ },
+ {
+  "node": "reg-affaldsregulativer",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nstar.ens.dk (vejledning, kommunestatus, søgning) har ingen vilkårs- eller ophavsretstekst; websøgning gav intet."
+ },
+ {
+  "node": "kilde-autorisationsregister",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: registersiden, export-info, om-hjemmesiden, privatlivspolitik og sitemap har ingen genbrugsvilkår; websøgning gav kun NemHandel-vilkår."
+ },
+ {
+  "node": "kilde-sik-dk",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: erhvervsstyrelsen.dk's om-hjemmesiden, privatlivspolitik og sitemap har ingen ophavsretstekst for indholdet."
+ },
+ {
+  "node": "kilde-sik-dk",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Versionshistorik belægges; datoen 21. december gælder erhvervsstyrelsen.dk-siden, ikke det lukkede sik.dk."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitik, om-erhvervsstyrelsen, registre eller ved websøgning."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en instans; forsiden og om-siderne siger intet, der kan bære 'ikke relevant'."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på vejledningssiden, om-hjemmesiden eller privatlivspolitikken; en websøgning gav kun NemHandel-vilkår."
+ },
+ {
+  "node": "vejl-henvisning-standarder",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på vejledningssiden, om-hjemmesiden eller privatlivspolitikken; den nuværende tekst om § 9 er uden kilde."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: erhvervsstyrelsen.dk (om-hjemmesiden, vejledninger, privatlivspolitik) har ingen genbrugsvilkår; § 9-tolkningen er ikke sidens."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets sider og sitemap på civilstyrelsen.dk har cookies, persondata og tilgængelighed, men ingen genbrugsvilkår."
+ },
+ {
+  "node": "eu-acer",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Vilkårene står kun i brintrapporten fra 2026; intet citat fastslår genbrugsretten for ACER's publikationer generelt."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "InfoCuria fylder siderne med script (sitemap har kun faneblade); ingen dokumentside eller PDF fra InfoCuria kunne læses, så HTML/PDF er ubelagt."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Lanceringsartiklen siger kun, at platformen løbende forbedres, intet om dokumenttakt eller dækningsår; FAQ-siden svarede 403."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2008-105",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2009-138",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2013-36",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2014-65",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2015-849",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2022-2555",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: eur-lex.europa.eu svarer med bot-tjek (HTTP 202, AWS WAF challenge); ikke omgået."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Udgaven 2024/1711 og REST-adgang bekræftes; formaterne HTML, XHTML og PDF fremgår ikke af belægget."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Publikationskontorets meddelelse henviser til EUR-Lex' egen."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); konsoliderede udgaver og ændringer kan ikke ses der."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Udgaven L 176 fra 27.6.2013 bekræftes; formaterne HTML, XHTML og PDF fremgår ikke af belægget."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Publikationskontorets meddelelse henviser til EUR-Lex' egen."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); konsoliderede udgaver og ændringer kan ikke ses der."
+ },
+ {
+  "node": "kilde-eu-tidende",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge) på juridisk meddelelse; Publikationskontorets ophavsretsside henviser dertil."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Udgaven L 119 fra 4.5.2016 bekræftes; formaterne HTML, XHTML og PDF fremgår ikke af belægget."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkårene gælder Publikationskontorets websted, ikke direktivet"
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Publikationssiden viser kun udgivelsesdato, ingen versionsliste; EUR-Lex med konsoliderede udgaver har botcheck."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Udgaven L 119 fra 4.5.2016 bekræftes; formaterne HTML, XHTML og PDF fremgår ikke af belægget."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkårene gælder Publikationskontorets websted, ikke forordningen"
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Publikationssiden viser kun udgivelsesdato, ingen versionsliste; EUR-Lex med konsoliderede udgaver har botcheck."
+ },
+ {
+  "node": "kilde-tris",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkårene er fra commission.europa.eu og er ikke vist at gælde TRIS"
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår eller ophavsretstekst på lovsamlingen, undersider, om-siden, persondatapolitik eller sitemap."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets otte undersider på familieretshuset.dk viser ingen afgørelser eller udtalelser, selv om nævnet skal offentliggøre principielle udtalelser."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på familieretshuset.dk (forside, sitemap, nævnets sider, websøgning)."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets sider, FAQ og sitemap viser ingen udgivne dokumenter eller hyppighed."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: PDF er kun vist for rapporten om det familieretlige system, ikke for Familieretshusets årsrapporter, som noten også nævner."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forside, sitemap, om-siden, årsrapportsiden eller via websøgning."
+ },
+ {
+  "node": "kilde-finanstilsynet-lovsamling",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på lovsamlingen, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belægget viser arkivet og én HTML-reaktion; at alle enkelte reaktioner er HTML er ikke vist, og sty-finanstilsynet-belægget i samme fil viser en PDF-reaktion."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på arkiv-, offentliggørelses-, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på forside, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "kilde-fln-aarsrapporter",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: citaterne er fra Hjemrejsestyrelsens og departementets rapporter, ikke Flygtningenævnets"
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-fln-beretninger",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-foedevarestyrelsen-lovstof",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: lovstof, data-design-og-web, cookies, persondata, logo-og-designguide (kun logobrug), sitemap og websøgning viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-foedevarestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: data-design-og-web, cookies, persondata, logo-og-designguide (kun logobrug), sitemap og websøgning viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: menighedsrådssiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter"
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: menighedsrådssiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: stiftssiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter"
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: stiftssiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: provstisiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkåret gælder folkekirken.dk's egne tekster, ikke organets dokumenter"
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: provstisiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ },
+ {
+  "node": "kilde-folketingstidende",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "folketingstidende.dk og ft.dk svarer 403 med botkontrol (Cloudflare); vilkårene kunne ikke læses."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-retningslinjer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "kilde-forbrugerombudsmanden-sager",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "ombud-forbrugerombudsmanden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set Om hjemmesiden, sitemap, listesider, vejlednings-PDF og søgning."
+ },
+ {
+  "node": "sty-forligsinstitutionen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set forside, Om, Privatlivspolitik, Meddelelser, arkiv og søgning."
+ },
+ {
+  "node": "kilde-forsyningstilsynet-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Databasen udfyldes af script; FAQ om deling vises kun i søgeresultat og kunne ikke læses. Ingen vilkårsside på forsyningstilsynet.dk."
+ },
+ {
+  "node": "vejl-forsyningstilsynet-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set forside, Om os, Cookies, Persondatapolitik, Informationspligt, vejledningsliste, ét dokument, sitemap og søgning."
+ },
+ {
+  "node": "naevn-fredningsnaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside; set forside, Fredningssager, Annonceringer, personoplysningssiden, sitemap og søgning."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Vilkårene forbyder gengivelse og kopiering; hentning stoppet. Set før stop: meddelelser som HTML, årsrapporter som PDF."
+ },
+ {
+  "node": "org-finansiel-stabilitet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Vilkårene forbyder gengivelse og kopiering; hentning stoppet. Set før stop: meddelelsesarkiv 2008–2026."
+ },
+ {
+  "node": "sty-faerdselsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, privatlivspolitik, cookies, tilgængelighedserklæring, om-styrelsen, sitemap og søgning har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-ft-oda",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "www.ft.dk svarer HTTP 403, også på vilkårs-PDF'en; oda.ft.dk nævner kun, at der er vilkår, ikke indholdet."
+ },
+ {
+  "node": "kilde-ft-oda",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "www.ft.dk svarer HTTP 403; oda.ft.dk's forside siger intet om opdatering. Nuværende kilde er github.com, som ikke hentes."
+ },
+ {
+  "node": "sty-gaeldsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: privatlivspolitik, cookies, sitemap og søgning har ingen genbrugsvilkår. 'ikke relevant (instans)' er ukildet."
+ },
+ {
+  "node": "bv-videncentret-selektiv-nedrivning",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: PDF'en har ingen rettigheds- eller vilkårstekst; gi.dk har ingen vilkårsside; søgning gav intet."
+ },
+ {
+  "node": "bv-videncentret-selektiv-nedrivning",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Udgave 2026 og Værdibyg Vejledning 56 står i belægget, men bv-videncentret nævnes ikke; udgiver er Værdibyg på gi.dk."
+ },
+ {
+  "node": "fond-grundejernes-investeringsfond",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, om-gi, sikkerhed-og-compliance, persondata, byggeteknisk opslagsværk og søgning har ingen genbrugsvilkår; sitemap.xml findes ikke."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gst.dk's vilkår dækker søkort og matrikeldata, ikke vejledningstekst (data-og-kort, priser-og-vilkaar, cookies, vejledningssiden)."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://landinspektoernaevnet.dk/Media/639099533814708552/642.pdf, https://landinspektoernaevnet.dk/kendelser."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: landinspektoernaevnet.dk (forside, om, kendelser, cookies, sitemap) har ingen genbrugsvilkår. Nuværende tekst 'ikke fundet offentliggjort' er forkert."
+ },
+ {
+  "node": "naevn-landinspektoernaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://landinspektoernaevnet.dk/kendelser, https://landinspektoernaevnet.dk/statistik."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "org-praktiserende-landinspektoerer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gst.dk-siden om beskikkede landinspektører og sitemap viser ingen dokumentsamling fra gruppen, der kan afgøre feltet."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside set på forside, cookies, om-os, publikationer, sitemap; én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Siden udfyldes af script; rå side, robots.txt og sitemap giver kun skallen. Indholds-API’et er udokumenteret og ikke kaldt. Én websøgning uden vilkår."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Siden udfyldes af script; rå side, robots.txt og sitemap giver kun skallen. Indholds-API’et er udokumenteret og ikke kaldt. Én websøgning uden vilkår."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på forside, cookies, privatlivspolitik, publikationer eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Notens påstand, at posterne udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på forside, om-hjemmesiden, cookies, dokumentliste eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Notens påstand, at posterne udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på forside, om-hjemmesiden, cookies, dokumentliste eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "kilde-jurabibliotek",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Nodens verificerede vilkår forbyder maskinel tilgang uden aftale og tekst- og datamining; ingen sider hentet."
+ },
+ {
+  "node": "kilde-jurabibliotek",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Nodens verificerede vilkår forbyder maskinel tilgang uden aftale og tekst- og datamining; ingen sider hentet."
+ },
+ {
+  "node": "kilde-ugeskrift-for-retsvaesen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Generisk Karnov-licens uden UfR-navn; hvilke produkter der er licenseret, fremgår ikke af uddraget."
+ },
+ {
+  "node": "org-karnov-group",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsiden, UfR-produktsiderne og licensvilkårene angiver ingen udgivelsesfrekvens for organisationen."
+ },
+ {
+  "node": "raad-konkurrenceraadet",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kfst.dk (forside, styrelsen-paa-nettet, husregler, privatlivspolitik, sitemap, websøgning) har ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kfst.dk (forside, styrelsen-paa-nettet, husregler, privatlivspolitik, sitemap, websøgning) har ingen vilkår for genbrug."
+ },
+ {
+  "node": "tilsyn-vandsektortilsynet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: Vandsektortilsynet deler kfst.dk, som ingen vilkår har for genbrug. Nuværende § 9-slutning er uden sidebelæg."
+ },
+ {
+  "node": "naevn-ankenaevn-koebenhavn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: om-hjemmesiden, retningslinjer for information, nævnssiderne og websøgning gav ingen generelle genbrugsvilkår for kk.dk."
+ },
+ {
+  "node": "raad-klimaraadet",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: privatlivs-/cookiesider, om-siden, publikationslisten, to rapport-PDF'er og websøgning gav ingen genbrugsvilkår."
+ },
+ {
+  "node": "org-kombit",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på kombit.dk forside, om-os, cookies, privatlivspolitik, dok.kombit.dk eller sitemap; en websøgning gav intet."
+ },
+ {
+  "node": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side, kum.dk tilgængelighed, kum.dk sitemap og en websøgning viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "plan-risikostyringsplaner",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: oversvommelse.kyst.dk planperiode, WebGIS og data, hent data, udarbejdelse, sitemap og websøgning har ingen vilkår for kommunernes planer."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Dagsorden er en .ashx-fil; PDF-format vises kun for et vedhæftet referat, ikke for dagsordener."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkårene er Lægemiddelstyrelsens om eget indhold og nævner ikke nævnet"
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "HTML og RSS er belagt; dagsordenen er .ashx, så PDF-format for dagsordener er ikke vist."
+ },
+ {
+  "node": "fond-landsbyggefonden",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: lbf.dk forside, privatlivsvilkår, regulativ-PDF'er, sitemap og websøgning viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "reg-lbf-regulativer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: regler-og-satser, privatlivsvilkår, regulativ-PDF'er og websøgning uden vilkår for genbrug."
+ },
+ {
+  "node": "fond-loenmodtagernes-feriemidler",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ld.dk fondsside, rapporter, politikker, privatlivspolitik, sitemap og websøgning uden genbrugsvilkår."
+ },
+ {
+  "node": "naevn-procesbevillingsnaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarer 403 med bot-tjek; procesbevillingsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-procesbevillingsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk bot-tjek og nævnets site svarer ikke. lex.dk's genbrugsvilkår gælder kun leksikonartiklen, ikke nævnets dokumenter."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "kilde-lovguiden",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Briefen forbyder at hente lovguiden.dk."
+ },
+ {
+  "node": "min-natur-og-dyrevelfaerd",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://www.mndv.dk/ministeriet/oekonomi/aarsrapporter, https://www.mndv.dk/nyheder/2026/dec/danmarks-foerste-naturgenopretningsplan-sendes-i-hoering."
+ },
+ {
+  "node": "min-natur-og-dyrevelfaerd",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://www.mndv.dk/nyheder, https://www.mndv.dk/nyheder/2026/dec/danmarks-foerste-naturgenopretningsplan-sendes-i-hoering."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "miljoeportal.dk og support.miljoeportal.dk viser bot-tjek (403); arealdata er tom scriptside."
+ },
+ {
+  "node": "kilde-dk-jord",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Frekvensordet \"løbende\" står ikke i citaterne; de siger kun \"umiddelbart efter\" og \"straks\", uden datoer."
+ },
+ {
+  "node": "org-danmarks-miljoeportal",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "miljoeportal.dk viser bot-tjek (403), så vilkårssiden kan ikke læses."
+ },
+ {
+  "node": "min-miljoe",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoerne for to pressemeddelelser står, men ikke at de er de seneste. Årsfilter 2019–2026 bæres."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på privatlivspolitik, nyhedssider, om-styrelsen, sitemap eller websøgning."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoen 26-11-2026 står på en artikel, men ikke at den er den seneste nyhed. Arkiv til 2018 bæres."
+ },
+ {
+  "node": "min-samfundssikkerhed-og-beredskab",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside i sitemap, privatlivspolitik, love og regler, nyheder eller websøgning."
+ },
+ {
+  "node": "kilde-dma",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: dma.mst.dk har kun ansvarsfraskrivelse, ingen genbrugsvilkår; mst.dk's DMA-side ligeså."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Vejledning dateret 14. december 2026 vises, men ikke at den er den seneste publikation. Årsfilter 1999–2026 bæres."
+ },
+ {
+  "node": "plan-spildevandsplan",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: planerne er kommunale; spildevandsvejledningen på mst.dk har ingen vilkår for planerne."
+ },
+ {
+  "node": "plan-stoejhandlingsplaner",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: Rødovre-planen (PDF på mst.dk) har ingen rettigheds- eller genbrugspåtegning."
+ },
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på mst.dk (cookies, persondata, webtjeneste for vandstand/bølger, sitemap set); kyst.dk videresender til mst.dk. Webtjenesten har kun ansvarsfraskrivelse."
+ },
+ {
+  "node": "sty-kystdirektoratet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Belæg viser afgørelse dateret 21.12.2026 og en fra 2.1.2024, men ikke at de er de seneste."
+ },
+ {
+  "node": "sty-miljoestyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoerne for nr. 92 og 93 står, men ikke at de er de seneste vejledninger."
+ },
+ {
+  "node": "vejl-vindmoeller",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Dato 26.1.2022 står, men at vejledningen er enkeltstående uden senere udgaver fremgår ikke."
+ },
+ {
+  "node": "reg-forskrifter-bygge-anlaeg",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: regulativ-PDF'erne, naestved.dk's 'Vejledning om', cookiepolitik, sitemap og søgning har ingen vilkår; kun kortsiden har ophavsretstekst, om kortdata."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: PDF er vist, men HTML ikke: sitemap giver kun adresser, intet citat viser afgørelsestekst, og portalen udfyldes med script."
+ },
+ {
+  "node": "kilde-apv-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Sitemap viser kun adresser; intet citat viser afgørelser som HTML-tekst, og portalen udfyldes med script."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-bke-afgoerelser",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Portalens liste og afgørelser udfyldes med script; sitemap har ingen datoer; nævnssiderne angiver ingen frekvens."
+ },
+ {
+  "node": "kilde-dkbb-afgoerelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: PDF er vist, men HTML ikke: sitemap giver kun adresser, intet citat viser afgørelsestekst, og portalen udfyldes med script."
+ },
+ {
+  "node": "kilde-dkbb-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: naevneneshus.dk (nævnssider, cookies, sitemap), portalens sitemap og søgning har ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "HTML-afgørelser (sitemap) og PDF i /media/documents/ er belagt; 'udfyldes med script' fremgår af ingen belæg."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning."
+ },
+ {
+  "node": "naevn-energiklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig slutning uden kilde."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Principielle afgørelser før 2027 og HTML-sitemap er belagt; 'udfyldes med script' fremgår ikke."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning."
+ },
+ {
+  "node": "naevn-klagenaevnet-for-udbud",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig viden."
+ },
+ {
+  "node": "kilde-mfkn-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig slutning."
+ },
+ {
+  "node": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, årsberetningssiden og PDF'erne 2019-2025."
+ },
+ {
+  "node": "kilde-godkendte-private-ankenaevn-liste",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, listesiden."
+ },
+ {
+  "node": "kilde-godkendte-private-ankenaevn-liste",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: listesiden har ingen dato eller frekvens (kun rapport om ATB-instanser hvert fjerde år); set listesiden og sitemap."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, nævnets sider. 'ikke relevant (instans)' kan ikke citeres."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side og vejledning linker ingen afgørelser eller årsberetninger; nævnet står ikke på listen over afgørelsesportaler."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); gælder også nævnets side."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen afgørelsesliste, arkiv eller årsberetninger på nævnets sider, vejledning eller sitemap."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Portalen byf.naevneneshus.dk udfyldes af script; sitemap lister afgørelsessider, men ingen tekst eller PDF kan citeres. Nævnets sider linker ingen dokumenter."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "staar",
+  "grund": "Portalens sitemap har ingen datoer, og siderne er script-skaller; nævnets sider har hverken arkiv eller årsberetninger."
+ },
+ {
+  "node": "naevn-byggeklageenheden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script. Nuværende juridiske slutning er ubelagt."
+ },
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Årsberetninger og en side med kendelser belagt; linkets domæne dnfe.naevneneshus.dk fremgår ikke af belægget."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-erhvervsankenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); årsberetning 2024 har ingen vilkår ved søgning. Nuværende juridiske slutning er ubelagt."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Poster med 04.02.2026 og 09.12.2026 ses, men ikke at 09.12.2026 er seneste dato; uddraget er afkortet."
+ },
+ {
+  "node": "naevn-konkurrenceankenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på naevneneshus.dk; afgørelserne ligger på kfst.dk, hvis sidefod og privatlivsside ingen ophavsrets- eller vilkårstekst har."
+ },
+ {
+  "node": "naevn-miljoe-og-foedevareklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten siger, at afgørelserne findes på rn.naevneneshus.dk; hverken citater eller kontekst viser den adresse."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Kun årsberetningen for 2025 er vist som PDF; listen viser ikke formatet for 2019-2024."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-tvistighedsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: PDF hviler på Nævnenes Hus' ATB-rapport, ikke på ankenævnenes dokumenter"
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: citaterne gælder Nævnenes Hus' ATB-rapport, ikke ankenævnenes afgørelser"
+ },
+ {
+  "node": "sty-naevnenes-hus",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-planklagenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "PDF-kendelse belagt; at listen er scriptudfyldt og ikke HTML-læsbar står ikke i belægget."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "PDF-kendelse under /media/documents/ viser PDF-format; script-udfyldning af portalen fremgår ikke."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: portalens forside og sitemap, Tvistighedsnævnets sider og afgørelsesportaler hos naevneneshus.dk og websøgning viser ingen vilkår."
+ },
+ {
+  "node": "kilde-tvistighedsnaevnet-kendelser",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: portalen udfyldes med script; sitemap har kun faste sider; nævnets sider og årsberetning 2025 oplyser ikke hyppighed eller arkivets start."
+ },
+ {
+  "node": "kilde-nyidanmark",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: Om nyidanmark, Om internetportalen, Cookies, Presse, Tal og statistik, Lovstof og websøgning har ingen genbrugsvilkår."
+ },
+ {
+  "node": "min-oekonomi-og-indenrigs",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, persondatapolitik, nyheder, publikationer og nyhedsbrev har ingen vilkår. Nuværende § 9-tekst står ikke på sitet."
+ },
+ {
+  "node": "kilde-fob-database",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "ombud-folketingets-ombudsmand",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "vejl-fob-myndighedsguiden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, cookies, udtalelser, Myndighedsguiden, beretning 2025 (PDF) og websøgning viser ingen vilkår. Nuværende § 9-slutning står ikke på sitet."
+ },
+ {
+  "node": "kilde-patienterstatningen-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: arkivsiden, Om os, cookies, privatlivspolitik og sitemap har ingen genbrugsvilkår."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: HTML og PDF er belagt, men notens oplysning om, at listen udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på forside, om-os, privatlivspolitik, cookies, arkiv, sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "vejl-nationale-interesser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: PDF uden ophavsrets- eller licenstekst; plst.dk (forside, om-styrelsen, privatlivspolitik, sitemap, websøgning) har ingen vilkårsside."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside på plst.dk (forside, om-styrelsen, privatlivspolitik, sitemap, websøgning)."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: HTML og RSS er belagt, men notens oplysning om, at nyhedslisten udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen ophavsretsvilkår på om-politiet, om-hjemmesiden, personoplysninger; sitemap timeout; websøgning uden resultat."
+ },
+ {
+  "node": "sty-rigspolitiet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen ophavsretsvilkår på rigspolitiet, om-politiet/virksomheden, om-hjemmesiden, personoplysninger; sitemap timeout; websøgning uden resultat."
+ },
+ {
+  "node": "sty-politiklagemyndigheden",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Placeringen af årsberetninger under Udgivelser fremgår ikke af belægget."
+ },
+ {
+  "node": "org-ramboll-certificering",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: certificeringssiden viser hverken frekvens, arkiv eller sidedato; kun årlig prisregulering og henvisning til BEK 1693/2023. Ingen yderligere hentning pga. vilkår."
+ },
+ {
+  "node": "org-danske-regioner",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, persondata-/cookiesider, publikations- og høringssvarssider samt én websøgning viste ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-meddelelser-fra-soefartsstyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "B-forskriftens ikrafttræden 1/1/2017 vises i 2016/1512, men den er ikke navngivet som B."
+ },
+ {
+  "node": "vejl-abr18",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Ophævelse af VEJ 9633 og rettelse af fejl står; at VEJ 9021 erstatter 9633 står ikke direkte."
+ },
+ {
+  "node": "vejl-abt18",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Ophævelse af VEJ 9634 og rettelse af fejl står; at VEJ 9022 erstatter 9634 står ikke direkte."
+ },
+ {
+  "node": "vejl-forvaltningsloven",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ELI-XML for 1986/11740 har kun metadata, /api/pdf/60828 svarer 404, og HTML-siden udfyldes med script. HTML og PDF kan ikke bekræftes."
+ },
+ {
+  "node": "vejl-individuel-maaling",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: \"Ingen fast frekvens angivet\" er et fravær, som intet citat kan vise; versionshistorikken er dækket."
+ },
+ {
+  "node": "vejl-miljoeoplysningsloven",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: \"Ingen fast frekvens angivet\" er et fravær, som intet citat kan vise; dato og gyldighed er dækket."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: \"Ingen fast frekvens angivet\" er et fravær, som intet citat kan vise; versionshistorikken er dækket."
+ },
+ {
+  "node": "tilsyn-rigsrevisionen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på om-os, cookies, nyhedsbrevsvilkår, sitemap, en beretnings-PDF eller websøgning."
+ },
+ {
+  "node": "raad-det-systemiske-risikoraad",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på privatlivspolitik, om-rådet, forside, nyhedsabonnement, sitemap, pressemeddelelses-PDF eller websøgning."
+ },
+ {
+  "node": "plan-jordforurening-indsatsplaner",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på plansiden, cookiesiden, Om Region Nordjylland, sitemap, indsatsplan-PDF 2024 eller websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-samfundssikkerhed",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på om-os, persondatapolitik, publikationer, sitemap, en publikationsside eller websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-samfundssikkerhed",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kun 'december 2026' belagt; 'tilbage til november 2018' står ikke: belægget er én publikationsside med Forrige-link."
+ },
+ {
+  "node": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår på sgav.dk (forside, om-styrelsen, cookies, sitemap), sgavmst.dk (om-os, cookies, sitemap) eller websøgning. Nuværende § 9-tekst er en slutning."
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådets sider på sik.dk viderestiller til erhvervsstyrelsen.dk/energi-produkter-og-sundhed; ingen vilkårstekst set dér."
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådssiden, rådsmøde 20/3-2025 og sik.dk/nyheder/884 viderestiller til Erhvervsstyrelsens områdeside uden omtale af rådet; websøgning gav intet."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: siri.dk, siri.dk/cookies, siri.dk-sitemap, nyidanmark.dk, Om nyidanmark og Lovstof har ingen vilkårsside."
+ },
+ {
+  "node": "kilde-juridisk-vejledning",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: info.skat.dk (oid=124, 16010, 54172), skat.dk privatlivsside, Om Skatteforvaltningen og sitemap samt websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: info.skat.dk (oid=124, 16010, 54172), skat.dk privatlivsside, Om Skatteforvaltningen og sitemap samt websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Adressen afgoerelsesdatabasen.dk fremgår hverken af citater eller kontekst; kun navnet på afgørelsesdatabasen vises."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden, 'Offentliggjorte afgørelser', sitemap og info.skat.dk's oversigt viser ingen samling af nævnets afgørelser."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden og 'Offentliggjorte afgørelser' viser ingen poster eller hyppighed for nævnets afgørelser."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden, 'Offentliggjorte afgørelser', sitemap og info.skat.dk's oversigt viser ingen samling af nævnets afgørelser."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden og 'Offentliggjorte afgørelser' viser ingen poster eller hyppighed for nævnets afgørelser."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden har ingen afgørelser; 'Offentliggjorte afgørelser', sitemap og /ejendomsvurdering viser ingen særskilt samling for vurderingsankenævn."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på skatteankestyrelsen.dk (nævnsside, footersider, sitemap)."
+ },
+ {
+  "node": "naevn-vurderingsankenaevn",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnssiden har ingen dokumentliste eller datoer for afgørelser; sitemap og 'Offentliggjorte afgørelser' gennemgået."
+ },
+ {
+  "node": "sty-skatteankestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forside, footersider (afgørelser, privatliv, aktiv information) eller i sitemap."
+ },
+ {
+  "node": "raad-skatteraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårstekst på skatteforvaltningen.dk (sitemap, cookies, privatliv), skat.dk (forside, sitemap) eller info.skat.dk-siderne."
+ },
+ {
+  "node": "sty-skatteforvaltningen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårstekst på skatteforvaltningen.dk, skat.dk (forside, om-os, sitemap) eller info.skat.dk-siderne; én websøgning uden fund."
+ },
+ {
+  "node": "min-sundhed-og-kirke",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: 'Om hjemmesiden', cookiepolitik og abonnementsside på skim.dk har ingen vilkår for genbrug. Den nuværende tekst om ophavsretsloven står uændret."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Notens påstand om, at sitemap.xml lister enkeltsiderne, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "sty-skattestyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårstekst på sktst.dk (forside, om-os, publikationer, sitemap)."
+ },
+ {
+  "node": "kilde-ophavsretslicensnaevnets-kendelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Citatet er slks.dk's sidevilkår; kum.dk, hvor kendelserne også ligger, er ikke dækket."
+ },
+ {
+  "node": "naevn-museumsnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side har ingen afgørelsesliste eller arkiv, kun sidens opdateringsdato (27. august 2026). Set: nævnets side, sitemap."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Listen viser sag 130 dateret 09.01.2026, nyere end sag 131 (27.11.2025); 131 er ikke blandt de seneste poster."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: museernes udtalelser ligger ikke på slks.dk's side om statsanerkendte museer; intet fælles websted. Set: den side, sitemap."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: slks.dk's vilkår gælder ikke museernes udtalelser. Set: slks.dk's side om statsanerkendte museer og Om slks.dk."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: siden om statsanerkendte museer viser intet om udtalelsers hyppighed eller arkiv."
+ },
+ {
+  "node": "raad-det-saerlige-bygningssyn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kun slks.dk's generelle copyrighttekst; intet belæg viser, at rådets egne sider er omfattet."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårsside. Set: forside, om-siderne, FAQ, redskabs-PDF'er, sitemap, én websøgning. 'Ikke relevant' er ikke belagt."
+ },
+ {
+  "node": "kilde-soefartsstyrelsen-regler",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Listen over seneste regler og Retsinformation-link ses, men ikke at listens regler linker til Retsinformation."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: rådet har kun en beskrivelse på /om-os/raad-naevn-og-udvalg; ingen egen side, dokumentliste eller udtalelser fundet."
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: vilkårene er Søfartsstyrelsens og er ikke vist at gælde rådets materiale"
+ },
+ {
+  "node": "raad-skibstilsynsraadet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: /om-os/raad-naevn-og-udvalg viser ingen udtalelser, referater eller datoer for rådet."
+ },
+ {
+  "node": "sty-soefartsstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: PDF hviler kun på en generel standardsætning om PDF-format; intet bestemt PDF-dokument linkes eller nævnes."
+ },
+ {
+  "node": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: så på afgørelsessiden, /om-os/politikker, privatlivspolitikken, sitemap og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-spillemyndigheden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: så på forsiden, /om-os/politikker, privatlivspolitikken, sitemap og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-statens-serum-institut",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Sidens årsvælger går tilbage til 2000, så citatet fra 2010 fastslår ikke, hvor langt oversigten rækker."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "sty-sundhedsstyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: www.sst.dk svarede HTTP 429 på forsiden og robots.txt 23/12/2026; ikke omgået."
+ },
+ {
+  "node": "kilde-star-love-og-regler",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: så på love-og-regler, forsiden, privatlivspolitikken, tilgængelighedssiden og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-star",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: så på forsiden, privatlivspolitikken, tilgængelighedssiden, publikationer og én websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "sty-stil",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stil.dk (om hjemmesiden, cookies, datavarehuset, forsiden). Tilgængelighedserklæringen ligger eksternt."
+ },
+ {
+  "node": "kilde-kgl-res-2024-08-29",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, lovgivning, publikationer, PDF'en). Nuværende tekst bygger på sekundære lovsider, ikke stm.dk."
+ },
+ {
+  "node": "kilde-kgl-res-2024-08-29",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Belægget viser ikke, at resolutionen af 2024 omhandler Grøn Trepart; navneændringen i 2026 fremgår ikke som dens versionshistorik."
+ },
+ {
+  "node": "kilde-kgl-res-2026-06-03",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, lovgivning, publikationer, PDF'en). Nuværende tekst bygger på sekundære lovsider, ikke stm.dk."
+ },
+ {
+  "node": "min-statsministeriet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stm.dk (cookies, databeskyttelse, presse, publikationer, fotoarkiv). Presseside har kun kreditering af multimedier. Nuværende tekst bygger på bl.a. lovguiden."
+ },
+ {
+  "node": "kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Datoerne for 26AN13, 26AN12 og 20AN01 står, men at 20AN01 er det ældste, er ikke vist på siden."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Seneste dato og to-årsreglen står. 99F007 er kun en dateret side fra 1999, ikke bevis for at den er den ældste."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "kilde-stpk-klageafgoerelser",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Seneste datoer står. 12PU001 er kun en dateret side fra 2014, ikke bevis for at den er den ældste."
+ },
+ {
+  "node": "kilde-stpk-publikationer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretstekst på stpk.dk (om-os, om-os/databeskyttelse, cookiepolitik, listesider, publikationer). Tilgængelighedserklæringen ligger eksternt. Én websøgning uden resultat."
+ },
+ {
+  "node": "naevn-abortankenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-abortnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side har kun klagevejledning og fuldmagt; hverken afgørelser eller årsberetning. Så nævnssiden, afgørelsesmenuen, publikationssiden og sitemap."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-besoegsrestriktioner",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: nævnets side har kun klagevejledning og fuldmagt; hverken afgørelser eller årsberetning. Så nævnssiden, afgørelsesmenuen, publikationssiden og sitemap."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-patienterstatningen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-tilsynsafgoerelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-det-psykiatriske-ankenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-det-psykiatriske-patientklagenaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Siden viser 21/12 og 17/12-afgørelser; 16/12 er ikke de to seneste datoer, og nævnet isoleres ikke fra øvrige afgørelser."
+ },
+ {
+  "node": "naevn-tvangsbehandlingsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkårs- eller ophavsretsside på stpk.dk. Så forsiden, cookiepolitik, databeskyttelse, /en/, sitemap, tilgængelighedserklæring og søgte én gang. 'ikke relevant (instans)' har intet belæg."
+ },
+ {
+  "node": "sty-styrelsen-for-patientklager",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesoversigten, en afgørelse, sitemap eller ved websøgning; kun privatlivs- og cookiepolitik og tilgængelighedserklæring."
+ },
+ {
+  "node": "kilde-stps-tilsynsrapporter",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på listen, rapportsider, Om os, Data- og privatlivspolitik, sitemap eller ved websøgning."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten siger, at tilsynsrapporter har egne sider med PDF; intet citat eller kontekst her viser det."
+ },
+ {
+  "node": "sty-styrelsen-for-patientsikkerhed",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, Om os, Data- og privatlivspolitik, udgivelser, sitemap eller ved websøgning."
+ },
+ {
+  "node": "kilde-stuk-tilsynsberetninger",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på tilsynssiderne, Om hjemmesiden, persondata-/cookiesider, sitemap eller ved websøgning."
+ },
+ {
+  "node": "sty-stuk",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på stukuvm.dk (Om hjemmesiden, persondata, cookies, sitemap) eller ved websøgning."
+ },
+ {
+  "node": "sty-sundhedsdatastyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, Om hjemmesiden, sitemap eller ved websøgning; kun privatlivs-, cookie- og tilgængelighedssider."
+ },
+ {
+  "node": "min-skat-og-vaekst",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på Ministeriet, Retningslinjer om aktiv information, privatlivspolitik, sitemap eller ved websøgning."
+ },
+ {
+  "node": "naevn-ve-taksationsmyndigheden",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, afgørelsessider, Om-siden, cookies, handelsbetingelser (kun gebyr), sitemap eller ved websøgning."
+ },
+ {
+  "node": "bv-tekniq-vejledninger",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitikken, vejledningssiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitikken, fagsiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-teknologisk-institut",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: /vilkaar og vilkårs-PDF gælder kundeopgaver (rapporter må kun gengives i deres helhed), ikke hjemmesiden; intet på privatlivssiden, i CE-guiden eller sitemap."
+ },
+ {
+  "node": "naevn-teleankenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, afgørelseslisten, om-TA eller de to persondatapolitikker."
+ },
+ {
+  "node": "kilde-tilbudsportalen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, Om Tilbudsportalen, Support og hjælp eller nyhedssiden; websøgning fandt ingen offentliggjorte vilkår på sitet."
+ },
+ {
+  "node": "naevn-tipsungdomsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, privatlivspolitikken, linksiden, forretningsordenen eller afgørelsessiderne."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten om, at nyhedslister udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "sty-toldstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, cookie- og nyhedsbrevssiderne, toldlovgivningssiden eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten om, at listens poster udfyldes af script, fremgår hverken af citater eller kontekst."
+ },
+ {
+  "node": "kilde-trafikstyrelsen-bl-bj",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på lovlisten, BL-siden, om-siden, nyhedssiden eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "sty-trafikstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen vilkår for genbrug på forsiden, om-siden, nyhedsbrevssiden, lovlisten, publikationslisten eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "kilde-udln-aarsberetninger",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsiden, praksis, årsberetninger, sitemap og årsberetning 2025 (PDF) har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-udln-praksis",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forsiden, praksis, årsberetninger, sitemap og årsberetning 2025 (PDF) har ingen genbrugsvilkår."
+ },
+ {
+  "node": "naevn-udlaendingenaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, om os, sitemap og årsberetning 2025 på udln.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-uddannelses-og-forskningsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, cookieside, publikationsside og en publikations-PDF på ufsn.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: PDF-belægget er Skatteforvaltningens årsrapport, ikke styrelsens egen"
+ },
+ {
+  "node": "sty-udviklings-og-forenklingsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, sitemap, cookieside og årsrapport 2025 på ufst.dk har ingen genbrugsvilkår."
+ },
+ {
+  "node": "min-udenrigs",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, om os, presse, abonnementssider, sitemap og websøgning viste ingen genbrugsvilkår for um.dk."
+ },
+ {
+  "node": "sty-udlaendingestyrelsen",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Nyhedssidens kontekst viser en nyhed 09.12.2026 om Rwanda-rapporten; 30.11 og 23.11 er ikke de seneste nyheder."
+ },
+ {
+  "node": "min-undervisning",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er baerer-ikke: citatet beskriver RSS-feeds og er ikke et vilkår"
+ },
+ {
+  "node": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: uvm.dk's AUB-side, hjemmeside-/cookiesider og virk.dk/vejledning/aub har ingen genbrugsvilkår."
+ },
+ {
+  "node": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: uvm.dk's AUB-side og virk.dk/vejledning/aub (+undersider) har kun et nyhedsbrevslink, ingen hyppighed eller arkiv."
+ },
+ {
+  "node": "sty-vejdirektoratet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Ingen vilkårsside set på om-os, veje, udgivelser, presse; indhold og sidefod indsættes med script, sitemap.xml giver ingen liste. Websøgt."
+ },
+ {
+  "node": "sty-vejdirektoratet",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "staar",
+  "grund": "Ingen læsbar afgørelses- eller nyhedsliste: om-os, veje, presse og udgivelser fyldes med script. Websøgt uden fund."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: virk.dk/vejledning/lg, Om Virk og sidefoden har ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-virk-nye-regler",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: virk.dk/nye-regler, Om Virk og sidefoden (privatliv, cookies, tilgængelighed) har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Noten nævner status for udsendelser som tekst, men hverken citater eller kontekst i belægget viser den."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: privatlivspolitik, retningslinjer om aktiv information, forside og sitemap har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, afgørelser, praksissamling, persondata, cookiepolitik og årsberetning 2025 har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, persondata, cookiepolitik og afgørelsernes betydning har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "PDF fremgår ikke af belægget; udgivelsessiden viser kun 'Hent fil' ved rapporter og udtalelser."
+ },
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: forside, udgivelser, cookies, nyt og presse og sitemap har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-den-saerlige-klageret",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-soe-og-handelsretten",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "dom-tinglysningsretten",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "domstol.dk svarede 403 på domstolens side, robots.txt og sitemap.xml; ikke omgået. Websøgning gav ingen vilkår eller opdateringsoplysning fra domstol.dk."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: lbf.dk's puljeside, årsberetningsside og privatlivsvilkår har ingen tekst om genbrug eller ophavsret."
+ },
+ {
+  "node": "fond-blandede-byer",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Årsberetninger 2022-2025 er listet, men kun 2024-PDF'en er vist at omtale puljerne; for 2022, 2023 og 2025 er det ikke belagt."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "eu.dk svarede 403 på forside, robots.txt og sitemap.xml; ikke omgået. Websøgning fandt ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-eu-dk",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "eu.dk svarede 403 på forside, robots.txt og sitemap.xml; ikke omgået. Websøgning fandt ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen samlet side for kommunale dagsordener. Esbjerg-dagsorden og websøgning gav ingen genbrugsvilkår."
+ },
+ {
+  "node": "kilde-kommunale-dagsordener",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen samlet side; Esbjerg-dagsorden og websøgning fastslår ingen mødehyppighed for kommunerne under ét."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Fuld dom som PDF er belagt, men referatets format på hjemmesiden er ikke vist, så PDF som eneste adgangsform er uafklaret."
+ },
+ {
+  "node": "kilde-stpk-erstatningsdomme",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: stpk.dk's forside, afgørelsesside, om os, cookiepolitik og sitemap viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "kommune-alle",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: 98 kommunale websteder uden fælles side; websøgning fandt ingen samlet oplysning om opdatering."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side for beredskaberne; websøgning gav kun enkelte kommunale dagsordener uden vilkår eller hyppighed."
+ },
+ {
+  "node": "kommune-redningsberedskaber",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side for beredskaberne; websøgning gav kun enkelte kommunale dagsordener uden vilkår eller hyppighed."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: kendelsen ligger på naturstyrelsen.dk, et andet organs site"
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side; kendelsens PDF og naturstyrelsen.dk's side om drift af hjemmesiden viste ingen vilkår for genbrug. Nuværende juridiske vurdering er ubelagt."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side eller samling; kun en enkelt kendelse fra 1990 set, som ikke viser frekvens eller samlingens omfang."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side eller kendelsessamling; websøgning viste kun lovtekst, kommunale uddrag og ministeriepublikationer."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen egen side eller kendelsessamling; websøgning viste kun lovtekst, kommunale uddrag og ministeriepublikationer."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-energiforsyningsvirksomheder",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-energimaerkningsfirmaer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-godkendte-revisorer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Nyheder og magasin ligger på siden, men HTML-læsning ses kun for 2025–2026; 2016-udgaven er kun Download."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://shw.dk/vilkaar-og-betingelser."
+ },
+ {
+  "node": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://shw.dk/magasinet-at-sea, https://shw.dk/nyheder."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-ladepunktsoperatoerer",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-skorstensfejere",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "org-teleudbydere",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: noden er en samlegruppe uden eget websted; ingen side kan belægge feltet for gruppen."
+ },
+ {
+  "node": "plan-affaldsplan",
+  "felt": "licens",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: planerne er 98 kommuners; ingen fælles vilkårsside. Søgt på web og set Roskildes bilag; BEK 810/2026 § 13 siger intet om genbrug."
+ },
+ {
+  "node": "plan-indsatsplan-grundvand",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles vilkårsside for kommunernes planer. Søgt på web; BEK 1106/2024 og Københavns plan giver ingen vilkår. Nuværende tekst er faglig slutning."
+ },
+ {
+  "node": "plan-vandforsyningsplan",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side for planerne; kommunale sider uden samlede vilkår. Nuværende tekst er juridisk slutning."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "blokeret",
+  "grund": "Blokeret: domstol.dk svarede 403 med botkontrol."
+ },
+ {
+  "node": "raad-dommerudnaevnelsesraadet",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "blokeret",
+  "grund": "Blokeret: domstol.dk (rådets side og vilkår) svarede 403 med botkontrol."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "adgang",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side for kirkegårdsbestyrelser; websøgning gav kun FOB-sag, stiftsvejledning og lovtekster."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side og dermed ingen vilkår (websøgning)."
+ },
+ {
+  "node": "raad-kirkegaardsbestyrelser",
+  "felt": "opdatering",
+  "sikkerhed": "ukendt",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side eller dokumentliste (websøgning)."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: ingen fælles side; regulativerne ligger hos kommunerne. Nuværende tekst er en slutning uden kilde."
+ },
+ {
+  "node": "reg-vandloebsregulativer",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Anden kontrollant: Citatet er et listepunkt i § 3; indledningen, der viser, at regulativet skal indeholde punktet, fremgår ikke."
+ },
+ {
+  "node": "std-ds-en-50110",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Kontrollanterne godkendte påstanden (baerer), men populate.py giver højst sandsynlig, fordi kilden ikke er en officiel eller primær side: https://www.ds.dk/da/fagomraader/elektroteknik-og-elinstallationer/elektriske-installationer, https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards."
+ },
+ {
+  "node": "std-en-13501",
+  "felt": "opdatering",
+  "sikkerhed": "sandsynlig",
+  "udfald": "fjernet",
+  "grund": "Taget ud før fletningen: dommen er delvist: citatet er en generel FAQ hos Dansk Standard og handler ikke om EN 13501"
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "adgang",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Pris og henvisning til Skibsbladet står der; 'script' og shipregister.dma.dk står ikke i belægget."
+ },
+ {
+  "node": "sty-skibsregistrator",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "findes-ikke",
+  "grund": "Findes ikke: soefartsstyrelsen.dk (sitemap, forside, cookies, attestside) og shipregister.dma.dk viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "tf-energinet-forskrifter",
+  "felt": "licens",
+  "sikkerhed": "sandsynlig",
+  "udfald": "delvist",
+  "grund": "Citaterne står i energinet.dk/robots.txt, en crawler-fil for siden; intet viser, at den er licens for forskrifterne."
+ }
+]

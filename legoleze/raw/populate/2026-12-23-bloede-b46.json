@@ -1,0 +1,211 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-arbejdsgivernes-uddannelsesbidrag",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "AUB's vejledning om tilskud ligger som tekst på virk.dk/vejledning/aub, med infoark som PDF.",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/aub/aub-arbejdsgiver/",
+     "citat": "I kan få en række tilskud til jeres elever og lærlinge fra Arbejdsgivernes Uddannelsesbidrag (AUB)."
+    },
+    {
+     "url": "https://virk.dk/vejledning/aub/aub-arbejdsgiver/",
+     "citat": "Print infoark fra AUB om refusion ved skoleophold (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "LG's vejledning ligger som tekst på virk.dk/vejledning/lg, med en vejledning om dækning som PDF.",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+     "citat": "Her kan I læse, hvordan I betaler finansieringsbidraget, samt hvordan LG kan hjælpe jer ved rekonstruktion, konkurs og ophør."
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+     "citat": "Vejledning om LG´s dækning ved konkurs, ophør, død eller rekonstruktion (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsbreve: seneste på siden er april 2025 og februar 2025.",
+   "versionshistorik": "Nyhedsbreve fra september 2019 til april 2025.",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+     "citat": "Nyhedsbrev april 2025 Nyhedsbrev februar 2025 Nyhedsbrev december 2022"
+    },
+    {
+     "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+     "citat": "Nyhedsbrev januar 2021 Nyhedsbrev oktober 2020 Nyhedsbrev september 2019"
+    }
+   ]
+  },
+  {
+   "id": "org-voldgiftsnaevnet-byggeri",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "PDF"
+   ],
+   "note": "Kendelser udgives anonymiseret hos Karnov, Djøf og Pandektes mod betaling; regler og praksisnotater ligger som PDF på nævnets bibliotek.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Voldgiftsnævnet samarbejder med Karnov , Djøf og Pandektes , der sikrer offentliggørelse af kendelserne i annonymiseret form."
+    },
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Adgang kan købes ved henvendelse til den enkelte udbyder."
+    },
+    {
+     "url": "https://voldgift.dk/bibliotek/",
+     "citat": "Praksisnotat om syn og skøn 25. januar 2024 (pdf download)"
+    }
+   ]
+  },
+  {
+   "id": "org-voldgiftsnaevnet-byggeri",
+   "felt": "licens",
+   "tekst": "Sidefoden: \"© 2024 Alle rettigheder forbeholdt voldgift.dk\".",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/?lang=da",
+     "citat": "© 2024 Alle rettigheder forbeholdt voldgift.dk"
+    }
+   ]
+  },
+  {
+   "id": "org-voldgiftsnaevnet-byggeri",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsnotifikationer: 1-2 mails om måneden. Kendelser offentliggøres, når parterne giver tilsagn.",
+   "versionshistorik": "Regler på bibliotekssiden går tilbage til 1993.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/nyheder/",
+     "citat": "Du får 1-2 mails om måneden og kan altid afmelde dig igen."
+    },
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Hvis der er givet tilsagn, offentliggøres langt de fleste kendelser."
+    },
+    {
+     "url": "https://voldgift.dk/bibliotek/",
+     "citat": "Regler om sagkyndig beslutning om stillet sikkerhed 1993"
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledning og status for udsendelser som tekst på vurdst.dk; bl.a. mål- og resultatplan som PDF.",
+   "belaeg": [
+    {
+     "url": "https://vurdst.dk/find-vejledning-til-at-indberette-oplysninger-til-brug-for-vurderingsarbejdet",
+     "citat": "Vejledning til dig, der er ansat i en offentlig myndighed, fx i kommune, region eller statslig styrelse."
+    },
+    {
+     "url": "https://vurdst.dk/om-styrelsen/vores-strategi",
+     "citat": "Mål- og resultatplan 2026 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Status for udsendelser opdateres som udgangspunkt primo og medio hver måned (seneste opgørelse 16. december 2026).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://vurdst.dk/udsendelser-af-deklarationer-og-vurderinger",
+     "citat": "Udsendelsestal er opgjort 16. december 2026 (opdateres som udgangspunkt primo og medio hver måned)."
+    }
+   ]
+  },
+  {
+   "id": "naevn-advokatnaevnet",
+   "felt": "opdatering",
+   "frekvens": "Årsberetning hvert år; nyheder om kendelser løbende dateret, fx 16.09.2026 og 01.10.2026.",
+   "versionshistorik": "Årsberetninger 1999–2025.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning med statistik for klagesager samt udvalgte kendelser og domme om god advokatskik."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/",
+     "citat": "01.10.2026 Salær for ansøgning om retshjælpsdækningstilsagn"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/",
+     "citat": "16.09.2026 Sanktionsniveau i sager om kundekendskabsprocedure"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999"
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og orientering om klageadgang som tekst på siden; udgivelser (rapporter, udtalelser) som PDF-filer på udgivelsessiden.",
+   "belaeg": [
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/manglende-klageadgang/",
+     "citat": "Der har været manglende klageadgang i en række personaleretlige afgørelser om afskedigelse og disciplinære sanktioner"
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+     "citat": "Du kan finde alle udgivelser, brochurer og rapporter på denne side."
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+     "citat": "Styrelsen for Danmarks Fængslers udtalelse om indsattes adgang til prøveløsladelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-faengsler",
+   "felt": "opdatering",
+   "frekvens": "Seneste nyheder dateret 16. og 11. december 2026.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+     "citat": "Digital adgang styrker løsladtes vej mod et kriminalitetsfrit liv Dec 16, 2026"
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+     "citat": "Sidste del af fastholdelsespakke på 100 millioner kroner er nu på vej til uniformerede medarbejdere Dec 11, 2026"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Vurderingsstyrelsen: BBR/API er udeladt af adgang; BBR er overdraget til Klimadatastyrelsen, og vurdst.dk/bbr/generelt-om-data giver 404."
+}

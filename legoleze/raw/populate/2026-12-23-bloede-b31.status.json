@@ -1,0 +1,121 @@
+[
+ {
+  "node": "org-patienterstatningen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-eksempler og PDF-årsrapporter."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på forside, om-os, privatlivspolitik, cookies, arkiv, sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "org-patienterstatningen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede poster og ældste sag fra 1998."
+ },
+ {
+  "node": "kilde-plandata",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Plandata oplyser nu CC BY 4.0 for datalagene; tidligere tekst byggede på INSPIRE/ophavsretslov. Siden nævner datalag, ikke plan-PDF'er."
+ },
+ {
+  "node": "plan-kommuneplan",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Plandata oplyser nu CC BY 4.0 for datalagene; tidligere tekst byggede på INSPIRE/ophavsretslov. Siden nævner datalag, ikke plan-PDF'er."
+ },
+ {
+  "node": "plan-lokalplan",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Plandata oplyser nu CC BY 4.0 for datalagene; tidligere tekst byggede på INSPIRE/ophavsretslov. Siden nævner datalag, ikke plan-PDF'er."
+ },
+ {
+  "node": "vejl-nationale-interesser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: PDF uden ophavsrets- eller licenstekst; plst.dk (forside, om-styrelsen, privatlivspolitik, sitemap, websøgning) har ingen vilkårsside."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier, nu citeret; negativ API-påstand fjernet."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på plst.dk (forside, om-styrelsen, privatlivspolitik, sitemap, websøgning)."
+ },
+ {
+  "node": "sty-plan-og-landdistriktsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovguiden-kilde erstattet af plst.dk; arkivår tilføjet."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-nyheder og RSS."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen ophavsretsvilkår på om-politiet, om-hjemmesiden, personoplysninger; sitemap timeout; websøgning uden resultat."
+ },
+ {
+  "node": "sty-politikredsene",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede nyheder. Historik ikke fundet."
+ },
+ {
+  "node": "sty-rigspolitiet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-nyheder og RSS."
+ },
+ {
+  "node": "sty-rigspolitiet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen ophavsretsvilkår på rigspolitiet, om-politiet/virksomheden, om-hjemmesiden, personoplysninger; sitemap timeout; websøgning uden resultat."
+ },
+ {
+  "node": "sty-rigspolitiet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede nyheder. Historik ikke fundet."
+ },
+ {
+  "node": "kilde-politiklagemyndigheden-afgoerelser",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; kun copyright-linje i sidefoden (om-hjemmesiden har ingen vilkår)."
+ }
+]

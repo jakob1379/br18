@@ -1,0 +1,338 @@
+[
+ {
+  "node": "plan-kyst-udviklingsomraader-2025",
+  "felt": "adgang",
+  "noegle": "kilde_note",
+  "vaerdi": "Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).",
+  "handling": "fjernet",
+  "grund": "Noten siger, at kilderne er fjernet; feltet er nu belagt med citater fra Retsinformation."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-ens-energivejledninger",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-indsatsprogrammer",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-miljoevurdering-planer",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-mst-vejledninger",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-mst-vejledninger",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-planloven-vejledninger",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-planloven-vejledninger",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-udstykningskontrol",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-almen-udlejning",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-almen-udlejning",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-almen-udlejning",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-almen-udlejning",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-ab18",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-ab18",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver. Sidens egen sætning om § 9 står i den nye tekst og gælder love og regler."
+ },
+ {
+  "node": "vejl-ab18",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-ab18",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-abr18",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-abr18",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver. Sidens egen sætning om § 9 står i den nye tekst og gælder love og regler."
+ },
+ {
+  "node": "vejl-abr18",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-abt18",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-abt18",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver. Sidens egen sætning om § 9 står i den nye tekst og gælder love og regler."
+ },
+ {
+  "node": "vejl-abt18",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-boernesagkyndige-undersoegelser",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-bygge-anlaegsaffald-2019",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "adgang",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-adgang-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "licens",
+  "noegle": "hjemmel",
+  "vaerdi": "Lov om ophavsret § 9 (fortolkning)",
+  "handling": "fjernet",
+  "grund": "Grundlaget for den gamle værdi (en fortolkning af ophavsretslovens § 9), som er erstattet af vilkår, siden selv angiver."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "licens",
+  "noegle": "regel",
+  "vaerdi": "ophavsret-9-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ },
+ {
+  "node": "vejl-stoej-transformationsomraader",
+  "felt": "opdatering",
+  "noegle": "regel",
+  "vaerdi": "retsinformation-opdatering-vejledninger",
+  "handling": "beholdt",
+  "grund": "Nøglen er skrevet af værktøjet. Feltet har nu nodens egen citerede værdi og ikke den generelle regels tekst."
+ }
+]

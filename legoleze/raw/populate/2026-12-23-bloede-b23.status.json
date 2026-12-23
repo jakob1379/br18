@@ -1,0 +1,149 @@
+[
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Noten '(forventet)' erstattet: Plandata bekræfter WFS og pdf."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 9-slutningen erstattet af Plandatas CC BY 4.0 for datalag."
+ },
+ {
+  "node": "plan-klimatilpasning",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lovforløb erstattet af Plandatas løbende indberetning og planstatus."
+ },
+ {
+  "node": "org-kombit",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke-relevant' var forkert: offentligt dokumentbibliotek."
+ },
+ {
+  "node": "org-kombit",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på kombit.dk forside, om-os, cookies, privatlivspolitik, dok.kombit.dk eller sitemap; en websøgning gav intet."
+ },
+ {
+  "node": "org-kombit",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nyhedsarkiv med årstal."
+ },
+ {
+  "node": "naevn-ekspropriationskommissionerne",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Dækker kun Det Jyske Kommissariat."
+ },
+ {
+  "node": "naevn-ekspropriationskommissionerne",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kun copyright-sidefod; ingen vilkårsside."
+ },
+ {
+  "node": "naevn-ekspropriationskommissionerne",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede lister."
+ },
+ {
+  "node": "kilde-mrf",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Portalen angiver månedlig offentliggørelse; 'nyeste set er fra 2024' var forældet."
+ },
+ {
+  "node": "min-kultur",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke relevant' erstattet af nyhedsdatoer på kum.dk."
+ },
+ {
+  "node": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kendelser som PDF."
+ },
+ {
+  "node": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets side, kum.dk tilgængelighed, kum.dk sitemap og en websøgning viser ingen vilkår for genbrug."
+ },
+ {
+  "node": "naevn-biblioteksafgiftsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kendelser 2016-2025."
+ },
+ {
+  "node": "plan-risikostyringsplaner",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: oversvommelse.kyst.dk planperiode, WebGIS og data, hent data, udarbejdelse, sitemap og websøgning har ingen vilkår for kommunernes planer."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; PDF."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke relevant' var forkert: styrelsen har ophavsretsvilkår."
+ },
+ {
+  "node": "raad-laegemiddelnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; mødereferater."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML, PDF, RSS."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke relevant' var forkert: styrelsen har ophavsretsvilkår."
+ },
+ {
+  "node": "sty-laegemiddelstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nyhedsarkiv."
+ }
+]

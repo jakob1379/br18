@@ -1,0 +1,184 @@
+[
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-adoptionssamraadet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side; websøgning viste kun Adoptionsnævnets årsberetninger på ast.dk og regler på Retsinformation."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-boerne-og-ungeudvalg",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: kommunalt udvalg i hver kommune uden fælles side eller samlet afgørelsessamling; ingen url at åbne."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt; en kendelse er åbnet som PDF på naturstyrelsen.dk."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side; kendelsens PDF og naturstyrelsen.dk's side om drift af hjemmesiden viste ingen vilkår for genbrug. Nuværende juridiske vurdering er ubelagt."
+ },
+ {
+  "node": "naevn-taksationskommissionen",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side eller samling; kun en enkelt kendelse fra 1990 set, som ikke viser frekvens eller samlingens omfang."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side eller kendelsessamling; websøgning viste kun lovtekst, kommunale uddrag og ministeriepublikationer."
+ },
+ {
+  "node": "naevn-taksationsmyndighederne",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen egen side eller kendelsessamling; websøgning viste kun lovtekst, kommunale uddrag og ministeriepublikationer."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "naevn-ungdomskriminalitetsnaevnet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Blokeret: domstol.dk, hvor nævnets sider ligger ifølge websøgning, svarer 403 med botcheck; ungdomskriminalitetsnaevnet.dk svarer ikke (502/timeout)."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-a-kasser",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af private a-kasser uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-almene-boligorganisationer",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe af mange boligorganisationer uden fælles hjemmeside eller samlet dokumentsamling; ingen side at åbne."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-certificeringsorganer",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: gruppe uden fælles side; websøgning viste kun regler og en oversigt fra 2020 over certificerede på bygningsreglementet.dk, ikke organernes afgørelser."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ },
+ {
+  "node": "org-dns-topdomaeneudbydere",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: samlebetegnelse for flere enheder uden url eller dokumenttyper; ingen side at åbne."
+ }
+]

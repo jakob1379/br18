@@ -1,0 +1,160 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "licens",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål, jf. artikel 4 i det europæiske direktiv om det digitale indre marked (DSM)"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog/praksis-ufr-seneste-50-aar",
+     "citat": "Få overblik over dansk retspraksis med adgang til ca. 30.000 afgørelser fra de seneste 50 år."
+    }
+   ],
+   "tekst": "UfR udbydes som produkt af Karnov. Karnovs licensvilkår: de licenserede produkter må ikke videregives til tredjepart, og Karnov forbeholder sig alle rettigheder til indholdet, herunder tekst- og datamining (DSM-direktivets artikel 4)."
+  },
+  {
+   "id": "kilde-ugeskrift-for-retsvaesen",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog/praksis-ufr-aeldre-end-50-aar",
+     "citat": "Få adgang til historiske domme helt tilbage fra 1867 fra både eksisterende og ophørte retsinstanser."
+    }
+   ],
+   "frekvens": "ukendt",
+   "versionshistorik": "Domme tilbage fra 1867."
+  },
+  {
+   "id": "org-karnov-group",
+   "felt": "licens",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål, jf. artikel 4 i det europæiske direktiv om det digitale indre marked (DSM)"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart."
+    }
+   ],
+   "tekst": "Karnovs licensvilkår: de licenserede produkter må ikke videregives til tredjepart, og Karnov forbeholder sig alle rettigheder til indholdet, herunder tekst- og datamining (DSM-direktivets artikel 4)."
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "adgang",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/dec/begraensning-af-ny-elproduktion-fra-fossile-braendsler",
+     "citat": "Der bliver fastsat nye krav for nye elproduktionsanlæg, der helt eller delvist bruger fossile brændsler."
+    },
+    {
+     "url": "https://www.kefm.dk/Media/638641628069810573/vejledning%20-%20dokumentation%20af%20klimaeffekter.pdf",
+     "citat": "Vejledning Dokumentation af klimaeffekter Oktober 2024"
+    },
+    {
+     "url": "https://www.kefm.dk/ministeriet/love-og-regler",
+     "citat": "På Retsinformation kan du se de lovforslag, bekendtgørelser m.m., der er gældende på ministeriets område."
+    }
+   ],
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder som HTML og vejledninger som PDF på kefm.dk. For gældende regler henviser ministeriet til Retsinformation."
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/tilmeld-nyheder",
+     "citat": "Få tilsendt pressemeddelelser fra Klima-, Energi- og Forsyningsministeriet på mail, så snart de bliver udsendt."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/dec/begraensning-af-ny-elproduktion-fra-fossile-braendsler",
+     "citat": "Publiceret 21-12-2026"
+    }
+   ],
+   "frekvens": "Pressemeddelelser udsendes løbende til abonnenter; en nyhed er publiceret 21-12-2026.",
+   "versionshistorik": "ukendt"
+  },
+  {
+   "id": "naevn-ankenaevn-koebenhavn",
+   "felt": "adgang",
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnet",
+     "citat": "I Københavns Kommune kan afgørelser truffet af huslejenævnene indbringes for ankenævnet."
+    },
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnets-statistik-for-lejens-stoerrelse",
+     "citat": "I Ankenævnets statstik kan du finde alle afgørelser om lejens størrelse truffet af Ankenævnet det pågældende år. Hver hjemmel for lejefastsættelse har sin egen fane i excel-arket."
+    }
+   ],
+   "vaerdier": [
+    "HTML",
+    "bulk"
+   ],
+   "note": "Informationssider på kk.dk. Afgørelser om lejens størrelse findes samlet i årlige Excel-ark, der kan hentes på statistiksiden."
+  },
+  {
+   "id": "naevn-ankenaevn-koebenhavn",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnets-statistik-for-lejens-stoerrelse",
+     "citat": "På denne side lanceres ankenævnets årlige statistik for afgørelser i sager om lejens størrelse."
+    },
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnets-statistik-for-lejens-stoerrelse",
+     "citat": "Lejens størrelse statistik 2025 Statistik 2025_0.xlsx"
+    },
+    {
+     "url": "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnets-statistik-for-lejens-stoerrelse",
+     "citat": "Lejens størrelse statistik 2022 Lejens størrelse statistik 2022 – Senest opdateret 23. oktober 2024.xlsx"
+    }
+   ],
+   "frekvens": "Årlig statistik over afgørelser om lejens størrelse.",
+   "versionshistorik": "Statistikfiler for 2022 til 2025."
+  },
+  {
+   "id": "org-kl",
+   "felt": "licens",
+   "belaeg": [
+    {
+     "url": "https://www.kl.dk/oekonomi-og-administration/kommunikation/hjemmesiden",
+     "citat": "Ophavsretten til teksterne på KL.dk tilhører KL. Teksterne på KL.dk må imidlertid frit gengives med behørig kildeangivelse. Dog må teksterne ikke gøres til genstand for selvstændig kommerciel udnyttelse."
+    }
+   ],
+   "tekst": "KL har ophavsretten til teksterne på KL.dk. De må frit gengives med kildeangivelse, men ikke udnyttes kommercielt selvstændigt."
+  },
+  {
+   "id": "org-kl",
+   "felt": "opdatering",
+   "belaeg": [
+    {
+     "url": "https://www.kl.dk/",
+     "citat": "Skræddersy et abonnement og modtag løbende nyheder fra KL."
+    },
+    {
+     "url": "https://www.kl.dk/forsidenyheder",
+     "citat": "År Alle 2026 2025 2024 2023 2022 2021 2020"
+    }
+   ],
+   "frekvens": "Løbende nyheder.",
+   "versionshistorik": "Nyhedslisten kan filtreres på årene 2020 til 2026."
+  }
+ ],
+ "huller": [],
+ "noter": "Karnovs licensvilkår forbeholder tekst- og datamining (DSM art. 4); hentning fra karnovgroup.dk stoppede derefter. Den gamle UfR-licenstekst om Schultz mod Karnov (brug af UfR-numre, kilde plesner.com) er udeladt, da den ikke er fra Karnovs eget site; overvej at flytte den til note. Kbh. ankenævns statistiksider har alle lejestørrelsesafgørelser i xlsx (sagsdata, ikke afgørelsestekster)."
+}

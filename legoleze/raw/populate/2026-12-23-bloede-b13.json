@@ -1,0 +1,173 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-energidataservice",
+   "felt": "opdatering",
+   "frekvens": "Afhænger af datasættet, fx hvert 5. minut for nogle; frekvensen står på datasættets side.",
+   "versionshistorik": "Nogle datasæt er udgået (Discontinued). Hvor langt data går tilbage: ukendt.",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/guides/api-guides",
+     "citat": "For datasets updated every 5 minutes: 1 request every 5 minutes"
+    },
+    {
+     "url": "https://energidataservice.dk/guides/api-guides",
+     "citat": "Update frequency details are listed on the dataset pages."
+    },
+    {
+     "url": "https://energidataservice.dk/support-service",
+     "citat": "Initially, they are applied to Discontinued datasets, and usage and system impact are monitored continuously."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "licens",
+   "tekst": "Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde."
+    },
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ens-dk",
+   "felt": "opdatering",
+   "frekvens": "Seneste pressemeddelelser 03/12/2026 og 09/11/2026.",
+   "versionshistorik": "Håndbogen for energikonsulenter har årstal (HB2023); ens.dk har et nyhedsarkiv.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "Pressemeddelelse 03. december 2026"
+    },
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "Pressemeddelelse 09. november 2026"
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Håndbog for Energikonsulenter (HB2023)"
+    },
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "ens.dk indeholder historisk information, f.eks. et nyhedsarkiv."
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Pressemeddelelser ligger i et arkiv på ens.dk. Adgang til styrelsens API til Stamdataregisteret kræver ansøgning.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt."
+    },
+    {
+     "url": "https://ens.dk/media/7831/download",
+     "citat": "ANSØG OM API ADGANG TIL STAMDATAREGISTERET Undertegnede vil gerne have adgang til Energistyrelsens API til Selvbetjeningsportalen."
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "licens",
+   "tekst": "Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde."
+    },
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug."
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Seneste pressemeddelelser 03/12/2026 og 09/11/2026.",
+   "versionshistorik": "Arkiv over pressemeddelelser; startår ukendt.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "Pressemeddelelse 03. december 2026"
+    },
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "Pressemeddelelse 09. november 2026"
+    },
+    {
+     "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+     "citat": "I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt."
+    }
+   ]
+  },
+  {
+   "id": "vejl-ens-energivejledninger",
+   "felt": "licens",
+   "tekst": "Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde."
+    },
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug."
+    }
+   ]
+  },
+  {
+   "id": "kilde-autorisationsregister",
+   "felt": "opdatering",
+   "frekvens": "Registret viser seneste opdateringstidspunkt: 22/12/2026 kl. 21:00.",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister",
+     "citat": "The register was updated on tir, 12/22/2026 - 21:00"
+    }
+   ]
+  },
+  {
+   "id": "kilde-sik-dk",
+   "felt": "opdatering",
+   "frekvens": "Vejledninger fra sik.dk offentliggøres løbende; siden er opdateret 21. december 2026.",
+   "versionshistorik": "sik.dk lukkede 18. december 2026; indholdet er samlet i færre vejledninger på erhvervsstyrelsen.dk.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Opdateret 21. december 2026"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "energinet.dk/robots.txt: Disallow for ClaudeBot/anthropic-ai og forbehold efter DSM-direktivets art. 4; ingen videre hentning derfra. energidataservice.dk/terms-and-conditions undtager flere datasæt fra CC BY 4.0."
+}

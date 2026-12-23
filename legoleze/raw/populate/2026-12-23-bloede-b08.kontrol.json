@@ -1,0 +1,97 @@
+[
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://kombit.dk/loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-indsamlingsnaevnets-afgoerelser.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-indsamlingsnaevnet.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-retslaegeraadet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-retslaegeraadet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/aarsberetninger/2026/jul/retslaegeraadets-aarsberetning-2025",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

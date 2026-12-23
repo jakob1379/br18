@@ -1,0 +1,105 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelserne findes på portalen dnfe.naevneneshus.dk, der udfyldes med script; sitemappet har adresser til de enkelte afgørelser. Kendelser findes også som PDF under /media/documents/ (set: 13. december 2019).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+     "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere."
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/sitemap.xml",
+     "citat": "https://dnfe.naevneneshus.dk/afgoerelse/dd446859-28ca-4169-afd3-bd9ea26b3eb5"
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+     "citat": "Den 13. december 2019 har Disciplinærnævnet for Ejendomsmæglere i sag 489 – 19/03151"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ean-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "kendelser afsiges gennem året: i 2024 blev 66 sager afsluttet, heraf 43 ved realitetsbehandling",
+   "versionshistorik": "årsberetninger på nævnets side fra 2019 til 2025",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+     "citat": "I løbet af 2024 er der afsluttet i alt 66 sager, hvoraf 43 sager er afsluttet ved realitetsbehandling"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf) Årsberetning 2022 (pdf) Årsberetning 2021 (pdf) Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afgørelsesportalen fkn.naevneneshus.dk udfyldes med script; sitemappet har adresser til de enkelte afgørelser. Før 1. januar 2027 er som udgangspunkt alene principielle afgørelser offentliggjort.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Før 1. januar 2027 er det som udgangspunkt alene principielle afgørelser der er offentliggjort."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Her kan du finde Forbrugerklagenævnets afgørelsesportal."
+    },
+    {
+     "url": "https://fkn.naevneneshus.dk/sitemap.xml",
+     "citat": "https://fkn.naevneneshus.dk/afgoerelse/25f0d1b4-38c6-47e4-8766-471b79d05216"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-oplaeringsvirksomheder",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledning om klage står som tekst på naevneneshus.dk; årsberetninger 2019-2025 med referater af sager ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/vejledning/",
+     "citat": "Virksomheden selv eller virksomhedens faglige organisation kan klage over det faglige udvalgs afgørelse."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+     "citat": "I formandens årsberetninger finder du referater af tidligere sager Årsberetning 2025 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+     "citat": "Årsberetning 2021 (pdf) Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-oplaeringsvirksomheder",
+   "felt": "opdatering",
+   "frekvens": "årsberetning for hvert år 2019-2025",
+   "versionshistorik": "årsberetninger fra 2019 til 2025",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf) Årsberetning 2022 (pdf) Årsberetning 2021 (pdf) Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ingen vilkårsside for genbrug fundet på naevneneshus.dk (kun privatlivs- og cookiepolitik). fkn: fra 1/1-2027 kan alle afgørelser offentliggøres anonymiseret."
+}

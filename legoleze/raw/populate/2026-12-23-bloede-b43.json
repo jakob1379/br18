@@ -1,0 +1,409 @@
+{
+ "omraade": "sundhed",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udvalgte afgørelser vises som sider, og årsrapporter er PDF. Oversigten viser uden script ingen poster, men en 'Hent flere'-knap.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+     "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Årsrapport 2025 Årsrapport 2024"
+    },
+    {
+     "url": "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+     "citat": "ÅRSRAPPORT 2025 Styrelsen for Patientklager"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger. Vi fandt desværre ingen resultater Hent flere"
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "opdatering",
+   "frekvens": "seneste afgørelser dateret 21. december 2026 og 17. december 2026",
+   "versionshistorik": "bl.a. afgørelse offentliggjort 20. november 2019",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/",
+     "citat": "Seneste afgørelser mandag den 21. december 2026 Manglende kontrol af morfindosis til spædbarn"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/",
+     "citat": "torsdag den 17. december 2026 Mangelfuld afklaring af hjerteforhold før operation"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/19sfp24/",
+     "citat": "Sagsnummer: 19SFP24 Offentliggørelsesdato: onsdag den 20. november 2019"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stps-tilsynsrapporter",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Søgbar liste; hver rapport har en side og en PDF. Rapporter er offentlige i 3 år og slettes derefter; en nyere fra samme behandlingssted erstatter den forrige.",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/tilsynsrapporter",
+     "citat": "Find tilsynsrapporter for vores årlige tilsyn med behandlingssteder. Tilsynsrapporter er offentlige i 3 år. Efter 3 år slettes de."
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/tilsynsrapporter",
+     "citat": "Rapporter fra samme behandlingssted erstatter hinanden, og derfor kan du kun se den nyeste version."
+    },
+    {
+     "url": "https://stps.dk/tilsynsrapporter/2026/dec/skodsborg",
+     "citat": "Dato for tilsynsbesøget: 22-10-2026 Læs rapporten"
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/stps/Media/639324977337127582/skodsborg.pdf",
+     "citat": "Tilsynsrapport Skodsborg Sundhedsfagligt, reaktivt - udgående tilsyn"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stps-tilsynsrapporter",
+   "felt": "opdatering",
+   "frekvens": "seneste rapporter dateret 14-12-2026 og 10-12-2026",
+   "versionshistorik": "offentlige i 3 år, derefter slettet; kun nyeste rapport pr. behandlingssted",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/tilsynsrapporter/2026/dec/nibe-idraets-and-kulturcenter-dlvs",
+     "citat": "14-12-2026 Tilsynsrapport Vaccinationsklinik"
+    },
+    {
+     "url": "https://stps.dk/tilsynsrapporter/2026/dec/skodsborg",
+     "citat": "10-12-2026 Tilsynsrapport Bosted"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/tilsynsrapporter",
+     "citat": "Tilsynsrapporter er offentlige i 3 år. Efter 3 år slettes de. Rapporter fra samme behandlingssted erstatter hinanden"
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientsikkerhed",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udgivelser og tilsynsrapporter har egne sider med PDF. Udgivelsesoversigten går til '2016 og ældre'; ophævede påbud fjernes fra påbudsoversigten.",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/udgivelser/2026/okt/tilsyn-med-kosmetiske-behandlingssteder-2024-2025",
+     "citat": "Tilsyn med kosmetiske behandlingssteder 2024-2025 28-10-2026 Udgivelse"
+    },
+    {
+     "url": "https://stps.dk/Media/639286880857517776/stps_a4_erfaringsopsamling_kos-2024-2025_final.pdf",
+     "citat": "I 2024 og 2025 gennemførte Styrelsen for Patientsikkerhed i alt 104 sundhedsfaglige organisatoriske tilsyn"
+    },
+    {
+     "url": "https://stps.dk/udgivelser-fra-styrelsen-for-patientsikkerhed",
+     "citat": "2018 (46) 2017 (14) 2016 og ældre (38)"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/paabud-til-behandlingssteder",
+     "citat": "Når et påbud ikke længere findes i oversigten, er det blevet ophævet."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientsikkerhed",
+   "felt": "opdatering",
+   "frekvens": "seneste set: tilsynsrapport 14-12-2026 og udgivelse 28-10-2026",
+   "versionshistorik": "udgivelsesoversigt med årene tilbage til 2017 samt '2016 og ældre'",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/tilsynsrapporter/2026/dec/nibe-idraets-and-kulturcenter-dlvs",
+     "citat": "14-12-2026 Tilsynsrapport Vaccinationsklinik"
+    },
+    {
+     "url": "https://stps.dk/udgivelser/2026/okt/tilsyn-med-kosmetiske-behandlingssteder-2024-2025",
+     "citat": "Tilsyn med kosmetiske behandlingssteder 2024-2025 28-10-2026 Udgivelse"
+    },
+    {
+     "url": "https://stps.dk/udgivelser-fra-styrelsen-for-patientsikkerhed",
+     "citat": "2018 (46) 2017 (14) 2016 og ældre (38)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stuk-tilsynsberetninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "PDF-filer linket fra stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger: tilsynsplaner 2020-2026 og tilsynsberetninger 2019-2025.",
+   "belaeg": [
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsplaner Tilsynsplan 2026 (pdf) Tilsynsplan 2025 (pdf) Tilsynsplan 2024 (pdf) Tilsynsplan 2023 (pdf) Tilsynsplan 2022 (pdf) Tilsynsplan 2021 (pdf) Tilsynsplan 2020 (pdf)"
+    },
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsberetning for 2025 (pdf) Tilsynsberetning for 2024 (pdf) Tilsynsberetning for 2023 (pdf) Tilsynsberetning for 2022 (pdf) Tilsynsberetning for 2021 (pdf) Tilsynsberetning for 2020 (pdf) Tilsynsberetning for 2019 (pdf)"
+    },
+    {
+     "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+     "citat": "Undervisningsministeriet Tilsynsberetning 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-stuk",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Tilsynsplaner 2020-2026 og tilsynsberetninger 2019-2025 som PDF på stukuvm.dk.",
+   "belaeg": [
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsplaner Tilsynsplan 2026 (pdf) Tilsynsplan 2025 (pdf) Tilsynsplan 2024 (pdf) Tilsynsplan 2023 (pdf) Tilsynsplan 2022 (pdf) Tilsynsplan 2021 (pdf) Tilsynsplan 2020 (pdf)"
+    },
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsberetning for 2025 (pdf) Tilsynsberetning for 2024 (pdf) Tilsynsberetning for 2023 (pdf) Tilsynsberetning for 2022 (pdf) Tilsynsberetning for 2021 (pdf) Tilsynsberetning for 2020 (pdf) Tilsynsberetning for 2019 (pdf)"
+    },
+    {
+     "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+     "citat": "Undervisningsministeriet Tilsynsberetning 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-stuk",
+   "felt": "opdatering",
+   "frekvens": "årlig tilsynsplan og årlig tilsynsberetning",
+   "versionshistorik": "tilsynsplaner 2020-2026, tilsynsberetninger 2019-2025",
+   "belaeg": [
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsaktiviteterne samles i en årlig tilsynsplan og afrapporteres bagudrettet i en årlig tilsynsberetning."
+    },
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsplaner Tilsynsplan 2026 (pdf) Tilsynsplan 2025 (pdf) Tilsynsplan 2024 (pdf) Tilsynsplan 2023 (pdf) Tilsynsplan 2022 (pdf) Tilsynsplan 2021 (pdf) Tilsynsplan 2020 (pdf)"
+    },
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsberetning for 2025 (pdf) Tilsynsberetning for 2024 (pdf) Tilsynsberetning for 2023 (pdf) Tilsynsberetning for 2022 (pdf) Tilsynsberetning for 2021 (pdf) Tilsynsberetning for 2020 (pdf) Tilsynsberetning for 2019 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "sty-sundhedsdatastyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Nyheder 2015-2025 som sider, med RSS-feed. Hjemmesiden opdateres ikke længere og lukker 1. januar 2027.",
+   "belaeg": [
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/nyheder/2025/lukket-mellem-jul-og-nytaar-2025",
+     "citat": "Sundhedsdatastyrelsen holder lukket mellem jul og nytår."
+    },
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/",
+     "citat": "Nyheder Hent RSS-feed"
+    },
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/",
+     "citat": "Denne hjemmeside bliver ikke længere opdateret og lukker endeligt den 1. januar 2027."
+    },
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/nyheder",
+     "citat": "Nyheder 2025 I 2024 I 2023 I 2022 I 2021 I 2020 I 2019 I 2018 I 2017 I 2016 I 2015"
+    }
+   ]
+  },
+  {
+   "id": "sty-sundhedsdatastyrelsen",
+   "felt": "opdatering",
+   "frekvens": "hjemmesiden opdateres ikke længere; lukker 1. januar 2027",
+   "versionshistorik": "nyhedsarkiv 2015-2025",
+   "belaeg": [
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/",
+     "citat": "Denne hjemmeside bliver ikke længere opdateret og lukker endeligt den 1. januar 2027."
+    },
+    {
+     "url": "https://sundhedsdatastyrelsen.dk/nyheder",
+     "citat": "Nyheder 2025 I 2024 I 2023 I 2022 I 2021 I 2020 I 2019 I 2018 I 2017 I 2016 I 2015"
+    }
+   ]
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder som sider; delårsrapporter som PDF. Udgivelsesoversigten udfyldes af script og har årsvalg 2004-2026.",
+   "belaeg": [
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/nyheder/2026/nu-udvides-vejafgiften-til-flere-lastbiler/",
+     "citat": "22 december 2026 Nu udvides vejafgiften til flere lastbiler"
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/nyheder/2026/sund-baelt-fortsaetter-fremgangen-i-3-kvartal/",
+     "citat": "Læs delårsrapporten for januar-september 2026 her."
+    },
+    {
+     "url": "https://sundogbaelt.dk/media/i3upvelq/kvd_sb_2026_q3-final.pdf",
+     "citat": "Sund & Bælt Delårsrapport 1. januar - 30. september 2026"
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004"
+    }
+   ]
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "licens",
+   "tekst": "Billeder og videoer fra billedarkivet: fri brug uden vederlag med kreditering af Sund & Bælt; ikke kommercielt uden aftale.",
+   "belaeg": [
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/presserum/",
+     "citat": "Alle kan vederlagsfrit anvende billeder og videoer fra Sund & Bælts billedarkiv, når blot Sund & Bælt krediteres. Billeder og videoer må ikke uden aftale anvendes kommercielt"
+    }
+   ]
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "opdatering",
+   "frekvens": "seneste nyhed set 22. december 2026; delårsrapporter efter finanskalender",
+   "versionshistorik": "udgivelsesoversigten har årsvalg 2004-2026",
+   "belaeg": [
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/nyheder/2026/nu-udvides-vejafgiften-til-flere-lastbiler/",
+     "citat": "22 december 2026 Nu udvides vejafgiften til flere lastbiler"
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/nyheder/2026/finanskalender-for-2027-for-sund-baelt-holding-as/",
+     "citat": "Offentliggørelse af delårsrapport 1. januar – 30. september 2027"
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/nyheder/2026/finanskalender-for-2027-for-sund-baelt-holding-as/",
+     "citat": "Offentliggørelse af delårsrapport 1. januar – 30. juni 2027"
+    },
+    {
+     "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004"
+    }
+   ]
+  },
+  {
+   "id": "min-skat-og-vaekst",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder som sider og rapporter som PDF. Oversigterne udfyldes af script ('Henter data...'); pressemeddelelsesarkivet dækker 2001-2017.",
+   "belaeg": [
+    {
+     "url": "https://svmn.dk/aktuelt/presse-nyheder/nyheder/sifi-bufferkrav-for-2027",
+     "citat": "Skatte- og vækstministeren fastsætter årligt kapitalkrav til systemisk vigtige finansielle institutter"
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+     "citat": "Hent publikation som pdf"
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/publikationer/rapporter",
+     "citat": "Ministeriet udgiver løbende rapporter, som behandler større skatteøkonomiske temaer. Henter data..."
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelsesarkiv",
+     "citat": "Her finder du pressemeddelelser fra 2001-2017."
+    }
+   ]
+  },
+  {
+   "id": "min-skat-og-vaekst",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "pressemeddelelsesarkiv 2001-2017",
+   "belaeg": [
+    {
+     "url": "https://svmn.dk/aktuelt",
+     "citat": "Ministeriet udgiver løbende rapporter, udspil, aftaler og analyser"
+    },
+    {
+     "url": "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelsesarkiv",
+     "citat": "Her finder du pressemeddelelser fra 2001-2017."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ve-taksationsmyndigheden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelser opdelt efter region, kommune og projekt: tabeller på siderne og PDF-filer. Datoer mindst fra 2009 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/midtjylland/norddjurs-kommune/soeby-ll",
+     "citat": "Titel Dato Salgsoption Værditab Andkærvej 15, 8570 Trustrup 25-11-2026"
+    },
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/syddanmark/vejen-kommune/holsted",
+     "citat": "Afgørelse om værditab - Nørremosevej 8.pdf"
+    },
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser",
+     "citat": "Nedenfor kan du finde Taksationsmyndighedens afgørelser, opdelt efter regioner og kommune."
+    },
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/midtjylland/ringkoebing-skjern-kommune/lem-kaer",
+     "citat": "Titel Dato Salgsoption Værditab Vennervej 22, 6940 Lem 17-11-2009"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ve-taksationsmyndigheden",
+   "felt": "opdatering",
+   "frekvens": "seneste set: afgørelser dateret 25-11-2026 og 19-11-2026",
+   "versionshistorik": "bl.a. afgørelser dateret 17-11-2009",
+   "belaeg": [
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/midtjylland/norddjurs-kommune/soeby-ll",
+     "citat": "Titel Dato Salgsoption Værditab Andkærvej 15, 8570 Trustrup 25-11-2026"
+    },
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/midtjylland/norddjurs-kommune/grenaa-varmevaerk",
+     "citat": "Sandbakkevej 26, 8500 Grenaa 19-11-2026"
+    },
+    {
+     "url": "https://www.taksationsmyndigheden.dk/afgoerelser/midtjylland/ringkoebing-skjern-kommune/lem-kaer",
+     "citat": "Titel Dato Salgsoption Værditab Vennervej 22, 6940 Lem 17-11-2009"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "stukuvm.dk linker nu selv tilsynsberetningerne som PDF; uvm.dk-henvisningen i noten er forældet."
+}

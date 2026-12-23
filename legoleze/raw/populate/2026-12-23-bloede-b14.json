@@ -1,0 +1,170 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningen er overført fra pdf til HTML på erhvervsstyrelsen.dk; blanketter til notifikation linkes som pdf.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Vejledningens indhold er overført fra en pdf-fil til HTML."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Hent blanket (FICHE) for notifikationer under EU's informationsprocedure (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "felt": "opdatering",
+   "frekvens": "seneste versioner 25/01/2025 og 17/12/2021",
+   "versionshistorik": "Version 1 (17/12/2021) og version 2 (25/01/2025).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Version 2 25. januar 2025 Vejledningens indhold er overført fra en pdf-fil til HTML."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Der er ikke foretaget betydningsbærende ændringer i vejledningens indhold. Version 1 17. december 2021"
+    }
+   ]
+  },
+  {
+   "id": "vejl-sik-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Vejledninger har versionsnummer og dato; fx gasvejledninger flyttet fra sikkerhedsstyrelsen.dk står som version 1, første udgave på erhvervsstyrelsen.dk (14/12/2026 og 21/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikdk-er-lukket",
+     "citat": "Vi offentliggør løbende nye vejledninger."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-tilsyn-med-gasinstallationer-og-gasanlaeg",
+     "citat": "Version 1 21. december 2026 Første udgave på erhvervsstyrelsen.dk. Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-procesinstallationer-gasmotorer-og-gasturbiner-gasinstallationsklasse-7",
+     "citat": "Version 1 14. december 2026 Første udgave på erhvervsstyrelsen.dk. Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet"
+    }
+   ]
+  },
+  {
+   "id": "naevn-erstatningsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Resuméer af konkrete afgørelser står som tekst på civilstyrelsen.dk; tidligere årsberetninger ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+     "citat": "Erstatningsnævnet vil fra 2026 løbende offentliggøre resuméer af konkrete afgørelser, der belyser nævnets praksis på offererstatningsområdet"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+     "citat": "A indgav ansøgningsskemaet til nævnet ca. 2 år for sent."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/tidligere-aarsberetninger",
+     "citat": "Erstatningsnævnets årsberetning 2024 (PDF) Erstatningsnævnets årsberetning 2023 (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "naevn-erstatningsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "resuméer af afgørelser løbende; årsberetning årligt (afgives inden 1. juli)",
+   "versionshistorik": "Årsberetninger fra 2005 og frem; resuméer af afgørelser fra 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+     "citat": "Erstatningsnævnet vil fra 2026 løbende offentliggøre resuméer af konkrete afgørelser"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger",
+     "citat": "hvert år inden den 1. juli afgive en beretning til justitsministeren om nævnets virksomhed i det foregående år. Beretningen skal offentliggøres."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/tidligere-aarsberetninger",
+     "citat": "Erstatningsnævnets årsberetning 2007 (PDF) Erstatningsnævnets årsberetning 2006 (PDF) Erstatningsnævnets årsberetning 2005 (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "licens",
+   "tekst": "ACER's publikationer (fx monitoreringsrapporten om brint 2026) er ophavsretligt beskyttet; gengivelse er tilladt med kildeangivelse ('Reproduction is authorised provided the source is acknowledged').",
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-European-hydrogen-markets.pdf",
+     "citat": "This publication of the European Union Agency for the Cooperation of Energy Regulators is protected by copyright."
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-European-hydrogen-markets.pdf",
+     "citat": "© European Union Agency for the Cooperation of Energy Regulators Reproduction is authorised provided the source is acknowledged."
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "opdatering",
+   "frekvens": "REMIT-vejledning udgives jævnligt; seneste Director Decisions på listen 22/12/2026 og 10/12/2026",
+   "versionshistorik": "Director Decisions tilbage til mindst 2011; Board of Appeal-afgørelser fordelt på år 2015 og 2017-2026; REMIT-vejledningen er i udgave 6.1.",
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/documents/official-documents/directors-decisions",
+     "citat": "22.12.2026 Director Decision 2026-55 on ACER Transparency Policy Decisions 10.12.2026 Director Decision 2026-51"
+    },
+    {
+     "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+     "citat": "ACER regularly publishes non-binding guidance for NRAs"
+    },
+    {
+     "url": "https://www.acer.europa.eu/documents/official-documents/directors-decisions?page=3",
+     "citat": "28.09.2011 Director Decision 2011-019 on Holidays for 2012 for ACER"
+    },
+    {
+     "url": "https://www.acer.europa.eu/the-agency/organisation-and-bodies/board-of-appeal/boa-decisions",
+     "citat": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2015"
+    },
+    {
+     "url": "https://www.acer.europa.eu/remit/about-remit/remit-guidance",
+     "citat": "ACER Guidance on the application of REMIT (6.1 Edition)"
+    }
+   ]
+  },
+  {
+   "id": "eu-domstolen",
+   "felt": "opdatering",
+   "frekvens": "den systematiske oversigt over praksis (Case-law Digest) opdateres ugentligt",
+   "versionshistorik": "Case-law Digest har klassifikation for praksis fra 1954; Den Almindelige Samling af Afgørelser udgives siden 1/1/2012 kun digitalt på EUR-Lex.",
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5126/en/case-law-digest",
+     "citat": "The Case-Law Digest contains a series of keywords and abstracts for each judgment or order. These highlight the key points of law decided. References to the relevant paragraphs of the decision are also included. It is updated weekly."
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5126/en/case-law-digest",
+     "citat": "Classification scheme before the Treaty of Lisbon (applied to case-law from 1954 to 2009)"
+    },
+    {
+     "url": "https://curia.europa.eu/site/jcms/d2_5120/da/samling-af-afgrelser",
+     "citat": "Den Almindelige Samling af Afgørelser er siden den 1. januar 2012 udelukkende blevet offentliggjort digitalt på EUR-Lex"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "echa.europa.eu og chem.echa.europa.eu svarede 403 (Azure WAF); ikke omgået."
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetninger ligger som PDF. Klageafgørelser ikke set på siden."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'; siden bærer kun en copyrightlinje."
+ },
+ {
+  "node": "naevn-miljoemaerkenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; siden siger årlig årsberetning."
+ },
+ {
+  "node": "min-miljoe",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'ikke relevant' historik var forkert: arkivet går fra 2019. Frekvens nu belagt med datoer."
+ },
+ {
+  "node": "org-molio",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu belagt; ændringen i Anlægs datastruktur udeladt."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML, PDF og RSS på motorst.dk."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på privatlivspolitik, nyhedssider, om-styrelsen, sitemap eller websøgning."
+ },
+ {
+  "node": "sty-motorstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer og årsrapportarkiv."
+ },
+ {
+  "node": "min-samfundssikkerhed-og-beredskab",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside i sitemap, privatlivspolitik, love og regler, nyheder eller websøgning."
+ },
+ {
+  "node": "min-samfundssikkerhed-og-beredskab",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; datoer fra nyhedsarkivet."
+ },
+ {
+  "node": "kilde-dma",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: dma.mst.dk har kun ansvarsfraskrivelse, ingen genbrugsvilkår; mst.dk's DMA-side ligeså."
+ },
+ {
+  "node": "kilde-dma",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Historik var ukendt; nu siden 1. maj 2016."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "§ 9-slutningen var ubelagt; publikationer bærer 'Må citeres med kildeangivelse'. Generel vilkårsside ikke fundet."
+ },
+ {
+  "node": "kilde-mst-dk",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Historik var 'ingen kendt'; publikationer filtreres fra 1999."
+ },
+ {
+  "node": "plan-spildevandsplan",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: planerne er kommunale; spildevandsvejledningen på mst.dk har ingen vilkår for planerne."
+ },
+ {
+  "node": "plan-stoejhandlingsplaner",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: Rødovre-planen (PDF på mst.dk) har ingen rettigheds- eller genbrugspåtegning."
+ }
+]

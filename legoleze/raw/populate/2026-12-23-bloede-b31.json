@@ -1,0 +1,237 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-patienterstatningen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Eksempler på afsluttede sager står som HTML-sider med et søgbart arkiv (listen udfyldes af script); årsrapporter er PDF.",
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser",
+     "citat": "Læs eksempler på afsluttede typiske erstatningssager inden for emnerne nedenfor."
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+     "citat": "Patienterstatningen afviste sagen, da den ikke var omfattet af lovens dækningsområde."
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+     "citat": "Årsrapport 2025 (pdf)"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."
+    }
+   ]
+  },
+  {
+   "id": "org-patienterstatningen",
+   "felt": "opdatering",
+   "frekvens": "arkivet har bl.a. poster dateret 02-02-2026 og 08-09-2026",
+   "versionshistorik": "arkivet rummer en afgørelsesside dateret 22-09-1998",
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/sep/erstatning-for-mistet-vaevsproeve-fra-foster-var-ikke-omfattet-af-lovens-daekningsomraade",
+     "citat": "08-09-2026 Lovens dækningsområde KEL §19"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2026/feb/erstatning-for-forsoergertab-til-aegtefaelles-saerboern",
+     "citat": "02-02-2026 Forsørgertabserstatning EAL §12"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/1998/sep/galdelaekage-efter-galdestensoperation",
+     "citat": "Sagsnummer 98-0955 Galdelækage efter galdestensoperation 22-09-1998"
+    },
+    {
+     "url": "https://patienterstatningen.dk/om-os/tal-og-statistik",
+     "citat": "Her kan du finde Patienterstatningens årstal og årsrapporter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-plandata",
+   "felt": "licens",
+   "tekst": "Plandata.dk: datalag med kommunernes planlægning og de lag, Plan- og Landdistriktsstyrelsen ejer, har licensvilkårene CC BY 4.0. For andre myndigheders kortlag findes vilkår og ophavsret som udgangspunkt i lagets beskrivelse.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "For alle datalag, der indeholder kommunernes planlægning, samt de lag, som Plan- og Landdistriktsstyrelsen er dataejer af, er licensvilkårene CC BY 4.0."
+    },
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "På kort.plandata.dk udstilles også kortlag fra andre myndigheder. Her vil licensvilkårene samt ophavsretten som udgangspunkt kunne findes i beskrivelsen af laget"
+    }
+   ]
+  },
+  {
+   "id": "plan-kommuneplan",
+   "felt": "licens",
+   "tekst": "Plandata.dk: datalag med kommunernes planlægning og de lag, Plan- og Landdistriktsstyrelsen ejer, har licensvilkårene CC BY 4.0. For andre myndigheders kortlag findes vilkår og ophavsret som udgangspunkt i lagets beskrivelse.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "For alle datalag, der indeholder kommunernes planlægning, samt de lag, som Plan- og Landdistriktsstyrelsen er dataejer af, er licensvilkårene CC BY 4.0."
+    },
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "På kort.plandata.dk udstilles også kortlag fra andre myndigheder. Her vil licensvilkårene samt ophavsretten som udgangspunkt kunne findes i beskrivelsen af laget"
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "licens",
+   "tekst": "Plandata.dk: datalag med kommunernes planlægning og de lag, Plan- og Landdistriktsstyrelsen ejer, har licensvilkårene CC BY 4.0. For andre myndigheders kortlag findes vilkår og ophavsret som udgangspunkt i lagets beskrivelse.",
+   "belaeg": [
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "For alle datalag, der indeholder kommunernes planlægning, samt de lag, som Plan- og Landdistriktsstyrelsen er dataejer af, er licensvilkårene CC BY 4.0."
+    },
+    {
+     "url": "https://www.plandata.dk/webservices",
+     "citat": "På kort.plandata.dk udstilles også kortlag fra andre myndigheder. Her vil licensvilkårene samt ophavsretten som udgangspunkt kunne findes i beskrivelsen af laget"
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som HTML-sider på plst.dk; publikationer og vejledninger kan søges dér, og PDF-filer ligger bl.a. på cdn.plst.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+     "citat": "Nye regler om kommunernes klimatilpasning er på vej. I den forbindelse afholder vi flere webinarer"
+    },
+    {
+     "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+     "citat": "Oversigt over nationale interesser i kommuneplanlægning 1. oktober 2025"
+    },
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "Her kan du søge i publikationer og vejledninger om planlov, planlægning og Plandata.dk."
+    }
+   ]
+  },
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "nyheder: 28 i 2026 og 39 i 2025, bl.a. 09-12-2026; publikationer og vejledninger: 3 i 2026",
+   "versionshistorik": "publikationsarkivets årsliste går tilbage til 1947",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo/2026/dec/forstaa-planlovens-nye-regler-om-klimatilpasning",
+     "citat": "Publiceret 09-12-2026"
+    },
+    {
+     "url": "https://www.plst.dk/nyheder-paa-planinfo",
+     "citat": "2026 (28) 2025 (39) 2024 (31) 2023 (25)"
+    },
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "2026 (3) 2025 (3) 2024 (5)"
+    },
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "2001 2000 1999 1997 1990 1947"
+    }
+   ]
+  },
+  {
+   "id": "sty-politikredsene",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Politikredsenes nyheder står som HTML-sider på politi.dk (nyhedslisten udfyldes af script); korte operative meddelelser (Politi Update) kan hentes som RSS.",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+     "citat": "Sydøstjyllands Politi anholdt mandag den 21. december en 30-årig mand i forbindelse med en ransagning"
+    },
+    {
+     "url": "https://politi.dk/faa-politi-update-som-mobilapp-og-rss-feed",
+     "citat": "Du kan også abonnere på Politi Update som RSS-feed fra Rigspolitiet, National enhed for Særlig Kriminalitet og de øvrige politikredse."
+    }
+   ]
+  },
+  {
+   "id": "sty-politikredsene",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder fra flere politikredse er dateret 22. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+     "citat": "22. december 2026 16:04"
+    },
+    {
+     "url": "https://politi.dk/",
+     "citat": "22. december 2026 Sydsjællands og Lolland-Falsters Politi PRESSEMEDDELELSE: To dømt for våbenbesiddelse og indbrudstyveri"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigspolitiet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Rigspolitiets nyheder står som HTML-sider på politi.dk; korte operative meddelelser (Politi Update) kan hentes som RSS.",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/rigspolitiet/nyhedsliste/stigende-antal-indbrud/2026/12/18",
+     "citat": "Antallet af indbrud i private hjem er stigende, og med årets mørkeste måneder følger en øget risiko for indbrud."
+    },
+    {
+     "url": "https://politi.dk/faa-politi-update-som-mobilapp-og-rss-feed",
+     "citat": "Du kan også abonnere på Politi Update som RSS-feed fra Rigspolitiet, National enhed for Særlig Kriminalitet og de øvrige politikredse."
+    }
+   ]
+  },
+  {
+   "id": "sty-rigspolitiet",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder dateret 18/12, 15/12 og 27/11 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/rigspolitiet",
+     "citat": "18. december 2026 Rigspolitiet Stigende antal indbrud"
+    },
+    {
+     "url": "https://politi.dk/rigspolitiet",
+     "citat": "15. december 2026 Rigspolitiet Politiet opfordrer virksomheder og borgere"
+    },
+    {
+     "url": "https://politi.dk/rigspolitiet",
+     "citat": "27. november 2026 Rigspolitiet Styrket politisamarbejde"
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-afgoerelser",
+   "felt": "licens",
+   "tekst": "Sidefoden siger: »Copyright © 2022 Politiklagemyndigheden. All Rights Reserved«.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Copyright © 2022 Politiklagemyndigheden. All Rights Reserved"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

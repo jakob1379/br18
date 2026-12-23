@@ -1,0 +1,357 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "std-ds-432",
+   "felt": "opdatering",
+   "frekvens": "Standarder tages op til vurdering senest hvert femte år og revideres om nødvendigt.",
+   "versionshistorik": "Revideret i 2009; ny version DS 432:2020 omtalt 7. september 2020.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/om-standarder/hvad-er-en-standard/saadan-bliver-en-standard-til",
+     "citat": "cering Når en standard er godkendt, kan den købes hos Dansk Standard. Dansk Standard har eneret til at udgive standarder i Danmark og har ophavsret på indholdet. 7. Vurdering og revision Senest hvert femte år tages standarden op til vurdering. Hvis det er nødvendigt – fx på baggrund af den teknologiske udvikling eller ny viden – revideres standarden. 8. Ophævelse Standarder, der ikke længere er relevan"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2020/9/nye-regler-for-afloeb-ds-432-i-ny-version",
+     "citat": "DS 432 er senest revideret i 2009, og siden da er der sket en løbende produktudvikling på afløbsområdet."
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2020/9/nye-regler-for-afloeb-ds-432-i-ny-version",
+     "citat": "07. september 2020 Nye krav til afløb - DS 432 i ny version"
+    },
+    {
+     "url": "https://www.ds.dk/media/yugdfzxp/faq-ds-432_2020.pdf",
+     "citat": "FAQ vedr. DS 432: 2020 Afløbsinstallationer"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-469",
+   "felt": "opdatering",
+   "frekvens": "Standarder tages op til vurdering senest hvert femte år og revideres om nødvendigt.",
+   "versionshistorik": "Revideret udgave DS 469:2013, omtalt som netop udkommet 1. marts 2013.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/om-standarder/hvad-er-en-standard/saadan-bliver-en-standard-til",
+     "citat": "cering Når en standard er godkendt, kan den købes hos Dansk Standard. Dansk Standard har eneret til at udgive standarder i Danmark og har ophavsret på indholdet. 7. Vurdering og revision Senest hvert femte år tages standarden op til vurdering. Hvis det er nødvendigt – fx på baggrund af den teknologiske udvikling eller ny viden – revideres standarden. 8. Ophævelse Standarder, der ikke længere er relevan"
+    },
+    {
+     "url": "https://www.ds.dk/da/nyhedsarkiv/2013/3/energibesparelser-med-standard-for-varme_-og-koeleanlaeg",
+     "citat": "01. marts 2013 Energibesparelser med standard for varme- og køleanlæg Den reviderede standard for varme- og køleanlæg er netop udkommet."
+    },
+    {
+     "url": "https://www.ds.dk/media/jgunsz1r/faq_ds-469-2022-09-08.pdf?la=da",
+     "citat": "FAQ vedr. DS 469:2013 Varme- og køleanlæg i bygninger"
+    }
+   ]
+  },
+  {
+   "id": "std-ds-standarder-br18",
+   "felt": "opdatering",
+   "frekvens": "Standarder tages op til vurdering senest hvert femte år og revideres om nødvendigt.",
+   "versionshistorik": "Betegnelsen viser version og godkendelsestidspunkt, fx DS 475:2012.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/da/om-standarder/hvad-er-en-standard/saadan-bliver-en-standard-til",
+     "citat": "cering Når en standard er godkendt, kan den købes hos Dansk Standard. Dansk Standard har eneret til at udgive standarder i Danmark og har ophavsret på indholdet. 7. Vurdering og revision Senest hvert femte år tages standarden op til vurdering. Hvis det er nødvendigt – fx på baggrund af den teknologiske udvikling eller ny viden – revideres standarden. 8. Ophævelse Standarder, der ikke længere er relevan"
+    },
+    {
+     "url": "https://www.ds.dk/en/about-standards/faq-frequently-asked-questions-about-standards",
+     "citat": "Standards are given a designation and a title, e.g. DS 475:2012, Code of Practice for trenching for underground pipes and cables. The designation of the standard will also show which version"
+    }
+   ]
+  },
+  {
+   "id": "kilde-retskrivningsordbogen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "bulk",
+    "API"
+   ],
+   "note": "Opslag og regler på ro.dsn.dk, ændringslister som PDF. COR-udgaven (ordregisteret) kan hentes frit som tsv og slås op via en webservice på ordregister.dk.",
+   "belaeg": [
+    {
+     "url": "https://ro.dsn.dk/mere-om-retskrivningsordbogen/soegevejledning/",
+     "citat": "På Retskrivningsordbogens side, ro.dsn.dk, kan du søge både i Ordbog a-å og i Retskrivningsregler"
+    },
+    {
+     "url": "https://ro.dsn.dk/mere-om-retskrivningsordbogen/",
+     "citat": "Pdf-fil med liste over normændringer i Retskrivningsordbogen 5.1."
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2026/05/Aarsberetning-2025.pdf",
+     "citat": "at Sprognævnet har lanceret et frit og direkte download af såvel retskrivningsreglerne som CORudgaven af Retskrivningsordbogen"
+    },
+    {
+     "url": "https://ordregister.dk/",
+     "citat": "COR 1.5.1.0 kan hentes som en tab-separeret liste her: cor1.5.1.0.tsv (UTF-8)"
+    },
+    {
+     "url": "https://ordregister.dk/doc/COR.Webservices.html",
+     "citat": "Webservice — COR₁ Data returneres som html, json eller csv, afhængigt af hvorledes webservicen kaldes."
+    }
+   ]
+  },
+  {
+   "id": "kilde-retskrivningsordbogen",
+   "felt": "licens",
+   "tekst": "Ordbogssiden: '© 2026 Dansk Sprognævn'. Om ordregisteret COR, som Retskrivningsordbogen omfatter: 'frit tilgængeligt for alle og må anvendes til alle formål'.",
+   "belaeg": [
+    {
+     "url": "https://ro.dsn.dk/",
+     "citat": "© 2026 Dansk Sprognævn"
+    },
+    {
+     "url": "https://dsn.dk/forskning/sprogteknologi-og-fagsprog/cor/",
+     "citat": "Det Centrale Ordregister er frit tilgængeligt for alle og må anvendes til alle formål."
+    }
+   ]
+  },
+  {
+   "id": "kilde-retskrivningsordbogen",
+   "felt": "opdatering",
+   "frekvens": "Den digitale udgave opdateres én gang om året, som regel i december.",
+   "versionshistorik": "Gældende udgave 5.1 fra 2025; næste opdatering varslet til 5. januar 2027. ROhist søger i ældre ordbøger fra 1872 og frem.",
+   "belaeg": [
+    {
+     "url": "https://ro.dsn.dk/mere-om-retskrivningsordbogen/loebende-opdatering-af-ro/",
+     "citat": "Den digitale udgave af Retskrivningsordbogen bliver opdateret én gang om året, som regel i december måned."
+    },
+    {
+     "url": "https://ro.dsn.dk/",
+     "citat": "Retskrivningsordbogen 5.1 fra 2025 er den gældende udgave."
+    },
+    {
+     "url": "https://dsn.dk/nyheder-og-arrangementer/retskrivningsordbogen-opdateres-5-januar/",
+     "citat": "Opdateringen træder i kraft 5. januar 2027 kl. 12 på ro.dsn.dk"
+    },
+    {
+     "url": "https://rohist.dsn.dk/",
+     "citat": "Find ord der har ændret sig mellem: DHO 1872 SRO 1892 SRO 1918 DRO 1923 DRO 1946 RO 1955 RO 1986 RO 1996 RO 2001"
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-sprognaevn",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "bulk"
+   ],
+   "note": "Tidsskriftet Nyt fra Sprognævnet ligger på dsn.dk og som PDF; retskrivningsreglerne og COR-udgaven af Retskrivningsordbogen kan downloades frit.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/nyt-fra-sprognaevnet/",
+     "citat": "Nyt fra Sprognævnet er Dansk Sprognævns tidsskrift, hvor du kan finde artikler og svar om korrekt og ukorrekt sprog"
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2026/10/NfS-oktober-2026_final_web.pdf",
+     "citat": "Nyt fra Sprognævnet udgives af Dansk Sprognævn. Tidsskriftet udkommer i udgangspunktet 3 gange om året og er gratis."
+    },
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2026/05/Aarsberetning-2025.pdf",
+     "citat": "at Sprognævnet har lanceret et frit og direkte download af såvel retskrivningsreglerne som CORudgaven af Retskrivningsordbogen"
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-sprognaevn",
+   "felt": "licens",
+   "tekst": "Sidefod: '© 2026 Dansk Sprognævn'. Om Det Centrale Ordregister: 'frit tilgængeligt for alle og må anvendes til alle formål'.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/udgivelser/",
+     "citat": "© 2026 Dansk Sprognævn"
+    },
+    {
+     "url": "https://dsn.dk/forskning/sprogteknologi-og-fagsprog/cor/",
+     "citat": "Det Centrale Ordregister er frit tilgængeligt for alle og må anvendes til alle formål."
+    }
+   ]
+  },
+  {
+   "id": "raad-dansk-sprognaevn",
+   "felt": "opdatering",
+   "frekvens": "Nyt fra Sprognævnet udkommer i udgangspunktet 3 gange om året.",
+   "versionshistorik": "Nyt fra Sprognævnet har årgange tilbage til 1968.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/wp-content/uploads/2026/10/NfS-oktober-2026_final_web.pdf",
+     "citat": "Tidsskriftet udkommer i udgangspunktet 3 gange om året og er gratis."
+    },
+    {
+     "url": "https://dsn.dk/nyt-fra-sprognaevnet/",
+     "citat": "Årgang 1990-1994 Årgang 1985-1989 Årgang 1968-1984"
+    }
+   ]
+  },
+  {
+   "id": "org-dukh",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Praksisnyt, lovguides og andre materialer ligger på dukh.dk under Guides og Praksisnyt og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt",
+     "citat": "Her finder du Praksisnyt, Lovguides og andre materialer fra DUKH."
+    },
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt",
+     "citat": "Du kan på alle sider enten printe eller downloade det konkrete materiale som pdf ved at klikke på print-ikonet"
+    },
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt/@7/Lovguide---Bil",
+     "citat": "Du kan søge om støtte til køb af bil eller særlig indretning, hvis du eller dit barn har en varig nedsat fysisk eller psykisk funktionsevne."
+    }
+   ]
+  },
+  {
+   "id": "org-dukh",
+   "felt": "opdatering",
+   "frekvens": "Daterede poster på listen omfatter lovguide 01-09-2025 og nyhedsbrev 03-07-2025.",
+   "versionshistorik": "Nyhedsbreve fra december 2021.",
+   "belaeg": [
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt/@7/Lovguide---Bil",
+     "citat": "Denne guide henvender sig til dig, der ønsker en kortfattet introduktion til Servicelovens § 114 om støtte til køb og indretning af bil Date: 01-09-2025"
+    },
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt",
+     "citat": "Navn: 11. DUKH Nyhedsbrev - juli 2025 Resume: Læs DUKH's nyhedsbrev, juli 2025 Dato: 03-07-2025"
+    },
+    {
+     "url": "https://www.dukh.dk/Guides-og-Praksisnyt",
+     "citat": "Navn: 01. DUKH Nyhedsbrev - december 2021 Resume: Læs DUKH's nyhedsbrev, december 2021 Dato: 14-12-2021"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-dyreforsoegstilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og vejledninger på dyreforsoegstilsynet.dk, vejledninger bl.a. som PDF. Offentliggjorte tilladelser søges i AIRD, hvor listen kræver script.",
+   "belaeg": [
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/om/inspektioner",
+     "citat": "Dyreforsøgstilsynet gennemfører hvert år en række inspektioner i forsøgsstalde og igangværende dyreforsøg."
+    },
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/vejledninger",
+     "citat": "Her har vi samlet en liste over relevante vejledninger, som kan hjælpe dig i ansøgnings- og indberetningsprocessen"
+    },
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/Media/638409963467120577/Vejledning_Forsoegsprocedurer_dosering_af_teststof__mus_og_rotter_.pdf",
+     "citat": "Generelle retningslinjer er vejledende med hensyn til ansøgningers udformning, og fritager ikke ansøger"
+    },
+    {
+     "url": "https://dyreforsoegstilsynet.fvst.dk/PublishedApprovals/Pages/default.aspx",
+     "citat": "Offentliggjorte tilladelser Currently selected Søg i tilladelser"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-dyreforsoegstilsynet",
+   "felt": "opdatering",
+   "frekvens": "Nyheder dateret bl.a. 17-09-2026 og 22-10-2026.",
+   "versionshistorik": "Oplysninger om anvendelsen af forsøgsdyr siden 2014.",
+   "belaeg": [
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/nyheder/2026/okt/indberetning-af-overskudsdyr-for-2027",
+     "citat": "Indberetning af overskudsdyr for 2027 22-10-2026 Hvert femte år skal du indberette de dyr"
+    },
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/nyheder/2026/sep/nye-vejledninger",
+     "citat": "17-09-2026 Rådet for Dyreforsøg har opdateret vejledningerne for udtagning af blodprøver på mus og rotter"
+    },
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/indberetning/statistik",
+     "citat": "I menuen kan du finde oplysninger relateret til anvendelsen af forsøgsdyr i Danmark siden 2014."
+    }
+   ]
+  },
+  {
+   "id": "kilde-emo",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "PDF",
+    "betalingsmur"
+   ],
+   "note": "Energimærkningsdata hentes via EMOData-API'er, som kræver brugerkonto. Værktøjet Tjek Energimærke giver download af energimærkningsrapporten som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.emoweb.dk/",
+     "citat": "EMOData-servicen giver adgang til energimærkningsdata via API’er. Adgang til systemet kræver en brugerkonto."
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+     "citat": "Nyt felt: Mulighed for download af energimærkningsrapport i PDF-format."
+    }
+   ]
+  },
+  {
+   "id": "kilde-emo",
+   "felt": "licens",
+   "tekst": "'© 2026 Energistyrelsen. Alle rettigheder forbeholdes.'",
+   "belaeg": [
+    {
+     "url": "https://www.emoweb.dk/",
+     "citat": "© 2026 Energistyrelsen. Alle rettigheder forbeholdes."
+    }
+   ]
+  },
+  {
+   "id": "kilde-emo",
+   "felt": "opdatering",
+   "frekvens": "Mere end 50.000 energimærkninger årligt (rapport med tal til udgangen af 2014).",
+   "versionshistorik": "Ordningen trådte i kraft i 2006.",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/media/435/download",
+     "citat": "Der gennemføres mere end 50.000 energimærkninger årligt i Danmark"
+    },
+    {
+     "url": "https://ens.dk/media/435/download",
+     "citat": "Energimærkningsordningen trådte i kraft i 2006, og der er frem til udgangen af 2014 gennemført godt 450.000 energimærkninger."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-paa-energiomraadet",
+   "felt": "opdatering",
+   "frekvens": "Nye afgørelser omtales i nyhedsbreve, som udkommer ca. 4 gange om året; senest 22. december 2026.",
+   "versionshistorik": "Offentliggjorte afgørelser fra bl.a. 2005 og frem.",
+   "belaeg": [
+    {
+     "url": "https://energianke.dk/nyheder",
+     "citat": "Nyhedsbrevet udkommer ca. 4 gange om året."
+    },
+    {
+     "url": "https://energianke.dk/udsendte-nyhedsbreve",
+     "citat": "Ankenævnet på Energiområdet udsender jævnligt nyhedsbreve med information om nye afgørelser, temaer, regler, statistik fra ankenævnet mv."
+    },
+    {
+     "url": "https://energianke.dk/udsendte-nyhedsbreve",
+     "citat": "Nyhedsbrev 22. december 2026 Nye afgørelser, ny artikel på hjemmesiden og nyt om brugertilfredsheden"
+    },
+    {
+     "url": "https://energianke.dk/afgoerelser/energianke-afgoerelser/elforsyning/2005/20051216-regningsklage-dato-for-fejlkonstatering-paa-elmaaler",
+     "citat": "Afgørelse 16. december 2005 Nummer 3/1920-"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "DS' webshop er en script-side, som hverken populate.py tekst eller review kan læse. dsn.dk har et RSS-link (https://dsn.dk/feed/) i sidens head, ikke medtaget, da det ikke kan citeres som tekst."
+}

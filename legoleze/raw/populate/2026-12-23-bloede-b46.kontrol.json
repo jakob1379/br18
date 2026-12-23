@@ -1,0 +1,204 @@
+[
+ {
+  "hvor": "rettelse org-arbejdsgivernes-uddannelsesbidrag.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/aub/aub-arbejdsgiver/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/aub/aub-arbejdsgiver/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-voldgiftsnaevnet-byggeri.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/bibliotek/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-voldgiftsnaevnet-byggeri.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/?lang=da",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-voldgiftsnaevnet-byggeri.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://voldgift.dk/bibliotek/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-vurderingsstyrelsen.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://vurdst.dk/find-vejledning-til-at-indberette-oplysninger-til-brug-for-vurderingsarbejdet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://vurdst.dk/om-styrelsen/vores-strategi",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-vurderingsstyrelsen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://vurdst.dk/udsendelser-af-deklarationer-og-vurderinger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-advokatnaevnet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/manglende-klageadgang/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

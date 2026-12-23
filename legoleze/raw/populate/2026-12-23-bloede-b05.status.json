@@ -1,0 +1,163 @@
+[
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på /afgoerelser, /beretninger, om-siden eller privatlivspolitikken; websøgning gav intet."
+ },
+ {
+  "node": "naevn-ankenaevn-atp",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "org-atp",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "org-atp",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forsiden, nyheds-, rapport-, cookie- eller persondatasiderne eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-atp",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på seniorpensionssiden, rapportsiderne, cookie- eller persondatasiden på atp.dk eller i sitemap; websøgning gav intet."
+ },
+ {
+  "node": "org-seniorpensionsenheden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ikke-relevant; sider og årsrapporter (PDF) er offentlige. At afgørelser ikke offentliggøres, kan ikke citeres."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på UDK-siden, rapportsiderne, cookie- eller persondatasiden på atp.dk eller i sitemap."
+ },
+ {
+  "node": "org-udbetaling-danmark",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ikke relevant."
+ },
+ {
+  "node": "min-boern-aeldre-og-bolig",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF manglede."
+ },
+ {
+  "node": "min-boern-aeldre-og-bolig",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ad hoc og ikke relevant; sitet har arkiver tilbage til 2004."
+ },
+ {
+  "node": "kilde-parallelsamfundslister",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår i 2026-listen (PDF), på nyhedssiden, lovstof- eller tilgængelighedssiden på baebm.dk; websøgning gav intet."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som 'ikke relevant (instans)'; siden har vilkår for de tekniske regler."
+ },
+ {
+  "node": "sty-banedanmark",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som 'ikke relevant (instans)'; sitet forbeholder alle rettigheder."
+ },
+ {
+  "node": "tilsyn-bevismiddeltilsynet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Stod som ukendt."
+ },
+ {
+  "node": "bv-bfa-branchevejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold; 'formentlig' erstattet af ophavsretsmærket i håndbogen."
+ },
+ {
+  "node": "bv-bfa-branchevejledninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Lang historik byggede på Dansk Industris sider; erstattet af sitets egne datoer."
+ }
+]

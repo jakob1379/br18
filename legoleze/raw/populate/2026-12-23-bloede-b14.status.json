@@ -1,0 +1,135 @@
+[
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug på om-hjemmesiden, privatlivspolitik, om-erhvervsstyrelsen, registre eller ved websøgning."
+ },
+ {
+  "node": "sty-erhvervsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: noden er en instans; forsiden og om-siderne siger intet, der kan bære 'ikke relevant'."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-tekst og pdf-blanketter."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på vejledningssiden, om-hjemmesiden eller privatlivspolitikken; en websøgning gav kun NemHandel-vilkår."
+ },
+ {
+  "node": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; versionshistorikken viser to versioner."
+ },
+ {
+  "node": "vejl-henvisning-standarder",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på vejledningssiden, om-hjemmesiden eller privatlivspolitikken; den nuværende tekst om § 9 er uden kilde."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: erhvervsstyrelsen.dk (om-hjemmesiden, vejledninger, privatlivspolitik) har ingen genbrugsvilkår; § 9-tolkningen er ikke sidens."
+ },
+ {
+  "node": "vejl-sik-vejledninger",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst byggede på lukket sik.dk; vejledningerne er omskrevet og versioneret på erhvervsstyrelsen.dk."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; resuméer i HTML og årsberetninger i PDF."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets sider og sitemap på civilstyrelsen.dk har cookies, persondata og tilgængelighed, men ingen genbrugsvilkår."
+ },
+ {
+  "node": "naevn-erstatningsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; løbende resuméer og årlig beretning."
+ },
+ {
+  "node": "eu-acer",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel tekst byggede på 2013-rapport via policycommons; 2026-publikation på acer.europa.eu har vilkåret. Ingen samlet juridisk meddelelse fundet."
+ },
+ {
+  "node": "eu-acer",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Vejledningen er nu udgave 6.1, ikke 3.; 'løbende' for alle dokumenttyper var uden citat."
+ },
+ {
+  "node": "eu-domstolen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Daglig/løbende InfoCuria-opdatering kunne ikke citeres (FAQ gav 403); versionshistorik var 'ikke relevant', nu udfyldt."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "InfoCuria fylder siderne med script (sitemap har kun faneblade); ingen dokumentside eller PDF fra InfoCuria kunne læses, så HTML/PDF er ubelagt."
+ },
+ {
+  "node": "kilde-curia",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Lanceringsartiklen siger kun, at platformen løbende forbedres, intet om dokumenttakt eller dækningsår; FAQ-siden svarede 403."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ },
+ {
+  "node": "eu-echa",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "echa.europa.eu svarede 403 (Azure WAF) på robots, legal-notice og vejledningsside; chem.echa.europa.eu 403. Ikke omgået."
+ }
+]

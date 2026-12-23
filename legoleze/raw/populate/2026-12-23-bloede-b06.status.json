@@ -1,0 +1,156 @@
+[
+ {
+  "node": "org-bfa-bygge-og-anlaeg",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før: 'formentlig'. Håndbogens kolofon har ©; ingen vilkårsside fundet (cookiepolitik, Om BFA, søgning)."
+ },
+ {
+  "node": "org-bfa-bygge-og-anlaeg",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før bygget på DI-nyheder; nu BFA's egne sider."
+ },
+ {
+  "node": "org-bl",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt. Kun sidefodens Copyright; privatlivspolitikken har ingen vilkår."
+ },
+ {
+  "node": "org-bl",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før høringssvar/PDF-filnavne; nu BL Informerer-oversigten tilbage til 2007."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: indstillinger ses ikke offentliggjort; så på udvalgets side, blkm.dk's sitemap og søgte."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på blkm.dk (cookies, persondatabeskyttelse, sitemap, søgning)."
+ },
+ {
+  "node": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt; udvalget mødes to gange årligt."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: blkm.dk's sider om stift og stiftsøvrighed viser ingen afgørelser; to søgninger gav ingen afgørelsesliste."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på blkm.dk (cookies, persondatabeskyttelse, sitemap, søgning)."
+ },
+ {
+  "node": "tilsyn-stiftsoevrighederne",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: blkm.dk's stiftsøvrighedsside og publikationen fra 2005 siger intet om hyppighed."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: tsreg.blkm.dk, blkm.dk's registersider, cookies og persondatabeskyttelse har ingen vilkår; søgt."
+ },
+ {
+  "node": "kilde-trossamfundsregistret",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt."
+ },
+ {
+  "node": "min-by-land-og-transport",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "PDF manglede."
+ },
+ {
+  "node": "min-by-land-og-transport",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før 'ad hoc'/'ikke relevant' uden kilder."
+ },
+ {
+  "node": "raad-arbejdsmarkedsraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: rådets side, bm.dk/privatlivspolitik og cookiesiden har ingen vilkår; søgt."
+ },
+ {
+  "node": "raad-arbejdsmarkedsraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt; forretningsordenens § 9."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, presserum, cookie- og privatlivspolitik, to PDF'er og søgning viser ingen vilkår."
+ },
+ {
+  "node": "raad-boerneraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før ukendt."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "borger.dk og kk.dk viser vejledning, ingen afgørelser. huslejenaevn.dk fyldes af script (egen node). Lovguiden ikke hentet."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: borger.dk-siden og kk.dk's indbringelsesside har ingen vilkår for nævnsafgørelser."
+ },
+ {
+  "node": "naevn-beboerklagenaevn",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: borger.dk-siden og kk.dk's indbringelsesside siger intet om, hvor ofte afgørelser offentliggøres."
+ }
+]

@@ -1,0 +1,293 @@
+{
+ "omraade": "transport",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-build-aau",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "betalingsmur"
+   ],
+   "note": "SBi-anvisninger læses i webformat på anvisninger.dk: 25 frit med gratis Basis-abonnement, alle 180+ med betalt Pro. BUILD-publikationer findes også i AAU's portal (vbn), bl.a. som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.anvisninger.dk/",
+     "citat": "Et Basis abonnement er gratis og giver dig: - Adgang til 25 frit tilgængelige anvisninger"
+    },
+    {
+     "url": "https://www.anvisninger.dk/",
+     "citat": "Et betalt Pro abonnement giver dig: - Fuld adgang til alle 180+ digitale SBi-anvisninger"
+    },
+    {
+     "url": "https://www.anvisninger.dk/",
+     "citat": "Optimeret webformat Læs anvisninger nemt og overskueligt."
+    },
+    {
+     "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+     "citat": "Copyright and moral rights for the publications made accessible in the public portal are retained by the authors"
+    }
+   ]
+  },
+  {
+   "id": "org-build-aau",
+   "felt": "opdatering",
+   "frekvens": "løbende (kataloget over SBi-anvisninger opdateres hele tiden)",
+   "versionshistorik": "anvisningerne udkommer i udgaver (fx 1. udgave 2024); SBi-anvisninger har eksisteret i 75 år",
+   "belaeg": [
+    {
+     "url": "https://www.anvisninger.dk/",
+     "citat": "180+ Anvisninger Vi opdaterer hele tiden vores katalog, så du har mere at læse."
+    },
+    {
+     "url": "https://sample.anvisninger.dk/",
+     "citat": "Varmeisolerings­materialer og deres anvendelse 1. udgave 2024"
+    },
+    {
+     "url": "https://www.build.aau.dk/launch-of-publishing-partnership-n110057",
+     "citat": "SBi instructions have existed for 75 years"
+    }
+   ]
+  },
+  {
+   "id": "kilde-abtm-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "nye afgørelser lægges på siden (e-mailabonnement); bl.a. afgørelse dateret 16. december 2026",
+   "versionshistorik": "listen går mindst tilbage til afgørelser fra 2009",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/",
+     "citat": "Få tilsendt en email, når der er nye afgørelser på siden."
+    },
+    {
+     "url": "https://www.abtm.dk/afgorelse/26-0069",
+     "citat": "Dato: 16. december 2026 Selskab: FynBus"
+    },
+    {
+     "url": "https://www.abtm.dk/afgorelser?page=112",
+     "citat": "Ikke prøvet alle klippemaskiner. 12. august 2009 DSB S-tog"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-bus-tog-og-metro",
+   "felt": "opdatering",
+   "frekvens": "nye afgørelser lægges på siden (e-mailabonnement); bl.a. afgørelse dateret 16. december 2026",
+   "versionshistorik": "listen går mindst tilbage til afgørelser fra 2009",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/",
+     "citat": "Få tilsendt en email, når der er nye afgørelser på siden."
+    },
+    {
+     "url": "https://www.abtm.dk/afgorelse/26-0069",
+     "citat": "Dato: 16. december 2026 Selskab: FynBus"
+    },
+    {
+     "url": "https://www.abtm.dk/afgorelser?page=112",
+     "citat": "Ikke prøvet alle klippemaskiner. 12. august 2009 DSB S-tog"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-bus-tog-og-metro",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelserne står som tekst på hver sin side på abtm.dk og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.abtm.dk/afgorelse/26-0069",
+     "citat": "Klagerens 14-årige datter rejste den 23. januar 2026 med Odense Letbane og blev pålagt en kontrolafgift på 500 kr."
+    },
+    {
+     "url": "https://www.abtm.dk/afgorelse/26-0069",
+     "citat": "Afgørelsen som PDF: Download afgørelse som PDF"
+    }
+   ]
+  },
+  {
+   "id": "sty-administrations-og-servicestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider om styrelsen som tekst på adst.dk; årsrapporter som PDF.",
+   "belaeg": [
+    {
+     "url": "https://adst.dk/om-styrelsen/vores-opgaver",
+     "citat": "Administrations- og Servicestyrelsen understøtter hele Skatte- og Vækstministeriets koncern med service af høj kvalitet"
+    },
+    {
+     "url": "https://adst.dk/media/m5ydw5it/skatteforvaltningens-aarsrapport-2025.pdf",
+     "citat": "Årsrapport 2025 Skatteforvaltningen Skatteministeriet Årsrapport 2025 for Skatteforvaltningen Indholdsfortegnelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-administrations-og-servicestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "årsrapporter for hvert af årene 2022–2025",
+   "versionshistorik": "årsrapporter fra 2022",
+   "belaeg": [
+    {
+     "url": "https://adst.dk/om-styrelsen/arsrapporter",
+     "citat": "Årsrapport 2025 Administrations- og Servicestyrelsen Årsrapport 2024 Årsrapport 2023 Årsrapport 2022"
+    }
+   ]
+  },
+  {
+   "id": "org-advokatsamfundet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Høringssvar står som tekst på advokatsamfundet.dk (listerne fyldes ud med script); Advokatrådets beretninger findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/horingssvar-liste/2026/skatteudvalget-2026-3314/",
+     "citat": "Advokatrådet finder det positivt, at ministeriet med lovforslaget søger at afhjælpe nogle af de retssikkerhedsmæssige problemstillinger"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+     "citat": "Advokatrådets beretning 2021-2022 Advokatrådets beretning 2021-2022 - Printvenlig version"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/0gnnr2tb/advokatra-dets-beretning-2023-24.pdf",
+     "citat": "Udgiver: Advokatsamfundet © 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-advokatraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Høringssvar står som tekst på advokatsamfundet.dk (listerne fyldes ud med script); Advokatrådets beretninger findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/horingssvar-liste/2026/skatteudvalget-2026-3314/",
+     "citat": "Advokatrådet finder det positivt, at ministeriet med lovforslaget søger at afhjælpe nogle af de retssikkerhedsmæssige problemstillinger"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+     "citat": "Advokatrådets beretning 2021-2022 Advokatrådets beretning 2021-2022 - Printvenlig version"
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/0gnnr2tb/advokatra-dets-beretning-2023-24.pdf",
+     "citat": "Udgiver: Advokatsamfundet © 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-advokatraadet",
+   "felt": "opdatering",
+   "frekvens": "beretning hvert andet år",
+   "versionshistorik": "beretninger fra 2005-2006",
+   "belaeg": [
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+     "citat": "Hvert andet år udgives beretninger om Advokatrådets, Advokatnævnets og fondenes virksomhed siden sidste ordinære advokatmøde."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+     "citat": "Advokatrådets beretning 2007-2008 Advokatmødet 2007 Advokatrådets beretning 2005-2006"
+    }
+   ]
+  },
+  {
+   "id": "kilde-aes-love-og-praksis",
+   "felt": "opdatering",
+   "frekvens": "satsvejledninger for både 2026 og 2027 står på listen",
+   "versionshistorik": "praksisbeskrivelser i versioner efter skadesdato (bl.a. frem til 31. december 2019); der findes en vejledning dateret 8. januar 2004",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Vejledning om regulering af satser fra 1. januar 2026 efter lov om arbejdsskadesikring"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Vejledning om regulering af satser fra 1. januar 2027 efter lov om arbejdsskadesikring"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Anerkendelse af arbejdsulykker - praksisbeskrivelser for skader sket frem til 31. december 2019"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser/vejledning-om-0",
+     "citat": "selvstændige erhvervsdrivende og medarbejdende ægtefæller sikret efter § 2 stk. 3 8. januar 2004"
+    }
+   ]
+  },
+  {
+   "id": "org-arbejdsmarkedets-erhvervssikring",
+   "felt": "adgang",
+   "vaerdier": [
+    "RSS",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledninger og praksisbeskrivelser på aes.dk, opdelt efter emner, flere som PDF; RSS-feed for nyheder.",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+     "citat": "På aes.dk tilbyder vi brugen af RSS-feed til at følge med i nyheder og seneste nyt."
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Her på siden finder du Arbejdsmarkedets Erhvervssikrings (AES') vejledninger og praksisbeskrivelser - opdelt efter emner."
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Praksisbeskrivelse om anerkendelse af arbejdsulykker (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "org-arbejdsmarkedets-erhvervssikring",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder dateret 10. og 18. december 2026",
+   "versionshistorik": "praksisbeskrivelser for skader sket frem til 31. december 2019 ligger stadig; der findes en vejledning dateret 8. januar 2004",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/presse-og-nyheder",
+     "citat": "18. december 2026 Ny enhed skal behandle arbejdsskader for statsligt udsendte"
+    },
+    {
+     "url": "https://www.aes.dk/presse-og-nyheder",
+     "citat": "10. december 2026 Parkinsons sygdom efter udsættelse for pesticider optages på fortegnelsen over erhvervssygdomme"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Anerkendelse af arbejdsulykker - praksisbeskrivelser for skader sket frem til 31. december 2019"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser/vejledning-om-0",
+     "citat": "selvstændige erhvervsdrivende og medarbejdende ægtefæller sikret efter § 2 stk. 3 8. januar 2004"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Åben JSON-adgang til Afgørelsesdatabasen",
+   "type": "uklart",
+   "beskrivelse": "Websiden henter lister og dokumenttekst fra uautentificerede JSON-adresser under /api/, men siden tilbyder ikke et dokumenteret API og har ingen fundne genbrugsvilkår.",
+   "noder": [
+    "kilde-afgoerelsesdatabasen"
+   ],
+   "kilder": [
+    "https://afgoerelsesdatabasen.dk/"
+   ]
+  }
+ ],
+ "noter": "Molios salgsbetingelser forbyder tekst- og datamining af SBi-anvisninger; anvisninger bør ikke indlæses i korpus uden aftale. Afgørelsesdatabasen: søgningen gav 20781 afgørelser, ældste dateret 2007-02-09.\nFjernet ved fletningen (trin 2): org-build-aau.licens; dommen er delvist: citatet er Molios salgsbetingelser på molio.dk, ikke instituttets egne vilkår.\nFjernet ved fletningen (trin 2): kilde-afgoerelsesdatabasen.adgang; eneste belæg er JSON-ruter fra sidens script.\nFjernet ved fletningen (trin 2): kilde-afgoerelsesdatabasen.opdatering; eneste belæg er JSON-ruter fra sidens script.\nFjernet ved fletningen (trin 2): org-advokatsamfundet.opdatering; eneste belæg er JSON-ruten /umbraco/api/content-list fra sidens script.\nBeskåret ved fletningen (trin 2): raad-advokatraadet.opdatering; datoerne for høringssvar hvilede kun på JSON-ruten /umbraco/api/content-list og er taget ud. Beretningerne, som siden selv viser, står."
+}
