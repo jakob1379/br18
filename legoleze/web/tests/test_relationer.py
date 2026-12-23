@@ -179,7 +179,7 @@ class RelationerTest(unittest.TestCase):
                         self.assertIn(maerke, maal(raekke, sti))
                     else:
                         self.assertFalse([m for m in maal(raekke, sti) if m.startswith("om#")])
-                        self.assertIn("En række uden markering er verificeret.", tekst(artikel(bygget(), sti)))
+                        self.assertIn("En sammenhæng uden markering er verificeret.", tekst(artikel(bygget(), sti)))
                     self.assertEqual(bool(fra_register) or any(k["metode"] == "registry" for k in ens), "fra registeret" in tekst(raekke))
                     for kilde in kilder if fra_register or i_oplysninger else kilder - egne:
                         self.assertIn(kilde, [html.unescape(h) for h in re.findall(r'href="([^"]*)"', raekke)])
@@ -318,12 +318,12 @@ class RelationerTest(unittest.TestCase):
         for fil in (bygget() / "site").rglob("index.html"):
             sti = fil.parent.relative_to(bygget() / "site").as_posix()
             html_ = artikel(bygget(), sti)
-            if "En række uden markering er verificeret." not in html_:
+            if "En sammenhæng uden markering er verificeret." not in html_:
                 continue
             with self.subTest(sti):
                 proevet += 1
-                self.assertEqual(html_.count("En række uden markering er verificeret."), 1)
-                relationer = html_[html_.index("En række uden markering") :].split('id="tekst"')[0].split('id="fra-registeret"')[0]
+                self.assertEqual(html_.count("En sammenhæng uden markering er verificeret."), 1)
+                relationer = html_[html_.index("En sammenhæng uden markering") :].split('id="tekst"')[0].split('id="fra-registeret"')[0]
                 self.assertNotRegex(re.sub(r'(?s)<details class="diskret">.*?</details>', " ", relationer), r'href="[^"]*om/#verificeret"')
         self.assertTrue(proevet)
 
@@ -386,7 +386,7 @@ class RelationerTest(unittest.TestCase):
             self.assertIn(f"Gældende pr. {'-'.join(reversed(lov['status']['pr'].split('-')))}", tekst(html_))
             self.assertIn(f'href="{lov["kilder"][0].removesuffix("/xml")}">Læs på Retsinformation', html_)
             self.assertIn(sti, maal(html_, aarsside))
-            self.assertIn("En række uden markering er verificeret. En række uden kilde bygger på", tekst(html_))
+            self.assertIn("En sammenhæng uden markering er verificeret. En række uden kilde bygger på", tekst(html_))
             for raekke in raekker(html_):
                 fordelt.update(m for m in maal(raekke, aarsside) if m.startswith("dok/"))
                 self.assertIn(f"af {aarsside[-4:]}", tekst(raekke))

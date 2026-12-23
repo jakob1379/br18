@@ -111,7 +111,7 @@ def fordel(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict]) -
 def forklaring(data: Data, kanter: Collection[dict]) -> str:
     dele = []
     if any(k["sikkerhed"] == "verificeret" for k in kanter):
-        dele.append("En række uden markering er verificeret.")
+        dele.append("En sammenhæng uden markering er verificeret.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
         dele.append("En række uden kilde bygger på dokumentets egen side på Retsinformation.")
     return " ".join(dele)
