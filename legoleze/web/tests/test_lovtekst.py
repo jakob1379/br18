@@ -195,7 +195,7 @@ def lovtekstdel(id: str) -> str:
 
 
 class BygningTest(unittest.TestCase):
-    def test_loven_viser_kapitler_og_paragraffer_i_raekkefoelge_og_i_indholdsfortegnelsen(self) -> None:
+    def test_loven_viser_kapitler_og_paragraffer_i_raekkefoelge_og_kapitlerne_i_indholdsfortegnelsen(self) -> None:
         overskrifter = re.findall(r'<h[23] id="((?:kap|p)\w+)">\s*(?:§ |Kapitel )', lovtekstdel("lta-2022-341"))
         numre = [int(re.match(r"p(\d+)", a)[1]) for a in overskrifter if a.startswith("p")]
 
@@ -204,7 +204,7 @@ class BygningTest(unittest.TestCase):
         self.assertIn("kap2", overskrifter)
         html = side(bygget(), "dok/lta-2022-341")
         menu = html[html.index("md-sidebar--secondary") : html.index("<article")]
-        self.assertLessEqual(set(overskrifter), set(re.findall(r'href="#([^"]+)"', menu)))
+        self.assertEqual([a for a in overskrifter if a.startswith("kap")], re.findall(r'href="#(kap[^"]+)"', menu))
 
     def test_anker_aabner_paragraffen(self) -> None:
         self.assertRegex(lovtekstdel("lta-2022-341"), r'<h3 id="p2">§ 2\.')

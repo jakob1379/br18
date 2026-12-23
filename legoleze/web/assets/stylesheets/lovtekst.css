@@ -1,3 +1,26 @@
 .md-typeset li:has(> .nr:first-child, > p:first-child > .nr:first-child) {
   list-style: none;
+  margin-inline-start: 2em;
+}
+.md-typeset .nr {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  margin-inline-start: -2em;
+  min-width: 1.75em;
+  padding-inline-end: 0.2em;
+}
+
+/* Kapitler og paragraffer hører under afsnittet Tekst, også når de er på samme overskriftsniveau. */
+.md-typeset h2:is([id^="kap"], [id^="afs"], [id^="bog"], [id^="bilag"]) {
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+  font-size: 1.25em;
+  margin-top: 2em;
+  padding-top: 1em;
+}
+.md-typeset h3:is([id^="p"], [id^="bilag"], [id^="ikraft"]) {
+  font-size: 1.05em;
+  margin: 1.6em 0 0.4em;
+}
+.md-nav--secondary a:is([href*="#kap"], [href*="#afs"], [href*="#bog"], [href*="#bilag"]) {
+  padding-inline-start: 0.6rem;
 }

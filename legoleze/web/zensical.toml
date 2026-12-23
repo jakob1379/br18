@@ -54,21 +54,26 @@ logo = "lucide/scale"
 
 [[project.theme.palette]]
 scheme = "default"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/sun"
 toggle.name = "Skift til mørkt tema"
 
 [[project.theme.palette]]
 scheme = "slate"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Skift til lyst tema"
 
 [project.markdown_extensions.admonition]
 [project.markdown_extensions.attr_list]
 [project.markdown_extensions.footnotes]
+BACKLINK_TITLE = "Tilbage til note {} i teksten"
 [project.markdown_extensions.md_in_html]
 [project.markdown_extensions.pymdownx.details]
 [project.markdown_extensions.tables]
 [project.markdown_extensions.toc]
 permalink = true
 permalink_title = "Link til dette afsnit"
-toc_depth = 3
+toc_depth = 2
