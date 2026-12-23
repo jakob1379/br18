@@ -1826,6 +1826,14 @@
   "batch": "efter-review"
  },
  {
+  "element": "hul Radio- og tv-nævnets afgørelser som dokumentkilde",
+  "felt": "beskrivelse",
+  "fra": "Dokumentkilde oprettet med url, dokumenttyper og adgang (HTML) fra slks.dk. Udtalelser har journalnummer (fx 26/05025-7); siden ordner afgørelser efter område og år. Vilkårene er fundet i runde 11 (2026-12-23): slks.dk tillader citat, men ikke digital kopiering eller kommerciel brug. Public service-udtalelser findes som PDF.",
+  "til": "Dokumentkilde oprettet med url, dokumenttyper og adgang (HTML) fra slks.dk. Udtalelser har journalnummer (fx 26/05025-7); siden ordner afgørelser efter område og år. Vilkårene er fundet i runde 11 (2026-12-23): slks.dk tillader citat, kræver tilladelse til genbrug af hele tekster og har efter et afsnit om videoer og fotos et forbud mod digital kopiering og kommerciel brug; det er uklart, om forbuddet også gælder tekster. Public service-udtalelser findes som PDF.",
+  "grund": "På siden står forbuddet mod digital kopiering og kommerciel brug efter et afsnit om videoer og fotos; om det også gælder tekster, er uklart.",
+  "batch": "efter-review"
+ },
+ {
   "element": "hul Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen",
   "felt": "oprindelige_emner",
   "fra": [

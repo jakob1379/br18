@@ -722,13 +722,15 @@ meta:
     citatet var et andet organs vilkår eller handlede om et andet dokument, eller fordi beviset kun var en JSON-rute fra en sides script; de 569
     øvrige er lagt ind, og ingen blev afvist. 464 felter er blevet verificeret (133 adgang, 104 licens og 227 opdatering), og 57 er gået fra ukendt
     til sandsynlig; i 503 af de 569 er indholdet ændret. En rettelse flettes ind i det gamle felt; 44 gamle nøgler, der blev stående, er fjernet
-    (30 regel, 13 licens.hjemmel og 1 adgang.kilde_note). populate.py fjerner nu selv regel, når en rettelse giver feltet en ny værdi, og har
-    reglens tekst liggende, når ingen node har den længere. 83 fund på 78 noder (39 sites) viser vilkår eller robots.txt, der begrænser genbrug,
+    (30 regel, 13 licens.hjemmel og 1 adgang.kilde_note). populate.py fjerner nu selv regel, når en rettelse giver feltet en ny værdi, og en
+    ny vejledning på Retsinformation får reglernes egen tekst (sandsynlig), som står i populate.py, ikke en anden nodes felt. 83 fund
+    på 78 noder (39 sites) viser vilkår eller robots.txt, der begrænser genbrug,
     maskinel hentning eller tekst- og datamining: på 47 noder står vilkårene i licens, og på 31 er de set, uden at licens er rettet; 28 begrundelser
     under ingest siger det nu. ingest.vaerdi er ikke ændret. 64 tekster og værdier, der gengav det gamle indhold som gældende, er rettet i hånden
     (noter, begrundelser, kantbeskrivelser, fire ikrafttrædelsesdatoer på kanter og huller). Blinde reviews af runden gav derefter 69 fund:
     2 felter er sat tilbage til sandsynlig (vejl-indsatsprogrammer.licens og naevn-museumsnaevnet.adgang), og ord og værdier, som citaterne ikke
     viser, er taget ud; ingen sikkerhed er hævet. Grunden står som efter_review i .kontrol.json, og ændringerne har batch efter-review i 2026-12-23-bloede-anvendt.json.
+    En kontrol af rettelserne gav 3 fund mere (de to om reglernes tekst i populate.py og et hul om slks.dk), som er rettet.
     546 felter er stadig ikke verificeret: 340 kan ikke have en værdi, fordi sitet ikke har en side, der viser det (Findes ikke), 103 er højst
     sandsynlige (95 dømt delvist, 8 godkendt på en kilde, der ikke er officiel), 61 er blokeret, fordi sitet svarede 403, 429 eller bot-tjek eller
     afviser i robots.txt (mest eur-lex.europa.eu og domstol.dk; det er ikke omgået), 20 står uden belæg, 20 er taget ud, og 2 er sænket efter
@@ -125751,8 +125753,9 @@ huller:
 - emne: Radio- og tv-nævnets afgørelser som dokumentkilde
   type: uklart
   beskrivelse: 'Dokumentkilde oprettet med url, dokumenttyper og adgang (HTML) fra slks.dk. Udtalelser har journalnummer (fx 26/05025-7); siden
-    ordner afgørelser efter område og år. Vilkårene er fundet i runde 11 (2026-12-23): slks.dk tillader citat, men ikke digital kopiering eller
-    kommerciel brug. Public service-udtalelser findes som PDF.'
+    ordner afgørelser efter område og år. Vilkårene er fundet i runde 11 (2026-12-23): slks.dk tillader citat, kræver tilladelse til genbrug
+    af hele tekster og har efter et afsnit om videoer og fotos et forbud mod digital kopiering og kommerciel brug; det er uklart, om forbuddet
+    også gælder tekster. Public service-udtalelser findes som PDF.'
   noder:
   - naevn-radio-og-tv-naevnet
   kilder:

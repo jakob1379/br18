@@ -73,13 +73,33 @@ EMPTY = {
     "opdatering": {"frekvens": "ukendt", "versionshistorik": "ukendt"},
 }
 RULES = {"adgang": "retsinformation-adgang", "licens": "ophavsret-9-forskrifter", "opdatering": "retsinformation-opdatering"}
-RULE_TEXT = {"retsinformation-opdatering-vejledninger": {
-    "frekvens": "uregelmæssig (efter behov hos udstedende myndighed)",
-    "versionshistorik": "Der er ingen fast opdateringsfrekvens. Vejledninger revideres af den udstedende myndighed efter behov, typisk ved udsendelse "
-                        "af en ny vejledning. For vejledninger på Retsinformation sker optagelse ved myndighedens indberetning, og Retsinformation "
-                        "opdateres dagligt.",
-    "kilder": ["https://sprogressource.digst.govcloud.dk/dataset/retsinformation", "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
-    "sikkerhed": "sandsynlig", "regel": "retsinformation-opdatering-vejledninger"}}
+RULE_TEXT = {
+    "retsinformation-adgang-vejledninger": {
+        "vaerdier": ["ELI", "HTML", "PDF"],
+        "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
+                "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
+                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives pr. node.",
+        "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
+                   "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
+                   "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
+        "sikkerhed": "sandsynlig", "regel": "retsinformation-adgang-vejledninger"},
+    "ophavsret-9-vejledninger": {
+        "tekst": "Myndighedsvejledninger er ikke retligt bindende 'administrative forskrifter' (Justitsministeriets vejledning om administrative forskrifter "
+                 "behandler vejledninger særskilt). Om de er 'lignende offentlige aktstykker' efter ophavsretslovens § 9, stk. 1 og dermed fri for ophavsret, er ikke "
+                 "generelt afklaret i de fundne kilder. Status bør angives som 'sandsynligvis fri efter § 9, stk. 1 – ikke afklaret'. Selvstændige bidrag (fx "
+                 "illustrationer, fotos, eksterne forfatteres bidrag) kan under alle omstændigheder være beskyttet (§ 9, stk. 2).",
+        "hjemmel": "Lov om ophavsret § 9 (fortolkning)",
+        "kilder": ["https://www.retsinformation.dk/eli/lta/2023/1093/pdf", "https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html",
+                   "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
+        "sikkerhed": "sandsynlig", "regel": "ophavsret-9-vejledninger"},
+    "retsinformation-opdatering-vejledninger": {
+        "frekvens": "uregelmæssig (efter behov hos udstedende myndighed)",
+        "versionshistorik": "Der er ingen fast opdateringsfrekvens. Vejledninger revideres af den udstedende myndighed efter behov, typisk ved udsendelse "
+                            "af en ny vejledning. For vejledninger på Retsinformation sker optagelse ved myndighedens indberetning, og Retsinformation "
+                            "opdateres dagligt.",
+        "kilder": ["https://sprogressource.digst.govcloud.dk/dataset/retsinformation", "https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8"],
+        "sikkerhed": "sandsynlig", "regel": "retsinformation-opdatering-vejledninger"},
+}
 RI_TYPES = {"lov", "bekendtgørelse", "cirkulære", "vejledning"}
 DOC_KINDS = {"Lov": "LOV", "Lovbekendtgørelse": "LBK", "Bekendtgørelse": "BEK", "Anordning": "AND", "Cirkulære": "CIR", "Vejledning": "VEJ"}
 PUBLIC = B.INSTANCE_TYPES - {"privat-organisation", "standardiseringsorgan"}
@@ -546,8 +566,9 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
         return {**{k: v for k, v in val.items() if k not in ("belaeg", "id", "felt")}, "kilder": kilder, "sikkerhed": s}
 
     def rule(field: str, name: str) -> dict:
-        pool = [n[field] for n in reg["nodes"] if n[field].get("regel") == name] or [RULE_TEXT[name]]
-        return copy.deepcopy(min(pool, key=lambda x: len(x.get("kilder", []))))
+        if name in RULE_TEXT:
+            return copy.deepcopy(RULE_TEXT[name])
+        return copy.deepcopy(min((n[field] for n in reg["nodes"] if n[field].get("regel") == name), key=lambda x: len(x.get("kilder", []))))
 
     def from_meta(nid: str, felt: str, val: dict, meta: dict, agent) -> dict:
         journal.append({"hvor": f"{nid}.{felt}", "sikkerhed": "verificeret", "dom": None, "metadata": meta, "agent": agent, "belaeg": []})
@@ -994,19 +1015,16 @@ def selftest() -> None:
     assert reg0["nodes"][2]["url"]["sikkerhed"] == "ukendt"
 
     vejl = {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}
-    regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": k} for c, r in vejl.items()}} for i, k in (("v1", [eli, "generel"]), ("v2", ["generel"]))],
+    regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": [eli], "sikkerhed": "verificeret"} for c, r in vejl.items()}} for i in ("v1", "v2")],
             "edges": [], "huller": []}
     merge({"omraade": "x", "noder": [{**law, "id": "vejl-x", "type": "vejledning"}]}, regv, {}, set())
-    assert {c: regv["nodes"][2][c] for c in vejl} == {c: {"regel": r, "kilder": ["generel"]} for c, r in vejl.items()}
-    regv["nodes"].pop()
+    assert {c: regv["nodes"][2][c] for c in vejl} == {c: RULE_TEXT[r] for c, r in vejl.items()}
+    assert all((RULE_TEXT[r]["regel"], RULE_TEXT[r]["sikkerhed"]) == (r, "sandsynlig") for r in vejl.values())
     for n in regv["nodes"]:
         n["opdatering"].update(sikkerhed="ukendt", frekvens="løbende")
     egen = [{"id": i, "felt": "opdatering", "frekvens": tekst, "belaeg": []} for i, tekst in (("v1", "udstedt én gang"), ("v2", "løbende"))]
     merge({"omraade": "x", "rettelser": egen}, regv, {}, set())
-    assert ["regel" in n["opdatering"] for n in regv["nodes"]] == [False, True]
-    merge({"omraade": "x", "rettelser": [{**egen[0], "id": "v2"}]}, regv, {}, set())
-    merge({"omraade": "x", "noder": [{**law, "id": "vejl-x", "type": "vejledning"}]}, regv, {}, set())
-    assert regv["nodes"][2]["opdatering"] == RULE_TEXT[vejl["opdatering"]]
+    assert ["regel" in n["opdatering"] for n in regv["nodes"][:2]] == [False, True]
 
     def put(target: str, body: str) -> None:
         (CACHE / (hashlib.sha1(target.encode()).hexdigest() + ".raw")).write_bytes(body.encode())
