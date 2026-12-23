@@ -78,6 +78,7 @@ flowchart LR
     sty_politiklagemyndigheden["Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden)"]:::instans
     raad_det_centrale_handicapraad["Det Centrale Handicapråd"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
+    org_det_forberedende_digital_sundhed_danmark["Det Forberedende Digital Sundhed Danmark"]:::instans
     org_nfa["Det Nationale Forskningscenter for Arbejdsmiljø (NFA)"]:::instans
     naevn_det_psykiatriske_ankenaevn["Det Psykiatriske Ankenævn"]:::klage
     naevn_det_psykiatriske_patientklagenaevn["Det Psykiatriske Patientklagenævn"]:::klage
@@ -374,7 +375,7 @@ flowchart LR
     min_justits -->|ressortansvar| naevn_pressenaevnet
     min_kultur -.->|ressortansvar| naevn_radio_og_tv_naevnet
     min_kultur -.->|ressortansvar| naevn_ophavsretslicensnaevnet
-    min_kultur -.->|ressortansvar| naevn_biblioteksafgiftsnaevnet
+    min_kultur -->|ressortansvar| naevn_biblioteksafgiftsnaevnet
     min_kultur -->|ressortansvar| raad_dansk_sprognaevn
     min_sundhed_og_kirke -.->|ressortansvar| naevn_abortnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| naevn_abortankenaevnet
@@ -397,6 +398,7 @@ flowchart LR
     min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
     min_kultur -.->|ressortansvar| naevn_museumsnaevnet
     min_justits -->|ressortansvar| raad_retslaegeraadet
+    min_sundhed_og_kirke -.->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
 ```
 
 ## Ministerområder

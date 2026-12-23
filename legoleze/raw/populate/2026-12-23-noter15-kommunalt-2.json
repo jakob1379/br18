@@ -1,0 +1,161 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "reg-byggesagsgebyr",
+   "felt": "opdatering",
+   "versionshistorik": "Eksempler på aktuelle satser: Horsens Byråds betalingsvedtægt for byggesagsbehandling gælder fra 1. januar 2026, og Syddjurs Kommunes takstblad til budget 2026 har byggesagsgebyrer med takster for 2026.",
+   "belaeg": [
+    {
+     "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+     "citat": "Betalingsvedtægt for byggesagsbehandling fra 1. januar 2026 Horsens Byråd har vedtaget gebyrer for at be-"
+    },
+    {
+     "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+     "citat": "Budget 2026 Takster Syddjurs Kommune Takstblad til Budget 2026"
+    },
+    {
+     "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+     "citat": "BYGGESAGSGEBYRER Takst kr. og øre 2026"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "url",
+   "vaerdi": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Du er her: Forside Tilsyn Tilsynets udtalelser Tilsynets udtalelser"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigten 'Tilsynets udtalelser' (www.ast.dk/tilsyn/tilsynets-udtalelser) kan søges efter emne. Udtalelser har egne HTML-sider under oversigtens adresse (/<år>/<måned>/<titel>) med linket 'Download PDF'.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+     "citat": "Tilsynets udtalelser Tilsynets udtalelser Søg Søg Clear Vis kun eksakte resultater Emne"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/nov/koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud",
+     "citat": "Tilsynet havde løbende fulgt udviklingen i forhold til Københavns Kommunes overholdelse af forsyningspligten"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/nov/koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud",
+     "citat": "med hensynet til kommunens budgetramme. Download PDF"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "identifikatorer",
+   "andet": "PDF-udgaverne har et løbenummer først i filnavnet (fx 535 og 541), og udtalelserne bærer et journalnummer (fx J.nr. 25-20806 og J.nr. 26-83805).",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/Media/639306728128011668/541_koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud.pdf",
+     "citat": "J.nr. 25-20806 Nytorv 7, 2. sal 9000 Aalborg"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639293806299958284/535_frederikshavn-kommune-praksis-for-placering-af-borgere-i-ikke-godkendte-tilbud-ud-over-den-lovbestemte-maksimale-udstraekning-paa-tre-uger.pdf",
+     "citat": "19. oktober 2026 J.nr. 26-83805 Socialtilsyn Nord"
+    }
+   ]
+  },
+  {
+   "id": "plan-indsatsplan-grundvand",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Planerne findes som PDF på kommunale websites (fx Vallensbæk på ishoj.dk). Efter BEK 1106/2024 § 8 indsender kommunalbestyrelsen vedtagne og ændrede planer som pdf-fil til Miljøstyrelsen senest to måneder efter, og efter § 10 indberettes oplysninger om de omfattede områder og forbud digitalt til Miljøstyrelsen via Danmarks Arealinformation med et link til planen.",
+   "belaeg": [
+    {
+     "url": "https://ishoj.dk/media/jqxfxpyb/vallensbæk-kommune-indsatsplan-25032020-1.pdf",
+     "citat": "VALLENSBÆK KOMMUNE INDSATSPLAN FOR GRUNDVANDSBESKYTTELSE"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Kommunalbestyrelsen skal indsende indsatsplaner som pdf-fil til Miljøstyrelsen senest to måneder efter, at indsatsplanen er vedtaget eller ændret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Indberetning af oplysninger efter § 9, nr. 1 og 2, skal foretages digitalt til Miljøstyrelsen via Danmarks Arealinformation senest to måneder efter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Indberetning af oplysninger efter § 9, nr. 3 og 4, skal foretages digitalt til Miljøstyrelsen via Danmarks Arealinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+     "citat": "Kommunalbestyrelsen skal i den digitale indberetning indsætte et link til indsatsplanen."
+    }
+   ]
+  },
+  {
+   "id": "plan-varmeplanlaegning",
+   "felt": "url",
+   "vaerdi": "https://ens.dk/forsyning-og-forbrug/regulering-af-varmeomraadet",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/regulering-af-varmeomraadet",
+     "citat": "Det er særligt varmeforsyningsloven og projektbekendtgørelsen , som regulerer de overordnede rammer for varmeforsyningsplanlægningen i Danmark. Kommunalbestyrelsen har kompetencen som planmyndighed for kommunens varmeforsyning."
+    }
+   ]
+  },
+  {
+   "id": "plan-raastofplan",
+   "felt": "opdatering",
+   "versionshistorik": "Miljø- og Fødevareklagenævnet besluttede 23/6/2023 at ophæve Region Sjællands Råstofplan 2020. Råstofplan 2026 blev vedtaget af regionsrådet 2/6/2026, offentligt bekendtgjort 8/6/2026 og er den gældende råstofplan for Region Sjælland; der er indgivet otte klager til Miljø- og Fødevareklagenævnet. Planen peger frem mod dannelsen af Region Østdanmark i 2027.",
+   "belaeg": [
+    {
+     "url": "https://www.regionsjaelland.dk/nyheder/2023/april-juni/uventet-afgoerelse-region-sjaellands-raastofplan-2020-annulleret",
+     "citat": "Miljø- og Fødevareklagenævnet den 23. juni 2023 besluttet at ophæve Region Sjællands Råstofplan 2020"
+    },
+    {
+     "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+     "citat": "Råstofplan 2026 er den gældende råstofplan for Region Sjælland."
+    },
+    {
+     "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+     "citat": "Regionsrådets afgørelse af 2. juni 2026 om vedtagelse af Råstofplan 2026 har kunnet påklages til Miljø- og Fødevareklagenævnet. Der er indgivet otte klager til klagenævnet"
+    },
+    {
+     "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+     "citat": "den offentlige bekendtgørelse af Råstofplan 2026 den 8. juni 2026"
+    },
+    {
+     "url": "https://www.regionsjaelland.dk/nyheder/2025/region-sjaelland-sender-forslag-til-raastofplan-2026-i-hoering-med-fokus-paa-genbrug-balance-og-borgere",
+     "citat": "Råstofplanen peger frem mod dannelsen af Region Østdanmark i 2027"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1704",
+     "citat": "Bekendtgørelse om budget- og regnskabsvæsen, revision m.v. for det forberedende regionsråd for Region Østdanmark"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "National offentlig samling af indsatsplaner",
+   "type": "ikke-fundet",
+   "beskrivelse": "Planerne indsendes som pdf til Miljøstyrelsen (BEK 1106/2024 § 8), men en offentlig samlet adgang til planerne er ikke fundet.",
+   "noder": [
+    "plan-indsatsplan-grundvand"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1106"
+   ]
+  }
+ ],
+ "noter": "rebild.dk, ft.dk og dagsorden.regionsjaelland.dk svarer 403; deres gamle kilder er ikke genbrugt."
+}

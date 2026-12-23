@@ -1,0 +1,67 @@
+[
+ {
+  "id": "m042",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-danskelove.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Vilkårssiden nævner ikke Legal Desk; hjemmel rettet."
+ },
+ {
+  "id": "m121",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Abonnementssiden og portalen har ingen tekst uden script; ingen anden side viser 'hver mandag'. Værktøjet kan ikke sænke sikkerheden: integratoren bør sænke opdatering til sandsynlig, også på søsterportalerne."
+ },
+ {
+  "id": "m050",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-parallelsamfundslister.opdatering"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "2026-listen over omdannelsesområder er udgivet (fire områder)."
+ },
+ {
+  "id": "m138",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-indsatsprogrammer.url",
+   "rettelse vejl-indsatsprogrammer.adgang"
+  ],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Url, adgang, navn og note flyttet til VEJ 10254 af 18/12/2025."
+ },
+ {
+  "id": "m232",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-advokatnaevnet-afgoerelser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "API og det udokumenterede endpoint fjernet fra adgang (værdier, note og kilder)."
+ },
+ {
+  "id": "m001",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Hjemmesiden er soefartsstyrelsen.dk; dma.dk er maildomænet."
+ },
+ {
+  "id": "m173",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Listesiden har posterne i rå HTML: '34. beretning 2025 33. beretning 2024 ... 1. beretning 1983-1987'; 'Senest opdateret: 21-06-2018' er sidens stempel. Beretningssiden har PDF-link."
+ }
+]

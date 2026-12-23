@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 44 · kanter: 82
+Noder: 45 · kanter: 84
 
 ```mermaid
 flowchart LR
@@ -51,6 +51,7 @@ flowchart LR
     lov_dis_loven["Lov om Dansk Internationalt Skibsregister (DIS-loven)"]:::retsakt
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad["Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"]:::retsakt
     lov_nis2["Lov om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven)"]:::retsakt
+    lov_cer_loven["Lov om kritiske enheders modstandsdygtighed (CER-loven)"]:::retsakt
     lov_telesektoren_sikkerhed["Lov om sikkerhed og beredskab i telesektoren"]:::retsakt
     lov_sikkerhed_til_soes["Lov om sikkerhed til søs"]:::retsakt
     lov_skibes_besaetning["Lov om skibes besætning"]:::retsakt
@@ -138,6 +139,8 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_delegation_cer_samsik
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_styrelsen_for_samfundssikkerhed
     bek_delegation_cer_samsik -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_cer_loven
+    bek_delegation_cer_samsik -->|henviser_til| lov_cer_loven
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```

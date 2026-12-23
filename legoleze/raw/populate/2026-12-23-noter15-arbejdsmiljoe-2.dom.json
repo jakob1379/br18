@@ -1,0 +1,66 @@
+[
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-ungdomskriminalitetsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-ungdomskriminalitetsloven|hjemmel_for|naevn-ungdomskriminalitetsnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|naevn-ungdomskriminalitetsnaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet gælder loven; intet belæg siger, at selve nævnet hører under Justitsministeriet.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-ankestyrelsen|klageinstans|naevn-ungdomskriminalitetsnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-sik-dk.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-domsdatabasen.adgang",
+  "dom": "delvist",
+  "grund": "API gives kun ansøgere med godkendt formål (§ 5); HTML er ikke belagt i citaterne."
+ },
+ {
+  "hvor": "rettelse vejl-at-bygge-og-anlaeg.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse vejl-at-bygge-og-anlaeg.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse vejl-at-bygge-og-anlaeg.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-ft-oda.opdatering",
+  "dom": "delvist",
+  "grund": "\"kontinuerlig\" står uden etiket i siden; \"versionshistorik\" er dækningsperiode, ikke versioner."
+ }
+]

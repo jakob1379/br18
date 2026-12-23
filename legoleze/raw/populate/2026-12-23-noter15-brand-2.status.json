@@ -1,0 +1,66 @@
+[
+ {
+  "id": "m133",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-byggeklageenheden.adgang"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Sitemap havde 2421 afgørelsesadresser 23/12/2026 (antal kan ikke citeres). Integrator: ret ingest.begrundelse på noden ('ingen officiel samling', 'ingen samlet database'); feltet har ingen forslagsvej."
+ },
+ {
+  "id": "m333",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse std-en-13501.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Kun delvist: DS/EN 13501-2:2023 ses hos NSAI's butik. DS-årstal for del 1 og url til DS' egen side mangler (webshop.ds.dk kræver script). Euroklasse-, L-klasse- og R/E/I-opremsningen er forkortet til det citerbare."
+ },
+ {
+  "id": "m257",
+  "udfald": "rettet",
+  "paastande": [
+   "lov-cer-loven.hjemmel",
+   "lov-cer-loven.url",
+   "lov-cer-loven.identifikatorer",
+   "lov-cer-loven.dokumenttyper",
+   "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-cer-loven",
+   "kant bek-delegation-cer-samsik|henviser_til|lov-cer-loven"
+  ],
+  "forslag": [],
+  "begrundelse": "LOV 433/2025 er gældende. Node og kanter leveret; hullet 'CER-loven mangler som node' kan lukkes."
+ },
+ {
+  "id": "m060",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse std-dansk-standard.licens",
+   "rettelse std-ds-418.licens",
+   "rettelse std-ds-en-1717.licens",
+   "rettelse std-ds-hd-60364.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "AI-vilkårene fra ds.dk/da/kundeservice/ai-vilkaar tilføjet på alle fire noder."
+ },
+ {
+  "id": "m239",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse std-en-13501.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "'(sandsynlig)' fjernet; DS' vilkår og CEN-CENELEC bærer ophavsretten."
+ },
+ {
+  "id": "m262",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-byggeklageenheden.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "PDF'en giver 404. Hjemmel belagt på ny uden den. Integrator: fjern hedensted-adressen fra kilder på de otte kanter; alle har andre kilder, og apply hæver ikke verificerede kanter."
+ }
+]

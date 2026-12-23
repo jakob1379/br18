@@ -1,0 +1,73 @@
+[
+ {
+  "id": "m264",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "dokumenttyper.note uden søgeresultater og ingest.begrundelse ligeså; begge som forslag."
+ },
+ {
+  "id": "m078",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-familieretshuset-lovsamling.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Adoptionssiden har vejledninger (VEJ 10084/2023); tilføjet."
+ },
+ {
+  "id": "m186",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-tilsyn-almen-boligsektor.url",
+   "rettelse vejl-tilsyn-almen-boligsektor.adgang",
+   "rettelse vejl-tilsyn-almen-boligsektor.dokumenttyper",
+   "rettelse vejl-tilsyn-almen-boligsektor.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Den gamle adresse er død; ny PDF åbnet. Afvises dokumenttyper, skal den døde adresse fjernes fra feltets kilder."
+ },
+ {
+  "id": "m207",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-kgl-res-2024-08-29.licens",
+   "rettelse kilde-kgl-res-2026-06-03.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilden er nu ophavsretsloven § 9 på Retsinformation (LBK 1093/2023)."
+ },
+ {
+  "id": "m022",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-retslaegeraadet.hjemmel"
+  ],
+  "forslag": [
+   2,
+   3
+  ],
+  "begrundelse": "Årsberetningen 2025 gengiver lov og forretningsorden (uden BEK 267/2026)."
+ },
+ {
+  "id": "m015",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-abtm-afgoerelser.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Afgørelsessiden tilbyder PDF."
+ },
+ {
+  "id": "m039",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-k-meddelelser-specialundervisning.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Nr. 49 står på oversigten. min-undervisning beholdt som nævnets node (folkeskolelovens § 51 a); ikke ændret."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "note": "m313",
+  "element": "lov-radioudstyrsloven|implementerer_EU|eu-dir-2014-53",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Udkastet fra 2023 angiver, at loven gennemfører dele af radioudstyrsdirektivet",
+  "til": "Loven gennemfører dele af radioudstyrsdirektivet (LBK 958/2022, titelfodnoten)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2014/30/EU"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2014/53/EU af 16. april 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse af radioudstyr på markedet"
+   }
+  ],
+  "begrundelse": "Den gældende lovbekendtgørelse angiver selv gennemførelsen; udkastet er unødvendigt som kilde."
+ },
+ {
+  "note": "m313",
+  "element": "lov-radioudstyrsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(ft.dk-udkast 2023)",
+  "til": "(LBK 958/2022, titelfodnoten)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2014/30/EU"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "dele af Europa-Parlamentets og Rådets direktiv 2014/53/EU af 16. april 2014 om harmonisering af medlemsstaternes love om tilgængeliggørelse af radioudstyr på markedet"
+   }
+  ],
+  "begrundelse": "Samme kildeskift i nodens note."
+ }
+]

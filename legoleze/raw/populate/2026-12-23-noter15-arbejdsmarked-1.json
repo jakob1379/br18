@@ -1,0 +1,74 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "naevn-ankenaevn-atp",
+   "type": "klageinstans",
+   "to": "org-atp",
+   "beskrivelse": "Klage inden 4 uger: ATP's afgørelser om medlemskab, bidrag og pension (ATP-loven § 28, stk. 1), om LG-finansieringsbidrag (LG-loven § 9, stk. 10; BEK nr. 1665/2023 § 13), efter barselsudligningsloven, hvis drift er henlagt til ATP (§ 6, stk. 2-3), og om opkrævning i fællesopkrævningen af betaling til FerieKontos administration (ferielovens § 35, stk. 6). Også FerieKontos afgørelser kan indbringes for nævnet (ferielovens § 39); FerieKonto administreres af beskæftigelsesministeren med bistand fra ATP (§ 36, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "inden for en frist på 4 uger fra den dag, hvor afgørelsen er meddelt, indbringes for et ankenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Afgørelser om finansieringsbidragspligt og finansieringsbidrag, herunder beregning og opkrævning, kan inden for en frist af 4 uger fra den dag, hvor afgørelsen er meddelt, indbringes for Ankenævnet for Arbejdsmarkedets Tillægspension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1665",
+     "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension om finansieringsbidragspligt og beregning af finansieringsbidrag, kan inden for en frist af 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1002",
+     "citat": "henlægger sine beføjelser vedrørende drift af barselsudligningsordningen til Arbejdsmarkedets Tillægspension."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1002",
+     "citat": "Klager over Arbejdsmarkedets Tillægspensions afgørelser efter denne lov eller regler fastsat i medfør af loven kan inden for en frist på 4 uger fra den dag, hvor afgørelsen er meddelt klageren, indbringes for"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/152",
+     "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension, om opkrævning og indbetaling af beløb m.v., der indgår i fællesopkrævningen efter stk. 2, kan inden for en frist på 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/152",
+     "citat": "FerieKontos afgørelser truffet efter denne lov kan af den, afgørelsen vedrører, indbringes for Ankenævnet for ATP m.m., inden 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/152",
+     "citat": "Beskæftigelsesministeren varetager administrationen af FerieKonto med teknisk administrativ bistand og finansiel rådgivning fra Arbejdsmarkedets Tillægspension."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-aes-love-og-praksis",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Vejledningslisten står som HTML-side og linker dokumenter mærket (pdf); aes.dk tilbyder RSS-feed til nyheder.",
+   "belaeg": [
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Anerkendelse af arbejdsulykker - praksisbeskrivelser for skader sket frem til 31. december 2019"
+    },
+    {
+     "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+     "citat": "Praksisbeskrivelse om anerkendelse af arbejdsulykker (pdf) Praksisbeskrivelse om anerkendelse af psykiske arbejdsulykker (pdf)"
+    },
+    {
+     "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+     "citat": "På aes.dk tilbyder vi brugen af RSS-feed til at følge med i nyheder og seneste nyt."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "org-feriekonto ikke oprettet; FerieKontos klagevej står i kantbeskrivelsen til org-atp."
+}

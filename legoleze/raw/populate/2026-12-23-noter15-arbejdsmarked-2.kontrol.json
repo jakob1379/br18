@@ -1,0 +1,85 @@
+[
+ {
+  "hvor": "rettelse org-arbejdsgivernes-uddannelsesbidrag.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1698",
+    "status": "ok",
+    "andel": 0.8
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-arbejdsgiver/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/lg/lg-kurator-og-bobestyrer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-seniorpensionsenheden.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-afskedigelsesnaevnet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

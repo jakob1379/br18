@@ -1,0 +1,152 @@
+[
+ {
+  "hvor": "kant min-kultur|ressortansvar|naevn-biblioteksafgiftsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/naevn-1",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|tilsyn|org-energimaerkningsfirmaer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/media/423/download",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/media/423/download",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilder lagt ind i hånden efter review; kravet bar, men kanten var allerede verificeret."
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|kilde-emo",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/media/423/download",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/energimaerkningsdata",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|udsteder|vejl-ens-energivejledninger",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Tekst og kilder lagt ind i hånden efter review; kravet bar, men kanten var allerede verificeret."
+ },
+ {
+  "hvor": "rettelse bv-sbi-anvisninger.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://molio.dk/support/information/salgsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://molio.dk/support/information/salgsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://molio.dk/support/information/salgsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://molio.dk/support/information/salgsbetingelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/priser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/priser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/priser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-domstolen.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review. Sætningen om API og bulk er skrevet som ikke belagt, som kontrollanten krævede; resten står på citaterne."
+ }
+]

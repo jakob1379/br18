@@ -1,0 +1,48 @@
+[
+ {
+  "id": "m287",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-ens-opgaver.hjemmel",
+   "rettelse bek-ens-opgaver.url",
+   "rettelse bek-ens-opgaver.identifikatorer"
+  ],
+  "forslag": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "begrundelse": "BEK 1439 træder først i kraft 1/1/2027; BEK 244 gælder i dag. Fjern nøglen lovtidende_tidligere og katalog_note på bek-ens-opgaver.identifikatorer: begge beskriver BEK 244 som afløst."
+ },
+ {
+  "id": "m105",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Læst i browser: 'MÅ MAN DELE INDHOLD FRA AFGØRELSESDATABASEN? Ja. Alt materiale i afgørelsesdatabasen er offentligt tilgængeligt.' (Introduktion, version 31, spm. 6, dokument eb495069e60043a1878ab9ec39685c46). Siden udfyldes af script, så værktøjet kan ikke genfinde citatet."
+ },
+ {
+  "id": "m283",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "Retsinformation viser fem ændringslove, og hver nævner lov nr. 690. Noten omskrives."
+ },
+ {
+  "id": "m208",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "energinet.dk/robots.txt (læst i dag) har 'User-agent: ClaudeBot / Disallow: /'. /regler/ er derfor ikke åbnet. Afklares ved at et menneske ser siden, eller ved tilladelse fra Energinet."
+ },
+ {
+  "id": "m209",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Samme forbehold som m208: robots.txt udelukker ClaudeBot, så indekssiden kan ikke vurderes her."
+ }
+]

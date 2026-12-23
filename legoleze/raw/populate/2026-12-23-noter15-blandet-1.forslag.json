@@ -1,0 +1,82 @@
+[
+ {
+  "note": "m311",
+  "element": "Arveloven og skifteretternes bobehandling",
+  "aendring": "hul",
+  "felt": "kilder",
+  "fra": "https://www.retsinformation.dk/eli/lta/2025/1298",
+  "til": "https://www.retsinformation.dk/eli/lta/2021/1347",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1347",
+    "citat": "Skifteretten kan tillade, at boet udleveres til uskiftet bo, hvis en insolvens efter stk. 1 efter boets forhold må anses for ubetydelig."
+   }
+  ],
+  "begrundelse": "LBK 1298/2025 er den historiske retsplejelov. Hullet handler om arveloven, hvis LBK 1347/2021 Retsinformation viser som gældende."
+ },
+ {
+  "note": "m253",
+  "element": "naevn-forbrugerklagenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministeriet er Erhvervsministeriet; Nævnenes Hus' egen side og forbrugerklageloven bruger fortsat 'erhvervsministeren' / 'Erhvervs- og vækstministeren'.",
+  "til": "Ministeriet er Erhvervsministeriet; LOV 640/2024 § 6 ændrede overalt i forbrugerklageloven 'erhvervs- og vækstministeren' til 'erhvervsministeren' (i kraft 1/7/2024).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/640",
+    "citat": "Overalt i loven ændres »Erhvervs- og Vækstministeriet« til: »Erhvervsministeriet,«, »erhvervs- og vækstministeren« ændres til: »erhvervsministeren«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/640",
+    "citat": "Loven træder i kraft den 1. juli 2024."
+   }
+  ],
+  "begrundelse": "Loven bruger ikke længere det gamle ministernavn."
+ },
+ {
+  "note": "m268",
+  "element": "lov-co2-kvoteloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(EU's CO2-kvoteregister, kontoåbning til ETS2 fra 1/1/2027).",
+  "til": "(EU's CO2-kvoteregister). ETS2-konti: ifølge Energistyrelsen (ens.dk) skal eksisterende brændstofoperatører have en kvotekonto 15/11/2026; Erhvervsstyrelsens vejledning (senest opdateret 27/6/2025) skriver, at konti kan åbnes fra 1/1/2027.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/globalt-samarbejde/eus-co2-kvoteordning/braendstofoperatoerer-i-co2-kvoteordningen-eu-ets-2",
+    "citat": "Eksisterende brændstofoperatører skal 15. november 2026 have en kvotekonto ved Erhvervsstyrelsen."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/eu-ets2-ny-kvoteordning-braendstofoperatoerer",
+    "citat": "Kontiene kan blive åbnet fra den 1. januar 2027"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/eu-ets2-ny-kvoteordning-braendstofoperatoerer",
+    "citat": "Versionshistorik Senest opdateret 27. juni 2025"
+   }
+  ],
+  "begrundelse": "De to myndighedssider er uenige; noten bør vise begge."
+ },
+ {
+  "note": "m013",
+  "element": "kilde-afgoerelsesdatabasen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "adgangsform (API/HTML), nummersystem og genbrugsvilkår er ikke afklaret.",
+  "til": "adgangsform (API/HTML), nummersystem og genbrugsvilkår er ikke afklaret. Etablering, drift og vedligeholdelse er udbudt af Skatteankestyrelsen på vegne af Skatteministeriet og tildelt Schultz (kontrakt indgået 24/10/2023).",
+  "belaeg": [
+   {
+    "url": "https://www.electronic-supply.dk/procurement/view/204656/etablering_drift_og_vedligeholdelse_af_en_afgorelsesdatabase_samt_anonymisering_og_offentliggorelse_af_landsskatterettens_afgorelser",
+    "citat": "Skatteankestyrelsen på vegne af Skatteministeriet Etablering, drift og vedligeholdelse af en Afgørelsesdatabase, samt anonymisering og offentliggørelse af Landsskatterettens afgørelser"
+   },
+   {
+    "url": "https://www.electronic-supply.dk/procurement/view/204656/etablering_drift_og_vedligeholdelse_af_en_afgorelsesdatabase_samt_anonymisering_og_offentliggorelse_af_landsskatterettens_afgorelser",
+    "citat": "Dato for indgåelse af kontrakten: 24/10/2023"
+   },
+   {
+    "url": "https://www.electronic-supply.dk/procurement/view/204656/etablering_drift_og_vedligeholdelse_af_en_afgorelsesdatabase_samt_anonymisering_og_offentliggorelse_af_landsskatterettens_afgorelser",
+    "citat": "Officielt navn: Schultz CVR-nummer: 89634814"
+   }
+  ],
+  "begrundelse": "Udbudsresultatet viser driftsleverandøren. Adgang forbliver ukendt: JSON-ruten findes kun i sidens script."
+ }
+]

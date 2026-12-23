@@ -1,0 +1,48 @@
+[
+ {
+  "id": "m079",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "EUR-Lex svarede med AWS WAF-botkontrol (202, x-amzn-waf-action: challenge), ikke omgået. Publikationskontorets ophavsretsside henviser blot til EUR-Lex' egen meddelelse. Kræver manuel læsning i browser; derefter fjernes tredjepartskilderne."
+ },
+ {
+  "id": "m182",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-forvaltningsloven.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "ELI-XML har kun metadata. HTML og PDF kunne ikke bekræftes og er fjernet; bekræftelse kræver visning af Retsinformations side i browser."
+ },
+ {
+  "id": "m292",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-retssikkerhedsloven-social.hjemmel"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "LBK 680/2026 §§ 50, 60, 66, 68, 72, 73 læst. Hjemmel rettet; kant og note via forslag. Senere ændringslove rører ikke §§ 50, 66, 68; § 60, stk. 2 ændres 2027."
+ },
+ {
+  "id": "m282",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse cirk-retsinformation-afgoerelser.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Retsinformations metadata for CIR 27/1996 henviser til ændringen af 13/01/1998, som er CIR nr. 4."
+ },
+ {
+  "id": "m153",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-fob-myndighedsguiden.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Anbefaling fjernet og kilder skiftet til ophavsretsloven på Retsinformation. Ingen vilkår fundet på ombudsmanden.dk (nyt hul). Samme regeltekst står på tre andre noder og i populate.py."
+ }
+]

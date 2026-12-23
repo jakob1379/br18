@@ -1,0 +1,17 @@
+[
+ {
+  "note": "m029",
+  "element": "kilde-regler-at-dk",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "regler.at.dk (Arbejdstilsynets regelportal)",
+  "til": "regler.at.dk (Arbejdstilsynets domssamling)",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+   }
+  ],
+  "begrundelse": "Domænets forside er en domssamling; regelsiderne viderestiller (301) til Retsinformation."
+ }
+]

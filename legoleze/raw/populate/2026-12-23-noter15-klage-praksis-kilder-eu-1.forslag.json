@@ -1,0 +1,52 @@
+[
+ {
+  "note": "m292",
+  "element": "lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Retssikkerhedslovens kap. 10 (LBK nr. 354 af 02/04/2025): § 60 – kommunalbestyrelsens afgørelser kan indbringes for Ankestyrelsen, når det fremgår af lovgivningen. § 66 – genvurdering (lovpligtig remonstration). § 68 – Ankestyrelsen er ikke bundet af parternes påstande og er uafhængig af instruktioner, og afgørelsesformerne er afvisning, stadfæstelse, hjemvisning, ophævelse eller ændring.",
+  "til": "Retssikkerhedslovens kap. 10 (LBK nr. 680 af 03/08/2026): § 60 – når det fremgår af lovgivningen, kan kommunalbestyrelsens afgørelser indbringes for Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg. § 66 – den myndighed, der har truffet afgørelsen, skal genvurdere den, inden klagen behandles. § 68 – Ankestyrelsen er ikke bundet af parternes påstande og er uafhængig af instruktioner i den enkelte sag; afgørelsen kan gå ud på afvisning, stadfæstelse, hjemvisning, ophævelse eller ændring.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "§ 60. Når det fremgår af lovgivningen, kan kommunalbestyrelsens afgørelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "indbringes for Ankestyrelsen eller Ankestyrelsens Beskæftigelsesudvalg."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "§ 66. Inden en klage behandles, skal den myndighed, som har truffet afgørelsen, vurdere, om der er grundlag for at give klageren helt eller delvist medhold."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "§ 68. Ankestyrelsen er ikke bundet af parternes påstande og er uafhængig af instruktioner vedrørende afgørelsen af den enkelte sag."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "Ankestyrelsens afgørelse kan gå ud på afvisning, stadfæstelse, hjemvisning, ophævelse eller ændring af den afgørelse, der er klaget over."
+   }
+  ],
+  "begrundelse": "Kanten bygger på ophævet LBK 354/2025. Kilderne bør erstattes af ELI for LBK 680/2026; lovguiden.dk udgår."
+ },
+ {
+  "note": "m292",
+  "element": "lov-retssikkerhedsloven-social",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Mangler i registry, selvom Ankestyrelsen er med. I dag hviler Ankestyrelsen kun på lov-kommunestyrelsesloven (tilsyn) og lov-regionsloven. Kontrollér, om der findes en nyere LBK efter 2024.",
+  "til": "Indeholder regler om Ankestyrelsen som klageinstans (§ 50) og almindelige klageregler (kapitel 10).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "§ 50. Ankestyrelsen er klageinstans for administrative afgørelser, i det omfang det fastsættes ved lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "Kapitel 10 Almindelige klageregler m.v."
+   }
+  ],
+  "begrundelse": "Noten er forældet: noden findes, og nyere LBK (680/2026) er indført."
+ }
+]
