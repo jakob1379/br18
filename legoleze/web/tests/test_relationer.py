@@ -123,6 +123,7 @@ def aendret() -> tuple[Path, list[str]]:
         with (data / KANTER).open("a", encoding="utf-8") as fh:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
         ret_linjer(data / KANTER, lambda k: k.update(kilder=[*k["kilder"], "https://example.org/note"]) if k["metode"] == "fodnote" else None)
+        ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=nye[:3]) if (k["from"], k["to"]) == ("naevn-huslejenaevn", LEJELOVEN) else None)
 
     resultat, ud = byg_aendret(ret)
     if resultat.returncode or "No issues found" not in resultat.stdout + resultat.stderr:
@@ -243,6 +244,16 @@ class RelationerTest(unittest.TestCase):
             for id in kant["senere_aendret_ved"]:
                 self.assertIn(f"dok/{id}", maal(raekke, sti))
             self.assertEqual("(ikke gældende)" in tekst(raekke), "dokumentstatus" in kant)
+
+    def test_mange_senere_aendringer_i_en_raekke_er_foldet_med_antal(self) -> None:
+        ud, nye = aendret()
+        for sti, titel, id in ((f"dok/{LEJELOVEN}", "Klageinstans", "naevn-huslejenaevn"), ("myndigheder/naevn-huslejenaevn", "Behandler klager efter eller over", LEJELOVEN)):
+            raekke = self.raekke(ud, sti, titel, id)
+            aaben, foldet = raekke.split("<details", 1)
+            self.assertIn("Dokumentet er senere ændret ved 3 regler", tekst(f"<details{foldet}"))
+            self.assertEqual([m for m in maal(foldet, sti) if m.startswith("dok/")], [f"dok/{i}" for i in nye[:3]])
+            self.assertFalse(set(maal(aaben, sti)) & {f"dok/{i}" for i in nye[:3]})
+            self.assertIn("sandsynlig", tekst(aaben))
 
     def test_kilde_paa_en_tredje_side_er_et_synligt_link(self) -> None:
         ud, _ = aendret()

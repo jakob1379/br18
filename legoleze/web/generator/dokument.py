@@ -15,7 +15,6 @@ AENDRINGSTYPER = {
     "ændringsbekendtgørelse": ("ændringsbekendtgørelse", "ændringsbekendtgørelser"),
     "ændringsanordning": ("ændringsanordning", "ændringsanordninger"),
 }
-MAKS_AABNE_AENDRINGER = 2
 IKRAFTTYPER = {"ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesanordning"}
 
 
@@ -59,7 +58,7 @@ def advarsel(data: Data, dok: dict, fra: str) -> str:
         if n := sum(d["type"] == type_ for d in aendringer):
             antal.append(f"{n} {'senere ' if alle_senere else ''}{navne[n > 1]}")
     tekst = " og ".join(filter(None, [", ".join(antal[:-1]), antal[-1]]))
-    boks = "???" if len(aendringer) > MAKS_AABNE_AENDRINGER else "!!!"
+    boks = "???" if len(aendringer) > relationer.MAKS_AABNE_AENDRINGER else "!!!"
     return "\n".join([f'{boks} warning "Ændret af {tekst}. Teksten er som udstedt."', "", *(f"    - {lister.raekke(data, d['id'], fra)}" for d in aendringer)])
 
 

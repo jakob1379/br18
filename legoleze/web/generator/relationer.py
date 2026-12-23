@@ -13,6 +13,7 @@ from data import EU_TYPER, Data, mappe, samling
 from etiketter import etiket
 
 MAKS_AABNE_RAEKKER = 10
+MAKS_AABNE_AENDRINGER = 2
 RAEKKEFOELGE = [
     ("hjemmel_for", "ind"),
     ("hjemmel_for", "ud"),
@@ -124,13 +125,15 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     if (version := kant.get("gaeldende_version")) and fjern == ejer != id:
         udgave = "gældende udgave" if version in data.gaeldende else "seneste udgave"
         dele.append(f"{udgave}: {'dette dokument' if version == id else lister.raekke(data, version, fra)}")
-    if senere := kant.get("senere_aendret_ved"):
-        dele.append(f"dokumentet er senere ændret ved {'; '.join(lister.raekke(data, i, fra) for i in senere)}")
+    senere = [lister.raekke(data, i, fra) for i in kant.get("senere_aendret_ved") or []]
+    if 0 < len(senere) <= MAKS_AABNE_AENDRINGER:
+        dele.append(f"dokumentet er senere ændret ved {'; '.join(senere)}")
     if vis_maerke(kant):
         dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)}, {metoder(kant)}")
     if kildetekst := vis_kilder(data, kant):
         dele.append(kildetekst)
-    return " · ".join(dele)
+    foldet = f' <details class="note"><summary>Dokumentet er senere ændret ved {len(senere)} regler</summary><p>{"; ".join(senere)}</p></details>' if len(senere) > MAKS_AABNE_AENDRINGER else ""
+    return " · ".join(dele) + foldet
 
 
 def metoder(kant: dict) -> str:
