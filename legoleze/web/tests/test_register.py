@@ -58,6 +58,11 @@ def uden_mellemrum(tekst_: str) -> str:
     return "".join(tekst_.split())
 
 
+def kendetegn(note: str) -> str:
+    """Det længste stykke af en note, som siden viser ordret."""
+    return uden_mellemrum(max(OMSKREVET.split(" ".join(note.split())), key=len)).casefold()
+
+
 def underafsnit(html_: str) -> dict[str, str]:
     afsnit = {}
     for overskrift, indhold in re.findall(r"(?s)<h3\b[^>]*>(.*?)</h3>(.*?)(?=<h[1-3]\b|</article>)", html_):
@@ -68,7 +73,7 @@ def underafsnit(html_: str) -> dict[str, str]:
 
 
 def arbejdsnoter(html_: str) -> str:
-    fundet = re.search(r"(?s)<details class=\"note\">\s*<summary>Arbejdsnoter fra registeret.*?</details>", html_)
+    fundet = re.search(r"(?s)<details class=\"note\">\s*<summary>(?:\d+ arbejdsnoter? fra registeret|\d+ kendte? hul).*?</details>", html_)
     return fundet[0] if fundet else ""
 
 
@@ -194,6 +199,8 @@ class RegisterTest(unittest.TestCase):
                 self.assertEqual(punkter[0]["title"], node["navn"])
                 self.assertNotIn("Sikkerhed:", tekst(punkter[0]["text"]))
                 self.assertNotIn("Noterne er skrevet", tekst(punkter[0]["text"]))
+                if note := node.get("note"):
+                    self.assertNotIn(kendetegn(note), uden_mellemrum(tekst(punkter[0]["text"])).casefold())
                 maerke = "Myndigheder" if s.startswith("myndigheder/") else "Kilder"
                 for navn in node.get("tidligere_navne") or []:
                     traef, _ = soeg(bygget(), navn["navn"], maerke)
@@ -217,9 +224,59 @@ class RegisterTest(unittest.TestCase):
         self.assertTrue(sider)
         for s, node in sider.items():
             with self.subTest(node["id"]):
-                linje = re.search(r"(?s)<p>Tidligere navne: .*?</p>", artikel(bygget(), s))[0]
+                foer = artikel(bygget(), s).split("<h2")[0]
+                antal = len(node["tidligere_navne"])
+                langt = sum(len(navn["navn"]) for navn in node["tidligere_navne"]) > 120
+                self.assertEqual(f"<summary>Tidligere navne ({antal})</summary>" in foer, langt)
+                linje = foer[foer.index("Tidligere navne") :]
                 marker = re.findall(r'<a href="[^"]*om/#(\w+)">\1</a>', linje)
                 self.assertEqual(marker, [navn["sikkerhed"] for navn in node["tidligere_navne"]])
+
+    def test_boksen_med_arbejdsnoter_taeller_noter_og_huller(self) -> None:
+        proevet = set()
+        for id, node in NODER.items():
+            if not (s := sted(node)):
+                continue
+            ens = [n for n in NODER.values() if sted(n) == s]
+            noter = sum(bool(n.get("note")) + sum(bool(n[felt].get(f)) for felt in OVERSKRIFT for f in NOTEFELTER) for n in ens)
+            huller = sum(any(n["id"] in (h.get("noder") or []) for n in ens) for h in REGISTER["huller"])
+            if not noter + huller:
+                continue
+            with self.subTest(id):
+                proevet.add((noter > 0, huller > 0))
+                dele = [f"{noter} {'arbejdsnote' if noter == 1 else 'arbejdsnoter'} fra registeret"] if noter else []
+                dele += [f"{huller} {'kendt hul' if huller == 1 else 'kendte huller'}"] if huller else []
+                self.assertIn(f"<summary>{' og '.join(dele)}</summary>", artikel(bygget(), s))
+        self.assertLessEqual({(True, True), (True, False)}, proevet)
+
+    def test_kort_linje_beholder_feltnavne_og_store_bogstaver(self) -> None:
+        id = next(i for i, n in NODER.items() if n["type"] == "dokumentkilde" and n["status"] == "aktiv")
+        svar = {"kilder": [], "sikkerhed": "ukendt"}
+
+        def ret(register: dict) -> None:
+            node = next(n for n in register["nodes"] if n["id"] == id)
+            node["licens"] = {"vaerdi": "Ukendt (Djøf Forlag)", **svar}
+            node["opdatering"] = {"frekvens": "Ukendt", "versionshistorik": "ukendt", **svar}
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        punkter = [tekst(p) for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(ud, f"kilder/{id}"))]
+        self.assertIn("Licens: Ukendt (Djøf Forlag) · ukendt · kilde ikke angivet", punkter)
+        self.assertIn("Opdatering: Ukendt (Hyppighed, Versionshistorik) · ukendt · kilde ikke angivet", punkter)
+
+    def test_officiel_adresse_er_en_kort_linje(self) -> None:
+        proevet = 0
+        for id, node in NODER.items():
+            adresse = node["url"].get("vaerdi") or ""
+            if not (s := sted(node)) or not adresse.startswith("http"):
+                continue
+            with self.subTest(id):
+                proevet += 1
+                html_ = artikel(bygget(), s)
+                self.assertNotRegex(html_, r"<h3[^>]*>Officiel adresse")
+                self.assertNotIn(f">{adresse}</a>", underafsnit(html_)["Officiel adresse"])
+        self.assertTrue(proevet)
 
     def test_ukendt_sprog_stopper_bygningen(self) -> None:
         id = next(i for i, n in NODER.items() if (sted(n) or "").startswith("kilder/"))

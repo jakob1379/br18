@@ -16,6 +16,7 @@ ARBEJDSFELTER = {"kilder", "sikkerhed", "regel"}
 INTET_SVAR = re.compile(r"(?:ukendt|ikke (?:angivet|fundet|relevant|undersøgt))(?: \([\w -]+\))?")
 STATUSBOKS = {"aktiv": "success", "ukendt": "info"}
 UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
+MAKS_NAVNELINJE = 120
 OPHOERT = ("nedlagt", "omdøbt", "ophævet")
 OPHOERTE = "Nedlagte og omdøbte"
 
@@ -26,25 +27,27 @@ def fra_registeret(data: Data, noder: list[dict], id: str, fra: str, foerst: str
 
 
 def arbejdsnoter(data: Data, noder: list[dict], id: str, fra: str) -> str:
-    dele = []
+    dele, noter = [], 0
     for node in noder:
-        dele.append(data.prosa(node.get("note") or "", fra))
-        dele.append("\n".join(
+        note = data.prosa(node.get("note") or "", fra)
+        feltnoter = [
             f"- {etiket('påstand', felt)}, {etiket('påstandsdel', noegle).lower()}: {data.prosa(node[felt][noegle], fra)}"
             for felt in PAASTANDE
             for noegle in NOTEFELTER
             if node[felt].get(noegle)
-        ))
-    titel = "Arbejdsnoter fra registeret"
+        ]
+        noter += bool(note) + len(feltnoter)
+        dele += [note, "\n".join(feltnoter)]
+    titler = [f"{noter} {'arbejdsnote' if noter == 1 else 'arbejdsnoter'} fra registeret"] if noter else []
     if huller := lister.huller(data, id, fra):
         antal = len(data.huller_for(id))
-        titel = f"{titel} og {antal} {'kendt hul' if antal == 1 else 'kendte huller'}"
+        titler.append(f"{antal} {'kendt hul' if antal == 1 else 'kendte huller'}")
         dele += ["Kendte huller:", huller]
     if not (dele := list(filter(None, dele))):
         return ""
     forbehold = "Noterne er skrevet, mens registeret blev lavet. De kan nævne filer, opgavenumre og værktøjer, der ikke findes på sitet her."
     indhold = "\n\n".join([forbehold, *dele])
-    return "\n".join([f'??? note "{titel}"', "", *(f"    {linje}" if linje else "" for linje in indhold.splitlines())])
+    return "\n".join([f'??? note "{" og ".join(titler)}"', "", *(f"    {linje}" if linje else "" for linje in indhold.splitlines())])
 
 
 def statusboks(node: dict) -> str:
@@ -54,7 +57,7 @@ def statusboks(node: dict) -> str:
 
 
 def paastande(data: Data, node: dict, fra: str) -> str:
-    uden_svar, dele = [], []
+    korte, dele = [], []
     for felt in PAASTANDE:
         indhold = node[felt]
         vaerdier = [
@@ -62,16 +65,35 @@ def paastande(data: Data, node: dict, fra: str) -> str:
             for noegle, v in indhold.items()
             if noegle not in ARBEJDSFELTER and noegle not in NOTEFELTER and v not in (None, "", [])
         ]
-        svar = {v.casefold() for _, v in vaerdier} or {"ikke angivet"}
-        if len(svar) == 1 and INTET_SVAR.fullmatch(*svar):
-            kilder = md.kildelinks(indhold.get("kilder") or [])
-            kilde = f"{'kilde' if len(kilder) == 1 else 'kilder'}: {', '.join(kilder)}" if kilder else md.kilder([])
-            uden_svar.append(f"- {etiket('påstand', felt)}: {min(svar)} ({md.sikkerhed(indhold['sikkerhed'], fra)}, {kilde})")
+        if kort := kort_svar(felt, indhold, vaerdier):
+            korte.append(f"- {etiket('påstand', felt)}: {kort} · {md.sikkerhed(indhold['sikkerhed'], fra)} · {md.kildeliste(indhold.get('kilder') or [])}")
         else:
             dele.append(paastand(felt, vaerdier, belaeg(indhold, fra)))
         if felt == "url" and (navne := node.get("tidligere_navne")):
             dele.append(tidligere_navne(data, navne, fra))
-    return "\n\n".join(["\n".join(uden_svar), *dele] if uden_svar else dele)
+    return "\n\n".join(["\n".join(korte), *dele] if korte else dele)
+
+
+def kort_svar(felt: str, indhold: dict, vaerdier: list[tuple[str, str]]) -> str:
+    """Svaret på en påstand, der kan stå på én linje: en adresse eller intet svar."""
+    if felt == "url" and (indhold.get("vaerdi") or "").startswith(("http://", "https://")):
+        return md.kilde(indhold["vaerdi"])
+    if not vaerdier:
+        return "ikke angivet"
+    svar = vaerdier[0][1]
+    if len({v.casefold() for _, v in vaerdier}) > 1 or not INTET_SVAR.fullmatch(svar.casefold()):
+        return ""
+    dele = [etiket("påstandsdel", noegle) for noegle, _ in vaerdier if noegle not in UDEN_ETIKET]
+    return f"{svar} ({', '.join(dele)})" if dele else svar
+
+
+def navnelinje(data: Data, node: dict, fra: str) -> str:
+    """Tidligere navne står øverst, fordi det er dér, søgningen finder dem. Mange navne foldes sammen."""
+    navne = node.get("tidligere_navne") or []
+    linje = "; ".join(f"{data.prosa(t['navn'], fra)} {md.sikkerhed(t['sikkerhed'], fra)}" for t in navne)
+    if sum(len(t["navn"]) for t in navne) > MAKS_NAVNELINJE:
+        return f'??? diskret "Tidligere navne ({len(navne)})"\n\n    {linje}'
+    return f"Tidligere navne: {linje}" if navne else ""
 
 
 def paastand(felt: str, vaerdier: list[tuple[str, str]], belaeg_: str) -> str:
@@ -151,14 +173,13 @@ def oversigt(data: Data, mappe: str, titel: str, ids: list[str]) -> str:
 
 def side(data: Data, node: dict, titel: str, fra: str) -> str:
     id, navn = node["id"], data.navn(node["id"])
-    tidligere = "; ".join(f"{data.prosa(t['navn'], fra)} ({md.sikkerhed(t['sikkerhed'], fra)})" for t in node.get("tidligere_navne") or [])
     ministerium = data.link(node["ministerium"], fra) if node["ministerium"] in data.noder else "Intet ministerium"
     dele = [
         md.forside(navn, titel),
         md.broedkrumme(f"[{titel}](index.md)", etiket("nodetype", node["type"])),
         md.h1(navn),
         statusboks(node),
-        f"Tidligere navne: {tidligere}" if tidligere else "",
+        navnelinje(data, node, fra),
         "" if node["type"] == "ministerium" else f"Ministerium: {ministerium}",
         relationer.sektioner(data, id, fra),
         fra_registeret(data, [node], id, fra),

@@ -102,6 +102,10 @@ def typekrummer(data: Data, dok: dict, fra: str) -> str:
     )
 
 
+def statuslinje(dok: dict, ekstra: str = "") -> str:
+    return f'!!! success "Gældende pr. {md.dato(dok["status"]["pr"])} · {md.kilde(dok["kilder"][0], "Læs på Retsinformation")}{ekstra}"'
+
+
 def raekke(data: Data, id: str, fra: str) -> str:
     dok = data.gaeldende.get(id)
     if not dok:

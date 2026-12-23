@@ -254,7 +254,7 @@ class Data:
             elif m[0] == ")":
                 dybde = max(dybde - 1, 0)
             elif dybde:
-                return md.sikkerhed(m[0], fra)
+                return f"{md.sikkerhed(m[0], fra)}{{ .i-prosa }}"
             return m[0]
 
         return PARENTES_ELLER_MARKERING.sub(maerke, ID_I_TEKST.sub(lambda m: self._id_i_prosa(m[0], fra), tekst))
@@ -290,9 +290,10 @@ class Data:
                 indeks[ende].append(kant)
 
         for kant in self.register["edges"]:
-            tilfoej({"metode": "registry", **kant})
+            tilfoej({"metode": "registry", "begrundelse": kant["beskrivelse"], **kant})
         for kant in self._katalogkanter:
-            tilfoej(kant)
+            # Kun her er beskrivelsen dokumentets egne ord. Ellers er den en fast sætning, der gentager relationen og metoden.
+            tilfoej({"begrundelse": kant["beskrivelse"], **kant} if kant["metode"] == "bestemmelse" else kant)
         for id, dok in self.gaeldende.items():
             ministerium = dok.get("ministerium") or {}
             if ministerium.get("vaerdi") in self.noder and (ministerium["vaerdi"], id, "ressortansvar") not in noegler:
@@ -320,6 +321,7 @@ class Data:
                 "to": til,
                 "metoder": list(dict.fromkeys([*foerste.get("metoder", []), kant["metode"]])),
                 "kilder": list(dict.fromkeys([*foerste.get("kilder", []), *kant["kilder"]])),
+                "begrundelser": list(dict.fromkeys(filter(None, [*foerste.get("begrundelser", []), kant.get("begrundelse")]))),
             }
         ud = defaultdict(list)
         for (fra, til, type_), kant in flettet.items():

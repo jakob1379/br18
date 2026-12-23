@@ -55,7 +55,7 @@ class BygTest(unittest.TestCase):
         self.assertIn(lov["identifikatorer"]["lovtidende"], synlig)
         self.assertIn(dansk_dato(lov["datoer"]["udstedt"]), synlig)
         self.assertIn(f"Gældende pr. {dansk_dato(lov['status']['pr'])}", synlig)
-        self.assertRegex(html, rf'{ministerium}</a> \(<a href="[^"]*om/#{lov["ministerium"]["sikkerhed"]}">')
+        self.assertRegex(html, rf'{ministerium}</a> · <a href="[^"]*om/#{lov["ministerium"]["sikkerhed"]}">')
         self.assertIn(f'href="{lov["kilder"][0].removesuffix("/xml")}"', html)
 
     def test_hver_side_har_eget_dokument_kilde_og_forbehold(self) -> None:
@@ -107,7 +107,7 @@ class BygTest(unittest.TestCase):
                 continue
             with self.subTest(maal):
                 html = artikel(bygget(), f"dok/{maal}")
-                advarsel = re.search(r'(?s)<div class="admonition warning">.*?</div>', html)[0]
+                advarsel = re.search(r'(?s)<(div|details) class="(?:admonition )?warning">.*?</\1>', html)[0]
                 for d in aendret_af:
                     ikraft = d["type"].startswith("ikrafttrædelse")
                     self.assertIn(f'href="../{d["id"]}/"', html)

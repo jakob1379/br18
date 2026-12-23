@@ -30,18 +30,18 @@ def side(data: Data, dok: dict, fra: str) -> str:
     kaldenavn = data.kaldenavn(dok["id"])
     ministerium = ministerienavn(data, dok)
     tekst = lovtekst.afsnit(data, dok["id"])
-    til_teksten = " · [Gå til teksten](#tekst)" if lovtekst.er_vist(tekst) else ""
+    har_tekst = lovtekst.er_vist(tekst)
     dele = [
         md.forside(f"{kaldenavn} – {titel}" if kaldenavn else titel, data.maerke(dok)),
         lister.typekrummer(data, dok, fra),
         md.esc(" · ".join(filter(None, [data.nummer(dok), etiket("dokumenttype", dok["type"]), ministerium]))),
         f"# {md.esc(titel)} {md.SKJUL}",
         f"Kaldes også {md.esc(kaldenavn)}" if kaldenavn else "",
-        f'!!! success "Gældende pr. {md.dato(dok["status"]["pr"])} · {md.kilde(dok["kilder"][0], "Læs på Retsinformation")}{til_teksten}"',
+        lister.statuslinje(dok, " · [Gå til teksten](#tekst)" if har_tekst else ""),
         advarsel(data, dok, fra),
         oplysninger(data, dok, fra),
         "Oplysninger om senere ændringer er ikke fuldstændige.",
-        relationer.sektioner(data, dok["id"], fra),
+        relationer.sektioner(data, dok["id"], fra, relationer.MAKS_AABNE_OVER_TEKST if har_tekst else relationer.MAKS_AABNE_RAEKKER),
         tekst,
         register.fra_registeret(data, data.noder_for(dok["id"]), dok["id"], fra),
     ]
@@ -81,7 +81,7 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
 def emne(data: Data, dok: dict, fra: str) -> str:
     if not (slug := dok.get("retsomraade")):
         return "Ikke angivet"
-    return f"[{md.esc(data.emne(slug))}]({md.relativ(f'emner/{slug}/index.md', fra)}) (maskinelt klassificeret)"
+    return f"[{md.esc(data.emne(slug))}]({md.relativ(f'emner/{slug}/index.md', fra)}) · maskinelt klassificeret"
 
 
 def ministerienavn(data: Data, dok: dict) -> str:
@@ -98,8 +98,8 @@ def ressort(data: Data, dok: dict, fra: str) -> str:
         return paastand(navn, ministerium["sikkerhed"], etiket("metode", ministerium["metode"]), fra)
     kant = next(k for k in data.kanter(dok["id"])["ressortansvar", "ind"] if k["from"] == ministerium["vaerdi"])
     vist = paastand(data.link(ministerium["vaerdi"], fra), kant["sikkerhed"], relationer.metoder(kant), fra)
-    return " · ".join(filter(None, [vist, relationer.vis_kilder(data, kant)]))
+    return f"{vist} · {md.kildeliste(kant['kilder'])}{relationer.begrundelse(data, kant, fra)}"
 
 
 def paastand(vaerdi: str, sikkerhed: str, metode: str, fra: str) -> str:
-    return f"{vaerdi} ({md.sikkerhed(sikkerhed, fra)}, {metode})"
+    return f"{vaerdi} · {md.sikkerhed(sikkerhed, fra)}, {metode}"

@@ -12,7 +12,8 @@ import md
 from data import EU_TYPER, Data, mappe, samling
 from etiketter import etiket
 
-MAKS_AABNE_RAEKKER = 10
+MAKS_AABNE_RAEKKER = 25
+MAKS_AABNE_OVER_TEKST = 10
 MAKS_AABNE_AENDRINGER = 2
 RAEKKEFOELGE = [
     ("hjemmel_for", "ind"),
@@ -29,10 +30,10 @@ STYKKE = re.compile(r"stk\.\s*(\d+)")
 NUMMER = re.compile(r"nr\.\s*(\d+(?:\s?[a-zæøå](?![a-zæøå]))?)")
 
 
-def sektioner(data: Data, id: str, fra: str) -> str:
+def sektioner(data: Data, id: str, fra: str, maks_aabne: int = MAKS_AABNE_RAEKKER) -> str:
     viste = [(titel, kanter, udeladt) for titel, kanter, udeladt in grupper(data, id) if not ressort_staar_i_oplysninger(data, id, kanter)]
     indledning = forklaring(data, [kant for _, kanter, _ in viste for kant in kanter.values()])
-    return "\n\n".join(sektion(data, id, fra, *gruppe, "" if nr else indledning) for nr, gruppe in enumerate(viste))
+    return "\n\n".join(sektion(data, id, fra, *gruppe, "" if nr else indledning, maks_aabne) for nr, gruppe in enumerate(viste))
 
 
 def ressort_staar_i_oplysninger(data: Data, id: str, kanter: dict[str, dict]) -> bool:
@@ -51,7 +52,8 @@ def sider(data: Data) -> Iterator[tuple[str, str]]:
         ejere += data.ids_i_mappe(mappe_)
     for id in ejere:
         for titel, kanter, _ in grupper(data, id):
-            indledning = forklaring(data, kanter.values())
+            status = lister.statuslinje(data.gaeldende[id]) if id in data.gaeldende else ""
+            indledning = "\n\n".join(filter(None, [status, forklaring(data, kanter.values())]))
             for sti, tekst in fordel(data, id, data.sti(id), titel, kanter)[1]:
                 yield sti, tekst.replace("\n\n- ", f"\n\n{indledning}\n\n- ", 1) if indledning else tekst
 
@@ -86,9 +88,9 @@ def er_regel(data: Data, id: str) -> bool:
     return samling(dok) == "lta" if dok else data.noder[id]["type"] in REGELNODER
 
 
-def sektion(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict], udeladt: int, indledning: str) -> str:
+def sektion(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict], udeladt: int, indledning: str, maks_aabne: int) -> str:
     indhold, _ = fordel(data, id, fra, titel, kanter)
-    if MAKS_AABNE_RAEKKER < len(kanter) <= lister.MAKS_RAEKKER:
+    if maks_aabne < len(kanter) <= lister.MAKS_RAEKKER:
         indhold = "\n".join([f'??? note "Vis alle {len(kanter)}"', "", *(f"    {linje}" for linje in indhold.splitlines())])
     henvisninger = "henvisning" if udeladt == 1 else "henvisninger"
     dele = [
@@ -108,7 +110,7 @@ def fordel(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict]) -
 
 def forklaring(data: Data, kanter: Collection[dict]) -> str:
     dele = []
-    if any(not vis_maerke(k) for k in kanter):
+    if any(k["sikkerhed"] == "verificeret" for k in kanter):
         dele.append("En række uden markering er verificeret.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
         dele.append("En række uden kilde bygger på dokumentets egen side på Retsinformation.")
@@ -128,12 +130,22 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     senere = [lister.raekke(data, i, fra) for i in kant.get("senere_aendret_ved") or []]
     if 0 < len(senere) <= MAKS_AABNE_AENDRINGER:
         dele.append(f"dokumentet er senere ændret ved {'; '.join(senere)}")
-    if vis_maerke(kant):
+    if kant["sikkerhed"] != "verificeret":
         dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)}, {metoder(kant)}")
+    elif "registry" in kant["metoder"]:
+        dele.append(metoder(kant))
     if kildetekst := vis_kilder(data, kant):
         dele.append(kildetekst)
-    foldet = f' <details class="note"><summary>Dokumentet er senere ændret ved {len(senere)} regler</summary><p>{"; ".join(senere)}</p></details>' if len(senere) > MAKS_AABNE_AENDRINGER else ""
-    return " · ".join(dele) + foldet
+    linje = " · ".join(dele)
+    if len(senere) > MAKS_AABNE_AENDRINGER:
+        linje += md.foldet(f"Dokumentet er senere ændret ved {len(senere)} regler", f"<ul>{''.join(f'<li>{i}</li>' for i in senere)}</ul>")
+    return linje + begrundelse(data, kant, fra)
+
+
+def begrundelse(data: Data, kant: dict, fra: str) -> str:
+    if not kant["begrundelser"]:
+        return ""
+    return md.foldet("Begrundelse", "".join(f"<p>{data.prosa(tekst, fra)}</p>" for tekst in kant["begrundelser"]))
 
 
 def metoder(kant: dict) -> str:
@@ -141,21 +153,16 @@ def metoder(kant: dict) -> str:
 
 
 def vis_kilder(data: Data, kant: dict) -> str:
-    if links := kilder(data, kant):
-        return f"{'kilde' if len(links) == 1 else 'kilder'}: {', '.join(links)}"
-    return "" if kant["kilder"] else md.kilder([])
-
-
-def vis_maerke(kant: dict) -> bool:
-    return kant["sikkerhed"] != "verificeret" or "registry" in kant["metoder"]
+    vist = kilder(data, kant)
+    return md.kildeliste(vist) if vist or not kant["kilder"] else ""
 
 
 def kilder(data: Data, kant: dict) -> list[str]:
-    """Links til kilderne. Uden for registeret udelades siderne for de to dokumenter, kanten forbinder."""
+    """Kilderne, der skal vises. Uden for registeret udelades siderne for de to dokumenter, kanten forbinder."""
     if "registry" in kant["metoder"]:
-        return md.kildelinks(kant["kilder"])
+        return kant["kilder"]
     egne = {md.adresse(url) for ende in ("from", "to") if (dok := data.dokumenter.get(kant[ende])) for url in dok["kilder"]}
-    return md.kildelinks(url for url in kant["kilder"] if md.adresse(url) not in egne)
+    return [url for url in kant["kilder"] if md.adresse(url) not in egne]
 
 
 def bestemmelse(data: Data, id: str, sted: str, fra: str) -> str:

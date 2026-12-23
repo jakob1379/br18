@@ -103,6 +103,13 @@ def tekst(html_: str) -> str:
     return " ".join(html.unescape(uden).split())
 
 
+def uden_foldede(html_: str) -> str:
+    """Det, en læser ser uden at folde noget ud. Bokse kan ligge i hinanden, så de inderste fjernes først."""
+    while (uden := re.sub(r"(?s)<details\b(?:(?!<details\b).)*?</details>", " ", html_)) != html_:
+        html_ = uden
+    return html_
+
+
 def element(html_: str, navn: str) -> str:
     return tekst(re.search(rf"(?s)<{navn}\b[^>]*>(.*?)</{navn}>", html_)[1])
 

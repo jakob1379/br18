@@ -99,9 +99,19 @@ def sidenavn(url: str) -> str:
     dele = [del_ for del_ in unquote(urlsplit(url).path).split("/") if del_]
     if fra_retsinformation(url) and dele[:1] == ["eli"]:
         return "/".join(dele[1:])
-    navn = " ".join(re.split(r"[-_\s]+", dele[-1])).strip() if dele else ""
+    navn = " ".join(re.split(r"[-_\s]+", re.sub(r"(?i)\.pdf$", "", dele[-1]))).strip() if dele else ""
     return f"{navn[:MAKS_KILDENAVN].rstrip()}…" if len(navn) > MAKS_KILDENAVN else navn or "forside"
 
 
 def kilder(urler: Iterable[str]) -> str:
     return ", ".join(kildelinks(urler)) or "kilde ikke angivet"
+
+
+def kildeliste(urler: Iterable[str]) -> str:
+    links = kildelinks(urler)
+    return f"{'kilde' if len(links) == 1 else 'kilder'}: {', '.join(links)}" if links else kilder([])
+
+
+def foldet(titel: str, indhold: str) -> str:
+    """En dæmpet forklaring, der kan foldes ud under en række."""
+    return f'<details class="diskret"><summary>{titel}</summary>{indhold}</details>'
