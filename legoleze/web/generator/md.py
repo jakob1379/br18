@@ -40,6 +40,10 @@ def forside(titel: str, maerke: str | None = None, soegbar: bool = True) -> str:
     return "\n".join([*linjer, "---", ""])
 
 
+def broedkrumme(*dele: str) -> str:
+    return " › ".join(dele) + "\n{ .broedkrumme data-search-exclude }"
+
+
 def relativ(sti: str, fra: str) -> str:
     fil, _, anker = sti.partition("#")
     return posixpath.relpath(fil, posixpath.dirname(fra) or ".") + (f"#{anker}" if anker else "")
@@ -51,6 +55,10 @@ def sikkerhed(vaerdi: str, fra: str) -> str:
 
 def dato(iso: str) -> str:
     return "-".join(reversed(iso.split("-")))
+
+
+def tal(antal: int) -> str:
+    return f"{antal:,}".replace(",", ".")
 
 
 def kilde(url: str, tekst: str | None = None) -> str:

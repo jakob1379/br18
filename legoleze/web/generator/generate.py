@@ -1,44 +1,33 @@
 from __future__ import annotations
 
+import re
 import shutil
 import sys
 import tomllib
 import unicodedata
 from collections import Counter
-from collections.abc import Iterator
 from pathlib import Path
 
 import dokument
-import md
+import emner
+import eu
+import lister
+import om
+import register
+import relationer
 from data import Data, indlaes
 
 WEB = Path(__file__).resolve().parents[1]
+MODULER = (om, emner, lister, dokument, relationer, register, eu)
 MAERKEFIL = ".legoleze-web"
 MAKS_SIDER = 55_000  # zensical går i stå uden besked ved omkring 63.000 sider
-
-
-def faste_sider(data: Data) -> Iterator[tuple[str, str]]:
-    pr = max(d["status"]["pr"] for d in data.gaeldende.values())
-    yield "index.md", (
-        md.forside("Gældende dansk ret")
-        + "\n# Gældende dansk ret\n\n"
-        + f"Uofficiel oversigt over gældende love, regler og vejledninger pr. {md.dato(pr)}. Retsinformation er den autoritative kilde.\n"
-    )
-    yield md.LEGENDE, (
-        md.forside("Om data")
-        + "\n# Om data\n\n"
-        + "Hver oplysning har en af disse tre markeringer.\n\n"
-        + f"## verificeret {{ #verificeret data-search-exclude }}\n\nOplysningen står direkte i kilden.\n\n"
-        + f"## sandsynlig {{ #sandsynlig data-search-exclude }}\n\nOplysningen er udledt og kan være forkert.\n\n"
-        + f"## ukendt {{ #ukendt data-search-exclude }}\n\nDer er ikke fundet grundlag for oplysningen.\n"
-    )
 
 
 def saml(data: Data) -> dict[str, str]:
     sider = {}
     set_foer = {}
-    for modul in (faste_sider, dokument.sider):
-        for sti, tekst in modul(data):
+    for modul in MODULER:
+        for sti, tekst in modul.sider(data):
             noegle = unicodedata.normalize("NFC", sti).casefold()
             if noegle in set_foer:
                 raise SystemExit(f"To sider har samme sti: {set_foer[noegle]} og {sti}")
@@ -51,6 +40,9 @@ def kontroller(data: Data, sider: dict[str, str]) -> None:
     adresser = Counter(data.sti(id) for id in data.gaeldende)
     if forkerte := [str(sti) for sti, antal in adresser.items() if sti is None or antal > 1]:
         raise SystemExit(f"Gældende dokumenter uden egen adresse: {', '.join(forkerte[:10])}")
+    adresser.update(data.sti(id) for id in {*data.noder, *data.eu})
+    if uden_side := sorted({sti for sti in adresser if sti and sti.partition("#")[0] not in sider}):
+        raise SystemExit(f"Adresser uden en side: {', '.join(uden_side[:10])}")
     if manglende := [sti for sti in nav_stier(tomllib.loads((WEB / "zensical.toml").read_text(encoding="utf-8"))["project"]["nav"]) if sti not in sider]:
         raise SystemExit(f"Menuen i zensical.toml peger på sider, der ikke findes: {', '.join(manglende)}")
     if len(sider) > MAKS_SIDER:
@@ -79,12 +71,21 @@ def skriv(ud: Path, sider: dict[str, str]) -> None:
     shutil.copy(WEB / "zensical.toml", ud)
 
 
+def sidetype(sti: str) -> str:
+    foerste, *midt = sti.removesuffix(".md").split("/")
+    if not midt:
+        return foerste
+    *mapper, sidste = midt
+    navn = sidste if sidste == "index" else "<år>" if re.fullmatch(r"\d{4}|uden-dato", sidste) else "<side>"
+    return "/".join([foerste, *("*" for _ in mapper), navn])
+
+
 def main(data_mappe: str, ud: str) -> None:
     data = indlaes(Path(data_mappe))
     sider = saml(data)
     kontroller(data, sider)
     skriv(Path(ud), sider)
-    for type_, antal in sorted(Counter(sti.partition("/")[0] for sti in sider).items()):
+    for type_, antal in sorted(Counter(sidetype(sti) for sti in sider).items()):
         print(f"{type_}: {antal}")
     print(f"I alt: {len(sider)} sider")
 

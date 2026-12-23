@@ -2,8 +2,12 @@ from __future__ import annotations
 
 from collections.abc import Iterator
 
+import lister
+import lovtekst
 import md
-from data import Data, aar, udstedt
+import register
+import relationer
+from data import Data, udstedt
 from etiketter import etiket
 
 AENDRINGSTYPER = {
@@ -27,8 +31,7 @@ def side(data: Data, dok: dict, fra: str) -> str:
     ministerium = ministerienavn(data, dok)
     dele = [
         md.forside(f"{kaldenavn} – {titel}" if kaldenavn else titel, data.maerke(dok)),
-        " › ".join([etiket("lag", data.lag(dok)), etiket("dokumenttype", dok["type"]), aar(dok).replace("uden-dato", "Uden dato")])
-        + "\n{ .broedkrumme data-search-exclude }",
+        lister.typekrummer(data, dok, fra),
         md.esc(" · ".join(filter(None, [data.nummer(dok), etiket("dokumenttype", dok["type"]), ministerium]))),
         f"# {md.esc(titel)} {md.SKJUL}",
         f"Kaldes også {md.esc(kaldenavn)}" if kaldenavn else "",
@@ -36,8 +39,19 @@ def side(data: Data, dok: dict, fra: str) -> str:
         advarsel(data, dok, fra),
         oplysninger(data, dok, fra),
         "Oplysninger om senere ændringer er ikke fuldstændige.",
+        fra_registeret(data, dok["id"], fra),
+        relationer.sektioner(data, dok["id"], fra),
+        lovtekst.afsnit(data, dok["id"]),
     ]
     return "\n\n".join(filter(None, dele)) + "\n"
+
+
+def fra_registeret(data: Data, id: str, fra: str) -> str:
+    dele = [register.paastande(data, node, fra) for node in data.noder_for(id)]
+    if huller := lister.huller(data, id, fra):
+        dele.append(f"### Kendte huller {md.SKJUL}\n\n{huller}")
+    dele = list(filter(None, dele))
+    return "\n\n".join([f"## Fra registeret {md.SKJUL}", *dele]) if dele else ""
 
 
 def advarsel(data: Data, dok: dict, fra: str) -> str:
@@ -50,7 +64,7 @@ def advarsel(data: Data, dok: dict, fra: str) -> str:
         if n := sum(d["type"] == type_ for d in aendringer):
             antal.append(f"{n} {'senere ' if alle_senere else ''}{navne[n > 1]}")
     tekst = " og ".join(filter(None, [", ".join(antal[:-1]), antal[-1]]))
-    linjer = [f'!!! warning "Ændret af {tekst}"', "", *(f"    - {med_nummer(data, d, fra)}" for d in aendringer), "", "    Teksten er som udstedt."]
+    linjer = [f'!!! warning "Ændret af {tekst}"', "", *(f"    - {lister.raekke(data, d['id'], fra)}" for d in aendringer), "", "    Teksten er som udstedt."]
     return "\n".join(linjer)
 
 
@@ -60,14 +74,20 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
         ("Type", etiket("dokumenttype", dok["type"])),
         ("Udstedt", md.dato(udstedt(dok)) or "Ikke angivet"),
         ("Ressort", ressort(data, dok, fra)),
-        ("Udstedt af", paastand({"ukendt": "Ukendt"}.get(udsteder["vaerdi"], udsteder["vaerdi"]), udsteder["sikkerhed"], udsteder["metode"], fra)),
-        ("Emne", f"{md.esc(data.emne(dok['retsomraade']))} (maskinelt klassificeret)" if dok.get("retsomraade") else "Ikke angivet"),
+        ("Udstedt af", paastand(md.esc({"ukendt": "Ukendt"}.get(udsteder["vaerdi"], udsteder["vaerdi"])), udsteder["sikkerhed"], udsteder["metode"], fra)),
+        ("Emne", emne(data, dok, fra)),
     ]
     if dok["territorium"] != "DK":
         raekker.append(("Område", etiket("territorium", dok["territorium"])))
     if ikraft := [d for d in data.aendret_af(dok["id"]) if d["type"] in IKRAFTTYPER]:
-        raekker.append(("Sat i kraft ved", "<br>".join(med_nummer(data, d, fra) for d in ikraft)))
+        raekker.append(("Sat i kraft ved", "<br>".join(lister.raekke(data, d["id"], fra) for d in ikraft)))
     return "\n".join([f"## Oplysninger {md.SKJUL}", "", "| Felt | Oplysning |", "|---|---|", *(f"| {felt} | {vaerdi} |" for felt, vaerdi in raekker)])
+
+
+def emne(data: Data, dok: dict, fra: str) -> str:
+    if not (slug := dok.get("retsomraade")):
+        return "Ikke angivet"
+    return f"[{md.esc(data.emne(slug))}]({md.relativ(f'emner/{slug}/index.md', fra)}) (maskinelt klassificeret)"
 
 
 def ministerienavn(data: Data, dok: dict) -> str:
@@ -83,12 +103,8 @@ def ressort(data: Data, dok: dict, fra: str) -> str:
         navn = {"ingen": "Intet ministerium", "ukendt": "Ukendt"}[ministerium["vaerdi"]]
         return paastand(navn, ministerium["sikkerhed"], ministerium["metode"], fra)
     kant = next(k for k in data.kanter(dok["id"])["ressortansvar", "ind"] if k["from"] == ministerium["vaerdi"])
-    return paastand(ministerienavn(data, dok), kant["sikkerhed"], kant["metode"], fra)
+    return paastand(data.link(ministerium["vaerdi"], fra), kant["sikkerhed"], kant["metode"], fra)
 
 
 def paastand(vaerdi: str, sikkerhed: str, metode: str, fra: str) -> str:
-    return f"{md.esc(vaerdi)} ({md.sikkerhed(sikkerhed, fra)}, {etiket('metode', metode)})"
-
-
-def med_nummer(data: Data, dok: dict, fra: str) -> str:
-    return f"{data.link(dok['id'], fra)}, {md.esc(data.nummer(dok))}"
+    return f"{vaerdi} ({md.sikkerhed(sikkerhed, fra)}, {etiket('metode', metode)})"

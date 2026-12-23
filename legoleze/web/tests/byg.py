@@ -10,6 +10,8 @@ from collections.abc import Callable
 from functools import cache
 from pathlib import Path
 
+import yaml
+
 WEB = Path(__file__).resolve().parents[1]
 FIXTURE = Path(__file__).resolve().parent / "fixture"
 
@@ -58,6 +60,38 @@ def dokumenter(data: Path = FIXTURE) -> dict[str, dict]:
 def ret_dokument(data: Path, id: str, **felter) -> None:
     samling = id.split("-")[0]
     ret_linjer(data / f"dk-regulering/katalog/retsinformation_{samling}.jsonl", lambda d: d.update(felter) if d["id"] == id else None)
+
+
+def tilfoej_dokumenter(data: Path, skabelon: str, antal: int, **felter) -> list[str]:
+    """Opdigtede kopier af et dokument, fordelt på årene 2000-2009."""
+    samling = skabelon.split("-")[0]
+    fil = data / f"dk-regulering/katalog/retsinformation_{samling}.jsonl"
+    original = dokumenter(data)[skabelon]
+    nye = []
+    for i in range(antal):
+        aar = 2000 + i % 10
+        id = f"{samling}-{aar}-{90000 + i}"
+        identifikatorer = {"document_id": id, "accession": id, "sikkerhed": "verificeret"}
+        datoer = {"udstedt": f"{aar}-01-01"}
+        kilder = [f"https://www.retsinformation.dk/eli/{samling}/{aar}/{90000 + i}"]
+        nye.append({**original, "id": id, "navn": f"Opdigtet dokument {i}", "identifikatorer": identifikatorer, "datoer": datoer, "kilder": kilder, **felter})
+    with fil.open("a", encoding="utf-8") as fh:
+        fh.writelines(json.dumps(d, ensure_ascii=False) + "\n" for d in nye)
+    return [d["id"] for d in nye]
+
+
+def ret_register(data: Path, ret: Callable[[dict], object]) -> None:
+    fil = data / "dk-regulering/registry.yaml"
+    register = yaml.safe_load(fil.read_text(encoding="utf-8"))
+    ret(register)
+    fil.write_text(yaml.safe_dump(register, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def soeg(ud: Path, soegning: str, maerke: str = "") -> tuple[list[dict], dict[str, int]]:
+    """Træffene i rækkefølge og antal træf pr. mærke, fra sitets egen søgning."""
+    kommando = ["node", str(Path(__file__).with_name("soeg.cjs")), str(ud / "site"), soegning, maerke]
+    svar = json.loads(subprocess.run(kommando, capture_output=True, text=True, timeout=60, check=True).stdout)
+    return svar["traef"], svar["maerker"]
 
 
 def side(ud: Path, sti: str) -> str:

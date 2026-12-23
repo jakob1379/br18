@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import defaultdict
 from functools import cached_property
@@ -18,6 +19,7 @@ SAMLINGER_MED_KALDENAVN = ("lta", "ltb", "ltc", "mt", "retsinfo")
 EU_TYPER = {"eu-direktiv", "eu-forordning", "eu-afgørelse"}
 UDEN_DATO = "1753-01-01"
 LFS_POINTER = b"version https://git-lfs"
+ID_I_TEKST = re.compile(r"(?<![\w/.-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/]|-\w)")
 
 LAG = {
     (samling, type_): lag
@@ -228,6 +230,20 @@ class Data:
             adresse = node["url"].get("vaerdi")
             return f"{navn} (ikke gældende)" + (f", {md.kilde(adresse)}" if adresse and adresse not in build.NO_URL else "")
         return navn
+
+    def prosa(self, tekst: str, fra: str) -> str:
+        kendte = (self.noder, self.dokumenter, self.eu)
+        return ID_I_TEKST.sub(lambda m: self.link(m[0], fra) if any(m[0] in k for k in kendte) else m[0], md.esc(tekst))
+
+    def ids_i_mappe(self, mappe_: str) -> list[str]:
+        return [id for id in sorted({*self.noder, *self.eu}) if (self.sti(id) or "").startswith(f"{mappe_}/")]
+
+    @cached_property
+    def typer(self) -> dict[tuple[str, str], list[str]]:
+        typer = defaultdict(list)
+        for id, dok in self.gaeldende.items():
+            typer[self.lag(dok), dok["type"]].append(id)
+        return dict(typer)
 
     @cached_property
     def _eu_i_brug(self) -> set[str]:

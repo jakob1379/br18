@@ -3052,6 +3052,354 @@ nodes:
   note: 'Den eneste udfyldende bekendtgørelse til oversvømmelsesloven (LBK 72/2024), som Retsinformation lister ud over delegationsbekendtgørelsen
     BEK 269/2020: regler om dansk-tysk samarbejde i det internationale vanddistrikt (Vidå, Kruså, Meden Å, Jardelund Grøft).'
   katalog_id: lta-2010-1042
+- id: naevn-huslejenaevn
+  navn: Huslejenævn (kommunale)
+  type: nævn
+  ministerium: min-boern-aeldre-og-bolig
+  status: aktiv
+  domaener:
+  - bolig
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Lov om boligforhold (LOV nr. 342/2022) § 78, stk. 1: i alle kommuner nedsættes et eller flere huslejenævn til afgørelse af tvister
+      efter lov om leje; flere kommuner kan etablere fælleskommunale huslejenævn. Afgørelserne kan indbringes for boligretten (§ 88), i Københavns
+      Kommune bortset fra afgørelser efter lejelovens §§ 153-155 for et ankenævn (§ 89). Nævnet kan træffe afgørelse om tvungen administration.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2022/342
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: afgørelse
+      bindende: bindende
+      note: medmindre den indbringes inden 4 uger
+    kilder:
+    - https://www.aeldresagen.dk/viden-og-raadgivning/vaerd-at-vide/b/bolig/lejebolig/huslejenaevnet
+    - https://www.lovguiden.dk/loven/lov-om-boligforhold/88-89
+    sikkerhed: verificeret
+  url:
+    vaerdi: https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn
+    kilder:
+    - https://www.borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn
+    - https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn
+    sikkerhed: verificeret
+  adgang:
+    vaerdier:
+    - HTML
+    note: Adgangen er decentral, og der er ingen fuld offentliggørelse. huslejenævn.dk blev etableret af det daværende Socialministerium sammen
+      med Grundejernes Investeringsfond som database over principielle afgørelser. Nævnene indberetter frivilligt, så databasen er ufuldstændig
+      (ministersvar 2012 og 2015). I 2024 blev en IT-database over afgørelser foreslået (ft.dk). Huslejenævn.dk drives i dag af Social- og Boligstyrelsen,
+      og databaserne kan fås via API (se kilde-huslejenaevn-dk). Udvalgte afgørelser refereres på Lovguiden.
+    kilder:
+    - https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os
+    - https://ft.dk/samling/20111/almdel/byb/spm/96/svar/901702/1150561.pdf
+    - https://www.eu.dk/samling/20141/lovforslag/l97/spm/87/svar/1226371/1496188.pdf
+    - https://www.ft.dk/samling/20241/almdel/BOU/bilag/67/3058585.pdf
+    - https://www.lovguiden.dk/praksisoversigt/huslejenaevnet/huslejenaevn-fri-leje-nybyggeri/historie
+    sikkerhed: sandsynlig
+  identifikatorer:
+    kilder: []
+    sikkerhed: ukendt
+    andet: kommunale journalnumre
+  licens:
+    tekst: 'Ophavsretslovens § 9 (LBK nr. 1093 af 20/08/2023 med senere ændringer): love, administrative forskrifter, retsafgørelser og lignende
+      offentlige aktstykker er ikke genstand for ophavsret. At nævnsafgørelser hører til ''lignende offentlige aktstykker'', er en slutning.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    sikkerhed: sandsynlig
+  opdatering:
+    frekvens: Løbende (decentralt). I København laves en årlig rapport til Borgerrepræsentationen.
+    versionshistorik: Organiseringen er under revision. Aftale om fremtidens huslejenævn af 12/12/2025 (S, V, M, DD, SF, LA, K) skal bl.a. gøre
+      nævnsafgørelserne eksigible og angiver 1/1/2027 som tidspunkt for ændringer vedrørende nævnenes afgørelser. Gennemførelseslovgivningen er
+      ikke set pr. 28/10/2026.
+    kilder:
+    - https://www.sm.dk/Media/639011283116161947/Aftale%20om%20fremtidens%20huslejenvn.pdf
+    - https://www.sm.dk/Media/638816944638451553/Gennemgang%20af%20rapport%20om%20huslejenvnenes%20organisering.pdf
+    - https://www.ft.dk/samling/20241/almdel/BOU/bilag/67/3058585.pdf
+    sikkerhed: sandsynlig
+  krydsref_moenstre:
+  - huslejenævnets afgørelse
+  - § 88 i lov om boligforhold
+  - § 89 i lov om boligforhold
+  ingest:
+    vaerdi: 4
+    besvaer: 5
+    begrundelse: Vigtig førsteinstanspraksis, men decentral og upubliceret
+  note: Kommunale nævn, der fra 1/7/2022 er reguleret i lov om boligforhold (LOV 342/2022). ministerium angiver ressortet for lovgivningen. Hjemmel
+    og klagevej (§§ 88-89) er bekræftet af kk.dk og Lovguiden og opgraderet til verificeret. Aftalen om fremtidens huslejenævn (sm.dk, 12/12/2025)
+    og ministeriets gennemgang fra maj 2025 af ekspertudvalgets 14 forslag (bl.a. nationalt ankenævn, centraliseret sagsbehandling og obligatoriske
+    fælleskommunale nævn) kan ændre strukturen. Hvad der er gennemført, er uafklaret.
+  baseline:
+    kilder:
+    - https://www.lovguiden.dk/praksisoversigt/branche/ejendomsudlejning-bolig/historie
+    - https://www.lovguiden.dk/loven/lejeloven/207
+    - https://www.lovguiden.dk/loven/lov-om-boligforhold/25
+    sikkerhed: sandsynlig
+- id: org-almene-boligorganisationer
+  navn: Almene boligorganisationer og afdelinger
+  type: privat-organisation
+  ministerium: min-boern-aeldre-og-bolig
+  status: aktiv
+  domaener:
+  - bolig
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Lov om almene boliger m.v. (LBK nr. 207 af 25/01/2026), § 1: en almen boligorganisation er bl.a. en boligorganisation, som kommunalbestyrelsen
+      har godkendt til at udøve almen boligvirksomhed.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/207
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: vedtægter
+      bindende: bindende
+      note: Skal opfylde lovens regler (§ 12); normalvedtægterne gælder, medmindre andet er fastsat i vedtægterne
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/207
+    sikkerhed: sandsynlig
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1642
+    sikkerhed: verificeret
+    andet: Boligorganisationsnr., LBF's afdelingsnr. (for afdelinger) og CVR-nr., jf. regnskabsskemaerne i bilag 1 og 2 til driftsbekendtgørelsen
+      (BEK nr. 1642 af 07/12/2023).
+  licens:
+    tekst: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre:
+  - almen boligorganisation
+  - boligselskab
+  note: ''
+- id: std-ds-439
+  navn: DS 439 Norm for vandinstallationer
+  type: standard
+  ministerium: ingen
+  status: aktiv
+  domaener:
+  - el-gas-vvs
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke relevant
+    kilder: []
+    sikkerhed: sandsynlig
+  dokumenttyper:
+    liste:
+    - type: standard
+      bindende: blandet
+      note: Afsnit 2 krav via BR18 § 404 stk. 2
+    kilder:
+    - https://www.bygningsreglementet.dk/media/lwpbtftg/krav.pdf
+    sikkerhed: verificeret
+  url:
+    vaerdi: https://webshop.ds.dk/standard/M377847/ds-439-2024
+    kilder:
+    - https://webshop.ds.dk/standard/M377847/ds-439-2024
+    sikkerhed: verificeret
+  adgang:
+    vaerdier:
+    - betalingsmur
+    note: Købes i DS' webshop eller via abonnementspakker (Byggeripakken, VVS-pakken).
+    kilder:
+    - https://webshop.ds.dk/standard/M377847/ds-439-2024
+    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken
+    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken
+    sikkerhed: verificeret
+  identifikatorer:
+    andet: DS 439:2024 Vandinstallationer (varenr. M377847, udgivet 12/12/2024, status gældende, knyttet til BR18); rettelsesblad DS 439:2024/Ret.1:2025.
+      DS 439:2009 (M231064) er tilbagetrukket og erstattet af DS 439:2024.
+    kilder:
+    - https://webshop.ds.dk/standard/M377847/ds-439-2024
+    - https://webshop.ds.dk/standard/M231064/ds-439-2009
+    - https://www.ds.dk/da/fagomraader/byggeri-og-anlaeg/br18/vand
+    - https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf
+    sikkerhed: verificeret
+  licens:
+    tekst: Ophavsretligt beskyttet
+    kilder:
+    - https://www.ds.dk/en/help-support/copyright
+    - https://www.ds.dk/en/standards/copyright
+    sikkerhed: verificeret
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: 2009-udgave delvist forældet
+    kilder:
+    - https://www.bygningsreglementet.dk/media/sgpdo2bl/vejledning_vand.pdf
+    sikkerhed: verificeret
+  krydsref_moenstre:
+  - DS 439
+  - Norm for vandinstallationer
+  note: Metadata.
+- id: sty-kort-og-matrikelstyrelsen
+  navn: Kort- og Matrikelstyrelsen (KMS)
+  type: styrelse
+  ministerium: ingen
+  status: omdøbt
+  domaener:
+  - kritik:plan-kultur-kommunalt
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Lov om Kort- og Matrikelstyrelsen. Styrelsen blev oprettet 1/1/1989 ved sammenlægning af Matrikeldirektoratet, Søkortarkivet og Geodætisk
+      Institut. Den blev omdøbt til Geodatastyrelsen pr. 1/1/2013 ved lov nr. 1392 af 23/12/2012 (L 71, FT 2012-13: lov om ændring af lov om Kort-
+      og Matrikelstyrelsen og forskellige andre love, om fri anvendelse af visse data og navneskifte til Geodatastyrelsen), fremsat af miljøministeren.
+      Geodatastyrelsens årsrapport for 2015 dater navneskiftet til 2012 (vedtagelsesåret), mens lovens virkningstidspunkt er 1/1/2013.'
+    kilder:
+    - https://folketingstidende.dk/samling/20121/lovforslag/L71/20121_L71_efter_2behandling.pdf
+    - https://www.lovguiden.dk/loven/lov-nr-1392-af-23-12-2012
+    - https://www.eu.dk/samling/20121/lovforslag/L71/bilag/7/1189865.pdf
+    - https://lex.dk/Kort_&_Matrikelstyrelsen
+    - https://sdfe.dk/media/2916171/sdfe_aarsrapport-2015.pdf
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: matrikulær afgørelse
+      bindende: bindende
+    kilder:
+    - https://lex.dk/Geodatastyrelsen
+    - https://themis.dk/synopsis/docs/lovsamling/udstykningsloven.html
+    sikkerhed: sandsynlig
+  url:
+    vaerdi: https://lex.dk/Kort_&_Matrikelstyrelsen
+    kilder:
+    - https://lex.dk/Kort_&_Matrikelstyrelsen
+    sikkerhed: sandsynlig
+  adgang:
+    vaerdier:
+    - ikke-relevant
+    kilder: []
+    sikkerhed: ukendt
+  identifikatorer:
+    andet: 'Navneskiftelov: lov nr. 1392 af 23/12/2012 (L 71, folketingsåret 2012-13), med virkning fra 1/1/2013'
+    kilder:
+    - https://www.lovguiden.dk/loven/lov-nr-1392-af-23-12-2012
+    - https://folketingstidende.dk/samling/20121/lovforslag/L71/20121_L71_efter_2behandling.pdf
+    sikkerhed: verificeret
+  licens:
+    tekst: ikke undersøgt
+    kilder: []
+    sikkerhed: ukendt
+  opdatering:
+    frekvens: ukendt
+    versionshistorik: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  krydsref_moenstre: []
+  note: 'Efterfølger: sty-geodatastyrelsen. Ældre udgaver af udstykningsloven og matrikelregler nævner KMS. Dataopgaverne blev i 2016 udskilt
+    til SDFE, senere SDFI og fra 2024 Klimadatastyrelsen. (foreslået ministerium ''ukendt'' findes ikke i registry)'
+- id: lov-boligreguleringsloven
+  navn: Lov om midlertidig regulering af boligforholdene (boligreguleringsloven)
+  type: lov
+  ministerium: min-boern-aeldre-og-bolig
+  status: ophævet
+  domaener:
+  - bolig
+  tidligere_navne: []
+  hjemmel:
+    tekst: ikke relevant
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: lovbekendtgørelse
+      bindende: bindende
+      note: senest LBK 929/2019 (historisk)
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    - https://www.retsinformation.dk/eli/lta/2020/818/pdf
+    - https://danskelove.dk/lejeloven/207
+    - https://www.lovguiden.dk/loven/lejeloven/207
+    sikkerhed: verificeret
+  url:
+    vaerdi: https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    sikkerhed: verificeret
+  adgang:
+    identifikator: ELI (fuldt implementeret 2016)
+    formater:
+    - HTML
+    - PDF
+    - XML
+    sprog:
+    - da
+    vaerdier:
+    - ELI
+    - HTML
+    - PDF
+    note: 'Gratis offentlig adgang via retsinformation.dk, det fælles statslige retsinformationssystem drevet af Civilstyrelsen under Justitsministeriet.
+      Indeholder både gældende og historiske dokumenter: de regler der var gældende ved systemets etablering (1985–1989) og alle senere udstedte.
+      Hvert dokument har en ELI-URI på formen https://www.retsinformation.dk/eli/{domæne}/{år}/{nummer}/{format}, fx /eli/lta/2023/1093/pdf. Formatet
+      kan være HTML, PDF eller XML. Desuden findes en alias-URI /eli/accn/{accessionsnummer}, der viderestiller til den kanoniske URI. Love konsolideres
+      officielt i lovbekendtgørelser. Alle dokumenter findes kun på dansk. Portal: https://www.retsinformation.dk'
+    kilder:
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=de
+    - https://eur-lex.europa.eu/eli-register/denmark.html?locale=hu
+    - https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da
+    - https://www.cbs.dk/bibliotek/online-ressourcer/retsinformation
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    sikkerhed: verificeret
+    regel: retsinformation-adgang
+  identifikatorer:
+    eli: https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    lovtidende: LBK nr. 929 af 04/09/2019 (sidste konsolidering; ophævet pr. 01/07/2022)
+    andet: Ophævet ved § 207 i LOV nr. 341 af 22/03/2022 (lejeloven) med virkning fra 01/07/2022. De offentligretlige regler er videreført i lov
+      om boligforhold (LOV nr. 342 af 22/03/2022). Loven blev senest ændret før ophævelsen ved en ændringslov fra 2020 om bopælspligt i nyetablerede
+      boliger. Kun PDF-manifestationen er set, ikke værks-ELI'en.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2019/929/pdf
+    - https://www.lovguiden.dk/loven/lejeloven/207
+    - https://www.retsinformation.dk/eli/lta/2022/342/pdf
+    - https://www.retsinformation.dk/eli/lta/2019/929/xml
+    sikkerhed: verificeret
+    katalog_note: 'Retsinformation markerer LBK nr. 929 af 04/09/2019 som historisk (2022-03-29). Senere ændringer ifølge Retsinformations søgeeksport
+      (2026-11-12): LOV nr 134 af 25/02/2020, LOV nr 817 af 09/06/2020, LOV nr 818 af 09/06/2020, LOV nr 819 af 09/06/2020, LOV nr 2076 af 21/12/2020,
+      LOV nr 2077 af 21/12/2020, LOV nr 341 af 22/03/2022.'
+  licens:
+    tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
+      aktstykker). Teksten kan frit gengives og genbruges. Undtagelse: værker der fremtræder som selvstændige bidrag i aktstykket (fx bilag med
+      tredjepartsværker) kan være ophavsretligt beskyttet. De må gengives i forbindelse med aktstykket, men videre udnyttelse følger de almindelige
+      regler (§ 9, stk. 2).'
+    hjemmel: Lov om ophavsret § 9
+    licens_kode: ingen ophavsret (offentligt aktstykke)
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
+    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
+    - https://www.lovguiden.dk/loven/ophavsretsloven/kapitel-1
+    - https://www.retsinformation.dk/eli/lta/2024/676/pdf
+    - https://kum.dk/ministeriet/love-og-tal/ophavsret
+    - https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8
+    sikkerhed: verificeret
+    regel: ophavsret-9-forskrifter
+  opdatering:
+    frekvens: ophævet
+    versionshistorik: Ophævet 1/7/2022 og afløst af lov om boligforhold
+    kilder:
+    - https://www.lovguiden.dk/praksisoversigt/branche/ejendomsudlejning-bolig/historie
+    - https://lex.dk/Lejeloven
+    sikkerhed: verificeret
+  krydsref_moenstre:
+  - boligreguleringslovens §
+  ingest:
+    vaerdi: 3
+    besvaer: 2
+    begrundelse: Nødvendig for at læse ældre praksis; besvær 2, fordi API/bulk og licens ikke er dokumenteret
+  note: ''
+  katalog_id: lta-2019-929
 edges:
 - type: delegation
   from: min-boern-aeldre-og-bolig
@@ -3344,6 +3692,73 @@ edges:
   sikkerhed: verificeret
   domaener:
   - kommunalt
+- type: domstolsproevelse
+  from: dom-boligretten
+  to: naevn-huslejenaevn
+  beskrivelse: 'Lov om boligforhold § 88, stk. 1 og 2: uden for Københavns Kommune kan huslejenævnets afgørelse af hver af parterne indbringes
+    for boligretten senest 4 uger efter, at underretning om afgørelsen er meddelt parterne; det samme gælder i Københavns Kommune for afgørelser
+    efter lejelovens §§ 153-155, mens øvrige afgørelser dér først går til ankenævnet (§ 89, stk. 1). Boligretten kan undtagelsesvis tillade senere
+    indbringelse, når der søges inden 1 år efter huslejenævnets afgørelse. I sager om opsigelse eller ophævelse efter et betinget lejeforhold
+    eller en advarsel (lejelovens § 154, stk. 1, nr. 1 og 2) kan boligretten foretage en fuldstændig prøvelse af nævnets afgørelse, medmindre
+    sagen tidligere er afgjort af boligretten (§ 88, stk. 5).'
+  gyldig_fra: '2022-07-01'
+  kilder:
+  - https://www.lovguiden.dk/loven/lov-om-boligforhold/88-89
+  - https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnet
+  - https://www.aeldresagen.dk/viden-og-raadgivning/vaerd-at-vide/b/bolig/lejebolig/huslejenaevnet
+  - https://www.lovguiden.dk/praksisoversigt/lejeret/boligret-saerlig-domstol-naevnsindbringelse/historie
+  - https://www.retsinformation.dk/eli/lta/2022/342
+  sikkerhed: verificeret
+  domaener:
+  - bolig
+  - klage-tilsyn-praksis
+  - kommunalt
+- type: ressortansvar
+  from: min-boern-aeldre-og-bolig
+  to: naevn-huslejenaevn
+  beskrivelse: De kommunale huslejenævn følger af boligforholdslovens § 78; sager om privat udlejning hører under Børne-, Ældre- og Boligministeriet
+    (BEK 514/2026 § 11).
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2022/342
+  - https://www.lovguiden.dk/praksisoversigt/branche/ejendomsudlejning-bolig/historie
+  - https://www.lovguiden.dk/loven/lejeloven/207
+  - https://www.lovguiden.dk/loven/lov-om-boligforhold/25
+  - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
+  - https://www.retsinformation.dk/api/pdf/256544
+  sikkerhed: verificeret
+  domaener:
+  - baseline
+  - bolig
+- type: tilsyn
+  from: min-boern-aeldre-og-bolig
+  to: org-almene-boligorganisationer
+  beskrivelse: 'Almenboligloven § 168: ministeren har de samme beføjelser over for de almene boligorganisationer, som kommunalbestyrelsen har
+    efter §§ 165 og 165 a, og kan fremtvinge pligter med daglige bøder. Almene boliger hører siden juni 2026 under Børne-, Ældre- og Boligministeriet
+    (BEK 514/2026).'
+  gyldig_fra: '2026-06-03'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/207
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.lovguiden.dk/loven/almenboligloven/165
+  - https://danskelove.dk/almenboligloven/164
+  - https://ft.dk/samling/20231/almdel/bou/spm/87/svar/2057023/2882886.pdf
+  - https://ft.dk/samling/20231/almdel/bou/spm/74/svar/2047383/2864890.pdf
+  sikkerhed: verificeret
+  domaener:
+  - bolig
+- type: tilsyn
+  from: sty-social-og-boligstyrelsen
+  to: org-almene-boligorganisationer
+  beskrivelse: 'BEK 519/2023 § 2: Social- og Boligstyrelsen udøver ministerens beføjelser efter bl.a. almenboliglovens § 168, dvs. de samme beføjelser
+    over for boligorganisationerne, som kommunalbestyrelsen har efter §§ 165 og 165 a.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2023/519
+  - https://www.retsinformation.dk/eli/lta/2026/207
+  - https://ft.dk/samling/20231/almdel/bou/spm/74/svar/2047383/2864890.pdf
+  sikkerhed: verificeret
+  domaener:
+  - bolig
 huller:
 - emne: Boligrettens hjemmelsparagraf og småsagsgrænsen
   type: uklart
@@ -3401,3 +3816,77 @@ huller:
   - byggeri
   oprindelige_emner:
   - AB 18/ABR 18/ABT 18 (udgiver, status, eventuelt cirkulære om statslig anvendelse)
+- emne: Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.
+  type: andet
+  beskrivelse: Lov om hold af dyr (LBK 62/2024) og EU-retsakterne er ikke oprettet som noder i denne runde (tid og belægsbudget).
+  noder: []
+  kilder: []
+  domaener:
+  - foedevarer
+  oprindelige_emner:
+  - Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.
+- emne: 'Retsinformation: høst-API, bulk og genbrugsvilkår'
+  type: ingen-api
+  beskrivelse: 'Afklaret 2026-11-12: Civilstyrelsens betingelser (retsinformation.dk/static/api.html) giver gratis, ikke-eksklusiv og ubegrænset
+    brugsret og nævner to kanaler: høsteservicen på api.retsinformation.dk og ELI channels (ELI sitemap og Atom-feed). Høsteservicen giver ændrede
+    dokumenter for ét døgn, datoen skal ligge inden for de seneste 10 dage, åbningstiden er 03:00–23:45, og der må kaldes én gang pr. 10 sekunder.
+    Et egentligt bulk-dump findes ikke, men sidens søgeeksport (api/documentsearch/csv) giver metadata for alle dokumenter i en samling pr. årsinterval;
+    alle syv samlinger er hentet på 90 kald (intermediate/corpus/eksport/). Fuld tekst kræver stadig ét kald pr. dokument (<ELI>/xml). Tilbage:
+    tidspunktskonsolidering (teksten, som den gjaldt på en given dato) er ikke fundet, Atom-feedets adresse er ikke set, og der er ingen dokumenteret
+    API for at.dk/regler.at.dk. En delvis hentning (eksport.py hent SAMLING ÅR [TIL], 2026-11-23 for Lovtidende A 2013, 2023, 2025 og 2026) ajourfører
+    kun de hentede års dokumenter: har en lov ingen tidslinje, kan en ældre version fra et år uden for hentningen stå som gældende ved siden af
+    den nyere, indtil dens år hentes igen. Det er ikke rettet.'
+  noder:
+  - kilde-retsinformation
+  kilder:
+  - https://www.retsinformation.dk/api/pdf/256544
+  - https://www.retsinformation.dk/api/pdf/241435
+  - https://www.retsinformation.dk/eli/ft/202412L00116/dan/xml
+  - https://www.retsinformation.dk/api/pdf/252542
+  - https://www.retsinformation.dk/eli/ft/20252XX00039
+  - https://www.retsinformation.dk/eli/accn/B20260064005
+  - https://www.retsinformation.dk/offentlig/vejledning/Retsinformation%20REST%20API%20vejledning%20v1.pdf
+  - https://lovguiden.dk/det-offentlige/civilstyrelsen/2022-07-04-retsinformation-nedlaegger-webservice-baseret-paa-soap-api
+  - https://sprogressource.digst.govcloud.dk/dataset/retsinformation
+  - https://www.retsinformation.dk/static/api.html
+  - https://api.retsinformation.dk/swagger/v1/swagger.json
+  domaener:
+  - natur-vand-kyst
+  - byggeri
+  - plan
+  - arbejdsmiljoe
+  - datakilder-standarder
+  oprindelige_emner:
+  - Retsinformations data-API og bulk
+  - Retsinformations høstnings-API og licens
+  - Retsinformation – licens og maskinel adgang
+  - 'Retsinformation og at.dk: API'
+  - 'Retsinformation: API-dokumentation, ratebegrænsning og genbrugsvilkår'
+  - 'Retsinformations høst-API: vilkår og aktualitet'
+  - Retsinformations og Lovtidendes genbrugsvilkår og forside-URL'er
+  - 'Retsinformations høst-API: ændringsvindue og bulk'
+- emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
+  type: betalingsmur
+  beskrivelse: 'Standardtekster sælges af Dansk Standard/CEN og er ophavsretligt beskyttede (ophavsretslovens § 9, stk. 2); kun referencer (EUT)
+    og metadata er åbne. Berører bl.a. DS 418, DS 432, DS 439, DS 469, DS/HD 60364, DS/EN 50110, DS/EN 1717, DS/EN 13501, Eurocodes med nationale
+    annekser (bl.a. brandparter) og harmoniserede standarder; BUILD-anvisning 213 kræver Pro-abonnement på anvisninger.dk. Dansk Standard kræver
+    som udgangspunkt en licensaftale, før standarder bruges med AI (runde 11, 2026-12-23). Ikke fundet: om DS eller ministerier giver gratis læseadgang
+    til standarder henvist i BR18 eller elinstallationsreglerne, om de nationale annekser er gratis, og om EU-Domstolens dom C-588/21 P (5/3/2024)
+    om adgang til harmoniserede standarder har ændret dansk praksis. Kun metadata (nummer, titel, version, nationalt anneks) registreres.'
+  noder:
+  - std-ds-439
+  kilder: []
+  domaener:
+  - energi
+  - byggeri
+  - brand
+  - el-gas-vvs
+  - eu
+  - datakilder-standarder
+  oprindelige_emner:
+  - Standarder og branchevejledninger
+  - Eurocodes, nationale annekser og DS/EN-standarder
+  - 'Standarder: DS/EN 13501 og Eurocodes (brandparter)'
+  - DS-standarder
+  - Harmoniserede standarder og Eurocodes bag betalingsmur
+  - 'Dansk Standard: betalingsmur og adgang til standarder, der henvises til i lovgivning'

@@ -3,10 +3,24 @@ site_name = "Legoleze: gældende dansk ret"
 site_description = "Uofficiel oversigt over gældende dansk ret og de myndigheder, der står bag"
 site_url = "https://example.org/"
 copyright = "Uofficiel gengivelse. Retsinformation er den autoritative kilde."
-extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css", "stylesheets/lovtekst.css"]
 nav = [
     { Forside = "index.md" },
-    { "Om data" = "om/index.md" },
+    { Emner = "emner/index.md" },
+    { Regler = "regler/index.md" },
+    { Vejledning = "vejledning/index.md" },
+    { "Praksis og forarbejder" = [
+        { Praksis = "praksis/index.md" },
+        { Forarbejder = "forarbejder/index.md" },
+    ] },
+    { Myndigheder = "myndigheder/index.md" },
+    { EU = "eu/index.md" },
+    { "Om data" = [
+        "om/index.md",
+        { Huller = "om/huller.md" },
+        { Regeringen = "om/regeringen.md" },
+        { Kilder = "kilder/index.md" },
+    ] },
 ]
 
 [project.validation]

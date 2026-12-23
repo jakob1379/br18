@@ -3,11 +3,9 @@ from __future__ import annotations
 import re
 import unittest
 from collections import Counter
-from collections.abc import Callable
 from pathlib import Path
 
 import yaml
-
 from byg import (
     FIXTURE,
     artikel,
@@ -18,6 +16,7 @@ from byg import (
     element,
     ny_mappe,
     ret_dokument,
+    ret_register,
     side,
     soegeindeks,
     tekst,
@@ -30,13 +29,6 @@ LEJELOVEN = "lta-2022-341"
 
 def dansk_dato(iso: str) -> str:
     return "-".join(reversed(iso.split("-")))
-
-
-def ret_register(data: Path, ret: Callable[[dict], object]) -> None:
-    fil = data / "dk-regulering/registry.yaml"
-    register = yaml.safe_load(fil.read_text(encoding="utf-8"))
-    ret(register)
-    fil.write_text(yaml.safe_dump(register, allow_unicode=True, sort_keys=False), encoding="utf-8")
 
 
 def filer(rod: Path) -> dict[str, bytes]:
@@ -62,7 +54,7 @@ class BygTest(unittest.TestCase):
         self.assertIn(lov["identifikatorer"]["lovtidende"], synlig)
         self.assertIn(dansk_dato(lov["datoer"]["udstedt"]), synlig)
         self.assertIn(f"Gældende pr. {dansk_dato(lov['status']['pr'])}", synlig)
-        self.assertRegex(html, rf'{ministerium} \(<a href="[^"]*om/#{lov["ministerium"]["sikkerhed"]}">')
+        self.assertRegex(html, rf'{ministerium}</a> \(<a href="[^"]*om/#{lov["ministerium"]["sikkerhed"]}">')
         self.assertIn(f'href="{lov["kilder"][0].removesuffix("/xml")}"', html)
 
     def test_hver_side_har_eget_dokument_kilde_og_forbehold(self) -> None:
@@ -126,10 +118,23 @@ class BygTest(unittest.TestCase):
                 self.assertIn(f"Ændret af {forventet}", tekst(advarsel))
 
     def test_ingen_raa_vaerdier_paa_siderne(self) -> None:
-        raa = re.compile(r"haiku|opus|praefiks|retsinformation-eksport|\bmin-[a-z]|\\n|\(\s*\*|&quot;|&amp;|None|\{ ", re.I)
+        raa = re.compile(r"haiku|opus|praefiks|retsinformation-eksport|\bmin-[a-z]|\\n|\(\s*\*|&quot;|&amp;|None|\{ ", re.IGNORECASE)
         for id in self.dokumentsider():
             with self.subTest(id):
                 self.assertIsNone(raa.search(tekst(artikel(bygget(), f"dok/{id}"))))
+
+    def test_huller_om_loven_vises_med_kilder_og_navne_i_stedet_for_id(self) -> None:
+        node = next(n for n in self.register["nodes"] if n.get("katalog_id") == LEJELOVEN and n["status"] == "aktiv")
+        huller = [h for h in self.register["huller"] if node["id"] in h.get("noder", [])]
+        self.assertTrue(huller)
+        html = artikel(bygget(), f"dok/{LEJELOVEN}")
+        for hul in huller:
+            self.assertIn(hul["emne"], tekst(html))
+            for kilde in hul["kilder"]:
+                self.assertIn(f'href="{kilde.removesuffix("/xml")}"', html)
+            for id in (n for n in hul["noder"] if n in hul["beskrivelse"] and n != node["id"]):
+                self.assertIn(self.navne[id], tekst(html))
+                self.assertNotIn(id, tekst(html))
 
     def test_to_koersler_giver_samme_sider(self) -> None:
         ud = ny_mappe()
