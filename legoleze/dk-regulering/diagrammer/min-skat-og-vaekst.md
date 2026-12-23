@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 70 · kanter: 137
+Noder: 73 · kanter: 152
 
 ```mermaid
 flowchart LR
@@ -22,12 +22,15 @@ flowchart LR
     eu_dir_2022_2555["Europa-Parlamentets og Rådets direktiv (EU) 2022/2555 (NIS 2-direktivet)"]:::eu
     eu_reg_2013_575["Forordning (EU) nr. 575/2013 om tilsynsmæssige krav til kreditinstitutter og investeringsselskaber (CRR)"]:::eu
     sty_administrations_og_servicestyrelsen["Administrations- og Servicestyrelsen"]:::instans
+    org_arbejdsmarkedets_erhvervssikring["Arbejdsmarkedets Erhvervssikring (AES)"]:::instans
+    org_atp["Arbejdsmarkedets Tillægspension (ATP)"]:::instans
+    sty_danmarks_faengsler["Danmarks Fængsler (Styrelsen for Danmarks Fængsler)"]:::instans
+    org_danmarks_nationalbank["Danmarks Nationalbank"]:::instans
     raad_det_systemiske_risikoraad["Det Systemiske Risikoråd"]:::instans
     org_finansiel_stabilitet["Finansiel Stabilitet"]:::instans
     sty_finanstilsynet["Finanstilsynet"]:::instans
     fond_garantifonden_for_skadesforsikringsselskaber["Garantifonden for skadesforsikringsselskaber"]:::instans
     sty_gaeldsstyrelsen["Gældsstyrelsen"]:::instans
-    kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     fond_ld_fonde["Lønmodtagernes Dyrtidsfond (LD Fonde)"]:::instans
     sty_motorstyrelsen["Motorstyrelsen"]:::instans
     sty_skatteankestyrelsen["Skatteankestyrelsen"]:::instans
@@ -46,9 +49,9 @@ flowchart LR
     kilde_juridisk_vejledning["Den juridiske vejledning (info.skat.dk)"]:::kilde
     kilde_finanstilsynet_lovsamling["Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger)"]:::kilde
     kilde_finanstilsynet_tilsynsreaktioner["Finanstilsynets inspektionsredegørelser og tilsynsreaktioner"]:::kilde
-    org_kombit["KOMBIT"]:::kilde
     kilde_skm_databasen["SKM-databasen: afgørelser, domme, styresignaler og SKM-meddelelser (info.skat.dk)"]:::kilde
     kilde_spillemyndigheden_afgoerelser["Spillemyndighedens afgørelser og domme (spillemyndigheden.dk)"]:::kilde
+    kilde_spillemyndigheden_juridisk_vejledning["Spillemyndighedens juridiske vejledning om spil (info.skat.dk)"]:::kilde
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     naevn_erhvervsankenaevnet["Erhvervsankenævnet"]:::klage
     ombud_forbrugerombudsmanden["Forbrugerombudsmanden"]:::klage
@@ -61,8 +64,6 @@ flowchart LR
     bek_terrorforsikringsraadet["Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader (BEK nr. 942 af 2019)"]:::retsakt
     bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
     bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)"]:::retsakt
-    bek_bbr_ajourfoering["Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) (BEK nr. 1010 af 24/10/2012)"]:::retsakt
-    bek_bbr_finansiering_kombit["Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)"]:::retsakt
     bek_landsskatteretten_forretningsorden["Bekendtgørelse om forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021)"]:::retsakt
     bek_finanstilsynets_bestyrelse_forretningsorden["Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet (BEK nr. 877 af 2025)"]:::retsakt
     bek_motorankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for motorankenævn (BEK nr. 1043 af 22/06/2022)"]:::retsakt
@@ -70,23 +71,22 @@ flowchart LR
     bek_vurderingsankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for vurderingsankenævn (BEK nr. 2289 af 03/12/2021)"]:::retsakt
     bek_spillemyndigheden["Bekendtgørelse om spillemyndigheden (BEK nr. 1121 af 01/12/2011)"]:::retsakt
     bek_skatteforvaltningens_opgaver["Bekendtgørelse om varetagelsen af told- og skatteforvaltningens opgaver (BEK nr. 804 af 20/06/2018)"]:::retsakt
+    lov_danmarks_nationalbank["Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936)"]:::retsakt
     lov_it_tilsynsloven["Lov om Tilsynet med told- og skatteforvaltningens it-område"]:::retsakt
     lov_lov_om_betalinger["Lov om betalinger"]:::retsakt
-    lov_bbr_loven["Lov om bygnings- og boligregistrering (BBR-loven)"]:::retsakt
     lov_garantifond_for_skadesforsikringsselskaber["Lov om en garantifond for skadesforsikringsselskaber"]:::retsakt
     lov_indskyder_og_investorgarantiordning["Lov om en indskyder- og investorgarantiordning"]:::retsakt
     lov_terrorforsikringsordningen["Lov om en terrorforsikringsordning på skadesforsikringsområdet"]:::retsakt
     lov_finansiel_virksomhed["Lov om finansiel virksomhed (FIL)"]:::retsakt
     lov_hvidvaskloven["Lov om forebyggende foranstaltninger mod hvidvask og finansiering af terrorisme (hvidvaskloven)"]:::retsakt
     lov_forsikringsvirksomhed["Lov om forsikringsvirksomhed i tværgående pensionskasser, livsforsikringsselskaber og skadesforsikringsselskaber m.v. (lov om forsikringsvirksomhed)"]:::retsakt
+    lov_inddrivelsesloven["Lov om inddrivelse af gæld til det offentlige (gældsinddrivelsesloven)"]:::retsakt
     lov_kapitalmarkedsloven["Lov om kapitalmarkeder (kapitalmarkedsloven)"]:::retsakt
     lov_restrukturering_og_afvikling["Lov om restrukturering og afvikling af visse finansielle virksomheder"]:::retsakt
     lov_vejafgift["Lov om vejafgift"]:::retsakt
     lov_skatteforvaltningsloven["Skatteforvaltningsloven"]:::retsakt
     lov_spilleloven["Spilleloven (lov om spil)"]:::retsakt
-    lov_bbr_loven -->|hjemmel_for| bek_bbr_ajourfoering
-    lov_bbr_loven -->|hjemmel_for| kommune_alle
-    min_skat_og_vaekst -->|ressortansvar| lov_bbr_loven
+    lov_toldloven["Toldloven"]:::retsakt
     min_skat_og_vaekst -->|ressortansvar| sty_vurderingsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| sty_skatteforvaltningen
     min_skat_og_vaekst -->|ressortansvar| sty_skattestyrelsen
@@ -200,10 +200,8 @@ flowchart LR
     naevn_motorankenaevn -->|klageinstans| sty_skatteforvaltningen
     naevn_landsskatteretten -->|klageinstans| sty_skattestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_finanstilsynet
-    naevn_landsskatteretten -.->|klageinstans| sty_gaeldsstyrelsen
-    min_skat_og_vaekst -->|ressortansvar| bek_bbr_finansiering_kombit
-    lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
-    bek_bbr_finansiering_kombit -.->|hjemmel_for| org_kombit
+    naevn_landsskatteretten -->|klageinstans| sty_gaeldsstyrelsen
+    lov_danmarks_nationalbank -->|hjemmel_for| org_danmarks_nationalbank
     sty_skatteankestyrelsen -->|klageinstans| sty_gaeldsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| lov_vejafgift
     lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
@@ -221,6 +219,26 @@ flowchart LR
     lov_garantifond_for_skadesforsikringsselskaber -->|hjemmel_for| fond_garantifonden_for_skadesforsikringsselskaber
     org_ankenaevnet_for_forsikring -->|klageinstans| fond_garantifonden_for_skadesforsikringsselskaber
     lov_vejafgift -->|hjemmel_for| bek_vd_opgaver
+    sty_finanstilsynet -->|tilsyn| org_atp
+    sty_finanstilsynet -->|tilsyn| org_arbejdsmarkedets_erhvervssikring
+    min_skat_og_vaekst -->|tilsyn| org_danmarks_nationalbank
+    min_skat_og_vaekst -->|ressortansvar| lov_danmarks_nationalbank
+    dom_domstolene -->|domstolsproevelse| lov_finansiel_virksomhed
+    dom_domstolene -->|domstolsproevelse| lov_forsikringsvirksomhed
+    dom_domstolene -->|domstolsproevelse| lov_kapitalmarkedsloven
+    dom_domstolene -->|domstolsproevelse| lov_hvidvaskloven
+    dom_domstolene -->|domstolsproevelse| lov_lov_om_betalinger
+    min_skat_og_vaekst -->|ressortansvar| lov_toldloven
+    min_skat_og_vaekst -->|ressortansvar| lov_inddrivelsesloven
+    lov_inddrivelsesloven -->|hjemmel_for| sty_gaeldsstyrelsen
+    lov_toldloven -->|hjemmel_for| sty_skatteforvaltningen
+    naevn_landsskatteretten -.->|klageinstans| sty_toldstyrelsen
+    sty_skatteankestyrelsen -.->|klageinstans| sty_toldstyrelsen
+    sty_spillemyndigheden -->|udsteder| kilde_spillemyndigheden_juridisk_vejledning
+    kilde_juridisk_vejledning -->|henviser_til| kilde_spillemyndigheden_juridisk_vejledning
+    kilde_spillemyndigheden_juridisk_vejledning -.->|henviser_til| lov_spilleloven
+    sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
+    lov_inddrivelsesloven -->|hjemmel_for| bek_skatteankestyrelsen
 ```
 
 [← Overblik](oversigt.md)

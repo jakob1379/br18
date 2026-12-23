@@ -1,0 +1,289 @@
+[
+ {
+  "id": "lov-offerfonden",
+  "handling": "peger-paa-eksisterende",
+  "af": "lov-offerfonden",
+  "batch": "familie-person",
+  "grund": "runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+ },
+ {
+  "id": "raad-offerfonden",
+  "handling": "peger-paa-eksisterende",
+  "af": "raad-offerfonden",
+  "batch": "familie-person",
+  "grund": "runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+ },
+ {
+  "id": "sty-medarbejder-og-kompetencestyrelsen",
+  "handling": "peger-paa-eksisterende",
+  "af": "sty-medarbejder-og-kompetencestyrelsen",
+  "batch": "arbejdsmarked-1",
+  "grund": "runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+ },
+ {
+  "id": "org-dr",
+  "handling": "peger-paa-eksisterende",
+  "af": "org-dr",
+  "batch": "kultur-medier",
+  "grund": "runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+ },
+ {
+  "id": "org-nationalmuseet",
+  "handling": "peger-paa-eksisterende",
+  "af": "org-nationalmuseet",
+  "batch": "kirke",
+  "grund": "runde 12 har oprettet noden; kanterne står som belæg for den eksisterende node"
+ },
+ {
+  "id": "kilde-medst-domme-og-kendelser",
+  "handling": "peger-paa-eksisterende",
+  "af": "kilde-medst-domme-og-kendelser",
+  "batch": "arbejdsmarked-1",
+  "grund": "runde 12 har oprettet noden; feltet identifikatorer, som registry'et har som ukendt, leveres som rettelse"
+ },
+ {
+  "id": "raad-socialt-udsatte",
+  "handling": "peger-paa-eksisterende",
+  "af": "raad-socialt-udsatte",
+  "batch": "social",
+  "grund": "runde 12 har oprettet noden; feltet identifikatorer, som registry'et har som ukendt, leveres som rettelse"
+ },
+ {
+  "id": "lov-cer",
+  "handling": "peger-paa-eksisterende",
+  "af": "lov-cer-loven",
+  "batch": "brand-3",
+  "grund": "registry'et har loven under id'et lov-cer-loven (LOV 433/2025)"
+ },
+ {
+  "id": "org-evida",
+  "handling": "beholdt-fra",
+  "af": "org-evida",
+  "batch": "energi-3",
+  "grund": "samme node leveres i el-gas-vvs-2; dens hjemmel bygger på en bestemmelse, der giver Evida opgaven"
+ },
+ {
+  "id": "kant min-finans|ressortansvar|org-evida",
+  "handling": "droppet",
+  "af": "min-finans|ressortansvar|org-evida",
+  "batch": "energi-3",
+  "grund": "samme kant leveres i el-gas-vvs-2"
+ },
+ {
+  "id": "kant tilsyn-forsyningstilsynet|tilsyn|org-evida",
+  "handling": "droppet",
+  "af": "tilsyn-forsyningstilsynet|tilsyn|org-evida",
+  "batch": "energi-3",
+  "grund": "samme kant leveres i el-gas-vvs-2"
+ },
+ {
+  "id": "kant sty-energistyrelsen|tilsyn|org-evida",
+  "handling": "droppet",
+  "af": "sty-energistyrelsen|tilsyn|org-evida",
+  "batch": "energi-3",
+  "grund": "samme kant leveres i el-gas-vvs-2"
+ },
+ {
+  "id": "kant sty-erhvervsstyrelsen|klageinstans|org-evida",
+  "handling": "droppet",
+  "af": "sty-erhvervsstyrelsen|klageinstans|org-evida",
+  "batch": "energi-3",
+  "grund": "samme kant leveres i el-gas-vvs-2"
+ },
+ {
+  "id": "lov-fjernkoelingsloven",
+  "handling": "beholdt-fra",
+  "af": "lov-fjernkoelingsloven",
+  "batch": "kommunalt",
+  "grund": "samme node leveres i energi-2; den har også dokumenttyper; krydsref_moenstre er ført over"
+ },
+ {
+  "id": "kant min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+  "handling": "droppet",
+  "af": "min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i energi-2"
+ },
+ {
+  "id": "kant lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+  "handling": "droppet",
+  "af": "lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i energi-2"
+ },
+ {
+  "id": "bek-koelebekendtgoerelsen",
+  "handling": "beholdt-fra",
+  "af": "bek-fjernkoelingsprojekter",
+  "batch": "kommunalt",
+  "grund": "samme node leveres i energi-2; BEK 1090/2025 under id'et bek-fjernkoelingsprojekter"
+ },
+ {
+  "id": "kant lov-fjernkoelingsloven|hjemmel_for|bek-fjernkoelingsprojekter",
+  "handling": "droppet",
+  "af": "lov-fjernkoelingsloven|hjemmel_for|bek-fjernkoelingsprojekter",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i energi-2"
+ },
+ {
+  "id": "kant bek-fjernkoelingsprojekter|implementerer_EU|eu-dir-2023-1791",
+  "handling": "droppet",
+  "af": "bek-fjernkoelingsprojekter|implementerer_EU|eu-dir-2023-1791",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i energi-2"
+ },
+ {
+  "id": "kant sty-energistyrelsen|udsteder|bek-fjernkoelingsprojekter",
+  "handling": "droppet",
+  "af": "sty-energistyrelsen|udsteder|bek-fjernkoelingsprojekter",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i energi-2"
+ },
+ {
+  "id": "org-parkeringsklagenaevnet",
+  "handling": "beholdt-fra",
+  "af": "org-parkeringsklagenaevnet",
+  "batch": "transport",
+  "grund": "samme node leveres i forbruger-konkurrence; dens dokumenttyper er bedst belagt"
+ },
+ {
+  "id": "kant lov-faerdselsloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "handling": "droppet",
+  "af": "lov-faerdselsloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "batch": "transport",
+  "grund": "samme kant leveres i forbruger-konkurrence"
+ },
+ {
+  "id": "kant lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "handling": "droppet",
+  "af": "lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "batch": "transport",
+  "grund": "samme kant leveres i forbruger-konkurrence"
+ },
+ {
+  "id": "bek-tovbaneanlaeg",
+  "handling": "beholdt-fra",
+  "af": "bek-tovbaner",
+  "batch": "arbejdsmiljoe-2",
+  "grund": "samme node leveres i el-gas-vvs-2; BEK 2517/2021 under id'et bek-tovbaner"
+ },
+ {
+  "id": "kant lov-produktloven|hjemmel_for|bek-tovbaner",
+  "handling": "droppet",
+  "af": "lov-produktloven|hjemmel_for|bek-tovbaner",
+  "batch": "arbejdsmiljoe-2",
+  "grund": "samme kant leveres i el-gas-vvs-2"
+ },
+ {
+  "id": "kant sty-beredskabsstyrelsen|tilsyn|bek-risiko",
+  "handling": "droppet",
+  "af": "sty-beredskabsstyrelsen|tilsyn|bek-risiko",
+  "batch": "brand-3",
+  "grund": "samme kant leveres i brand-2"
+ },
+ {
+  "id": "kant bek-risiko|hjemmel_for|kommune-alle",
+  "handling": "droppet",
+  "af": "bek-risiko|hjemmel_for|kommune-alle",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i brand-2"
+ },
+ {
+  "id": "kant min-justits|ressortansvar|raad-det-veterinaere-sundhedsraad",
+  "handling": "droppet",
+  "af": "min-justits|ressortansvar|raad-det-veterinaere-sundhedsraad",
+  "batch": "foedevarer-1",
+  "grund": "samme kant leveres i foedevarer-2"
+ },
+ {
+  "id": "kant bek-risiko|hjemmel_for|sty-politikredsene",
+  "handling": "droppet",
+  "af": "bek-risiko|hjemmel_for|sty-politikredsene",
+  "batch": "brand-3",
+  "grund": "samme kant leveres i brand-2"
+ },
+ {
+  "id": "kant bek-risiko|henviser_til|lov-beredskabsloven",
+  "handling": "droppet",
+  "af": "bek-risiko|henviser_til|lov-beredskabsloven",
+  "batch": "kommunalt",
+  "grund": "samme kant leveres i brand-2"
+ },
+ {
+  "id": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "handling": "droppet",
+  "af": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "batch": "energi-2",
+  "grund": "samme kant leveres i datakilder-standarder-3"
+ },
+ {
+  "id": "kant min-erhverv|ressortansvar|lov-mfkn-loven",
+  "handling": "droppet",
+  "af": "min-erhverv|ressortansvar|lov-mfkn-loven",
+  "batch": "natur-vand-kyst-1",
+  "grund": "samme kant leveres i miljoe-1"
+ },
+ {
+  "id": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven",
+  "handling": "droppet",
+  "af": "min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven",
+  "batch": "natur-vand-kyst-2",
+  "grund": "samme kant leveres i miljoe-1"
+ },
+ {
+  "id": "kant min-miljoe|delegation|sty-kystdirektoratet",
+  "handling": "droppet",
+  "af": "min-miljoe|delegation|sty-kystdirektoratet",
+  "batch": "natur-vand-kyst-1",
+  "grund": "samme kant leveres i miljoe-3"
+ },
+ {
+  "id": "kant min-klima-energi-og-forsyning|ressortansvar|lov-bbr-loven",
+  "handling": "droppet",
+  "af": "min-klima-energi-og-forsyning|ressortansvar|lov-bbr-loven",
+  "batch": "plan-3",
+  "grund": "samme kant leveres i plan-2"
+ },
+ {
+  "id": "rettelse naevn-tilstandsrapporter.dokumenttyper",
+  "handling": "droppet",
+  "af": "rettelse naevn-tilstandsrapporter.dokumenttyper",
+  "batch": "bolig-3",
+  "grund": "samme felt rettes i bolig-2, hvis tekst siger, at loven træder i kraft 1/1/2027"
+ },
+ {
+  "id": "rettelse lov-visse-produkter.hjemmel",
+  "handling": "droppet",
+  "af": "rettelse lov-visse-produkter.hjemmel",
+  "batch": "arbejdsmiljoe-1",
+  "grund": "samme felt rettes i el-gas-vvs-2 med dommen baerer"
+ },
+ {
+  "id": "rettelse kilde-ministerialtidende.url",
+  "handling": "droppet",
+  "af": "rettelse kilde-ministerialtidende.url",
+  "batch": "datakilder-standarder-2",
+  "grund": "samme felt rettes i datakilder-standarder-1"
+ },
+ {
+  "id": "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]",
+  "handling": "droppet",
+  "af": "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]",
+  "batch": "social",
+  "grund": "samme tidligere navn leveres i klage-tilsyn-praksis-1"
+ },
+ {
+  "id": "rettelse kilde-ast-principmeddelelser.adgang",
+  "handling": "droppet",
+  "af": "rettelse kilde-ast-principmeddelelser.adgang",
+  "batch": "klage-tilsyn-praksis-1",
+  "grund": "samme felt rettes i social"
+ },
+ {
+  "id": "rettelse kilde-ean-afgoerelser.adgang",
+  "handling": "droppet",
+  "af": "rettelse kilde-ean-afgoerelser.adgang",
+  "batch": "finansiel-1",
+  "grund": "samme felt rettes i miljoe-1; sætningen om årsberetningen for 2024 og dens belæg er ført over dertil"
+ }
+]

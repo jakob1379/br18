@@ -113,12 +113,14 @@ flowchart LR
     tilsyn_datatilsynet["Datatilsynet"]:::instans
     org_geus["De Nationale Geologiske Undersøgelser for Danmark og Grønland (GEUS)"]:::instans
     naevn_videnskabsetiske_medicinske_komiteer["De Videnskabsetiske Medicinske Komitéer"]:::klage
+    org_regionale_tv2_virksomheder["De regionale TV 2-virksomheder"]:::instans
     raad_regionale_beskaeftigelsesraad["De regionale beskæftigelsesråd"]:::instans
     raad_de_oekonomiske_raad["De Økonomiske Råd (Det Økonomiske Råd og Det Miljøøkonomiske Råd)"]:::instans
     fond_den_danske_klimaskovfond["Den Danske Klimaskovfond"]:::instans
     sty_den_maritime_havarikommission["Den Maritime Havarikommission"]:::instans
     fond_den_sociale_investeringsfond["Den Sociale Investeringsfond"]:::instans
     sty_politiklagemyndigheden["Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden)"]:::instans
+    org_dukh["Den Uvildige Konsulentordning på Handicapområdet (DUKH)"]:::kilde
     raad_unesco_nationalkommissionen["Den danske UNESCO-nationalkommission"]:::instans
     raad_det_centrale_handicapraad["Det Centrale Handicapråd"]:::instans
     org_det_danske_filminstitut["Det Danske Filminstitut"]:::instans
@@ -168,6 +170,7 @@ flowchart LR
     naevn_erstatningsnaevnet["Erstatningsnævnet"]:::klage
     sty_etablissement_og_terraenkommandoen["Etablissement- og Terrænkommandoen"]:::instans
     naevn_europa_naevnet["Europa-Nævnet (Nævnet for Fremme af Debat og Oplysning om Europa)"]:::klage
+    org_evida["Evida"]:::instans
     sty_familieretshuset["Familieretshuset"]:::instans
     org_finansiel_stabilitet["Finansiel Stabilitet"]:::instans
     sty_finanstilsynet["Finanstilsynet"]:::instans
@@ -204,6 +207,7 @@ flowchart LR
     org_institut_for_menneskerettigheder["Institut for Menneskerettigheder – Danmarks Nationale Menneskerettighedsinstitution"]:::instans
     naevn_jernbanenaevnet["Jernbanenævnet"]:::klage
     naevn_jordfordelingskommissionerne["Jordfordelingskommissionerne"]:::klage
+    naevn_jordkoebsnaevn["Jordkøbsnævnene"]:::klage
     naevn_kursusudvalget_advokatuddannelsen["Justitsministeriets Kursusudvalg for advokatuddannelsen"]:::klage
     raad_kemikalieforum["Kemikalieforum"]:::instans
     raad_kirkegaardsbestyrelser["Kirkegårdsbestyrelser"]:::instans
@@ -270,6 +274,7 @@ flowchart LR
     sty_plan_og_landdistriktsstyrelsen["Plan- og Landdistriktsstyrelsen"]:::instans
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
     sty_planstyrelsen["Planstyrelsen (nedlagt)"]:::nedlagt
+    naevn_plantenyhedsnaevnet["Plantenyhedsnævnet"]:::klage
     sty_politiets_efterretningstjeneste["Politiets Efterretningstjeneste (PET)"]:::instans
     raad_politiklageraadet["Politiklagerådet"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
@@ -309,6 +314,7 @@ flowchart LR
     org_soroe_akademis_skole["Sorø Akademis Skole"]:::instans
     sty_spillemyndigheden["Spillemyndigheden"]:::instans
     sty_statens_administration["Statens Administration"]:::instans
+    sty_statens_brandinspektion["Statens Brandinspektion (nedlagt)"]:::nedlagt
     sty_statens_it["Statens It"]:::instans
     raad_statens_it_raad["Statens It-råd"]:::instans
     fond_statens_kunstfond["Statens Kunstfond"]:::instans
@@ -336,6 +342,7 @@ flowchart LR
     naevn_sundhedsvaesenets_disciplinaernaevn["Sundhedsvæsenets Disciplinærnævn"]:::klage
     naevn_sydslesvigudvalget["Sydslesvigudvalget"]:::klage
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
+    org_tv2_danmark["TV 2/DANMARK A/S"]:::instans
     naevn_taksationskommissionen["Taksationskommissionen (naturbeskyttelsesloven)"]:::klage
     naevn_taksationsmyndighederne["Taksationskommissionerne og overtaksationskommissionerne (efter vejloven)"]:::klage
     naevn_ve_taksationsmyndigheden["Taksationsmyndigheden (VE-lovens værditabs- og salgsoptionsordning)"]:::klage
@@ -392,12 +399,12 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| sty_faerdselsstyrelsen
     min_by_land_og_transport -->|ressortansvar| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|ressortansvar| sty_vejdirektoratet
-    min_erhverv -.->|ressortansvar| naevn_energiklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_energiklagenaevnet
     min_erhverv -.->|ressortansvar| naevn_erhvervsankenaevnet
     min_erhverv -->|ressortansvar| naevn_klagenaevnet_for_udbud
     min_erhverv -.->|ressortansvar| naevn_konkurrenceankenaevnet
-    min_erhverv -.->|ressortansvar| naevn_miljoe_og_foedevareklagenaevnet
-    min_erhverv -.->|ressortansvar| naevn_planklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_miljoe_og_foedevareklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_planklagenaevnet
     min_erhverv -->|ressortansvar| raad_el_og_gasteknisk_sikkerhed
     min_erhverv -->|ressortansvar| sty_erhvervsstyrelsen
     min_erhverv -->|ressortansvar| sty_konkurrence_og_forbrugerstyrelsen
@@ -409,7 +416,7 @@ flowchart LR
     min_justits -->|ressortansvar| sty_civilstyrelsen
     min_justits -->|ressortansvar| sty_domstolsstyrelsen
     min_justits -->|ressortansvar| sty_rigsadvokaten
-    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_landinspektoernaevnet
+    min_klima_energi_og_forsyning -->|ressortansvar| naevn_landinspektoernaevnet
     min_klima_energi_og_forsyning -->|ressortansvar| org_energinet
     min_klima_energi_og_forsyning -->|ressortansvar| raad_klimaraadet
     min_klima_energi_og_forsyning -->|ressortansvar| sty_energistyrelsen
@@ -459,7 +466,7 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientsikkerhed
     min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientklager
     min_sundhed_og_kirke -->|ressortansvar| sty_laegemiddelstyrelsen
-    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsdatastyrelsen
+    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsdatastyrelsen
     min_sundhed_og_kirke -->|ressortansvar| sty_statens_serum_institut
     min_sundhed_og_kirke -->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
     min_sundhed_og_kirke -->|ressortansvar| naevn_ankenaevnet_for_patienterstatningen
@@ -498,7 +505,7 @@ flowchart LR
     min_erhverv -->|ressortansvar| naevn_ankenaevnet_for_soefartsforhold
     min_erhverv -->|ressortansvar| raad_skibstilsynsraadet
     min_erhverv -->|ressortansvar| sty_den_maritime_havarikommission
-    min_justits -.->|ressortansvar| tilsyn_datatilsynet
+    min_justits -->|ressortansvar| tilsyn_datatilsynet
     min_justits -->|ressortansvar| raad_dataraadet
     min_justits -->|ressortansvar| sty_rigspolitiet
     min_justits -->|ressortansvar| sty_politikredsene
@@ -508,7 +515,6 @@ flowchart LR
     min_justits -->|ressortansvar| naevn_erstatningsnaevnet
     min_justits -->|ressortansvar| naevn_ungdomskriminalitetsnaevnet
     min_erhverv -.->|ressortansvar| naevn_tvistighedsnaevnet
-    min_social -->|ressortansvar| naevn_ligebehandlingsnaevnet
     min_erhverv -->|ressortansvar| ombud_forbrugerombudsmanden
     min_erhverv -.->|ressortansvar| naevn_forbrugerklagenaevnet
     min_erhverv -->|ressortansvar| sty_patent_og_varemaerkestyrelsen
@@ -525,11 +531,11 @@ flowchart LR
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_digitaliseringsstyrelsen
     min_erhverv -.->|ressortansvar| naevn_teleklagenaevnet
     min_justits -->|ressortansvar| naevn_indsamlingsnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| raad_menighedsraadene
+    min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
     min_sundhed_og_kirke -.->|ressortansvar| raad_kirkegaardsbestyrelser
-    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_biskopperne
-    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_stiftsoevrighederne
-    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_provstiudvalgene
+    min_sundhed_og_kirke -->|ressortansvar| tilsyn_biskopperne
+    min_sundhed_og_kirke -->|ressortansvar| tilsyn_stiftsoevrighederne
+    min_sundhed_og_kirke -->|ressortansvar| tilsyn_provstiudvalgene
     min_sundhed_og_kirke -->|ressortansvar| raad_raadgivende_udvalg_trossamfund
     min_justits -->|ressortansvar| naevn_pressenaevnet
     min_kultur -->|ressortansvar| naevn_radio_og_tv_naevnet
@@ -714,6 +720,14 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_uddannelses_og_videnscenter
     min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_enhed_for_middelalderkirker
     min_sundhed_og_kirke -->|ressortansvar| org_folkekirkens_kirkemusikskoler
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ligebehandlingsnaevnet
+    min_justits -.->|ressortansvar| sty_statens_brandinspektion
+    min_finans -->|ressortansvar| org_evida
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_plantenyhedsnaevnet
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_jordkoebsnaevn
+    min_kultur -->|ressortansvar| org_tv2_danmark
+    min_kultur -->|ressortansvar| org_regionale_tv2_virksomheder
+    min_social -->|ressortansvar| org_dukh
 ```
 
 ## Ministerområder

@@ -1,0 +1,99 @@
+[
+ {
+  "emne": "Ministeriebelæg for Sundhedsstyrelsen, Patientklager og Sundhedsdatastyrelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen"
+  ],
+  "daekket_af": [
+   "min-sundhed-og-kirke|ressortansvar|sty-sundhedsstyrelsen",
+   "min-sundhed-og-kirke|ressortansvar|sty-styrelsen-for-patientklager"
+  ],
+  "ny_beskrivelse": "Kun ressortansvaret for Sundhedsdatastyrelsen mangler et belæg, der verificeres; Sundhedsstyrelsen og Styrelsen for Patientklager er verificeret. Set 2026-12-23: Sundheds- og Kirkeministeriets side om digitale samarbejdsparter kalder den 'Sundhedsdatastyrelsen under Sundhedsministeriet', og styrelsens egne sider siger 'en del af Indenrigs- og Sundhedsministeriet' (det gamle navn). Styrelsen overgår til Digital Sundhed Danmark 1/1/2027.",
+  "kilder": [
+   "https://www.skim.dk/sundhed/digitalisering-og-data/digitale-samarbejdsparter-og-projekter",
+   "https://www.skim.dk/ministeriet/aarsrapporter",
+   "https://www.skim.dk/",
+   "https://sundhedsdatastyrelsen.dk/om-os/kontakt/privatlivspolitik",
+   "https://sundhedsdatastyrelsen.dk/om-os",
+   "https://www.retsinformation.dk/eli/lta/2026/896",
+   "https://www.retsinformation.dk/eli/lta/2025/1760",
+   "https://www.retsinformation.dk/eli/lta/2026/591"
+  ],
+  "begrundelse": "Ministeriets egne sider nævner Sundhedsdatastyrelsen under Sundhedsministeriet og i koncernen. De to andre styrelsers kanter er allerede verificeret. Læst: ministeriets og styrelsens sider, loven. sst.dk gav 429. WebSearch var ikke til rådighed."
+ },
+ {
+  "emne": "Abortnævnets og Abortankenævnets egne sider",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-stpk-abortnaevnet-resumeer.hjemmel",
+   "kilde-stpk-abortnaevnet-resumeer.dokumenttyper",
+   "kilde-stpk-abortnaevnet-resumeer.url",
+   "kilde-stpk-abortnaevnet-resumeer.adgang",
+   "kilde-stpk-abortnaevnet-resumeer.identifikatorer",
+   "kilde-stpk-abortnaevnet-resumeer.opdatering",
+   "kant naevn-abortnaevnet|udsteder|kilde-stpk-abortnaevnet-resumeer",
+   "kant naevn-abortankenaevnet|udsteder|kilde-stpk-abortankenaevnet-resumeer",
+   "rettelse naevn-abortnaevnet.url"
+  ],
+  "daekket_af": [
+   "naevn-abortankenaevnet",
+   "bek-forretningsorden-abortnaevnet",
+   "bek-forretningsorden-abortankenaevnet"
+  ],
+  "ny_beskrivelse": "Nævnenes egne sider og deres afgørelsessider på stpk.dk er fundet. Oversigterne viser ingen resultater ved hentning, men de enkelte resuméer kan åbnes og står i stpk.dk/sitemap.xml (set 2026-12-23, seneste 26AB312 og 26AN13). Tilbage er kun de påstande om siderne, der ikke er verificeret.",
+  "kilder": [
+   "https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/",
+   "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/",
+   "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/26ab312/",
+   "https://www.stpk.dk/afgorelser-og-domme/abortnaevnet/25ab01/",
+   "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+   "https://www.stpk.dk/om-os/naevn/",
+   "https://www.stpk.dk/om-os/naevn/abortankenaevnet/",
+   "https://www.stpk.dk/media/0nudmha5/abortnaevnets-aarsberetning-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/552",
+   "https://www.retsinformation.dk/eli/lta/2025/553",
+   "https://www.stpk.dk/sitemap.xml"
+  ],
+  "begrundelse": "Abortnævnets afgørelsesside er ny kildenode med udsteder-kant; Abortankenævnets fandtes. Læst: sider, sitemap, årsberetning og begge forretningsordener. WebSearch var ikke til rådighed."
+ },
+ {
+  "emne": "Licens, nummersystem og opdatering for Patienterstatningens afgørelsesarkiv",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Kun vilkår for genbrug og en oplyst opdateringsfrekvens mangler; sagsnumrene er belagt (fx 21-7605). Patienterstatningen.dk har ingen side om vilkår eller ophavsret: arkivsiden, en enkelt afgørelse, om os, forretningsorden, privatlivspolitik, cookies, data til forskning og sitemap er læst 2026-12-23, og ingen af dem nævner genbrug af arkivets tekster eller en frekvens. Kun et svar fra Patienterstatningen eller en ny vilkårsside kan afgøre det.",
+  "kilder": [
+   "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+   "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser/2021/sep/afslag-paa-aktindsigt-i-sager-fundet-paa-hjemmesiden",
+   "https://patienterstatningen.dk/om-os",
+   "https://patienterstatningen.dk/om-os/forretningsorden-og-vedtaegter",
+   "https://patienterstatningen.dk/om-os/privatlivspolitik",
+   "https://patienterstatningen.dk/cookies",
+   "https://patienterstatningen.dk/for-professionelle/data-til-forskning",
+   "https://patienterstatningen.dk/sitemap.xml"
+  ],
+  "begrundelse": "Webstedets egne sider og sitemap er gennemgået; ingen vilkår og ingen frekvens er offentliggjort. To forslag til noten. WebSearch var ikke til rådighed."
+ },
+ {
+  "emne": "Domme fra erstatningsområdet på stpk.dk",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Stpk.dk har ingen samlet side med domme fra erstatningsområdet. Den tidligere side https://www.stpk.dk/afgorelser-og-domme/domme-fra-erstatningsomradet/ giver 404, og hverken oversigten over afgørelser og domme, nævnets egne sider, publikationssiden eller webstedets sitemap har en side med dommene (set 2026-12-23). Årsberetningerne for 2023, 2024 og 2025 siger, at dommene offentliggøres på stpk.dk, men henviser ikke til en bestemt side; enkelte domme ligger som PDF. Kun en ny side på stpk.dk eller et svar fra Styrelsen for Patientklager kan afgøre det.",
+  "kilder": [
+   "https://www.stpk.dk/afgorelser-og-domme/",
+   "https://www.stpk.dk/sitemap.xml",
+   "https://www.stpk.dk/om-os/naevn/ankenaevnet-for-patienterstatningen/",
+   "https://www.stpk.dk/om-os/naevn/klag-over-en-afgorelse-fra-patienterstatningen/",
+   "https://www.stpk.dk/viden/publikationer/",
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/media/jcmpzlc5/aarsberetning-for-afp-2024.pdf",
+   "https://www.stpk.dk/media/04dhdvb0/aarsberetning-for-afp-2023.pdf",
+   "https://www.retsinformation.dk/eli/lta/2024/921"
+  ],
+  "begrundelse": "Siden er væk, og sitemap, menu, nævnets sider, publikationer, tre årsberetninger og forretningsordenen viser ingen afløser. Et forslag til noten peger på Patienterstatningens arkiv. WebSearch var ikke til rådighed."
+ }
+]

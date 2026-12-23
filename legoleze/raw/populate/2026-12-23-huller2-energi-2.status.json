@@ -1,0 +1,134 @@
+[
+ {
+  "emne": "Dansk gennemførelse af EPBD-recast (EU) 2024/1275",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-lejeloven|implementerer_EU|eu-dir-2024-1275",
+   "kant lov-almenlejeloven|implementerer_EU|eu-dir-2024-1275",
+   "kant lov-ejerlejlighedsloven|implementerer_EU|eu-dir-2024-1275",
+   "kant lov-andelsboligloven|implementerer_EU|eu-dir-2024-1275"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Løst 23/12/2026: L 39 (2025-26) blev til LOV 1641 af 16/12/2025, i kraft 1/1/2026, som gennemfører dele af direktivet (ladepunkter) i leje-, almenleje-, ejerlejligheds- og andelsboligloven. Åbent: fristen 29/5/2026 er overskredet, og Danmark fik 16/12/2026 en begrundet udtalelse, INFR(2026)0331. De to lovforslag på lovprogrammet til november 2026 (lov om fremme af energibesparelser i bygninger og byggeloven) er ikke set med L-nummer: kataloget dækker L 1-L 100 til 11/11/2026 uden dem, ens.dk og høringsportalen nævner intet udfald, og ft.dk svarer 403. Ikke udstedt: ny energimærkningsbekendtgørelse og HB2026 (ens.dk viser stadig BEK 549/2023 og BEK 548/2023), ladepunktbekendtgørelse (BEK 181/2020), MEPS-bekendtgørelse og BR18-ændring; BEK 1228/2026 har ingen direktivfodnote. I høring: gebyrbekendtgørelse om energimærkning og renoveringspas (frist 9/12/2026, ventes i kraft 1. kvartal 2027), ændring af BEK 1193/2025 om renoveringspas (høring 71520) og KEFM-lovforslag om ikke-offentlige ladepunkter (frist 11/1/2027, foreslået i kraft 1/7/2027). implementerer_EU-kanter for disse tilføjes ved udstedelse.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1641",
+   "https://hoeringsportalen.dk/Hearing/Details/70831",
+   "https://hoeringsportalen.dk/Hearing/Details/70855",
+   "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+   "https://www.retsinformation.dk/eli/lta/2026/1228"
+  ],
+  "begrundelse": "LOV 1641/2025 er fundet i kataloget og læst hos Retsinformation. Kilderne er genåbnet, og ens.dk, høringsportalen og kataloget er gennemgået for de to lovforslag. Websøgning var ikke mulig."
+ },
+ {
+  "emne": "EED-gennemførelse: energieffektiviserings-, energisyns- og fjernkølingsregler",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-fjernkoelingsloven.hjemmel",
+   "lov-fjernkoelingsloven.url",
+   "lov-fjernkoelingsloven.identifikatorer",
+   "bek-fjernkoelingsprojekter.hjemmel",
+   "bek-fjernkoelingsprojekter.url",
+   "bek-fjernkoelingsprojekter.identifikatorer",
+   "bek-finansielle-energirenoveringer.hjemmel",
+   "bek-finansielle-energirenoveringer.url",
+   "bek-finansielle-energirenoveringer.identifikatorer",
+   "bek-cost-benefit-overskudsvarme.hjemmel",
+   "bek-cost-benefit-overskudsvarme.url",
+   "bek-cost-benefit-overskudsvarme.identifikatorer",
+   "bek-kontraktrettigheder-varme-koeling.hjemmel",
+   "bek-kontraktrettigheder-varme-koeling.url",
+   "bek-kontraktrettigheder-varme-koeling.identifikatorer",
+   "bek-datacentre-energi.hjemmel",
+   "bek-datacentre-energi.url",
+   "bek-datacentre-energi.identifikatorer",
+   "kant min-klima-energi-og-forsyning|ressortansvar|lov-fjernkoelingsloven",
+   "kant lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+   "kant lov-fjernkoelingsloven|hjemmel_for|bek-fjernkoelingsprojekter",
+   "kant lov-fjernkoelingsloven|hjemmel_for|bek-cost-benefit-overskudsvarme",
+   "kant lov-fjernkoelingsloven|hjemmel_for|bek-kontraktrettigheder-varme-koeling",
+   "kant lov-effektiv-energianvendelse|hjemmel_for|bek-finansielle-energirenoveringer",
+   "kant lov-energimaerkningsloven|hjemmel_for|bek-finansielle-energirenoveringer",
+   "kant lov-effektiv-energianvendelse|hjemmel_for|bek-datacentre-energi",
+   "kant bek-fjernkoelingsprojekter|implementerer_EU|eu-dir-2023-1791",
+   "kant bek-finansielle-energirenoveringer|implementerer_EU|eu-dir-2023-1791",
+   "kant bek-cost-benefit-overskudsvarme|implementerer_EU|eu-dir-2023-1791",
+   "kant bek-kontraktrettigheder-varme-koeling|implementerer_EU|eu-dir-2023-1791",
+   "kant bek-datacentre-energi|implementerer_EU|eu-dir-2023-1791"
+  ],
+  "daekket_af": [
+   "bek-individuel-maaling",
+   "bek-individuel-maaling|implementerer_EU|eu-dir-2023-1791",
+   "lov-effektiv-energianvendelse|implementerer_EU|eu-dir-2023-1791"
+  ],
+  "ny_beskrivelse": "Løst 23/12/2026: LSF 148 blev vedtaget som LOV 736 af 20/6/2025; § 1 affatter kun lovens fodnote, ikke titlen (titlen blev ændret i 2022). Lov om fjernkøling (LBK 428/2026) og fem EED-bekendtgørelser er oprettet som noder; individuel måling fandtes i forvejen. Åbent: ressorten for lov om fjernkøling er kun sandsynlig, og BEK 1168/2025 afløses 1/1/2027 af BEK 1337/2026 (eget hul).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/736",
+   "https://www.retsinformation.dk/eli/lta/2026/428",
+   "https://www.retsinformation.dk/eli/lta/2025/1090",
+   "https://www.retsinformation.dk/eli/lta/2025/1346",
+   "https://www.retsinformation.dk/eli/lta/2025/1167",
+   "https://www.retsinformation.dk/eli/lta/2025/1169",
+   "https://www.retsinformation.dk/eli/lta/2024/926",
+   "https://www.retsinformation.dk/eli/lta/2025/1168",
+   "https://www.retsinformation.dk/eli/lta/2026/1337"
+  ],
+  "begrundelse": "Retsinformations liste over forskrifter, der gennemfører 2023/1791, er gennemgået, og hver forskrift er læst. Vedtagelsen af L 148 fremgår af LOV 736/2025."
+ },
+ {
+  "emne": "Gældende konsolideringer af energilovene",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-energinetloven",
+   "lov-afi-loven"
+  ],
+  "ny_beskrivelse": "Løst 23/12/2026: LBK 1043/2024 er gældende AFI-lov. Rækken for lov om Energinet er LBK 118/2020, LBK 1161/2022 og LBK 271/2023. Id 213035 er lovforslag LSF 115 (2019/1), fremsat 26/2/2020, og ikke en konsolidering.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1043",
+   "https://www.retsinformation.dk/eli/lta/2023/271",
+   "https://www.retsinformation.dk/eli/lta/2022/1161",
+   "https://www.retsinformation.dk/eli/lta/2020/118",
+   "https://www.retsinformation.dk/api/pdf/213035"
+  ],
+  "begrundelse": "AFI-loven er slået op med populate.py lov: Valid, ingen nyere LBK. Id 213035 og de tre Energinet-udgaver er læst. Versionsrækken er leveret som noteforslag."
+ },
+ {
+  "emne": "Høringsportalens operatør og ministerium",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "kilde-hoeringsportalen",
+   "sty-civilstyrelsen|udsteder|kilde-hoeringsportalen",
+   "min-justits|ressortansvar|sty-civilstyrelsen"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://hoeringsportalen.dk/About"
+  ],
+  "begrundelse": "Registret har allerede svaret. Genset 23/12/2026: \"Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen.\""
+ },
+ {
+  "emne": "Markedsovervågning af ecodesign og energimærkning af produkter",
+  "udfald": "lukket",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2024-1781",
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignproduktloven",
+   "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+   "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven"
+  ],
+  "daekket_af": [
+   "lov-ecodesignproduktloven|hjemmel_for|bek-ens-opgaver",
+   "sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369"
+  ],
+  "ny_beskrivelse": "Løst 23/12/2026: Erhvervsstyrelsen (Markedsovervågning) kontrollerer ecodesign- og energimærkningsreglerne, herunder efter ESPR. Ministerens beføjelser efter ecodesignproduktloven er delegeret til Energistyrelsen (BEK 244/2026 § 4, stk. 1, nr. 36). LOV 431/2025 § 6 nævner fortsat Sikkerhedsstyrelsen; ingen ændring af loven er set.",
+  "kilder": [
+   "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+   "https://ens.dk/forsyning-og-forbrug/om-ecodesign-og-energimaerkningsregulering",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2025/431",
+   "https://www.retsinformation.dk/eli/lta/2026/244"
+  ],
+  "begrundelse": "Opgavefordelingen står på ens.dk og erhvervsstyrelsen.dk. Lovens § 6 og fusionen i januar 2026 er læst, og delegationen til Energistyrelsen er set i BEK 244/2026."
+ }
+]

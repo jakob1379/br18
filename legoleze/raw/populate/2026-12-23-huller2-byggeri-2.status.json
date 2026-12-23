@@ -1,0 +1,102 @@
+[
+ {
+  "emne": "Klagevej for afgørelser om byggevarer",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Svaret er negativt og passer ikke i en kant: der er ingen administrativ klagevej for afgørelser om byggevarer efter byggeloven. BEK 1831/2025 og 1832/2025 § 8, stk. 2 udelukker klage til ministeren (som ændret til »Erhvervsstyrelsen« ved BEK 10 og 11/2026), og byggelovens § 31 D, stk. 2 tillader at afskære klage. Ingen bestemmelse henviser til Erhvervsankenævnet. For DANAK's afgørelser om udpegning og notificering af organer afskærer byggelovens § 31, stk. 3 klage. Svaret står nu i noterne på bek-byggevarer-cpr2011, bek-byggevarer-cpr2024 og bek-danak-byggevarer. Kun en ny lovregel kan ændre svaret.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2026/10",
+   "https://www.retsinformation.dk/eli/lta/2026/11",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://www.retsinformation.dk/eli/lta/2023/519"
+  ],
+  "begrundelse": "Læst klagebestemmelserne i begge bekendtgørelser, ændringerne, BEK 519 og byggeloven igen. Fravær af klageadgang har ingen kantform; leveret som noter."
+ },
+ {
+  "emne": "Klagevej for SBST's og certificeringsorganernes afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-erhvervsstyrelsen|klageinstans|fond-danak",
+   "kant naevn-klagenaevnet-for-udbud|klageinstans|fond-danak"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "DANAK er ikke klageinstans for certificeringsorganernes afgørelser: DANAK kan vurdere organets klagebehandling, men ikke omgøre afgørelsen (danak.dk), og BEK 1693/2023 § 41 afskærer administrativ klage. Klage over DANAK's egne akkrediteringsafgørelser går til Erhvervsstyrelsen eller Klagenævnet for Udbud (produktlovens § 35, leveret som kanter). SBST: BEK 519/2023 § 15 og BEK 541/2017 § 25. Tilbage står kun afskæringerne, som ingen kantform har; de står nu i noterne på bek-certificering, org-certificeringsorganer og bek-sbst-opgaver, mens reglen for skorstensfejere (BEK 541/2017 § 25) kun står her.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://danak.dk/om-akkreditering/behandling-af-klager-1/klager-over-akkrediterede-virksomheder",
+   "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "https://www.retsinformation.dk/eli/lta/2017/541",
+   "https://www.retsinformation.dk/eli/lta/2023/519",
+   "https://www.retsinformation.dk/eli/lta/2026/22",
+   "https://www.retsinformation.dk/eli/lta/2016/1178"
+  ],
+  "begrundelse": "DANAK's rolle afklaret på dens egen klageside og i produktlovens § 35. De negative klageregler kan kun stå i noter."
+ },
+ {
+  "emne": "AB 18/ABR 18/ABT 18",
+  "udfald": "delvist",
+  "paastande": [
+   "vejl-bygherrevejledning-2019.url",
+   "kant vejl-bygherrevejledning-2019|henviser_til|vejl-ab18",
+   "kant vejl-bygherrevejledning-2019|henviser_til|vejl-abr18",
+   "kant vejl-bygherrevejledning-2019|henviser_til|vejl-abt18",
+   "cirk-byggestyrelsens-bygherrevejledning.url",
+   "kant cirk-byggestyrelsens-bygherrevejledning|henviser_til|vejl-bygherrevejledning-2019"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Intet cirkulære om statslig anvendelse af AB 18, ABR 18 eller ABT 18 er fundet (katalog, Retsinformation, bygst.dk's regeloversigt og to websøgninger 23/12/2026). CIR 9006/2019 ophævede AB 92-cirkulæret (nr. 21/1993) og ABR 89-cirkulæret (nr. 30/1990) fra 4/1/2019. Statslige bygherrers brug er beskrevet i Bygherrevejledning 2019 (følg-eller-forklar), og CIR 144/1983 pålægger dem at følge bygherrevejledningen. Åbent er kun, om CIR 144/1983 også gør 2019-udgaven bindende; dets tekst findes ikke maskinlæsbart på Retsinformation, så det kræver den trykte Ministerialtidende eller svar fra Bygningsstyrelsen.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9006",
+   "https://www.retsinformation.dk/eli/mt/1983/144",
+   "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+   "https://bygst.dk/lovstof/bygherrevejledningen/",
+   "https://bygst.dk/media/axhncpqk/10-oversigtsskema-lob07012019.pdf",
+   "https://bygst.dk/byggeri/ab18/",
+   "https://bygst.dk/lovstof/oversigt-over-gaeldende-lovgivning/"
+  ],
+  "begrundelse": "Katalog, Retsinformation, bygst.dk og to websøgninger: reglen ligger i bygherrevejledningen, ikke i et nyt cirkulære."
+ },
+ {
+  "emne": "Byggeriets Evaluerings Center (BEC)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEC havde ikke en lovbestemt rolle: VEJ 69/2008 siger, at evaluering frit kunne konkurreres om, og at der ikke stilledes krav til evalueringsinstituttet; den nævner kun centrets notat og hjemmesiden www.byggeevaluering.dk. Kravet om nøgletal faldt bort 1/11/2015 (sbst.dk, bygst.dk). Hjemmesiden viser 23/12/2026 kun »Siden er lukket« og henviser til BUILD, Aalborg Universitet. Centrets juridiske status i dag er ikke fundet; et opslag i CVR eller svar fra BUILD vil afgøre den. En node ville mangle en gyldig kant.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/mt/2008/69",
+   "https://byggeevaluering.dk",
+   "https://www.sbst.dk/bolig/almene-boliger/etablering-og-renovering/skema-abc",
+   "https://bygst.dk/nyheder/2015/oktober/regeringen-sloejfer-krav-om-noegletal-i-alment-og-statsligt-byggeri/"
+  ],
+  "begrundelse": "Læst VEJ 69/2008, centrets lukkede side, SBST og Bygningsstyrelsen; fire websøgninger. ft.dk og vbn.aau.dk svarede 403."
+ },
+ {
+  "emne": "DANAK: oprettelsesgrundlag, udpegning og EU-akkrediteringsramme",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-reg-2008-765.url",
+   "eu-reg-2008-765.identifikatorer",
+   "kant lov-produktloven|henviser_til|eu-reg-2008-765",
+   "kant bek-udpegning-akkrediteringsorgan|implementerer_EU|eu-reg-2008-765",
+   "kant lov-produktloven|hjemmel_for|fond-danak",
+   "kant sty-erhvervsstyrelsen|klageinstans|fond-danak",
+   "kant naevn-klagenaevnet-for-udbud|klageinstans|fond-danak"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+   "https://www.retsinformation.dk/eli/lta/2026/22",
+   "https://www.retsinformation.dk/eli/lta/2009/1230",
+   "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+   "https://danak.org/DANAK/om-akkreditering/behandling-af-klager-1/klager-over-danaks-afgorelser",
+   "https://danak.dk/mappe-3/love-og-regler-1"
+  ],
+  "begrundelse": "EU-node belagt på EU-Publikationskontorets side; § 8 b og § 35 leveret som kanter fra loven og DANAK's rammeaftale 2026-2030."
+ }
+]

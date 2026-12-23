@@ -1,0 +1,415 @@
+{
+ "omraade": "el-gas-vvs",
+ "noder": [
+  {
+   "id": "org-kls-kontrolinstanser",
+   "navn": "Godkendte kontrolinstanser for kvalitetsledelsessystemer (KLS) på el-, vvs-, gas-, kloak- og asbestområdet",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 724 af 12/06/2024 § 1: en kontrolinstans kan efter ansøgning godkendes til at godkende og efterprøve kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs-, kloak- og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet. Kontrolinstanserne er i dag godkendt af Erhvervsstyrelsen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "Sikkerhedsstyrelsen kan efter ansøgning godkende en kontrolinstans til at godkende og efterprøve kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet."
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Her finder du de kontrolinstanser, som Erhvervsstyrelsen har godkendt. Hver kontrolinstans er godkendt til ét eller flere områder."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "godkendelse, afslag og tilbagekaldelse vedrørende virksomheders kvalitetsledelsessystemer",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "Eventuelle afslag på og tilbagekaldelser af godkendelser af kvalitetsledelsessystemer."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+      "citat": "Kontrolinstansens godkendelser af virksomhedernes kvalitetsledelsessystemer inden et år efter udstedelsen af autorisationen eller virksomhedsgodkendelsen på gasområdet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+    "belaeg": [
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Her finder du de kontrolinstanser, som Erhvervsstyrelsen har godkendt. Hver kontrolinstans er godkendt til ét eller flere områder."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Erhvervsstyrelsens side med en alfabetisk oversigt over de godkendte kontrolinstanser, deres områder og kontaktoplysninger.",
+    "belaeg": [
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Oversigt over kontrolinstanser i alfabetisk rækkefølge Kontrolinstans Område Kontakt"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Godkendte kontrolinstanser (CVR-nummer): Bruun Inspektion A/S (41074442); Bureau Veritas Denmark A/S (16930431); Byggeriets Kvalitetskontrol A/S (25989287); Dancert A/S (29512094); DBI Certification A/S (35392076); Kloakmestrenes Kontrolinstans ApS (32471722); TAPCERT ApS (36452641); Teknologisk Instituts Kontrolinstans (56976116); TEKNIQ Kvalitet ApS (30243757); Valcert ApS (40395393); Validan ApS (40958088).",
+    "belaeg": [
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Bruun Inspektion A/S El, vvs, gas, kloak, nedrivning af asbest Vadgårdsvej 25 6830 Nørre Nebel CVR-nummer 41074442"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Bureau Veritas Denmark A/S El, vvs, gas, kloak, nedrivning af asbest og BedreBolig-ordningen Oldenborggade 25-31 7000 Fredericia Telefon: 7731 1000 CVR-nummer 16930431"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Byggeriets Kvalitetskontrol A/S El, vvs, gas, kloak, nedrivning af asbest og BedreBolig-ordningen Ådalen 15 6600 Vejen Telefon: 7216 0110 CVR-nummer 25989287"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Dancert A/S El og nedrivning af asbest Gregersensvej 1 2630 Taastrup Telefon: 7220 2160 CVR-nummer 29512094"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "DBI Certification A/S El Jernholmen 12 2650 Hvidovre Telefon: 3634 9090 CVR-nummer 35392076"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Kloakmestrenes Kontrolinstans ApS Kloak og nedrivning af asbest Porschevej 3, 1. 7100 Vejle Telefon: 7641 3663 CVR-nummer 32471722"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "TAPCERT ApS Nedrivning af asbest Gedvad 10C 2800 Lyngby Telefon: 4444 3699 CVR-nummer 36452641"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Teknologisk Instituts Kontrolinstans Vvs, gas og kloak Gregersensvej 3 2630 Taastrup Telefon: 7220 2290 CVR-nummer 56976116"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "TEKNIQ Kvalitet ApS El, vvs, gas, kloak, nedrivning af asbest og BedreBolig-ordningen Billedskærervej 17 5230 Odense M Telefon: 5137 6921 CVR-nummer 30243757"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Valcert ApS El, vvs, gas, kloak og nedrivning af asbest Søndergade 65, 1. 5500 Middelfart Telefon: 4080 6865 CVR-nummer 40395393"
+     },
+     {
+      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+      "citat": "Validan ApS El, vvs, gas, kloak, nedrivning af asbest og BedreBolig-ordningen Jessens Mole 11 5700 Svendborg Telefon: 4144 4243 CVR-nummer 40958088"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "kontrolinstans",
+    "godkendt kontrolinstans",
+    "KLS-kontrolinstans"
+   ],
+   "note": "Gruppenode for de 11 kontrolinstanser på Erhvervsstyrelsens oversigt (opdateret 15. december 2026)."
+  },
+  {
+   "id": "bek-kls",
+   "navn": "Bekendtgørelse om kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 20, stk. 3, nr. 1-4, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet og § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+      "citat": "I medfør af § 20, stk. 3, nr. 1-4, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019 og § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/725",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+      "citat": "I medfør af § 20, stk. 3, nr. 1-4, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019 og § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/725",
+    "lovtidende": "BEK nr. 725 af 12/06/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1312",
+      "citat": "I bekendtgørelse nr. 725 af 12. juni 2024 om kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet foretages følgende ændringer"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "bekendtgørelse nr. 725 af 12. juni 2024",
+    "BEK nr 725 af 12/06/2024"
+   ],
+   "note": "Søsterbekendtgørelse til BEK 722, 723 og 724/2024. Kravene til kvalitetsledelsessystemets indhold står i bilag 1, som blev affattet på ny ved BEK nr. 1312 af 18/11/2025."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "bek-kontrolinstanser-kls",
+   "type": "hjemmel_for",
+   "to": "org-kls-kontrolinstanser",
+   "beskrivelse": "BEK 724/2024 § 1 er hjemlen for at godkende en kontrolinstans til at godkende og efterprøve kvalitetsledelsessystemer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "Sikkerhedsstyrelsen kan efter ansøgning godkende en kontrolinstans til at godkende og efterprøve kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet."
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-kls-kontrolinstanser",
+   "beskrivelse": "BEK 724/2024 § 17: periodevise audits af kontrolinstansens arbejde. Bekendtgørelsen nævner Sikkerhedsstyrelsen, som nu er en afdeling i Erhvervsstyrelsen; Erhvervsstyrelsen har godkendt kontrolinstanserne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "Sikkerhedsstyrelsen foretager periodevise audits af kontrolinstansens arbejde og af, at kontrolinstansen lever op til denne bekendtgørelses krav."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+     "citat": "Sikkerhedsstyrelsen bliver en afdeling i Erhvervsstyrelsen under navnet Markedsovervågning. Afdelingen vil udføre de samme opgaver, som Sikkerhedsstyrelsen hidtil har varetaget."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+     "citat": "Her finder du de kontrolinstanser, som Erhvervsstyrelsen har godkendt. Hver kontrolinstans er godkendt til ét eller flere områder."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-kls",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet"
+    }
+   ]
+  },
+  {
+   "from": "lov-autorisationsloven",
+   "type": "hjemmel_for",
+   "to": "bek-kls",
+   "beskrivelse": "Udstedt i medfør af § 20, stk. 3, nr. 1-4, i autorisationsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+     "citat": "I medfør af § 20, stk. 3, nr. 1-4, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019 og § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-kls",
+   "beskrivelse": "Udstedt også i medfør af § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/725",
+     "citat": "I medfør af § 20, stk. 3, nr. 1-4, i lov om autorisation af virksomheder på el-, vvs- og kloakinstallationsområdet, jf. lovbekendtgørelse nr. 30 af 11. januar 2019 og § 49 i, stk. 1, og § 49 p, stk. 1, i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-gassikkerhedsloven",
+   "type": "hjemmel_for",
+   "to": "bek-gasmateriel",
+   "beskrivelse": "BEK 485/2026 § 1, nr. 2, gav BEK 239/2018 om sikkerhed for gasmateriel en ny indledning: udstedt i medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas, jf. LBK nr. 257 af 9. februar 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Indledningen affattes således: I medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28, og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas jf. lovbekendtgørelse nr. 257 af 9. februar 2026 fastsættes efter bemyndigelse"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-gasmateriel",
+   "felt": "hjemmel",
+   "tekst": "Indledningen, som affattet ved BEK nr. 485 af 28/05/2026 § 1, nr. 2: udstedt i medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas, jf. LBK nr. 257 af 9. februar 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om sikkerhed for gasmateriel"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "I bekendtgørelse nr. 239 af 23. marts 2018 om sikkerhed for gasmateriel, som ændret ved bekendtgørelse nr. 236 af 13. marts 2019, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+     "citat": "Indledningen affattes således: I medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28, og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas jf. lovbekendtgørelse nr. 257 af 9. februar 2026 fastsættes efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "id": "bek-gasanlaeg",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1702",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg"
+    }
+   ]
+  },
+  {
+   "id": "bek-gasanlaeg",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1702",
+   "lovtidende": "BEK nr. 1702 af 17/12/2025",
+   "andet": "I kraft 1/1/2026 og ophævede BEK nr. 253 af 04/04/2018 (§ 121). Afløses 1/1/2027 af BEK nr. 1251 af 07/12/2026, som ophæver den (§ 131).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1702",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 253 af 4. april 2018 om sikkerhed for gasanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1251",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1702 af 17. december 2025 om sikkerhed for gasanlæg"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej",
+     "citat": "Bekendtgørelse nr. 1251 af 7. december 2026 om sikkerhed for gasanlæg"
+    }
+   ]
+  },
+  {
+   "id": "bek-roerledninger-gas",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1703",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1703",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas"
+    }
+   ]
+  },
+  {
+   "id": "bek-roerledninger-gas",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1703",
+   "lovtidende": "BEK nr. 1703 af 17/12/2025",
+   "andet": "I kraft 1/1/2026 og ophævede BEK nr. 1988 af 09/12/2020 (§ 116). Afløses 1/1/2027 af BEK nr. 1252 af 07/12/2026, som ophæver den (§ 123).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1703",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 1988 af 9. december 2020 om sikkerhedsbestemmelser for naturgasanlæg og bionaturgasanlæg efter lov om arbejdsmiljø ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1252",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1703 af 17. december 2025 om sikkerhed for rørledninger til gas"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej",
+     "citat": "Bekendtgørelse nr. 1252 af 7. december 2026 om sikkerhed for rørledninger til gas"
+    }
+   ]
+  },
+  {
+   "id": "bek-delautorisation",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2014/542",
+   "lovtidende": "BEK nr. 542 af 22/05/2014",
+   "andet": "Ændret ved BEK nr. 1576 af 03/12/2025 (i kraft 1/1/2026), som ændrede § 2, stk. 1, nr. 3, om flaskegasinstallationer. Udkastet til ændringen var sammen med udkastene om gebyr, gasanlæg og rørledninger til gas den fjerde af de fire bekendtgørelser på gasområdet i høringen med frist 26/11/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1576",
+     "citat": "I bekendtgørelse nr. 542 af 22. maj 2014 om delautorisation på el- og vvs-installationsområdet foretages følgende ændring: 1. § 2, stk. 1, nr. 3 , affattes således: 3) Installation, kontrol, eftersyn og service af flaskegasinstallationer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1576",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-ny-gaslovgivning-paa-vej",
+     "citat": "Bekendtgørelse nr. 1576 af 03/12/2025 om delautorisation"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70607",
+     "citat": "Høring over udkast til fire bekendtgørelser på gasområdet Høringstype Bekendtgørelser Myndighed Sikkerhedsstyrelsen (åbner i et nyt vindue) Område Erhverv Høringsfrist 26-11-2025"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70607",
+     "citat": "Udkast til bekendtgørelse om gebyr på gasområdet (åbner i et nyt vindue) 136,416 kB Udkast til bekendtgørelse om sikkerhed for gasanlæg (åbner i et nyt vindue) 382,066 kB Udkast til bekendtgørelse om sikkerhed for rørledninger til gas (åbner i et nyt vindue) 584,645 kB Udkast til bekendtgørelse om ændring af bekendtgørelse om delautorisation på el- og vvs-installationsområdet"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2014-35",
+   "felt": "identifikatorer",
+   "celex": "32014L0035",
+   "andet": "EF-Tidende 2014, nr. L 96, side 357. Ændret ved direktiv (EU) 2024/2749 af 9. oktober 2024 (bl.a. hasteprocedurer for overensstemmelsesvurdering; EU-Tidende, L af 8. november 2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "EF-Tidende 2014, nr. L 96, side 357, som er ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2024/2749 af 9. oktober 2024 om ændring af direktiv 2000/14/EF, 2006/42/EF, 2010/35/EU, 2014/29/EU, 2014/30/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU og 2014/68/EU for så vidt angår hasteprocedurer for overensstemmelsesvurdering"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/487",
+     "citat": "markedsovervågning i forbindelse med nødsituationer for det indre marked, EU-Tidende, L af 8. november 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2516",
+     "citat": "Elmaterielbekendtgørelsen Lovtidende A 2021-12-21 32014L0035"
+    }
+   ]
+  },
+  {
+   "id": "kilde-sik-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "ikke-relevant"
+   ],
+   "note": "sik.dk lukkede 18/12/2026. Et gammelt link til sik.dk fører videre til den nye vejledning eller til en hjælpeside. Registrene fra sik.dk ligger under 'Registre og oversigter' på erhvervsstyrelsen.dk; hvert register har en søgning, en CSV-fil og en webservice. Nogle vejledninger fra sik.dk er endnu ikke offentliggjort det nye sted.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikdk-er-lukket",
+     "citat": "Sikkerhedsstyrelsens hjemmeside, sik.dk, lukkede den 18. december 2026. Fremover finder du vejledning og information på erhvervsstyrelsen.dk."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sikdk-er-lukket",
+     "citat": "Bruger du et gammelt link til sik.dk, kommer du videre til den nye vejledning eller til en side, der hjælper dig videre."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Autorisationsregistret og de andre registre fra sik.dk ligger under 'Registre og oversigter'. Hvert register har en søgning, en CSV-fil og en webservice."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Værktøjet tager ikke imod katalog_note og lovtidende_tidligere, så de gamle værdier i identifikatorer på bek-gasanlaeg og bek-roerledninger-gas bliver stående efter fletningen og skal rettes af den, der fletter. BEK 1251/2026 (gasanlæg), BEK 1252/2026 (rørledninger) og BEK 1002/2026 (asbest i arbejdsmiljøet) træder først i kraft 1/1/2027, men står i registry'et som gældende, fordi Retsinformation allerede har mærket forgængerne historiske. Fundet retter de to gasnoder til BEK 1702 og 1703/2025; asbestnoden hører ikke til dette batch. `ajour` vil flytte dem tilbage, og fra 1/1/2027 er det rigtigt. Flettes fundet først efter nytår, skal de fire rettelser på bek-gasanlaeg og bek-roerledninger-gas udelades. Rettelsen af eu-dir-2014-35.identifikatorer fjerner 'anvendt fra 20/4/2016 og afløste 2006/95/EF' og konsolideringens CELEX fra andet, fordi EUR-Lex svarer med en botkontrol (HTTP 202) og ikke kan citeres; konsolideringen står stadig i opdatering, og de to andre oplysninger kan flyttes til noten. Søsterbekendtgørelsen BEK 726/2024 (udenlandske kvalifikationer) er heller ikke en node; den er ikke medtaget, fordi hullet ikke nævner den. kilde-ean-afgoerelser.url og .adgang er allerede rettet i 2026-12-23-noter15-el-gas-vvs-1/2 og leveres derfor ikke igen."
+}

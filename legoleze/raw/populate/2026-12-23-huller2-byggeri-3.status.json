@@ -1,0 +1,85 @@
+[
+ {
+  "emne": "Domstolsled efter byggelovens § 25",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "naevn-byggeklageenheden|klageinstans|kommune-alle",
+   "dom-domstolene|domstolsproevelse|naevn-byggeklageenheden",
+   "lov-byggeloven|hjemmel_for|naevn-byggeklageenheden"
+  ],
+  "kilder": [
+   "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+   "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/saadan-er-processen/",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://www.retsinformation.dk/eli/lta/2018/1711"
+  ],
+  "begrundelse": "Kanterne er verificeret; apply afviser genlevering, derfor ikke lukket. Enhedens egen side siger, at den behandler klager efter byggeloven, og at afgørelsen kan prøves ved domstolene. Citaterne er leveret som noteforslag."
+ },
+ {
+  "emne": "Grænseflader fra byggeri til BBR/Datafordeleren og bygningsfredning",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-br18|henviser_til|bek-bbr-ajourfoering",
+   "kant bek-br18|henviser_til|lov-bygningsfredningsloven",
+   "kant bek-bbr-ajourfoering|henviser_til|lov-byggeloven",
+   "kant sty-dmi-kort-og-grunddata|udsteder|kilde-datafordeleren"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Grænsefladerne fra BR18 til BBR (§ 40, stk. 3) og bygningsfredningsloven (§ 267 a, stk. 3), fra BBR-ajourføringsbekendtgørelsen til byggeloven og driften af Datafordeleren er leveret som kanter 2026-12-23. Byggeloven og BR18 nævner ikke Datafordeleren. Åbent er kun de af kanterne, der ikke blev verificeret.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1399",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://www.retsinformation.dk/eli/lta/2012/1010",
+   "https://www.retsinformation.dk/eli/lta/2018/219",
+   "https://www.retsinformation.dk/eli/lta/2019/797",
+   "https://datafordeler.dk/vejledning/om-datafordeleren/"
+  ],
+  "begrundelse": "Byggeloven, BR18, BBR-loven, ajourføringsbekendtgørelsen og bygningsfredningsloven søgt for gensidige henvisninger; Datafordelerens egen side læst. Byggeloven og BR18 nævner ikke Datafordeleren."
+ },
+ {
+  "emne": "Historiske ressortkanter for byggeloven og BR18",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Skemaet har ingen gyldig_til på kanter, så tidligere ressortansvar for byggeloven og BR18 er ikke kanter. Kæden er kendt: Erhvervs- og Vækstministeriet til Klima-, Energi- og Bygningsministeriet (BEK 184/2012 § 7, nr. 3), derfra til Transport- og Bygningsministeriet (BEK 1229/2015 § 2, nr. 1), Indenrigs- og Boligministeriet (2021), Social-, Bolig- og Ældreministeriet (BEK 15/2023) og Børne-, Ældre- og Boligministeriet (BEK 514/2026). Leddene fra 2015 står i registry'ets liste ressortomlaegninger; leddet fra 2012 mangler dér. Åbent er alene valget: skal historiske ressortled være kanter, eller er listen nok?",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2012/184",
+   "https://www.retsinformation.dk/eli/lta/2015/1229"
+  ],
+  "begrundelse": "Konvention: om historiske ressortled skal være kanter, er et skemavalg. Ressortbekendtgørelserne fra 2012 og 2015 er læst og leveret som noteforslag."
+ },
+ {
+  "emne": "Erhvervs- og Byggestyrelsens efterfølger for tilskudsloven fra 2009",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Lov 275/2009 er gældende og uden ændringer på Retsinformation og nævner selv Erhvervs- og Byggestyrelsen: administration (§ 1, stk. 2), endelige afgørelser (§ 9) og tilsyn (§ 11); BEK 281/2009 § 16 gentager tilsynet, og BEK 280/2009 henlægger ministerens beføjelser til styrelsen. Styrelsen findes ikke længere, og ingen læst retsakt udpeger en efterfølger for netop denne lov: BEK 184/2012 delte området, så byggeri (§ 7, nr. 3) gik til Klima-, Energi- og Bygningsministeriet og boligområdet (§ 1, nr. 2) til Ministeriet for By, Bolig og Landdistrikter, uden at nævne loven. Den nævnes heller ikke i BEK 436/2012 (Energistyrelsen), BEK 945/2022 (Bolig- og Planstyrelsen) eller BEK 519/2023 (Social- og Boligstyrelsen). BEK 581/2016 omdøber styrelsen til Trafik- og Byggestyrelsen, men kun i byggeskadeforsikringsbekendtgørelsen. Ansøgningsfristen udløb 31/12/2009 (§ 4). Kun et svar fra Børne-, Ældre- og Boligministeriet eller en ny delegationsbekendtgørelse kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2009/275",
+   "https://www.retsinformation.dk/eli/lta/2009/280",
+   "https://www.retsinformation.dk/eli/lta/2009/281",
+   "https://www.retsinformation.dk/eli/lta/2012/184",
+   "https://www.retsinformation.dk/eli/lta/2012/436",
+   "https://www.retsinformation.dk/eli/lta/2016/581",
+   "https://www.retsinformation.dk/eli/lta/2022/945",
+   "https://www.retsinformation.dk/eli/lta/2023/519"
+  ],
+  "begrundelse": "Loven, BEK 280 og 281/2009, ressortbekendtgørelsen 2012 og delegationsbekendtgørelserne 2012, 2022 og 2023 læst; fire websøgninger; ft.dk gav ingen tekst. Ingen retsakt udpeger efterfølgeren."
+ },
+ {
+  "emne": "Nævnenes Hus' klagekant til forbrugerklageloven er læst, men er ikke en klage over en afgørelse; klagekanten til byggeloven er læst fra 2026-12-20",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Byggeloven er afklaret: kataloget har kanten fra Nævnenes Hus til LBK 1178/2016 § 24 (navneskift ved lov 1711/2018 § 35), og registry'et har Byggeklageenheden som klageinstans for kommunerne. Åbent er kun forbrugerklageloven (lov 524/2015) § 9 i kataloget: § 9 lader forbrugere indbringe klager over erhvervsdrivende, og § 10 giver mediation, ikke prøvelse af en myndigheds afgørelse. § 19 (Forbrugerklagenævnet) har samme sætningsform og angår samme slags klager. Registry'et bruger ikke klageinstans om disse klager (note på naevn-forbrugerklagenaevnet). Valget er, om katalogets klagekanter skal følge samme regel; så skal både § 9 og § 19 ud.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2015/524",
+   "https://www.retsinformation.dk/eli/lta/2016/1178"
+  ],
+  "begrundelse": "Konvention: om en forbrugerklage i første instans er en klagekant i kataloget. §§ 9, 10 og 19 læst; registry'et har allerede valgt nej i noten på Forbrugerklagenævnet."
+ }
+]

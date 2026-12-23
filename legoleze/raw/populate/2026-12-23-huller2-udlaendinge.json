@@ -1,0 +1,255 @@
+{
+ "omraade": "udlaendinge",
+ "noder": [
+  {
+   "id": "lov-repatrieringsloven",
+   "navn": "Repatrieringsloven",
+   "type": "lov",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "domaener": [
+    "udlaendinge"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1021",
+      "citat": "Herved bekendtgøres repatrieringsloven, jf. lovbekendtgørelse nr. 1270 af 11. september 2022"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/1021",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1021",
+      "citat": "Herved bekendtgøres repatrieringsloven, jf. lovbekendtgørelse nr. 1270 af 11. september 2022"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/1021",
+    "lovtidende": "LBK nr. 1021 af 27/08/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1021",
+      "citat": "Herved bekendtgøres repatrieringsloven, jf. lovbekendtgørelse nr. 1270 af 11. september 2022"
+     }
+    ]
+   },
+   "note": "§ 12: kommunalbestyrelsens (med undtagelser) og Udbetaling Danmarks afgørelser efter loven kan indbringes for Ankestyrelsen."
+  },
+  {
+   "id": "lov-indfoedsretsloven",
+   "navn": "Indfødsretsloven (lov om dansk indfødsret)",
+   "type": "lov",
+   "ministerium": "min-udlaendinge-og-integration",
+   "status": "aktiv",
+   "domaener": [
+    "udlaendinge"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1656",
+      "citat": "Herved bekendtgøres lov om dansk indfødsret, jf. lovbekendtgørelse nr. 1191 af 5. august 2020"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/1656",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1656",
+      "citat": "Herved bekendtgøres lov om dansk indfødsret, jf. lovbekendtgørelse nr. 1191 af 5. august 2020"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/1656",
+    "lovtidende": "LBK nr. 1656 af 23/12/2022",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/1656",
+      "citat": "Herved bekendtgøres lov om dansk indfødsret, jf. lovbekendtgørelse nr. 1191 af 5. august 2020"
+     }
+    ]
+   },
+   "note": "§ 8 F, stk. 1: administrativ fratagelse af dansk indfødsret efter § 8 B, stk. 3, kan indbringes for Københavns Byret inden 4 uger."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-udlaendingenaevnet",
+   "type": "klageinstans",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Udlændingeloven § 46 a, stk. 2, nr. 3: Udlændingenævnet kan behandle klager over politiets afgørelser efter bl.a. § 28, stk. 1-4, og § 34. Hjemrejseloven § 22, stk. 5: politidirektørens afgørelser efter § 1, stk. 3, 3. pkt., § 11 og § 12, stk. 1, kan påklages til Udlændingenævnet. Fristen er 8 uger efter begge love.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Udlændingenævnet kan endvidere behandle klager over:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Politiets afgørelser efter § 28, stk. 1-4 og stk. 7, 3. pkt., § 34, § 40 a, stk. 1, nr. 2, 4 og 5"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Klage til Udlændingenævnet over de afgørelser, der er nævnt i stk. 1 og 2, skal være indgivet, inden 8 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Politidirektørens afgørelser efter § 1, stk. 3, 3. pkt., § 11 og § 12, stk. 1, kan påklages til Udlændingenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1014",
+     "citat": "Klage til Udlændingenævnet over de afgørelser, der er omfattet af klageadgangen i stk. 1 og 5, skal være indgivet, inden 8 uger efter at klageren har fået meddelelse om afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-repatrieringsloven",
+   "beskrivelse": "Repatrieringsloven hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/767",
+     "citat": "Lov om ændring af hjemrejseloven og repatrieringsloven (Styrkelse af hjemrejsestøtteordningen og repatrieringsordningen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/767",
+     "citat": "I repatrieringsloven, jf. lovbekendtgørelse nr. 1021 af 27. august 2024"
+    }
+   ]
+  },
+  {
+   "from": "lov-repatrieringsloven",
+   "type": "hjemmel_for",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Repatrieringsloven § 12: kommunalbestyrelsens afgørelser efter loven, bortset fra afgørelser efter § 7, stk. 2, 2. pkt., § 9 b, stk. 1, § 10, stk. 4, 2. pkt., og § 10 b, stk. 1, samt Udbetaling Danmarks afgørelser efter loven kan indbringes for Ankestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1021",
+     "citat": "Kommunalbestyrelsens afgørelser efter denne lov bortset fra afgørelser efter § 7, stk. 2, 2. pkt., § 9 b, stk. 1, § 10, stk. 4, 2. pkt., og § 10 b, stk. 1, kan indbringes for Ankestyrelsen efter reglerne i kapitel 10 i lov om retssikkerhed og administration på det sociale område."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1021",
+     "citat": "Udbetaling Danmarks afgørelser efter denne lov kan indbringes for Ankestyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-indfoedsretsloven",
+   "beskrivelse": "Lov om dansk indfødsret hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/709",
+     "citat": "Anordning om ikrafttræden for Grønland af forskellige love om ændring af lov om dansk indfødsret"
+    }
+   ]
+  },
+  {
+   "from": "dom-byretterne",
+   "type": "domstolsproevelse",
+   "to": "lov-indfoedsretsloven",
+   "beskrivelse": "Indfødsretsloven § 8 F, stk. 1: den, der efter § 8 B, stk. 3, har fået frataget sin danske indfødsret af udlændinge- og integrationsministeren, kan indbringe sagen for Københavns Byret inden 4 uger efter afgørelsens meddelelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1656",
+     "citat": "Sager omfattet af § 8 B, stk. 3, kan indbringes for Københavns Byret af den, som efter § 8 B, stk. 3, har fået frataget sin danske indfødsret, inden 4 uger efter afgørelsens meddelelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1656",
+     "citat": "kan af udlændinge- og integrationsministeren fratages sin danske indfødsret, medmindre den pågældende derved bliver statsløs"
+    }
+   ]
+  },
+  {
+   "from": "min-udlaendinge-og-integration",
+   "type": "ressortansvar",
+   "to": "lov-hjemrejseloven",
+   "beskrivelse": "Hjemrejseloven hører under Udlændinge- og Integrationsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/767",
+     "citat": "Lov om ændring af hjemrejseloven og repatrieringsloven (Styrkelse af hjemrejsestøtteordningen og repatrieringsordningen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/767",
+     "citat": "I hjemrejseloven, jf. lovbekendtgørelse nr. 1014 af 27. august 2024"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-udln-praksis",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte afgørelser på nævnets hjemmeside har en kode, fx FAM/2025/58 og EU/2025/24.",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Afgørelsen er offentliggjort på Udlændingenævnets hjemmeside som FAM/2025/58."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Afgørelsen er offentliggjort på Udlændingenævnets hjemmeside som EU/2025/24."
+    }
+   ]
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "identifikatorer",
+   "andet": "Offentliggjorte afgørelser på nævnets hjemmeside har en kode, fx FAM/2025/58 og EU/2025/24.",
+   "belaeg": [
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Afgørelsen er offentliggjort på Udlændingenævnets hjemmeside som FAM/2025/58."
+    },
+    {
+     "url": "https://udln.dk/media/fa4icktn/aarsberetning-2025.pdf",
+     "citat": "Afgørelsen er offentliggjort på Udlændingenævnets hjemmeside som EU/2025/24."
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Udlændingeservice",
+   "periode": "fra 1. juli 2006; opgaverne fordelt til Udlændingestyrelsen og Styrelsen for Fastholdelse og Rekruttering ved ressortændringen i oktober 2011",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/media/01un3i4u/beretning2006340.pdf",
+     "citat": "Pr. 1. juli 2006 skiftede Udlændingestyrelsen navn til Udlændingeservice."
+    },
+    {
+     "url": "https://us.dk/media/dshjj3xw/tal_og_fakta_2011.pdf",
+     "citat": "For Udlændingeservice betød ressortændringen en tilsvarende fordeling af sagsområderne til henholdsvis Udlændingestyrelsen under Justitsministeriet og Styrelsen for Fastholdelse og Rekruttering under Beskæftigelsesministeriet."
+    },
+    {
+     "url": "https://us.dk/media/dshjj3xw/tal_og_fakta_2011.pdf",
+     "citat": "Ministeriet for Flygtninge, Indvandrere og Integration blev nedlagt den 3. oktober 2011, og ministeriets ressortansvar blev overført til andre ministerier."
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Direktoratet for Udlændinge",
+   "periode": "i brug i april 1993",
+   "belaeg": [
+    {
+     "url": "https://fln.dk/media/p1hnwz0m/7_beretning_1998.pdf",
+     "citat": "styrelsen (daværende Direktoratet for Udlændinge) traf den 28. april 1993"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Integrationslovens § 53, stk. 2, peger på Ankestyrelsens Beskæftigelsesudvalg, som ikke har egen node. Kanten naevn-udlaendingenaevnet|klageinstans|sty-hjemrejsestyrelsen nævner stadig hjemrejselovens § 3 a og § 22, stk. 7, i en ophævet ordlyd."
+}

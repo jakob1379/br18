@@ -1,0 +1,136 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [
+  {
+   "id": "eu-dec-c-2019-1655",
+   "navn": "Kommissionens afgørelse C(2019) 1655 af 22. februar 2019 om Creative Commons som åben licens under Kommissionens genbrugspolitik",
+   "type": "eu-afgørelse",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "datakilder-standarder",
+    "eu"
+   ],
+   "hjemmel": {
+    "tekst": "Vedtaget med henvisning til TEUF artikel 249 og afgørelse 2011/833/EU. Efter betragtning 5 fastsættes vilkårene for en åben licens efter artikel 12, stk. 3, i afgørelse 2011/833/EU.",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 249 thereof, Having regard to Decision 2011/833/EU of 12 December 2011 on the reuse of Commission documents"
+     },
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "Under Article 12(3) of Decision 2011/833/EU, the terms of an open licence shall be settled in agreement by the Directors-General responsible for the same Decision"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "C(2019) 1655 final COMMISSION DECISION of 22.2.2019 adopting Creative Commons as an open licence under the European Commission’s reuse policy"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "C(2019) 1655 final COMMISSION DECISION of 22.2.2019 adopting Creative Commons as an open licence under the European Commission’s reuse policy"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "C(2019) 1655 final af 22.2.2019",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "C(2019) 1655 final COMMISSION DECISION of 22.2.2019 adopting Creative Commons as an open licence under the European Commission’s reuse policy"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Artikel 1: CC BY 4.0 er vedtaget som åben licens for Kommissionens genbrugspolitik efter artikel 6 i afgørelse 2011/833/EU. Artikel 2: rådata, metadata og lignende dokumenter kan alternativt udbredes under CC0 1.0.",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "Creative Commons Attribution 4.0 International Public License (CC BY 4.0) is adopted as an open licence for the Commission’s reuse policy under Article 6 of Decision 2011/833/EU."
+     },
+     {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+      "citat": "raw data, metadata or other documents of comparable nature may alternatively be distributed under the provisions of the Creative Commons Universal Public Domain Dedication deed (CC0 1.0)."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "C(2019) 1655",
+    "C(2019)1655"
+   ],
+   "note": "Afgørelsen ændrer ikke teksten i afgørelse 2011/833/EU; den vælger den åbne licens, som artikel 6 i 2011/833/EU kræver. CC0 er efter artikel 2 en mulighed for metadata, ikke et krav."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-dec-c-2019-1655",
+   "beskrivelse": "Kommissionens afgørelse af 22.2.2019.",
+   "belaeg": [
+    {
+     "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+     "citat": "C(2019) 1655 final COMMISSION DECISION of 22.2.2019 adopting Creative Commons as an open licence under the European Commission’s reuse policy"
+    }
+   ]
+  },
+  {
+   "from": "eu-dec-2011-833",
+   "type": "hjemmel_for",
+   "to": "eu-dec-c-2019-1655",
+   "beskrivelse": "Efter artikel 12, stk. 3, i afgørelse 2011/833/EU fastsættes vilkårene for en åben licens; C(2019) 1655 vedtager CC BY 4.0 som åben licens efter artikel 6 i afgørelse 2011/833/EU.",
+   "belaeg": [
+    {
+     "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+     "citat": "Under Article 12(3) of Decision 2011/833/EU, the terms of an open licence shall be settled in agreement by the Directors-General responsible for the same Decision"
+    },
+    {
+     "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+     "citat": "Creative Commons Attribution 4.0 International Public License (CC BY 4.0) is adopted as an open licence for the Commission’s reuse policy under Article 6 of Decision 2011/833/EU."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-statstidende",
+   "felt": "licens",
+   "tekst": "Lov om Statstidende § 6, stk. 3: masseudtræk med personnumre kan kun ske, når anden lovgivning tillader det, og efter aftale med udgiveren, som fastsætter nærmere vilkår for modtagerens brug af oplysningerne. BEK 349/2014: ved videregivelse af masseudtræk skal udgiver ved en erklæring fra modtageren sikre sig, at anvendelsen er i overensstemmelse med gældende lovgivning; udgiver kan opkræve betaling for masseudtræk. robots.txt på statstidende.dk har Disallow: / med undtagelser for bl.a. forsiden og /faq/.",
+   "belaeg": [
+    {
+     "url": "https://faolex.fao.org/docs/pdf/den99497.pdf",
+     "citat": "§ 6. Enhver har adgang til gratis at læse og søge i det elektroniske Statstidende. Stk. 2. Oplysninger fra det elektroniske Statstidende kan forudbestilles til regelmæssig aflevering i elektronisk form. Stk. 3. Masseudtræk af oplysninger, som omfatter personnumre, kan alene ske i det omfang, anden lovgivning tillader det, og efter aftale med udgiveren af Statstidende. Udgiveren fastsætter nærmere vilkår for modtagerens brug af oplysningerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Ved videregivelse af masseudtræk skal udgiver ved en erklæring fra modtageren sikre sig, at modtagerens anvendelse af oplysningerne er i overensstemmelse med gældende lovgivning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Udgiver kan opkræve betaling for masseudtræk af oplysninger fra Statstidende."
+    },
+    {
+     "url": "https://www.statstidende.dk/robots.txt",
+     "citat": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /faq/"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Forslaget til eu-dec-2011-833 skal erstatte notens sætning om CC BY 4.0 og CC0 (mærket faglig viden, ikke efterprøvet). statstidende.dk, lovtidende.dk og ministerialtidende.dk er JavaScript-skaller for populate.py; /about, /faq og /offentlig/vejledninger er læst i browser 2026-12-23, så citaterne i forslagsfilen findes ikke i den rå HTML. API-vejledningen (PDF, linket fra statstidende.dk/offentlig/vejledninger) er ikke hentet, fordi robots.txt ikke undtager dens adresse. EUR-Lex' juridiske meddelelse kunne ikke læses (EUR-Lex viste 'temporarily not fully available'). kilde-lovtidende.adgang nævner ikke, at ældre årgange ligger på biblioteker; kilde-ministerialtidende.adgang står som ukendt, selv om årgangene 2008-2012 ligger på ministerialtidende.dk. WebSearch-kvoten var opbrugt efter fire søgninger.\nOrkestrator 2026-12-23: rettelse kilde-ministerialtidende.url fjernet: samme felt rettes i datakilder-standarder-1"
+}

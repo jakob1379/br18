@@ -1,0 +1,104 @@
+[
+ {
+  "emne": "Kommissionens CC BY 4.0-licens",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-dec-c-2019-1655.hjemmel",
+   "eu-dec-c-2019-1655.dokumenttyper",
+   "eu-dec-c-2019-1655.url",
+   "eu-dec-c-2019-1655.identifikatorer",
+   "eu-dec-c-2019-1655.licens",
+   "kant eu-kommissionen|udsteder|eu-dec-c-2019-1655",
+   "kant eu-dec-2011-833|hjemmel_for|eu-dec-c-2019-1655"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+   "https://digital-strategy.ec.europa.eu/en/news/rules-reuse-commission-information",
+   "https://commission.europa.eu/legal-notice_en"
+  ],
+  "begrundelse": "Selve afgørelsen C(2019) 1655 fundet via Kommissionens egen side. Den ændrer ikke 2011/833/EU, men vælger licensen efter artikel 6; CC0 er en mulighed for metadata. Lokale noder, Kommissionens sider og websøgning brugt."
+ },
+ {
+  "emne": "Lovtidende: URL, format og lovtidendeloven",
+  "udfald": "foraeldet",
+  "paastande": [
+   "rettelse kilde-ministerialtidende.url"
+  ],
+  "daekket_af": [
+   "lov-lovtidendeloven",
+   "kilde-lovtidende",
+   "sty-civilstyrelsen|udsteder|kilde-lovtidende"
+  ],
+  "kilder": [
+   "https://www.lovtidende.dk/about",
+   "https://www.lovtidende.dk/faq",
+   "https://www.lovtidende.dk/volumesearch",
+   "https://www.ministerialtidende.dk/about",
+   "https://www.retsinformation.dk/eli/lta/2007/1395",
+   "https://op.europa.eu/en/web/forum/denmark-oj"
+  ],
+  "begrundelse": "Titel og LBK 1098/2016 står verificeret på loven, og kilde-lovtidende siger, at tekster før 2008 ikke er online. Lovtidendes FAQ bekræfter: kun trykt på biblioteker. Ministerialtidendes adresse er rettet særskilt."
+ },
+ {
+  "emne": "Statstidende: URL, hjemmel og datering",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-statstidende.licens"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "URL, hjemmel, udgiver, format og datering er afklaret 2026-12-22. Genbrugsvilkårene er fundet 2026-12-23 på statstidende.dk/about (afsnittet 'Abonnementer og dataudtræk') og /faq ('Hvordan må jeg bruge data fra Statstidende?'): API'et og data stilles til rådighed, som de er, vilkårene kan til enhver tid ændres, masseudtræk er reguleret i BEK 349/2014 (erklæring fra modtageren, eventuel betaling) og kræver aftale med Civilstyrelsen, og brugeren er selvstændig dataansvarlig. robots.txt afviser crawlere fra det meste af sitet (runde 11). Siderne er JavaScript-skaller, så citaterne kan kun læses i en browser og ikke bekræftes af maskinkontrollen. Åbent: (1) meddelelsesnummerets form, som er kun sandsynlig, fordi kun en privat side viser den. Civilstyrelsens 'Vejledning til indrykning & udtræk i Statstidende via (REST) API' (PDF, linket fra statstidende.dk/offentlig/vejledninger) beskriver formentlig feltet, men er ikke hentet, fordi robots.txt ikke undtager dens adresse; et menneske kan åbne den. (2) Om der findes en egentlig åben licens; ingen er nævnt på de to sider.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://statstidende.dk/about",
+   "https://statstidende.dk/faq",
+   "https://statstidende.dk/offentlig/vejledninger",
+   "https://www.statstidende.dk/robots.txt",
+   "https://www.retsinformation.dk/eli/lta/2014/349",
+   "https://faolex.fao.org/docs/pdf/den99497.pdf",
+   "https://www.retsinformation.dk/eli/lta/2013/621"
+  ],
+  "begrundelse": "Vilkårssiderne læst i browser; citaterne kan ikke genfindes i den rå HTML og er derfor lagt som noteforslag. Lovens § 6, stk. 3, leveret som rettelse. API-vejledningen ikke hentet på grund af robots.txt."
+ },
+ {
+  "emne": "Retsinformations øvrige samlinger er kun i kataloget som metadata; tekst og fuld klassifikation mangler",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kataloget har én post pr. dokument i Retsinformations øvrige samlinger, skrevet fra søgeeksporten: administrative forskrifter og afgørelser (retsinfo, 75.237, heraf 39.868 ikke markeret historiske), Ministerialtidende (6.421), Lovtidende C (4.778), Lovtidende B (45) og Folketingets Ombudsmand (2.869). Optalt 2026-12-23 for disse fem samlinger mangler: (1) teksten: tekstlaget har tekst for 735 dokumenter i retsinfo, 16 i Ministerialtidende og 19 fra ombudsmanden, ingen i Lovtidende B og C; for resten er koblingen på dokumentniveau uden paragraf; (2) kobling til lovgivning for 16.666 af de 48.240 ikke-historiske dokumenter; (3) ministerium for 12.891 og retsområde for 20.101 af de ikke-historiske. Desuden: (4) i Folketingstidende (41.730 dokumenter, 176 med tekst) er 17.839 dokumenter koblet til den lov, lovforslaget blev til; skriftlige fremsættelser, beslutningsforslag og lovforslag uden vedtaget tekst hos Retsinformation (før 1998) er ikke koblet, og bemærkningerne er ikke delt op pr. paragraf; (5) 7.671 administrative adresser i sitemap mangler i eksporten; fem er prøvet, og alle gav 404 (MANIFEST.md). Hullet lukkes af mere høst med pipeline/corpus/tekst.py, ikke af opslag.",
+  "ny_type": "andet",
+  "kilder": [],
+  "begrundelse": "Pipelineopgave i eget katalog, ikke et spørgsmål en officiel side afgør. Tallene er talt op igen i kataloget 2026-12-23."
+ },
+ {
+  "emne": "Katalogdokumenter udstedt efter 2026-02-12 har kun metadata",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kataloget rækker nu til udstedelser 2026-11-20. Optalt 2026-12-23 er 739 dokumenter i Lovtidende A udstedt efter 2026-02-12 (671 gældende). 267 af dem har tekst i tekstlaget (tekst.jsonl); de øvrige 472 har kun metadata fra søgeeksporten (titel, type, nummer, datoer, status, myndighed og Retsinformations relationer), så henvisninger og EU-gennemførelse fra teksten mangler for dem. Teksten kan hentes fra Retsinformations ELI-XML med pipeline/corpus/tekst.py (ét kald pr. dokument).",
+  "ny_type": "andet",
+  "kilder": [],
+  "begrundelse": "Pipelineopgave: hentning af flere ELI-XML-filer. Tallene er talt op igen i kataloget og tekst.jsonl 2026-12-23."
+ },
+ {
+  "emne": "hjemmel_for i kataloget er Retsinformations kobling på dokumentniveau; præambel, EU-noter og henvisninger er kun læst for tekstlagets udsnit",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "andet",
+  "kilder": [],
+  "begrundelse": "Beskriver pipelinens egen metode og dækning; ingen officiel side kan afgøre den. Teksten i beskrivelsen gælder stadig, så den er ikke skrevet om."
+ },
+ {
+  "emne": "5726 gældende katalog-dokumenter (41 %) har ingen tekst",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Optalt 2026-12-23: 5.765 af 14.101 gældende dokumenter i Lovtidende A har ingen paragraffer i bulk-høsten eller søgeeksporten. For 1.479 af dem er teksten siden hentet fra Retsinformations ELI-XML (tekst.jsonl). For 625 er XML-filen hentet, men har kun metadata; 506 af dem er fra før 2005 og ingen fra efter 2007, så for dem giver ELI-XML ikke teksten. 3.661 er ikke hentet. I alt mangler teksten for 4.286 gældende dokumenter (30 %), så henvisninger, EU-referencer og ministertitler ikke kan læses af den. Åbent: (1) at hente de 3.661 med pipeline/corpus/tekst.py; (2) en anden officiel kilde til teksten for de 625. For ét af de dokumenter, der kun har metadata i XML-filen (lov nr. 419 af 2000 om Statstidende), gav /api/pdf/<dokument-id> 404.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2000/419"
+  ],
+  "begrundelse": "Pipelineopgave. Optalt igen 2026-12-23; præmissen om, at XML altid giver teksten, holder ikke for ældre dokumenter."
+ }
+]

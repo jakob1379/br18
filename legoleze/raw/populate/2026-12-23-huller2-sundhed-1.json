@@ -1,0 +1,433 @@
+{
+ "omraade": "sundhed",
+ "noder": [
+  {
+   "id": "vejl-abort-og-fosterreduktion",
+   "navn": "Vejledning om abort og fosterreduktion",
+   "type": "vejledning",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+      "citat": "Vejledning om abort og fosterreduktion"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+      "citat": "Vejledning om abort og fosterreduktion"
+     }
+    ]
+   },
+   "note": "Beskriver reglerne om abort og fosterreduktion for sundhedspersoner. Afløser VEJ nr. 9450 af 28/05/2025."
+  },
+  {
+   "id": "vejl-gratis-vaccination",
+   "navn": "Vejledning om gratis vaccination mod visse smitsomme sygdomme m.v.",
+   "type": "vejledning",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+      "citat": "Vejledning om gratis vaccination mod visse smitsomme sygdomme m.v."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+      "citat": "Vejledning om gratis vaccination mod visse smitsomme sygdomme m.v."
+     }
+    ]
+   },
+   "note": "Knytter sig til BEK nr. 1139 af 17/09/2025 om gratis vaccination mod visse smitsomme sygdomme m.v."
+  },
+  {
+   "id": "vejl-registrering-af-behandlingssteder",
+   "navn": "Vejledning om registrering af og underretning om offentlige og private behandlingssteder samt offentliggørelse af tilsynsrapporter m.v.",
+   "type": "vejledning",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+      "citat": "Vejledning om registrering af og underretning om offentlige og private behandlingssteder samt offentliggørelse af tilsynsrapporter m.v."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+      "citat": "Vejledning om registrering af og underretning om offentlige og private behandlingssteder samt offentliggørelse af tilsynsrapporter m.v."
+     }
+    ]
+   },
+   "note": "RBT-vejledningen. Teksten henviser til BEK nr. 519 af 19/05/2025; Retsinformation knytter den nu til en bekendtgørelse af 26/11/2026 med samme emne. Om vejledningen ajourføres, er ikke undersøgt."
+  },
+  {
+   "id": "vejl-tavshedspligt-over-for-paaroerende",
+   "navn": "Vejledning om sundhedspersoners tavshedspligt ved dialog og samarbejde med patienters pårørende",
+   "type": "vejledning",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+      "citat": "Vejledning om sundhedspersoners tavshedspligt ved dialog og samarbejde med patienters pårørende"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+      "citat": "Vejledning om sundhedspersoners tavshedspligt ved dialog og samarbejde med patienters pårørende"
+     }
+    ]
+   },
+   "note": "Har virkning fra 1/1/2026 og afløser vejledning nr. 9494 af 4/7/2002."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-sundhed-og-kirke",
+   "type": "klageinstans",
+   "to": "sty-laegemiddelstyrelsen",
+   "beskrivelse": "Lægemiddelstyrelsens afgørelser i sager om reklame for lægemidler kan indbringes for ministeriet (Vejledning om reklame m.v. for lægemidler til mennesker, pkt. 12.1). Ministeriet har også stadfæstet styrelsens afgørelse af 8. juli 2025 om afslag på aktindsigt. Kilderne kalder ministeriet Sundhedsministeriet og Indenrigs- og Sundhedsministeriet; det hedder nu Sundheds- og Kirkeministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9400",
+     "citat": "Lægemiddelstyrelsens afgørelser i sager om reklame for lægemidler kan indbringes for Sundhedsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9400",
+     "citat": "12.1. Spørgsmål og klager over reklamer Spørgsmål vedrørende reglerne om reklame for lægemidler og klager over reklamer kan sendes til Lægemiddelstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2026/9066",
+     "citat": "Lægemiddelstyrelsen traf afgørelse i sagen den 8. juli 2025. Ved afgørelsen afslog styrelsen din anmodning om aktindsigt efter offentlighedslovens § 32, stk. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/fob/2026/9066",
+     "citat": "Afgørelsen blev den 3. november 2025 stadfæstet af Indenrigs- og Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "Betegnelsen for Sundhedsministeriet ændres til Indenrigs- og Sundhedsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Indenrigs- og Sundhedsministeriet ændres til Sundheds- og Kirkeministeriet."
+    },
+    {
+     "url": "https://laegemiddelstyrelsen.dk/da/om-os/",
+     "citat": "Lægemiddelstyrelsen er en del af Sundheds- og Kirkeministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-sundhedsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-abort-og-fosterreduktion",
+   "beskrivelse": "Vejledningen er udstedt af Sundhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+     "citat": "Sundheds- og Kirkeministeriet Sundhedsstyrelsen Vejledning om abort og fosterreduktion"
+    }
+   ]
+  },
+  {
+   "from": "vejl-abort-og-fosterreduktion",
+   "type": "henviser_til",
+   "to": "lov-sundhedsloven",
+   "beskrivelse": "Vejledningen beskriver lovgivningen om abort og fosterreduktion, jf. sundhedsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+     "citat": "Denne vejledning beskriver lovgivningen vedr. abort og fosterreduktion, jf. sundhedsloven."
+    }
+   ]
+  },
+  {
+   "from": "sty-sundhedsstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-gratis-vaccination",
+   "beskrivelse": "Vejledningen er udstedt af Sundhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+     "citat": "Sundheds- og Kirkeministeriet Sundhedsstyrelsen Vejledning om gratis vaccination mod visse smitsomme sygdomme m.v."
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "udsteder",
+   "to": "vejl-registrering-af-behandlingssteder",
+   "beskrivelse": "Vejledningen er udstedt af Styrelsen for Patientsikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+     "citat": "Sundheds- og Kirkeministeriet Styrelsen for Patientsikkerhed Vejledning om registrering af og underretning om offentlige og private behandlingssteder"
+    }
+   ]
+  },
+  {
+   "from": "vejl-registrering-af-behandlingssteder",
+   "type": "henviser_til",
+   "to": "lov-sundhedsloven",
+   "beskrivelse": "Reglerne, vejledningen præciserer, er fastsat i §§ 213-213 e og § 272 i sundhedsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+     "citat": "Reglerne om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder samt offentliggørelse af tilsynsrapporter m.v. er fastsat i §§ 213-213 e og § 272 i sundhedsloven"
+    }
+   ]
+  },
+  {
+   "from": "sty-styrelsen-for-patientsikkerhed",
+   "type": "udsteder",
+   "to": "vejl-tavshedspligt-over-for-paaroerende",
+   "beskrivelse": "Vejledningen er udstedt af Styrelsen for Patientsikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+     "citat": "Styrelsen for Patientsikkerhed j.nr. 31-1001-1181 Sundheds- og Kirkeministeriet Vejledning om sundhedspersoners tavshedspligt ved dialog og samarbejde med patienters pårørende"
+    },
+    {
+     "url": "https://stps.dk/nyheder/2026/jan/ny-vejledning-praeciserer-sundhedspersoners-tavshedspligt-i-dialogen-med-paaroerende",
+     "citat": "er nu blevet opdateret for at gøre det tydeligt, hvordan sundhedspersoner kan samarbejde med pårørende inden for rammerne af tavshedspligten"
+    }
+   ]
+  },
+  {
+   "from": "vejl-tavshedspligt-over-for-paaroerende",
+   "type": "henviser_til",
+   "to": "lov-sundhedsloven",
+   "beskrivelse": "Sundhedslovens regler om tavshedspligt er rammen for vejledningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+     "citat": "Sundhedslovens regler om tavshedspligt sætter de grundlæggende rammer for, hvordan dialog og samarbejde med patienters pårørende kan foregå."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "En HTML-side pr. afgørelse. Sidernes adresser står i stpk.dk's sitemap (https://www.stpk.dk/sitemap.xml), som robots.txt henviser til. Den rå oversigtsside viser 'Vi fandt desværre ingen resultater'.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/22dnu11/",
+     "citat": "Sagsnummer: 22DNU11 Offentliggørelsesdato: onsdag den 23. marts 2022"
+    },
+    {
+     "url": "https://www.stpk.dk/sitemap.xml",
+     "citat": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/22dnu11/ 2022-03-23"
+    },
+    {
+     "url": "https://www.stpk.dk/robots.txt",
+     "citat": "Sitemap: https://www.stpk.dk/sitemap.xml"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+     "citat": "Se udvalgte afgørelser af klager over konkrete sundhedspersoner. Vi fandt desværre ingen resultater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-disciplinaernaevn-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har et sagsnummer. Eksempler: 22DNU11 (offentliggjort 2022), 99F007 (offentliggjort 1999) og det rent numeriske 9500505 (offentliggjort 2000).",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/22dnu11/",
+     "citat": "Sagsnummer: 22DNU11 Offentliggørelsesdato: onsdag den 23. marts 2022"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/99f007/",
+     "citat": "Sagsnummer: 99F007 Offentliggørelsesdato: mandag den 20. december 1999"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+     "citat": "Sagsnummer: 9500505 Offentliggørelsesdato: lørdag den 16. december 2000"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "En HTML-side pr. afgørelse. Sidernes adresser står i stpk.dk's sitemap (https://www.stpk.dk/sitemap.xml), som robots.txt henviser til. Den rå oversigtsside viser 'Vi fandt desværre ingen resultater'.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/22sfp39/",
+     "citat": "Sagsnummer: 22SFP39 Offentliggørelsesdato: fredag den 18. marts 2022"
+    },
+    {
+     "url": "https://www.stpk.dk/sitemap.xml",
+     "citat": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/22sfp39/ 2022-03-18"
+    },
+    {
+     "url": "https://www.stpk.dk/robots.txt",
+     "citat": "Sitemap: https://www.stpk.dk/sitemap.xml"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+     "citat": "Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger. Vi fandt desværre ingen resultater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-klageafgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Afgørelserne har et sagsnummer. Eksempler: 22SFP39 (offentliggjort 2022), 18SPS62 (offentliggjort 2019, kategori Patientrettigheder) og 12PU001 (offentliggjort 2014).",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/22sfp39/",
+     "citat": "Sagsnummer: 22SFP39 Offentliggørelsesdato: fredag den 18. marts 2022"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/18sps62/",
+     "citat": "Sagsnummer: 18SPS62 Offentliggørelsesdato: tirsdag den 7. maj 2019"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/18sps62/",
+     "citat": "Behandlingssted: Sygehuse/hospitaler Kategori: Patientrettigheder"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/12pu001/",
+     "citat": "Sagsnummer: 12PU001 Offentliggørelsesdato: onsdag den 15. januar 2014"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortankenaevnet-resumeer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "En HTML-side pr. resumé. Sidernes adresser står i stpk.dk's sitemap (https://www.stpk.dk/sitemap.xml), som robots.txt henviser til. Den rå oversigtsside viser 'Vi fandt desværre ingen resultater'.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+     "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/sitemap.xml",
+     "citat": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/ 2026-11-03"
+    },
+    {
+     "url": "https://www.stpk.dk/robots.txt",
+     "citat": "Sitemap: https://www.stpk.dk/sitemap.xml"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+     "citat": "Se udvalgte resuméer af afgørelser fra Abortankenævnet. Vi fandt desværre ingen resultater"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-abortankenaevnet-resumeer",
+   "felt": "identifikatorer",
+   "andet": "Resuméerne har et sagsnummer, fx 26AN13, 26AN12 og 20AN01.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+     "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an12/",
+     "citat": "Sagsnummer: 26AN12 Offentliggørelsesdato: tirsdag den 8. september 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/20an01/",
+     "citat": "Sagsnummer: 20AN01 Offentliggørelsesdato: mandag den 23. oktober 2023"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-patienterstatningen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "principielle afgørelser (anonymiseret, eventuelt resumeret)",
+     "bindende": "ukendt",
+     "note": "skal offentliggøres efter forretningsordenens § 21, stk. 2"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt",
+     "note": "beretningen for 2025 gennemgår nævnets praksis i udvalgte sager"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Afgørelser, der er af principiel betydning og egnet som vejledning om nævnets praksis, offentliggøres i anonymiseret og eventuelt resumeret form."
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vores praksis i udvalgte sager Nedenfor er en gennemgang af udvalgte sager. Vi har udvalgt cases ud fra emner, der har været aktuelle i vores sager i årets løb."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/921",
+     "citat": "Ankenævnet afgiver en årlig redegørelse om sin virksomhed"
+    }
+   ]
+  },
+  {
+   "id": "kilde-patienterstatningen-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "eksempler på tidligere afgørelser om erstatning, sorteret efter kategorier; kategorierne omfatter sager, der er ændret eller tiltrådt i Ankenævnet for Patienterstatningen, og sager, der er ændret eller tiltrådt hos domstolene"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Find eksempler på tidligere afgørelser ved at søge eller sortere på de viste kategorier."
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Ændret i Ankenævnet for Patienterstatningen Tiltrådt i Ankenævnet for Patienterstatningen"
+    },
+    {
+     "url": "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+     "citat": "Ændret i domstolene Tiltrådt hos domstolene"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Websøgning var opbrugt for hele kørslen (0 søgninger udført). klageinstans fra et ministerium findes allerede på flere noder i registry'et, så hullets præmis om, at ministeriet ikke kan være klageinstans, holder ikke. De fire vejl-noder er et udvalg af de vejledninger, kataloget viser som gældende; valget af omfang er en konvention."
+}

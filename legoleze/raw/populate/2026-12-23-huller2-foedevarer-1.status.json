@@ -1,0 +1,123 @@
+[
+ {
+  "emne": "Placering af SFLF's landbrugsopgaver efter 6/7/2026",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+   "kant min-miljoe|ressortansvar|bek-fiskeristyrelsens-opgaver-og-befoejelser",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-plantesundhedsloven",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-import-af-planter",
+   "kant lov-landbrugsstoetteloven|hjemmel_for|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+   "kant lov-fiskeriloven|hjemmel_for|bek-fiskeristyrelsens-opgaver-og-befoejelser",
+   "kant lov-plantesundhedsloven|hjemmel_for|bek-import-af-planter",
+   "kant bek-landbrugsstyrelsens-opgaver-og-befoejelser|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+   "kant bek-fiskeristyrelsens-opgaver-og-befoejelser|hjemmel_for|sty-miljoestyrelsen",
+   "kant bek-import-af-planter|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+   "bek-landbrugsstyrelsens-opgaver-og-befoejelser.hjemmel",
+   "bek-landbrugsstyrelsens-opgaver-og-befoejelser.dokumenttyper",
+   "bek-landbrugsstyrelsens-opgaver-og-befoejelser.url",
+   "bek-landbrugsstyrelsens-opgaver-og-befoejelser.identifikatorer",
+   "bek-fiskeristyrelsens-opgaver-og-befoejelser.hjemmel",
+   "bek-fiskeristyrelsens-opgaver-og-befoejelser.dokumenttyper",
+   "bek-fiskeristyrelsens-opgaver-og-befoejelser.url",
+   "bek-fiskeristyrelsens-opgaver-og-befoejelser.identifikatorer",
+   "lov-plantesundhedsloven.hjemmel",
+   "lov-plantesundhedsloven.dokumenttyper",
+   "lov-plantesundhedsloven.url",
+   "lov-plantesundhedsloven.identifikatorer",
+   "bek-import-af-planter.hjemmel",
+   "bek-import-af-planter.dokumenttyper",
+   "bek-import-af-planter.url",
+   "bek-import-af-planter.identifikatorer"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2026/1041",
+   "https://www.retsinformation.dk/eli/lta/2017/1273",
+   "https://www.retsinformation.dk/eli/lta/2026/1047",
+   "https://www.retsinformation.dk/eli/lta/2022/422",
+   "https://www.retsinformation.dk/eli/lta/2026/1193",
+   "https://www.retsinformation.dk/eli/lta/2026/973",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.sgav.dk/alle-nyheder/nyheder/2026/jul/tag-ikke-planter-frugt-og-groent-med-hjem-fra-ferierejsen"
+  ],
+  "begrundelse": "Kontaktsiden og bekendtgørelser fra november og december 2026 viser placeringen: plantesundhed og landbrugets fonde i SGAV, EHFAF i Miljøstyrelsen. Læst: katalog, opgavebekendtgørelser, ressortbekendtgørelse, styrelsernes sider.",
+  "ny_beskrivelse": "Placeringen er fundet 23/12/2026: planter og biosikkerhed ligger hos Styrelsen for Grøn Arealomlægning og Vandmiljø under Ministeriet for Natur og Dyrevelfærd, og fiskeriet hos Miljøstyrelsen under Miljøministeriet (Fødevarestyrelsens kontaktside; bekendtgørelser fra november og december 2026). Plantesundhedsloven og opgavebekendtgørelserne for de tidligere Landbrugsstyrelsen og Fiskeristyrelsen er noder. Åbent: opgavebekendtgørelserne nævner stadig de gamle styrelser, så ingen kant binder dem til de nye, og ressorten for Landbrugsstyrelsens bekendtgørelse er kun sandsynlig."
+ },
+ {
+  "emne": "Dyrevelfærdskontrollens nye organisation i Justitsministeriet",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "andet",
+  "ny_beskrivelse": "Styrelsen Dyrevelfærdskontrollen findes ikke endnu 23/12/2026. Regeringen har besluttet at oprette den som selvstændig styrelse under Justitsministeriet med hovedsæde i Vejen, og direktøren tiltræder 1/1/2027 (justitsministeriet.dk). Kontrollen er allerede overdraget fra Fødevarestyrelsen til Justitsministeriet (Fødevarestyrelsens kontaktside). I Retsinformations henvisninger fra dyrevelfærdsloven (LBK 994/2025) er der ingen bekendtgørelse om opgaver til styrelsen. Afgøres af en side eller bekendtgørelse fra den oprettede styrelse; prøv igen efter 1/1/2027.",
+  "kilder": [
+   "https://www.justitsministeriet.dk/pressemeddelelse/direktoer-for-dyrevelfaerdskontrollen/",
+   "https://www.justitsministeriet.dk/pressemeddelelse/ny-styrelse-for-dyrevelfaerdskontrol-faar-hovedsaede-i-vejen/",
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2025/994"
+  ],
+  "begrundelse": "Styrelsen er ikke stiftet, så der er intet at oprette. Læst: Justitsministeriets to pressemeddelelser, Fødevarestyrelsens kontaktside og henvisningerne fra dyrevelfærdsloven."
+ },
+ {
+  "emne": "Smiley-databasens nummersystem, opdatering og genbrugsvilkår",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-findsmiley.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_type": "uklart",
+  "ny_beskrivelse": "Leveret 23/12/2026: hvornår kontrolrapporter offentliggøres (offentliggørelsesvejledningen, december 2023). Licens og adgang stod allerede. Åbent: (1) nummer på den enkelte kontrolrapport: XML-udtrækket har virksomhedsnummer, CVR- og P-nummer samt datoer og resultater for fire kontroller, men intet rapportnummer; virksomhedssiderne på findsmiley.dk er en JavaScript-app, som ikke kunne vises, så om selve rapporten bærer et nummer, er ikke set. (2) Udtrækkets frekvens: ingen side oplyser den; filens ændringstid var 23/12/2026 kl. 09:56 GMT, så den blev skrevet den dag. En åben kontrolrapport og et svar fra Fødevarestyrelsen kan afgøre de to punkter.",
+  "kilder": [
+   "https://www.foedevarestyrelsen.dk/Media/638598258028711588/Vejledning%20om%20offentligg%C3%B8relse%20af%20kontrolresultater%20p%C3%A5%20f%C3%B8devareomr%C3%A5det%20-%20december%202023.pdf",
+   "https://www.findsmiley.dk/om-smiley/statistik-og-data",
+   "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+   "https://pub.fvst.dk/publikationer/Smileydata.xml"
+  ],
+  "begrundelse": "Læst: statistiksiden, siden med udtræk, XML-filen og vejledningen om offentliggørelse. Websøgning var opbrugt. Virksomhedssiden kræver JavaScript og kunne ikke vises."
+ },
+ {
+  "emne": "Fødevarestyrelsens vejledninger og regelsamling som dokumentkilde",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-foedevarestyrelsen-lovstof.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Afgjort 23/12/2026: vejledningerne er vejledende (Justitsministeriets VEJ 9594/2021, pkt. 5.1), og PDF'en om offentliggørelse af kontrolresultater (december 2023) kan hentes fra vejledningens side. Åbent: genbrugsvilkår for vejledningerne. Foedevarestyrelsen.dk har ingen side med vilkår, ophavsret eller licens i sitemap; siden om data, design og web har kun persondata, cookies, webtilgængelighed og logo, og ingen af 45 gennemsøgte vejledningssider nævner ophavsret. Et svar fra Fødevarestyrelsen kan afgøre det; om ophavsretslovens § 9 dækker vejledninger, er et fortolkningsspørgsmål.",
+  "kilder": [
+   "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web",
+   "https://www.foedevarestyrelsen.dk/Media/638598258028711588/Vejledning%20om%20offentligg%C3%B8relse%20af%20kontrolresultater%20p%C3%A5%20f%C3%B8devareomr%C3%A5det%20-%20december%202023.pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2021/9594"
+  ],
+  "begrundelse": "Læst: sitemap, siden om data, design og web, logosiden, 45 vejledningssider, PDF'en og Justitsministeriets vejledning om administrative forskrifter. Ingen genbrugsvilkår fundet. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Det Veterinære Sundhedsråds udtalelser og årsberetninger",
+  "udfald": "lukket",
+  "paastande": [
+   "kant raad-det-veterinaere-sundhedsraad|udsteder|kilde-det-veterinaere-sundhedsraads-sagsarkiv",
+   "kant min-justits|ressortansvar|raad-det-veterinaere-sundhedsraad",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.hjemmel",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.dokumenttyper",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.url",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.adgang",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.identifikatorer",
+   "kilde-det-veterinaere-sundhedsraads-sagsarkiv.opdatering"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.detvetsund.dk/sagsarkiv",
+   "https://www.detvetsund.dk/sagsarkiv/aarsberetninger",
+   "https://www.detvetsund.dk/sager/2026/generelle-spoergsmaal-i-forbindelse-med-afkortning-af-fortaender-paa-en-hamster",
+   "https://www.detvetsund.dk/sager/2010/so-forsoegt-bedoevet-med-boltpistol-og-efterfoelgende-stukket-mens-den-var-ved-fuld-bevidsthed",
+   "https://www.detvetsund.dk/vejledninger/klagevejledning",
+   "https://www.retsinformation.dk/eli/lta/2015/1711",
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen"
+  ],
+  "begrundelse": "Rådets eget sagsarkiv med alle sager fra 2010 og årsberetninger fra 1999 til 2013 er fundet på detvetsund.dk. Genbrugsvilkår mangler og er skrevet som nyt hul.",
+  "ny_beskrivelse": "Rådets sagsarkiv på detvetsund.dk er nu node (kilde-det-veterinaere-sundhedsraads-sagsarkiv) med sager fra 2010 og årsberetninger fra 1999 til 2013. BEK 1711/2015 § 4 pålægger rådet at offentliggøre udtalelser. Åbent: arkivets adgangsform er kun sandsynlig; genbrugsvilkår har eget hul. Fødevarestyrelsens side om Det Veterinærmedicinske Råd (2018-) er et andet organ."
+ }
+]

@@ -1,0 +1,552 @@
+{
+ "omraade": "klage-tilsyn-praksis",
+ "noder": [
+  {
+   "id": "kilde-tbb",
+   "navn": "Tidsskrift for Bolig- og Byggeret (T:BB, Karnov)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis",
+    "byggeri"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "voldgiftskendelse (anonymiseret)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Karnov offentliggører kendelser i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "der sikrer offentliggørelse af kendelserne i annonymiseret form"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "betalingsmur"
+    ],
+    "note": "Adgang købes hos udbyderen, Karnov.",
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Karnov offentliggører kendelser i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Adgang kan købes ved henvendelse til den enkelte udbyder."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Kendelser citeres med årstal og nummer, fx »T:BB 2014.531 VBA« og »T:BB 2017.208«.",
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+      "citat": "T:BB 2014.531 VBA (Bubbledeck), om en underrådgiveres udførelse af statikerkontrol"
+     },
+     {
+      "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+      "citat": "Voldgiftskendelserne i T:BB 2017.208 (udførelse af manglende opstropning af drænrør under bygning)"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "T:BB 2014.531 VBA",
+    "T:BB 2017.208",
+    "TBB 2014.531"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 5,
+    "begrundelse": "Central praksis om entrepriser, men bag betaling hos Karnov. Kun citationsmønstre bør indgå som metadata."
+   },
+   "note": "Bruges til at opløse citationer af voldgiftskendelser. Karnovs produktside er ikke læst, fordi Karnov forbeholder sig tekst- og datamining (se org-karnov-group)."
+  },
+  {
+   "id": "kilde-kfe",
+   "navn": "Kendelser om Fast Ejendom (KfE, Djøf)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis",
+    "byggeri"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "voldgiftskendelse (anonymiseret)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Djøf offentliggører kendelser i ”Kendelser om Fast Ejendom” (KfE)."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "der sikrer offentliggørelse af kendelserne i annonymiseret form"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "betalingsmur"
+    ],
+    "note": "Adgang købes hos udbyderen, Djøf.",
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Djøf offentliggører kendelser i ”Kendelser om Fast Ejendom” (KfE)."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Adgang kan købes ved henvendelse til den enkelte udbyder."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Kendelser citeres med årstal og nummer, fx »KFE 1976.51 DIV«, »KFE 1981.4 VBA« og »KfE 1988.47«.",
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+      "citat": "I KFE 1976.51 DIV udtaltes det"
+     },
+     {
+      "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+      "citat": "I KFE 1981.4 VBA blev det uddybet"
+     },
+     {
+      "url": "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+      "citat": "(se f.eks. i KfE 1988.47)"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "KFE 1976.51 DIV",
+    "KFE 1981.4 VBA",
+    "KfE 1988.47"
+   ],
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 5,
+    "begrundelse": "Central praksis om entrepriser, men bag betaling hos Djøf. Kun citationsmønstre bør indgå som metadata."
+   },
+   "note": "Bruges til at opløse citationer af voldgiftskendelser. Forlagets produktside svarede 429 den 23/12/2026 og er ikke læst."
+  },
+  {
+   "id": "kilde-pandektesbyg",
+   "navn": "PandektesByg (Voldgiftsnævnets kendelser hos Pandektes)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis",
+    "byggeri"
+   ],
+   "url": {
+    "vaerdi": "https://pandektes.com/da/partnerships/voldgiftsnaevnet",
+    "belaeg": [
+     {
+      "url": "https://pandektes.com/da/partnerships/voldgiftsnaevnet",
+      "citat": "Ubegrænset adgang til ALLE voldgiftskendelser, hvor parterne har givet tilsagn til offentliggørelse, fra Voldgiftsnævnet for Bygge- og Anlægsvirksomhed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "voldgiftskendelse (anonymiseret)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Pandektes tilbyder et abonnement til “PandektesByg”, der giver adgang til Voldgiftsnævnets offentliggjorte kendelser og procesregler, AB-reglerne og lovgivning."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "der sikrer offentliggørelse af kendelserne i annonymiseret form"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "betalingsmur"
+    ],
+    "note": "Abonnement, der giver adgang til Voldgiftsnævnets offentliggjorte kendelser og procesregler, AB-reglerne og lovgivning.",
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Pandektes tilbyder et abonnement til “PandektesByg”, der giver adgang til Voldgiftsnævnets offentliggjorte kendelser og procesregler, AB-reglerne og lovgivning."
+     },
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Adgang kan købes ved henvendelse til den enkelte udbyder."
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Pandektes' servicevilkår: »Licenstageren må ikke anvende nogen form for automatiserede dataindsamlings- eller ekstraktionsmetoder, herunder men ikke begrænset til web scraping, crawling, datamining, robotter, spiders eller lignende teknologier.«",
+    "belaeg": [
+     {
+      "url": "https://pandektes.com/da/terms-of-service",
+      "citat": "Licenstageren må ikke anvende nogen form for automatiserede dataindsamlings- eller ekstraktionsmetoder, herunder men ikke begrænset til web scraping, crawling, datamining, robotter, spiders eller lignende teknologier."
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 5,
+    "begrundelse": "Kendelser fra Voldgiftsnævnet bag abonnement; vilkårene forbyder automatiseret indsamling."
+   },
+   "note": "Vilkårene forbyder automatiseret indsamling, så kilden må ikke crawles."
+  },
+  {
+   "id": "org-pandektes",
+   "navn": "Pandektes ApS",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis",
+    "datakilder-standarder"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://pandektes.com/da/terms-of-service",
+      "citat": "Pandektes ApS Langebrogade 3F, 3 1411 København K CVR-nr. DK 43620002"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "platform for juridisk informationssøgning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Pandektes offentliggører kendelserne på deres digitale platform for juridisk informationssøgning."
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "CVR-nr. 43620002",
+    "belaeg": [
+     {
+      "url": "https://pandektes.com/da/terms-of-service",
+      "citat": "Pandektes ApS Langebrogade 3F, 3 1411 København K CVR-nr. DK 43620002"
+     }
+    ]
+   },
+   "note": "Privat udbyder; udgiver Voldgiftsnævnets kendelser sammen med Karnov og Djøf."
+  },
+  {
+   "id": "org-djoef",
+   "navn": "Djøf (udgiver af Kendelser om Fast Ejendom)",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "klage-tilsyn-praksis",
+    "datakilder-standarder"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.djoef.dk/om-djoef",
+      "citat": "Djøf er en fagforening for ledere, medarbejdere, selvstændige og studerende i det private og det offentlige"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.djoef.dk/",
+    "belaeg": [
+     {
+      "url": "https://www.djoef.dk/",
+      "citat": "Djøf fagforening - for akademikere og studerende"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "tidsskrift med voldgiftskendelser (KfE)",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://voldgift.dk/kendelser/",
+      "citat": "Djøf offentliggører kendelser i ”Kendelser om Fast Ejendom” (KfE)."
+     }
+    ]
+   },
+   "note": "Fagforening. Voldgiftsnævnet angiver »Djøf« som udgiver af KfE og linker til djoefforlag.dk; forlagets selskabsform er ikke undersøgt."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "org-karnov-group",
+   "type": "udsteder",
+   "to": "kilde-tbb",
+   "beskrivelse": "Karnov offentliggør kendelser i T:BB.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Karnov offentliggører kendelser i ”Tidsskrift for Bolig- og Byggeret” (T:BB)."
+    }
+   ]
+  },
+  {
+   "from": "org-djoef",
+   "type": "udsteder",
+   "to": "kilde-kfe",
+   "beskrivelse": "Djøf offentliggør kendelser i KfE.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Djøf offentliggører kendelser i ”Kendelser om Fast Ejendom” (KfE)."
+    }
+   ]
+  },
+  {
+   "from": "org-pandektes",
+   "type": "udsteder",
+   "to": "kilde-pandektesbyg",
+   "beskrivelse": "Pandektes tilbyder abonnementet PandektesByg.",
+   "belaeg": [
+    {
+     "url": "https://voldgift.dk/kendelser/",
+     "citat": "Pandektes tilbyder et abonnement til “PandektesByg”, der giver adgang til Voldgiftsnævnets offentliggjorte kendelser og procesregler, AB-reglerne og lovgivning."
+    }
+   ]
+  },
+  {
+   "from": "lov-retssikkerhedsloven-social",
+   "type": "hjemmel_for",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Retssikkerhedslovens kapitel 9: Ankestyrelsen er klageinstans for administrative afgørelser, i det omfang det fastsættes ved lov (§ 50, stk. 1), og dens afgørelser kan ikke indbringes for anden administrativ myndighed (§ 50, stk. 4). Socialministeren fastsætter forretningsordenen (§ 58). Klage skal ske inden 4 uger (§ 67).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Ankestyrelsen er klageinstans for administrative afgørelser, i det omfang det fastsættes ved lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Socialministeren fastsætter en forretningsorden for Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Klage til Ankestyrelsen skal ske inden 4 uger efter, at klageren har fået meddelelse om afgørelsen."
+    }
+   ]
+  },
+  {
+   "from": "lov-planloven",
+   "type": "hjemmel_for",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Planlovens § 58 fastlægger, hvad der kan påklages til Planklagenævnet, bl.a. kommunalbestyrelsens afgørelser efter § 35, stk. 1, og andre afgørelser efter loven for så vidt angår retlige spørgsmål. Klagefristen er 4 uger (§ 60), og søgsmål skal være anlagt inden 6 måneder (§ 62).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsens afgørelser efter § 35, stk. 1"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kommunalbestyrelsens afgørelser om andre forhold, der er omfattet af denne lov og regler udstedt i medfør af loven, for så vidt angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Klage over afgørelser, der er nævnt i § 58, stk. 1, og § 58 a, skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Søgsmål til prøvelse af afgørelser om forhold, der er omfattet af denne lov, skal være anlagt inden 6 måneder efter, at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Miljøbeskyttelseslovens § 91: medmindre andet fremgår af loven, kan kommunalbestyrelsens afgørelser og beslutninger efter loven eller regler med hjemmel i loven påklages til Miljø- og Fødevareklagenævnet. Klagefristen er fire uger (§ 93), og søgsmål skal være anlagt inden 6 måneder (§ 101).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Medmindre andet fremgår af lovens bestemmelser, jf. dog stk. 4 og § 92, kan kommunalbestyrelsens afgørelser og beslutninger efter loven eller regler, der er fastsat med hjemmel i loven, påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Klagefristen er fire uger fra den dag, afgørelsen eller beslutningen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Søgsmål til prøvelse af afgørelser efter loven eller de regler, der fastsættes i medfør af loven, skal være anlagt inden 6 måneder efter, at afgørelsen eller beslutningen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Naturbeskyttelseslovens § 78: kommunalbestyrelsens afgørelser efter loven eller regler udstedt efter loven kan påklages til Miljø- og Fødevareklagenævnet. Klagefristen er 4 uger (§ 87), og søgsmål skal være anlagt inden 6 måneder (§ 88).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsens afgørelser efter loven eller de regler, der udstedes efter loven, kan påklages til Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Klagefristen er 4 uger fra den dag, afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Søgsmål til prøvelse af afgørelser efter loven eller de regler, der udstedes efter loven, skal være anlagt inden 6 måneder efter, at afgørelsen er meddelt den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "lov-varmeforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Varmeforsyningslovens § 26: Energiklagenævnet behandler klager over afgørelser efter loven, truffet af kommunen, klima-, energi- og forsyningsministeren, Forsyningstilsynet eller andre statslige myndigheder. Klagefristen er fire uger (§ 26, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af kommunen, klima-, energi- og forsyningsministeren, Forsyningstilsynet eller andre statslige myndigheder efter denne lov eller efter regler udstedt i henhold til loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Klage skal være indgivet skriftligt inden fire uger efter, at afgørelsen er meddelt."
+    }
+   ]
+  },
+  {
+   "from": "lov-elforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Elforsyningslovens § 89: Energiklagenævnet behandler klager over afgørelser efter loven, truffet af klima-, energi- og forsyningsministeren eller Forsyningstilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler udstedt i henhold til loven."
+    }
+   ]
+  },
+  {
+   "from": "lov-kommunestyrelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-ankestyrelsen",
+   "beskrivelse": "Kommunestyrelseslovens § 47: Ankestyrelsen varetager tilsynet med kommunerne og de kommunale fællesskaber. § 48: Ankestyrelsen fører tilsyn med, at de overholder den lovgivning, der særligt gælder for offentlige myndigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Tilsynet med kommunerne og kommunale fællesskaber, jf. § 60, varetages af Ankestyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+     "citat": "Ankestyrelsen fører tilsyn med, at kommunerne og kommunale fællesskaber, jf. § 60, overholder den lovgivning, der særligt gælder for offentlige myndigheder"
+    }
+   ]
+  },
+  {
+   "from": "naevn-byggeklageenheden",
+   "type": "klageinstans",
+   "to": "kommune-redningsberedskaber",
+   "beskrivelse": "Påbud, som redningsberedskabet giver efter bygningsreglementet, kan påklages til Byggeklageenheden i Nævnenes Hus inden 4 uger, men kun for retlige spørgsmål. Kommunalbestyrelsen kan henlægge beføjelsen til at udstede påbud og forbud ved brandsyn til den fælles beredskabskommission.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "Ved modtagelse af påbud efter bygningsreglementet, kan der klages til Nævnenes Hus, Byggeklageenheden. Efter byggelovens §§ 23, 24 og 25 kan man kun påklage retlige spørgsmål. Det vil sige, at man f.eks. kan klage, hvis man mener, at kommunen/redningsberedskabet ikke har haft hjemmel til at træffe afgørelsen."
+    },
+    {
+     "url": "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+     "citat": "Klagen skal være indgivet til Nævnenes Hus, Byggeklageenheden inden 4 uger fra den dag, hvor afgørelsen er meddelt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2080",
+     "citat": "Kommunalbestyrelsen kan henlægge beføjelsen til beredskabskommissionen eller til den fælles beredskabskommission til i forbindelse med brandsyn at udstede påbud og forbud ved overtrædelse af bygningsreglementets regler om driftsmæssige foranstaltninger."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Den Sociale Ankestyrelse",
+   "periode": "fra 1973",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/om-ankestyrelsen/hvad-laver-ankestyrelsen",
+     "citat": "Styrelsen blev oprettet i 1973 og hed dengang Den Sociale Ankestyrelse."
+    }
+   ]
+  },
+  {
+   "id": "org-statsforvaltningen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Tilsynsudtalelser fra Statsforvaltningen ligger på Ankestyrelsens side »Tilsynets udtalelser«, med HTML-side og linket »Download PDF«.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2010/aug/overdragelse-af-areal-til-innovationscenter-ejet-af-erhvervsdrivende-fond",
+     "citat": "Statsforvaltningen Midtjylland udtalte, at kommunen vederlagsfrit og uden forudgående offentligt udbud kunne afhænde arealet til den erhvervsdrivende fond"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2016/dec/nogen-tvivl-om-driftsdata-fra-vindmoeller-var-emissionsoplysninger",
+     "citat": "Statsforvaltningen fandt anledning til at orientere Miljøministeriet om sagen. Download PDF"
+    }
+   ]
+  },
+  {
+   "id": "naevn-natur-og-miljoeklagenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Principielle afgørelser (»NoMo«) findes på Planklagenævnets afgørelsesportal. Nævnenes Hus har en samlet oversigt over nr. 1-185 som PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser, som hedder ”PKNO” samt principielle afgørelser fra Natur- og Miljøklagenævnet, som hed ”NoMo”."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "Oversigt over Natur- og miljøklagenævets principielle afgørelser (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/jwxhyxka/nomo-oversigt.pdf",
+     "citat": "Samlet oversigt over Natur- og miljøklagenævnets principielle afgørelser Nr. 1 – 185"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "org-evida og kanten sty-erhvervsstyrelsen|klageinstans|org-evida leveres af fundene el-gas-vvs-2 og energi-3 og er derfor ikke gentaget her; noden står i begge fund. Seks af kanterne findes i forvejen og er genleveret med citater fra gældende lovtekst.\nOrkestrator 2026-12-23: kant org-statsforvaltningen|udsteder|kilde-ast-tilsynsudtalelser fjernet: Belægget viser, at ast.dk gengiver Statsforvaltningens udtalelser; udsteder-relationen til kilden er ikke dokumenteret.\nOrkestrator 2026-12-23: kant naevn-natur-og-miljoeklagenaevnet|udsteder|kilde-pkn-afgoerelser fjernet: Belægget viser, at NoMo-afgørelser findes på Planklagenævnets portal; udsteder-relationen til portalen er ikke dokumenteret.\nOrkestrator 2026-12-23: rettelse kilde-ast-principmeddelelser.adgang fjernet: samme felt rettes i social"
+}

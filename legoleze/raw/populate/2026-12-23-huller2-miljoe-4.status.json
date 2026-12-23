@@ -1,0 +1,114 @@
+[
+ {
+  "emne": "Natur og vandmiljø: ufuldstændig dækning i miljødomænet",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+   "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-naturstyrelsen",
+   "kant kommune-alle|tilsyn|lov-naturbeskyttelsesloven",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|tilsyn|lov-naturbeskyttelsesloven"
+  ],
+  "daekket_af": [
+   "lov-vandplanlaegningsloven",
+   "bek-habitat",
+   "eu-dir-2009-147",
+   "bek-habitat|implementerer_EU|eu-dir-2009-147",
+   "lov-naturbeskyttelsesloven|implementerer_EU|eu-dir-2009-147",
+   "lov-naturbeskyttelsesloven|hjemmel_for|kommune-alle",
+   "lov-naturbeskyttelsesloven|hjemmel_for|sty-groen-arealomlaegning-og-vandmiljoe",
+   "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle"
+  ],
+  "ny_beskrivelse": "Lov om vandplanlægning, habitatbekendtgørelsens ELI og fuglebeskyttelsesdirektivet findes med kilder. Myndighedsfordelingen efter naturbeskyttelsesloven er læst 2026-12-23: kommunalbestyrelsen dispenserer (§ 65) og fører tilsyn (§ 73, stk. 1), Naturstyrelsen har beføjelserne i BEK 269/2020 § 12, og SGAV afgør sager efter § 4, stk. 3, § 59 a og § 61 a. Åbent: SGAV's tilsyn er kun sandsynligt, og den retsakt, der har flyttet beføjelserne i BEK 1514/2021 § 22 fra Miljøstyrelsen til SGAV, er ikke fundet (står også i hullet 'Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen').",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://www.retsinformation.dk/eli/lta/2021/1514",
+   "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+   "https://sgavmst.dk/natur-og-jagt/naturbeskyttelse/3-beskyttede-naturtyper/forbud-mod-goedskning-sproejtning-og-omlaegning",
+   "https://naturstyrelsen.dk/om-naturstyrelsen"
+  ],
+  "begrundelse": "Love og delegationsbekendtgørelser læst; katalog søgt; sgavmst.dk og naturstyrelsen.dk læst. WebSearch var opbrugt. De tre øvrige led findes allerede i registry'et."
+ },
+ {
+  "emne": "Søgebudget opbrugt – store dele af kortlægningen ikke efterprøvet",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "lov-jordforureningsloven",
+   "lov-kemikalieloven",
+   "lov-mfkn-loven",
+   "lov-vandforsyningsloven",
+   "lov-miljoevurderingsloven",
+   "lov-ecodesignloven",
+   "eu-dir-2023-959",
+   "eu-dir-2023-2413",
+   "eu-dir-2024-1788",
+   "lov-klimaloven",
+   "bek-energisyn",
+   "tf-energinet-forskrifter",
+   "naevn-ankenaevnet-paa-energiomraadet",
+   "vejl-ab18",
+   "bek-byggesagsgebyr",
+   "std-eurocodes",
+   "kilde-domsdatabasen",
+   "kilde-huslejenaevn-dk",
+   "min-boern-aeldre-og-bolig|ressortansvar|fond-landsbyggefonden",
+   "org-karnov-group",
+   "eu-dir-2023-1791",
+   "lov-regionsloven",
+   "lov-beredskabsloven",
+   "eu-dom-c-588-21-p",
+   "lov-ophavsretsloven",
+   "lov-ombudsmandsloven",
+   "kilde-ft-oda",
+   "kilde-ministerialtidende"
+  ],
+  "kilder": [],
+  "begrundelse": "Procesnote om et tidligere søgebudget. Lovene på listen er slået op hos Retsinformation 2026-12-22, og det uafklarede (IED, affaldsklage, BEC, Energinets forskrifter, Ministerialtidende, CELEX) har egne huller."
+ },
+ {
+  "emne": "Tværgående dokumentkilder ikke oprettet i domænerne",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "kilde-domsdatabasen",
+   "kilde-fob-database",
+   "kilde-lovtidende",
+   "kilde-ft-oda",
+   "kilde-eurlex",
+   "lov-planklagenaevnsloven",
+   "lov-ombudsmandsloven",
+   "kilde-hoeringsportalen",
+   "kilde-folketingstidende",
+   "kilde-lovguiden",
+   "bek-domsdatabasen",
+   "sty-civilstyrelsen|udsteder|kilde-hoeringsportalen",
+   "sty-domstolsstyrelsen|udsteder|kilde-domsdatabasen",
+   "ombud-folketingets-ombudsmand|udsteder|kilde-fob-database"
+  ],
+  "kilder": [],
+  "begrundelse": "Alle syv konventions-id'er samt Høringsportalen, Folketingstidende, Domsdatabasen med bekendtgørelse og Lovguiden er noder i dag. Ingen kant i registry'et peger på en manglende node (kontrolleret 2026-12-23)."
+ },
+ {
+  "emne": "Instansnavne i gennemgående navneskift, som registry'et ikke kender",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-landbrugsstyrelsen.tidligere_navne[Direktoratet for FødevareErhverv]"
+  ],
+  "daekket_af": [
+   "sty-miljoestyrelsen",
+   "sty-landbrugsstyrelsen",
+   "min-udlaendinge-og-integration"
+  ],
+  "ny_beskrivelse": "'Styrelsen for Vand- og Naturforvaltning', 'FødevareErhverv' og 'Udlændinge-, Integrations- og Boligministeriet' er tidligere navne i registry'et (det sidste på min-udlaendinge-og-integration). 'Direktoratet for FødevareErhverv' er fundet 2026-12-23: BEK 889/2008 ændrer navnet overalt til 'FødevareErhverv' fra 10/9/2008, og BEK 952/2011 § 13 afløser FødevareErhvervs opgavebekendtgørelse med NaturErhvervstyrelsens fra 1/10/2011.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2008/889",
+   "https://www.retsinformation.dk/eli/lta/2011/401",
+   "https://www.retsinformation.dk/eli/lta/2011/952",
+   "https://www.retsinformation.dk/eli/lta/2012/76",
+   "https://www.retsinformation.dk/eli/lta/2012/79",
+   "https://lex.dk/NaturErhvervstyrelsen"
+  ],
+  "begrundelse": "Ændringsforskrifter fra 2008 og opgavebekendtgørelserne fra 2011 læst på Retsinformation; ministerienavnet findes allerede verificeret på ministerienoden. WebSearch var opbrugt."
+ }
+]

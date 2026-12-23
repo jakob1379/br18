@@ -1,0 +1,311 @@
+{
+ "omraade": "brand",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-risiko",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "Risikobekendtgørelsen (BEK 372/2016) § 6, stk. 2 og 3: Beredskabsstyrelsen fastsætter vilkår for kommunalbestyrelsens godkendelse af visse kolonne 3- og kolonne 2-virksomheder; efter stk. 4 kan kommunalbestyrelsen indhente en udtalelse fra styrelsen om andre kolonne 2-virksomheder. § 20, stk. 1: Miljøstyrelsen udarbejder tilsynsplanen efter forhandling med bl.a. Beredskabsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Beredskabsstyrelsen fastsætter vilkår for kommunalbestyrelsens godkendelse, jf. stk. 1, af kolonne 3-virksomheder i følgende tilfælde"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Beredskabsstyrelsen fastsætter vilkår for kommunalbestyrelsens godkendelse, jf. stk. 1, af kolonne 2-virksomheder, når virksomheden samtidig er omfattet af andre regler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Kommunalbestyrelsen kan ved godkendelse af kolonne 2-virksomheder, der ikke samtidig er omfattet af andre regler fastsat efter beredskabslovens § 33, stk. 1, indhente en udtalelse fra Beredskabsstyrelsen, inden den træffer afgørelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Miljøstyrelsen udarbejder efter forhandling med Beredskabsstyrelsen, Arbejdstilsynet, Sikkerhedsstyrelsen og Rigspolitiet en overordnet tilsynsplan, der omfatter alle risikovirksomheder i Danmark"
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "tilsyn",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsen § 4, nr. 19, litra f: Beredskabsstyrelsen er risikomyndighed i godkendelsessager efter beredskabsloven, hvor den fastsætter vilkår, og når den er tilsynsmyndighed i sager efter lov om våben og eksplosivstoffer. § 21: risikomyndighederne fører inden for hvert deres område tilsyn med risikovirksomhedernes overholdelse af bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "19) Risikomyndighederne: a) Kommunalbestyrelsen, når den er godkendelses- og tilsynsmyndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "f) Beredskabsstyrelsen i godkendelsessager efter beredskabsloven, hvor den fastsætter vilkår, jf.§ 6, stk. 2 og 3, og når styrelsen er tilsynsmyndighed i sager efter lov om våben og eksplosivstoffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Risikomyndighederne fører inden for hvert deres område tilsyn med risikovirksomhedernes overholdelse af reglerne i denne bekendtgørelse"
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Risikobekendtgørelsen § 15, stk. 1: politiet og kommunalbestyrelsen udarbejder en ekstern beredskabsplan for hver kolonne 3-virksomhed; kommunalbestyrelsen har ansvar for de dele, der vedrører den tekniske ledelse af indsatsen. § 6, stk. 1: visse risikovirksomheder skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "For hver kolonne 3-virksomhed udarbejder politiet og kommunalbestyrelsen en ekstern beredskabsplan med de oplysninger, som er angivet i bilag 5, del 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Kommunalbestyrelsen har ansvar for de dele af planen, der vedrører den tekniske ledelse af indsatsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen med henblik på at forebygge eller formindske brandfare"
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "hjemmel_for",
+   "to": "sty-politikredsene",
+   "beskrivelse": "Risikobekendtgørelsen § 15, stk. 1 og 7: politiet udarbejder sammen med kommunalbestyrelsen den eksterne beredskabsplan for kolonne 3-virksomheder og koordinerer udarbejdelsen. § 11, stk. 1 og 8: politiet godkender virksomhedens sårbarhedsvurdering og fører tilsyn med sikringsplanen. Politidirektøren har ansvar for politiets virksomhed i politikredsen (retsplejelovens § 110, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "For hver kolonne 3-virksomhed udarbejder politiet og kommunalbestyrelsen en ekstern beredskabsplan med de oplysninger, som er angivet i bilag 5, del 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Politiet koordinerer udarbejdelsen af den eksterne beredskabsplan efter stk. 1-6"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Virksomheden sender sårbarhedsvurderingen til politiet til godkendelse før virksomhedens etablering"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Politiet foretager regelmæssigt tilsyn med kolonne 3-virksomhedens overholdelse af sikringsplanen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen"
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "henviser_til",
+   "to": "lov-beredskabsloven",
+   "beskrivelse": "Risikobekendtgørelsen § 6, stk. 1: risikovirksomheder omfattet af beredskabslovens kapitel 7 skal i de angivne tilfælde godkendes af kommunalbestyrelsen efter beredskabslovens § 34, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Risikovirksomheder, der er omfattet af beredskabslovens kapitel 7, og som opbevarer, anvender eller fremstiller brandfarlige eller eksplosive stoffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "skal efter beredskabslovens § 34, stk. 1, godkendes af kommunalbestyrelsen med henblik på at forebygge eller formindske brandfare"
+    }
+   ]
+  },
+  {
+   "from": "bek-skorstensfejer",
+   "type": "hjemmel_for",
+   "to": "sty-social-og-boligstyrelsen",
+   "beskrivelse": "Skorstensfejerbekendtgørelsen (BEK 541/2017) § 3, stk. 2: styrelsen træffer afgørelse om retten til at etablere sig som skorstensfejer for ansøgere med uddannelse fra bl.a. andre EU- og EØS-lande. § 25: afgørelserne efter kapitel 2 kan ikke indbringes for ministeren eller anden administrativ myndighed. BEK 1245/2023, i kraft 1/1/2024, ændrede Trafik-, Bygge- og Boligstyrelsen til Social- og Boligstyrelsen overalt i bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen træffer afgørelse om retten til at etablere sig som skorstensfejer eller om, at skorstensfejeren skal pålægges udlignings-foranstaltninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "Kapitel 2 Etablering som skorstensfejer i Danmark, for ansøgere fra andre EU-lande, EØS-lande eller andre lande, med hvilke EU har indgået aftale om udøvelse af lovregulerede erhverv"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/541",
+     "citat": "afgørelser truffet i medfør af bestemmelser i kapitel 2 i denne bekendtgørelse kan ikke indbringes for transport-, bygnings- og boligministeren eller anden administrativ myndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1245",
+     "citat": "Overalt i bekendtgørelsen ændres »Trafik-, Bygge- og Boligstyrelsen« til: »Social- og Boligstyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1245",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2024"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-samfundssikkerhed",
+   "beskrivelse": "Beredskabsloven (LBK 1741/2025) § 24, stk. 3, og § 25, stk. 4: beredskabsplaner og revisioner heraf, herunder kommunalbestyrelsens og regionsrådets, sendes til Styrelsen for Samfundssikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Planerne og revisioner heraf sendes til Styrelsen for Samfundssikkerhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Planer og revisioner heraf indsendes til Styrelsen for Samfundssikkerhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Kommunalbestyrelsen skal udarbejde en plan for kommunens beredskab"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1741",
+     "citat": "Regionsrådet skal udarbejde en plan for regionens beredskab"
+    }
+   ]
+  },
+  {
+   "from": "vejl-brs-vejledninger",
+   "type": "henviser_til",
+   "to": "tf-braendbare-faste-stoffer",
+   "beskrivelse": "Beredskabsstyrelsens 'Vejledning om brændbare faste stoffer' af 1. juli 2020 uddyber BEK 1070/2020 og dens tekniske forskrifter. Den nævner brændbart affald som eksempel på oplag, der er omfattet af forskrifterne, og den ældre vejledning om oplag af brandbart affald i det fri fra 2008 bortfaldt samtidig.",
+   "belaeg": [
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Denne vejledning har til formål at uddybe og forklare visse bestemmelser i bekendtgørelsen og i særdeleshed punkter i bilaget, dvs. de tekniske forskrifter"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "De ovennævnte bekendtgørelser ophæves samtidig med ikrafttrædelsen af bekendtgørelse nr. 1070 af 29. juni 2020 for tekniske forskrifter for brændbare faste stoffer"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Oplag, der er omfattet af forskrifternes punkt 1.2.3, litra b, kan f.eks. være brændbart affald, halm, træpiller, træflis og korn"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Nedenstående to eksisterende vejledninger og meddelelse bortfalder med ikrafttrædelsen af de nye regler"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "Vejledning om indretning af oplag af brandbart affald i det fri af 31. januar 2008"
+    },
+    {
+     "url": "https://brs.dk/link/737300ff88b64e5a803376ff7492d0cc.aspx",
+     "citat": "3460 Birkerød www.brs.dk 1. juli 2020"
+    }
+   ]
+  },
+  {
+   "from": "tf-braendbare-faste-stoffer",
+   "type": "henviser_til",
+   "to": "bek-eksplosionsfarlige-omraader",
+   "beskrivelse": "BEK 1070/2020, de tekniske forskrifter, punkt 1.3.8: eksplosionsfarlige områder skal klassificeres i zoner og afmærkes efter bekendtgørelsen om klassifikation af eksplosionsfarlige områder. Kommunalbestyrelsen godkender klassifikationen, når etableringen kræver godkendelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "ATEX 1.3.8 Eksplosionsfarlige områder skal klassificeres i zoner og afmærkes i overensstemmelse med bekendtgørelse om klassifikation af eksplosionsfarlige områder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
+     "citat": "Klassifikationen skal godkendes af kommunalbestyrelsen (det kommunale redningsberedskab) i de tilfælde, hvor der kræves en godkendelse til etablering af produktionsafsnit og lagerafsnit"
+    }
+   ]
+  },
+  {
+   "from": "tf-brandfarlige-vaesker",
+   "type": "henviser_til",
+   "to": "bek-eksplosionsfarlige-omraader",
+   "beskrivelse": "BEK 1639/2016, de tekniske forskrifter, punkt 1.3.13: områder, hvor der kan forekomme eksplosiv atmosfære, skal klassificeres og afmærkes efter bekendtgørelsen om klassifikation af eksplosionsfarlige områder. Kommunalbestyrelsen godkender klassifikationen, når etableringen kræver godkendelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "ATEX 1.3.13 Områder, hvor der kan forekomme eksplosiv atmosfære, skal klassificeres og afmærkes i overensstemmelse med bestemmelserne i bekendtgørelse om klassifikation af eksplosionsfarlige områder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1639",
+     "citat": "Klassifikationen skal godkendes af kommunalbestyrelsen i de tilfælde, hvor der kræves en godkendelse til etablering af produktion og lagerafsnit"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "sty-statens-brandinspektion",
+   "beskrivelse": "Historisk: Statens Brandinspektion hørte under Justitsministeriet. Bekendtgørelsen om Statens Brandinspektion (BEK 929 af 14/12/1987) er journaliseret i Justitsministeriet, og brandvæsenet var Justitsministeriets ressort frem til 1992, hvor det flyttede til Indenrigsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "Justitsmin. j. nr. 2. kt. 1987-3301-178"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "Bekendtgørelse om Statens Brandinspektion 1987 1987-12-14"
+    },
+    {
+     "url": "https://lex.dk/Beredskabsstyrelsen",
+     "citat": "Brandvæsen har været Justitsministeriets resort frem til 1992, hvor det flyttede til Indenrigsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "tf-gasser",
+   "type": "henviser_til",
+   "to": "bek-eksplosionsfarlige-omraader",
+   "beskrivelse": "BEK 1444/2010, de tekniske forskrifter, punkt 1.3.20: områder, hvor der kan forekomme eksplosiv atmosfære, skal være klassificeret og afmærket efter bekendtgørelsen om klassifikation af eksplosionsfarlige områder. Kommunalbestyrelsen godkender klassifikationen, når etableringen kræver tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1444",
+     "citat": "1.3.20 Områder, hvor der kan forekomme eksplosiv atmosfære, skal være klassificeret og afmærket i overensstemmelse med bestemmelserne i Indenrigs- og Sundhedsministeriets (nu Forsvarsministeriets) bekendtgørelse om klassifikation af eksplosionsfarlige områder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1444",
+     "citat": "Klassifikationen skal godkendes af kommunalbestyrelsen (redningsberedskabet) i de tilfælde, hvor der kræves en tilladelse til etablering af produktion og oplag"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-statens-brandinspektion",
+   "felt": "hjemmel",
+   "tekst": "Bekendtgørelse om Statens Brandinspektion (BEK nr. 929 af 14/12/1987, nu historisk; Justitsministeriets j.nr. 1987-3301-178), knyttet til brandloven (bekendtgørelse af brandlov af 28/07/1983). Statens Brandinspektion blev lagt sammen med Civilforsvarsstyrelsen til Beredskabsstyrelsen i forbindelse med vedtagelsen af beredskabsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "Bekendtgørelse om Statens Brandinspektion 1987 1987-12-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "Historic 929 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "Justitsmin. j. nr. 2. kt. 1987-3301-178"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1987/929",
+     "citat": "1983-07-28 Bekendtgørelse af Brandlov"
+    },
+    {
+     "url": "https://lex.dk/Beredskabsstyrelsen",
+     "citat": "Beredskabsstyrelsen er en sammenlægning af Civilforsvarsstyrelsen og Statens Brandinspektion i forbindelse med vedtagelsen af beredskabsloven"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "BEK 27/1994: tilsynet med det kommunale redningsberedskab og henlæggelse af beføjelser til Beredskabsstyrelsen",
+   "type": "uklart",
+   "beskrivelse": "Retsinformation fører BEK nr. 27 af 14/01/1994 om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen som gældende (Valid) under Ministeriet for Samfundssikkerhed og Beredskab, ændret ved BEK 999 af 27/11/1996. Bekendtgørelsen har ingen node. Retsinformations XML indeholder kun metadata, så paragrafferne er ikke læst. Den kan vise, i hvilket omfang tilsynsbemyndigelsen i beredskabslovens § 4, stk. 2, er udnyttet, hvilket noten på sty-beredskabsstyrelsen kalder uafklaret.",
+   "noder": [
+    "sty-beredskabsstyrelsen",
+    "lov-beredskabsloven",
+    "kommune-redningsberedskaber"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/1994/27"
+   ]
+  }
+ ],
+ "noter": "Fejl set i registeret: (1) bek-gasanlaeg peger på BEK 1251 af 07/12/2026 som gældende, men dens § 131 siger 'Bekendtgørelsen træder i kraft den 1. januar 2027' og ophæver først da BEK 1702/2025; BEK 1702/2025 er gældende ret i dag. (2) sty-statens-brandinspektion.hjemmel gættede på Indenrigsministeriet som ressort; Retsinformation og lex.dk viser Justitsministeriet frem til 1992 (rettelse og kant leveret). (3) Noten på bek-risiko om at MSSB måske har ressortet for eksterne beredskabsplaner er overhalet: de står i bekendtgørelsens kapitel 7. (4) Noten på tf-braendbare-faste-stoffer om at affaldsoplag er uafklaret kan udgå, se notatforslaget. Punktnumrene i BEK 1444/2010 og BEK 1639/2016 er læst i grundbekendtgørelserne; ændringsbekendtgørelserne er ikke læst igennem for ændringer af punkt 1.3.20, 1.2.1, 1.3.19 og 1.3.13.\nOrkestrator 2026-12-23: kant sty-social-og-boligstyrelsen|udsteder|bek-skorstensfejer fjernet: Belæg dækker ændringsbekendtgørelse 1245/2023; grundbekendtgørelse 541/2017 er ifølge belæg udstedt af Trafik-, Bygge- og Boligstyrelsen."
+}

@@ -1,0 +1,152 @@
+{
+ "omraade": "eu",
+ "noder": [
+  {
+   "id": "kilde-kom-traktatbrudsregister",
+   "navn": "Kommissionens register over traktatbrudssager (INFR)",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "eu"
+   ],
+   "url": {
+    "vaerdi": "https://ec.europa.eu/implementing-eu-law/home",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/home",
+      "citat": "This public register illustrates the Commission's enforcement activities and Member States' compliance with EU law through interactive maps and customisable graphs"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "oplysninger om Kommissionens traktatbrudsafgørelser",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en",
+      "citat": "Information about Commission decisions on infringements is available online"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Søgeværktøj på nettet; der kan søges efter bl.a. afgørelse, status, type, nummer, medlemsstat og politikområde.",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/home",
+      "citat": "Search the database of infringement cases by decision, status, type, number, Member State, policy area or title"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Sagsnumre på formen INFR(ÅÅÅÅ)NNNN, fx INFR(2026)0331 og INFR(2025)2050, begge mod Danmark.",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/home",
+      "citat": "Search the database of infringement cases by decision, status, type, number, Member State, policy area or title"
+     },
+     {
+      "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+      "citat": "Denmark ( INFR(2026)0331 )"
+     },
+     {
+      "url": "https://energy.ec.europa.eu/news/may-infringement-package-key-decisions-energy-2025-05-07_en",
+      "citat": "send a letter of formal notice to Denmark (INFR(2025)2050)"
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Genbrug er tilladt efter CC BY 4.0 med kildeangivelse og angivelse af ændringer, medmindre andet er angivet; det gælder indhold, som EU ejer (Kommissionens juridiske meddelelse).",
+    "belaeg": [
+     {
+      "url": "https://commission.europa.eu/legal-notice_en",
+      "citat": "Unless otherwise indicated (e.g. in individual copyright notices), content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence"
+     },
+     {
+      "url": "https://commission.europa.eu/legal-notice_en",
+      "citat": "This means that reuse is allowed, provided appropriate credit is given and changes are indicated"
+     },
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/home",
+      "citat": "This site is managed by the Secretariat-General"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "ajourføres med oplysninger om de enkelte sager; en fast frekvens er ikke angivet",
+    "versionshistorik": "Grafen over traktatbrudsafgørelser pr. år kan vælges for årene 2003–2026.",
+    "belaeg": [
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/home",
+      "citat": "It also provides up-to-date information about individual cases"
+     },
+     {
+      "url": "https://ec.europa.eu/implementing-eu-law/member-state-infringement-cases",
+      "citat": "Infringement decisions adopted in a year Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "INFR(ÅÅÅÅ)NNNN"
+   ],
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 4,
+    "begrundelse": "Viser traktatbrudssager mod Danmark om manglende gennemførelse; søgningen kører kun i browseren."
+   },
+   "note": "Selve søgesiden (ec.europa.eu/implementing-eu-law/search-infringement-decisions) har ingen tekst uden JavaScript, så enkelte sager kan ikke læses maskinelt derfra. Kommissionens nyheder linker til den med sagsnummeret."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "kilde-kom-traktatbrudsregister",
+   "beskrivelse": "Kommissionen offentliggør oplysninger om sin håndhævelse, herunder traktatbrudssager, i registret, som Generalsekretariatet driver.",
+   "belaeg": [
+    {
+     "url": "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en",
+     "citat": "The Commission publishes information on its enforcement activities (infringement cases, transposition of directives and pre-infringement dialogues)"
+    },
+    {
+     "url": "https://ec.europa.eu/implementing-eu-law/home",
+     "citat": "This public register illustrates the Commission's enforcement activities and Member States' compliance with EU law through interactive maps and customisable graphs"
+    },
+    {
+     "url": "https://ec.europa.eu/implementing-eu-law/home",
+     "citat": "This site is managed by the Secretariat-General"
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "bek-planlov-habitat",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under By-, Land- og Transportministeriet. Ressortansvaret for by og land, herunder Plan- og Landdistriktsstyrelsen, blev overført dertil ved den kongelige resolution af 3. juni 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+     "citat": "By-, Land- og Transportministeriet Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "I forbindelse med den kongelige resolution 3. juni 2026 er By-, Land- og Kirkeministeriet blevet opdelt mellem to nye ministerier"
+    },
+    {
+     "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+     "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "WebSearch var opbrugt for hele kørslen (0 søgninger udført). bek-planlov-habitat: noten bygger på en søgeopsummering og kalder udstederen Erhvervsministeriet; bekendtgørelsen angiver Erhvervs- og Vækstministeriet, og dens EU-note er nu læst (se forslag). eu-dir-2024-1788: noten siger, at vedtagelsen ikke er fundet, men registry'et har lov nr. 1300 af 15/12/2026, i kraft 1/1/2027. eu-dir-2025-2360: noten siger CELEX 'ikke set', mens feltet identifikatorer siger set."
+}

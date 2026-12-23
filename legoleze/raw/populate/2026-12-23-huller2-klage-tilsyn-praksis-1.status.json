@@ -1,0 +1,150 @@
+[
+ {
+  "emne": "Ankestyrelsens principmeddelelser og udtalelsesdatabase: indgang og maskinel adgang",
+  "udfald": "delvist",
+  "paastande": [
+   "kant lov-retssikkerhedsloven-social|hjemmel_for|sty-ankestyrelsen",
+   "rettelse sty-ankestyrelsen.tidligere_navne[Den Sociale Ankestyrelse]",
+   "rettelse kilde-ast-principmeddelelser.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Hjemlen er fundet: retssikkerhedslovens kapitel 9 (§§ 50-59, LBK nr. 680 af 03/08/2026). Principmeddelelserne ligger som HTML-sider på www.ast.dk, og udtalelsesdatabasen hedder nu »Tilsynets udtalelser« (www.ast.dk/tilsyn/tilsynets-udtalelser). Den eneste maskinelle indgang, der er set, er www.ast.dk/sitemap.xml, som lister hver principmeddelelse (1985-2026) og hver tilsynsudtalelse (2004-2026) med lastmod-dato. Åbent: et dokumenteret søge-API eller en bulk-fil er ikke set på ast.dk 2026-12-23.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://www.ast.dk/for-myndigheder/principmeddelelser",
+   "https://www.ast.dk/sitemap.xml",
+   "https://www.ast.dk/robots.txt",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "https://www.ast.dk/om-ankestyrelsen/hvad-laver-ankestyrelsen",
+   "https://www.retsinformation.dk/eli/lta/2026/680"
+  ],
+  "begrundelse": "Læst: loven, principmeddelelser, tilsynssider, om-side, robots.txt og sitemap. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Fagtidsskrifter og private ankenævn",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-tbb.dokumenttyper",
+   "kilde-tbb.adgang",
+   "kilde-tbb.identifikatorer",
+   "kilde-kfe.dokumenttyper",
+   "kilde-kfe.adgang",
+   "kilde-kfe.identifikatorer",
+   "kilde-pandektesbyg.dokumenttyper",
+   "kilde-pandektesbyg.url",
+   "kilde-pandektesbyg.adgang",
+   "kilde-pandektesbyg.licens",
+   "org-pandektes.hjemmel",
+   "org-pandektes.dokumenttyper",
+   "org-pandektes.identifikatorer",
+   "org-djoef.hjemmel",
+   "org-djoef.dokumenttyper",
+   "org-djoef.url",
+   "kant org-karnov-group|udsteder|kilde-tbb",
+   "kant org-djoef|udsteder|kilde-kfe",
+   "kant org-pandektes|udsteder|kilde-pandektesbyg"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "T:BB (Karnov), KfE (Djøf) og PandektesByg er oprettet som kilder med adgang og citatmønstre. Private ankenævn og taksationsmyndigheder har noder i forvejen (org-godkendte-private-ankenaevn, org-byggeriets-ankenaevn, naevn-ve-taksationsmyndigheden, naevn-taksationskommissionen). Åbent: licens, udgivelsesfrekvens og startår for T:BB og KfE. Djøf Forlags produktside svarede 429 den 2026-12-23; Karnovs side er ikke hentet, fordi Karnov forbeholder sig tekst- og datamining. Kræver adgang hos udbyderne. Miljøretlige samlinger ud over MRF-portalen er ikke undersøgt.",
+  "ny_type": "betalingsmur",
+  "kilder": [
+   "https://voldgift.dk/kendelser/",
+   "https://pandektes.com/da/partnerships/voldgiftsnaevnet",
+   "https://pandektes.com/da/terms-of-service",
+   "https://voldgift.dk/wp-content/uploads/2026/09/AB-betaenkning-PDF.pdf",
+   "https://www.djoef.dk/om-djoef"
+  ],
+  "begrundelse": "Læst: Voldgiftsnævnets side, Pandektes' partnerside og vilkår, AB-betænkningen for citatmønstre. Djøf Forlag svarede 429. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Historiske afgørelser fra Statsforvaltningen og NMKN",
+  "udfald": "delvist",
+  "paastande": [
+   "kant org-statsforvaltningen|udsteder|kilde-ast-tilsynsudtalelser",
+   "kant naevn-natur-og-miljoeklagenaevnet|udsteder|kilde-pkn-afgoerelser",
+   "rettelse org-statsforvaltningen.adgang",
+   "rettelse naevn-natur-og-miljoeklagenaevnet.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fundet: NMKN's principielle afgørelser (NoMo nr. 1-185) via Planklagenævnets afgørelsesportal og en PDF-oversigt fra Nævnenes Hus, som også har oversigter for Naturklagenævnet, Overfredningsnævnet og fredningsafgørelser. Statsforvaltningens tilsynsudtalelser findes på ast.dk under »Tilsynets udtalelser«. Åbent: Statsforvaltningens afgørelser i byggeklagesager før 2019 og NMKN's ikke-principielle afgørelser; intet offentligt arkiv er set. nmknafgoerelser.dk svarede 502 den 2026-12-23. Afklares ved henvendelse til Nævnenes Hus eller Rigsarkivet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+   "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+   "https://naevneneshus.dk/media/jwxhyxka/nomo-oversigt.pdf",
+   "https://naevneneshus.dk/media/nuncirbm/nko-oversigt.pdf",
+   "https://naevneneshus.dk/media/ugdfu0a0/ofo-oversigt.pdf",
+   "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+   "https://www.retsinformation.dk/eli/lta/2007/1284"
+  ],
+  "begrundelse": "Læst: Nævnenes Hus' praksissider og oversigter, tilsynsudtalelser på ast.dk og bevaringsbekendtgørelsen. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Klageadgang efter gassikkerhedsloven efter lov 1637/2025 og fusionen 1/1/2026",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gassikkerhedslovens § 30 er genlæst 2026-12-23 (LBK 257/2026): klager over et gasdistributionsselskabs afgørelser efter § 24, stk. 1, kan indbringes for Erhvervsstyrelsen inden 4 uger, og kanten sty-erhvervsstyrelsen|klageinstans|org-evida er lagt. Tilbage står kun erhvervsministerens svar på spørgsmål 1 til L 14 (24/10/2025): ft.dk svarer 403. Svaret er kun forarbejde; klagevejen fremgår af loven.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/257",
+   "https://www.retsinformation.dk/eli/lta/2025/1637"
+  ],
+  "begrundelse": "Læst: § 30 i gældende lov og ændringsloven. ft.dk svarer 403 og er ikke omgået. Kanten leveres af et andet fund, så den er ikke gentaget. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Klagebestemmelsernes paragrafnumre",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-planloven|hjemmel_for|naevn-planklagenaevnet",
+   "kant lov-miljoebeskyttelsesloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+   "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+   "kant lov-varmeforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+   "kant lov-elforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+   "kant lov-kommunestyrelsesloven|hjemmel_for|sty-ankestyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/572",
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://www.retsinformation.dk/eli/lta/2026/465",
+   "https://www.retsinformation.dk/eli/lta/2026/544",
+   "https://www.retsinformation.dk/eli/lta/2026/13"
+  ],
+  "begrundelse": "Alle paragraffer er læst i de seks gældende lovbekendtgørelser: planloven §§ 58, 60, 62; mbl. §§ 91, 93, 101; nbl. §§ 78, 87, 88; varme § 26; el § 89; kommunestyrelsesloven §§ 47-48.",
+  "ny_beskrivelse": "Paragrafferne er læst 23/12/2026 i de gældende lovbekendtgørelser: planloven §§ 58, 60 og 62, miljøbeskyttelsesloven §§ 91, 93 og 101, naturbeskyttelsesloven §§ 78, 87 og 88, varmeforsyningsloven § 26, elforsyningsloven § 89 og kommunestyrelsesloven §§ 47-48. Fem af de seks hjemmelskanter er verificeret. Åbent er kun naturbeskyttelseslovens kant til Miljø- og Fødevareklagenævnet, som er sandsynlig."
+ },
+ {
+  "emne": "Klagevej for afgørelser efter beredskabsloven (brandsyn, påbud, tekniske forskrifter)",
+  "udfald": "delvist",
+  "paastande": [
+   "kant naevn-byggeklageenheden|klageinstans|kommune-redningsberedskaber"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Byggelovgivningen er afklaret: påbud efter bygningsreglementet ved brandsyn kan påklages til Byggeklageenheden inden 4 uger, kun for retlige spørgsmål. For påbud efter beredskabsloven skriver Beredskabsstyrelsen i brandsynsvejledningen af 26. maj 2026, at man ikke kan klage. Beredskabsstyrelsens egne afgørelser efter reglerne i § 33, stk. 1, 4 og 6, § 70, stk. 4 og 5, og § 79, stk. 5, kan ikke påklages til ministeren (BEK 1913/2015 § 2). Åbent: en lovbestemmelse, der afskærer klage over kommunale påbud efter beredskabsloven, er ikke set, og intern rekurs fra beredskabskommission til kommunalbestyrelse er kun omtalt i en mail fra Beredskabsstyrelsen fra 2009.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx",
+   "https://www.retsinformation.dk/eli/lta/2021/2341",
+   "https://www.retsinformation.dk/eli/lta/2020/2080",
+   "https://www.retsinformation.dk/eli/lta/2015/1913",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://www.retsinformation.dk/eli/lta/2018/1711",
+   "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/"
+  ],
+  "begrundelse": "Læst: brandsynsvejledningen 2026, byggeloven med ændringer, brandsyns- og henlæggelsesbekendtgørelsen og Byggeklageenhedens side. Svaret for beredskabsloven er givet som noteforslag. Websøgning var ikke mulig (kvoten brugt)."
+ },
+ {
+  "emne": "Voldgiftsnævnets kendelser",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "org-voldgiftsnaevnet-byggeri"
+  ],
+  "kilder": [
+   "https://voldgift.dk/kendelser/"
+  ],
+  "begrundelse": "Noden angiver allerede, at kendelser udgives anonymiseret hos Karnov, Djøf og Pandektes mod betaling, når parterne giver tilsagn. Siden er genlæst i dag og bekræfter det."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 50 · kanter: 53
+Noder: 54 · kanter: 58
 
 ```mermaid
 flowchart LR
@@ -34,6 +34,7 @@ flowchart LR
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_procesbevillingsnaevnet["Procesbevillingsnævnet"]:::klage
     dom_rigsretten["Rigsretten"]:::klage
+    min_erhverv["Erhvervsministeriet"]:::ministerium
     min_forskning_uddannelse_og_digitalisering["Forsknings-, Uddannelses- og Digitaliseringsministeriet"]:::ministerium
     min_justits["Justitsministeriet"]:::ministerium
     min_klima_energi_og_forsyning["Klima-, Energi- og Forsyningsministeriet"]:::ministerium
@@ -45,7 +46,9 @@ flowchart LR
     bek_faderskab_groenland["Bekendtgørelse for Grønland om Rigsombudsmandens behandling af sager om faderskab og medmoderskab (BEK nr. 318 af 27/03/2024)"]:::retsakt
     bek_adoption_groenland["Bekendtgørelse for Grønland om adoption (BEK nr. 555 af 25/03/2021)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
+    bek_ressortoverfoersel_2023_174["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 174 af 10. februar 2023)"]:::retsakt
     bek_ressortoverfoersel_bolig_2026["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 514 af 8. juni 2026)"]:::retsakt
+    bek_ressortoverfoersel_bbr_2026["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 958 af 3. november 2026)"]:::retsakt
     lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
     lov_grundloven["Danmarks Riges Grundlov"]:::retsakt
     bek_folketingets_forretningsorden["Forretningsorden for Folketinget"]:::retsakt
@@ -54,6 +57,7 @@ flowchart LR
     lov_almenboligloven["Lov om almene boliger m.v. (almenboligloven)"]:::retsakt
     lov_andelsboligloven["Lov om andelsboligforeninger og andre boligfællesskaber (andelsboligloven)"]:::retsakt
     lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
+    lov_bbr_loven["Lov om bygnings- og boligregistrering (BBR-loven)"]:::retsakt
     lov_overtagelsesloven_faeroeerne["Lov om de færøske myndigheders overtagelse af sager og sagsområder (overtagelsesloven)"]:::retsakt
     lov_ejerlejlighedsloven["Lov om ejerlejligheder (ejerlejlighedsloven)"]:::retsakt
     lov_folketingsvalg_groenland["Lov om folketingsvalg i Grønland"]:::retsakt
@@ -110,6 +114,11 @@ flowchart LR
     vejl_sager_vedroerende_faeroeerne -->|henviser_til| lov_overtagelsesloven_faeroeerne
     lov_grundloven -->|hjemmel_for| tilsyn_paragraf_71_tilsynet
     lov_grundloven -.->|hjemmel_for| bek_folketingets_forretningsorden
+    min_statsministeriet -.->|ressortansvar| bek_ressortoverfoersel_2023_174
+    min_statsministeriet -->|udsteder| bek_ressortoverfoersel_2023_174
+    bek_ressortoverfoersel_2023_174 -->|hjemmel_for| min_erhverv
+    min_statsministeriet -->|udsteder| bek_ressortoverfoersel_bbr_2026
+    bek_ressortoverfoersel_bbr_2026 -->|henviser_til| lov_bbr_loven
     bek_folketingets_forretningsorden -->|hjemmel_for| tilsyn_paragraf_71_tilsynet
     bek_folketingets_forretningsorden -->|hjemmel_for| raad_udvalget_for_forretningsordenen
     bek_folketingets_forretningsorden -->|hjemmel_for| raad_folketingets_praesidium

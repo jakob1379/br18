@@ -1,0 +1,13 @@
+[
+  {"hvor": "kant bek-risiko|hjemmel_for|sty-beredskabsstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant sty-beredskabsstyrelsen|tilsyn|bek-risiko", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-risiko|hjemmel_for|kommune-alle", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-risiko|hjemmel_for|sty-politikredsene", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-risiko|henviser_til|lov-beredskabsloven", "dom": "baerer", "grund": ""},
+  {"hvor": "kant bek-skorstensfejer|hjemmel_for|sty-social-og-boligstyrelsen", "dom": "baerer", "grund": ""},
+  {"hvor": "kant lov-beredskabsloven|hjemmel_for|sty-styrelsen-for-samfundssikkerhed", "dom": "baerer", "grund": ""},
+  {"hvor": "kant vejl-brs-vejledninger|henviser_til|tf-braendbare-faste-stoffer", "dom": "baerer", "grund": ""},
+  {"hvor": "kant tf-braendbare-faste-stoffer|henviser_til|bek-eksplosionsfarlige-omraader", "dom": "baerer", "grund": ""},
+  {"hvor": "kant tf-brandfarlige-vaesker|henviser_til|bek-eksplosionsfarlige-omraader", "dom": "baerer", "grund": ""},
+  {"hvor": "kant tf-gasser|henviser_til|bek-eksplosionsfarlige-omraader", "dom": "baerer", "grund": ""}
+]

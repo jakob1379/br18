@@ -1,0 +1,145 @@
+[
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ligebehandlingsnaevnet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bm.dk/arbejdsomraader/arbejdsvilkaar/forskelsbehandling/ligebehandlingsnaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-arbejdsretten-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/14844/aarsberetning-2008.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/14844/aarsberetning-2008.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-arbejdsretten-afgoerelser.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://arbejdsretten.dk/media/14843/arbejdsrettens-aarsberetning-2007.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "sat: årsberetningen fra 2007 gengiver en anbefaling, ikke vilkår for genbrug"
+ },
+ {
+  "hvor": "rettelse kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/883",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1779",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2014/10069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639138351242606992/ligebehandlingsnaevnet-aarsberetning-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tvistighedsnaevnet-kendelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/vejledning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

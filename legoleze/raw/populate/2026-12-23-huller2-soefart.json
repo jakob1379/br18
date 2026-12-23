@@ -1,0 +1,394 @@
+{
+ "omraade": "soefart",
+ "noder": [
+  {
+   "id": "bek-fritidsfartoejer-sejladssikkerhed",
+   "navn": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "soefart"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om sikkerhed til søs § 1, stk. 2, § 3, stk. 1, § 4, stk. 1, og § 32, stk. 10.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+      "citat": "I medfør af § 1, stk. 2, § 3, stk. 1, § 4, stk. 1, og § 32, stk. stk. 10, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+      "citat": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+      "citat": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/765",
+    "lovtidende": "BEK nr. 765 af 20/06/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+      "citat": "Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"
+     }
+    ]
+   },
+   "note": "Afløste BEK nr. 1687 af 12/12/2016 (§ 12), som pr. 1/1/2017 havde ophævet otte bekendtgørelser i serien Meddelelser fra Søfartsstyrelsen L (§ 11, stk. 2)."
+  },
+  {
+   "id": "bek-fritidsfartoejer-personlige-fartoejer",
+   "navn": "Bekendtgørelse om fritidsfartøjer og personlige fartøjer",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "domaener": [
+    "soefart"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om sikkerhed til søs § 1, stk. 2 og 3, § 3, stk. 1, nr. 1, § 4, stk. 1, § 17, stk. 9, og § 32, stk. 10.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+      "citat": "I medfør af § 1, stk. 2 og 3, § 3, stk. 1, nr. 1, § 4, stk. 1, § 17, stk. 9, og § 32, stk. 10, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+      "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2013/53/EU af 20. november 2013 om fritidsfartøjer og personlige fartøjer"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+      "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2013/53/EU af 20. november 2013 om fritidsfartøjer og personlige fartøjer"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1548",
+    "lovtidende": "BEK nr. 1548 af 03/12/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+      "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2013/53/EU af 20. november 2013 om fritidsfartøjer og personlige fartøjer"
+     }
+    ]
+   },
+   "note": "Gennemfører direktiv 2013/53/EU. Afløste pr. 1/1/2026 BEK nr. 1689 af 15/12/2015 (§ 58), som pr. 1/1/2016 havde ophævet Meddelelser fra Søfartsstyrelsen L, kapitel II (§ 58, stk. 2)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fritidsfartoejer-sejladssikkerhed",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet (Retsinformations ministeriefelt); den er udstedt efter bemyndigelse til Søfartsstyrelsen, som er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os",
+     "citat": "Søfartsstyrelsen er en del af Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-soefartsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-fritidsfartoejer-sejladssikkerhed",
+   "beskrivelse": "Fastsat efter bemyndigelsen til Søfartsstyrelsen i § 1, stk. 1, nr. 3, i BEK nr. 261/2020.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-sikkerhed-til-soes",
+   "type": "hjemmel_for",
+   "to": "bek-fritidsfartoejer-sejladssikkerhed",
+   "beskrivelse": "Udstedt i medfør af lov om sikkerhed til søs (LBK nr. 221 af 11/02/2022).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "I medfør af § 1, stk. 2, § 3, stk. 1, § 4, stk. 1, og § 32, stk. stk. 10, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fritidsfartoejer-personlige-fartoejer",
+   "beskrivelse": "Bekendtgørelsen hører under Erhvervsministeriet (Retsinformations ministeriefelt); den er udstedt efter bemyndigelse til Søfartsstyrelsen, som er en del af ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/om-os",
+     "citat": "Søfartsstyrelsen er en del af Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "sty-soefartsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-fritidsfartoejer-personlige-fartoejer",
+   "beskrivelse": "Fastsat efter bemyndigelsen til Søfartsstyrelsen i § 1, stk. 1, nr. 3, i BEK nr. 261/2020.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 1, stk. 1, nr. 3, i bekendtgørelse nr. 261 af 23. marts 2020 om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-sikkerhed-til-soes",
+   "type": "hjemmel_for",
+   "to": "bek-fritidsfartoejer-personlige-fartoejer",
+   "beskrivelse": "Udstedt i medfør af lov om sikkerhed til søs (LBK nr. 221 af 11/02/2022).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "I medfør af § 1, stk. 2 og 3, § 3, stk. 1, nr. 1, § 4, stk. 1, § 17, stk. 9, og § 32, stk. 10, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-lodsloven",
+   "beskrivelse": "Sager vedrørende lodsområdet blev ved kongelig resolution af 29. august 2024 overført fra Erhvervsministeriet til Ministeriet for Samfundssikkerhed og Beredskab. Området ligger i dag i Beredskabsstyrelsen, som er en styrelse under ministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene: § 1. Der oprettes Ministerium for Samfundssikkerhed og Beredskab, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "fra Erhvervsministeriet: sager vedrørende cybersikkerhedscertificering og -tilsyn, sager vedrørende lodsområdet samt sager vedrørende sejladssikkerhed"
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+     "citat": "Bemærk at sejladssikkerhed, farvandsafmærkning, nautisk information, AIS-systemet, lodsområdet og rutesystemer i danske og grønlandske farvande er overgået til Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://mssb.dk/ministeriet/",
+     "citat": "Ministeriet har to underliggende styrelser: Styrelsen for Samfundssikkerhed (SAMSIK) og Beredskabsstyrelsen (BRS)."
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/",
+     "citat": "Rapportering til lodstilsynet Klik her for at indrapportere lodsninger Kontakt Lodstilsyn E-mail lodstilsyn@brs2.dk Telefon 7285 2000 (omstilling) Sidst opdateret 18. december, 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+     "citat": "Bekendtgørelse af lodslov"
+    }
+   ]
+  },
+  {
+   "from": "lov-lodsloven",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "Lodslovens § 24 er hjemlen for tilsynet med lodsning, lodser og lodserier. Paragraffen nævner stadig Søfartsstyrelsen, men lodsområdet er overgået til Beredskabsstyrelsen, som i dag er myndighed på området.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+     "citat": "§ 24. Søfartsstyrelsen fører tilsyn med lodsning, lodser og lodserier."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+     "citat": "Bemærk at sejladssikkerhed, farvandsafmærkning, nautisk information, AIS-systemet, lodsområdet og rutesystemer i danske og grønlandske farvande er overgået til Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder/2025/lodsning-fra-land/",
+     "citat": "Beredskabsstyrelsen er myndighed på lodsområdet og har med hjemmel i bekendtgørelsen om forsøg med landbaseret lodsning fastsat de rammer, der sikrer, at forsøget afvikles sikkert og ansvarligt."
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/organisation/sikre-farvande/lodstilsyn/",
+     "citat": "Rapportering til lodstilsynet Klik her for at indrapportere lodsninger Kontakt Lodstilsyn E-mail lodstilsyn@brs2.dk Telefon 7285 2000 (omstilling) Sidst opdateret 18. december, 2026"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-meddelelser-fra-soefartsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Serien er bogstavbetegnet: Meddelelser fra Søfartsstyrelsen A (arbejdsmiljø i skibe), B (skibes bygning og udstyr), E (fiskeskibes bygning og udstyr) og F (mindre erhvervsfartøjers bygning og udstyr), udstedt som bekendtgørelser. L (fritidsfartøjers bygning og udstyr) er ophævet: kapitel II ved BEK nr. 1689 af 15/12/2015 § 58, stk. 2, og indledende forskrift m.fl. ved BEK nr. 1687 af 12/12/2016 § 11, stk. 2, der trådte i kraft 1/1/2017.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen A, teknisk forskrift om arbejdsmiljø i skibe"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen B, skibes bygning og udstyr i skibe m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen E, Teknisk forskrift om fiskeskibes bygning og udstyr m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen F, teknisk forskrift om mindre erhvervsfartøjers bygning og udstyr m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1689",
+     "citat": "Bekendtgørelse nr. 10163 af 22. september 2006, Meddelelser fra Søfartsstyrelsen L, fritidsfartøjers bygning og udstyr m.v., kapitel II, konstruktion, bygning og markedsføring, af 1. oktober 2007 ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1687",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2017. Stk. 2. Følgende bekendtgørelser ophæves: 1) Bekendtgørelse nr. 10157 af 22. september 2006 om Meddelelser fra Søfartsstyrelsen L, fritidsfartøjers bygning og udstyr m.v., indledende forskrift af 1. oktober 2006, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1548",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026. Stk. 2. Bekendtgørelse nr. 1689 af 15. december 2015 om fritidsfartøjer og personlige fartøjer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/765",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2024. Stk. 2. Bekendtgørelse nr. 1687 af 12. december 2016 om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-skibsregistrator",
+   "felt": "url",
+   "vaerdi": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+   "belaeg": [
+    {
+     "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+     "citat": "Om de danske skibsregistre, Fartøjsfortegnelsen og bareboat-registrering Skibsregistret (DAS) Alle danske erhvervsskibe med en BT på 5 eller mere skal anmeldes hertil."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+     "citat": "Dansk Internationalt Skibsregister (DIS) Her kan registreres handelsskibe (ikke fiskeskibe), som har en BT på 20 eller mere."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+     "citat": "Kontakt Skibsregistret srg@dma.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+     "citat": "Skibsregistrator forestår førelsen af Det Digitale Skibsregister. Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dmaib-rapporter",
+   "felt": "identifikatorer",
+   "andet": "Rapporten om SISSEs forlis (2013) bærer sagsnummer 2013006644. Rapporten om KAMBURs forlis (6. februar 2024) angiver titel, skibsnavn, ulykkesdato og udgivelsesdato (28. april 2025).",
+   "belaeg": [
+    {
+     "url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf",
+     "citat": "Søulykkesrapporten er udsendt den 13. september 2013 Sagsnummer: 2013006644"
+    },
+    {
+     "url": "https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf",
+     "citat": "SISSE Forlis den 18. april 2013"
+    },
+    {
+     "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+     "citat": "SØULYKKESRAPPORT OM KAMBURS FORLIS 6. FEBRUAR 2024"
+    },
+    {
+     "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+     "citat": "Denne rapport er udgivet 28. april 2025."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dmaib-rapporter",
+   "felt": "licens",
+   "tekst": "Vilkårene står i den enkelte rapport, fx KAMBUR (2024): »Denne rapport må gengives i alle formater og medier, såfremt den anvendes i korrekt gengivelse og ikke i en misvisende sammenhæng. Rapportens titel og ophav skal angives.«",
+   "belaeg": [
+    {
+     "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+     "citat": "Denne rapport må gengives i alle formater og medier, såfremt den anvendes i korrekt gengivelse og ikke i en misvisende sammenhæng. Rapportens titel og ophav skal angives."
+    },
+    {
+     "url": "https://dmaib.dk/Media/638814146802158021/KAMBUR%20-%20Forlis%206.%20februar%202024.pdf",
+     "citat": "SØULYKKESRAPPORT OM KAMBURS FORLIS 6. FEBRUAR 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-soefartsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Lov om sikkerhed til søs § 17, stk. 2: Søfartsstyrelsen varetager administrationen af loven og påser, at loven og de i medfør heraf fastsatte regler, påbud og forbud overholdes. Lodslovens § 24 nævner styrelsen som tilsynsmyndighed for lodsning, lodser og lodserier, men lodsområdet er overgået til Beredskabsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+     "citat": "Søfartsstyrelsen varetager administrationen af denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+     "citat": "påse, at loven og de i medfør heraf fastsatte regler, påbud og forbud overholdes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/346",
+     "citat": "§ 24. Søfartsstyrelsen fører tilsyn med lodsning, lodser og lodserier."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed",
+     "citat": "Bemærk at sejladssikkerhed, farvandsafmærkning, nautisk information, AIS-systemet, lodsområdet og rutesystemer i danske og grønlandske farvande er overgået til Beredskabsstyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Klageadgang over Beredskabsstyrelsens afgørelser på lodsområdet",
+   "type": "uklart",
+   "beskrivelse": "Lodsområdet er overgået fra Søfartsstyrelsen til Beredskabsstyrelsen (Søfartsstyrelsens og Beredskabsstyrelsens sider, 2026-12-23). BEK nr. 634 af 06/06/2025 henlægger kun beføjelser efter § 6, nr. 1-7, i lov om sikkerhed til søs til Beredskabsstyrelsen og siger intet om lodsloven. Lodslovens § 33 a, stk. 2, og BEK nr. 261/2020 § 12 sender kun Søfartsstyrelsens afgørelser om bl.a. lodscertifikater og registrering af lodserier til Ankenævnet for Søfartsforhold. Ingen henlæggelsesbekendtgørelse for lodsloven til Beredskabsstyrelsen er fundet i kataloget, så det er uklart, om nævnet også behandler klager over Beredskabsstyrelsens afgørelser efter lodsloven.",
+   "noder": [
+    "lov-lodsloven",
+    "sty-beredskabsstyrelsen",
+    "bek-soefartsstyrelsen-henlaeggelse",
+    "naevn-ankenaevnet-for-soefartsforhold"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/634",
+    "https://www.retsinformation.dk/eli/lta/2020/261",
+    "https://www.retsinformation.dk/eli/lta/2023/346",
+    "https://www.soefartsstyrelsen.dk/sikkerhed-til-soes/sejladssikkerhed"
+   ]
+  }
+ ],
+ "noter": "Lodsområdet: registry'et siger flere steder, at Søfartsstyrelsen stadig fører lodstilsynet (note på sty-soefartsstyrelsen; kant lov-lodsloven|hjemmel_for|sty-soefartsstyrelsen). Søfartsstyrelsens egen side siger, at området er overgået til Beredskabsstyrelsen (undersiden Bliv registreret som lodsvirksomhed har dog stadig ældre tekst om Søfartsstyrelsens lodsregister, men lodstilsyn@brs2.dk som kontakt). Kanten til Søfartsstyrelsen bør omskrives til, at § 24 kun nævner styrelsen. Noten på sty-soefartsstyrelsen kræver en rettelse, se forslagsfilen. WebSearch var opbrugt for hele kørslen (0 søgninger gennemført), så alt er fundet via navigation, sitemaps og kataloget. bek-soefartsstyrelsen-henlaeggelse: BEK 1005/2024 flyttede også sejladssikkerhed, og BEK 634/2025 (henlæggelse til Beredskabsstyrelsen efter § 6 i lov om sikkerhed til søs) er ikke node; det ligger uden for hullerne."
+}

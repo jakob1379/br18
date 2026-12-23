@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 32 · kanter: 53
+Noder: 37 · kanter: 59
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,11 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_finans["Finansministeriet"]:::ministerium
     org_dream["DREAM (Danish Research Institute for Economic Analysis and Modelling)"]:::instans
+    sty_energistyrelsen["Energistyrelsen"]:::instans
+    sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
+    org_evida["Evida"]:::instans
     raad_udvalget_for_forretningsordenen["Folketingets Udvalg for Forretningsordenen"]:::instans
+    tilsyn_forsyningstilsynet["Forsyningstilsynet"]:::instans
     raad_loenningsraadet["Lønningsrådet"]:::instans
     sty_medarbejder_og_kompetencestyrelsen["Medarbejder- og Kompetencestyrelsen"]:::instans
     tilsyn_rigsrevisionen["Rigsrevisor (Rigsrevisionen)"]:::instans
@@ -42,6 +46,7 @@ flowchart LR
     cirk_medarbejder_og_kompetencestyrelsen["Cirkulære om Medarbejder- og Kompetencestyrelsen (CIR1H nr. 9475 af 10/06/2023)"]:::retsakt
     cirk_statens_it_raad["Cirkulære om Statens It-råd (CIR1H nr. 10064 af 30/10/2025)"]:::retsakt
     bek_folketingets_forretningsorden["Forretningsorden for Folketinget"]:::retsakt
+    lov_gassikkerhedsloven["Gassikkerhedsloven (lov om sikkerhed ved gasanlæg, gasinstallationer og rørledninger til gas)"]:::retsakt
     lov_rigsrevisorloven["Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)"]:::retsakt
     lov_statsregnskabsloven["Lov om statens regnskabsvæsen m.v. (statsregnskabsloven)"]:::retsakt
     lov_tjenestemandspensionsloven["Lov om tjenestemandspension (tjenestemandspensionsloven)"]:::retsakt
@@ -99,6 +104,12 @@ flowchart LR
     min_finans -->|tilsyn| sty_statens_it
     bek_leveringspligt_faellesstatslige_ydelser -->|hjemmel_for| sty_statens_it
     min_finans -->|ressortansvar| org_dream
+    min_finans -->|ressortansvar| org_evida
+    lov_gassikkerhedsloven -->|hjemmel_for| org_evida
+    org_evida -->|tilsyn| lov_gassikkerhedsloven
+    sty_erhvervsstyrelsen -->|klageinstans| org_evida
+    tilsyn_forsyningstilsynet -->|tilsyn| org_evida
+    sty_energistyrelsen -->|tilsyn| org_evida
 ```
 
 [← Overblik](oversigt.md)

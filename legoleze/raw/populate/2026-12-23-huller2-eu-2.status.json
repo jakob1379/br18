@@ -1,0 +1,64 @@
+[
+ {
+  "emne": "Jordovervågningsdirektivet (Soil Monitoring Law)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Noden eu-dir-2025-2360 findes nu, men har ingen kanter. Åbent: en implementerer_EU- eller henviser_til-kant fra et dansk dokument. Kommissionens side om direktivet angiver gennemførelsesfristen 17/12/2028. Ingen titel i det lokale katalog over Retsinformation (til og med 11/11/2026) nævner direktivet (søgt 23/12/2026; kun titler, ikke tekster). Hullet kan lukkes, når en dansk lov eller bekendtgørelse med direktivet i sin EU-note er kundgjort.",
+  "kilder": [
+   "https://environment.ec.europa.eu/topics/soil-health/soil-monitoring-law_en",
+   "https://mission-soil-platform.ec.europa.eu/news-events/latest-news/soil-monitoring-law-published-eu-official-journal"
+  ],
+  "begrundelse": "Åbnede kilderne, Kommissionens emneside og kataloget. EUR-Lex gav ingen tekst. Websøgning var opbrugt. Fristen er 2028, så en dansk gennemførelsesretsakt er ikke fundet."
+ },
+ {
+  "emne": "Kommissionens traktatbrudsregister (INFR)",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-kom-traktatbrudsregister.url",
+   "kilde-kom-traktatbrudsregister.dokumenttyper",
+   "kilde-kom-traktatbrudsregister.adgang",
+   "kilde-kom-traktatbrudsregister.identifikatorer",
+   "kilde-kom-traktatbrudsregister.licens",
+   "kilde-kom-traktatbrudsregister.opdatering",
+   "kant eu-kommissionen|udsteder|kilde-kom-traktatbrudsregister"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Registret er nu noden kilde-kom-traktatbrudsregister med adgang, licens og opdatering. Åbent: Danmarks INFR-nummer for gasdirektivet (EU) 2024/1788. Kommissionens nyhed af 25/9/2026 nævner åbningsskrivelsen til Danmark uden nummer, og registrets søgeside og den fulde pressemeddelelse (inf_26_1834) har ingen tekst uden JavaScript (prøvet 23/12/2026). Et opslag i registrets søgeside i en browser (medlemsstat Danmark, direktiv 2024/1788) ville afgøre det. Registret angiver ingen fast opdateringsfrekvens på de læste sider.",
+  "kilder": [
+   "https://ec.europa.eu/implementing-eu-law/home",
+   "https://ec.europa.eu/implementing-eu-law/member-state-infringement-cases",
+   "https://ec.europa.eu/implementing-eu-law/search-infringement-decisions/?lang_code=en",
+   "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure_en",
+   "https://commission.europa.eu/legal-notice_en",
+   "https://energy.ec.europa.eu/news/commission-takes-action-ensure-complete-and-timely-transposition-eu-directives-key-decisions-energy-2026-09-25_en",
+   "https://ec.europa.eu/commission/presscorner/detail/en/inf_26_1834"
+  ],
+  "begrundelse": "Fulgte links fra Kommissionens nyheder til registret og dets forside. Nummeret for gasdirektivet står ikke i nogen læsbar side. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Europa-Parlamentet og Rådet ikke modelleret som udstedere",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "begrundelse": "Konvention: om Europa-Parlamentet og Rådet skal være noder med udsteder-kanter til alle deres retsakter, er et modelvalg, ikke et manglende faktum. Ingen kilder søgt."
+ },
+ {
+  "emne": "Planhabitatbekendtgørelsen (BEK nr. 1383 af 26/11/2016) er ikke en node",
+  "udfald": "foraeldet",
+  "paastande": [
+   "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat"
+  ],
+  "daekket_af": [
+   "bek-planlov-habitat",
+   "lov-planloven|hjemmel_for|bek-planlov-habitat"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1383",
+   "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt"
+  ],
+  "begrundelse": "Bekendtgørelsen er allerede noden bek-planlov-habitat med hjemmelskant fra planloven. Teksten er nu læst: hjemlen er § 3, stk. 1 og 3, i lov om planlægning; § 1 er foreslået til noten."
+ }
+]

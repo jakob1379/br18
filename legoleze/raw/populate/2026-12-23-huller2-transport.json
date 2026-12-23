@@ -1,0 +1,645 @@
+{
+ "omraade": "transport",
+ "noder": [
+  {
+   "id": "kilde-parkeringsklagenaevnet-afgoerelser",
+   "navn": "Parkeringsklagenævnets udvalgte afgørelser",
+   "type": "dokumentkilde",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "url": {
+    "vaerdi": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet. Klik på en afgørelse for at se den her."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet. Klik på en afgørelse for at se den her."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Kun udvalgte afgørelser, i anonymiseret form.",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet. Klik på en afgørelse for at se den her."
+     },
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2025.pdf",
+      "citat": "Udvalgte afgørelser fra Parkeringsklagenævnet offentliggøres i anonymiseret form på hjemmesiden."
+     }
+    ]
+   },
+   "licens": {
+    "tekst": "Sidefoden: \"Copyright © 2026 Parkeringsklagenævnet | Alle rettigheder forbeholdes\"",
+    "belaeg": [
+     {
+      "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+      "citat": "Copyright © 2026 Parkeringsklagenævnet | Alle rettigheder forbeholdes"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 3,
+    "besvaer": 3,
+    "begrundelse": "Praksis om private kontrolafgifter; kun et udvalg, listen indlæses ved script, og alle rettigheder er forbeholdt."
+   }
+  },
+  {
+   "id": "org-trafikselskaber",
+   "navn": "Trafikselskaber (efter lov om trafikselskaber)",
+   "type": "offentlig-virksomhed",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om trafikselskaber § 1: hvert regionsråd etablerer et eller flere trafikselskaber, og hver kommune deltager i ét. § 5: selskabet varetager bl.a. offentlig servicetrafik og fastsættelse af takster og billetteringssystemer.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+      "citat": "Hvert regionsråd etablerer et eller flere trafikselskaber, jf. dog stk. 2. Hver kommune deltager i ét trafikselskab."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+      "citat": "Et trafikselskab varetager følgende opgaver inden for trafikselskabets geografiske område: 1) Offentlig servicetrafik i form af almindelig rutekørsel, 2) fastsættelse af takster og billetteringssystemer"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "takster og billetteringssystemer",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "kontrolafgift og ekspeditionsgebyr",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+      "citat": "Et trafikselskab varetager følgende opgaver inden for trafikselskabets geografiske område: 1) Offentlig servicetrafik i form af almindelig rutekørsel, 2) fastsættelse af takster og billetteringssystemer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+      "citat": "Et trafikselskab kan fastsætte kontrolafgift og ekspeditionsgebyr for passagerer, der ikke foreviser gyldig rejsehjemmel (billet eller kort)."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "trafikselskab(er|et|erne)?"
+   ],
+   "note": "Samlenode for de regionale trafikselskaber; de enkelte selskaber er ikke oprettet. Ministerium 'ingen', fordi regionsråd etablerer dem, og kommuner deltager i dem. Der er ingen fælles hjemmeside."
+  },
+  {
+   "id": "org-metroselskabet",
+   "navn": "Metroselskabet I/S",
+   "type": "offentlig-virksomhed",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S § 1: interessentskab ejet af Københavns Kommune (50 pct.), transportministeren (41,7 pct.) og Frederiksberg Kommune (8,3 pct.).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+      "citat": "Transportministeren, Københavns Kommune og Frederiksberg Kommune kan oprette et interessentskab ved navn Metroselskabet I/S med følgende ejerfordeling: 1) Københavns Kommune ejer 50 pct., 2) transportministeren ejer 41,7 pct., og 3) Frederiksberg Kommune ejer 8,3 pct."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://metroselskabet.dk/da/om-os/om-metroselskabet/",
+    "belaeg": [
+     {
+      "url": "https://metroselskabet.dk/da/om-os/om-metroselskabet/",
+      "citat": "Metroselskabets hovedopgave er at levere bæredygtig mobilitet til hovedstaden. Vi anlægger og driver metro og letbane"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsrapport",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "forretningsstrategi",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://metroselskabet.dk/da/om-os/om-metroselskabet/oekonomi-og-selskabsdokumenter/",
+      "citat": "Se års-, CSR-rapport og strategier fra 2017 - 2025 Årsrapporter fra 2017 - 2025 CSR Rapporter Forretningsstrategier"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Metroselskabet( I/S)?"
+   ],
+   "note": "Ministerium 'ingen', fordi selskabet ejes af staten og to kommuner i fællesskab, og By-, Land- og Transportministeriets side over selskaber ikke nævner det. Lovens § 14: offentlighedsloven, forvaltningsloven og ombudsmandsloven gælder for selskabet."
+  },
+  {
+   "id": "lov-metroselskabet",
+   "navn": "Lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+   "type": "lov",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+      "citat": "Herved bekendtgøres lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S, jf. lovbekendtgørelse nr. 291 af 16. marts 2023"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lovbekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+      "citat": "Herved bekendtgøres lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S, jf. lovbekendtgørelse nr. 291 af 16. marts 2023"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/569",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+      "citat": "Herved bekendtgøres lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S, jf. lovbekendtgørelse nr. 291 af 16. marts 2023"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/569",
+    "lovtidende": "LBK nr. 569 af 19/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+      "citat": "Herved bekendtgøres lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S, jf. lovbekendtgørelse nr. 291 af 16. marts 2023"
+     }
+    ]
+   },
+   "note": "Retsinformations ministeriefelt på lovbekendtgørelsen siger Finansministeriet, men BEK 1182/2026 § 11 (udstedt 2/12/2026) lægger beføjelserne i §§ 24-26 hos by-, land- og transportministeren."
+  },
+  {
+   "id": "org-raadet-for-sikker-trafik",
+   "navn": "Rådet for Sikker Trafik",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "Vedtægternes § 1: privat sammenslutning af myndigheder og landsdækkende organisationer. § 2: formålet er at fremme færdselssikkerheden.",
+    "belaeg": [
+     {
+      "url": "https://www.sikkertrafik.dk/om-organisationen/vedtaegter/",
+      "citat": "§ 1. Rådet for Sikker Trafik er en privat sammenslutning af myndigheder og landsdækkende organisationer."
+     },
+     {
+      "url": "https://www.sikkertrafik.dk/om-organisationen/vedtaegter/",
+      "citat": "§ 2. Rådet for Sikker Trafiks formål er at fremme færdselssikkerheden ved at udbrede kendskab til og forståelse for de farer og vanskeligheder, trafikanterne møder i færdslen"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+    "belaeg": [
+     {
+      "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+      "citat": "I Rådet for Sikker Trafik arbejder vi for, at alle kan bevæge sig sikkert ud i trafikken."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "årsrapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.sikkertrafik.dk/om-organisationen/",
+      "citat": "Se årsrapporter og læs hvordan du kan støtte vores arbejde."
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Rådet for Sikker Trafik"
+   ],
+   "note": "Oplysningsorganisation; ikke myndighed og ikke klageinstans. Transportministeriet udpeger formand og næstformand (vedtægternes § 3, stk. 2)."
+  },
+  {
+   "id": "bek-chauffoerkvalifikation",
+   "navn": "Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport",
+   "type": "bekendtgørelse",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af bl.a. § 2, stk. 2, § 16 c, 2. pkt., § 16 d og § 17 i lov om godskørsel og § 18, § 18 b, § 20 og § 22 i lov om buskørsel.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "I medfør af § 2, stk. 2, § 16 c, 2. pkt., § 16 d og § 17, stk. 1, nr. 2, og stk. 2, i lov om godskørsel, jf. lovbekendtgørelse nr. 327 af 23. marts 2024"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "§ 18, stk. 1, nr. 1, § 18 b, 2. pkt., § 20, 2. pkt., § 22, stk. 1, nr. 2, og stk. 2, i lov om buskørsel, jf. lovbekendtgørelse nr. 542 af 15. maj 2023"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/412",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/412",
+    "lovtidende": "BEK nr. 412 af 25/04/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport"
+     }
+    ]
+   }
+  },
+  {
+   "id": "org-chauffoeruddannelsescentre",
+   "navn": "Uddannelsescentre for erhvervschauffører (godkendt af Færdselsstyrelsen)",
+   "type": "privat-organisation",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "domaener": [
+    "transport"
+   ],
+   "hjemmel": {
+    "tekst": "BEK 412/2025 § 35: uddannelsesaktivitet i forbindelse med chaufførkvalifikation kan alene drives med Færdselsstyrelsens godkendelse, som meddeles skriftligt til et uddannelsescenter.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "Uddannelsesaktivitet i forbindelse med den grundlæggende kvalifikationsprøve, den intensive grundlæggende kvalifikationsuddannelse eller efteruddannelse, kan alene drives med godkendelse fra Færdselsstyrelsen."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "En godkendelse efter stk. 1 meddeles skriftlig til et uddannelsescenter, som vurderes at kunne udføre uddannelsesvirksomhed på en sådan måde, at kravene til uddannelserne og prøverne opfyldes."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "kan indbringes for Færdselsstyrelsen"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+      "citat": "Afgørelser truffet af et uddannelsescenter kan indbringes for Færdselsstyrelsen."
+     }
+    ]
+   },
+   "note": "Samlenode; de enkelte centre er ikke oprettet. Der er ingen fælles hjemmeside."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-naevnenes-hus",
+   "type": "tilsyn",
+   "to": "org-parkeringsklagenaevnet",
+   "beskrivelse": "Nævnenes Hus fører på erhvervsministerens vegne overordnet tilsyn med, at de godkendte private ankenævn, herunder Parkeringsklagenævnet, overholder deres vedtægter. Nævnet afrapporterer årligt til Nævnenes Hus.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Nævnenes Hus fører på erhvervsministerens vegne et overordnet tilsyn med, at de godkendte private ankenævn overholder deres vedtægter."
+    },
+    {
+     "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+     "citat": "Parkeringsklagenævnet behandler klager over kontrolafgifter pålagt af private"
+    },
+    {
+     "url": "https://www.parkeringsklagenaevnet.dk/da/om-parkeringsklagenaevnet/vedtaegter/",
+     "citat": "Parkeringsklagenævnet afrapporterer årligt til Nævnenes Hus."
+    }
+   ]
+  },
+  {
+   "from": "org-parkeringsklagenaevnet",
+   "type": "udsteder",
+   "to": "kilde-parkeringsklagenaevnet-afgoerelser",
+   "beskrivelse": "Nævnet offentliggør udvalgte afgørelser på sin hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+     "citat": "Her finder du udvalgte afgørelser truffet af Parkeringsklagenævnet. Klik på en afgørelse for at se den her."
+    }
+   ]
+  },
+  {
+   "from": "lov-trafikselskabsloven",
+   "type": "hjemmel_for",
+   "to": "org-trafikselskaber",
+   "beskrivelse": "§ 1: hvert regionsråd etablerer et eller flere trafikselskaber, og hver kommune deltager i ét.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+     "citat": "Hvert regionsråd etablerer et eller flere trafikselskaber, jf. dog stk. 2. Hver kommune deltager i ét trafikselskab."
+    }
+   ]
+  },
+  {
+   "from": "lov-metroselskabet",
+   "type": "hjemmel_for",
+   "to": "org-metroselskabet",
+   "beskrivelse": "§ 1: transportministeren, Københavns Kommune og Frederiksberg Kommune kan oprette interessentskabet Metroselskabet I/S.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/569",
+     "citat": "Transportministeren, Københavns Kommune og Frederiksberg Kommune kan oprette et interessentskab ved navn Metroselskabet I/S med følgende ejerfordeling: 1) Københavns Kommune ejer 50 pct., 2) transportministeren ejer 41,7 pct., og 3) Frederiksberg Kommune ejer 8,3 pct."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "lov-metroselskabet",
+   "beskrivelse": "BEK 1182/2026 § 11 omtaler beføjelserne efter lovens § 24, stk. 3-5, § 25, stk. 1, og § 26, stk. 1, som by-, land- og transportministerens.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "By-, land- og transportministerens beføjelser i § 24, stk. 3-5, § 25, stk. 1, og § 26, stk. 1, i lov om Metroselskabet I/S og Udviklingsselskabet By og Havn I/S udøves af Trafikstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "tilsyn",
+   "to": "org-raadet-for-sikker-trafik",
+   "beskrivelse": "Vedtægternes § 1, stk. 4: rådet er undergivet kontrol af Transportministeriet, som nu hedder By-, Land- og Transportministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.sikkertrafik.dk/om-organisationen/vedtaegter/",
+     "citat": "Stk. 4. Rådet for Sikker Trafik er undergivet kontrol af Transportministeriet. Formål § 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Transportministeriet ændres til By-, Land- og Transportministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-by-land-og-transport",
+   "type": "ressortansvar",
+   "to": "bek-chauffoerkvalifikation",
+   "beskrivelse": "Hører under By-, Land- og Transportministeriet efter Retsinformations ministeriefelt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport"
+    }
+   ]
+  },
+  {
+   "from": "sty-faerdselsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-chauffoerkvalifikation",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Færdselsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "By-, Land- og Transportministeriet Færdselsstyrelsen Bekendtgørelse om kvalifikationskrav til visse chauffører i vejtransport"
+    }
+   ]
+  },
+  {
+   "from": "lov-godskoerselsloven",
+   "type": "hjemmel_for",
+   "to": "bek-chauffoerkvalifikation",
+   "beskrivelse": "Udstedt i medfør af § 2, stk. 2, § 16 c, 2. pkt., § 16 d og § 17, stk. 1, nr. 2, og stk. 2, i lov om godskørsel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "I medfør af § 2, stk. 2, § 16 c, 2. pkt., § 16 d og § 17, stk. 1, nr. 2, og stk. 2, i lov om godskørsel, jf. lovbekendtgørelse nr. 327 af 23. marts 2024"
+    }
+   ]
+  },
+  {
+   "from": "lov-buskoerselsloven",
+   "type": "hjemmel_for",
+   "to": "bek-chauffoerkvalifikation",
+   "beskrivelse": "Udstedt i medfør af § 18, stk. 1, nr. 1, § 18 b, 2. pkt., § 20, 2. pkt., og § 22, stk. 1, nr. 2, og stk. 2, i lov om buskørsel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "§ 18, stk. 1, nr. 1, § 18 b, 2. pkt., § 20, 2. pkt., § 22, stk. 1, nr. 2, og stk. 2, i lov om buskørsel, jf. lovbekendtgørelse nr. 542 af 15. maj 2023"
+    }
+   ]
+  },
+  {
+   "from": "bek-chauffoerkvalifikation",
+   "type": "hjemmel_for",
+   "to": "org-chauffoeruddannelsescentre",
+   "beskrivelse": "§ 35: uddannelsesaktiviteten kræver Færdselsstyrelsens godkendelse, som meddeles til et uddannelsescenter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "Uddannelsesaktivitet i forbindelse med den grundlæggende kvalifikationsprøve, den intensive grundlæggende kvalifikationsuddannelse eller efteruddannelse, kan alene drives med godkendelse fra Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "En godkendelse efter stk. 1 meddeles skriftlig til et uddannelsescenter, som vurderes at kunne udføre uddannelsesvirksomhed på en sådan måde, at kravene til uddannelserne og prøverne opfyldes."
+    }
+   ]
+  },
+  {
+   "from": "sty-faerdselsstyrelsen",
+   "type": "tilsyn",
+   "to": "org-chauffoeruddannelsescentre",
+   "beskrivelse": "BEK 412/2025 § 45: Færdselsstyrelsen fører tilsyn med de uddannelsescentre, der er godkendt efter bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "Færdselsstyrelsen fører tilsyn med uddannelsescentre godkendt i henhold til denne bekendtgørelse."
+    }
+   ]
+  },
+  {
+   "from": "sty-faerdselsstyrelsen",
+   "type": "klageinstans",
+   "to": "org-chauffoeruddannelsescentre",
+   "beskrivelse": "BEK 412/2025 § 59: et uddannelsescenters afgørelser kan indbringes for Færdselsstyrelsen. Stk. 2: Færdselsstyrelsens afgørelser efter bekendtgørelsen kan ikke indbringes for transportministeren eller anden administrativ myndighed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "Afgørelser truffet af et uddannelsescenter kan indbringes for Færdselsstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/412",
+     "citat": "Afgørelser truffet af Færdselsstyrelsen efter denne bekendtgørelse kan ikke indbringes for transportministeren eller anden administrativ myndighed"
+    }
+   ]
+  },
+  {
+   "from": "lov-luftfartsloven",
+   "type": "hjemmel_for",
+   "to": "sty-havarikommissionen",
+   "beskrivelse": "§ 134: transportministeren opretter en havarikommission til undersøgelse af flyvehavarier og flyvehændelser. § 134 a: den undersøger også jernbaneområdet og benævnes Havarikommissionen for Civil Luftfart og Jernbane.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Transportministeren opretter en havarikommission, der har til formål at undersøge flyvehavarier og flyvehændelser, jf. § 136, med henblik på at forebygge sådanne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Kommissionen undersøger endvidere ulykker og hændelser på jernbaneområdet, jf. lov om jernbane. Kommissionen benævnes herefter Havarikommissionen for Civil Luftfart og Jernbane (Havarikommissionen)."
+    }
+   ]
+  },
+  {
+   "from": "lov-jernbaneloven",
+   "type": "hjemmel_for",
+   "to": "sty-havarikommissionen",
+   "beskrivelse": "§ 81: Havarikommissionen undersøger alvorlige ulykker på jernbaneområdet i Danmark. § 94, stk. 1: den er uafhængig og ikke undergivet instruktionsbeføjelser fra transportministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionen undersøger alvorlige ulykker på jernbaneområdet i Danmark."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionen er uafhængig og er ikke undergivet instruktionsbeføjelser fra transportministeren."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-havarikommissionen",
+   "felt": "hjemmel",
+   "tekst": "Luftfartslovens § 134: transportministeren opretter en havarikommission til undersøgelse af flyvehavarier og flyvehændelser; § 134 a: den undersøger også ulykker og hændelser på jernbaneområdet. Jernbanelovens § 81: den undersøger alvorlige ulykker på jernbaneområdet i Danmark; § 94, stk. 1: den er uafhængig og ikke undergivet instruktionsbeføjelser fra transportministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Transportministeren opretter en havarikommission, der har til formål at undersøge flyvehavarier og flyvehændelser, jf. § 136, med henblik på at forebygge sådanne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/570",
+     "citat": "Kommissionen undersøger endvidere ulykker og hændelser på jernbaneområdet, jf. lov om jernbane. Kommissionen benævnes herefter Havarikommissionen for Civil Luftfart og Jernbane (Havarikommissionen)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionen undersøger alvorlige ulykker på jernbaneområdet i Danmark."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1091",
+     "citat": "Havarikommissionen er uafhængig og er ikke undergivet instruktionsbeføjelser fra transportministeren."
+    }
+   ]
+  },
+  {
+   "id": "sty-trafik-bygge-og-boligstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ikke relevant (omdøbt)",
+   "versionshistorik": "Efter kgl. resolution af 21. januar 2021 blev bygge- og boligområdet flyttet til Bolig- og Planstyrelsen, og den resterende del af styrelsen fortsatte under navnet Trafikstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Med baggrund i den kongelige resolution den 21. januar 2021 blev bygge- og boligområdet flyttet fra den daværende Trafik-, Bygge- og Boligstyrelsen til den nyoprettede Bolig- og Planstyrelsen under Indenrigs- og Boligministeriet."
+    },
+    {
+     "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+     "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen, som en styrelse under By,- land- og transportministeriet."
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Nummersystem og opdatering for Parkeringsklagenævnets udvalgte afgørelser",
+   "type": "uklart",
+   "beskrivelse": "Siden oplyser kun, at der ligger udvalgte afgørelser. Listen indlæses ved script, så sagsnumre, datoer og opdateringsfrekvens er ikke set 2026-12-23. Vedtægterne og årsrapporten for 2025 beskriver ikke nummersystemet.",
+   "noder": [
+    "kilde-parkeringsklagenaevnet-afgoerelser"
+   ],
+   "kilder": [
+    "https://www.parkeringsklagenaevnet.dk/da/afgoerelser/",
+    "https://www.parkeringsklagenaevnet.dk/da/om-parkeringsklagenaevnet/vedtaegter/"
+   ]
+  },
+  {
+   "emne": "Ressort for lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+   "type": "uklart",
+   "beskrivelse": "Retsinformations ministeriefelt på LBK 569/2025 siger Finansministeriet (set 2026-12-23), men BEK 1182/2026 § 11 af 2/12/2026 omtaler beføjelserne i lovens §§ 24-26 som by-, land- og transportministerens. By-, Land- og Transportministeriets side over selskaber nævner ikke Metroselskabet. En kgl. resolution eller en ministerieside, der placerer loven eller ejerskabet, afgør det.",
+   "noder": [
+    "lov-metroselskabet",
+    "org-metroselskabet"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/569",
+    "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "https://www.bltm.dk/ministeriet/ministeriet-artikler/selskaber"
+   ]
+  }
+ ],
+ "noter": "DSB, Naviair og begge kommissariater kom ind i registry'et i en anden runde under arbejdet og er derfor ikke leveret. Kant, der kan tilføjes: org-dsb|klageinstans|sty-banedanmark efter BEK 913/2026 § 4 (i kraft 1/11/2026): Banedanmarks afgørelser om S-banens infrastruktur efter § 3 kan påklages til DSB. bek-trafikstyrelsen-opgaver har url til BEK 1182/2026, som først træder i kraft 1/1/2027; BEK 169/2026 gælder i dag.\nOrkestrator 2026-12-23: node org-parkeringsklagenaevnet fjernet: samme node leveres i forbruger-konkurrence; dens dokumenttyper er bedst belagt\nOrkestrator 2026-12-23: kant lov-faerdselsloven|hjemmel_for|org-parkeringsklagenaevnet fjernet: samme kant leveres i forbruger-konkurrence\nOrkestrator 2026-12-23: kant lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet fjernet: samme kant leveres i forbruger-konkurrence"
+}

@@ -1,0 +1,95 @@
+[
+ {
+  "emne": "Politiets tilladelser (våben, vagtvirksomhed, fyrværkeri) og klagevejen",
+  "udfald": "foraeldet",
+  "paastande": [],
+  "daekket_af": [
+   "sty-rigspolitiet|klageinstans|sty-politikredsene"
+  ],
+  "kilder": [
+   "https://politi.dk/virksomheden/saadan-klager-du-over-politiet/politiets-dispositioner",
+   "https://politi.dk/kontakt-politiet/politiets-administrative-center/kontakt-vaaben-og-tilladelser",
+   "https://politi.dk/drift-af-virksomhed/vagtvirksomhed",
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "begrundelse": "politi.dk nævner våbenlovstilladelser og sender klage over politikredsens afgørelser uden for strafferetsplejen til Rigspolitiet. Vagtautorisation nævnes ikke særskilt, men er omfattet af den generelle regel (noteforslag). Fyrværkeri hører ikke under politiet."
+ },
+ {
+  "emne": "Domstolsprøvelse af Erstatningsnævnets afgørelser",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Civilstyrelsens ofte stillede spørgsmål siger, at nævnets afgørelser ikke kan påklages til en anden myndighed, men at man kan anlægge en retssag mod nævnet eller klage til Folketingets Ombudsmand. Offererstatningsloven har ingen særregel om domstolsprøvelse (søgt på domstol|indbringes|retten 2026-12-22). Det er den almindelige adgang til domstolene, som registry'ets kanttype domstolsproevelse udtrykkeligt ikke omfatter. Der er intet mere at finde; svaret står nu i nævnets note.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/ofte-stillede-spoergsmaal",
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/om-erstatningsnaevnet"
+  ],
+  "begrundelse": "Konvention: almindelig domstolsadgang bliver ikke til en kant. Civilstyrelsens to sider om nævnet genlæst; svaret er leveret som noteforslag."
+ },
+ {
+  "emne": "Ungdomskriminalitetsnævnets egen hjemmeside og årsberetninger",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse naevn-ungdomskriminalitetsnaevnet.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Danmarks Fængslers folder om nævnsmøder (september 2026) henviser til http://ungdomskriminalitetsnaevnet.dk, som i en browser viderestiller til https://www.domstol.dk/ungdomskriminalitetsnaevnet/. domstol.dk svarer HTTP 403 på automatiske hentninger, så nævnets egne sider og årsberetninger er ikke læst, og adgang, opdatering og årsberetninger er ikke belagt. Ungdomskriminalitetsloven (LBK 1492/2026) har ingen bestemmelse om en beretning (søgt 2026-12-23). Et menneske, der åbner siden på domstol.dk i en browser, kan afgøre resten.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://xn--danmarksfngsler-5lb.dk/wp-content/uploads/2026/09/naar-du-er-indkald-til-moede-i-ungdomskriminalitetsnaevnet.pdf",
+   "https://xn--danmarksfngsler-5lb.dk/ungetilsyn/",
+   "https://www.retsinformation.dk/eli/lta/2026/1492",
+   "https://www.justitsministeriet.dk/forskning/boerne-og-ungdomskriminalitet/"
+  ],
+  "begrundelse": "Adressen fundet via Danmarks Fængslers folder. Direkte opslag gav timeout (curl og WebFetch); domstol.dk giver 403 og er ikke omgået. Lov, katalog og Justitsministeriets sider gennemgået."
+ },
+ {
+  "emne": "Klagefrist og -procedure til Danmarks Fængsler (Direktoratet)",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-danmarks-faengsler.hjemmel",
+   "kant sty-danmarks-faengsler|klageinstans|sty-politikredsene",
+   "kant sty-danmarks-faengsler|klageinstans|sty-gaeldsstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.retsinformation.dk/eli/lta/2026/202",
+   "https://www.retsinformation.dk/eli/lta/2026/269",
+   "https://www.retsinformation.dk/eli/lta/2026/272",
+   "https://www.retsinformation.dk/eli/lta/2025/903",
+   "https://www.retsinformation.dk/eli/lta/2025/900",
+   "https://www.retsinformation.dk/eli/lta/2025/905",
+   "https://www.retsinformation.dk/eli/lta/2025/904",
+   "https://www.retsinformation.dk/eli/lta/2023/1129",
+   "https://www.retsinformation.dk/eli/lta/2022/1022",
+   "https://www.retsinformation.dk/eli/lta/2015/429",
+   "https://www.retsinformation.dk/eli/lta/2025/902",
+   "https://www.retsinformation.dk/eli/lta/2022/175",
+   "https://www.retsinformation.dk/eli/lta/2026/271",
+   "https://www.retsinformation.dk/eli/lta/2026/270",
+   "https://www.retsinformation.dk/eli/lta/2026/275",
+   "https://www.retsinformation.dk/eli/lta/2015/414"
+  ],
+  "begrundelse": "Bekendtgørelserne under LBK 982/2026 (uden Færøerne og Grønland) gennemgået for klageregler. Hver klageregel har to måneders frist; de vigtigste står i hjemmel, særlige startpunkter i noteforslag.",
+  "ny_beskrivelse": "Klagereglerne i bekendtgørelserne under LBK 982/2026 er gennemgået (uden Færøerne og Grønland): fristen er to måneder, og reglerne står i hjemmel og note på sty-danmarks-faengsler. Åbent er kun, at Danmarks Fængsler som klageinstans over politikredsene er sandsynlig (2026-12-23)."
+ },
+ {
+  "emne": "Vilkår for genbrug af Vidensbasen og Rigsadvokatmeddelelsen",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-rigsadvokatmeddelelsen.licens"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "For Rigsadvokatmeddelelsens afsnit på Retsinformation gælder Civilstyrelsens vilkår for åbne data (leveret som licens). For Vidensbasen selv, herunder de udvalgte domme og kendelser, er der ingen offentliggjorte vilkår: den færdigt viste forside med alle bundtekster, de ofte stillede spørgsmål, brugervejledningen (pdf) og anklagemyndigheden.dk's sider om Vidensbasen, kontakt, cookies og personoplysninger har ingen tekst om ophavsret eller genbrug (læst 2026-12-22 og 2026-12-23). Kun et svar fra Rigsadvokaten (vidensbasen@ankl.dk) kan afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://vidensbasen.anklagemyndigheden.dk/",
+   "https://anklagemyndigheden.dk/forside/vidensbasen/",
+   "https://anklagemyndigheden.dk/forside/vidensbasen/saadan-soeger-du-i-vidensbasen/",
+   "https://www.retsinformation.dk/static/api.html"
+  ],
+  "begrundelse": "Forsiden læst i browser; de relevante sider på anklagemyndigheden.dk fundet via links og sitemap: ingen vilkår. Retsinformations vilkår dækker de afsnit, der udkommer dér."
+ }
+]

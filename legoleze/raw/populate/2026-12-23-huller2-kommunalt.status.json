@@ -1,0 +1,174 @@
+[
+ {
+  "emne": "'Planklagebekendtgørelse' og klagefrist i plansager",
+  "udfald": "foraeldet",
+  "paastande": [
+   "kant lov-planklagenaevnsloven|hjemmel_for|bek-planklage-udnyttelse-klagefrist"
+  ],
+  "daekket_af": [
+   "bek-planklage-udnyttelse-klagefrist",
+   "bek-pkn-forretningsorden|henviser_til|bek-planklage-udnyttelse-klagefrist"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2017/130",
+   "https://www.retsinformation.dk/eli/lta/2024/20",
+   "https://www.retsinformation.dk/eli/lta/2024/572"
+  ],
+  "begrundelse": "Bekendtgørelsen findes som node: BEK 130/2017, ophævet ved BEK 20/2024. Fristen står i planlovens § 60. Læst i lovteksterne. Note til plan-lokalplan foreslået."
+ },
+ {
+  "emne": "FBB-lukning og GeoFA som afløser",
+  "udfald": "delvist",
+  "paastande": [
+   "kilde-kulturarvskortet.dokumenttyper",
+   "kilde-kulturarvskortet.url",
+   "kilde-kulturarvskortet.adgang",
+   "kilde-kulturarvskortet.licens",
+   "kilde-kulturarvskortet.opdatering",
+   "kilde-geofa.dokumenttyper",
+   "kilde-geofa.url",
+   "kilde-geofa.adgang",
+   "kilde-geofa.licens",
+   "kilde-geofa.opdatering",
+   "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-fbb",
+   "kant sty-slots-og-kulturstyrelsen|udsteder|kilde-kulturarvskortet",
+   "kant kilde-fbb|henviser_til|kilde-kulturarvskortet",
+   "kant kommune-alle|udsteder|kilde-geofa",
+   "rettelse kilde-fbb.opdatering",
+   "rettelse kilde-fbb.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afklaret 23/12/2026: Slots- og Kulturstyrelsen skriver selv (18/11/2026), at Kulturarvskortet afløser FBB; det omfatter fredede bygninger og fortidsminder. GeoFA er åben med SQL-api og CC BY 4.0. Bevaringsdeklarationer tinglyses efter bygningsfredningslovens § 15. Åbent: om SAVE-data for bevaringsværdige bygninger er overdraget til kommunerne, og om databasen over dem er sat i drift i GeoFA. KL's notat beskriver kun planen (datamodel i høring september 2026). En driftsmeddelelse fra KL eller GeoDanmark vil afgøre det.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+   "https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/",
+   "https://slks.dk/omraader/kulturarv/databaserne/rettigheder-til-data/",
+   "https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/",
+   "https://www.kulturarv.dk/fbb/omfbb.htm",
+   "https://confluence.kds.dk/spaces/GS/pages/191398876/Geografiske+Fagdata+i+GeoDanmark+GeoFA",
+   "https://confluence.kds.dk/spaces/GS/pages/169739171/Unders%C3%B8g+data+via+download+af+fil+Excel+GeoJSON+mm.",
+   "https://www.geodanmark.dk/home/vejledninger/vilkaar-for-data-anvendelse/",
+   "https://www.geodanmark.dk/om-geodanmark/",
+   "https://www.geodanmark.dk/home/vejledninger/geofa/",
+   "https://www.kl.dk/media/wzip4sgg/ny-database-for-bevaringsvaerdige-bygninger-i-geofa.pdf",
+   "https://slks.dk/omraader/kulturarv/fredede-bygninger/din-fredede-bygning/bevaringsdeklaration/",
+   "https://www.retsinformation.dk/eli/lta/2018/219"
+  ],
+  "begrundelse": "Styrelsens egne sider, GeoDanmarks vilkår og vejledninger, KL's notat og bygningsfredningslovens § 15 er læst. Websøgning var ikke mulig (kvoten var opbrugt)."
+ },
+ {
+  "emne": "Fælleskommunale redningsberedskaber (§ 60-selskaber)",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kommune-redningsberedskaber.url",
+   "rettelse kommune-redningsberedskaber.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Afklaret 23/12/2026: 32 redningsberedskaber pr. 1. januar 2026, og navnene står på Beredskabsstyrelsens kort (gældende fra 8. juli 2025). Åbent: hvilke 19 af de 32 der er samordnede (styrelsen angiver kun antallet, på en side opdateret i 2020), og hvor hvert beredskabs plan for risikobaseret dimensionering, påbudspraksis og lokale vejledninger ligger. Der er ikke fundet en samlet oversigt hos styrelsen; det kræver en gennemgang af de 32 beredskabers egne hjemmesider, som kortet fører til.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/",
+   "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/find-dit-brandvasen/",
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2025/--findditbrandvasen_08072025-2.pdf",
+   "https://mssb.dk/media/ojxnv0cz/rapport-ekspertpanel-for-beredskabsomraadet.pdf"
+  ],
+  "begrundelse": "Beredskabsstyrelsens sider, kort og PDF samt ekspertpanelets rapport er læst. Websøgning var ikke mulig (kvoten var opbrugt)."
+ },
+ {
+  "emne": "Ophavsretslovens § 9: myndighedsvejledninger og kommunale bilag",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "LBK nr. 1093 af 20/08/2023 er gældende. Kontrolleret 23/12/2026: ændringsloven LOV 1302/2026 og de læste ombudsmandsudtalelser, Retsinformation knytter til loven (FOB 2009 9-1, 2011 9-1 og 2023-25), fortolker ikke 'lignende offentlige aktstykker' i § 9; udtalelserne handler om andre bestemmelser. Om myndighedsvejledninger, kommunale planer og konsulentbilag er omfattet, kan kun afgøres med forarbejderne til § 9, en dom eller kommentarlitteratur (fx Schønning, Ophavsretsloven med kommentarer).",
+  "ny_type": "betalingsmur",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://www.retsinformation.dk/eli/lta/2026/1302",
+   "https://www.retsinformation.dk/eli/fob/2009/0901",
+   "https://www.retsinformation.dk/eli/fob/2011/0901",
+   "https://www.retsinformation.dk/eli/fob/2023/25"
+  ],
+  "begrundelse": "Søgt igennem: lovtekst, ændringslov og de ombudsmandsudtalelser, Retsinformation knytter til loven. Ingen fortolker § 9. Websøgning var ikke mulig (kvoten var opbrugt)."
+ },
+ {
+  "emne": "Oversvømmelsesrisiko: lov, bekendtgørelser, ressort og direktivgennemførelse",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven"
+  ],
+  "daekket_af": [
+   "bek-oversvoemmelse-dk-tyskland",
+   "lov-oversvoemmelsesloven|hjemmel_for|bek-oversvoemmelse-dk-tyskland",
+   "lov-oversvoemmelsesloven|implementerer_EU|eu-dir-2007-60",
+   "bek-oversvoemmelsesrisiko|implementerer_EU|eu-dir-2007-60",
+   "lov-oversvoemmelsesloven|hjemmel_for|plan-risikostyringsplaner",
+   "bek-oversvoemmelsesrisiko|hjemmel_for|plan-risikostyringsplaner"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/72",
+   "https://www.retsinformation.dk/eli/lta/2010/1042",
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://www.retsinformation.dk/eli/lta/2016/894",
+   "https://mim.dk/miljoe/klimatilpasning/klimatilpasning",
+   "https://mim.dk/om-ministeriet",
+   "https://oversvommelse.kyst.dk/om-direktivet",
+   "https://oversvommelse.kyst.dk/om-direktivet/proces-for-direktivet"
+  ],
+  "begrundelse": "Lov, bekendtgørelser og direktivkanter fandtes i forvejen; kun ressorten manglede og er leveret fra ministeriets og Miljøstyrelsens sider i dag.",
+  "ny_beskrivelse": "Oversvømmelsesloven (LBK 72/2024) dækker vandløb og søer, og BEK 894/2016 efter kystbeskyttelsesloven dækker havet, fjorde og søterritoriet; lov, bekendtgørelser og kanterne til direktiv 2007/60/EF findes. Åbent: ressorten for oversvømmelsesloven efter 3/6/2026. Miljøministeriet er kun sandsynligt, fordi ingen side derfra siger det direkte (2026-12-23)."
+ },
+ {
+  "emne": "EU-direktiver bag kommunale opgaver ikke kortlagt",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-fjernkoelingsloven|hjemmel_for|kommune-alle",
+   "kant bek-fjernkoelingsprojekter|hjemmel_for|kommune-alle"
+  ],
+  "daekket_af": [
+   "eu-dir-2000-60",
+   "eu-dir-2020-2184",
+   "eu-dir-2023-1791",
+   "eu-dir-2012-18",
+   "lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2000-60",
+   "bek-drikkevand|implementerer_EU|eu-dir-2020-2184",
+   "lov-varmeforsyningsloven|implementerer_EU|eu-dir-2023-1791",
+   "bek-projektbekendtgoerelsen|implementerer_EU|eu-dir-2023-1791",
+   "bek-risiko|implementerer_EU|eu-dir-2012-18",
+   "lov-fjernkoelingsloven",
+   "bek-fjernkoelingsprojekter",
+   "lov-fjernkoelingsloven|implementerer_EU|eu-dir-2023-1791",
+   "bek-fjernkoelingsprojekter|implementerer_EU|eu-dir-2023-1791",
+   "lov-fjernkoelingsloven|hjemmel_for|bek-fjernkoelingsprojekter",
+   "bek-risiko|hjemmel_for|kommune-alle"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/428",
+   "https://www.retsinformation.dk/eli/lta/2025/1090",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+   "https://www.retsinformation.dk/eli/lta/2026/1439",
+   "https://www.retsinformation.dk/eli/lta/2016/372",
+   "https://www.retsinformation.dk/eli/lta/2025/1091"
+  ],
+  "begrundelse": "Direktiverne fandtes som noder. De manglende led, lokale køleplaner (EED artikel 25) og eksterne beredskabsplaner (§ 15), er fundet i lovtekst og Energistyrelsens vejledning fra 2026."
+ },
+ {
+  "emne": "Kommunens rolle over for huslejenævn og beboerklagenævn",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-almenlejeloven|hjemmel_for|kommune-alle",
+   "kant lov-boligforholdsloven|hjemmel_for|kommune-alle",
+   "rettelse naevn-beboerklagenaevn.hjemmel"
+  ],
+  "daekket_af": [
+   "lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn",
+   "lov-boligforholdsloven|hjemmel_for|naevn-huslejenaevn"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/928",
+   "https://www.retsinformation.dk/eli/lta/2022/342"
+  ],
+  "begrundelse": "Hjemlen er afklaret i lovteksterne: almenlejelovens §§ 96-99 og boligforholdslovens §§ 78-81. Kommunens opgaver er leveret som hjemmelskanter til kommunerne.",
+  "ny_beskrivelse": "Hjemlen er afklaret: almenlejelovens §§ 96-99 for beboerklagenævnene og boligforholdslovens §§ 78-81 for huslejenævnene; kommunernes opgaver er lagt som hjemmelskanter til kommune-alle. Åbent er kun, at ingen kanttype udtrykker, at kommunen opretter og sekretariatsbetjener nævnene (2026-12-23)."
+ }
+]

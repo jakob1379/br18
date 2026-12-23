@@ -1,0 +1,64 @@
+[
+ {
+  "emne": "Teleankenævnets hjemmel",
+  "udfald": "lukket",
+  "paastande": [
+   "kant lov-forbrugerklageloven|hjemmel_for|naevn-teleankenaevnet"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+   "https://teleanke.dk/om-ta/",
+   "https://www.retsinformation.dk/eli/lta/2015/524",
+   "https://www.retsinformation.dk/eli/lta/2025/681"
+  ],
+  "begrundelse": "Hjemlen er forbrugerklagelovens kapitel 3, nu som kant. Teleloven slutter med § 83 og har ingen § 93 a. Læst: begge love, Nævnenes Hus' oversigt og nævnets egen side. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Teleklagenævnets kompetence over Energistyrelsen og Digitaliseringsstyrelsen",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse naevn-teleklagenaevnet.hjemmel"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2025/681",
+   "https://digst.dk/media/4knkrjpk/nummervejledning-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2011/383",
+   "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/om-naevnet/"
+  ],
+  "begrundelse": "Nummervejledningen 2025 giver klageadgangen for numre, og noten til LBK 681/2025 deler § 76, stk. 1, mellem de to styrelser. Læst: loven, BEK 383/2011 og styrelsens sider. WebSearch var opbrugt.",
+  "ny_beskrivelse": "Energistyrelsen er belagt på nævnets side, og Digitaliseringsstyrelsen efter frekvensloven § 47, stk. 1. Afgørelser om numre kan også påklages til nævnet (Digitaliseringsstyrelsens vejledning til den samlede danske nummerplan, 2025; står i nævnets note). Åbent: teleloven § 76 nævner stadig kun Erhvervsstyrelsen, så delingen af § 76, stk. 1, mellem de to styrelser hviler på en note i LBK 681/2025, og belægget holdt ikke som verificeret (2026-12-23)."
+ },
+ {
+  "emne": "Afgørelsesportal: adgangsform, licens og sagsnummer",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Url er belagt. Et nummersystem er ikke set i årsberetningen for 2025, og et dokumenteret API er ikke set. Portalens tilgængelighedserklæring (was.digst.dk, revideret 6/7/2026) viser, at afgørelserne findes som PDF og html-sider, og sitemap.xml opfører 207 adresser under /afgoerelse/. Åbent er nummersystem, API og licens: 2026-12-23 blev portalens forside, søgetips, kontaktside og tilgængelighedserklæring læst i browser, og Nævnenes Hus' sitemap gennemgået; ingen af dem har vilkår for genbrug eller en ophavsretstekst. Ophavsretslovens § 9, stk. 1, undtager retsafgørelser og lignende offentlige aktstykker, men om nævnets afgørelser er omfattet, er en faglig slutning. Kun en vilkårstekst fra Nævnenes Hus eller et skriftligt svar derfra kan afgøre licensen.",
+  "kilder": [
+   "https://tele.naevneneshus.dk/",
+   "https://tele.naevneneshus.dk/sitemap.xml",
+   "https://was.digst.dk/tele-naevneneshus-dk",
+   "https://naevneneshus.dk/sitemap/",
+   "https://www.retsinformation.dk/eli/lta/2023/1093"
+  ],
+  "begrundelse": "Adgangsformen er lært (PDF og html, se forslag). Vilkår for genbrug er ikke offentliggjort på portalen eller hos Nævnenes Hus. Læst i browser og i sitemaps. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Center for Cybersikkerhed: placering efter NIS 2",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse sty-styrelsen-for-samfundssikkerhed.tidligere_navne[Center for Cybersikkerhed (forgænger for en del af opgaverne; Netsikkerhedstjenesten blev ikke overført)]"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2019/836",
+   "https://samsik.dk/om-os/"
+  ],
+  "begrundelse": "BEK 1005/2024 og årsrapport 2025 viser placeringen; Netsikkerhedstjenesten blev undtaget. Senere ressortbekendtgørelser (2024/1074, 2025/70, 374, 1675, 1676, 2026/514, 806, 958) nævner ikke cyber. WebSearch var opbrugt."
+ }
+]

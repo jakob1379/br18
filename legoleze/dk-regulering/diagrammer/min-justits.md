@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 175 · kanter: 267
+Noder: 202 · kanter: 317
 
 ```mermaid
 flowchart LR
@@ -21,12 +21,14 @@ flowchart LR
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     raad_advokatraadet["Advokatrådet"]:::instans
     sty_ankestyrelsen["Ankestyrelsen"]:::instans
+    sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     tilsyn_bevismiddeltilsynet["Bevismiddeltilsynet (Det Uafhængige Tilsyn med Bevismidler)"]:::instans
     sty_civilstyrelsen["Civilstyrelsen"]:::instans
     org_dr["DR"]:::instans
     sty_danmarks_faengsler["Danmarks Fængsler (Styrelsen for Danmarks Fængsler)"]:::instans
     raad_dataraadet["Datarådet"]:::instans
     tilsyn_datatilsynet["Datatilsynet"]:::instans
+    org_regionale_tv2_virksomheder["De regionale TV 2-virksomheder"]:::instans
     sty_politiklagemyndigheden["Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden)"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
     raad_groenlandske_kriminalpraeventive_raad["Det Grønlandske Kriminalpræventive Råd (PiSiu)"]:::instans
@@ -36,9 +38,12 @@ flowchart LR
     raad_dommerudnaevnelsesraadet["Dommerudnævnelsesrådet"]:::instans
     raad_dommerudnaevnelsesraadet_for_faeroeerne["Dommerudnævnelsesrådet for Færøerne"]:::instans
     sty_domstolsstyrelsen["Domstolsstyrelsen"]:::instans
+    sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     sty_familieretshuset["Familieretshuset"]:::instans
     sty_forsvarets_efterretningstjeneste["Forsvarets Efterretningstjeneste (FE)"]:::instans
     raad_grundlisteudvalg["Grundlisteudvalg (kommunale)"]:::instans
+    sty_gaeldsstyrelsen["Gældsstyrelsen"]:::instans
+    kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     raad_konkursraadet["Konkursrådet"]:::instans
     sty_politiets_efterretningstjeneste["Politiets Efterretningstjeneste (PET)"]:::instans
     raad_politiklageraadet["Politiklagerådet"]:::instans
@@ -54,13 +59,16 @@ flowchart LR
     sty_statsadvokaterne["Statsadvokaterne"]:::instans
     raad_straffelovraadet["Straffelovrådet"]:::instans
     raad_strafferetsplejeudvalget["Strafferetsplejeudvalget"]:::instans
+    org_tv2_danmark["TV 2/DANMARK A/S"]:::instans
     tilsyn_efterretningstjenesterne["Tilsynet med Efterretningstjenesterne (TET)"]:::instans
     raad_tilsynsraadet_indsattes_beskaeftigelse["Tilsynsrådet vedrørende beskæftigelse af indsatte"]:::instans
     tilsyn_udvalget_vedroerende_efterretningstjenesterne["Udvalget vedrørende Efterretningstjenesterne"]:::instans
+    org_certificerende_organer_energimaerkning["Akkrediterede certificerende organer for energimærkningsfirmaer"]:::kilde
     kilde_vidensbasen["Anklagemyndighedens Vidensbase"]:::kilde
     kilde_datatilsynet_afgoerelser["Datatilsynets afgørelser (datatilsynet.dk/afgoerelser)"]:::kilde
     kilde_datatilsynet_vejledninger["Datatilsynets vejledninger og regler (datatilsynet.dk/regler-og-vejledning)"]:::kilde
     org_advokatsamfundet["Det Danske Advokatsamfund"]:::kilde
+    kilde_det_veterinaere_sundhedsraads_sagsarkiv["Det Veterinære Sundhedsråds sagsarkiv og årsberetninger"]:::kilde
     kilde_domsdatabasen["Domsdatabasen"]:::kilde
     kilde_eurlex["EUR-Lex"]:::kilde
     kilde_eurlex_nim["EUR-Lex: nationale gennemførelsesforanstaltninger (NIM) for direktiver"]:::kilde
@@ -72,6 +80,7 @@ flowchart LR
     kilde_indsamlingsnaevnets_afgoerelser["Indsamlingsnævnets afgørelser (Civilstyrelsens hjemmeside)"]:::kilde
     kilde_lovguiden["Lovguiden (lovguiden.dk)"]:::kilde
     kilde_lovtidende["Lovtidende"]:::kilde
+    org_massemedier["Massemedier omfattet af medieansvarsloven"]:::kilde
     org_miljoemaerkning_danmark["Miljømærkning Danmark"]:::kilde
     kilde_politiklagemyndigheden_afgoerelser["Politiklagemyndighedens afgørelser (referater af udvalgte sager)"]:::kilde
     kilde_politiklagemyndigheden_udgivelser["Politiklagemyndighedens årsberetninger og årsrapporter"]:::kilde
@@ -83,6 +92,7 @@ flowchart LR
     kilde_tet_redegoerelser["TET's årlige redegørelser om PET og FE"]:::kilde
     kilde_tinglysningssystemet["Tinglysningssystemet: tingbogen, bilbogen, andelsboligbogen og personbogen (tinglysning.dk)"]:::kilde
     kilde_ugeskrift_for_retsvaesen["Ugeskrift for Retsvæsen (UfR, Karnov Group)"]:::kilde
+    kilde_at_dk["at.dk (Arbejdstilsynets hjemmeside)"]:::kilde
     kilde_danish_law_mcp["danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A"]:::kilde
     naevn_advokatnaevnet["Advokatnævnet"]:::klage
     naevn_bibeskaeftigelsesnaevnet["Bibeskæftigelsesnævnet"]:::klage
@@ -107,12 +117,16 @@ flowchart LR
     dom_rigsretten["Rigsretten"]:::klage
     dom_soe_og_handelsretten["Sø- og Handelsretten"]:::klage
     dom_tinglysningsretten["Tinglysningsretten"]:::klage
+    naevn_udlaendingenaevnet["Udlændingenævnet"]:::klage
     naevn_ungdomskriminalitetsnaevnet["Ungdomskriminalitetsnævnet"]:::klage
     min_social["Socialministeriet"]:::ministerium
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
+    kilde_ministerialtidende["Ministerialtidende (nedlagt)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
+    sty_statens_brandinspektion["Statens Brandinspektion (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
+    lov_arveloven["Arveloven"]:::retsakt
     bek_offererstatning_groenland["Bekendtgørelse af anordning om ikrafttræden for Grønland af lov om erstatning fra staten til ofre for forbrydelser"]:::retsakt
     lov_medieansvarsloven["Bekendtgørelse af medieansvarsloven"]:::retsakt
     bek_faderskab_groenland["Bekendtgørelse for Grønland om Rigsombudsmandens behandling af sager om faderskab og medmoderskab (BEK nr. 318 af 27/03/2024)"]:::retsakt
@@ -121,22 +135,31 @@ flowchart LR
     bek_domsdatabasen["Bekendtgørelse om Domsdatabasen"]:::retsakt
     bek_erstatningsnaevnets_behandling_af_ansoegninger["Bekendtgørelse om Erstatningsnævnets behandling af ansøgninger om erstatning fra staten til ofre for forbrydelser"]:::retsakt
     bek_tinglysningssystemet_adgang["Bekendtgørelse om adgang til tinglysningssystemet og om tinglysningsmåden"]:::retsakt
+    bek_personoplysninger_forsvarets_internationale_virke["Bekendtgørelse om behandling af personoplysninger i forbindelse med Forsvarets internationale operative virke (BEK nr. 594 af 29/05/2018)"]:::retsakt
     bek_tilstandsrapporter["Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020)"]:::retsakt
+    bek_personoplysninger_politisamarbejde_eu_schengen["Bekendtgørelse om beskyttelse af personoplysninger i forbindelse med politisamarbejde og retligt samarbejde i kriminalsager inden for Den Europæiske Union og Schengen-samarbejdet (BEK nr. 1287 af 25/11/2010)"]:::retsakt
     bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
     bek_elinstallationsrapporter["Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen (BEK nr. 626 af 02/06/2017)"]:::retsakt
     bek_energimaerkning["Bekendtgørelse om energimærkning af bygninger (energimærkningsbekendtgørelsen)"]:::retsakt
     bek_bibeskaeftigelsesnaevnet_forretningsorden["Bekendtgørelse om forretningsorden for Bibeskæftigelsesnævnet"]:::retsakt
     bek_dataraadet_forretningsorden["Bekendtgørelse om forretningsorden for Datarådet (BEK nr. 454 af 01/01/2019)"]:::retsakt
+    bek_dommerudnaevnelsesraadets_forretningsorden["Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet"]:::retsakt
     bek_forretningsorden_erstatningsnaevnet["Bekendtgørelse om forretningsorden for Erstatningsnævnet"]:::retsakt
     bek_pressenaevn_forretningsorden["Bekendtgørelse om forretningsorden for Pressenævnet (BEK nr. 86 af 09/02/1998)"]:::retsakt
+    bek_retslaegeraadets_forretningsorden["Bekendtgørelse om forretningsorden for Retslægerådet"]:::retsakt
     bek_statstidende_2014["Bekendtgørelse om forskellige forhold vedrørende Statstidende (BEK nr. 349 af 04/04/2014)"]:::retsakt
+    bek_personoplysninger_opbevaring_her_i_landet["Bekendtgørelse om hel eller delvis opbevaring her i landet af personoplysninger, der behandles i nærmere bestemte it-systemer, og som føres for den offentlige forvaltning (BEK nr. 291 af 20/03/2025)"]:::retsakt
+    bek_sikkerhedsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"]:::retsakt
     bek_drikkevand_byggevarer["Bekendtgørelse om markedsføring og salg af byggevarer i kontakt med drikkevand (GDV-ordningen)"]:::retsakt
     bek_advokatuddannelsen["Bekendtgørelse om obligatorisk grunduddannelse som betingelse for at få beskikkelse som advokat (BEK nr. 1473 af 12/12/2007)"]:::retsakt
+    bek_pengeinstitutters_kreditoplysninger["Bekendtgørelse om pengeinstitutters videregivelse af kreditoplysninger (BEK nr. 531 af 15/06/2000)"]:::retsakt
     bek_tinglysningssystemet_tekniske_krav["Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet"]:::retsakt
+    bek_tilbagemelding_helbredsmaessige_fund_forskning["Bekendtgørelse om tilbagemelding om væsentlige helbredsmæssige fund fra anmeldelsespligtige sundhedsvidenskabelige og sundhedsdatavidenskabelige forskningsprojekter, kliniske afprøvninger af medicinsk udstyr, undersøgelse af ydeevne af medicinsk udstyr til in vitro-diagnostik samt visse registerforskningsprojekter (BEK nr. 736 af 24/05/2022)"]:::retsakt
     bek_lag["Bekendtgørelse om tilskud til lokale aktionsgrupper – lokalt styret udvikling (LEADER) (BEK nr. 948 af 2025)"]:::retsakt
     bek_ungekriminalforsorgens_reaktioner["Bekendtgørelse om ungekriminalforsorgens reaktioner ved overtrædelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
     bek_ungekriminalforsorgens_tilsyn["Bekendtgørelse om ungekriminalforsorgens tilsyn med barnets eller den unges efterlevelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
     bek_vagtvirksomhed["Bekendtgørelse om vagtvirksomhed (BEK nr. 1408 af 2017)"]:::retsakt
+    bek_videregivelse_personoplysninger_forskning["Bekendtgørelse om videregivelse af personoplysninger omfattet af databeskyttelseslovens § 10, stk. 1 og 2 (BEK nr. 1509 af 18/12/2019)"]:::retsakt
     bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     cirk_retsinformation_afgoerelser["Cirkulære om indlæggelse af afgørelser i Retsinformation"]:::retsakt
@@ -158,8 +181,10 @@ flowchart LR
     lov_dyrlaegeloven["Lov om dyrlæger"]:::retsakt
     lov_offererstatningsloven["Lov om erstatning fra staten til ofre for forbrydelser (offererstatningsloven)"]:::retsakt
     lov_folketingsvalg_groenland["Lov om folketingsvalg i Grønland"]:::retsakt
+    lov_fondsloven["Lov om fonde og visse foreninger (fondsloven)"]:::retsakt
     lov_forbrugeraftaleloven["Lov om forbrugeraftaler (forbrugeraftaleloven)"]:::retsakt
     lov_forbrugerbeskyttelse_fast_ejendom["Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov)"]:::retsakt
+    lov_fremtidsfuldmagtsloven["Lov om fremtidsfuldmagter"]:::retsakt
     lov_straffuldbyrdelsesloven["Lov om fuldbyrdelse af straf m.v. (straffuldbyrdelsesloven)"]:::retsakt
     lov_indsamlingsloven["Lov om indsamling m.v."]:::retsakt
     lov_jagtloven["Lov om jagt og vildtforvaltning (jagt- og vildtforvaltningsloven)"]:::retsakt
@@ -170,6 +195,7 @@ flowchart LR
     lov_retslaegeraadet["Lov om retslægerådet"]:::retsakt
     lov_retssikkerhedsloven_tvangsindgreb["Lov om retssikkerhed ved forvaltningens anvendelse af tvangsindgreb og oplysningspligter"]:::retsakt
     lov_rigsretsloven["Lov om rigsretten (rigsretsloven)"]:::retsakt
+    lov_doedsboskifteloven["Lov om skifte af dødsboer (dødsboskifteloven)"]:::retsakt
     lov_tinglysningsloven["Lov om tinglysning (tinglysningsloven)"]:::retsakt
     lov_lovtidendeloven["Lov om udgivelsen af en Lovtidende (lovtidendeloven)"]:::retsakt
     lov_vagtvirksomhed["Lov om vagtvirksomhed"]:::retsakt
@@ -187,12 +213,13 @@ flowchart LR
     vejl_forvaltningsloven["Vejledning om forvaltningsloven (Justitsministeriet)"]:::retsakt
     vejl_offentlighedsloven["Vejledning om lov om offentlighed i forvaltningen (Justitsministeriet)"]:::retsakt
     vejl_lovkvalitet["Vejledning om lovkvalitet (Justitsministeriet)"]:::retsakt
+    vejl_personoplysninger_rocker_bandeindsats["Vejledning om offentlige myndigheders udveksling af personoplysninger som led i den koordinerede myndighedsindsats over for organiseret og alvorlig kriminalitet, herunder særligt rocker- og bandekriminalitet (VEJ nr. 9607 af 29/06/2017)"]:::retsakt
     lov_voldgiftsloven["Voldgiftsloven (lov om voldgift)"]:::retsakt
     lov_vaergemaalsloven["Værgemålsloven"]:::retsakt
     bek_domsdatabasen -->|henviser_til| kilde_domsdatabasen
     cirk_retsinformation_afgoerelser -->|henviser_til| kilde_retsinformation
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_arbejdsmiljoeloven
-    kilde_eurlex_nim -.->|henviser_til| kilde_retsinformation
+    kilde_eurlex_nim -->|henviser_til| kilde_retsinformation
     kilde_fob_database -->|henviser_til| lov_forvaltningsloven
     kilde_fob_database -->|henviser_til| lov_offentlighedsloven
     kilde_lovguiden -.->|henviser_til| kilde_retsinformation
@@ -250,7 +277,7 @@ flowchart LR
     min_justits -->|ressortansvar| lov_dyrevelfaerdsloven
     lov_dyrlaegeloven -->|hjemmel_for| raad_det_veterinaere_sundhedsraad
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
-    min_justits -.->|ressortansvar| tilsyn_datatilsynet
+    min_justits -->|ressortansvar| tilsyn_datatilsynet
     min_justits -->|ressortansvar| raad_dataraadet
     min_justits -->|ressortansvar| lov_databeskyttelsesloven
     min_justits -.->|ressortansvar| lov_retshaandhaevelsesloven
@@ -307,7 +334,7 @@ flowchart LR
     lov_forvaltningsloven -->|hjemmel_for| bek_lag
     lov_politiloven -->|hjemmel_for| bek_risiko
     min_justits -->|ressortansvar| lov_forbrugeraftaleloven
-    min_justits -.->|ressortansvar| lov_koebeloven
+    min_justits -->|ressortansvar| lov_koebeloven
     lov_forbrugeraftaleloven -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_forbrugeraftaleloven -->|henviser_til| lov_markedsfoeringsloven
     min_justits -.->|ressortansvar| lov_vaergemaalsloven
@@ -346,8 +373,8 @@ flowchart LR
     lov_huseftersyn_autorisation -->|henviser_til| lov_forbrugerbeskyttelse_fast_ejendom
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_tilstandsrapporter
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_elinstallationsrapporter
-    lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
-    bek_risiko -.->|hjemmel_for| sty_politikredsene
+    lov_beredskabsloven -->|hjemmel_for| sty_politikredsene
+    bek_risiko -->|hjemmel_for| sty_politikredsene
     min_justits -->|ressortansvar| lov_statstidendeloven
     min_justits -->|ressortansvar| bek_statstidende_2014
     lov_statstidendeloven -->|hjemmel_for| bek_statstidende_2014
@@ -449,6 +476,52 @@ flowchart LR
     lov_forvaltningsloven -->|hjemmel_for| bek_miljoemaerke
     lov_forvaltningsloven -->|hjemmel_for| vejl_forvaltningsloven
     tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_politiets_efterretningstjeneste
+    min_justits -.->|ressortansvar| sty_statens_brandinspektion
+    sty_politikredsene -->|tilsyn| bek_risiko
+    kilde_at_dk -->|henviser_til| kilde_retsinformation
+    vejl_administrative_forskrifter -->|henviser_til| kilde_ministerialtidende
+    min_justits -->|ressortansvar| lov_arveloven
+    min_justits -->|ressortansvar| lov_doedsboskifteloven
+    min_justits -->|ressortansvar| lov_fondsloven
+    min_justits -->|ressortansvar| lov_fremtidsfuldmagtsloven
+    lov_arveloven -->|henviser_til| lov_doedsboskifteloven
+    lov_arveloven -->|hjemmel_for| sty_civilstyrelsen
+    lov_doedsboskifteloven -->|hjemmel_for| sty_civilstyrelsen
+    lov_doedsboskifteloven -->|hjemmel_for| dom_byretterne
+    min_justits -->|delegation| sty_civilstyrelsen
+    dom_byretterne -->|domstolsproevelse| sty_civilstyrelsen
+    lov_fondsloven -.->|hjemmel_for| sty_civilstyrelsen
+    lov_fremtidsfuldmagtsloven -->|hjemmel_for| sty_civilstyrelsen
+    lov_retsplejeloven -.->|hjemmel_for| sty_civilstyrelsen
+    raad_det_veterinaere_sundhedsraad -->|udsteder| kilde_det_veterinaere_sundhedsraads_sagsarkiv
+    naevn_pressenaevnet -->|klageinstans| org_tv2_danmark
+    naevn_pressenaevnet -->|klageinstans| org_regionale_tv2_virksomheder
+    naevn_pressenaevnet -->|klageinstans| org_massemedier
+    lov_medieansvarsloven -->|hjemmel_for| org_massemedier
+    min_justits -.->|ressortansvar| bek_personoplysninger_opbevaring_her_i_landet
+    lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_opbevaring_her_i_landet
+    lov_retshaandhaevelsesloven -->|hjemmel_for| bek_personoplysninger_opbevaring_her_i_landet
+    lov_databeskyttelsesloven -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
+    min_justits -.->|ressortansvar| bek_videregivelse_personoplysninger_forskning
+    lov_databeskyttelsesloven -->|hjemmel_for| bek_videregivelse_personoplysninger_forskning
+    tilsyn_datatilsynet -.->|udsteder| bek_videregivelse_personoplysninger_forskning
+    lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
+    min_justits -.->|ressortansvar| bek_personoplysninger_politisamarbejde_eu_schengen
+    lov_databeskyttelsesloven -.->|hjemmel_for| bek_personoplysninger_politisamarbejde_eu_schengen
+    min_justits -.->|ressortansvar| bek_pengeinstitutters_kreditoplysninger
+    lov_databeskyttelsesloven -.->|hjemmel_for| bek_pengeinstitutters_kreditoplysninger
+    min_justits -.->|ressortansvar| vejl_personoplysninger_rocker_bandeindsats
+    vejl_personoplysninger_rocker_bandeindsats -->|henviser_til| lov_retshaandhaevelsesloven
+    lov_retslaegeraadet -->|hjemmel_for| bek_retslaegeraadets_forretningsorden
+    bek_retslaegeraadets_forretningsorden -->|hjemmel_for| raad_retslaegeraadet
+    lov_retsplejeloven -.->|hjemmel_for| bek_dommerudnaevnelsesraadets_forretningsorden
+    bek_dommerudnaevnelsesraadets_forretningsorden -->|hjemmel_for| raad_dommerudnaevnelsesraadet
+    sty_danmarks_faengsler -.->|klageinstans| sty_politikredsene
+    sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
+    naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
+    lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
+    lov_retshaandhaevelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
+    lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36
@@ -456,6 +529,10 @@ flowchart LR
     bek_tilstandsrapporter -->|hjemmel_for| sty_sikkerhedsstyrelsen
     bek_miljoemaerke -->|hjemmel_for| org_miljoemaerkning_danmark
     bek_miljoemaerke -->|hjemmel_for| naevn_miljoemaerkenaevnet
+    bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_risiko -->|hjemmel_for| kommune_alle
+    bek_sikkerhedsstyrelsen_henlaeggelse -->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_energimaerkning -->|hjemmel_for| org_certificerende_organer_energimaerkning
 ```
 
 [← Overblik](oversigt.md)

@@ -1,0 +1,307 @@
+{
+ "omraade": "brand",
+ "noder": [
+  {
+   "id": "bek-brs-tilsyn-henlaeggelse",
+   "navn": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen (BEK nr. 27 af 14/01/1994)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "domaener": [
+    "brand"
+   ],
+   "hjemmel": {
+    "tekst": "Beredskabsloven (Retsinformation fører bekendtgørelsen under LBK nr. 1741 af 19/12/2025).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+      "citat": "A20250174129 2025-12-19 Bekendtgørelse af beredskabsloven B19960099905 1996-11-27"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+      "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+      "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "lovtidende": "BEK nr. 27 af 14/01/1994",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+      "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen 1994 1994-01-14"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "bekendtgørelse nr. 27 af 14. januar 1994"
+   ],
+   "note": "Retsinformations XML har kun metadata, så paragrafferne er kun kendt fra andre dokumenters henvisninger. § 4 delegerede efter National Sårbarhedsudredning opgaverne efter lovens daværende § 24, stk. 2; § 24, stk. 2, har i dag et andet indhold."
+  },
+  {
+   "id": "bek-brs-soesikkerhed-henlaeggelse",
+   "navn": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang (BEK nr. 634 af 06/06/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "domaener": [
+    "brand",
+    "soefart"
+   ],
+   "hjemmel": {
+    "tekst": "§ 17, stk. 6 og 9, i lov om sikkerhed til søs, jf. LBK nr. 221 af 11/02/2022.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+      "citat": "I medfør af § 17, stk. 6 og 9, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022, fastsættes"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+      "citat": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+      "citat": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "lovtidende": "BEK nr. 634 af 06/06/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+      "citat": "Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang 2025 2025-06-06"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "bekendtgørelse nr. 634 af 6. juni 2025"
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-tilsyn-henlaeggelse",
+   "beskrivelse": "BEK nr. 27 af 14/01/1994 hører i dag under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+     "citat": "Indenrigsmin., 1.a. kt., j.nr. 1992/2200-22 Ministeriet for Samfundssikkerhed og Beredskab"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "bek-brs-tilsyn-henlaeggelse",
+   "beskrivelse": "Retsinformation fører beredskabsloven (LBK nr. 1741 af 19/12/2025) som den lovgivning, bekendtgørelsen vedrører.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+     "citat": "A20250174129 2025-12-19 Bekendtgørelse af beredskabsloven B19960099905 1996-11-27"
+    }
+   ]
+  },
+  {
+   "from": "bek-brs-tilsyn-henlaeggelse",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "Henlægger visse af ministerens opgaver og beføjelser til Beredskabsstyrelsen, herunder ved § 3 beføjelsen efter beredskabslovens § 18, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+     "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201512L00167",
+     "citat": "En sådan bemyndigelse har forsvarsministeren givet til Beredskabsstyrelsen i forhold til beredskabslovens § 18, stk. 1, jf. § 3 i bekendtgørelse nr. 27 af 14. januar 1994"
+    }
+   ]
+  },
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "bek-brs-soesikkerhed-henlaeggelse",
+   "beskrivelse": "BEK nr. 634 af 06/06/2025 hører under Ministeriet for Samfundssikkerhed og Beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "j.nr. 2025-296 Ministeriet for Samfundssikkerhed og Beredskab Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang"
+    }
+   ]
+  },
+  {
+   "from": "lov-sikkerhed-til-soes",
+   "type": "hjemmel_for",
+   "to": "bek-brs-soesikkerhed-henlaeggelse",
+   "beskrivelse": "Udstedt i medfør af § 17, stk. 6 og 9, i lov om sikkerhed til søs.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "I medfør af § 17, stk. 6 og 9, i lov om sikkerhed til søs, jf. lovbekendtgørelse nr. 221 af 11. februar 2022, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-brs-soesikkerhed-henlaeggelse",
+   "type": "hjemmel_for",
+   "to": "sty-beredskabsstyrelsen",
+   "beskrivelse": "§ 1, stk. 1: Beredskabsstyrelsen udøver ministerens beføjelser efter § 6, nr. 1-7, i lov om sikkerhed til søs, bl.a. generelle og konkrete forbud og påbud til sikring af sejladsen. Stk. 2: styrelsens afgørelser kan ikke påklages til ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "som efter § 6, nr. 1-7, i lov om sikkerhed til søs er tillagt ministeren for samfundssikkerhed og beredskab, udøves af Beredskabsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "meddelelse af generelle og konkrete forbud eller påbud til sikring af sejladsen, overholdelse af orden og forebyggelse af fare"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+     "citat": "Afgørelser truffet af Beredskabsstyrelsen i medfør af stk. 1 kan ikke påklages til ministeren for samfundssikkerhed og beredskab"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-fyrvaerkeri-krav",
+   "beskrivelse": "BEK nr. 1799 af 09/09/2021 om krav til fyrværkeri hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1799",
+     "citat": "j.nr. EMN-00-02-000034 Erhvervsministeriet Bekendtgørelse om krav til fyrværkeri og andre pyrotekniske artikler"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-eksplosiv-atmosfaere",
+   "felt": "hjemmel",
+   "tekst": "§ 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 39, stk. 1, nr. 1 og 3, § 43 og § 84 i lov om arbejdsmiljø. Indledningen til BEK nr. 478 af 10/06/2003 er affattet sådan ved § 1, nr. 1, i BEK nr. 1878 af 19/12/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "I bekendtgørelse nr. 478 af 10. juni 2003 om arbejde i forbindelse med eksplosiv atmosfære foretages følgende ændringer: 1. Indledningen affattes således: I medfør af § 15 a, stk. 7, § 17, stk. 3, § 20, stk. 2, § 39, stk. 1, nr. 1 og 3, § 43 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1878",
+     "citat": "B20230187805 BE009776 241155 Bekendtgørelse om ændring af bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære 2023 2023-12-19"
+    }
+   ]
+  },
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "licens",
+   "tekst": "DBI: Alt materiale på DBI's webside er beskyttet ifølge loven om ophavsret; er man i tvivl om, hvordan materialet må anvendes, kan man kontakte DBI.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/forretningsbetingelser/",
+     "citat": "materiale på DBI's webside er beskyttet ifølge loven om ophavsret. Er du i tvivl om, hvordan du må anvende vores materiale, er du velkommen til at kontakte os."
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "licens",
+   "tekst": "DBI: Alt materiale på DBI's webside er beskyttet ifølge loven om ophavsret; er man i tvivl om, hvordan materialet må anvendes, kan man kontakte DBI.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/forretningsbetingelser/",
+     "citat": "materiale på DBI's webside er beskyttet ifølge loven om ophavsret. Er du i tvivl om, hvordan du må anvende vores materiale, er du velkommen til at kontakte os."
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "brs.dk har et sitemap (www.brs.dk/sitemap.xml) med side-adresser og tidsstempler. Udgivelser har egne sider under alle-publikationer/<år>/ med udgivelsesdato, og selve vejledningen hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/robots.txt",
+     "citat": "Sitemap: https://www.brs.dk/sitemap.xml"
+    },
+    {
+     "url": "https://www.brs.dk/sitemap.xml",
+     "citat": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2022/brandsynsvejledning/ 2024-02-08T09:55:30"
+    },
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2026/brandsynsvejledning2/",
+     "citat": "Udgiver BFO Udgivelsesdato 26. maj, 2026 Hent publikation"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2026/-brandsynsvejledning-af-26.-maj-2026-.pdf",
+     "citat": "Vejledning af 26. maj 2026 til bekendtgørelse nr. 2341 af 9. december 2021 om brandsyn"
+    }
+   ]
+  },
+  {
+   "id": "vejl-brs-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "jævnligt",
+   "versionshistorik": "Beredskabsstyrelsens oversigt viser brandsynsvejledningens udgaver med dato: 26/5/2026 uden mærke, og 9/10/2025, 19/1/2024, 30/9/2022 og 2/6/2017 mærket 'HISTORISK'. Listen over anden vejledning er ifølge siden ikke komplet.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Beredskabsstyrelsen udsender jævnligt meddelelser og anden vejledning til de kommunale redningsberedskaber"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "er IKKE komplet, idet de fleste nugældende vejledninger i stedet kan findes under de enkelte emneområder. Brandsynsvejledning (2026) 26. maj 2026 Brandsynsvejledning (2025) 9. oktober 2025 HISTORISK"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Brandsynsvejledning (2024) 19. januar 2024 HISTORISK"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Brandsynsvejledning (2022) 30. september 2022 HISTORISK Brandsynsvejledning (2017) 2. juni 2017 HISTORISK"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "brs.dk/link/<guid>.aspx viderestiller (302) til en PDF, hvis filnavn oftest viser udgaven: f209… = brandsynsvejledning af 26. maj 2026, 637b… = af 9. oktober 2025 (historisk), b7cb… = 2017 (historisk). ft.dk svarer 403. Registry-noter, der er forældede: bv-dbi-vejledninger ('At BR18-vejledningerne henviser til DBI-retningslinjer, er ikke set'), vejl-brs-vejledninger (link-URL'en 'ikke afgjort'), bek-atex-produkter (navn siger BEK 811/2022; gældende er 484/2026)."
+}

@@ -1,0 +1,69 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "delegation",
+   "to": "sty-miljoestyrelsen",
+   "beskrivelse": "Miljøvurderingsbekendtgørelsen (BEK 1608/2024), der hører under Ministeriet for Natur og Dyrevelfærd (tidligere Ministeriet for Grøn Trepart), lader Miljøstyrelsen varetage kommunalbestyrelsens og regionsrådets opgaver og beføjelser for projekter, hvor godkendelseskompetencen for hele eller hovedparten af projektet efter miljøbeskyttelseslovens § 40 er henlagt til Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Miljøstyrelsen varetager kommunalbestyrelsens og regionsrådets opgaver og beføjelser for projekter omfattet af loven, hvor godkendelseskompetencen for hele eller hovedparten af det samlede projekt efter § 40 i lov om miljøbeskyttelse er henlagt til Miljøstyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Ministeriet for Grøn Trepart, sagsnr. 2024-699 Ministeriet for Natur og Dyrevelfærd Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "delegation",
+   "to": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "beskrivelse": "Miljøvurderingsbekendtgørelsen (BEK 1608/2024), der hører under Ministeriet for Natur og Dyrevelfærd (tidligere Ministeriet for Grøn Trepart), lader Styrelsen for Grøn Arealomlægning og Vandmiljø varetage kommunalbestyrelsens opgaver og beføjelser efter miljøvurderingsloven for bl.a. projekter, hvor staten eller Energinet er bygherre. Styrelsen har også fået delegeret ministerens kompetence til at træffe afgørelse efter lovens §§ 21 og 25 for projekter på havet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø varetager kommunalbestyrelsens opgaver og beføjelser efter loven for følgende projekter omfattet af loven: 1) Projekter hvor staten, jf. § 2, nr. 3, er bygherre, jf. dog stk. 5. 2) Projekter, hvor Energinet er bygherre."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "VVM-myndigheden omfatter ligeledes Styrelsen for Grøn Arealomlægning og Vandmiljø, Kystdirektoratet, og Energistyrelsen, som har fået delegeret henholdsvis ministeren for grøn treparts, miljø- og ligestillingsministerens og klima-, energi- og forsyningsministerens kompetence til at træffe afgørelse efter lovens §§ 21 og 25 for projekter på havet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Ministeriet for Grøn Trepart, sagsnr. 2024-699 Ministeriet for Natur og Dyrevelfærd Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "type": "delegation",
+   "to": "kommune-alle",
+   "beskrivelse": "Styrelsen for Grøn Arealomlægning og Vandmiljø kan i særlige tilfælde, hvor statens interesse i et konkret projekt er af underordnet betydning, overdrage kompetencen som miljøvurderingsmyndighed til kommunen, hvis kommunen anmoder om det (miljøvurderingsbekendtgørelsens § 3, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/miljoevurdering/myndighedsoverdragelse",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø kan i særlige tilfælde, hvor statens interesse i det konkrete projekt anses for at være af underordnet betydning, overdrage kompetencen til at varetage opgaven og beføjelserne til kommunen, hvis kommunen har anmodet herom, jf. miljøvurderingsbekendtgørelsens § 3, stk. 2."
+    },
+    {
+     "url": "https://sgavmst.dk/natur-og-jagt/miljoevurdering/myndighedsoverdragelse",
+     "citat": "Kommuner, der ønsker at anmode om overdragelse af myndighedskompetence for miljøvurdering, skal indsende en ansøgning via ansøgningsportalen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "WebSearch var opbrugt (fælles loft på 200 kald), så intet er søgt på nettet. Søsterhuller i registeret, der nu kan afgøres: 'Kystdirektoratets navneudfasning' (MST-nyhed 4/9/2026) og 'Energistyrelsens delegationsbekendtgørelse' (BEK 244/2026 § 4, nr. 26, omfatter miljøbeskyttelsesloven; § 15 undtager bl.a. § 49, stk. 1). BEK 244/2026 afløses 1/1/2027 af BEK 1439/2026. MST's afgørelse af 21/12/2026 bruger stadig navnet Kystdirektoratet, så status på sty-kystdirektoratet er et valg for integratoren.\nOrkestrator 2026-12-23: rettelse sty-miljoestyrelsen.tidligere_navne[Kystdirektoratet] fjernet: Kilden siger, at Kystdirektoratet var en del af Miljøstyrelsen, ikke at det var et tidligere navn."
+}
