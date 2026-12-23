@@ -76,12 +76,8 @@ def numre(betegnelse: str) -> list[str]:
     return [ORDENSTAL.get(nummer, nummer) for del_ in dele if (nummer := re.sub(r"[^0-9a-zæøå]", "", del_))]
 
 
-def fed(tekst: str) -> list[str]:
-    return [f"<strong>{tekst}</strong>"] if tekst else []
-
-
-def overskrift(niveau: int, titel: str, anker: str = "") -> str:
-    return f"{'#' * niveau} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
+def fed(tekst: str, klasse: str = "") -> list[str]:
+    return [f"<strong{f' class="{klasse}"' if klasse else ''}>{tekst}</strong>"] if tekst else []
 
 
 def markeret(maerke: str, blokke: list[str]) -> list[str]:
@@ -98,6 +94,15 @@ class Omsaetter:
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
         self.ikraft = 0
+        self.over = [(2, 2)]
+
+    def overskrift(self, niveau: int, titel: str, anker: str = "") -> str:
+        """Overskriften på kildens niveau, men aldrig mere end ét niveau under den, den hører til."""
+        while len(self.over) > 1 and self.over[-1][0] >= niveau:
+            self.over.pop()
+        vist = min(niveau, self.over[-1][1] + 1)
+        self.over.append((niveau, vist))
+        return f"{'#' * vist} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
 
     def anker(self, navn: str) -> str:
         self.ankre[navn] += 1
@@ -184,8 +189,8 @@ class Omsaetter:
         if tag == "Rubrica":
             titel = self.inline(e).strip()
             if titel and not citat and "verskrift" in e.get("formaForma", ""):
-                return [overskrift(3, titel)]
-            return fed(titel)
+                return [self.overskrift(3, titel)]
+            return fed(titel, "" if citat else "mellemrubrik")
         if tag in NIVEAUER:
             rubrikker = [self.inline(r).strip() for r in e.findall("Rubrica")]
             if not (betegnelse or rubrikker or tag == "Bilag"):
@@ -195,7 +200,7 @@ class Omsaetter:
             if citat:
                 return [*fed(titel), *boern(uden=uden)]
             anker = self.anker(sti + NIVEAUER[tag] + nummer)
-            return [overskrift(2, titel, anker), *boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)]
+            return [self.overskrift(2, titel, anker), *boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)]
         if tag == "Ikraft":
             self.ikraft += 1
             return boern(f"ikraft{self.ikraft}-")
@@ -205,7 +210,7 @@ class Omsaetter:
             anker = self.anker(f"{sti}p{nummer}")
             flere = numre(betegnelse)[1:] if betegnelse.startswith("§§") else []
             ekstra = "".join(f'<span id="{self.anker(f"{sti}p{n}")}"></span>' for n in flere)
-            return [overskrift(3, esc(betegnelse), anker), ekstra, *boern(anker)]
+            return [self.overskrift(3, esc(betegnelse), anker), ekstra, *boern(anker)]
         if tag == "Stk":
             anker = f"{sti}-stk{nummer or 1}"
             attribut = f' id="{(anker := self.anker(anker))}"' if i_paragraf else ""
@@ -234,7 +239,7 @@ class Omsaetter:
 
         def toem() -> None:
             if tekst := " ".join(loeb).strip():
-                ud.append(overskrift(min(int(niveau[1] or 1) + 1, 4), tekst) if niveau and not citat else linje(tekst))
+                ud.append(self.overskrift(min(int(niveau[1] or 1) + 1, 4), tekst) if niveau and not citat else linje(tekst))
             loeb.clear()
 
         for barn in e:

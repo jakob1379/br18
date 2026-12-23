@@ -68,6 +68,16 @@ class AfsnitTest(unittest.TestCase):
             '<span id="p12a-stk2"><em>Stk. 2.</em></span> Andet.',
         ])
 
+    def test_overskrift_springer_aldrig_et_niveau_over_og_ens_overskrifter_faar_ens_niveau(self) -> None:
+        ud = afsnit(exitus("a", "Overskriftstekst3") + exitus("b", "Overskriftstekst3") + exitus("c", "Overskriftstekst2") + exitus("d", "Overskriftstekst3"))
+
+        self.assertEqual(re.findall(r"^(#+) (\w)", ud, re.MULTILINE), [("##", "T"), ("###", "a"), ("###", "b"), ("###", "c"), ("####", "d")])
+
+    def test_mellemrubrik_kan_kendes_fra_anden_fed_tekst(self) -> None:
+        ud = afsnit(f"<ParagrafGruppe><Rubrica>{linea('Formål')}</Rubrica>{paragraf('§ 1.')}</ParagrafGruppe>")
+
+        self.assertIn('<strong class="mellemrubrik">Formål</strong>\n\n### § 1.', ud)
+
     def test_liste_beholder_sine_egne_numre_og_indlejres(self) -> None:
         under = f"<Exitus><Index>{punkt('a)', exitus('dybt'))}</Index></Exitus>"
         liste = f"<Index>{punkt('1)', exitus('et'), under)}{punkt('2)', exitus('to'))}</Index>"
