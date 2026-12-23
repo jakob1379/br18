@@ -1,0 +1,154 @@
+[
+ {
+  "note": "n134",
+  "element": "fond-loenmodtagernes-garantifond",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Fondens egen hjemmeside ikke åbnet (lg.dk kunne ikke hentes), derfor ingen url.",
+  "til": "url er LG's side på Virk; lg.dk er ikke åbnet.",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg",
+    "citat": "LG er en solidarisk forsikringsfond, som alle private virksomheder betaler til."
+   }
+  ],
+  "begrundelse": "Følger af url-rettelsen."
+ },
+ {
+  "note": "n001",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "min-forskning-uddannelse-og-digitalisering",
+  "til": "min-justits",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+   },
+   {
+    "url": "https://civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Operatøren Civilstyrelsen er en del af Justitsministeriet."
+ },
+ {
+  "note": "n001",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "ministerium er en sandsynlig slutning (se hjemmel), ikke set i kilde.",
+  "til": "ministerium følger operatøren: Civilstyrelsen, der er en del af Justitsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+   },
+   {
+    "url": "https://civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Sætningen er forældet."
+ },
+ {
+  "note": "n001",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "ministerium er en sandsynlig slutning, ikke set i kilde: faglig viden peger på Digitaliseringsstyrelsen som operatør, og efter BEK 514/2026 § 4 er Digitaliseringsministeriet lagt ind i Forsknings-, Uddannelses- og Digitaliseringsministeriet (samme valg som i energidomænet).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+   },
+   {
+    "url": "https://civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Antagelsen om Digitaliseringsstyrelsen er modbevist."
+ },
+ {
+  "note": "n001",
+  "element": "Høringsportalens operatør og ministerium",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: nodens ministerium står som min-forskning-uddannelse-og-digitalisering og kan ikke rettes med en rettelse.",
+  "til": "Lukket: nodens ministerium er min-justits; hullet kan fjernes.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "citat": "Civilstyrelsen har ansvaret for drift og udvikling af Høringsportalen."
+   },
+   {
+    "url": "https://civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Hullet lukkes, når ministeriet er rettet."
+ },
+ {
+  "note": "n013",
+  "element": "kilde-lovtidende",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url ændret til 'ikke fundet', fordi den tidligere værdi var et enkelt dokument.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1395",
+    "citat": "stiller publikationerne til rådighed for offentligheden på netstederne lovtidende.dk og ministerialtidende.dk"
+   }
+  ],
+  "begrundelse": "Sætningen modsiger url-feltet."
+ },
+ {
+  "note": "n176",
+  "element": "ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Huslejenævnene er offentlig forvaltning (faglig slutning)",
+  "til": "Huslejenævnene er offentlig forvaltning (faglig slutning). Ombudsmandslovens § 7, stk. 3, undtager klager over nævn, der i betryggende former afgør tvister mellem private; om nævnet er omfattet af undtagelsen, er ikke afklaret. Sager kan tages op af egen drift (§ 17, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmanden behandler ikke klager over nævn, der i betryggende former træffer afgørelse om tvister mellem private"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmanden kan af egen drift optage en sag til undersøgelse."
+   }
+  ],
+  "begrundelse": "Kanten viser nu det uafklarede forbehold."
+ },
+ {
+  "note": "n176",
+  "element": "ombud-folketingets-ombudsmand|tilsyn|naevn-beboerklagenaevn",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Beboerklagenævnene er offentlig forvaltning (faglig slutning, som for huslejenævnene)",
+  "til": "Beboerklagenævnene er offentlig forvaltning (faglig slutning, som for huslejenævnene). Ombudsmandslovens § 7, stk. 3, undtager klager over nævn, der i betryggende former afgør tvister mellem private; om nævnet er omfattet af undtagelsen, er ikke afklaret. Sager kan tages op af egen drift (§ 17, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmanden behandler ikke klager over nævn, der i betryggende former træffer afgørelse om tvister mellem private"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/349",
+    "citat": "Ombudsmanden kan af egen drift optage en sag til undersøgelse."
+   }
+  ],
+  "begrundelse": "Kanten viser nu det uafklarede forbehold."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 21 · kanter: 24
+Noder: 19 · kanter: 23
 
 ```mermaid
 flowchart LR
@@ -19,10 +19,8 @@ flowchart LR
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
     org_build_aau["BUILD – Institut for Byggeri, By og Miljø, Aalborg Universitet (tidl. SBi)"]:::instans
-    sty_civilstyrelsen["Civilstyrelsen"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
     org_dns_topdomaeneudbydere["DNS-tjenesteudbydere og topdomænenavneadministratorer"]:::kilde
-    kilde_hoeringsportalen["Høringsportalen"]:::kilde
     bv_sbi_anvisninger["SBi-/BUILD-anvisninger"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
@@ -56,7 +54,6 @@ flowchart LR
     sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
     naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
-    sty_civilstyrelsen -->|udsteder| kilde_hoeringsportalen
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| bek_cookiebekendtgoerelsen
 ```

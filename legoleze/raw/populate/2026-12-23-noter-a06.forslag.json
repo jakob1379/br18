@@ -1,0 +1,100 @@
+[
+ {
+  "note": "n151",
+  "element": "bek-biologiske-agenser",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr 1652 af 19/11/2020 med senere ændringer 2023 og 2024)",
+  "til": "Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr. 1270 af 20/11/2024)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1270",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2025. Stk. 2. Bekendtgørelse nr. 1652 af 19. november 2020 om biologiske agenser og arbejdsmiljø ophæves."
+   }
+  ],
+  "begrundelse": "BEK 1270/2024 ophæver BEK 1652/2020."
+ },
+ {
+  "note": "n151",
+  "element": "sty-arbejdstilsynet|udsteder|bek-biologiske-agenser",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.retsinformation.dk/eli/lta/2015/1342/pdf",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1342/pdf",
+    "citat": "Bekendtgørelse om beskyttelse mod udsættelse for biologiske agenser i forbindelse med offshore olie- og gasaktiviter m.v."
+   }
+  ],
+  "begrundelse": "Kilden er offshorebekendtgørelsen; fjern den fra kantens kilder."
+ },
+ {
+  "note": "n181",
+  "element": "sty-arbejdstilsynet|tilsyn|bek-kontrol-risiko-stoerre-uheld",
+  "aendring": "omskriv-kant",
+  "felt": "kilder",
+  "fra": "https://www.retsinformation.dk/eli/lta/2016/372",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer"
+   }
+  ],
+  "begrundelse": "Kilden er miljøbekendtgørelsen; fjern den fra kantens kilder."
+ },
+ {
+  "note": "n153",
+  "element": "bek-eksisterende-elevatorer",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om indretningskrav til eksisterende (ikke CE-mærkede) elevatorer (BEK nr 459 af 2016, ændret ved BEK nr 1448 af 2021)",
+  "til": "Bekendtgørelse om indretningskrav til eksisterende (ikke CE-mærkede) elevatorer (BEK nr. 1448 af 16/06/2021, ændret ved BEK nr. 1872 af 19/12/2023)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1448",
+    "citat": "Stk. 2. Bekendtgørelse nr. 459 af 23. maj 2016 om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1872",
+    "citat": "I bekendtgørelse nr. 1448 af 16. juni 2021 om indretningskrav til eksisterende elevatorer m.v., der ikke er CE-mærket foretages følgende ændring"
+   }
+  ],
+  "begrundelse": "1448/2021 afløste 459/2016 og er ændret ved 1872/2023."
+ },
+ {
+  "note": "n199",
+  "element": "bek-andelsbolig-oplysningspligt",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om oplysningspligt ved salg af andelsboliger m.v. (BEK nr. 1333 af 11/06/2021) inkl. nøgleoplysningsskema og indberetning til andelsboliginfo.dk",
+  "til": "Bekendtgørelse om oplysningspligt ved salg af andelsboliger m.v. (BEK nr. 336 af 20/03/2025) inkl. nøgleoplysningsskema og indberetning til andelsboliginfo.dk",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+    "citat": "Bekendtgørelse om oplysningspligt ved salg af andelsboliger mv. samt om bestyrelsens pligt til at fremlægge skema over centrale nøgleoplysninger 2025 2025-03-20 2025-04-02 2025-04-03 Valid 336"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+    "citat": "Oplysningerne, jf. stk. 1, skal indberettes til Social- og Boligstyrelsens elektroniske nøgleoplysningssystem for andelsboliger på www.andelsboliginfo.dk"
+   }
+  ],
+  "begrundelse": "BEK 336/2025 er gældende."
+ },
+ {
+  "note": "n096",
+  "element": "bek-systemansvar",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. (systemansvarsbekendtgørelsen), 2025-udgave",
+  "til": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. (systemansvarsbekendtgørelsen)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Bekendtgørelsen træder i kraft den 19. oktober 2026. Stk. 2. Bekendtgørelse nr. 1206 af 8. oktober 2025 om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. ophæves."
+   }
+  ],
+  "begrundelse": "2025-udgaven er ophævet."
+ }
+]

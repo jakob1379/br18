@@ -1,0 +1,55 @@
+[
+ {
+  "hvor": "rettelse org-afskedigelsesnaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://arbejdsretten.dk/media/xcwh0rct/afn-20250376.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-loenmodtagernes-garantifond.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/lg",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-lovtidende.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1395",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.lovtidende.dk",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-ankestyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/om-ankestyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

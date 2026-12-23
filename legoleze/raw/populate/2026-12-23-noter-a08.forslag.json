@@ -1,0 +1,128 @@
+[
+ {
+  "note": "n315",
+  "element": "sty-skatteankestyrelsen|klageinstans|sty-skatteforvaltningen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Skatteforvaltningsloven § 4 a, stk. 2 og § 35 b, stk. 3 samt BEK 967/2023:",
+  "til": "Skatteforvaltningsloven § 4 a, stk. 2 og § 35 b, stk. 3 samt BEK 967/2023, som fra 1/1/2027 afløses af BEK 1094/2026:",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+    "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 967 af 28. juni 2023 om afgørelse af visse klager i Skatteankestyrelsen ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+    "citat": "Skatteankeforvaltningen træffer afgørelse i klager vedrørende told- og skatteforvaltningens afslag på genoptagelse"
+   }
+  ],
+  "begrundelse": "BEK 1094/2026 ophæver BEK 967/2023 fra 1/1/2027."
+ },
+ {
+  "note": "n315",
+  "element": "bek-skatteankestyrelsen-visse-klager",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)",
+  "til": "Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 1094 af 27/11/2026)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1094",
+    "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 967 af 28. juni 2023 om afgørelse af visse klager i Skatteankestyrelsen ophæves."
+   }
+  ],
+  "begrundelse": "Nodens url og identifikatorer peger allerede på BEK 1094/2026; 967 gælder dog til 31/12/2026."
+ },
+ {
+  "note": "n067",
+  "element": "tilsyn-socialtilsynene",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "De officielle navne ('Socialtilsyn Hovedstaden' osv.) er ikke bekræftet på en åbnet side; krydsref_moenstre er et gæt på dagligdags navne.",
+  "til": "Tilsynene kalder sig på egne websteder Socialtilsyn Hovedstaden, Øst (Holbæk, Region Sjælland), Syd, Midt og Nord.",
+  "belaeg": [
+   {
+    "url": "https://socialtilsyn.frederiksberg.dk/",
+    "citat": "Velkommen til Socialtilsyn Hovedstaden"
+   },
+   {
+    "url": "https://socialtilsynost.dk/",
+    "citat": "Forside | Socialtilsyn Øst"
+   },
+   {
+    "url": "https://www.socialtilsynsyd.dk/",
+    "citat": "Socialtilsyn Syd - Socialtilsyn Syd"
+   },
+   {
+    "url": "https://tilsynmidt.silkeborg.dk/",
+    "citat": "Socialtilsyn Midts årsrapporter"
+   },
+   {
+    "url": "https://socialtilsynnord.hjoerring.dk/",
+    "citat": "Nyheder fra Socialtilsyn Nord"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1559",
+    "citat": "2) Holbæk Kommune varetager funktionen som socialtilsyn i Region Sjælland."
+   }
+  ],
+  "begrundelse": "Alle fem navne set på tilsynenes egne sider."
+ },
+ {
+  "note": "n067",
+  "element": "tilsyn-socialtilsynene",
+  "aendring": "topfelt",
+  "felt": "krydsref_moenstre",
+  "fra": "Socialtilsyn Sjælland",
+  "til": "Socialtilsyn Øst",
+  "belaeg": [
+   {
+    "url": "https://socialtilsynost.dk/",
+    "citat": "Forside | Socialtilsyn Øst"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1559",
+    "citat": "2) Holbæk Kommune varetager funktionen som socialtilsyn i Region Sjælland."
+   }
+  ],
+  "begrundelse": "Tilsynet for Region Sjælland hedder Socialtilsyn Øst."
+ },
+ {
+  "note": "n089",
+  "element": "sty-soefartsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Mangler: Skibsregistret og Søfartens Arbejdsmiljøråd som selvstændige noder, se huller.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "citat": "Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/389",
+    "citat": "§ 1. Der oprettes en privat selvejende institution, Handelsflådens Arbejdsmiljø- og Velfærdsråd."
+   }
+  ],
+  "begrundelse": "Begge findes nu som noder: sty-skibsregistrator og org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad."
+ },
+ {
+  "note": "n052",
+  "element": "sty-rigspolitiet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Tilladelser (våben, vagtvirksomhed, fyrværkeri) og deres klageveje er ikke kortlagt her, se huller.",
+  "til": "Tilladelser (våben, vagtvirksomhed) og deres klageveje er ikke kortlagt her, se huller. Fyrværkeritilladelser gives af Erhvervsstyrelsen (fremstilling og indførsel) og kommunalbestyrelsen (opbevaring, overdragelse, erhvervelse og anvendelse), jf. fyrværkerilovens §§ 1 og 2.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "citat": "§ 1. Fyrværkeri og andre pyrotekniske artikler må ikke fremstilles, herunder monteres, eller indføres uden tilladelse af Erhvervsstyrelsen eller den, styrelsen bemyndiger dertil."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "citat": "§ 2. Fyrværkeri og andre pyrotekniske artikler må ikke opbevares, overdrages, erhverves eller anvendes uden kommunalbestyrelsens tilladelse."
+   }
+  ],
+  "begrundelse": "Fyrværkeritilladelser gives ikke af politiet."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 100 · kanter: 143
+Noder: 100 · kanter: 145
 
 ```mermaid
 flowchart LR
@@ -31,6 +31,7 @@ flowchart LR
     sty_familieretshuset["Familieretshuset"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    fond_landsbyggefonden["Landsbyggefonden"]:::instans
     region_alle["Regionerne (5 regionsråd)"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
@@ -46,7 +47,6 @@ flowchart LR
     std_eurocodes["Eurocodes (DS/EN 1990-1999) med danske nationale annekser"]:::kilde
     kilde_familieretshuset_lovsamling["Familieretshusets lovsamling"]:::kilde
     kilde_huslejenaevn_dk["Huslejenævnsdatabasen (huslejenævn.dk)"]:::kilde
-    kilde_k_meddelelser_specialundervisning["K-meddelelser fra Klagenævnet for Specialundervisning (ast.dk)"]:::kilde
     kilde_ligebehandlingsnaevnet_afgoerelser["Ligebehandlingsnævnets afgørelser (ast.dk og Retsinformation)"]:::kilde
     kilde_parallelsamfundslister["Liste over parallelsamfund og liste over omdannelsesområder (offentliggøres årligt 1. december efter almenboligloven § 61 a)"]:::kilde
     kilde_retsinformation["Retsinformation"]:::kilde
@@ -61,7 +61,6 @@ flowchart LR
     naevn_socialfaglige_naevn_magtanvendelse["Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
-    naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
     naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     naevn_ungdomskriminalitetsnaevnet["Ungdomskriminalitetsnævnet"]:::klage
     min_boern_aeldre_og_bolig["Børne-, Ældre- og Boligministeriet"]:::ministerium
@@ -76,6 +75,7 @@ flowchart LR
     bek_tilbudsportalen["Bekendtgørelse om Tilbudsportalen"]:::retsakt
     bek_adoption["Bekendtgørelse om adoption (BEK nr. 1755 af 30/12/2024)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
+    bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_forretningsorden_socialfaglige_naevn["Bekendtgørelse om forretningsorden for Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap (BEK nr. 1413 af 05/12/2024)"]:::retsakt
@@ -192,7 +192,6 @@ flowchart LR
     naevn_ligebehandlingsnaevnet -->|udsteder| kilde_ligebehandlingsnaevnet_afgoerelser
     naevn_ligebehandlingsnaevnet -->|udsteder| kilde_retsinformation
     lov_serviceloven -->|hjemmel_for| bek_socialtilsyn
-    naevn_klagenaevnet_specialundervisning -->|udsteder| kilde_k_meddelelser_specialundervisning
     min_social -->|ressortansvar| sty_familieretshuset
     min_social -->|ressortansvar| naevn_adoptionsnaevnet
     min_social -->|ressortansvar| lov_familieretshusloven
@@ -239,6 +238,9 @@ flowchart LR
     lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
     sty_social_og_boligstyrelsen -.->|udsteder| kilde_huslejenaevn_dk
     min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
+    sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
+    sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
+    lov_barnets_lov -->|hjemmel_for| org_dukh
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen

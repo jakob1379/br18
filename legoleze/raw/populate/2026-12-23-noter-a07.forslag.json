@@ -1,0 +1,134 @@
+[
+ {
+  "note": "n291",
+  "element": "lov-jagtloven",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "min-miljoe",
+  "til": "min-natur-og-dyrevelfaerd",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/708",
+    "citat": "j.nr. 2026-17682 Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om vildtskader"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/708",
+    "citat": "§ 54, stk. 3, i lov om jagt og vildtforvaltning, jf. lovbekendtgørelse nr. 639 af 26. maj 2023, fastsættes efter bemyndigelse"
+   }
+  ],
+  "begrundelse": "Retsinformations ministeriefelt på loven og på bekendtgørelse af 27/08/2026 udstedt efter den viser Ministeriet for Natur og Dyrevelfærd."
+ },
+ {
+  "note": "n291",
+  "element": "lov-jagtloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressort efter 2024/2026 ikke verificeret (jagtprøvemateriale publiceres på sgavmst.dk).",
+  "til": "Retsinformation fører loven under Ministeriet for Natur og Dyrevelfærd (set 22/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/708",
+    "citat": "j.nr. 2026-17682 Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om vildtskader"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/708",
+    "citat": "§ 54, stk. 3, i lov om jagt og vildtforvaltning, jf. lovbekendtgørelse nr. 639 af 26. maj 2023, fastsættes efter bemyndigelse"
+   }
+  ],
+  "begrundelse": "Sætningen er forældet, når ressorten er belagt."
+ },
+ {
+  "note": "n041",
+  "element": "naevn-biblioteksafgiftsnaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Førsteinstansen i bekendtgørelsen er Styrelsen for Bibliotek og Medier, som ikke er en registry-node; efterfølgeren er ikke fastlagt.",
+  "til": "Forretningsordenen (BEK nr. 683 af 27/06/2008) nævner Styrelsen for Bibliotek og Medier som førsteinstans; efter BEK nr. 1262 af 02/12/2026 § 26 er førsteinstansen i dag Slots- og Kulturstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+    "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 25 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse"
+   }
+  ],
+  "begrundelse": "Gældende bekendtgørelse om biblioteksafgift udpeger Slots- og Kulturstyrelsen."
+ },
+ {
+  "note": "n281",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-jordflytning",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Jordflytningsbekendtgørelsen BEK 1452/2015 havde også hjemmel i lov om miljøbeskyttelse",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes"
+   }
+  ],
+  "begrundelse": "Gældende BEK 1040/2026 har kun hjemmel i lov om forurenet jord."
+ },
+ {
+  "note": "n281",
+  "element": "lov-jordforureningsloven|hjemmel_for|bek-jordflytning",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 1452/2015 er ifølge Retsinformation udstedt i medfør af lov om forurenet jord (og lov om miljøbeskyttelse); paragraffer ikke set.",
+  "til": "BEK nr. 1040 af 24/11/2026 er udstedt i medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+    "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes"
+   }
+  ],
+  "begrundelse": "Beskrivelsen gælder en historisk version."
+ },
+ {
+  "note": "n285",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url.vaerdi er et eksempeldokument (afgørelse om Naturnationalpark Almindingen), ikke styrelsens indgang.",
+  "til": "url.vaerdi (sgav.dk) er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø.",
+  "belaeg": [
+   {
+    "url": "https://sgav.dk/",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø arbejder med implementering af Grøn Trepart-aftalen."
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner",
+    "citat": "Vandområdeplanerne er et centralt element i gennemførelsen af EU’s vandrammedirektiv."
+   }
+  ],
+  "begrundelse": "url er forsiden, ikke et dokument."
+ },
+ {
+  "note": "n290",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-miljoeaktiviteter",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Midlertidige aktiviteter (paragraffer ikke set)",
+  "til": "BEK nr. 844 af 23/06/2017 er udstedt i medfør af § 7, stk. 1, nr. 10, § 7 b, § 16, stk. 1 og 3, § 18, stk. 1, § 89 b, § 92 og § 110, stk. 3, i miljøbeskyttelsesloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+    "citat": "I medfør af § 7, stk. 1, nr. 10, § 7 b, § 16, stk. 1 og 3, § 18, stk. 1, § 89 b, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1189 af 27. september 2016, som ændret ved lov nr. 204 af 28. februar 2017, fastsættes"
+   }
+  ],
+  "begrundelse": "Præamblen opregner paragrafferne."
+ },
+ {
+  "note": "n307",
+  "element": "min-klima-energi-og-forsyning|ressortansvar|naevn-landinspektoernaevnet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Nævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra GST (BEK 987/2024)",
+  "til": "Nævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra GST (BEK 1791/2025 § 6, stk. 2)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "Beføjelsen i lovens § 9 til at nedsætte et landinspektørnævn delegeres ikke til Geodatastyrelsen. Landinspektørnævnet nedsættes af klima-, energi- og forsyningsministeren efter indstilling fra Geodatastyrelsen."
+   }
+  ],
+  "begrundelse": "BEK 987/2024 er ophævet og afløst af BEK 1791/2025."
+ }
+]

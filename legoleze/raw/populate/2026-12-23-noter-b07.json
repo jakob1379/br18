@@ -1,0 +1,61 @@
+{
+ "omraade": "foedevarer",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-planklagenaevnsloven",
+   "beskrivelse": "Retsinformations ministeriefelt for BEK 1103 af 30/11/2026 er Erhvervsministeriet, og bekendtgørelsens § 12 siger, at beføjelsen efter lov om Planklagenævnet til at udpege sagkyndige medlemmer er tillagt erhvervs- og konkurrencekraftsministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "2026 2026-11-30 2026-12-02 2026-12-03 Valid 1103 Lovtidende A 2026-12-02 Nej Martin Lidegaard John Grøne Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udpege sagkyndige medlemmer og suppleanter for disse af Planklagenævnet, som efter § 2, stk. 1, nr. 3-6 og stk. 3, 2. pkt., 2. led, i lov om Planklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes Hus."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-det-veterinaere-sundhedsraad",
+   "beskrivelse": "Fødevarestyrelsens kontaktside: Det Veterinære Sundhedsråd og dets sekretariat er overdraget til Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Det Veterinære Sundhedsråd og Sekretariatet for Det Veterinære Sundhedsråd er overdraget til Justitsministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-foedevarestyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Fødevarelovens § 58, stk. 1, forudsætter, at ministeren kan henlægge sine beføjelser efter loven til en myndighed under ministeriet. Efter § 7, nr. 3, i BEK 1721/2020 udøves beføjelserne efter lov om fødevarer af direktøren for Fødevarestyrelsen, medmindre andet er fastsat i bl.a. §§ 9-10. BEK 1188/2026 og 1189/2026 (3/12/2026) er udstedt efter bemyndigelse i § 7, nr. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/32",
+     "citat": "Henlægger ministeren for fødevarer, landbrug og fiskeri sine beføjelser efter loven til en myndighed under ministeriet, kan ministeren fastsætte regler om adgangen til at klage over myndighedens afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+     "citat": "Beføjelser, der efter følgende love er tillagt ministeren for fødevarer, landbrug og fiskeri, udøves af direktøren for Fødevarestyrelsen, medmindre andet er fastsat i §§ 9-10"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1188",
+     "citat": "I medfør af § 7, § 8, § 9, og § 60, stk. 3, i lov om fødevarer, jf. lovbekendtgørelse nr. 32 af 14. januar 2025, fastsættes efter bemyndigelse i henhold til § 7, nr. 3, i bekendtgørelse nr. 1721 af 30. november 2020 om Fødevarestyrelsens opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1189",
+     "citat": "I medfør af § 7, § 8, § 9, og § 60, stk. 3, i lov om fødevarer, jf. lovbekendtgørelse nr. 32 af 14. januar 2025, fastsættes efter bemyndigelse i henhold til § 7, nr. 3, i bekendtgørelse nr. 1721 af 30. november 2020 om Fødevarestyrelsens opgaver og beføjelser"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "b07. Ikke del af noterne: lov(1658/2016) viser 'Konsolideret ved' LBK 400/2024, men det er campingloven, ikke en LBK af nævnsloven. BEK 1103/2026 træder i kraft 1/1/2027. Retsplejelovens § 225, stk. 2, nr. 3 kunne bære en domstolsproevelse-kant til Forbrugerombudsmanden fra Sø- og Handelsretten (ikke leveret). Teleklagenævnets om-side bruger forældede ministernavne."
+}

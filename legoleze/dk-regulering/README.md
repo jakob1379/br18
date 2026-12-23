@@ -1,6 +1,6 @@
 # Dansk regulering: kortlægning til RAG
 
-**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · kirke og trossamfund · kultur og medier · landbrug og dyr · persondata · retspleje og domstole · skat og afgifter · social · søfart · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning (396 noder; senest opdateret 2026-12-22). **Bredt (katalog):** hele Lovtidende A – 63515 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14101 gældende, og Retsinformations øvrige samlinger – 131080 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89970 ikke markeret historiske. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-11-23).
+**Kortlagt i dybden (registry):** byggeri · bolig · plan · energi · miljø · arbejdsmiljø · brand · el/gas/VVS. **Instanslag tilføjet i fase 7:** arbejdsmarked og ydelser · digitalisering og tele · erhvervsret · familie- og personret · finansiel regulering · fiskeri · fødevarer · forbruger og konkurrence · kirke og trossamfund · kultur og medier · landbrug og dyr · persondata · retspleje og domstole · skat og afgifter · social · søfart · strafferet og politi · sundhed · transport · udlændinge og integration · undervisning (398 noder; senest opdateret 2026-12-23). **Bredt (katalog):** hele Lovtidende A – 63515 love, lovbekendtgørelser, bekendtgørelser og anordninger, heraf 14101 gældende, og Retsinformations øvrige samlinger – 131080 cirkulærer, vejledninger, afgørelser, lovforslag m.m., heraf 89970 ikke markeret historiske. **Status pr. 2026-10-28** (katalogets dokumentstatus pr. 2026-11-23).
 
 Kortlægningen dækker myndigheder, retsakter, klage- og tilsynsveje, EU-retsakter og dokumentkilder. Den skal bruges til at bygge et krydsrefereret korpus (udvidelse af `jakob1379/br18`), hvor søgning kan følge hjemmelskæder fra lov til bekendtgørelse til vejledning til praksis. Der er **ikke** hentet dokumenter til korpusset; katalog-laget er metadata og krydsreferencer udledt af en offentlig bulk-høst.
 
@@ -11,7 +11,7 @@ To lag:
 
 | Fil | Indhold |
 |-----|---------|
-| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1064 noder, 2460 kanter og 337 huller. |
+| [`registry.yaml`](registry.yaml) | **Sandheden.** Indeholder meta, regering, ressortomlægninger, uafklarede konflikter, 1070 noder, 2483 kanter og 339 huller. |
 | [`diagrammer/oversigt.md`](diagrammer/oversigt.md) | Mermaid-overblik over ministerier og instanser, med ét diagram pr. ministerområde (21 aktive ministerier plus nedlagte/omdøbte). |
 | [`datakilder.md`](datakilder.md) | Datakilder sorteret efter ingest-prioritet (værdi ÷ besvær) i tre tabeller: portaler/databaser, udstedende instanser og retsakter/samlinger. |
 | [`huller.md`](huller.md) | Betalingsmur, kun PDF, intet API, uklare forhold og ikke-fundne kilder. |
@@ -124,7 +124,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 
 ## Datamodel (`registry.yaml`)
 
-**Noder** (bekendtgørelse 235, lov 225, dokumentkilde 113, styrelse 72, eu-direktiv 71, vejledning 43, nævn 40, privat-organisation 40, klagenævn 29, eu-forordning 26, ministerium 25, råd 23 …) har disse felter:
+**Noder** (bekendtgørelse 239, lov 225, dokumentkilde 113, styrelse 73, eu-direktiv 72, vejledning 43, nævn 40, privat-organisation 40, klagenævn 29, eu-forordning 26, ministerium 25, råd 23 …) har disse felter:
 
 - `id`, `navn`, `type`, `ministerium` (et ministerie-id eller `ingen`), `status` (aktiv/nedlagt/omdøbt/ophævet) og `domaener`.
 - Påstandsfelter, hver med egne `kilder[]` og `sikkerhed`:
@@ -139,7 +139,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - `krydsref_moenstre[]` med typiske henvisningsmønstre i teksten, nyttige som regex ved ingest.
 - `ingest` (værdi og besvær 1-5), `note` og `baseline`.
 
-**Kanter** (hjemmel_for 774, ressortansvar 520, udsteder 330, henviser_til 277, implementerer_EU 267, klageinstans 116, tilsyn 111, domstolsproevelse 45, delegation 20) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
+**Kanter** (hjemmel_for 779, ressortansvar 527, udsteder 331, henviser_til 283, implementerer_EU 268, klageinstans 116, tilsyn 113, domstolsproevelse 46, delegation 20) har `from`, `type`, `to`, `beskrivelse`, `kilder[]`, `sikkerhed` og `domaener`. `from` er altid den aktive part:
 
 | Kanttype | Betydning |
 |----------|-----------|
@@ -185,7 +185,7 @@ Id'erne er stabile og kan bruges som nøgler i korpusset.
 
 ## Huller (oversigt)
 
-uklart: 158, ikke-fundet: 92, andet: 58, ingen-api: 16, kun-pdf: 8, betalingsmur: 5. De vigtigste er:
+uklart: 159, ikke-fundet: 92, andet: 59, ingen-api: 16, kun-pdf: 8, betalingsmur: 5. De vigtigste er:
 
 - **Standarder og domspraksis står bag betalingsmur.** Det gælder DS/EN og Eurocodes (dog er de danske nationale annekser gratis på bygningsreglementet.dk), UfR/Karnov, BUILD/SBi, Molio og DBI.
 - **Afgørelsesportaler mangler API.** Nævnenes Hus' portaler (MFKN, PKN, EKN, Byggeklageenheden), Arbejdsmiljøklagenævnets afgørelser og Domsdatabasen (API kræver ansøgning) mangler API, bulk eller indeks. Mange afgørelser findes kun som PDF.

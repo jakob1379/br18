@@ -1,0 +1,164 @@
+[
+ {
+  "note": "n081",
+  "element": "bek-planlov-habitat",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "2016 2016-11-26 2016-11-29 2026-11-10 Valid 1383"
+   }
+  ],
+  "begrundelse": "Retsinformations egne metadata: Valid."
+ },
+ {
+  "note": "n081",
+  "element": "bek-planlov-habitat",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Planlovens habitatbekendtgørelse – bekendtgørelse om planmyndighedernes administration i og ved internationale naturbeskyttelsesområder (BEK nr. 1383/2016; præcis titel ikke set)",
+  "til": "Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+   }
+  ],
+  "begrundelse": "Officiel titel."
+ },
+ {
+  "note": "n081",
+  "element": "lov-planloven|hjemmel_for|bek-planlov-habitat",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Om den stadig gælder, er ikke set.",
+  "til": "Retsinformation viser den som gældende (23/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "2016 2016-11-26 2016-11-29 2026-11-10 Valid 1383"
+   }
+  ],
+  "begrundelse": "Status er nu set."
+ },
+ {
+  "note": "n308",
+  "element": "bek-planlov-habitat",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Status pr. 2026 ukendt; høj prioritet ved næste kørsel.",
+  "til": "Retsinformation viser den som gældende (23/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "2016 2016-11-26 2016-11-29 2026-11-10 Valid 1383"
+   }
+  ],
+  "begrundelse": "Følger af statusrettelsen."
+ },
+ {
+  "note": "n081",
+  "element": "Planlovens habitatbekendtgørelse (BEK 1383/2016) og bestridt hjemmelskant",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: noden bek-planlov-habitat har stadig status ukendt og navnet 'præcis titel ikke set'; felterne kan ikke rettes via rettelser.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "2016 2016-11-26 2016-11-29 2026-11-10 Valid 1383"
+   }
+  ],
+  "begrundelse": "Status og navn rettes; sætningen er forældet."
+ },
+ {
+  "note": "n274",
+  "element": "sty-kystdirektoratet|tilsyn|kommune-alle",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "tilsyn",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+    "citat": "Miljøministeren påser overholdelsen af reglerne i § 3, for så vidt angår kystbeskyttelsesforanstaltninger, der udføres med staten som bygherre"
+   }
+  ],
+  "begrundelse": "Kun indsendelse, intet tilsyn; indsendelsen står allerede på bek-oversvoemmelsesrisiko|hjemmel_for|plan-risikostyringsplaner."
+ },
+ {
+  "note": "n044",
+  "element": "sty-vurderingsstyrelsen|tilsyn|kommune-alle",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Tilsyn med kommunernes BBR-registrering",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+    "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+   },
+   {
+    "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+    "citat": "Fungerer som BBR-myndighed efter at ressortansvaret for BBR-loven overgik fra Skatte- og Vækstministeriet til Klima-, Energi- og Forsyningsministeriet pr. 1. november 2026."
+   }
+  ],
+  "begrundelse": "BBR er flyttet fra Vurderingsstyrelsen; ny tilsynskant leveres i kanter."
+ },
+ {
+  "note": "n044",
+  "element": "sty-vurderingsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "BBR en del af Vurderingsstyrelsen siden 2022 (Ældre Sagen, sekundær); lex.dk: fører tilsyn med kommunernes BBR-registrering. To sekundærkilder, men ikke dateret efter 3/6/2026 → sandsynlig.",
+  "til": "BBR hørte under Vurderingsstyrelsen fra 2022; ansvaret blev overdraget til Klimadatastyrelsen pr. 1/11/2026.",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+    "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+   },
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+    "citat": "BBR har siden 2022 været en del af Vurderingsstyrelsen i Skatteministeriet."
+   }
+  ],
+  "begrundelse": "Noten beskriver BBR-tilsynet som nuværende."
+ },
+ {
+  "note": "n044",
+  "element": "BBR-loven: ELI og Vurderingsstyrelsens rolle",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: BBR-lovens § 3, stk. 3 lægger tilsynet med kommunerne hos skatteministeren, og ingen officiel side, der i dag er tilgængelig, nævner Vurderingsstyrelsen som udøver (vurdst.dk-siden om BBR og ki.bbr.dk giver 404 eller login; søgt 2026-12-22).",
+  "til": "BBR-ansvaret overgik 1/11/2026 fra Vurderingsstyrelsen til Klimadatastyrelsen (nu DMI, Kort og Grunddata).",
+  "belaeg": [
+   {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15267258/bbr-flytter-ind-hos-klimadatastyrelsen?publisherId=13561073",
+    "citat": "Ansvaret for Bygnings- og Boligregistret (BBR) overdrages fra Vurderingsstyrelsen til Klimadatastyrelsen pr. 1. november 2026."
+   }
+  ],
+  "begrundelse": "Spørgsmålet om Vurderingsstyrelsens rolle er overhalet."
+ },
+ {
+  "note": "n305",
+  "element": "lov-planloven|henviser_til|lov-miljoevurderingsloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Kommune- og lokalplaner miljøvurderes efter miljøvurderingsloven",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "Bekendtgørelse af lov om planlægning"
+   }
+  ],
+  "begrundelse": "Søgning på 'miljøvurdering|VVM' i LBK 572/2024 giver ingen henvisning; senere ændringslove ændrer ingen ind. Omvendt kant findes."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 270 · kanter: 469
+Noder: 276 · kanter: 478
 
 ```mermaid
 flowchart LR
@@ -31,6 +31,7 @@ flowchart LR
     eu_dir_2014_34["Direktiv 2014/34/EU om materiel og sikringssystemer til anvendelse i eksplosionsfarlig atmosfære (ATEX-produktdirektivet)"]:::eu
     eu_dir_2014_68["Direktiv 2014/68/EU om trykbærende udstyr (PED)"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
+    eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
     eu_dir_2015_1535["Europa-Parlamentets og Rådets direktiv (EU) 2015/1535 af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter og forskrifter for informationssamfundets tjenester (informationsproceduredirektivet, TRIS)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_dir_2007_66["Europa-Parlamentets og Rådets direktiv 2007/66/EF om ændring af Rådets direktiv 89/665/EØF og 92/13/EØF om effektiviteten af klageprocedurerne vedrørende indgåelse af offentlige kontrakter (håndhævelsesdirektivet)"]:::eu
@@ -41,6 +42,7 @@ flowchart LR
     eu_reg_2016_426["Gasapparatforordningen (EU) 2016/426 (GAR)"]:::eu
     eu_dir_2014_35["Lavspændingsdirektivet 2014/35/EU"]:::eu
     eu_reg_2019_1020["Markedsovervågningsforordningen (EU) 2019/1020"]:::eu
+    eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
     eu_reg_2024_3110["Revideret byggevareforordning (EU) 2024/3110"]:::eu
     eu_dir_1989_391["Rådets direktiv 89/391/EØF (rammedirektivet om sikkerhed og sundhed under arbejdet)"]:::eu
     eu_dir_1989_656["Rådets direktiv 89/656/EØF om minimumsforskrifter for arbejdstagernes brug af personlige værnemidler"]:::eu
@@ -147,6 +149,7 @@ flowchart LR
     min_kultur["Kulturministeriet"]:::ministerium
     min_miljoe["Miljøministeriet"]:::ministerium
     bek_planklage_udnyttelse_klagefrist["Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet) (ophævet)"]:::nedlagt
+    eu_dir_2009_125["Direktiv 2009/125/EF om rammerne for krav til miljøvenligt design af energirelaterede produkter (ecodesigndirektivet) (ophævet)"]:::nedlagt
     lov_visse_produkter["Lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter (ophævet)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
@@ -156,6 +159,7 @@ flowchart LR
     bek_ankenaevn_praktikvirksomheder["Bekendtgørelse om Ankenævnet vedrørende Praktikvirksomheder (BEK nr. 1517 af 13/12/2007)"]:::retsakt
     bek_disciplinaernaevnet_ejendomsmaeglere["Bekendtgørelse om Disciplinærnævnet for Ejendomsmæglere"]:::retsakt
     bek_informationsprocedure_tekniske_forskrifter["Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester"]:::retsakt
+    bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
     bek_faerdselsstyrelsen_opgaver["Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (BEK nr. 787 af 2025)"]:::retsakt
     bek_klagenaevnet_for_udbud["Bekendtgørelse om Klagenævnet for Udbud (klagenævnsbekendtgørelsen)"]:::retsakt
     bek_konkurrenceankenaevnet["Bekendtgørelse om Konkurrenceankenævnet"]:::retsakt
@@ -193,8 +197,10 @@ flowchart LR
     bek_byggevarer_cpr2011["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer (efter forordning 305/2011)"]:::retsakt
     bek_byggevarer_cpr2024["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer efter den reviderede byggevareforordning"]:::retsakt
     bek_maskiner["Bekendtgørelse om maskiner"]:::retsakt
+    bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
     bek_ophaevelse_maskiner["Bekendtgørelse om ophævelse af bekendtgørelse om maskiner"]:::retsakt
     bek_patenter_og_scc["Bekendtgørelse om patenter og supplerende beskyttelsescertifikater (BEK 2111/2021)"]:::retsakt
+    bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_atex_produkter["Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 811 af 03/06/2022)"]:::retsakt
     bek_forbrugerombudsmandens_virksomhed["Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed (BEK nr. 1249 af 25/11/2014)"]:::retsakt
     bek_drift_elanlaeg["Bekendtgørelse om sikkerhed for drift af elektriske anlæg"]:::retsakt
@@ -364,7 +370,6 @@ flowchart LR
     lov_vandsektorloven -->|hjemmel_for| tilsyn_vandsektortilsynet
     lov_varmeforsyningsloven -->|hjemmel_for| naevn_energiklagenaevnet
     lov_ve_loven -->|hjemmel_for| naevn_energiklagenaevnet
-    lov_visse_produkter -->|hjemmel_for| bek_elevatorer
     lov_visse_produkter -->|hjemmel_for| bek_personlige_vaernemidler_indretning
     bek_atex_produkter -->|implementerer_EU| eu_dir_2014_34
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
@@ -377,6 +382,8 @@ flowchart LR
     bek_personlige_vaernemidler_indretning -->|implementerer_EU| eu_reg_2016_425
     bek_trykbaerende_udstyr -->|implementerer_EU| eu_dir_2014_68
     lov_autorisationsloven -->|implementerer_EU| eu_dir_2005_36
+    lov_ecodesignloven -->|implementerer_EU| eu_dir_2009_125
+    lov_ecodesignloven -.->|implementerer_EU| eu_reg_2019_1020
     lov_gassikkerhedsloven -.->|implementerer_EU| eu_reg_2016_426
     lov_klagenaevn_for_udbud_loven -->|implementerer_EU| eu_dir_2007_66
     lov_produktloven -->|implementerer_EU| eu_reg_2019_1020
@@ -492,7 +499,6 @@ flowchart LR
     min_erhverv -->|ressortansvar| sty_foedevarestyrelsen
     min_erhverv -->|ressortansvar| lov_foedevareloven
     min_erhverv -->|ressortansvar| lov_dyrlaegeloven
-    min_erhverv -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
     lov_foedevareloven -->|hjemmel_for| sty_foedevarestyrelsen
     lov_dyrlaegeloven -->|hjemmel_for| raad_det_veterinaere_sundhedsraad
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_foedevarestyrelsen
@@ -546,6 +552,8 @@ flowchart LR
     lov_planklagenaevnsloven -->|hjemmel_for| bek_klagenaevn_sagsbehandlingslofter
     lov_energiklagenaevnsloven -->|hjemmel_for| bek_klagenaevn_sagsbehandlingslofter
     lov_produktloven -->|hjemmel_for| bek_maskinforordning_supplerende
+    lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_30
+    lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_53
     lov_produktloven -->|hjemmel_for| bek_faerdselsstyrelsen_opgaver
     lov_produktloven -->|implementerer_EU| eu_dir_2006_42
     lov_produktloven -->|implementerer_EU| eu_dir_2013_29
@@ -656,6 +664,7 @@ flowchart LR
     naevn_teleklagenaevnet -->|klageinstans| sty_erhvervsstyrelsen
     naevn_teleklagenaevnet -->|udsteder| kilde_teleklagenaevn_afgoerelser
     sty_naevnenes_hus -->|tilsyn| naevn_teleankenaevnet
+    lov_ecodesignloven -->|hjemmel_for| bek_ens_opgaver
     lov_produktloven -.->|hjemmel_for| bek_personlige_vaernemidler_indretning
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
     naevn_energiklagenaevnet -->|klageinstans| min_klima_energi_og_forsyning
@@ -749,9 +758,15 @@ flowchart LR
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|implementerer_EU| eu_dir_1989_391
     lov_beskikkede_bygningssagkyndige -->|hjemmel_for| bek_tilstandsrapporter
     bek_ekn_gebyr -->|hjemmel_for| naevn_energiklagenaevnet
+    lov_produktloven -->|hjemmel_for| bek_elevatorer
+    sty_erhvervsstyrelsen -->|tilsyn| bek_byggevarer_cpr2011
+    min_erhverv -.->|ressortansvar| lov_ecodesignloven
+    dom_domstolene -->|domstolsproevelse| lov_ecodesignloven
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
+    bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
+    bek_ens_opgaver -->|hjemmel_for| bek_energisyn
     bek_risiko -->|hjemmel_for| sty_politikredsene
 ```
 

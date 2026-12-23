@@ -67,6 +67,7 @@ flowchart LR
     fond_byggeskadefonden_bygningsfornyelse["Byggeskadefonden vedrørende Bygningsfornyelse (nedlagt)"]:::nedlagt
     raad_boerneraadet["Børnerådet"]:::instans
     sty_civilstyrelsen["Civilstyrelsen"]:::instans
+    sty_dmi_kort_og_grunddata["DMI, Kort og Grunddata"]:::instans
     sty_danmarks_faengsler["Danmarks Fængsler (Styrelsen for Danmarks Fængsler)"]:::instans
     org_danmarks_miljoeportal["Danmarks Miljøportal"]:::instans
     raad_dansk_sprognaevn["Dansk Sprognævn"]:::instans
@@ -326,7 +327,6 @@ flowchart LR
     min_by_land_og_transport -.->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_erhverv -->|ressortansvar| sty_foedevarestyrelsen
-    min_erhverv -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
     min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
     min_natur_og_dyrevelfaerd -.->|ressortansvar| tilsyn_dyreforsoegstilsynet
     min_erhverv -->|ressortansvar| sty_soefartsstyrelsen
@@ -385,6 +385,8 @@ flowchart LR
     min_erhverv -.->|ressortansvar| sty_skibsregistrator
     min_natur_og_dyrevelfaerd -->|ressortansvar| org_danmarks_miljoeportal
     min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
+    min_klima_energi_og_forsyning -->|ressortansvar| sty_dmi_kort_og_grunddata
+    min_justits -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
 ```
 
 ## Ministerområder

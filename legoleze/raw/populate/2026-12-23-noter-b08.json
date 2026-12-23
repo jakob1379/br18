@@ -1,0 +1,313 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-jordforureningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-jordflytning",
+   "beskrivelse": "Den gældende jordflytningsbekendtgørelse, BEK nr. 1040/2026, er udstedt i medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord (LBK nr. 964/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
+     "citat": "I medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. lovbekendtgørelse nr. 964 af 19. oktober 2026, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "bek-ressortoverfoersel-bolig-2026",
+   "type": "henviser_til",
+   "to": "lov-andelsboligloven",
+   "beskrivelse": "BEK 514/2026 § 11 overfører sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    }
+   ]
+  },
+  {
+   "from": "bek-ressortoverfoersel-bolig-2026",
+   "type": "henviser_til",
+   "to": "lov-ejerlejlighedsloven",
+   "beskrivelse": "BEK 514/2026 § 11 overfører sager vedrørende lov om ejerlejligheder fra Social- og Boligministeriet til Børne-, Ældre- og Boligministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-co2-kvoteloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-959",
+   "beskrivelse": "Lov nr. 1767/2023 gennemfører bl.a. direktiv (EU) 2023/959. Loven har virkning for brændstofoperatører fra 1/7/2024 (§ 28, stk. 1) og § 4 fra 1/1/2025 (§ 28, stk. 2). Efter § 10, stk. 2, returnerer brændstofoperatører hvert år senest 31. maj kvoter for det foregående års udledning i overensstemmelse med kvoteordningen; bestemmelsen nævner intet første år. Forordning (EU) 2026/667 udskyder ETS2 et år, så den første returnering sker senest 31. maj 2029.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Loven har virkning for brændstofoperatører fra den 1. juli 2024, jf. dog stk. 2. Stk. 2. § 4 har virkning for brændstofoperatører fra den 1. januar 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+     "citat": "Brændstofoperatører skal i overensstemmelse med kvoteordningen hvert år senest den 31. maj i EU-registeret, jf. § 12, returnere et antal kvoter svarende til deres verificerede udledning i det foregående kalenderår."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/667/oj",
+     "citat": "the operation of emissions trading for those sectors should be postponed by one year and the rules set out in Article 30k(2), points (a) to (e), of Directive 2003/87/EC should apply."
+    },
+    {
+     "url": "https://climate.ec.europa.eu/document/download/55aa1fb6-55a5-4ba7-b375-77ab6423980c_en?filename=com_2026_596_en.pdf",
+     "citat": "The first surrendering will take place by 31 May 2029."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-forbrugerklagenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Forbrugerklageloven (LOV nr. 524/2015). § 21, stk. 1: nævnet træffer afgørelse i klager, som indbringes for nævnet. § 19, stk. 2: er der ikke fundet en mindelig løsning ved mediationen, skal klagen indbringes senest 4 uger efter meddelelsen om, at sagen er afsluttet. § 24: sekretariatet er Nævnenes Hus; lovens oprindelige tekst nævnte Konkurrence- og Forbrugerstyrelsen, men LOV nr. 640/2024 § 6 har pr. 1/7/2024 ændret det til Nævnenes Hus overalt i loven (jf. BEK nr. 65/2019 § 6). § 25: nævnet består af formand, næstformand og repræsentanter for forbruger- og erhvervsinteresser; medlemmerne udnævnes af erhvervsministeren. Fra 1/1/2027 udnævnes repræsentanterne efter BEK nr. 1103/2026 § 5 af direktøren for Nævnenes Hus.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Forbrugerklagenævnet træffer afgørelse i klager, som indbringes for nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Er der ikke fundet en mindelig løsning ved mediationen i Konkurrence- og Forbrugerstyrelsen, og ønsker forbrugeren at indbringe sagen for Forbrugerklagenævnet, skal dette ske, senest 4 uger efter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Konkurrence- og Forbrugerstyrelsen er sekretariat for Forbrugerklagenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/640",
+     "citat": "§ 6 I forbrugerklageloven, lov nr. 524 af 29. april 2015, foretages følgende ændringer: 1. Overalt i loven ændres »Erhvervs- og Vækstministeriet« til: »Erhvervsministeriet,«, »erhvervs- og vækstministeren« ændres til: »erhvervsministeren«, og »Konkurrence- og Forbrugerstyrelsen« ændres til: »Nævnenes Hus«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/640",
+     "citat": "§ 7 Stk. 1. Loven træder i kraft den 1. juli 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/65",
+     "citat": "Nævnenes Hus varetager Forbrugerklagenævnets sekretariatsopgaver, jf. § 24 i forbrugerklageloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Forbrugerklagenævnet består af 1 formand og mindst 1 næstformand og repræsentanter for forbrugerinteresser og erhvervsinteresser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Nævnets medlemmer udnævnes af erhvervs- og vækstministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udnævne Forbrugerklagenævnets repræsentanter for forbruger- og erhvervsinteresser, som efter § 25, stk. 2, i forbrugerklageloven er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-for-udbud",
+   "felt": "hjemmel",
+   "tekst": "Lov om Klagenævnet for Udbud, LBK nr. 448/2025, som konsoliderer LBK nr. 593/2016 med ændringerne ved § 2 i LOV nr. 884/2022 og § 2 i LOV nr. 736/2023. § 1, stk. 2: loven anvendes ved håndhævelsen af bl.a. udbudsloven og EU-udbudsreglerne; § 1, stk. 3: også når anden lov giver klageadgang til nævnet. LOV nr. 1290/2026 § 2 ændrer loven: § 2, nr. 6, træder i kraft 1/1/2027 og § 2, nr. 1-5 og 7, 1/7/2027. Fra 1/1/2027 udpeger direktøren for Nævnenes Hus de sagkyndige medlemmer (BEK nr. 1103/2026 § 6, jf. lovens § 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Herved bekendtgøres lov om Klagenævnet for Udbud, jf. lovbekendtgørelse nr. 593 af 2. juni 2016, med de ændringer, der følger af § 2 i lov nr. 884 af 21. juni 2022 og § 2 i lov nr. 736 af 13. juni 2023."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Loven finder endvidere anvendelse ved håndhævelsen af 1) udbudsloven og regler udstedt i medfør af denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Loven finder endvidere anvendelse, når der i lov eller i henhold til lov er fastsat bestemmelser om klageadgang i Klagenævnet for Udbud."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 2 I lov om Klagenævnet for Udbud, jf. lovbekendtgørelse nr. 448 af 8. maj 2025, foretages følgende ændringer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "Stk. 2. § 1, nr. 12, og § 2, nr. 6, træder i kraft den 1. januar 2027. Stk. 3. § 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udpege sagkyndige medlemmer af Klagenævnet for Udbud, som efter § 9, stk. 2, 1. pkt., i lov om Klagenævnet for Udbud, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "naevn-konkurrenceankenaevnet",
+   "felt": "hjemmel",
+   "tekst": "Konkurrencelovens § 19 (LBK nr. 1150/2024): afgørelser efter de opregnede bestemmelser kan påklages til Konkurrenceankenævnet. BEK nr. 496/2021 § 1: nævnet behandler klager over afgørelser fra Konkurrencerådet og Konkurrence- og Forbrugerstyrelsen efter konkurrenceloven og kan i øvrigt behandle klager, hvor lov giver klageadgang, bl.a. vandsektorlovens § 26, stk. 2 (LBK nr. 265/2025) om Vandsektortilsynets afgørelser. § 2: en formand, der skal være højesteretsdommer, og fire andre medlemmer, udpeget af erhvervsministeren. § 4: sekretariatet ligger i Nævnenes Hus. Fra 1/1/2027 udpeger direktøren for Nævnenes Hus formand og medlemmer (BEK nr. 1103/2026 § 7 og BEK nr. 1115/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1150",
+     "citat": "§ 12 h, stk. 4, § 13, stk. 4, §15 f, stk. 4, § 16 og § 16 a, stk. 3 og 4, kan påklages til Konkurrenceankenævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/496",
+     "citat": "Konkurrenceankenævnet behandler klager over afgørelser, der er truffet af Konkurrencerådet og Konkurrence- og Forbrugerstyrelsen, i det omfang det er fastsat i konkurrenceloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/496",
+     "citat": "Konkurrenceankenævnet kan i øvrigt behandle klager over afgørelser, hvor der ved lov eller i henhold til lov er fastsat bestemmelser om klageadgang til nævnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/265",
+     "citat": "Vandsektortilsynets afgørelser efter denne lov eller efter regler fastsat i medfør heraf, kan påklages til Konkurrenceankenævnet efter bestemmelserne i dette kapitel."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/496",
+     "citat": "Konkurrenceankenævnet består af en formand, der skal være højesteretsdommer, og fire andre medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/496",
+     "citat": "Formanden og medlemmerne udpeges af erhvervsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/496",
+     "citat": "Ankenævnets sekretariatsopgaver varetages af Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udnævne medlemmer af Konkurrenceankenævnet, som efter § 21, stk. 2, 1. pkt. i konkurrenceloven, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "I § 2, stk. 2, 1. pkt., ændres » erhvervsministeren.« til: » direktøren for Nævnenes Hus.«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "plan-affaldsplan",
+   "felt": "hjemmel",
+   "tekst": "Miljøbeskyttelseslovens § 47 (LBK nr. 842/2026): kommunalbestyrelsen udarbejder en plan for håndteringen af affald i kommunen, og klima-, energi- og forsyningsministeren fastsætter regler om indholdet. Affaldsbekendtgørelsen BEK nr. 810/2026 (i kraft 8/11/2026; ophæver BEK nr. 1749/2024), § 13: planen er 12-årig og revideres mindst hvert 6. år (stk. 1); den udarbejdes med udgangspunkt i og må ikke stride mod den nationale affaldshåndteringsplan (stk. 4); den indsendes til Energistyrelsen senest et år efter den nationale plans ikrafttræden (stk. 5), og en revideret plan indsendes også til Energistyrelsen (stk. 6).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Kommunalbestyrelsen udarbejder en plan for håndteringen af affald i kommunen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Klima-, energi- og forsyningsministeren fastsætter regler for indholdet af de kommunale affaldsplaner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Bekendtgørelsen træder i kraft den 8. november 2026. Stk. 2. Bekendtgørelse nr. 1749 af 30. december 2024 om affald ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Kommunalbestyrelsen udarbejder og vedtager en 12-årig kommunal plan for håndtering af affald. Planen skal revideres mindst hvert 6. år."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Den kommunale affaldshåndteringsplan skal udarbejdes med udgangspunkt i den nationale affaldshåndteringsplan, jf. § 46 c i lov om miljøbeskyttelse, og må ikke stride mod denne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Kommunale affaldshåndteringsplaner skal indsendes til Energistyrelsen senest et år efter ikrafttrædelsen af den nationale affaldshåndteringsplan."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Reviderer kommunalbestyrelsen efterfølgende den kommunale affaldshåndteringsplan skal den reviderede plan indsendes til Energistyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "plan-risikostyringsplaner",
+   "felt": "hjemmel",
+   "tekst": "To retsgrundlag. (1) Oversvømmelse fra havet, fjorde og søterritoriet: BEK nr. 894/2016, udstedt i medfør af kystbeskyttelseslovens § 1, stk. 2, og § 18, stk. 3, jf. LBK nr. 15/2016. EU-hjemlen står i den gældende kystbeskyttelseslov, LBK nr. 245/2025, § 1, stk. 2. § 6: kommunalbestyrelsen udarbejder en risikostyringsplan efter bilag 2 for områder udpeget efter § 3 og sender den vedtagne plan til Kystdirektoratet (§ 9, stk. 4). Bekendtgørelsens § 11 nævner fortsat Natur- og Miljøklagenævnet som klageinstans. (2) Oversvømmelse fra vandløb og søer: oversvømmelsesloven, LBK nr. 72/2024. § 6: kommunalbestyrelsen udarbejder en risikostyringsplan efter lovens bilag 2 for hvert udpeget risikoområde; § 7, stk. 3: forslag til revurderinger offentliggøres hvert sjette år.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "I medfør af § 1, stk. 2, og § 18, stk. 3, i lov om kystbeskyttelse, jf. lovbekendtgørelse nr. 15 af 8. januar 2016 fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+     "citat": "Miljøministeren fastsætter regler eller træffer bestemmelser med henblik på at gennemføre eller anvende internationale konventioner og EU-regler om forhold, der er omfattet af denne lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med bekendtgørelsens bilag 2 for områder udpeget efter § 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "Kommunalbestyrelsen sender den vedtagne risikostyringsplan til Kystdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+     "citat": "kan påklages til Natur- og Miljøklagenævnet som sammensat efter § 5, stk. 1, nr. 2, i lov om Natur- og Miljøklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen udarbejder en risikostyringsplan i overensstemmelse med lovens bilag 2 for hvert af de udpegede risikoområder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/72",
+     "citat": "Kommunalbestyrelsen offentliggør ved annoncering forslag til revurderinger af risikostyringsplaner hvert sjette år."
+    }
+   ]
+  },
+  {
+   "id": "bek-ressortoverfoersel-bolig-2026",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/514",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+    }
+   ]
+  },
+  {
+   "id": "bek-ressortoverfoersel-bolig-2026",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/514",
+   "lovtidende": "BEK nr. 514 af 08/06/2026",
+   "andet": "Bekendtgør kgl. resolution af 3. juni 2026 og af 5. juni 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "er der ved kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Set, men ikke rettet: bek-jordflytning.hjemmel nævner stadig miljøbeskyttelsesloven (BEK 1040/2026 nævner kun jordforureningsloven), og kanterne lov-miljoebeskyttelsesloven|hjemmel_for og min-miljoe|udsteder til bek-jordflytning beskriver BEK 1452/2015. BEK 1117/2026 og 1115/2026 (30/11/2026) ændrer BEK 65/2019 og 496/2021 pr. 1/1/2027. bek-ressortoverfoersel-bolig-2026.note siger, at primærteksten ikke er set; den er nu læst."
+}

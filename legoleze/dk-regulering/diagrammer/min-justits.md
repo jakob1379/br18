@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 120 · kanter: 184
+Noder: 122 · kanter: 186
 
 ```mermaid
 flowchart LR
@@ -28,6 +28,7 @@ flowchart LR
     tilsyn_datatilsynet["Datatilsynet"]:::instans
     sty_politiklagemyndigheden["Den Uafhængige Politiklagemyndighed (Politiklagemyndigheden)"]:::instans
     raad_det_dyreetiske_raad["Det Dyreetiske Råd"]:::instans
+    raad_det_veterinaere_sundhedsraad["Det Veterinære Sundhedsråd"]:::instans
     raad_dommerudnaevnelsesraadet["Dommerudnævnelsesrådet"]:::instans
     sty_domstolsstyrelsen["Domstolsstyrelsen"]:::instans
     sty_familieretshuset["Familieretshuset"]:::instans
@@ -107,6 +108,7 @@ flowchart LR
     lov_huseftersyn_autorisation["Lov om autorisation af virksomheder på huseftersynsområdet (LOV nr. 1273 af 15/12/2026)"]:::retsakt
     lov_ungdomskriminalitetsloven["Lov om bekæmpelse af ungdomskriminalitet"]:::retsakt
     lov_dyrevelfaerdsloven["Lov om dyrevelfærd (dyrevelfærdsloven)"]:::retsakt
+    lov_dyrlaegeloven["Lov om dyrlæger"]:::retsakt
     lov_offererstatningsloven["Lov om erstatning fra staten til ofre for forbrydelser (offererstatningsloven)"]:::retsakt
     lov_forbrugeraftaleloven["Lov om forbrugeraftaler (forbrugeraftaleloven)"]:::retsakt
     lov_forbrugerbeskyttelse_fast_ejendom["Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov)"]:::retsakt
@@ -193,6 +195,7 @@ flowchart LR
     sty_rigsadvokaten -->|udsteder| cirk_rigsadvokatmeddelelsen_arbejdsmiljoe
     kilde_danish_law_mcp -->|henviser_til| kilde_retsinformation
     min_justits -->|ressortansvar| lov_dyrevelfaerdsloven
+    lov_dyrlaegeloven -->|hjemmel_for| raad_det_veterinaere_sundhedsraad
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
     min_justits -->|ressortansvar| tilsyn_datatilsynet
     min_justits -->|ressortansvar| raad_dataraadet
@@ -313,6 +316,7 @@ flowchart LR
     lov_vaabenloven -->|hjemmel_for| bek_risiko
     lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
     bek_vagtvirksomhed -->|implementerer_EU| eu_dir_2005_36
+    min_justits -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36

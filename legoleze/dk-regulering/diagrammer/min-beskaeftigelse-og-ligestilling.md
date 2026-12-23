@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 120 · kanter: 217
+Noder: 120 · kanter: 218
 
 ```mermaid
 flowchart LR
@@ -86,7 +86,7 @@ flowchart LR
     bek_autorisation_raadgivningsvirksomheder["Bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet"]:::retsakt
     bek_asbestautorisation["Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"]:::retsakt
     bek_vibrationer["Bekendtgørelse om beskyttelse mod udsættelse for vibrationer i forbindelse med arbejdet (ændret ved BEK nr 1882 af 19/12/2023)"]:::retsakt
-    bek_biologiske_agenser["Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr 1652 af 19/11/2020 med senere ændringer 2023 og 2024)"]:::retsakt
+    bek_biologiske_agenser["Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr. 1270 af 20/11/2024)"]:::retsakt
     bek_bygge_og_anlaeg["Bekendtgørelse om bygge- og anlægsarbejde"]:::retsakt
     bek_bygherrens_pligter["Bekendtgørelse om bygherrens pligter"]:::retsakt
     bek_elektromagnetiske_felter["Bekendtgørelse om eksponering for elektromagnetiske felter i forbindelse med arbejdet (BEK nr 472 af 25/05/2016, ændret ved BEK nr 1883 af 19/12/2023)"]:::retsakt
@@ -98,7 +98,7 @@ flowchart LR
     bek_hvileperiode["Bekendtgørelse om hvileperiode og fridøgn m.v."]:::retsakt
     bek_tekniske_hjaelpemidler_indretning["Bekendtgørelse om indretning af tekniske hjælpemidler"]:::retsakt
     bek_elevatorer["Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"]:::retsakt
-    bek_eksisterende_elevatorer["Bekendtgørelse om indretningskrav til eksisterende (ikke CE-mærkede) elevatorer (BEK nr 459 af 2016, ændret ved BEK nr 1448 af 2021)"]:::retsakt
+    bek_eksisterende_elevatorer["Bekendtgørelse om indretningskrav til eksisterende (ikke CE-mærkede) elevatorer (BEK nr. 1448 af 16/06/2021, ændret ved BEK nr. 1872 af 19/12/2023)"]:::retsakt
     bek_eksplosionsfarlige_omraader["Bekendtgørelse om klassifikation af eksplosionsfarlige områder (BEK nr. 590 af 26/06/2003)"]:::retsakt
     bek_kontrol_risiko_stoerre_uheld["Bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer"]:::retsakt
     bek_offentliggoerelse_arbejdsmiljoe["Bekendtgørelse om offentliggørelse af oplysninger om virksomheders arbejdsmiljø"]:::retsakt
@@ -348,6 +348,7 @@ flowchart LR
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_asbestautorisation
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrolinstanser_kls
     min_beskaeftigelse_og_ligestilling -.->|udsteder| bek_skiftende_arbejdssteder
+    bek_kemiske_agenser -->|henviser_til| bek_graensevaerdier_kemiske_agenser
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -->|hjemmel_for| sty_politikredsene

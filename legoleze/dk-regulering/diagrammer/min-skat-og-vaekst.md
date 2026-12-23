@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 59 · kanter: 122
+Noder: 59 · kanter: 121
 
 ```mermaid
 flowchart LR
@@ -77,7 +77,6 @@ flowchart LR
     lov_bbr_loven -->|hjemmel_for| kommune_alle
     min_skat_og_vaekst -->|ressortansvar| lov_bbr_loven
     min_skat_og_vaekst -->|ressortansvar| sty_vurderingsstyrelsen
-    sty_vurderingsstyrelsen -->|tilsyn| kommune_alle
     min_skat_og_vaekst -->|ressortansvar| sty_skatteforvaltningen
     min_skat_og_vaekst -->|ressortansvar| sty_skattestyrelsen
     min_skat_og_vaekst -->|ressortansvar| sty_toldstyrelsen

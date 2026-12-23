@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 135 · kanter: 271
+Noder: 134 · kanter: 264
 
 ```mermaid
 flowchart LR
@@ -100,7 +100,6 @@ flowchart LR
     bek_vandindvinding["Bekendtgørelse om vandindvinding og vandforsyning (BEK nr. 867 af 20/06/2025)"]:::retsakt
     bek_drikkevand["Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg (drikkevandsbekendtgørelsen)"]:::retsakt
     bek_oversvoemmelsesrisiko["Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet (BEK nr. 894 af 21/06/2016)"]:::retsakt
-    bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     lov_fyrvaerkeriloven["Fyrværkeriloven (lov om fyrværkeri og andre pyrotekniske artikler)"]:::retsakt
@@ -235,7 +234,6 @@ flowchart LR
     bek_spildevand -->|implementerer_EU| eu_dir_1991_271
     bek_stoejkortlaegning -->|implementerer_EU| eu_dir_2002_49
     lov_havstrategiloven -->|implementerer_EU| eu_dir_2008_56
-    lov_jagtloven -->|implementerer_EU| eu_dir_2009_147
     lov_kemikalieloven -->|implementerer_EU| eu_reg_2006_1907
     lov_kemikalieloven -.->|implementerer_EU| eu_reg_2008_1272
     lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_1991_271
@@ -317,8 +315,6 @@ flowchart LR
     lov_havmiljoeloven -->|implementerer_EU| eu_dir_2004_35
     lov_havmiljoeloven -->|implementerer_EU| eu_dir_2009_31
     lov_havmiljoeloven -->|implementerer_EU| eu_dir_2013_30
-    lov_jagtloven -->|implementerer_EU| eu_dir_1992_43
-    lov_jagtloven -->|implementerer_EU| eu_dir_2004_35
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_1992_43
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2004_35
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2011_92
@@ -337,7 +333,6 @@ flowchart LR
     bek_godkendelse -->|implementerer_EU| eu_dir_2009_31
     bek_godkendelse -->|implementerer_EU| eu_dir_2011_92
     bek_godkendelse -->|implementerer_EU| eu_dir_2012_18
-    lov_jagtloven -->|hjemmel_for| bek_habitat
     lov_havmiljoeloven -->|hjemmel_for| bek_habitat
     lov_vandforsyningsloven -->|hjemmel_for| bek_habitat
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_habitat
@@ -390,9 +385,7 @@ flowchart LR
     lov_havmiljoeloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_havstrategiloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_husdyrbrugloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
-    lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
     lov_jagtloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
-    lov_jagtloven -->|hjemmel_for| bek_delegation_naturstyrelsen
     lov_jordforureningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_kemikalieloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_kystbeskyttelsesloven -->|hjemmel_for| bek_delegation_naturstyrelsen
@@ -417,7 +410,6 @@ flowchart LR
     bek_affaldsaktoer -->|implementerer_EU| eu_dir_2008_98
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
-    bek_vaaben_og_ammunition -->|hjemmel_for| sty_politikredsene
     bek_habitat -->|hjemmel_for| vejl_habitatvejledning
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
 ```
