@@ -1,0 +1,182 @@
+[
+ {
+  "hvor": "kilde-dkbb-afgoerelser.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser kun ét sagsnummer (26/01378); hverken et andet eksempel eller en beskrivelse viser, at ÅÅ/NNNNN er nævnets faste nummerformat.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "Mandagsmailen til abonnenter er vist, men frekvensordet \"løbende\" om selve publiceringen står hverken i citat eller kontekst; de viser kun underretningens frekvens.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "bek-pvs-vederlag.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pvs-vederlag.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pvs-vederlag.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pvs-haandhaevelse.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-patenter-og-scc.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-patenter-og-scc.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-patenter-og-scc.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-revisorloven-aendring-2016.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-revisorloven-aendring-2016.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-revisorloven-aendring-2016.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-pvs-vederlag",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-vederlag",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-designloven|hjemmel_for|bek-pvs-vederlag",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-varemaerkeloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-designloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-pvs-haandhaevelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-patenter-og-scc",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-revisorloven-aendring-2016|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-dkbb-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant naevn-bygningssagkyndige|udsteder|kilde-dkbb-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-ejendomsformidling|hjemmel_for|naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-apv-afgoerelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse kilde-rn-kendelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse kilde-dnfe-kendelser.opdatering",
+  "dom": "delvist",
+  "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres.",
+  "dom_dommer": "delvist"
+ }
+]

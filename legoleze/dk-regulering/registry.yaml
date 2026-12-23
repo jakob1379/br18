@@ -739,6 +739,21 @@ meta:
     783 til 619 sandsynlig og fra 732 til 432 ukendt. Filerne er raw/populate/2026-12-23-bloede-*; det, der stadig er åbent, står i 2026-12-23-bloede-rest.json,
     vilkårene i 2026-12-23-bloede-vilkaar.json og det, agenterne fandt forkert uden for deres felter, i 2026-12-23-bloede-run-noter.json (ikke
     kontrolleret).'
+  - 'Krav godkendt af én kontrollant, runde 13 (2026-12-23, JGA-598): rundernes fund før runde 7 blev dømt af én kontrollant hver. En strengere
+    kontrollant har nu læst de 1.583 krav igen, som disse runder godkendte, og som stadig har sidens tekst gemt (raw/populate/*.review.json);
+    ingen side er hentet. Den sænkede 342 til delvist; en tredje læser gennemgik de 342 og gav 82 af dem tilbage, så 260 er sænket af begge. Intet
+    krav er vist at være forkert: belægget viser kun mindre, end påstanden siger (fx et ministeriefelt på et dokument fra før regeringsdannelsen,
+    en paragraf, der forudsætter en opgave uden at give den, eller et nummer, der ikke står i citatet). Hvert af de 260 krav er sammenholdt med
+    det, registry''et har i dag. 190 bar alene et element, der stod som verificeret, og de 189 elementer (101 kanter, heraf 61 ressortansvar og
+    18 hjemmel_for, og 88 felter og navne på noder) er nu sandsynlig; værdi, kilder og tekst er uændret. På 27 dokumenttyper-felter var den eneste
+    indvending, at intet citat siger, om typen er bindende eller vejledende; der er bindende sat til ukendt på 31 typer, og feltets sikkerhed
+    er uændret. 24 ressortansvar-kanter er læst af Retsinformations ministeriefelt af populate.py og ikke af kontrollanten, 13 krav er erstattet
+    af en senere runde, 2 elementer var allerede sandsynlig, og 4 kanter findes ikke længere. Tallet for verificeret er derfor faldet: kanter
+    2.315 → 2.214 (sandsynlig 203 → 304, ukendt 1) og nodernes mærker (de syv påstandsfelter og baseline) 6.586 → 6.499 (sandsynlig 619 → 706,
+    ukendt 432). Faldet kommer af den anden læsning, ikke af fejl i kilderne. 11 huller, som runde 6 lukkede på et nu sænket krav, er ikke genåbnet;
+    de står med de 189 elementer i raw/populate/2026-12-23-audit-arbejdsliste.json. Journalen over de 260 krav er raw/populate/2026-12-23-audit-saenket.json.
+    Tallene er efter de blinde reviews, der sænkede to felter mere (det ene, org-seniorpensionsenheden.dokumenttyper, har også fået bindende sat
+    til ukendt på sin ene type); det, de fandt uden for runden, står i arbejdslisten under efter-review.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -4855,7 +4870,7 @@ nodes:
       nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser (BEK nr. 1453 af 01/12/2025).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/1453
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -7136,7 +7151,7 @@ nodes:
       til en underordnet myndighed (BEK nr. 1439 af 08/12/2026).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1439
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse (delegationsbekendtgørelse)
@@ -7149,7 +7164,7 @@ nodes:
     vaerdi: https://www.retsinformation.dk/eli/lta/2026/1439
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1439
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     identifikator: ELI (fuldt implementeret 2016)
     formater:
@@ -7959,7 +7974,7 @@ nodes:
       og rørledninger til gas (gassikkerhedsloven), jf. LBK nr. 257 af 9/2/2026, som indledningen er affattet ved BEK 485/2026.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/485
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -13710,7 +13725,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/190
     - https://www.retsinformation.dk/eli/lta/2026/493
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -54411,7 +54426,7 @@ nodes:
     andet: Afløser VEJ nr. 9032 af 05/01/2026. api/pdf/255457 er PDF-manifestationen af dette dokument.
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9336
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres,
       offentliggøres, ændres og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen støtter
@@ -55909,7 +55924,7 @@ nodes:
     vaerdi: https://www.retsinformation.dk/api/pdf/212358
     kilder:
     - https://www.retsinformation.dk/api/pdf/212358
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -59473,7 +59488,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/921
     - https://www.stpk.dk/viden/publikationer/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.stpk.dk/om-os/naevn/ankenaevnet-for-patienterstatningen/
     kilder:
@@ -61899,7 +61914,7 @@ nodes:
       siden viser titel, type og dato (dd-mm-åååå). Intet fast nummer er set.
     kilder:
     - https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -65234,7 +65249,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse (dagpenge, efterløn, medlemskab, rådighed)
-      bindende: bindende
+      bindende: ukendt
       note: Kan påklages til STAR's direktør (CKA) og herefter til Ankestyrelsens Beskæftigelsesudvalg.
     kilder:
     - https://www.star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf
@@ -65284,11 +65299,11 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse om seniorpension
-      bindende: bindende
+      bindende: ukendt
       note: Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/680
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension
     kilder:
@@ -66558,10 +66573,10 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse om arbejdsskade
-      bindende: bindende
+      bindende: ukendt
       note: Kan indbringes for Ankestyrelsen (arbejdsskadesikringsloven § 44).
     - type: vejledning og praksisbeskrivelse
-      bindende: vejledende
+      bindende: ukendt
       note: Offentliggøres på aes.dk/love-og-praksis.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/667
@@ -66676,7 +66691,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse om medlemskab, bidrag og pension
-      bindende: bindende
+      bindende: ukendt
       note: Kan indbringes for ankenævn inden 4 uger (ATP-loven § 28).
     - type: afgørelse om finansieringsbidragspligt og finansieringsbidrag
       bindende: ukendt
@@ -66848,7 +66863,7 @@ nodes:
     - type: bekendtgørelse
       bindende: bindende
     - type: vejledning
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://star.dk/om-styrelsen/love-og-regler
     sikkerhed: verificeret
@@ -66863,7 +66878,7 @@ nodes:
     note: Selve siden er kun en henvisning; teksterne ligger på Retsinformation (ELI/API dér).
     kilder:
     - https://star.dk/om-styrelsen/love-og-regler
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     kilder:
     - https://star.dk/om-styrelsen/love-og-regler
@@ -66900,9 +66915,9 @@ nodes:
   dokumenttyper:
     liste:
     - type: vejledning
-      bindende: vejledende
+      bindende: ukendt
     - type: praksisbeskrivelse
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://aes.dk/love-og-praksis
     sikkerhed: verificeret
@@ -66917,7 +66932,7 @@ nodes:
     note: Webside uden API; undersider pr. emne (fx Lov om arbejdsskader 2024, Erhvervssygdomsfortegnelsen).
     kilder:
     - https://aes.dk/love-og-praksis
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     kilder:
     - https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser
@@ -67046,7 +67061,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/1091
     - https://www.retsinformation.dk/eli/lta/2023/855
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: afgørelse
@@ -67119,7 +67134,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/1091
     - https://www.retsinformation.dk/eli/lta/2021/2424
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: afgørelse
@@ -67127,7 +67142,7 @@ nodes:
       note: kan ikke påklages til anden administrativ myndighed; søgsmål inden 8 uger
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/2424
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.jernbanenaevnet.dk/
     kilder:
@@ -67332,7 +67347,7 @@ nodes:
       BEK, accession B-nummer (BL 8-15: B20231012005).'
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2023/10120
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -67482,7 +67497,7 @@ nodes:
     tekst: Vejlovens § 131 samt bestemmelser i jernbane-, luftfarts-, færdsels-, trafikselskabs-, post-, havne- og metrolovene (delegation).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/169
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -67769,7 +67784,7 @@ nodes:
     tekst: Færdselslovens § 134 a, stk. 1, 2 og 4 samt tilsvarende bemyndigelser i bus-, gods-, taxi- og trafikselskabsloven.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/787
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -68767,7 +68782,7 @@ nodes:
     kilder:
     - https://naevneneshus.dk/start-din-klage/miljoe-og-foedevareklagenaevnet/
     - https://www.findsmiley.dk/in-english
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://foedevarestyrelsen.dk/
     kilder:
@@ -69524,7 +69539,7 @@ nodes:
     andet: 'Forretningsorden: BEK nr. 1711 af 15/12/2015 (udstedt efter dyrlægeloven § 28, stk. 3 og 4 og § 29, stk. 1).'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/1711
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -69559,7 +69574,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: udtalelse
-      bindende: vejledende
+      bindende: ukendt
       note: udtalelser og høringssvar
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/1260
@@ -69810,7 +69825,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: endelig administrativt; kan indbringes for domstolene inden 4 uger
     kilder:
     - https://www.retsinformation.dk/eli/lta/2022/221
@@ -69913,7 +69928,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: undersøgelsesrapport
-      bindende: vejledende
+      bindende: ukendt
       note: sikkerhedsundersøgelse; tager ikke stilling til skyld eller erstatning
     kilder:
     - https://www.retsinformation.dk/eli/lta/2011/457
@@ -69973,7 +69988,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: undersøgelsesrapport
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://dmaib.dk/
     sikkerhed: verificeret
@@ -69988,24 +70003,24 @@ nodes:
     note: Rapportarkiv pr. år, 2010-2025, med nyhedsbrev.
     kilder:
     - https://dmaib.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     kilder:
     - https://dmaib.dk/media/8255/sisse-forlis-den-18-april-2013.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
     andet: Ældre rapporter bærer et sagsnummer på forsiden, fx 2013006644 for SISSE (2013). Nyere rapporters nummerering er ikke belagt.
   licens:
     tekst: Rapporterne må gengives i alle formater og medier, hvis de gengives korrekt og ikke i en misvisende sammenhæng; rapportens titel og
       ophav skal angives.
     kilder:
     - https://dmaib.dk/media/7918/sagafjord-grundstoedning-5-september-2020.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   opdatering:
     frekvens: løbende
     versionshistorik: rapportarkiv pr. år fra 2010
     kilder:
     - https://dmaib.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 3
@@ -70064,7 +70079,7 @@ nodes:
     versionshistorik: nyeste regler øverst
     kilder:
     - https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 3
@@ -70104,7 +70119,7 @@ nodes:
     note: Hver serie er en selvstændig bekendtgørelse på Retsinformation.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2009/1246
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     andet: 'Serien er bogstavbetegnet: Meddelelser fra Søfartsstyrelsen A (arbejdsmiljø i skibe), B (skibes bygning og udstyr), E (fiskeskibes
       bygning og udstyr) og F (mindre erhvervsfartøjers bygning og udstyr), udstedt som bekendtgørelser.'
@@ -70655,7 +70670,7 @@ nodes:
     tekst: 'Lov om sikkerhed til søs § 26, stk. 3: erhvervsministeren fastsætter rådets forretningsorden'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2022/221
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -72243,7 +72258,7 @@ nodes:
     andet: Hver afgørelse har en datostemplet sti (/afgoerelser/afgoerelser/ÅÅÅÅ/måned/titel) og et journalnummer.
     kilder:
     - https://www.datatilsynet.dk/afgoerelser/afgoerelser/2021/maj/ukrypteret-mail-med-personoplysninger-sendt-fra-justitsministeriet
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -72284,7 +72299,7 @@ nodes:
       bindende: vejledende
     kilder:
     - https://www.datatilsynet.dk/regler-og-vejledning
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.datatilsynet.dk/regler-og-vejledning
     kilder:
@@ -72305,7 +72320,7 @@ nodes:
     andet: Oversatte EDPB-retningslinjer kaldes "Vejledning NN/ÅÅÅÅ"; egne vejledninger har kun titel.
     kilder:
     - https://www.datatilsynet.dk/regler-og-vejledning
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Kolofonen i vejledningerne om cloud (2022) og cookies (2025): "Eftertryk med kildeangivelse er tilladt".'
     kilder:
@@ -72342,7 +72357,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: endelig afgørelse fra national tilsynsmyndighed (art. 60)
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.edpb.europa.eu/our-work-tools/consistency-findings/register-for-article-60-final-decisions_en
     sikkerhed: verificeret
@@ -72363,7 +72378,7 @@ nodes:
     andet: EDPBI:<land>:OSS:D:<år>:<nr>, fx EDPBI:EE:OSS:D:2026:4265.
     kilder:
     - https://www.edpb.europa.eu/our-work-tools/consistency-findings/register-for-article-60-final-decisions_en
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Genbrug af oplysninger på EDPB's websted er tilladt til kommercielle og ikke-kommercielle formål, når kilden angives, og dokumenternes
       oprindelige betydning ikke fordrejes.
@@ -72405,12 +72420,12 @@ nodes:
       bindende: vejledende
     kilder:
     - https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en
     kilder:
     - https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -72427,7 +72442,7 @@ nodes:
     andet: Guidelines NN/ÅÅÅÅ, fx Guidelines 04/2026.
     kilder:
     - https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: Genbrug af oplysninger på EDPB's websted er tilladt til kommercielle og ikke-kommercielle formål, når kilden angives, og dokumenternes
       oprindelige betydning ikke fordrejes.
@@ -72763,10 +72778,10 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse om offererstatning og godtgørelse
-      bindende: bindende
+      bindende: ukendt
       note: endelig administrativt (§ 16)
     - type: resuméer af konkrete afgørelser
-      bindende: vejledende
+      bindende: ukendt
       note: offentliggøres løbende fra 2026
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/1400
@@ -73812,7 +73827,7 @@ nodes:
     vaerdi: https://vidensbasen.anklagemyndigheden.dk/
     kilder:
     - https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -73820,12 +73835,12 @@ nodes:
     note: Afsnittene udkommer som cirkulærer på Retsinformation og samles i Vidensbasen (kilde-vidensbasen).
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9478
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     andet: 'Hvert afsnit er et CIR1H-cirkulære på Retsinformation, fx CIR1H nr 9478 af 14/04/2026, ''Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste''.'
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9478
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -73857,9 +73872,9 @@ nodes:
   dokumenttyper:
     liste:
     - type: årsberetning (statistik og udvalgte sager)
-      bindende: vejledende
+      bindende: ukendt
     - type: årsrapport (regnskab og målopfyldelse)
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://politiklagemyndigheden.dk/aarsberetning-og-statistik/
     sikkerhed: verificeret
@@ -73874,7 +73889,7 @@ nodes:
     note: Udgivelsesside med link til hver årgang.
     kilder:
     - https://politiklagemyndigheden.dk/aarsberetning-og-statistik/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     andet: Pr. årgang (årsberetninger 2012-2025).
     kilder:
@@ -74748,7 +74763,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2026/705
     - https://arbejdsretten.dk/arbejdsretten/sagsbehandling
     - https://arbejdsretten.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://arbejdsretten.dk/faglige-voldgiftsretter
     kilder:
@@ -74803,7 +74818,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: kendelse
-      bindende: bindende
+      bindende: ukendt
       note: Motiveret kendelse; kan underkende opsigelsen eller tilkende godtgørelse.
     kilder:
     - https://arbejdsretten.dk/media/14644/hovedaftale-mellem-dansk-arbejdsgiverforening-og-landsorganisationen-i-danmark.pdf
@@ -74866,7 +74881,7 @@ nodes:
       note: Beskrivelse af forligsmandens fremgangsmåde; mæglingsforslag og meddelelser offentliggøres under 'Meddelelser' (ikke gennemgået).
     kilder:
     - https://forligsinstitutionen.dk/om-forligsinstitutionen
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://forligsinstitutionen.dk/
     kilder:
@@ -74922,7 +74937,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: Kan ikke indbringes for anden administrativ myndighed (§ 9, stk. 1); protokolleres og offentliggøres anonymiseret (§ 9, stk. 2). Kan
         tilkende godtgørelse og underkende afskedigelse (§ 2).
     kilder:
@@ -74995,7 +75010,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/381
     - https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/om-naevnet/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://naevneneshus.dk/start-din-klage/tvistighedsnaevnet/
     kilder:
@@ -75059,7 +75074,7 @@ nodes:
       bindende: ukendt
     kilder:
     - https://arbejdsretten.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://arbejdsretten.dk/afgoerelser
     kilder:
@@ -75092,7 +75107,7 @@ nodes:
     versionshistorik: Forsiden viser de seneste afgørelser med dato; hvor langt tilbage arkivet går er ikke fastslået.
     kilder:
     - https://arbejdsretten.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 5
@@ -75116,7 +75131,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: Anonymiserede afgørelser med begrundelse; kan ikke indbringes for anden administrativ myndighed.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1779
@@ -75140,7 +75155,7 @@ nodes:
     andet: Journalnummer ÅÅ-NNNNN (fx 26-71233) og KEN-nummer på Retsinformation (fx KEN nr. 9954 af 27/08/2026, ELI /eli/retsinfo/2026/9954).
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9954
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -75150,7 +75165,7 @@ nodes:
     versionshistorik: årsfilter fra 2026 og tilbage
     kilder:
     - https://www.ast.dk/naevn/ligebehandlingsnaevnet/afgoerelser-fra-ligebehandlingsnaevnet
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 5
@@ -75173,7 +75188,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: kendelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://tvist.naevneneshus.dk/media/documents/36.2024_Kendelse.pdf
     sikkerhed: verificeret
@@ -75230,7 +75245,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2024/1420
     - https://www.retsinformation.dk/eli/lta/2025/1184
     - https://www.retsinformation.dk/eli/lta/2026/463
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: retningslinjer
@@ -75253,7 +75268,7 @@ nodes:
     - https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger
     - https://www.retsinformation.dk/eli/lta/2024/1420
     - https://forbrugerombudsmanden.dk/find-sager
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://forbrugerombudsmanden.dk/
     kilder:
@@ -75329,7 +75344,7 @@ nodes:
       note: bindende og kan tvangsfuldbyrdes ved fogedretten, medmindre den erhvervsdrivende inden 30 dage efter forkyndelsen skriftligt frabeder
         sig at være bundet (§§ 32-34); parterne kan derefter indbringe sagen for domstolene (§ 35)
     - type: firmatjek (liste over virksomheder, der ikke efterlever afgørelser)
-      bindende: vejledende
+      bindende: ukendt
       note: BEK 65/2019 § 24
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/524
@@ -75402,7 +75417,7 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/524
     - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: afgørelse (ankenævnskendelse)
@@ -75477,7 +75492,7 @@ nodes:
     kilder:
     - https://www.ankeforsikring.dk/
     - https://www.retsinformation.dk/eli/lta/2015/524
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.ankeforsikring.dk/
     kilder:
@@ -76179,7 +76194,7 @@ nodes:
     tekst: Markedsføringslovens § 22, stk. 5 (nu § 25, stk. 5, i LBK 1420/2024).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2014/1249
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: bekendtgørelse
@@ -76300,7 +76315,7 @@ nodes:
     andet: Sagsnummer ÅÅ/NNNNN, fx 24/05524; sagens URL-slug begynder med nummeret uden skråstreg (2405524-...).
     kilder:
     - https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/miljoe-og-etik/2405524-virksomhed-kunne-ikke-dokumentere-miljoemaessige-udsagn-i-markedsfoeringen-af-blomsterbuketter
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -76310,7 +76325,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://forbrugerombudsmanden.dk/find-sager
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - Forbrugerombudsmandens sag(snummer)? \d{2}/\d{5}
   - sagsnummer \d{2}/\d{5}
@@ -76359,7 +76374,7 @@ nodes:
       udgivet 28. maj 2022'.
     kilder:
     - https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger/vejledninger-longreads/retningslinjer-for-prismarkedsfoering
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -76369,7 +76384,7 @@ nodes:
     versionshistorik: udgivelsesdato pr. udgivelse; ældre udgaver ikke undersøgt
     kilder:
     - https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - Forbrugerombudsmandens retningslinjer (for|om) [a-zæøå ]+
   - jf\. markedsføringslovens § 29
@@ -76433,7 +76448,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2019/65
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - Forbrugerklagenævnets afgørelse af \d{1,2}\. [a-zæøå]+ \d{4}
   - Forbrugerklagenævnet j\.nr\.
@@ -76462,7 +76477,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: oversigt over godkendte private tvistløsningsorganer og lovbestemte tvistløsningsorganer
-      bindende: vejledende
+      bindende: ukendt
     kilder:
     - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
     sikkerhed: verificeret
@@ -76482,7 +76497,7 @@ nodes:
     andet: 'Ingen nummerering; tre afsnit: 1. Mæglingsteamet for Forbrugerklager, 2. godkendt af erhvervsministeren, 3. lovbestemte tvistløsningsorganer.'
     kilder:
     - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -76591,7 +76606,7 @@ nodes:
       892/2009 med hjemmel i patentlovens § 7, stk. 2 og 4.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2019/90
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: kendelse
@@ -76654,7 +76669,7 @@ nodes:
       § 47, stk. 1.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2025/206
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: kendelse (advarsel, bøde, frakendelse, betinget frakendelse, forbud)
@@ -78065,7 +78080,7 @@ nodes:
     vaerdi: https://apv.naevneneshus.dk/
     kilder:
     - https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -78080,7 +78095,7 @@ nodes:
     andet: Kendelser nummereres AN ÅÅÅÅ NNNNN (fx AN 2023 00025); styrelsens sag har nummer VA ÅÅÅÅ NNNNN.
     kilder:
     - https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -78090,7 +78105,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://apv.naevneneshus.dk/api/sitesettings
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 4
@@ -78126,7 +78141,7 @@ nodes:
     vaerdi: https://rn.naevneneshus.dk/
     kilder:
     - https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - PDF
@@ -78139,7 +78154,7 @@ nodes:
     andet: Sagsnummer NNN/ÅÅÅÅ (fx 017/2019).
     kilder:
     - https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -78149,7 +78164,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://rn.naevneneshus.dk/api/sitesettings
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 4
@@ -78182,7 +78197,7 @@ nodes:
     vaerdi: https://dnfe.naevneneshus.dk/
     kilder:
     - https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -78198,7 +78213,7 @@ nodes:
     andet: Sagsnummer NNN efterfulgt af journalnummer (fx sag 489 – 19/03151).
     kilder:
     - https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -78208,7 +78223,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://dnfe.naevneneshus.dk/api/sitesettings
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   ingest:
     vaerdi: 3
@@ -78285,7 +78300,7 @@ nodes:
     tekst: Ingen selvstændig lovhjemmel fundet; STIL er en del af ministeriet og driver ministeriets it, data og sikkerhed.
     kilder:
     - https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: data og it-løsninger
@@ -78493,7 +78508,7 @@ nodes:
     efterfoelger: naevn-ankenaevn-oplaeringsvirksomheder
     kilder:
     - https://www.retsinformation.dk/eli/lta/2007/1517
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   hjemmel:
     tekst: 'Erhvervsuddannelseslovens § 47, stk. 1-2: virksomheders klager over afslag på godkendelse som lærested eller tilbagekaldelse (§ 46)
       behandles af ankenævnet; afgørelserne kan ikke indbringes for anden administrativ myndighed. Nævnet nedsættes af erhvervsministeren.'
@@ -79047,7 +79062,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: K-meddelelse
-      bindende: blandet
+      bindende: ukendt
       note: principielle afgørelser og vejledning
     kilder:
     - https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning
@@ -80478,7 +80493,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: Endelig administrativ afgørelse (BEK 383/2011 § 1). Kan indbringes for domstolene inden 8 uger (teleloven § 71 stk. 2).
     kilder:
     - https://www.retsinformation.dk/eli/lta/2011/383
@@ -81522,7 +81537,7 @@ nodes:
       note: skal offentliggøres på nævnets hjemmeside
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1630
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.xn--advokatnvnet-edb.dk/
     kilder:
@@ -81762,7 +81777,7 @@ nodes:
     tekst: Lov om retslægerådet (LOV nr. 60 af 25/03/1961), gældende; forretningsorden BEK 1068/2001 (senest ændret 2026).
     kilder:
     - https://www.retsinformation.dk/eli/lta/1961/60
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: lægefaglig udtalelse
@@ -82224,7 +82239,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/675
     sikkerhed: verificeret
@@ -82321,7 +82336,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2014/330
     sikkerhed: verificeret
@@ -82329,7 +82344,7 @@ nodes:
     vaerdi: https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift
     kilder:
     - https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ukendt
@@ -82370,7 +82385,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/675
     sikkerhed: verificeret
@@ -82378,7 +82393,7 @@ nodes:
     vaerdi: https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation
     kilder:
     - https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ukendt
@@ -82415,11 +82430,11 @@ nodes:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/675
     - https://www.retsinformation.dk/eli/lta/2023/424
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/435
     sikkerhed: verificeret
@@ -82427,7 +82442,7 @@ nodes:
     vaerdi: https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti
     kilder:
     - https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ukendt
@@ -82474,7 +82489,7 @@ nodes:
     vaerdi: https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder
     kilder:
     - https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ukendt
@@ -83277,7 +83292,7 @@ nodes:
       bindende: bindende
     kilder:
     - https://www.retsinformation.dk/eli/lta/2014/914
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://www.pressenaevnet.dk/
     kilder:
@@ -83533,7 +83548,7 @@ nodes:
     vaerdi: https://www.pressenaevnet.dk/faeldede-kendelser/
     kilder:
     - https://www.pressenaevnet.dk/faeldede-kendelser/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -83911,11 +83926,11 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2017/1448
     - https://www.retsinformation.dk/eli/lta/2026/1262
     - https://www.retsinformation.dk/eli/lta/2008/683
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: endelig administrativ afgørelse i klager over fordelingen af den almindelige biblioteksafgift
-      bindende: bindende
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2008/683
     sikkerhed: verificeret
@@ -84225,7 +84240,7 @@ nodes:
     vaerdi: https://dsn.dk/
     kilder:
     - https://dsn.dk/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -84281,7 +84296,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: tilladelse til abort og fosterreduktion; kan indbringes for Abortankenævnet
     - type: årsberetning
       bindende: ukendt
@@ -84294,7 +84309,7 @@ nodes:
     vaerdi: https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/
     kilder:
     - https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - HTML
@@ -84342,7 +84357,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: afgørelse
-      bindende: bindende
+      bindende: ukendt
       note: endelig administrativt
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/896
@@ -87881,7 +87896,7 @@ nodes:
     andet: Klagesager nummereres ÅÅ/NNNNN (fx 26/01378).
     kilder:
     - https://dkbb.naevneneshus.dk/api/publication/73771f69-819d-4578-ab49-43168174354a
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -87891,7 +87906,7 @@ nodes:
     versionshistorik: ukendt
     kilder:
     - https://dkbb.naevneneshus.dk/api/sitesettings
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   note: Portalen er en JavaScript-app over en ikke-dokumenteret JSON-grænseflade (/api/search, /api/publication/ID, /api/sitesettings), som siden
     selv kalder. Pr. 2026-12-22 gav en tom søgning 4475 afgørelser, hvoraf de ældste er fra 2000; nyere afgørelser står som tekst i selve posten,
@@ -88332,7 +88347,7 @@ nodes:
     tekst: ikke relevant
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9572
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   dokumenttyper:
     liste:
     - type: vejledning
@@ -89246,7 +89261,7 @@ nodes:
       bindende: bindende
     kilder:
     - https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   url:
     vaerdi: https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet
     kilder:
@@ -91255,13 +91270,13 @@ nodes:
     note: Ét referat pr. side; ingen API set.
     kilder:
     - https://politiklagemyndigheden.dk/afgoerelser/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     andet: Hvert referat bærer et sagsnummer på formen 336-NNNN-ÅÅ, fx 336-3648-26; datoen angiver offentliggørelsesdatoen.
     kilder:
     - https://politiklagemyndigheden.dk/afgoerelse/uhensigtsmaessigt-at-politiansat-sagde-ja-fuck-dig-til-en-borger/
     - https://politiklagemyndigheden.dk/afgoerelser/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: 'Sidefoden siger: »Copyright © 2022 Politiklagemyndigheden. All Rights Reserved«.'
     kilder:
@@ -91463,7 +91478,7 @@ nodes:
     andet: Beretninger nummereres løbende (34. beretning 2025) og har ISBN-nummer, fx 978-87-91763-38-0 for den trykte udgave.
     kilder:
     - https://fln.dk/publikationer-og-notater/publikationer/beretninger/34_beretning_2025/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -93244,7 +93259,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2019/95/pdf
   - https://www.retsinformation.dk/eli/lta/2020/654/pdf
   - https://www.retsinformation.dk/eli/lta/2018/1062/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - natur-vand-kyst
 - type: delegation
@@ -93290,7 +93305,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/269
   - https://naturstyrelsen.dk/om-naturstyrelsen
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - natur-vand-kyst
 - type: delegation
@@ -95869,7 +95884,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/11
   - https://erhvervsstyrelsen.dk/markedsovervaagning
   - https://www.retsinformation.dk/eli/lta/2025/1831/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - byggeri
   - datakilder-standarder
@@ -97814,7 +97829,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2018/239/pdf
   - https://www.retsinformation.dk/eli/lta/2019/236/pdf
   - https://www.retsinformation.dk/eli/lta/2025/1637/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: hjemmel_for
@@ -102623,7 +102638,7 @@ edges:
   - https://www.ft.dk/samling/20241/lovforslag/l125/bilag/6/3010131.pdf
   - https://www.retsinformation.dk/eli/lta/2025/824/pdf
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-forretningsorden-for-energiklagenævnet/ikrafttræden
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
 - type: ressortansvar
@@ -102661,7 +102676,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/23
   - https://www.lovguiden.dk/loven/fyrværkeriloven/1
   - https://www.retsinformation.dk/eli/lta/2026/23/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - brand
 - type: ressortansvar
@@ -103701,7 +103716,7 @@ edges:
   - https://dagsordener.holstebro.dk/vis/pdf/dagsorden/bafebc3a-5a37-4899-bf66-0fc47b41df6a
   - https://www.retsinformation.dk/eli/lta/2016/894/pdf
   - https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kommunalt
   - natur-vand-kyst
@@ -104098,7 +104113,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2015/1913
   - https://www.retsinformation.dk/eli/lta/2015/1913/pdf
   - https://www.retsinformation.dk/eli/lta/2024/1005/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - brand
 - type: ressortansvar
@@ -104111,7 +104126,7 @@ edges:
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-klassifikation-af-eksplosionsfarlige-områder/1
   - https://brs.dk/link/5088d524ea5b46b8b9c658ee8d2c52fa.aspx
   - https://www.retsinformation.dk/eli/lta/2024/1005/pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - brand
 - type: ressortansvar
@@ -108676,7 +108691,7 @@ edges:
   beskrivelse: Ministeriets egen side lister Sundhedsdatastyrelsen blandt sine styrelser.
   kilder:
   - https://www.skim.dk/
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - sundhed
 - type: ressortansvar
@@ -109928,7 +109943,7 @@ edges:
   beskrivelse: Nævnets forretningsorden fastsættes af socialministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/641
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - social
 - type: ressortansvar
@@ -110161,7 +110176,7 @@ edges:
   beskrivelse: Loven regulerer anerkendelse, drift og tilsyn med de anerkendte arbejdsløshedskasser (§ 88).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/808
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmarked
 - type: hjemmel_for
@@ -110333,7 +110348,7 @@ edges:
   beskrivelse: Beskæftigelsesministeren fastsætter ATP's vedtægter (ATP-loven § 20, stk. 2).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/976
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmarked
 - type: ressortansvar
@@ -110342,7 +110357,7 @@ edges:
   beskrivelse: Medlemmerne udnævnes af beskæftigelsesministeren (ATP-loven § 28, stk. 3).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/976
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmarked
 - type: ressortansvar
@@ -110360,7 +110375,7 @@ edges:
   beskrivelse: '§ 44, stk. 1: AES'' afgørelser efter § 40 kan indbringes for Ankestyrelsen.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/667
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmarked
 - type: hjemmel_for
@@ -110544,7 +110559,7 @@ edges:
   beskrivelse: Hører under By-, Land- og Transportministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/855
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
 - type: ressortansvar
@@ -110662,7 +110677,7 @@ edges:
   beskrivelse: 'Kap. 13, § 94, stk. 1: Havarikommissionen er uafhængig.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/1091
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
 - type: hjemmel_for
@@ -110800,7 +110815,7 @@ edges:
     af §§ 14-20 (undtagelser bl.a. færdselsloven, bus-, gods-, taxiloven og farligt gods BEK 915/2025 § 48, stk. 1).'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/787
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
 - type: tilsyn
@@ -110819,7 +110834,7 @@ edges:
   beskrivelse: Trafikstyrelsen kundgør BL og BJ på sin hjemmeside.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/169
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
 - type: udsteder
@@ -111005,7 +111020,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2025/994
   - https://www.retsinformation.dk/eli/lta/2024/64
   - https://www.retsinformation.dk/eli/lta/2017/131
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - foedevarer
 - type: udsteder
@@ -111071,7 +111086,7 @@ edges:
   beskrivelse: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1512
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111099,7 +111114,7 @@ edges:
   beskrivelse: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1459
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111127,7 +111142,7 @@ edges:
   beskrivelse: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1460
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111216,7 +111231,7 @@ edges:
   beskrivelse: Loven hører under Erhvervsministeriet (Retsinformations ministerifelt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1001
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111236,7 +111251,7 @@ edges:
   beskrivelse: Loven hører under Erhvervsministeriet (Retsinformations ministerifelt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/390
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111254,7 +111269,7 @@ edges:
   beskrivelse: Retsinformation fører lodsloven under Ministeriet for Samfundssikkerhed og Beredskab, selvom lovens § 33 a stadig nævner erhvervsministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/346
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: ressortansvar
@@ -111309,7 +111324,7 @@ edges:
   beskrivelse: '§ 26, stk. 3: erhvervsministeren fastsætter rådets forretningsorden.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/221
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - soefart
 - type: hjemmel_for
@@ -111415,7 +111430,7 @@ edges:
   beskrivelse: Datatilsynet har finanslovsmæssig tilknytning til Justitsministeriet; tilsynet er funktionelt uafhængigt.
   kilder:
   - https://cdn.datatilsynet.dk/datatilsynet/Media/638784214676320017/%C3%85rsrapport%202024%20for%20Datatilsynet.pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - persondata
 - type: ressortansvar
@@ -111457,7 +111472,7 @@ edges:
   beskrivelse: Loven hører under Justitsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/182
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - persondata
 - type: ressortansvar
@@ -111549,7 +111564,7 @@ edges:
   beskrivelse: Gennemfører direktivet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/410
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - persondata
 - type: hjemmel_for
@@ -111605,7 +111620,7 @@ edges:
   beskrivelse: EDPB udgiver retningslinjerne.
   kilder:
   - https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - persondata
 - type: ressortansvar
@@ -111712,7 +111727,7 @@ edges:
   beskrivelse: Offererstatningsloven hører under justitsministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1400
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - strafferet-politi
 - type: ressortansvar
@@ -113300,7 +113315,7 @@ edges:
   beskrivelse: Retsinformations ministeriefelt for LBK 1853/2021 er Justitsministeriet; ressortet efter 3/6/2026 er ikke bekræftet på en 2026-side.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1853
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: ressortansvar
@@ -113309,7 +113324,7 @@ edges:
   beskrivelse: Udstedt af erhvervsministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/65
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: ressortansvar
@@ -113328,7 +113343,7 @@ edges:
   beskrivelse: Udstedt af erhvervsministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/928
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: ressortansvar
@@ -113337,7 +113352,7 @@ edges:
   beskrivelse: Udstedt af erhvervsministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/1249
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: hjemmel_for
@@ -113438,7 +113453,7 @@ edges:
   beskrivelse: '§ 6: Nævnenes Hus varetager nævnets sekretariatsopgaver; kap. 4: nævnets kompetence.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/65
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: udsteder
@@ -113493,7 +113508,7 @@ edges:
   beskrivelse: Gebyrer ved de godkendte nævn, jf. § 6, stk. 3.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/928
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - forbruger-konkurrence
 - type: tilsyn
@@ -113676,7 +113691,7 @@ edges:
   beskrivelse: 'Retsinformations ministeriefelt: Erhvervsministeriet.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1532
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - erhvervsret
 - type: ressortansvar
@@ -113794,7 +113809,7 @@ edges:
   beskrivelse: 'Lovens § 14: regler om nævnets virksomhed og klageadgang.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1532
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - erhvervsret
 - type: hjemmel_for
@@ -113963,7 +113978,7 @@ edges:
   beskrivelse: Bekendtgørelse udstedt af undervisningsministeren; Retsinformations ministeriefelt har endnu det gamle navn Børne- og Undervisningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/998
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - undervisning
 - type: ressortansvar
@@ -114286,7 +114301,7 @@ edges:
   beskrivelse: '§ 25 b: Adoptionsnævnet er klageinstans for adoptionssamrådene og fører tilsyn med dem.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/669
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - familie-person
 - type: hjemmel_for
@@ -114548,7 +114563,7 @@ edges:
   beskrivelse: Retsinformation fører NIS 2-loven under Ministeriet for Samfundssikkerhed og Beredskab.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/434
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - digitalisering-tele
 - type: ressortansvar
@@ -114557,7 +114572,7 @@ edges:
   beskrivelse: Retsinformation fører loven om sikkerhed og beredskab i telesektoren under Ministeriet for Samfundssikkerhed og Beredskab.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/435
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - digitalisering-tele
 - type: hjemmel_for
@@ -114611,7 +114626,7 @@ edges:
   beskrivelse: Digitaliseringsstyrelsen er dataansvarlig for Digital Post.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/686
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - digitalisering-tele
 - type: udsteder
@@ -114630,7 +114645,7 @@ edges:
   beskrivelse: Tilsyn med teleudbydere efter teleloven § 20.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/681
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - digitalisering-tele
 - type: tilsyn
@@ -114695,7 +114710,7 @@ edges:
   beskrivelse: Loven hører under Justitsministeriet (Retsinformations ministeriefelt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/1961/60
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - retspleje
 - type: ressortansvar
@@ -114704,7 +114719,7 @@ edges:
   beskrivelse: Bekendtgørelsen udstedes af Justitsministeriet (Retsinformations ministeriefelt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1630
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - retspleje
 - type: ressortansvar
@@ -114749,7 +114764,7 @@ edges:
   beskrivelse: BEK 1630/2024 fastsætter Advokatnævnets virksomhed, herunder afdelinger (§ 2).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1630
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - retspleje
 - type: hjemmel_for
@@ -114859,7 +114874,7 @@ edges:
   beskrivelse: Folkekirkens sager hører under Sundheds- og Kirkeministeriet.
   kilder:
   - https://www.retsinformation.dk/api/pdf/256544
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -114868,7 +114883,7 @@ edges:
   beskrivelse: Folkekirkens sager, herunder kirkegårde, hører under ministeriet.
   kilder:
   - https://www.retsinformation.dk/api/pdf/256544
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -114877,7 +114892,7 @@ edges:
   beskrivelse: Biskopperne er en del af folkekirkens ressort.
   kilder:
   - https://www.retsinformation.dk/api/pdf/256544
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -114886,7 +114901,7 @@ edges:
   beskrivelse: Stiftsøvrighederne er en del af folkekirkens ressort.
   kilder:
   - https://www.retsinformation.dk/api/pdf/256544
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -114895,7 +114910,7 @@ edges:
   beskrivelse: Provstiudvalgene er en del af folkekirkens ressort.
   kilder:
   - https://www.retsinformation.dk/api/pdf/256544
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -115108,7 +115123,7 @@ edges:
   beskrivelse: Loven gør biskoppens afgørelser om kirkerne påklagelige til kirkeministeren (§ 23).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/330
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: ressortansvar
@@ -115175,7 +115190,7 @@ edges:
   beskrivelse: Loven hører under kulturministeren (ministeriefelt Kulturministeriet).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/615
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kultur-medier
 - type: ressortansvar
@@ -116031,7 +116046,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/330
   - https://www.retsinformation.dk/eli/lta/2026/675
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: klageinstans
@@ -116056,7 +116071,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/435
   - https://www.retsinformation.dk/eli/lta/2024/1050
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kommunalt
   - transport
@@ -116131,7 +116146,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/493
   - https://www.retsinformation.dk/eli/lta/2026/22
   - https://www.retsinformation.dk/eli/lta/2026/959
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmiljoe
 - type: klageinstans
@@ -116281,7 +116296,7 @@ edges:
   beskrivelse: Retsinformation fører loven under Finansministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2012/101
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - klage-tilsyn-praksis
 - type: hjemmel_for
@@ -116519,7 +116534,7 @@ edges:
   beskrivelse: Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/340
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmiljoe
 - type: ressortansvar
@@ -116528,7 +116543,7 @@ edges:
   beskrivelse: Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/302
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmiljoe
 - type: henviser_til
@@ -116624,7 +116639,7 @@ edges:
     giver navnet Havarikommissionen for Civil Luftfart og Jernbane; § 136 fastlægger de havarier og hændelser, den undersøger.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/570
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
 - type: klageinstans
@@ -116646,7 +116661,7 @@ edges:
     Loven nævner ikke en bestemt ret.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/381
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - arbejdsmarked
 - type: ressortansvar
@@ -116719,7 +116734,7 @@ edges:
   beskrivelse: Vejledningen er journaliseret hos Social- og Boligstyrelsen.
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2024/9518
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - bolig
 - type: ressortansvar
@@ -116728,7 +116743,7 @@ edges:
   beskrivelse: Retsinformation fører loven under Justitsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2015/1123
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - bolig
 - type: ressortansvar
@@ -116792,7 +116807,7 @@ edges:
   beskrivelse: Retsinformation fører bekendtgørelsen under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/1587
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - bolig
 - type: hjemmel_for
@@ -116820,7 +116835,7 @@ edges:
   beskrivelse: Retsinformation fører bekendtgørelsen under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/626
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - bolig
 - type: hjemmel_for
@@ -116931,7 +116946,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/372
   - https://www.retsinformation.dk/eli/lta/2026/1330
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - brand
 - type: tilsyn
@@ -116979,7 +116994,7 @@ edges:
   beskrivelse: Retsinformation fører Trafik-, Bygge- og Boligstyrelsen som udgiver af dokumentet.
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2018/9632
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - byggeri
 - type: ressortansvar
@@ -117075,7 +117090,7 @@ edges:
   beskrivelse: Bekendtgørelsen hører under Erhvervsministeriet ifølge Retsinformations ministeriefelt.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1087
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - datakilder-standarder
 - type: hjemmel_for
@@ -117194,7 +117209,7 @@ edges:
   beskrivelse: Hører under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/542
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: ressortansvar
@@ -117203,7 +117218,7 @@ edges:
   beskrivelse: Hører under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2018/1415
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: ressortansvar
@@ -117212,7 +117227,7 @@ edges:
   beskrivelse: Hører under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/723
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: ressortansvar
@@ -117221,7 +117236,7 @@ edges:
   beskrivelse: Hører under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/724
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: ressortansvar
@@ -117230,7 +117245,7 @@ edges:
   beskrivelse: Hører under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1701
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - el-gas-vvs
 - type: hjemmel_for
@@ -117399,7 +117414,7 @@ edges:
   kilder:
   - https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning
   - https://erhvervsstyrelsen.dk/markedsovervaagning
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
 - type: tilsyn
@@ -117410,7 +117425,7 @@ edges:
   kilder:
   - https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning
   - https://erhvervsstyrelsen.dk/markedsovervaagning
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
 - type: ressortansvar
@@ -117419,7 +117434,7 @@ edges:
   beskrivelse: Loven hører under Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/431
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
 - type: hjemmel_for
@@ -117447,7 +117462,7 @@ edges:
   beskrivelse: Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/278
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
 - type: hjemmel_for
@@ -117630,7 +117645,7 @@ edges:
   beskrivelse: Retsinformation fører bekendtgørelsen under By-, Land- og Transportministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2016/1383
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - eu
 - type: ressortansvar
@@ -117639,7 +117654,7 @@ edges:
   beskrivelse: Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/487
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - eu
 - type: hjemmel_for
@@ -117713,7 +117728,7 @@ edges:
   beskrivelse: Retsinformation fører loven under Erhvervsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/1936/116
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - finansiel
 - type: hjemmel_for
@@ -117750,7 +117765,7 @@ edges:
   beskrivelse: '§ 7, stk. 4: anerkendelsen indføres i Trossamfundsregistret.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/338
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kirke
 - type: tilsyn
@@ -117793,7 +117808,7 @@ edges:
   beskrivelse: Loven hører under Justitsministeriet ifølge Retsinformation.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2005/553
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - klage-tilsyn-praksis
 - type: henviser_til
@@ -117811,7 +117826,7 @@ edges:
   beskrivelse: Bekendtgørelsen er udstedt af Miljøministeriet; Retsinformations ministeriefelt er Miljøministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2010/1042
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kommunalt
 - type: hjemmel_for
@@ -117839,7 +117854,7 @@ edges:
   beskrivelse: Bekendtgørelsen hører under Kulturministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/978
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kultur-medier
 - type: ressortansvar
@@ -117848,7 +117863,7 @@ edges:
   beskrivelse: Loven hører under kulturministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/1354
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kultur-medier
 - type: hjemmel_for
@@ -117866,7 +117881,7 @@ edges:
   beskrivelse: Retsinformation fører loven under Børne- og Undervisningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/1997/332
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - kultur-medier
 - type: hjemmel_for
@@ -117966,7 +117981,7 @@ edges:
   beskrivelse: Bekendtgørelsen hører under Miljøministeriet, som med sine institutioner udfører forordningens opgaver.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/1567
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: henviser_til
@@ -118002,7 +118017,7 @@ edges:
   beskrivelse: Retsinformations ministeriefelt for vejledningen angiver Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2019/9139
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: henviser_til
@@ -118038,7 +118053,7 @@ edges:
   beskrivelse: Bekendtgørelsen er udarbejdet af Energistyrelsen, som efter § 3 udøver den kompetente myndigheds beføjelser efter forordningen.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1006
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -118047,7 +118062,7 @@ edges:
   beskrivelse: Delegationsbekendtgørelsen hører under Miljøministeriet ifølge Retsinformations ministeriefelt.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1514
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -118056,7 +118071,7 @@ edges:
   beskrivelse: Bekendtgørelsen står under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/269
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -118119,7 +118134,7 @@ edges:
   beskrivelse: Forretningsordenen står under Erhvervsministeriet ifølge Retsinformations ministeriefelt.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/131
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -118156,7 +118171,7 @@ edges:
   beskrivelse: Loven gennemfører dele af direktiv 2008/105/EF om miljøkvalitetskrav inden for vandpolitikken.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/126
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - natur-vand-kyst
 - type: ressortansvar
@@ -118165,7 +118180,7 @@ edges:
   beskrivelse: BEK nr. 792 af 21/06/2024 om Vandsektortilsynets virksomhed er udstedt under Klima-, Energi- og Forsyningsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/792
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - natur-vand-kyst
 - type: hjemmel_for
@@ -118183,7 +118198,7 @@ edges:
   beskrivelse: Digitaliseringsstyrelsens tilsyn behandler henvendelser om overtrædelse af cookiereglerne.
   kilder:
   - https://www.borger.dk/internet-og-sikkerhed/klag-over-overtraedelse-af-cookiereglerne
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - persondata
 - type: ressortansvar
@@ -118258,7 +118273,7 @@ edges:
   beskrivelse: '§ 14, stk. 8: socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/641
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - social
 - type: hjemmel_for
@@ -118399,7 +118414,7 @@ edges:
     for domstolene af anklagemyndigheden.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/23
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - strafferet-politi
 - type: udsteder
@@ -118435,7 +118450,7 @@ edges:
   beskrivelse: Loven hører under Udlændinge- og Integrationsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/453
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - udlaendinge
 - type: udsteder
@@ -125050,9 +125065,9 @@ huller:
   - 'Tvistighedsnævnets portal: opdatering og licens'
 - emne: Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene
   type: uklart
-  beskrivelse: 'Tvistighedsnævnet er afklaret (erhvervsuddannelseslovens § 65, stk. 4: 8 uger). Ligebehandlingsloven (LBK 1779/2024) har ingen
-    særlig domstolsvej, kun § 4, stk. 2 og 3 om verserende sager. Afskedigelsesnævnets vej til faglig voldgift/Arbejdsretten og domstolene er
-    ikke læst i Hovedaftalen 2026-12-22.'
+  beskrivelse: 'Tvistighedsnævnet: erhvervsuddannelseslovens § 65, stk. 4, giver 8 uger, men det gemte citat siger kun "nævnet", så kanten fra
+    domstolene er sandsynlig (runde 13). Ligebehandlingsloven (LBK 1779/2024) har ingen særlig domstolsvej, kun § 4, stk. 2 og 3 om verserende
+    sager. Afskedigelsesnævnets vej til faglig voldgift/Arbejdsretten og domstolene er ikke læst i Hovedaftalen 2026-12-22.'
   noder:
   - naevn-tvistighedsnaevnet
   - naevn-ligebehandlingsnaevnet

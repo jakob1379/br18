@@ -79,7 +79,7 @@ flowchart LR
     min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientsikkerhed
     min_sundhed_og_kirke -->|ressortansvar| sty_styrelsen_for_patientklager
     min_sundhed_og_kirke -->|ressortansvar| sty_laegemiddelstyrelsen
-    min_sundhed_og_kirke -->|ressortansvar| sty_sundhedsdatastyrelsen
+    min_sundhed_og_kirke -.->|ressortansvar| sty_sundhedsdatastyrelsen
     min_sundhed_og_kirke -->|ressortansvar| sty_statens_serum_institut
     min_sundhed_og_kirke -.->|ressortansvar| naevn_sundhedsvaesenets_disciplinaernaevn
     lov_klage_og_erstatningsloven -->|hjemmel_for| naevn_sundhedsvaesenets_disciplinaernaevn
@@ -147,11 +147,11 @@ flowchart LR
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| region_alle
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| kommune_alle
     sty_sundhedsdatastyrelsen -->|tilsyn| region_alle
-    min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
-    min_sundhed_og_kirke -->|ressortansvar| raad_kirkegaardsbestyrelser
-    min_sundhed_og_kirke -->|ressortansvar| tilsyn_biskopperne
-    min_sundhed_og_kirke -->|ressortansvar| tilsyn_stiftsoevrighederne
-    min_sundhed_og_kirke -->|ressortansvar| tilsyn_provstiudvalgene
+    min_sundhed_og_kirke -.->|ressortansvar| raad_menighedsraadene
+    min_sundhed_og_kirke -.->|ressortansvar| raad_kirkegaardsbestyrelser
+    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_biskopperne
+    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_stiftsoevrighederne
+    min_sundhed_og_kirke -.->|ressortansvar| tilsyn_provstiudvalgene
     min_sundhed_og_kirke -->|ressortansvar| raad_raadgivende_udvalg_trossamfund
     min_sundhed_og_kirke -->|ressortansvar| lov_menighedsraadsloven
     min_sundhed_og_kirke -->|ressortansvar| lov_folkekirkens_oekonomi
@@ -174,7 +174,7 @@ flowchart LR
     lov_trossamfundsloven -->|hjemmel_for| raad_raadgivende_udvalg_trossamfund
     lov_folkekirkens_oekonomi -->|hjemmel_for| tilsyn_provstiudvalgene
     bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed -->|hjemmel_for| tilsyn_provstiudvalgene
-    lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| tilsyn_biskopperne
+    lov_bestyrelse_og_brug_af_folkekirkens_kirker -.->|hjemmel_for| tilsyn_biskopperne
     lov_folkekirkens_oekonomi -->|hjemmel_for| bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_provstiudvalgenes_og_budgetudvalgenes_virksomhed
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_klageadgang_ansaettelse_praester_provster
@@ -183,13 +183,13 @@ flowchart LR
     lov_sundhedsloven -->|hjemmel_for| naevn_abortnaevnet
     lov_sundhedsloven -->|hjemmel_for| naevn_abortankenaevnet
     naevn_abortankenaevnet -->|klageinstans| naevn_abortnaevnet
-    min_sundhed_og_kirke -->|klageinstans| tilsyn_biskopperne
+    min_sundhed_og_kirke -.->|klageinstans| tilsyn_biskopperne
     sty_styrelsen_for_patientklager -->|klageinstans| org_udbetaling_danmark
     min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
     dom_domstolene -->|domstolsproevelse| naevn_ankenaevnet_for_patienterstatningen
     dom_domstolene -->|domstolsproevelse| sty_styrelsen_for_patientsikkerhed
     min_sundhed_og_kirke -->|udsteder| kilde_trossamfundsregistret
-    lov_trossamfundsloven -->|hjemmel_for| kilde_trossamfundsregistret
+    lov_trossamfundsloven -.->|hjemmel_for| kilde_trossamfundsregistret
     ombud_folketingets_ombudsmand -->|tilsyn| raad_menighedsraadene
     ombud_folketingets_ombudsmand -->|tilsyn| raad_kirkegaardsbestyrelser
     ombud_folketingets_ombudsmand -->|tilsyn| tilsyn_stiftsoevrighederne

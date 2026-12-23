@@ -466,18 +466,18 @@ flowchart LR
     bek_landinspektoernaevnet -->|hjemmel_for| naevn_landinspektoernaevnet
     naevn_teleklagenaevnet -->|klageinstans| sty_energistyrelsen
     lov_gasforsyningsloven -->|hjemmel_for| naevn_energiklagenaevnet
-    sty_erhvervsstyrelsen -->|tilsyn| lov_ecodesignloven
-    min_klima_energi_og_forsyning -->|ressortansvar| lov_ecodesignproduktloven
+    sty_erhvervsstyrelsen -.->|tilsyn| lov_ecodesignloven
+    min_klima_energi_og_forsyning -.->|ressortansvar| lov_ecodesignproduktloven
     lov_ecodesignproduktloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
     lov_ecodesignproduktloven -->|implementerer_EU| eu_reg_2024_1781
-    min_klima_energi_og_forsyning -->|ressortansvar| bek_betaling_ankenaevnet_energi
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_betaling_ankenaevnet_energi
     lov_elforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_gasforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     lov_varmeforsyningsloven -->|hjemmel_for| bek_betaling_ankenaevnet_energi
     min_klima_energi_og_forsyning -.->|ressortansvar| naevn_ve_taksationsmyndigheden
     lov_ve_loven -->|hjemmel_for| naevn_ve_taksationsmyndigheden
     dom_domstolene -->|domstolsproevelse| naevn_ve_taksationsmyndigheden
-    min_klima_energi_og_forsyning -->|ressortansvar| bek_ve_tilladelsesproces
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_ve_tilladelsesproces
     lov_ve_loven -->|hjemmel_for| bek_ve_tilladelsesproces
     bek_ve_tilladelsesproces -->|implementerer_EU| eu_dir_2023_2413
     min_klima_energi_og_forsyning -->|ressortansvar| bek_selektiv_nedrivning
@@ -485,14 +485,14 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affaldstilsyn
     bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
-    min_klima_energi_og_forsyning -->|ressortansvar| vejl_bygge_anlaegsaffald_2019
+    min_klima_energi_og_forsyning -.->|ressortansvar| vejl_bygge_anlaegsaffald_2019
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affald_import_eksport
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
-    sty_energistyrelsen -->|udsteder| bek_affald_import_eksport
+    sty_energistyrelsen -.->|udsteder| bek_affald_import_eksport
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_pcb
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb
-    min_klima_energi_og_forsyning -->|ressortansvar| bek_vandsektortilsynet
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_vandsektortilsynet
     lov_ecodesignproduktloven -->|hjemmel_for| bek_ens_opgaver
     lov_elforsyningsloven -->|hjemmel_for| bek_ve_tilladelsesproces
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
@@ -527,7 +527,7 @@ flowchart LR
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4
     bek_spildevand -->|implementerer_EU| eu_dir_2010_75
     bek_spildevand -->|implementerer_EU| eu_dir_2018_2001
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
     bek_habitat -->|hjemmel_for| vejl_habitatvejledning
     bek_udledning_forurenende_stoffer -->|implementerer_EU| eu_dir_2008_105
 ```

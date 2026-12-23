@@ -1,0 +1,212 @@
+[
+ {
+  "hvor": "org-advokatsamfundet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "raad-advokatraadet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "raad-advokatraadet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "naevn-advokatnaevnet.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne afgørelse, kendelse og beretning vises, men intet citat siger, at afgørelser eller kendelser er bindende; irettesættelse, bøde og frakendelse nævnes ikke, kun \"en sanktion\".",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "dom-soe-og-handelsretten.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 368 viser typen dom og ankeadgangen, men hverken citat eller kontekst siger, at dommene er bindende.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "dom-tinglysningsretten.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 6 viser domme om mortifikation og ejendomsdom og ankeadgangen, men hverken citat eller kontekst siger, at de er bindende.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "dom-den-saerlige-klageret.dokumenttyper",
+  "dom": "delvist",
+  "grund": "§ 1 a viser, at retten behandler og påkender sager, men hverken citat eller kontekst siger, at afgørelserne er bindende.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "raad-dommerudnaevnelsesraadet.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "raad-retslaegeraadet.hjemmel",
+  "dom": "delvist",
+  "grund": "Loven nr. 60 af 25/03/1961 vises som gældende, men forretningsordenen, nummeret BEK 1068/2001 og ændringen i 2026 står intetsteds i belægget.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "lov-indsamlingsloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-indsamlingsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-indsamlingsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retslaegeraadet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retslaegeraadet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retslaegeraadet.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-advokatnaevnets-virksomhed.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "bek-advokatnaevnets-virksomhed.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-advokatnaevnets-virksomhed.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-advokatnaevnet-afgoerelser.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typerne er vist, men intet citat siger, at afgørelsen er bindende; konteksten viser kun, at den kan indbringes for retten, som kan stadfæste, ophæve eller ændre.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-retslaegeraadet",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov fra 1961 med datoer til og med 1997; ingen dato fra 2026-06-03 eller senere er synlig.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|bek-advokatnaevnets-virksomhed",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en bekendtgørelse fra december 2024; seneste dato i konteksten er 2025-11-15, altså før ressortændringen 2026-06-03.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|org-advokatsamfundet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|raad-advokatraadet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|naevn-advokatnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+  "dom": "delvist",
+  "grund": "§§ 2-3 forudsætter nævnet og regulerer afdelinger og sagsfordeling; teksten viser ikke, at bekendtgørelsen opretter nævnet eller giver det opgaven med at behandle klager.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-soe-og-handelsretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-tinglysningsretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|raad-dommerudnaevnelsesraadet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retsplejeloven|hjemmel_for|dom-den-saerlige-klageret",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-indsamlingsloven|hjemmel_for|naevn-indsamlingsnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant dom-landsretterne|klageinstans|dom-soe-og-handelsretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant dom-hoejesteret|klageinstans|dom-soe-og-handelsretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant dom-landsretterne|klageinstans|dom-tinglysningsretten",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant naevn-advokatnaevnet|udsteder|kilde-advokatnaevnet-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

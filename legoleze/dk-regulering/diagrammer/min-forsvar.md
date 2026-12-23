@@ -75,7 +75,7 @@ flowchart LR
     bek_risikobaseret_dimensionering -->|hjemmel_for| plan_risikobaseret_dimensionering
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

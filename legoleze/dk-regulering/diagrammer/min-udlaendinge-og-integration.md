@@ -64,7 +64,7 @@ flowchart LR
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_baggrundsmateriale
     sty_udlaendingestyrelsen -->|udsteder| kilde_nyidanmark
     sty_siri -->|udsteder| kilde_nyidanmark
-    min_udlaendinge_og_integration -->|ressortansvar| lov_integrationsloven
+    min_udlaendinge_og_integration -.->|ressortansvar| lov_integrationsloven
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_beretninger
     naevn_flygtningenaevnet -->|udsteder| kilde_fln_aarsrapporter
     dom_byretterne -->|domstolsproevelse| lov_udlaendingeloven
