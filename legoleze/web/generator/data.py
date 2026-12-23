@@ -1,0 +1,293 @@
+from __future__ import annotations
+
+import json
+import sys
+from collections import defaultdict
+from functools import cached_property
+from pathlib import Path
+
+import md
+from etiketter import etiket
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "dk-regulering" / "scripts"))
+
+import build  # noqa: E402
+
+SAMLINGER = ("lta", "ltb", "ltc", "mt", "ft", "fob", "retsinfo")
+SAMLINGER_MED_KALDENAVN = ("lta", "ltb", "ltc", "mt", "retsinfo")
+EU_TYPER = {"eu-direktiv", "eu-forordning", "eu-afgørelse"}
+UDEN_DATO = "1753-01-01"
+LFS_POINTER = b"version https://git-lfs"
+
+LAG = {
+    (samling, type_): lag
+    for samling, lag, typer in (
+        (
+            "lta",
+            "regler",
+            "anordning bekendtgørelse bekendtgørelse-af-anordning bekendtgørelse-international ikrafttrædelsesanordning "
+            "ikrafttrædelsesbekendtgørelse lov lovbekendtgørelse ændringsanordning ændringsbekendtgørelse ændringslov åbent-brev",
+        ),
+        ("ltb", "regler", "lov lovtidende-b-dokument"),
+        ("ltc", "regler", "bekendtgørelse-international"),
+        ("mt", "vejledning", "cirkulære cirkulæreskrivelse skrivelse vejledning ændr-cirkulære"),
+        ("mt", "praksis", "endelig-adm-afgørelse"),
+        (
+            "retsinfo",
+            "regler",
+            "aftaler anordning bekendtgørelse bekendtgørelse-international bestemmelse direktiv forordning forretningsorden forskrifter "
+            "ikrafttrædelsesbekendtgørelse kongelig-resolution konvention lov noteveksling protokol regel reglement regulativ traktat",
+        ),
+        (
+            "retsinfo",
+            "vejledning",
+            "beskrivelse betingelser cirkulære cirkulæreskrivelse datasammenskrivning eneretsbevilling henstilling instruks kommentar "
+            "kundgørelse meddelelse orientering patent pjece plakat rapport rescript resum retningslinier ritual skrivelse stor-vejledning "
+            "tekstanmærkning vejledning ændr-cirkulære",
+        ),
+        ("retsinfo", "praksis", "afgørelse dom endelig-adm-afgørelse udtalelse"),
+        ("fob", "praksis", "egen-drift-projekter inspektionssager opfølgning-til-inspektionssager opfølgning-til-udtalelser udtalelser"),
+        (
+            "ft",
+            "forarbejder",
+            "beretning-over-beslutningsforslag beretning-over-lovforslag beslutningsforslag-som-fremsat beslutningsforslag-som-vedtaget "
+            "betænkning-over-beslutningsforslag betænkning-over-lovforslag lovforslag-som-fremsat lovforslag-som-vedtaget "
+            "selvstændig-beretning skriftlig-fremsættelse skriftlig-fremsættelse-af-besl-forslag skriftlig-fremsættelse-af-lovforslag "
+            "tilføjelse-til-betænkning tilføjelse-til-tillægsbetænkning tillægsbetænkning-over-lovforslag "
+            "ændringsforslag-til-2-behandling-b ændringsforslag-til-2-behandling-l ændringsforslag-til-3-behandling",
+        ),
+    )
+    for type_ in typer.split()
+}
+
+
+def gaeldende(dok: dict) -> bool:
+    return dok["status"]["vaerdi"] == "gældende"
+
+
+def samling(dok: dict) -> str:
+    return dok["id"].split("-")[0]
+
+
+def udstedt(dok: dict) -> str:
+    dato = dok["datoer"].get("udstedt") or ""
+    return "" if dato == UDEN_DATO else dato
+
+
+def aar(dok: dict) -> str:
+    return udstedt(dok)[:4] or "uden-dato"
+
+
+def mappe(type_: str) -> str:
+    return type_.replace("æ", "ae").replace("ø", "oe").replace("å", "aa")
+
+
+def kraev(rod: Path, sti: str) -> Path:
+    fil = rod / sti
+    if not fil.is_file():
+        raise SystemExit(f"Inputfilen mangler: {sti}")
+    with fil.open("rb") as fh:
+        start = fh.read(len(LFS_POINTER))
+    if not start:
+        raise SystemExit(f"Inputfilen er tom: {sti}")
+    if start == LFS_POINTER:
+        raise SystemExit(f"Inputfilen er en Git LFS-pointer, ikke data (kør git lfs pull): {sti}")
+    return fil
+
+
+def linjer(fil: Path) -> list[dict]:
+    with fil.open(encoding="utf-8") as fh:
+        return [json.loads(linje) for linje in fh]
+
+
+def indlaes(rod: Path) -> Data:
+    kraev(rod, "dk-regulering/registry.yaml")
+    for navn in [f"retsinformation_{s}" for s in SAMLINGER] + ["kanter", "eu_index", "tekst"]:
+        kraev(rod, f"dk-regulering/katalog/{navn}.jsonl")
+    for tekst in linjer(rod / "dk-regulering/katalog/tekst.jsonl"):
+        kraev(rod, tekst["xml"])
+    eksport = [kraev(rod, f"intermediate/corpus/eksport/{s}.jsonl") for s in SAMLINGER_MED_KALDENAVN]
+    omraader = kraev(rod, "dashboard/omraader.json")
+
+    build.ROOT = rod / "dk-regulering"
+    build.REGISTRY = build.ROOT / "registry.yaml"
+    build.KATALOG_DIR = build.ROOT / "katalog"
+    register = build.load()
+    katalog = build.load_katalog()
+    fejl = build.validate(register) or build.validate_katalog(register, katalog)
+    if fejl:
+        raise SystemExit("\n".join([f"Data er ugyldige ({len(fejl)} fejl):", *(f"  - {f}" for f in fejl)]))
+
+    kaldenavne = {}
+    for fil in eksport:
+        with fil.open(encoding="utf-8") as fh:
+            for linje in fh:
+                if '"PopulærTitel"' in linje:
+                    post = json.loads(linje)
+                    if post["PopulærTitel"].strip():
+                        kaldenavne[post["ACCN"]] = md.titel(post["PopulærTitel"])
+    return Data(rod, register, katalog, kaldenavne, json.loads(omraader.read_text(encoding="utf-8")))
+
+
+class Data:
+    def __init__(self, rod: Path, register: dict, katalog: dict, kaldenavne: dict, omraader: list[dict]):
+        self.rod = rod
+        self.register = register
+        self.dokumenter = {d["id"]: d for d in katalog["docs"]}
+        self.gaeldende = {i: d for i, d in sorted(self.dokumenter.items()) if gaeldende(d)}
+        self.noder = {n["id"]: n for n in register["nodes"]}
+        self.eu = {e["id"]: e for e in katalog["eu"]}
+        self.tekst = {t["id"]: t for t in katalog["tekst"]}
+        self.emner = {o["omraade"]: o for o in omraader}
+        self._kaldenavne = kaldenavne
+        self._katalogkanter = katalog["edges"]
+        self._dokument_for = {n["id"]: n["katalog_id"] for n in register["nodes"] if n.get("katalog_id")}
+
+    def lag(self, dok: dict) -> str:
+        noegle = (samling(dok), dok["type"])
+        if noegle not in LAG:
+            raise SystemExit(f"Ukendt dokumenttype: {dok['type']!r} i samlingen {noegle[0]!r} ({dok['id']}) mangler i tabellen LAG i generator/data.py")
+        return LAG[noegle]
+
+    def har_side(self, dok: dict) -> bool:
+        return gaeldende(dok) and self.lag(dok) in ("regler", "vejledning")
+
+    def maerke(self, dok: dict) -> str:
+        lag = self.lag(dok)
+        if lag == "regler" and dok.get("dokumentrolle", "hoved") != "hoved":
+            return "Ændringsregler"
+        return etiket("lag", lag)
+
+    def nummer(self, dok: dict) -> str:
+        if lovtidende := dok["identifikatorer"].get("lovtidende"):
+            return lovtidende
+        _, aar_, nummer = (dok["id"] + "-").split("-")[:3]
+        if samling(dok) != "ft":
+            return f"nr. {nummer} af {aar_}"
+        start = int(aar_[:4])
+        folketingsaar = f"samling {start}-{start + 1} ({aar_[4]}. samling)"
+        if lovforslag := dok.get("lovforslag"):
+            return f"L {lovforslag.split('-')[1]} · {folketingsaar}"
+        return folketingsaar
+
+    def navn(self, id: str) -> str:
+        post = self.noder.get(id) or self.dokumenter.get(id)
+        return md.titel(post["navn"]) if post else id
+
+    def kaldenavn(self, id: str) -> str:
+        dok = self.dokumenter.get(id)
+        kaldenavn = self._kaldenavne.get(dok["identifikatorer"].get("accession"), "") if dok else ""
+        return "" if kaldenavn.casefold() == self.navn(id).casefold() else kaldenavn
+
+    def emne(self, slug: str) -> str:
+        if slug not in self.emner:
+            raise SystemExit(f"Ukendt retsområde: {slug!r} mangler i dashboard/omraader.json")
+        return self.emner[slug]["navn"]
+
+    def sti(self, id: str) -> str | None:
+        id = self._dokument_for.get(id, id)
+        if dok := self.dokumenter.get(id):
+            if not gaeldende(dok):
+                return None
+            if self.har_side(dok):
+                return f"dok/{id}.md"
+            return f"{self.lag(dok)}/{mappe(dok['type'])}/{aar(dok)}.md#{id}"
+        if node := self.noder.get(id):
+            if node["type"] in build.INSTANCE_TYPES:
+                return f"myndigheder/{id}.md"
+            if node["type"] in EU_TYPER:
+                return f"eu/{id}.md"
+            return None if node["status"] == "ophævet" else f"kilder/{id}.md"
+        return f"eu/{id}.md" if id in self._eu_i_brug else None
+
+    def link(self, id: str, fra: str) -> str:
+        id = self._dokument_for.get(id, id)
+        navn = md.esc(self.navn(id))
+        if sti := self.sti(id):
+            return f"[{navn}]({md.relativ(sti, fra)})"
+        if dok := self.dokumenter.get(id):
+            return f"{navn}, {md.esc(self.nummer(dok))} (ikke gældende), {md.kilder(dok['kilder'])}"
+        if node := self.noder.get(id):
+            adresse = node["url"].get("vaerdi")
+            return f"{navn} (ikke gældende)" + (f", {md.kilde(adresse)}" if adresse and adresse not in build.NO_URL else "")
+        return navn
+
+    @cached_property
+    def _eu_i_brug(self) -> set[str]:
+        return {k["to"] for k in self._katalogkanter if k["to"] in self.eu and k["from"] in self.gaeldende}
+
+    @cached_property
+    def _kantindeks(self) -> dict[str, list[dict]]:
+        indeks = defaultdict(list)
+        noegler = set()
+
+        def tilfoej(kant: dict) -> None:
+            fra, til = (self._dokument_for.get(kant[e], kant[e]) for e in ("from", "to"))
+            noegler.add((fra, til, kant["type"]))
+            for ende in {fra, til}:
+                indeks[ende].append(kant)
+
+        for kant in self.register["edges"]:
+            tilfoej({"metode": "registry", **kant})
+        for kant in self._katalogkanter:
+            tilfoej(kant)
+        for id, dok in self.gaeldende.items():
+            ministerium = dok.get("ministerium") or {}
+            if ministerium.get("vaerdi") in self.noder and (ministerium["vaerdi"], id, "ressortansvar") not in noegler:
+                tilfoej({
+                    "from": ministerium["vaerdi"],
+                    "to": id,
+                    "type": "ressortansvar",
+                    "beskrivelse": "",
+                    "sikkerhed": ministerium["sikkerhed"],
+                    "metode": ministerium["metode"],
+                    "kilder": ministerium.get("kilder") or (dok["kilder"] if ministerium["sikkerhed"] == "verificeret" else []),
+                })
+        return indeks
+
+    def kanter(self, id: str) -> dict[tuple[str, str], list[dict]]:
+        id = self._dokument_for.get(id, id)
+        flettet = {}
+        for kant in self._kantindeks.get(id, []):
+            fra, til = (self._dokument_for.get(kant[e], kant[e]) for e in ("from", "to"))
+            foerste = flettet.get((fra, til, kant["type"]), {})
+            flettet[fra, til, kant["type"]] = {
+                **kant,
+                **foerste,
+                "from": fra,
+                "to": til,
+                "metoder": list(dict.fromkeys([*foerste.get("metoder", []), kant["metode"]])),
+                "kilder": list(dict.fromkeys([*foerste.get("kilder", []), *kant["kilder"]])),
+            }
+        ud = defaultdict(list)
+        for (fra, til, type_), kant in flettet.items():
+            if fra == id:
+                ud[type_, "ud"].append(kant)
+            if til == id:
+                ud[type_, "ind"].append(kant)
+        return dict(ud)
+
+    @cached_property
+    def _noder_for(self) -> dict[str, list[dict]]:
+        indeks = defaultdict(list)
+        for node, dok in self._dokument_for.items():
+            indeks[dok].append(self.noder[node])
+        return indeks
+
+    def noder_for(self, dok_id: str) -> list[dict]:
+        return self._noder_for.get(dok_id, [])
+
+    def huller_for(self, id: str) -> list[dict]:
+        id = self._dokument_for.get(id, id)
+        return [h for h in self.register["huller"] if any(self._dokument_for.get(n, n) == id for n in h.get("noder") or [])]
+
+    @cached_property
+    def _aendret_af(self) -> dict[str, list[dict]]:
+        indeks = defaultdict(list)
+        for dok in self.gaeldende.values():
+            for maal in dok.get("aendrer") or []:
+                indeks[maal].append(dok)
+        return indeks
+
+    def aendret_af(self, dok_id: str) -> list[dict]:
+        return sorted(self._aendret_af.get(dok_id, []), key=lambda d: (udstedt(d), d["id"]), reverse=True)
