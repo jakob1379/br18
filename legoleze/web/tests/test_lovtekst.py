@@ -96,6 +96,33 @@ class AfsnitTest(unittest.TestCase):
             ud,
         )
 
+    def test_liste_i_tabelnote_og_tabelfod(self) -> None:
+        liste = f"<Exitus><Index>{punkt('1)', exitus('et'))}</Index></Exitus>"
+        note = f"<Nota><Explicatus>*)</Explicatus>{liste}</Nota>"
+        hoved = celle(f"<Exitus>{linea('VOC')}{note}</Exitus>")
+
+        ud = afsnit(f"<Exitus><Table><Tr>{hoved}</Tr>{liste}</Table></Exitus>")
+
+        self.assertIn(
+            "<table><tr><td>VOC <sup>&#42;)</sup> <small>&#91;1)<br>et&#93;</small></td></tr>"
+            '<tr><td colspan="1">1)<br>et</td></tr></table>',
+            ud,
+        )
+
+    def test_linjeskifttegn_bryder_linjen_i_tabeller_men_ikke_i_broedteksten(self) -> None:
+        ud = afsnit(exitus("syg¬dom") + f"<Exitus><Table><Tr>{celle(exitus('75¬400'))}</Tr></Table></Exitus>")
+
+        self.assertIn("syg¬dom", ud)
+        self.assertIn("<td>75<br>400</td>", ud)
+
+    def test_bog_og_stk_uden_punktum_faar_nummer_i_ankeret(self) -> None:
+        boeger = "".join(f"<Bog><Explicatus>{b}</Explicatus></Bog>" for b in ("Første bog.", "Bog 2"))
+
+        ud = afsnit(boeger + paragraf("§ 3.", stk("Stk 1.", exitus("a"))))
+
+        for anker in ("#bog1 ", "#bog2 ", 'id="p3-stk1"'):
+            self.assertIn(anker, ud)
+
     def test_tabel_i_tabel(self) -> None:
         indre = f"<Table><Tr>{celle(exitus('inde'))}</Tr></Table>"
 
@@ -147,7 +174,9 @@ class AfsnitTest(unittest.TestCase):
         ])
 
     def test_ukendt_element_stopper_med_navn_og_dokument(self) -> None:
-        for xml in ("<Trylleformular/>", "<Exitus><Trylleformular/></Exitus>", "<Table><Trylleformular/></Table>"):
+        ukendt = "<Trylleformular>bare tekst</Trylleformular>"
+        i_felt = f"<Exitus><Table><Tr>{celle(ukendt)}</Tr></Table></Exitus>"
+        for xml in (ukendt, f"<Exitus>{ukendt}</Exitus>", f"<Table>{ukendt}</Table>", i_felt, f"<Exitus><Linea><Char>{ukendt}</Char></Linea></Exitus>"):
             with self.subTest(xml), self.assertRaises(SystemExit) as fejl:
                 afsnit(xml)
             self.assertIn("Trylleformular", str(fejl.exception))

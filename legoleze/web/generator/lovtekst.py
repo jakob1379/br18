@@ -24,6 +24,7 @@ FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "
 # Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
 TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
 USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
+ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
 
 
 def afsnit(data: Data, id: str) -> str:
@@ -37,7 +38,9 @@ def afsnit(data: Data, id: str) -> str:
 
 def omsaet(fil: Path, id: str) -> str:
     omsaetter = Omsaetter()
-    blokke = omsaetter.blokke(ElementTree.fromstring(gzip.decompress(fil.read_bytes())))
+    rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
+    blokke = omsaetter.blokke(rod)
+    omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
@@ -62,8 +65,8 @@ def indryk(tekst: str) -> str:
 
 
 def numre(betegnelse: str) -> list[str]:
-    dele = re.split(r"[-–,]| og ", re.sub(r"§|stk\.|kapitel|bilag|afsnit", "", betegnelse.lower()))
-    return [nummer for del_ in dele if (nummer := re.sub(r"[^0-9a-zæøå]", "", del_))]
+    dele = re.split(r"[-–,]| og ", re.sub(r"§|stk\.?|\bbog\b|kapitel|bilag|afsnit", "", betegnelse.lower()))
+    return [ORDENSTAL.get(nummer, nummer) for del_ in dele if (nummer := re.sub(r"[^0-9a-zæøå]", "", del_))]
 
 
 def fed(tekst: str) -> list[str]:
@@ -96,6 +99,8 @@ class Omsaetter:
     def inline(self, e: ElementTree.Element, raa: bool = False) -> str:
         if e.tag == "Char":
             tekst = esc(e.text)
+            if raa:  # ¬ er et linjeskift i tabeller; i brødtekst er det ofte et orddelingstegn og står urørt
+                tekst = tekst.replace("¬", "<br>")
             for format_, tag in FORMATER.items():
                 if tekst.strip() and format_ in e.get("formaChar", ""):
                     tekst = f"<{tag}>{tekst}</{tag}>"
@@ -107,7 +112,7 @@ class Omsaetter:
         if e.tag == "Nota":
             indhold = [barn for barn in e if barn.tag != "Explicatus"]
             if raa:
-                note = " ".join(self.inline(barn, raa) for barn in indhold)
+                note = " ".join(map(self.celle, indhold))
                 return f"<sup>{esc(e.findtext('Explicatus'))}</sup> <small>&#91;{note}&#93;</small>"
             blokke = [blok for barn in indhold for blok in self.blokke(barn, citat=True)]
             self.noter.append(indryk("\n\n".join(filter(None, blokke))))
@@ -125,7 +130,7 @@ class Omsaetter:
             elif barn.tag == "Tr":
                 raekker.append(f"<tr>{''.join(map(self.felt, barn))}</tr>")
             elif barn.tag == "Exitus":  # tabelfod uden egen række
-                raekker.append(f'<tr><td colspan="{kolonner}">{self.inline(barn, raa=True)}</td></tr>')
+                raekker.append(f'<tr><td colspan="{kolonner}">{self.celle(barn)}</td></tr>')
             else:
                 self.ukendte.add(barn.tag)
         titel = f"<caption>{'<br>'.join(titler)}</caption>" if titler else ""
@@ -145,6 +150,8 @@ class Omsaetter:
             return "<br>".join(map(self.celle, e))
         if e.tag == "Explicatus":
             return esc(e.text)
+        if e.tag != "Exitus":
+            return self.inline(e, raa=True)
         return " ".join(self.celle(barn) if barn.tag in ("Index", "Table") else self.inline(barn, raa=True) for barn in e)
 
     def blokke(self, e: ElementTree.Element, sti: str = "", citat: bool = False) -> list[str]:
