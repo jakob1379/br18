@@ -56,7 +56,7 @@ No real phone and no Safari was tried.
 
 ## Consequences
 
-- Search never covers law text, including the 3,949 texts the site shows. A reader uses the browser's find on the page.
+- Search never covers law text, including the 3,949 texts the site shows. A reader uses the browser's find on the page. Nor does it cover the registry's notes, reasons and claims about authorities and sources, only their names.
 - Without the Regler filter an official title often finds bills before the law.
 - Search is slow on a phone. Older phones may close the tab; that is not measured.
 - A new document type, label or topic stops the build until a person places it. Which layer a type belongs to is a legal judgement, in one table in `generator/data.py`.

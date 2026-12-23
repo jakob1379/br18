@@ -98,6 +98,7 @@ def forsiden(data: Data, pr: str) -> str:
         "## Det finder du ikke her",
         "\n".join([
             "- **Lovteksten kan ikke søges.** Åbn dokumentet, og brug browserens søgning på siden.",
+            "- **Registerets noter, begrundelser og oplysninger om myndigheder og kilder kan heller ikke søges.** Søgningen finder kun navnene; resten står på siderne.",
             (f"- **Ikke alle dokumenter vises med tekst.** Teksten er hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
              "i Regler og Vejledning."),
             "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
@@ -221,26 +222,24 @@ def regeringen(data: Data) -> str:
     fra = "om/regeringen.md"
     regering = data.register["regering"]
     aendringer = sorted(data.register["ressortomlaegninger"], key=lambda a: str(a["dato"]), reverse=True)
-    raekker = [
-        "| "
-        + " | ".join([
-            md.dato(str(a["dato"])),
-            *(data.prosa(a[felt], fra) for felt in ("omraade", "fra", "til", "retsakt")),
-            md.sikkerhed(a["sikkerhed"], fra),
-            md.kilder(a.get("kilder") or []),
+    brugte: set[str] = set()
+    poster = [
+        "\n\n".join([
+            f"### {md.dato(str(a['dato']))}: {data.prosa(a['omraade'], fra)} {{ #{anker('ressort', str(a['dato']), brugte)} }}",
+            f"Fra: {data.prosa(a['fra'], fra)} → Til: {data.prosa(a['til'], fra)}",
+            f"Retsakt: {data.prosa(a['retsakt'], fra)} · {md.sikkerhed(a['sikkerhed'], fra)} · {md.kildeliste(a.get('kilder') or [])}\n{{ .daempet }}",
         ])
-        + " |"
         for a in aendringer
     ]
     dele = [
         md.forside("Regeringen"),
         "# Regeringen",
-        f"{data.prosa(regering['navn'], fra)}, dannet {md.dato(str(regering['dannet']))} ({md.sikkerhed(regering['sikkerhed'], fra)}).",
+        f"{data.prosa(regering['navn'], fra)}, dannet {md.dato(str(regering['dannet']))} · {md.sikkerhed(regering['sikkerhed'], fra)}",
         f"## Partier {md.SKJUL}",
         "\n".join(f"- {data.prosa(parti, fra)}" for parti in regering["partier"]),
         f"Kilder: {md.kilder(regering.get('kilder') or [])}",
         "## Ændringer i ministeriernes ansvar { #ressortaendringer }",
         f"{antal(len(aendringer), 'ændring', 'ændringer')}, nyeste først.",
-        "\n".join(["| Dato | Område | Fra | Til | Retsakt | Sikkerhed | Kilder |", "|---|---|---|---|---|---|---|", *raekker]),
+        *poster,
     ]
     return "\n\n".join(dele) + "\n"

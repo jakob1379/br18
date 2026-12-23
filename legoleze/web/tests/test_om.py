@@ -66,6 +66,7 @@ class OmTest(unittest.TestCase):
         self.assertIn(periode, synlig)
         self.assertIn(periode, tekst(artikel(self.ud, "om")))
         self.assertIn("Lovteksten kan ikke søges", synlig)
+        self.assertIn("Registerets noter, begrundelser og oplysninger om myndigheder og kilder kan heller ikke søges", synlig)
         med_side = self.sider("dok")
         med_tekst = [t for t in laes_linjer(FIXTURE / "dk-regulering/katalog/tekst.jsonl") if t["n_tegn"] and t["id"] in med_side]
         self.assertIn(f"Teksten er hentet til {len(med_tekst)} af {len(med_side)} dokumenter", synlig)
@@ -121,14 +122,16 @@ class OmTest(unittest.TestCase):
     def test_regeringen_og_alle_ressortaendringer_staar_med_kilder(self) -> None:
         side_ = artikel(self.ud, "om/regeringen")
         synlig, regering = tekst(side_), self.register["regering"]
-        raekker = re.findall(r"(?s)<tr>\s*<td.*?</tr>", side_)
+        poster = {tekst(titel): html_ for titel, html_ in afsnit(side_).items() if re.match(r"\d\d-", titel)}
 
         for parti in regering["partier"]:
             self.assertIn(parti, synlig)
         self.assertLessEqual({adresse(u) for u in regering["kilder"]}, links(side_))
-        self.assertEqual(len(raekker), len(self.register["ressortomlaegninger"]))
+        self.assertNotIn("<table", side_)
+        self.assertEqual(len(poster), len(self.register["ressortomlaegninger"]))
         for aendring in self.register["ressortomlaegninger"]:
-            [raekke] = [r for r in raekker if dato(aendring["dato"]) in r and aendring["omraade"] in tekst(r)]
+            raekke = poster[f"{dato(aendring['dato'])}: {aendring['omraade']}"]
+            self.assertRegex(tekst(raekke), r"Fra: .+ → Til: .+ Retsakt: .+ · kilder?: ")
             self.assertIn(aendring["retsakt"], tekst(raekke))
             self.assertLessEqual({adresse(u) for u in aendring["kilder"]}, links(raekke))
             self.assertIn(f"../#{aendring['sikkerhed']}", links(raekke))
