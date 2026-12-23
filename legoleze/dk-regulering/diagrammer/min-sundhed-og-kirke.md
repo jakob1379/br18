@@ -274,8 +274,8 @@ flowchart LR
     lov_folkekirkens_oekonomi -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
     lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
-    bek_forretningsorden_medicintilskudsnaevnet -->|hjemmel_for| naevn_medicintilskudsnaevnet
-    bek_forretningsorden_epidemikommissionen -->|hjemmel_for| raad_epidemikommissionen
+    bek_forretningsorden_medicintilskudsnaevnet -.->|hjemmel_for| naevn_medicintilskudsnaevnet
+    bek_forretningsorden_epidemikommissionen -.->|hjemmel_for| raad_epidemikommissionen
 ```
 
 [← Overblik](oversigt.md)

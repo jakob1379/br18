@@ -755,7 +755,7 @@ meta:
     vandplanlægningsloven til hvert sit direktiv og produktloven til BEK nr. 190 af 2015). ajour flyttede også tre bekendtgørelser til versioner,
     der først gælder fra 1/1/2027 (bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser); de er sat tilbage til dem,
     der gælder i dag, og fire kanter har fået den gældende version som kilde. ajour gør det samme næste gang, for den læser ikke ikrafttræden.
-    Registry''et gik fra 1.088 til 1.474 noder, fra 2.533 til 3.273 kanter (verificeret 2.227 til 2.912, sandsynlig 306 til 361) og fra 347 til
+    Registry''et gik fra 1.088 til 1.474 noder, fra 2.533 til 3.273 kanter (verificeret 2.227 til 2.909, sandsynlig 306 til 364) og fra 347 til
     465 huller; organerne (styrelser, nævn, råd, tilsyn, domstole, fonde, virksomheder m.fl.) gik fra 257 til 442, og alle ministerier i den nuværende
     regering har nu mindst to. Nodernes sikkerhedsmærker gik fra 6.552 til 8.179 verificeret, fra 687 til 947 sandsynlig og fra 447 til 1.262
     ukendt; andelen af verificerede påstande faldt fra 86 til 81 %, fordi de nye noder har felter uden værdi. Filerne er raw/populate/2026-12-23-min-*;
@@ -153256,7 +153256,7 @@ edges:
   beskrivelse: Forretningsordenen er fastsat af ministeriet efter folketingsvalglovens § 17, stk. 7; efter § 1 nedsætter ministeren nævnet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/794
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - valg
 - type: hjemmel_for
@@ -153265,7 +153265,7 @@ edges:
   beskrivelse: Forretningsordenen er fastsat af ministeriet efter sundhedslovens § 155, stk. 3, og regulerer nævnets arbejde.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1565
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - sundhed
 - type: hjemmel_for
@@ -153274,7 +153274,7 @@ edges:
   beskrivelse: Forretningsordenen er fastsat af ministeriet efter epidemilovens § 7, stk. 5, og regulerer kommissionens arbejde.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2022/1295
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - sundhed
 - type: tilsyn

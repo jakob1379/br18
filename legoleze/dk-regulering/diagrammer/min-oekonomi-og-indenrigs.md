@@ -109,7 +109,7 @@ flowchart LR
     min_oekonomi_og_indenrigs -->|ressortansvar| lov_folketingsvalg_faeroeerne
     lov_folketingsvalg_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     lov_folketingsvalg_faeroeerne -->|hjemmel_for| sty_rigsombudsmanden_paa_faeroeerne
-    bek_valgnaevnet_forretningsorden -->|hjemmel_for| naevn_valgnaevnet
+    bek_valgnaevnet_forretningsorden -.->|hjemmel_for| naevn_valgnaevnet
 ```
 
 [← Overblik](oversigt.md)

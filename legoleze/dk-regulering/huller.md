@@ -717,8 +717,8 @@
 
 | Sikkerhed | Antal |
 |-----------|------:|
-| verificeret | 11044 |
-| sandsynlig | 1285 |
+| verificeret | 11041 |
+| sandsynlig | 1288 |
 | ukendt | 1262 |
 
 ### Ukendt hjemmel/URL/adgang (450)
