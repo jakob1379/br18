@@ -21,6 +21,7 @@ Status for registry'et pr. 2026-10-28, med retsakternes version slået op hos Re
 | `raw/workflows/` | Rå resultater fra alle 74 agent-workflows (én JSON-linje pr. agent med label og struktureret svar). |
 | `pipeline/` | Al kode: fletning, verifikation, proveniensfilter, katalog, klassifikation, views, HTML og dashboard, plus workflow-scripts. Scriptsene forventer den oprindelige mappestruktur og workflow-stierne fra sessionen; brug dem som opskrift. |
 | `harvest/` | Høster til Retsinformation (sitemap, XML, præambel/hjemmel, ministerium, EU-note), testet offline. Kræver adgang til www.retsinformation.dk og api.retsinformation.dk. |
+| `web/` | Et zensical-site om gældende ret, genereret fra mappens data: `generator/` skriver Markdown, `build.sh` bygger sitet, `tests/` har en lille fixture. Eget uv-projekt. De genererede sider er ikke i repo'et. Kommandoer i `../AGENTS.md`, baggrunden i `../adr/0001-legoleze-web-one-generated-zensical-project.md`. |
 
 ## Retsinformations søgeeksport (`intermediate/corpus/eksport/`)
 

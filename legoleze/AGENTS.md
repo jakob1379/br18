@@ -2,6 +2,8 @@
 
 A map of Danish authorities and legal sources. `MANIFEST.md` says what each file is; the `meta` block of `dk-regulering/registry.yaml` says how the data was made and what its limits are. Read the part that covers your area before you change it.
 
+The site in `web/` is generated from this data: a new field, type or label can stop its build. After such a change run the site's tests (command in `../AGENTS.md`, "Generated site for legoleze").
+
 ## Source and generated files
 
 - **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py` or by hand), `pipeline/`, `raw/`, `raw/populate/2026-12-17-foraeldede-kanter.tsv` (the hand-kept list of stale catalog edges, see below), `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts; a verdict given after 2026-11-28 carries its day in `dato`), `dk-regulering/eval/genfinding.jsonl` (the recall measures: per measure a header line without `id` and one line per judged item; `eval.py maal` computes the numbers from it, and a measure is re-measured by replacing its lines), `dashboard/mangler.json` (one line of JSON; keep it one line).
