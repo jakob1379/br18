@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 84 · kanter: 164
+Noder: 85 · kanter: 168
 
 ```mermaid
 flowchart LR
@@ -60,6 +60,7 @@ flowchart LR
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_indsatsprogrammer["Bekendtgørelse om indsatsprogrammer for vandområdedistrikter"]:::retsakt
     bek_udledning_forurenende_stoffer["Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr. 1433 af 21/11/2017)"]:::retsakt
+    bek_miljoemaal_overfladevand_grundvand["Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster (BEK nr. 1670 af 08/12/2025)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
     bek_miljoevurdering["Bekendtgørelse om miljøvurdering af planer og programmer og af konkrete projekter (miljøvurderingsbekendtgørelsen)"]:::retsakt
     bek_skovloven_digital_selvbetjening["Bekendtgørelse om obligatorisk anvendelse af digital selvbetjening ved meddelelser, ansøgninger og anmeldelser efter skovloven (BEK nr. 770 af 20/06/2025)"]:::retsakt
@@ -101,7 +102,6 @@ flowchart LR
     min_natur_og_dyrevelfaerd -.->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|delegation| sty_naturstyrelsen
     bek_fredningsnaevn_forretningsorden -->|henviser_til| naevn_fredningsnaevn
-    bek_habitat -.->|henviser_til| lov_planloven
     bek_indsatsprogrammer -->|henviser_til| plan_vandomraadeplaner
     bek_udledning_forurenende_stoffer -->|henviser_til| bek_miljoemaal
     kilde_kgl_res_2024_08_29 -->|henviser_til| lov_husdyrbrugloven
@@ -113,7 +113,6 @@ flowchart LR
     kilde_pkn_afgoerelser -->|henviser_til| lov_miljoevurderingsloven
     lov_kystbeskyttelsesloven -->|henviser_til| lov_naturbeskyttelsesloven
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
-    lov_planloven -.->|henviser_til| lov_miljoevurderingsloven
     plan_affaldsplan -->|henviser_til| lov_miljoevurderingsloven
     plan_natura2000_planer -.->|henviser_til| eu_dir_1992_43
     plan_natura2000_planer -.->|henviser_til| eu_dir_2009_147
@@ -182,6 +181,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_landbrugsstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_naturstyrelsen
+    kommune_alle -->|udsteder| reg_vandloebsregulativer
     min_natur_og_dyrevelfaerd -->|udsteder| bek_habitat
     min_natur_og_dyrevelfaerd -->|udsteder| bek_miljoevurdering
     min_natur_og_dyrevelfaerd -->|udsteder| plan_vandomraadeplaner
@@ -256,6 +256,11 @@ flowchart LR
     lov_naturbeskyttelsesloven -->|hjemmel_for| bek_naturgenopretningsplan
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_naturgenopretningsplan
     bek_naturgenopretningsplan -->|henviser_til| eu_reg_2024_1991
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoemaal_overfladevand_grundvand
+    lov_vandplanlaegningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
+    lov_vandforsyningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
+    plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal_overfladevand_grundvand
+    plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4

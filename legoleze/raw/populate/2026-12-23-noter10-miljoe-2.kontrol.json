@@ -1,0 +1,168 @@
+[
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse sty-kystdirektoratet.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/erhverv/kyster-og-klimatilpasning/hav-og-anlaeg/anlaeg-og-aktiviteter-paa-soeterritoriet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Den gamle adresse på kyst.dk svarer ikke længere; https://kyst.dk/ videresender til denne side på mst.dk. Siden er Miljøstyrelsens og nævner ikke direktoratet, så feltet er sat til sandsynlig efter review."
+ },
+ {
+  "hvor": "rettelse sty-kystdirektoratet.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2025-14108-dispensation-til-overdaekke-til-elektroniske-skydeskiver",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/kyster-og-klimatilpasning/hav-og-anlaeg/anlaeg-og-aktiviteter-paa-soeterritoriet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/5ahll5e4/2025-14108-afgoerelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Citatet viser dokumenttypen, men ikke at den er bindende; bindende er sat til 'ukendt' efter review."
+ },
+ {
+  "hvor": "rettelse sty-kystdirektoratet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2025-14108-dispensation-til-overdaekke-til-elektroniske-skydeskiver",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/5ahll5e4/2025-14108-afgoerelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-jordforurening-indsatsplaner.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Indsatsplan 2022 svarer HTTP 404. Region Nordjyllands side med strategier og planer er lagt ind i hånden; den er ét eksempel og ikke en fælles side for alle regioner, så feltet er sat til sandsynlig efter review."
+ },
+ {
+  "hvor": "rettelse plan-jordforurening-indsatsplaner.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2024_tilgaengelig.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-jordforurening-indsatsplaner.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://rn.dk/-/media/Rn_dk/Miljoe-Mobilitet-Uddannelse/Jord-og-vand/Indsatsplaner-for-jordforurening/Indsatsplan_for_jordforurening_2024_tilgaengelig.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-jordforurening-indsatsplaner.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer/Indsatsplan-2027",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-miljoeaktiviteter.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/844",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden bekendtgørelsens dato, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ }
+]

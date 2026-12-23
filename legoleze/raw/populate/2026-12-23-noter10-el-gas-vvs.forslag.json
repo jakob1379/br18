@@ -1,0 +1,71 @@
+[
+ {
+  "note": "n438",
+  "element": "lov-radioudstyrsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressorten er en slutning (sandsynlig): ændringsforslaget fra 2023 blev fremsat af klima-, energi- og forsyningsministeren med SDFI som myndighed; tele- og bredbåndsreguleringen flyttede til Digitaliseringsstyrelsen i aug. 2024 (lex.dk), og den beslægtede frekvenslov (LBK nr. 119 af 21/01/2026), som også dækker tilsyn med elektromagnetiske forstyrrelser, er registreret under Digitaliseringsministeriet/Digitaliseringsstyrelsen (j.nr. 2026-471). Digitaliseringsministeriet blev 3/6/2026 lagt ind i min-forskning-uddannelse-og-digitalisering (BEK 514/2026 § 4). Radioudstyrsloven selv er ikke set med ressortangivelse efter 2023, så der er ingen ressortkant, og kontrolmyndigheden er ukendt.",
+  "til": "Retsinformation fører loven under Forsknings-, Uddannelses- og Digitaliseringsministeriet. Efter § 32 i LBK nr. 958 af 22/06/2022 er Sikkerhedsstyrelsen kontrolmyndighed, medmindre andet følger af loven. BEK nr. 1037 af 23/11/2026 om radiogrænseflader (udstedt i medfør af lovens § 30) træder i kraft 1/1/2027 og ophæver BEK nr. 501 af 29/05/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "Forsknings-, Uddannelses- og Digitaliseringsministeriet Digitaliseringsstyrelsen Bekendtgørelse om radiogrænseflader"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "§ 32. Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "§ 3. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 501 af 29. maj 2026 om radiogrænseflader ophæves."
+   }
+  ],
+  "begrundelse": "Ressortkanten findes; noten om manglende ressort og ukendt kontrolmyndighed er forældet."
+ },
+ {
+  "note": "n438",
+  "element": "Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Kontrolmyndigheden efter § 32 for EMC/RED-markedsovervågning er ikke fundet; ingen ressortkant.",
+  "til": "Retsinformation fører loven under Forsknings-, Uddannelses- og Digitaliseringsministeriet. Efter § 32 i LBK 958/2022 er Sikkerhedsstyrelsen kontrolmyndighed, medmindre andet følger af loven; hvilken enhed der i dag varetager EMC/RED-markedsovervågningen, er ikke belagt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "§ 32. Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "Forsknings-, Uddannelses- og Digitaliseringsministeriet Digitaliseringsstyrelsen Bekendtgørelse om radiogrænseflader"
+   }
+  ],
+  "begrundelse": "§ 32 udpeger kontrolmyndigheden, og ressortkanten findes."
+ },
+ {
+  "note": "n440",
+  "element": "Autorisationsregimet: autorisationsloven, søsterbekendtgørelser og asbestautorisation",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "om Erhvervsstyrelsen har afløst Sikkerhedsstyrelsen i autorisationsloven og arbejdsmiljølovens kap. 8 a (ordlyden i LBK 30/2019 og lov 629/2024 siger Sikkerhedsstyrelsen),",
+  "til": "om Erhvervsstyrelsen har afløst Sikkerhedsstyrelsen i arbejdsmiljølovens kap. 8 a (ordlyden i lov 629/2024 siger Sikkerhedsstyrelsen; i autorisationsloven siger lovteksten det også, men autorisationer udstedes nu af Erhvervsstyrelsen, afdelingen Markedsovervågning),",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Vi udsteder autorisationer og godkendelser"
+   },
+   {
+    "url": "https://virk.dk/myndigheder/stat/SIK/selvbetjening/Virksomhedsansoegning/",
+    "citat": "Du skal bruge denne blanket til at søge om autorisation til din el-, vvs-, asbest- eller kloakvirksomhed, eller om godkendelse inden for gasområdet."
+   }
+  ],
+  "begrundelse": "Erhvervsstyrelsens side og Virk viser overtagelsen for autorisationer."
+ }
+]

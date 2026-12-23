@@ -1,0 +1,46 @@
+[
+ {
+  "hvor": "rettelse cirk-retsinformation-afgoerelser.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/mt/2010/38",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/mt/2010/38",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/konkrete-afgoerelser-i-retsinformation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-fob-myndighedsguiden.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.altinget.dk/kommunal/artikel/myndighedsguiden-ny-forebyggende-indsats-fra-ombudsmanden",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

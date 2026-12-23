@@ -1,0 +1,303 @@
+[
+ {
+  "hvor": "bek-miljoemaal-overfladevand-grundvand.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-miljoemaal-overfladevand-grundvand.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-miljoemaal-overfladevand-grundvand.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "254220",
+   "DocumentTitle": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster",
+   "Year": "2025",
+   "DiesSigni": "2025-12-08",
+   "Status": "Valid",
+   "Number": "1670",
+   "PopularTitle": "Miljømålsbekendtgørelsen",
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-miljoemaal-overfladevand-grundvand.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "254220",
+   "DocumentTitle": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster",
+   "Year": "2025",
+   "DiesSigni": "2025-12-08",
+   "Status": "Valid",
+   "Number": "1670",
+   "PopularTitle": "Miljømålsbekendtgørelsen",
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1670",
+   "lovtidende": "BEK nr. 1670 af 08/12/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "sty-uddannelses-og-forskningsstyrelsen.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "sty-uddannelses-og-forskningsstyrelsen.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "sty-uddannelses-og-forskningsstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-miljoemaal-overfladevand-grundvand",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Ministeriet for Natur og Dyrevelfærd"
+  }
+ },
+ {
+  "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|bek-miljoemaal-overfladevand-grundvand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-miljoemaal-overfladevand-grundvand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant plan-vandomraadeplaner|henviser_til|bek-miljoemaal-overfladevand-grundvand",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant plan-vandomraadeplaner|henviser_til|bek-miljoemaal",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant dom-landsretterne|domstolsproevelse|sty-skibsregistrator",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-ankenaevnet-for-su|klageinstans|org-udbetaling-danmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-ankenaevnet-for-su|klageinstans|sty-uddannelses-og-forskningsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-ankenaevnet-for-su|klageinstans|sty-stuk",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-uddannelses-og-forskningsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-vibrationer.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden datoen for BEK nr. 1882/2023, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ }
+]

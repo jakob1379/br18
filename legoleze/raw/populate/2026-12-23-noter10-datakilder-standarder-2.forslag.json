@@ -1,0 +1,62 @@
+[
+ {
+  "note": "n305",
+  "element": "lov-planloven|henviser_til|lov-miljoevurderingsloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Kommune- og lokalplaner miljøvurderes efter miljøvurderingsloven",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/4",
+    "citat": "Myndigheden skal gennemføre en miljøvurdering af planer og programmer, hvor disse 1) udarbejdes inden for landbrug, skovbrug, fiskeri, energi, industri, transport"
+   }
+  ],
+  "begrundelse": "Pligten følger af miljøvurderingsloven. LBK 572/2024 og ændringslovenes planlovsdele henviser ikke dertil (fuldtekstsøgning); modsat kant findes."
+ },
+ {
+  "note": "n415",
+  "element": "kilde-statstidende",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Overgangen til ren digital udgivelse dateres forskelligt: lex.dk 2002, statstidende.dk/about 15/10/2005 (uafklaret).",
+  "til": "Statstidende har været udgivet elektronisk siden 2000 og kun elektronisk fra 15/10/2005 (e-justice.europa.eu).",
+  "belaeg": [
+   {
+    "url": "https://e-justice.europa.eu/pdf-export/1456_da",
+    "citat": "Statstidende har været udgivet elektronisk siden 2000. Fra den 15. oktober 2005 udgives Statstidende kun i elektronisk form."
+   }
+  ],
+  "begrundelse": "Officiel dansk oplysning på e-justice afgør datoen."
+ },
+ {
+  "note": "n202",
+  "element": "eu-dom-c-588-21-p|henviser_til|std-harmoniserede-standarder-cpr",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Principielt også relevant for hEN under CPR. Selve sagen angik andre harmoniserede standarder.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://law.resource.org/pub/eu/docket/2024-03-05.CJEU%20Judgement.pdf",
+    "citat": "The request for access concerned four harmonised standards adopted by CEN, in accordance with Regulation No 1025/2012"
+   }
+  ],
+  "begrundelse": "Fuldtekstsøgning i dommen (construction, 89/106, 305/2011) finder kun James Elliott-henvisningen; dommen henviser ikke til CPR-standarder."
+ },
+ {
+  "note": "n419",
+  "element": "org-danmarks-miljoeportal",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "URL er en nyhedsoversigt, ikke datakildens indgang.",
+  "til": "URL er portalens forside.",
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+    "citat": "Læs mere om Danmarks Miljøportals strategi miljoeportal.dk"
+   }
+  ],
+  "begrundelse": "url-feltet er nu roden https://www.miljoeportal.dk/, ikke en nyhedsoversigt."
+ }
+]

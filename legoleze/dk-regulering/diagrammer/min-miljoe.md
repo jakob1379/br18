@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 134 · kanter: 264
+Noder: 136 · kanter: 269
 
 ```mermaid
 flowchart LR
@@ -58,7 +58,6 @@ flowchart LR
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_fredningsnaevn["Fredningsnævnene"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
-    naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
@@ -83,9 +82,11 @@ flowchart LR
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
+    bek_jordforureningsdata["Bekendtgørelse om indberetning og registrering af jordforureningsdata"]:::retsakt
     bek_olietanke["Bekendtgørelse om indretning, etablering og drift af olietanke, rørsystemer og pipelines (olietankbekendtgørelsen)"]:::retsakt
     bek_stoejkortlaegning["Bekendtgørelse om kortlægning af ekstern støj og udarbejdelse af støjhandlingsplaner (støjbekendtgørelsen)"]:::retsakt
     bek_udledning_forurenende_stoffer["Bekendtgørelse om krav til udledning af visse forurenende stoffer til vandløb, søer, overgangsvande, kystvande og havområder (BEK nr. 1433 af 21/11/2017)"]:::retsakt
+    bek_miljoemaal_overfladevand_grundvand["Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster (BEK nr. 1670 af 08/12/2025)"]:::retsakt
     bek_miljoeaktiviteter["Bekendtgørelse om miljøregulering af visse aktiviteter (miljøaktivitetsbekendtgørelsen)"]:::retsakt
     bek_miljoetilsyn["Bekendtgørelse om miljøtilsyn (miljøtilsynsbekendtgørelsen)"]:::retsakt
     bek_energisyn["Bekendtgørelse om obligatoriske energiledelsessystemer og energisyn og klimasyn i visse virksomheder (energisynsbekendtgørelsen)"]:::retsakt
@@ -125,6 +126,7 @@ flowchart LR
     lov_miljoevurderingsloven["Lov om miljøvurderinger (miljøvurderingsloven, VVM/SMV)"]:::retsakt
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     lov_offentlighedsloven["Lov om offentlighed i forvaltningen (offentlighedsloven)"]:::retsakt
+    lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_politiloven["Lov om politiets virksomhed (politiloven)"]:::retsakt
     lov_raastofloven["Lov om råstoffer (råstofloven)"]:::retsakt
     lov_skovloven["Lov om skove (skovloven)"]:::retsakt
@@ -348,7 +350,6 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| min_miljoe
     min_miljoe -->|klageinstans| sty_miljoestyrelsen
     sty_miljoestyrelsen -->|klageinstans| fond_danak
-    min_miljoe -->|ressortansvar| naevn_miljoemaerkenaevnet
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
     sty_miljoestyrelsen -->|tilsyn| bek_risiko
@@ -402,6 +403,12 @@ flowchart LR
     lov_vandloebsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_vandplanlaegningsloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_fiskeriloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
+    min_miljoe -->|ressortansvar| lov_havstrategiloven
+    lov_vandforsyningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
+    min_miljoe -.->|ressortansvar| bek_jordforureningsdata
+    lov_jordforureningsloven -->|hjemmel_for| bek_jordforureningsdata
+    bek_jordforureningsdata -->|henviser_til| kilde_dk_jord
+    vejl_stoej_transformationsomraader -->|henviser_til| lov_planloven
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

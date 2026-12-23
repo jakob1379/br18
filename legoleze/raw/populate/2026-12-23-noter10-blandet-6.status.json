@@ -1,0 +1,81 @@
+[
+ {
+  "id": "n399",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "ast.dk-siden findes; note og hul omskrives."
+ },
+ {
+  "id": "n510",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Vilkårene står på siden; kun opdateringsfrekvensen er ubelagt."
+ },
+ {
+  "id": "n396",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-vibrationer.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Paragrafferne står i BEK 1882/2023. Navn og note passer allerede; 1882 er eneste senere ændring."
+ },
+ {
+  "id": "n487",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "LBK 199/2024 er gældende med ny titel."
+ },
+ {
+  "id": "n560",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-miljoemaal-overfladevand-grundvand.hjemmel",
+   "bek-miljoemaal-overfladevand-grundvand.dokumenttyper",
+   "bek-miljoemaal-overfladevand-grundvand.url",
+   "bek-miljoemaal-overfladevand-grundvand.identifikatorer",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-miljoemaal-overfladevand-grundvand",
+   "kant lov-vandplanlaegningsloven|hjemmel_for|bek-miljoemaal-overfladevand-grundvand",
+   "kant lov-vandforsyningsloven|hjemmel_for|bek-miljoemaal-overfladevand-grundvand",
+   "kant plan-vandomraadeplaner|henviser_til|bek-miljoemaal-overfladevand-grundvand",
+   "kant plan-vandomraadeplaner|henviser_til|bek-miljoemaal"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1670/2025 er gældende; node og kanter leveret."
+ },
+ {
+  "id": "n598",
+  "udfald": "rettet",
+  "paastande": [
+   "kant dom-landsretterne|domstolsproevelse|sty-skibsregistrator"
+  ],
+  "forslag": [],
+  "begrundelse": "Sølovens § 43 giver særlig prøvelse ved landsretten inden 14 dage."
+ },
+ {
+  "id": "n625",
+  "udfald": "rettet",
+  "paastande": [
+   "sty-uddannelses-og-forskningsstyrelsen.hjemmel",
+   "sty-uddannelses-og-forskningsstyrelsen.dokumenttyper",
+   "sty-uddannelses-og-forskningsstyrelsen.url",
+   "kant naevn-ankenaevnet-for-su|klageinstans|org-udbetaling-danmark",
+   "kant naevn-ankenaevnet-for-su|klageinstans|sty-uddannelses-og-forskningsstyrelsen",
+   "kant naevn-ankenaevnet-for-su|klageinstans|sty-stuk",
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-uddannelses-og-forskningsstyrelsen"
+  ],
+  "forslag": [],
+  "begrundelse": "Tre klageinstans-kanter og ny node for Uddannelses- og Forskningsstyrelsen; SU-lovens § 46 er nyaffattet ved lov 761/2026."
+ }
+]

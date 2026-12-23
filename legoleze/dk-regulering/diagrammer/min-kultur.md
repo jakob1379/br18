@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 33 · kanter: 52
+Noder: 34 · kanter: 55
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,7 @@ flowchart LR
     org_statsanerkendte_museer["Statsanerkendte museer (arkæologisk ansvar ved anlægsarbejde)"]:::kilde
     naevn_biblioteksafgiftsnaevnet["Biblioteksafgiftsnævnet"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
+    naevn_museumsnaevnet["Museumsnævnet"]:::klage
     naevn_ophavsretslicensnaevnet["Ophavsretslicensnævnet"]:::klage
     naevn_radio_og_tv_naevnet["Radio- og tv-nævnet"]:::klage
     naevn_tipsungdomsnaevnet["Tipsungdomsnævnet"]:::klage
@@ -99,6 +100,9 @@ flowchart LR
     naevn_biblioteksafgiftsnaevnet -->|klageinstans| sty_slots_og_kulturstyrelsen
     sty_kulturarvsstyrelsen -->|udsteder| vejl_save
     sty_slots_og_kulturstyrelsen -->|udsteder| vejl_save
+    lov_dansk_retskrivning -->|hjemmel_for| kilde_retskrivningsordbogen
+    min_kultur -.->|ressortansvar| naevn_museumsnaevnet
+    lov_museumsloven -->|hjemmel_for| naevn_museumsnaevnet
 ```
 
 [← Overblik](oversigt.md)

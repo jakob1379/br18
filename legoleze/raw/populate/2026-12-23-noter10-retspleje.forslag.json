@@ -1,0 +1,109 @@
+[
+ {
+  "note": "n564",
+  "element": "kilde-advokatnaevnet-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Adgangsform og nummersystem er ikke belagt. Advokatsamfundet.dk har Advokatnævnets årsberetninger som PDF (fundet via WebSearch, ikke læst). Den 2019-retningslinje om offentliggørelse med navn (bøder over 20.000 kr., 12 måneders visning) er ikke verificeret, fordi PDF'en ikke kunne læses.",
+  "til": "Nævnet har desuden en praksissamling ordnet efter emner og udgiver hvert år en årsberetning. Siderne /afgorelser/<år>/ viser ingen afgørelser i den hentede HTML; listen indlæses fra et JSON-endpoint, som 23/12/2026 gav afgørelser for 2025, men ingen for 2026. Retningslinjerne om offentliggørelse med navn: bøder på 20.000 kr. eller derover, visning i 12 måneder.",
+  "belaeg": [
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/",
+    "citat": "Emner i praksissamlingen 1. Advokatnævnets kompetence"
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+    "citat": "Advokatnævnet udgiver hvert år en årsberetning"
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/umbraco/api/content-list?nodeId=40527&selectedYear=2025&page=1",
+    "citat": "\"totalPages\":2,\"currentPage\":1,\"items\":[{\"date\":\"23. december 2025\""
+   },
+   {
+    "url": "https://www.xn--advokatnvnet-edb.dk/umbraco/api/content-list?nodeId=40527&selectedYear=2026&page=1",
+    "citat": "\"totalPages\":0,\"currentPage\":1,\"items\":[]"
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "citat": "Advokatnævnet offentliggør bøder på 20.000 kr. eller derover."
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "citat": "Afgørelsen slettes 12 måneder efter, at den er blevet offentliggjort."
+   }
+  ],
+  "begrundelse": "Praksissamling og beretninger manglede; HTML-siderne er tomme, fordi listen hentes som JSON. Retningslinjen er nu læst."
+ },
+ {
+  "note": "n564",
+  "element": "Advokatnævnets publikationspraksis og hjemmeside",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Fjernelse efter 12 måneder og om retningslinjen stadig gælder er ikke belagt (søgt 2026-12-22 på nævnets sider og PDF'en).",
+  "til": "Retningslinjerne siger, at afgørelsen slettes 12 måneder efter offentliggørelsen; om retningslinjerne stadig gælder, er ikke belagt.",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+    "citat": "Afgørelsen slettes 12 måneder efter, at den er blevet offentliggjort."
+   }
+  ],
+  "begrundelse": "12-månedersreglen står i PDF'en, som nu kunne læses."
+ },
+ {
+  "note": "n566",
+  "element": "kilde-indsamlingsnaevnets-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "",
+  "til": "Civilstyrelsens side gengiver afgørelserne og linker til de fulde afgørelser på Retsinformation.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+    "citat": "Du kan læse hele afgørelsen på Retsinformation.dk ved at klikke her"
+   }
+  ],
+  "begrundelse": "De fulde afgørelser ligger på Retsinformation."
+ },
+ {
+  "note": "n587",
+  "element": "raad-retslaegeraadet",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "ingen",
+  "til": "min-justits",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter",
+    "citat": "Retslægerådet har siden 2014 hørt under Civilstyrelsen"
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   }
+  ],
+  "begrundelse": "Rådet hører under Civilstyrelsen, der er en del af Justitsministeriet."
+ },
+ {
+  "note": "n587",
+  "element": "raad-retslaegeraadet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministerium er sat til ingen, fordi ressort ikke er belagt med en side, der siger det.",
+  "til": "Rådet har siden 2014 hørt under Civilstyrelsen (Justitsministeriet), som yder sekretariatsbetjening.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter",
+    "citat": "Retslægerådet har siden 2014 hørt under Civilstyrelsen"
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "at yde sekretariatsbetjening til Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet"
+   }
+  ],
+  "begrundelse": "Ressort og sekretariat er nu belagt."
+ }
+]

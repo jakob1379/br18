@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 97 · kanter: 171
+Noder: 98 · kanter: 173
 
 ```mermaid
 flowchart LR
@@ -74,7 +74,6 @@ flowchart LR
     plan_fingerplan_2019["Fingerplan 2019 – Landsplandirektiv for hovedstadsområdets planlægning (BEK nr. 312/2019)"]:::retsakt
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     lov_faerdselsloven["Færdselsloven"]:::retsakt
-    bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
     lov_jernbaneloven["Jernbaneloven"]:::retsakt
     plan_klimatilpasning["Kommunal klimatilpasningsplanlægning (fareområder og sikringsniveauer i kommune- og lokalplaner)"]:::retsakt
     reg_byggesagsgebyr["Kommunale gebyrer for byggesagsbehandling (gebyrinstruks/takstblad)"]:::retsakt
@@ -101,6 +100,7 @@ flowchart LR
     lov_produktloven["Lov om produkter og markedsovervågning (produktloven)"]:::retsakt
     lov_trafikselskabsloven["Lov om trafikselskaber"]:::retsakt
     lov_sommerhusloven["Lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v. (sommerhusloven)"]:::retsakt
+    lov_vejafgift["Lov om vejafgift"]:::retsakt
     lov_luftfartsloven["Luftfartsloven"]:::retsakt
     vejl_nationale_interesser["Oversigt over nationale interesser i kommuneplanlægning (1. oktober 2025)"]:::retsakt
     lov_postloven["Postloven"]:::retsakt
@@ -110,18 +110,17 @@ flowchart LR
     vejl_landzoneadministration["Vejledning om landzoneadministration – planlovens §§ 34-38 (16/10/2002)"]:::retsakt
     vejl_lokalplanlaegning["Vejledning om lokalplanlægning (VEJ nr. 9922 af 28/09/2009)"]:::retsakt
     vejl_vindmoeller["Vejledning om planlægning for og tilladelse til opstilling af vindmøller (VEJ nr. 9317, januar 2022)"]:::retsakt
+    vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
     min_by_land_og_kirke -->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_faerdselsstyrelsen
     min_by_land_og_transport -.->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_vejdirektoratet
-    bek_habitat -.->|henviser_til| lov_planloven
     bek_projektbekendtgoerelsen -->|henviser_til| kilde_plandata
     kilde_pkn_afgoerelser -->|henviser_til| lov_planloven
     lov_bygningsfredningsloven -->|henviser_til| lov_planloven
     lov_masteloven -->|henviser_til| lov_planloven
     lov_miljoevurderingsloven -->|henviser_til| lov_planloven
-    lov_planloven -.->|henviser_til| lov_miljoevurderingsloven
     lov_planloven -->|henviser_til| lov_vejloven
     plan_fingerplan_2019 -->|henviser_til| kommune_alle
     plan_fingerplan_2019 -->|henviser_til| plan_detailhandel_hovedstadsomraadet
@@ -278,6 +277,10 @@ flowchart LR
     lov_planloven -->|hjemmel_for| bek_planlaegning_risikovirksomheder
     min_by_land_og_transport -.->|ressortansvar| bek_planlaegning_risikovirksomheder
     min_by_land_og_transport -->|udsteder| bek_plandata
+    lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
+    sty_vejdirektoratet -->|klageinstans| org_sund_og_baelt_holding
+    min_by_land_og_transport -.->|delegation| org_sund_og_baelt_holding
+    vejl_stoej_transformationsomraader -->|henviser_til| lov_planloven
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

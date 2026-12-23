@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 21 · kanter: 35
+Noder: 21 · kanter: 38
 
 ```mermaid
 flowchart LR
@@ -70,6 +70,9 @@ flowchart LR
     dom_byretterne -->|domstolsproevelse| lov_udlaendingeloven
     naevn_flygtningenaevnet -->|udsteder| bek_forretningsorden_flygtningenaevnet
     naevn_udlaendingenaevnet -->|udsteder| bek_forretningsorden_udlaendingenaevnet
+    bek_forretningsorden_flygtningenaevnet -->|hjemmel_for| kilde_fln_baggrundsmateriale
+    bek_forretningsorden_flygtningenaevnet -->|hjemmel_for| kilde_fln_beretninger
+    bek_forretningsorden_udlaendingenaevnet -->|hjemmel_for| kilde_udln_aarsberetninger
 ```
 
 [← Overblik](oversigt.md)

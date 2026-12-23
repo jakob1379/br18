@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 60 · kanter: 123
+Noder: 61 · kanter: 124
 
 ```mermaid
 flowchart LR
@@ -37,6 +37,7 @@ flowchart LR
     org_patienterstatningen["Patienterstatningen"]:::kilde
     kilde_patienterstatningen_afgoerelser["Patienterstatningens arkiv over tidligere afgørelser"]:::kilde
     kilde_stpk_publikationer["Publikationer, årsrapporter og praksissammenfatninger (stpk.dk)"]:::kilde
+    kilde_stpk_abortankenaevnet_resumeer["Resuméer af afgørelser fra Abortankenævnet (stpk.dk)"]:::kilde
     kilde_stps_tilsynsrapporter["Tilsynsrapporter (Styrelsen for Patientsikkerhed)"]:::kilde
     kilde_trossamfundsregistret["Trossamfundsregistret (liste over anerkendte trossamfund og menigheder)"]:::kilde
     naevn_abortankenaevnet["Abortankenævnet"]:::klage
@@ -140,7 +141,7 @@ flowchart LR
     naevn_det_psykiatriske_ankenaevn -->|klageinstans| naevn_det_psykiatriske_patientklagenaevn
     sty_styrelsen_for_patientklager -->|udsteder| kilde_stpk_klageafgoerelser
     naevn_sundhedsvaesenets_disciplinaernaevn -->|udsteder| kilde_stpk_disciplinaernaevn_afgoerelser
-    naevn_ankenaevnet_for_patienterstatningen -.->|udsteder| kilde_stpk_erstatningsdomme
+    naevn_ankenaevnet_for_patienterstatningen -->|udsteder| kilde_stpk_erstatningsdomme
     sty_styrelsen_for_patientklager -->|udsteder| kilde_stpk_publikationer
     sty_styrelsen_for_patientsikkerhed -->|udsteder| kilde_stps_tilsynsrapporter
     sty_styrelsen_for_patientsikkerhed -->|tilsyn| region_alle
@@ -197,6 +198,7 @@ flowchart LR
     lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortnaevnet
     min_sundhed_og_kirke -->|ressortansvar| bek_forretningsorden_abortankenaevnet
     lov_sundhedsloven -->|hjemmel_for| bek_forretningsorden_abortankenaevnet
+    naevn_abortankenaevnet -.->|udsteder| kilde_stpk_abortankenaevnet_resumeer
 ```
 
 [← Overblik](oversigt.md)

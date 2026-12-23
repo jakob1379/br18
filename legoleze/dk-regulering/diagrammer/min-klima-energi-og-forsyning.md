@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 165 · kanter: 348
+Noder: 167 · kanter: 349
 
 ```mermaid
 flowchart LR
@@ -80,6 +80,7 @@ flowchart LR
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_landinspektoernaevnet["Landinspektørnævnet"]:::klage
+    naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
     naevn_ve_taksationsmyndigheden["Taksationsmyndigheden (VE-lovens værditabs- og salgsoptionsordning)"]:::klage
     naevn_teleklagenaevnet["Teleklagenævnet"]:::klage
     min_miljoe["Miljøministeriet"]:::ministerium
@@ -92,7 +93,6 @@ flowchart LR
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     bek_co2_kvoter["Bekendtgørelse om CO2-kvoter m.v. (BEK nr 1386 af 02/12/2024, ændret ved BEK nr 1453 af 01/12/2025)"]:::retsakt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
-    bek_gst_opgaver["Bekendtgørelse om Geodatastyrelsens opgaver og beføjelser (BEK nr. 987/2024)"]:::retsakt
     bek_haandbog_energikonsulenter["Bekendtgørelse om Håndbog for Energikonsulenter (HB2023)"]:::retsakt
     bek_landinspektoernaevnet["Bekendtgørelse om Landinspektørnævnet (BEK nr. 1138 af 04/11/2024)"]:::retsakt
     bek_pcb["Bekendtgørelse om PCB, PCT og erstatningsstoffer herfor"]:::retsakt
@@ -104,6 +104,7 @@ flowchart LR
     bek_restprodukter["Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald (restproduktbekendtgørelsen)"]:::retsakt
     bek_badevand["Bekendtgørelse om badevand og badeområder (badevandsbekendtgørelsen, BEK nr. 917 af 2016)"]:::retsakt
     bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 952 af 2025)"]:::retsakt
+    bek_beskikkelse_landinspektoer["Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"]:::retsakt
     bek_betaling_ankenaevnet_energi["Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
@@ -114,6 +115,7 @@ flowchart LR
     bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
     bek_godkendelse["Bekendtgørelse om godkendelse af listevirksomhed (godkendelsesbekendtgørelsen)"]:::retsakt
     bek_projektbekendtgoerelsen["Bekendtgørelse om godkendelse af projekter for kollektive varmeforsyningsanlæg (projektbekendtgørelsen)"]:::retsakt
+    bek_gst_opgaver["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen (BEK nr. 1791 af 29/12/2025)"]:::retsakt
     bek_co2_kvoter_henlaeggelse_erst["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om CO2-kvoter til Erhvervsstyrelsen (ikrafttræden 1/1/2026)"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
     bek_varme_prisregulering_indberetning["Bekendtgørelse om indberetning af oplysninger til brug for tilsyn med varmeforsyningslovens prisregulering og fastsættelse af prislofter (titel ændret ved ændringsbekendtgørelse 2025)"]:::retsakt
@@ -160,7 +162,7 @@ flowchart LR
     lov_gasforsyningsloven["Lov om gasforsyning (gasforsyningsloven)"]:::retsakt
     lov_inspire_loven["Lov om infrastruktur for geografisk information (INSPIRE-loven/geodata-infrastrukturloven)"]:::retsakt
     lov_klimaloven["Lov om klima (klimaloven)"]:::retsakt
-    lov_kontinentalsokkelloven["Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet (kontinentalsokkelloven), LBK nr 1189 af 21/09/2018 med senere ændringer"]:::retsakt
+    lov_kontinentalsokkelloven["Lov om kontinentalsoklen og visse aktiviteter på søterritoriet (kontinentalsokkelloven), LBK nr 199 af 27/02/2024 med senere ændringer"]:::retsakt
     lov_landinspektoerloven["Lov om landinspektørvirksomhed (landinspektørloven)"]:::retsakt
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
     lov_ecodesignloven["Lov om miljøvenligt design af energirelaterede produkter (ecodesignloven)"]:::retsakt
@@ -191,7 +193,6 @@ flowchart LR
     bek_haandbog_energikonsulenter -->|henviser_til| bv_build_anvisning_213
     bek_haandbog_energikonsulenter -->|henviser_til| std_ds_418
     bek_projektbekendtgoerelsen -->|henviser_til| kilde_plandata
-    bek_tilslutning_varme -.->|henviser_til| bek_projektbekendtgoerelsen
     bek_varme_prisregulering_indberetning -->|henviser_til| tilsyn_forsyningstilsynet
     bv_videncentret_selektiv_nedrivning -->|henviser_til| bek_selektiv_nedrivning
     kilde_ekn_afgoerelser -->|henviser_til| lov_energimaerkningsloven
@@ -504,6 +505,8 @@ flowchart LR
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2024_1711
     dom_domstolene -->|domstolsproevelse| lov_ecodesignloven
     sty_dmi_kort_og_grunddata -->|tilsyn| kommune_alle
+    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
+    lov_landinspektoerloven -->|hjemmel_for| bek_beskikkelse_landinspektoer
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

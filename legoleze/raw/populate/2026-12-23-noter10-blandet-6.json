@@ -1,0 +1,282 @@
+{
+ "omraade": "blandet",
+ "noder": [
+  {
+   "id": "bek-miljoemaal-overfladevand-grundvand",
+   "navn": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster (BEK nr. 1670 af 08/12/2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 7, stk. 1, § 9, stk. 1, § 10, stk. 1, § 11, stk. 1, § 13, § 14 og § 32 i lov om vandplanlægning (LBK nr. 126 af 26/01/2017) og § 10, stk. 1, i lov om vandforsyning m.v.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+      "citat": "I medfør af § 7, stk. 1, § 9, stk. 1, § 10, stk. 1, § 11, stk. 1, § 13, § 14 og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, og § 10, stk. 1, i lov om vandforsyning m.v."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+      "citat": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1670",
+    "lovtidende": "BEK nr. 1670 af 08/12/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+      "citat": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+      "citat": "Bekendtgørelsen fastlægger konkrete miljømål for overfladevandområder og grundvandsforekomster for hvert vandområdedistrikt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sty-uddannelses-og-forskningsstyrelsen",
+   "navn": "Uddannelses- og Forskningsstyrelsen",
+   "type": "styrelse",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://ufsn.dk/",
+    "belaeg": [
+     {
+      "url": "https://ufsn.dk/",
+      "citat": "Uddannelses- og Forskningsstyrelsen er en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "SU-lovens § 1, stk. 4: uddannelsesstøtte indtil kandidatgrad og udlandsstipendium administreres af Uddannelses- og Forskningsstyrelsen; lov nr. 761 af 08/09/2026 har føjet Udbetaling Danmark til.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+      "citat": "administreres af Uddannelses- og Forskningsstyrelsen"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+      "citat": "I § 1, stk. 4, indsættes efter »Uddannelses- og Forskningsstyrelsen«: »og Udbetaling Danmark«."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+      "citat": "Afgørelser, som er truffet af styrelsen eller Udbetaling Danmark om grundlaget for tildeling og beregning af uddannelsesstøtte til en uddannelsessøgende"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "bek-miljoemaal-overfladevand-grundvand",
+   "beskrivelse": "Udstedt for ministeren for grøn trepart, hvis ministerium ved kgl. resolution af 3/6/2026 fik navnet Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "udpeget af ministeren for grøn trepart som kunstige eller stærkt modificerede"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-miljoemaal-overfladevand-grundvand",
+   "beskrivelse": "Udstedt i medfør af § 7, stk. 1, § 9, stk. 1, § 10, stk. 1, § 11, stk. 1, § 13, § 14 og § 32 i lov om vandplanlægning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "I medfør af § 7, stk. 1, § 9, stk. 1, § 10, stk. 1, § 11, stk. 1, § 13, § 14 og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, og § 10, stk. 1, i lov om vandforsyning m.v."
+    }
+   ]
+  },
+  {
+   "from": "lov-vandforsyningsloven",
+   "type": "hjemmel_for",
+   "to": "bek-miljoemaal-overfladevand-grundvand",
+   "beskrivelse": "Udstedt også i medfør af § 10, stk. 1, i lov om vandforsyning m.v.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "I medfør af § 7, stk. 1, § 9, stk. 1, § 10, stk. 1, § 11, stk. 1, § 13, § 14 og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, og § 10, stk. 1, i lov om vandforsyning m.v."
+    }
+   ]
+  },
+  {
+   "from": "plan-vandomraadeplaner",
+   "type": "henviser_til",
+   "to": "bek-miljoemaal-overfladevand-grundvand",
+   "beskrivelse": "Vandområdeplanernes side fører bekendtgørelsen som gældende lovgivning for planerne; det bindende indhold er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+     "citat": "Her finder du gældende lovgivning vedrørende vandområdeplanerne."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+     "citat": "Bekendtgørelse om miljømål for overfladevandområder og grundvandsforekomster"
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+     "citat": "Det bindende indhold i implementeringen af vandrammedirektivet er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer"
+    }
+   ]
+  },
+  {
+   "from": "plan-vandomraadeplaner",
+   "type": "henviser_til",
+   "to": "bek-miljoemaal",
+   "beskrivelse": "Vandområdeplanernes side fører miljømålsbekendtgørelsen som gældende lovgivning for planerne; det bindende indhold er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+     "citat": "Bekendtgørelse om fastsættelse af miljømål for vandløb, søer, kystvande, overgangsvande og grundvand"
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/lovstof",
+     "citat": "Her finder du gældende lovgivning vedrørende vandområdeplanerne."
+    },
+    {
+     "url": "https://sgavmst.dk/vandmiljoe/vandomraadeplaner/overblik-vandomraadeplanerne-2021-2027/vandomraadeplanerne-2021-2027-efter-genbesoeget",
+     "citat": "Det bindende indhold i implementeringen af vandrammedirektivet er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer"
+    }
+   ]
+  },
+  {
+   "from": "dom-landsretterne",
+   "type": "domstolsproevelse",
+   "to": "sty-skibsregistrator",
+   "beskrivelse": "Sølovens § 43: skibsregistrators afgørelser efter loven kan indbringes for landsretten, hvor rederiet er hjemmehørende (rederier uden for Danmark: Østre Landsret), inden 14 dage.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+     "citat": "Skibsregistrators afgørelser i henhold til denne lov kan af enhver, der har en retlig interesse heri, indbringes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/776",
+     "citat": "for Østre Landsret. Stk. 2. Afgørelsen skal indbringes for den pågældende landsret inden for en frist af 14 dage"
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-for-su",
+   "type": "klageinstans",
+   "to": "org-udbetaling-danmark",
+   "beskrivelse": "SU-lovens § 46, stk. 1 (affattet ved lov nr. 761 af 08/09/2026): afgørelser fra Udbetaling Danmark om bl.a. tildeling og beregning af uddannelsesstøtte kan indbringes for ankenævnet inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Afgørelser, som er truffet af styrelsen eller Udbetaling Danmark om grundlaget for tildeling og beregning af uddannelsesstøtte til en uddannelsessøgende"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+     "citat": "Klagen skal indbringes, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Vi behandler klager fra: Uddannelses- og Forskningsstyrelsen Udbetaling Danmark Styrelsen for Undervisning og Kvalitet."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-for-su",
+   "type": "klageinstans",
+   "to": "sty-uddannelses-og-forskningsstyrelsen",
+   "beskrivelse": "SU-lovens § 46, stk. 1 (affattet ved lov nr. 761 af 08/09/2026): styrelsens afgørelser om bl.a. tildeling og beregning af uddannelsesstøtte kan indbringes for ankenævnet inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/761",
+     "citat": "Afgørelser, som er truffet af styrelsen eller Udbetaling Danmark om grundlaget for tildeling og beregning af uddannelsesstøtte til en uddannelsessøgende"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+     "citat": "administreres af Uddannelses- og Forskningsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/395",
+     "citat": "Klagen skal indbringes, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Vi behandler klager fra: Uddannelses- og Forskningsstyrelsen Udbetaling Danmark Styrelsen for Undervisning og Kvalitet."
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevnet-for-su",
+   "type": "klageinstans",
+   "to": "sty-stuk",
+   "beskrivelse": "Ankenævnet oplyser, at det behandler klager fra Styrelsen for Undervisning og Kvalitet.",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Vi behandler klager fra: Uddannelses- og Forskningsstyrelsen Udbetaling Danmark Styrelsen for Undervisning og Kvalitet."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "sty-uddannelses-og-forskningsstyrelsen",
+   "beskrivelse": "Styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://ufsn.dk/",
+     "citat": "Uddannelses- og Forskningsstyrelsen er en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-vibrationer",
+   "felt": "hjemmel",
+   "tekst": "Indledningen til BEK nr. 682/2005, som affattet ved BEK nr. 1882 af 19/12/2023: § 15 a, stk. 7, § 39, § 43, § 46, § 63 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16/11/2021 som ændret ved lov nr. 1540 af 12/12/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+     "citat": "I medfør af § 15 a, stk. 7, § 39, § 43, § 46, § 63 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1882",
+     "citat": "I bekendtgørelse nr. 682 af 30. juni 2005 om beskyttelse mod udsættelse for vibrationer i forbindelse med arbejdet foretages følgende ændringer: 1. Indledningen affattes således:"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "SU: lov nr. 761/2026 flyttede fra 1/10/2026 SU-administrationen til Udbetaling Danmark; org-udbetaling-danmark og SU-loven (ingen node) bør ses efter. plan-vandomraadeplaner citerer en PDF, der nu giver 404."
+}

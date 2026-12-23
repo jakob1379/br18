@@ -1,0 +1,77 @@
+[
+ {
+  "note": "n399",
+  "element": "naevn-adoptionsnaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Egen hjemmeside ikke fundet (se huller).",
+  "til": "Nævnet har sin side på ast.dk.",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/adoptionsnaevnet",
+    "citat": "Adoptionsnævnet er et uafhængigt klage- og tilsynsorgan."
+   }
+  ],
+  "begrundelse": "Siden findes og er nodens verificerede url."
+ },
+ {
+  "note": "n399",
+  "element": "Adoptionsnævnets og adoptionssamrådenes hjemmeside og praksis",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Adoptionsnævnets egen side (www.adoptionsnaevnet.dk) kunne ikke åbnes, og ast.dk-undersiden fandtes ikke.",
+  "til": "Adoptionsnævnet har sin side på ast.dk; www.adoptionsnaevnet.dk kunne ikke åbnes.",
+  "belaeg": [
+   {
+    "url": "https://ast.dk/naevn/adoptionsnaevnet",
+    "citat": "Adoptionsnævnet er et uafhængigt klage- og tilsynsorgan."
+   }
+  ],
+  "begrundelse": "ast.dk-undersiden findes nu."
+ },
+ {
+  "note": "n510",
+  "element": "kilde-findsmiley",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Opdateringsfrekvens og genbrugsvilkår er ikke belagt (se huller).",
+  "til": "Dataudtrækkets opdateringsfrekvens er ikke belagt (se huller).",
+  "belaeg": [
+   {
+    "url": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "citat": "Anvendelse af smileydata fra Fødevarestyrelsen tilgængelig på findsmiley.dk er omfattet af vilkår for videreanvendelse af offentlige data."
+   }
+  ],
+  "begrundelse": "Genbrugsvilkårene står på siden og i licens-feltet."
+ },
+ {
+  "note": "n487",
+  "element": "lov-kontinentalsokkelloven",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Lov om kontinentalsoklen og visse rørledningsanlæg på søterritoriet (kontinentalsokkelloven), LBK nr 1189 af 21/09/2018 med senere ændringer",
+  "til": "Lov om kontinentalsoklen og visse aktiviteter på søterritoriet (kontinentalsokkelloven), LBK nr 199 af 27/02/2024 med senere ændringer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/199",
+    "citat": "Bekendtgørelse af lov om kontinentalsoklen og visse aktiviteter på søterritoriet"
+   }
+  ],
+  "begrundelse": "Gældende LBK og titel. Gammel titel står allerede i tidligere_navne."
+ },
+ {
+  "note": "n487",
+  "element": "lov-kontinentalsokkelloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Den tilhørende bekendtgørelse er BEK nr 1520 af 15/12/2017 om visse rørledningsanlæg.",
+  "til": "Til loven hører bl.a. BEK nr 1520 af 15/12/2017 om visse rørledningsanlæg.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1520",
+    "citat": "Bekendtgørelse om visse rørledningsanlæg på søterritoriet og kontinentalsoklen"
+   }
+  ],
+  "begrundelse": "Der er flere bekendtgørelser under loven, så bestemt ental er forkert."
+ }
+]

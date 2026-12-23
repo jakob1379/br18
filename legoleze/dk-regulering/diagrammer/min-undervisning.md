@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 21 · kanter: 28
+Noder: 25 · kanter: 32
 
 ```mermaid
 flowchart LR
@@ -16,12 +16,16 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_undervisning["Undervisningsministeriet"]:::ministerium
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
+    org_arbejdsgivernes_uddannelsesbidrag["Arbejdsgivernes Uddannelsesbidrag (AUB)"]:::instans
     raad_dansk_sprognaevn["Dansk Sprognævn"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_stil["Styrelsen for It og Læring (STIL)"]:::instans
     sty_stuk["Styrelsen for Undervisning og Kvalitet (STUK)"]:::instans
     kilde_k_meddelelser_specialundervisning["K-meddelelser fra Klagenævnet for Specialundervisning (ast.dk)"]:::kilde
+    kilde_retskrivningsordbogen["Retskrivningsordbogen"]:::kilde
     kilde_stuk_tilsynsberetninger["STUK: tilsynsplaner og tilsynsberetninger"]:::kilde
+    naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
+    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
     naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
     naevn_tvistighedsnaevnet["Tvistighedsnævnet"]:::klage
@@ -61,6 +65,10 @@ flowchart LR
     min_undervisning -->|delegation| sty_stuk
     bek_stuk_opgaver -->|hjemmel_for| sty_stuk
     min_undervisning -->|ressortansvar| bek_stuk_opgaver
+    naevn_ankenaevn_atp -->|klageinstans| org_arbejdsgivernes_uddannelsesbidrag
+    min_undervisning -->|ressortansvar| org_arbejdsgivernes_uddannelsesbidrag
+    naevn_ankenaevnet_for_su -->|klageinstans| sty_stuk
+    lov_dansk_retskrivning -->|hjemmel_for| kilde_retskrivningsordbogen
     bek_tvistighedsnaevnet -->|hjemmel_for| naevn_tvistighedsnaevnet
     bek_ankenaevn_praktikvirksomheder -->|hjemmel_for| naevn_ankenaevn_oplaeringsvirksomheder
 ```

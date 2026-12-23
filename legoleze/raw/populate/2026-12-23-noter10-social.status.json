@@ -1,0 +1,41 @@
+[
+  {
+    "id": "n588",
+    "udfald": "rettet",
+    "paastande": [],
+    "forslag": [
+      0
+    ],
+    "begrundelse": "§ 134, stk. 1 giver klage til Ankestyrelsen inden 4 uger; noten rettes. Hullet dækker allerede kun endelighed."
+  },
+  {
+    "id": "n589",
+    "udfald": "rettet",
+    "paastande": [
+      "rettelse org-dukh.identifikatorer"
+    ],
+    "forslag": [
+      1,
+      2
+    ],
+    "begrundelse": "Staten afholder udgifterne (servicelovens § 180, barnets lov § 201); CVR står på dukh.dk. Note og hul rettes."
+  },
+  {
+    "id": "n067",
+    "udfald": "rettet",
+    "paastande": [],
+    "forslag": [
+      3
+    ],
+    "begrundelse": "Socialtilsyn Østs egen side kobler navnet til Region Sjælland og Holbæk. De øvrige fire navne står på socialtilsyn.dk. Feltet krydsref_moenstre skal anvendes manuelt."
+  },
+  {
+    "id": "n590",
+    "udfald": "rettet",
+    "paastande": [
+      "kant lov-retssikkerhedsloven-social|hjemmel_for|naevn-boerne-og-ungeudvalg"
+    ],
+    "forslag": [],
+    "begrundelse": "Retssikkerhedslovens § 18 (LBK 680/2026, gældende) nedsætter udvalget; hjemmel_for-kanten manglede."
+  }
+]

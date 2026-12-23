@@ -1,0 +1,86 @@
+[
+ {
+  "note": "n620",
+  "element": "lov-sundhedsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Retsinformations XML markerer LBK 275/2025 som Historic (felt dateret 2026-10-19), dvs. en nyere lovbekendtgørelse kan findes; den blev ikke fundet. Verificér før brug.",
+  "til": "Gældende lovbekendtgørelse er LBK nr. 896 af 05/10/2026, som har afløst LBK nr. 275 af 12/03/2025.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "Herved bekendtgøres sundhedsloven, jf. lovbekendtgørelse nr. 275 af 12. marts 2025"
+   }
+  ],
+  "begrundelse": "Den nyere lovbekendtgørelse er fundet; noten er forældet."
+ },
+ {
+  "note": "n606",
+  "element": "naevn-det-psykiatriske-ankenaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Forretningsorden BEK 1076/2019. Sekretariat: Styrelsen for Patientklager.",
+  "til": "Forretningsorden BEK 1076/2019, ændret ved BEK nr. 336 af 24/02/2026 (i kraft 1. marts 2026). Sekretariat: Styrelsen for Patientklager.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/336",
+    "citat": "I bekendtgørelse nr. 1076 af 27. oktober 2019 om forretningsorden for Det Psykiatriske Ankenævn, foretages følgende ændringer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/336",
+    "citat": "Bekendtgørelsen træder i kraft den 1. marts 2026."
+   }
+  ],
+  "begrundelse": "Ændringsbekendtgørelsen manglede."
+ },
+ {
+  "note": "n607",
+  "element": "naevn-det-psykiatriske-patientklagenaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Findes stadig. Forretningsorden BEK 171/2023 siger \"ved Nævnenes Hus\"; psykiatriloven (LBK 1045/2024) siger \"ved Styrelsen for Patientklager\": forretningsordenen er forældet på det punkt. LOV nr. 306 af 24/02/2026 har indført klagefrister til nævnet (§ 35, stk. 2 og 3), i kraft 1. marts 2026.",
+  "til": "Findes stadig. Forretningsorden BEK 171/2023, ændret bl.a. ved BEK nr. 335 af 24/02/2026 (i kraft 1. marts 2026), som i § 1 og § 3, stk. 1 og 2, ændrede \"Nævnenes Hus\" til \"Styrelsen for Patientklager\". LOV nr. 306 af 24/02/2026 har indført klagefrister til nævnet (§ 35, stk. 2 og 3), i kraft 1. marts 2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/335",
+    "citat": "I § 1 og § 3, stk. 1 og 2, ændres »Nævnenes Hus« til: »Styrelsen for Patientklager«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/335",
+    "citat": "Bekendtgørelsen træder i kraft den 1. marts 2026."
+   }
+  ],
+  "begrundelse": "Forretningsordenen er rettet; udsagnet om forældelse gælder ikke længere."
+ },
+ {
+  "note": "n619",
+  "element": "sty-sundhedsdatastyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ingen hjemmel fundet; styrelsens websted opdateres ikke længere og lukker 1/1/2027, og indholdet er flyttet til Digital Sundhed Danmarks websted. Ikke led i klage- eller tilsynskæden, men registerholder (bl.a. Lægemiddelstatistikregisteret).",
+  "til": "Alle aktiver, passiver, rettigheder, pligter og ansatte overføres den 1. januar 2027 til Digital Sundhed Danmark (BEK nr. 591/2026 § 1). Lov nr. 1760/2025 har fra 1. januar 2026 ændret styrelsens navn til Digital Sundhed Danmark i bl.a. sundhedsloven og apotekerlovens § 11, herunder i reglen om videregivelse fra Lægemiddelstatistikregisteret. Styrelsens websted opdateres ikke længere og lukker 1/1/2027. Ingen hjemmel fundet. Ikke led i klage- eller tilsynskæden.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+    "citat": "overføres den 1. januar 2027 alle aktiver, passiver, rettigheder, pligter og ansatte fra Sundhedsdatastyrelsen til Digital Sundhed Danmark"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1760",
+    "citat": "Overalt i loven ændres »Sundhedsdatastyrelsen« til: »Digital Sundhed Danmark«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1760",
+    "citat": "Indenrigs- og sundhedsministeren fastsætter regler om Digital Sundhed Danmarks videregivelse af oplysninger fra Lægemiddeladministrationsregisteret og Lægemiddelstatistikregisteret"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1760",
+    "citat": "Loven træder i kraft den 1. januar 2026, jf. dog stk. 2."
+   },
+   {
+    "url": "https://sundhedsdatastyrelsen.dk/om-os",
+    "citat": "Denne hjemmeside bliver ikke længere opdateret og lukker endeligt den 1. januar 2027."
+   }
+  ],
+  "begrundelse": "Ikke et navneskift i dag: styrelsen består til overførslen 1/1/2027. Registerholderudsagnet er forældet."
+ }
+]

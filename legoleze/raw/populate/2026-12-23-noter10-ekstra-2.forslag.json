@@ -1,0 +1,123 @@
+[
+ {
+  "note": "n501",
+  "element": "bek-systemansvar",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Bekendtgørelsen erstatter BEK nr 1358/2023, som nu er historisk.",
+  "til": "BEK nr. 895 af 09/10/2026 trådte i kraft 19/10/2026 og ophævede BEK nr. 1206 af 08/10/2025.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "§ 64. Bekendtgørelsen træder i kraft den 19. oktober 2026. Stk. 2. Bekendtgørelse nr. 1206 af 8. oktober 2025 om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. ophæves."
+   }
+  ],
+  "begrundelse": "Notens sætning om den afløste bekendtgørelse er forældet."
+ },
+ {
+  "note": "n501",
+  "element": "sty-energistyrelsen|udsteder|bek-systemansvar",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Energistyrelsen udsteder bekendtgørelser på elområdet efter delegation (jf. bek-ens-opgaver).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Lars Frelle-Petersen Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Energistyrelsen, j.nr. 2026-7200"
+   }
+  ],
+  "begrundelse": "BEK 895 er underskrevet P.M.V. i ministeriets navn; Energistyrelsen står kun med journalnummer. Kanten hvilede på ophævet BEK 1206."
+ },
+ {
+  "note": "n398",
+  "element": "lov-erhvervslejeloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressorten var Erhvervsministeriet i 2018-LBK'en; den aktuelle ressort er ikke verificeret.",
+  "til": "Retsinformation fører den gældende LBK nr. 1446/2022 under Erhvervsministeriet; ressorten er ikke bekræftet af en kilde fra efter 3/6/2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1446",
+    "citat": "Erhvervsstyrelsen, j.nr. 2022-14137 Erhvervsministeriet Bekendtgørelse af lov om leje af erhvervslokaler m.v. (erhvervslejelov)"
+   }
+  ],
+  "begrundelse": "Sætningen henviste til den historiske 2018-LBK. Kanten forbliver sandsynlig."
+ },
+ {
+  "note": "n527",
+  "element": "vejl-forvaltningsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Det er ikke fundet, om den er afløst.",
+  "til": "Retsinformation fører vejledningen som gældende. Justitsministeriets vejledning nr. 9533 af 26/06/2018 om beregning af klagefrister supplerer den, men ophæver den ikke.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/1986/11740",
+    "citat": "1997-09-25 2026-01-08 Valid 11740 Retsinformation"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/202265",
+    "citat": "Denne vejledning om beregning af klagefrister supplerer vejledningen om forvaltningsloven. Det betyder med andre ord, at denne vejledning ikke ophæver vejledningen om forvaltningsloven."
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/202265",
+    "citat": "VEJ nr 9533 af 26/06/2018"
+   }
+  ],
+  "begrundelse": "Retsinformation viser status Valid."
+ },
+ {
+  "note": "n475",
+  "element": "min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Medlemmer udpeges af Erhvervsstyrelsen (§ 51); nævnet hører under Erhvervsministeriet.",
+  "til": "Medlemmer udpeges af Nævnenes Hus (§ 51, som ændret ved lov nr. 733/2023); nævnet hører under Erhvervsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+    "citat": "I § 51, stk. 1, 3. pkt., og stk. 3, ændres »Erhvervsstyrelsen« til: »Nævnenes Hus«."
+   }
+  ],
+  "begrundelse": "Lov 733/2023 flyttede udpegningen til Nævnenes Hus fra 1/1/2024."
+ },
+ {
+  "note": "n496",
+  "element": "min-forskning-uddannelse-og-digitalisering",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": " Placeringen af Digitaliseringsstyrelsen er ikke efterprøvet.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/om-os/om-digitaliseringsstyrelsen/",
+    "citat": "Forsknings-, Uddannelses- og Digitaliseringsministeriet Departementet Danmarks Statistik"
+   }
+  ],
+  "begrundelse": "Ressortkanten til Digitaliseringsstyrelsen er allerede verificeret; sætningen modsiger den."
+ },
+ {
+  "note": "n144",
+  "element": "bek-graensevaerdier-kemiske-agenser|henviser_til|bek-kemiske-agenser",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "En henvisning den modsatte vej (fra BEK 613/2026) er ikke set.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/613",
+    "citat": "omfattet af bekendtgørelse om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+    "citat": "Fastsatte grænseværdier skal overholdes, jf. bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet."
+   }
+  ],
+  "begrundelse": "Fuldtekstsøgning i BEK 613 og 1129: eneste nævnte bekendtgørelse er kræftrisikobekendtgørelsen. Henvisningen går kun fra BEK 581, og den kant findes."
+ }
+]

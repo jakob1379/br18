@@ -1,0 +1,241 @@
+{
+ "omraade": "retspleje",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "raad-retslaegeraadet",
+   "beskrivelse": "Retslægerådet har siden 2014 hørt under Civilstyrelsen, som er en del af Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retslaegeraadet/om-retslaegeraadet/aarsberetninger-og-aarsrapporter",
+     "citat": "Retslægerådet har siden 2014 hørt under Civilstyrelsen"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/om-os",
+     "citat": "Civilstyrelsen er en del af Justitsministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "org-advokatsamfundet",
+   "felt": "hjemmel",
+   "tekst": "Retsplejeloven (LBK nr. 1330 af 15/12/2026) § 143, stk. 1: Det Danske Advokatsamfund udgøres af alle danske advokater; samfundet opretter Advokatnævnet (§ 144) og har Advokatrådet som bestyrelse (§ 143, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 143. Det Danske Advokatsamfund udgøres af alle danske advokater."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatrådet, der er Advokatsamfundets bestyrelse, fører tilsyn med advokaterne og deres autoriserede fuldmægtige."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 144. Advokatsamfundet opretter et Advokatnævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje"
+    }
+   ]
+  },
+  {
+   "id": "dom-den-saerlige-klageret",
+   "felt": "hjemmel",
+   "tekst": "Retsplejeloven § 1 a, stk. 1: Den Særlige Klageret behandler genoptagelsesbegæringer, kæremål om udelukkelse af en forsvarer, klager henvist efter eller over advarsler efter § 48, sager om suspension, disciplinærforfølgning, afsked og ændring af tjenestested og sager om afsættelse af medlemmer af Domstolsstyrelsens bestyrelse. Stk. 2: Klageretten består af 5 medlemmer, der efter indstilling af justitsministeren beskikkes af kongen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Den Særlige Klageret behandler og påkender 1) begæringer om genoptagelse af en straffesag, jf. kapitel 86, 2) kæremål vedrørende udelukkelse af en forsvarer, jf. § 737, 3) klager, der henvises efter § 48, 4) klager over advarsler meddelt efter § 48"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "7) sager efter § 54 a om afsked og ændring af tjenestested og 8) sager om afsættelse af medlemmer af Domstolsstyrelsens bestyrelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Klageretten består af 5 medlemmer, der efter indstilling af justitsministeren beskikkes af kongen for en periode på 10 år."
+    }
+   ]
+  },
+  {
+   "id": "dom-soe-og-handelsretten",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Domme, der er afsagt af Sø- og Handelsretten, kan af parterne ankes til Højesteret eller landsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Tvangsfuldbyrdelse kan ske på grundlag af 1) domme og kendelser afsagt af domstole eller af andre myndigheder"
+    }
+   ]
+  },
+  {
+   "id": "dom-tinglysningsretten",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom (mortifikation og ejendomsdom)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Tinglysningsrettens domme i sager om mortifikation og ejendomsdom kan ankes til landsretten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Tvangsfuldbyrdelse kan ske på grundlag af 1) domme og kendelser afsagt af domstole eller af andre myndigheder"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i disciplinærsag (offentliggjort efter skøn)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "praksissamling med kendelser og artikler ordnet efter emner",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "kan nævnet tildele advokaten, fællesskabet af advokater, advokatselskabet eller personen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Nævnet kan offentliggøre afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Indbringelse skal ske inden 4 uger efter, at afgørelsen er meddelt den pågældende. Sagsanlæg har opsættende virkning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Advokatnævnet afgiver en årlig beretning om sin virksomhed til justitsministeren. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/",
+     "citat": "Emner i praksissamlingen 1. Advokatnævnets kompetence 2. Advokatnævnets sanktions- og reaktionsmuligheder"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/artikler/ikke-berettiget-at-videregive-oplysninger-til-egen-klient/",
+     "citat": "Dato: 24. oktober 2025 Type: Kendelse Sagsnr: 2025-1496"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/artikler/advokatnaevnets-kompetence-i-forhold-til-danske-advokater-i-eu/",
+     "citat": "Dato: 1. januar 2006 Type: Artikel"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Praksissamlingen er HTML-sider ordnet efter emner; årsberetningerne er PDF. Listen over afgørelser mod navngivne advokater hentes som JSON fra hjemmesidens udokumenterede endpoint /umbraco/api/content-list. Efter retningslinjerne offentliggøres bøder på 20.000 kr. eller derover, ikke frifindelser eller salærsager, og afgørelsen slettes 12 måneder efter offentliggørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/",
+     "citat": "Emner i praksissamlingen 1. Advokatnævnets kompetence 2. Advokatnævnets sanktions- og reaktionsmuligheder"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/media/gqcjbh4m/advokatnaevnets-arsberetning-2025.pdf",
+     "citat": "Som det kan læses af tallene i denne årsberetning, modtog nævnet flere sager i 2025 end de forudgående år."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/umbraco/api/content-list?nodeId=40527&selectedYear=2025&page=1",
+     "citat": "\"totalPages\":2,\"currentPage\":1,\"items\":[{\"date\":\"23. december 2025\""
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Advokatnævnet offentliggør bøder på 20.000 kr. eller derover."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Nævnet offentliggør ikke frifindende afgørelser eller afgørelser i salærsager."
+    },
+    {
+     "url": "https://www.advokatsamfundet.dk/media/043p31ig/retningslinjer-for-offentliggørelse-af-advokatnæ-vnets-afgørelser-med-advokatens-navn-august-2019.pdf",
+     "citat": "Afgørelsen slettes 12 måneder efter, at den er blevet offentliggjort."
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Kendelser i praksissamlingen vises med sagsnummer, fx 2025-1496 og 2017-323.",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/artikler/ikke-berettiget-at-videregive-oplysninger-til-egen-klient/",
+     "citat": "Dato: 24. oktober 2025 Type: Kendelse Sagsnr: 2025-1496"
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-praksissamling/artikler/klage-over-dansk-advokat-der-drev-advokatvirksomhed-i-spanien/",
+     "citat": "Dato: 26. oktober 2017 Type: Kendelse Sagsnr: 2017-323"
+    }
+   ]
+  },
+  {
+   "id": "kilde-advokatnaevnet-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "årlig årsberetning",
+   "versionshistorik": "årsberetninger 1999–2025",
+   "belaeg": [
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "Advokatnævnet udgiver hvert år en årsberetning med statistik for klagesager samt udvalgte kendelser og domme om god advokatskik."
+    },
+    {
+     "url": "https://www.xn--advokatnvnet-edb.dk/advokatnaevnets-arbejde/aarsberetninger/",
+     "citat": "2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999"
+    }
+   ]
+  },
+  {
+   "id": "kilde-indsamlingsnaevnets-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Civilstyrelsens side gengiver afgørelserne og linker til de fulde afgørelser på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Du kan læse hele afgørelsen på Retsinformation.dk ved at klikke her"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Afgørelser vedrørende god indsamlingsskik Afgørelser om afslag på ansøgning om tilladelse til indsamling"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Øvrige noder og kanter med LBK 1298/2025 som kilde (n563's sidste led) er ikke rørt; de ligger i andre batches' noter (n381, n638, n645). Orkestrator 2026-12-23: Fjernet ved fletningen (trin 1): samme rettelse leveres af batchen strafferet-politi med bedre citater: dom-den-saerlige-klageret.dokumenttyper, raad-advokatraadet.hjemmel, raad-advokatraadet.dokumenttyper, raad-dommerudnaevnelsesraadet.dokumenttyper."
+}

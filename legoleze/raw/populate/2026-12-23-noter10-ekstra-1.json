@@ -1,0 +1,106 @@
+{
+ "omraade": "blandet",
+ "noder": [],
+ "rettelser": [
+  {
+   "id": "bek-gst-opgaver",
+   "felt": "identifikatorer",
+   "andet": "Korrekt titel: Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen. Ophæver BEK nr. 987 af 27/08/2024 (jf. § 10, stk. 2). Matrikelbekendtgørelsen BEK 602/2025 og udstykningskontrolbekendtgørelsen BEK 601/2025 er udstedt efter bemyndigelse i forgængeren, BEK nr. 987 af 27/08/2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen 2025 2025-12-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791/pdf",
+     "citat": "Stk. 2. Bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/602",
+     "citat": "efter bemyndigelse i henhold til § 4, stk. 1, og § 5 i bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/601",
+     "citat": "fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Nævnets side linker til årsberetningerne for 2021–2025 og til nyhedsbreve med resuméer af nævnets afgørelser. Nyhedsbrevene linker til Retsinformation, hvor de offentliggjorte afgørelser kan læses i deres helhed.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet",
+     "citat": "Nævnets nyhedsbreve indeholder et resumé af de afgørelser, nævnet træffer. Årsberetninger Årsberetning 2025 Årsberetning 2024 Årsberetning 2023 Årsberetning 2022 Årsberetning 2021"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Nyhedsbrevene indeholder et kort resumé af den offentliggjorte afgørelse og links til Retsinformation, hvor afgørelserne kan læses i deres helhed."
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "opdatering",
+   "frekvens": "Årlig årsberetning (beretningen for 2025 er dateret 02/09/2026) samt nyhedsbreve flere gange om året (seks i 2025)",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/for-myndigheder/publikationer/2026/sep/arbejdsmiljoeklagenaevnets-aarsberetning-2025",
+     "citat": "Arbejdsmiljøklagenævnets årsberetning 2025 02-09-2026"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Sekretariatet for nævnet har udsendt seks nyhedsbreve i 2025 med offentliggørelse af 23 af nævnets afgørelser fra 2025 i anonymiseret form."
+    }
+   ]
+  },
+  {
+   "id": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse (kritik, advarsel, bøde op til 300.000 kr. til ejendomsmægler og 750.000 kr. til virksomhed, begrænsning, betinget frakendelse, frakendelse i 6 måneder til 5 år eller indtil videre)",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+     "citat": "kan disciplinærnævnet betinget frakende vedkommende godkendelsen som ejendomsmægler."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+     "citat": "I § 53, stk. 1, 1. pkt., indsættes efter »disciplinærnævnet«: »få udtalt kritik,«."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+     "citat": "En ejendomsmægler kan pålægges en personlig bøde på op til 300.000 kr., mens ejendomsmæglervirksomheden kan pålægges en bøde på op til 750.000 kr."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+     "citat": "kan nævnet begrænse ejendomsmæglerens adgang til at udøve ejendomsformidling eller frakende ejendomsmægleren sin godkendelse som ejendomsmægler i en periode fra 6 måneder til 5 år eller indtil videre."
+    }
+   ]
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-radioudstyrsloven",
+   "type": "hjemmel_for",
+   "to": "sty-sikkerhedsstyrelsen",
+   "beskrivelse": "§ 32: Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Dokumenttyper på Disciplinærnævnet beholder 'bindende' som før; der er ikke fundet et citat, der ordret siger bindende. kilde-dfa-afgoerelser.ingest.begrundelse har ingen vej i værktøjet og står som forslag. Orkestrator 2026-12-23: Fjernet ved fletningen (trin 1): samme rettelse leveres af batchen plan med bedre citater: sty-geodatastyrelsen.hjemmel. Fjernet ved fletningen (trin 2, dom delvist): titlen viser en forretningsorden for rådet, ikke at den er rådets hjemmel: bek-skibstilsynsraadet-forretningsorden|hjemmel_for|raad-skibstilsynsraadet."
+}

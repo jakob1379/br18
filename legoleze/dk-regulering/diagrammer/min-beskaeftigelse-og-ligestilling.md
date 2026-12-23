@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 120 · kanter: 218
+Noder: 126 · kanter: 224
 
 ```mermaid
 flowchart LR
@@ -32,11 +32,13 @@ flowchart LR
     eu_reg_2006_1907["Forordning (EF) nr. 1907/2006 (REACH)"]:::eu
     eu_dir_1989_391["Rådets direktiv 89/391/EØF (rammedirektivet om sikkerhed og sundhed under arbejdet)"]:::eu
     eu_dir_1989_654["Rådets direktiv 89/654/EØF om minimumsforskrifter for sikkerhed og sundhed på arbejdsstedet (arbejdsstedsdirektivet)"]:::eu
+    eu_dir_1989_656["Rådets direktiv 89/656/EØF om minimumsforskrifter for arbejdstagernes brug af personlige værnemidler"]:::eu
     eu_dir_1992_57["Rådets direktiv 92/57/EØF om midlertidige eller mobile byggepladser (byggepladsdirektivet)"]:::eu
     eu_dir_1994_33["Rådets direktiv 94/33/EF om beskyttelse af unge på arbejdspladsen"]:::eu
     eu_dir_1998_24["Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sikkerhed og sundhed under arbejdet mod risici i forbindelse med kemiske agenser"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_ankestyrelsen["Ankestyrelsen"]:::instans
+    org_arbejdsgivernes_uddannelsesbidrag["Arbejdsgivernes Uddannelsesbidrag (AUB)"]:::instans
     org_arbejdsmarkedets_erhvervssikring["Arbejdsmarkedets Erhvervssikring (AES)"]:::instans
     org_atp["Arbejdsmarkedets Tillægspension (ATP)"]:::instans
     raad_arbejdsmarkedsraadet["Arbejdsmarkedsrådet"]:::instans
@@ -45,6 +47,7 @@ flowchart LR
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     sty_forligsinstitutionen["Forligsinstitutionen"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
+    fond_loenmodtagernes_feriemidler["Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)"]:::instans
     fond_loenmodtagernes_garantifond["Lønmodtagernes Garantifond (LG)"]:::instans
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
@@ -63,6 +66,7 @@ flowchart LR
     kilde_at_dk["at.dk (Arbejdstilsynets hjemmeside)"]:::kilde
     kilde_regler_at_dk["regler.at.dk (Arbejdstilsynets regelportal)"]:::kilde
     naevn_ankenaevn_atp["Ankenævnet for Arbejdsmarkedets Tillægspension"]:::klage
+    naevn_ankenaevnet_for_su["Ankenævnet for Statens Uddannelsesstøtteordninger"]:::klage
     naevn_arbejdsmiljoeklagenaevnet["Arbejdsmiljøklagenævnet"]:::klage
     dom_arbejdsretten["Arbejdsretten"]:::klage
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
@@ -89,6 +93,7 @@ flowchart LR
     bek_biologiske_agenser["Bekendtgørelse om biologiske agenser og arbejdsmiljø (BEK nr. 1270 af 20/11/2024)"]:::retsakt
     bek_bygge_og_anlaeg["Bekendtgørelse om bygge- og anlægsarbejde"]:::retsakt
     bek_bygherrens_pligter["Bekendtgørelse om bygherrens pligter"]:::retsakt
+    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_elektromagnetiske_felter["Bekendtgørelse om eksponering for elektromagnetiske felter i forbindelse med arbejdet (BEK nr 472 af 25/05/2016, ændret ved BEK nr 1883 af 19/12/2023)"]:::retsakt
     bek_faste_arbejdssteder["Bekendtgørelse om faste arbejdssteders indretning"]:::retsakt
     bek_kraeftrisiko["Bekendtgørelse om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer"]:::retsakt
@@ -103,6 +108,7 @@ flowchart LR
     bek_kontrol_risiko_stoerre_uheld["Bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer"]:::retsakt
     bek_offentliggoerelse_arbejdsmiljoe["Bekendtgørelse om offentliggørelse af oplysninger om virksomheders arbejdsmiljø"]:::retsakt
     bek_psykisk_arbejdsmiljoe["Bekendtgørelse om psykisk arbejdsmiljø"]:::retsakt
+    bek_paabud_psykisk_arbejdsmiljoe["Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"]:::retsakt
     bek_skiftende_arbejdssteder["Bekendtgørelse om skiftende arbejdssteders indretning"]:::retsakt
     bek_systematisk_arbejdsmiljoearbejde["Bekendtgørelse om systematisk arbejdsmiljøarbejde"]:::retsakt
     bek_unges_arbejde["Bekendtgørelse om unges arbejde (ungebekendtgørelsen)"]:::retsakt
@@ -136,7 +142,6 @@ flowchart LR
     vejl_boligstoette_satser["Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 9336 af 24/03/2026)"]:::retsakt
     min_beskaeftigelse_og_ligestilling -->|delegation| sty_arbejdstilsynet
     bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
-    bek_graensevaerdier_kemiske_agenser -.->|henviser_til| bek_kemiske_agenser
     bek_skiftende_arbejdssteder -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| kilde_at_dk
@@ -297,7 +302,6 @@ flowchart LR
     lov_loenmodtagernes_garantifond -->|henviser_til| lov_atp
     sty_ankestyrelsen -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
     naevn_ankenaevn_atp -->|klageinstans| org_atp
-    naevn_ankenaevn_atp -.->|klageinstans| fond_loenmodtagernes_garantifond
     naevn_ankenaevn_atp -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
     sty_star -->|tilsyn| kommune_alle
     sty_star -->|udsteder| kilde_star_love_og_regler
@@ -349,6 +353,14 @@ flowchart LR
     lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kontrolinstanser_kls
     min_beskaeftigelse_og_ligestilling -.->|udsteder| bek_skiftende_arbejdssteder
     bek_kemiske_agenser -->|henviser_til| bek_graensevaerdier_kemiske_agenser
+    naevn_ankenaevn_atp -->|klageinstans| org_arbejdsgivernes_uddannelsesbidrag
+    naevn_ankenaevn_atp -->|klageinstans| fond_loenmodtagernes_feriemidler
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_feriemidler
+    bek_faste_arbejdssteder -->|henviser_til| bek_br18
+    bek_personlige_vaernemidler -->|implementerer_EU| eu_dir_1989_656
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| bek_paabud_psykisk_arbejdsmiljoe
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_paabud_psykisk_arbejdsmiljoe
+    naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -->|hjemmel_for| sty_politikredsene

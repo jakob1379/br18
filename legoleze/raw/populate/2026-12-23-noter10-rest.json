@@ -1,0 +1,504 @@
+[
+ {
+  "id": "n647",
+  "runde": "felter-efter-review",
+  "batch": "",
+  "noter10": "arbejdsmarked",
+  "note": "hul 'Tilsynsrådets skæbne efter 1. januar 2027': noden er nu sat til nedlagt; hullet kan formentlig lukkes.",
+  "elementer": [
+   "raad-tilsynsraadet"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget hul på Tilsynsrådets skæbne efter 1. januar 2027 er ikke anvendt (dom holder-ikke): Sætningen om at ingen viderefører rådet er stadig sand; citaterne modsiger den ikke. Rådets ophør står allerede i hullet. Lukning kræver statusfil og verificeret hjemmel (nodens er sandsynlig).",
+  "agent": "Hjemlen leveret med citater fra LBK 254/2024, LOV 1656/2024 og BEK 218/2025; hullet kan lukkes, når den er verificeret."
+ },
+ {
+  "id": "n386",
+  "runde": "felter",
+  "batch": "arbejdsmarked-2",
+  "noter10": "arbejdsmarked",
+  "note": "naevn-ankenaevn-atp: https://atp-anke.dk/om-ankenaevnet-for-atp-mm nævner også klagekompetence efter AUB-loven § 27, feriemidler-loven § 26 (LFTF), barselsudligningsloven § 6, stk. 3-4, og ferieloven §§ 35 og 39 (FerieKonto). Registrets klageinstans-kanter går kun til org-atp, fond-loenmodtagernes-garantifond og AES; øvrige kanter bør overvejes.",
+  "elementer": [
+   "naevn-ankenaevn-atp"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Kanten naevn-ankenaevn-atp|klageinstans|org-atp er omskrevet i hånden, så den nævner lovene. Åbent: FerieKonto (ferielovens § 39) har ingen node.",
+  "agent": "Kanter leveret, AUB og feriemiddelfonden oprettet. Ferielovens § 39 (FerieKonto) har ingen node og ingen kant."
+ },
+ {
+  "id": "n379",
+  "runde": "felter",
+  "batch": "arbejdsmarked-3",
+  "noter10": "arbejdsmarked",
+  "note": "org-afskedigelsesnaevnet: url'en arbejdsretten.dk/afgoerelser nævner ikke nævnet i sidens tekst og bør overvejes fjernet.",
+  "elementer": [
+   "org-afskedigelsesnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Bekræftet: afgørelsessidens tekst nævner ikke nævnet, og ingen egen side er fundet. Rettelsesvejen kan ikke sænke feltet. Fjern nøglen vaerdi på org-afskedigelsesnaevnet.url (sæt 'ikke fundet'): adressen er ikke nævnets egen side. Ikke udført: batchen har intet citat, og adressen er derfor ikke fjernet."
+ },
+ {
+  "id": "n216",
+  "runde": "kanter-rest",
+  "batch": "el-gas-vvs-2",
+  "noter10": "arbejdsmiljoe-1",
+  "note": "sty-sikkerhedsstyrelsen: url https://www.sik.dk/ er forældet; erhvervsstyrelsen.dk/energi-produkter-og-sundhed oplyser, at sik.dk lukkede 18/12/2026. Kilder på sik.dk andre steder i registret bør også tjekkes.",
+  "elementer": [
+   "sty-sikkerhedsstyrelsen",
+   "kilde-sik-dk",
+   "vejl-sik-vejledninger"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget topfelt på kilde-sik-dk (status) er ikke anvendt (dom holder-ikke): Statusreglen kræver Retsinformations metadata eller ophævelsesbestemmelse; citatet er udgiverens side. Selve lukningen 18/12/2026 er bekræftet; reglen kan ikke opfyldes for et website.",
+  "agent": "url rettet, status foreslået nedlagt. Ældre sik.dk-kilder (fx vejl-sik-vejledninger.dokumenttyper) står; ingen afløsende sider fundet pr. punkt."
+ },
+ {
+  "id": "n384",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-2",
+  "noter10": "arbejdsmiljoe-1",
+  "note": "kilde-lovguiden: ifølge søgeresultat (siden ikke hentet) drives den af Lovguiden AI ApS, CVR 46562747, og datapolitikken forbyder scraping og crawling uden skriftlig aftale. Det bør efterses i licens/adgang og i vores egen brug.",
+  "elementer": [
+   "kilde-lovguiden"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Datapolitikken gav HTTP 429 (botværn) to gange; ikke åbnet. Søgeresultat bekræfter forbud uden skriftlig aftale, API/MCP-vilkår findes. Afgøres ved at læse lovguiden.dk/information/datapolitik i browser."
+ },
+ {
+  "id": "n203",
+  "runde": "kanter-rest",
+  "batch": "datakilder-standarder-1",
+  "noter10": "arbejdsmiljoe-2",
+  "note": "kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen: beskrivelsen siger selv, at ingen direkte krydshenvisning er set; 'henviser_til' er formentlig forkert type, overvej at fjerne kanten.",
+  "elementer": [
+   "kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: må henviser_til bære ren overlappende dækning? Ingen krydshenvisning fundet på domsdatabasen.dk (forside, spørgsmål og svar) eller lex.dk, og intet citat viser kanten forkert."
+ },
+ {
+  "id": "n476",
+  "runde": "felter",
+  "batch": "erhvervsret-2",
+  "noter10": "blandet-2",
+  "note": "org-godkendte-revisorer: url står som teksten 'ikke fundet'. Noden er en persongruppe, så feltet kan ikke få en værdi.",
+  "elementer": [
+   "org-godkendte-revisorer"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": false,
+  "grund": "Taget ud før fletningen: rettelse org-godkendte-revisorer.url (dom baerer-ikke).",
+  "agent": "Noden er en persongruppe efter revisorlovens § 1 a; url sættes til 'ikke relevant' som andre persongruppe-noder."
+ },
+ {
+  "id": "n518",
+  "runde": "felter",
+  "batch": "kirke",
+  "noter10": "blandet-5",
+  "note": "raad-kirkegaardsbestyrelser: noten kalder dem 'fælles organer for flere menighedsråd'. Menighedsrådsloven (LBK 675/2026) § 20 a kalder det fælles organ 'fælles udvalg om kirkegårdsdrift'. blkm.dk's kirkegårdsside og kirkegårdsloven tyder på, at menighedsrådet eller kommunen normalt bestyrer kirkegården, så nodens afgrænsning bør efterses. § 20 a kan også supplere hjemlen.",
+  "elementer": [
+   "raad-kirkegaardsbestyrelser"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Hjemmelsteksten siger nu, at det ikke er vist, at menighedsrådslovens § 20 a er grundlaget for kirkegårdsbestyrelser, og kanten fra loven er taget ud før fletningen (dom delvist). Forslaget om noten er ikke anvendt: citaterne modsiger ikke, at bestyrelserne er fælles organer (FOB 2025-1 er et eksempel). Åbent: hvilken bestemmelse der er grundlaget.",
+  "agent": "Afgrænsningen rettet: menighedsråd eller kommune bestyrer; fælles udvalg efter § 20 a er supplerende hjemmel."
+ },
+ {
+  "id": "n487",
+  "runde": "felter",
+  "batch": "energi-forsyning",
+  "noter10": "blandet-6",
+  "note": "lov-kontinentalsokkelloven: navn siger LBK 1189 af 21/09/2018; gældende er LBK 199 af 27/02/2024, og lovens titel er nu 'lov om kontinentalsoklen og visse aktiviteter på søterritoriet'. Noten er forældet.",
+  "elementer": [
+   "lov-kontinentalsokkelloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget topfelt på lov-kontinentalsokkelloven (note) er ikke anvendt (dom holder-ikke): Citatet viser kun BEK 1520, ikke at der er flere ('bl.a.'). BEK 1439/2026 (delegation, nævner kontinentalsokkelloven) kunne bære det; tilføj citat.",
+  "agent": "LBK 199/2024 er gældende med ny titel."
+ },
+ {
+  "id": "n422",
+  "runde": "felter",
+  "batch": "bolig-1",
+  "noter10": "bolig",
+  "note": "fond-blandede-byer: lbf.dk kalder den 'den lovbestemte konto, Fonden for blandede byer'. Typen fond og noten om uafklaret status bør revurderes.",
+  "elementer": [
+   "fond-blandede-byer"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Noten siger nu, at Landsbyggefonden kalder fonden en lovbestemt konto og administrerer puljer under den. Åbent: om den er en selvstændig retlig enhed, og om typen fond er rigtig.",
+  "agent": "Landsbyggefonden kalder den 'den lovbestemte konto'. Noten rettet; typen fond beholdt, da ingen type passer bedre."
+ },
+ {
+  "id": "n431",
+  "runde": "felter",
+  "batch": "brand",
+  "noter10": "brand",
+  "note": "std-en-13501: DS' webshop viser DS/EN 13501-1:2018 og DS/EN 13501-2:2023 (M316960, M351766); siderne kan ikke citeres maskinelt, fordi indholdet kræver JavaScript.",
+  "elementer": [
+   "std-en-13501"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "DS' webshop og forhandlersider giver ingen læsbar tekst (JavaScript/403), så DS-årstal og url kan ikke citeres. Kræver en DS-side eller officielt dokument, der viser udgaverne, læsbart maskinelt."
+ },
+ {
+  "id": "n501",
+  "runde": "felter",
+  "batch": "energi-3",
+  "noter10": "ekstra-2",
+  "note": "tf-energinet-forskrifter (hjemmel/note): registry bygger på BEK 1206/2025, som BEK 895 af 09/10/2026 ophævede fra 19/10/2026. Kanter og huller om systemansvarsbekendtgørelsen bør tjekkes.",
+  "elementer": [
+   "bek-systemansvar",
+   "sty-energistyrelsen|udsteder|bek-systemansvar"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Konvention: om den underskrivende minister (P.M.V.) eller den administrerende styrelse (journalnummeret) er udsteder. Kanten sty-energistyrelsen|udsteder|bek-systemansvar er derfor uændret og har stadig den ophævede BEK 1206/2025 som kilde. Alt andet er flyttet til BEK 895/2026.",
+  "agent": "BEK 895/2026 er gældende. Hjemmel rettet; udsteder-kanten fjernes, da 895 er underskrevet i ministeriets navn. Nøglen adgang peger stadig på 1206-PDF."
+ },
+ {
+  "id": "n009",
+  "runde": "huller-rest",
+  "batch": "el-gas-vvs-2",
+  "noter10": "el-gas-vvs",
+  "note": "raad-el-og-gasteknisk-sikkerhed og sty-sikkerhedsstyrelsen: sik.dk lukkede 18/12/2026, så alle sik.dk-url'er er døde; indholdet ligger nu på erhvervsstyrelsen.dk",
+  "elementer": [
+   "raad-el-og-gasteknisk-sikkerhed"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Ingen rådsside fundet (to nye søgninger; gammel sik.dk-adresse omdirigerer til ansvarsområdesiden). Høringsportalen 71438: rådet nedlægges ved ophævelsen 1/1/2027, så en ny side er usandsynlig."
+ },
+ {
+  "id": "n264",
+  "runde": "kanter-rest",
+  "batch": "klage-tilsyn-praksis-2",
+  "noter10": "klage-tilsyn-praksis",
+  "note": "dom-hoejesteret: url er stadig http://www.hoejesteret.dk/ (ikke efterprøvet).",
+  "elementer": [
+   "dom-hoejesteret"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "hoejesteret.dk giver 302 til https://domstol.dk/hoejesteret, men domstol.dk svarer 403 (curl og WebFetch), så intet sidecitat. Kræver browseradgang."
+ },
+ {
+  "id": "n521",
+  "runde": "felter",
+  "batch": "klage-tilsyn-praksis",
+  "noter10": "klage-tilsyn-praksis",
+  "note": "naevn-fredningsnaevn: note 'sekretariatet er ikke fundet' bør ajourføres; fælles side er https://fredningsnaevn.dk/ med sider for de enkelte nævn.",
+  "elementer": [
+   "naevn-fredningsnaevn"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Hullet siger nu, at fredningsnaevn.dk har en side pr. nævn med adresse og sekretær (set for Fyn). Åbent: et fælles sekretariat og en central maskinlæsbar kilde til kendelserne.",
+  "agent": "13 nævn og side pr. nævn bekræftet; note og hul foreslået rettet."
+ },
+ {
+  "id": "n545",
+  "runde": "felter",
+  "batch": "kommunalt-1",
+  "noter10": "kommunalt",
+  "note": "kilde-byg-og-miljoe: note siger, at KOMBIT driver portalen, og at KL-kanten er fjernet; Københavns Kommunes BOM-FAQ skriver 'Platformen administreres af KL'. Uafklaret, kanter bør tjekkes.",
+  "elementer": [
+   "kilde-byg-og-miljoe"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Noten siger nu, at kilderne er uenige: Københavns Kommunes FAQ skriver, at platformen administreres af KL, mens KOMBITs egne sider viser KOMBIT som driver. Åbent: hvem der har hvilken rolle.",
+  "agent": "Uenighed mellem kilder indarbejdet som forbehold i noten; ingen kant tilføjet. FAQ'en er udateret, KOMBIT-materialet viser fortsat KOMBIT-rolle."
+ },
+ {
+  "id": "n274",
+  "runde": "kanter-rest",
+  "batch": "kommunalt-2",
+  "noter10": "miljoe-2",
+  "note": "sty-kystdirektoratet|tilsyn|kommune-alle: no supervision provision found in BEK 894/2016 or LBK 245/2025; the edge is probably the wrong type and is left standing.",
+  "elementer": [
+   "sty-kystdirektoratet|tilsyn|kommune-alle"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": false,
+  "grund": "Konvention: om Kystdirektoratets rolle efter BEK 894/2016 (modtager planerne og afgør uenighed om ændringer) er et tilsyn. Forslaget om at fjerne kanten og den tilhørende sætning i noten er derfor ikke anvendt.",
+  "agent": "Ingen tilsynsbestemmelse i BEK 894/2016; LBK 245/2025 § 19 lægger tilsynet hos kommunalbestyrelsen, og BEK 269/2020 giver kun KDI statens snævre tilsyn."
+ },
+ {
+  "id": "n053",
+  "runde": "huller-rest",
+  "batch": "strafferet-politi",
+  "noter10": "strafferet-politi",
+  "note": "naevn-ungdomskriminalitetsnaevnet: url er stadig ikke fundet",
+  "elementer": [
+   "naevn-ungdomskriminalitetsnaevnet"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "ungdomskriminalitetsnaevnet.dk svarer fortsat ikke (502 og timeout), domstol.dk-folderen giver 403. Kræver at siden kan åbnes fra et andet net."
+ },
+ {
+  "id": "n359",
+  "runde": "felter",
+  "batch": "sundhed-1",
+  "noter10": "sundhed-2",
+  "note": "kilde-stpk-erstatningsdomme: the url field is marked verificeret, but https://www.stpk.dk/afgorelser-og-domme/domme-fra-erstatningsomradet/ returns HTTP 404 on 2026-12-23 and the sitemap has no such page. The node may need status nedlagt or removal.",
+  "elementer": [
+   "kilde-stpk-erstatningsdomme"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": true,
+  "grund": "URL giver fortsat 404 og ingen erstatningsside i sitemap; ingen afløser fundet. Status aktiv holder. Fjern nøglen vaerdi på kilde-stpk-erstatningsdomme.url: siden findes ikke. En oversigtsside fra stpk.dk ville afgøre det. Udført: url er sat til \"ikke fundet\" (ukendt). Åbent: en samlet oversigtsside."
+ },
+ {
+  "id": "n404",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-3",
+  "noter10": "arbejdsmiljoe-1",
+  "note": "org-autoriserede-arbejdsmiljoeraadgivere: note og krydsref_moenstre bygger på en 2013-kilde. BEK 1867/2023 er gældende og har 5 autorisationsområder; 'emnearbejdsmiljørådgiver' er ikke set i den. Kompetencepåbud bortfaldt 1/2/2024 (at.dk nyhed 01.02.2024).",
+  "elementer": [
+   "org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Ikke udført: værdien 'autoriseret emnearbejdsmiljørådgiver' står stadig i krydsref_moenstre; fraværet er ikke vist med et citat, og mønstret kan passe på ældre dokumenter.",
+  "agent": "Note ajourført efter BEK 1867/2023. Fjern værdien 'autoriseret emnearbejdsmiljørådgiver' fra krydsref_moenstre på org-autoriserede-arbejdsmiljoeraadgivere: kategorien findes ikke i BEK 1867."
+ },
+ {
+  "id": "n645",
+  "runde": "felter-efter-review",
+  "batch": "",
+  "noter10": "klage-tilsyn-praksis",
+  "note": "lov-retsplejeloven: gældende er LBK 1330/2026, men katalog_id er lta-2025-1298, og en række noder, kanter og huller har stadig LBK 1298/2025 som kilde. Paragrafferne er ikke læst igen i LBK 1330/2026.",
+  "elementer": [
+   "lov-retsplejeloven",
+   "sty-rigspolitiet",
+   "sty-politikredsene",
+   "sty-statsadvokaterne",
+   "sty-politiklagemyndigheden",
+   "org-advokatsamfundet",
+   "raad-advokatraadet",
+   "dom-soe-og-handelsretten",
+   "dom-tinglysningsretten",
+   "dom-den-saerlige-klageret",
+   "raad-dommerudnaevnelsesraadet",
+   "bek-advokatnaevnets-virksomhed",
+   "kilde-advokatnaevnet-afgoerelser",
+   "tilsyn-bevismiddeltilsynet",
+   "min-justits|ressortansvar|sty-rigspolitiet",
+   "min-justits|ressortansvar|sty-politikredsene",
+   "min-justits|ressortansvar|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-rigspolitiet",
+   "lov-retsplejeloven|hjemmel_for|sty-politikredsene",
+   "lov-retsplejeloven|hjemmel_for|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-politiklagemyndigheden",
+   "sty-rigspolitiet|klageinstans|sty-politikredsene",
+   "sty-statsadvokaterne|klageinstans|sty-politikredsene",
+   "sty-rigsadvokaten|klageinstans|sty-statsadvokaterne",
+   "sty-rigspolitiet|tilsyn|sty-politikredsene",
+   "sty-statsadvokaterne|tilsyn|sty-politikredsene",
+   "sty-rigsadvokaten|tilsyn|sty-statsadvokaterne",
+   "dom-byretterne|domstolsproevelse|sty-familieretshuset",
+   "lov-retsplejeloven|hjemmel_for|org-advokatsamfundet",
+   "lov-retsplejeloven|hjemmel_for|raad-advokatraadet",
+   "lov-retsplejeloven|hjemmel_for|naevn-advokatnaevnet",
+   "lov-retsplejeloven|hjemmel_for|dom-soe-og-handelsretten",
+   "lov-retsplejeloven|hjemmel_for|dom-tinglysningsretten",
+   "lov-retsplejeloven|hjemmel_for|raad-dommerudnaevnelsesraadet",
+   "lov-retsplejeloven|hjemmel_for|dom-den-saerlige-klageret",
+   "dom-landsretterne|klageinstans|dom-soe-og-handelsretten",
+   "dom-hoejesteret|klageinstans|dom-soe-og-handelsretten",
+   "dom-landsretterne|klageinstans|dom-tinglysningsretten",
+   "naevn-advokatnaevnet|udsteder|kilde-advokatnaevnet-afgoerelser",
+   "lov-retsplejeloven|hjemmel_for|bek-advokatnaevnets-virksomhed",
+   "min-justits|ressortansvar|tilsyn-bevismiddeltilsynet",
+   "lov-retsplejeloven|hjemmel_for|tilsyn-bevismiddeltilsynet",
+   "lov-beredskabsloven|hjemmel_for|sty-politikredsene",
+   "bek-risiko|hjemmel_for|sty-politikredsene"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Kilder på kanter, to domstolsnoder og fire huller er flyttet til LBK 1330/2026. Åbent: katalog_id er stadig lta-2025-1298, fordi kataloget mangler 1330, og hullet \"Arveloven og skifteretternes bobehandling\" citerer stadig 1298/2025, fordi det ikke nævner en paragraf at sammenligne.",
+  "agent": "Citerede §§ er indholdsmæssigt uændrede i LBK 1330; forkert henvisning rettet. Udestår manuelt: skift 1298-kilder til 1330. katalog_id kan ikke sættes, kataloget mangler 1330."
+ },
+ {
+  "id": "n410",
+  "runde": "felter",
+  "batch": "byggeri",
+  "noter10": "byggeri",
+  "note": "kilde-bke-afgoerelser: en kilde til de verificerede felter hjemmel og dokumenttyper (hedensted.dk ... Punkt_35_Bilag_1_Afgoerelse_i_klagesag.pdf) svarer nu 'død' i hentningen.",
+  "elementer": [
+   "kilde-bke-afgoerelser"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Den døde Hedensted-PDF er fjernet fra kilde-bke-afgoerelser og kanten til bek-br18. Åbent: den er stadig kilde på naevn-byggeklageenheden (hjemmel og dokumenttyper), otte kanter og hullet \"Domstolsled efter byggelovens § 25\".",
+  "agent": "Hedensted-PDF'en giver 404. Ny kilde til hjemmel. Ingen kilde siger 'bindende', så dokumenttyper er ikke genleveret; fjern den døde URL dér (øvrige kilder består)."
+ },
+ {
+  "id": "n381",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-2",
+  "noter10": "strafferet-politi",
+  "note": "dom-domstolene: hjemmel byggede på LBK 1298/2025, der er historisk siden 16/12/2026 (gældende LBK 1330 af 15/12/2026). Andre noder og kanter med eli/lta/2025/1298 bør efterses.",
+  "elementer": [
+   "sty-rigspolitiet",
+   "sty-politikredsene",
+   "sty-statsadvokaterne",
+   "sty-politiklagemyndigheden",
+   "org-advokatsamfundet",
+   "raad-advokatraadet",
+   "dom-soe-og-handelsretten",
+   "dom-tinglysningsretten",
+   "dom-den-saerlige-klageret",
+   "raad-dommerudnaevnelsesraadet",
+   "bek-advokatnaevnets-virksomhed",
+   "kilde-advokatnaevnet-afgoerelser",
+   "tilsyn-bevismiddeltilsynet",
+   "min-justits|ressortansvar|sty-rigspolitiet",
+   "min-justits|ressortansvar|sty-politikredsene",
+   "min-justits|ressortansvar|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-rigspolitiet",
+   "lov-retsplejeloven|hjemmel_for|sty-politikredsene",
+   "lov-retsplejeloven|hjemmel_for|sty-statsadvokaterne",
+   "lov-retsplejeloven|hjemmel_for|sty-politiklagemyndigheden",
+   "sty-rigspolitiet|klageinstans|sty-politikredsene",
+   "sty-statsadvokaterne|klageinstans|sty-politikredsene",
+   "sty-rigsadvokaten|klageinstans|sty-statsadvokaterne",
+   "sty-rigspolitiet|tilsyn|sty-politikredsene",
+   "sty-statsadvokaterne|tilsyn|sty-politikredsene",
+   "sty-rigsadvokaten|tilsyn|sty-statsadvokaterne",
+   "dom-byretterne|domstolsproevelse|sty-familieretshuset",
+   "lov-retsplejeloven|hjemmel_for|org-advokatsamfundet",
+   "lov-retsplejeloven|hjemmel_for|raad-advokatraadet",
+   "lov-retsplejeloven|hjemmel_for|naevn-advokatnaevnet",
+   "lov-retsplejeloven|hjemmel_for|dom-soe-og-handelsretten",
+   "lov-retsplejeloven|hjemmel_for|dom-tinglysningsretten",
+   "lov-retsplejeloven|hjemmel_for|raad-dommerudnaevnelsesraadet",
+   "lov-retsplejeloven|hjemmel_for|dom-den-saerlige-klageret",
+   "dom-landsretterne|klageinstans|dom-soe-og-handelsretten",
+   "dom-hoejesteret|klageinstans|dom-soe-og-handelsretten",
+   "dom-landsretterne|klageinstans|dom-tinglysningsretten",
+   "naevn-advokatnaevnet|udsteder|kilde-advokatnaevnet-afgoerelser",
+   "lov-retsplejeloven|hjemmel_for|bek-advokatnaevnets-virksomhed",
+   "min-justits|ressortansvar|tilsyn-bevismiddeltilsynet",
+   "lov-retsplejeloven|hjemmel_for|tilsyn-bevismiddeltilsynet",
+   "lov-beredskabsloven|hjemmel_for|sty-politikredsene",
+   "bek-risiko|hjemmel_for|sty-politikredsene"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Konvention: om en beskrivelse skal nævne lovbekendtgørelsens nummer. Kilden er på alle kanterne flyttet fra LBK 1298/2025 til LBK 1330/2026, men 21 forslag om at skrive nummeret ind i teksten (strafferet-politi#2-5, 8-11, 14-17, 20-23 og 25-29) er ikke anvendt: sætningerne er rigtige i forvejen.",
+  "agent": "Bestemmelserne er ordret uændrede i LBK 1330/2026. Noder rettet via rettelser, kanter via forslag (kilden skal udskiftes i hånden). bindende er ukendt, hvor kun endelighed er belagt."
+ },
+ {
+  "id": "n569",
+  "runde": "felter",
+  "batch": "plan-kultur-kommunalt",
+  "noter10": "blandet-4",
+  "note": "lov-masteloven: ministerium er 'ingen' og noten siger uafklaret ressort, men Retsinformations ministeriefelt for LBK 420/2021 er Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+  "elementer": [
+   "lov-masteloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Ressort er rettet i noten, ministeriet er sat, og ressortkanten er oprettet. Forslaget om at slette sætningen 'LBK nr. 420 af 10/03/2021 er gældende' er ikke anvendt: loven ophæves først 1/1/2027.",
+  "agent": "LOV 1274/2026 viser ressort; loven ophæves først 1/1/2027."
+ },
+ {
+  "id": "n564",
+  "runde": "felter",
+  "batch": "retspleje-1",
+  "noter10": "retspleje",
+  "note": "kilde-advokatnaevnet-afgoerelser: note siger, at adgang og nummersystem ikke er belagt. Siderne /afgorelser/2025/ og /2026/ viste ingen afgørelser i den hentede HTML. Nævnet har desuden en praksissamling (/advokatnaevnets-praksissamling/) og årsberetninger (/advokatnaevnets-arbejde/aarsberetninger/), som noden ikke beskriver.",
+  "elementer": [
+   "kilde-advokatnaevnet-afgoerelser"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Adgang, nummersystem og retningslinje er lagt ind i felterne. Forslaget til en ny note er ikke anvendt i sin ordlyd: intet citat viser, at HTML-siderne er uden afgørelser, eller at listen hentes som JSON.",
+  "agent": "Praksissamling og årsberetninger beskrevet. /afgorelser/-siderne er tomme i HTML, fordi listen hentes som JSON; 2025 har afgørelser, 2026 ingen."
+ },
+ {
+  "id": "n559",
+  "runde": "felter",
+  "batch": "natur-vand-kyst",
+  "noter10": "blandet-5",
+  "note": "plan-vandomraadeplaner: kilden https://sgavmst.dk/media/vlidiqp0/vandomraadeplanerne-2021-2027-efter-genbesoeget.pdf giver nu 404; den står også i kilder for det verificerede felt dokumenttyper.",
+  "elementer": [
+   "plan-vandomraadeplaner"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Den døde PDF er fjernet, og revisionen i april 2026 er skrevet ind. Afvist af populate.py: rettelse plan-vandomraadeplaner.dokumenttyper; kilden siger, at planen er et informationsredskab, men viser ikke værdien 'blandet', så noten på dokumenttypen er ikke lagt ind.",
+  "agent": "PDF'en giver 404; afløst af -justeret.pdf. Integratoren udskifter/fjerner den døde adresse i kilder for dokumenttyper, adgang, opdatering og kanterne fra bek-indsatsprogrammer og min-natur-og-dyrevelfaerd."
+ },
+ {
+  "id": "n166",
+  "runde": "kanter-rest",
+  "batch": "blandet",
+  "noter10": "digitalisering-tele",
+  "note": "naevn-teleklagenaevnet: ressorten (min-erhverv) bygger på resolutionen af 2016 og nævnets side; intet dokument efter 3/6/2026 nævner den, og teleloven står under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+  "elementer": [
+   "naevn-teleklagenaevnet",
+   "min-erhverv|ressortansvar|naevn-teleklagenaevnet"
+  ],
+  "udfald": "ikke-fejl",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|naevn-teleklagenaevnet (sandsynlig som før). Overførslen i 2016 og udpegningen af medlemmerne er vist; et dokument efter 3/6/2026, der nævner ressorten, er ikke fundet.",
+  "agent": "Nævnets side i dag: 'Medlemmerne af Teleklagenævnet udpeges af Erhvervsministeren.' Resolutionen af 3/6/2026 nævner ikke nævnet; overførslen i 2016 står i LBK 681/2025."
+ },
+ {
+  "id": "n475",
+  "runde": "felter",
+  "batch": "erhvervsret-2",
+  "noter10": "ekstra-2",
+  "note": "naevn-disciplinaernaevnet-ejendomsmaeglere: lov nr. 733 ændrer § 51, så Nævnenes Hus træder i stedet for Erhvervsstyrelsen. BEK 1258/2014 nævner stadig Erhvervsstyrelsen, bl.a. som den, der udpeger formand og medlemmer.",
+  "elementer": [
+   "min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "naevn-disciplinaernaevnet-ejendomsmaeglere"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|naevn-disciplinaernaevnet-ejendomsmaeglere (sandsynlig som før). Nævnenes Hus udpeger nævnet og hører under Erhvervsministeriet, men ressorten er udledt og ikke sagt.",
+  "agent": "§ 51, stk. 1, 3. pkt. ændret til Nævnenes Hus ved lov 733/2023, i kraft 1/1/2024."
+ },
+ {
+  "id": "n269",
+  "runde": "kanter-rest",
+  "batch": "kommunalt-1",
+  "noter10": "miljoe-2",
+  "note": "lov-miljoevurderingsloven: the edge description still carries a disputed-by-critic text; BEK 1171/2026 from Ministeriet for Natur og Dyrevelfærd settles it. BEK 1341/2026 (Energistyrelsen) still refers to authorisation from 'miljøministeren' under § 43.",
+  "elementer": [
+   "min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven (sandsynlig som før). Citaterne viser bemyndigelsen i BEK 1171/2026, ikke ministeriets ressort.",
+  "agent": "BEK 1171/2026 og Retsinformations ministeriefelt viser Ministeriet for Natur og Dyrevelfærd; ny beskrivelse uden bestridt-tekst."
+ },
+ {
+  "id": "n405",
+  "runde": "felter",
+  "batch": "arbejdsmiljoe-3",
+  "noter10": "arbejdsmiljoe-2",
+  "note": "org-autoriserede-arbejdsmiljoeraadgivere: kant fra BEK 1842/2023 (påbud om undersøgelse af det psykiske arbejdsmiljø) bør overvejes; kanterne er ikke undersøgt.",
+  "elementer": [
+   "org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Kanten fra BEK 1842/2023 er fjernet efter review: § 4 pålægger arbejdsgiveren at bruge en autoriseret rådgiver, men er ikke hjemmel for rådgiverne, og henviser_til kan kun gå mellem dokumenter. Oplysningen står i nodens note. Åbent: om registry'et skal have en kanttype til den slags pligt.",
+  "agent": "BEK 1842/2023 oprettet som node; § 4 bærer kanten til rådgiverne."
+ }
+]

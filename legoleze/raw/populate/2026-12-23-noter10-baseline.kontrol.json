@@ -1,0 +1,231 @@
+[
+ {
+  "hvor": "bek-delegation-cer-samsik.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-delegation-cer-samsik.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258574",
+   "DocumentTitle": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven",
+   "Year": "2026",
+   "DiesSigni": "2026-10-27",
+   "Status": "Valid",
+   "Number": "936",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-delegation-cer-samsik.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258574",
+   "DocumentTitle": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven",
+   "Year": "2026",
+   "DiesSigni": "2026-10-27",
+   "Status": "Valid",
+   "Number": "936",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-delegation-cer-samsik.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "258574",
+   "DocumentTitle": "Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven",
+   "Year": "2026",
+   "DiesSigni": "2026-10-27",
+   "Status": "Valid",
+   "Number": "936",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/936",
+   "lovtidende": "BEK nr. 936 af 27/10/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-delegation-cer-samsik",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  }
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|delegation|sty-styrelsen-for-samfundssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-delegation-cer-samsik|hjemmel_for|sty-styrelsen-for-samfundssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-udlaendinge-og-integration.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://uim.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden datoen for BEK nr. 514/2026, som kontrollanten ikke så i citaterne; resten står på citaterne."
+ },
+ {
+  "hvor": "rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review, uden lovens og bekendtgørelsens dato, som kontrollanten ikke så i citaterne; resten står på citaterne. Afsnittet om oprettelsen er bevaret; det står på årsrapporten."
+ },
+ {
+  "hvor": "rettelse min-oekonomi-og-indenrigs.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.oim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-oekonomi-og-indenrigs.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.oim.dk/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.oim.dk/publikationer",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.oim.dk/nyhedsbrev",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.oim.dk/ministeriet/aarsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.oim.dk/Media/639246522003584920/oem-dep-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-udenrigs.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://um.dk/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

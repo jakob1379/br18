@@ -1,0 +1,87 @@
+[
+ {
+  "hvor": "kant vejl-erhvervsstyrelsen-notifikation-informationsprocedure|henviser_til|bek-informationsprocedure-tekniske-forskrifter",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-plan-og-landdistriktsstyrelsen.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/publikationer-og-vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Kun noten om indsigelse er lagt ind i hånden efter review, med lov nr. 203/2025 som kilde (§ 1, nr. 2: »Ministeren for byer og landdistrikter« ændres til »En minister«). Resten af feltet er uændret."
+ },
+ {
+  "hvor": "rettelse kilde-statstidende.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://e-justice.europa.eu/pdf-export/1456_da",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-tekniq.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

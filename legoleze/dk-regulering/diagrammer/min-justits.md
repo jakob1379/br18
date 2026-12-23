@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 122 · kanter: 186
+Noder: 122 · kanter: 187
 
 ```mermaid
 flowchart LR
@@ -317,6 +317,7 @@ flowchart LR
     lov_jagtloven -->|hjemmel_for| bek_vaaben_og_ammunition
     bek_vagtvirksomhed -->|implementerer_EU| eu_dir_2005_36
     min_justits -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
+    min_justits -->|ressortansvar| raad_retslaegeraadet
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36
