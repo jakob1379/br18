@@ -12,6 +12,7 @@ from etiketter import LAG, etiket
 MAKS_RAEKKER = 500
 MED_EGNE_SIDER = ("regler", "vejledning")
 UDEN_DATO = "uden-dato"
+MAANEDER = "januar februar marts april maj juni juli august september oktober november december".split()
 INDLEDNING = {
     "regler": "Love, bekendtgørelser og andre bindende regler. Hvert dokument har sin egen side.",
     "vejledning": "Vejledninger, cirkulærer og andre dokumenter, der forklarer regler eller retter sig mod myndigheder. Hvert dokument har sin egen side.",
@@ -66,11 +67,14 @@ def raekkesider(data: Data, lag: str, type_: str, ids: list[str]) -> Iterator[tu
             md.forside(f"{titel} {aarsnavn(aar_).lower()}", etiket("lag", lag)),
             md.broedkrumme(f"[{etiket('lag', lag)}](../index.md)", f"[{titel}](index.md)", aarsnavn(aar_)),
             f"# {titel} {aarsnavn(aar_).lower()} {md.SKJUL}",
+            f"{dokumenter(len(aarets))}{'' if aar_ == UDEN_DATO else ', nyeste først'}.",
         ]
-        for id in aarets:
-            dok = data.gaeldende[id]
-            linje = [md.esc(data.nummer(dok)), md.dato(udstedt(dok)) or "Uden dato", md.kilder(dok["kilder"])]
-            dele += [f"#### {md.esc(data.navn(id))} {{ #{id} }}", " · ".join(linje)]
+        for maaned, ids_ in groupby(aarets, key=lambda id: tid(data, id)[:7]):
+            dele.append(f"## {maanedsnavn(maaned)} {md.SKJUL}")
+            for id in ids_:
+                dok = data.gaeldende[id]
+                linje = [md.esc(data.nummer(dok)), md.dato(udstedt(dok)) or "Uden dato", md.kilder(dok["kilder"])]
+                dele += [f"### {md.esc(data.navn(id))} {{ #{id} }}", " · ".join(linje)]
         yield f"{sti}/{aar_}.md", "\n\n".join(dele) + "\n"
 
 
@@ -184,6 +188,11 @@ def dokumenter(antal: int) -> str:
 
 def aarsnavn(aar_: str) -> str:
     return "Uden dato" if aar_ == UDEN_DATO else aar_
+
+
+def maanedsnavn(maaned: str) -> str:
+    aar_, _, nummer = maaned.partition("-")
+    return f"{MAANEDER[int(nummer) - 1].capitalize()} {aar_}" if nummer else "Uden dato"
 
 
 def huller(data: Data, id: str, fra: str) -> str:

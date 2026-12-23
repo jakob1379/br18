@@ -63,7 +63,7 @@ def soegeeksempler(data: Data) -> list[str]:
     return [
         f"- **Kortnavn:** skriv »{md.esc(data.kaldenavn(id))}«.",
         f"- **Nummer:** skriv »{md.esc(data.nummer(data.gaeldende[id]))}«.",
-        (f"- **Kun regler:** skriv »{md.esc(data.navn(id))}«, tryk på knappen **Filters** i søgefeltet og vælg **Regler**. "
+        (f"- **Kun regler:** skriv »{md.esc(data.navn(id))}«, tryk på filterikonet til højre i søgefeltet, og vælg **Regler**. "
          "Uden filteret kan lovforslag og ændringslove ligge øverst."),
     ]
 
@@ -77,11 +77,8 @@ def forsiden(data: Data, pr: str) -> str:
         ("[Emner](emner/index.md)", f"{antal(emnehubs, 'emne', 'emner')}. Find regler og vejledninger efter område."),
         ("[Regler](regler/index.md)", f"{dokumenter(lag['regler'])}: love, bekendtgørelser og andre regler."),
         ("[Vejledning](vejledning/index.md)", f"{dokumenter(lag['vejledning'])}: vejledninger, cirkulærer og skrivelser."),
-        (
-            "Praksis og forarbejder",
-            (f"[Praksis](praksis/index.md): {dokumenter(lag['praksis'])} med domme, afgørelser og udtalelser.<br>"
-             f"[Forarbejder](forarbejder/index.md): {dokumenter(lag['forarbejder'])} med lovforslag og betænkninger."),
-        ),
+        ("[Praksis](praksis/index.md)", f"{dokumenter(lag['praksis'])}: domme, afgørelser og udtalelser."),
+        ("[Forarbejder](forarbejder/index.md)", f"{dokumenter(lag['forarbejder'])}: lovforslag og betænkninger."),
         ("[Myndigheder](myndigheder/index.md)", f"{antal(myndigheder, 'myndighed', 'myndigheder')}, nævn og domstole, også nedlagte."),
         ("[EU](eu/index.md)", f"{antal(eu, 'EU-retsakt', 'EU-retsakter')} med betydning for danske regler."),
         ("[Kilder](kilder/index.md)", f"{antal(kilder, 'kilde', 'kilder')}: datakilder og retskilder uden egen dokumentside."),
@@ -200,6 +197,7 @@ def huller(data: Data) -> str:
         "# Huller i data",
         (f"Det, vi ved, at oversigten mangler eller ikke har kunnet afklare: {antal(len(alle), 'hul', 'huller')} og "
          f"{antal(len(konflikter), 'uafklaret konflikt', 'uafklarede konflikter')}."),
+        "Beskrivelserne er registerets egne arbejdsnoter. De kan nævne filer, opgavenumre og værktøjer fra arbejdet med registeret.",
     ]
     for type_, gruppe in sorted(grupper.items(), key=lambda g: etiket("hultype", g[0])):
         dele.append(f"## {etiket('hultype', type_)} ({md.tal(len(gruppe))}) {{ #type-{type_} data-search-exclude }}")

@@ -143,7 +143,7 @@ class ListerTest(unittest.TestCase):
                 aar = "uden-dato" if udstedt == "1753-01-01" else udstedt[:4]
                 self.assertRegex(sted, rf"^(praksis|forarbejder)/[a-z0-9-]+/{aar}/#")
                 sti = sted.partition("#")[0]
-                raekke = re.search(rf'(?s)<h4 id="{id}">.*?</p>', side(bygget(), sti))[0]
+                raekke = re.search(rf'(?s)<h3 id="{id}">.*?</p>', side(bygget(), sti))[0]
                 self.assertIn(f'href="{dok["kilder"][0].removesuffix("/xml")}"', raekke)
                 self.assertIn("Uden dato" if aar == "uden-dato" else "-".join(reversed(udstedt.split("-"))), tekst(raekke))
                 self.assertIn(f"{aar}/", links(bygget(), sti.removesuffix(f"{aar}/")))
