@@ -32,20 +32,4 @@ Single-context, with ADRs in `adr/` at the repo root because `docs/` is the publ
 
 ## Generated site for legoleze
 
-`legoleze/web/` is a second zensical site, about current Danish law, generated from the data in `legoleze/`. It is separate from the br18 clone and has its own uv project. Why it is built this way: [`adr/0001-legoleze-web-one-generated-zensical-project.md`](adr/0001-legoleze-web-one-generated-zensical-project.md).
-
-Run from the repo root:
-
-- Build from the test fixture (small, no LFS): `nix develop -c legoleze/web/build.sh legoleze/web/tests/fixture`
-- Build the real data: `nix develop -c legoleze/web/build.sh`. It needs the LFS data (not pointer files) and about 7 GB of memory, takes about 10 minutes from cold, and runs on a machine, not in CI.
-- Check that build: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/tests/kontrol.py legoleze/web/build/site legoleze`
-- Look at the result: `nix develop -c http-server legoleze/web/build/site`, then open the address it prints.
-- Test (CI runs the same): `nix develop -c uv run --project legoleze/web --locked python -m unittest discover -s legoleze/web/tests`
-
-`build.sh [DATA_DIR] [BUILD_DIR]` writes to `legoleze/web/build/` by default, which git ignores. Never commit generated pages.
-
-A value the generator does not know stops the build and is named in the error. Add it where it belongs:
-
-- document type: its layer in `LAG` in `legoleze/web/generator/data.py` and its label in `legoleze/web/generator/etiketter.py`
-- any other label (node type, edge type, method and so on): `etiketter.py`
-- topic: `legoleze/dashboard/omraader.json`; a registry domain tag that is not a topic slug also needs a line in `EMNER_AF_DOMAENE` in `etiketter.py`
+`legoleze/web/` is a second zensical site, generated from the data in `legoleze/`. Commands and rules: `legoleze/AGENTS.md`.
