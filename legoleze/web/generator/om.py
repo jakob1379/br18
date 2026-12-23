@@ -1,27 +1,251 @@
 from __future__ import annotations
 
+import re
+from collections import Counter, defaultdict
 from collections.abc import Iterator
 
+import emner
 import md
-from data import Data
+from data import Data, gaeldende, mappe
+from etiketter import etiket
+from lister import dokumenter
 
-UNDERVEJS = "Siden er under udarbejdelse."
+EMNEHUB = re.compile(r"emner/(?!uden-emne/)[^/]+/index\.md")
+MARKERING_I_TEKST = re.compile(r"\((verificeret|sandsynlig|ukendt)\)")
+ID_I_PARENTES = re.compile(r" \([a-z0-9]+(?:-[a-z0-9]+)+\)")
+MARKERINGER = {
+    "verificeret": "Oplysningen er fundet i en officiel eller primær kilde. I dele af registeret er den kun set i et uddrag fra en søgning, ikke på selve siden.",
+    "sandsynlig": "Oplysningen er udledt eller ikke bekræftet direkte. Den kan være forkert.",
+    "ukendt": "Der er ikke fundet grundlag for oplysningen.",
+}
+PLACERING = {
+    "regler": "Alt fra Lovtidende A, B og C samt de administrative forskrifter hos Retsinformation, der fastsætter regler.",
+    "vejledning": "Ministerialtidende og de andre administrative forskrifter hos Retsinformation, fx vejledninger og cirkulærer.",
+    "praksis": "Domme, afgørelser og udtalelser, herunder fra Folketingets Ombudsmand. De er ikke regler.",
+    "forarbejder": "Dokumenter fra Folketingstidende, fx lovforslag og betænkninger. De er ikke regler.",
+}
 
 
 def sider(data: Data) -> Iterator[tuple[str, str]]:
-    pr = max(d["status"]["pr"] for d in data.gaeldende.values())
-    yield "index.md", (
-        md.forside("Gældende dansk ret")
-        + "\n# Gældende dansk ret\n\n"
-        + f"Uofficiel oversigt over gældende love, regler og vejledninger pr. {md.dato(pr)}. Retsinformation er den autoritative kilde.\n"
-    )
-    yield md.LEGENDE, (
-        md.forside("Om data")
-        + "\n# Om data\n\n"
-        + "Hver oplysning har en af disse tre markeringer.\n\n"
-        + "## verificeret { #verificeret data-search-exclude }\n\nOplysningen står direkte i kilden.\n\n"
-        + "## sandsynlig { #sandsynlig data-search-exclude }\n\nOplysningen er udledt og kan være forkert.\n\n"
-        + "## ukendt { #ukendt data-search-exclude }\n\nDer er ikke fundet grundlag for oplysningen.\n"
-    )
-    yield "om/huller.md", f"{md.forside('Huller i data', 'Huller')}\n# Huller i data\n\n{UNDERVEJS}\n"
-    yield "om/regeringen.md", f"{md.forside('Regeringen')}\n# Regeringen\n\n{UNDERVEJS}\n"
+    pr = md.dato(max(d["status"]["pr"] for d in data.gaeldende.values()))
+    yield "index.md", forsiden(data, pr)
+    yield md.LEGENDE, om_data(data, pr)
+    yield "om/huller.md", huller(data)
+    yield "om/regeringen.md", regeringen(data)
+
+
+def antal(n: int, ental: str, flertal: str) -> str:
+    return f"{md.tal(n)} {ental if n == 1 else flertal}"
+
+
+def prosa(data: Data, tekst: str, fra: str) -> str:
+    return MARKERING_I_TEKST.sub(lambda m: f"({md.sikkerhed(m[1], fra)})", data.prosa(tekst, fra))
+
+
+def lagtal(data: Data) -> Counter[str]:
+    tal = Counter()
+    for (lag, _), ids in data.typer.items():
+        tal[lag] += len(ids)
+    return tal
+
+
+def tekstdaekning(data: Data) -> tuple[int, int]:
+    med_side = [id for id, dok in data.gaeldende.items() if data.har_side(dok)]
+    return sum(bool(data.tekst.get(id, {}).get("n_tegn")) for id in med_side), len(med_side)
+
+
+def soegeeksempler(data: Data) -> list[str]:
+    kandidater = [
+        id
+        for id, dok in data.gaeldende.items()
+        if dok["type"] in ("lov", "lovbekendtgørelse") and data.har_side(dok) and data.maerke(dok) == "Regler" and data.kaldenavn(id)
+    ]
+    if not kandidater:
+        return []
+    id = max(kandidater, key=lambda i: (sum(map(len, data.kanter(i).values())), i))
+    return [
+        f"- **Kortnavn:** skriv »{md.esc(data.kaldenavn(id))}«.",
+        f"- **Nummer:** skriv »{md.esc(data.nummer(data.gaeldende[id]))}«.",
+        (f"- **Kun regler:** skriv »{md.esc(data.navn(id))}«, tryk på knappen **Filters** i søgefeltet og vælg **Regler**. "
+         "Uden filteret kan lovforslag og ændringslove ligge øverst."),
+    ]
+
+
+def forsiden(data: Data, pr: str) -> str:
+    lag = lagtal(data)
+    emnehubs = sum(bool(EMNEHUB.fullmatch(sti)) for sti, _ in emner.sider(data))
+    med_tekst, med_side = tekstdaekning(data)
+    myndigheder, eu, kilder = (len(data.ids_i_mappe(m)) for m in ("myndigheder", "eu", "kilder"))
+    kort = [
+        ("[Emner](emner/index.md)", f"{antal(emnehubs, 'emne', 'emner')}. Find regler og vejledninger efter område."),
+        ("[Regler](regler/index.md)", f"{dokumenter(lag['regler'])}: love, bekendtgørelser og andre regler."),
+        ("[Vejledning](vejledning/index.md)", f"{dokumenter(lag['vejledning'])}: vejledninger, cirkulærer og skrivelser."),
+        (
+            "Praksis og forarbejder",
+            (f"[Praksis](praksis/index.md): {dokumenter(lag['praksis'])} med domme, afgørelser og udtalelser.<br>"
+             f"[Forarbejder](forarbejder/index.md): {dokumenter(lag['forarbejder'])} med lovforslag og betænkninger."),
+        ),
+        ("[Myndigheder](myndigheder/index.md)", f"{antal(myndigheder, 'myndighed', 'myndigheder')}, nævn og domstole, også nedlagte."),
+        ("[EU](eu/index.md)", f"{antal(eu, 'EU-retsakt', 'EU-retsakter')} med betydning for danske regler."),
+        ("[Kilder](kilder/index.md)", f"{antal(kilder, 'kilde', 'kilder')}: datakilder og retskilder uden egen dokumentside."),
+    ]
+    dele = [
+        md.forside("Gældende dansk ret", soegbar=False),
+        "# Gældende dansk ret",
+        "En oversigt over dansk ret og de myndigheder, der står bag: love, bekendtgørelser, vejledninger, afgørelser og lovforslag.",
+        (f'!!! warning "Uofficiel oversigt"\n\n    Siden er ikke en officiel kilde. Retsinformation er den autoritative kilde. '
+         f"Oplysningerne er fra pr. {pr} og kan være ændret siden."),
+        '<div class="grid cards" markdown>',
+        *(f"-   **{titel}**\n\n    ---\n\n    {tekst}" for titel, tekst in kort),
+        "</div>",
+        "## Sådan søger du",
+        "Søgefeltet øverst finder titler, numre, kortnavne, myndigheder og huller i data.",
+        "\n".join(soegeeksempler(data)),
+        "## Det finder du ikke her",
+        "\n".join([
+            "- **Lovteksten kan ikke søges.** Åbn dokumentet, og brug browserens søgning på siden.",
+            (f"- **Ikke alle dokumenter vises med tekst.** Teksten er hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter "
+             "i Regler og Vejledning."),
+            "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
+            (f"- **Historiske dokumenter er ikke med.** Retsinformation har markeret {dokumenter(len(data.dokumenter) - len(data.gaeldende))} "
+             "i vores udtræk som historiske."),
+            (f"- **Der er kendte huller.** Se [{antal(len(data.register['huller']), 'hul', 'huller')} og "
+             f"{antal(len(data.register['uafklarede_konflikter']), 'uafklaret konflikt', 'uafklarede konflikter')}](om/huller.md)."),
+        ]),
+        "Læs mere om [metoden og markeringerne](om/index.md) og om [regeringen og ændringer i ministeriernes ansvar](om/regeringen.md).",
+    ]
+    return "\n\n".join(filter(None, dele)) + "\n"
+
+
+def placering(data: Data) -> Iterator[str]:
+    for lag, forklaring in PLACERING.items():
+        typer = sorted(etiket("dokumenttype", type_) for lag_, type_ in data.typer if lag_ == lag)
+        yield f"- **{etiket('lag', lag)}:** {forklaring} Typer lige nu: {', '.join(typer) or 'ingen'}."
+
+
+def udgaaede(data: Data, fra: str) -> list[str]:
+    noder = [
+        node
+        for _, node in sorted(data.noder.items())
+        if (dok := data.dokumenter.get(node.get("katalog_id"))) and not gaeldende(dok)
+    ]
+    aktive = sum(node["status"] == "aktiv" for node in noder)
+    linjer = []
+    for node in noder:
+        status = etiket("nodestatus", node["status"])
+        if node["status"] == "aktiv":
+            status = f"**{status} i registeret, selv om dokumentet ikke gælder**"
+        linjer.append(f"- {md.esc(md.titel(node['navn']))} ({status}): {data.link(node['id'], fra)}")
+    return [
+        f"## Retskilder med et dokument, der ikke længere gælder {md.SKJUL}",
+        (f"{antal(len(noder), 'retskilde', 'retskilder')} i registeret peger på et dokument, som Retsinformation har markeret som historisk. "
+         f"{md.tal(aktive)} af dem står stadig som aktiv. De har ikke en egen side."),
+        "\n".join(linjer),
+    ]
+
+
+def om_data(data: Data, pr: str) -> str:
+    med_tekst, med_side = tekstdaekning(data)
+    sidedokumenter = [dok for dok in data.gaeldende.values() if data.har_side(dok)]
+    uden_ministerium = sum((dok.get("ministerium") or {}).get("vaerdi") not in data.noder for dok in sidedokumenter)
+    uden_emne = sum(not dok.get("retsomraade") for dok in sidedokumenter)
+    dele = [
+        md.forside("Om data"),
+        "# Om data",
+        "Sådan er oversigten lavet, og det skal du vide, før du bruger den.",
+        f"## Metode {md.SKJUL}",
+        "\n".join([
+            f"- **Dokumenter:** oplysninger fra Retsinformation om {dokumenter(len(data.gaeldende))}, som ikke var markeret historiske pr. {pr}.",
+            (f"- **Register:** {md.tal(len(data.noder))} opslag om myndigheder, kilder og centrale regler og "
+             f"{antal(len(data.register['edges']), 'sammenhæng', 'sammenhænge')} mellem dem. Registeret er bygget op med hjælp fra "
+             "sprogmodeller. Oplysningerne står med kilde og markering."),
+            "- **Sammenhænge mellem dokumenter:** nogle kommer fra Retsinformation, andre er fundet i teksten eller klassificeret maskinelt.",
+        ]),
+        f"## Markeringer {md.SKJUL}",
+        *(f"### {navn} {{ #{navn} data-search-exclude }}\n\n{forklaring}" for navn, forklaring in MARKERINGER.items()),
+        f"## Regler, Vejledning, Praksis og Forarbejder {md.SKJUL}",
+        ("Hvor et dokument står, afgøres af, hvor Retsinformation har det, og hvilken type det har. "
+         "Regler, der kun ændrer, ophæver eller sætter andre regler i kraft, har mærket Ændringsregler i søgningen."),
+        "\n".join(placering(data)),
+        f"## Kendte begrænsninger {md.SKJUL}",
+        "\n".join([
+            "- Status og tekst er et øjebliksbillede. Teksten er som udstedt, ikke sammenskrevet med senere ændringer.",
+            "- Oplysninger om senere ændringer er ikke fuldstændige.",
+            f"- Lovteksten kan ikke søges, og teksten er kun hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter i Regler og Vejledning.",
+            (f"- Ministerium mangler på {md.tal(uden_ministerium)} og emne på {md.tal(uden_emne)} af de samme {md.tal(med_side)} dokumenter. "
+             "Hvor de står, er de ofte klassificeret maskinelt."),
+            "- Knapper og optælling i søgefeltet er på engelsk.",
+            "- Se også [de kendte huller](huller.md).",
+        ]),
+        *udgaaede(data, md.LEGENDE),
+    ]
+    return "\n\n".join(filter(None, dele)) + "\n"
+
+
+def anker(praefiks: str, overskrift: str, brugte: set[str]) -> str:
+    grund = f"{praefiks}-" + re.sub(r"[^a-z0-9]+", "-", mappe(overskrift.lower())).strip("-")
+    navn, nr = grund, 2
+    while navn in brugte:
+        navn, nr = f"{grund}-{nr}", nr + 1
+    brugte.add(navn)
+    return navn
+
+
+def huller(data: Data) -> str:
+    fra = "om/huller.md"
+    alle, konflikter = data.register["huller"], data.register["uafklarede_konflikter"]
+    grupper = defaultdict(list)
+    for hul in sorted(alle, key=lambda h: h["emne"].casefold()):
+        grupper[hul["type"]].append(hul)
+    brugte: set[str] = set()
+    dele = [
+        md.forside("Huller i data", "Huller"),
+        "# Huller i data",
+        (f"Det, vi ved, at oversigten mangler eller ikke har kunnet afklare: {antal(len(alle), 'hul', 'huller')} og "
+         f"{antal(len(konflikter), 'uafklaret konflikt', 'uafklarede konflikter')}."),
+    ]
+    for type_, gruppe in sorted(grupper.items(), key=lambda g: etiket("hultype", g[0])):
+        dele.append(f"## {etiket('hultype', type_)} ({md.tal(len(gruppe))}) {{ #type-{type_} data-search-exclude }}")
+        for hul in gruppe:
+            noder = ", ".join(data.link(node, fra) for node in hul.get("noder") or [])
+            dele += [
+                f"### {prosa(data, hul['emne'], fra)} {{ #{anker('hul', hul['emne'], brugte)} }}",
+                prosa(data, hul["beskrivelse"], fra),
+                f"Vedrører: {noder or 'ingen bestemt myndighed eller kilde'}",
+                f"Kilder: {md.kilder(hul.get('kilder') or [])}",
+            ]
+    if konflikter:
+        dele.append(f"## Uafklarede konflikter ({md.tal(len(konflikter))}) {{ #konflikter data-search-exclude }}")
+    for konflikt in konflikter:
+        overskrift = ID_I_PARENTES.sub("", re.split(r":\s|\.\s", konflikt, maxsplit=1)[0])
+        dele += [f"### {prosa(data, overskrift, fra)} {{ #{anker('konflikt', overskrift, brugte)} }}", prosa(data, konflikt, fra)]
+    return "\n\n".join(dele) + "\n"
+
+
+def regeringen(data: Data) -> str:
+    fra = "om/regeringen.md"
+    regering = data.register["regering"]
+    aendringer = sorted(data.register["ressortomlaegninger"], key=lambda a: str(a["dato"]), reverse=True)
+    raekker = [
+        "| "
+        + " | ".join([
+            md.dato(str(a["dato"])),
+            *(prosa(data, a[felt], fra) for felt in ("omraade", "fra", "til", "retsakt")),
+            md.sikkerhed(a["sikkerhed"], fra),
+            md.kilder(a.get("kilder") or []),
+        ])
+        + " |"
+        for a in aendringer
+    ]
+    dele = [
+        md.forside("Regeringen"),
+        "# Regeringen",
+        f"{data.prosa(regering['navn'], fra)}, dannet {md.dato(str(regering['dannet']))} ({md.sikkerhed(regering['sikkerhed'], fra)}).",
+        f"## Partier {md.SKJUL}",
+        "\n".join(f"- {data.prosa(parti, fra)}" for parti in regering["partier"]),
+        f"Kilder: {md.kilder(regering.get('kilder') or [])}",
+        "## Ændringer i ministeriernes ansvar { #ressortaendringer }",
+        f"{antal(len(aendringer), 'ændring', 'ændringer')}, nyeste først.",
+        "\n".join(["| Dato | Område | Fra | Til | Retsakt | Sikkerhed | Kilder |", "|---|---|---|---|---|---|---|", *raekker]),
+    ]
+    return "\n\n".join(dele) + "\n"

@@ -1,0 +1,165 @@
+from __future__ import annotations
+
+import html
+import re
+import unittest
+from urllib.parse import urljoin, urlsplit
+
+import yaml
+
+from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, soeg, tekst, tilfoej_dokumenter
+
+LAGSIDER = ("regler", "vejledning", "praksis", "forarbejder")
+MARKERINGER = ("verificeret", "sandsynlig", "ukendt")
+
+
+def register() -> dict:
+    return yaml.safe_load((FIXTURE / "dk-regulering/registry.yaml").read_text(encoding="utf-8"))
+
+
+def dato(iso: object) -> str:
+    return "-".join(reversed(str(iso).split("-")))
+
+
+def links(html_: str) -> set[str]:
+    return {html.unescape(h) for h in re.findall(r'<a [^>]*?href="([^"]*)"', html_)}
+
+
+def adresse(url: str) -> str:
+    return url.removesuffix("/xml") if "retsinformation.dk" in url else url
+
+
+def afsnit(artikel_: str) -> dict[str, str]:
+    """Hver h3 med det, der står under den, indtil næste overskrift."""
+    dele = re.split(r"(?=<h[23]\b)", artikel_)
+    return {re.search(r"(?s)<h3\b[^>]*>(.*?)</h3>", d)[1]: d for d in dele if d.startswith("<h3")}
+
+
+def korttal(forside: str, mappe: str) -> int:
+    fund = re.search(rf'(?s)href="{mappe}/">[^<]*</a>(?:</strong></p>\s*<hr\s*/?>\s*<p>|: )([\d.]+)', forside)
+    return int(fund[1].replace(".", ""))
+
+
+class OmTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ud = bygget()
+        self.register = register()
+        self.gaeldende = {id: d for id, d in dokumenter().items() if d["status"]["vaerdi"] == "gældende"}
+        self.navne = {n["id"]: n["navn"] for n in self.register["nodes"]}
+        self.dokument_for = {n["id"]: n["katalog_id"] for n in self.register["nodes"] if n.get("katalog_id")}
+
+    def sider(self, mappe: str) -> set[str]:
+        return {f.parent.name for f in (self.ud / "site" / mappe).glob("*/index.html")}
+
+    def test_forsiden_siger_hvad_der_er_hvad_der_mangler_og_at_den_er_uofficiel(self) -> None:
+        forside = artikel(self.ud, "")
+        synlig = tekst(forside)
+
+        self.assertIn("ikke en officiel kilde. Retsinformation er den autoritative kilde", synlig)
+        self.assertIn(dato(max(d["status"]["pr"] for d in self.gaeldende.values())), synlig)
+        self.assertIn("Lovteksten kan ikke søges", synlig)
+        med_side = self.sider("dok")
+        med_tekst = [t for t in laes_linjer(FIXTURE / "dk-regulering/katalog/tekst.jsonl") if t["n_tegn"] and t["id"] in med_side]
+        self.assertIn(f"Teksten er hentet til {len(med_tekst)} af {len(med_side)} dokumenter", synlig)
+        self.assertLessEqual({"om/", "om/huller/", "om/regeringen/", *(f"{m}/" for m in LAGSIDER)}, links(forside))
+
+        self.assertEqual(sum(korttal(forside, m) for m in LAGSIDER), len(self.gaeldende))
+        for mappe in ("myndigheder", "eu", "kilder"):
+            self.assertEqual(korttal(forside, mappe), len(self.sider(mappe)), mappe)
+        self.assertEqual(korttal(forside, "emner"), len(self.sider("emner") - {"uden-emne"}))
+
+    def test_forsidens_soegeeksempler_finder_dokumentet(self) -> None:
+        synlig = tekst(artikel(self.ud, ""))
+        kortnavn, nummer, titel = (re.search(rf"{felt}: skriv »(.*?)«", synlig)[1] for felt in ("Kortnavn", "Nummer", "Kun regler"))
+        traef = [p["location"] for p in soeg(self.ud, kortnavn)[0]]
+
+        self.assertTrue(traef[0].startswith("dok/"), traef[0])
+        self.assertIn(traef[0], [p["location"] for p in soeg(self.ud, nummer)[0]][:10])
+        self.assertIn(traef[0], [p["location"] for p in soeg(self.ud, titel, "Regler")[0]][:10])
+
+    def test_et_nyt_dokument_aendrer_tallet_paa_forsiden(self) -> None:
+        resultat, ud = byg_aendret(lambda data: tilfoej_dokumenter(data, "lta-2022-341", 2))
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+
+        self.assertEqual(korttal(artikel(ud, ""), "regler"), korttal(artikel(self.ud, ""), "regler") + 2)
+
+    def test_hvert_hul_og_hver_konflikt_staar_med_alle_kilder(self) -> None:
+        sektioner = afsnit(artikel(self.ud, "om/huller"))
+        efter_titel = {tekst(h): d for h, d in sektioner.items()}
+        alle = dokumenter()
+
+        self.assertEqual(len(sektioner), len(self.register["huller"]) + len(self.register["uafklarede_konflikter"]))
+        for hul in self.register["huller"]:
+            with self.subTest(hul["emne"]):
+                sektion = efter_titel[hul["emne"]]
+                self.assertRegex(sektion, r'<h3 id="hul-')
+                self.assertLessEqual({adresse(u) for u in hul["kilder"]}, links(sektion))
+                for node in hul["noder"]:
+                    navne = (self.navne[node], alle[dok]["navn"] if (dok := self.dokument_for.get(node)) else self.navne[node])
+                    self.assertTrue(any(navn in tekst(sektion) for navn in navne), node)
+        for konflikt in self.register["uafklarede_konflikter"]:
+            # Id'er og markeringer bliver til links, så det længste stykke uden dem søges.
+            stykke = max(re.split(r"\(?[a-z0-9]+(?:-[a-z0-9]+)+\)?|\(\w+\)", konflikt), key=len).strip()
+            self.assertTrue(any(stykke in tekst(d) for d in sektioner.values()), stykke)
+
+    def test_soegning_paa_et_ord_i_et_hul_aabner_hullet(self) -> None:
+        sektioner = afsnit(artikel(self.ud, "om/huller"))
+        for ord_ in ("belægsbudget", "rådgivnings"):
+            with self.subTest(ord_):
+                [hul] = [d for d in sektioner.values() if ord_ in tekst(d)]
+                anker = re.search(r'<h3 id="([^"]+)"', hul)[1]
+                self.assertEqual(soeg(self.ud, ord_)[0][0]["location"], f"om/huller/#{anker}")
+
+    def test_regeringen_og_alle_ressortaendringer_staar_med_kilder(self) -> None:
+        side_ = artikel(self.ud, "om/regeringen")
+        synlig, regering = tekst(side_), self.register["regering"]
+        raekker = re.findall(r"(?s)<tr>\s*<td.*?</tr>", side_)
+
+        for parti in regering["partier"]:
+            self.assertIn(parti, synlig)
+        self.assertLessEqual({adresse(u) for u in regering["kilder"]}, links(side_))
+        self.assertEqual(len(raekker), len(self.register["ressortomlaegninger"]))
+        for aendring in self.register["ressortomlaegninger"]:
+            [raekke] = [r for r in raekker if dato(aendring["dato"]) in r and aendring["omraade"] in tekst(r)]
+            self.assertIn(aendring["retsakt"], tekst(raekke))
+            self.assertLessEqual({adresse(u) for u in aendring["kilder"]}, links(raekke))
+            self.assertIn(f"../#{aendring['sikkerhed']}", links(raekke))
+            for felt in ("fra", "til"):
+                for id in re.findall(r"min-[a-z-]+", aendring[felt]):
+                    if id in self.navne:
+                        self.assertIn(self.navne[id], tekst(raekke))
+
+    def test_om_forklarer_markeringerne_og_de_ophoerte_retskilder(self) -> None:
+        om = artikel(self.ud, "om")
+        for markering in MARKERINGER:
+            self.assertIn(f'<h3 id="{markering}"', om)
+        alle = dokumenter()
+        udgaaede = [n for n in self.register["nodes"] if n.get("katalog_id") and alle[n["katalog_id"]]["status"]["vaerdi"] != "gældende"]
+        self.assertTrue(any(n["status"] == "aktiv" for n in udgaaede))
+        punkter = [tekst(p) for p in re.findall(r"(?s)<li>.*?</li>", om)]
+
+        for node in udgaaede:
+            with self.subTest(node["id"]):
+                [punkt] = [p for p in punkter if p.startswith(f"{node['navn']} (")]
+                self.assertEqual("selv om dokumentet ikke gælder" in punkt, node["status"] == "aktiv")
+
+    def test_hver_markering_linker_til_sin_forklaring(self) -> None:
+        fundet = 0
+        for fil in (self.ud / "site").rglob("index.html"):
+            side_ = f"https://site/{fil.parent.relative_to(self.ud / 'site').as_posix()}/"
+            for href, markering in re.findall(rf'<a [^>]*?href="([^"]*)"[^>]*>({"|".join(MARKERINGER)})</a>', fil.read_text(encoding="utf-8")):
+                maal = urlsplit(urljoin(side_, href))
+                self.assertEqual((maal.path, maal.fragment), ("/om/", markering), side_)
+                fundet += 1
+        self.assertTrue(fundet)
+
+    def test_ingen_id_er_eller_datakoder_er_synlige(self) -> None:
+        koder = [*self.navne, "ingen-api", "kun-pdf", "ikke-fundet"]
+        forbudt = re.compile(rf"(?<![\w/.-])(?:{'|'.join(map(re.escape, koder))})(?![\w/]|-\w)")
+        for sti in ("", "om", "om/huller", "om/regeringen"):
+            with self.subTest(sti):
+                self.assertIsNone(forbudt.search(tekst(artikel(self.ud, sti))))
+
+
+if __name__ == "__main__":
+    unittest.main()
