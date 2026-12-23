@@ -31,25 +31,29 @@
     "id": "lov-arbejdsmarkedets-fond-for-udstationerede",
     "ministerium": "min-beskaeftigelse-og-ligestilling",
     "sikkerhed_nu": "verificeret",
-    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde."
+    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
    },
    {
     "id": "lov-loenmodtagernes-dyrtidsfond",
     "ministerium": "min-beskaeftigelse-og-ligestilling",
     "sikkerhed_nu": "verificeret",
-    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde."
+    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
    },
    {
     "id": "lov-ferieloven",
     "ministerium": "min-beskaeftigelse-og-ligestilling",
     "sikkerhed_nu": "verificeret",
-    "grund": "Belæg er lovtekst, der kun nævner ministerens udpegning; intet ministeriefelt eller ressortkilde."
+    "grund": "Belæg er lovtekst, der kun nævner ministerens udpegning; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
    },
    {
     "id": "bek-arbejdsmiljoeforskningsfonden",
     "ministerium": "min-beskaeftigelse-og-ligestilling",
     "sikkerhed_nu": "verificeret",
-    "grund": "Belæg er lovtekst med ministeren i definition; intet ministeriefelt eller ressortkilde."
+    "grund": "Belæg er lovtekst med ministeren i definition; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
    },
    {
     "id": "fond-arbejdsmarkedets-feriefond",
@@ -83,7 +87,14 @@
    }
   ],
   "ministerium_ingen": [],
-  "ministerium_delvist": []
+  "ministerium_delvist": [
+   {
+    "id": "tilsyn-aeldretilsynet",
+    "ministerium": "min-boern-aeldre-og-bolig",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Siderne viser ministeriets arbejdsområde, ikke at tilsynet, som tre kommuner varetager, hører under ministeriet."
+   }
+  ]
  },
  {
   "batch": "by-land-og-transport",
@@ -281,6 +292,12 @@
     "id": "kilde-erhvervsfremmebestyrelsen-moedemateriale",
     "ministerium": "min-erhverv",
     "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "lov-nordsoeenheden-og-nordsoefonden",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Ministeriets liste nævner fonden, ikke loven, og Retsinformations felt står på en lovbekendtgørelse fra 2023, før regeringsdannelsen 3/6/2026."
    }
   ]
  },
@@ -473,6 +490,12 @@
     "paastand": "kant bek-instruks-for-rigsrevisor|hjemmel_for|tilsyn-rigsrevisionen",
     "dom": "delvist",
     "grund": "Anden kontrollant: § 1 anvender kun forvaltnings- og offentlighedsloven på Rigsrevisionen; den opretter ikke organet eller giver dets opgave."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|region-alle",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
    }
   ],
   "ministerium_ingen": [
@@ -1099,6 +1122,12 @@
     "ministerium": "min-natur-og-dyrevelfaerd",
     "sikkerhed_nu": "sandsynlig",
     "grund": "Anden kontrollant: Udledt af ministeriefelt fra 2023; intet belæg viser, at hegn stadig lå i Fødevareministeriet, da det blev nedlagt."
+   },
+   {
+    "id": "raad-aeldreraad",
+    "ministerium": "min-boern-aeldre-og-bolig",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Siderne viser ministeriets arbejdsområde, ikke at de kommunale råd hører under ministeriet."
    }
   ],
   "bemaerkning": "De Videnskabsetiske Medicinske Komitéer er en node fra batchen sundhed-og-kirke."
@@ -1427,6 +1456,24 @@
     "ministerium": "min-miljoe",
     "sikkerhed_nu": "sandsynlig",
     "grund": "Anden kontrollant: Bekendtgørelsen fra 2025 nævner kun ministeren; oversigtssidens citerede tekst viser ikke, at udvalget står på listen."
+   },
+   {
+    "id": "raad-kosmetikraadet",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger medlemmerne."
+   },
+   {
+    "id": "naevn-mudp-bestyrelsen",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger bestyrelsen."
+   },
+   {
+    "id": "lov-mudp",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger programmets bestyrelse, ikke hvem loven hører under."
    }
   ]
  },
@@ -1504,12 +1551,6 @@
   ],
   "set_uden_for_listen_uden_node": [],
   "fjernede_paastande": [
-   {
-    "paastand": "kant bek-valgnaevnet-forretningsorden|hjemmel_for|naevn-valgnaevnet",
-    "dom": "delvist",
-    "grund": "Anden kontrollant: § 7 regulerer kun stemmeflertal; bestemmelsen hverken opretter nævnet eller giver det en opgave.",
-    "bemaerkning": "Bekendtgørelsen er udstedt af ministeriet efter folketingsvalglovens § 17, stk. 7. Efter registry'ets definition af hjemmel_for er en forretningsorden, ministeren har fastsat, hjemmel for nævnets organisation og sagsbehandling, så kanten kan leveres igen med et citat af indledningen."
-   },
    {
     "paastand": "kant naevn-kommunernes-loenningsnaevn|tilsyn|kommune-alle",
     "dom": "delvist",
@@ -1593,6 +1634,12 @@
     "ministerium": "min-samfundssikkerhed-og-beredskab",
     "sikkerhed_nu": "sandsynlig",
     "grund": "Kun lovtekst, der nævner ministeren som oprettende myndighed; ressortforholdet i dag er ikke vist."
+   },
+   {
+    "id": "lov-danpilot",
+    "ministerium": "min-samfundssikkerhed-og-beredskab",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Ministeriets side nævner virksomheden, ikke loven, og Retsinformations ministeriefelt på loven fra 2013 viser ikke, om det er opdateret efter 3/6/2026."
    }
   ]
  },
@@ -1645,6 +1692,12 @@
     "ministerium": "min-skat-og-vaekst",
     "sikkerhed_nu": "sandsynlig",
     "grund": "BEK 514 flytter det finansielle område; belægget nævner ikke, at loven om fonden hører under det."
+   },
+   {
+    "id": "lov-terrorforsikringsordningen",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Retsinformation angiver Erhvervsministeriet (2025), og Finanstilsynets side viser kun, at skatte- og vækstministeren bruger beføjelsen efter § 12."
    }
   ]
  },
@@ -1775,20 +1828,7 @@
     "grund": "ikke undersøgt"
    }
   ],
-  "fjernede_paastande": [
-   {
-    "paastand": "kant bek-forretningsorden-medicintilskudsnaevnet|hjemmel_for|naevn-medicintilskudsnaevnet",
-    "dom": "delvist",
-    "grund": "Anden kontrollant: Forretningsordenen regulerer arbejdet; den opretter ikke nævnet eller giver det opgaven, som følger sundhedsloven.",
-    "bemaerkning": "Bekendtgørelsen er udstedt af ministeriet efter sundhedslovens § 155, stk. 3. Efter registry'ets definition af hjemmel_for er en forretningsorden, ministeren har fastsat, hjemmel for nævnets organisation og sagsbehandling, så kanten kan leveres igen med et citat af indledningen."
-   },
-   {
-    "paastand": "kant bek-forretningsorden-epidemikommissionen|hjemmel_for|raad-epidemikommissionen",
-    "dom": "delvist",
-    "grund": "Anden kontrollant: Forretningsordenen regulerer møderne; citatet viser ikke, at den opretter kommissionen eller giver den opgaven.",
-    "bemaerkning": "Bekendtgørelsen er udstedt af ministeriet efter epidemilovens § 7, stk. 5. Efter registry'ets definition af hjemmel_for er en forretningsorden, ministeren har fastsat, hjemmel for nævnets organisation og sagsbehandling, så kanten kan leveres igen med et citat af indledningen."
-   }
-  ],
+  "fjernede_paastande": [],
   "ministerium_ingen": [],
   "ministerium_delvist": [
    {
@@ -1915,6 +1955,24 @@
     "paastand": "kant raad-eksternt-fagligt-panel|udsteder|kilde-danida-transparency",
     "dom": "delvist",
     "grund": "Anden kontrollant: Referatet offentliggøres på Danida Transparency, men citatet viser ikke, at panelet selv udgiver samlingen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-institut-for-menneskerettigheder",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-diis",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-dipd",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
    }
   ],
   "ministerium_ingen": [],
@@ -1998,6 +2056,12 @@
     "id": "kilde-faelles-erhvervsfremstoed-retningslinjer",
     "ministerium": "min-udenrigs",
     "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "org-diis",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Kilden er finanslovsforslaget og instituttets egen side; ingen af dem siger, at instituttet hører under ministeriet i dag."
    }
   ]
  },
@@ -2167,6 +2231,17 @@
     "element": "bek-trafikstyrelsen-opgaver",
     "handling": "ikke-rettet",
     "grund": "url og identifikatorer peger på BEK nr. 1182 af 02/12/2026, som først gælder fra 1/1/2027; det stod der før runden, og noten siger det."
+   },
+   {
+    "element": "lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden, lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed og lov-retsplejeloven|hjemmel_for|bek-bibeskaeftigelsesnaevnet-forretningsorden",
+    "handling": "sat-tilbage",
+    "grund": "ajour hævede kanterne til verificeret, fordi Retsinformation fører loven som lovgivning, den anden vedrører. Ingen indledning nævner hjemlen. De har nu den beskrivelse, der får ajour til at lade dem stå som sandsynlig."
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven, lov-effektiv-energianvendelse og lov-energimaerkningsloven",
+    "handling": "kilde-rettet",
+    "grund": "Kanterne byggede på BEK nr. 1439 af 08/12/2026, som først gælder fra 1/1/2027. De bygger nu på BEK nr. 244 af 03/02/2026 § 4, som gælder i dag og siger det samme.",
+    "naeste_skridt": "Fra 1/1/2027 er BEK nr. 1439 kilden."
    }
   ]
  }

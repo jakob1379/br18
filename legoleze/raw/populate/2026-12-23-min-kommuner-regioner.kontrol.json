@@ -276,7 +276,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "naevn-valgbestyrelser.hjemmel",
@@ -1437,6 +1438,7 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: siderne viser ministeriets arbejdsområde, ikke at de kommunale råd hører under ministeriet. Sat til sandsynlig."
  }
 ]

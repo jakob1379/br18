@@ -114,7 +114,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: siden er ministeriets, ikke nævnets egen. Sat til sandsynlig som ved de andre organer uden egen side."
  },
  {
   "hvor": "dom-groenlands-landsret.hjemmel",
@@ -912,7 +913,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kilde-tinglysningssystemet.hjemmel",
@@ -975,7 +977,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: kilderne viser krav om digital signatur, ikke betaling. Værdien betalingsmur er taget ud; registry'et har ingen værdi for log-in, så den er ukendt og feltet sandsynlig, og kravet står i noten."
  },
  {
   "hvor": "kilde-tinglysningssystemet.identifikatorer",
@@ -1142,7 +1145,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: mærket kom fra ajour, som kun læste, at Retsinformation fører loven som lovgivning. Ingen indledning nævner hjemlen. Sat til sandsynlig med den tekst, der får ajour til at lade kanten stå."
  },
  {
   "hvor": "kant min-justits|ressortansvar|bek-bibeskaeftigelsesnaevnet-forretningsorden",

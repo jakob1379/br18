@@ -120,7 +120,7 @@ flowchart LR
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_akkrediteringsloven
     lov_akkrediteringsloven -->|hjemmel_for| raad_akkrediteringsraadet
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| raad_akkrediteringsraadet
-    min_forskning_uddannelse_og_digitalisering -->|klageinstans| raad_akkrediteringsraadet
+    min_forskning_uddannelse_og_digitalisering -.->|klageinstans| raad_akkrediteringsraadet
     raad_akkrediteringsraadet -->|udsteder| kilde_akkrediteringsraadet_afgoerelser
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_vurdering_af_udenlandske_uddannelseskvalifikationer
     lov_vurdering_af_udenlandske_uddannelseskvalifikationer -->|hjemmel_for| naevn_kvalifikationsnaevnet

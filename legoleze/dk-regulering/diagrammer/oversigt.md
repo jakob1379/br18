@@ -594,7 +594,7 @@ flowchart LR
     min_udenrigs -.->|ressortansvar| fond_impact_fund_denmark
     min_udenrigs -.->|ressortansvar| org_institut_for_menneskerettigheder
     min_udenrigs -.->|ressortansvar| raad_for_menneskerettigheder
-    min_udenrigs -->|ressortansvar| org_diis
+    min_udenrigs -.->|ressortansvar| org_diis
     min_udenrigs -.->|ressortansvar| org_dipd
     min_udenrigs -->|ressortansvar| raad_eksternt_fagligt_panel
     min_udenrigs -->|ressortansvar| raad_partnerskab_for_global_udvikling
@@ -605,8 +605,8 @@ flowchart LR
     min_oekonomi_og_indenrigs -->|ressortansvar| raad_de_oekonomiske_raad
     min_oekonomi_og_indenrigs -->|ressortansvar| org_vive
     min_sundhed_og_kirke -->|ressortansvar| naevn_national_videnskabsetisk_komite
-    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aeldreraad
-    min_boern_aeldre_og_bolig -->|ressortansvar| tilsyn_aeldretilsynet
+    min_boern_aeldre_og_bolig -.->|ressortansvar| raad_aeldreraad
+    min_boern_aeldre_og_bolig -.->|ressortansvar| tilsyn_aeldretilsynet
     min_boern_aeldre_og_bolig -->|ressortansvar| raad_aldersvenligt_danmark
     min_justits -.->|ressortansvar| raad_politiklageraadet
     min_justits -->|ressortansvar| raad_offerfonden
@@ -664,11 +664,11 @@ flowchart LR
     min_miljoe -->|ressortansvar| raad_muslingeudvalget
     min_miljoe -->|ressortansvar| raad_paragraf_7_udvalget_fiskeri
     min_miljoe -->|ressortansvar| raad_eu_fiskeriudvalget
-    min_miljoe -->|ressortansvar| naevn_mudp_bestyrelsen
+    min_miljoe -.->|ressortansvar| naevn_mudp_bestyrelsen
     min_miljoe -.->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
     min_miljoe -->|ressortansvar| raad_kemikalieforum
     min_miljoe -->|ressortansvar| raad_miljoeskadeudvalget
-    min_miljoe -->|ressortansvar| raad_kosmetikraadet
+    min_miljoe -.->|ressortansvar| raad_kosmetikraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| raad_vildtforvaltningsraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| raad_skovraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| fond_den_danske_klimaskovfond

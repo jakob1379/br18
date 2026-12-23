@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 24 · kanter: 41
+Noder: 23 · kanter: 38
 
 ```mermaid
 flowchart LR
@@ -24,7 +24,6 @@ flowchart LR
     fond_impact_fund_denmark["Impact Fund Denmark (IFDK)"]:::instans
     org_institut_for_menneskerettigheder["Institut for Menneskerettigheder – Danmarks Nationale Menneskerettighedsinstitution"]:::instans
     raad_partnerskab_for_global_udvikling["Partnerskab for Global Udvikling (PGU)"]:::instans
-    tilsyn_rigsrevisionen["Rigsrevisor (Rigsrevisionen)"]:::instans
     raad_for_menneskerettigheder["Rådet for Menneskerettigheder"]:::instans
     kilde_imr_afgoerelsesdatabasen["Afgørelsesdatabasen (Institut for Menneskerettigheder): EMD-domme og FN-udtalelser i sager mod Danmark"]:::kilde
     kilde_danida_transparency["Danida Transparency (Udenrigsministeriet)"]:::kilde
@@ -50,7 +49,7 @@ flowchart LR
     min_udenrigs -.->|ressortansvar| fond_impact_fund_denmark
     min_udenrigs -.->|ressortansvar| org_institut_for_menneskerettigheder
     min_udenrigs -.->|ressortansvar| raad_for_menneskerettigheder
-    min_udenrigs -->|ressortansvar| org_diis
+    min_udenrigs -.->|ressortansvar| org_diis
     min_udenrigs -.->|ressortansvar| org_dipd
     min_udenrigs -->|ressortansvar| raad_eksternt_fagligt_panel
     min_udenrigs -->|ressortansvar| raad_partnerskab_for_global_udvikling
@@ -60,7 +59,7 @@ flowchart LR
     lov_udviklingssamarbejde -->|hjemmel_for| fond_impact_fund_denmark
     bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| raad_eksternt_fagligt_panel
     bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| raad_partnerskab_for_global_udvikling
-    bek_aabenhed_udviklingssamarbejde -->|hjemmel_for| kilde_danida_transparency
+    bek_aabenhed_udviklingssamarbejde -.->|hjemmel_for| kilde_danida_transparency
     lov_eksportraadet -->|hjemmel_for| sty_eksportraadet
     lov_eksportraadet -->|hjemmel_for| naevn_eksportfremmebevillingsudvalget
     lov_eksportraadet -->|hjemmel_for| kilde_faelles_erhvervsfremstoed_retningslinjer
@@ -71,9 +70,6 @@ flowchart LR
     naevn_eksportfremmebevillingsudvalget -->|klageinstans| sty_eksportraadet
     min_udenrigs -->|tilsyn| fond_impact_fund_denmark
     min_udenrigs -->|tilsyn| org_danida_fellowship_centre
-    tilsyn_rigsrevisionen -->|tilsyn| org_institut_for_menneskerettigheder
-    tilsyn_rigsrevisionen -->|tilsyn| org_diis
-    tilsyn_rigsrevisionen -->|tilsyn| org_dipd
     min_udenrigs -->|udsteder| bek_aabenhed_udviklingssamarbejde
     min_udenrigs -->|udsteder| kilde_danida_transparency
     sty_eksportraadet -->|udsteder| kilde_faelles_erhvervsfremstoed_retningslinjer

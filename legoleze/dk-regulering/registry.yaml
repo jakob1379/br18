@@ -743,24 +743,27 @@ meta:
     havde ingen organer, og fem andre ministerier havde højst fem. 25 research-agenter tog hver ét ministerium eller en tværgående gruppe (Folketinget,
     domstolene, kommuner og regioner, uafhængige organer), fandt ministeriets egen liste over sine organer og leverede det, der manglede: organet,
     dets ressortansvar, retsakten bag det, klage- og tilsynsveje og dokumentkilder, hver påstand med kilde-URL og ordret citat, som populate.py
-    har ledt efter på siden. To blinde kontrollanter har dømt påstandene, og den laveste dom gælder: 1.936 baerer, 259 delvist og ingen baerer-ikke.
+    har ledt efter på siden. To blinde kontrollanter har dømt påstandene, og den laveste dom gælder: 1.938 baerer, 258 delvist og ingen baerer-ikke.
     En særskilt kontrollant har holdt hver ny node op mod registry''et og de andre fund. Af 420 noder er 34 taget ud, 6 fordi organet er en del
     af en node, der fandtes, og 28 fordi et andet fund havde den samme; 52 kanter var dubletter, og 12 peger nu på den node, der blev beholdt.
     14 nye kanter dømt delvist er taget ud, fordi begrundelsen siger, at citatet ikke viser relationen eller organet; tre af dem er hjemmel_for
-    fra forretningsordener, som ministeren har fastsat, og de kan leveres igen med indledningen som citat. Lagt ind er 386 noder, 704 kanter,
-    2 rettelser af felter og 127 huller, og 43 kanter, der fandtes, er hævet til verificeret på nyt belæg; 9 huller er lagt sammen eller fjernet.
-    42 af de nye noder har ministerium ingen, fordi organet hører under Folketinget, domstolene, kommunerne eller regionerne eller er uafhængigt,
-    eller fordi intet belæg viser et ministerium. populate.py ajour gav derefter 35 kanter mere og hævede 10. Tre af de hævede er sat tilbage
-    til sandsynlig, fordi runde 13 havde sænket dem, og Retsinformations egen eksport ikke har kanten (retshåndhævelsesloven og vandplanlægningsloven
-    til hvert sit direktiv og produktloven til BEK nr. 190 af 2015). ajour flyttede også tre bekendtgørelser til versioner, der først gælder fra
-    1/1/2027 (bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser); de er sat tilbage til dem, der gælder i dag,
-    og fire kanter har fået den gældende version som kilde. ajour gør det samme næste gang, for den læser ikke ikrafttræden. Registry''et gik
-    fra 1.088 til 1.474 noder, fra 2.533 til 3.272 kanter (verificeret 2.227 til 2.925, sandsynlig 306 til 347) og fra 347 til 465 huller; organerne
-    (styrelser, nævn, råd, tilsyn, domstole, fonde, virksomheder m.fl.) gik fra 257 til 442, og alle ministerier i den nuværende regering har
-    nu mindst to. Nodernes sikkerhedsmærker gik fra 6.552 til 8.181 verificeret, fra 687 til 945 sandsynlig og fra 447 til 1.262 ukendt; andelen
-    af verificerede påstande faldt fra 86 til 81 %, fordi de nye noder har felter uden værdi. Filerne er raw/populate/2026-12-23-min-*; organerne
-    uden node, de fjernede påstande og de noder, hvis ministerium er usikkert, står i 2026-12-23-min-rest.json, og det, agenterne så af fejl i
-    registry''et, i 2026-12-23-min-run-noter.json (ikke kontrolleret). Runden har ikke haft et blindt review.'
+    fra forretningsordener, som ministeren har fastsat, og de er lagt ind igen efter review med indledningen som citat. Lagt ind er 386 noder,
+    704 kanter, 2 rettelser af felter og 127 huller, og 43 kanter, der fandtes, er hævet til verificeret på nyt belæg; 9 huller er lagt sammen
+    eller fjernet. 42 af de nye noder har ministerium ingen, fordi organet hører under Folketinget, domstolene, kommunerne eller regionerne eller
+    er uafhængigt, eller fordi intet belæg viser et ministerium. populate.py ajour gav derefter 35 kanter mere og hævede 10. Tre af de hævede
+    er sat tilbage til sandsynlig, fordi runde 13 havde sænket dem, og Retsinformations egen eksport ikke har kanten (retshåndhævelsesloven og
+    vandplanlægningsloven til hvert sit direktiv og produktloven til BEK nr. 190 af 2015). ajour flyttede også tre bekendtgørelser til versioner,
+    der først gælder fra 1/1/2027 (bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser); de er sat tilbage til dem,
+    der gælder i dag, og fire kanter har fået den gældende version som kilde. ajour gør det samme næste gang, for den læser ikke ikrafttræden.
+    Registry''et gik fra 1.088 til 1.474 noder, fra 2.533 til 3.273 kanter (verificeret 2.227 til 2.912, sandsynlig 306 til 361) og fra 347 til
+    465 huller; organerne (styrelser, nævn, råd, tilsyn, domstole, fonde, virksomheder m.fl.) gik fra 257 til 442, og alle ministerier i den nuværende
+    regering har nu mindst to. Nodernes sikkerhedsmærker gik fra 6.552 til 8.179 verificeret, fra 687 til 947 sandsynlig og fra 447 til 1.262
+    ukendt; andelen af verificerede påstande faldt fra 86 til 81 %, fordi de nye noder har felter uden værdi. Filerne er raw/populate/2026-12-23-min-*;
+    organerne uden node, de fjernede påstande og de noder, hvis ministerium er usikkert, står i 2026-12-23-min-rest.json, og det, agenterne så
+    af fejl i registry''et, i 2026-12-23-min-run-noter.json (ikke kontrolleret). Runden har haft blinde reviews, og tallene for registry''et er
+    efter rettelserne: 14 kanter er sænket til sandsynlig, fordi citatet ikke viser relationen eller dagens ministerium, fire tilsynskanter fra
+    Rigsrevisionen er taget ud, fordi revision ikke er tilsyn, fem kanter er lagt ind med citat (2026-12-23-min-efterreview.json, uden kontrollant),
+    og tekster, frekvenser og områdemærker er rettet. Grunden står som efter_review i kontroljournalerne.'
   - 'Krav godkendt af én kontrollant, runde 13 (2026-12-23, JGA-598): rundernes fund før runde 7 blev dømt af én kontrollant hver. En strengere
     kontrollant har nu læst de 1.583 krav igen, som disse runder godkendte, og som stadig har sidens tekst gemt (raw/populate/*.review.json);
     ingen side er hentet. Den sænkede 342 til delvist; en tredje læser gennemgik de 342 og gav 82 af dem tilbage, så 260 er sænket af begge. Intet
@@ -37062,7 +37065,7 @@ nodes:
   krydsref_moenstre:
   - museumsloven
   - museumslovens kapitel 8
-  note: Ressort hos Kulturministeriet og arkæologikapitlet (kapitelnummer) er ikke efterprøvet (søgebudget opbrugt) – faglig slutning.
+  note: Ressort hos Kulturministeriet er belagt (kum.dk). Kapitelnummeret på arkæologikapitlet er ikke efterprøvet.
   katalog_id: lta-2025-1017
 - id: lov-nationalparkloven
   navn: Lov om nationalparker (nationalparkloven)
@@ -44296,8 +44299,7 @@ nodes:
     - https://domstol.dk/media/yyccn0oa/omtale-af-procesbevillingsnaevnet.pdf
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Mangler som led i domstolskæden byret → landsret → Højesteret, fx ved domstolsprøvelse af nævnsafgørelser. Ressorttilknytningen til Justitsministeriet
-    er en slutning.
+  note: Nævnets plads i domstolskæden (byret, landsret, Højesteret), fx ved domstolsprøvelse af nævnsafgørelser, er ikke lagt som kant.
 - id: naevn-taksationskommissionen
   navn: Taksationskommissionen (naturbeskyttelsesloven)
   type: klagenævn
@@ -61867,10 +61869,8 @@ nodes:
   - Det Systemiske Risikoråd
   - Risikorådet
   - § 343 s
-  note: Rådgivende råd uden egen afgørelsesmyndighed; ikke en klage- eller tilsynsinstans. Nationalbanken er sekretariat. Rådets ministerium er
-    ikke bekræftet på en side, der nævner rådet efter 3/6/2026; placeret under Skatte- og Vækstministeriet, fordi ressortoverførslen omfatter
-    det finansielle område inklusive de dertil hørende institutioner, og fordi lovteksten (FIL § 343 s) peger på den minister, der har loven.
-    Nationalbankens side er på engelsk.
+  note: Rådgivende råd uden egen afgørelsesmyndighed; ikke en klage- eller tilsynsinstans. Nationalbanken er sekretariat. Rådets side omtaler
+    skatte- og vækstministerens genudpegning af rådet 8/9/2026, så ministeriet er belagt efter 3/6/2026. Nationalbankens side er på engelsk.
 - id: org-det-finansielle-ankenaevn
   navn: Det finansielle ankenævn
   type: privat-organisation
@@ -81879,7 +81879,7 @@ nodes:
 - id: raad-dommerudnaevnelsesraadet
   navn: Dommerudnævnelsesrådet
   type: råd
-  ministerium: ingen
+  ministerium: min-justits
   status: aktiv
   domaener:
   - retspleje
@@ -81922,8 +81922,7 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre: []
   note: 'Rådet indstiller, afgør ikke. Ingen klagevej i paragrafferne. Forretningsorden: BEK 589/1999, hvis tekst ikke var tilgængelig i Retsinformations
-    XML (kun metadata); hjemmel og indhold er derfor ikke belagt. Justitsministeriet er ressort efter BEK 589-metadata, men kædens ressortkant
-    er ikke belagt med en side, der siger det; ministerium er derfor sat til ingen.'
+    XML (kun metadata); hjemmel og indhold er derfor ikke belagt. Justitsministeriet har rådet på sin liste over råd, nævn og udvalg.'
 - id: raad-retslaegeraadet
   navn: Retslægerådet
   type: råd
@@ -84009,8 +84008,8 @@ nodes:
   krydsref_moenstre: []
   note: 'Sekretariat: Slots- og Kulturstyrelsen, jf. nævnets årsberetning 2024 (sekretariatsrelation, derfor ikke en kant). Nævnet blev beskikket
     på ny pr. 1. januar 2025 til 31. december 2028 (årsberetning 2024). Reklameklager (radio/tv-reklame, jf. medieansvarsloven § 35) hører under
-    radio- og fjernsynsloven, men nævnet har ingen førsteinstans-node i registry. Tilsynsobjekter (radio- og tv-udbydere) er ikke noder og er
-    derfor ikke kanter.'
+    radio- og fjernsynsloven, men nævnet har ingen førsteinstans-node i registry. DR er en node (org-dr); de øvrige radio- og tv-udbydere er ikke.
+    En tilsynskant fra nævnet til DR er ikke belagt.'
 - id: naevn-ophavsretslicensnaevnet
   navn: Ophavsretslicensnævnet
   type: nævn
@@ -84963,7 +84962,9 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre: []
   note: Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn
-    efter rigsrevisorlovens §§ 5 og 6. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
+    efter rigsrevisorlovens §§ 5 og 6. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544). Rigsrevisor reviderer
+    regnskaberne for Institut for Menneskerettigheder (lov nr. 553/2012 § 9, stk. 2), DIIS (lov nr. 554/2012 § 8, stk. 2) og DIPD (lov nr. 530/2010
+    § 8, stk. 3) og kan kræve regionernes regnskaber forelagt (rigsrevisorlovens § 4, stk. 1, nr. 1); revision er ikke lagt som tilsynskanter.
 - id: lov-rigsrevisorloven
   navn: Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)
   type: lov
@@ -85179,7 +85180,7 @@ nodes:
     - https://www.tipsungdomsnaevnet.dk/
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Tre medlemmer, som kulturministeren udpeger (§ 5, stk. 5). Bekendtgørelse om et Tipsungdomsnævn (BEK nr. 711 af 2003) er ikke læst. Fundet
+  note: Tre medlemmer, som kulturministeren udpeger (§ 5, stk. 4). Bekendtgørelse om et Tipsungdomsnævn (BEK nr. 711 af 2003) er ikke læst. Fundet
     via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544).
 - id: lov-340-2025-arbejdsmiljoe-boeder
   navn: Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau)
@@ -88804,6 +88805,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: løbende
+    versionshistorik: ukendt
     kilder:
     - https://www.foedevarestyrelsen.dk/lovstof
     sikkerhed: verificeret
@@ -93479,6 +93481,7 @@ nodes:
     sikkerhed: verificeret
   opdatering:
     frekvens: data og dokumenter opdateres på alle hverdage
+    versionshistorik: ukendt
     kilder:
     - https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline
     sikkerhed: verificeret
@@ -93879,7 +93882,7 @@ nodes:
     vaerdi: https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/
     kilder:
     - https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   adgang:
     vaerdier:
     - ukendt
@@ -94901,8 +94904,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: siden er sidst opdateret 13. december 2021
-    versionshistorik: afgørelser fra 19. februar 2021 til 13. december 2021
+    frekvens: ukendt
+    versionshistorik: Siden er sidst opdateret 13. december 2021. Afgørelser fra 19. februar 2021 til 13. december 2021.
     kilder:
     - https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/
     sikkerhed: verificeret
@@ -94947,14 +94950,14 @@ nodes:
     sikkerhed: sandsynlig
   adgang:
     vaerdier:
-    - betalingsmur
+    - ukendt
     note: Oplysningerne er offentligt tilgængelige, bortset fra personnumre (BEK 763/2009 § 35, stk. 1). Opslag i tingbogen og andelsboligbogen
-      kræver digital signatur; udvalgte summariske oplysninger kan ses uden (BEK 1634/2021 § 1, stk. 2). Værdien betalingsmur betegner her kravet
-      om log-in.
+      kræver digital signatur; udvalgte summariske oplysninger kan ses uden (BEK 1634/2021 § 1, stk. 2). BEK 763/2009 er læst i sin oprindelige
+      ordlyd.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2021/1634
     - https://www.retsinformation.dk/eli/lta/2009/763
-    sikkerhed: verificeret
+    sikkerhed: sandsynlig
   identifikatorer:
     andet: Et tinglyst dokument forsynes med modtagelsestidspunkt og løbenummer (tinglysningslovens § 16, stk. 2).
     kilder:
@@ -95278,6 +95281,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Afgørelserne er delt op efter år, ældste år på siden er 2011; seneste sete afgørelser er af 4. maj 2026 og 1. oktober 2026.
       Der var ingen afgørelser i 2017.
     kilder:
@@ -95481,6 +95485,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Oversigten over institutionsakkrediteringer opdateres, når rådet træffer nye afgørelser, og viser seneste afgørelse pr.
       institution.
     kilder:
@@ -95681,6 +95686,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: årlig
+    versionshistorik: ukendt
     kilder:
     - https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/
     sikkerhed: verificeret
@@ -96294,6 +96300,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Udsendes, når CPR-lovgivningen ændres, eller når der er særlige emner at orientere om. Breve er bl.a. dateret 20-04-2026
       og 24-08-2026.
     kilder:
@@ -96644,9 +96651,11 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
+    - HTML
     - API
-    note: Gratis, men kræver en nøgle, som man anmoder fonden om.
+    note: Oversigten kan ses på siden. API-adgangen er gratis, men man skal anmode fonden om adgang.
     kilder:
+    - https://dff.dk/hvad-har-vi-stoettet/se-oversigt-over-stoettet-forskning/
     - https://dff.dk/hvad-har-vi-stoettet/api-adgang/
     sikkerhed: verificeret
   identifikatorer:
@@ -96660,6 +96669,7 @@ nodes:
     - https://dff.dk/hvad-har-vi-stoettet/api-adgang/
     sikkerhed: verificeret
   opdatering:
+    frekvens: ukendt
     versionshistorik: Bevillinger siden 2014; opdateres ved nye uddelinger.
     kilder:
     - https://dff.dk/hvad-har-vi-stoettet/se-oversigt-over-stoettet-forskning/
@@ -97245,6 +97255,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Ordnet efter ansøgningsrunde fra 2013 og frem; der kan søges to gange årligt. Nogle oversigter findes både før og efter
       indsigelsesrunden.
     kilder:
@@ -97762,11 +97773,12 @@ nodes:
   - forsvar
   tidligere_navne: []
   hjemmel:
-    tekst: 'Forsvarslovens § 11: forsvarschefen har efter forsvarsministerens nærmere bestemmelse kommandoen over hæren, søværnet og flyvevåbnet.
-      Forsvarskommandoen ledes af forsvarschefen.'
+    tekst: Forsvarskommandoen er en militær myndighed (styrelse) under Forsvarsministeriet, som ledes af forsvarschefen (fmn.dk). Forsvarslovens
+      § 11 giver forsvarschefen kommandoen over hæren, søværnet og flyvevåbnet efter forsvarsministerens nærmere bestemmelse; paragraffen nævner
+      ikke Forsvarskommandoen.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2017/582
     - https://www.fmn.dk/da/ministeriet/ministeromradet/forsvarskommandoen/
+    - https://www.retsinformation.dk/eli/lta/2017/582
     sikkerhed: verificeret
   dokumenttyper:
     liste: []
@@ -97997,7 +98009,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Siden er sidst opdateret 15. maj 2026; listen omfatter meddelelser fra 2016, 2020 og 2025.
+    frekvens: ukendt
+    versionshistorik: Siden er sidst opdateret 15. maj 2026; listen omfatter meddelelser fra 2016, 2020 og 2025.
     kilder:
     - https://www.fauk.dk/da/om-os/organisation/
     sikkerhed: verificeret
@@ -98440,8 +98453,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Listen har bl.a. ordninger mærket 2024, 2026 og 2027.
-    versionshistorik: Historiske studieordninger ligger nederst på siden.
+    frekvens: ukendt
+    versionshistorik: Listen har bl.a. ordninger mærket 2024, 2026 og 2027. Historiske studieordninger ligger nederst på siden.
     kilder:
     - https://www.fak.dk/da/uddannelse/studieadministration/ressourcer/studieordninger/
     sikkerhed: verificeret
@@ -100649,6 +100662,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: referater nogle uger efter hvert panelmøde; bevillingsdokumenter kort efter godkendelsen
+    versionshistorik: ukendt
     kilder:
     - https://um.dk/en/danida/about-danida/danida-transparency/external-panel/
     - https://um.dk/en/danida/about-danida/danida-transparency/view-approved-grants/
@@ -100760,8 +100774,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: de nyeste på listen er dateret 18. december, 4. december og 30. november 2026
-    versionshistorik: årsfilteret går fra 2011 til 2026
+    frekvens: ukendt
+    versionshistorik: De nyeste på listen er dateret 18. december, 4. december og 30. november 2026. Årsfilteret går fra 2011 til 2026.
     kilder:
     - https://menneskeret.dk/viden/hoeringssvar
     sikkerhed: verificeret
@@ -100813,6 +100827,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: siden viser udgaverne juni 2025, april 2026 og 2027 ved siden af hinanden
     kilder:
     - https://um.dk/trade-council/services/eksport/kom-med-paa-et-erhvervsfremstoed/koordinator/
@@ -101204,8 +101219,9 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Siden viser meddelelser fra bl.a. 18. februar 2022, 31. marts 2020, 6. februar 2020 og 11. december 2019.
-    versionshistorik: Beretningen for 2014-2020 henviser til beretninger for 2007-2013, 2000-2006, 1993-1999 og 1985-1992.
+    frekvens: ukendt
+    versionshistorik: Siden viser meddelelser fra bl.a. 18. februar 2022, 31. marts 2020, 6. februar 2020 og 11. december 2019. Beretningen for
+      2014-2020 henviser til beretninger for 2007-2013, 2000-2006, 1993-1999 og 1985-1992.
     kilder:
     - https://www.valg.im.dk/valg/valgnaevnet/meddelelser-fra-valgnaevnet
     - https://www.valg.im.dk/Media/637753355588097733/Valgn%C3%A6vnets%20beretning%202014-2020.pdf
@@ -101470,7 +101486,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Siden viser bl.a. breve af 7. oktober 2026 og 13. december 2024.
+    frekvens: ukendt
+    versionshistorik: Siden viser bl.a. breve af 7. oktober 2026 og 13. december 2024.
     kilder:
     - https://www.valg.im.dk/valgmyndigheder/generelle-skrivelser
     sikkerhed: verificeret
@@ -101670,7 +101687,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Listen viser bl.a. udtalelser af 06.07.2018 og 24.02.2012.
+    frekvens: ukendt
+    versionshistorik: Listen viser bl.a. udtalelser af 06.07.2018 og 24.02.2012.
     kilder:
     - https://www.lnaevn.dk/tilsynsudtalelser
     sikkerhed: verificeret
@@ -101872,6 +101890,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: tre rapporter om året
+    versionshistorik: ukendt
     kilder:
     - https://dors.dk/vismandsrapporter
     sikkerhed: verificeret
@@ -102068,7 +102087,8 @@ nodes:
     - https://www.vive.dk/media/pure/kx082o5z/32318334
     sikkerhed: verificeret
   opdatering:
-    frekvens: Listen viser bl.a. en rapport af 18. december 2026.
+    frekvens: ukendt
+    versionshistorik: Listen viser bl.a. en rapport af 18. december 2026.
     kilder:
     - https://www.vive.dk/da/udgivelser/
     sikkerhed: verificeret
@@ -102410,7 +102430,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Nyeste oversigter er fra møderne den 14. december, 26. oktober og 28. september 2026.
+    frekvens: ukendt
+    versionshistorik: Nyeste oversigter er fra møderne den 14. december, 26. oktober og 28. september 2026.
     kilder:
     - https://www.odense.dk/politik/dagsordner-og-referater/bevillingsnaevnet
     sikkerhed: verificeret
@@ -102618,8 +102639,9 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   krydsref_moenstre: []
-  note: 'Nævnet består i dag af otte medlemmer: ét fra hver af de fire regioner, to indstillet af KL og ét fra hvert af Finansministeriet og Sundhedsministeriet.
-    Sekretariatet ligger hos Danske Regioner.'
+  note: 'Fra 1. januar 2027 har nævnet otte medlemmer: ét fra hver af de fire regioner, to indstillet af KL og ét fra hvert af Finansministeriet
+    og Sundhedsministeriet (regionslovens § 37, stk. 2, som ændret ved lov nr. 719 af 20/06/2025 § 1, nr. 28). Indtil da er der ni medlemmer,
+    heraf fem fra regionerne. Sekretariatet ligger hos Danske Regioner.'
 - id: lov-komiteloven
   navn: Komitéloven (lov om videnskabsetisk behandling af sundhedsvidenskabelige og sundhedsdatavidenskabelige forskningsprojekter)
   type: lov
@@ -104788,7 +104810,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Nyhedsrummet viser meddelelser fra bl.a. 25. november, 12. oktober og 11. september 2026.
+    frekvens: ukendt
+    versionshistorik: Nyhedsrummet viser meddelelser fra bl.a. 25. november, 12. oktober og 11. september 2026.
     kilder:
     - https://via.ritzau.dk/nyhedsrum/13562145/dataetisk-rad/r
     sikkerhed: verificeret
@@ -106031,7 +106054,7 @@ nodes:
   - Udvalget vedrørende Efterretningstjenesterne
   note: Folketingsudvalg oprettet ved lov. Forskelligt fra Tilsynet med Efterretningstjenesterne, hvis medlemmer justitsministeren udpeger. Medlemmerne
     har tavshedspligt (§ 5). Udvalget følger Politiets og Forsvarets Efterretningstjeneste (sty-politiets-efterretningstjeneste og sty-forsvarets-efterretningstjeneste);
-    relationen er ikke lagt som kant. Udvalgets egen side er ikke fundet.
+    tilsynet er lagt som kanter. Udvalgets egen side er ikke fundet.
 - id: raad-udvalget-for-forretningsordenen
   navn: Folketingets Udvalg for Forretningsordenen
   type: råd
@@ -106337,8 +106360,8 @@ nodes:
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
-    - type: bekendtgørelse
-      bindende: bindende
+    - type: forretningsorden vedtaget af Folketinget
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9299
     sikkerhed: sandsynlig
@@ -106375,7 +106398,7 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2026/9299
-    lovtidende: BEK nr. 9299 af 04/03/2026
+    andet: 'Retsinformations betegnelse: BEK nr. 9299 af 04/03/2026; ikke et nummer i Lovtidende'
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
     kilder:
@@ -106417,7 +106440,8 @@ nodes:
   - forretningsordenens § N
   - FFO § N
   note: Kapitel III (udvalg og tilsyn), kapitel XVII (administrationen og institutionerne under Folketinget) og §§ 54-66 (ministeransvar og Granskningsudvalget)
-    er grundlaget for Folketingets egne organer. Offentliggjort i Retsinformation, ikke i Lovtidende.
+    er grundlaget for Folketingets egne organer. Offentliggjort i Retsinformation, ikke i Lovtidende. Typen bekendtgørelse er Retsinformations
+    og den nærmeste i registry'et.
   katalog_id: retsinfo-2026-9299
 - id: bek-statsrevisorernes-valg-og-virksomhed
   navn: Folketingsbeslutning om statsrevisorernes valg og virksomhed
@@ -106434,8 +106458,8 @@ nodes:
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
-    - type: bekendtgørelse
-      bindende: bindende
+    - type: folketingsbeslutning
+      bindende: ukendt
     kilder:
     - https://www.retsinformation.dk/eli/retsinfo/2026/9961
     sikkerhed: sandsynlig
@@ -106472,7 +106496,7 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2026/9961
-    lovtidende: BEK nr. 9961 af 03/09/2026
+    andet: 'Retsinformations betegnelse: BEK nr. 9961 af 03/09/2026; ikke et nummer i Lovtidende'
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
     kilder:
@@ -106511,7 +106535,8 @@ nodes:
     regel: retsinformation-opdatering
   krydsref_moenstre:
   - folketingsbeslutning om statsrevisorernes valg og virksomhed
-  note: Sammenskrivning med ændringer til og med 3. september 2026. Offentliggjort i Retsinformation, ikke i Lovtidende.
+  note: Sammenskrivning med ændringer til og med 3. september 2026. Offentliggjort i Retsinformation, ikke i Lovtidende. Typen bekendtgørelse
+    er Retsinformations og den nærmeste i registry'et.
   katalog_id: retsinfo-2026-9961
 - id: bek-instruks-for-rigsrevisor
   navn: Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling
@@ -106761,6 +106786,10 @@ nodes:
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/lta/2014/937
     lovtidende: LBK nr. 937 af 26/08/2014
+    senere_aendringer:
+    - betegnelse: LOV nr 666 af 11/06/2024 § 2
+      eli: https://www.retsinformation.dk/eli/lta/2024/666
+    aendringer_kontrolleret: '2026-12-23'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2014/937
     sikkerhed: verificeret
@@ -106913,8 +106942,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: Listen har årstallene 1995 til 2026
-    versionshistorik: Tilsyn fra 1995 og frem
+    frekvens: ukendt
+    versionshistorik: Listen har årstallene 1995 til 2026.
     kilder:
     - https://www.ombudsmanden.dk/find-viden/tilsyn
     sikkerhed: verificeret
@@ -107531,6 +107560,7 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: efter hvert udvalgsmøde (omkring 11 om året)
+    versionshistorik: ukendt
     kilder:
     - https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i
     sikkerhed: verificeret
@@ -107685,7 +107715,7 @@ nodes:
   ministerium: min-beskaeftigelse-og-ligestilling
   status: aktiv
   domaener:
-  - arbejdsmarked
+  - arbejdsmiljoe
   tidligere_navne: []
   hjemmel:
     tekst: 'BEK nr. 2266/2020 § 6, stk. 2: udvalget sikrer, at fonden uddeler midler til udvikling og udredning af høj kvalitet.'
@@ -108647,6 +108677,7 @@ nodes:
     - https://komoe.dk/besigtigelsesprotokoller/2026-besigtigelsesprotokoller/
     sikkerhed: verificeret
   opdatering:
+    frekvens: ukendt
     versionshistorik: Årslister for 2023-2027 i menuen.
     kilder:
     - https://komoe.dk/besigtigelsesprotokoller/2026-besigtigelsesprotokoller/
@@ -108743,7 +108774,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   krydsref_moenstre: []
-  note: Statens ejendomsvirksomhed og bygherre. Loven om offentlig byggevirksomhed administreres ikke længere af styrelsen.
+  note: Statens ejendomsvirksomhed og bygherre.
 - id: org-dsb
   navn: DSB
   type: offentlig-virksomhed
@@ -109826,6 +109857,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Vejledningerne er mærket med udgivelsestidspunkt, fx marts 2026 og november 2025.
     kilder:
     - https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/
@@ -110127,6 +110159,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: 'Siden Nyt om PAV viser, hvortil teksten er opdateret: 15. december 2026, delvis 1. oktober 2025 og 1. december 2024.'
     kilder:
     - https://pav.medst.dk/pav/nyt-om-pav/
@@ -110184,6 +110217,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Den kronologiske oversigt rummer både gældende og historiske cirkulærer, og cirkulærerne er mærket med status.
     kilder:
     - https://cirkulaere.medst.dk/love-regler-og-aftaler/
@@ -110238,6 +110272,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: De tre nyeste omtaler er dateret 12.06.2026, 20.10.2025 og 26.08.2025.
     kilder:
     - https://medst.dk/domme-og-kendelser/
@@ -112557,9 +112592,9 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   krydsref_moenstre: []
-  note: 'Jordfordelingslovens § 2, stk. 4: kommissionen afsiger kendelse om gennemførelse af jordfordelingsplanen; afgørelsen kan ikke indbringes
-    for anden administrativ myndighed. Styrelsen for Grøn Arealomlægning og Vandmiljø står ifølge ministeriet for den konkrete jordfordeling.
-    Egen webside ikke fundet.'
+  note: 'Jordfordelingslovens § 4, stk. 4: kommissionen afsiger kendelse om gennemførelse af jordfordelingsplanen; afgørelsen kan ikke indbringes
+    for anden administrativ myndighed (§ 27, stk. 2). Styrelsen for Grøn Arealomlægning og Vandmiljø står ifølge ministeriet for den konkrete
+    jordfordeling. Egen webside ikke fundet.'
 - id: raad-udvalget-for-forsoegsdyr-og-alternativer
   navn: Udvalget for Forsøgsdyr og Alternativer
   type: råd
@@ -112928,6 +112963,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Referater 2026 samt ældre referater og mødematerialer 1999-2018.
     kilder:
     - https://vildtforvaltningsraadet.dk/referater-og-moedematerialer
@@ -114396,9 +114432,7 @@ nodes:
   adgang:
     vaerdier:
     - HTML
-    - betalingsmur
-    note: Titel, dato og resumé står som tekst på siden; ifølge siden kræver visning af selve notaterne login. Det er en adgangsbegrænsning, ikke
-      en betaling.
+    note: Titel, dato og resumé står som tekst på siden; ifølge siden kræver visning af selve notaterne login.
     kilder:
     - https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater
     sikkerhed: verificeret
@@ -114410,7 +114444,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: nyeste notater dateret 02-12-2026, 30-11-2026 og 28-09-2026
+    frekvens: ukendt
+    versionshistorik: Nyeste notater dateret 02-12-2026, 30-11-2026 og 28-09-2026.
     kilder:
     - https://nidc.dk/da/Notater-oo-guides/Landespecifikke-notater
     sikkerhed: verificeret
@@ -114573,8 +114608,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: siden er senest opdateret 18-12-2026
-    versionshistorik: hver post viser startdatoen for et indrejseforbud på 2 år
+    frekvens: ukendt
+    versionshistorik: Siden er senest opdateret 18-12-2026. Hver post viser startdatoen for et indrejseforbud på 2 år.
     kilder:
     - https://www.nyidanmark.dk/da/Ord-og-begreber/US/Religiøse-forkyndere/Religiøse-forkyndere-med-indrejseforbud
     sikkerhed: verificeret
@@ -115232,6 +115267,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: siden viser dokumenter dateret fra 11. februar 2022 til 13. juni 2022
     kilder:
     - https://uvm.dk/uddannelse-til-unge/erhvervsuddannelser/ansvar-og-aktoerer/raad-og-udvalg/reu/udtalelser-og-hoeringssvar-fra-reu/
@@ -115283,6 +115319,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: siden viser møder i 2022 og 2024; det seneste møde med referat er 21. juni 2024
     kilder:
     - https://uvm.dk/uddannelse-til-unge/erhvervsuddannelser/ansvar-og-aktoerer/raad-og-udvalg/reu/moeder/
@@ -115487,6 +115524,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: siden viser dokumenter fra 2024, bl.a. februar, april og juni
     kilder:
     - https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/udtalelser-og-hoeringssvar/
@@ -115539,6 +115577,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: siden viser møder i 2022, 2023 og 2024; det seneste møde med referat er 23. april 2024
     kilder:
     - https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/moeder-i-veu/
@@ -116616,6 +116655,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: De fleste ordninger er opført »2014-nu«, fx konsulentordningen for spillefilm; spilordningen er opført 2011-2024.
     kilder:
     - https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt
@@ -117011,6 +117051,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Årsvalget går fra 1965 til 2026; de nyeste viste tildelinger er fra december 2026.
     kilder:
     - https://www.kunst.dk/for-ansoegere/tildelinger
@@ -117036,9 +117077,9 @@ nodes:
     sikkerhed: verificeret
   dokumenttyper:
     liste:
-    - type: autoriseret retskrivning af stednavne
-      bindende: bindende
-      note: skal anvendes i den offentlige administration
+    - type: fastsat retskrivningsform for stednavne
+      bindende: ukendt
+      note: autoriseres af Kulturministeriet; den autoriserede form skal anvendes i den offentlige administration
     kilder:
     - https://www.stednavneudvalget.ku.dk/autorisering/
     sikkerhed: verificeret
@@ -117081,7 +117122,7 @@ nodes:
   dokumenttyper:
     liste:
     - type: liste over autoriserede stednavne
-      bindende: bindende
+      bindende: ukendt
       note: den autoriserede form skal anvendes i den offentlige administration
     kilder:
     - https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/
@@ -117108,6 +117149,7 @@ nodes:
     - https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/
     sikkerhed: verificeret
   opdatering:
+    frekvens: ukendt
     versionshistorik: Seneste version er fra 30.05.2023 ifølge siden.
     kilder:
     - https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/
@@ -117303,6 +117345,7 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
+    frekvens: ukendt
     versionshistorik: Siden lister kendelser under årene 2016–2025.
     kilder:
     - https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d
@@ -119001,6 +119044,7 @@ nodes:
     - https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/
     sikkerhed: verificeret
   opdatering:
+    frekvens: ukendt
     versionshistorik: Siden viste 'Opdateret 16. december 2026'.
     kilder:
     - https://laegemiddelstyrelsen.dk/da/tilskud/medicintilskudsnaevnet/referater/
@@ -126021,7 +126065,8 @@ edges:
 - type: implementerer_EU
   from: bek-graensevaerdier-kemiske-agenser
   to: eu-dir-1998-24
-  beskrivelse: Grænseværdier, herunder EU's vejledende grænseværdier under 98/24/EF (faglig slutning)
+  beskrivelse: Retsinformation fører bekendtgørelsen blandt dem, der gennemfører direktivet; den har grænseværdier, herunder EU's vejledende efter
+    98/24/EF.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/613
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-grænseværdier-for-stoffer-og-materialer-kemiske-agenser-i-arbejdsmiljøet/1
@@ -129218,8 +129263,10 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: lov-ecodesignloven
-  beskrivelse: Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.
+  beskrivelse: 'BEK nr. 244 af 03/02/2026 § 4, nr. 15: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven
+    på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.'
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/244
   - https://www.retsinformation.dk/eli/lta/2026/1439
   - https://ft.dk/samling/20201/almdel/KEF/bilag/287/2381928.pdf
   - https://folketingstidende.dk/samling/20201/lovforslag/L224/20201_L224_som_vedtaget.pdf
@@ -129230,8 +129277,10 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: lov-effektiv-energianvendelse
-  beskrivelse: Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.
+  beskrivelse: 'BEK nr. 244 af 03/02/2026 § 4, nr. 14: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven
+    på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.'
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/244
   - https://www.retsinformation.dk/eli/lta/2026/1439
   - https://www.retsinformation.dk/api/pdf/248376
   sikkerhed: verificeret
@@ -129251,8 +129300,10 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: lov-energimaerkningsloven
-  beskrivelse: Bekendtgørelse nr. 1439 af 8. december 2026 delegerer ministerens beføjelser efter loven til Energistyrelsen.
+  beskrivelse: 'BEK nr. 244 af 03/02/2026 § 4, nr. 17: Energistyrelsen udøver klima-, energi- og forsyningsministerens beføjelser efter loven
+    på ministerens vegne. BEK nr. 1439 af 08/12/2026 afløser bekendtgørelsen 1/1/2027 og siger det samme.'
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/244
   - https://www.retsinformation.dk/eli/lta/2026/1439
   - https://www.retsinformation.dk/eli/lta/2025/1253/pdf
   - https://boligejer.dk/energimaerkning
@@ -129689,8 +129740,8 @@ edges:
 - type: ressortansvar
   from: min-miljoe
   to: lov-miljoeskadeloven
-  beskrivelse: Miljøministeriet udstedte LBK nr. 923 af 18/06/2024 (j.nr. 2022-5054). Lovguiden angiver nu 'Miljø- og Ligestillingsministeriet'
-    som ressortministerium, sandsynligvis Miljøministeriets navn efter regeringsdannelsen 3/6/2026.
+  beskrivelse: Miljøministeriet udstedte LBK nr. 923 af 18/06/2024 (j.nr. 2022-5054). Lovguiden angiver Miljø- og Ligestillingsministeriet, som
+    var ministeriets navn fra 29/8/2024 til 3/6/2026. En kilde fra efter 3/6/2026 er ikke fundet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/923/pdf
   - https://www.lovguiden.dk/loven/miljøskadeloven/8
@@ -129934,12 +129985,14 @@ edges:
   from: min-natur-og-dyrevelfaerd
   to: lov-vandloebsloven
   beskrivelse: Lovguiden angiver Ministeriet for Grøn Trepart som ansvarligt ministerium for vandløbsloven (LBK 1217/2019), og MOF spm. 866 (juni
-    2025) er besvaret af Grøn Trepart. Ifølge baseline blev ministeriet omdøbt til MNDV 3/6/2026. Der er ingen kilde fra efter 3/6/2026.
+    2025) er besvaret af Grøn Trepart. Ifølge baseline blev ministeriet omdøbt til MNDV 3/6/2026. BEK nr. 713 af 25/08/2026, udstedt efter vandløbslovens
+    § 37, stk. 5, og § 78, stk. 3, står hos Retsinformation under Ministeriet for Natur og Dyrevelfærd.
   gyldig_fra: '2024-08-29'
   kilder:
   - https://www.lovguiden.dk/loven/vandløbsloven/2
   - https://www.ft.dk/samling/20241/almdel/mof/spm/866/svar/2151211/3046544.pdf
   - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2026/713
   sikkerhed: sandsynlig
   domaener:
   - kommunalt
@@ -146063,11 +146116,12 @@ edges:
 - type: hjemmel_for
   from: lov-retsplejeloven
   to: bek-bibeskaeftigelsesnaevnet-forretningsorden
-  beskrivelse: '§ 47 f, stk. 1: Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden.'
+  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
+    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1330
   - https://www.retsinformation.dk/eli/lta/2007/138
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - retspleje
 - type: ressortansvar
@@ -146480,11 +146534,14 @@ edges:
   from: min-forskning-uddannelse-og-digitalisering
   to: raad-akkrediteringsraadet
   beskrivelse: 'Akkrediteringslovens § 28, stk. 2: parterne kan klage over retlige spørgsmål til ministeren senest 14 dage efter, at afgørelsen
-    er meddelt; ministerens afgørelse kan ikke indbringes for anden administrativ myndighed. Rådets klagevejledning sender klagen til ministeriet.'
+    er meddelt; ministerens afgørelse kan ikke indbringes for anden administrativ myndighed. Rådets klagevejledning sender klagen til ministeriet.
+    BEK nr. 341 af 25/02/2026 § 10 delegerer ministerens beføjelser efter loven til Uddannelses- og Forskningsstyrelsen, så det er uklart, om
+    departementet eller styrelsen afgør klagen.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/730
   - https://akkrediteringsraadet.dk/wp-content/filer/Klagevejledning2026.pdf
-  sikkerhed: verificeret
+  - https://www.retsinformation.dk/eli/lta/2026/341
+  sikkerhed: sandsynlig
   domaener:
   - forskning-videregaaende
 - type: udsteder
@@ -146730,7 +146787,8 @@ edges:
   - https://cdn9.cpr.dk/cpr/Media/639100309333784755/aarsrapport-cpr-administrationen-2025.pdf
   sikkerhed: verificeret
   domaener:
-  - forskning-videregaaende
+  - persondata
+  - familie-person
 - type: udsteder
   from: min-forskning-uddannelse-og-digitalisering
   to: kilde-cpr-orienteringsbreve
@@ -147574,9 +147632,9 @@ edges:
 - type: klageinstans
   from: naevn-vaernepligtsnaevnet
   to: sty-personelkommandoen
-  beskrivelse: Klager over sessionsafgørelser om egnethed og udelukkelse og over afgørelser om udsættelse behandles af Værnepligtsnævnet. Sessionen
-    er en del af Forsvarets Dag, som Forsvarsministeriets Personalestyrelse, nu Personelkommandoen, afholder, og styrelsen afgør udsættelser.
-    Klagefristen er 4 uger, og nævnets afgørelser kan ikke indbringes for anden administrativ myndighed.
+  beskrivelse: Klager over afgørelser om udsættelse, som Forsvarsministeriets Personalestyrelse, nu Personelkommandoen, træffer, behandles af
+    Værnepligtsnævnet. Klagefristen er 4 uger, og nævnets afgørelser kan ikke indbringes for anden administrativ myndighed. Nævnet behandler også
+    klager over sessionens afgørelser om egnethed og udelukkelse; de er sessionens egne, ikke kommandoens.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2007/1371
   - https://www.retsinformation.dk/eli/lta/2017/66
@@ -147736,7 +147794,7 @@ edges:
   kilder:
   - https://www.diis.dk/diis/instituttet/diis
   - https://fm.dk/media/ielegmk5/6-udenrigsministeriet.pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - international
 - type: ressortansvar
@@ -147833,7 +147891,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1819
   - https://um.dk/media/ebxgiyko/forretningsorden-for-eksternt-fagligt-panel.pdf
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - international
 - type: hjemmel_for
@@ -147933,35 +147991,6 @@ edges:
   beskrivelse: Centeret er efter sin vedtægt undergivet Udenrigsministeriets tilsyn.
   kilder:
   - https://dfcentre.com/wp-content/uploads/2026/10/dansk-version-med-underskrifter.pdf
-  sikkerhed: verificeret
-  domaener:
-  - international
-- type: tilsyn
-  from: tilsyn-rigsrevisionen
-  to: org-institut-for-menneskerettigheder
-  beskrivelse: Rigsrevisor reviderer instituttets årsrapport efter lovens § 9, stk. 2.
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2012/553
-  sikkerhed: verificeret
-  domaener:
-  - statsret
-  - international
-- type: tilsyn
-  from: tilsyn-rigsrevisionen
-  to: org-diis
-  beskrivelse: Rigsrevisor reviderer instituttets årsregnskab efter lovens § 8, stk. 2.
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2012/554
-  sikkerhed: verificeret
-  domaener:
-  - international
-- type: tilsyn
-  from: tilsyn-rigsrevisionen
-  to: org-dipd
-  beskrivelse: Rigsrevisor forestår revisionen af instituttets regnskaber efter lovens § 8, stk. 3. DIPD aflægger regnskab efter samme lov.
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2010/530
-  - https://dipd.dk/files/media/document/DIPD_Konsolideret_regnskab_2025.pdf.pdf
   sikkerhed: verificeret
   domaener:
   - international
@@ -148644,22 +148673,22 @@ edges:
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: raad-aeldreraad
-  beskrivelse: Ældreråd hører under ministeriets ældreområde.
+  beskrivelse: Ministeriet har ældreråd med på sit ældreområde; rådene er kommunale.
   kilder:
   - https://baebm.dk/arbejdsomraader/aeldreomraadet/aeldreraad
   - https://baebm.dk/arbejdsomraader/aeldreomraadet
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - aeldre
   - kommunalt
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: tilsyn-aeldretilsynet
-  beskrivelse: Ældretilsynet hører fagligt under ministeriets ældreområde; opgaven varetages af tre kommuner.
+  beskrivelse: Ministeriet har ældretilsynet med på sit ældreområde; opgaven varetages af tre kommuner.
   kilder:
   - https://baebm.dk/arbejdsomraader/aeldreomraadet/tilsyn-med-helhedsplejen
   - https://baebm.dk/arbejdsomraader/aeldreomraadet
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - aeldre
 - type: ressortansvar
@@ -149373,10 +149402,11 @@ edges:
 - type: hjemmel_for
   from: lov-statsrevisorloven
   to: bek-statsrevisorernes-valg-og-virksomhed
-  beskrivelse: Retsinformation fører folketingsbeslutningen under lov om statsrevisorerne.
+  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
+    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2026/9961
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - offentlig-oekonomi
 - type: udsteder
@@ -149398,15 +149428,6 @@ edges:
   sikkerhed: verificeret
   domaener:
   - offentlig-oekonomi
-- type: tilsyn
-  from: tilsyn-rigsrevisionen
-  to: region-alle
-  beskrivelse: 'Rigsrevisorlovens § 4, stk. 1, nr. 1: rigsrevisor kan kræve regionernes regnskaber forelagt til gennemgang.'
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2012/101
-  sikkerhed: verificeret
-  domaener:
-  - statsret
 - type: hjemmel_for
   from: lov-grundloven
   to: tilsyn-paragraf-71-tilsynet
@@ -149551,11 +149572,12 @@ edges:
 - type: hjemmel_for
   from: lov-grundloven
   to: bek-folketingets-forretningsorden
-  beskrivelse: Retsinformation fører forretningsordenen under Danmarks Riges Grundlov.
+  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
+    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/1953/169
   - https://www.retsinformation.dk/eli/retsinfo/2026/9299
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - statsret
 - type: henviser_til
@@ -149580,7 +149602,7 @@ edges:
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: lov-arbejdsmarkedets-fond-for-udstationerede
-  beskrivelse: Loven hører under beskæftigelsesministeren.
+  beskrivelse: Retsinformation fører loven under Beskæftigelses- og Ligestillingsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/916
   sikkerhed: verificeret
@@ -149589,7 +149611,7 @@ edges:
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: lov-loenmodtagernes-dyrtidsfond
-  beskrivelse: Loven hører under beskæftigelsesministeren.
+  beskrivelse: Retsinformation fører loven under Beskæftigelses- og Ligestillingsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/17
   sikkerhed: verificeret
@@ -149598,7 +149620,7 @@ edges:
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: lov-ferieloven
-  beskrivelse: Loven hører under beskæftigelsesministeren.
+  beskrivelse: Retsinformation fører loven under Beskæftigelses- og Ligestillingsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/152
   sikkerhed: verificeret
@@ -149607,7 +149629,7 @@ edges:
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: bek-arbejdsmiljoeforskningsfonden
-  beskrivelse: Bekendtgørelsen hører under beskæftigelsesministeren.
+  beskrivelse: Retsinformation fører bekendtgørelsen under Beskæftigelses- og Ligestillingsministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2020/2266
   sikkerhed: verificeret
@@ -149801,7 +149823,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2020/2266
   sikkerhed: verificeret
   domaener:
-  - arbejdsmarked
+  - arbejdsmiljoe
 - type: hjemmel_for
   from: bek-arbejdsmiljoeforskningsfonden
   to: raad-udvalget-for-udvikling-og-udredning
@@ -149810,7 +149832,7 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2020/2266
   sikkerhed: verificeret
   domaener:
-  - arbejdsmarked
+  - arbejdsmiljoe
 - type: ressortansvar
   from: min-beskaeftigelse-og-ligestilling
   to: raad-videnskabelige-arbejdsmiljoeforskningsudvalg
@@ -150236,7 +150258,7 @@ edges:
   - https://nordsoefonden.dk/om/organisation
   - https://www.retsinformation.dk/eli/lta/2023/126
   - https://www.em.dk/ministeriet/organisation/koncernens-organisation
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - energi
   - erhvervsret
@@ -151107,7 +151129,7 @@ edges:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/101
   - https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -151116,7 +151138,7 @@ edges:
   beskrivelse: Miljøministeren udpeger bestyrelsen.
   kilder:
   - https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/pulje-mudp
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: hjemmel_for
@@ -151182,7 +151204,7 @@ edges:
   beskrivelse: Medlemmerne udpeges af miljøministeren.
   kilder:
   - https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - miljoe
 - type: ressortansvar
@@ -151194,7 +151216,7 @@ edges:
   - https://mim.dk/miljoe/klimatilpasning/kystbeskyttelse
   sikkerhed: verificeret
   domaener:
-  - fiskeri
+  - natur-vand-kyst
 - type: ressortansvar
   from: min-natur-og-dyrevelfaerd
   to: raad-vildtforvaltningsraadet
@@ -151400,11 +151422,11 @@ edges:
 - type: ressortansvar
   from: min-samfundssikkerhed-og-beredskab
   to: lov-danpilot
-  beskrivelse: Loven om DanPilot; virksomheden hører under ministeriet.
+  beskrivelse: Loven om DanPilot; virksomheden hører under ministeriet, og Retsinformation fører loven under det.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2013/600
   - https://mssb.dk/ministeriet/
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - transport
   - soefart
@@ -151522,7 +151544,7 @@ edges:
   - https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet
   - https://www.retsinformation.dk/eli/lta/2025/1540
   - https://www.retsinformation.dk/eli/lta/2026/514
-  sikkerhed: verificeret
+  sikkerhed: sandsynlig
   domaener:
   - finansiel
 - type: ressortansvar
@@ -151773,6 +151795,7 @@ edges:
   to: kilde-maerk-publikationer
   beskrivelse: Nationalt Center mod Æresrelaterede Konflikter (MÆRK), et center i SIRI, udgiver publikationer og materialer på sin hjemmeside.
   kilder:
+  - https://nc-maerk.dk/om-os/
   - https://nc-maerk.dk/om-os/nyheder/2026/3-aar-med-maerk/
   - https://nc-maerk.dk/publikationer-og-materialer/
   sikkerhed: verificeret
@@ -152985,9 +153008,10 @@ edges:
 - type: hjemmel_for
   from: lov-forvaltningsloven
   to: bek-miljoemaerke
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører.
+  beskrivelse: Forskriftens præambel nævner forvaltningslovens § 1, stk. 3, som hjemmel.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2014/433
+  - https://www.retsinformation.dk/eli/lta/2021/1277
   sikkerhed: verificeret
   domaener: *id123
 - type: hjemmel_for
@@ -153224,6 +153248,53 @@ edges:
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
+- type: hjemmel_for
+  from: bek-valgnaevnet-forretningsorden
+  to: naevn-valgnaevnet
+  beskrivelse: Forretningsordenen er fastsat af ministeriet efter folketingsvalglovens § 17, stk. 7; efter § 1 nedsætter ministeren nævnet.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2022/794
+  sikkerhed: verificeret
+  domaener:
+  - valg
+- type: hjemmel_for
+  from: bek-forretningsorden-medicintilskudsnaevnet
+  to: naevn-medicintilskudsnaevnet
+  beskrivelse: Forretningsordenen er fastsat af ministeriet efter sundhedslovens § 155, stk. 3, og regulerer nævnets arbejde.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1565
+  sikkerhed: verificeret
+  domaener:
+  - sundhed
+- type: hjemmel_for
+  from: bek-forretningsorden-epidemikommissionen
+  to: raad-epidemikommissionen
+  beskrivelse: Forretningsordenen er fastsat af ministeriet efter epidemilovens § 7, stk. 5, og regulerer kommissionens arbejde.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2022/1295
+  sikkerhed: verificeret
+  domaener:
+  - sundhed
+- type: tilsyn
+  from: tilsyn-udvalget-vedroerende-efterretningstjenesterne
+  to: sty-politiets-efterretningstjeneste
+  beskrivelse: 'Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget har indseende med politiets efterretningstjeneste. Den bevillingsmæssige
+    kontrol er ikke omfattet (§ 4).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2014/937
+  sikkerhed: verificeret
+  domaener:
+  - strafferet-politi
+- type: tilsyn
+  from: tilsyn-udvalget-vedroerende-efterretningstjenesterne
+  to: sty-forsvarets-efterretningstjeneste
+  beskrivelse: 'Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget har indseende med forsvarets efterretningstjeneste. Den bevillingsmæssige
+    kontrol er ikke omfattet (§ 4).'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2014/937
+  sikkerhed: verificeret
+  domaener:
+  - forsvar
 huller:
 - emne: Kommercielle branchevejledninger (SBi/BUILD, DBI, Molio) bag betalingsmur
   type: betalingsmur
@@ -158825,7 +158896,7 @@ huller:
   type: andet
   beskrivelse: '22/12/2026: Værgemålsloven § 28 lægger tilsyn med værger hos Familieretshuset og forvaltningsafdelingerne, ikke Civilstyrelsen;
     Civilstyrelsen er kun klageinstans efter § 22 a. Civilstyrelsens om-os-side nævner sager om fonde, fri proces og sekretariat for Erstatningsnævnet,
-    Retslægerådet, Offerfonden og Indsamlingsnævnet; ingen af disse er oprettet som noder eller kanter her (uden for kerneområdet).'
+    Retslægerådet, Offerfonden og Indsamlingsnævnet; de fire organer er noder, men sekretariatsrollen er ikke en kant.'
   noder:
   - sty-civilstyrelsen
   kilder:
@@ -159182,10 +159253,12 @@ huller:
   - Radio- og tv-nævnets afgørelser som dokumentkilde
 - emne: 'Pressenævnets førsteinstans: massemediernes egne afgørelser'
   type: andet
-  beskrivelse: Medier med egen klagebehandling (§ 34 stk. 2) er ikke noder i registry, og de kan derfor ikke være klageinstans-endepunkter. DR,
-    TV 2 og de regionale TV 2-virksomheder har særregler i § 34 stk. 3, som ikke er indarbejdet.
+  beskrivelse: Medier med egen klagebehandling (§ 34 stk. 2) er ikke noder i registry, og de kan derfor ikke være klageinstans-endepunkter. DR
+    er nu en node (org-dr) med klagekant fra nævnet efter radio- og fjernsynslovens § 17, stk. 5. TV 2 og de regionale TV 2-virksomheder, som
+    også har særregler i § 34 stk. 3, er stadig ikke noder.
   noder:
   - naevn-pressenaevnet
+  - org-dr
   kilder: []
   domaener:
   - kultur-medier
@@ -160110,7 +160183,7 @@ huller:
   type: uklart
   beskrivelse: BEK nr. 341 af 25/02/2026 § 10 delegerer ministerens beføjelser efter akkrediteringsloven til styrelsen, og klagekompetencen efter
     lovens § 28 er ikke set blandt undtagelserne i stk. 2. Akkrediteringsrådets klagevejledning fra 2026 sender klagen til ministeriet. Kanten
-    følger klagevejledningen.
+    følger klagevejledningen og er derfor sandsynlig.
   noder:
   - raad-akkrediteringsraadet
   - min-forskning-uddannelse-og-digitalisering
@@ -160386,7 +160459,7 @@ huller:
   - international
   oprindelige_emner:
   - Ny lov om Impact Fund Denmark på vej
-- emne: Ministeriets egen liste over institutioner, råd og nævn
+- emne: Økonomi- og Indenrigsministeriets egen liste over institutioner, råd og nævn
   type: ikke-fundet
   beskrivelse: oim.dk har ikke en side, der samler ministeriets institutioner, råd og nævn. Kredsen er derfor sat sammen af finanslovsforslaget
     for 2027, § 10, BEK nr. 514 af 08/06/2026, § 10, og ministeriets valgsider.
@@ -160589,7 +160662,7 @@ huller:
   - kommunalt
   oprindelige_emner:
   - Sundhedsråd fra 1. januar 2027
-- emne: Ministeriets liste over institutioner, råd og nævn
+- emne: Børne-, Ældre- og Boligministeriets liste over institutioner, råd og nævn
   type: ikke-fundet
   beskrivelse: Organisationssiden viser kun departementets kontorer; ingen side på baebm.dk, der samler underliggende institutioner, råd og nævn,
     er fundet.
@@ -160611,7 +160684,7 @@ huller:
   - https://www.retsinformation.dk/eli/lta/2025/1038
   - https://www.retsinformation.dk/eli/lta/2026/514
   domaener:
-  - aeldre
+  - social
   oprindelige_emner:
   - Dagtilbudsområdet
 - emne: Plejeoversigten
@@ -160675,7 +160748,7 @@ huller:
   kilder:
   - https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/
   domaener:
-  - retspleje
+  - strafferet-politi
   oprindelige_emner:
   - Justitsministeriets ansvar for vagtvirksomhedsloven efter 3. juni 2026
 - emne: Hjemmesiderne for Det Etiske Råd og Dataetisk Råd
@@ -161161,10 +161234,10 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1144
   domaener:
-  - energi
+  - miljoe
   oprindelige_emner:
   - Ressort for PCB-bekendtgørelsen
-- emne: Kommissionens tilsyn med ministeriet
+- emne: Kommissionens tilsyn med Klima-, Energi- og Forsyningsministeriet
   type: uklart
   beskrivelse: Kommissionens side af 16/12/2026 nævner Danmark, ikke ministeriet; kanten til ministeriet er modellering og er ikke leveret igen.
   noder:
@@ -161185,7 +161258,7 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/980
   domaener:
-  - fiskeri
+  - miljoe
   oprindelige_emner:
   - Miljøoplysningslovens ressort efter 3/6/2026
 - emne: Udsteder af ældre miljøbekendtgørelser
@@ -161201,7 +161274,8 @@ huller:
   - https://www.retsinformation.dk/eli/lta/2019/1536
   - https://www.retsinformation.dk/eli/lta/2016/894
   domaener:
-  - fiskeri
+  - miljoe
+  - natur-vand-kyst
   oprindelige_emner:
   - Udsteder af ældre miljøbekendtgørelser
 - emne: Hjemmel for Kosmetikrådet og Kemikalieforum
@@ -161322,7 +161396,7 @@ huller:
   - https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/nye-medlemmer-til-skattelovraadet-udpeget
   - https://svmn.dk/ministeriet/om-ministeriet/publikationer-fra-skattelovraadet
   domaener:
-  - finansiel
+  - skat
   oprindelige_emner:
   - Skattelovrådet
 - emne: Dagens ressortministerium for voksenansvarsloven, børneloven og bidragsopkrævningsloven
@@ -161352,7 +161426,7 @@ huller:
   - https://ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger
   - https://www.retsinformation.dk/eli/lta/2013/269
   domaener:
-  - social
+  - undervisning
   oprindelige_emner:
   - Dagens ressortministerium for Ankenævnet for Statens Uddannelsesstøtteordninger
 - emne: Hjemmel for Rådet for Socialt Udsatte
@@ -161662,7 +161736,7 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2007/5
   domaener:
-  - sundhed
+  - kirke
   oprindelige_emner:
   - Præsteretten (gejstlige læresager)
 - emne: Vilkår for Epidemikommissionens indstillinger

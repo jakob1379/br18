@@ -802,7 +802,7 @@ flowchart LR
     min_erhverv -.->|ressortansvar| naevn_maeglings_og_klageinstitutionen
     min_erhverv -.->|ressortansvar| naevn_eksamensudvalget_revisorer
     min_erhverv -.->|ressortansvar| lov_danmarks_eksport_og_investeringsfond
-    min_erhverv -->|ressortansvar| lov_nordsoeenheden_og_nordsoefonden
+    min_erhverv -.->|ressortansvar| lov_nordsoeenheden_og_nordsoefonden
     min_erhverv -.->|ressortansvar| lov_maeglings_og_klageinstitutionen
     min_erhverv -->|ressortansvar| bek_eksamensudvalget
     lov_danmarks_eksport_og_investeringsfond -->|hjemmel_for| org_danmarks_eksport_og_investeringsfond

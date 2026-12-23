@@ -212,7 +212,7 @@ flowchart LR
     sty_finanstilsynet -.->|udsteder| bek_finanstilsynets_bestyrelse_forretningsorden
     min_skat_og_vaekst -->|ressortansvar| bek_finanstilsynets_bestyrelse_forretningsorden
     min_skat_og_vaekst -.->|ressortansvar| raad_terrorforsikringsraadet
-    min_skat_og_vaekst -->|ressortansvar| lov_terrorforsikringsordningen
+    min_skat_og_vaekst -.->|ressortansvar| lov_terrorforsikringsordningen
     min_skat_og_vaekst -.->|ressortansvar| bek_terrorforsikringsraadet
     lov_terrorforsikringsordningen -->|hjemmel_for| raad_terrorforsikringsraadet
     lov_terrorforsikringsordningen -->|hjemmel_for| bek_terrorforsikringsraadet

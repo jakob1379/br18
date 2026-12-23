@@ -405,7 +405,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: login er ikke en betaling. Værdien betalingsmur er taget ud; kravet står i noten."
  },
  {
   "hvor": "kilde-nidc-landenotater.opdatering",
@@ -427,7 +428,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kilde-cde-landerapporter.dokumenttyper",
@@ -669,7 +671,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kilde-maerk-publikationer.dokumenttyper",
@@ -877,7 +880,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citaterne viste ikke, at CDE er en del af Udlændingestyrelsen. Det står på kantens kilde https://cde.dk/om-cde/organisation/; citatet står i 2026-12-23-min-efterreview.json."
  },
  {
   "hvor": "kant sty-udlaendingestyrelsen|udsteder|kilde-us-sanktionsliste-forkyndere",
@@ -945,7 +949,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citaterne viste ikke, at MÆRK er en del af SIRI. Det gør https://nc-maerk.dk/om-os/, som er lagt til; citatet står i 2026-12-23-min-efterreview.json."
  },
  {
   "hvor": "kant min-udlaendinge-og-integration|ressortansvar|raad-det-nationale-integrationsraad",

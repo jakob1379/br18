@@ -619,7 +619,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
             elif c == "dokumenttyper" and c not in n and doktype(meta):
                 out[c] = from_meta(nid, c, {"liste": doktype(meta)}, meta, None)
             elif c in n:
-                out[c] = claim(f"{nid}.{c}", n[c], nid, felt=c)
+                out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
             elif on_ri and c in RULES:
                 out[c] = rule(c, RULES[c].removesuffix("-forskrifter") + "-vejledninger" if n["type"] == "vejledning" else RULES[c])
             elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
@@ -1010,9 +1010,11 @@ def selftest() -> None:
     assert ressort(felt, nu) is None and ressort({**felt, "DiesSigni": "2026-06-03"}, nu) == "X" and ressort({**felt, "DiesSigni": "2012-01-01"}, nu) is None
     nu["nodes"][0]["tidligere_navne"].append({"navn": "Z", "periode": "2021-01-21 – 2026-06-03"})
     assert ressort(felt, nu) == "X" and ressort({**felt, "DiesSigni": "2020-01-01"}, nu) is None and ressort({**felt, "Status": "Historic"}, nu) is None
-    law.update(id="lov-y", navn="Lov om noget helt andet")
+    law.update(id="lov-y", navn="Lov om noget helt andet", opdatering={"versionshistorik": "siden 2014", "belaeg": []})
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     assert reg0["nodes"][2]["url"]["sikkerhed"] == "ukendt"
+    assert reg0["nodes"][2]["opdatering"] == {"frekvens": "ukendt", "versionshistorik": "siden 2014", "kilder": [], "sikkerhed": "ukendt"}
+    del law["opdatering"]
 
     vejl = {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}
     regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": [eli], "sikkerhed": "verificeret"} for c, r in vejl.items()}} for i in ("v1", "v2")],

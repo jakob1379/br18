@@ -109,7 +109,7 @@ flowchart LR
     vejl_sager_vedroerende_faeroeerne -->|henviser_til| lov_faeroeernes_hjemmestyre
     vejl_sager_vedroerende_faeroeerne -->|henviser_til| lov_overtagelsesloven_faeroeerne
     lov_grundloven -->|hjemmel_for| tilsyn_paragraf_71_tilsynet
-    lov_grundloven -->|hjemmel_for| bek_folketingets_forretningsorden
+    lov_grundloven -.->|hjemmel_for| bek_folketingets_forretningsorden
     bek_folketingets_forretningsorden -->|hjemmel_for| tilsyn_paragraf_71_tilsynet
     bek_folketingets_forretningsorden -->|hjemmel_for| raad_udvalget_for_forretningsordenen
     bek_folketingets_forretningsorden -->|hjemmel_for| raad_folketingets_praesidium

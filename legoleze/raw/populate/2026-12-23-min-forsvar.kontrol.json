@@ -358,7 +358,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: § 11 nævner ikke Forsvarskommandoen. Teksten siger det nu og bygger på ministeriets side."
  },
  {
   "hvor": "sty-forsvarskommandoen.url",
@@ -603,7 +604,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kilde-auditoerkorpset-aarsberetninger.dokumenttyper",
@@ -1065,7 +1067,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "sty-etablissement-og-terraenkommandoen.tidligere_navne[Forsvarsministeriets Ejendomsstyrelse]",
@@ -2535,7 +2538,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: sessionens afgørelser er ikke Personelkommandoens. Teksten bygger nu kun kanten på afgørelserne om udsættelse."
  },
  {
   "hvor": "kant min-forsvar|ressortansvar|lov-forsvarets-personel",

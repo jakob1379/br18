@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 87 · kanter: 173
+Noder: 87 · kanter: 175
 
 ```mermaid
 flowchart LR
@@ -274,6 +274,8 @@ flowchart LR
     lov_folkekirkens_oekonomi -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
     lov_bestyrelse_og_brug_af_folkekirkens_kirker -->|hjemmel_for| bek_folkekirkens_enhed_for_middelalderkirker
     lov_ansaettelse_i_stillinger_i_folkekirken -->|hjemmel_for| bek_folkekirkens_uddannelses_og_videnscenter
+    bek_forretningsorden_medicintilskudsnaevnet -->|hjemmel_for| naevn_medicintilskudsnaevnet
+    bek_forretningsorden_epidemikommissionen -->|hjemmel_for| raad_epidemikommissionen
 ```
 
 [← Overblik](oversigt.md)

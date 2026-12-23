@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 8 · kanter: 7
+Noder: 9 · kanter: 8
 
 ```mermaid
 flowchart LR
@@ -16,6 +16,7 @@ flowchart LR
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_indenrigs_og_bolig["Indenrigs- og Boligministeriet (nedlagt)"]:::nedlagt
     naevn_kommunernes_loenningsnaevn["Kommunernes Lønningsnævn"]:::klage
+    naevn_valgnaevnet["Valgnævnet"]:::klage
     sty_bolig_og_planstyrelsen["Bolig- og Planstyrelsen (nedlagt)"]:::nedlagt
     bek_kommunernes_loenningsnaevn["Bekendtgørelse om Kommunernes Lønningsnævn"]:::retsakt
     bek_administration_private_udlejningsejendomme["Bekendtgørelse om administration af private udlejningsejendomme efter § 25 i lov om boligforhold (BEK nr. 750 af 30/05/2022)"]:::retsakt
@@ -29,6 +30,7 @@ flowchart LR
     min_indenrigs_og_bolig -->|udsteder| bek_valgnaevnet_forretningsorden
     min_indenrigs_og_bolig -->|udsteder| bek_kommunernes_loenningsnaevn
     bek_kommunernes_loenningsnaevn -->|hjemmel_for| naevn_kommunernes_loenningsnaevn
+    bek_valgnaevnet_forretningsorden -->|hjemmel_for| naevn_valgnaevnet
 ```
 
 [← Overblik](oversigt.md)

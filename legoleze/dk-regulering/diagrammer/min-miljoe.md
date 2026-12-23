@@ -438,15 +438,15 @@ flowchart LR
     lov_fiskeriloven -->|hjemmel_for| raad_paragraf_7_udvalget_fiskeri
     min_miljoe -->|ressortansvar| raad_eu_fiskeriudvalget
     lov_fiskeriloven -->|hjemmel_for| raad_eu_fiskeriudvalget
-    min_miljoe -->|ressortansvar| lov_mudp
-    min_miljoe -->|ressortansvar| naevn_mudp_bestyrelsen
+    min_miljoe -.->|ressortansvar| lov_mudp
+    min_miljoe -.->|ressortansvar| naevn_mudp_bestyrelsen
     lov_mudp -->|hjemmel_for| naevn_mudp_bestyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_mudp_bestyrelsen
     min_miljoe -.->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
     lov_havmiljoeloven -->|hjemmel_for| raad_havnaturfondens_raadgivende_udvalg
     min_miljoe -->|ressortansvar| raad_kemikalieforum
     min_miljoe -->|ressortansvar| raad_miljoeskadeudvalget
-    min_miljoe -->|ressortansvar| raad_kosmetikraadet
+    min_miljoe -.->|ressortansvar| raad_kosmetikraadet
     min_miljoe -->|ressortansvar| bek_oversvoemmelsesrisiko
     lov_mudp -->|hjemmel_for| bek_delegation_miljoestyrelsen
     lov_den_danske_klimaskovfond -.->|hjemmel_for| bek_delegation_miljoestyrelsen

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 61 · kanter: 96
+Noder: 62 · kanter: 97
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,7 @@ flowchart LR
     sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
     tilsyn_efterretningstjenesterne["Tilsynet med Efterretningstjenesterne (TET)"]:::instans
+    tilsyn_udvalget_vedroerende_efterretningstjenesterne["Udvalget vedrørende Efterretningstjenesterne"]:::instans
     org_veterancentret["Veterancentret"]:::instans
     kilde_auditoerkorpset_aarsberetninger["Auditørkorpsets årsberetninger"]:::kilde
     kilde_fe_produkter["FE's offentlige vurderinger og beretninger"]:::kilde
@@ -166,6 +167,7 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| naevn_disciplinaernaevnet_redningsberedskabet
     lov_beredskabsloven -->|hjemmel_for| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
+    tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_forsvarets_efterretningstjeneste
     bek_brandsyn -->|hjemmel_for| kommune_alle
     bek_risikobaseret_dimensionering -->|hjemmel_for| plan_risikobaseret_dimensionering
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92

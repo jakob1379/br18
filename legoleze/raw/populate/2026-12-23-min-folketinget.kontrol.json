@@ -315,7 +315,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: dokumentet er ikke en bekendtgørelse, og bindingen er ikke vist. Typen er rettet, og bindende er ukendt."
  },
  {
   "hvor": "bek-folketingets-forretningsorden.url",
@@ -352,7 +353,8 @@
    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
    "lovtidende": "BEK nr. 9299 af 04/03/2026"
   },
-  "belaeg": []
+  "belaeg": [],
+  "efter_review": "Reviewet: dokumentet står ikke i Lovtidende; nummeret er flyttet til andet."
  },
  {
   "hvor": "bek-statsrevisorernes-valg-og-virksomhed.hjemmel",
@@ -376,7 +378,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: dokumentet er ikke en bekendtgørelse, og bindingen er ikke vist. Typen er rettet, og bindende er ukendt."
  },
  {
   "hvor": "bek-statsrevisorernes-valg-og-virksomhed.url",
@@ -413,7 +416,8 @@
    "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
    "lovtidende": "BEK nr. 9961 af 03/09/2026"
   },
-  "belaeg": []
+  "belaeg": [],
+  "efter_review": "Reviewet: dokumentet står ikke i Lovtidende; nummeret er flyttet til andet."
  },
  {
   "hvor": "bek-instruks-for-rigsrevisor.hjemmel",
@@ -795,7 +799,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kant lov-statsrevisorloven|hjemmel_for|tilsyn-statsrevisorerne",
@@ -848,7 +853,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: mærket kom fra ajour, som kun læste, at Retsinformation fører loven som lovgivning. Ingen indledning nævner hjemlen. Sat til sandsynlig med den tekst, der får ajour til at lade kanten stå."
  },
  {
   "hvor": "kant tilsyn-statsrevisorerne|udsteder|kilde-rigsrevisionen-beretninger",
@@ -889,7 +895,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citatet viser revision af regnskabet, ikke tilsyn med myndigheden. Kanten er taget ud; revisionen står i rigsrevisionens note."
  },
  {
   "hvor": "kant lov-grundloven|hjemmel_for|tilsyn-paragraf-71-tilsynet",
@@ -1116,7 +1123,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: mærket kom fra ajour, som kun læste, at Retsinformation fører loven som lovgivning. Ingen indledning nævner hjemlen. Sat til sandsynlig med den tekst, der får ajour til at lade kanten stå."
  },
  {
   "hvor": "kant bek-folketingets-forretningsorden|henviser_til|lov-rigsrevisorloven",

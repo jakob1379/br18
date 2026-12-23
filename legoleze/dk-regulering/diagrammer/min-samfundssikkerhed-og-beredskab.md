@@ -154,7 +154,7 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_danpilot
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_danpilot
     lov_danpilot -->|hjemmel_for| org_danpilot
     lov_lodsloven -->|hjemmel_for| org_danpilot
     lov_beredskabsloven -->|hjemmel_for| naevn_disciplinaernaevnet_redningsberedskabet

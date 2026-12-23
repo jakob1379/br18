@@ -392,8 +392,8 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldreloven
     lov_aeldreloven -->|hjemmel_for| raad_aeldreraad
     lov_byfornyelsesloven -->|hjemmel_for| naevn_boligkommissioner
-    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aeldreraad
-    min_boern_aeldre_og_bolig -->|ressortansvar| tilsyn_aeldretilsynet
+    min_boern_aeldre_og_bolig -.->|ressortansvar| raad_aeldreraad
+    min_boern_aeldre_og_bolig -.->|ressortansvar| tilsyn_aeldretilsynet
     min_boern_aeldre_og_bolig -->|ressortansvar| raad_aldersvenligt_danmark
     min_boern_aeldre_og_bolig -->|ressortansvar| lov_aeldretilsynsloven
     min_boern_aeldre_og_bolig -->|ressortansvar| bek_aeldretilsyn

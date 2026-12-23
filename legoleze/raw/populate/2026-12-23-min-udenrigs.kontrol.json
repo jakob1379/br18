@@ -1054,7 +1054,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: feltet manglede versionshistorik; sat til ukendt."
  },
  {
   "hvor": "kilde-imr-afgoerelsesdatabasen.dokumenttyper",
@@ -1180,7 +1181,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: frekvens havde datoer eller årstal, ikke en frekvens. De står nu i versionshistorik, og frekvens er ukendt."
  },
  {
   "hvor": "kilde-faelles-erhvervsfremstoed-retningslinjer.hjemmel",
@@ -1255,7 +1257,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: feltet manglede frekvens; sat til ukendt."
  },
  {
   "hvor": "kant min-udenrigs|ressortansvar|lov-udenrigstjenesten",
@@ -1506,7 +1509,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: kilden er finanslovsforslaget og instituttets egen side; ingen af dem siger, at instituttet hører under ministeriet i dag. Sat til sandsynlig."
  },
  {
   "hvor": "kant min-udenrigs|ressortansvar|org-dipd",
@@ -1671,7 +1675,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: § 8, stk. 3, kræver offentliggørelse, men nævner ikke samlingen. Sat til sandsynlig."
  },
  {
   "hvor": "kant lov-eksportraadet|hjemmel_for|sty-eksportraadet",
@@ -1833,7 +1838,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citatet viser revision af regnskabet, ikke tilsyn med myndigheden. Kanten er taget ud; revisionen står i rigsrevisionens note."
  },
  {
   "hvor": "kant tilsyn-rigsrevisionen|tilsyn|org-diis",
@@ -1845,7 +1851,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citatet viser revision af regnskabet, ikke tilsyn med myndigheden. Kanten er taget ud; revisionen står i rigsrevisionens note."
  },
  {
   "hvor": "kant tilsyn-rigsrevisionen|tilsyn|org-dipd",
@@ -1862,7 +1869,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Reviewet: citatet viser revision af regnskabet, ikke tilsyn med myndigheden. Kanten er taget ud; revisionen står i rigsrevisionens note."
  },
  {
   "hvor": "kant min-udenrigs|udsteder|bek-aabenhed-udviklingssamarbejde",

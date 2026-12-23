@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 175 · kanter: 266
+Noder: 175 · kanter: 267
 
 ```mermaid
 flowchart LR
@@ -376,7 +376,7 @@ flowchart LR
     min_justits -->|ressortansvar| naevn_bibeskaeftigelsesnaevnet
     lov_retsplejeloven -->|hjemmel_for| naevn_bibeskaeftigelsesnaevnet
     naevn_bibeskaeftigelsesnaevnet -->|udsteder| bek_bibeskaeftigelsesnaevnet_forretningsorden
-    lov_retsplejeloven -->|hjemmel_for| bek_bibeskaeftigelsesnaevnet_forretningsorden
+    lov_retsplejeloven -.->|hjemmel_for| bek_bibeskaeftigelsesnaevnet_forretningsorden
     min_justits -.->|ressortansvar| bek_bibeskaeftigelsesnaevnet_forretningsorden
     min_justits -.->|ressortansvar| lov_retsplejeloven_for_groenland
     lov_retsplejeloven_for_groenland -->|hjemmel_for| dom_groenlands_landsret
@@ -448,6 +448,7 @@ flowchart LR
     naevn_pressenaevnet -->|klageinstans| org_dr
     lov_forvaltningsloven -->|hjemmel_for| bek_miljoemaerke
     lov_forvaltningsloven -->|hjemmel_for| vejl_forvaltningsloven
+    tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_politiets_efterretningstjeneste
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36

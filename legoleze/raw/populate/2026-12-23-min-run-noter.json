@@ -283,5 +283,15 @@
    "Manglende forhold ved lov-dyrevelfaerdsloven: BEK nr. 514 af 08/06/2026 § 2 nr. 2 lægger kontrollen med overholdelse af dyrevelfærdsloven i Justitsministeriet. Ingen kant leveret."
   ],
   "problemer": "Ministeriets liste nævner kun SGAV og Naturstyrelsen, som begge fandtes. De 5 nye organer er fundet på ministeriets, styrelsens og organernes egne sider: Vildtforvaltningsrådet, Skovrådet, Den Danske Klimaskovfond, Jordfordelingskommissionerne og Udvalget for Forsøgsdyr og Alternativer.\n\nAlle 10 svage kanter er leveret igen. Alle 87 citater er genfundet, men de to dommere har ikke bedømt dem. Ressortkanterne til jordfordelingskommissionerne, forsøgsdyrudvalget og fredningsnævnene er udledt i flere led og kan ende som sandsynlig eller lavere.\n\nIkke tilføjet:\n- Nationalparkfondene og Biodiversitetsrådet. Nationalparker blev ved BEK 1005/2024 § 2 i Miljøministeriet, så de hører til min-miljoe-batchen.\n- Den Danske Naturfond, fordi den er en privat fond.\n\nIkke undersøgt: promille- og produktionsafgiftsfondene, GUDP-bestyrelsen, hegnsyn, jordbrugskommissionerne, Havnaturfonden og zoo-organer.\n\nVærktøj: WebSearch-budgettet for hele kørslen var brugt. Mine 3 kald blev afvist, og der er ikke søgt ad anden vej. Opslag på Retsinformation ventede længe på den delte lås.\n\nFiler: legoleze/raw/populate/2026-12-23-min-natur-og-dyrevelfaerd.json og .review.json ved siden af. registry.yaml er ikke ændret, og intet er committet."
+ },
+ "efter-review": {
+  "registry_fejl": [
+   "sty-bygningsstyrelsen: noten sagde, at styrelsen ikke længere administrerer lov om offentlig byggevirksomhed. bygst.dk/lovstof/ har stadig loven på sin liste, så sætningen er taget ud. Hvem der administrerer loven i dag, er ikke undersøgt.",
+   "Kommunale nævn og råd har ikke samme praksis for ministerium: naevn-huslejenaevn og naevn-beboerklagenaevn har lovens ministerium med en verificeret kant, mens raad-aeldreraad og tilsyn-aeldretilsynet nu er sandsynlig og andre kommunale organer står til ingen. En fælles regel mangler.",
+   "naevn-regionernes-loennings-og-takstnaevn: lovbekendtgørelsens § 37 gengiver allerede ordlyden fra 1/1/2027. Dagens sammensætning er udledt af ændringsloven (ni medlemmer, heraf fem fra regionerne) og ikke set på en side.",
+   "lov-udvalget-vedroerende-efterretningstjenesterne: Retsinformation har markeret ændringsloven, LOV nr. 666 af 11/06/2024, som historisk pr. 22/9/2026, mens LBK nr. 937/2014 stadig er gældende. populate.py ajour sprang loven over på grund af titlen, så den senere ændring er lagt ind i hånden. Om § 2 er i kraft, er ikke undersøgt.",
+   "naevn-radio-og-tv-naevnet: om nævnet fører tilsyn med DR i lovens forstand, er ikke undersøgt; kanten er ikke lagt."
+  ],
+  "problemer": "Fund fra de blinde reviews, der kræver research, og som ikke er rettet i runden."
  }
 }
