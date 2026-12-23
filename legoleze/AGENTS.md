@@ -2,7 +2,7 @@
 
 A map of Danish authorities and legal sources. `MANIFEST.md` says what each file is; the `meta` block of `dk-regulering/registry.yaml` says how the data was made and what its limits are. Read the part that covers your area before you change it.
 
-The site in `web/` is generated from this data: a new field, type or label can stop its build. After such a change run the site's tests (command in `../AGENTS.md`, "Generated site for legoleze").
+The site in `web/` is generated from this data: a new field, type or label can stop its build. The site's tests read only their fixture, so after such a change run the site's generator on this data (LFS files, not pointers), from the repo root: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/generator/generate.py legoleze legoleze/web/build`.
 
 ## Source and generated files
 
