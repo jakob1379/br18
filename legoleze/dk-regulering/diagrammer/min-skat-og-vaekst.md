@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 79 · kanter: 158
+Noder: 73 · kanter: 152
 
 ```mermaid
 flowchart LR
@@ -49,7 +49,6 @@ flowchart LR
     kilde_juridisk_vejledning["Den juridiske vejledning (info.skat.dk)"]:::kilde
     kilde_finanstilsynet_lovsamling["Finanstilsynets danske lovsamling (love, bekendtgørelser og vejledninger)"]:::kilde
     kilde_finanstilsynet_tilsynsreaktioner["Finanstilsynets inspektionsredegørelser og tilsynsreaktioner"]:::kilde
-    org_kombit["KOMBIT"]:::kilde
     kilde_skm_databasen["SKM-databasen: afgørelser, domme, styresignaler og SKM-meddelelser (info.skat.dk)"]:::kilde
     kilde_spillemyndigheden_afgoerelser["Spillemyndighedens afgørelser og domme (spillemyndigheden.dk)"]:::kilde
     kilde_spillemyndigheden_juridisk_vejledning["Spillemyndighedens juridiske vejledning om spil (info.skat.dk)"]:::kilde
@@ -65,9 +64,6 @@ flowchart LR
     bek_terrorforsikringsraadet["Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader (BEK nr. 942 af 2019)"]:::retsakt
     bek_vd_opgaver["Bekendtgørelse om Vejdirektoratets opgaver og beføjelser (BEK nr. 845 af 2025)"]:::retsakt
     bek_skatteankestyrelsen_visse_klager["Bekendtgørelse om afgørelse af visse klager i Skatteankestyrelsen (BEK nr. 967 af 28/06/2023)"]:::retsakt
-    bek_bbr_ajourfoering["Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR) (BEK nr. 1010 af 24/10/2012)"]:::retsakt
-    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
-    bek_bbr_finansiering_kombit["Bekendtgørelse om finansiering af Bygnings- og Boligregistret (BBR) og bemyndigelse til Kombit A/S (BEK nr. 836 af 27/06/2017)"]:::retsakt
     bek_landsskatteretten_forretningsorden["Bekendtgørelse om forretningsorden for Landsskatteretten (BEK nr. 2373 af 10/12/2021)"]:::retsakt
     bek_finanstilsynets_bestyrelse_forretningsorden["Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet (BEK nr. 877 af 2025)"]:::retsakt
     bek_motorankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for motorankenævn (BEK nr. 1043 af 22/06/2022)"]:::retsakt
@@ -75,11 +71,9 @@ flowchart LR
     bek_vurderingsankenaevn_forretningsorden["Bekendtgørelse om forretningsorden for vurderingsankenævn (BEK nr. 2289 af 03/12/2021)"]:::retsakt
     bek_spillemyndigheden["Bekendtgørelse om spillemyndigheden (BEK nr. 1121 af 01/12/2011)"]:::retsakt
     bek_skatteforvaltningens_opgaver["Bekendtgørelse om varetagelsen af told- og skatteforvaltningens opgaver (BEK nr. 804 af 20/06/2018)"]:::retsakt
-    lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
     lov_danmarks_nationalbank["Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936)"]:::retsakt
     lov_it_tilsynsloven["Lov om Tilsynet med told- og skatteforvaltningens it-område"]:::retsakt
     lov_lov_om_betalinger["Lov om betalinger"]:::retsakt
-    lov_bbr_loven["Lov om bygnings- og boligregistrering (BBR-loven)"]:::retsakt
     lov_garantifond_for_skadesforsikringsselskaber["Lov om en garantifond for skadesforsikringsselskaber"]:::retsakt
     lov_indskyder_og_investorgarantiordning["Lov om en indskyder- og investorgarantiordning"]:::retsakt
     lov_terrorforsikringsordningen["Lov om en terrorforsikringsordning på skadesforsikringsområdet"]:::retsakt
@@ -93,7 +87,6 @@ flowchart LR
     lov_skatteforvaltningsloven["Skatteforvaltningsloven"]:::retsakt
     lov_spilleloven["Spilleloven (lov om spil)"]:::retsakt
     lov_toldloven["Toldloven"]:::retsakt
-    lov_bbr_loven -->|hjemmel_for| bek_bbr_ajourfoering
     min_skat_og_vaekst -->|ressortansvar| sty_vurderingsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| sty_skatteforvaltningen
     min_skat_og_vaekst -->|ressortansvar| sty_skattestyrelsen
@@ -209,9 +202,6 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| sty_finanstilsynet
     naevn_landsskatteretten -->|klageinstans| sty_gaeldsstyrelsen
     lov_danmarks_nationalbank -->|hjemmel_for| org_danmarks_nationalbank
-    min_skat_og_vaekst -->|ressortansvar| bek_bbr_finansiering_kombit
-    lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
-    bek_bbr_finansiering_kombit -->|hjemmel_for| org_kombit
     sty_skatteankestyrelsen -->|klageinstans| sty_gaeldsstyrelsen
     min_skat_og_vaekst -->|ressortansvar| lov_vejafgift
     lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
@@ -229,8 +219,6 @@ flowchart LR
     lov_garantifond_for_skadesforsikringsselskaber -->|hjemmel_for| fond_garantifonden_for_skadesforsikringsselskaber
     org_ankenaevnet_for_forsikring -->|klageinstans| fond_garantifonden_for_skadesforsikringsselskaber
     lov_vejafgift -->|hjemmel_for| bek_vd_opgaver
-    bek_br18 -->|henviser_til| bek_bbr_ajourfoering
-    bek_bbr_ajourfoering -->|henviser_til| lov_byggeloven
     sty_finanstilsynet -->|tilsyn| org_atp
     sty_finanstilsynet -->|tilsyn| org_arbejdsmarkedets_erhvervssikring
     min_skat_og_vaekst -->|tilsyn| org_danmarks_nationalbank

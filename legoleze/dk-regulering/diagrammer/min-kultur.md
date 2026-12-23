@@ -38,7 +38,6 @@ flowchart LR
     kilde_autoriserede_stednavne["Autoriserede stednavne i Danmark (Stednavneudvalgets liste)"]:::kilde
     kilde_biblioteksafgiftsnaevnets_kendelser["Biblioteksafgiftsnævnets kendelser (kum.dk)"]:::kilde
     kilde_dfi_stoettetildelinger["Det Danske Filminstituts støttetildelinger"]:::kilde
-    kilde_fbb["FBB – Fredede og Bevaringsværdige Bygninger (register, inkl. SAVE-registreringer)"]:::kilde
     kilde_kulturarvskortet["Kulturarvskortet (fredede bygninger, fund og fortidsminder)"]:::kilde
     kilde_kulturvaerdiudvalgets_aarsberetninger["Kulturværdiudvalgets årsberetninger og statistik"]:::kilde
     kilde_medienaevnets_aarsrapporter["Medienævnets årsrapporter med oversigt over tildelte tilskud (slks.dk)"]:::kilde
@@ -61,6 +60,7 @@ flowchart LR
     naevn_radio_og_tv_naevnet["Radio- og tv-nævnet"]:::klage
     naevn_sydslesvigudvalget["Sydslesvigudvalget"]:::klage
     naevn_tipsungdomsnaevnet["Tipsungdomsnævnet"]:::klage
+    kilde_fbb["FBB – Fredede og Bevaringsværdige Bygninger (register, inkl. SAVE-registreringer) (nedlagt)"]:::nedlagt
     sty_kulturarvsstyrelsen["Kulturarvsstyrelsen (nedlagt)"]:::nedlagt
     sty_kulturstyrelsen["Kulturstyrelsen (nedlagt)"]:::nedlagt
     lov_arkivloven["Arkivloven (bekendtgørelse af arkivloven)"]:::retsakt

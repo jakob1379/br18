@@ -504,7 +504,7 @@ flowchart LR
     sty_finanstilsynet -->|tilsyn| org_atp
     sty_finanstilsynet -->|tilsyn| org_arbejdsmarkedets_erhvervssikring
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
-    bek_klage_over_a_kassernes_afgoerelser -->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
+    bek_klage_over_a_kassernes_afgoerelser -.->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold

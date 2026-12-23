@@ -144,7 +144,7 @@
   {
    "pid": "arbejdsmiljoe-1#6",
    "node": "sty-sikkerhedsstyrelsen",
-   "tekst": "Styrelsen overtog naturgasopgaverne fra Arbejdstilsynet 1/3/2023. Retsgrundlaget er BEK nr. 174 fra 2023, § 3: ressortansvaret for sikkerhed ved anlæg til transmission, oplagring, fordeling og distribution af naturgas og bionaturgas på land gik fra beskæftigelsesministeren til erhvervsministeren pr. 1/3/2023.",
+   "tekst": "Styrelsen overtog naturgasopgaverne fra Arbejdstilsynet 1/3/2023. Retsgrundlaget er BEK nr. 174 fra 2023, § 3: ressortansvaret for sikkerhed ved anlæg til transmission, oplagring, fordeling og distribution af naturgas og bionaturgas på land frem til stikledninger og husinstallationer gik fra beskæftigelsesministeren til erhvervsministeren pr. 1/3/2023.",
    "belaeg": [
     {
      "url": "https://www.danskindustri.dk/globalassets/medlemsforeninger/green-gas-denmark/gronne-gasdage-2023/dag1_spor3.pdf?v=251107",
@@ -191,7 +191,7 @@
   {
    "pid": "bolig-1#0",
    "node": "bek-almen-drift",
-   "tekst": "Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed. Kapitel 21 (§ 110 ff.) om kommunalbestyrelsens tilsyn med boligorganisationen hører til bekendtgørelsen.",
+   "tekst": "Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
@@ -201,7 +201,8 @@
      "url": "https://www.retsinformation.dk/eli/lta/2023/1642",
      "citat": "Kapitel 21 Tilsyn og styringsdialog § 110. Tilsyn med boligorganisationen og den selvejende institution føres af kommunalbestyrelsen i den kommune, hvor boligorganisationen eller den selvejende institution har hjemsted"
     }
-   ]
+   ],
+   "forslag": "Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed. Kapitel 21 (§ 110 ff.) om kommunalbestyrelsens tilsyn med boligorganisationen hører til bekendtgørelsen."
   },
   {
    "pid": "bolig-1#1",
@@ -499,7 +500,7 @@
   {
    "pid": "brand-2#3",
    "node": "tf-braendbare-faste-stoffer",
-   "tekst": "Oplag af brændbart affald er omfattet af BEK 1070/2020, når oplaget i det fri er større end 1.000 m³ (bilaget, punkt 1.2.6); Beredskabsstyrelsens vejledning fra 2020 nævner både brændbart affald og affald med fraktioner af brændbart affald. Ifølge vejledningen gælder bygningsreglementet ikke for oplag i det fri.",
+   "tekst": "BEK 1070/2020 gælder også for oplag af brændbart affald i det fri, når oplaget er større end 1.000 m³ (§ 1, stk. 4); Beredskabsstyrelsens vejledning fra 2020 nævner både brændbart affald og affald med fraktioner af brændbart affald. Ifølge vejledningen gælder bygningsreglementet ikke for oplag i det fri.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2020/1070",
@@ -716,7 +717,7 @@
   {
    "pid": "byggeri-2#0",
    "node": "bek-byggevarer-cpr2024",
-   "tekst": "Efter § 8, stk. 2, kan styrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for social- og boligministeren.",
+   "tekst": "Efter § 8, stk. 2, kan Social- og Boligstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
@@ -732,7 +733,7 @@
   {
    "pid": "byggeri-2#1",
    "node": "bek-byggevarer-cpr2011",
-   "tekst": "Efter § 8, stk. 2, kan styrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for social- og boligministeren. Bekendtgørelsens »Sikkerhedsstyrelsen« er ændret til »Erhvervsstyrelsen« ved BEK 10/2026.",
+   "tekst": "Efter § 8, stk. 2, kan Social- og Boligstyrelsens afgørelser efter byggelovens § 31 A eller bekendtgørelsen ikke indbringes for ministeren (i teksten social- og boligministeren; i dag børne-, ældre- og boligministeren).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
@@ -2542,7 +2543,7 @@
   {
    "pid": "kommunalt#3",
    "node": "kommune-redningsberedskaber",
-   "tekst": "Ifølge Beredskabsstyrelsen er 19 af de 32 kommunale redningsberedskaber samordnede.",
+   "tekst": "Ifølge en side hos Beredskabsstyrelsen, der senest er opdateret i 2020, er 19 af de 32 kommunale redningsberedskaber samordnede.",
    "belaeg": [
     {
      "url": "https://www.brs.dk/da/borger/om-redningsberedskabet-i-danmark/redningsberedskabet-i-danmark/det-kommunale-redningsberedskab/",
@@ -3352,7 +3353,7 @@
   {
    "pid": "plan-2#2",
    "node": "lov-bbr-loven",
-   "tekst": "Ansvaret for BBR gik pr. 1/11/2026 fra Vurderingsstyrelsen, hvor det havde ligget siden 2022, til Klimadatastyrelsen.",
+   "tekst": "Ansvaret for BBR gik pr. 1/11/2026 fra Vurderingsstyrelsen, hvor det havde ligget siden 2022, til Klimadatastyrelsen, som 1/12/2026 gik ind i DMI, Kort og Grunddata.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/958",
@@ -3483,13 +3484,14 @@
   {
    "pid": "plan-3#1",
    "node": "org-kombit",
-   "tekst": "Etablering, udvikling og drift af BBR er samlet hos KOMBIT A/S, der ejes af KL.",
+   "tekst": "Etablering, udvikling og drift af BBR er samlet hos KOMBIT A/S.",
    "belaeg": [
     {
      "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
      "citat": "Etablering, udvikling og drift af BBR er samlet centralt hos KOMBIT A/S, der ejes af KL og dermed kommunerne."
     }
-   ]
+   ],
+   "forslag": "Etablering, udvikling og drift af BBR er samlet hos KOMBIT A/S, der ejes af KL."
   },
   {
    "pid": "retspleje#0",
@@ -4259,12 +4261,6 @@
    "efter": "(lovbekendtgørelsen er fra 28/9/2025)"
   },
   {
-   "pid": "miljoe-4#1",
-   "node": "lov-naturbeskyttelsesloven",
-   "foer": "Paragrafferne § 3 og § 65 er faglig viden.",
-   "efter": "Paragraf 3 er faglig viden."
-  },
-  {
    "pid": "kommunalt#4",
    "node": "lov-oversvoemmelsesloven",
    "foer": "Gældende LBK er ikke fundet (kandidater 950/2013 og 1085/2017).",
@@ -4389,6 +4385,528 @@
    "node": "kilde-fredningsregister",
    "foer": "Kandidater efter faglig viden, uden set URL: Miljøportalens fredningsdata og Danmarks Naturfredningsforenings fredningsoversigt.",
    "efter": ""
+  },
+  {
+   "pid": "miljoe-4#1",
+   "node": "lov-naturbeskyttelsesloven",
+   "foer": "Paragrafferne § 3 og § 65 er faglig viden.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-import-af-planter",
+   "foer": "I bekendtgørelsen er \"styrelsen\" Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7).",
+   "efter": "Virksomheder registreres i dag hos Landbrugs- og Fiskeristyrelsen (BEK nr. 550 af 26/05/2025 § 3). Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1041 af 24/11/2026, hvor \"styrelsen\" er Styrelsen for Grøn Arealomlægning og Vandmiljø (§ 2, nr. 7)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-affald-import-eksport",
+   "foer": "",
+   "efter": "Udstedt af Miljøstyrelsen, som anmeldelser efter § 3 sendes til. Fra 1/1/2027 afløses bekendtgørelsen af BEK nr. 1006 af 16/11/2026, hvor Energistyrelsen er kompetent myndighed (§ 3)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-bygherrens-pligter",
+   "foer": "Status sat til aktiv (sandsynlig): ingen 2026-afløser er fundet, og bekendtgørelsen er ikke",
+   "efter": "Afløses 1/1/2027 af BEK nr. 1003 af 12/11/2026. Bekendtgørelsen er ikke"
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-energisyn",
+   "foer": "hvilket støtter implementerer_EU-kanten; selve fodnoten er dog ikke set. Om bekendtgørelsen formelt er udstedt af KEFM eller af Energistyrelsen, er ikke set.",
+   "efter": "og fodnoten angiver, at bekendtgørelsen gennemfører dele af direktivet. Den er udstedt af Energistyrelsen efter bemyndigelse. BEK nr. 1092 af 27/11/2026 afløser den 1/1/2027."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-metroselskabet",
+   "foer": "men BEK 1182/2026 § 11 (udstedt 2/12/2026) lægger beføjelserne i §§ 24-26 hos by-, land- og transportministeren.",
+   "efter": "men BEK 169/2026 § 11, som gælder i dag, omtaler beføjelserne i §§ 24-26 som transportministerens, og afløseren BEK 1182/2026 § 11, som træder i kraft 1/1/2027, som by-, land- og transportministerens."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-bbr-ajourfoering",
+   "foer": "Status som gældende pr. 28/10/2026 usikker. |",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-bbr-loven",
+   "foer": "§ 1 – skatteministeren etablerer og driver BBR og er dataansvarlig",
+   "efter": "§ 1 – ministeren (i lovteksten skatteministeren) etablerer og driver BBR og er dataansvarlig"
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-bbr-loven",
+   "foer": "Vurderingsstyrelsens rolle (delegation efter § 1 a) er ikke set.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "min-skat-og-vaekst",
+   "foer": "| BBR-ressort afvigelse fra baseline (som angiver 'intet scope-område'): BEK 1315/2016 flyttede BBR-ajourføringsbekendtgørelsen til skatteministeren; ingen kilde om senere flytning fundet. Sandsynlig.",
+   "efter": "BBR hørte under skatteministeren indtil 1/11/2026, hvor BEK 958/2026 § 1 flyttede BBR-loven til Klima-, Energi- og Forsyningsministeriet."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-klagenaevnet-for-udbud",
+   "foer": "At loven gennemfører håndhævelsesdirektiverne 89/665/EØF og 92/13/EØF, er faglig viden og ikke set; de to direktiver findes ikke som noder.",
+   "efter": "Håndhævelsesdirektiverne 89/665/EØF og 92/13/EØF er egne noder (eu-dir-1989-665 og eu-dir-1992-13)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dir-2007-66",
+   "foer": "Klagedirektiverne 89/665/EØF og 92/13/EØF mangler selv som noder (fx eu-dir-1989-665 og eu-dir-1992-13).",
+   "efter": "Klagedirektiverne 89/665/EØF og 92/13/EØF er egne noder (eu-dir-1989-665 og eu-dir-1992-13)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-tilbudsloven",
+   "foer": "Gældende LBK-nummer er ikke bekræftet.",
+   "efter": "Gældende lovbekendtgørelse er LBK nr. 1410 af 07/12/2007."
+  },
+  {
+   "pid": "efter-review",
+   "node": "tilsyn-datatilsynet",
+   "foer": "Cookiereglerne ligger uden for Datatilsynet og er ikke kortlagt.",
+   "efter": "Cookiereglerne ligger uden for Datatilsynet: Digitaliseringsstyrelsen fører tilsynet (bek-cookiebekendtgoerelsen)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "vejl-mst-vejledninger",
+   "foer": "Konkrete støjvejledningsnumre ikke efterprøvet.",
+   "efter": "Støjvejledningerne har egne noder (fx vejl-stoej-virksomheder-1984) og en samlet oversigt (kilde-mst-stoejvejledninger)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-visse-produkter",
+   "foer": "Tidligere AT-administreret",
+   "efter": "Oprindelig AT-administreret"
+  },
+  {
+   "pid": "efter-review",
+   "node": "bv-dbi-vejledninger",
+   "foer": "Nummereksemplet 232 (ABA) er fjernet som mønster, fordi det ikke er set.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dec-2011-833",
+   "foer": "Kommissionen har efterfølgende (2019) vedtaget CC BY 4.0 som åben licens for sine dokumenter og CC0 for metadata (faglig viden, ikke efterprøvet).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-kystdirektoratet",
+   "foer": "Navnet er delvis udfaset, men ophørsdatoen er ikke fundet: en afgørelse",
+   "efter": "Navnet udfases: en afgørelse"
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-kystdirektoratet",
+   "foer": ", når navneudfasningen kan dateres.",
+   "efter": ", når afgørelserne ikke længere bruger navnet."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-delegation-miljoestyrelsen",
+   "foer": "§ 22 delegerer stadig efter sin ordlyd",
+   "efter": "BEK 1514/2021 § 22 delegerer stadig efter sin ordlyd"
+  },
+  {
+   "pid": "efter-review",
+   "node": "plan-lokalplan",
+   "foer": "Klagefristen på 4 uger fra offentlig bekendtgørelse følger af planlovens § 60, stk. 1 (sandsynlig; den PKN-afgørelse, kortlægningen selv citerer, henviser til § 60, stk. 1). Henvisningen til en 'planklagebekendtgørelse § 2, stk. 1' (kk.dk) er fjernet, fordi en sådan bekendtgørelse ikke er identificeret (se huller).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-energistyrelsen",
+   "foer": "Snitfladen til Miljøstyrelsens Cirkulær Økonomi (affaldsoverførsel/DIWASS m.m.) er uafklaret (baseline-konflikt).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-miljoestyrelsen",
+   "foer": "Sikker Kemi, Miljø og Produktion samt Cirkulær Økonomi. Revisionen",
+   "efter": "Sikker Kemi samt Miljø og Produktion. Revisionen"
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-miljoestyrelsen",
+   "foer": "Den generelle affaldsregulering er flyttet til Energistyrelsen, men den resterende del er uafklaret.",
+   "efter": "Affaldsreguleringen er flyttet til Energistyrelsen."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-miljoestyrelsen",
+   "foer": "Sikker Kemi, Miljø og Produktion, Cirkulær Økonomi. Kemikalietilsyn",
+   "efter": "Sikker Kemi, Miljø og Produktion. Kemikalietilsyn"
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-naevnenes-hus",
+   "foer": "Ingen kilde fra efter 3/6/2026 bekræfter ressorten (sandsynlig).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-skm-databasen",
+   "foer": "Ombudsmandens notat om afgørelser uden SKM-nummer er ikke gennemgået.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-advokatnaevnet-afgoerelser",
+   "foer": "Offentliggørelse er en kan-regel (§ 147 c), ikke en pligt.",
+   "efter": "Offentliggørelse er som udgangspunkt en kan-regel (§ 147 c); for frakendelser gælder forretningsordenens § 14."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-sikkerhedsstyrelsen",
+   "foer": "Overtog ifølge en præsentation fra 2023 også naturgasområdet fra Arbejdstilsynet.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "org-kombit",
+   "foer": "Typen privat-organisation bygger på, at KOMBIT efter en sekundærkilde er et aktieselskab udsprunget af KL's Kommune Holding A/S (sandsynlig).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-byggevarer-cpr2011",
+   "foer": "Bekendtgørelsens »Sikkerhedsstyrelsen« er ændret til »Erhvervsstyrelsen« ved BEK 10/2026.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-elsikkerhedsloven",
+   "foer": "§ 3 i lov 637/2024 indsatte hjemmel for erhvervsministeren til at etablere Rådet for El- og Gasteknisk Sikkerhed (Lovguiden).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-elsikkerhedsloven",
+   "foer": "Kapitel 9 'Klageadgang': efter Lovguidens gengivelse af lovtekst og bemærkninger (2019-versionen) kan styrelsens afgørelser ikke indbringes for anden administrativ myndighed, mens afgørelser fra bemyndigede kontrolorganer kan påklages til styrelsen inden 4 uger.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-teleklagenaevn-afgoerelser",
+   "foer": "Licensen er ikke læst, se hul.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-teleklagenaevn-afgoerelser",
+   "foer": "er ikke genstand for ophavsret.",
+   "efter": "er ikke genstand for ophavsret. At nævnets afgørelser falder under bestemmelsen, er en faglig slutning (se hul)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-byggeloven",
+   "foer": "Ressorthistorikken står hos min-boern-aeldre-og-bolig.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "raad-det-veterinaere-sundhedsraad",
+   "foer": "Rådet og dets sekretariat er overdraget til Justitsministeriet (Fødevarestyrelsens kontaktside).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-miljoemaerkenaevnet",
+   "foer": "Miljømærkning Danmark er sekretariat for nævnet (§ 7).",
+   "efter": "Miljømærkning Danmark er sekretariat for nævnet (§ 7), undtagen i klagesager."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-planloven",
+   "foer": "RETTET: den tidligere påstand om 'lov nr. 343 af 03/04/2025' som L 116 er erstattet – L 116 svarer formentlig til LOV 203 af 25/02/2025 (sommerhuslovens LBK angiver § 2 i samme lov).",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-naturbeskyttelsesloven",
+   "foer": "Kommunalbestyrelsen administrerer efter faglig viden bl.a. § 3-beskyttede naturtyper og dispenserer fra flere beskyttelseslinjer, med klage til",
+   "efter": "Klage over kommunalbestyrelsens dispensationer går til"
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-naturbeskyttelsesloven",
+   "foer": "Paragraf 3 er faglig viden.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-laegemiddelstyrelsen",
+   "foer": "Klagevejen over styrelsens afgørelser er ikke kortlagt (se huller).",
+   "efter": "Klagevejen er kun delvis kortlagt (se huller): afgørelser om lægemiddelreklame og aktindsigt kan indbringes for ministeriet."
+  },
+  {
+   "pid": "efter-review",
+   "node": "fond-fristaden-christiania",
+   "foer": "Fond og statens aftalepart på Christianiaområdet.",
+   "efter": "Privat fond og statens aftalepart på Christianiaområdet; aftalen fra 2011 indebar, at Christiania stiftede fonden som ejer og lejer af bygninger og jordstykker (kilde-christiania-aftaler)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-gaeldsstyrelsen",
+   "foer": "Klagevejen for inddrivelsesafgørelser (lov om inddrivelse af gæld til det offentlige) er ikke gennemgået;",
+   "efter": "Inddrivelsesafgørelser kan indbringes for Landsskatteretten (inddrivelseslovens § 17, stk. 1);"
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-toldstyrelsen",
+   "foer": "Toldlovens egne klagebestemmelser er ikke gennemgået.",
+   "efter": "Toldlovens egne klageregler gælder kun særlige pålæg og bødeforelæg (lov-toldloven)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-spillemyndigheden",
+   "foer": "(omtalt på Den juridiske vejledning A.A.1.5, adresse ikke verificeret)",
+   "efter": "(kilde-spillemyndigheden-juridisk-vejledning)"
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-plandata",
+   "foer": "pga. det åbne INSPIRE-feed.",
+   "efter": "pga. WFS og download uden login."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-taksationsmyndighederne",
+   "foer": "sekretariat og ressort pr. 2026 er ikke efterprøvet.",
+   "efter": "sekretariatet er Taksationssekretariatet (se url)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-afgoerelsesdatabasen",
+   "foer": "adgangsform (API/HTML), nummersystem og genbrugsvilkår er ikke afklaret.",
+   "efter": "adgangsform (API/HTML) og genbrugsvilkår er ikke afklaret. Journalnummeret står på de offentliggjorte afgørelser (se identifikatorer)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-adoptionssamraadet",
+   "foer": "Ingen egen hjemmeside fundet 22/12/2026;",
+   "efter": "Ingen egen hjemmeside fundet 22/12/2026; url'en er Familieretshusets emneside om adoption;"
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-danmarks-faengsler",
+   "foer": "(ikke fuldt kortlagt, se huller)",
+   "efter": "(opregnet i hjemmel)"
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-nis2",
+   "foer": "CFCS' placering: se hul.",
+   "efter": "Center for Cybersikkerhed er i dag en del af Styrelsen for Samfundssikkerhed."
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dir-2023-2413",
+   "foer": "og evt. ændringer af planloven/BR18 (VE i bygninger) ikke efterprøvet.",
+   "efter": "og evt. ændringer af planloven ikke efterprøvet; BR18 er 21/5/2025 meddelt Kommissionen som gennemførelse."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-eurlex-nim",
+   "foer": "Dækning og kvalitet for Danmark ikke undersøgt.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dir-2024-1275",
+   "foer": "Derfor er der ingen implementerer_EU-kanter til direktivet; de planlagte gennemførelser står under huller.",
+   "efter": "De planlagte gennemførelser står under huller."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-planklagenaevnet",
+   "foer": "Ressortkanten er fortsat sandsynlig.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-pkn-afgoerelser",
+   "foer": "afviger fra baseline-udledningen, sandsynlig)",
+   "efter": "afviger fra baseline-udledningen)"
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-miljoe-og-foedevareklagenaevnet",
+   "foer": "Ingen kilde efter 3/6/2026 bekræfter eller afkræfter det, så sikkerheden er sandsynlig.",
+   "efter": "BEK 1103/2026 og Erhvervsministeriets side bekræfter det efter 3/6/2026 (se ressortkanten)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-energiklagenaevnet",
+   "foer": "til min-erhverv (sandsynlig).",
+   "efter": "til min-erhverv."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-ligebehandlingsnaevnet",
+   "foer": "Ressort er uklart: loven hører under Beskæftigelses- og Ligestillingsministeriet (beskæftigelsesministeren beskikker nævnet, § 3), men afgørelser fra august 2026 føres på Retsinformation under Socialministeriet, og sekretariatet er Ankestyrelsen (min-social). Valgt min-social efter Retsinformations KEN-felt; kontrollér mod en ressortliste.",
+   "efter": "Ressort: Beskæftigelses- og Ligestillingsministeriet (loven hører under ministeriet, beskæftigelsesministeren beskikker nævnet, § 3, og ministeriet har nævnet på sin side). Retsinformation fører nævnets afgørelser fra august 2026 under Socialministeriet, hvor sekretariatet, Ankestyrelsen, hører til."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-husdyrgodkendelse",
+   "foer": "Nummer set i sekundært søgeresume; mulig nyere udgave pr. 2026 ikke verificeret.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "raad-dommerudnaevnelsesraadet",
+   "foer": "Forretningsorden: BEK 589/1999, hvis tekst ikke var tilgængelig i Retsinformations XML (kun metadata); hjemmel og indhold er derfor ikke belagt.",
+   "efter": "Forretningsordenen BEK 589/1999, ændret ved BEK 191/2023, er en egen node (bek-dommerudnaevnelsesraadets-forretningsorden); teksten fra 1999 findes kun som metadata."
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dir-2014-35",
+   "foer": "En konsolidering pr. 30/5/2026 tyder på en nylig ændring (formentlig en tværgående produktretlig ændringsforordning – ikke efterprøvet).",
+   "efter": "Direktivet er ændret ved direktiv (EU) 2024/2749."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bv-roercenter-anvisninger",
+   "foer": "Udgiver (Teknologisk Institut, Rørcentret) ikke verificeret.",
+   "efter": "Udgives af Teknologisk Institut, Rørcentret."
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dec-2012-21",
+   "foer": "EUR-Lex-URL'en er nu set i et søgeresultat og er indsat.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-ligebehandlingsnaevnet-afgoerelser",
+   "foer": "Årsfilteret på ast.dk går tilbage til 1949 (omfatter også ældre nævn/ankenævn); det er ikke undersøgt, hvilke ældre afgørelser der ligger der.",
+   "efter": "Årstallene i filteret på ast.dk viser ikke, hvor langt nævnets egne afgørelser går tilbage."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-godkendte-private-ankenaevn-liste",
+   "foer": "forbrug.dk fører en parallel, mere brugerrettet oversigt (find-godkendte-ankenaevn). Opdateringsfrekvens og vilkår for genbrug er ikke angivet på siden.",
+   "efter": "forbrug.dk fører en parallel, mere brugerrettet oversigt (find-godkendte-ankenaevn). Opdateringsfrekvens og vilkår for genbrug er ikke angivet på siden. Siden er senest ændret 9. september 2026 ifølge hjemmesidens sitemap. En godkendelse gives for en 3-årig periode (BEK 1151/2015 § 3)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-vd-opgaver",
+   "foer": "Den præcise titel og dato er ikke set i fuld tekst.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "org-a-kasser",
+   "foer": "Ingen fælles hjemmeside belagt, derfor ingen url.",
+   "efter": "Url'en er STAR's oversigt over a-kasserne."
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-radio-og-tv-naevnet",
+   "foer": "DR er en node (org-dr); de øvrige radio- og tv-udbydere er ikke.",
+   "efter": "DR, TV 2 og de regionale TV 2-virksomheder er noder (org-dr, org-tv2-danmark, org-regionale-tv2-virksomheder); de øvrige radio- og tv-udbydere er ikke."
+  },
+  {
+   "pid": "efter-review",
+   "node": "org-regionale-tv2-virksomheder",
+   "foer": "Url'en er Kulturministeriets samlede side; virksomhederne har hver sin hjemmeside.",
+   "efter": "Virksomhederne har hver sin hjemmeside; Kulturministeriet har en samlet side (https://kum.dk/kulturomraader/film-og-medier/public-service)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-fbb",
+   "foer": "Status er sat til 'ukendt', fordi det ikke er bekræftet, om registret er lukket pr. 28/10/2026. Baseline-området Bygningsfredning angiver lukningen som ubekræftet (én sekundærkilde).",
+   "efter": "Status er 'nedlagt', fordi Kulturarvskortet har erstattet databasen (slks.dk); siden kan stadig åbnes."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-slots-og-kulturstyrelsen",
+   "foer": "FBB/SAVE-registrenes status pr. 2026 er ikke efterprøvet (ifølge baseline lukkes FBB omkring midten af 2026, ubekræftet).",
+   "efter": "Kulturarvskortet har erstattet FBB-databasen, som ikke længere vedligeholdes (kilde-fbb)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-ministerialtidende",
+   "foer": "Noden står med vilje uden kanter.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "naevn-taksationskommissionen",
+   "foer": "egen URL er ikke fundet.",
+   "efter": "egen URL er ikke fundet; SGAV's side om myndighedernes roller i fredningssager omtaler kommissionen (https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-digitaliseringsstyrelsen",
+   "foer": "går til Teleklagenævnet; klageinstansen for styrelsens øvrige afgørelser er ikke set, se hul.",
+   "efter": "går til Teleklagenævnet, og det samme gælder efter radioudstyrslovens § 45, stk. 1. Klager over MitID-support går til ministeriet. For andre afgørelser, se hul."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-udpegning-akkrediteringsorgan",
+   "foer": "klage over organets afgørelser går efter produktlovens § 35 til Erhvervsstyrelsen.",
+   "efter": "klage over organets afgørelser går efter produktlovens § 35, stk. 1, til Erhvervsstyrelsen, men afslag, tilbagekaldelse og suspension går til Klagenævnet for Udbud (§ 35, stk. 2-4)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "tilsyn-biskopperne",
+   "foer": "Ministerens rolle som klageinstans for biskoppen er ikke en kant, fordi ministerier ikke kan stå i klageinstans-kanter. Ingen officiel url er belagt.",
+   "efter": "Kirkeministeren er klageinstans for visse af biskoppens afgørelser (se kanten). Url'en er Sundheds- og Kirkeministeriets side om biskoppen."
+  },
+  {
+   "pid": "efter-review",
+   "node": "org-det-finansielle-ankenaevn",
+   "foer": "Hvilken minister der godkender efter 3/6/2026, er ikke bekræftet; forbrugerklageområdet (Konkurrence- og Forbrugerstyrelsen) er ikke set flyttet.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "sty-patent-og-varemaerkestyrelsen",
+   "foer": "fx BEK 1519/2025 og BEK 1578/2016 (kun henvist af Retsinformation, ikke læst).",
+   "efter": "fx BEK 1519/2025 (bek-pvs-vederlag) og BEK 1578/2016 (bek-pvs-haandhaevelse)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "eu-dir-1999-92",
+   "foer": "AT-bekendtgørelsen kan være afløst ved Arbejdstilsynets nye hovedbekendtgørelser 1/7/2026 (baseline).",
+   "efter": "BEK 478/2003 er ikke afløst."
+  },
+  {
+   "pid": "efter-review",
+   "node": "raad-menighedsraadene",
+   "foer": ", ikke til provstiudvalget.",
+   "efter": ". Visse afgørelser om kirkebygninger og kirkegårde går dog til provstiudvalget (BEK 1813/2025 § 46, stk. 1)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "kilde-kirkeministeriets-afgoerelser",
+   "foer": "url'en er nyheden med to afgørelser om Vor Frue Kirke.",
+   "efter": "to afgørelser om Vor Frue Kirke ligger på https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn."
+  },
+  {
+   "pid": "efter-review",
+   "node": "lov-landinspektoerloven",
+   "foer": "Gældende-status for LBK 680/2013 pr. 2026 er ikke set.",
+   "efter": "Kataloget viser LBK 680/2013 som gældende (23/11/2026)."
+  },
+  {
+   "pid": "efter-review",
+   "node": "bek-fyrvaerkeri",
+   "foer": "Om politiet og de lokale beredskaber har roller, er ikke kortlagt.",
+   "efter": ""
+  },
+  {
+   "pid": "efter-review",
+   "node": "org-udbetaling-danmark",
+   "foer": "Baseline-konflikt: baseline siger, at UDK's afgørelser ikke kan påklages administrativt (en Lovguiden-opsummering af § 42). ft.dk, ast.dk og borger.dk viser derimod, at UDK genvurderer, og at klagen derefter går til Ankestyrelsen; baseline bør rettes.",
+   "efter": "Klage over boligstøtte går til Ankestyrelsen (boligstøttelovens § 73 a, LBK nr. 995/2025). Baselines modsatte påstand gælder kun afgørelserne efter § 42, stk. 2, 2. pkt., og stk. 5, 1. pkt."
   }
  ]
 }

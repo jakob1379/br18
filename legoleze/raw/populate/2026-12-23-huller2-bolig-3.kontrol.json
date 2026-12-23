@@ -237,7 +237,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "fjernet: en privatretlig aftale er ikke hjemmel for et organ; indholdet står i fondens note"
  },
  {
   "hvor": "kant kilde-christiania-aftaler|henviser_til|lov-christianialoven",
@@ -311,6 +312,7 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "sat: afløseren er en node"
  }
 ]

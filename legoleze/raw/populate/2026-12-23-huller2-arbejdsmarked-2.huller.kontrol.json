@@ -15,24 +15,28 @@
   "emne": "Ligebehandlingsnævnets vilkår for genbrug og afgørelsernes ældste år",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Årsfilterets spænd og sætningen om egne adresser havde intet belæg, og alderen hviler på kataloget og en sandsynlig påstand."
  },
  {
   "emne": "Tvistighedsnævnets portal: opdatering og licens",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Tallet 230 adresser i sitemap havde intet belæg."
  },
  {
   "emne": "Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "omskrevet: Ligebehandlingsnævnet: lov om Ligebehandlingsnævnet § 12 nævner domstolene, men kanten dom-domstolene|domstolsproevelse|naevn-ligebehandlingsnaevnet er kun sandsynlig. Tvistighedsnævnet: erhvervsuddannelseslovens § 65, stk. 4, giver 8 uger, men det gemte citat siger kun \"nævnet\", så kanten fra domstolene er sandsynlig (runde 13). Afskedigelsesnævnet: arbejdsretslovens § 34 gør afskedigelsesnævns afgørelser fuldbyrdelige som domme, og bm.dk skriver, at faglige voldgiftskendelser normalt ikke kan ankes. Åbent: om en afgørelse fra Afskedigelsesnævnet kan genoptages eller indbringes for faglig voldgift, Arbejdsretten eller domstolene; det er ikke læst i Hovedaftalen eller forretningsordenen."
  },
  {
   "emne": "Ligebehandlingsnævnets ressortministerium",
   "udfald": "delvist",
-  "resultat": "omskrevet",
-  "grund": ""
+  "resultat": "fjernet",
+  "grund": "",
+  "efter_review": "fjernet: Modstriden er løst: kanten fra min-social er fjernet, og nodens ministerium er min-beskaeftigelse-og-ligestilling. Ministeriefeltet på BEK 883/2023 siger Beskæftigelses- og Ligestillingsministeriet, og bm.dk har nævnet under forskelsbehandling. Ingen åben del tilbage."
  }
 ]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 132 · kanter: 221
+Noder: 127 · kanter: 215
 
 ```mermaid
 flowchart LR
@@ -31,7 +31,6 @@ flowchart LR
     raad_det_centrale_handicapraad["Det Centrale Handicapråd"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     sty_familieretshuset["Familieretshuset"]:::instans
-    fond_fristaden_christiania["Fonden Fristaden Christiania"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     raad_kommunale_handicapraad["Kommunale handicapråd"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
@@ -60,9 +59,7 @@ flowchart LR
     kilde_familieretshuset_lovsamling["Familieretshusets lovsamling"]:::kilde
     kilde_certificerede_brandraadgivere_statikere["Find certificerede brandrådgivere og statikere (Social- og Boligstyrelsens certificeringsdatabase)"]:::kilde
     kilde_huslejenaevn_dk["Huslejenævnsdatabasen (huslejenævn.dk)"]:::kilde
-    kilde_ligebehandlingsnaevnet_afgoerelser["Ligebehandlingsnævnets afgørelser (ast.dk og Retsinformation)"]:::kilde
     kilde_parallelsamfundslister["Liste over parallelsamfund og liste over omdannelsesområder (offentliggøres årligt 1. december efter almenboligloven § 61 a)"]:::kilde
-    kilde_retsinformation["Retsinformation"]:::kilde
     kilde_tilbudsportalen["Tilbudsportalen"]:::kilde
     kilde_bygningsreglementet_dk["bygningsreglementet.dk"]:::kilde
     naevn_adoptionsnaevnet["Adoptionsnævnet"]:::klage
@@ -74,7 +71,6 @@ flowchart LR
     naevn_socialfaglige_naevn_magtanvendelse["Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
-    naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     naevn_ungdomskriminalitetsnaevnet["Ungdomskriminalitetsnævnet"]:::klage
     min_boern_aeldre_og_bolig["Børne-, Ældre- og Boligministeriet"]:::ministerium
     min_oekonomi_og_indenrigs["Økonomi- og Indenrigsministeriet"]:::ministerium
@@ -109,7 +105,6 @@ flowchart LR
     lov_kommunestyrelsesloven["Kommunestyrelsesloven (lov om kommunernes styrelse)"]:::retsakt
     lov_den_sociale_investeringsfond["Lov om Den Sociale Investeringsfond"]:::retsakt
     lov_familieretshusloven["Lov om Familieretshuset"]:::retsakt
-    lov_ligebehandlingsnaevnet["Lov om Ligebehandlingsnævnet"]:::retsakt
     lov_seniorpensionsenheden["Lov om Seniorpensionsenheden"]:::retsakt
     lov_udbetaling_danmark["Lov om Udbetaling Danmark"]:::retsakt
     lov_boerns_forsoergelse["Lov om børns forsørgelse"]:::retsakt
@@ -219,10 +214,6 @@ flowchart LR
     lov_udbetaling_danmark -->|henviser_til| lov_retssikkerhedsloven_social
     sty_ankestyrelsen -->|klageinstans| org_arbejdsmarkedets_erhvervssikring
     sty_ankestyrelsen -->|klageinstans| naevn_ungdomskriminalitetsnaevnet
-    min_social -->|ressortansvar| naevn_ligebehandlingsnaevnet
-    lov_ligebehandlingsnaevnet -->|hjemmel_for| naevn_ligebehandlingsnaevnet
-    naevn_ligebehandlingsnaevnet -->|udsteder| kilde_ligebehandlingsnaevnet_afgoerelser
-    naevn_ligebehandlingsnaevnet -->|udsteder| kilde_retsinformation
     lov_serviceloven -->|hjemmel_for| bek_socialtilsyn
     min_social -->|ressortansvar| sty_familieretshuset
     min_social -->|ressortansvar| naevn_adoptionsnaevnet
@@ -296,7 +287,6 @@ flowchart LR
     min_social -->|tilsyn| fond_den_sociale_investeringsfond
     lov_retssikkerhedsloven_social -->|hjemmel_for| bek_forretningsorden_ankestyrelsens_beskaeftigelsesudvalg
     bek_forretningsorden_ankestyrelsens_beskaeftigelsesudvalg -->|hjemmel_for| sty_ankestyrelsen
-    dom_domstolene -.->|domstolsproevelse| naevn_ligebehandlingsnaevnet
     sty_ankestyrelsen -->|klageinstans| sty_sundhedsstyrelsen
     sty_social_og_boligstyrelsen -.->|udsteder| kilde_christiania_aftaler
     bek_skorstensfejer -->|hjemmel_for| sty_social_og_boligstyrelsen
@@ -365,7 +355,6 @@ flowchart LR
     bek_br18 -->|implementerer_EU| eu_dir_2012_27
     bek_certificering -->|implementerer_EU| eu_dir_2005_36
     bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
-    kilde_christiania_aftaler -->|hjemmel_for| fond_fristaden_christiania
     bek_br18 -->|implementerer_EU| eu_dir_2023_2413
 ```
 

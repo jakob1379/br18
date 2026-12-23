@@ -15,13 +15,15 @@
   "emne": "Klage over trossamfundsloven-afgørelser (anerkendelse og tilbagekaldelse)",
   "udfald": "staar",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Søgningen i lovforslagene havde intet belæg. Loven og de to bekendtgørelser er efterset uden træf."
  },
  {
   "emne": "Kirkeministerens egne afgørelser i disse sager",
   "udfald": "lukket",
   "resultat": "omskrevet",
-  "grund": "ikke verificeret: kilde-kirkeministeriets-afgoerelser.url"
+  "grund": "ikke verificeret: kilde-kirkeministeriets-afgoerelser.url",
+  "efter_review": "omskrevet: Ministeren er lagt som klageinstans over stiftsøvrighederne og biskopperne. Åbent: ministerens egne afgørelser i klagesagerne er ikke kortlagt. Kun fire afgørelser er set, to om Vor Frue Kirke og to om biskoppen over Aarhus Stift, på enkelte nyhedssider fra 2023; en samlet oversigt, en fast adresse og vilkår for genbrug er ikke fundet på skim.dk eller blkm.dk (2026-12-23). Kun ministeriet kan oplyse, om afgørelserne offentliggøres samlet."
  },
  {
   "emne": "Nationalmuseets afgørelser om gravminder (påklages til biskoppen)",
@@ -33,6 +35,7 @@
   "emne": "Trossamfundsregistret: licens, identifikatorer og opdateringsfrekvens",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Opdateringsfrekvensen er stadig åben, og mærkets skift havde intet belæg. § 10 er efterset i BEK 1592/2025."
  }
 ]

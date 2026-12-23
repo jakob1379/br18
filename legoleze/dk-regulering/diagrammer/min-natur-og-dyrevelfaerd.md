@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 144 · kanter: 272
+Noder: 144 · kanter: 270
 
 ```mermaid
 flowchart LR
@@ -86,7 +86,7 @@ flowchart LR
     bek_forretningsorden_udvalget_forsoegsdyr["Bekendtgørelse om forretningsorden for Udvalget for Forsøgsdyr og Alternativer (BEK nr. 556 af 30/05/2013)"]:::retsakt
     bek_fredningsnaevn_forretningsorden["Bekendtgørelse om forretningsorden for fredningsnævn"]:::retsakt
     bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
-    bek_husdyrgodkendelse["Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug (husdyrgodkendelsesbekendtgørelsen), BEK nr. 443 af 2023, ændret ved BEK nr. 300 af 2024"]:::retsakt
+    bek_husdyrgodkendelse["Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug (husdyrgodkendelsesbekendtgørelsen)"]:::retsakt
     bek_delegation_naturstyrelsen["Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"]:::retsakt
     bek_selektiv_nedrivning["Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde (selektiv nedrivning)"]:::retsakt
     bek_import_af_planter["Bekendtgørelse om import, transit og omladning af sendinger af planter og planteprodukter m.v."]:::retsakt
@@ -365,10 +365,9 @@ flowchart LR
     bek_miljoemaal_overfladevand_grundvand -->|implementerer_EU| eu_dir_2008_105
     min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_plantesundhedsloven
-    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_import_af_planter
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_import_af_planter
     lov_landbrugsstoetteloven -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_plantesundhedsloven -->|hjemmel_for| bek_import_af_planter
-    bek_import_af_planter -->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_plantenyhedsnaevnet
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| naevn_plantenyhedsnaevnet
     min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_jordkoebsnaevn
@@ -426,7 +425,6 @@ flowchart LR
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| kommune_alle
     bek_ens_opgaver -->|hjemmel_for| sty_energistyrelsen
-    vejl_stoej_virksomheder_1984 -->|hjemmel_for| vejl_stoej_transformationsomraader
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning

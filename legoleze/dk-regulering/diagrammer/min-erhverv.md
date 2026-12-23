@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 344 · kanter: 617
+Noder: 341 · kanter: 613
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,6 @@ flowchart LR
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
     org_danmarks_eksport_og_investeringsfond["Danmarks Eksport- og Investeringsfond (EIFO)"]:::instans
     raad_danmarks_erhvervsfremmebestyrelse["Danmarks Erhvervsfremmebestyrelse"]:::instans
-    org_danmarks_nationalbank["Danmarks Nationalbank"]:::instans
     sty_den_maritime_havarikommission["Den Maritime Havarikommission"]:::instans
     raad_det_veterinaere_sundhedsraad["Det Veterinære Sundhedsråd"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
@@ -185,7 +184,6 @@ flowchart LR
     min_miljoe["Miljøministeriet"]:::ministerium
     bek_planklage_udnyttelse_klagefrist["Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet) (ophævet)"]:::nedlagt
     eu_dir_2009_125["Direktiv 2009/125/EF om rammerne for krav til miljøvenligt design af energirelaterede produkter (ecodesigndirektivet) (ophævet)"]:::nedlagt
-    lov_visse_produkter["Lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter (ophævet)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
     bek_skibstilsynsraadet_forretningsorden["Bekendtgørelse af forretningsorden for Skibstilsynsrådet (BEK nr. 883 af 03/10/1996)"]:::retsakt
@@ -279,10 +277,9 @@ flowchart LR
     vejl_pvs_guidelines_varemaerker["Guidelines for varemærker (Patent- og Varemærkestyrelsen)"]:::retsakt
     lov_konkurrenceloven["Konkurrenceloven"]:::retsakt
     plan_detailhandel_hovedstadsomraadet["Landsplandirektiv for detailhandel i hovedstadsområdet (bekendtgørelse af 11/12/2018, eli/lta/2018/1488)"]:::retsakt
-    lov_lodsloven["Lodsloven (Bekendtgørelse af lodslov)"]:::retsakt
+    lov_visse_produkter["Lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter"]:::retsakt
     lov_co2_kvoteloven["Lov om CO2-kvoter (CO2-kvoteloven), LOV nr 1767 af 28/12/2023"]:::retsakt
     lov_danmarks_eksport_og_investeringsfond["Lov om Danmarks Eksport- og Investeringsfond"]:::retsakt
-    lov_danmarks_nationalbank["Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936)"]:::retsakt
     lov_dis_loven["Lov om Dansk Internationalt Skibsregister (DIS-loven)"]:::retsakt
     lov_energiklagenaevnsloven["Lov om Energiklagenævnet"]:::retsakt
     lov_energinetloven["Lov om Energinet"]:::retsakt
@@ -600,7 +597,6 @@ flowchart LR
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_ankenaevn_soefartsforhold_forretningsorden
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_skibstilsynsraadet_forretningsorden
     lov_sikkerhedsundersoegelse_soeulykker -->|hjemmel_for| sty_den_maritime_havarikommission
-    lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     min_erhverv -->|delegation| sty_soefartsstyrelsen
@@ -804,8 +800,6 @@ flowchart LR
     lov_patentloven -->|hjemmel_for| bek_patenter_og_scc
     sty_naevnenes_hus -->|udsteder| kilde_dkbb_afgoerelser
     naevn_bygningssagkyndige -->|udsteder| kilde_dkbb_afgoerelser
-    min_erhverv -.->|ressortansvar| lov_danmarks_nationalbank
-    lov_danmarks_nationalbank -->|hjemmel_for| org_danmarks_nationalbank
     sty_foedevarestyrelsen -->|udsteder| kilde_foedevarestyrelsen_lovstof
     bek_pkn_forretningsorden -->|henviser_til| bek_planklage_udnyttelse_klagefrist
     min_erhverv -.->|ressortansvar| bek_mfkn_forretningsorden
@@ -919,8 +913,8 @@ flowchart LR
     min_erhverv -->|ressortansvar| lov_brugsmodelloven
     lov_varemaerkeloven -->|hjemmel_for| bek_varemaerker_ansoegning_registrering
     lov_designloven -->|hjemmel_for| bek_design_ansoegning_registrering
-    lov_brugsmodelloven -->|hjemmel_for| bek_brugsmodelansoegninger
-    lov_patentloven -->|hjemmel_for| bek_laegemiddelpatent_udvidelse
+    lov_brugsmodelloven -.->|hjemmel_for| bek_brugsmodelansoegninger
+    lov_patentloven -.->|hjemmel_for| bek_laegemiddelpatent_udvidelse
     lov_ejendomsformidling -->|hjemmel_for| sty_erhvervsstyrelsen
     naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| naevn_plantenyhedsnaevnet
     min_erhverv -.->|ressortansvar| lov_hold_af_dyr
@@ -940,7 +934,6 @@ flowchart LR
     lov_klagenaevn_for_udbud_loven -->|henviser_til| eu_dir_2014_25
     min_erhverv -.->|ressortansvar| lov_udbudsloven
     naevn_konkurrenceankenaevnet -->|klageinstans| raad_konkurrenceraadet
-    lov_planklagenaevnsloven -->|hjemmel_for| bek_planklage_udnyttelse_klagefrist
     lov_miljoevurderingsloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
     lov_maritim_fysisk_planlaegning -->|implementerer_EU| eu_dir_2014_89
     min_erhverv -.->|ressortansvar| lov_maritim_fysisk_planlaegning

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 60 · kanter: 121
+Noder: 58 · kanter: 117
 
 ```mermaid
 flowchart LR
@@ -29,14 +29,12 @@ flowchart LR
     sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
     sty_sundhedsdatastyrelsen["Sundhedsdatastyrelsen"]:::instans
     sty_sundhedsstyrelsen["Sundhedsstyrelsen"]:::instans
-    sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
     org_teleudbydere["Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere)"]:::kilde
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_ankenaevnet_disciplinaersager_redningsberedskabet["Ankenævnet for disciplinarsager i redningsberedskabet"]:::klage
     naevn_disciplinaernaevnet_redningsberedskabet["Disciplinarnævnet i redningsberedskabet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
-    bek_brand_telte_campingomraader["Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 1382 af 15/12/2014), ophævet 1/7/2016 (ophævet)"]:::nedlagt
     bek_driftsmaessige_forskrifter["Driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker (BEK nr. 212 af 27/03/2008), ophævet 1/1/2022 (ophævet)"]:::nedlagt
     sty_styrelsen_for_forsyningssikkerhed["Styrelsen for Forsyningssikkerhed (nedlagt)"]:::nedlagt
     tf_brandfarlig_virksomhed_og_oplag["Tekniske forskrifter for visse brandfarlige virksomheder og oplag (TF-visse, 1990) (ophævet)"]:::nedlagt
@@ -132,7 +130,6 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_lodsloven
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
-    lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
@@ -171,7 +168,7 @@ flowchart LR
     sty_sundhedsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     lov_ferieloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_tilsyn_henlaeggelse
-    lov_beredskabsloven -->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
+    lov_beredskabsloven -.->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
     bek_brs_tilsyn_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_soesikkerhed_henlaeggelse
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_brs_soesikkerhed_henlaeggelse
@@ -183,9 +180,6 @@ flowchart LR
     tf_braendbare_faste_stoffer -->|henviser_til| bek_eksplosionsfarlige_omraader
     tf_brandfarlige_vaesker -->|henviser_til| bek_eksplosionsfarlige_omraader
     tf_gasser -->|henviser_til| bek_eksplosionsfarlige_omraader
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brand_telte_campingomraader
-    lov_beredskabsloven -->|hjemmel_for| bek_brand_telte_campingomraader
-    sty_beredskabsstyrelsen -->|udsteder| bek_brand_telte_campingomraader
     lov_nis2 -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     sty_sundhedsdatastyrelsen -->|tilsyn| sty_styrelsen_for_samfundssikkerhed
     lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen

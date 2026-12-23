@@ -507,19 +507,19 @@ flowchart LR
     tilsyn_datatilsynet -.->|udsteder| bek_videregivelse_personoplysninger_forskning
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
     min_justits -.->|ressortansvar| bek_personoplysninger_politisamarbejde_eu_schengen
-    lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_politisamarbejde_eu_schengen
+    lov_databeskyttelsesloven -.->|hjemmel_for| bek_personoplysninger_politisamarbejde_eu_schengen
     min_justits -.->|ressortansvar| bek_pengeinstitutters_kreditoplysninger
-    lov_databeskyttelsesloven -->|hjemmel_for| bek_pengeinstitutters_kreditoplysninger
+    lov_databeskyttelsesloven -.->|hjemmel_for| bek_pengeinstitutters_kreditoplysninger
     min_justits -.->|ressortansvar| vejl_personoplysninger_rocker_bandeindsats
     vejl_personoplysninger_rocker_bandeindsats -->|henviser_til| lov_retshaandhaevelsesloven
     lov_retslaegeraadet -->|hjemmel_for| bek_retslaegeraadets_forretningsorden
     bek_retslaegeraadets_forretningsorden -->|hjemmel_for| raad_retslaegeraadet
-    lov_retsplejeloven -->|hjemmel_for| bek_dommerudnaevnelsesraadets_forretningsorden
+    lov_retsplejeloven -.->|hjemmel_for| bek_dommerudnaevnelsesraadets_forretningsorden
     bek_dommerudnaevnelsesraadets_forretningsorden -->|hjemmel_for| raad_dommerudnaevnelsesraadet
     sty_danmarks_faengsler -.->|klageinstans| sty_politikredsene
     sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
     naevn_udlaendingenaevnet -->|klageinstans| sty_politikredsene
-    lov_databeskyttelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
+    lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_retshaandhaevelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31

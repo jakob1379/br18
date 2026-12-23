@@ -70,7 +70,8 @@
   "hvor": "bek-asbest.identifikatorer",
   "eli": "https://www.retsinformation.dk/eli/lta/2026/1002",
   "status": "Valid",
-  "ministerium": "Beskæftigelses- og Ligestillingsministeriet"
+  "ministerium": "Beskæftigelses- og Ligestillingsministeriet",
+  "efter_review": "rettet: ELI står i samme felt"
  },
  {
   "hvor": "bek-at-offshore-opgaver.identifikatorer",
@@ -1090,7 +1091,8 @@
   "hvor": "lov-kolonihaveloven.identifikatorer",
   "eli": "https://www.retsinformation.dk/eli/lta/2007/790",
   "status": "Valid",
-  "ministerium": "By-, Land- og Transportministeriet"
+  "ministerium": "By-, Land- og Transportministeriet",
+  "efter_review": "rettet: ændringerne er læst"
  },
  {
   "hvor": "lov-kommunestyrelsesloven.identifikatorer",
@@ -2502,13 +2504,15 @@
   "hvor": "lov-340-2025-arbejdsmiljoe-boeder.identifikatorer",
   "eli": "https://www.retsinformation.dk/eli/lta/2025/340",
   "status": "Historic",
-  "ministerium": "Beskæftigelses- og Ligestillingsministeriet"
+  "ministerium": "Beskæftigelses- og Ligestillingsministeriet",
+  "efter_review": "rettet: andet nævner konsolideringerne"
  },
  {
   "hvor": "lov-302-2026-arbejdsmiljoe-faengsel.identifikatorer",
   "eli": "https://www.retsinformation.dk/eli/lta/2026/302",
   "status": "Historic",
-  "ministerium": "Beskæftigelses- og Ligestillingsministeriet"
+  "ministerium": "Beskæftigelses- og Ligestillingsministeriet",
+  "efter_review": "rettet: andet nævner konsolideringerne"
  },
  {
   "hvor": "bek-landinspektoernaevnet.identifikatorer",
@@ -4380,7 +4384,8 @@
  },
  {
   "hvor": "kant bek-spildevand|hjemmel_for|vejl-spildevand",
-  "ny": true
+  "ny": true,
+  "efter_review": "fjernet: bekendtgørelsen fra 2025 er ikke hjemmel for den ældre vejledning; vejl-spildevand|henviser_til|bek-spildevand findes"
  },
  {
   "hvor": "kant bek-spildevand|implementerer_EU|eu-dir-2006-118",
@@ -4392,7 +4397,8 @@
  },
  {
   "hvor": "kant lov-beredskabsloven|hjemmel_for|bek-brs-tilsyn-henlaeggelse",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: begge domme var 'delvist'; kun Retsinformations relation støtter hjemlen"
  },
  {
   "hvor": "kant lov-husdyrbrugloven|hjemmel_for|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
@@ -4432,7 +4438,8 @@
  },
  {
   "hvor": "kant lov-retsplejeloven|hjemmel_for|bek-dommerudnaevnelsesraadets-forretningsorden",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: ingen præambel viser, at BEK 589/1999 er udstedt efter § 43 c"
  },
  {
   "hvor": "kant lov-inddrivelsesloven|hjemmel_for|bek-skatteankestyrelsen",
@@ -4464,15 +4471,18 @@
  },
  {
   "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-politisamarbejde-eu-schengen",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: præamblen nævner persondatalovens § 72 a; loven er yngre end bekendtgørelsen"
  },
  {
   "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: loven er yngre end dokumentet, og kun Retsinformations relation støtter kanten"
  },
  {
   "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|vejl-personoplysninger-rocker-bandeindsats",
-  "ny": true
+  "ny": true,
+  "efter_review": "sat til sandsynlig: loven er yngre end dokumentet, og kun Retsinformations relation støtter kanten"
  },
  {
   "hvor": "kant lov-retshaandhaevelsesloven|hjemmel_for|vejl-personoplysninger-rocker-bandeindsats",
@@ -4484,7 +4494,8 @@
  },
  {
   "hvor": "kant lov-patentloven|hjemmel_for|bek-laegemiddelpatent-udvidelse",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: begge domme var 'delvist'; kun Retsinformations relation støtter hjemlen"
  },
  {
   "hvor": "kant lov-familieretshusloven|hjemmel_for|vejl-foraeldremyndighed-bopael-samvaer",
@@ -4568,19 +4579,23 @@
  },
  {
   "hvor": "kant lov-brugsmodelloven|hjemmel_for|bek-pvs-vederlag",
-  "ny": true
+  "ny": true,
+  "efter_review": "rettet: præamblen nævner paragraffen"
  },
  {
   "hvor": "kant lov-brugsmodelloven|hjemmel_for|bek-pvs-haandhaevelse",
-  "ny": true
+  "ny": true,
+  "efter_review": "rettet: præamblen nævner paragraffen"
  },
  {
   "hvor": "kant vejl-stoej-virksomheder-1984|hjemmel_for|vejl-stoej-transformationsomraader",
-  "ny": true
+  "ny": true,
+  "efter_review": "fjernet: en vejledning er ikke hjemmel for en anden; henviser_til-kanten findes den modsatte vej"
  },
  {
   "hvor": "kant lov-vurdering-af-udenlandske-uddannelseskvalifikationer|hjemmel_for|bek-kvalifikationsnaevnet",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: begge domme: citaterne viser bemyndigelsen, ikke at bekendtgørelsen er udstedt efter den"
  },
  {
   "hvor": "kant lov-komiteloven|hjemmel_for|bek-tilbagemelding-helbredsmaessige-fund-forskning",
@@ -4596,7 +4611,8 @@
  },
  {
   "hvor": "kant bek-klage-over-a-kassernes-afgoerelser|hjemmel_for|vejl-klage-over-a-kassernes-afgoerelser",
-  "ny": true
+  "ny": true,
+  "efter_review": "sat til sandsynlig: den blinde dom var 'baerer-ikke': vejledningen beskriver reglerne og nævner ingen hjemmel i dem"
  },
  {
   "hvor": "kant bek-fjernkoelingsprojekter|hjemmel_for|vejl-koelebekendtgoerelsen",
@@ -4604,7 +4620,8 @@
  },
  {
   "hvor": "kant lov-brugsmodelloven|hjemmel_for|bek-brugsmodelansoegninger",
-  "opgraderet_fra": "sandsynlig"
+  "opgraderet_fra": "sandsynlig",
+  "efter_review": "sat til sandsynlig: begge domme var 'delvist'; kun Retsinformations relation støtter hjemlen"
  },
  {
   "hvor": "kant bek-gas-certificering-tredjelande|implementerer_EU|eu-dir-2019-944",

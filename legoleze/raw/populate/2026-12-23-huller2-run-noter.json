@@ -630,5 +630,17 @@
    "kilde-stpk-erstatningsdomme: url is 'ikke fundet'. stpk.dk has no page for these judgments in its menu or sitemap today, only the statement in the 2025 annual report and some separate PDF files."
   ],
   "problemer": "WebSearch: the shared limit of 200 calls was already used up. Both of my calls were refused, so 0 searches ran and the brief's step with two web searches was not done for any gap. www.sst.dk returned no readable page through the tool, and I did not try it another way. The lock on Retsinformation was busy, often well over the 10.5 seconds per call.\n\n`populate.py lov` cuts the list of orders under an act at 40 entries ('... 54 flere'). The two guides that settle part of the Lægemiddelstyrelsen gap (VEJ 9400/2022 and 9401/2022) were among the hidden ones. I read all 94 through the module's own functions. Other gaps that rely on this list may have missed documents in the same way.\n\nGap 3 is `delvist`. What remains is a choice of convention: whether the other guides get nodes (48 from Sundhedsstyrelsen and 9 from Styrelsen for Patientsikkerhed are valid in the catalog). It is not counted under `konvention`, because that field only covers `staar` gaps.\n\nThe page counts for stpk.dk (3877, 1166 and 80) are my own count from its sitemap. They stand only in ny_beskrivelse, since no quote can carry them.\n\nThe three `adgang` rettelser replace the existing note, including its remark that the search page is filled by a script. The new note says only that the raw overview page shows no results."
+ },
+ "efter-review": {
+  "registry_fejl": [
+   "bek-trafikstyrelsen-opgaver: url og identifikatorer peger på BEK nr. 1182 af 2026, som først gælder fra 1/1/2027; BEK nr. 169 af 2026 gælder i dag. Stod sådan før runden; noten og et hul siger det.",
+   "Kanter af typen hjemmel_for fra ajour er verificeret på 'Retsinformation fører den første som lovgivning, den anden vedrører', også for vejledninger, hvor 'vedrører' ikke viser en hjemmel (15 kanter til 12 nye vejledninger og 4 om støj). Det er reglen i populate.py; en rettelse hører til dér.",
+   "lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader er verificeret, men præamblen til BEK nr. 590 af 2003 er ikke læst; kun Retsinformations felt for den lov, bekendtgørelsen vedrører, siger det.",
+   "16 felter og 5 kanter uden for kilde-lovguiden hviler kun på lovguiden.dk (hullet 'Lovguiden som eneste kilde til mange numre' nævner kanterne).",
+   "vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning og vejl-planloven-vejledninger: navnet svarer ikke til det dokument, adressen peger på."
+  ],
+  "problemer": [
+   "Commitbeskeden for runden skriver 58 huller, som agenten kaldte lukket, og som står åbne; to af dem var fjernet i hånden bagefter, så det var 56."
+  ]
  }
 }

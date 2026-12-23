@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 374
+Noder: 184 · kanter: 372
 
 ```mermaid
 flowchart LR
@@ -542,14 +542,12 @@ flowchart LR
     bek_spildevand -->|henviser_til| bek_miljoevurdering
     sty_miljoestyrelsen -.->|tilsyn| lov_fiskeriloven
     min_miljoe -->|delegation| sty_naturstyrelsen
-    bek_spildevand -->|hjemmel_for| vejl_spildevand
     bek_spildevand -->|implementerer_EU| eu_dir_2006_118
     lov_kontinentalsokkelloven -->|hjemmel_for| bek_fiskeristyrelsens_opgaver_og_befoejelser
     lov_miljoebeskyttelsesloven -->|hjemmel_for| vejl_stoej_jernbaner
     lov_miljoebeskyttelsesloven -->|hjemmel_for| vejl_stoej_beregning_virksomheder
     lov_miljoebeskyttelsesloven -->|hjemmel_for| vejl_stoej_virksomheder_1984
     lov_planloven -->|hjemmel_for| vejl_stoej_jernbaner
-    vejl_stoej_virksomheder_1984 -->|hjemmel_for| vejl_stoej_transformationsomraader
     vejl_kystbeskyttelse_fravigelse -->|implementerer_EU| eu_dir_1992_43
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer

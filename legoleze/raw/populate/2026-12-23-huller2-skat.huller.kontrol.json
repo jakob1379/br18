@@ -3,7 +3,8 @@
   "emne": "Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Svaret 404 havde intet belæg. JSON-adresserne stod i den gamle tekst (runde 11)."
  },
  {
   "emne": "Vilkår for genbrug af Den juridiske vejledning og SKM-databasen",
@@ -15,13 +16,15 @@
   "emne": "Ankenævnsafgørelser uden SKM-nummer",
   "udfald": "staar",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Datoen for udtalelsen havde intet belæg."
  },
  {
   "emne": "Skatterådets forretningsorden: brødtekst og hjemmelsbestemmelse",
   "udfald": "staar",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: § 15, stk. 1, er efterset i afgørelse nr. 9120/2008. Henvisningen til Den juridiske vejledning havde intet belæg."
  },
  {
   "emne": "Klageveje for inddrivelse (Gældsstyrelsen) og told (Toldstyrelsen)",
@@ -39,6 +42,7 @@
   "emne": "It-tilsynets egen hjemmeside og tilsynsudtalelser",
   "udfald": "delvist",
   "resultat": "omskrevet",
-  "grund": ""
+  "grund": "",
+  "efter_review": "rettet: Antal og årstal for rapporterne havde intet belæg. LOV 2187/2020 § 9 er efterset."
  }
 ]

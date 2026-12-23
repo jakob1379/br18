@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 49 · kanter: 58
+Noder: 49 · kanter: 57
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,6 @@ flowchart LR
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| kommune_alle
-    vejl_stoej_virksomheder_1984 -->|hjemmel_for| vejl_stoej_transformationsomraader
     vejl_kystbeskyttelse_fravigelse -->|implementerer_EU| eu_dir_1992_43
 ```
 

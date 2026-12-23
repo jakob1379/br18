@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 206 · kanter: 460
+Noder: 206 · kanter: 459
 
 ```mermaid
 flowchart LR
@@ -123,6 +123,7 @@ flowchart LR
     bek_beskikkelse_landinspektoer["Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"]:::retsakt
     bek_betaling_ankenaevnet_energi["Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
+    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_gas_certificering_tredjelande["Bekendtgørelse om certificering af transmissionsselskaber, som kontrolleres af en eller flere fysiske eller juridiske personer fra et eller flere lande udenfor EU"]:::retsakt
     bek_delegation_miljoestyrelsen["Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen"]:::retsakt
     bek_miljoemaerke["Bekendtgørelse om det europæiske og det nordiske miljømærke"]:::retsakt
@@ -166,6 +167,7 @@ flowchart LR
     bek_udstykningskontrol["Bekendtgørelse om udstykningskontrol (BEK nr. 601 af 28/05/2025)"]:::retsakt
     bek_ressortoverfoersel_bbr_2026["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 958 af 3. november 2026)"]:::retsakt
     bek_energinet_oekonomi["Bekendtgørelse om økonomisk regulering af Energinet og dennes helejede datterselskaber (BEK nr 1559 af 06/12/2024)"]:::retsakt
+    lov_byggeloven["Byggeloven (lov om byggeri)"]:::retsakt
     vejl_stoej_virksomheder_1984["Ekstern støj fra virksomheder (Miljøstyrelsens vejledning nr. 5/1984)"]:::retsakt
     tf_energinet_forskrifter["Energinets tekniske forskrifter og markedsforskrifter (el og gas)"]:::retsakt
     vejl_ens_energivejledninger["Energistyrelsens vejledninger og fortolkningsbidrag (energimærkning, varmeforsyning, VE, energieffektivitet)"]:::retsakt
@@ -203,7 +205,7 @@ flowchart LR
     lov_miljoevurderingsloven["Lov om miljøvurderinger (miljøvurderingsloven, VVM/SMV)"]:::retsakt
     lov_offshoresikkerhedsloven["Lov om sikkerhed m.v. for offshoreanlæg til efterforskning, produktion og transport af kulbrinter (offshoresikkerhedsloven)"]:::retsakt
     lov_ecodesignproduktloven["Lov om supplerende bestemmelser til forordning om miljøvenligt design for bæredygtige produkter (ecodesignproduktloven)"]:::retsakt
-    lov_udstykningsloven["Lov om udstykning og anden registrering i matriklen (udstykningsloven)"]:::retsakt
+    lov_udstykningsloven["Lov om udstykning og anden registrering i matriklen m.v. (udstykningsloven)"]:::retsakt
     lov_miljoeskadeloven["Lov om undersøgelse, forebyggelse og afhjælpning af miljøskader (miljøskadeloven)"]:::retsakt
     lov_vandforsyningsloven["Lov om vandforsyning m.v. (vandforsyningsloven)"]:::retsakt
     lov_vandloebsloven["Lov om vandløb (vandløbsloven)"]:::retsakt
@@ -216,10 +218,8 @@ flowchart LR
     vejl_stoej_beregning_virksomheder["Vejledning om beregning af ekstern støj fra virksomheder (1993)"]:::retsakt
     vejl_koelebekendtgoerelsen["Vejledning om godkendelse af projekter for fjernkølingsanlæg"]:::retsakt
     vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
-    vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_stoej_jernbaner["Vejledning om støj og vibrationer fra jernbaner (1997)"]:::retsakt
     vejl_udstykningskontrol["Vejledning om udstykningskontrollen (Geodatastyrelsen, version 7. juli 2025)"]:::retsakt
-    vejl_spildevand["Vejledning til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsvejledningen)"]:::retsakt
     min_klima_energi_og_forsyning -->|delegation| sty_energistyrelsen
     min_klima_energi_og_forsyning -->|delegation| sty_geodatastyrelsen
     bek_affald -->|henviser_til| bek_selektiv_nedrivning
@@ -530,11 +530,11 @@ flowchart LR
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     min_klima_energi_og_forsyning -->|ressortansvar| bek_affald_import_eksport
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
-    sty_energistyrelsen -.->|udsteder| bek_affald_import_eksport
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_pcb
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_vandsektortilsynet
     lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
+    bek_bbr_finansiering_kombit -->|hjemmel_for| org_kombit
     lov_ecodesignproduktloven -->|hjemmel_for| bek_ens_opgaver
     lov_elforsyningsloven -->|hjemmel_for| bek_ve_tilladelsesproces
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_delegation_miljoestyrelsen
@@ -570,10 +570,11 @@ flowchart LR
     lov_forvaltningsloven -->|hjemmel_for| bek_miljoemaerke
     bek_beskikkelse_landinspektoer -->|implementerer_EU| eu_dir_2005_36
     bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
+    bek_br18 -->|henviser_til| bek_bbr_ajourfoering
+    bek_bbr_ajourfoering -->|henviser_til| lov_byggeloven
     sty_dmi_kort_og_grunddata -->|udsteder| kilde_datafordeleren
     tilsyn_forsyningstilsynet -->|tilsyn| org_evida
     sty_energistyrelsen -->|tilsyn| org_evida
-    min_klima_energi_og_forsyning -->|udsteder| bek_affald_import_eksport
     min_klima_energi_og_forsyning -->|udsteder| bek_systemansvar
     lov_ve_loven -->|hjemmel_for| sty_energistyrelsen
     bek_tilslutning_varme -->|henviser_til| kilde_plandata
@@ -628,7 +629,7 @@ flowchart LR
     lov_gasforsyningsloven -->|hjemmel_for| bek_gas_fakturering
     bek_gas_fakturering -->|implementerer_EU| eu_dir_2024_1788
     lov_miljoebeskyttelsesloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
-    min_klima_energi_og_forsyning -->|ressortansvar| bek_fjernkoelingsprojekter
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_fjernkoelingsprojekter
     lov_fjernkoelingsloven -->|hjemmel_for| kommune_alle
     bek_fjernkoelingsprojekter -->|hjemmel_for| kommune_alle
     sty_energistyrelsen -->|udsteder| vejl_koelebekendtgoerelsen
@@ -651,6 +652,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
+    min_klima_energi_og_forsyning -.->|ressortansvar| bek_bbr_finansiering_kombit
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan
@@ -672,14 +674,11 @@ flowchart LR
     bek_spildevand -->|implementerer_EU| eu_dir_2010_75
     bek_spildevand -->|implementerer_EU| eu_dir_2018_2001
     bek_risiko -->|hjemmel_for| sty_politikredsene
-    bek_bbr_finansiering_kombit -->|hjemmel_for| org_kombit
     bek_habitat -->|hjemmel_for| vejl_habitatvejledning
     bek_udledning_forurenende_stoffer -->|implementerer_EU| eu_dir_2008_105
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| kommune_alle
-    bek_spildevand -->|hjemmel_for| vejl_spildevand
     bek_spildevand -->|implementerer_EU| eu_dir_2006_118
-    vejl_stoej_virksomheder_1984 -->|hjemmel_for| vejl_stoej_transformationsomraader
 ```
 
 [← Overblik](oversigt.md)

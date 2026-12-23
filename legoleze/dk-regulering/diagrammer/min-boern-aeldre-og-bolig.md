@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 133 · kanter: 296
+Noder: 132 · kanter: 293
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,6 @@ flowchart LR
     fond_byggeskadefonden["Byggeskadefonden"]:::instans
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
-    fond_fristaden_christiania["Fonden Fristaden Christiania"]:::instans
     fond_blandede_byer["Fonden for blandede byer"]:::instans
     kommune_redningsberedskaber["Fælleskommunale redningsberedskaber (§ 60-fællesskaber med fælles beredskabskommission)"]:::instans
     fond_grundejernes_investeringsfond["Grundejernes Investeringsfond (GI)"]:::instans
@@ -164,7 +163,6 @@ flowchart LR
     bek_brandsyn -->|henviser_til| lov_byggeloven
     bek_bsf_eftersyn -->|henviser_til| lov_almenboligloven
     bek_byggevarer_cpr2011 -->|henviser_til| bek_drikkevand_byggevarer
-    bek_byggevarer_cpr2024 -.->|henviser_til| eu_dir_2015_1535
     bek_byggevarer_cpr2024 -->|henviser_til| std_harmoniserede_standarder_cpr
     bek_certificering -->|henviser_til| std_ds_en_iso_iec_17024
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| bek_br18
@@ -178,7 +176,6 @@ flowchart LR
     kilde_fob_database -->|henviser_til| lov_byggeloven
     kilde_lovguiden -->|henviser_til| kilde_bke_afgoerelser
     kilde_mrf -->|henviser_til| lov_byggeloven
-    kilde_tris -->|henviser_til| bek_byggevarer_cpr2024
     lov_almenboligloven -.->|henviser_til| eu_dec_2012_21
     lov_almenlejeloven -.->|henviser_til| lov_lejeloven
     lov_erhvervslejeloven -.->|henviser_til| lov_lejeloven
@@ -415,7 +412,6 @@ flowchart LR
     bek_aeldretilsyn -->|hjemmel_for| tilsyn_aeldretilsynet
     lov_danmarks_statistik -->|hjemmel_for| bek_andelsbolig_oplysningspligt
     sty_social_og_boligstyrelsen -.->|udsteder| kilde_christiania_aftaler
-    kilde_christiania_aftaler -->|hjemmel_for| fond_fristaden_christiania
     kilde_christiania_aftaler -->|henviser_til| lov_christianialoven
     fond_landsbyggefonden -->|udsteder| reg_lbf_renoveringsstoette
     lov_almenboligloven -->|hjemmel_for| reg_lbf_renoveringsstoette

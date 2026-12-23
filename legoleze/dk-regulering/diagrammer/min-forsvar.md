@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 69 · kanter: 109
+Noder: 68 · kanter: 107
 
 ```mermaid
 flowchart LR
@@ -50,7 +50,6 @@ flowchart LR
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_vaernepligtsnaevnet["Værnepligtsnævnet"]:::klage
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
-    bek_brand_telte_campingomraader["Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 1382 af 15/12/2014), ophævet 1/7/2016 (ophævet)"]:::nedlagt
     bek_driftsmaessige_forskrifter["Driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker (BEK nr. 212 af 27/03/2008), ophævet 1/1/2022 (ophævet)"]:::nedlagt
     bek_forsvarets_dag["Bekendtgørelse om Forsvarets Dag, herunder session og indkaldelse til værnepligtstjeneste mv."]:::retsakt
     bek_vaernepligtsnaevnet["Bekendtgørelse om Værnepligtsnævnet"]:::retsakt
@@ -175,14 +174,12 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_forsvarets_efterretningstjeneste
-    lov_beredskabsloven -->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
+    lov_beredskabsloven -.->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
     bek_brs_tilsyn_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| bek_risiko
     lov_beredskabsloven -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
-    lov_beredskabsloven -->|hjemmel_for| bek_brand_telte_campingomraader
-    sty_beredskabsstyrelsen -->|udsteder| bek_brand_telte_campingomraader
     min_forsvar -.->|ressortansvar| bek_personoplysninger_forsvarets_internationale_virke
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
     lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen

@@ -515,7 +515,6 @@ flowchart LR
     min_justits -->|ressortansvar| naevn_erstatningsnaevnet
     min_justits -->|ressortansvar| naevn_ungdomskriminalitetsnaevnet
     min_erhverv -.->|ressortansvar| naevn_tvistighedsnaevnet
-    min_social -->|ressortansvar| naevn_ligebehandlingsnaevnet
     min_erhverv -->|ressortansvar| ombud_forbrugerombudsmanden
     min_erhverv -.->|ressortansvar| naevn_forbrugerklagenaevnet
     min_erhverv -->|ressortansvar| sty_patent_og_varemaerkestyrelsen

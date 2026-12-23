@@ -198,7 +198,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|tilsyn| lov_radioudstyrsloven
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_cookiebekendtgoerelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_kvalifikationsnaevnet
-    lov_vurdering_af_udenlandske_uddannelseskvalifikationer -->|hjemmel_for| bek_kvalifikationsnaevnet
+    lov_vurdering_af_udenlandske_uddannelseskvalifikationer -.->|hjemmel_for| bek_kvalifikationsnaevnet
     lov_masteloven -->|implementerer_EU| eu_dir_2018_1972
     lov_teleloven -->|implementerer_EU| eu_dir_2018_1972
     lov_radiofrekvenser -->|implementerer_EU| eu_dir_2018_1972
