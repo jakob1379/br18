@@ -47,7 +47,7 @@ def side(data: Data, dok: dict, fra: str) -> str:
 
 
 def fra_registeret(data: Data, id: str, fra: str) -> str:
-    dele = [register.paastande(data, node, fra) for node in data.noder_for(id)]
+    dele = [del_ for node in data.noder_for(id) for del_ in (data.prosa(node.get("note") or "", fra), register.paastande(data, node, fra))]
     if huller := lister.huller(data, id, fra):
         dele.append(f"### Kendte huller {md.SKJUL}\n\n{huller}")
     dele = list(filter(None, dele))

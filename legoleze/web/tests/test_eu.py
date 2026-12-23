@@ -7,7 +7,7 @@ from pathlib import Path
 
 import yaml
 
-from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, laes_linjer, ret_register, side, soeg, tekst
+from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, element, laes_linjer, ret_register, side, soeg, tekst
 from kontrol import kontroller
 
 MED_NODE = "eu-dir-2007-60"
@@ -66,9 +66,25 @@ class EuTest(unittest.TestCase):
         indhold = artikel(bygget(), f"eu/{UDEN_NODE}")
 
         self.assertIn(f"EU-direktiv 97/81 · CELEX {identifikatorer['celex']}", tekst(indhold))
+        self.assertEqual(element(indhold, "h1"), f"EU-direktiv 97/81 (CELEX {identifikatorer['celex']})")
         self.assertIn(INGEN_TITEL, tekst(indhold))
         self.assertIn(f'href="{identifikatorer["kilder"][0]}"', indhold)
         self.assertNotIn("Officiel adresse", tekst(indhold))
+
+    def test_dom_uden_aarstal_i_id_staar_under_aaret_den_er_afsagt(self) -> None:
+        id, navn = "eu-dom-c-588-21-p", "EU-Domstolens dom af 5. marts 2024, C-588/21 P"
+
+        def ret(r: dict) -> None:
+            skabelon = next(n for n in r["nodes"] if n["id"] == MED_NODE)
+            identifikatorer = {**skabelon["identifikatorer"], "celex": "62021CJ0588"}
+            r["nodes"].append({**skabelon, "id": id, "navn": navn, "type": "eu-afgørelse", "identifikatorer": identifikatorer})
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        aaret = re.search(r"(?s)<h3\b[^>]*>2024.*?(?=<h[23]\b|\Z)", artikel(ud, "eu"))[0]
+        self.assertIn(f'href="{id}/"', aaret)
+        self.assertIn("EU-afgørelse · CELEX 62021CJ0588", tekst(artikel(ud, f"eu/{id}")))
 
     def test_soegning_paa_celex_nummer_og_navn_finder_siden(self) -> None:
         soegninger = {

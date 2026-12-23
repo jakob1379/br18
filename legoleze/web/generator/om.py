@@ -6,15 +6,11 @@ from collections.abc import Iterator
 
 import emner
 import md
-from data import ID_I_TEKST, Data, gaeldende, mappe
+from data import Data, gaeldende, mappe
 from etiketter import etiket
 from lister import dokumenter
 
 EMNEHUB = re.compile(r"emner/(?!uden-emne/)[^/]+/index\.md")
-# "ukendt" er også et almindeligt ord, så det er kun en markering, når det står alene.
-PARENTES_ELLER_MARKERING = re.compile(r"[()]|(?<![\w/#-])(?:verificeret|sandsynlig)(?![\w-])|(?:(?<=\()|(?<=[,;] ))ukendt(?=[),;])")
-MODELNAVN = re.compile(r"\b(?:Haiku|Opus|Sonnet)\b(-?)")
-FELTNAVN = re.compile(r"(?<![\w/.-])[a-z]+(?:_[A-Za-z]+)+(?![\w/]|\.\w)")
 ID_I_PARENTES = re.compile(r" \([a-z0-9]+(?:-[a-z0-9]+)+\)")
 MARKERINGER = {
     "verificeret": "Oplysningen er fundet i en officiel eller primær kilde. I dele af registeret er den kun set i et uddrag fra en søgning, ikke på selve siden.",
@@ -41,30 +37,6 @@ def sider(data: Data) -> Iterator[tuple[str, str]]:
 
 def antal(n: int, ental: str, flertal: str) -> str:
     return f"{md.tal(n)} {ental if n == 1 else flertal}"
-
-
-def dansk(data: Data, tekst: str) -> str:
-    tekst = ID_I_TEKST.sub(
-        lambda m: "et ministerium, der ikke er i registeret" if m[0].startswith("min-") and m[0] not in data.noder else m[0], tekst
-    )
-    tekst = MODELNAVN.sub(lambda m: "sprogmodel-" if m[1] else "en sprogmodel", tekst)
-    return FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", tekst)
-
-
-def prosa(data: Data, tekst: str, fra: str) -> str:
-    dybde = 0
-
-    def ret(m: re.Match[str]) -> str:
-        nonlocal dybde
-        if m[0] == "(":
-            dybde += 1
-        elif m[0] == ")":
-            dybde = max(dybde - 1, 0)
-        elif dybde:
-            return md.sikkerhed(m[0], fra)
-        return m[0]
-
-    return PARENTES_ELLER_MARKERING.sub(ret, data.prosa(dansk(data, tekst), fra))
 
 
 def lagtal(data: Data) -> Counter[str]:
@@ -234,8 +206,8 @@ def huller(data: Data) -> str:
         for hul in gruppe:
             noder = ", ".join(data.link(node, fra) for node in hul.get("noder") or [])
             dele += [
-                f"### {prosa(data, hul['emne'], fra)} {{ #{anker('hul', hul['emne'], brugte)} }}",
-                prosa(data, hul["beskrivelse"], fra),
+                f"### {data.prosa(hul['emne'], fra)} {{ #{anker('hul', hul['emne'], brugte)} }}",
+                data.prosa(hul["beskrivelse"], fra),
                 f"Vedrører: {noder or 'ingen bestemt myndighed eller kilde'}",
                 f"Kilder: {md.kilder(hul.get('kilder') or [])}",
             ]
@@ -243,7 +215,7 @@ def huller(data: Data) -> str:
         dele.append(f"## Uafklarede konflikter ({md.tal(len(konflikter))}) {{ #konflikter data-search-exclude }}")
     for konflikt in konflikter:
         overskrift = ID_I_PARENTES.sub("", re.split(r":\s|\.\s", konflikt, maxsplit=1)[0])
-        dele += [f"### {prosa(data, overskrift, fra)} {{ #{anker('konflikt', overskrift, brugte)} }}", prosa(data, konflikt, fra)]
+        dele += [f"### {data.prosa(overskrift, fra)} {{ #{anker('konflikt', overskrift, brugte)} }}", data.prosa(konflikt, fra)]
     return "\n\n".join(dele) + "\n"
 
 
@@ -255,7 +227,7 @@ def regeringen(data: Data) -> str:
         "| "
         + " | ".join([
             md.dato(str(a["dato"])),
-            *(prosa(data, a[felt], fra) for felt in ("omraade", "fra", "til", "retsakt")),
+            *(data.prosa(a[felt], fra) for felt in ("omraade", "fra", "til", "retsakt")),
             md.sikkerhed(a["sikkerhed"], fra),
             md.kilder(a.get("kilder") or []),
         ])

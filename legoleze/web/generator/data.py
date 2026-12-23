@@ -8,7 +8,7 @@ from functools import cached_property
 from pathlib import Path
 
 import md
-from etiketter import emner_af_domaene, etiket
+from etiketter import UDGAAEDE_ID, emner_af_domaene, etiket
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "dk-regulering" / "scripts"))
 
@@ -21,6 +21,11 @@ UDEN_DATO = "1753-01-01"
 LFS_POINTER = b"version https://git-lfs"
 EU_NUMMER = re.compile(r"eu-\w+-(\d{4})-(\d+)")
 ID_I_TEKST = re.compile(r"(?<![\w/.-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/]|-\w)")
+# "ukendt" er også et almindeligt ord, så det er kun en markering, når det står alene.
+PARENTES_ELLER_MARKERING = re.compile(r"[()]|(?<![\w/#-])(?:verificeret|sandsynlig)(?![\w-])|(?:(?<=\()|(?<=[,;] ))ukendt(?=[),;])")
+MODELNAVN = re.compile(r"\b(?:Haiku|Opus|Sonnet)\b(-?)")
+REGISTRY = re.compile(r"\b([Rr])egistry(-|'ets\b|'et\b|\b)")
+FELTNAVN = re.compile(r"(?<![\w/.-])[a-z]+(?:_[A-Za-z]+)+(?![\w/]|\.\w)")
 
 LAG = {
     (samling, type_): lag
@@ -235,8 +240,29 @@ class Data:
         return navn
 
     def prosa(self, tekst: str, fra: str) -> str:
-        kendte = (self.noder, self.dokumenter, self.eu)
-        return ID_I_TEKST.sub(lambda m: self.link(m[0], fra) if any(m[0] in k for k in kendte) else m[0], md.esc(tekst))
+        """Registerets prosa med navne og links i stedet for id'er, danske ord for datakoder og links på markeringer i parentes."""
+        tekst = MODELNAVN.sub(lambda m: "sprogmodel-" if m[1] else "en sprogmodel", tekst)
+        tekst = REGISTRY.sub(lambda m: f"{m[1]}egister{ {'-': '-', "'ets": 'ets'}.get(m[2], 'et')}", tekst)
+        tekst = tekst.replace("domstolsproevelse", "domstolsprøvelse")
+        tekst = md.esc(FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", tekst))
+        dybde = 0
+
+        def maerke(m: re.Match[str]) -> str:
+            nonlocal dybde
+            if m[0] == "(":
+                dybde += 1
+            elif m[0] == ")":
+                dybde = max(dybde - 1, 0)
+            elif dybde:
+                return md.sikkerhed(m[0], fra)
+            return m[0]
+
+        return PARENTES_ELLER_MARKERING.sub(maerke, ID_I_TEKST.sub(lambda m: self._id_i_prosa(m[0], fra), tekst))
+
+    def _id_i_prosa(self, id: str, fra: str) -> str:
+        if any(id in kendte for kendte in (self.noder, self.dokumenter, self.eu)):
+            return self.link(id, fra)
+        return "et ministerium, der ikke er i registeret" if id.startswith("min-") else UDGAAEDE_ID.get(id, id)
 
     def ids_i_mappe(self, mappe_: str) -> list[str]:
         return [id for id in sorted({*self.noder, *self.eu}) if (self.sti(id) or "").startswith(f"{mappe_}/")]

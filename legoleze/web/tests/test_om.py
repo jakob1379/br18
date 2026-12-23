@@ -99,7 +99,7 @@ class OmTest(unittest.TestCase):
         self.assertEqual(len(sektioner), len(self.register["huller"]) + len(self.register["uafklarede_konflikter"]))
         for hul in self.register["huller"]:
             with self.subTest(hul["emne"]):
-                sektion = efter_titel[hul["emne"]]
+                sektion = efter_titel[hul["emne"].replace("registry-", "register-")]
                 self.assertRegex(sektion, r'<h3 id="hul-')
                 self.assertLessEqual({adresse(u) for u in hul["kilder"]}, links(sektion))
                 for node in hul["noder"]:
@@ -168,7 +168,8 @@ class OmTest(unittest.TestCase):
     def test_registerets_noter_vises_uden_datakoder_og_med_markeringer_som_links(self) -> None:
         note = (
             "Sat ud fra henviser_til-kanter (lex.dk, sandsynlig), (verificeret kant) og (ukendt). "
-            "Haiku-agenter gættede, og Opus rettede. Se katalog/retsinformation_ft.jsonl."
+            "Haiku-agenter gættede, og Opus rettede. Se katalog/retsinformation_ft.jsonl. Se org-evida. "
+            "Registry'et har en registry-node; registry'ets domstolsproevelse mangler i registry."
         )
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse=note)))
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
@@ -176,7 +177,8 @@ class OmTest(unittest.TestCase):
 
         self.assertIn("»henviser til«-kanter", tekst(sektion))
         self.assertIn("sprogmodel-agenter gættede, og en sprogmodel rettede", tekst(sektion))
-        self.assertIn("katalog/retsinformation_ft.jsonl", tekst(sektion))
+        self.assertIn("katalog/retsinformation_ft.jsonl. Se Evida.", tekst(sektion))
+        self.assertIn("Registeret har en register-node; registerets domstolsprøvelse mangler i registeret.", tekst(sektion))
         self.assertLessEqual({f"../#{m}" for m in MARKERINGER}, links(sektion))
 
     def test_ingen_id_er_eller_datakoder_er_synlige(self) -> None:

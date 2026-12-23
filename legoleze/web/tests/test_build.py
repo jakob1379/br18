@@ -12,6 +12,7 @@ from byg import (
     byg,
     byg_aendret,
     bygget,
+    del_ved_lovteksten,
     dokumenter,
     element,
     ny_mappe,
@@ -121,7 +122,7 @@ class BygTest(unittest.TestCase):
         raa = re.compile(r"haiku|opus|praefiks|retsinformation-eksport|\bmin-[a-z]|\\n|\(\s*\*|&quot;|&amp;|None|\{ ", re.IGNORECASE)
         for id in self.dokumentsider():
             with self.subTest(id):
-                self.assertIsNone(raa.search(tekst(artikel(bygget(), f"dok/{id}"))))
+                self.assertIsNone(raa.search(tekst(del_ved_lovteksten(artikel(bygget(), f"dok/{id}"))[0])))
 
     def test_huller_om_loven_vises_med_kilder_og_navne_i_stedet_for_id(self) -> None:
         node = next(n for n in self.register["nodes"] if n.get("katalog_id") == LEJELOVEN and n["status"] == "aktiv")

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Iterator
 from itertools import groupby
@@ -147,8 +148,13 @@ def tid(data: Data, id: str) -> str:
     if dok := data.dokumenter.get(id):
         return udstedt(dok)
     post = data.noder.get(id) or data.eu.get(id)
-    aar_ = id.split("-")[2] if post and post["type"] in EU_TYPER else ""
-    return aar_ if aar_.isdigit() else ""
+    if not post or post["type"] not in EU_TYPER:
+        return ""
+    if (aar_ := id.split("-")[2]).isdigit():
+        return aar_
+    # En doms sagsnummer har kun årstallet for sagens start, så afsigelsens år læses i navnet.
+    afsagt = re.search(r" af \d{1,2}\. [a-z]+ (\d{4})\b", data.navn(id))
+    return afsagt[1] if afsagt else ""
 
 
 def sorter(data: Data, ids: list[str]) -> list[str]:

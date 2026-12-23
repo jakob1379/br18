@@ -12,7 +12,6 @@ from etiketter import etiket
 PAASTANDE = ("url", "hjemmel", "dokumenttyper", "adgang", "identifikatorer", "licens", "opdatering")
 ARBEJDSFELTER = {"kilder", "sikkerhed", "regel"}
 UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
-SPROG = {"da": "dansk"}
 OPHOERT = ("nedlagt", "omdøbt", "ophævet")
 OPHOERTE = "Nedlagte og omdøbte"
 
@@ -59,7 +58,7 @@ def vaerdi(data: Data, noegle: str, v, fra: str) -> str:
     if noegle == "vaerdier":
         return ", ".join(etiket("adgang", a) for a in v)
     if noegle == "sprog":
-        return ", ".join(sprog(s) for s in v)
+        return ", ".join(etiket("sprog", s) for s in v)
     if noegle == "senere_aendringer":
         return "; ".join(md.kilde(a["eli"], a["betegnelse"]) if a.get("eli") else data.prosa(a["betegnelse"], fra) for a in v)
     if noegle == "aendringer_kontrolleret":
@@ -72,12 +71,6 @@ def vaerdi(data: Data, noegle: str, v, fra: str) -> str:
     if v.startswith(("http://", "https://")) and " " not in v:
         return md.kilde(v, v)
     return data.prosa(v, fra)
-
-
-def sprog(kode: str) -> str:
-    if kode not in SPROG:
-        raise SystemExit(f"Ukendt sprog: {kode!r} mangler i generator/register.py")
-    return SPROG[kode]
 
 
 def dokumenttype(data: Data, post: dict, fra: str) -> str:

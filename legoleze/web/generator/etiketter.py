@@ -87,7 +87,7 @@ DOKUMENTTYPE = {
     "tillægsbetænkning-over-lovforslag": "Tillægsbetænkning over lovforslag",
     "traktat": "Traktat",
     "udtalelse": "Udtalelse",
-    "udtalelser": "Udtalelse",
+    "udtalelser": "Ombudsmandsudtalelse",
     "undervisningsplan": "Undervisningsplan",
     "vedtægter": "Vedtægter",
     "vejledning": "Vejledning",
@@ -277,6 +277,10 @@ TERRITORIUM = {
     "GL+FO": "Grønland og Færøerne",
 }
 
+SPROG = {
+    "da": "dansk",
+}
+
 GRUPPER = {
     "lag": LAG,
     "dokumenttype": DOKUMENTTYPE,
@@ -292,6 +296,16 @@ GRUPPER = {
     "adgang": ADGANG,
     "bindende": BINDENDE,
     "territorium": TERRITORIUM,
+    "sprog": SPROG,
+}
+
+# Id'er, som registerets tekster nævner, men som ikke (længere) er noder.
+UDGAAEDE_ID = {
+    "bek-stoej": "støjbekendtgørelsen",
+    "eu-dir-1989-665": "direktiv 89/665",
+    "eu-dir-1992-13": "direktiv 92/13",
+    "naevn-fredningsnaevnene": "det gamle id for Fredningsnævnene",
+    "org-evida": "Evida",
 }
 
 EMNER_AF_DOMAENE = {

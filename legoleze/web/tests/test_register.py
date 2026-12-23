@@ -26,6 +26,7 @@ NODER = {n["id"]: n for n in REGISTER["nodes"]}
 EU = {e["id"] for e in laes_linjer(FIXTURE / "dk-regulering/katalog/eu_index.jsonl")}
 KENDTE_ID = "|".join(map(re.escape, sorted({*NODER, *EU, *dokumenter()}, key=len, reverse=True)))
 ID = re.compile(rf"(?<![\w/.-])(?:{KENDTE_ID})(?![\w/]|-\w)")
+OMSKREVET = re.compile(rf"{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b(?:Haiku|Opus|Sonnet)\b|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
 OVERSKRIFT = {
     "url": "Officiel adresse",
     "hjemmel": "Hjemmel",
@@ -88,7 +89,7 @@ def vaerdier(noegle: str, v) -> tuple[list[str], list[str]]:
 class RegisterTest(unittest.TestCase):
     def vist(self, html_: str, forventet: str) -> None:
         synlig = uden_mellemrum(tekst(html_)).casefold()
-        for stykke in ID.split(" ".join(forventet.split())):
+        for stykke in OMSKREVET.split(" ".join(forventet.split())):
             self.assertIn(uden_mellemrum(stykke).casefold(), synlig)
 
     def paastand(self, html_: str, paastand: dict) -> None:
@@ -128,7 +129,7 @@ class RegisterTest(unittest.TestCase):
                     for punkt, navn in zip(punkter, navne):
                         self.vist(punkt, navn["navn"])
                         self.paastand(punkt, navn)
-                if s.startswith(("myndigheder/", "kilder/")) and (note := node.get("note")):
+                if note := node.get("note"):
                     self.vist(indhold, note)
                 for hul in REGISTER["huller"]:
                     if id in (hul.get("noder") or []):
@@ -195,7 +196,7 @@ class RegisterTest(unittest.TestCase):
                 continue
             with self.subTest(id):
                 synlig = re.sub(r"https?://\S+", " ", tekst(artikel(bygget(), s).split('id="tekst"')[0]))
-                self.assertIsNone(ID.search(synlig))
+                self.assertIsNone(OMSKREVET.search(synlig))
                 for token in ("privat-organisation", "offentlig-virksomhed", "dokumentkilde", "eu-direktiv", "kritik:", "krydsref_moenstre"):
                     self.assertNotIn(token, synlig)
                 if begrundelse := (node.get("ingest") or {}).get("begrundelse"):
