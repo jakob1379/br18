@@ -53,9 +53,13 @@ class EuTest(unittest.TestCase):
         self.assertIn(f"CELEX {post['identifikatorer']['celex']}", tekst(indhold))
         self.assertIn(f'href="{post["url"]["vaerdi"]}"', indhold)
         self.assertNotIn(INGEN_TITEL, tekst(indhold))
+        self.assertNotIn("CELEX-nummeret er", tekst(indhold))
 
     def test_retsakt_med_node_viser_registerets_paastande(self) -> None:
         self.assertIn(node(MED_NODE)["hjemmel"]["tekst"].split(".")[0], tekst(artikel(bygget(), f"eu/{MED_NODE}")))
+
+    def test_retsakt_med_node_viser_registerets_note(self) -> None:
+        self.assertIn(node(MED_NODE)["note"].split(":")[0], tekst(artikel(bygget(), f"eu/{MED_NODE}")))
 
     def test_retsakt_uden_node_viser_nummer_celex_kilde_og_at_titlen_mangler(self) -> None:
         identifikatorer = eu_raekker()[UDEN_NODE]["identifikatorer"]
@@ -82,7 +86,7 @@ class EuTest(unittest.TestCase):
         self.assertFalse((bygget() / "site/eu" / KUN_OPHAEVEDE).exists())
         self.assertNotIn(f"{KUN_OPHAEVEDE}/", links(bygget(), "eu"))
 
-    def test_stor_gruppe_deles_efter_aar_og_noden_viser_huller_og_status(self) -> None:
+    def test_stor_gruppe_deles_efter_aar_og_noden_viser_huller_status_og_celex_fra_indekset(self) -> None:
         nye = [f"eu-dir-{2000 + i % 3}-{9000 + i}" for i in range(501)]
 
         def ret(data: Path) -> None:
@@ -94,7 +98,9 @@ class EuTest(unittest.TestCase):
                     fh.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in poster)
 
             def ret_noder(r: dict) -> None:
-                next(n for n in r["nodes"] if n["id"] == MED_NODE)["status"] = "ophævet"
+                post = next(n for n in r["nodes"] if n["id"] == MED_NODE)
+                post["status"] = "ophævet"
+                del post["identifikatorer"]["celex"]
                 r["huller"][0]["noder"] = [MED_NODE]
                 r["huller"][0]["emne"] = "Opdigtet hul om retsakten"
 
@@ -110,6 +116,10 @@ class EuTest(unittest.TestCase):
         indhold = tekst(artikel(ud, f"eu/{MED_NODE}"))
         self.assertIn("Ophævet ifølge registeret", indhold)
         self.assertIn("Opdigtet hul om retsakten", indhold)
+        identifikatorer = eu_raekker()[MED_NODE]["identifikatorer"]
+        self.assertIn(f"CELEX {identifikatorer['celex']}", indhold)
+        self.assertIn("CELEX-nummeret er", indhold)
+        self.assertIn(identifikatorer["kilde_note"], indhold)
         self.assertEqual(kontroller(ud / "site", ud.parent / "data"), [])
 
 

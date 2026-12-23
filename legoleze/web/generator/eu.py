@@ -50,7 +50,9 @@ def raekke(data: Data, id: str, fra: str) -> str:
 
 def side(data: Data, id: str, post: dict, fra: str) -> str:
     navn, node = data.navn(id), data.noder.get(id)
-    celex = post["identifikatorer"].get("celex") or data.eu.get(id, {}).get("identifikatorer", {}).get("celex")
+    egen = post["identifikatorer"].get("celex")
+    indeks = data.eu.get(id, {}).get("identifikatorer", {})
+    celex = egen or indeks.get("celex")
     nummer = data.nummer(post)
     linje = [
         " ".join(filter(None, [etiket("nodetype", post["type"]), "" if nummer == celex else nummer])),
@@ -62,6 +64,8 @@ def side(data: Data, id: str, post: dict, fra: str) -> str:
         md.broedkrumme("[EU-retsakter](index.md)", GRUPPER[post["type"]][0]),
         md.esc(" · ".join(filter(None, linje))),
         f"# {md.esc(navn)} {md.SKJUL}",
+        data.prosa(node.get("note") or "", fra) if node else "",
+        celex_belaeg(indeks, fra) if celex and not egen else "",
         *(fra_registeret(data, node, fra) if node else uden_titel(post, fra)),
         relationer.sektioner(data, id, fra),
     ]
@@ -69,11 +73,14 @@ def side(data: Data, id: str, post: dict, fra: str) -> str:
 
 
 def uden_titel(post: dict, fra: str) -> list[str]:
-    ident = post["identifikatorer"]
     return [
         "Data indeholder ingen titel på retsakten. Den er derfor kun navngivet med type og nummer.",
-        f"CELEX-nummeret er {md.sikkerhed(ident['sikkerhed'], fra)}. {md.esc(ident.get('kilde_note', ''))} Kilde: {md.kilder(ident['kilder'])}.",
+        celex_belaeg(post["identifikatorer"], fra),
     ]
+
+
+def celex_belaeg(ident: dict, fra: str) -> str:
+    return f"CELEX-nummeret er {md.sikkerhed(ident['sikkerhed'], fra)}. {md.esc(ident.get('kilde_note', ''))} Kilde: {md.kilder(ident['kilder'])}."
 
 
 def fra_registeret(data: Data, node: dict, fra: str) -> list[str]:
