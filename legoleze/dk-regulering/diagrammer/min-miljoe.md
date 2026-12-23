@@ -150,7 +150,7 @@ flowchart LR
     vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
-    min_miljoe -->|delegation| sty_kystdirektoratet
+    min_miljoe -.->|delegation| sty_kystdirektoratet
     min_miljoe -->|delegation| sty_miljoestyrelsen
     bek_bekaempelsesmidler -->|henviser_til| eu_reg_2012_528
     bek_brugerbetaling_miljoe -->|henviser_til| bek_godkendelse
@@ -260,7 +260,7 @@ flowchart LR
     min_miljoe -->|ressortansvar| lov_miljoebeskyttelsesloven
     min_miljoe -.->|ressortansvar| lov_miljoeoplysningsloven
     min_miljoe -.->|ressortansvar| lov_miljoeskadeloven
-    min_miljoe -->|ressortansvar| lov_oversvoemmelsesloven
+    min_miljoe -.->|ressortansvar| lov_oversvoemmelsesloven
     min_miljoe -->|ressortansvar| lov_raastofloven
     min_miljoe -->|ressortansvar| lov_vandforsyningsloven
     min_miljoe -->|ressortansvar| naevn_natur_og_miljoeklagenaevnet
@@ -354,7 +354,7 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| sty_miljoestyrelsen
     sty_miljoestyrelsen -->|tilsyn| bek_risiko
     kommune_alle -->|tilsyn| bek_risiko
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
     fond_danak -->|tilsyn| org_ramboll_certificering
     bek_udpegning_akkrediteringsorgan -->|hjemmel_for| fond_danak
     min_miljoe -->|ressortansvar| bek_delegation_danak_drikkevand
@@ -365,17 +365,17 @@ flowchart LR
     kommune_alle -->|tilsyn| bek_olietanke
     sty_miljoestyrelsen -->|tilsyn| bek_olietanke
     kommune_alle -->|tilsyn| lov_vandforsyningsloven
-    min_miljoe -->|ressortansvar| bek_oversvoemmelse_dk_tyskland
+    min_miljoe -.->|ressortansvar| bek_oversvoemmelse_dk_tyskland
     lov_oversvoemmelsesloven -->|hjemmel_for| bek_oversvoemmelse_dk_tyskland
     bek_oversvoemmelse_dk_tyskland -->|implementerer_EU| eu_dir_2007_60
     lov_kemikalieloven -->|hjemmel_for| bek_pop_opgaver
-    min_miljoe -->|ressortansvar| bek_pop_opgaver
+    min_miljoe -.->|ressortansvar| bek_pop_opgaver
     bek_pop_opgaver -->|henviser_til| eu_reg_2019_1021
     bek_pop_opgaver -->|henviser_til| lov_miljoebeskyttelsesloven
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
     vejl_bygge_anlaegsaffald_2019 -->|henviser_til| lov_miljoebeskyttelsesloven
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_affald_import_eksport
-    min_miljoe -->|ressortansvar| bek_delegation_miljoestyrelsen
+    min_miljoe -.->|ressortansvar| bek_delegation_miljoestyrelsen
     min_miljoe -->|ressortansvar| bek_udpegning_drikkevandsressourcer
     lov_vandforsyningsloven -->|hjemmel_for| bek_udpegning_drikkevandsressourcer
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_pcb

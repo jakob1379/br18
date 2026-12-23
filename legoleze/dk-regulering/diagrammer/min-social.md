@@ -162,7 +162,7 @@ flowchart LR
     min_social -->|ressortansvar| lov_barnets_lov
     min_social -.->|ressortansvar| lov_socialtilsynsloven
     min_social -.->|ressortansvar| lov_voksenansvarsloven
-    min_social -->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
+    min_social -.->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
     min_social -->|ressortansvar| raad_boerneraadet
     min_social -->|ressortansvar| raad_det_centrale_handicapraad
     lov_socialtilsynsloven -->|hjemmel_for| tilsyn_socialtilsynene
@@ -208,7 +208,7 @@ flowchart LR
     min_social -->|ressortansvar| bek_adoption
     lov_familieretshusloven -->|hjemmel_for| sty_familieretshuset
     lov_vaergemaalsloven -->|hjemmel_for| sty_familieretshuset
-    lov_adoptionsloven -->|hjemmel_for| naevn_adoptionsnaevnet
+    lov_adoptionsloven -.->|hjemmel_for| naevn_adoptionsnaevnet
     lov_adoptionsloven -->|hjemmel_for| bek_adoptionsnaevnet_forretningsorden
     lov_adoptionsloven -->|hjemmel_for| bek_adoption
     lov_familieretshusloven -->|henviser_til| lov_foraeldreansvarsloven
@@ -226,7 +226,7 @@ flowchart LR
     sty_ankestyrelsen -->|klageinstans| naevn_socialfaglige_naevn_magtanvendelse
     dom_domstolene -->|domstolsproevelse| sty_ankestyrelsen
     dom_domstolene -->|domstolsproevelse| sty_familieretshuset
-    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
+    sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
     min_social -->|ressortansvar| naevn_adoptionssamraadet
     lov_adoptionsloven -->|hjemmel_for| naevn_adoptionssamraadet
     naevn_adoptionsnaevnet -->|klageinstans| naevn_adoptionssamraadet
@@ -234,7 +234,7 @@ flowchart LR
     min_social -->|ressortansvar| vejl_boernesagkyndige_undersoegelser
     sty_ankestyrelsen -->|tilsyn| tilsyn_socialtilsynene
     min_social -->|ressortansvar| bek_tilbudsportalen
-    lov_serviceloven -->|hjemmel_for| bek_tilbudsportalen
+    lov_serviceloven -.->|hjemmel_for| bek_tilbudsportalen
     lov_socialtilsynsloven -->|hjemmel_for| bek_tilbudsportalen
     lov_serviceloven -->|hjemmel_for| org_dukh
     lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
@@ -249,7 +249,7 @@ flowchart LR
     lov_retssikkerhedsloven_social -->|hjemmel_for| naevn_boerne_og_ungeudvalg
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_almen_drift -->|implementerer_EU| eu_dec_2012_21

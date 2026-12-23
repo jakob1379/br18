@@ -75,7 +75,7 @@ flowchart LR
     sty_slots_og_kulturstyrelsen -->|udsteder| kilde_slks_fredningsafgoerelser
     sty_slots_og_kulturstyrelsen -->|udsteder| vejl_lokalplaner_og_kulturarv
     min_kultur -->|ressortansvar| lov_radio_og_fjernsynsloven
-    min_kultur -->|ressortansvar| lov_kulturbidragsloven
+    min_kultur -.->|ressortansvar| lov_kulturbidragsloven
     min_kultur -.->|ressortansvar| naevn_radio_og_tv_naevnet
     lov_radio_og_fjernsynsloven -->|hjemmel_for| naevn_radio_og_tv_naevnet
     lov_kulturbidragsloven -->|hjemmel_for| naevn_radio_og_tv_naevnet
@@ -91,8 +91,8 @@ flowchart LR
     raad_dansk_sprognaevn -->|udsteder| kilde_retskrivningsordbogen
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| min_kultur
     min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
-    min_kultur -->|ressortansvar| bek_medieraadet_boern_unge
-    min_kultur -->|ressortansvar| lov_filmloven
+    min_kultur -.->|ressortansvar| bek_medieraadet_boern_unge
+    min_kultur -.->|ressortansvar| lov_filmloven
     lov_filmloven -->|hjemmel_for| bek_medieraadet_boern_unge
     lov_dansk_retskrivning -->|hjemmel_for| raad_dansk_sprognaevn
     naevn_ophavsretslicensnaevnet -->|udsteder| kilde_ophavsretslicensnaevnets_kendelser

@@ -204,7 +204,7 @@ flowchart LR
     min_miljoe -->|udsteder| vejl_landzoneadministration
     min_by_land_og_kirke -->|udsteder| bek_plst_henlaeggelse
     min_by_land_og_transport -->|ressortansvar| sty_trafikstyrelsen
-    min_by_land_og_transport -->|ressortansvar| sty_banedanmark
+    min_by_land_og_transport -.->|ressortansvar| sty_banedanmark
     min_by_land_og_transport -.->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_by_land_og_transport -->|ressortansvar| lov_jernbaneloven
@@ -217,7 +217,7 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| lov_postloven
     lov_jernbaneloven -->|hjemmel_for| sty_banedanmark
     lov_jernbaneloven -->|hjemmel_for| naevn_jernbanenaevnet
-    lov_jernbaneloven -->|hjemmel_for| sty_havarikommissionen
+    lov_jernbaneloven -.->|hjemmel_for| sty_havarikommissionen
     lov_jernbaneloven -->|hjemmel_for| sty_trafikstyrelsen
     lov_luftfartsloven -->|hjemmel_for| sty_trafikstyrelsen
     lov_vejloven -->|hjemmel_for| bek_trafikstyrelsen_opgaver
@@ -232,9 +232,9 @@ flowchart LR
     lov_faerdselsloven -->|hjemmel_for| bek_farligt_gods_vejtransport
     lov_godskoerselsloven -->|hjemmel_for| bek_farligt_gods_vejtransport
     naevn_jernbanenaevnet -->|klageinstans| sty_banedanmark
-    min_by_land_og_transport -->|klageinstans| sty_faerdselsstyrelsen
+    min_by_land_og_transport -.->|klageinstans| sty_faerdselsstyrelsen
     sty_trafikstyrelsen -->|tilsyn| sty_banedanmark
-    sty_trafikstyrelsen -->|udsteder| kilde_trafikstyrelsen_bl_bj
+    sty_trafikstyrelsen -.->|udsteder| kilde_trafikstyrelsen_bl_bj
     naevn_jernbanenaevnet -->|udsteder| kilde_jernbanenaevnet_afgoerelser
     min_by_land_og_transport -->|klageinstans| sty_banedanmark
     lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
@@ -259,19 +259,19 @@ flowchart LR
     lov_vejloven -->|hjemmel_for| bek_vd_opgaver
     lov_vejloven -->|implementerer_EU| eu_dir_2011_92
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
-    min_by_land_og_transport -->|klageinstans| kommune_alle
+    min_by_land_og_transport -.->|klageinstans| kommune_alle
     min_by_land_og_transport -->|ressortansvar| org_sund_og_baelt_holding
     lov_miljoebeskyttelsesloven -->|hjemmel_for| org_sund_og_baelt_holding
     dom_domstolene -->|domstolsproevelse| min_by_land_og_transport
     dom_domstolene -->|domstolsproevelse| naevn_jernbanenaevnet
     sty_havarikommissionen -->|udsteder| kilde_havarikommissionen_undersoegelsesresultater
-    lov_luftfartsloven -->|hjemmel_for| sty_havarikommissionen
+    lov_luftfartsloven -.->|hjemmel_for| sty_havarikommissionen
     sty_trafikstyrelsen -->|klageinstans| sty_faerdselsstyrelsen
-    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
     bek_planlov_habitat -->|implementerer_EU| eu_dir_2009_147
-    min_by_land_og_transport -->|ressortansvar| bek_planlov_habitat
+    min_by_land_og_transport -.->|ressortansvar| bek_planlov_habitat
     lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_planlaegning_risikovirksomheder -->|implementerer_EU| eu_dir_2012_18
     lov_planloven -->|hjemmel_for| bek_planlaegning_risikovirksomheder

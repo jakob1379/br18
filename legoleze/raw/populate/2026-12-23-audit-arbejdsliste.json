@@ -1,0 +1,2888 @@
+{
+ "omraader": {
+  "arbejdsmarked": [
+   {
+    "element": "kilde-star-love-og-regler.adgang",
+    "noder": [
+     "kilde-star-love-og-regler"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kilde-star-love-og-regler.adgang",
+      "paastand": "STAR: Love og regler (henvisning til Retsinformation) (dokumentkilde, ministerium min-beskaeftigelse-og-ligestilling): adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Selve siden er kun en henvisning; teksterne ligger på Retsinformation (ELI/API dér).\"}",
+      "grund": "Henvisningen til Retsinformation vises, men værdien HTML og notens ELI/API står hverken i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "kilde-aes-love-og-praksis.adgang",
+    "noder": [
+     "kilde-aes-love-og-praksis"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kilde-aes-love-og-praksis.adgang",
+      "paastand": "AES: Love og praksis (dokumentkilde, ministerium min-beskaeftigelse-og-ligestilling): adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Webside uden API; undersider pr. emne (fx Lov om arbejdsskader 2024, Erhvervssygdomsfortegnelsen).\"}",
+      "grund": "Værdien HTML og Erhvervssygdomsfortegnelsen står ikke i citat eller kontekst, og fraværet af API kan et citat ikke vise. Kun undersiden Lov om arbejdsskader 2024 fremgår."
+     }
+    ]
+   },
+   {
+    "element": "lov-arbejdsloeshedsforsikring|hjemmel_for|org-a-kasser",
+    "noder": [
+     "lov-arbejdsloeshedsforsikring",
+     "org-a-kasser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kant lov-arbejdsloeshedsforsikring|hjemmel_for|org-a-kasser",
+      "paastand": "Lov om arbejdsløshedsforsikring m.v. (arbejdsløshedsforsikringsloven) —hjemmel_for→ Anerkendte arbejdsløshedskasser (a-kasser): Loven regulerer anerkendelse, drift og tilsyn med de anerkendte arbejdsløshedskasser (§ 88).",
+      "grund": "§ 88 viser kun statens tilsyn med allerede anerkendte kasser; tekst, der opretter eller anerkender dem eller giver dem deres opgave, er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|org-atp",
+    "noder": [
+     "min-beskaeftigelse-og-ligestilling",
+     "org-atp"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-atp",
+      "paastand": "min-beskaeftigelse-og-ligestilling —ressortansvar→ Arbejdsmarkedets Tillægspension (ATP): Beskæftigelsesministeren fastsætter ATP's vedtægter (ATP-loven § 20, stk. 2).",
+      "grund": "Eneste belæg er lovteksten i § 20, stk. 2, der nævner beskæftigelsesministeren; hverken ministeriefelt, dokumentdato eller ministeriets eller ATP's egen side er vist."
+     }
+    ]
+   },
+   {
+    "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ankenaevn-atp",
+    "noder": [
+     "min-beskaeftigelse-og-ligestilling",
+     "naevn-ankenaevn-atp"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|naevn-ankenaevn-atp",
+      "paastand": "min-beskaeftigelse-og-ligestilling —ressortansvar→ Ankenævnet for Arbejdsmarkedets Tillægspension: Medlemmerne udnævnes af beskæftigelsesministeren (ATP-loven § 28, stk. 3).",
+      "grund": "Eneste belæg er lovteksten i § 28, stk. 3, om beskæftigelsesministerens udnævnelse af medlemmer; ministeriet selv, ministeriefelt og dokumentdato fremgår ikke."
+     }
+    ]
+   },
+   {
+    "element": "lov-arbejdsskadesikring|hjemmel_for|org-arbejdsmarkedets-erhvervssikring",
+    "noder": [
+     "lov-arbejdsskadesikring",
+     "org-arbejdsmarkedets-erhvervssikring"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsmarked",
+      "hvor": "kant lov-arbejdsskadesikring|hjemmel_for|org-arbejdsmarkedets-erhvervssikring",
+      "paastand": "Lov om arbejdsskadesikring (arbejdsskadesikringsloven) —hjemmel_for→ Arbejdsmarkedets Erhvervssikring (AES): § 44, stk. 1: AES' afgørelser efter § 40 kan indbringes for Ankestyrelsen.",
+      "grund": "§ 44 regulerer klage og forudsætter blot, at AES træffer afgørelser efter § 40; bestemmelsen, der opretter AES eller tillægger den opgaven, er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "org-faglige-voldgiftsretter.dokumenttyper",
+    "noder": [
+     "org-faglige-voldgiftsretter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "org-faglige-voldgiftsretter.dokumenttyper",
+      "paastand": "Faglige voldgiftsretter (privat-organisation, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"kendelse\", \"bindende\": \"bindende\", \"note\": \"Endelig; kan fuldbyrdes efter retsplejelovens regler. Offentliggøres efter anonymisering (arbejdsretslovens § 28, stk. 7).\"}, {\"type\": \"protokollat med tilkendegivelse og forlig\", \"bindende\": \"ukendt\"}]}",
+      "grund": "Citatet siger kun, at afgørelserne er \"endelige\", og det er ikke bindende. Hverken \"bindende\" eller fuldbyrdelse efter retsplejeloven er vist."
+     }
+    ]
+   },
+   {
+    "element": "sty-forligsinstitutionen.dokumenttyper",
+    "noder": [
+     "sty-forligsinstitutionen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "sty-forligsinstitutionen.dokumenttyper",
+      "paastand": "Forligsinstitutionen (styrelse, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"vejledning om mægling\", \"bindende\": \"vejledende\", \"note\": \"Beskrivelse af forligsmandens fremgangsmåde; mæglingsforslag og meddelelser offentliggøres under 'Meddelelser' (ikke gennemgået).\"}]}",
+      "grund": "Citatet er kun et menupunkt om forligsmandens fremgangsmåde. Hverken \"vejledning\" eller \"vejledende\" står i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "naevn-tvistighedsnaevnet.dokumenttyper",
+    "noder": [
+     "naevn-tvistighedsnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "naevn-tvistighedsnaevnet.dokumenttyper",
+      "paastand": "Tvistighedsnævnet (nævn, ministerium min-erhverv): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse (kendelse)\", \"bindende\": \"bindende\", \"note\": \"Tvistigheder kan ikke indbringes for domstolene eller andre myndigheder, jf. dog § 65 (erhvervsuddannelseslovens § 63, stk. 3). Kan også afsluttes ved forlig.\"}]}",
+      "grund": "§ 63, stk. 3, afskærer andre myndigheder, og nævnet træffer afgørelse, men hverken \"bindende\" eller \"kendelse\" står i belægget."
+     }
+    ]
+   },
+   {
+    "element": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+    "noder": [
+     "kilde-arbejdsretten-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+      "paastand": "Arbejdsretten og de faglige voldgiftsretters afgørelser (arbejdsretten.dk) (dokumentkilde, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"dom\", \"bindende\": \"bindende\", \"note\": \"Arbejdsretten\"}, {\"type\": \"kendelse\", \"bindende\": \"bindende\", \"note\": \"Faglige voldgiftsretter og Afskedigelsesnævnet\"}, {\"type\": \"protokollat med tilkendegivelse og forlig\", \"bindende\": \"ukendt\"}]}",
+      "grund": "Forsiden viser typerne dom, kendelse og protokollat, men intet om, at de er bindende. Afskedigelsesnævnets kendelser nævnes heller ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-arbejdsretten-afgoerelser.opdatering",
+    "noder": [
+     "kilde-arbejdsretten-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "kilde-arbejdsretten-afgoerelser.opdatering",
+      "paastand": "Arbejdsretten og de faglige voldgiftsretters afgørelser (arbejdsretten.dk) (dokumentkilde, ministerium ingen): opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"Forsiden viser de seneste afgørelser med dato; hvor langt tilbage arkivet går er ikke fastslået.\"}",
+      "grund": "Listen viser afgørelsernes egne datoer, ikke hvornår eller hvor ofte de lægges ud. Frekvensen \"løbende\" er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+    "noder": [
+     "kilde-ligebehandlingsnaevnet-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.identifikatorer",
+      "paastand": "Ligebehandlingsnævnets afgørelser (ast.dk og Retsinformation) (dokumentkilde, ministerium min-social): identifikatorer = {\"andet\": \"Journalnummer ÅÅ-NNNNN (fx 26-71233) og KEN-nummer på Retsinformation (fx KEN nr. 9954 af 27/08/2026, ELI /eli/retsinfo/2026/9954).\"}",
+      "grund": "Skemaet ÅÅ-NNNNN og KEN-nummer som praksis hviler på én afgørelse (26-71233, nr. 9954). Intet andet eksempel eller beskrivelse af skemaet er vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+    "noder": [
+     "kilde-ligebehandlingsnaevnet-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-arbejdsret",
+      "hvor": "kilde-ligebehandlingsnaevnet-afgoerelser.opdatering",
+      "paastand": "Ligebehandlingsnævnets afgørelser (ast.dk og Retsinformation) (dokumentkilde, ministerium min-social): opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"årsfilter fra 2026 og tilbage\"}",
+      "grund": "Årsfilteret fra 2026 og tilbage er vist, men intet i citat eller kontekst viser frekvensen \"løbende\"."
+     }
+    ]
+   },
+   {
+    "element": "dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+    "noder": [
+     "dom-domstolene",
+     "naevn-tvistighedsnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-arbejdsmarked-2",
+      "hvor": "kant dom-domstolene|domstolsproevelse|naevn-tvistighedsnaevnet",
+      "paastand": "dom-domstolene —domstolsproevelse→ naevn-tvistighedsnaevnet: Erhvervsuddannelseslovens § 65, stk. 4: senest 8 uger efter nævnets afgørelse kan hver af parterne indbringe sagen for domstolene. Loven nævner ikke en bestemt ret.",
+      "grund": "Citat og kontekst til § 65 siger kun \"nævnet\"; navnet Tvistighedsnævnet står intet sted, og der er intet andet belæg, som viser, hvilket nævn det er."
+     }
+    ]
+   }
+  ],
+  "arbejdsmiljoe": [
+   {
+    "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-340-2025-arbejdsmiljoe-boeder",
+    "noder": [
+     "min-beskaeftigelse-og-ligestilling",
+     "lov-340-2025-arbejdsmiljoe-boeder"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-arbejdsmiljoe-1",
+      "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-340-2025-arbejdsmiljoe-boeder",
+      "paastand": "min-beskaeftigelse-og-ligestilling —ressortansvar→ Lov nr. 340 af 3. april 2025 om ændring af lov om arbejdsmiljø (Entreprenørstop på byggepladser og forhøjelse af bødeniveau): Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).",
+      "grund": "Ministeriefeltet står på en lov dateret 3. april 2025 med status Historic. Datoen 2026-06-23 er uforklaret metadata og viser ikke ressort efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "min-beskaeftigelse-og-ligestilling|ressortansvar|lov-302-2026-arbejdsmiljoe-faengsel",
+    "noder": [
+     "min-beskaeftigelse-og-ligestilling",
+     "lov-302-2026-arbejdsmiljoe-faengsel"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-arbejdsmiljoe-1",
+      "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|lov-302-2026-arbejdsmiljoe-faengsel",
+      "paastand": "min-beskaeftigelse-og-ligestilling —ressortansvar→ Lov nr. 302 af 24. februar 2026 om ændring af lov om arbejdsmiljø og lov om udstationering af lønmodtagere m.v. (Asbestprøver, fængselsstraf til ledelsen, forhøjelse af bøder): Ændringsloven hører under beskæftigelsesministeren (Beskæftigelses- og Ligestillingsministeriet i Retsinformations felt).",
+      "grund": "Ministeriefeltet står på en lov dateret 24. februar 2026 med status Historic. Datoen 2026-11-12 er uforklaret metadata og viser ikke ressort efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+    "noder": [
+     "lov-produktloven",
+     "bek-trykbaerende-udstyr"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+      "hvor": "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+      "paastand": "lov-produktloven —hjemmel_for→ bek-trykbaerende-udstyr: BEK 493/2026 har omskrevet indledningen, så bekendtgørelsen udstedes efter produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3. Produktlovens § 41 lader regler efter den ophævede lov 155/2013 forblive i kraft, indtil de ophæves eller erstattes; BEK 959/2026 sætter § 40 i kraft 1/1/2027.",
+      "grund": "Hverken titel eller § 1 i BEK 493/2026 vises; 2014/68/EU står kun sidst i en liste af direktiver, så den ændrede bekendtgørelse er ikke identificeret."
+     }
+    ]
+   },
+   {
+    "element": "bek-trykbaerende-udstyr.hjemmel",
+    "noder": [
+     "bek-trykbaerende-udstyr"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+      "hvor": "rettelse bek-trykbaerende-udstyr.hjemmel",
+      "paastand": "bek-trykbaerende-udstyr: hjemmel = {\"tekst\": \"Udstedt 2015 i medfør af § 2, stk. 2, § 4, stk. 3, § 6, stk. 3, § 7, stk. 2, § 8, stk. 3, § 9, stk. 3, § 11, § 13, § 17, stk. 4, § 20, § 21, stk. 1, og § 27, stk. 4, i lov nr. 155 af 20/2/2013 om indretning m.v. af visse produkter; indledningen er siden BEK 493/2026 affattet med produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 (LBK 22/2026)\"}",
+      "grund": "Indledningen fra 2015 er vist, men intet viser, at BEK 493/2026 ændrer netop BEK 190/2015; den nye indledning kan høre til en anden bekendtgørelse."
+     }
+    ]
+   }
+  ],
+  "bolig": [
+   {
+    "element": "sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+    "noder": [
+     "sty-social-og-boligstyrelsen",
+     "vejl-almen-udlejning"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-bolig-2",
+      "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+      "paastand": "sty-social-og-boligstyrelsen —udsteder→ Vejledning om udlejning af almene boliger (VEJ nr. 9518 af 11/07/2024): Vejledningen er journaliseret hos Social- og Boligstyrelsen.",
+      "grund": "Styrelsen nævnes kun ved journalnummeret; konteksten anfører også ministeriet, og ingen underskrift eller tekst viser, at styrelsen har udstedt vejledningen."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+    "noder": [
+     "min-justits",
+     "lov-forbrugerbeskyttelse-fast-ejendom"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-bolig-2",
+      "hvor": "kant min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom",
+      "paastand": "min-justits —ressortansvar→ Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov): Retsinformation fører loven under Justitsministeriet.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 22/9-2015; intet i filen viser, at loven hører under Justitsministeriet efter 3/6-2026."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-tilstandsrapporter",
+    "noder": [
+     "min-erhverv",
+     "bek-tilstandsrapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-bolig-2",
+      "hvor": "kant min-erhverv|ressortansvar|bek-tilstandsrapporter",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020): Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+      "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2020-11-10, altså før 2026-06-03."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+    "noder": [
+     "min-erhverv",
+     "bek-elinstallationsrapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-bolig-2",
+      "hvor": "kant min-erhverv|ressortansvar|bek-elinstallationsrapporter",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen (BEK nr. 626 af 02/06/2017): Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+      "grund": "Citat og kontekst viser kun titel, datoer og hjemmelslov; intet ministeriefelt og ikke ordet Erhvervsministeriet. Dokumentet er fra 2017-06-02, altså før 2026-06-03."
+     }
+    ]
+   },
+   {
+    "element": "vejl-boligstoette-satser.identifikatorer",
+    "noder": [
+     "vejl-boligstoette-satser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-bolig-2",
+      "hvor": "rettelse vejl-boligstoette-satser.identifikatorer",
+      "paastand": "vejl-boligstoette-satser: identifikatorer = {\"eli\": \"https://www.retsinformation.dk/eli/retsinfo/2026/9336\", \"lovtidende\": \"VEJ nr. 9336 af 24/03/2026 (Gældende)\", \"andet\": \"Afløser VEJ nr. 9032 af 05/01/2026. api/pdf/255457 er PDF-manifestationen af dette dokument.\"}",
+      "grund": "Afløsningen af nr. 9032 af 5. januar 2026 er vist, men nummeret 255457 og PDF-manifestationen står hverken i citat eller kontekst."
+     }
+    ]
+   }
+  ],
+  "brand": [
+   {
+    "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+    "noder": [
+     "min-samfundssikkerhed-og-beredskab",
+     "bek-eksplosionsfarlige-omraader"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-brand-1",
+      "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-eksplosionsfarlige-omraader",
+      "paastand": "min-samfundssikkerhed-og-beredskab —ressortansvar→ bek-eksplosionsfarlige-omraader: BEK nr. 590 af 26/06/2003 står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+      "grund": "Ministeriefeltet står på et dokument fra 2003, og seneste metadatadato i konteksten er 2026-02-20; ressortet efter 3. juni 2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse",
+    "noder": [
+     "min-samfundssikkerhed-og-beredskab",
+     "bek-brs-henlaeggelse"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-brand-1",
+      "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|bek-brs-henlaeggelse",
+      "paastand": "min-samfundssikkerhed-og-beredskab —ressortansvar→ bek-brs-henlaeggelse: BEK nr. 1913 af 15/12/2015 om henlæggelse til Beredskabsstyrelsen står som gældende på Retsinformation og hører nu under Ministeriet for Samfundssikkerhed og Beredskab.",
+      "grund": "Ministeriefeltet står på et dokument fra 2015, og seneste metadatadato i konteksten er 2026-02-20; ressortet efter 3. juni 2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+    "noder": [
+     "min-erhverv",
+     "lov-fyrvaerkeriloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-brand-1",
+      "hvor": "kant min-erhverv|ressortansvar|lov-fyrvaerkeriloven",
+      "paastand": "min-erhverv —ressortansvar→ lov-fyrvaerkeriloven: Fyrværkeriloven (LBK nr. 23 af 08/01/2026) hører under Erhvervsministeriet og administreres af Erhvervsstyrelsen.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse fra januar 2026; intet belæg fra 3. juni 2026 eller senere viser, at loven hører under Erhvervsministeriet."
+     }
+    ]
+   },
+   {
+    "element": "bek-risiko|hjemmel_for|sty-politikredsene",
+    "noder": [
+     "bek-risiko",
+     "sty-politikredsene"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-brand-2",
+      "hvor": "kant bek-risiko|hjemmel_for|sty-politikredsene",
+      "paastand": "bek-risiko —hjemmel_for→ sty-politikredsene: Risikobekendtgørelsen nævner politiet som tilladelses- og tilsynsmyndighed i sager efter lov om våben og eksplosivstoffer.",
+      "grund": "§ 4, litra d, forudsætter en rolle, politiet har efter våbenloven. Listens indledning er ikke med, så det ses ikke, at bekendtgørelsen selv giver politiet en opgave."
+     }
+    ]
+   }
+  ],
+  "byggeri": [
+   {
+    "element": "bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+    "noder": [
+     "bek-byggevarer-cpr2024",
+     "sty-erhvervsstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-byggeri-1",
+      "hvor": "kant bek-byggevarer-cpr2024|hjemmel_for|sty-erhvervsstyrelsen",
+      "paastand": "bek-byggevarer-cpr2024 —hjemmel_for→ sty-erhvervsstyrelsen: BEK 11/2026 erstatter overalt i BEK 1831/2025 'Sikkerhedsstyrelsen' med 'Erhvervsstyrelsen' med virkning fra 9/1/2026; Erhvervsstyrelsen er dermed den myndighed, der fører tilsyn efter bekendtgørelsen.",
+      "grund": "Citat og kontekst viser kun, at navnet Sikkerhedsstyrelsen udskiftes med Erhvervsstyrelsen. Ingen bestemmelse viser, hvilken opgave styrelsen har; tilsynet kan kun gættes ud fra titlens »markedsovervågning«."
+     }
+    ]
+   },
+   {
+    "element": "sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+    "noder": [
+     "sty-trafik-bygge-og-boligstyrelsen",
+     "vejl-ab18"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-byggeri-2",
+      "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+      "paastand": "sty-trafik-bygge-og-boligstyrelsen —udsteder→ AB 18 – Almindelige betingelser for arbejder og leverancer i bygge- og anlægsvirksomhed: Retsinformation fører Trafik-, Bygge- og Boligstyrelsen som udgiver af dokumentet.",
+      "grund": "Styrelsen står kun ved journalnummeret og i metadatafelter uden etiket. Intet siger, at den har udstedt eller udgivet AB 18; teksten nævner et udvalg som forfatter."
+     }
+    ]
+   }
+  ],
+  "datakilder-standarder": [
+   {
+    "element": "min-erhverv|ressortansvar|bek-informationsprocedure-tekniske-forskrifter",
+    "noder": [
+     "min-erhverv",
+     "bek-informationsprocedure-tekniske-forskrifter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-datakilder-standarder-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-informationsprocedure-tekniske-forskrifter",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester: Bekendtgørelsen hører under Erhvervsministeriet ifølge Retsinformations ministeriefelt.",
+      "grund": "Konteksten viser kun \"Erhvervs- og Vækstmin.\" på et dokument fra juli 2016; ingen dato fra 3. juni 2026 eller senere, og Erhvervsministeriet nævnes ikke."
+     }
+    ]
+   }
+  ],
+  "digitalisering-tele": [
+   {
+    "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-nis2",
+    "noder": [
+     "min-samfundssikkerhed-og-beredskab",
+     "lov-nis2"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-digitalisering-tele",
+      "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-nis2",
+      "paastand": "min-samfundssikkerhed-og-beredskab —ressortansvar→ Lov om foranstaltninger til sikring af et højt cybersikkerhedsniveau (NIS 2-loven): Retsinformation fører NIS 2-loven under Ministeriet for Samfundssikkerhed og Beredskab.",
+      "grund": "Eneste belæg er ministeriefeltet på loven af 2025-05-06; ressortet efter 2026-06-03 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-telesektoren-sikkerhed",
+    "noder": [
+     "min-samfundssikkerhed-og-beredskab",
+     "lov-telesektoren-sikkerhed"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-digitalisering-tele",
+      "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-telesektoren-sikkerhed",
+      "paastand": "min-samfundssikkerhed-og-beredskab —ressortansvar→ Lov om sikkerhed og beredskab i telesektoren: Retsinformation fører loven om sikkerhed og beredskab i telesektoren under Ministeriet for Samfundssikkerhed og Beredskab.",
+      "grund": "Eneste belæg er ministeriefeltet på loven af 2025-05-06; ressortet efter 2026-06-03 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "lov-digital-post|hjemmel_for|sty-digitaliseringsstyrelsen",
+    "noder": [
+     "lov-digital-post",
+     "sty-digitaliseringsstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-digitalisering-tele",
+      "hvor": "kant lov-digital-post|hjemmel_for|sty-digitaliseringsstyrelsen",
+      "paastand": "Lov om Digital Post fra offentlige afsendere —hjemmel_for→ Digitaliseringsstyrelsen: Digitaliseringsstyrelsen er dataansvarlig for Digital Post.",
+      "grund": "Dataansvaret står kun i § 2 a, som ifølge fodnoten i konteksten først træder i kraft, når finansministeren fastsætter det; ikrafttræden er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+    "noder": [
+     "sty-digitaliseringsstyrelsen",
+     "org-teleudbydere"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-digitalisering-tele",
+      "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+      "paastand": "Digitaliseringsstyrelsen —tilsyn→ Udbydere af elektroniske kommunikationsnet og -tjenester (teleudbydere): Tilsyn med teleudbydere efter teleloven § 20.",
+      "grund": "§ 20 viser tilsyn med overholdelse af opregnede paragraffer; hverken citat eller kontekst siger, at reglerne gælder teleudbydere."
+     }
+    ]
+   }
+  ],
+  "el-gas-vvs": [
+   {
+    "element": "min-erhverv|ressortansvar|bek-delautorisation",
+    "noder": [
+     "min-erhverv",
+     "bek-delautorisation"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-delautorisation",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om delautorisation på el- og vvs-installationsområdet: Hører under Erhvervsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på BEK 542/2014. Intet i konteksten er fra 3/6-2026 eller senere, så ministeriet efter ressortændringen er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-fagligt-ansvarlige-el-vvs-gas",
+    "noder": [
+     "min-erhverv",
+     "bek-fagligt-ansvarlige-el-vvs-gas"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-fagligt-ansvarlige-el-vvs-gas",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v.: Hører under Erhvervsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på BEK 1415/2018. Seneste dato i konteksten er 21/3-2025, så ministeriet efter 3/6-2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-asbestautorisation",
+    "noder": [
+     "min-erhverv",
+     "bek-asbestautorisation"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-asbestautorisation",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet: Hører under Erhvervsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på BEK 723/2024. Seneste dato i konteksten er 24/4-2026, altså før 3/6-2026; ministeriet derefter er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-kontrolinstanser-kls",
+    "noder": [
+     "min-erhverv",
+     "bek-kontrolinstanser-kls"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-kontrolinstanser-kls",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer for autoriserede og godkendte virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet: Hører under Erhvervsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på BEK 724/2024. Konteksten viser ingen dato fra 3/6-2026 eller senere, så det nuværende ministerium er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-gebyr-gas",
+    "noder": [
+     "min-erhverv",
+     "bek-gebyr-gas"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant min-erhverv|ressortansvar|bek-gebyr-gas",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om gebyr på gasområdet: Hører under Erhvervsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på BEK 1701 af 17/12-2025. Seneste dato i konteksten er 10/2-2026, så ministeriet efter 3/6-2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel",
+    "noder": [
+     "lov-gassikkerhedsloven",
+     "bek-gasmateriel"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|bek-gasmateriel",
+      "paastand": "lov-gassikkerhedsloven —hjemmel_for→ bek-gasmateriel: BEK 239/2018 har efter ændringen ved BEK 485/2026 en indledning, der henviser til § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i gassikkerhedsloven (LBK 257/2026).",
+      "grund": "Citatet viser loven og paragrafferne, men hverken citat eller kontekst navngiver den ændrede bekendtgørelse. BEK 239/2018 er ikke nævnt; gasapparatsforordningen i § 45 er kun et indicium."
+     }
+    ]
+   },
+   {
+    "element": "bek-gasmateriel.hjemmel",
+    "noder": [
+     "bek-gasmateriel"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-el-gas-vvs-1",
+      "hvor": "rettelse bek-gasmateriel.hjemmel",
+      "paastand": "bek-gasmateriel: hjemmel = {\"tekst\": \"Udstedt i medfør af § 5, stk. 1, nr. 3, stk. 2, § 26, stk. 1, § 28 og § 31, stk. 2, i lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven), jf. LBK nr. 257 af 9/2/2026, som indledningen er affattet ved BEK 485/2026.\"}",
+      "grund": "Paragrafferne og den nye indledning er vist, men begge citater er fra ændringsbekendtgørelsen, og ingen af dem eller konteksten siger, at det er gasmateriel-bekendtgørelsen, der ændres."
+     }
+    ]
+   }
+  ],
+  "energi": [
+   {
+    "element": "sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+    "noder": [
+     "sty-erhvervsstyrelsen",
+     "lov-ecodesignloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-1",
+      "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+      "paastand": "sty-erhvervsstyrelsen —tilsyn→ lov-ecodesignloven: Erhvervsstyrelsen er markedsovervågningsmyndighed for ecodesign og energimærkning af energirelaterede produkter; Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen.",
+      "grund": "Citaterne viser Erhvervsstyrelsens markedsovervågning af energirelaterede produkter, men ecodesignloven nævnes hverken i citat eller kontekst, så relationens ene ende mangler."
+     }
+    ]
+   },
+   {
+    "element": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+    "noder": [
+     "sty-erhvervsstyrelsen",
+     "eu-reg-2017-1369"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-1",
+      "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+      "paastand": "sty-erhvervsstyrelsen —tilsyn→ eu-reg-2017-1369: Erhvervsstyrelsen kontrollerer energimærkningen af energirelaterede produkter i butikker og ved fjernsalg; Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen.",
+      "grund": "Kontrollen med energimærkning ses, men forordning 2017/1369 nævnes ikke; konteksten henviser kun til EU's forordninger for de enkelte produktgrupper."
+     }
+    ]
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+    "noder": [
+     "min-klima-energi-og-forsyning",
+     "lov-ecodesignproduktloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-1",
+      "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+      "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Lov om supplerende bestemmelser til forordning om miljøvenligt design for bæredygtige produkter (ecodesignproduktloven): Loven hører under Klima-, Energi- og Forsyningsministeriet.",
+      "grund": "Ministeriefeltet står på en lov dateret 2025-05-06. Datoen 2026-12-19 i metadata er uforklaret og viser ikke ministeriet efter 2026-06-03."
+     }
+    ]
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|bek-betaling-ankenaevnet-energi",
+    "noder": [
+     "min-klima-energi-og-forsyning",
+     "bek-betaling-ankenaevnet-energi"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-2",
+      "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-betaling-ankenaevnet-energi",
+      "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021): Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.",
+      "grund": "Ministeriefeltet står på et dokument af 25. februar 2021; intet belæg viser ministeriet for bekendtgørelsen efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "bek-ens-opgaver.hjemmel",
+    "noder": [
+     "bek-ens-opgaver"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-2",
+      "hvor": "rettelse bek-ens-opgaver.hjemmel",
+      "paastand": "bek-ens-opgaver: hjemmel = {\"tekst\": \"§ 3, stk. 3, i lov om energipolitiske foranstaltninger, § 37 i undergrundsloven, § 68, stk. 1, nr. 1, og § 70 i VE-loven, § 90, nr. 1, og § 92 i elforsyningsloven, § 24, stk. 2, § 52, nr. 2, og § 54 i gasforsyningsloven m.fl., samt den ulovbestemte adgang til at delegere til en underordnet myndighed (BEK nr. 1439 af 08/12/2026).\"}",
+      "grund": "Hjemlen vises, men datoen 08/12/2026 for BEK nr. 1439 står ikke i noget belæg, og værdien oplyser ikke ikrafttræden 1. januar 2027."
+     }
+    ]
+   },
+   {
+    "element": "bek-ens-opgaver.url",
+    "noder": [
+     "bek-ens-opgaver"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-2",
+      "hvor": "rettelse bek-ens-opgaver.url",
+      "paastand": "bek-ens-opgaver: url = {\"vaerdi\": \"https://www.retsinformation.dk/eli/lta/2026/1439\"}",
+      "grund": "Værdien peger uden forbehold på en bekendtgørelse, der først træder i kraft 1. januar 2027; indtil da gælder BEK nr. 244 af 3. februar 2026."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|lov-energiklagenaevnsloven",
+    "noder": [
+     "min-erhverv",
+     "lov-energiklagenaevnsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-natur-vand-kyst-1",
+      "hvor": "kant min-erhverv|ressortansvar|lov-energiklagenaevnsloven",
+      "paastand": "min-erhverv —ressortansvar→ lov-energiklagenaevnsloven: Retsinformation fører loven under Erhvervsministeriet (opslag 22/12/2026).",
+      "grund": "Erhvervsministeriet står i ministeriefeltet på en lov dateret 14/05/2025; intet dokument fra 03/06/2026 eller senere viser ressortet. Datoen 2026-12-03 er uforklaret metadata."
+     }
+    ]
+   }
+  ],
+  "erhvervsret": [
+   {
+    "element": "naevn-ankenaevnet-patenter-varemaerker.hjemmel",
+    "noder": [
+     "naevn-ankenaevnet-patenter-varemaerker"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "naevn-ankenaevnet-patenter-varemaerker.hjemmel",
+      "paastand": "Ankenævnet for Patenter og Varemærker (klagenævn, ministerium min-erhverv): hjemmel = {\"tekst\": \"Patentlovens § 7, stk. 2: nedsættes af erhvervsministeren til behandling af klager over styrelsens afgørelser. Nærmere regler i BEK 892/2009 med hjemmel i patentlovens § 7, stk. 2 og 4.\"}",
+      "grund": "Patentlovens § 7, stk. 2, er vist, men hverken BEK 892/2009 eller hjemlen i § 7, stk. 4, står i citat, kontekst eller paragraf."
+     }
+    ]
+   },
+   {
+    "element": "naevn-revisornaevnet.hjemmel",
+    "noder": [
+     "naevn-revisornaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "naevn-revisornaevnet.hjemmel",
+      "paastand": "Revisornævnet (nævn, ministerium min-erhverv): hjemmel = {\"tekst\": \"Revisorlovens § 43, stk. 1: Erhvervsstyrelsen nedsætter et revisornævn. Nærmere regler i BEK 1264/2025 med hjemmel i revisorlovens § 47, stk. 1.\"}",
+      "grund": "Revisorlovens § 43 er vist, men hverken BEK 1264/2025 eller hjemlen i § 47, stk. 1, står i citat, kontekst eller paragraf."
+     }
+    ]
+   },
+   {
+    "element": "kilde-apv-afgoerelser.url",
+    "noder": [
+     "kilde-apv-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-apv-afgoerelser.url",
+      "paastand": "Ankenævnet for Patenter og Varemærkers afgørelsesportal (apv.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): url = {\"vaerdi\": \"https://apv.naevneneshus.dk/\"}",
+      "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er nævnets egen side eller afgørelsesportal."
+     }
+    ]
+   },
+   {
+    "element": "kilde-apv-afgoerelser.identifikatorer",
+    "noder": [
+     "kilde-apv-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-apv-afgoerelser.identifikatorer",
+      "paastand": "Ankenævnet for Patenter og Varemærkers afgørelsesportal (apv.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Kendelser nummereres AN ÅÅÅÅ NNNNN (fx AN 2023 00025); styrelsens sag har nummer VA ÅÅÅÅ NNNNN.\"}",
+      "grund": "Kun AN 2023 00025 og VA 2023 00319 fremgår. Nummerformaterne er hævdet som praksis, men intet andet eksempel eller nogen regel om nummerering er vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-rn-kendelser.url",
+    "noder": [
+     "kilde-rn-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-rn-kendelser.url",
+      "paastand": "Revisornævnets kendelser (rn.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): url = {\"vaerdi\": \"https://rn.naevneneshus.dk/\"}",
+      "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er Revisornævnets egen side eller kendelsessamling."
+     }
+    ]
+   },
+   {
+    "element": "kilde-rn-kendelser.identifikatorer",
+    "noder": [
+     "kilde-rn-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-rn-kendelser.identifikatorer",
+      "paastand": "Revisornævnets kendelser (rn.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Sagsnummer NNN/ÅÅÅÅ (fx 017/2019).\"}",
+      "grund": "Kun sag nr. 017/2019 fremgår. Formatet NNN/ÅÅÅÅ er hævdet som praksis, men intet andet eksempel eller nogen regel om nummerering er vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dnfe-kendelser.url",
+    "noder": [
+     "kilde-dnfe-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-dnfe-kendelser.url",
+      "paastand": "Disciplinærnævnet for Ejendomsmæglere – kendelser (dnfe.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): url = {\"vaerdi\": \"https://dnfe.naevneneshus.dk/\"}",
+      "grund": "Citat og kontekst er teksten i én kendelse (PDF). Intet fra forsiden er citeret, så det er ikke vist, at den er Disciplinærnævnets egen side eller kendelsessamling."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dnfe-kendelser.identifikatorer",
+    "noder": [
+     "kilde-dnfe-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kilde-dnfe-kendelser.identifikatorer",
+      "paastand": "Disciplinærnævnet for Ejendomsmæglere – kendelser (dnfe.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Sagsnummer NNN efterfulgt af journalnummer (fx sag 489 – 19/03151).\"}",
+      "grund": "Kun sag 489 – 19/03151 fremgår. Formatet er hævdet som praksis, men intet andet eksempel er vist, og teksten kalder ikke 19/03151 et journalnummer."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|lov-beskikkede-bygningssagkyndige",
+    "noder": [
+     "min-erhverv",
+     "lov-beskikkede-bygningssagkyndige"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kant min-erhverv|ressortansvar|lov-beskikkede-bygningssagkyndige",
+      "paastand": "min-erhverv —ressortansvar→ Lov om beskikkede bygningssagkyndige m.v.: Retsinformations ministeriefelt: Erhvervsministeriet.",
+      "grund": "Ministeriefeltet står på en lov fra 21. december 2010; ingen dato fra 3. juni 2026 eller senere fremgår af konteksten."
+     }
+    ]
+   },
+   {
+    "element": "lov-beskikkede-bygningssagkyndige|hjemmel_for|naevn-bygningssagkyndige",
+    "noder": [
+     "lov-beskikkede-bygningssagkyndige",
+     "naevn-bygningssagkyndige"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-erhvervsret",
+      "hvor": "kant lov-beskikkede-bygningssagkyndige|hjemmel_for|naevn-bygningssagkyndige",
+      "paastand": "Lov om beskikkede bygningssagkyndige m.v. —hjemmel_for→ Disciplinær- og klagenævnet for beskikkede bygningssagkyndige: Lovens § 14: regler om nævnets virksomhed og klageadgang.",
+      "grund": "§ 14 bemyndiger ministeren til at fastsætte regler om et nævn, der forudsættes at findes; lovens bestemmelse om nævnets oprettelse eller opgave er ikke citeret."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dkbb-afgoerelser.identifikatorer",
+    "noder": [
+     "kilde-dkbb-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-erhvervsret",
+      "hvor": "kilde-dkbb-afgoerelser.identifikatorer",
+      "paastand": "Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelsesportal (dkbb.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Klagesager nummereres ÅÅ/NNNNN (fx 26/01378).\"}",
+      "grund": "Citat og kontekst viser kun ét sagsnummer (26/01378); hverken et andet eksempel eller en beskrivelse viser, at ÅÅ/NNNNN er nævnets faste nummerformat."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dkbb-afgoerelser.opdatering",
+    "noder": [
+     "kilde-dkbb-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-erhvervsret",
+      "hvor": "kilde-dkbb-afgoerelser.opdatering",
+      "paastand": "Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelsesportal (dkbb.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "Mandagsmailen til abonnenter er vist, men frekvensordet \"løbende\" om selve publiceringen står hverken i citat eller kontekst; de viser kun underretningens frekvens."
+     }
+    ]
+   },
+   {
+    "element": "kilde-apv-afgoerelser.opdatering",
+    "noder": [
+     "kilde-apv-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-erhvervsret",
+      "hvor": "rettelse kilde-apv-afgoerelser.opdatering",
+      "paastand": "kilde-apv-afgoerelser: opdatering = {\"frekvens\": \"løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres."
+     }
+    ]
+   },
+   {
+    "element": "kilde-rn-kendelser.opdatering",
+    "noder": [
+     "kilde-rn-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-erhvervsret",
+      "hvor": "rettelse kilde-rn-kendelser.opdatering",
+      "paastand": "kilde-rn-kendelser: opdatering = {\"frekvens\": \"løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dnfe-kendelser.opdatering",
+    "noder": [
+     "kilde-dnfe-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-erhvervsret",
+      "hvor": "rettelse kilde-dnfe-kendelser.opdatering",
+      "paastand": "kilde-dnfe-kendelser: opdatering = {\"frekvens\": \"løbende; abonnenter underrettes hver mandag om det, der er publiceret i den seneste uge\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "\"Løbende\" står hverken i citat eller kontekst. De viser kun, hvornår abonnenter får mail, og at nogle uger er uden publicering, ikke hvor ofte kilden opdateres."
+     }
+    ]
+   }
+  ],
+  "eu": [
+   {
+    "element": "min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+    "noder": [
+     "min-by-land-og-transport",
+     "bek-planlov-habitat"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-eu",
+      "hvor": "kant min-by-land-og-transport|ressortansvar|bek-planlov-habitat",
+      "paastand": "min-by-land-og-transport —ressortansvar→ bek-planlov-habitat: Retsinformation fører bekendtgørelsen under By-, Land- og Transportministeriet.",
+      "grund": "Ministeriefeltet står på en bekendtgørelse fra 2016. Datoen 2026-11-10 i konteksten er uden betegnelse og viser ikke, at dokumentet eller feltet er fra efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
+    "noder": [
+     "min-klima-energi-og-forsyning",
+     "bek-ve-tilladelsesproces"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-eu",
+      "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-ve-tilladelsesproces",
+      "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Bekendtgørelse om kontaktpunkt, VE-tilladelsesprocessen og områder til fremme af VE (VE-tilladelsesprocesbekendtgørelsen): Bekendtgørelsen er udstedt af Klima-, Energi- og Forsyningsministeriet.",
+      "grund": "Ministeriefeltet står på bekendtgørelse nr. 487 fra 2025. Ingen dato fra 3. juni 2026 eller senere og ingen ministerieside viser ressortansvaret i dag."
+     }
+    ]
+   }
+  ],
+  "familie-person": [
+   {
+    "element": "lov-adoptionsloven|hjemmel_for|naevn-adoptionsnaevnet",
+    "noder": [
+     "lov-adoptionsloven",
+     "naevn-adoptionsnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-familieret",
+      "hvor": "kant lov-adoptionsloven|hjemmel_for|naevn-adoptionsnaevnet",
+      "paastand": "Adoptionsloven —hjemmel_for→ Adoptionsnævnet: § 25 b: Adoptionsnævnet er klageinstans for adoptionssamrådene og fører tilsyn med dem.",
+      "grund": "§ 25 b viser nævnets oprettelse og at det behandler klagesager, men hverken tilsyn med samrådene eller at klagerne gælder samrådenes afgørelser."
+     }
+    ]
+   },
+   {
+    "element": "vejl-boernesagkyndige-undersoegelser.hjemmel",
+    "noder": [
+     "vejl-boernesagkyndige-undersoegelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-familie-person",
+      "hvor": "vejl-boernesagkyndige-undersoegelser.hjemmel",
+      "paastand": "Vejledning om børnesagkyndige undersøgelser (VEJ nr. 9572 af 10/06/2026) (vejledning, ministerium min-social): hjemmel = {\"tekst\": \"ikke relevant\"}",
+      "grund": "Belægget viser formål og tilknytning til forældreansvarsloven, ikke at hjemmel er uden relevans. Briefens undtagelse for \"ikke relevant\" gælder kun love, ikke vejledninger."
+     }
+    ]
+   }
+  ],
+  "finansiel": [
+   {
+    "element": "min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+    "noder": [
+     "min-erhverv",
+     "lov-danmarks-nationalbank"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-finansiel",
+      "hvor": "kant min-erhverv|ressortansvar|lov-danmarks-nationalbank",
+      "paastand": "min-erhverv —ressortansvar→ Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936): Retsinformation fører loven under Erhvervsministeriet.",
+      "grund": "Ministeriefeltet står på et dokument dateret 07-04-1936; ingen kilde fra 3. juni 2026 eller senere viser, at loven hører under Erhvervsministeriet."
+     }
+    ]
+   },
+   {
+    "element": "kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+    "noder": [
+     "kilde-finanstilsynet-tilsynsreaktioner"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-finansiel",
+      "hvor": "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer",
+      "paastand": "kilde-finanstilsynet-tilsynsreaktioner: identifikatorer = {\"andet\": \"Enkeltreaktioner er HTML-sider under /tilsyn/inspektionsredegoerelser-og-afgoerelser/ÅÅÅÅ/mdr/<slug> (fx .../2026/jun/danske_bank_290626); siden viser titel, type og dato (dd-mm-åååå). Intet fast nummer er set.\"}",
+      "grund": "URL-mønster og sideopbygning angives som fast praksis, men kun én side (danske_bank_290626) er vist; at der ikke findes et fast nummer, er heller ikke vist."
+     }
+    ]
+   }
+  ],
+  "foedevarer": [
+   {
+    "element": "sty-foedevarestyrelsen.dokumenttyper",
+    "noder": [
+     "sty-foedevarestyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-foedevarer",
+      "hvor": "sty-foedevarestyrelsen.dokumenttyper",
+      "paastand": "Fødevarestyrelsen (styrelse, ministerium min-erhverv): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse\", \"bindende\": \"bindende\", \"note\": \"kan påklages til Miljø- og Fødevareklagenævnet\"}, {\"type\": \"kontrolrapport\", \"bindende\": \"ukendt\", \"note\": \"offentliggøres på findsmiley.dk (smiley-ordningen)\"}]}",
+      "grund": "Intet citat siger, at afgørelser er bindende. Klagecitatet nævner Fødevare-, Fiskeri- og Landbrugsstyrelsen; intet belæg viser, at det er Fødevarestyrelsen. Kun kontrolrapporten er vist."
+     }
+    ]
+   },
+   {
+    "element": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+    "noder": [
+     "raad-det-veterinaere-sundhedsraad"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-foedevarer",
+      "hvor": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+      "paastand": "Det Veterinære Sundhedsråd (råd, ministerium min-erhverv): identifikatorer = {\"andet\": \"Forretningsorden: BEK nr. 1711 af 15/12/2015 (udstedt efter dyrlægeloven § 28, stk. 3 og 4 og § 29, stk. 1).\"}",
+      "grund": "Nummer og dato fremgår af konteksten, men hjemlen § 28, stk. 3 og 4 og § 29, stk. 1 står ingen steder i belægget."
+     }
+    ]
+   },
+   {
+    "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-foedevarestyrelsen",
+    "noder": [
+     "naevn-miljoe-og-foedevareklagenaevnet",
+     "sty-foedevarestyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-foedevarer",
+      "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-foedevarestyrelsen",
+      "paastand": "naevn-miljoe-og-foedevareklagenaevnet —klageinstans→ Fødevarestyrelsen: Fødevarelovens § 58 a, stk. 1 (dyrevelfærdslovens § 52, stk. 3; dyrlægelovens § 36 a, stk. 1): afgørelser kan påklages til nævnet og kan ikke indbringes for anden administrativ myndighed. Frist 4 uger fra afgørelsen er meddelt, jf. forretningsordenens § 7, stk. 1, medmindre sektorlovgivningen siger andet. Nævnets afgørelse er endelig administrativt.",
+      "grund": "Citaterne nævner kun \"den myndighed, der har truffet afgørelsen\"; intet belæg viser, at det er Fødevarestyrelsen."
+     }
+    ]
+   }
+  ],
+  "forbruger-konkurrence": [
+   {
+    "element": "ombud-forbrugerombudsmanden.hjemmel",
+    "noder": [
+     "ombud-forbrugerombudsmanden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "ombud-forbrugerombudsmanden.hjemmel",
+      "paastand": "Forbrugerombudsmanden (ombudsmand, ministerium min-erhverv): hjemmel = {\"tekst\": \"Markedsføringslovens § 25, stk. 1: Forbrugerombudsmanden fører tilsyn med loven og regler udstedt i medfør af den. § 29, stk. 1: udarbejder og offentliggør retningslinjer for markedsføring efter forhandling med forbruger- og erhvervsorganisationer (stk. 2: ikke retningslinjer, der alene retter sig mod finansielle virksomheder). § 30: forhåndsbesked, som ikke er bindende. § 32, stk. 2: påbud, som den påbuddet retter sig mod kan forlange indbragt for domstolene (stk. 3). § 25, stk. 4: afgørelser kan ikke indbringes for anden administrativ myndighed. Tilsyn efter forbrugeraftalelovens § 33 a og betalingslovens § 144.\"}",
+      "grund": "Markedsføringslovens § 30 (forhåndsbesked, ikke bindende) står hverken i citat, kontekst eller paragraf for denne påstand; den vises kun i belægget for dokumenttyper. Resten er vist."
+     }
+    ]
+   },
+   {
+    "element": "ombud-forbrugerombudsmanden.dokumenttyper",
+    "noder": [
+     "ombud-forbrugerombudsmanden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "ombud-forbrugerombudsmanden.dokumenttyper",
+      "paastand": "Forbrugerombudsmanden (ombudsmand, ministerium min-erhverv): dokumenttyper = {\"liste\": [{\"type\": \"retningslinjer\", \"bindende\": \"vejledende\", \"note\": \"markedsføringslovens § 29; udtryk for god markedsføringsskik, udarbejdet efter forhandling med forbruger- og erhvervsorganisationer (fx Retningslinjer for prismarkedsføring, udgivet 28/5/2022)\"}, {\"type\": \"vejledning\", \"bindende\": \"vejledende\", \"note\": \"Forbrugerombudsmandens fortolkning af markedsførings- og forbrugerlovgivningen\"}, {\"type\": \"forhåndsbesked\", \"bindende\": \"vejledende\", \"note\": \"§ 30: indebærer ikke en bindende stillingtagen til lovligheden\"}, {\"type\": \"påbud\", \"bindende\": \"bindende\", \"note\": \"§ 32, stk. 2-3: kan af modtageren forlanges indbragt for domstolene inden 4 uger\"}, {\"type\": \"sagsresumé\", \"bindende\": \"vejledende\", \"note\": \"offentliggøres under Find sager\"}]}",
+      "grund": "Intet citat viser, at sagsresuméer er vejledende, eller at retningslinjer er ikke-bindende; udgivelsesdatoen 28/5/2022 for prismarkedsføring vises heller ikke. Kun forhåndsbeskedens status er direkte vist."
+     }
+    ]
+   },
+   {
+    "element": "org-godkendte-private-ankenaevn.hjemmel",
+    "noder": [
+     "org-godkendte-private-ankenaevn"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "org-godkendte-private-ankenaevn.hjemmel",
+      "paastand": "Godkendte private ankenævn (godkendelsesordningen i forbrugerklagelovens kapitel 3) (privat-organisation, ministerium ingen): hjemmel = {\"tekst\": \"Forbrugerklagelovens § 6, stk. 1: erhvervsministeren (i lovteksten Erhvervs- og vækstministeren) kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer for bestemte brancher eller områder. Stk. 2: vedtægter skal sikre betryggende sammensætning og sagsbehandling, og formand og næstformænd skal være dommere. Stk. 3: ministeren kan tidsbegrænse eller tilbagekalde godkendelsen. Nærmere regler i BEK 1151/2015. Nævnenes Hus fører på ministerens vegne overordnet tilsyn med, at nævnene overholder deres vedtægter.\"}",
+      "grund": "BEK 1151/2015 fremgår ikke af citat, kontekst eller paragraf; § 6, stk. 3, viser kun, at ministeren kan fastsætte nærmere regler. Resten er vist."
+     }
+    ]
+   },
+   {
+    "element": "org-ankenaevnet-for-forsikring.dokumenttyper",
+    "noder": [
+     "org-ankenaevnet-for-forsikring"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "org-ankenaevnet-for-forsikring.dokumenttyper",
+      "paastand": "Ankenævnet for Forsikring (privat-organisation, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse (ankenævnskendelse)\", \"bindende\": \"blandet\", \"note\": \"forbrugerklagelovens §§ 32-34 gælder for godkendte private tvistløsningsorganer: erhvervsdrivende kan inden 30 dage frabede sig at være bundet\"}]}",
+      "grund": "Intet i belægget viser, at Ankenævnet for Forsikring er et godkendt privat tvistløsningsorgan; § 32 kan derfor ikke knyttes til nævnet, og blandet er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+    "noder": [
+     "bek-forbrugerombudsmandens-virksomhed"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+      "paastand": "Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed (BEK nr. 1249 af 25/11/2014) (bekendtgørelse, ministerium min-erhverv): hjemmel = {\"tekst\": \"Markedsføringslovens § 22, stk. 5 (nu § 25, stk. 5, i LBK 1420/2024).\"}",
+      "grund": "§ 22, stk. 5 står i præamblen, og LBK 1420/2024 anes i metadata (A20240142029), men at bestemmelsen nu er § 25, stk. 5, vises intet sted."
+     }
+    ]
+   },
+   {
+    "element": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+    "noder": [
+     "kilde-forbrugerombudsmanden-sager"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-forbrugerombudsmanden-sager.identifikatorer",
+      "paastand": "Forbrugerombudsmandens sager (Find sager, forbrugerombudsmanden.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Sagsnummer ÅÅ/NNNNN, fx 24/05524; sagens URL-slug begynder med nummeret uden skråstreg (2405524-...).\"}",
+      "grund": "Nummerformatet og slug-reglen angives som fast praksis, men filen viser kun ét sagsnummer, 24/05524, og én sags-URL."
+     }
+    ]
+   },
+   {
+    "element": "kilde-forbrugerombudsmanden-sager.opdatering",
+    "noder": [
+     "kilde-forbrugerombudsmanden-sager"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-forbrugerombudsmanden-sager.opdatering",
+      "paastand": "Forbrugerombudsmandens sager (Find sager, forbrugerombudsmanden.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende (nyeste resuméer set 21/10/2026 og 1/11/2026)\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "Citatet viser kun 'jævnligt'. Datoerne 21/10/2026 og 1/11/2026 står hverken i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+    "noder": [
+     "kilde-forbrugerombudsmanden-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+      "paastand": "Forbrugerombudsmandens retningslinjer og vejledninger (forbrugerombudsmanden.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Ingen fast nummerering; identificeres ved titel og udgivelsesdato, fx 'Forbrugerombudsmandens retningslinjer for prismarkedsføring, udgivet 28. maj 2022'.\"}",
+      "grund": "Kun én udgivelses titel og dato er vist. Hverken fraværet af nummerering eller en fast praksis fremgår."
+     }
+    ]
+   },
+   {
+    "element": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+    "noder": [
+     "kilde-forbrugerombudsmanden-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+      "paastand": "Forbrugerombudsmandens retningslinjer og vejledninger (forbrugerombudsmanden.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende efter behov\", \"versionshistorik\": \"udgivelsesdato pr. udgivelse; ældre udgaver ikke undersøgt\"}",
+      "grund": "'Løbende' er vist, men versionshistorikkens 'udgivelsesdato pr. udgivelse' og 'efter behov' står hverken i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "kilde-fkn-afgoerelser.opdatering",
+    "noder": [
+     "kilde-fkn-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-fkn-afgoerelser.opdatering",
+      "paastand": "Forbrugerklagenævnets afgørelser (fkn.naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende efter offentliggørelsespligt\", \"versionshistorik\": \"ukendt\"}",
+      "grund": "§ 23 viser pligten til elektronisk offentliggørelse, men intet ord om hyppighed; 'løbende' fremgår ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+    "noder": [
+     "kilde-godkendte-private-ankenaevn-liste"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+      "paastand": "Nævnenes Hus: oversigt over godkendte private ankenævn (naevneneshus.dk) (dokumentkilde, ministerium min-erhverv): identifikatorer = {\"andet\": \"Ingen nummerering; tre afsnit: 1. Mæglingsteamet for Forbrugerklager, 2. godkendt af erhvervsministeren, 3. lovbestemte tvistløsningsorganer.\"}",
+      "grund": "Kernen er 'ingen nummerering', og det fravær kan citatet ikke vise; kun afsnit 2's overskrift er citeret."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-koebeloven",
+    "noder": [
+     "min-justits",
+     "lov-koebeloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant min-justits|ressortansvar|lov-koebeloven",
+      "paastand": "min-justits —ressortansvar→ Lov om køb (købeloven): Retsinformations ministeriefelt for LBK 1853/2021 er Justitsministeriet; ressortet efter 3/6/2026 er ikke bekræftet på en 2026-side.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse dateret 24/9/2021. Påstanden siger selv, at ressortet efter 3/6/2026 ikke er bekræftet."
+     },
+     {
+      "fil": "2026-12-22-huller-forbruger-konkurrence",
+      "hvor": "kant min-justits|ressortansvar|lov-koebeloven",
+      "paastand": "min-justits —ressortansvar→ lov-koebeloven: Lov nr. 723 af 1/9/2026 (efter regeringsskiftet) er udstedt af Justitsministeriet og ændrer købeloven (LBK nr. 1853 af 24/9/2021); Retsinformations ministeriefelt for købeloven er Justitsministeriet.",
+      "grund": "Ministeriefeltet fra 2026 gælder lov 723, som ændrer købeloven under »Ændringer i anden lovgivning«; købelovens eget felt står på et dokument fra 2021. Ressortet efter 3/6-2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-forbrugerklager-naevnenes-hus",
+    "noder": [
+     "min-erhverv",
+     "bek-forbrugerklager-naevnenes-hus"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant min-erhverv|ressortansvar|bek-forbrugerklager-naevnenes-hus",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet (BEK nr. 65 af 16/01/2019): Udstedt af erhvervsministeren.",
+      "grund": "Konteksten er afskåret før ministeriefeltet, så intet ministerium er vist; dokumentet er fra 16/1/2019."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-gebyrer-godkendte-private-ankenaevn",
+    "noder": [
+     "min-erhverv",
+     "bek-gebyrer-godkendte-private-ankenaevn"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant min-erhverv|ressortansvar|bek-gebyrer-godkendte-private-ankenaevn",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om gebyrer ved godkendte private klage- eller ankenævn (BEK nr. 928 af 26/06/2025): Udstedt af erhvervsministeren.",
+      "grund": "Erhvervsministeriet står i feltet, men dokumentet er fra 26/6/2025; ressortet efter 3/6/2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-forbrugerombudsmandens-virksomhed",
+    "noder": [
+     "min-erhverv",
+     "bek-forbrugerombudsmandens-virksomhed"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant min-erhverv|ressortansvar|bek-forbrugerombudsmandens-virksomhed",
+      "paastand": "min-erhverv —ressortansvar→ Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed (BEK nr. 1249 af 25/11/2014): Udstedt af erhvervsministeren.",
+      "grund": "Dokumentet er fra 25/11/2014, og feltet er afskåret ved 'Erhvervs-'; ressortet efter 3/6/2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "bek-forbrugerklager-naevnenes-hus|hjemmel_for|naevn-forbrugerklagenaevnet",
+    "noder": [
+     "bek-forbrugerklager-naevnenes-hus",
+     "naevn-forbrugerklagenaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant bek-forbrugerklager-naevnenes-hus|hjemmel_for|naevn-forbrugerklagenaevnet",
+      "paastand": "Bekendtgørelse om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet (BEK nr. 65 af 16/01/2019) —hjemmel_for→ Forbrugerklagenævnet: § 6: Nævnenes Hus varetager nævnets sekretariatsopgaver; kap. 4: nævnets kompetence.",
+      "grund": "§ 6 giver Nævnenes Hus sekretariatsopgaven efter forbrugerklagelovens § 24. Hverken citat eller kontekst opretter nævnet eller giver det en opgave; kap. 4 om kompetence vises ikke."
+     }
+    ]
+   },
+   {
+    "element": "bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+    "noder": [
+     "bek-gebyrer-godkendte-private-ankenaevn",
+     "org-godkendte-private-ankenaevn"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-forbruger",
+      "hvor": "kant bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+      "paastand": "Bekendtgørelse om gebyrer ved godkendte private klage- eller ankenævn (BEK nr. 928 af 26/06/2025) —hjemmel_for→ Godkendte private ankenævn (godkendelsesordningen i forbrugerklagelovens kapitel 3): Gebyrer ved de godkendte nævn, jf. § 6, stk. 3.",
+      "grund": "Indledning og § 1 viser kun gebyrer, fastsat i medfør af nævnets vedtægter. Ingen tekst opretter nævnene, godkender dem eller giver dem deres opgave."
+     }
+    ]
+   }
+  ],
+  "kirke": [
+   {
+    "element": "tilsyn-provstiudvalgene.hjemmel",
+    "noder": [
+     "tilsyn-provstiudvalgene"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "tilsyn-provstiudvalgene.hjemmel",
+      "paastand": "Provstiudvalgene (tilsyn, ministerium min-sundhed-og-kirke): hjemmel = {\"tekst\": \"Menighedsrådsloven § 45: provstiudvalget fører tilsyn med menighedsrådenes økonomiske forvaltning. Lov om folkekirkens økonomi kapitel 2 a: provstiudvalget kan efter ansøgning bevilge reserven til menighedsrådene.\"}",
+      "grund": "§ 45 og reglen om reserven er vist, men \"kapitel 2 a\" står hverken i citat, kontekst eller paragraf; belægget viser kun § 7."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|raad-menighedsraadene",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "raad-menighedsraadene"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-menighedsraadene",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ Menighedsrådene: Folkekirkens sager hører under Sundheds- og Kirkeministeriet.",
+      "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner menighedsråd eller knytter dem til folkekirken."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|raad-kirkegaardsbestyrelser",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "raad-kirkegaardsbestyrelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-kirkegaardsbestyrelser",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ Kirkegårdsbestyrelser: Folkekirkens sager, herunder kirkegårde, hører under ministeriet.",
+      "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken kirkegårde eller kirkegårdsbestyrelser nævnes; 'herunder kirkegårde' står ikke i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-biskopperne",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "tilsyn-biskopperne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-biskopperne",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ Biskopperne: Biskopperne er en del af folkekirkens ressort.",
+      "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner biskopper eller viser, at de er en del af folkekirkens ressort."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-stiftsoevrighederne",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "tilsyn-stiftsoevrighederne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-stiftsoevrighederne",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ Stiftsøvrighederne: Stiftsøvrighederne er en del af folkekirkens ressort.",
+      "grund": "Ressortbekendtgørelsen viser ministeriet for folkekirkens sager, men hverken citat eller kontekst nævner stiftsøvrigheder eller viser, at de er en del af folkekirkens ressort."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|tilsyn-provstiudvalgene",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "tilsyn-provstiudvalgene"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|tilsyn-provstiudvalgene",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ Provstiudvalgene: Provstiudvalgene er en del af folkekirkens ressort.",
+      "grund": "Ressortbekendtgørelsen viser kun, at sager vedrørende folkekirken hører under ministeriet. Intet citat eller kontekst nævner provstiudvalgene eller viser, at de er en del af folkekirken."
+     }
+    ]
+   },
+   {
+    "element": "lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|tilsyn-biskopperne",
+    "noder": [
+     "lov-bestyrelse-og-brug-af-folkekirkens-kirker",
+     "tilsyn-biskopperne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kirke",
+      "hvor": "kant lov-bestyrelse-og-brug-af-folkekirkens-kirker|hjemmel_for|tilsyn-biskopperne",
+      "paastand": "Lov om bestyrelse og brug af folkekirkens kirker m.m. —hjemmel_for→ Biskopperne: Loven gør biskoppens afgørelser om kirkerne påklagelige til kirkeministeren (§ 23).",
+      "grund": "§ 23 regulerer kun klage over biskoppens afgørelser og forudsætter kompetencen. Hverken citat, kontekst eller paragraf viser en bestemmelse, der giver biskoppen en opgave efter loven."
+     }
+    ]
+   },
+   {
+    "element": "min-sundhed-og-kirke|klageinstans|tilsyn-biskopperne",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "tilsyn-biskopperne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-21-klagepar",
+      "hvor": "kant min-sundhed-og-kirke|klageinstans|tilsyn-biskopperne",
+      "paastand": "min-sundhed-og-kirke —klageinstans→ tilsyn-biskopperne: Biskoppens afgørelser efter lov om bestyrelse og brug af folkekirkens kirker m.m. (§ 23) og visse af biskoppens afgørelser efter menighedsrådsloven (§ 16, stk. 3) kan påklages til kirkeministeren. Kirkeområdet hører siden 3/6/2026 under Sundheds- og Kirkeministeriet; By-, Land- og Kirkeministeriet er tidligere navn for kirkeområdets ministerium (jf. min-by-land-og-kirke).",
+      "grund": "Klageadgangen til kirkeministeren vises (§ 23 og § 16, stk. 3), men intet citat eller kontekst viser, at Sundheds- og Kirkeministeriet varetager rollen efter 3/6/2026."
+     }
+    ]
+   },
+   {
+    "element": "lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+    "noder": [
+     "lov-trossamfundsloven",
+     "kilde-trossamfundsregistret"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kirke",
+      "hvor": "kant lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+      "paastand": "lov-trossamfundsloven —hjemmel_for→ Trossamfundsregistret (liste over anerkendte trossamfund og menigheder): § 7, stk. 4: anerkendelsen indføres i Trossamfundsregistret.",
+      "grund": "§ 7, stk. 4, viser registreringen, men hverken citat, kontekst eller paragraf siger, at lta/2026/338 er trossamfundsloven og ikke en anden retsakt."
+     }
+    ]
+   },
+   {
+    "element": "tilsyn-stiftsoevrighederne.url",
+    "noder": [
+     "tilsyn-stiftsoevrighederne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kirke",
+      "hvor": "rettelse tilsyn-stiftsoevrighederne.url",
+      "paastand": "tilsyn-stiftsoevrighederne: url = {\"vaerdi\": \"https://blkm.dk/arbejdsomraader/folkekirken/folkekirkens-organisation\"}",
+      "grund": "Siden er ministeriets oversigt over folkekirkens organisation; stiftsøvrigheden nævnes i én sætning, og intet viser siden som dens egen."
+     }
+    ]
+   },
+   {
+    "element": "tilsyn-provstiudvalgene.url",
+    "noder": [
+     "tilsyn-provstiudvalgene"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kirke",
+      "hvor": "rettelse tilsyn-provstiudvalgene.url",
+      "paastand": "tilsyn-provstiudvalgene: url = {\"vaerdi\": \"https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/provsti\"}",
+      "grund": "Sidens titel er \"Provsti\" på folkekirken.dk; provstiudvalget omtales, men intet viser siden som udvalgenes egen."
+     }
+    ]
+   },
+   {
+    "element": "tilsyn-biskopperne.url",
+    "noder": [
+     "tilsyn-biskopperne"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kirke",
+      "hvor": "rettelse tilsyn-biskopperne.url",
+      "paastand": "tilsyn-biskopperne: url = {\"vaerdi\": \"https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/stift\"}",
+      "grund": "Sidens titel er \"Stift\" på folkekirken.dk; biskoppen omtales, men intet viser siden som biskoppernes egen."
+     }
+    ]
+   },
+   {
+    "element": "raad-raadgivende-udvalg-trossamfund.url",
+    "noder": [
+     "raad-raadgivende-udvalg-trossamfund"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kirke",
+      "hvor": "rettelse raad-raadgivende-udvalg-trossamfund.url",
+      "paastand": "raad-raadgivende-udvalg-trossamfund: url = {\"vaerdi\": \"https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder\"}",
+      "grund": "Siden er ministeriets vejledning om anerkendelse med ministeriets kontaktoplysninger; udvalget beskrives, men intet viser siden som udvalgets egen."
+     }
+    ]
+   }
+  ],
+  "klage-tilsyn-praksis": [
+   {
+    "element": "min-finans|ressortansvar|lov-rigsrevisorloven",
+    "noder": [
+     "min-finans",
+     "lov-rigsrevisorloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-17-jga-544",
+      "hvor": "kant min-finans|ressortansvar|lov-rigsrevisorloven",
+      "paastand": "min-finans —ressortansvar→ Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven): Retsinformation fører loven under Finansministeriet.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2012; seneste dato i konteksten er 2023-01-20. Intet viser Finansministeriets ressort efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-voldgiftsloven",
+    "noder": [
+     "min-justits",
+     "lov-voldgiftsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-klage-tilsyn-praksis",
+      "hvor": "kant min-justits|ressortansvar|lov-voldgiftsloven",
+      "paastand": "min-justits —ressortansvar→ Voldgiftsloven (lov om voldgift): Loven hører under Justitsministeriet ifølge Retsinformation.",
+      "grund": "Eneste belæg er ministeriefeltet på en lov fra 2005; ingen dato fra 3. juni 2026 eller senere viser, at Justitsministeriet har loven i dag."
+     }
+    ]
+   }
+  ],
+  "kommunalt": [
+   {
+    "element": "min-by-land-og-transport|klageinstans|kommune-alle",
+    "noder": [
+     "min-by-land-og-transport",
+     "kommune-alle"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-21-klagepar",
+      "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+      "paastand": "min-by-land-og-transport —klageinstans→ kommune-alle: Kommunalbestyrelsens afgørelser efter vejloven og privatvejsloven kan påklages til transportministeren, for så vidt angår retlige spørgsmål; afgørelser om ekspropriation efter privatvejslovens § 29 og § 72, stk. 3, kan påklages fuldt ud. Transportministeren er tidligere navn: ministeriet hedder siden 3/6/2026 By-, Land- og Transportministeriet (jf. min-by-land-og-transport).",
+      "grund": "Klageadgangen til transportministeren vises (§ 132 og § 87), men intet citat eller kontekst viser, at By-, Land- og Transportministeriet varetager rollen efter 3/6/2026."
+     }
+    ]
+   },
+   {
+    "element": "min-miljoe|ressortansvar|bek-oversvoemmelse-dk-tyskland",
+    "noder": [
+     "min-miljoe",
+     "bek-oversvoemmelse-dk-tyskland"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kommunalt",
+      "hvor": "kant min-miljoe|ressortansvar|bek-oversvoemmelse-dk-tyskland",
+      "paastand": "min-miljoe —ressortansvar→ Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt (BEK nr. 1042 af 01/09/2010): Bekendtgørelsen er udstedt af Miljøministeriet; Retsinformations ministeriefelt er Miljøministeriet.",
+      "grund": "Eneste belæg er bekendtgørelsens egen § 1 fra 2010. Hverken ministeriefeltet eller ressortansvar efter 3/6/2026 fremgår af citat, kontekst eller paragraf."
+     }
+    ]
+   },
+   {
+    "element": "min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+    "noder": [
+     "min-miljoe",
+     "lov-oversvoemmelsesloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-natur-vand-kyst-1",
+      "hvor": "kant min-miljoe|ressortansvar|lov-oversvoemmelsesloven",
+      "paastand": "min-miljoe —ressortansvar→ lov-oversvoemmelsesloven: Retsinformation fører LBK 72/2024 under Miljøministeriet (opslag 22/12/2026).",
+      "grund": "Miljøministeriet står i ministeriefeltet på LBK 72 dateret 18/01/2024; intet belæg fra 03/06/2026 eller senere viser ressortet. Datoen 2026-11-24 er uforklaret metadata."
+     }
+    ]
+   }
+  ],
+  "kritik:energi-forsyning": [
+   {
+    "element": "bek-co2-kvoter.hjemmel",
+    "noder": [
+     "bek-co2-kvoter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-energi-2",
+      "hvor": "rettelse bek-co2-kvoter.hjemmel",
+      "paastand": "bek-co2-kvoter: hjemmel = {\"tekst\": \"Lov nr. 1767 af 28. december 2023 om CO2-kvoter § 21, stk. 1, nr. 1-4, og stk. 3, og § 26, stk. 4, efter bemyndigelse i § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser (BEK nr. 1453 af 01/12/2025).\"}",
+      "grund": "Hjemlen vises, men datoen 01/12/2025 for BEK nr. 1453 står hverken i citat, kontekst eller andre belæg i filen."
+     }
+    ]
+   }
+  ],
+  "kultur-medier": [
+   {
+    "element": "naevn-pressenaevnet.dokumenttyper",
+    "noder": [
+     "naevn-pressenaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kultur-medier",
+      "hvor": "naevn-pressenaevnet.dokumenttyper",
+      "paastand": "Pressenævnet (nævn, ministerium min-justits): dokumenttyper = {\"liste\": [{\"type\": \"kendelse om god presseskik og genmæle (kan pålægge offentliggørelse)\", \"bindende\": \"bindende\"}]}",
+      "grund": "§ 49 viser pålæg om offentliggørelse, men god presseskik og genmæle nævnes intetsteds, og intet citat siger, at kendelserne som sådan er bindende."
+     }
+    ]
+   },
+   {
+    "element": "kilde-pressenaevnet-kendelser.url",
+    "noder": [
+     "kilde-pressenaevnet-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kultur-medier",
+      "hvor": "kilde-pressenaevnet-kendelser.url",
+      "paastand": "Pressenævnets kendelser (dokumentkilde, ministerium min-justits): url = {\"vaerdi\": \"https://www.pressenaevnet.dk/faeldede-kendelser/\"}",
+      "grund": "Årstallene står i sidens menu; sidens titel er \"Det sker der, når klager får medhold\". Det vises ikke, at adressen er kendelsessamlingens egen side."
+     }
+    ]
+   },
+   {
+    "element": "kilde-retskrivningsordbogen.url",
+    "noder": [
+     "kilde-retskrivningsordbogen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kultur-medier",
+      "hvor": "kilde-retskrivningsordbogen.url",
+      "paastand": "Retskrivningsordbogen (dokumentkilde, ministerium min-kultur): url = {\"vaerdi\": \"https://dsn.dk/\"}",
+      "grund": "Citat og kontekst viser kun Retskrivningsordbogen som menupunkt på Sprognævnets forside; at forsiden er ordbogens egen side, er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-kultur|ressortansvar|lov-kulturbidragsloven",
+    "noder": [
+     "min-kultur",
+     "lov-kulturbidragsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-kultur-medier",
+      "hvor": "kant min-kultur|ressortansvar|lov-kulturbidragsloven",
+      "paastand": "min-kultur —ressortansvar→ Lov om visse medietjenesteudbyderes bidrag til fremme af dansk kultur (kulturbidragsloven): Loven hører under kulturministeren (ministeriefelt Kulturministeriet).",
+      "grund": "Ministeriefeltet Kulturministeriet står på en lov dateret 2024-06-11; intet belæg fra 3. juni 2026 eller senere viser ressortministeriet."
+     }
+    ]
+   },
+   {
+    "element": "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+    "noder": [
+     "kilde-ophavsretslicensnaevnets-kendelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kultur-medier",
+      "hvor": "kilde-ophavsretslicensnaevnets-kendelser.dokumenttyper",
+      "paastand": "Ophavsretslicensnævnets kendelser (slks.dk og kum.dk) (dokumentkilde, ministerium min-kultur): dokumenttyper = {\"liste\": [{\"type\": \"kendelse\", \"bindende\": \"bindende\"}]}",
+      "grund": "Citat og kontekst siger kun \"endelige administrative afgørelser\"; at kendelserne er bindende, står ingen steder, og \"endelig\" er efter reglerne ikke nok."
+     }
+    ]
+   },
+   {
+    "element": "min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+    "noder": [
+     "min-kultur",
+     "bek-medieraadet-boern-unge"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kultur-medier",
+      "hvor": "kant min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+      "paastand": "min-kultur —ressortansvar→ Bekendtgørelse om Medierådet for Børn og Unge og aldersvurdering af audiovisuelt indhold (BEK nr. 978 af 18/06/2020): Bekendtgørelsen hører under Kulturministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på en bekendtgørelse fra 2020; seneste dato i konteksten er 2020-09-16. Ressortet efter 3. juni 2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-kultur|ressortansvar|lov-filmloven",
+    "noder": [
+     "min-kultur",
+     "lov-filmloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kultur-medier",
+      "hvor": "kant min-kultur|ressortansvar|lov-filmloven",
+      "paastand": "min-kultur —ressortansvar→ Bekendtgørelse af lov om film (filmloven): Loven hører under kulturministeren.",
+      "grund": "Eneste belæg er ministeriefeltet på en lovbekendtgørelse fra 2020; seneste dato i konteksten er 2025-12-30. Ressortet efter 3. juni 2026 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-undervisning|ressortansvar|lov-dansk-retskrivning",
+    "noder": [
+     "min-undervisning",
+     "lov-dansk-retskrivning"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-kultur-medier",
+      "hvor": "kant min-undervisning|ressortansvar|lov-dansk-retskrivning",
+      "paastand": "min-undervisning —ressortansvar→ Lov om dansk retskrivning (retskrivningsloven, lov nr. 332 af 14/05/1997): Retsinformation fører loven under Børne- og Undervisningsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på en lov fra 1997; seneste dato i konteksten er 2025-02-01. Ressortet efter 3. juni 2026 er ikke vist."
+     }
+    ]
+   }
+  ],
+  "miljoe": [
+   {
+    "element": "min-miljoe|ressortansvar|bek-pop-opgaver",
+    "noder": [
+     "min-miljoe",
+     "bek-pop-opgaver"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-2",
+      "hvor": "kant min-miljoe|ressortansvar|bek-pop-opgaver",
+      "paastand": "min-miljoe —ressortansvar→ Bekendtgørelse om udførelse af opgaver i henhold til POP-forordningen (EU) 2019/1021: Bekendtgørelsen hører under Miljøministeriet, som med sine institutioner udfører forordningens opgaver.",
+      "grund": "Eneste belæg er § 1 i bekendtgørelse 1567 fra 2022, som nævner Miljøministeriet; intet belæg fra 2026-06-03 eller senere viser, at bekendtgørelsen hører under ministeriet i dag."
+     }
+    ]
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019",
+    "noder": [
+     "min-klima-energi-og-forsyning",
+     "vejl-bygge-anlaegsaffald-2019"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-2",
+      "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019",
+      "paastand": "min-klima-energi-og-forsyning —ressortansvar→ Vejledning om håndtering af bygge- og anlægsaffald: Retsinformations ministeriefelt for vejledningen angiver Klima-, Energi- og Forsyningsministeriet.",
+      "grund": "Ministeriefeltet står på en vejledning dateret 25. februar 2019. Datoen 2026-11-24 i konteksten er uden forklaring; ingen ressortbekendtgørelse eller ministerieside viser ressortet efter 3. juni 2026."
+     }
+    ]
+   },
+   {
+    "element": "sty-energistyrelsen|udsteder|bek-affald-import-eksport",
+    "noder": [
+     "sty-energistyrelsen",
+     "bek-affald-import-eksport"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-2",
+      "hvor": "kant sty-energistyrelsen|udsteder|bek-affald-import-eksport",
+      "paastand": "sty-energistyrelsen —udsteder→ Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen): Bekendtgørelsen er udarbejdet af Energistyrelsen, som efter § 3 udøver den kompetente myndigheds beføjelser efter forordningen.",
+      "grund": "Underskrevet P.M.V., altså på ministerens vegne. Energistyrelsen står kun i sidehoved og journalnummer, og § 3 gør den til kompetent myndighed, ikke til udsteder."
+     }
+    ]
+   },
+   {
+    "element": "min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+    "noder": [
+     "min-miljoe",
+     "bek-delegation-miljoestyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-3",
+      "hvor": "kant min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+      "paastand": "min-miljoe —ressortansvar→ Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen: Delegationsbekendtgørelsen hører under Miljøministeriet ifølge Retsinformations ministeriefelt.",
+      "grund": "Konteksten slutter før ministeriefeltet, så Miljøministeriet ses ikke; dokumentet er desuden fra 2021."
+     }
+    ]
+   },
+   {
+    "element": "min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+    "noder": [
+     "min-natur-og-dyrevelfaerd",
+     "bek-delegation-naturstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-3",
+      "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+      "paastand": "min-natur-og-dyrevelfaerd —ressortansvar→ Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet: Bekendtgørelsen står under Ministeriet for Natur og Dyrevelfærd ifølge Retsinformations ministeriefelt.",
+      "grund": "Konteksten slutter før ministeriefeltet, så Ministeriet for Natur og Dyrevelfærd ses ikke; dokumentet er desuden fra 2020."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|bek-mfkn-forretningsorden",
+    "noder": [
+     "min-erhverv",
+     "bek-mfkn-forretningsorden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-3",
+      "hvor": "kant min-erhverv|ressortansvar|bek-mfkn-forretningsorden",
+      "paastand": "min-erhverv —ressortansvar→ bek-mfkn-forretningsorden: Forretningsordenen står under Erhvervsministeriet ifølge Retsinformations ministeriefelt.",
+      "grund": "Ministeriefeltet viser Erhvervsministeriet, men dokumentet og alle datoer i konteksten er fra 2017 eller før; ressortet efter 2026-06-03 vises ikke."
+     }
+    ]
+   }
+  ],
+  "natur-vand-kyst": [
+   {
+    "element": "min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+    "noder": [
+     "min-natur-og-dyrevelfaerd",
+     "sty-naturstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-3",
+      "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+      "paastand": "min-natur-og-dyrevelfaerd —delegation→ sty-naturstyrelsen: BEK nr. 269 af 06/03/2020 § 1: Naturstyrelsen varetager administrationen af dele af naturbeskyttelsesloven, jagtloven m.fl.",
+      "grund": "§ 1 viser Naturstyrelsens opgaver, men intet citat viser Ministeriet for Natur og Dyrevelfærd som den delegerende; teksten nævner kun miljøministeren."
+     }
+    ]
+   },
+   {
+    "element": "min-miljoe|delegation|sty-kystdirektoratet",
+    "noder": [
+     "min-miljoe",
+     "sty-kystdirektoratet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-miljoe-3",
+      "hvor": "kant min-miljoe|delegation|sty-kystdirektoratet",
+      "paastand": "min-miljoe —delegation→ sty-kystdirektoratet: BEK nr. 269 af 06/03/2020 kapitel 2 (§ 20): Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler på kystbeskyttelsesområdet m.v. Bekendtgørelsen er stadig gældende og står endnu i Retsinformation under Ministeriet for Natur og Dyrevelfærd, selv om direktoratet er flyttet til Miljøministeriet.",
+      "grund": "§ 20 viser miljøministerens delegation i 2020, men ikke at beføjelserne og direktoratet i dag hører til Miljøministeriet; påstanden selv placerer bekendtgørelsen under et andet ministerium."
+     }
+    ]
+   },
+   {
+    "element": "lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105",
+    "noder": [
+     "lov-vandplanlaegningsloven",
+     "eu-dir-2008-105"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-natur-vand-kyst-1",
+      "hvor": "kant lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105",
+      "paastand": "lov-vandplanlaegningsloven —implementerer_EU→ Direktivet om miljøkvalitetskrav – direktiv 2008/105/EF af 16. december 2008: Loven gennemfører dele af direktiv 2008/105/EF om miljøkvalitetskrav inden for vandpolitikken.",
+      "grund": "Citat og kontekst opregner kun \"dele af\" direktiv 2008/105/EF; notens indledning mangler, så det vises ikke, at loven gennemfører direktivet."
+     }
+    ]
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet",
+    "noder": [
+     "min-klima-energi-og-forsyning",
+     "bek-vandsektortilsynet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-natur-vand-kyst-2",
+      "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet",
+      "paastand": "min-klima-energi-og-forsyning —ressortansvar→ bek-vandsektortilsynet: BEK nr. 792 af 21/06/2024 om Vandsektortilsynets virksomhed er udstedt under Klima-, Energi- og Forsyningsministeriet.",
+      "grund": "Eneste belæg er ministeriefeltet på en bekendtgørelse fra juni 2024; konteksten viser ingen dato fra 2026-06-03 eller senere, så ressortet i dag er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "vejl-naturbeskyttelse-vejledninger.url",
+    "noder": [
+     "vejl-naturbeskyttelse-vejledninger"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-natur-vand-kyst-2",
+      "hvor": "rettelse vejl-naturbeskyttelse-vejledninger.url",
+      "paastand": "vejl-naturbeskyttelse-vejledninger: url = {\"vaerdi\": \"https://www.retsinformation.dk/api/pdf/212358\"}",
+      "grund": "Belægget viser kun VEJ nr. 10226 om § 3-naturtyper; intet viser, at denne ene vejledning er dokumentet eller siden for noden, der dækker flere naturbeskyttelsesvejledninger."
+     }
+    ]
+   }
+  ],
+  "persondata": [
+   {
+    "element": "kilde-datatilsynet-afgoerelser.identifikatorer",
+    "noder": [
+     "kilde-datatilsynet-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-datatilsynet-afgoerelser.identifikatorer",
+      "paastand": "Datatilsynets afgørelser (datatilsynet.dk/afgoerelser) (praksissamling, ministerium min-justits): identifikatorer = {\"journalnr\": \"ÅÅÅÅ-NNN-NNNN, fx 2020-442-6885\", \"andet\": \"Hver afgørelse har en datostemplet sti (/afgoerelser/afgoerelser/ÅÅÅÅ/måned/titel) og et journalnummer.\"}",
+      "grund": "Kun én afgørelse med ét journalnummer og én sti er vist. Skemaet ÅÅÅÅ-NNN-NNNN og \"hver afgørelse\" som fast praksis er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-datatilsynet-vejledninger.dokumenttyper",
+    "noder": [
+     "kilde-datatilsynet-vejledninger"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-datatilsynet-vejledninger.dokumenttyper",
+      "paastand": "Datatilsynets vejledninger og regler (datatilsynet.dk/regler-og-vejledning) (praksissamling, ministerium min-justits): dokumenttyper = {\"liste\": [{\"type\": \"vejledning\", \"bindende\": \"vejledende\"}, {\"type\": \"EDPB-retningslinjer (dansk oversættelse)\", \"bindende\": \"vejledende\"}]}",
+      "grund": "Typen vejledning er vist, men intet siger, at dokumenterne er vejledende. EDPB og dansk oversættelse nævnes hverken i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "kilde-datatilsynet-vejledninger.identifikatorer",
+    "noder": [
+     "kilde-datatilsynet-vejledninger"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-datatilsynet-vejledninger.identifikatorer",
+      "paastand": "Datatilsynets vejledninger og regler (datatilsynet.dk/regler-og-vejledning) (praksissamling, ministerium min-justits): identifikatorer = {\"andet\": \"Oversatte EDPB-retningslinjer kaldes \\\"Vejledning NN/ÅÅÅÅ\\\"; egne vejledninger har kun titel.\"}",
+      "grund": "Konteksten viser nummerformen med flere eksempler, men ikke at de er oversatte EDPB-retningslinjer, eller at egne vejledninger kun har titel."
+     }
+    ]
+   },
+   {
+    "element": "kilde-edpb-oss-register.identifikatorer",
+    "noder": [
+     "kilde-edpb-oss-register"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-edpb-oss-register.identifikatorer",
+      "paastand": "EDPB: register over endelige one-stop-shop-afgørelser (praksissamling, ministerium ingen): identifikatorer = {\"andet\": \"EDPBI:<land>:OSS:D:<år>:<nr>, fx EDPBI:EE:OSS:D:2026:4265.\"}",
+      "grund": "Kun ét nummer, EDPBI:EE:OSS:D:2026:4265, står i citat og kontekst; skemaet som praksis er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-edpb-retningslinjer.dokumenttyper",
+    "noder": [
+     "kilde-edpb-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-edpb-retningslinjer.dokumenttyper",
+      "paastand": "EDPB: retningslinjer, anbefalinger og bedste praksis (praksissamling, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"retningslinjer\", \"bindende\": \"vejledende\"}, {\"type\": \"anbefalinger\", \"bindende\": \"vejledende\"}]}",
+      "grund": "Hverken typen anbefalinger eller ordet vejledende står i citat eller kontekst; kun én retningslinje i høring."
+     }
+    ]
+   },
+   {
+    "element": "kilde-edpb-retningslinjer.url",
+    "noder": [
+     "kilde-edpb-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-edpb-retningslinjer.url",
+      "paastand": "EDPB: retningslinjer, anbefalinger og bedste praksis (praksissamling, ministerium ingen): url = {\"vaerdi\": \"https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en\"}",
+      "grund": "Citat og kontekst viser en høring over én retningslinje; sidens titel, EDPB og samlingen af retningslinjer og anbefalinger nævnes ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-edpb-retningslinjer.identifikatorer",
+    "noder": [
+     "kilde-edpb-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kilde-edpb-retningslinjer.identifikatorer",
+      "paastand": "EDPB: retningslinjer, anbefalinger og bedste praksis (praksissamling, ministerium ingen): identifikatorer = {\"andet\": \"Guidelines NN/ÅÅÅÅ, fx Guidelines 04/2026.\"}",
+      "grund": "Kun ét nummer, Guidelines 04/2026, står i citat og kontekst; skemaet som praksis er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|tilsyn-datatilsynet",
+    "noder": [
+     "min-justits",
+     "tilsyn-datatilsynet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kant min-justits|ressortansvar|tilsyn-datatilsynet",
+      "paastand": "min-justits —ressortansvar→ Datatilsynet: Datatilsynet har finanslovsmæssig tilknytning til Justitsministeriet; tilsynet er funktionelt uafhængigt.",
+      "grund": "Eneste belæg er årsrapporten for 2024, skrevet før 2026-06-03; ministeriet efter den dato er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-tv-overvaagningsloven",
+    "noder": [
+     "min-justits",
+     "lov-tv-overvaagningsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kant min-justits|ressortansvar|lov-tv-overvaagningsloven",
+      "paastand": "min-justits —ressortansvar→ Tv-overvågningsloven: Loven hører under Justitsministeriet.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2023; intet dokument fra 2026-06-03 eller senere viser ministeriet."
+     }
+    ]
+   },
+   {
+    "element": "lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+    "noder": [
+     "lov-retshaandhaevelsesloven",
+     "eu-dir-2016-680"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kant lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+      "paastand": "Retshåndhævelsesloven (lov om retshåndhævende myndigheders behandling af personoplysninger) —implementerer_EU→ Retshåndhævelsesdirektivet, direktiv (EU) 2016/680: Gennemfører direktivet.",
+      "grund": "Konteksten viser direktivets titel, dato og EU-Tidende-henvisning, men hverken nummeret 2016/680 eller at loven gennemfører direktivet."
+     }
+    ]
+   },
+   {
+    "element": "eu-edpb|udsteder|kilde-edpb-retningslinjer",
+    "noder": [
+     "eu-edpb",
+     "kilde-edpb-retningslinjer"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-persondata",
+      "hvor": "kant eu-edpb|udsteder|kilde-edpb-retningslinjer",
+      "paastand": "Det Europæiske Databeskyttelsesråd (EDPB) —udsteder→ EDPB: retningslinjer, anbefalinger og bedste praksis: EDPB udgiver retningslinjerne.",
+      "grund": "Citatet er en retningslinje i høring, altså et udkast, og hverken citat eller kontekst nævner EDPB som udsteder."
+     }
+    ]
+   },
+   {
+    "element": "sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen",
+    "noder": [
+     "sty-digitaliseringsstyrelsen",
+     "bek-cookiebekendtgoerelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-persondata",
+      "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|bek-cookiebekendtgoerelsen",
+      "paastand": "sty-digitaliseringsstyrelsen —tilsyn→ Bekendtgørelse om krav til information og samtykke ved lagring af eller adgang til oplysninger i slutbrugeres terminaludstyr (cookiebekendtgørelsen): Digitaliseringsstyrelsens tilsyn behandler henvendelser om overtrædelse af cookiereglerne.",
+      "grund": "Citat og kontekst viser styrelsens tilsyn med \"cookiereglerne\", men nævner hverken cookiebekendtgørelsen, dens titel eller nummer; intet andet belæg knytter \"cookiereglerne\" til bekendtgørelsen."
+     }
+    ]
+   }
+  ],
+  "retspleje": [
+   {
+    "element": "naevn-advokatnaevnet.dokumenttyper",
+    "noder": [
+     "naevn-advokatnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-retspleje",
+      "hvor": "naevn-advokatnaevnet.dokumenttyper",
+      "paastand": "Advokatnævnet (nævn, ministerium ingen): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse i disciplinærsag (irettesættelse, bøde, betinget eller midlertidig frakendelse)\", \"bindende\": \"bindende\"}, {\"type\": \"kendelse\", \"bindende\": \"bindende\", \"note\": \"sendes til Advokatrådet, jf. BEK 1630/2024 § 24, stk. 4\"}, {\"type\": \"årsberetning\", \"bindende\": \"ukendt\", \"note\": \"skal offentliggøres på nævnets hjemmeside\"}]}",
+      "grund": "Typerne afgørelse, kendelse og beretning vises, men intet citat siger, at afgørelser eller kendelser er bindende; irettesættelse, bøde og frakendelse nævnes ikke, kun \"en sanktion\"."
+     }
+    ]
+   },
+   {
+    "element": "raad-retslaegeraadet.hjemmel",
+    "noder": [
+     "raad-retslaegeraadet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-retspleje",
+      "hvor": "raad-retslaegeraadet.hjemmel",
+      "paastand": "Retslægerådet (råd, ministerium ingen): hjemmel = {\"tekst\": \"Lov om retslægerådet (LOV nr. 60 af 25/03/1961), gældende; forretningsorden BEK 1068/2001 (senest ændret 2026).\"}",
+      "grund": "Loven nr. 60 af 25/03/1961 vises som gældende, men forretningsordenen, nummeret BEK 1068/2001 og ændringen i 2026 står intetsteds i belægget."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-retslaegeraadet",
+    "noder": [
+     "min-justits",
+     "lov-retslaegeraadet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-retspleje",
+      "hvor": "kant min-justits|ressortansvar|lov-retslaegeraadet",
+      "paastand": "min-justits —ressortansvar→ Lov om retslægerådet: Loven hører under Justitsministeriet (Retsinformations ministeriefelt).",
+      "grund": "Ministeriefeltet står på en lov fra 1961 med datoer til og med 1997; ingen dato fra 2026-06-03 eller senere er synlig."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|bek-advokatnaevnets-virksomhed",
+    "noder": [
+     "min-justits",
+     "bek-advokatnaevnets-virksomhed"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-retspleje",
+      "hvor": "kant min-justits|ressortansvar|bek-advokatnaevnets-virksomhed",
+      "paastand": "min-justits —ressortansvar→ Bekendtgørelse om Advokatnævnets virksomhed ved behandling af klager over advokater m.v.: Bekendtgørelsen udstedes af Justitsministeriet (Retsinformations ministeriefelt).",
+      "grund": "Ministeriefeltet står på en bekendtgørelse fra december 2024; seneste dato i konteksten er 2025-11-15, altså før ressortændringen 2026-06-03."
+     }
+    ]
+   },
+   {
+    "element": "bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+    "noder": [
+     "bek-advokatnaevnets-virksomhed",
+     "naevn-advokatnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-retspleje",
+      "hvor": "kant bek-advokatnaevnets-virksomhed|hjemmel_for|naevn-advokatnaevnet",
+      "paastand": "Bekendtgørelse om Advokatnævnets virksomhed ved behandling af klager over advokater m.v. —hjemmel_for→ Advokatnævnet: BEK 1630/2024 fastsætter Advokatnævnets virksomhed, herunder afdelinger (§ 2).",
+      "grund": "§§ 2-3 forudsætter nævnet og regulerer afdelinger og sagsfordeling; teksten viser ikke, at bekendtgørelsen opretter nævnet eller giver det opgaven med at behandle klager."
+     }
+    ]
+   }
+  ],
+  "social": [
+   {
+    "element": "min-social|ressortansvar|naevn-socialfaglige-naevn-magtanvendelse",
+    "noder": [
+     "min-social",
+     "naevn-socialfaglige-naevn-magtanvendelse"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-social",
+      "hvor": "kant min-social|ressortansvar|naevn-socialfaglige-naevn-magtanvendelse",
+      "paastand": "min-social —ressortansvar→ Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap: Nævnets forretningsorden fastsættes af socialministeren.",
+      "grund": "Kun lovtekstens § 130 a nævner socialministeren og forretningsordenen; hverken ministeriefelt, dato eller ministeriets eller nævnets egen side fremgår."
+     }
+    ]
+   },
+   {
+    "element": "lov-serviceloven|hjemmel_for|bek-tilbudsportalen",
+    "noder": [
+     "lov-serviceloven",
+     "bek-tilbudsportalen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-social",
+      "hvor": "kant lov-serviceloven|hjemmel_for|bek-tilbudsportalen",
+      "paastand": "lov-serviceloven —hjemmel_for→ Bekendtgørelse om Tilbudsportalen: § 14, stk. 8: socialministeren fastsætter i en bekendtgørelse nærmere regler om Tilbudsportalen.",
+      "grund": "Kantens eneste belæg er lovens bemyndigelse i § 14, stk. 8; bekendtgørelsens indledning er ikke citeret her. Den står dog i filen under bek-tilbudsportalen.hjemmel og kan genbruges."
+     }
+    ]
+   }
+  ],
+  "soefart": [
+   {
+    "element": "kilde-dmaib-rapporter.adgang",
+    "noder": [
+     "kilde-dmaib-rapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kilde-dmaib-rapporter.adgang",
+      "paastand": "Den Maritime Havarikommissions rapporter (dmaib.dk) (dokumentkilde, ministerium min-erhverv): adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Rapportarkiv pr. år, 2010-2025, med nyhedsbrev.\"}",
+      "grund": "Årsarkiv og nyhedsbrev fremgår, men ingen tekst viser, at rapporterne foreligger som HTML."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dmaib-rapporter.opdatering",
+    "noder": [
+     "kilde-dmaib-rapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kilde-dmaib-rapporter.opdatering",
+      "paastand": "Den Maritime Havarikommissions rapporter (dmaib.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"rapportarkiv pr. år fra 2010\"}",
+      "grund": "Årsarkivet fra 2010 fremgår, men frekvensen \"løbende\" står ikke; der er kun tilbud om nyhedsbrev om nye rapporter."
+     }
+    ]
+   },
+   {
+    "element": "kilde-soefartsstyrelsen-regler.opdatering",
+    "noder": [
+     "kilde-soefartsstyrelsen-regler"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kilde-soefartsstyrelsen-regler.opdatering",
+      "paastand": "Søfartsstyrelsens regler og bekendtgørelser (soefartsstyrelsen.dk) (dokumentkilde, ministerium min-erhverv): opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"nyeste regler øverst\"}",
+      "grund": "Siden viser \"de seneste regler\" med nyeste dato øverst, men intet om, hvor ofte den opdateres; \"løbende\" fremgår ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-meddelelser-fra-soefartsstyrelsen.adgang",
+    "noder": [
+     "kilde-meddelelser-fra-soefartsstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.adgang",
+      "paastand": "Meddelelser fra Søfartsstyrelsen (tekniske forskrifter A, B, E, F) (dokumentkilde, ministerium min-erhverv): adgang = {\"vaerdier\": [\"ELI\", \"HTML\"], \"note\": \"Hver serie er en selvstændig bekendtgørelse på Retsinformation.\"}",
+      "grund": "ELI fremgår af adressen, men HTML vises ikke, og kun serie A er belagt; at hver serie er en selvstændig bekendtgørelse, vises ikke."
+     }
+    ]
+   },
+   {
+    "element": "bek-skibstilsynsraadet-forretningsorden.hjemmel",
+    "noder": [
+     "bek-skibstilsynsraadet-forretningsorden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "bek-skibstilsynsraadet-forretningsorden.hjemmel",
+      "paastand": "Bekendtgørelse af forretningsorden for Skibstilsynsrådet (BEK nr. 883 af 03/10/1996) (bekendtgørelse, ministerium min-erhverv): hjemmel = {\"tekst\": \"Lov om sikkerhed til søs § 26, stk. 3: erhvervsministeren fastsætter rådets forretningsorden\"}",
+      "grund": "§ 26, stk. 3, om rådets forretningsorden står i lovbekendtgørelsen fra 2022, men intet belæg nævner BEK 883/1996 eller viser dens indledning, så udstedelse efter bestemmelsen er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-b",
+    "noder": [
+     "sty-soefartsstyrelsen",
+     "bek-meddelelser-b"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-b",
+      "paastand": "Søfartsstyrelsen —udsteder→ Meddelelser fra Søfartsstyrelsen B (skibes bygning og udstyr), BEK nr. 1512 af 08/12/2016: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+      "grund": "Kun titlen nævner Søfartsstyrelsen. Hverken her eller i hjemmel_for-kantens kontekst til samme dokument vises underskrift; 'fastsættes efter bemyndigelse' siger ikke, hvem der udsteder."
+     }
+    ]
+   },
+   {
+    "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-e",
+    "noder": [
+     "sty-soefartsstyrelsen",
+     "bek-meddelelser-e"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-e",
+      "paastand": "Søfartsstyrelsen —udsteder→ Meddelelser fra Søfartsstyrelsen E (fiskeskibes bygning og udstyr), BEK nr. 1459 af 14/12/2010: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+      "grund": "Titlen siger, hvad bekendtgørelsen handler om. Hverken citat eller kontekst viser, i hvilken myndigheds navn den er underskrevet."
+     }
+    ]
+   },
+   {
+    "element": "sty-soefartsstyrelsen|udsteder|bek-meddelelser-f",
+    "noder": [
+     "sty-soefartsstyrelsen",
+     "bek-meddelelser-f"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant sty-soefartsstyrelsen|udsteder|bek-meddelelser-f",
+      "paastand": "Søfartsstyrelsen —udsteder→ Meddelelser fra Søfartsstyrelsen F (mindre erhvervsfartøjers bygning og udstyr), BEK nr. 1460 af 14/12/2010: Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+      "grund": "Titlen siger, hvad bekendtgørelsen handler om. Hverken citat eller kontekst viser, i hvilken myndigheds navn den er underskrevet."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|lov-skibes-besaetning",
+    "noder": [
+     "min-erhverv",
+     "lov-skibes-besaetning"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant min-erhverv|ressortansvar|lov-skibes-besaetning",
+      "paastand": "min-erhverv —ressortansvar→ Lov om skibes besætning: Loven hører under Erhvervsministeriet (Retsinformations ministerifelt).",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse af 26. juni 2025, altså før 3. juni 2026. Intet andet belæg viser ministeriet i dag."
+     }
+    ]
+   },
+   {
+    "element": "min-erhverv|ressortansvar|lov-dis-loven",
+    "noder": [
+     "min-erhverv",
+     "lov-dis-loven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant min-erhverv|ressortansvar|lov-dis-loven",
+      "paastand": "min-erhverv —ressortansvar→ Lov om Dansk Internationalt Skibsregister (DIS-loven): Loven hører under Erhvervsministeriet (Retsinformations ministerifelt).",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse af 1. april 2020, altså før 3. juni 2026. Intet andet belæg viser ministeriet i dag."
+     }
+    ]
+   },
+   {
+    "element": "min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+    "noder": [
+     "min-samfundssikkerhed-og-beredskab",
+     "lov-lodsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-lodsloven",
+      "paastand": "min-samfundssikkerhed-og-beredskab —ressortansvar→ Lodsloven (Bekendtgørelse af lodslov): Retsinformation fører lodsloven under Ministeriet for Samfundssikkerhed og Beredskab, selvom lovens § 33 a stadig nævner erhvervsministeren.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse fra marts 2023, og ingen dato i konteksten er efter 3. juni 2026. Ministeriet i dag er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "lov-sikkerhed-til-soes|hjemmel_for|bek-skibstilsynsraadet-forretningsorden",
+    "noder": [
+     "lov-sikkerhed-til-soes",
+     "bek-skibstilsynsraadet-forretningsorden"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-soefart",
+      "hvor": "kant lov-sikkerhed-til-soes|hjemmel_for|bek-skibstilsynsraadet-forretningsorden",
+      "paastand": "Lov om sikkerhed til søs —hjemmel_for→ Bekendtgørelse af forretningsorden for Skibstilsynsrådet (BEK nr. 883 af 03/10/1996): § 26, stk. 3: erhvervsministeren fastsætter rådets forretningsorden.",
+      "grund": "§ 26, stk. 3, viser kun bemyndigelsen. Bekendtgørelse nr. 883 af 1996 og dens indledning med hjemmel fremgår ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dmaib-rapporter.licens",
+    "noder": [
+     "kilde-dmaib-rapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-soefart",
+      "hvor": "rettelse kilde-dmaib-rapporter.licens",
+      "paastand": "kilde-dmaib-rapporter: licens = {\"tekst\": \"Rapporterne må gengives i alle formater og medier, hvis de gengives korrekt og ikke i en misvisende sammenhæng; rapportens titel og ophav skal angives.\"}",
+      "grund": "Citatet siger \"Denne rapport\" og gælder kun SAGAFJORD-rapporten fra 2020. Intet i belægget viser, at vilkåret gælder DMAIB's rapporter generelt."
+     }
+    ]
+   },
+   {
+    "element": "kilde-dmaib-rapporter.identifikatorer",
+    "noder": [
+     "kilde-dmaib-rapporter"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-soefart",
+      "hvor": "rettelse kilde-dmaib-rapporter.identifikatorer",
+      "paastand": "kilde-dmaib-rapporter: identifikatorer = {\"andet\": \"Ældre rapporter bærer et sagsnummer på forsiden, fx 2013006644 for SISSE (2013). Nyere rapporters nummerering er ikke belagt.\"}",
+      "grund": "Kun SISSE-rapporten fra 2013 viser et sagsnummer. Ét eksempel viser ikke, at ældre rapporter generelt bærer det."
+     }
+    ]
+   }
+  ],
+  "strafferet-politi": [
+   {
+    "element": "kilde-rigsadvokatmeddelelsen.url",
+    "noder": [
+     "kilde-rigsadvokatmeddelelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-strafferet-politi",
+      "hvor": "kilde-rigsadvokatmeddelelsen.url",
+      "paastand": "Rigsadvokatmeddelelsen (samlingen, afsnit for afsnit) (praksissamling, ministerium min-justits): url = {\"vaerdi\": \"https://vidensbasen.anklagemyndigheden.dk/\"}",
+      "grund": "Teksten forklarer, hvad Rigsadvokatmeddelelsen er, og siger kun, at afgørelser findes i Vidensbasen; at meddelelsen selv ligger på den angivne adresse, står ikke."
+     }
+    ]
+   },
+   {
+    "element": "kilde-rigsadvokatmeddelelsen.adgang",
+    "noder": [
+     "kilde-rigsadvokatmeddelelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-strafferet-politi",
+      "hvor": "kilde-rigsadvokatmeddelelsen.adgang",
+      "paastand": "Rigsadvokatmeddelelsen (samlingen, afsnit for afsnit) (praksissamling, ministerium min-justits): adgang = {\"vaerdier\": [\"HTML\", \"ELI\"], \"note\": \"Afsnittene udkommer som cirkulærer på Retsinformation og samles i Vidensbasen (kilde-vidensbasen).\"}",
+      "grund": "ELI-adressen og cirkulæret på Retsinformation er vist for ét afsnit, men hverken HTML eller at afsnittene samles i Vidensbasen fremgår af citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "kilde-rigsadvokatmeddelelsen.identifikatorer",
+    "noder": [
+     "kilde-rigsadvokatmeddelelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-strafferet-politi",
+      "hvor": "kilde-rigsadvokatmeddelelsen.identifikatorer",
+      "paastand": "Rigsadvokatmeddelelsen (samlingen, afsnit for afsnit) (praksissamling, ministerium min-justits): identifikatorer = {\"andet\": \"Hvert afsnit er et CIR1H-cirkulære på Retsinformation, fx CIR1H nr 9478 af 14/04/2026, 'Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste'.\"}",
+      "grund": "Eksemplet nr. 9478 af 14/04/2026 er vist, men at hvert afsnit er et CIR1H-cirkulære, hviler på det ene eksempel."
+     }
+    ]
+   },
+   {
+    "element": "kilde-politiklagemyndigheden-udgivelser.adgang",
+    "noder": [
+     "kilde-politiklagemyndigheden-udgivelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-strafferet-politi",
+      "hvor": "kilde-politiklagemyndigheden-udgivelser.adgang",
+      "paastand": "Politiklagemyndighedens årsberetninger og årsrapporter (dokumentkilde, ministerium min-justits): adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Udgivelsesside med link til hver årgang.\"}",
+      "grund": "Konteksten viser udgivelsessiden med årgangene 2012-2025, men ikke værdien HTML; udgivelsernes format fremgår ikke."
+     }
+    ]
+   },
+   {
+    "element": "min-justits|ressortansvar|lov-offererstatningsloven",
+    "noder": [
+     "min-justits",
+     "lov-offererstatningsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-strafferet-politi",
+      "hvor": "kant min-justits|ressortansvar|lov-offererstatningsloven",
+      "paastand": "min-justits —ressortansvar→ Lov om erstatning fra staten til ofre for forbrydelser (offererstatningsloven): Offererstatningsloven hører under justitsministeren.",
+      "grund": "Ministeriefeltet står på en lovbekendtgørelse dateret 2025-11-26; datoen 2026-07-02 i konteksten er uforklaret og ikke dokumentets dato. Ressort efter 2026-06-03 er ikke vist."
+     }
+    ]
+   },
+   {
+    "element": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+    "noder": [
+     "kilde-politiklagemyndigheden-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-strafferet-politi",
+      "hvor": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+      "paastand": "Politiklagemyndighedens afgørelser (referater af udvalgte sager) (dokumentkilde, ministerium min-justits): adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"Ét referat pr. side; ingen API set.\"}",
+      "grund": "Citat og kontekst viser kun, at referater offentliggøres på hjemmesiden; hverken formatet HTML eller ét referat pr. side fremgår, og fravær af API kan ikke citeres."
+     }
+    ]
+   },
+   {
+    "element": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+    "noder": [
+     "kilde-politiklagemyndigheden-afgoerelser"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-strafferet-politi",
+      "hvor": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+      "paastand": "Politiklagemyndighedens afgørelser (referater af udvalgte sager) (dokumentkilde, ministerium min-justits): identifikatorer = {\"andet\": \"Hvert referat bærer et sagsnummer på formen 336-NNNN-ÅÅ, fx 336-3648-26; datoen angiver offentliggørelsesdatoen.\"}",
+      "grund": "Begge belæg viser samme sagsnummer, 336-3648-26; intet andet eksempel og ingen tekst viser, at hvert referat følger formen 336-NNNN-ÅÅ."
+     }
+    ]
+   },
+   {
+    "element": "dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+    "noder": [
+     "dom-domstolene",
+     "lov-fyrvaerkeriloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-strafferet-politi",
+      "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+      "paastand": "dom-domstolene —domstolsproevelse→ lov-fyrvaerkeriloven: Fyrværkerilovens § 2 a: afgørelse om tilbagekaldelse af godkendelse eller tilladelse skal på begæring af indehaveren indbringes for domstolene af anklagemyndigheden.",
+      "grund": "§ 2 a og domstolene er vist, men teksten siger kun \"denne lov\"; intet i filen viser, at lta/2026/23 er fyrværkeriloven."
+     }
+    ]
+   }
+  ],
+  "sundhed": [
+   {
+    "element": "min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+    "noder": [
+     "min-sundhed-og-kirke",
+     "sty-sundhedsdatastyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-sundhed",
+      "hvor": "kant min-sundhed-og-kirke|ressortansvar|sty-sundhedsdatastyrelsen",
+      "paastand": "min-sundhed-og-kirke —ressortansvar→ sty-sundhedsdatastyrelsen: Ministeriets egen side lister Sundhedsdatastyrelsen blandt sine styrelser.",
+      "grund": "Eneste belæg er en række navne i sidefoden uden overskrift; intet siger, at Sundhedsdatastyrelsen hører under ministeriet, og ingen lovtekst støtter relationen."
+     }
+    ]
+   },
+   {
+    "element": "naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+    "noder": [
+     "naevn-ankenaevnet-for-patienterstatningen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-sundhed",
+      "hvor": "rettelse naevn-ankenaevnet-for-patienterstatningen.dokumenttyper",
+      "paastand": "naevn-ankenaevnet-for-patienterstatningen: dokumenttyper = {\"liste\": [{\"type\": \"principielle afgørelser (anonymiseret, eventuelt resumeret)\", \"bindende\": \"ukendt\"}, {\"type\": \"årsberetning\", \"bindende\": \"ukendt\"}]}",
+      "grund": "Årsberetningen er vist, men § 21 siger kun \"Ankenævnet\" og \"nævnet\"; intet viser, at bekendtgørelse 2024/921 gælder Ankenævnet for Patienterstatningen."
+     }
+    ]
+   },
+   {
+    "element": "naevn-abortnaevnet.url",
+    "noder": [
+     "naevn-abortnaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-sundhed",
+      "hvor": "rettelse naevn-abortnaevnet.url",
+      "paastand": "naevn-abortnaevnet: url = {\"vaerdi\": \"https://www.stpk.dk/sundhedspersoner/abort-fosterreduktion-og-sterilisation/\"}",
+      "grund": "Siden er en emneside under \"Sundhedspersoner\" om abort og sterilisation med et afsnit om Abortnævnet; at den er nævnets egen side, fremgår ikke."
+     }
+    ]
+   }
+  ],
+  "transport": [
+   {
+    "element": "sty-banedanmark.hjemmel",
+    "noder": [
+     "sty-banedanmark"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "sty-banedanmark.hjemmel",
+      "paastand": "Banedanmark (styrelse, ministerium min-by-land-og-transport): hjemmel = {\"tekst\": \"Jernbaneloven § 16, stk. 1: Banedanmark forvalter statens jernbaneinfrastruktur. Opgaver og beføjelser i BEK 855/2023 (hjemlet i jernbaneloven §§ 102, 112 og 113).\"}",
+      "grund": "§ 16, stk. 1 er vist, men hverken citat eller kontekst fra BEK 855/2023 viser bekendtgørelsens titel, eller at den angår Banedanmarks opgaver og beføjelser."
+     }
+    ]
+   },
+   {
+    "element": "naevn-jernbanenaevnet.hjemmel",
+    "noder": [
+     "naevn-jernbanenaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "naevn-jernbanenaevnet.hjemmel",
+      "paastand": "Jernbanenævnet (nævn, ministerium min-by-land-og-transport): hjemmel = {\"tekst\": \"Jernbaneloven § 103, stk. 1-2: Jernbanenævnet er en særskilt myndighed med tilsyns- og klagefunktion; afgørelser er bindende. Nærmere regler i BEK 2424/2021.\"}",
+      "grund": "Særskilt myndighed, tilsyn og klage er vist, men intet citat eller kontekst siger, at afgørelserne er bindende, og § 103, stk. 2 er ikke gengivet."
+     }
+    ]
+   },
+   {
+    "element": "naevn-jernbanenaevnet.dokumenttyper",
+    "noder": [
+     "naevn-jernbanenaevnet"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "naevn-jernbanenaevnet.dokumenttyper",
+      "paastand": "Jernbanenævnet (nævn, ministerium min-by-land-og-transport): dokumenttyper = {\"liste\": [{\"type\": \"afgørelse\", \"bindende\": \"bindende\", \"note\": \"kan ikke påklages til anden administrativ myndighed; søgsmål inden 8 uger\"}]}",
+      "grund": "Citatet viser kun, at afgørelser ikke kan påklages administrativt, ikke at de er bindende. Konteksten afbrydes, før søgsmålsfristen nævnes."
+     }
+    ]
+   },
+   {
+    "element": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+    "noder": [
+     "kilde-trafikstyrelsen-bl-bj"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+      "paastand": "Trafikstyrelsens love og regler (BL, BJ og øvrige forskrifter) (dokumentkilde, ministerium min-by-land-og-transport): identifikatorer = {\"andet\": \"BL nummereres BL serie-løbenr. (fx BL 8-15, BL 6-08, BL 7-1) med udgavenummer og dato; BJ tilsvarende. Retsinformation: dokumenttype BEK, accession B-nummer (BL 8-15: B20231012005).\"}",
+      "grund": "Kun BL 8-15, udgave 2, er vist. Ét eksempel bærer ikke en fast nummereringspraksis, og BJ-nummerering fremgår slet ikke."
+     }
+    ]
+   },
+   {
+    "element": "bek-trafikstyrelsen-opgaver.hjemmel",
+    "noder": [
+     "bek-trafikstyrelsen-opgaver"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "bek-trafikstyrelsen-opgaver.hjemmel",
+      "paastand": "Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 169 af 2026) (bekendtgørelse, ministerium min-by-land-og-transport): hjemmel = {\"tekst\": \"Vejlovens § 131 samt bestemmelser i jernbane-, luftfarts-, færdsels-, trafikselskabs-, post-, havne- og metrolovene (delegation).\"}",
+      "grund": "Vej-, jernbane-, Cityring- og luftfartsloven står i konteksten, men den afbrydes, før færdsels-, trafikselskabs-, post- og havnelovene nævnes."
+     }
+    ]
+   },
+   {
+    "element": "bek-faerdselsstyrelsen-opgaver.hjemmel",
+    "noder": [
+     "bek-faerdselsstyrelsen-opgaver"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "bek-faerdselsstyrelsen-opgaver.hjemmel",
+      "paastand": "Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (BEK nr. 787 af 2025) (bekendtgørelse, ministerium min-by-land-og-transport): hjemmel = {\"tekst\": \"Færdselslovens § 134 a, stk. 1, 2 og 4 samt tilsvarende bemyndigelser i bus-, gods-, taxi- og trafikselskabsloven.\"}",
+      "grund": "Konteksten viser færdselsloven § 134 a og buskørselsloven, men afbrydes ved \"§ 8, stk\". Bemyndigelser i gods-, taxi- og trafikselskabsloven vises ikke; tre af fem påståede hjemmelslove mangler."
+     }
+    ]
+   },
+   {
+    "element": "min-by-land-og-transport|ressortansvar|sty-banedanmark",
+    "noder": [
+     "min-by-land-og-transport",
+     "sty-banedanmark"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "kant min-by-land-og-transport|ressortansvar|sty-banedanmark",
+      "paastand": "min-by-land-og-transport —ressortansvar→ Banedanmark: Hører under By-, Land- og Transportministeriet.",
+      "grund": "Bekendtgørelsen fra 2023 siger kun Transportministeriet; By-, Land- og Transportministeriet nævnes hverken i citat, kontekst eller paragraf."
+     }
+    ]
+   },
+   {
+    "element": "lov-jernbaneloven|hjemmel_for|sty-havarikommissionen",
+    "noder": [
+     "lov-jernbaneloven",
+     "sty-havarikommissionen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "kant lov-jernbaneloven|hjemmel_for|sty-havarikommissionen",
+      "paastand": "Jernbaneloven —hjemmel_for→ Havarikommissionen for Civil Luftfart og Jernbane: Kap. 13, § 94, stk. 1: Havarikommissionen er uafhængig.",
+      "grund": "§ 94 forudsætter kommissionen og regulerer uafhængighed, særlige opgaver og sammensætning; hverken oprettelsen eller dens egentlige opgave står i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen",
+    "noder": [
+     "min-by-land-og-transport",
+     "sty-faerdselsstyrelsen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "kant min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen",
+      "paastand": "min-by-land-og-transport —klageinstans→ sty-faerdselsstyrelsen: Hovedregel BEK 787/2025 § 13, stk. 1: Færdselsstyrelsens afgørelser kan påklages til transportministeren, medmindre andet følger af §§ 14-20 (undtagelser bl.a. færdselsloven, bus-, gods-, taxiloven og farligt gods BEK 915/2025 § 48, stk. 1).",
+      "grund": "§ 13 nævner kun rollen transportministeren; intet andet citat viser, at By-, Land- og Transportministeriet har rollen."
+     }
+    ]
+   },
+   {
+    "element": "sty-trafikstyrelsen|udsteder|kilde-trafikstyrelsen-bl-bj",
+    "noder": [
+     "sty-trafikstyrelsen",
+     "kilde-trafikstyrelsen-bl-bj"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-transport",
+      "hvor": "kant sty-trafikstyrelsen|udsteder|kilde-trafikstyrelsen-bl-bj",
+      "paastand": "Trafikstyrelsen —udsteder→ Trafikstyrelsens love og regler (BL, BJ og øvrige forskrifter): Trafikstyrelsen kundgør BL og BJ på sin hjemmeside.",
+      "grund": "§ 19 viser kun BL og ATS-instrukser kundgjort på Trafikstyrelsens hjemmeside; BJ, som påstanden udtrykkeligt omfatter, nævnes hverken i citat eller kontekst."
+     }
+    ]
+   },
+   {
+    "element": "lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+    "noder": [
+     "lov-luftfartsloven",
+     "sty-havarikommissionen"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-transport",
+      "hvor": "kant lov-luftfartsloven|hjemmel_for|sty-havarikommissionen",
+      "paastand": "lov-luftfartsloven —hjemmel_for→ sty-havarikommissionen: Luftfartslovens § 134 opretter havarikommissionen til undersøgelse af flyvehavarier; § 134 a udvider den til jernbaneområdet og giver navnet Havarikommissionen for Civil Luftfart og Jernbane; § 136 fastlægger de havarier og hændelser, den undersøger.",
+      "grund": "Kun § 134 a (jernbaneopgaven og navnet) vises; at § 134 opretter kommissionen til flyvehavarier, og hvad § 136 fastlægger, står hverken i citat, kontekst eller paragraf."
+     }
+    ]
+   }
+  ],
+  "udlaendinge": [
+   {
+    "element": "kilde-fln-beretninger.identifikatorer",
+    "noder": [
+     "kilde-fln-beretninger"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-udlaendinge",
+      "hvor": "kilde-fln-beretninger.identifikatorer",
+      "paastand": "Flygtningenævnets beretninger (dokumentkilde, ministerium min-udlaendinge-og-integration): identifikatorer = {\"andet\": \"Beretninger nummereres løbende (34. beretning 2025) og har ISBN-nummer, fx 978-87-91763-38-0 for den trykte udgave.\"}",
+      "grund": "Citat og kontekst viser kun ISBN for én udgivelse. Løbende nummerering og '34. beretning 2025' står kun i url'en, og praksis hviler på ét eksempel."
+     }
+    ]
+   },
+   {
+    "element": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+    "noder": [
+     "min-udlaendinge-og-integration",
+     "lov-integrationsloven"
+    ],
+    "krav": [
+     {
+      "fil": "2026-12-22-huller-udlaendinge",
+      "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+      "paastand": "min-udlaendinge-og-integration —ressortansvar→ Integrationsloven (lov om integration af udlændinge i Danmark): Loven hører under Udlændinge- og Integrationsministeriet.",
+      "grund": "Ministeriefeltet står på lovbekendtgørelse 2026/453, men konteksten viser ingen dato fra 3. juni 2026 eller senere. Intet andet belæg viser det nuværende ressort."
+     }
+    ]
+   }
+  ],
+  "undervisning": [
+   {
+    "element": "sty-stil.hjemmel",
+    "noder": [
+     "sty-stil"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-undervisning",
+      "hvor": "sty-stil.hjemmel",
+      "paastand": "Styrelsen for It og Læring (STIL) (styrelse, ministerium min-undervisning): hjemmel = {\"tekst\": \"Ingen selvstændig lovhjemmel fundet; STIL er en del af ministeriet og driver ministeriets it, data og sikkerhed.\"}",
+      "grund": "Citatet viser kun, at STIL er en del af ministeriet, og opgaverne; at der ikke findes selvstændig lovhjemmel, er et fravær og vises ikke."
+     }
+    ]
+   },
+   {
+    "element": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+    "noder": [
+     "naevn-ankenaevn-oplaeringsvirksomheder"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-undervisning",
+      "hvor": "naevn-ankenaevn-oplaeringsvirksomheder.tidligere_navne[Ankenævnet vedrørende Praktikvirksomheder]",
+      "paastand": "Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder) (klagenævn, ministerium min-erhverv) hed tidligere Ankenævnet vedrørende Praktikvirksomheder (–ukendt (omdøbt i erhvervsuddannelsesloven; datoen er ikke fundet))",
+      "grund": "Belægget viser kun navnet Praktikvirksomheder i en bekendtgørelse, der står som gældende; intet siger, at nævnet er omdøbt til Oplæringsvirksomheder."
+     }
+    ]
+   },
+   {
+    "element": "min-undervisning|ressortansvar|bek-forretningsorden-klagenaevnet-specialundervisning",
+    "noder": [
+     "min-undervisning",
+     "bek-forretningsorden-klagenaevnet-specialundervisning"
+    ],
+    "krav": [
+     {
+      "fil": "2026-11-12-undervisning",
+      "hvor": "kant min-undervisning|ressortansvar|bek-forretningsorden-klagenaevnet-specialundervisning",
+      "paastand": "min-undervisning —ressortansvar→ Bekendtgørelse om forretningsorden for Klagenævnet for Specialundervisning (BEK nr. 998 af 15/09/2014): Bekendtgørelse udstedt af undervisningsministeren; Retsinformations ministeriefelt har endnu det gamle navn Børne- og Undervisningsministeriet.",
+      "grund": "Bekendtgørelsen er dateret 2014-09-15, så ministeriefeltet viser ikke ressortet efter 3. juni 2026; datoerne fra 2026 i konteksten er ikke dokumentets egen dato."
+     }
+    ]
+   }
+  ]
+ },
+ "lukkede_huller": [
+  {
+   "emne": "Trykbærende udstyr: bekendtgørelsens status efter 1. januar 2027",
+   "fil": "2026-12-22-huller-arbejdsmiljoe-2",
+   "saenkede_krav": [
+    "kant lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+    "rettelse bek-trykbaerende-udstyr.hjemmel"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 2
+  },
+  {
+   "emne": "Satsvejledning for boligstøtte (VEJ 9336/2026)",
+   "fil": "2026-12-22-huller-bolig-2",
+   "saenkede_krav": [
+    "rettelse vejl-boligstoette-satser.identifikatorer"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 2
+  },
+  {
+   "emne": "To vejledninger står som gældende, men Retsinformation markerer dem historiske",
+   "fil": "2026-12-22-huller-bolig-2",
+   "saenkede_krav": [
+    "rettelse vejl-boligstoette-satser.identifikatorer"
+   ],
+   "allerede_lavere": [
+    "rettelse vejl-at-vejledninger.url"
+   ],
+   "antal_krav": 3
+  },
+  {
+   "emne": "Ankenævnet på Energiområdet: godkendelse, finansiering og afgørelser",
+   "fil": "2026-12-22-huller-energi-2",
+   "saenkede_krav": [
+    "kant min-klima-energi-og-forsyning|ressortansvar|bek-betaling-ankenaevnet-energi"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 9
+  },
+  {
+   "emne": "Trossamfundsregistret: offentlig adgang og adresse",
+   "fil": "2026-12-22-huller-kirke",
+   "saenkede_krav": [
+    "kant lov-trossamfundsloven|hjemmel_for|kilde-trossamfundsregistret",
+    "rettelse raad-raadgivende-udvalg-trossamfund.url"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 6
+  },
+  {
+   "emne": "Gældende konsolideringer af nævns- og proceslove",
+   "fil": "2026-12-22-huller-klage-tilsyn-praksis",
+   "saenkede_krav": [
+    "kant min-justits|ressortansvar|lov-voldgiftsloven"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 4
+  },
+  {
+   "emne": "Medierådet for Børn og Unge: bekendtgørelse om rådet og aldersvurdering",
+   "fil": "2026-12-22-huller-kultur-medier",
+   "saenkede_krav": [
+    "kant min-kultur|ressortansvar|bek-medieraadet-boern-unge",
+    "kant min-kultur|ressortansvar|lov-filmloven"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 9
+  },
+  {
+   "emne": "VEJ nr. 9139 af 25/02/2019 – ukendt titel",
+   "fil": "2026-12-22-huller-miljoe-2",
+   "saenkede_krav": [
+    "kant min-klima-energi-og-forsyning|ressortansvar|vejl-bygge-anlaegsaffald-2019"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 6
+  },
+  {
+   "emne": "Bekendtgørelse om Vandsektortilsynets virksomhed",
+   "fil": "2026-12-22-huller-natur-vand-kyst-2",
+   "saenkede_krav": [
+    "kant min-klima-energi-og-forsyning|ressortansvar|bek-vandsektortilsynet"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 1
+  },
+  {
+   "emne": "Flygtningenævnets og Udlændingenævnets årsberetninger/publikationer",
+   "fil": "2026-12-22-huller-udlaendinge",
+   "saenkede_krav": [
+    "kilde-fln-beretninger.identifikatorer"
+   ],
+   "allerede_lavere": [],
+   "antal_krav": 12
+  }
+ ]
+}

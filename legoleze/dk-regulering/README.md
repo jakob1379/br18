@@ -119,7 +119,7 @@ Den fulde liste over ressortomlægninger med datoer og kilder står i `registry.
 - **WebFetch var blokeret i fase 1–6** af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk og eur-lex.europa.eu. Al evidens er derfor søgeresultater (titel, URL og uddrag). `verificeret` betyder, at påstanden fremgår af et søgeresultat fra en officiel eller primær kilde, men siden er ikke åbnet direkte. Tillad fx `retsinformation.dk`, `eur-lex.europa.eu`, `ft.dk`, `naevneneshus.dk` og `sbst.dk` i miljøets netværksindstillinger, så kan næste iteration verificere mod selve dokumenterne.
 - **Katalog-lagets kilder er datasættets egne felter**, ikke søgeresultater: hver post citerer dokumentets ELI-XML-URL (for høstens dokumenter den, seed-filen selv angiver) og repoet. Status er Retsinformations markering pr. 2026-11-23 (søgeeksporten) og kan være ændret siden; et dokument kan stå som historisk, før ophævelsen har virkning. Dokumenter udstedt efter 2026-02-12 og alle dokumenter uden for Lovtidende A er tilføjet fra eksporten og har kun metadata.
 - **URL'er er aldrig konstrueret.** Er en side ikke set i et søgeresultat, står der `ikke fundet`, også når ELI-mønsteret gør adressen forudsigelig. ELI'er for 16 love og bekendtgørelser stammer fra `jakob1379/br18/xref-laws.toml`, som var tjekket mod Retsinformation 2026-10-26.
-- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 88 %, sandsynlig 8 %, ukendt 4 %.
+- **Sikkerhedsfordeling** over alle påstandsfelter og kanter: verificeret 86 %, sandsynlig 10 %, ukendt 4 %.
 - Ressortforhold ændrer sig ofte. Kortlægningen afspejler 2026-10-28, og nedlagte eller omdøbte instanser har `status` samt `tidligere_navne` med perioder.
 
 ## Datamodel (`registry.yaml`)

@@ -17,7 +17,7 @@ flowchart LR
     min_finans["Finansministeriet"]:::ministerium
     tilsyn_rigsrevisionen["Rigsrevisor (Rigsrevisionen)"]:::instans
     lov_rigsrevisorloven["Lov om revisionen af statens regnskaber m.m. (rigsrevisorloven)"]:::retsakt
-    min_finans -->|ressortansvar| lov_rigsrevisorloven
+    min_finans -.->|ressortansvar| lov_rigsrevisorloven
     lov_rigsrevisorloven -->|hjemmel_for| tilsyn_rigsrevisionen
 ```
 

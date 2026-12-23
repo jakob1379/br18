@@ -267,7 +267,7 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_seniorpensionsenheden
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_seniorpensionsenheden
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| sty_star
-    lov_arbejdsloeshedsforsikring -->|hjemmel_for| org_a_kasser
+    lov_arbejdsloeshedsforsikring -.->|hjemmel_for| org_a_kasser
     lov_seniorpensionsenheden -->|hjemmel_for| org_seniorpensionsenheden
     lov_seniorpensionsenheden -->|henviser_til| lov_retssikkerhedsloven_social
     sty_star -->|tilsyn| org_a_kasser
@@ -285,10 +285,10 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_atp
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_arbejdsmarkedets_erhvervssikring
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_garantifond
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_atp
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ankenaevn_atp
+    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_atp
+    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| naevn_ankenaevn_atp
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| raad_tilsynsraadet
-    lov_arbejdsskadesikring -->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
+    lov_arbejdsskadesikring -.->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
     lov_aes -->|hjemmel_for| org_arbejdsmarkedets_erhvervssikring
     lov_loenmodtagernes_garantifond -->|hjemmel_for| fond_loenmodtagernes_garantifond
     lov_atp -->|hjemmel_for| org_atp
@@ -338,8 +338,8 @@ flowchart LR
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| org_udbetaling_danmark
     sty_styrelsen_for_patientklager -->|klageinstans| org_udbetaling_danmark
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
-    min_beskaeftigelse_og_ligestilling -->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
+    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| lov_340_2025_arbejdsmiljoe_boeder
+    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| lov_302_2026_arbejdsmiljoe_faengsel
     lov_340_2025_arbejdsmiljoe_boeder -->|henviser_til| lov_arbejdsmiljoeloven
     lov_302_2026_arbejdsmiljoe_faengsel -->|henviser_til| lov_arbejdsmiljoeloven
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
@@ -363,7 +363,7 @@ flowchart LR
     naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

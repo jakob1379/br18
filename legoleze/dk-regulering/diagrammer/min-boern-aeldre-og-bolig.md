@@ -186,7 +186,7 @@ flowchart LR
     vejl_tilsyn_almen_boligsektor -->|henviser_til| naevn_beboerklagenaevn
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_sbst_opgaver -->|hjemmel_for| bek_byggevarer_cpr2011
@@ -355,12 +355,12 @@ flowchart LR
     bek_sbst_opgaver -->|hjemmel_for| bek_friplejeboliger_etablering
     bek_sbst_opgaver -->|hjemmel_for| bek_sideaktiviteter_almene
     lov_byfornyelsesloven -->|hjemmel_for| naevn_byfornyelsesnaevnet
-    sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_udlejning
+    sty_social_og_boligstyrelsen -.->|udsteder| vejl_almen_udlejning
     kommune_alle -->|tilsyn| bek_skorstensfejer
     min_boern_aeldre_og_bolig -.->|ressortansvar| bek_byggeskadeforsikring
     lov_byggeloven -->|hjemmel_for| bek_byggeskadeforsikring
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_ab18
-    sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_ab18
+    sty_trafik_bygge_og_boligstyrelsen -.->|udsteder| vejl_ab18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     min_boern_aeldre_og_bolig -.->|ressortansvar| vejl_abt18

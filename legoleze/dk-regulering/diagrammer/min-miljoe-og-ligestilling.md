@@ -45,7 +45,7 @@ flowchart LR
     vejl_bygge_anlaegsaffald_2019["Vejledning om håndtering af bygge- og anlægsaffald"]:::retsakt
     vejl_stoej_transformationsomraader["Vejledning om støj fra virksomheder i transformationsområder (tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
-    min_miljoe -->|delegation| sty_kystdirektoratet
+    min_miljoe -.->|delegation| sty_kystdirektoratet
     min_miljoe -->|delegation| sty_miljoestyrelsen
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_miljoe_og_ligestilling
     lov_kemikalieloven -->|hjemmel_for| sty_miljoestyrelsen
@@ -80,7 +80,7 @@ flowchart LR
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_transformationsomraader
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_vandindvinding -->|implementerer_EU| eu_dir_2020_2184
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
     vejl_habitatvejledning -->|implementerer_EU| eu_dir_1992_43
 ```
 

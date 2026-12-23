@@ -89,8 +89,8 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| tf_gasser
     bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brandsyn
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_brs_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_eksplosionsfarlige_omraader
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_brs_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_eksplosionsfarlige_omraader
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_risikobaseret_dimensionering
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_beredskabsloven
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
@@ -114,7 +114,7 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_brandfarlige_vaesker
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_lodsloven
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_lodsloven
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| bek_soefartsstyrelsen_henlaeggelse
     lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
@@ -125,8 +125,8 @@ flowchart LR
     lov_soefarendes_ansaettelsesforhold -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_soeloven -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_skibes_besaetning -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_nis2
-    min_samfundssikkerhed_og_beredskab -->|ressortansvar| lov_telesektoren_sikkerhed
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_nis2
+    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| lov_telesektoren_sikkerhed
     sty_styrelsen_for_samfundssikkerhed -->|tilsyn| kommune_alle
     lov_nis2 -->|implementerer_EU| eu_dir_2022_2555
     lov_telesektoren_sikkerhed -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
@@ -139,7 +139,7 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_styrelsen_for_samfundssikkerhed
     bek_delegation_cer_samsik -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_risiko -.->|hjemmel_for| sty_politikredsene
 ```
 
 [← Overblik](oversigt.md)

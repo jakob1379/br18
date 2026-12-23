@@ -520,8 +520,8 @@
 
 | Sikkerhed | Antal |
 |-----------|------:|
-| verificeret | 8854 |
-| sandsynlig | 799 |
+| verificeret | 8668 |
+| sandsynlig | 985 |
 | ukendt | 433 |
 
 ### Ukendt hjemmel/URL/adgang (136)

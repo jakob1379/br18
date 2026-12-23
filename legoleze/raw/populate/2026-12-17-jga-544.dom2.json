@@ -1,0 +1,116 @@
+[
+ {
+  "hvor": "naevn-ankenaevnet-for-su.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "naevn-byfornyelsesnaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "naevn-ankenaevnet-for-besoegsrestriktioner.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "org-dansk-retursystem.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "naevn-miljoemaerkenaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "tilsyn-rigsrevisionen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-rigsrevisorloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-rigsrevisorloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-rigsrevisorloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "org-sund-og-baelt-holding.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "naevn-tipsungdomsnaevnet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-byfornyelsesloven|hjemmel_for|naevn-byfornyelsesnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant naevn-byfornyelsesnaevnet|klageinstans|kommune-alle",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|klageinstans|org-dansk-retursystem",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|tilsyn|org-dansk-retursystem",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-finans|ressortansvar|lov-rigsrevisorloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2012; seneste dato i konteksten er 2023-01-20. Intet viser Finansministeriets ressort efter 3. juni 2026.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-rigsrevisorloven|hjemmel_for|tilsyn-rigsrevisionen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|org-sund-og-baelt-holding",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse sty-miljoestyrelsen.tidligere_navne[Styrelsen for Vand- og Naturforvaltning]",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ }
+]

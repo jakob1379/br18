@@ -45,7 +45,7 @@ flowchart LR
     min_undervisning -->|ressortansvar| sty_stuk
     min_undervisning -->|ressortansvar| sty_stil
     min_undervisning -.->|ressortansvar| naevn_klagenaevnet_specialundervisning
-    min_undervisning -->|ressortansvar| bek_forretningsorden_klagenaevnet_specialundervisning
+    min_undervisning -.->|ressortansvar| bek_forretningsorden_klagenaevnet_specialundervisning
     min_undervisning -->|ressortansvar| lov_folkeskoleloven
     min_undervisning -->|ressortansvar| lov_friskoleloven
     min_undervisning -->|ressortansvar| lov_gymnasieloven
@@ -60,7 +60,7 @@ flowchart LR
     lov_friskoleloven -->|hjemmel_for| sty_stuk
     lov_gymnasieloven -->|hjemmel_for| sty_stuk
     lov_folkeskoleloven -->|implementerer_EU| eu_dir_2005_36
-    min_undervisning -->|ressortansvar| lov_dansk_retskrivning
+    min_undervisning -.->|ressortansvar| lov_dansk_retskrivning
     lov_dansk_retskrivning -->|hjemmel_for| raad_dansk_sprognaevn
     min_undervisning -->|delegation| sty_stuk
     bek_stuk_opgaver -->|hjemmel_for| sty_stuk

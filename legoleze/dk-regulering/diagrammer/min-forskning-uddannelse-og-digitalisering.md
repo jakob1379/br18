@@ -58,12 +58,12 @@ flowchart LR
     lov_teleloven -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_radiofrekvenser -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_mitid -->|hjemmel_for| sty_digitaliseringsstyrelsen
-    lov_digital_post -->|hjemmel_for| sty_digitaliseringsstyrelsen
-    sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
+    lov_digital_post -.->|hjemmel_for| sty_digitaliseringsstyrelsen
+    sty_digitaliseringsstyrelsen -.->|tilsyn| org_teleudbydere
     naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
-    sty_digitaliseringsstyrelsen -->|tilsyn| bek_cookiebekendtgoerelsen
+    sty_digitaliseringsstyrelsen -.->|tilsyn| bek_cookiebekendtgoerelsen
     min_forskning_uddannelse_og_digitalisering -.->|ressortansvar| lov_masteloven
     naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen

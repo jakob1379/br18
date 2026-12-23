@@ -100,7 +100,7 @@ flowchart LR
     vejl_indsatsprogrammer["Vejledning til bekendtgørelse om indsatsprogrammer (konsolideret udgave af 3. april 2025)"]:::retsakt
     vejl_naturbeskyttelse_vejledninger["Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)"]:::retsakt
     min_natur_og_dyrevelfaerd -.->|delegation| sty_groen_arealomlaegning_og_vandmiljoe
-    min_natur_og_dyrevelfaerd -->|delegation| sty_naturstyrelsen
+    min_natur_og_dyrevelfaerd -.->|delegation| sty_naturstyrelsen
     bek_fredningsnaevn_forretningsorden -->|henviser_til| naevn_fredningsnaevn
     bek_indsatsprogrammer -->|henviser_til| plan_vandomraadeplaner
     bek_udledning_forurenende_stoffer -->|henviser_til| bek_miljoemaal
@@ -227,11 +227,11 @@ flowchart LR
     lov_vandloebsloven -->|implementerer_EU| eu_dir_2004_35
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_naturstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoevurdering
-    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_delegation_naturstyrelsen
+    min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_delegation_naturstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_skovloven_digital_selvbetjening
     lov_skovloven -->|hjemmel_for| bek_skovloven_digital_selvbetjening
     bek_skovloven_digital_selvbetjening -->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
-    lov_vandplanlaegningsloven -->|implementerer_EU| eu_dir_2008_105
+    lov_vandplanlaegningsloven -.->|implementerer_EU| eu_dir_2008_105
     bek_habitat -->|hjemmel_for| vejl_habitatvejledning
     bek_indsatsprogrammer -->|implementerer_EU| eu_dir_2008_105
     bek_miljoemaal -->|implementerer_EU| eu_dir_2008_105

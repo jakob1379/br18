@@ -1,0 +1,116 @@
+[
+ {
+  "hvor": "lov-ecodesignproduktloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-ecodesignproduktloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-ecodesignproduktloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energieffektivisering-offentlige",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-energieffektivisering-offentlige",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-effektiv-energianvendelse|hjemmel_for|bek-energisyn",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-gasforsyningsloven|hjemmel_for|naevn-energiklagenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-civilstyrelsen|udsteder|kilde-hoeringsportalen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-ecodesignloven",
+  "dom": "delvist",
+  "grund": "Citaterne viser Erhvervsstyrelsens markedsovervågning af energirelaterede produkter, men ecodesignloven nævnes hverken i citat eller kontekst, så relationens ene ende mangler.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "dom": "delvist",
+  "grund": "Kontrollen med energimærkning ses, men forordning 2017/1369 nævnes ikke; konteksten henviser kun til EU's forordninger for de enkelte produktgrupper.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignproduktloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lov dateret 2025-05-06. Datoen 2026-12-19 i metadata er uforklaret og viser ikke ministeriet efter 2026-06-03.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-ecodesignproduktloven|hjemmel_for|sty-sikkerhedsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-ecodesignproduktloven|implementerer_EU|eu-reg-2024-1781",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-energieffektivisering-offentlige.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-energisyn.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-ekn-forretningsorden.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-gasforsyningsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-gasforsyningsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse kilde-hoeringsportalen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]
