@@ -2235,7 +2235,7 @@
    {
     "element": "lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden, lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed og lov-retsplejeloven|hjemmel_for|bek-bibeskaeftigelsesnaevnet-forretningsorden",
     "handling": "sat-tilbage",
-    "grund": "ajour hævede kanterne til verificeret, fordi Retsinformation fører loven som lovgivning, den anden vedrører. Ingen indledning nævner hjemlen. De har nu den beskrivelse, der får ajour til at lade dem stå som sandsynlig."
+    "grund": "ajour hævede kanterne til verificeret, fordi Retsinformation fører loven som lovgivning, den anden vedrører. Ingen præambel, der nævner en hjemmel, er læst: Retsinformation har kun metadata for nævnets forretningsorden, og indledningen i de to andre nævner kun vedtagelsen. Det siger beskrivelserne nu, og ajour lader kanter med den sætning (populate.UDEN_PRAEAMBEL) stå som sandsynlig."
    },
    {
     "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven, lov-effektiv-energianvendelse og lov-energimaerkningsloven",

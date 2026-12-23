@@ -763,7 +763,11 @@ meta:
     af fejl i registry''et, i 2026-12-23-min-run-noter.json (ikke kontrolleret). Runden har haft blinde reviews, og tallene for registry''et er
     efter rettelserne: 14 kanter er sænket til sandsynlig, fordi citatet ikke viser relationen eller dagens ministerium, fire tilsynskanter fra
     Rigsrevisionen er taget ud, fordi revision ikke er tilsyn, fem kanter er lagt ind med citat (2026-12-23-min-efterreview.json, uden kontrollant),
-    og tekster, frekvenser og områdemærker er rettet. Grunden står som efter_review i kontroljournalerne.'
+    og tekster, frekvenser og områdemærker er rettet. Grunden står som efter_review i kontroljournalerne. En kontrol af rettelserne gav tre rettelser
+    mere, som ikke ændrer tal eller sikkerhed: noten på Det Systemiske Risikoråd sagde, at hele rådet var genudpeget; tre hjemmel_for-kanter (til
+    Bibeskæftigelsesnævnets og Folketingets forretningsorden og statsrevisorbeslutningen) sagde, at loven ikke er genfundet i præamblen, selv
+    om ingen præambel med en hjemmel er læst; og populate.py ajour lader nu de tre kanter stå og skriver ikke lovtidende på et dokument uden for
+    Lovtidende A, når noden ikke har feltet.'
   - 'Krav godkendt af én kontrollant, runde 13 (2026-12-23, JGA-598): rundernes fund før runde 7 blev dømt af én kontrollant hver. En strengere
     kontrollant har nu læst de 1.583 krav igen, som disse runder godkendte, og som stadig har sidens tekst gemt (raw/populate/*.review.json);
     ingen side er hentet. Den sænkede 342 til delvist; en tredje læser gennemgik de 342 og gav 82 af dem tilbage, så 260 er sænket af begge. Intet
@@ -61870,7 +61874,8 @@ nodes:
   - Risikorådet
   - § 343 s
   note: Rådgivende råd uden egen afgørelsesmyndighed; ikke en klage- eller tilsynsinstans. Nationalbanken er sekretariat. Rådets side omtaler
-    skatte- og vækstministerens genudpegning af rådet 8/9/2026, så ministeriet er belagt efter 3/6/2026. Nationalbankens side er på engelsk.
+    skatte- og vækstministerens genudpegning af et uafhængigt medlem 8/9/2026, så ministeriet er belagt efter 3/6/2026. Nationalbankens side er
+    på engelsk.
 - id: org-det-finansielle-ankenaevn
   navn: Det finansielle ankenævn
   type: privat-organisation
@@ -146116,8 +146121,7 @@ edges:
 - type: hjemmel_for
   from: lov-retsplejeloven
   to: bek-bibeskaeftigelsesnaevnet-forretningsorden
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
+  beskrivelse: '§ 47 f, stk. 1: Bibeskæftigelsesnævnet fastsætter selv sin forretningsorden. Ingen præambel, der nævner en hjemmel, er læst.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1330
   - https://www.retsinformation.dk/eli/lta/2007/138
@@ -149402,8 +149406,7 @@ edges:
 - type: hjemmel_for
   from: lov-statsrevisorloven
   to: bek-statsrevisorernes-valg-og-virksomhed
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
+  beskrivelse: Retsinformation fører folketingsbeslutningen under lov om statsrevisorerne. Ingen præambel, der nævner en hjemmel, er læst.
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2026/9961
   sikkerhed: sandsynlig
@@ -149572,8 +149575,7 @@ edges:
 - type: hjemmel_for
   from: lov-grundloven
   to: bek-folketingets-forretningsorden
-  beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).
+  beskrivelse: Retsinformation fører forretningsordenen under Danmarks Riges Grundlov. Ingen præambel, der nævner en hjemmel, er læst.
   kilder:
   - https://www.retsinformation.dk/eli/lta/1953/169
   - https://www.retsinformation.dk/eli/retsinfo/2026/9299
