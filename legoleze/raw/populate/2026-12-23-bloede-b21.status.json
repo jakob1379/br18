@@ -1,0 +1,156 @@
+[
+ {
+  "node": "kilde-havarikommissionen-undersoegelsesresultater",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var \"ikke undersøgt\"; rapporterne har egen eftertryksklausul."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var \"ikke relevant (instans)\"; rapporterne har egen eftertryksklausul."
+ },
+ {
+  "node": "sty-havarikommissionen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside set på forside, cookies, om-os, publikationer, sitemap; én websøgning uden resultat."
+ },
+ {
+  "node": "sty-hjemrejsestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-hoeringsportalen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kun feeds har en brugsklausul. Ingen generelle vilkår set på forside og Om-side."
+ },
+ {
+  "node": "kilde-hoeringsportalen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Belagt på portalens egne sider; forskningsstudiet udeladt."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden udfyldes af script; rå side, robots.txt og sitemap giver kun skallen. Indholds-API’et er udokumenteret og ikke kaldt. Én websøgning uden vilkår."
+ },
+ {
+  "node": "kilde-huslejenaevn-dk",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Siden udfyldes af script; rå side, robots.txt og sitemap giver kun skallen. Indholds-API’et er udokumenteret og ikke kaldt. Én websøgning uden vilkår."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på forside, cookies, privatlivspolitik, publikationer eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "tilsyn-it-tilsynet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme værdier, nu belagt."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på forside, om-hjemmesiden, cookies, dokumentliste eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "kilde-jernbanenaevnet-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside på forside, om-hjemmesiden, cookies, dokumentliste eller sitemap; websøgning uden resultat."
+ },
+ {
+  "node": "naevn-jernbanenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-jurabibliotek",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Nodens verificerede vilkår forbyder maskinel tilgang uden aftale og tekst- og datamining; ingen sider hentet."
+ },
+ {
+  "node": "kilde-jurabibliotek",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Nodens verificerede vilkår forbyder maskinel tilgang uden aftale og tekst- og datamining; ingen sider hentet."
+ }
+]

@@ -1,0 +1,94 @@
+{
+ "omraade": "retspleje",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "fond-blandede-byer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Landsbyggefonden beskriver grundkøbslån under fonden på en puljeside på lbf.dk og omtaler puljerne i sine årsberetninger (PDF).",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+     "citat": "I forbindelse med etableringen af Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+    },
+    {
+     "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+     "citat": "Landsbyggefonden administrerer en række puljer under ’Fonden for blandede byer’."
+    },
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Her finder du en oversigt over Landsbyggefondens årsberetninger Årsberetninger 2025 Årsberetning 2025 2024 Årsberetning 2024 2023 Årsberetning 2023 2022 Årsberetning 2022"
+    }
+   ]
+  },
+  {
+   "id": "fond-blandede-byer",
+   "felt": "opdatering",
+   "frekvens": "Landsbyggefondens årsberetninger, der omtaler puljerne under fonden, findes for 2022, 2023, 2024 og 2025.",
+   "versionshistorik": "Årsberetninger 2022-2025; tilsagn om grundkøbslån kan gives i årene 2022-2031.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Her finder du en oversigt over Landsbyggefondens årsberetninger Årsberetninger 2025 Årsberetning 2025 2024 Årsberetning 2024 2023 Årsberetning 2023 2022 Årsberetning 2022"
+    },
+    {
+     "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+     "citat": "Landsbyggefonden administrerer en række puljer under ’Fonden for blandede byer’."
+    },
+    {
+     "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+     "citat": "I forbindelse med etableringen af Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Dommene offentliggøres på Styrelsen for Patientklagers hjemmeside som kort referat og i fuldt, anonymiseret omfang; enkeltdomme ligger som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    },
+    {
+     "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+     "citat": "DOM afsagt den 19. januar 2026 Sag BS-26692/2024-KOL"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "opdatering",
+   "frekvens": "Domme i nævnets sager offentliggøres; der arbejdes fortsat på at få flere domme fra de seneste år ud. Bl.a. ligger en dom af 19. januar 2026.",
+   "versionshistorik": "Bl.a. en dom af 2. juli 2018; hvor langt samlingen går tilbage, er ukendt.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi arbejder i øjeblikket fortsat på, at flere domme fra de seneste år også bliver offentliggjort på Styrelsen for Patientklagers hjemmeside."
+    },
+    {
+     "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+     "citat": "DOM afsagt den 19. januar 2026 Sag BS-26692/2024-KOL"
+    },
+    {
+     "url": "https://www.stpk.dk/media/4z1d55ee/soenderborg020718.pdf",
+     "citat": "DOM Afsagt den 2. juli 2018 i sag nr. BS C1-919/2015"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "domstol.dk og eu.dk svarede 403; de blev ikke omgået (11 felter står)."
+}

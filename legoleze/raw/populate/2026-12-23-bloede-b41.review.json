@@ -1,0 +1,274 @@
+[
+ {
+  "hvor": "rettelse kilde-statstidende.licens",
+  "paastand": "kilde-statstidende: licens = {\"tekst\": \"BEK 349/2014: ved videregivelse af masseudtræk skal udgiver ved erklæring fra modtageren sikre, at anvendelsen følger gældende lovgivning; udgiver kan opkræve betaling for masseudtræk. robots.txt på statstidende.dk har Disallow: / med undtagelser for bl.a. forsiden og /faq/.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "citat": "Ved videregivelse af masseudtræk skal udgiver ved en erklæring fra modtageren sikre sig, at modtagerens anvendelse af oplysningerne er i overensstemmelse med gældende lovgivning.",
+    "genfundet": true,
+    "kontekst": "ffentliggøres på den af informationsleverandøren ønskede dato, jf. dog stk. 2. Stk. 2. For meddelelser, hvortil der ikke er knyttet nogen retsvirkninger, kan udgiver fravige stk. 1, hvis informationsleverandøren ikke har fremsendt meddelelsen i rimelig tid inden den ønskede indrykningsdato. Stk. 3. Ved videregivelse af masseudtræk skal udgiver ved en erklæring fra modtageren sikre sig, at modtagerens anvendelse af oplysningerne er i overensstemmelse med gældende lovgivning. Kapitel 4 Sikkerhedsforanstaltninger § 9. For udgivers anlæg, som benyttes til administration og offentliggørelse af databasen, gælder de sikkerhedsf‍orskrifter, der er anført i nærværende kapitel. Stk. 2. Reglerne om sikkerhedsforanstaltninger gennemgås én gang årligt med henblik på at sikre, at ",
+    "paragraf": "§ 8"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "citat": "Udgiver kan opkræve betaling for masseudtræk af oplysninger fra Statstidende.",
+    "genfundet": true,
+    "kontekst": "aciliteter samt abonnement, hvis de udvalgte oplysninger læses via internettet eller modtages som e-post, jf. dog stk. 2 og 3. Stk. 2. Udgiver opkræver betaling for: 1) Levering af oplysninger fra Statstidende via fax eller papirkopi. 2) Optagelse af meddelelser i Statstidende (indrykning). Stk. 3. Udgiver kan opkræve betaling for masseudtræk af oplysninger fra Statstidende. Stk. 4. Betalingen, jf. stk. 2-3, fastsættes på grundlag af den samlede omkostningsbestemte pris. Stk. 5. Indrykningsprisen, jf. stk. 2, nr. 2, fastsættes som en pris pr. indrykket meddelelse afhængigt af meddelelsestype. § 18. Udgivers afgørelser om betaling efter § 17, stk. 2-3, og prisfastsætte",
+    "paragraf": "§ 17"
+   },
+   {
+    "url": "https://www.statstidende.dk/robots.txt",
+    "citat": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /faq/",
+    "genfundet": true,
+    "kontekst": "﻿User-agent: * Disallow: / Allow: /$ Allow: /faq/ Allow: /contact/ Allow: /about/ Allow: /personaldataprocessing/ Allow: /signing/ Allow: /offentlig/vejledninger/ Sitemap: https://www.statstidende.dk/sitemap.xml # Netarkivet.dk ignorerer bevidst robots.txt, derfor udkommenteres dette, men efterlades til dokumentation # User-agent: netarkivet # Di"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-stil.adgang",
+  "paastand": "sty-stil: adgang = {\"vaerdier\": [\"HTML\", \"API\"], \"note\": \"Nyheder og pressemeddelelser ligger som HTML på stil.dk/aktuelt/. Datavarehusets offentliggjorte data kan hentes via API med en nøgle fra api.uddannelsesstatistik.dk.\"}",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/uddannelsesdata/uddannelsesstatistik/",
+    "citat": "System til system adgang via API På api.uddannelsesstatistik.dk kan du bestille en nøgle til datavarehusets API.",
+    "genfundet": true,
+    "kontekst": "e måde kan der analyseres på tal og det endelige resultat kan hentes ned lokalt til videre brug. Der er offentlig adgang til alle rapporter bortset fra rapporter på kommunalt og skoleniveau for de nationale testresultater i folkeskolen. Disse kan kun tilgås med de relevante rettigheder i UNI-Login. System til system adgang via API På api.uddannelsesstatistik.dk kan du bestille en nøgle til datavarehusets API. Herefter er det muligt at opsætte automatiske træk i egen BI-løsning. API’et giver adgang for data som allerede er offentliggjort på uddannelsesstatistik.dk Styring og udvikling Datavarehuset bliver løbende udbygget med yderligere data og forskellige rapporteringsmuligheder. Tilmeld dig nyhedsbrev"
+   },
+   {
+    "url": "https://stil.dk/aktuelt/",
+    "citat": "Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026 Styrelsen for It og Læring gennemfører en kontrolleret nedlukning af it-systemer i juleferien.",
+    "genfundet": true,
+    "kontekst": "eskyttelse i undervisningssektoren It-driften Uddannelsesvalg og vejledning Digitale test og prøver Administration og infrastruktur Data Informationssikkerhed og it-drift Job i styrelsen Driftsstatus og support Om styrelsen Nyheder Forside Aktuelt Aktuelt Aktuelt Søg i nyheder og pressemeddelelser. Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026 Styrelsen for It og Læring gennemfører en kontrolleret nedlukning af it-systemer i juleferien. Udmøntning af det statslige arbejdsprogram 2027 i Styrelsen for It og Læring Publiceret 30.11.2026 Med Finansloven for 2027 følger, at Undervisningsministeriets digitale bemandede vejledningstilbud (eVejledning) nedskaleres, mens fire it-systemer nedskaleres eller lukkes. Nu får 1 million borgere "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-stil.opdatering",
+  "paastand": "sty-stil: opdatering = {\"frekvens\": \"seneste nyheder 18/12/2026 og 30/11/2026\", \"versionshistorik\": \"nyhedsarkivet kan vælges for årene 2015-2026\"}",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/aktuelt/",
+    "citat": "Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026",
+    "genfundet": true,
+    "kontekst": "eskyttelse i undervisningssektoren It-driften Uddannelsesvalg og vejledning Digitale test og prøver Administration og infrastruktur Data Informationssikkerhed og it-drift Job i styrelsen Driftsstatus og support Om styrelsen Nyheder Forside Aktuelt Aktuelt Aktuelt Søg i nyheder og pressemeddelelser. Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026 Styrelsen for It og Læring gennemfører en kontrolleret nedlukning af it-systemer i juleferien. Udmøntning af det statslige arbejdsprogram 2027 i Styrelsen for It og Læring Publiceret 30.11.2026 Med Finansloven for 2027 følger, at Undervisningsministeriets digitale bemandede vejledningstilbud (eVejl"
+   },
+   {
+    "url": "https://stil.dk/aktuelt/",
+    "citat": "Udmøntning af det statslige arbejdsprogram 2027 i Styrelsen for It og Læring Publiceret 30.11.2026",
+    "genfundet": true,
+    "kontekst": "rift Job i styrelsen Driftsstatus og support Om styrelsen Nyheder Forside Aktuelt Aktuelt Aktuelt Søg i nyheder og pressemeddelelser. Kontrolleret nedlukning af systemer i juleferien Publiceret 18.12.2026 Styrelsen for It og Læring gennemfører en kontrolleret nedlukning af it-systemer i juleferien. Udmøntning af det statslige arbejdsprogram 2027 i Styrelsen for It og Læring Publiceret 30.11.2026 Med Finansloven for 2027 følger, at Undervisningsministeriets digitale bemandede vejledningstilbud (eVejledning) nedskaleres, mens fire it-systemer nedskaleres eller lukkes. Nu får 1 million borgere digital adgang til deres eksamenskarakterer fra grundskolen Publiceret 08.10.2026 Rigsarkivet og Sty"
+   },
+   {
+    "url": "https://stil.dk/aktuelt/",
+    "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015",
+    "genfundet": true,
+    "kontekst": " og konkrete eksempler fra i... Aftaler underskrevet med leverandører af it-konsulentydelser Publiceret 19.12.2025 Styrelsen for It og Læring (STIL) har valgt to leverandører til udvikling og vedligehold af ministeriets it-applikationer for 2026-2029. 1 2 3 4 5 6 7 8 9 10 » Søg i arkivet Søg Årstal Vælg år 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 Måned Vælg måned Januar Februar Marts April Maj Juni Juli August September Oktober November December Søg Styrelsen for It og Læring Kalvebod Brygge 47 1560 København V Kontakt ministeriet Undervisningsministeriet Andre af ministeriets hjemmesider Undervisningsministeriet Styrelsen for Undervisning "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kgl-res-2024-08-29.opdatering",
+  "paastand": "kilde-kgl-res-2024-08-29: opdatering = {\"frekvens\": \"enkeltdokument dateret 29. august 2024\", \"versionshistorik\": \"kgl. res. af 3. juni 2026 ændrer betegnelsen Ministeriet for Grøn Trepart til Ministeriet for Natur og Dyrevelfærd\"}",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/wqzeywxl/kgl-resolution-af-29-august-2024.pdf",
+    "citat": "Amalienborg, den 29. august 2024",
+    "genfundet": true,
+    "kontekst": "riets forestilling om ændring i ministeriets sammensæt ning 7t Som jeg har haft den ære at redegøre for over for Deres Majestæt, må jeg finde det rigtigst, at der sker visse ændringer i ministeriets sammensæt ning, og jeg skal derfor tillade mig at indstille: 6,4f& at det må behage Deres Majestæt — Amalienborg, den 29. august 2024 at afskedige i nåde minister for udviklingssamarbejde og global ku mapolitik Dan Jannik Jørgensen, social- og boligminister Pernille Rosenkrantz Thejl fra de dem hidtil betroede ministerstillinger, at bestemme, at der oprettes et Ministerium for Samfundssikker hed og Beredskab, således at der til d"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd",
+    "genfundet": true,
+    "kontekst": "ntrol med overholdelse af reglerne i dyrevelfærdsloven, til Transportministeriet: ressortansvaret for sager vedrørende erstatning og kompensation til minkavlere og følgeerhverv som følge af det midlertidige forbud mod hold af mink, til Miljøministeriet: vedrørende fiskeri, ressortansvaret for sager at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd, at bestemme at Digitaliseringsministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Uddannelses- og Forskningsministeriet, at bestemme at betegnelsen for Uddannelsesog Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet, "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kgl-res-2026-06-03.adgang",
+  "paastand": "kilde-kgl-res-2026-06-03: adgang = {\"vaerdier\": [\"PDF\"], \"note\": \"Resolutionen (Statsministeriets forestilling) ligger som PDF på stm.dk.\"}",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Statsministeriets forestilling om udnævnelse af et nyt ministerium",
+    "genfundet": true,
+    "kontekst": "Statsministeriets forestilling om udnævnelse af et nyt ministerium Efter at det den 25. marts 2026 har behaget Deres Majestæt at modtage den af mig på det samlede ministeriums vegne indgivne afskedsbegæring, tillader jeg mig, i henhold til hvad jeg har haft den ære at redegøre for over for Deres Majestæt, at indstille: at det må behage Deres Majestæt at bestemme a"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kgl-res-2026-06-03.opdatering",
+  "paastand": "kilde-kgl-res-2026-06-03: opdatering = {\"frekvens\": \"enkeltdokument dateret 3. juni 2026\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Statsministeriet, den 3. juni 2026",
+    "genfundet": true,
+    "kontekst": "e at præsident for Danmarks Naturfredningsforening, forhenværende medlem af Folketinget Maria Reumert Gjerding udnævnes til miljøminister. I forventning om, at denne indstilling må vinde Deres Majestæts bifald, tillader jeg mig at forelægge de fornødne ekspeditioner til Deres Majestæts underskrift. Statsministeriet, den 3. juni 2026 I ærbødighed"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-statsministeriet.opdatering",
+  "paastand": "min-statsministeriet: opdatering = {\"frekvens\": \"hvert år et antal publikationer\", \"versionshistorik\": \"publikationer siden 1998\"}",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/statsministeriet/publikationer/",
+    "citat": "Statsministeriet udgiver hvert år et antal publikationer, der vedrører regeringsarbejdet og de ressortopgaver, som ministeriet varetager.",
+    "genfundet": true,
+    "kontekst": "program Regeringer siden 1848 Ministrenes personlige økonomiske interesser mv. Statsministeriet Statsministeren Regeringen Presse Kontakt Presse Ledige stillinger English Forside Statsministeriet Publikationer Publikationer Del med Del på Facebook Del på X (Twitter) Del på LinkedIn Send email Print Statsministeriet udgiver hvert år et antal publikationer, der vedrører regeringsarbejdet og de ressortopgaver, som ministeriet varetager. På denne side kan du finde de publikationer, som Statsministeriet har udgivet siden 1998. På regeringens hjemmeside kan du desuden finde samtlige regeringspublikationer . Statsministeriet Prins Jørgens Gård 11 1218 København K Telefon: +45 33 92 33 00 E-mail: stm@stm.dk Databeskyttelse Cookies Kon"
+   },
+   {
+    "url": "https://stm.dk/statsministeriet/publikationer/",
+    "citat": "På denne side kan du finde de publikationer, som Statsministeriet har udgivet siden 1998.",
+    "genfundet": true,
+    "kontekst": "Presse Ledige stillinger English Forside Statsministeriet Publikationer Publikationer Del med Del på Facebook Del på X (Twitter) Del på LinkedIn Send email Print Statsministeriet udgiver hvert år et antal publikationer, der vedrører regeringsarbejdet og de ressortopgaver, som ministeriet varetager. På denne side kan du finde de publikationer, som Statsministeriet har udgivet siden 1998. På regeringens hjemmeside kan du desuden finde samtlige regeringspublikationer . Statsministeriet Prins Jørgens Gård 11 1218 København K Telefon: +45 33 92 33 00 E-mail: stm@stm.dk Databeskyttelse Cookies Kontakt Åbenhedsordning Tilgængelighedserklæring Whistleblowerordning Statsministeriet på X R"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-abortankenaevnet-resumeer.opdatering",
+  "paastand": "kilde-stpk-abortankenaevnet-resumeer: opdatering = {\"frekvens\": \"seneste resuméer offentliggjort 3/11/2026 og 8/9/2026\", \"versionshistorik\": \"resuméer tilbage til sag 20AN01, offentliggjort 23/10/2023\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+    "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026",
+    "genfundet": true,
+    "kontekst": "tioner Praksissammenfatninger Naartunaveersaasersorneq/Antikonception Nyheder Om os Karriere Kontakt English Søg Forside Afgørelser Abortankenævnet Plejebarns risiko for at skulle flytte kunne ikke give tilladelse til abort Plejebarns risiko for at skulle flytte kunne ikke give tilladelse til abort Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026 Juridisk tema: Sociale forhold Graviditetslængde: 19+0 Afgørelse: Afslag Alder: 39 år Resumé En 39-årig kvinde var gravid i uge 19+0. Hun havde først opdaget graviditeten sent. Hun ønskede abort, fordi hun var fuldtidsplejemor for et plejebarn, som de måske ville være nødsaget til at ophøre med. De"
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an12/",
+    "citat": "Sagsnummer: 26AN12 Offentliggørelsesdato: tirsdag den 8. september 2026",
+    "genfundet": true,
+    "kontekst": "ankenævnet Ankenævnet for Tilsynsafgørelser Viden STPK i tal Publikationer Praksissammenfatninger Naartunaveersaasersorneq/Antikonception Nyheder Om os Karriere Kontakt English Søg Forside Afgørelser Abortankenævnet Afslag på abort da alderssvarende forhold Afslag på abort da alderssvarende forhold Sagsnummer: 26AN12 Offentliggørelsesdato: tirsdag den 8. september 2026 Juridisk tema: Sociale forhold Graviditetslængde: 22+6 Afgørelse: Afslag Alder: 20 år Resumé Sagen omhandlede en kvinde på 20 år, som var gravid i uge 22 + 6. Kvinden havde alderssvarende forhold og et godt netværk. Abortnævnets afgørelse Abortnævnet gav afslag på abort. Abortnævnet lagde vægt på, "
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/20an01/",
+    "citat": "Sagsnummer: 20AN01 Offentliggørelsesdato: mandag den 23. oktober 2023",
+    "genfundet": true,
+    "kontekst": "nævn Abortnævnet Abortankenævnet Ankenævnet for Tilsynsafgørelser Viden STPK i tal Publikationer Praksissammenfatninger Naartunaveersaasersorneq/Antikonception Nyheder Om os Karriere Kontakt English Søg Forside Afgørelser Abortankenævnet Levedygtighed: Afslag på abort Levedygtighed: Afslag på abort Sagsnummer: 20AN01 Offentliggørelsesdato: mandag den 23. oktober 2023 Juridisk tema: Levedygtighed Graviditetslængde: 26+1 Afgørelse: Afslag på abort Alder: 14 år Sagen drejede sig om en 14-årig kvinde, der var gravid i uge 26 + 1 dag. Hun havde en psykiatrisk diagnose, som udfordrede hende i hverdagen, og hun havde ikke opdaget graviditeten før end på dette sene tid"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-disciplinaernaevn-afgoerelser.adgang",
+  "paastand": "kilde-stpk-disciplinaernaevn-afgoerelser: adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"En HTML-side pr. afgørelse. Søgesiden udfyldes med script; den rå side viser ingen resultater.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+    "citat": "Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026",
+    "genfundet": true,
+    "kontekst": "nævn Forveksling af S-Ketamin og ketorolac Forveksling af S-Ketamin og ketorolac Ambulancebehandler Klaus Saxberg Rasmussen (aut. ID 0G2JZ) får kritik med indskærpelse for utilsigtet intravenøs behandling med S-Ketamin ved behandling af en ankelskade (offentliggørelse pga. kritik med indskærpelse). Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026 Faggruppe: Ambulancebehandlere Behandlingssted: Præhospital indsats Type: Behandling Kategori: Afgørelser med navn Kritik med indskærpelse Ambulancebehandler Klaus Saxberg Rasmussen (aut. ID 0G2JZ) fra Ambulancetjenesten, Region A får kritik med indskærpelse for behandlingen den 29. april 2026. Kla"
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/",
+    "citat": "Vi fandt desværre ingen resultater",
+    "genfundet": true,
+    "kontekst": "er Luk Søg År Vælg Kategori Vælg Juridisk tema Vælg Speciale Vælg Faggruppe Vælg Behandlingssted Vælg Type Vælg Nulstil filter Opdater Forside Afgørelser Sundhedsvæsenets Disciplinærnævn Afgørelser fra Sundhedsvæsenets Disciplinærnævn Se udvalgte afgørelser af klager over konkrete sundhedspersoner. Vi fandt desværre ingen resultater Hent flere Filtrer Du kan finde statistiske oplysninger om det samlede antal sager i STPK i tal Telefon 72 33 05 00 Mandag, tirsdag, onsdag og fredag: kl. 8.00 - 14.00 Torsdag: kl. 8.00-16.00 E-mail: stpk@stpk.dk Adresse Olof Palmes Allé 18 H 8200 Aarhus N CVR: 39850885 EAN: 5798000363670 Følg os p"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-disciplinaernaevn-afgoerelser.opdatering",
+  "paastand": "kilde-stpk-disciplinaernaevn-afgoerelser: opdatering = {\"frekvens\": \"løbende; seneste set offentliggjort 21/12/2026\", \"versionshistorik\": \"ældste set: 99F007, offentliggjort 20/12/1999. Afgørelser, der skal offentliggøres med sundhedspersonens navn, er offentliggjort i to år.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/26dnm52/",
+    "citat": "Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026",
+    "genfundet": true,
+    "kontekst": "nævn Forveksling af S-Ketamin og ketorolac Forveksling af S-Ketamin og ketorolac Ambulancebehandler Klaus Saxberg Rasmussen (aut. ID 0G2JZ) får kritik med indskærpelse for utilsigtet intravenøs behandling med S-Ketamin ved behandling af en ankelskade (offentliggørelse pga. kritik med indskærpelse). Sagsnummer: 26DNM52 Offentliggørelsesdato: mandag den 21. december 2026 Faggruppe: Ambulancebehandlere Behandlingssted: Præhospital indsats Type: Behandling Kategori: Afgørelser med navn Kritik med indskærpelse Ambulancebehandler Klaus Saxberg Rasmussen (aut. ID 0G2JZ) fra Ambulancetjenesten, Region A får kritik med indskærpelse for behandlingen den 29. april 2026. Kla"
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/99f007/",
+    "citat": "Sagsnummer: 99F007 Offentliggørelsesdato: mandag den 20. december 1999",
+    "genfundet": true,
+    "kontekst": "ption Nyheder Om os Karriere Kontakt English Søg Forside Afgørelser Sundhedsvæsenets Disciplinærnævn Vagtlæges afvisning af at behandle patient med morfin Vagtlæges afvisning af at behandle patient med morfin Vagtlæge har ikke overtrådt lægeloven ved sin behandling af den 14. marts 1999 på Sygehus. Sagsnummer: 99F007 Offentliggørelsesdato: mandag den 20. december 1999 Speciale: Almen medicin, incl. Vagtlæger Faggruppe: Læger Type: Behandling Kategori: Vejledende og principielle afgørelser (før 1/1-2011) Vagtlæge har ikke overtrådt lægeloven ved sin behandling af den 14. marts 1999 på Sygehus. Den 14. marts 1999 kontaktede <***> telefonisk lægevagten på <***> Syg"
+   },
+   {
+    "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+    "citat": "Offentliggørelsen sker på Styrelsen for Patientklagers hjemmeside www.stpk.dk og på www.sundhed.dk. Afgørelserne er offentliggjort i to år.",
+    "genfundet": true,
+    "kontekst": "lfælde, hvor:  der er givet kritik med indskærpelse  en sundhedsperson har modtaget kritik tre gange inden for de sidste fem år  der er begrundet mistanke om, at sundhedspersonen har overtrådt autorisationslovens § 75  der er givet kritik i forbindelse med kosmetisk behandling. ÅRSBERETNING │ 9 Offentliggørelsen sker på Styrelsen for Patientklagers hjemmeside www.stpk.dk og på www.sundhed.dk. Afgørelserne er offentliggjort i to år. Vi offentliggør desuden afgørelser, som vi anser for vejledende, principielle, eller som kan medvirke til læring i sundhedsvæsenet. Disse bliver offentliggjort i anonymiseret form på www.stpk.dk. SE OFFENTLIGGJORTE AFGØRELSER HER > 2.6. Genoptagelse En sag kan genoptages og behandles på ny, hvis d"
+   },
+   {
+    "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+    "citat": "Disciplinærnævnet og sekretariatet har løbende fokus på at offentliggøre afgørelser i anonymiseret form",
+    "genfundet": true,
+    "kontekst": "lager vedrørende:  behandling af mavesmerter, der viser sig at skyldes blindtarmsbetændelse  ordination af penicillin trods kendt allergi eller bivirkninger  brug af videokonsultation  sager med skærpende omstændigheder, hvor klager er blevet tilbudt og har takket ja til en disciplinærnævnssag. Disciplinærnævnet og sekretariatet har løbende fokus på at offentliggøre afgørelser i anonymiseret form med det formål at udbrede læring i sundhedsvæsenet. Det er mit håb, at disciplinærnævnets afgørelser vil blive brugt til læring og dermed til at udvikle og sikre kvaliteten af patientbehandlingen. Jeg vil gerne takke sekretariatet og nævnsmedlemmerne for et godt samarbejde i 2025, hvor jeg tiltrådt"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-klageafgoerelser.adgang",
+  "paastand": "kilde-stpk-klageafgoerelser: adgang = {\"vaerdier\": [\"HTML\"], \"note\": \"En HTML-side pr. afgørelse. Søgesiden udfyldes med script; den rå side viser ingen resultater.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+    "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026",
+    "genfundet": true,
+    "kontekst": "t luftvejsinfektion Mangelfuld undersøgelse ved mistænkt luftvejsinfektion Lægevagten i Region A får kritik for en utilstrækkelig objektiv undersøgelse af et barn med mistanke om en øvre luftvejsinfektion. Undersøgelsen omfattede alene lytning på lungerne og ikke undersøgelse af ører og mund/svælg. Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026 Speciale: Almen medicin, incl. Vagtlæger Faggruppe: Læger Behandlingssted: Almen praksis/vagtlæger Type: Behandling Kategori: Vejledende og principielle afgørelser Kritik Lægevagten i Region A får kritik for behandlingen den 7. maj 2026. Klagen Du har klaget over, at din datter ikke fik en korrekt "
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/",
+    "citat": "Vi fandt desværre ingen resultater",
+    "genfundet": true,
+    "kontekst": "takt English Søg Filtrer Luk Søg År Vælg Kategori Vælg Juridisk tema Vælg Speciale Vælg Faggruppe Vælg Behandlingssted Vælg Type Vælg Nulstil filter Opdater Forside Afgørelser Styrelsen for Patientklager Styrelsen for Patientklager Se udvalgte afgørelser af klager over sundhedsfaglige behandlinger. Vi fandt desværre ingen resultater Hent flere Filtrer Du kan finde statistiske oplysninger om det samlede antal sager i STPK i tal Telefon 72 33 05 00 Mandag, tirsdag, onsdag og fredag: kl. 8.00 - 14.00 Torsdag: kl. 8.00-16.00 E-mail: stpk@stpk.dk Adresse Olof Palmes Allé 18 H 8200 Aarhus N CVR: 39850885 EAN: 5798000363670 Følg os p"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-klageafgoerelser.opdatering",
+  "paastand": "kilde-stpk-klageafgoerelser: opdatering = {\"frekvens\": \"seneste set offentliggjort 21/12/2026 og 17/12/2026\", \"versionshistorik\": \"ældste set: 12PU001, offentliggjort 15/01/2014\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp122/",
+    "citat": "Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026",
+    "genfundet": true,
+    "kontekst": "t luftvejsinfektion Mangelfuld undersøgelse ved mistænkt luftvejsinfektion Lægevagten i Region A får kritik for en utilstrækkelig objektiv undersøgelse af et barn med mistanke om en øvre luftvejsinfektion. Undersøgelsen omfattede alene lytning på lungerne og ikke undersøgelse af ører og mund/svælg. Sagsnummer: 26SFP122 Offentliggørelsesdato: mandag den 21. december 2026 Speciale: Almen medicin, incl. Vagtlæger Faggruppe: Læger Behandlingssted: Almen praksis/vagtlæger Type: Behandling Kategori: Vejledende og principielle afgørelser Kritik Lægevagten i Region A får kritik for behandlingen den 7. maj 2026. Klagen Du har klaget over, at din datter ikke fik en korrekt "
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/26sfp121/",
+    "citat": "Sagsnummer: 26SFP121 Offentliggørelsesdato: torsdag den 17. december 2026",
+    "genfundet": true,
+    "kontekst": "peration Mangelfuld afklaring af hjerteforhold før operation Sygehus får kritik for ikke at have afklaret og undersøgt patientens hjerteforhold ved forundersøgelsen før en skulderoperation. Patienten havde oplyst om hjertesvigt i et oplysningsskema, men det blev først opdaget dagen før operationen. Sagsnummer: 26SFP121 Offentliggørelsesdato: torsdag den 17. december 2026 Speciale: Anæstesiologi/intensiv Faggruppe: Læger Behandlingssted: Sygehuse/hospitaler Type: Behandling Kategori: Vejledende og principielle afgørelser Kritik Behandlingssted A (CVR.nr.: ███████) får kritik for behandlingen i perioden fra den 13. juli til den 12. august 2026. Klagen Du har klaget o"
+   },
+   {
+    "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-styrelsen-for-patientklager/12pu001/",
+    "citat": "Sagsnummer: 12PU001 Offentliggørelsesdato: onsdag den 15. januar 2014",
+    "genfundet": true,
+    "kontekst": " Forside Afgørelser Styrelsen for Patientklager Klage over forkert sammensat knæ i forbindelse med operation Klage over forkert sammensat knæ i forbindelse med operation Patientombuddet finder grundlag for at kritisere for den behandling, som modtog i perioden fra den 17. til den 18. november 2010. Sagsnummer: 12PU001 Offentliggørelsesdato: onsdag den 15. januar 2014 Type: Behandling Kategori: Behandlingssager Patientombuddet finder grundlag for at kritisere for den behandling, som modtog i perioden fra den 17. til den 18. november 2010. Patientombuddet tager ved sin vurdering af sagen stilling til, om en behandling har været i overensstemmelse med ”normen for "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-publikationer.adgang",
+  "paastand": "kilde-stpk-publikationer: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Årsrapporter ligger som PDF (liste på stpk.dk/viden/publikationer/); praksissammenfatninger har HTML-sider under stpk.dk/viden/praksissammenfatninger/.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/viden/praksissammenfatninger/journalforing/",
+    "citat": "En gennemgang af styrelsens praksis ved behandling af klager over journalføring.",
+    "genfundet": true,
+    "kontekst": "ævn Sundhedsvæsenets Disciplinærnævn Abortnævnet Abortankenævnet Ankenævnet for Tilsynsafgørelser Viden STPK i tal Publikationer Praksissammenfatninger Naartunaveersaasersorneq/Antikonception Nyheder Om os Karriere Kontakt English Søg Forside Viden Praksissammenfatninger Journalføring Journalføring En gennemgang af styrelsens praksis ved behandling af klager over journalføring. Sammenfatningen er opbygget med udgangspunkt i journalføringsbekendtgørelsens afsnit og bestemmelser. En af styrelsens vigtige opgaver er at uddrage læring af de problemstillinger, som identificeres i de klagesager, som styrelsen og Sundhedsvæsnets Disciplinærnævn behandler. Denne sammenfatning er"
+   },
+   {
+    "url": "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+    "citat": "ÅRSRAPPORT 2025 Styrelsen for Patientklager",
+    "genfundet": true,
+    "kontekst": "ÅRSRAPPORT 2025 Styrelsen for Patientklager Årsrapport 2025 │ 2 INDHOLD 1. PÅTEGNING AF DET SAMLEDE REGNSKAB ............................. 3 1.1. Påtegning ....................................................................................... 3 2. BERETNING ........................................................................... 4 2.1. F"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-publikationer.opdatering",
+  "paastand": "kilde-stpk-publikationer: opdatering = {\"frekvens\": \"en årsrapport for hvert af årene 2018-2025\", \"versionshistorik\": \"årsrapporter 2018-2025\"}",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/viden/publikationer/",
+    "citat": "Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Årsrapport 2019 Årsrapport 2018",
+    "genfundet": true,
+    "kontekst": "nævnet for Tilsynsafgørelser Viden STPK i tal Publikationer Praksissammenfatninger Naartunaveersaasersorneq/Antikonception Nyheder Om os Karriere Kontakt English Søg Forside Viden Publikationer Publikationer Find årsrapporter og andre publikationer nedenfor. Styrelsen for Patientklager Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Årsrapport 2019 Årsrapport 2018 Udgivet i samarbejde med Styrelsen for Patientsikkerhed, da Styrelsen for Patientklager blev etableret pr. 1. juli 2018. Mål- og resultatplan 2026 Læs Mål- og resultatplan for 2026 for Styrelsen for Patientklager Årsberetninger fra nævn Abortnævnet Årsberetning fra Abortnævnet 2025 Abortankenævnet "
+   }
+  ]
+ }
+]

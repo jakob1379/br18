@@ -1,0 +1,149 @@
+[
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets side og vejledning linker ingen afgørelser eller årsberetninger; nævnet står ikke på listen over afgørelsesportaler."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); gælder også nævnets side."
+ },
+ {
+  "node": "naevn-ankenaevnet-for-soefartsforhold",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen afgørelsesliste, arkiv eller årsberetninger på nævnets sider, vejledning eller sitemap."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetninger og kendelser findes som PDF."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetningslisten viser årene 2019-2025."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Portalen byf.naevneneshus.dk udfyldes af script; sitemap lister afgørelsessider, men ingen tekst eller PDF kan citeres. Nævnets sider linker ingen dokumenter."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-byfornyelsesnaevnet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Portalens sitemap har ingen datoer, og siderne er script-skaller; nævnets sider har hverken arkiv eller årsberetninger."
+ },
+ {
+  "node": "naevn-byggeklageenheden",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script. Nuværende juridiske slutning er ubelagt."
+ },
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetninger 2019-2025 findes som PDF."
+ },
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-bygningssagkyndige",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetningslisten viser årene 2019-2025."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetninger 2019-2025 findes som PDF."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetningslisten viser årene 2019-2025."
+ },
+ {
+  "node": "naevn-erhvervsankenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); årsberetning 2024 har ingen vilkår ved søgning. Nuværende juridiske slutning er ubelagt."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; firmatjek som HTML, afgørelser som PDF i portalen."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på naevneneshus.dk (sitemap, sidefod, cookies, privatlivspolitik, søgning); portalen kan kun læses med script."
+ },
+ {
+  "node": "naevn-forbrugerklagenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; firmatjeklisten viser datoer og sletning efter 1 år."
+ },
+ {
+  "node": "naevn-konkurrenceankenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på naevneneshus.dk; afgørelserne ligger på kfst.dk, hvis sidefod og privatlivsside ingen ophavsrets- eller vilkårstekst har."
+ }
+]

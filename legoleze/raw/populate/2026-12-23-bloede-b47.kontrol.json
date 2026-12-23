@@ -1,0 +1,90 @@
+[
+ {
+  "hvor": "rettelse fond-blandede-byer.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-blandede-byer.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-stpk-erstatningsdomme.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/c0tdh1tm/dom-af-19-januar-2026-fra-retten-i-kolding-anonymiseret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.stpk.dk/media/4z1d55ee/soenderborg020718.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

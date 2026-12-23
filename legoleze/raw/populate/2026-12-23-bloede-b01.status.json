@@ -1,0 +1,177 @@
+[
+ {
+  "node": "org-build-aau",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "HTML tilføjet; gratis Basis-niveau med 25 anvisninger; sekundærkildeforbehold om Molio fjernet."
+ },
+ {
+  "node": "org-build-aau",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "\"Ophavsretligt beskyttet\" var uden kilde; vilkårene forbyder også tekst- og datamining."
+ },
+ {
+  "node": "org-build-aau",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Kataloget opdateres løbende ifølge anvisninger.dk, ikke \"uregelmæssig\"."
+ },
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, afgørelsesliste, om-os, privatlivspolitik og webtilgængelighed har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "kilde-abtm-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, om-os, privatlivspolitik og webtilgængelighed har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, sitemap, privatlivspolitik, aktiv information og klageside har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "sty-administrations-og-servicestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kun årsrapporter har en datering."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: persondata-, cookie-, handelsbetingelses- og biblioteksside har ingen genbrugsvilkår; kun © i enkelte publikationer."
+ },
+ {
+  "node": "org-advokatsamfundet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: Advokatrådets, persondata-, cookie- og handelsbetingelsessiden har ingen genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "raad-advokatraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: love-og-praksis, vejledningslisten, privatlivspolitik, tilgængelighed og RSS-siden har ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "kilde-aes-love-og-praksis",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; ingen udgivelsesdatoer på listesiden."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, privatlivspolitik, tilgængelighed, RSS-side (kun om feedet) og sitemap har ingen vilkår for dokumenterne."
+ },
+ {
+  "node": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. API ikke angivet: siden tilbyder det ikke."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forsidens felter og Skatteankestyrelsens afgørelsesside har ingen vilkår; søgevejledningen (PDF) gav 502; websøgning gav intet."
+ },
+ {
+  "node": "kilde-afgoerelsesdatabasen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ }
+]

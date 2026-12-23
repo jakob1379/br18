@@ -1,0 +1,135 @@
+[
+ {
+  "node": "naevn-miljoe-og-foedevareklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nu HTML og PDF."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-revisornaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; mødefrekvens, sagstal og årsberetninger."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nu HTML og PDF."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-teleklagenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; afgørelser i 2025 og årsberetninger."
+ },
+ {
+  "node": "naevn-tvistighedsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nu HTML og PDF."
+ },
+ {
+  "node": "naevn-tvistighedsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-tvistighedsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; sagstal 2025 og årsberetninger."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; liste som HTML, rapport som PDF."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "org-godkendte-private-ankenaevn",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; kun ATB-rapportens kadence fremgår, ikke listens."
+ },
+ {
+  "node": "sty-naevnenes-hus",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "naevn-planklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "API fjernet (udokumenteret rute). HTML fjernet: afgørelsessider udfyldes med script, ingen tekst at citere."
+ },
+ {
+  "node": "kilde-rn-kendelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug set på forsiden, afgørelsesportaler, privatlivspolitik (med cookiepolitik), cookies-siden og nævnssider; én websøgning uden fund."
+ },
+ {
+  "node": "kilde-teleklagenaevn-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; tre afgørelser i 2025. Historik ikke fundet."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "node": "plan-natura2000-planer",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel slutning om § 9 var ubelagt; planen har kun udgivermærkning og © på baggrundskort."
+ },
+ {
+  "node": "plan-vandomraadeplaner",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Gammel slutning om § 9 var ubelagt; PDF'en er mærket Copyright ©."
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: rådets sider på sik.dk viderestiller til erhvervsstyrelsen.dk/energi-produkter-og-sundhed; ingen vilkårstekst set dér."
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: rådssiden, rådsmøde 20/3-2025 og sik.dk/nyheder/884 viderestiller til Erhvervsstyrelsens områdeside uden omtale af rådet; websøgning gav intet."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; praksisnotat som nyhed og PDF på nyidanmark.dk, publikationer på siri.dk."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: siri.dk, siri.dk/cookies, siri.dk-sitemap, nyidanmark.dk, Om nyidanmark og Lovstof har ingen vilkårsside."
+ },
+ {
+  "node": "sty-siri",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede nyheder og praksisnotatets versioner."
+ },
+ {
+  "node": "kilde-juridisk-vejledning",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: info.skat.dk (oid=124, 16010, 54172), skat.dk privatlivsside, Om Skatteforvaltningen og sitemap samt websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "RSS tilføjet; siden linker 'Abonner som RSS'."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: info.skat.dk (oid=124, 16010, 54172), skat.dk privatlivsside, Om Skatteforvaltningen og sitemap samt websøgning; ingen vilkår for genbrug."
+ },
+ {
+  "node": "kilde-skm-databasen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Samme indhold, nu med citater."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; SKM-arkiv og afgørelsesdatabase (sidstnævnte fyldes af script)."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-landsskatteretten",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede LSR-poster og arkiv fra 2000."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden, 'Offentliggjorte afgørelser', sitemap og info.skat.dk's oversigt viser ingen samling af nævnets afgørelser."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-motorankenaevn",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden og 'Offentliggjorte afgørelser' viser ingen poster eller hyppighed for nævnets afgørelser."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden, 'Offentliggjorte afgørelser', sitemap og info.skat.dk's oversigt viser ingen samling af nævnets afgørelser."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: skatteankestyrelsen.dk forside, nævnsside, 'Offentliggjorte afgørelser' og sitemap har ingen vilkårsside."
+ },
+ {
+  "node": "naevn-skatteankenaevn",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnssiden og 'Offentliggjorte afgørelser' viser ingen poster eller hyppighed for nævnets afgørelser."
+ }
+]

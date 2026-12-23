@@ -1,0 +1,156 @@
+[
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets otte undersider på familieretshuset.dk viser ingen afgørelser eller udtalelser, selv om nævnet skal offentliggøre principielle udtalelser."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretsside på familieretshuset.dk (forside, sitemap, nævnets sider, websøgning)."
+ },
+ {
+  "node": "naevn-socialfaglige-naevn-magtanvendelse",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets sider, FAQ og sitemap viser ingen udgivne dokumenter eller hyppighed."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF belagt. Familieretshusets afgørelser ses ikke offentliggjort."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på forside, sitemap, om-siden, årsrapportsiden eller via websøgning."
+ },
+ {
+  "node": "sty-familieretshuset",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsrapporter årligt og tilbage til 2007."
+ },
+ {
+  "node": "kilde-dfa-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien holdt; nu belagt med citater, forgængernævnenes årsintervaller præciseret."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'; siden har rettighedsforbehold."
+ },
+ {
+  "node": "org-ankenaevnet-for-fondsmaeglerselskaber",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant (instans)'; siden har rettighedsforbehold."
+ },
+ {
+  "node": "org-det-finansielle-ankenaevn",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-finanstilsynet-lovsamling",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på lovsamlingen, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "kilde-finanstilsynet-lovsamling",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Siderne viser forskellige opdateringsdatoer."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdien HTML holdt; ubelagte udsagn om JavaScript, API og RSS fjernet fra noten."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på arkiv-, offentliggørelses-, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "kilde-finanstilsynet-tilsynsreaktioner",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "5-års-reglen og pdf-arkiv udeladt (ikke fra sidens egne sider); arkivets rækkevidde nu fra sitemap."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på forside, cookie-, privatlivs- og informationssiden, sitemap eller via websøgning."
+ },
+ {
+  "node": "sty-finanstilsynet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "kilde-fln-aarsrapporter",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt; fln.dk har ingen vilkårsside, men rapport-PDF'erne har forbehold (set 2019, 2023, 2024)."
+ }
+]

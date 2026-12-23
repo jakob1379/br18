@@ -1,0 +1,163 @@
+[
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Værdier bekræftet; nu belagt med dokumentside og åbnet PDF."
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-fln-baggrundsmateriale",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Europæiske gruppe II-lande og Diverse emner opdateres løbende; historik var 'ikke angivet', nu dokumenter fra 1953."
+ },
+ {
+  "node": "kilde-fln-beretninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML bekræftet; udokumenteret 'ingen API' fjernet, årsinterval tilføjet."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "kilde-fln-praksis",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Arkivets årsfilter går 2004-2026; før kun 'årsfilter'."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: fln.dk forside, om_os, omcookies, sitemap og websøgning har ingen vilkårs- eller ophavsretsside."
+ },
+ {
+  "node": "naevn-flygtningenaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; løbende resuméer, arkiv 2004-2026."
+ },
+ {
+  "node": "kilde-foedevarestyrelsen-lovstof",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: lovstof, data-design-og-web, cookies, persondata, logo-og-designguide (kun logobrug), sitemap og websøgning viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-foedevarestyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML og PDF."
+ },
+ {
+  "node": "sty-foedevarestyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: data-design-og-web, cookies, persondata, logo-og-designguide (kun logobrug), sitemap og websøgning viser ingen genbrugsvilkår."
+ },
+ {
+  "node": "sty-foedevarestyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; løbende, nyhedsår 2024-2026."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: menighedsrådssiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant'; folkekirken.dk har citatvilkår for egne tekster."
+ },
+ {
+  "node": "raad-menighedsraadene",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: menighedsrådssiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: stiftssiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant'; folkekirken.dk har citatvilkår for egne tekster."
+ },
+ {
+  "node": "tilsyn-biskopperne",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: stiftssiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: provstisiden, folkekirken.dk's vilkårs- og om-side og websøgning viser ingen samling af organets afgørelser."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke relevant'; folkekirken.dk har citatvilkår for egne tekster."
+ },
+ {
+  "node": "tilsyn-provstiudvalgene",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: provstisiden og websøgning viser ingen dokumentsamling, frekvens eller historik."
+ }
+]

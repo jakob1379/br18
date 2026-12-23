@@ -1,0 +1,107 @@
+[
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: borger.dk-siden viser ingen afgørelser; huslejenaevn.dk, dens robots.txt og sitemap.xml giver kun script-skal. Udokumenteret rute ikke kaldt."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: borger.dk-siden og huslejenaevn.dk (kun script-skal) har ingen læsbare vilkår for nævnenes afgørelser. Websøgning gav intet."
+ },
+ {
+  "node": "naevn-huslejenaevn",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: borger.dk-siden siger intet om hyppighed eller arkiv for afgørelser; huslejenaevn.dk kan ikke læses råt."
+ },
+ {
+  "node": "bv-dbi-vejledninger",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Ordret websidevilkår fundet; 'kommerciel' udeladt."
+ },
+ {
+  "node": "org-dbi",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "Ordret websidevilkår fundet; 'kommerciel' udeladt."
+ },
+ {
+  "node": "kilde-brs-dk",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Før: §9-slutning og ingen licens set. En publikation har eftertryksklausul; gælder kun den, ikke hele sitet."
+ },
+ {
+  "node": "plan-risikobaseret-dimensionering",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: brs.dk's dimensioneringsside og sitemap har ingen vilkårsside; planerne udgives af hvert beredskab uden fælles vilkår."
+ },
+ {
+  "node": "sty-beredskabsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: brs.dk's forside for lovgrundlag, cookiepolitik og sitemap har ingen ophavsretsside; websøgning gav intet."
+ },
+ {
+  "node": "sty-beredskabsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Løbende' uden citat; siden siger 'jævnligt' og viser meddelelser fra 2008 med HISTORISK-mærkning."
+ },
+ {
+  "node": "vejl-brs-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: meddelelsessiden, sitemap og seks vejlednings-PDF'er har ingen vilkår eller eftertryksklausul."
+ },
+ {
+  "node": "fond-byggeskadefonden",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Kun ©-mærkning i årsberetning; ingen vilkårsside i sitemap."
+ },
+ {
+  "node": "fond-byggeskadefonden",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Årlig beretning; 2000 (PDF) og 2025 (sitemap)."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. HTML-liste og PDF-kendelser på /til-forbrugere/."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, til-forbrugere, om-siden, vedtægter og sitemap har ingen ophavsrets- eller genbrugsvilkår; websøgning gav intet."
+ },
+ {
+  "node": "org-byggeriets-ankenaevn",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Daterede poster, ét års grænse, årsberetninger."
+ }
+]

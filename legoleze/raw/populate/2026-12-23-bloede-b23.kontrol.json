@@ -1,0 +1,328 @@
+[
+ {
+  "hvor": "rettelse plan-klimatilpasning.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-klimatilpasning.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/webservices",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-klimatilpasning.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plandata.dk/om-plandatadk-og-dets-opbygning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plandata.dk/webservices/introduktion-til-webservices/wfs",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-kombit.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dok.kombit.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/generelle-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilk%C3%A5r%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-kombit.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kombit.dk/aktuelt/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/indkaldelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/wp-content/uploads/2026/12/M-86-Besigtigelsesforretningen-den-26.10.2026-1.-haefte.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/kommissariatet/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/page/15/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/indkaldelser/page/40/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mrf.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/om-miljoeretlig-forskningsportal/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/om-miljoeretlig-forskningsportal/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse min-kultur.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/aktuelt/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/aktuelt/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/aktuelt/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-biblioteksafgiftsnaevnet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Året 2016 er ikke vist i feltets citater."
+ },
+ {
+  "hvor": "rettelse naevn-biblioteksafgiftsnaevnet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Biblioteksafgiftsnaevnet_-_kendelser/2025-48-Biblioteksafgiftsnaevnets_afgoerelse_-_Ole_Faerch.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Citaterne viser datoer eller antal, ikke en hyppighed; hyppighedsordet er taget ud."
+ },
+ {
+  "hvor": "rettelse raad-laegemiddelnaevnet.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/~/media/65698EBCF4624EACA311BF4393A19285.ashx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-laegemiddelnaevnet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/godkendelse/laegemiddelnaevnet/referater/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-laegemiddelstyrelsen.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/~/media/65698EBCF4624EACA311BF4393A19285.ashx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/rss-feed/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-laegemiddelstyrelsen.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/ophavsret-og-logo/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-laegemiddelstyrelsen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/nyheder/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

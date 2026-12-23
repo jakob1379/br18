@@ -1,0 +1,222 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-afskedigelsesnaevnet",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "ukendt hvor langt tilbage; bl.a. kendelse i sag 20250767 om en opsigelse i august 2025",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/s0yb1mfm/afn-20250767-kendelse.pdf",
+     "citat": "Sagen angår, om virksomhedens opsigelse den 18. august 2025 af A fra hans stilling som buschauffør"
+    }
+   ]
+  },
+  {
+   "id": "org-faglige-voldgiftsretter",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser listes på arbejdsretten.dk/afgoerelser; en kendelses side har et resumé og et link til afgørelsen som PDF.",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser",
+     "citat": "Faglige voldgiftsretter / 16-11-2026 Kendelse af 16. november 2026 i FV2026-338"
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser/afgoerelser/2026/kendelse-af-16-november-2026-i-fv2026-338",
+     "citat": "Hun havde derfor ikke krav på godtgørelse. Læs afgørelse (PDF)"
+    }
+   ]
+  },
+  {
+   "id": "org-faglige-voldgiftsretter",
+   "felt": "opdatering",
+   "frekvens": "løbende; seneste viste kendelse 16/11/2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside"
+    },
+    {
+     "url": "https://arbejdsretten.dk/afgoerelser",
+     "citat": "Faglige voldgiftsretter / 16-11-2026 Kendelse af 16. november 2026 i FV2026-338"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-amkn",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsbreve flere gange om året (seks i 2025; nr. 1-3 vist for 2026); årsberetning pr. år",
+   "versionshistorik": "nyhedsbrevssiden går tilbage til 2022; årsberetninger for 2021-2025 på nævnets side",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Nyhedsbreve 2026 Nyhedsbrev 1/2026 Nyhedsbrev 2/2026 Nyhedsbrev 3/2026"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+     "citat": "Sekretariatet for nævnet har udsendt seks nyhedsbreve i 2025"
+    },
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoklagenaevnet",
+     "citat": "Årsberetning 2025 Årsberetning 2024 Årsberetning 2023 Årsberetning 2022 Årsberetning 2021"
+    },
+    {
+     "url": "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+     "citat": "Nyhedsbreve 2022 Nyhedsbrev 1/2022 Nyhedsbrev 2/2022"
+    }
+   ]
+  },
+  {
+   "id": "kilde-k-meddelelser-specialundervisning",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Emneinddelt oversigtsside på ast.dk; de enkelte K-meddelelser ligger som PDF (fx nr. 49 fra 2024).",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+     "citat": "Meddelelse nr. 45 om genvurderingsfristen i sager om specialpædagogisk bistand til folkeskolebørn"
+    },
+    {
+     "url": "https://www.ast.dk/Media/638700202505606723/Meddelelse%20nr.%2049%20om%20den%20unges%20mulighed%20for%20at%20v%C3%A6lge%20mellem%20flere%20uddannelsessteder.pdf",
+     "citat": "K-meddelelse nr. 49 Udgivet den 22. november 2024"
+    }
+   ]
+  },
+  {
+   "id": "kilde-k-meddelelser-specialundervisning",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "nummererede meddelelser, bl.a. nr. 49 udgivet 22. november 2024; lovhenvisningerne i nogle er historiske",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+     "citat": "Klagenævnet udgiver løbende meddelelser om praksis (K-meddelelser)."
+    },
+    {
+     "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-om-praksis-fra-klagenaevnet-for-specialundervisning",
+     "citat": "Bemærk, at lovhenvisningerne i nogle af meddelelserne er historiske."
+    },
+    {
+     "url": "https://www.ast.dk/Media/638700202505606723/Meddelelse%20nr.%2049%20om%20den%20unges%20mulighed%20for%20at%20v%C3%A6lge%20mellem%20flere%20uddannelsessteder.pdf",
+     "citat": "K-meddelelse nr. 49 Udgivet den 22. november 2024"
+    }
+   ]
+  },
+  {
+   "id": "naevn-adoptionsnaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udvalgte afgørelser ligger i en søgbar database på ast.dk med en side pr. afgørelse; årsberetningen findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser/2025/2025-1",
+     "citat": "Samrådet meddelte i maj 2025 ansøgerne afslag på godkendelse som adoptanter i fase 1"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639178161140625781/adoptionsnaevnet-aarsberetning-2025.pdf",
+     "citat": "Adoptionsnævnet har en database, hvor man kan søge på de afgørelser, som efter nævnets vurdering er egnede til offentliggørelse."
+    }
+   ]
+  },
+  {
+   "id": "naevn-adoptionsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "få afgørelser om året (én for hvert af årene 2023, 2024 og 2025)",
+   "versionshistorik": "årsfilter: 2016-2025 enkeltvis samt '2015 og ældre' (418)",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/adoptionsnaevnet/adoptionsnaevnets-afgoerelser",
+     "citat": "2025 (1) 2024 (1) 2023 (1) 2022 (4) 2021 (1) 2020 (2) 2019 (3) 2018 (3) 2017 (3) 2016 (6) 2015 og ældre (418)"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639178161140625781/adoptionsnaevnet-aarsberetning-2025.pdf",
+     "citat": "Adoptionsnævnet har fundet en afgørelse, truffet i 2025, egnet til offentliggørelse."
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-su",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "ELI"
+   ],
+   "note": "Udvalgte afgørelser kan søges på ast.dk og findes også på Retsinformation med ELI-adresse; årsrapporten er en PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger/afgoerelser-fra-ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Endelig adm. afgørelse nr 9582 af 25/02/2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9582",
+     "citat": "Ankenævnet for Statens Uddannelsesstøtteordninger fandt, at den studerende skulle tilbagebetale SU"
+    },
+    {
+     "url": "https://www.ast.dk/Media/639117793110511645/ankenaevnet-for-statens-uddannelsesstoerreordninger-aarsrapport-2025.pdf",
+     "citat": "På ankenævnets hjemmeside (Ankenævnet for Statens Uddannelsesstøtteordninger) findes en søgeformular"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-for-su",
+   "felt": "opdatering",
+   "frekvens": "få (én offentliggjort i 2025); bl.a. afgørelse af 25/02/2026",
+   "versionshistorik": "listen går mindst tilbage til 2024",
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/Media/639117793110511645/ankenaevnet-for-statens-uddannelsesstoerreordninger-aarsrapport-2025.pdf",
+     "citat": "Ankenævnet har i 2025 offentliggjort én afgørelse."
+    },
+    {
+     "url": "https://www.ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger/afgoerelser-fra-ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Endelig adm. afgørelse nr 9582 af 25/02/2026"
+    },
+    {
+     "url": "https://www.ast.dk/naevn/ankenaevnet-for-statens-uddannelsesstoetteordninger/afgoerelser-fra-ankenaevnet-for-statens-uddannelsesstoetteordninger",
+     "citat": "Endelig adm. afgørelse nr 9787 af 15/04/2024"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "opdatering",
+   "frekvens": "nye udtalelser omtales i nyhedsbreve; bl.a. udtalelse dateret 19-11-2026",
+   "versionshistorik": "udtalelser efter år tilbage til 2004",
+   "belaeg": [
+    {
+     "url": "https://ast.dk/tilsyn",
+     "citat": "Du kan holde dig opdateret på de nyeste udtalelser fra det regionale og kommunale tilsyn i vores nyhedsbreve."
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/nov/koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud",
+     "citat": "Københavns Kommunes overholdelse af forsyningspligten i forhold til botilbud 19-11-2026"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026",
+     "citat": "2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Ingen vilkår for genbrug fundet på ast.dk eller arbejdsretten.dk."
+}

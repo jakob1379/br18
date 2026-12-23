@@ -1,0 +1,149 @@
+[
+ {
+  "node": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; AUB's vejledning ligger som HTML og PDF på virk.dk."
+ },
+ {
+  "node": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: uvm.dk's AUB-side, hjemmeside-/cookiesider og virk.dk/vejledning/aub har ingen genbrugsvilkår."
+ },
+ {
+  "node": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: uvm.dk's AUB-side og virk.dk/vejledning/aub (+undersider) har kun et nyhedsbrevslink, ingen hyppighed eller arkiv."
+ },
+ {
+  "node": "sty-vejdirektoratet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen vilkårsside set på om-os, veje, udgivelser, presse; indhold og sidefod indsættes med script, sitemap.xml giver ingen liste. Websøgt."
+ },
+ {
+  "node": "sty-vejdirektoratet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Ingen læsbar afgørelses- eller nyhedsliste: om-os, veje, presse og udgivelser fyldes med script. Websøgt uden fund."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; vejledning som HTML og PDF på virk.dk."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: virk.dk/vejledning/lg, Om Virk og sidefoden har ingen genbrugsvilkår."
+ },
+ {
+  "node": "fond-loenmodtagernes-garantifond",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nyhedsbrevsarkiv 2019-2025 på LG's kuratorside."
+ },
+ {
+  "node": "kilde-virk-nye-regler",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: virk.dk/nye-regler, Om Virk og sidefoden (privatliv, cookies, tilgængelighed) har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "org-voldgiftsnaevnet-byggeri",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Manglede PDF for regler og praksisnotater; fraværet af egen database er udeladt."
+ },
+ {
+  "node": "org-voldgiftsnaevnet-byggeri",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var gæt ud fra faglig viden; sidefoden forbeholder alle rettigheder."
+ },
+ {
+  "node": "org-voldgiftsnaevnet-byggeri",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Byggede på DI og Lovguiden; nu nævnets egne sider."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "API (BBR) fjernet: BBR er flyttet, og vurdst.dk's BBR-side giver 404."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: privatlivspolitik, retningslinjer om aktiv information, forside og sitemap har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "sty-vurderingsstyrelsen",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; udsendelsesstatus opdateres to gange om måneden."
+ },
+ {
+  "node": "kilde-advokatnaevnet-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, afgørelser, praksissamling, persondata, cookiepolitik og årsberetning 2025 har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, persondata, cookiepolitik og afgørelsernes betydning har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "naevn-advokatnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årlig beretning og daterede nyheder."
+ },
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; HTML-sider og PDF-udgivelser."
+ },
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: forside, udgivelser, cookies, nyt og presse og sitemap har ingen genbrugsvilkår. Websøgt."
+ },
+ {
+  "node": "sty-danmarks-faengsler",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; daterede nyheder."
+ }
+]

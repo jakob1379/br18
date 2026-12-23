@@ -1,0 +1,107 @@
+[
+ {
+  "node": "kilde-bygningsreglementet-dk",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårs- eller ophavsretstekst på bygningsreglementet.dk (forside, krav- og gebyrside, vejlednings-PDF'er, websøgning); kun tilgængelighedserklæring. robots.txt og sitemap.xml giver 404. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "reg-byggesagsgebyr",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: hverken gebyrsiden eller gebyrvejledningen på bygningsreglementet.dk har genbrugsvilkår. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "vejl-br18-brandvejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på bygningsreglementet.dk, brandoversigtssiden eller de åbnede brand-PDF'er. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "vejl-br18-vejledninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår på bygningsreglementet.dk, i oversigts-PDF'en eller de åbnede vejlednings-PDF'er. Nuværende værdi er juridisk slutning."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ikke-relevant'. KOMBIT dokumenterer systemsnitflade med certifikatkrav. Ingen offentlig dokumentadgang set; API'et er for kommunale fagsystemer."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på bygogmiljoe.dk (script-skal), KOMBITs løsningsside eller dokumentbibliotek; vilkårslinks der gælder abonnement og kommunesamarbejde."
+ },
+ {
+  "node": "kilde-byg-og-miljoe",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: portalen udgiver ingen dokumentsamling; bygogmiljoe.dk, KOMBITs løsningsside og dokumentbibliotek siger intet om opdateringsfrekvens."
+ },
+ {
+  "node": "kilde-erstatningsnaevnet-konkrete-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "kilde-indsamlingsnaevnets-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "kilde-indsamlingsnaevnets-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; seneste afgørelsesdatoer findes på siden."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "naevn-indsamlingsnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; datoer fra nævnets afgørelsesside. Nævnets nyhedsliste er scriptfyldt."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; årsberetninger som PDF og HTML. Rådets udtalelser er ikke set offentliggjort."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen genbrugsvilkår på civilstyrelsen.dk (nodens side, cookies, persondatapolitik, om os, sitemap, websøgning)."
+ },
+ {
+  "node": "raad-retslaegeraadet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var 'ukendt'; forretningsorden gengivet i årsberetningen 2025 siger årlig offentliggjort beretning."
+ }
+]

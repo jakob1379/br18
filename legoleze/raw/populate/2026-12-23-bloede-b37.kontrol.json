@@ -1,0 +1,169 @@
+[
+ {
+  "hvor": "rettelse plan-natura2000-planer.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-vandomraadeplaner.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-siri.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nyidanmark.dk/da/Om-nyidanmark",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://siri.dk/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "nyidanmark.dk er de to styrelsers fælles portal, ikke kun SIRI's."
+ },
+ {
+  "hvor": "rettelse sty-siri.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nyidanmark.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nyidanmark.dk/da/Nyheder/2026/10/SIRI-has-updated-practice-note-on-rule-of-presumption",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-skm-databasen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=16010",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=16010",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-skm-databasen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=80436",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=16010",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-landsskatteretten.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-landsskatteretten.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=939",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=16010",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

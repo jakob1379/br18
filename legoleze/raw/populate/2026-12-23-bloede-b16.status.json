@@ -1,0 +1,149 @@
+[
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Belagt: Cellar REST-interface samt dansk XHTML og PDF, begge åbnet."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Publikationskontorets meddelelse henviser til EUR-Lex' egen."
+ },
+ {
+  "node": "eu-dir-2024-1711",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); konsoliderede udgaver og ændringer kan ikke ses der."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Belagt: Cellar REST-interface samt dansk XHTML og PDF, begge åbnet."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Publikationskontorets meddelelse henviser til EUR-Lex' egen."
+ },
+ {
+  "node": "eu-reg-2013-575",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); konsoliderede udgaver og ændringer kan ikke ses der."
+ },
+ {
+  "node": "kilde-eu-tidende",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge) på juridisk meddelelse; Publikationskontorets ophavsretsside henviser dertil."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "kilde-eurlex-nim",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "EUR-Lex svarer med botcheck (202, AWS WAF challenge); Cellar-siderne på op.europa.eu omtaler ikke nationale gennemførelsesforanstaltninger."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Belagt: Cellar REST-interface samt dansk XHTML og PDF, begge åbnet."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. Publikationskontorets ophavsretsmeddelelse citeret."
+ },
+ {
+  "node": "eu-dir-2016-680",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Publikationssiden viser kun udgivelsesdato, ingen versionsliste; EUR-Lex med konsoliderede udgaver har botcheck."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Belagt: Cellar REST-interface samt dansk XHTML og PDF, begge åbnet."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ikke undersøgt. Publikationskontorets ophavsretsmeddelelse citeret."
+ },
+ {
+  "node": "eu-reg-2016-679",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Publikationssiden viser kun udgivelsesdato, ingen versionsliste; EUR-Lex med konsoliderede udgaver har botcheck."
+ },
+ {
+  "node": "kilde-cellar",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Påstanden om fri genbrug byggede på ulæste EUR-Lex-sider; Publikationskontoret henviser CELLAR-genbrug til kontakt."
+ },
+ {
+  "node": "kilde-tris",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var faglig viden. Nu Kommissionens juridiske meddelelse: CC BY 4.0."
+ },
+ {
+  "node": "kilde-tris",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "FAQ siger opdateret dagligt; reaktioner offentliggøres for notifikationer efter 1/1/2022."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår eller ophavsretstekst på lovsamlingen, undersider, om-siden, persondatapolitik eller sitemap."
+ },
+ {
+  "node": "kilde-familieretshuset-lovsamling",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Ingen frekvens angivet; kun datoer på de viste retsakter."
+ }
+]

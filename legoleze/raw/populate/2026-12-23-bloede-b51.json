@@ -1,0 +1,32 @@
+{
+ "omraade": "energi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "licens",
+   "tekst": "energinet.dk/robots.txt: \"Content-Signal: search=yes,ai-train=no,use=reference\". Om signalerne: \"ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790\". ai-train er \"training or fine-tuning AI models\". Bl.a. ClaudeBot har \"Disallow: /\".",
+   "belaeg": [
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "Content-Signal: search=yes,ai-train=no,use=reference"
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT"
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "ai-train: training or fine-tuning AI models."
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "User-agent: ClaudeBot\nDisallow: /"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Vigtigt: energinet.dk/robots.txt tager forbehold efter DSM-direktivets art. 4 (ai-train=no, use=reference) og afviser bl.a. ClaudeBot, anthropic-ai, CCBot og GPTBot. Afklar, om korpusset må bruge Energinets PDF'er. Efter læsningen er ingen flere sider hentet (kun robots.txt igen til kontrol); vilkårssider om ophavsret er derfor ikke læst. Forsiden og sitemap.xml blev hentet i samme kald som robots.txt."
+}

@@ -1,0 +1,144 @@
+{
+ "omraade": "finansiel",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "eu-edpb",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Dokumentlisten /documents_en har RSS-feed og går tilbage til april 2018; dokumenter vises som tekst på siden og som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/documents/recommendations/recommendations-12026-on-the-application-for-approval-and-on-the-elements_en",
+     "citat": "These recommendations are meant to: Provide a standard form for the application for approval of BCR for processors"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-22019-on-the-processing-of-personal-data-under-article-61b-gdpr-in_en",
+     "citat": "Guidelines 2/2019 v1 PDF, 408.96 KB Download Guidelines 2/2019 v1"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "ensure consistent application of data protection rules across Europe. 562 items RSS Feed"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en?page=56",
+     "citat": "Article 29 Working Party - Guidelines on transparency under Regulation 2016/679 Guidelines 11 April 2018"
+    }
+   ]
+  },
+  {
+   "id": "eu-edpb",
+   "felt": "licens",
+   "tekst": "Genbrug af oplysninger på EDPB's websted er tilladt til kommercielle og ikke-kommercielle formål, når kilden angives, og dokumenternes oprindelige betydning eller budskab ikke fordrejes.",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/copyright_en",
+     "citat": "The reuse of any information of this website is authorized for commercial and non-commercial purposes, under the following conditions: The re-user is obliged to acknowledge the source of the document; The original meaning or the message of the documents should not be distorted;"
+    }
+   ]
+  },
+  {
+   "id": "eu-edpb",
+   "felt": "opdatering",
+   "frekvens": "seneste dokumenter 15/12/2026 og 10/11/2026",
+   "versionshistorik": "dokumentlisten går tilbage til april 2018",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "Opinion 38/2026 on the processing of personal data under Article 10 GDPR Opinion of the Board (Art. 64) 15 December 2026"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "(Art. 47 GDPR) Recommendations 10 November 2026 Final version"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en?page=56",
+     "citat": "Article 29 Working Party - Guidelines on transparency under Regulation 2016/679 Guidelines 11 April 2018"
+    }
+   ]
+  },
+  {
+   "id": "kilde-edpb-oss-register",
+   "felt": "opdatering",
+   "frekvens": "seneste poster 30/09/2026 og 04/09/2026",
+   "versionshistorik": "afgørelser tilbage til 12/09/2018",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+     "citat": "EDPBI:EE:OSS:D:2026:4341 30 September 2026"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+     "citat": "EDPBI:EE:OSS:D:2026:4301 04 September 2026"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en?page=147",
+     "citat": "EDPBI:DE:OSS:D:2018:1 12 September 2018"
+    }
+   ]
+  },
+  {
+   "id": "kilde-edpb-retningslinjer",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Findes på EDPB's dokumentliste /documents_en (typefiltre Guidelines og Recommendations, fælles RSS-feed), tilbage til april 2018.",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "Guidance Guidelines Guidelines at a glance Other guidance Recommendations"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents/recommendations/recommendations-12026-on-the-application-for-approval-and-on-the-elements_en",
+     "citat": "These recommendations are meant to: Provide a standard form for the application for approval of BCR for processors"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-22019-on-the-processing-of-personal-data-under-article-61b-gdpr-in_en",
+     "citat": "Guidelines 2/2019 v1 PDF, 408.96 KB Download Guidelines 2/2019 v1"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "ensure consistent application of data protection rules across Europe. 562 items RSS Feed"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en?page=56",
+     "citat": "Article 29 Working Party - Guidelines on transparency under Regulation 2016/679 Guidelines 11 April 2018"
+    }
+   ]
+  },
+  {
+   "id": "kilde-edpb-retningslinjer",
+   "felt": "opdatering",
+   "frekvens": "seneste anbefalinger 10/11/2026; retningslinjer 04/2026 i høring 21/9–13/11/2026",
+   "versionshistorik": "tilbage til april 2018; tidligere versioner ligger på dokumentets side",
+   "belaeg": [
+    {
+     "url": "https://www.edpb.europa.eu/documents_en",
+     "citat": "(Art. 47 GDPR) Recommendations 10 November 2026 Final version"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/public-consultations_en",
+     "citat": "Guidelines 04/2026 on the application of the power to impose administrative fines in relation to other corrective powers under the GDPR Feedback period 21 September - 13 November 2026"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents_en?page=56",
+     "citat": "Article 29 Working Party - Guidelines on transparency under Regulation 2016/679 Guidelines 11 April 2018"
+    },
+    {
+     "url": "https://www.edpb.europa.eu/documents/guidelines/guidelines-22019-on-the-processing-of-personal-data-under-article-61b-gdpr-in_en",
+     "citat": "Previous versions and public consultation Guidelines 2/2019 v1"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "EUR-Lex svarer med bot-tjek (202, x-amzn-waf-action: challenge); de 6 direktivers felter er ikke undersøgt. kilde-edpb-retningslinjer.url videresender nu til public-consultations."
+}

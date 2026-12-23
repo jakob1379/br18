@@ -1,0 +1,280 @@
+[
+ {
+  "hvor": "rettelse org-build-aau.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.anvisninger.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-build-aau.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sample.anvisninger.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.build.aau.dk/launch-of-publishing-partnership-n110057",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Oplysningen er fra anvisninger.dk om kataloget, ikke instituttets egen hyppighed; det står nu i teksten."
+ },
+ {
+  "hvor": "rettelse kilde-abtm-afgoerelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/afgorelse/26-0069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/afgorelser?page=112",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-bus-tog-og-metro.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/afgorelse/26-0069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/afgorelser?page=112",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-ankenaevnet-for-bus-tog-og-metro.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.abtm.dk/afgorelse/26-0069",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.abtm.dk/afgorelse/26-0069",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-administrations-og-servicestyrelsen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://adst.dk/om-styrelsen/vores-opgaver",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://adst.dk/media/m5ydw5it/skatteforvaltningens-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "HTML er kun vist for informationssider og ikke for sider med dokumenterne; værdien er taget ud."
+ },
+ {
+  "hvor": "rettelse sty-administrations-og-servicestyrelsen.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://adst.dk/om-styrelsen/arsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-advokatsamfundet.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/horingssvar-liste/2026/skatteudvalget-2026-3314/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/0gnnr2tb/advokatra-dets-beretning-2023-24.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-advokatraadet.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/horingssvar-liste/2026/skatteudvalget-2026-3314/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/media/0gnnr2tb/advokatra-dets-beretning-2023-24.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-advokatraadet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.advokatsamfundet.dk/om-advokatsamfundet/advokatradet/beretninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-aes-love-og-praksis.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser/vejledning-om-0",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-arbejdsmarkedets-erhvervssikring.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-arbejdsmarkedets-erhvervssikring.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser/vejledning-om-0",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

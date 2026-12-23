@@ -1,0 +1,142 @@
+[
+ {
+  "node": "naevn-museumsnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Nævnets side er HTML; ingen afgørelsesliste set på siden."
+ },
+ {
+  "node": "naevn-museumsnaevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: slks.dk's vilkår forbyder digital kopiering og kommerciel brug; tidligere værdi var forkert."
+ },
+ {
+  "node": "naevn-museumsnaevnet",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: nævnets side har ingen afgørelsesliste eller arkiv, kun sidens opdateringsdato (27. august 2026). Set: nævnets side, sitemap."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. PDF udeladt: ingen kendelses-PDF åbnet efter vilkårslæsningen."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: slks.dk's vilkår forbyder digital kopiering og kommerciel brug; tidligere værdi var forkert."
+ },
+ {
+  "node": "naevn-ophavsretslicensnaevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Ikke relevant' var forkert: slks.dk's vilkår forbyder digital kopiering og kommerciel brug; tidligere værdi var forkert."
+ },
+ {
+  "node": "naevn-radio-og-tv-naevnet",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "adgang",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: museernes udtalelser ligger ikke på slks.dk's side om statsanerkendte museer; intet fælles websted. Set: den side, sitemap."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: slks.dk's vilkår gælder ikke museernes udtalelser. Set: slks.dk's side om statsanerkendte museer og Om slks.dk."
+ },
+ {
+  "node": "org-statsanerkendte-museer",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: siden om statsanerkendte museer viser intet om udtalelsers hyppighed eller arkiv."
+ },
+ {
+  "node": "raad-det-saerlige-bygningssyn",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. slks.dk's vilkår forbyder digital kopiering og kommerciel brug."
+ },
+ {
+  "node": "sty-slots-og-kulturstyrelsen",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Restriktive sidevilkår; CC BY-NC-ND 4.0 for Kulturarvskortet."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Egen lovfortolkning erstattet af sidens vilkår."
+ },
+ {
+  "node": "vejl-lokalplaner-og-kulturarv",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'Efter behov' uden belæg erstattet af sidens dato."
+ },
+ {
+  "node": "vejl-save",
+  "felt": "licens",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Egen lovfortolkning erstattet af sidens vilkår og kolofon."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Afgørelser ikke set på socialtilsyn.dk."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkårsside. Set: forside, om-siderne, FAQ, redskabs-PDF'er, sitemap, én websøgning. 'Ikke relevant' er ikke belagt."
+ },
+ {
+  "node": "tilsyn-socialtilsynene",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt. Kun sidedatoer; ingen frekvens angivet."
+ }
+]

@@ -1,0 +1,366 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-politiklagemyndigheden-udgivelser",
+   "felt": "licens",
+   "tekst": "Sidefoden angiver: 'Copyright © 2022 Politiklagemyndigheden. All Rights Reserved'.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Copyright © 2022 Politiklagemyndigheden. All Rights Reserved"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Referater af udvalgte sager ligger som websider under Afgørelser; årsberetninger ligger som PDF under Udgivelser.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Politiklagemyndigheden offentliggør løbende referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/wp-content/uploads/2026/04/Politiklagemyndigheden-aarsberetning-2024.pdf",
+     "citat": "Referater Årsberetning 2024 Årsberetning 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "licens",
+   "tekst": "Sidefoden angiver: 'Copyright © 2022 Politiklagemyndigheden. All Rights Reserved'.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Copyright © 2022 Politiklagemyndigheden. All Rights Reserved"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiklagemyndigheden",
+   "felt": "opdatering",
+   "frekvens": "Referater af udvalgte sager offentliggøres løbende; årsberetning hvert år.",
+   "versionshistorik": "Løbende offentliggørelse af referater begyndte 9/12/2026; årsberetninger ligger fra 2012.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/",
+     "citat": "Derfor begynder vi fra i dag løbende at offentliggøre referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/",
+     "citat": "9. december 2026 Løbende offentliggørelse af referater af Politiklagemyndighedens sager"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "Politiklagemyndigheden udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/aarsberetning-og-statistik/",
+     "citat": "2025 Tidligere årsberetninger 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pressenaevnet-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser vises som websider; den enkelte kendelse kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+     "citat": "Pressenævnet fandt grundlag for at udtale kritik for manglende forelæggelse"
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/2026/pov-international-faar-kritik-for-debatindlaeg-om-forelaeggelsespligt/",
+     "citat": "Hele kendelsen i pdf kan hentes her"
+    }
+   ]
+  },
+  {
+   "id": "kilde-pressenaevnet-kendelser",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsbrev udsendes kl. 16.00 de dage, hvor der offentliggøres nye kendelser; seneste poster dateret 22/12/2026.",
+   "versionshistorik": "Kendelser listet årgang for årgang fra 1999 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/nyhedsbrev/",
+     "citat": "Nyhedsbrevet bliver udsendt kl. 16.00 dagligt de dage, hvor vi offentliggør nye kendelser."
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+     "citat": "POV International får kritik for debatindlæg om forelæggelsespligt 22/12/2026"
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/",
+     "citat": "KENDELSER 2020 – 2026 2025 2024 2023 2022 2021 2020 2010 – 2019 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2000 – 2009 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 – 1999 1999"
+    }
+   ]
+  },
+  {
+   "id": "naevn-pressenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser vises som websider på nævnets hjemmeside; den enkelte kendelse kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+     "citat": "Pressenævnet fandt grundlag for at udtale kritik for manglende forelæggelse"
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/2026/pov-international-faar-kritik-for-debatindlaeg-om-forelaeggelsespligt/",
+     "citat": "Hele kendelsen i pdf kan hentes her"
+    }
+   ]
+  },
+  {
+   "id": "naevn-pressenaevnet",
+   "felt": "licens",
+   "tekst": "Det er tilladt at citere kendelser fuldt eller delvis med korrekt kildehenvisning til Pressenævnet.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/",
+     "citat": "Det er tilladt at citere kendelser fuldt eller delvis med korrekt kildehenvisning til Pressenævnet."
+    }
+   ]
+  },
+  {
+   "id": "naevn-pressenaevnet",
+   "felt": "opdatering",
+   "frekvens": "Nyhedsbrev udsendes kl. 16.00 de dage, hvor der offentliggøres nye kendelser; seneste poster dateret 22/12/2026.",
+   "versionshistorik": "Kendelser listet årgang for årgang fra 1999 til 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.pressenaevnet.dk/nyhedsbrev/",
+     "citat": "Nyhedsbrevet bliver udsendt kl. 16.00 dagligt de dage, hvor vi offentliggør nye kendelser."
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/kategori/kendelser/",
+     "citat": "POV International får kritik for debatindlæg om forelæggelsespligt 22/12/2026"
+    },
+    {
+     "url": "https://www.pressenaevnet.dk/",
+     "citat": "KENDELSER 2020 – 2026 2025 2024 2023 2022 2021 2020 2010 – 2019 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2000 – 2009 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 – 1999 1999"
+    }
+   ]
+  },
+  {
+   "id": "org-ramboll-certificering",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Ordningens krav og betingelser står som tekst på certificeringssiden. Vilkårene forbyder anden brug end visning uden skriftlig tilladelse.",
+   "belaeg": [
+    {
+     "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+     "citat": "Nedenfor finder du de betingelser der gælder inden for certificeringsordningen"
+    },
+    {
+     "url": "https://www.ramboll.com/da-dk/terms-of-use-and-privacy-policy",
+     "citat": "Enhver anden brug, herunder gengivelse, permanent lagring eller retransmission af indholdet på denne hjemmeside, er forbudt uden forudgående skriftlig tilladelse"
+    }
+   ]
+  },
+  {
+   "id": "org-ramboll-certificering",
+   "felt": "licens",
+   "tekst": "Forbud mod genbrug: 'Brugere af Rambølls hjemmeside gives midlertidig tilladelse til at downloade og gemme en eller flere sider fra hjemmesiden, alene med formål at få dem vist. Enhver anden brug, herunder gengivelse, permanent lagring eller retransmission af indholdet på denne hjemmeside, er forbudt uden forudgående skriftlig tilladelse fra Rambøll Gruppen A/S.'",
+   "belaeg": [
+    {
+     "url": "https://www.ramboll.com/da-dk/terms-of-use-and-privacy-policy",
+     "citat": "Brugere af Rambølls hjemmeside gives midlertidig tilladelse til at downloade og gemme en eller flere sider fra hjemmesiden, alene med formål at få dem vist. Enhver anden brug, herunder gengivelse, permanent lagring eller retransmission af indholdet på denne hjemmeside, er forbudt uden forudgående skriftlig tilladelse fra Rambøll Gruppen A/S."
+    }
+   ]
+  },
+  {
+   "id": "org-danske-regioner",
+   "felt": "opdatering",
+   "frekvens": "Seneste poster: nyheder 14/12/2026, høringssvar 15/12/2026.",
+   "versionshistorik": "Publikationer kan filtreres på årene 2013-2026; nyheder og høringssvar på 2025 og 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.regioner.dk/services/nyheder/",
+     "citat": "Journalnotater fra egen læge bliver nu delt med patienter og sundhedspersonale 14.12.2026"
+    },
+    {
+     "url": "https://www.regioner.dk/services/hoeringssvar/",
+     "citat": "Danske Regioners høringssvar vedr. bekendtgørelse om ændring af bekendtgørelse om husordener på psykiatriske afdelinger 15.12.2026"
+    },
+    {
+     "url": "https://www.regioner.dk/services/publikationer/",
+     "citat": "2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026"
+    },
+    {
+     "url": "https://www.regioner.dk/services/nyheder/",
+     "citat": "Årstal ' data-remove-icon=' '> 2025 2026 Måned"
+    },
+    {
+     "url": "https://www.regioner.dk/services/hoeringssvar/",
+     "citat": "Årstal ' data-remove-icon=' '> 2025 2026 Måned"
+    }
+   ]
+  },
+  {
+   "id": "kilde-meddelelser-fra-soefartsstyrelsen",
+   "felt": "licens",
+   "tekst": "Retsinformations vilkår: 'Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation.' Love og regler er ikke underlagt ophavsret (ophavsretslovens § 9); selvstændige bidrag, fx fotografier, må gengives sammen med forskriften. Data må ikke bruges, så det ser ud, som om Civilstyrelsen støtter brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren"
+    }
+   ]
+  },
+  {
+   "id": "kilde-meddelelser-fra-soefartsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Ændres ved ændringsbekendtgørelser, bl.a. A 24/06/2022, B 05/10/2018, E 30/05/2017 og F 03/07/2013.",
+   "versionshistorik": "Gældende grundforskrifter: A i kraft 17/12/2009, B 1/1/2017, E og F 1/3/2011.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1028",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen A, teknisk forskrift om arbejdsmiljø i skibe 2022 2022-06-24"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1206",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen B, skibes bygning og udstyr m.v. 2018 2018-10-05"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/580",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen E, Teknisk forskrift om fiskeskibes bygning og udstyr m.v. 2017 2017-05-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/921",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen F, teknisk forskrift om mindre erhvervsfartøjers bygning og udstyr m.v. 2013 2013-07-03"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+     "citat": "Forskriften træder i kraft den 17. december 2009"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "Forskriften træder i kraft den 1. januar 2017"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "Forskriften træder i kraft den 1. marts 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "Forskriften træder i kraft den 1. marts 2011"
+    }
+   ]
+  },
+  {
+   "id": "plan-detailhandel-hovedstadsomraadet",
+   "felt": "licens",
+   "tekst": "Retsinformations vilkår: 'Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation.' Love og regler er ikke underlagt ophavsret (ophavsretslovens § 9); selvstændige bidrag, fx fotografier, må gengives sammen med forskriften. Data må ikke bruges, så det ser ud, som om Civilstyrelsen støtter brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren"
+    }
+   ]
+  },
+  {
+   "id": "plan-detailhandel-hovedstadsomraadet",
+   "felt": "opdatering",
+   "frekvens": "Enkeltstående bekendtgørelse udstedt 11/12/2018.",
+   "versionshistorik": "I kraft 1/1/2019; ophævede BEK nr. 769 af 19/06/2017.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1488",
+     "citat": "Bekendtgørelse om landsplandirektiv for detailhandel i hovedstadsområdet 2018 2018-12-11"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1488",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2019. Stk. 2. Bekendtgørelse nr. 769 af 19. juni 2017 om regler for detailhandel i hovedstadsområdet ophæves."
+    }
+   ]
+  },
+  {
+   "id": "plan-fingerplan-2019",
+   "felt": "licens",
+   "tekst": "Retsinformations vilkår: 'Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation.' Love og regler er ikke underlagt ophavsret (ophavsretslovens § 9); selvstændige bidrag, fx fotografier, må gengives sammen med forskriften. Data må ikke bruges, så det ser ud, som om Civilstyrelsen støtter brugeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen giver gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation."
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Love og regler er ikke underlagt ophavsret, jf. ophavsretslovens § 9. Værker, som f.eks. fotografier, der fremstår som selvstændige bidrag, og som i anden sammenhæng nyder ophavsretlig beskyttelse, må gengives i forbindelse med forskriften"
+    },
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Data fra Retsinformation må ikke bruges på en måde, så det kan fremstå, som om Civilstyrelsen støtter, anbefaler eller markedsfører brugeren"
+    }
+   ]
+  },
+  {
+   "id": "plan-fingerplan-2019",
+   "felt": "opdatering",
+   "frekvens": "Ændret ved bekendtgørelse af 25/06/2022.",
+   "versionshistorik": "BEK nr. 312 af 28/03/2019, ændret ved BEK nr. 1087 af 25/06/2022.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/312",
+     "citat": "Bekendtgørelse om hovedstadsområdets planlægning (Fingerplan 2019 – landsplandirektiv for hovedstadsområdets planlægning) 2019 2019-03-28"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om hovedstadsområdets planlægning 2022 2022-06-25"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+     "citat": "I bekendtgørelse nr. 312 af 28. marts 2019 om hovedstadsområdets planlægning foretages følgende ændringer"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Politiklagemyndighedens referatsamling under Afgørelser",
+   "type": "andet",
+   "beskrivelse": "Politiklagemyndigheden offentliggør fra 9/12/2026 løbende referater af udrykningssager, udvalgte straffesager og adfærdssager; samlingen har ingen egen dokumentkildenode.",
+   "noder": [
+    "sty-politiklagemyndigheden"
+   ],
+   "kilder": [
+    "https://politiklagemyndigheden.dk/afgoerelser/",
+    "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/"
+   ]
+  }
+ ],
+ "noter": "Rambølls vilkår forbyder gengivelse og permanent lagring: hold org-ramboll-certificering ude af korpus. plan-fingerplan-2019: revisionen igangsat 2025 stod i den gamle opdatering-tekst med kilder på andre sites; flyt evt. til note. RSS-feeds (/feed/) findes i sidehovedet på politiklagemyndigheden.dk og pressenaevnet.dk, men tilbydes ikke synligt."
+}

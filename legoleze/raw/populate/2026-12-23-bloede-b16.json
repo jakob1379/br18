@@ -1,0 +1,168 @@
+{
+ "omraade": "eu",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "eu-dir-2024-1711",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Direktivet kan hentes fra Publikationskontorets Cellar via et REST-interface efter sprog og format. Den danske udgave i EU-Tidende 2024/1711 af 26.6.2024 findes som XHTML og PDF.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A publication can be requested via a RESTful interface, using as a criterion its linguistic version and format."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "Cellar stores and disseminates publications of the European Union, such as the Official Journal of the EU"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/10e921be-3357-11ef-b441-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV (EU) 2024/1711 af 13. juni 2024 om ændring af direktiv (EU) 2018/2001 og (EU) 2019/944"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/10e921be-3357-11ef-b441-01aa75ed71a1.0003.01/DOC_1",
+     "citat": "Den Europæiske Unions Tidende DA L-udgaven 2024/1711 26.6.2024 EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV (EU) 2024/1711"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2013-575",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forordningen kan hentes fra Publikationskontorets Cellar via et REST-interface efter sprog og format. Den danske udgave i EU-Tidende L 176 af 27.6.2013 findes som XHTML og PDF.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A publication can be requested via a RESTful interface, using as a criterion its linguistic version and format."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "Cellar stores and disseminates publications of the European Union, such as the Official Journal of the EU"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS FORORDNING (EU) nr. 575/2013 af 26. juni 2013 om tilsynsmæssige krav til kreditinstitutter og investeringsselskaber"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0003.01/DOC_1",
+     "citat": "27.6.2013 DA Den Europæiske Unions Tidende L 176/1"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2016-680",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Direktivet kan hentes fra Publikationskontorets Cellar via et REST-interface efter sprog og format. Den danske udgave i EU-Tidende L 119 af 4.5.2016 findes som XHTML og PDF.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A publication can be requested via a RESTful interface, using as a criterion its linguistic version and format."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "Cellar stores and disseminates publications of the European Union, such as the Official Journal of the EU"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/182703d1-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS DIREKTIV (EU) 2016/680 af 27. april 2016 om beskyttelse af fysiske personer"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/182703d1-11bd-11e6-ba9a-01aa75ed71a1.0003.01/DOC_1",
+     "citat": "4.5.2016 Den Europæiske Unions Tidende DA L 119/89"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2016-679",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Forordningen kan hentes fra Publikationskontorets Cellar via et REST-interface efter sprog og format. Den danske udgave i EU-Tidende L 119 af 4.5.2016 findes som XHTML og PDF.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "A publication can be requested via a RESTful interface, using as a criterion its linguistic version and format."
+    },
+    {
+     "url": "https://op.europa.eu/en/web/cellar/cellar-data/publications",
+     "citat": "Cellar stores and disseminates publications of the European Union, such as the Official Journal of the EU"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+     "citat": "EUROPA-PARLAMENTETS OG RÅDETS FORORDNING (EU) 2016/679 af 27. april 2016 om beskyttelse af fysiske personer"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.01/DOC_1",
+     "citat": "4.5.2016 Den Europæiske Unions Tidende DA L 119/1"
+    }
+   ]
+  },
+  {
+   "id": "kilde-cellar",
+   "felt": "licens",
+   "tekst": "Publikationskontorets ophavsretsmeddelelse henviser om betingelserne for genbrug af indholdet i CELLAR til op-copyright@publications.europa.eu.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright",
+     "citat": "including the conditions under which the content of the CELLAR , and of the EU Vocabularies may be re-used, please contact us at op-copyright@publications.europa.eu"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tris",
+   "felt": "opdatering",
+   "frekvens": "dagligt; Kommissionens reaktioner offentliggøres 10 dage efter udløbet af den indledende standstill-periode på 3 måneder",
+   "versionshistorik": "Kommissionens reaktioner offentliggøres for notifikationer modtaget efter 1. januar 2022; reaktioner på ældre notifikationer kræver aktindsigt.",
+   "belaeg": [
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/faq",
+     "citat": "The TRIS system can be accessed free of charge, with no further formalities, and is updated daily."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/faq",
+     "citat": "detailed opinions, comments and blocking decisions issued by the Commission are published 10 days after the expiry of the initial standstill of 3 months."
+    },
+    {
+     "url": "https://technical-regulation-information-system.ec.europa.eu/en/faq",
+     "citat": "The reactions of the Commission which have been issued on national draft legislations notified before the 1st January 2022 are still subject to individual access-to-document requests"
+    }
+   ]
+  },
+  {
+   "id": "kilde-familieretshuset-lovsamling",
+   "felt": "opdatering",
+   "frekvens": "ukendt; siden Generelt viser bl.a. BEK nr. 932 af 20/10/2026",
+   "versionshistorik": "ukendt; siden Adoption viser bl.a. LBK nr. 635 af 15. september 1986",
+   "belaeg": [
+    {
+     "url": "https://familieretshuset.dk/lovsamling/generelt/",
+     "citat": "Bekendtgørelse om forretningsordenen for det rådgivende udvalg i Familieretshuset, BEK nr 932 af 20/10/2026"
+    },
+    {
+     "url": "https://familieretshuset.dk/lovsamling/adoption/",
+     "citat": "(nordisk domslov) , LBK nr. 635 af 15. september 1986"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "EUR-Lex svarer 202 med AWS WAF-challenge (ikke omgået). Adgang for retsakterne er belagt via Cellars dokumenterede REST-interface.\nFjernet ved fletningen (trin 2): eu-dir-2016-680.licens; dommen er delvist: vilkårene gælder Publikationskontorets websted, ikke direktivet.\nFjernet ved fletningen (trin 2): eu-reg-2016-679.licens; dommen er delvist: vilkårene gælder Publikationskontorets websted, ikke forordningen.\nFjernet ved fletningen (trin 2): kilde-tris.licens; dommen er delvist: vilkårene er fra commission.europa.eu og er ikke vist at gælde TRIS."
+}

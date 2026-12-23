@@ -1,0 +1,282 @@
+{
+ "omraade": "plan",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "sty-faerdselsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Seneste nyheder bl.a. 22/12/2026 og 18/12/2026; nyhedslisten har 71 nyheder i 2026 og 77 i 2025.",
+   "versionshistorik": "Nyhedslistens årsfilter går fra 2019 til 2026 (2019: 1, 2020: 0, 2021: 2).",
+   "belaeg": [
+    {
+     "url": "https://www.fstyr.dk/nyheder/2026/dec/aarlig-regulering-af-forsikringsdaekningsbeloeb-2",
+     "citat": "Udstedelse af ændringsbekendtgørelser om regulering af forsikringsdækningsbeløb for Danmark 22-12-2026"
+    },
+    {
+     "url": "https://www.fstyr.dk/nyheder/2026/dec/nye-regler-for-atv-og-utv-i-groenland",
+     "citat": "Nye regler for ATV og UTV i Grønland 18-12-2026"
+    },
+    {
+     "url": "https://www.fstyr.dk/nyheder",
+     "citat": "Vælg år 2026 (71) 2025 (77) 2024 (62) 2023 (58) 2022 (25) 2021 (2) 2020 (0) 2019 (1)"
+    }
+   ]
+  },
+  {
+   "id": "sty-gaeldsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledning om breve ligger som websider på gaeldst.dk; publikationer kan hentes som pdf.",
+   "belaeg": [
+    {
+     "url": "https://gaeldst.dk/vejledning-til-breve",
+     "citat": "På denne side får du en forklaring på begreber vi bruger, breve vi ofte sender og andre nyttige informationer."
+    },
+    {
+     "url": "https://gaeldst.dk/publikationer/gaeldens-demografi-2026",
+     "citat": "Hent publikation som pdf 463.000 borgere i Danmark skylder sammenlagt 109 mia. kr. til det offentlige."
+    }
+   ]
+  },
+  {
+   "id": "sty-gaeldsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Flere publikationer hvert år; bl.a. en publikation dateret 27/11/2026.",
+   "versionshistorik": "Publikationer går mindst tilbage til 1/3/2017.",
+   "belaeg": [
+    {
+     "url": "https://gaeldst.dk/presse/publikationer",
+     "citat": "Vi udgiver flere publikationer hvert år, som vi ofte anvender i vores nyheder"
+    },
+    {
+     "url": "https://gaeldst.dk/publikationer/gaeldens-demografi-2026",
+     "citat": "Gældens demografi 2026 27-11-2026"
+    },
+    {
+     "url": "https://gaeldst.dk/publikationer/status-for-de-offentlige-restancer-1-kvartal-2017",
+     "citat": "Status for de offentlige restancer 1. kvartal 2017 01-03-2017"
+    }
+   ]
+  },
+  {
+   "id": "bv-videncentret-selektiv-nedrivning",
+   "felt": "opdatering",
+   "frekvens": "Vejledningen er dateret 2026; ingen udgivelsesfrekvens oplyst.",
+   "versionshistorik": "Udgaven fra 2026 (Værdibyg Vejledning 56); øvrige udgaver ukendt.",
+   "belaeg": [
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Tak til Martine Dreyer Broen fra Miljøstyrelsen. København, 2026"
+    },
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Denne vejledning er udarbejdet og udgivet af brancheinitiativet Værdibyg med støtte fra Grundejernes Investeringsfond."
+    },
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Værdibyg Vejledning 56 En god selektiv nedrivningsproces"
+    }
+   ]
+  },
+  {
+   "id": "fond-grundejernes-investeringsfond",
+   "felt": "opdatering",
+   "frekvens": "Seneste nyheder bl.a. 22/12/2026 og 16/12/2026; seneste publikation Bedre Boliger nr. 4 - 2026.",
+   "versionshistorik": "Nyhedslisten kan filtreres på årene 2018-2026.",
+   "belaeg": [
+    {
+     "url": "https://gi.dk/nyheder",
+     "citat": "22. december 2026 GI lukker i julen og nytåret"
+    },
+    {
+     "url": "https://gi.dk/nyheder",
+     "citat": "16. december 2026 GI støtter syv projekter, der skal gøre det lettere at bevare og udvikle eksisterende bygninger"
+    },
+    {
+     "url": "https://gi.dk/nyheder",
+     "citat": "Abonner på nyheder Alle 2026 2025 2024 2023 2022 2021 2020 2019 2018"
+    },
+    {
+     "url": "https://gi.dk/",
+     "citat": "Seneste publikation Bedre Boliger nr. 4 - 2026"
+    }
+   ]
+  },
+  {
+   "id": "vejl-udstykningskontrol",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningen offentliggøres kapitelvis på gst.dk; gældende og tidligere versioner findes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Vejledning om udstykningskontrollen bliver offentliggjort på gst.dk."
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "PDF-version af den gældende vejledning kan hentes her"
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Tidligere gældende versioner af vejledningen findes i PDF-version via infoboks med versionshistorik."
+    }
+   ]
+  },
+  {
+   "id": "vejl-udstykningskontrol",
+   "felt": "opdatering",
+   "frekvens": "Kapitlerne kan opdateres løbende og uafhængigt af hinanden.",
+   "versionshistorik": "Offentliggjort 17/6/2021; PDF-versioner pr. 17/6/2021 og 7/7/2025. Den gældende web-udgave knytter sig til BEK nr. 601 af 28/5/2025.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Dette giver mulighed for, at vejledningens enkelte kapitler kan opdateres løbende og uafhængigt af hinanden."
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Vejledningen er offentliggjort den 17. juni 2021. Det fremgår af de enkelte kapitler, hvis de er opdaterede derefter."
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Versionshistorik Vejledning om udstykningskontrollen pr. 07.07.2025.pdf Vejledning om udstykningskontrollen pr. 17.06.2021.pdf"
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Vejledningen knytter sig til reglerne i bekendtgørelse nr. 601 af 28. maj 2025 om udstykningskontrollen"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landinspektoernaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Kendelser står i en søgbar liste på landinspektoernaevnet.dk med PDF pr. kendelse; listen går tilbage til 1999.",
+   "belaeg": [
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "Landinspektørnævnets kendelser efter nr. og dato: Søg i kendelserne"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/Media/639099533814708552/642.pdf",
+     "citat": "Landinspektørfirmaet R blev rekvireret af ejeren af en naboejendom til at foretage afsætning af et kotepunkt"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "194 Ekspeditionstid i arealoverførselssag uacceptabelt lang på grund af sammenkædning med vejudskillelsessag. 29-01-1999"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landinspektoernaevnet",
+   "felt": "opdatering",
+   "frekvens": "Seneste kendelser på listen bl.a. 10/3/2026 og 12/12/2025; statistikken er opdateret 23/9/2025.",
+   "versionshistorik": "Kendelser tilbage til 1999.",
+   "belaeg": [
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "642 Landinspektørs manglende ret til at færdes på en ejendom 10-03-2026"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "616 Landinspektørs manglende afmærkning i forbindelse med en skelforretning 12-12-2025"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/kendelser",
+     "citat": "195 Landinspektør ikke rekvireret til at foretage tinglysning af vejret. 29-01-1999"
+    },
+    {
+     "url": "https://landinspektoernaevnet.dk/statistik",
+     "citat": "Statistikken er opdateret den 23. september 2025."
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API",
+    "bulk"
+   ],
+   "note": "Vejledninger på gst.dk som websider og PDF. Matrikeldata via Datafordeleren med GraphQL-tjenester og prædefinerede filudtræk.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Vejledning om udstykningskontrollen bliver offentliggjort på gst.dk."
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "PDF-version af den gældende vejledning kan hentes her"
+    },
+    {
+     "url": "https://gst.dk/nyheder/2025/dec/transition-til-ny-datafordeler-begynder",
+     "citat": "Generelt udgår alle REST-tjenester ifølge KDS til fordel for nye GraphQL-tjenester."
+    },
+    {
+     "url": "https://gst.dk/nyheder/2022/jul/nye-filudtraek-paa-datafordeleren",
+     "citat": "Det er nu muligt pr. 28/6 at abonnere på fire nye MatrikelGeometri prædefinerede filudtræk."
+    },
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen",
+     "citat": "Matriklens data stilles som anden grunddata frit til rådighed for alle via datafordeleren"
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "licens",
+   "tekst": "Matriklens data er frit til rådighed for alle via Datafordeleren; matrikelkortet kan frit anvendes, også kommercielt. Geodatastyrelsen har ophavsretten til søkort.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/matriklen",
+     "citat": "Matriklens data stilles som anden grunddata frit til rådighed for alle via datafordeleren"
+    },
+    {
+     "url": "https://gst.dk/data-og-kort",
+     "citat": "Matrikelkortet kan frit anvendes af borgere og den private sektor - også i kommercielle sammenhænge."
+    },
+    {
+     "url": "https://gst.dk/data-og-kort",
+     "citat": "Søkort er derimod omfattet af lov om stedbestemt information, som betyder at Geodatastyrelsen har ophavsretten til søkort."
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Nyheder bl.a. dateret 27/10/2026. Matrikelgeometri som daglige og ugentlige filudtræk (oplyst 5/7/2022).",
+   "versionshistorik": "Nyhedsarkivet har årene 2017-2026 og '2016 og ældre'.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/nyheder/2026/ministerbesoeg-hos-geodatastyrelsen-bagom-de-groenlandske-soekort",
+     "citat": "27-10-2026 Nyhed Søkort og marine data"
+    },
+    {
+     "url": "https://gst.dk/nyheder/2022/jul/nye-filudtraek-paa-datafordeleren",
+     "citat": "To ugentlige: MatrikelGeometriGaeldendeDKComplete_GML MatrikelGeometriGaeldendeKommuneComplete_GML To daglige:"
+    },
+    {
+     "url": "https://gst.dk/nyheder/2022/jul/nye-filudtraek-paa-datafordeleren",
+     "citat": "Nye filudtræk på Datafordeleren 05-07-2022"
+    },
+    {
+     "url": "https://gst.dk/nyheder",
+     "citat": "Vælg år 2026 (11) 2025 (17) 2024 (16) 2023 (22) 2022 (19) 2021 (29) 2020 (23) 2019 (31) 2018 (24) 2017 (13) 2016 og ældre (8)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "vejl-udstykningskontrol: url og navn peger på versionen pr. 17.6.2021; gst.dk har en version pr. 7.7.2025 (web og PDF) til BEK 601/2025. Landinspektørnævnet har eget site landinspektoernaevnet.dk med offentliggjorte kendelser."
+}

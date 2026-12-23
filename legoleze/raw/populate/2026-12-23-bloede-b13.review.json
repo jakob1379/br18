@@ -1,0 +1,194 @@
+[
+ {
+  "hvor": "rettelse kilde-energidataservice.opdatering",
+  "paastand": "kilde-energidataservice: opdatering = {\"frekvens\": \"Afhænger af datasættet, fx hvert 5. minut for nogle; frekvensen står på datasættets side.\", \"versionshistorik\": \"Nogle datasæt er udgået (Discontinued). Hvor langt data går tilbage: ukendt.\"}",
+  "belaeg": [
+   {
+    "url": "https://energidataservice.dk/guides/api-guides",
+    "citat": "For datasets updated every 5 minutes: 1 request every 5 minutes",
+    "genfundet": true,
+    "kontekst": "included in the description. General guideline Avoid repeated requests for data that has not changed Design integrations to respect update frequencies rather than continuous polling Rule of thumb: 1 request per Update Frequency using a dynamic timestamp with startOffset (3x Update Frequency). e.g.: For datasets updated every 5 minutes: 1 request every 5 minutes with parameters start=now&startOffset=-PT15M https://api.energidataservice.dk/dataset/CO2Emis?start=now&startOffset=-PT15M Update frequency details are listed on the dataset pages. Dynamic timestamps Request URLs can be optimized using dynamic timestamps. Details are explained in the section Parame"
+   },
+   {
+    "url": "https://energidataservice.dk/guides/api-guides",
+    "citat": "Update frequency details are listed on the dataset pages.",
+    "genfundet": true,
+    "kontekst": "of thumb: 1 request per Update Frequency using a dynamic timestamp with startOffset (3x Update Frequency). e.g.: For datasets updated every 5 minutes: 1 request every 5 minutes with parameters start=now&startOffset=-PT15M https://api.energidataservice.dk/dataset/CO2Emis?start=now&startOffset=-PT15M Update frequency details are listed on the dataset pages. Dynamic timestamps Request URLs can be optimized using dynamic timestamps. Details are explained in the section Parameters . What happens if a rate limit is exceeded? If you exceed the allowed number of requests for a dataset, the API will respond with: HTTP 429 - \"Rate limit is exceeded. Try agai"
+   },
+   {
+    "url": "https://energidataservice.dk/support-service",
+    "citat": "Initially, they are applied to Discontinued datasets, and usage and system impact are monitored continuously.",
+    "genfundet": true,
+    "kontekst": "erentiated rate limits? Differentiated rate limits mean that limits can vary between datasets. The applied limits reflect how often a dataset is updated and how it is typically used. This allows productive usage while preventing excessive or redundant requests. Rate limits are introduced gradually. Initially, they are applied to Discontinued datasets, and usage and system impact are monitored continuously. Rate‑limit settings may be adjusted over time to maintain a good user experience. keyboard_arrow_down How often should I call the API? Follow the dataset‑specific request frequency guidance included on selected dataset pages or the general guideline available in the API Guide . Making requests mor"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.licens",
+  "paastand": "kilde-ens-dk: licens = {\"tekst\": \"Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde.",
+    "genfundet": true,
+    "kontekst": "se hjemmesider eller serveren, hvorpå de ligger, ikke indeholder virus eller andre skadelige elementer. Energistyrelsen anfører udelukkende sådanne links som en service, og oplysningen af et link til en given hjemmeside indebærer ikke, at Energistyrelsen tilslutter sig indholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din b"
+   },
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug.",
+    "genfundet": true,
+    "kontekst": "dholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din brug af hjemmesiden, bl.a. om hvilke undersider du besøger, om du er en tilbagevendende besøgende, hvilken enhed du bruger til besøg samt om hvilket geografisk område du befinder dig i. D"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.opdatering",
+  "paastand": "kilde-ens-dk: opdatering = {\"frekvens\": \"Seneste pressemeddelelser 03/12/2026 og 09/11/2026.\", \"versionshistorik\": \"Håndbogen for energikonsulenter har årstal (HB2023); ens.dk har et nyhedsarkiv.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "Pressemeddelelse 03. december 2026",
+    "genfundet": true,
+    "kontekst": "vindmøller uden at skade flagermus Energistyrelsen har netop igangsat et treårigt projekt, der skal give svar på, hvorvidt og i hvilken grad flagermus kolliderer med havvindmøller. Projektet skal gøre det lettere at træffe afgørelser om nye havvindmølleparker, mens miljøet beskyttes tilstrækkeligt. Pressemeddelelse 03. december 2026 Udbud afsluttet: Danmark når mål for gaslagerfyldning De internationale energimarkeder er fortsat præget af usikkerhed. Det gælder også gasmarkedet, som gennem en længere periode har været ramt af betydelige prisudsving og et højt prisniveau. Pressemeddelelse 09. november 2026 Hvidevarer skal have "
+   },
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "Pressemeddelelse 09. november 2026",
+    "genfundet": true,
+    "kontekst": "yttes tilstrækkeligt. Pressemeddelelse 03. december 2026 Udbud afsluttet: Danmark når mål for gaslagerfyldning De internationale energimarkeder er fortsat præget af usikkerhed. Det gælder også gasmarkedet, som gennem en længere periode har været ramt af betydelige prisudsving og et højt prisniveau. Pressemeddelelse 09. november 2026 Hvidevarer skal have længere levetid – knap 20.000 danskere har allerede indberettet fradrag for reparation Når vaskemaskinen eller opvaskemaskinen går i stykker, kan det være bedre for miljøet at reparere frem for at købe nyt. Knap 20.000 danskere har indberettet servicefradrag for reparation af h"
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "citat": "Håndbog for Energikonsulenter (HB2023)",
+    "genfundet": true,
+    "kontekst": "går af 'Håndbog for energikonsulenter' og omfatter følgende: Udformning og indhold af energimærkningen Det certificerede energimærkningsfirmas udarbejdelse og indberetning af energimærkning Dokumentation af energimærkningen Eventuelle krav til udstyr, der anvendes i forbindelse med energimærkningen Håndbog for Energikonsulenter (HB2023) Find den digitale Håndbog for Energikonsulenter på HBemo.dk HBemo.dk skal gøre det lettere at finde relevant indhold i Håndbogen. Samtidig er der suppleret med vejledninger, værktøjer, en FAQ og link til populære sider, der oftest anvendes af energikonsulenter. På HBemo.dk samles alle nyheder om e"
+   },
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "ens.dk indeholder historisk information, f.eks. et nyhedsarkiv.",
+    "genfundet": true,
+    "kontekst": "orbrug Globalt samarbejde Analyser og statistik Tilskud og puljer Header navigation Om os Presse DA / EN / Du er her: Hjem Om Energistyrelsen Datapolitik Datapolitik Læs om Energistyrelsens datapolitik. Datapolitik Disclaimer og ophavsret Disclaimer og ophavsret Energistyrelsen gør opmærksom på, at ens.dk indeholder historisk information, f.eks. et nyhedsarkiv. Det er derfor vigtigt, at du som bruger – især ved søgninger – er opmærksom på dateringen af materialet. Information på denne hjemmeside stilles til rådighed uden nogen form for garanti og Energistyrelsen er således ikke ansvarlig for direkte, indirekte tab eller skader som følge af indholdet af d"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-energistyrelsen.adgang",
+  "paastand": "sty-energistyrelsen: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"], \"note\": \"Pressemeddelelser ligger i et arkiv på ens.dk. Adgang til styrelsens API til Stamdataregisteret kræver ansøgning.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt.",
+    "genfundet": true,
+    "kontekst": "orsyning og forbrug Globalt samarbejde Analyser og statistik Tilskud og puljer Main navigation Energikilder Forsyning og forbrug Globalt samarbejde Analyser og statistik Tilskud og puljer Header navigation Om os Presse DA / EN / Du er her: Hjem Om Energistyrelsen Pressemeddelelser Pressemeddelelser I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt. Du har også mulighed for at søge i listen. Abonner på pressemeddelelser Søg Periode Dato (fra) Dato (til) Søg Ny viden skal gøre det lettere at planlægge havvindmøller uden at skade flagermus Energistyrelsen har netop igangsat et treårigt projekt, der skal give svar på, hvorvidt og i hvilken grad "
+   },
+   {
+    "url": "https://ens.dk/media/7831/download",
+    "citat": "ANSØG OM API ADGANG TIL STAMDATAREGISTERET Undertegnede vil gerne have adgang til Energistyrelsens API til Selvbetjeningsportalen.",
+    "genfundet": true,
+    "kontekst": "ANSØG OM API ADGANG TIL STAMDATAREGISTERET Undertegnede vil gerne have adgang til Energistyrelsens API til Selvbetjeningsportalen. Ansøgers navn: Virksomhedsnavn: CVR-nummer: Telefon: E-mail-adresse: (samme som på MitID Erhverv certifikat) Hvilke netområde(r) nr. ønskes adgang til: Adgang til at oprette/ændre stamdata: Kun adgang til at se/læse stamdata:  Ja  Nej  Ja  Nej Når Energistyrelsen har oprettet adgangen til dig "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-energistyrelsen.licens",
+  "paastand": "sty-energistyrelsen: licens = {\"tekst\": \"Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde.",
+    "genfundet": true,
+    "kontekst": "se hjemmesider eller serveren, hvorpå de ligger, ikke indeholder virus eller andre skadelige elementer. Energistyrelsen anfører udelukkende sådanne links som en service, og oplysningen af et link til en given hjemmeside indebærer ikke, at Energistyrelsen tilslutter sig indholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din b"
+   },
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug.",
+    "genfundet": true,
+    "kontekst": "dholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din brug af hjemmesiden, bl.a. om hvilke undersider du besøger, om du er en tilbagevendende besøgende, hvilken enhed du bruger til besøg samt om hvilket geografisk område du befinder dig i. D"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-energistyrelsen.opdatering",
+  "paastand": "sty-energistyrelsen: opdatering = {\"frekvens\": \"Seneste pressemeddelelser 03/12/2026 og 09/11/2026.\", \"versionshistorik\": \"Arkiv over pressemeddelelser; startår ukendt.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "Pressemeddelelse 03. december 2026",
+    "genfundet": true,
+    "kontekst": "vindmøller uden at skade flagermus Energistyrelsen har netop igangsat et treårigt projekt, der skal give svar på, hvorvidt og i hvilken grad flagermus kolliderer med havvindmøller. Projektet skal gøre det lettere at træffe afgørelser om nye havvindmølleparker, mens miljøet beskyttes tilstrækkeligt. Pressemeddelelse 03. december 2026 Udbud afsluttet: Danmark når mål for gaslagerfyldning De internationale energimarkeder er fortsat præget af usikkerhed. Det gælder også gasmarkedet, som gennem en længere periode har været ramt af betydelige prisudsving og et højt prisniveau. Pressemeddelelse 09. november 2026 Hvidevarer skal have "
+   },
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "Pressemeddelelse 09. november 2026",
+    "genfundet": true,
+    "kontekst": "yttes tilstrækkeligt. Pressemeddelelse 03. december 2026 Udbud afsluttet: Danmark når mål for gaslagerfyldning De internationale energimarkeder er fortsat præget af usikkerhed. Det gælder også gasmarkedet, som gennem en længere periode har været ramt af betydelige prisudsving og et højt prisniveau. Pressemeddelelse 09. november 2026 Hvidevarer skal have længere levetid – knap 20.000 danskere har allerede indberettet fradrag for reparation Når vaskemaskinen eller opvaskemaskinen går i stykker, kan det være bedre for miljøet at reparere frem for at købe nyt. Knap 20.000 danskere har indberettet servicefradrag for reparation af h"
+   },
+   {
+    "url": "https://ens.dk/presse/nyheder-og-pressemeddelelser",
+    "citat": "I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt.",
+    "genfundet": true,
+    "kontekst": "orsyning og forbrug Globalt samarbejde Analyser og statistik Tilskud og puljer Main navigation Energikilder Forsyning og forbrug Globalt samarbejde Analyser og statistik Tilskud og puljer Header navigation Om os Presse DA / EN / Du er her: Hjem Om Energistyrelsen Pressemeddelelser Pressemeddelelser I arkivet finder du et overblik over alle pressemeddelelser, som Energistyrelsen har udsendt. Du har også mulighed for at søge i listen. Abonner på pressemeddelelser Søg Periode Dato (fra) Dato (til) Søg Ny viden skal gøre det lettere at planlægge havvindmøller uden at skade flagermus Energistyrelsen har netop igangsat et treårigt projekt, der skal give svar på, hvorvidt og i hvilken grad "
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-ens-energivejledninger.licens",
+  "paastand": "vejl-ens-energivejledninger: licens = {\"tekst\": \"Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.\"}",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde.",
+    "genfundet": true,
+    "kontekst": "se hjemmesider eller serveren, hvorpå de ligger, ikke indeholder virus eller andre skadelige elementer. Energistyrelsen anfører udelukkende sådanne links som en service, og oplysningen af et link til en given hjemmeside indebærer ikke, at Energistyrelsen tilslutter sig indholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din b"
+   },
+   {
+    "url": "https://ens.dk/om-os/datapolitik",
+    "citat": "Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug.",
+    "genfundet": true,
+    "kontekst": "dholdet af siden. Ophavsret Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen. Det er tilladt vederlagsfrit at kopiere materiale – undtagen billeder - fra hjemmeside - såvel elektronisk som i papirform - forudsat, at Energistyrelsen anføres som kilde. Det er ikke tilladt at ændre eller forvanske materialets indhold. Mht. billeder, figurer, illustrationer, herunder logo, skal der indhentes tilladelse fra Energistyrelsen før evt. brug. Privatlivspolitik for ens.dk Privatlivspolitik for ens.dk Når du besøger ens.dk indsamles informationer om din brug af hjemmesiden, bl.a. om hvilke undersider du besøger, om du er en tilbagevendende besøgende, hvilken enhed du bruger til besøg samt om hvilket geografisk område du befinder dig i. D"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-autorisationsregister.opdatering",
+  "paastand": "kilde-autorisationsregister: opdatering = {\"frekvens\": \"Registret viser seneste opdateringstidspunkt: 22/12/2026 kl. 21:00.\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister",
+    "citat": "The register was updated on tir, 12/22/2026 - 21:00",
+    "genfundet": true,
+    "kontekst": "Autorisationsregister | erhvervsstyrelsen.dk Spring videre til indhold Ansvarsområder Vejledninger Kontakt og support Autorisationsregister The register was updated on tir, 12/22/2026 - 21:00 Vælg forretningsområde - Enhver - Autoriseret til nedrivning af asbest Boliginstallatørvirksomhed, el Boliginstallatørvirksomhed, vand- og afløb Elinstallatørvirksomhed Kloakmestervirksomhed Elinstallatørvirksomhed (bibesk.) Flaskegasinstallatørvirksomhed, mob. enh. (bibesk.) Flaskegasinstallatørvi"
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-sik-dk.opdatering",
+  "paastand": "kilde-sik-dk: opdatering = {\"frekvens\": \"Vejledninger fra sik.dk offentliggøres løbende; siden er opdateret 21. december 2026.\", \"versionshistorik\": \"sik.dk lukkede 18. december 2026; indholdet er samlet i færre vejledninger på erhvervsstyrelsen.dk.\"}",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles.",
+    "genfundet": true,
+    "kontekst": "et 'Søg i vejledninger', fx navnet på et produkt eller en regel Du kan også gå direkte til Markedsovervågnings vejledning om: E-cigaretter, tobak og alkohol Gassikkerhed Huseftersyn Maskiner og teknisk udstyr Produktsikkerhed og krav Tilgængelighed for produkter og tjenester Tatovering og solcentre Nogle vejledninger fra sik.dk er endnu ikke på siden. Vi offentliggør dem løbende, efterhånden som de færdigbehandles. Find registre Autorisationsregistret og de andre registre fra sik.dk ligger under 'Registre og oversigter'. Hvert register har en søgning, en CSV-fil og en webservice. Gå til 'Registre og oversigter' Vejledning på engelsk Find vejledning på engelsk på danishbusinessauthority.dk (guidance in Englis"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Opdateret 21. december 2026",
+    "genfundet": true,
+    "kontekst": "sområder Energi, produkter og sundhed Energi, produkter og sundhed Afdelingen Markedsovervågning kontrollerer risikobaseret, at virksomheder inden for energi, produkter og sundhed følger reglerne. Vi udsteder autorisationer og godkendelser og vejleder virksomheder indenfor produktsikkerhed og krav. Opdateret 21. december 2026 Markedsovervågning understøtter, at markedet lever op til reglerne, og at det ikke er til fare for forbrugere, miljø eller virksomheders konkurrencevilkår. Vi overvåger markedet på energiområdet, produktområdet og sundhedsområdet, hvor vi understøtter og hjælper virksomhederne til regelefterlevelse"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026",
+    "genfundet": true,
+    "kontekst": "r, autorisationer og godkendelser Produktområdet: Legetøj, el-produkter, maskiner, fyrværkeri, køretøjer og trykudstyr Sundhedsområdet: E-cigaretter, tobaksvarer, tatoveringssteder, solcentre samt aldersgrænser for alkohol, tobak og nikotin Find det indhold, der tidligere lå hos Sikkerhedsstyrelsen Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning. Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside. Find vejledning Indhol"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside.",
+    "genfundet": true,
+    "kontekst": "aldersgrænser for alkohol, tobak og nikotin Find det indhold, der tidligere lå hos Sikkerhedsstyrelsen Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen som en ny afdeling kaldet Markedsovervågning. Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger, som du nu finder på denne hjemmeside. Find vejledning Indhold fra sik.dk er nu samlet på siden 'Vejledninger' Vælg dit emne i filteret, fx Gassikkerhed eller Produktsikkerhed og krav eller skriv eventuelt et søgeord i feltet 'Søg i vejledninger', fx navnet på et produkt eller en regel Du kan også gå direkte til Markedsovervågnings vej"
+   }
+  ]
+ }
+]

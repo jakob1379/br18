@@ -1,0 +1,388 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "naevn-ankenaevn-atp",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelser står som HTML-sider under /afgoerelser; årsberetningerne 2020-2025 ligger som PDF under /beretninger.",
+   "belaeg": [
+    {
+     "url": "https://atp-anke.dk/afgoerelser",
+     "citat": "Her finder du ankenævnets afgørelser. Tidligere afgørelser vil løbende blive tilføjet."
+    },
+    {
+     "url": "https://atp-anke.dk/afgoerelser/2026/2026-41-fristen-paa-4-maaneder-for-indberetning-af-aftale-mellem-arbejdsgiver-og-loenmodtager-om-aendring-af-registrering-af-tilgodehavende-feriemidler-var-overskredet",
+     "citat": "Ankenævnet stadfæster den afgørelse, som Lønmodtagernes Fond for Tilgodehavende Feriemidler"
+    },
+    {
+     "url": "https://atp-anke.dk/beretninger",
+     "citat": "Her finder du ankenævnets årsberetninger. Årsberetning 2020 - Ankenævnet for ATP m.m"
+    },
+    {
+     "url": "https://atp-anke.dk/media/pvhdjije/a-rsberetning-2025.pdf",
+     "citat": "2025 Årsberetning Ankenævnet for ATP m.m. Side 1 af 26"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevn-atp",
+   "felt": "opdatering",
+   "frekvens": "tidligere afgørelser tilføjes løbende; nyeste viste afgørelse er dateret 21-11-2026",
+   "versionshistorik": "årsberetninger 2020-2025; afgørelsernes startår ukendt",
+   "belaeg": [
+    {
+     "url": "https://atp-anke.dk/afgoerelser",
+     "citat": "Tidligere afgørelser vil løbende blive tilføjet. Afgørelser Afgørelse / 21-11-2026"
+    },
+    {
+     "url": "https://atp-anke.dk/beretninger",
+     "citat": "Årsberetning 2020 - Ankenævnet for ATP m.m Årsberetning 2021 - Ankenævnet for ATP m.m"
+    },
+    {
+     "url": "https://atp-anke.dk/beretninger",
+     "citat": "Årsberetning 2024 - Ankenævnet For ATP m.m. Årsberetning 2025 - Ankenævnet for ATP m.m."
+    }
+   ]
+  },
+  {
+   "id": "org-atp",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og pressemeddelelser står som HTML på atp.dk; regnskaber og rapporter hentes som PDF under /resultater-og-rapporter.",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/nyheder-og-indblik/nyheder",
+     "citat": "Her kan du læse nyheder og pressemeddelelser fra ATP Koncernen."
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-atp-koncernen",
+     "citat": "Vi offentliggør regnskab for 1. kvartal, 1. halvår, 3. kvartal og årsregnskab."
+    },
+    {
+     "url": "https://www.atp.dk/dokument/kvartalsmeddelelse-1-3-kvartal-2026",
+     "citat": "Kvartalsmeddelelse for 1.-3. kvartal 2026 28. oktober 2026 ATP’s garanterede pensioner står fast"
+    }
+   ]
+  },
+  {
+   "id": "org-atp",
+   "felt": "opdatering",
+   "frekvens": "regnskab for 1. kvartal, 1. halvår, 3. kvartal og året; nyheder udsendes løbende",
+   "versionshistorik": "koncernens rapporter fra 2015 til 2026",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-atp-koncernen",
+     "citat": "Vi offentliggør regnskab for 1. kvartal, 1. halvår, 3. kvartal og årsregnskab."
+    },
+    {
+     "url": "https://www.atp.dk/nyhedsbrev",
+     "citat": "Vi udsender løbende nyheder,"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-atp-koncernen",
+     "citat": "Resultater og rapporter for ATP Koncernen"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-atp-koncernen",
+     "citat": "ATP Koncernen kvartalsmeddelelse Q1 2015 Hent"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "ATP's side om Seniorpension er HTML; årsrapporter fra 2021-2025 ligger som PDF på atp.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+     "citat": "Seniorpension er en offentlig myndighed, der hører under ATP-koncernen og har ansvar for at tilkende seniorpension."
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Årsrapport for Seniorpension 2025 Årsrapport for Seniorpension 2024 Årsrapport for Seniorpension 2023"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/aarsrapport-seniorpension-2025",
+     "citat": "S/I Seniorpensionsenheden - Årsrapport 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "opdatering",
+   "frekvens": "en årsrapport pr. år",
+   "versionshistorik": "årsrapporter 2021-2025",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Seniorpension Årsrapport for Seniorpension 2025 Årsrapport for Seniorpension 2024 Årsrapport for Seniorpension 2023 Årsrapport for Seniorpension 2022 Årsrapport for Seniorpension 2021"
+    }
+   ]
+  },
+  {
+   "id": "org-udbetaling-danmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "ATP's side om Udbetaling Danmark er HTML; årsrapporter fra 2015-2025 ligger som PDF på atp.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/udbetaling-danmark",
+     "citat": "Udbetaling Danmark er en offentlig myndighed, der hører under ATP Koncernen, og har ansvar for en række offentlige ydelser"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2016 Udbetaling Danmarks årsrapport for 2015"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2025 Udbetaling Danmarks årsrapport for 2024"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/udbetaling-danmark-aarsrapport-2025",
+     "citat": "Udbetaling Danmark - Årsrapport 2025"
+    }
+   ]
+  },
+  {
+   "id": "org-udbetaling-danmark",
+   "felt": "opdatering",
+   "frekvens": "en årsrapport pr. år",
+   "versionshistorik": "årsrapporter 2015-2025",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2025 Udbetaling Danmarks årsrapport for 2024 Udbetaling Danmarks årsrapport for 2023"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Udbetaling Danmarks årsrapport for 2016 Udbetaling Danmarks årsrapport for 2015"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider og nyheder er HTML på baebm.dk, publikationer hentes som PDF fra cdn.baebm.dk, og love og bekendtgørelser henvises til retsinformation.dk.",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/arbejdsomraader/byggeri-og-boliglovgivning",
+     "citat": "Kontoret for Byggeri- og Boliglovgivning varetager lovgivningen for private lejeboliger."
+    },
+    {
+     "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639235202104750397/lokalplejehjem_juridiske_vejledninger_aug2026.pdf",
+     "citat": "Etablering af lokalplejehjem Juridiske vejledninger og paradigmer Juni 2026"
+    },
+    {
+     "url": "https://baebm.dk/lovstof",
+     "citat": "På www.retsinformation.dk kan du finde love og lovbekendtgørelser, bekendtgørelser, vejledninger, cirkulærer, skrivelser og afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "opdatering",
+   "frekvens": "løbende; fx pressemeddelelse dateret 11-12-2026",
+   "versionshistorik": "nyhedsarkiv med årene 2016-2026; publikationer fra 2004",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/nyheder",
+     "citat": "Ministeriet arbejder derfor for, at hjemmesiden løbende indeholder aktuel, let tilgængelig og pålidelig information."
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/boligminister-vil-goere-op-med-komplekse-regler-paa-byggeomraadet",
+     "citat": "11-12-2026 Nyhed Pressemeddelelse Byggeri og boliglovgivning"
+    },
+    {
+     "url": "https://baebm.dk/nyheder/nyhedsarkiv",
+     "citat": "Nyhedsarkiv 2026 2025 2024 2023 2022 2021 2020 2019 2017 2016"
+    },
+    {
+     "url": "https://baebm.dk/publikationer",
+     "citat": "Publikationer 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2006 2005 2004"
+    }
+   ]
+  },
+  {
+   "id": "sty-banedanmark",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider og pressemeddelelser er HTML på bane.dk; banenormer og tekniske meddelelser hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+     "citat": "Netredegørelsen kan betragtes som Banedanmarks produktkatalog og præsenterer betingelserne for adgangen til den infrastruktur"
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler",
+     "citat": "Her finder du alle godkendte banenormer (BN), tekniske meddelelser (TM) og vigtige regelværker. De tekniske regler kan frit downloades som pdf-filer"
+    }
+   ]
+  },
+  {
+   "id": "sty-banedanmark",
+   "felt": "licens",
+   "tekst": "Om de tekniske regler: »De tekniske regler kan frit downloades som pdf-filer, men Banedanmark er uden ansvar for deres anvendelse uden for Banedanmarks regi.«",
+   "belaeg": [
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler",
+     "citat": "De tekniske regler kan frit downloades som pdf-filer, men Banedanmark er uden ansvar for deres anvendelse uden for Banedanmarks regi."
+    }
+   ]
+  },
+  {
+   "id": "sty-banedanmark",
+   "felt": "opdatering",
+   "frekvens": "ny netredegørelse hvert år; abonnenter får mail ved opdateringer til tekniske normer",
+   "versionshistorik": "netredegørelser i arkivet fra 2019; aktuelle og kommende 2026-2028",
+   "belaeg": [
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+     "citat": "Banedanmark udgiver en ny netredegørelse hvert år."
+    },
+    {
+     "url": "https://www.bane.dk/Leverandoer/Krav/Tekniske-normer-og-regler",
+     "citat": "Så modtager du automatisk en mail, når der kommer opdateringer til de tekniske normer og regler."
+    },
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser/Arkiv",
+     "citat": "Netredegørelse 2021 Netredegørelse 2020 Netredegørelse 2019"
+    },
+    {
+     "url": "https://www.bane.dk/Jernbanevirksomhed/Netredegoerelser",
+     "citat": "Netredegørelse 2028 Netredegørelse 2027 Netredegørelse 2026"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-bevismiddeltilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder og sider er HTML, tilsynsrapporter og årsberetninger er PDF, og nyheder findes i et RSS-feed på /feed/.",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/orienteringssager/konkrete-sager/",
+     "citat": "På denne side kan du finde statistik om verserende orienteringssager."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/09/Tilsynsrapport-for-tematisk-tilsyn-med-DNA-beviset.pdf",
+     "citat": "Tematisk tilsyn med politiets og anklagemyndighedens behandling af DNA-beviset Tilsynsrapport Afgivet den 25. september 2026"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/feed/",
+     "citat": "Tilsynsrapport om politiets og anklagemyndighedens behandling af DNA-beviset"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-bevismiddeltilsynet",
+   "felt": "licens",
+   "tekst": "Sidefoden: »© Alle rettigheder forbeholdes – Bevismiddeltilsynet.dk«.",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/tematisk-tilsyn/afsluttede-tilsyn/",
+     "citat": "© Alle rettigheder forbeholdes – Bevismiddeltilsynet.dk"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-bevismiddeltilsynet",
+   "felt": "opdatering",
+   "frekvens": "årsberetning hvert år; statistik over orienteringssager opdateres hvert kvartal",
+   "versionshistorik": "årsberetninger 2022-2025",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsberetninger/",
+     "citat": "Bevismiddeltilsynet udgiver hvert år en årsberetning."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/orienteringssager/konkrete-sager/",
+     "citat": "Statistikken opdateres hvert kvartal."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsberetninger/",
+     "citat": "Årsberetning 2024 Læs årsberetningen her Årsberetning 2023 Læs årsberetningen her Årsberetning 2022"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/om-bevismiddeltilsynet/aarsberetninger/",
+     "citat": "Årsberetning 2025 Tidligere årsberetninger"
+    }
+   ]
+  },
+  {
+   "id": "bv-bfa-branchevejledninger",
+   "felt": "licens",
+   "tekst": "Håndbogen 2025 er mærket »© 2025 Branchefællesskabet for Arbejdsmiljø i Bygge & Anlæg«. Vejledninger hentes som printversion eller købes trykt.",
+   "belaeg": [
+    {
+     "url": "https://bfa-ba.dk/wp-content/uploads/2019/05/Haandbogen-Arbejdsmiljoe-i-Bygge-og-Anlaeg-2025.pdf",
+     "citat": "© 2025 Branchefællesskabet for Arbejdsmiljø i Bygge & Anlæg"
+    },
+    {
+     "url": "https://bfa-ba.dk/branchevejledning-om-brolaegning/",
+     "citat": "Hent Branchevejledning om brolægning - printversion Hent Branchevejledning om brolægning - trykversion Køb i trykt eksemplar"
+    }
+   ]
+  },
+  {
+   "id": "bv-bfa-branchevejledninger",
+   "felt": "opdatering",
+   "frekvens": "nye og reviderede vejledninger flere gange om året, fx nyhedsbreve 16/01/2025, 23/05/2025 og 27/11/2025",
+   "versionshistorik": "materialerne bærer udgivelsesmåned, fx februar 2023, august 2025 og januar 2026",
+   "belaeg": [
+    {
+     "url": "https://bfa-ba.dk/nyhedsbrev/",
+     "citat": "16/01/2025 – Reviderede vejledninger og mere"
+    },
+    {
+     "url": "https://bfa-ba.dk/nyhedsbrev/",
+     "citat": "27/11/2025 – Fem nye vejledninger"
+    },
+    {
+     "url": "https://bfa-ba.dk/nyhedsbrev/",
+     "citat": "23/05/2025 – Asbest-huset og 5 vejledninger er revideret"
+    },
+    {
+     "url": "https://bfa-ba.dk/branchevejledning-om-brolaegning/",
+     "citat": "Udgivet Februar 2023"
+    },
+    {
+     "url": "https://bfa-ba.dk/haandbogen-arbejdsmiljoe-i-bygge-og-anlaeg/",
+     "citat": "Udgivet August 2025 Hent Håndbogen - Arbejdsmiljø i Bygge og Anlæg"
+    },
+    {
+     "url": "https://bfa-ba.dk/branchevejledning-om-vinterforanstaltninger/",
+     "citat": "Udgivet Januar 2026 Hent Vinterforanstaltninger - printversion"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Round 11, batch b05. kilde-parallelsamfundslister licens står: gammel kilde er lovguiden/themis og en egen slutning."
+}

@@ -1,0 +1,446 @@
+{
+ "omraade": "persondata",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "raad-dataraadet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Afgørelser i sager behandlet af Datarådet står som tekst på datatilsynet.dk. Listen over principielle sager på Datarådets side udfyldes af script.",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/om-datatilsynet/dataraadet",
+     "citat": "Her kan du se afgørelser i nogle af de sager, der er behandlet af Datarådet."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/aug/datatilsynet-afslutter-sag-om-rejsekort-appen",
+     "citat": "Sagen har været behandlet i Datarådet."
+    }
+   ]
+  },
+  {
+   "id": "raad-dataraadet",
+   "felt": "opdatering",
+   "frekvens": "seneste fundne afgørelser behandlet i Datarådet: 27/11/2026 og 19/08/2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/to-influencere-skal-fjerne-indhold-med-deres-boern-influencer-2",
+     "citat": "Dato: 27-11-2026 Afgørelse"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/to-influencere-skal-fjerne-indhold-med-deres-boern-influencer-2",
+     "citat": "Begge sager har været behandlet i Datarådet."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/aug/datatilsynet-afslutter-sag-om-rejsekort-appen",
+     "citat": "Dato: 19-08-2026 Afgørelse"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/aug/datatilsynet-afslutter-sag-om-rejsekort-appen",
+     "citat": "Sagen har været behandlet i Datarådet."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-datatilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Udvalgte afgørelser står som tekst på datatilsynet.dk/afgoerelser, som også har RSS-feed. Historiske afgørelser efter persondataloven har eget arkiv.",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/dec/kommuner-skal-sikre-databeskyttelsesraadgiverens-uafhaengighed",
+     "citat": "Datatilsynet har afsluttet tilsyn med seks kommuners brug af eksterne databeskyttelsesrådgivere"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser",
+     "citat": "Se alle afgørelser Rss"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "Arkiv over historiske afgørelser fra Datatilsynet"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-datatilsynet",
+   "felt": "opdatering",
+   "frekvens": "udvalgte afgørelser offentliggøres løbende",
+   "versionshistorik": "afgørelser 2018-2026; historiske afgørelser efter persondataloven fra 2018 tilbage til 2008 og ældre",
+   "belaeg": [
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser",
+     "citat": "Derfor offentliggør Datatilsynet løbende udvalgte afgørelser"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser",
+     "citat": "2020 (76) 2019 (44) 2018 (4)"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/afgoerelser",
+     "citat": "2026 (30) 2025 (13) 2024 (49)"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "De er alle truffet efter persondataloven, som ikke længere er gældende i Danmark."
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "Vælg år 2018 (8) 2017 (17)"
+    },
+    {
+     "url": "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+     "citat": "2009 (33) 2008 og ældre (147)"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-centrale-handicapraad",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som tekst på dch.dk; årsberetninger og årsrapporter hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://dch.dk/nyheder-holdning",
+     "citat": "Det Centrale Handicapråd vil med en ny kampagne lære os at stoppe op og give plads til forskellige behov."
+    },
+    {
+     "url": "https://dch.dk/tilgaengelighed-hjaelpefunktioner",
+     "citat": "Det Centrale Handicapråd offentliggør kun PDF-filer, som er tilgængelighedsbehandlet."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-centrale-handicapraad",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder 09/12/2026 og 30/11/2026; årsberetning om rådets arbejde i året",
+   "versionshistorik": "årsberetninger og årsrapporter for 2019-2025 på siden",
+   "belaeg": [
+    {
+     "url": "https://dch.dk/nyheder-holdning",
+     "citat": "Ny kampagne vil gøre os mere rummelige 9. december 2026"
+    },
+    {
+     "url": "https://dch.dk/nyheder-holdning",
+     "citat": "mennesker med handicap i medierne 30. november 2026"
+    },
+    {
+     "url": "https://dch.dk/om-raadet/aarsberetninger-aarsrapporter",
+     "citat": "Det Centrale Handicapråds årsberetning handler om rådets arbejde i løbet af året."
+    },
+    {
+     "url": "https://dch.dk/om-raadet/aarsberetninger-aarsrapporter",
+     "citat": "Læs hvad rådet har beskæftiget sig med i 2025."
+    },
+    {
+     "url": "https://dch.dk/om-raadet/aarsberetninger-aarsrapporter",
+     "citat": "2019: Årsberetning 2019"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-dyreetiske-raad",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udtalelser og udvalgte høringssvar ligger under detdyreetiskeraad.dk/publikationer; udtalelsen har en side med resumé og kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.detdyreetiskeraad.dk/publikationer",
+     "citat": "Materialesamlingen består af udtalelser og udvalgte høringssvar."
+    },
+    {
+     "url": "https://www.detdyreetiskeraad.dk/publikationer/2026/udtalelse-om-udsaetning-af-dyr-til-naturforvaltning-opfoelgning-paa-udtalelse-om-rewilding",
+     "citat": "Det Dyreetiske Råd afgav i 2026 en udtalelse om udsætning af dyr til naturforvaltning."
+    },
+    {
+     "url": "https://cdn2.gopublic.dk/fvstdep/Media/639153909635040160/Udtalelse%20om%20naturforvaltning%20-%20opf%C3%B8lgning%20p%C3%A5%20udtalelse%20om%20rewilding%202026.pdf",
+     "citat": "Vedr. udtalelse om udsætning af dyr til naturforvaltning - opfølgning på udtalelse om rewilding"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-dyreetiske-raad",
+   "felt": "opdatering",
+   "frekvens": "nogle få publikationer om året: 2 i 2026, 5 i 2025 og 9 i 2024",
+   "versionshistorik": "publikationer tilbage til mindst 1992",
+   "belaeg": [
+    {
+     "url": "https://www.detdyreetiskeraad.dk/publikationer",
+     "citat": "2026 (2) 2025 (5) 2024 (9)"
+    },
+    {
+     "url": "https://www.detdyreetiskeraad.dk/publikationer/1992/udtalelse-om-dyreforsoeg-1992",
+     "citat": "Det Dyreetiske Råd afgav i 1992 en udtalelse om dyreforsøg."
+    }
+   ]
+  },
+  {
+   "id": "raad-det-veterinaere-sundhedsraad",
+   "felt": "opdatering",
+   "frekvens": "gældende generelle udtalelser: 1 i hvert af årene 2024, 2025 og 2026; seneste viste nyhedsbreve 8/6/2026 og 9/3/2026",
+   "versionshistorik": "ansvarssager med journalår 2010-2026; historiske generelle udtalelser tilbage til 2008 og ældre",
+   "belaeg": [
+    {
+     "url": "https://www.detvetsund.dk/generelle-udtalelser/gaeldende-generelle-udtalelser",
+     "citat": "2026 (1) 2025 (1) 2024 (1)"
+    },
+    {
+     "url": "https://www.detvetsund.dk/nyhedsbreve",
+     "citat": "Nyhedsbrev 8. juni 2026"
+    },
+    {
+     "url": "https://www.detvetsund.dk/nyhedsbreve",
+     "citat": "Nyhedsbrev 9. marts 2026"
+    },
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv/ansvarssager",
+     "citat": "Journalår 2026 Journalår 2025"
+    },
+    {
+     "url": "https://www.detvetsund.dk/sagsarkiv/ansvarssager",
+     "citat": "Journalår 2011 Journalår 2010"
+    },
+    {
+     "url": "https://www.detvetsund.dk/generelle-udtalelser/historiske-generelle-udtalelser",
+     "citat": "2009 (1) 2008 og ældre (17)"
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder ligger i nyhedsarkivet på digst.dk med RSS-feed; vejledninger ligger på tilsynssiderne, bl.a. som PDF.",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/nyheder/nyhedsarkiv/",
+     "citat": "Oversigt over alle nyheder fra Digitaliseringsstyrelsen"
+    },
+    {
+     "url": "https://digst.dk/nyheder/nyhedsarkiv/",
+     "citat": "Hent RSS feed Nyheder Nyhedsarkiv"
+    },
+    {
+     "url": "https://digst.dk/media/1svpy0ci/vejledning-tillidstjenester-i-danmark-wcag.pdf",
+     "citat": "Vejledning – Tillidstjenester i Danmark Januar 2020"
+    },
+    {
+     "url": "https://digst.dk/tilsyn/",
+     "citat": "eIDAS: Tilsynsorganets vejledning til danske tillidstjenesteudbydere"
+    }
+   ]
+  },
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "seneste nyheder publiceret 14/12/2026 og 10/12/2026",
+   "versionshistorik": "nyhedsarkivet har årene 2020-2026",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/nyheder/nyhedsarkiv/",
+     "citat": "Flere foretrækker de digitale løsninger Publiceret 14.12.2026"
+    },
+    {
+     "url": "https://digst.dk/nyheder/nyhedsarkiv/",
+     "citat": "Publiceret 10.12.2026"
+    },
+    {
+     "url": "https://digst.dk/nyheder/nyhedsarkiv/",
+     "citat": "Vælg år 2026 2025 2024 2023 2022 2021 2020"
+    }
+   ]
+  },
+  {
+   "id": "sty-patent-og-varemaerkestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder står som tekst på dkpto.dk; vejledninger, særtidender og årsregistre hentes som PDF. Tidender er styrelsens digitale arkiv over offentliggjorte rettigheder.",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/december/ny-pph-aftale-skal-give-hurtigere-behandling-af-patentansoegninger-i-indonesien",
+     "citat": "Ny aftale mellem de danske og indonesiske patentmyndigheder skal gøre det lettere for danske virksomheder"
+    },
+    {
+     "url": "https://www.dkpto.dk/bliv-klogere-paa-rettigheder/brochurer-og-vejledninger",
+     "citat": "Oversigt designforløb.pdf"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Design Årsregister 2015.pdf"
+    },
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/oktober/tidender-er-midlertidigt-utilgaengeligt-paa-grund-af-en-sikkerhedsopdatering",
+     "citat": "Tidender er Patent- og Varemærkestyrelsens digitale arkiv og indeholder meddelelser om offentliggjorte rettigheder"
+    }
+   ]
+  },
+  {
+   "id": "sty-patent-og-varemaerkestyrelsen",
+   "felt": "licens",
+   "tekst": "Vilkår for databasen PVSonline: »PVSonline må udelukkende benyttes via Patent- og Varemærkestyrelsens hjemmeside. Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen.«",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+     "citat": "Alle rettigheder til PVSonline tilhører Patent- og Varemærkestyrelsen."
+    },
+    {
+     "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+     "citat": "PVSonline må udelukkende benyttes via Patent- og Varemærkestyrelsens hjemmeside. Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-patent-og-varemaerkestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "data og dokumenter i PVSonline opdateres alle hverdage; seneste nyheder publiceret 15/12/2026 og 01/12/2026",
+   "versionshistorik": "særtidender over § 13 1998-2017 ligger som PDF på tidendesiden",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+     "citat": "Opdatering af data og dokumenter foretages på alle hverdage (mandag-fredag)."
+    },
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/december/lukkedage-i-julen-2026",
+     "citat": "Publiceret 15-12-2026"
+    },
+    {
+     "url": "https://www.dkpto.dk/nyheder/2026/december/ny-pph-aftale-skal-give-hurtigere-behandling-af-patentansoegninger-i-indonesien",
+     "citat": "Publiceret 01-12-2026"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Særtidende over § 13 2017.pdf Særtidende over § 13 2016.pdf"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof/tidender",
+     "citat": "Særtidende over § 13 1999.pdf Særtidende over § 13 1998.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sty-den-maritime-havarikommission",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rapporter og resuméer ligger under dmaib.dk/rapporter med en side pr. sag og download som PDF.",
+   "belaeg": [
+    {
+     "url": "https://dmaib.dk/rapporter/2025/bornoe-arbejdsulykke-den-7-maj-2025",
+     "citat": "Den 7. maj 2025 kl. 19.29 modtog Den Maritime Havarikommission underretning om, at en alvorlig arbejdsulykke havde fundet sted"
+    },
+    {
+     "url": "https://dmaib.dk/Media/639120057183681069/BORN%C3%98%20-%20Arbejdsulykke%20den%207.%20maj%202025.pdf",
+     "citat": "UNDERSØGELSESRESUMÉ OM ARBEJDSULYKKE PÅ BORNØ DEN 7. MAJ 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-den-maritime-havarikommission",
+   "felt": "licens",
+   "tekst": "Undersøgelsesresuméet om BORNØ (2025): »Denne rapport må gengives i alle formater og medier, såfremt den anvendes i korrekt gengivelse og ikke i en misvisende sammenhæng. Rapportens titel og ophav skal angives.«",
+   "belaeg": [
+    {
+     "url": "https://dmaib.dk/Media/639120057183681069/BORN%C3%98%20-%20Arbejdsulykke%20den%207.%20maj%202025.pdf",
+     "citat": "Denne rapport må gengives i alle formater og medier, såfremt den anvendes i korrekt gengivelse og ikke i en misvisende sammenhæng. Rapportens titel og ophav skal angives."
+    }
+   ]
+  },
+  {
+   "id": "sty-den-maritime-havarikommission",
+   "felt": "opdatering",
+   "frekvens": "antal rapporter pr. år: 1 i 2026, 3 i 2025 og 4 i 2024",
+   "versionshistorik": "rapportarkiv med 2010 og frem",
+   "belaeg": [
+    {
+     "url": "https://dmaib.dk/rapporter",
+     "citat": "2026 (1) 2025 (3) 2024 (4)"
+    },
+    {
+     "url": "https://dmaib.dk/rapporter/2010",
+     "citat": "Dykkerulykke Vælg år 2010 (5)"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og lovstof står som tekst på dmikg.dk; vejledninger kan bl.a. hentes som PDF. Lovstofsiden linker til Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Læs mere om de enkelte love, bekendtgørelser og vejledninger her på siden"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+     "citat": "Læs vejledningen på retsinformation.dk"
+    },
+    {
+     "url": "https://dmikg.dk/Media/638822017827472110/vejledning%20-%20endelig%20udgave%2013%20okt%202023.PDF",
+     "citat": "Vejledning om geografi i lovgivningen Oktober 2023"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "licens",
+   "tekst": "Vilkår og priser: »Anvendelsen af frie geografiske data reguleres af CC BY 4.0 licensen.« Brugeren skal kreditere Klimadatastyrelsen; enkelte produkter er betalingsbelagte med andre vilkår.",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/vilkaar-og-priser",
+     "citat": "Anvendelsen af frie geografiske data reguleres af CC BY 4.0 licensen."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/vilkaar-og-priser",
+     "citat": "Du skal kreditere Klimadatastyrelsen på et passende sted."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/vilkaar-og-priser",
+     "citat": "Enkelte produkter, herunder data, er betalingsbelagte. For disse produkter vil andre vilkår gælde"
+    }
+   ]
+  },
+  {
+   "id": "sty-dmi-kort-og-grunddata",
+   "felt": "opdatering",
+   "frekvens": "nyheder, seneste fundne publiceret 07/12/2026",
+   "versionshistorik": "nyheder tilbage til mindst 2016",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+     "citat": "Publiceret 07-12-2026"
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2016/jan/en-ny-danmarks-hoejdemodel-er-klar",
+     "citat": "Publiceret 24-01-2016"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Licens 'ikke relevant (instans)' på de noder, der står, er ubelagt; siderne har ingen genbrugsvilkår. dkpto.dk: PVSonline-vilkårene begrænser brugen (kommerciel udnyttelse kræver tilladelse, kun via styrelsens hjemmeside); tag højde for det før ingest."
+}

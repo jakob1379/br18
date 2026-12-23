@@ -1,0 +1,100 @@
+[
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "API fjernet: grænsefladen er udokumenteret og må ikke registreres som API. HTML og PDF belagt."
+ },
+ {
+  "node": "kilde-dnfe-kendelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning."
+ },
+ {
+  "node": "kilde-ean-afgoerelser",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "'løbende' var ubelagt; erstattet af årstal fra årsberetningen. Versionshistorik udfyldt fra årsberetningssiden."
+ },
+ {
+  "node": "naevn-energiklagenaevnet",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig slutning uden kilde."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": false,
+  "begrundelse": "HTML belagt; noten præciseret med, at før 2027 offentliggøres som udgangspunkt kun principielle afgørelser."
+ },
+ {
+  "node": "kilde-fkn-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning."
+ },
+ {
+  "node": "naevn-klagenaevnet-for-udbud",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig viden."
+ },
+ {
+  "node": "kilde-mfkn-afgoerelser",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, portalens sitemap (siderne udfyldes med script); websøgning. Nuværende værdi er faglig slutning."
+ },
+ {
+  "node": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, årsberetningssiden og PDF'erne 2019-2025."
+ },
+ {
+  "node": "kilde-godkendte-private-ankenaevn-liste",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, listesiden."
+ },
+ {
+  "node": "kilde-godkendte-private-ankenaevn-liste",
+  "felt": "opdatering",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: listesiden har ingen dato eller frekvens (kun rapport om ATB-instanser hvert fjerde år); set listesiden og sitemap."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "adgang",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; nævnets sider har vejledning som HTML og årsberetninger som PDF."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "licens",
+  "udfald": "staar",
+  "aendret": false,
+  "begrundelse": "Findes ikke: ingen vilkår for genbrug. Set naevneneshus.dk: privatlivspolitik med cookiepolitik, sitemap, nævnets sider. 'ikke relevant (instans)' kan ikke citeres."
+ },
+ {
+  "node": "naevn-ankenaevn-oplaeringsvirksomheder",
+  "felt": "opdatering",
+  "udfald": "rettet",
+  "aendret": true,
+  "begrundelse": "Var ukendt; årsberetninger 2019-2025."
+ }
+]
