@@ -104,7 +104,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Afvist af populate.py, så feltet stod stadig med LBK 1034/2024. Nummeret er rettet i hånden til LBK 975/2026 på Retsinformations metadata; feltets sikkerhed er uændret."
  },
  {
   "hvor": "rettelse lov-almenlejeloven.identifikatorer",

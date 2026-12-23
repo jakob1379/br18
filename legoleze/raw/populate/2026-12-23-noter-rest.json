@@ -28,6 +28,21 @@
   "grund": "§ 7, stk. 3, undtager kun klager; ingen kilde siger, om nævnene er omfattet. Forbehold foreslået i beskrivelsen. Ombudsmandens vejledning eller en udtalelse om afvisning vil afgøre det."
  },
  {
+  "id": "n001",
+  "runde": "huller",
+  "batch": "energi-1",
+  "noter8": "a01",
+  "note": "kilde-hoeringsportalen: ministerium er min-forskning-uddannelse-og-digitalisering, men portalen drives af Civilstyrelsen under Justitsministeriet (hoeringsportalen.dk/About). Hjemmelsteksten nævner stadig Digitaliseringsstyrelses-antagelsen.",
+  "elementer": [
+   "kilde-hoeringsportalen"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget hul på Høringsportalens operatør og ministerium er ikke anvendt: 'til' is a work note, not gap text: it says the node's ministry is min-justits (the registry still has min-forskning-uddannelse-og-digitalisering) and that the gap can be removed. The quotes do support Civilstyrelsen/Justitsministeriet. Redo as removal of the open sentence or gap, only once the ministerium change (a01#1) is applied. Løst alligevel: ministeriet er rettet til min-justits, og hulteksten er rettet i hånden.",
+  "agent": "Civilstyrelsen driver portalen og er en del af Justitsministeriet.",
+  "loest": true
+ },
+ {
   "id": "n203",
   "runde": "kanter",
   "batch": "datakilder-standarder-1",
@@ -53,8 +68,9 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Afvist af populate.py: rettelse org-udbetaling-danmark.identifikatorer (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "LBK 975/2026 er gældende; hjemmel, identifikatorer og note rettes."
+  "grund": "Afvist af populate.py: rettelse org-udbetaling-danmark.identifikatorer (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Løst alligevel: LBK-nummeret er rettet i hånden til LBK 975/2026 efter review.",
+  "agent": "LBK 975/2026 er gældende; hjemmel, identifikatorer og note rettes.",
+  "loest": true
  },
  {
   "id": "n178",
@@ -95,7 +111,7 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget fjern-kant på sty-miljoestyrelsen|tilsyn|kommune-alle er ikke anvendt: Konvention: the letter delegates objection under planlovens § 29, which the edge already says it models as tilsyn. The registry models the same veto as tilsyn for PLST and min-by-land-og-transport. The quote does not contradict the edge.",
+  "grund": "Konvention: forslaget fjern-kant på sty-miljoestyrelsen|tilsyn|kommune-alle er ikke anvendt: the letter delegates objection under planlovens § 29, which the edge already says it models as tilsyn. The registry models the same veto as tilsyn for PLST and min-by-land-og-transport. The quote does not contradict the edge.",
   "agent": "Brevet delegerer indsigelse, ikke tilsyn. Kanten fjernes; indholdet flyttes til delegationskanten."
  },
  {
@@ -402,6 +418,22 @@
   "agent": "Vejledningen siger, at Erhvervsstyrelsen er nationalt kontaktpunkt."
  },
  {
+  "id": "n192",
+  "runde": "kanter",
+  "batch": "byggeri-1",
+  "noter8": "b03",
+  "note": "bek-byggevarer-cpr2011 og -cpr2024 implementerer_EU eu-reg-2019-1020: teksten viser kun definitioner og art. 6-justeringer; henviser_til passer bedre",
+  "elementer": [
+   "bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+   "bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020"
+  ],
+  "udfald": "ikke-fejl",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020 (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Afvist af populate.py: kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020 (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Kanterne er uændrede; dommen over noten er, at der ikke er en fejl.",
+  "agent": "Ud over definitioner giver §§ 6-7 beføjelser svarende til forordningens art. 14, stk. 4, litra k, så implementerer_EU holder. Kanterne er genbelagt.",
+  "loest": true
+ },
+ {
   "id": "n072",
   "runde": "huller",
   "batch": "byggeri-1",
@@ -444,18 +476,19 @@
   "grund": "Konvention: om indirekte gennemførelse (henvisninger til 2010/31 i den ophævede udgave) skal være en implementerer_EU-kant. BR18's fodnote nævner kun 2010/31. Forældet sætning på BR18-kanten foreslås rettet."
  },
  {
-  "id": "n312",
+  "id": "n186",
   "runde": "kanter",
-  "batch": "plan-kultur-kommunalt",
+  "batch": "byggeri-1",
   "noter8": "b04",
-  "note": "Geodata-/INSPIRE-området: BEK 1459 af 18/12/2026 henlægger beføjelser til 'DMI, Kort og Grunddata' og ophæver BEK 485/2025 (Klimadatastyrelsen) pr. 1/1/2027. Registry'ets styrelsesnoder bør tjekkes.",
+  "note": "lov-byggeloven: noten har L 77 som fremsat og ikke vedtaget; den er vedtaget som LOV nr. 1284 af 15/12/2026 og ophæver kapitel 4 A fra 1/1/2027",
   "elementer": [
-   "sty-klimadatastyrelsen"
+   "lov-byggeloven"
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget topfelt på sty-klimadatastyrelsen (status) er ikke anvendt: statusændring, men citatet er hverken Retsinformations metadata eller en ophævelsesbestemmelse",
-  "agent": "Ny node oprettet; Klimadatastyrelsen foreslås sat til nedlagt efter sammenlægningen 1/12/2026."
+  "grund": "Forslaget hul på Byggeskadeforsikring: bekendtgørelser og udfasning (L 77, 2026-27) er ikke anvendt: Citaterne viser nr. 1284, men ikke datoen 15/12/2026, som ikke står på den citerede L 77-side. Faktum er rigtigt: eli/lta/2026/1284 (allerede i registry) er dateret 15/12/2026. Tilføj det som belæg. Løst alligevel: hulteksten og noten på bek-byggesagsgebyr er rettet i hånden med LOV 1284/2026 som belæg.",
+  "agent": "L 77 er vedtaget som LOV 1284 af 15/12/2026; note og hul rettes.",
+  "loest": true
  },
  {
   "id": "n252",
@@ -585,6 +618,70 @@
   "agent": "BEK 1188 og 1189/2026 er udstedt efter bemyndigelse i BEK 1721/2020 § 7, nr. 3."
  },
  {
+  "id": "n006",
+  "runde": "huller",
+  "batch": "natur-vand-kyst-1",
+  "noter8": "b07",
+  "note": "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men Retsinformation fører loven under Erhvervsministeriet; ressortkanten kommer fra min-erhverv.",
+  "elementer": [
+   "lov-planklagenaevnsloven",
+   "min-erhverv|ressortansvar|lov-planklagenaevnsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|lov-planklagenaevnsloven (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Forslaget hul på Ressort for nævnslovene og nævnene i Nævnenes Hus efter 3/6/2026 er ikke anvendt: Sætningen er sand i dag (noden har stadig min-by-land-og-transport), og citatet nævner ikke planklagenævnsloven. Fjern den kun sammen med en godkendt ministeriumrettelse (b07#0); BEK 1103/2026 §§ 11-13 er det relevante belæg. Løst alligevel: lovens ministerium er rettet til min-erhverv, og kantens og hullets tekst er rettet i hånden til BEK 1103/2026 §§ 11-13, der træder i kraft 1/1/2027. Kanten er fortsat sandsynlig.",
+  "agent": "BEK 1103/2026 (ministeriefelt Erhvervsministeriet) lægger lovens beføjelser hos erhvervs- og konkurrencekraftsministeren.",
+  "loest": true
+ },
+ {
+  "id": "n014",
+  "runde": "huller",
+  "batch": "kommunalt",
+  "noter8": "b07",
+  "note": "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men naevn-planklagenaevnet og Retsinformations BEK 20/2024 er Erhvervsministeriet",
+  "elementer": [
+   "lov-planklagenaevnsloven",
+   "min-erhverv|ressortansvar|lov-planklagenaevnsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|lov-planklagenaevnsloven (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Forslaget hul på Ressort for nævnslovene og nævnene i Nævnenes Hus efter 3/6/2026 er ikke anvendt: Sætningen er sand i dag (noden har stadig min-by-land-og-transport), og citatet nævner ikke planklagenævnsloven. Fjern den kun sammen med en godkendt ministeriumrettelse (b07#0); BEK 1103/2026 §§ 11-13 er det relevante belæg. Løst alligevel: lovens ministerium er rettet til min-erhverv, og kantens og hullets tekst er rettet i hånden til BEK 1103/2026 §§ 11-13, der træder i kraft 1/1/2027. Kanten er fortsat sandsynlig.",
+  "agent": "BEK 1103/2026 (ministeriefelt Erhvervsministeriet) lægger lovens beføjelser hos erhvervs- og konkurrencekraftsministeren.",
+  "loest": true
+ },
+ {
+  "id": "n093",
+  "runde": "huller",
+  "batch": "klage-tilsyn-praksis",
+  "noter8": "b07",
+  "note": "lov-planklagenaevnsloven: ministerium er min-by-land-og-transport, men Retsinformation viser Erhvervsministeriet for LOV 1658/2016 (2026-12-22)",
+  "elementer": [
+   "lov-planklagenaevnsloven",
+   "min-erhverv|ressortansvar|lov-planklagenaevnsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|lov-planklagenaevnsloven (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Forslaget hul på Ressort for nævnslovene og nævnene i Nævnenes Hus efter 3/6/2026 er ikke anvendt: Sætningen er sand i dag (noden har stadig min-by-land-og-transport), og citatet nævner ikke planklagenævnsloven. Fjern den kun sammen med en godkendt ministeriumrettelse (b07#0); BEK 1103/2026 §§ 11-13 er det relevante belæg. Løst alligevel: lovens ministerium er rettet til min-erhverv, og kantens og hullets tekst er rettet i hånden til BEK 1103/2026 §§ 11-13, der træder i kraft 1/1/2027. Kanten er fortsat sandsynlig.",
+  "agent": "BEK 1103/2026 (ministeriefelt Erhvervsministeriet) lægger lovens beføjelser hos erhvervs- og konkurrencekraftsministeren.",
+  "loest": true
+ },
+ {
+  "id": "n261",
+  "runde": "kanter",
+  "batch": "klage-tilsyn-praksis-2",
+  "noter8": "b07",
+  "note": "lov-planklagenaevnsloven: ministerium står som min-by-land-og-transport, men BEK 1103 af 30/11/2026 §§ 11-13 lægger lovens beføjelser hos erhvervs- og konkurrencekraftsministeren; bør være min-erhverv.",
+  "elementer": [
+   "lov-planklagenaevnsloven",
+   "min-erhverv|ressortansvar|lov-planklagenaevnsloven"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Afvist af populate.py: kant min-erhverv|ressortansvar|lov-planklagenaevnsloven (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Forslaget hul på Ressort for nævnslovene og nævnene i Nævnenes Hus efter 3/6/2026 er ikke anvendt: Sætningen er sand i dag (noden har stadig min-by-land-og-transport), og citatet nævner ikke planklagenævnsloven. Fjern den kun sammen med en godkendt ministeriumrettelse (b07#0); BEK 1103/2026 §§ 11-13 er det relevante belæg. Løst alligevel: lovens ministerium er rettet til min-erhverv, og kantens og hullets tekst er rettet i hånden til BEK 1103/2026 §§ 11-13, der træder i kraft 1/1/2027. Kanten er fortsat sandsynlig.",
+  "agent": "BEK 1103/2026 (ministeriefelt Erhvervsministeriet) lægger lovens beføjelser hos erhvervs- og konkurrencekraftsministeren.",
+  "loest": true
+ },
+ {
   "id": "n262",
   "runde": "kanter",
   "batch": "klage-tilsyn-praksis-2",
@@ -643,6 +740,21 @@
   "delvist_rettet": false,
   "grund": "Afvist af populate.py: kant lov-co2-kvoteloven|implementerer_EU|eu-dir-2023-959 (ny sikkerhed sandsynlig er ikke højere end den eksisterende verificeret).",
   "agent": "Loven § 10, stk. 2, nævner intet startår. ETS2 er udskudt ved forordning 2026/667; første returnering 31/5/2029."
+ },
+ {
+  "id": "n280",
+  "runde": "kanter",
+  "batch": "miljoe-1",
+  "noter8": "b08",
+  "note": "lov-jordforureningsloven|hjemmel_for|bek-jordflytning: findes allerede (rigtig kant), men beskrivelsen henviser til BEK 1452/2015, som BEK 1040/2026 afløser",
+  "elementer": [
+   "lov-jordforureningsloven|hjemmel_for|bek-jordflytning"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": false,
+  "grund": "Afvist af populate.py: kant lov-jordforureningsloven|hjemmel_for|bek-jordflytning (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Løst alligevel: kanten var allerede verificeret, og beskrivelsen er rettet i hånden til begge bekendtgørelser med datoer.",
+  "agent": "BEK 1040/2026 er udstedt efter § 50, stk. 3-4, og § 88, stk. 3, i jordforureningsloven.",
+  "loest": true
  },
  {
   "id": "n276",
@@ -716,6 +828,21 @@
   "delvist_rettet": false,
   "grund": "Afvist af populate.py: rettelse sty-energistyrelsen.hjemmel (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
   "agent": "Ikke direkte erstatning: BEK 1439 gælder først fra 1/1/2027; hjemlen nævner begge."
+ },
+ {
+  "id": "n282",
+  "runde": "kanter",
+  "batch": "miljoe-1",
+  "noter8": "b10",
+  "note": "min-miljoe|udsteder|bek-jordflytning: beskrivelsen kalder BEK 1452/2015 gældende",
+  "elementer": [
+   "min-miljoe|udsteder|bek-jordflytning"
+  ],
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Forslaget topfelt på bek-jordflytning (note) er ikke anvendt: The old note is outdated, but 'BEK 1452/2015 gælder til og med 31/12/2026' is incomplete: §19 stk.3 of BEK 1040/2026 keeps 1452 applicable to soil movements notified before 1/1/2027. Fix: add that sentence with its quote. Løst alligevel: noten er rettet i hånden med overgangsreglen i § 19, stk. 3.",
+  "agent": "BEK 1452/2015 gælder til 31/12/2026; BEK 1040/2026 afløser den 1/1/2027.",
+  "loest": true
  },
  {
   "id": "n122",

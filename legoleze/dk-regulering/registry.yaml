@@ -663,10 +663,15 @@ meta:
     som en anden del leverede med bedre citater. 26 nye kanter (21 verificeret og 5 sandsynlig) og 6 nye noder er kommet til, 2 kanter er hævet
     til verificeret, og 3 er fjernet: produktloven som hjemmel for elevatorbekendtgørelsen, Vurderingsstyrelsens tilsyn med kommunerne og Erhvervsministeriets
     ressortansvar for Det Veterinære Sundhedsråd. 7 noder har fået et andet ministerium. Tekster, der modsagde rettelserne, er rettet i hånden.
-    Af de 168 noter er 110 rettet, 3 var ikke fejl, og 55 er stadig åbne, helt eller delvist. Registry''et gik fra 1.064 til 1.070 noder, fra
+    Af de 168 noter er 112 rettet, 3 var ikke fejl, og 53 er stadig åbne, helt eller delvist. Registry''et gik fra 1.064 til 1.070 noder, fra
     2.460 til 2.483 kanter (verificeret 2.254 til 2.275, sandsynlig 205 til 207, ukendt 1 som før) og fra 337 til 339 huller. Filerne er raw/populate/2026-12-23-noter-*;
     triagen af alle 352 noter (2026-12-23-noter-triage.json) afløser de to run-noter-filer som arbejdsliste, og det, der stadig er åbent, står
-    i 2026-12-23-noter-rest.json.'
+    i 2026-12-23-noter-rest.json. Efter to blinde review samme dag er 50 tekster og felter rettet i hånden med citat eller grund; de og de 73
+    tidligere rettelser i hånden står i 2026-12-23-noter-anvendt.json (batch efter-review og haand). Tekster, der gengav en retsakt med ikrafttræden
+    1/1/2027 som gældende (BEK 1040/2026 om jordflytning, BEK 1103/2026 om Planklagenævnet og BEK 1320/2026 om midlertidige arrangementer), har
+    nu datoen, og Klimadatastyrelsen er nedlagt på BEK 1459/2026 § 9, stk. 2, og styrelsens egen side, så kun kilde-sik-dk er holdt tilbage af
+    statusreglen. Sundhedsministeriets ressortansvar for de to forretningsordener for abortnævnene er verificeret på Retsinformations ministeriefelt,
+    selv om dommen er delvist: feltet er sikkert, når ministeriet fik sit navn ved regeringsdannelsen 3/6/2026, og dokumentet er udstedt før.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -2235,7 +2240,7 @@ nodes:
   note: 'BEK 336/2025 afløser BEK 1392/2021 fra 1/7/2025. Bestyrelsen skal indberette nøgleoplysninger til det elektroniske nøgleoplysningssystem
     (oprindeligt Bolig- og Planstyrelsens) senest 30 dage efter kvartalets udløb. Senere ændringer er ikke verificeret. | Retsinformation-opslag
     2026-11-13 via katalogposten lta-2025-336: dokumentet hedder ''Bekendtgørelse om oplysningspligt ved salg af andelsboliger mv. samt om bestyrelsens
-    pligt til at fremlægge skema over centrale nøgleoplysninger'', som afviger fra nodens navn, så noden er ikke ført ajour.'
+    pligt til at fremlægge skema over centrale nøgleoplysninger''; nodens navn følger nu BEK 336/2025.'
   katalog_id: lta-2025-336
 - id: bek-arbejdets-udfoerelse
   navn: Bekendtgørelse om arbejdets udførelse
@@ -4054,8 +4059,9 @@ nodes:
     begrundelse: Nummeret skal først findes på Retsinformation.
   note: 'Kun kommunale sekundærkilder; søgebudgettet var opbrugt, før den gældende bekendtgørelse kunne findes. Byggeklageenheden behandler gebyrsager
     (fx 7/10/2025): https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret
-    | VERIFIKATION 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse. Hvis L 77 (2026-27) om udfasning af byggeskadeforsikringen
-    vedtages, bortfalder gebyrdelen efter § 25 F (slutning).'
+    | VERIFIKATION 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse. L 77 (2026-27) om udfasning af byggeskadeforsikringen er vedtaget
+    som LOV nr. 1284 af 15/12/2026, der fra 1/1/2027 ophæver byggelovens kapitel 4 A og dermed § 25 F. BEK 1164/2026 træder i kraft samme dag
+    og har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2); at det bortfalder, er en slutning.'
   katalog_id: lta-2025-1455
 - id: bek-byggevarer-cpr2011
   navn: Bekendtgørelse om markedsføring og markedsovervågning af byggevarer (efter forordning 305/2011)
@@ -8644,9 +8650,10 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     lovtidende: BEK nr. 1017 af 19/11/2026 (i kraft 27/11/2026)
-    andet: Ophævede BEK nr 324 af 23/05/2002 om hvileperiode og fridøgn m.v. (ændret ved BEK nr 611 af 25/06/2003)
+    andet: Ophævede BEK nr. 606 af 29/06/2026 (§ 37, stk. 2), som ophævede BEK nr. 324 af 23/05/2002 (BEK 606/2026 § 37, stk. 2)
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1017
+    - https://www.retsinformation.dk/eli/lta/2026/606
     sikkerhed: verificeret
     eli: https://www.retsinformation.dk/eli/lta/2026/1017
   licens:
@@ -8681,8 +8688,8 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: 11-timers hvileregel, ugentligt fridøgn; AT-direktøren kan tillade fravigelse inden for direktiv 2003/88/EF. Kilder uenige om gældende
-    version (2002-bek. vs. ny 2026-bek.).
+  note: 11-timers hvileregel, ugentligt fridøgn; AT-direktøren kan tillade fravigelse inden for direktiv 2003/88/EF. Gældende er BEK nr. 1017
+    af 19/11/2026 (i kraft 27/11/2026).
 - id: bek-individuel-maaling
   navn: Bekendtgørelse om individuel måling af el, gas, vand, varme og køling (BEK nr. 563 af 02/06/2014, ændret ved BEK 1291/2014, 1383/2020
     og 1147/2025)
@@ -9014,9 +9021,12 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2007/1479/pdf
     sikkerhed: verificeret
   hjemmel:
-    tekst: § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord, jf. LBK nr. 964 af 19/10/2026 (præamblen til BEK nr. 1040 af 24/11/2026).
+    tekst: 'BEK nr. 1452 af 07/12/2015, der gælder til 1/1/2027: § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord og § 45, stk. 2,
+      i lov om miljøbeskyttelse. Afløseren BEK nr. 1040 af 24/11/2026, i kraft 1/1/2027: kun § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet
+      jord, jf. LBK nr. 964 af 19/10/2026.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1040
+    - https://www.retsinformation.dk/eli/lta/2015/1452
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -9045,8 +9055,8 @@ nodes:
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
     lovtidende_tidligere: BEK nr. 1452 af 07/12/2015
-    katalog_note: Tidligere registreret version BEK nr. 1452 af 07/12/2015 er historisk (2026-11-24); gældende version er læst hos Retsinformation
-      (2026-12-20).
+    katalog_note: Tidligere registreret version BEK nr. 1452 af 07/12/2015 er historisk (2026-11-24); afløseren er læst hos Retsinformation (2026-12-20)
+      og træder i kraft 1/1/2027; til da gælder BEK nr. 1452.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1040
     - https://www.retsinformation.dk/eli/lta/2015/1452
@@ -9069,7 +9079,7 @@ nodes:
     sikkerhed: verificeret
     regel: ophavsret-9-forskrifter
   opdatering:
-    frekvens: ny bekendtgørelse planlagt 1/1/2027
+    frekvens: ny bekendtgørelse i kraft 1/1/2027 (BEK nr. 1040 af 24/11/2026)
     versionshistorik: BEK 1479/2007 → BEK 1452/2015 (markeret gældende ved Retsinformation-udskrift 19/12/2025). Udkast til ny bekendtgørelse
       i høring 2026 (frist 24/8/2026, planlagt ikrafttræden 1/1/2027); udstedt som BEK nr. 1040 af 24/11/2026, i kraft 1/1/2027.
     kilder:
@@ -19198,8 +19208,9 @@ nodes:
   note: 'Verifikation okt. 2026: EUR-Lex-ELI og CELEX 32008L0098 set i søgeresultat. Den seneste konsoliderede udgave 16.10.2025 indeholder bl.a.
     regler om forebyggelse af fødevareaffald og separat indsamling af tekstiler. Ændringsdirektiv 2018/851 skulle være gennemført 5/7/2020. Dansk
     gennemførelse/administration: miljøbeskyttelsesloven (affaldskapitlet) og affaldsbekendtgørelsen BEK 810/2026 (KEFM/Energistyrelsen; bygge-
-    og anlægsaffald); at BEK 810/2026 har en EU-fodnote om direktivet, er ikke set. Affaldsressortet blev flyttet til KEFM 3/6/2026 (baseline);
-    snitfladen til Miljøministeriet (klassificering, affaldstilsyn, affaldsoverførsel) er uafklaret.'
+    og anlægsaffald); at BEK 810/2026 har en EU-fodnote om direktivet, er ikke set. Affaldsressortet blev flyttet til KEFM 3/6/2026 (BEK 514/2026
+    § 16), og Retsinformation fører også affaldstilsynsbekendtgørelsen (BEK 1221/2024) under KEFM; snitfladen til Miljøministeriet for klassificering
+    og affaldsoverførsel er uafklaret.'
 - id: eu-dir-2009-104
   navn: Direktiv 2009/104/EF om minimumsforskrifter for arbejdstagernes brug af arbejdsudstyr (arbejdsudstyrsdirektivet)
   type: eu-direktiv
@@ -21750,13 +21761,13 @@ nodes:
     besvaer: 2
     begrundelse: Åben EU-kilde (EUR-Lex).
   note: Gennemføres for den offentlige sektor sandsynligvis via bekendtgørelsen om energieffektivisering i det offentlige (2025) og lov om fremme
-    af effektiv energianvendelse og drivhusgasreducerende tiltag (ændret ved LSF 148, 2024/1). Det ikke-vedtagne lovforslag om bygningsdirektivet
-    og energieffektivitetsdirektivet skulle gennemføre yderligere dele, og kanten fra energimærkningsloven er derfor fjernet. Krav om energirenovering
-    af kommunale og regionale bygninger er endnu ikke vedtaget (Klimarådet). Det tidligere direktiv 2012/27/EU findes som node (eu-dir-2012-27).
-    Den gældende energisynsbekendtgørelse BEK 1138/2025 og projektbekendtgørelsen BEK 1091/2025 trådte i kraft 11/10/2025 og gennemfører sandsynligvis
-    dele af EED (verifikator). Gennemførelsesfristen for hovedparten af bestemmelserne var 11. oktober 2025. Energistyrelsen administrerer gennemførelsen.
-    Øvrige danske gennemførelsesretsakter er ikke efterprøvet; formodentlig indgår bl.a. varmeforsyningsloven (varmeplanlægning og effektiv fjernvarme),
-    energisyn i virksomheder og renovering af offentlige bygninger. Direktivet omarbejder og ophæver direktiv 2012/27/EU (fra 12/10/2025).
+    af effektiv energianvendelse og drivhusgasreduktion (ændret ved LSF 148, 2024/1). Det ikke-vedtagne lovforslag om bygningsdirektivet og energieffektivitetsdirektivet
+    skulle gennemføre yderligere dele, og kanten fra energimærkningsloven er derfor fjernet. Krav om energirenovering af kommunale og regionale
+    bygninger er endnu ikke vedtaget (Klimarådet). Det tidligere direktiv 2012/27/EU findes som node (eu-dir-2012-27). Den gældende energisynsbekendtgørelse
+    BEK 1138/2025 og projektbekendtgørelsen BEK 1091/2025 trådte i kraft 11/10/2025 og gennemfører sandsynligvis dele af EED (verifikator). Gennemførelsesfristen
+    for hovedparten af bestemmelserne var 11. oktober 2025. Energistyrelsen administrerer gennemførelsen. Øvrige danske gennemførelsesretsakter
+    er ikke efterprøvet; formodentlig indgår bl.a. varmeforsyningsloven (varmeplanlægning og effektiv fjernvarme), energisyn i virksomheder og
+    renovering af offentlige bygninger. Direktivet omarbejder og ophæver direktiv 2012/27/EU (fra 12/10/2025).
 - id: eu-dir-2023-2413
   navn: Direktiv (EU) 2023/2413 om ændring af VE-direktivet (RED III)
   type: eu-direktiv
@@ -23449,8 +23460,8 @@ nodes:
     begrundelse: EUR-Lex med CELEX og ELI; nødvendig for historiske og overgangsprodukter.
   note: 'Status ''aktiv'' betyder delvist gældende: forordningen er formelt ophævet fra 8/1/2026, men opregnede bestemmelser gælder til 2040 (EUR-Lex).
     Henvisninger til 305/2011 læses som henvisninger til 2024/3110 efter korrelationstabellen i bilag XI. Dansk supplement: BEK 1832/2025 (bek-byggevarer-cpr2011),
-    der undtager produkter under BEK 1831/2025; Erhvervsstyrelsen er markedsovervågningsmyndighed fra 9/1/2026. Om 1831 eller 1832 ophævede BEK
-    1465/2021, er uafklaret. BR18 henviser til CE-mærkning/ydeevnedeklaration (faglig viden).'
+    der undtager produkter under BEK 1831/2025; Erhvervsstyrelsen er markedsovervågningsmyndighed fra 9/1/2026. BEK 1465/2021 er ophævet af BEK
+    1832/2025 (§ 10, stk. 2). BR18 henviser til CE-mærkning/ydeevnedeklaration (faglig viden).'
 - id: eu-reg-2012-1025
   navn: Europa-Parlamentets og Rådets forordning (EU) nr. 1025/2012 af 25. oktober 2012 om europæisk standardisering
   type: eu-forordning
@@ -26744,8 +26755,8 @@ nodes:
     besvaer: 2
     begrundelse: Registerdata, ikke regeltekst; nyttig til at koble ejendomme med lokalplaner og fredninger. Åbent API (GraphQL) og fildownload,
       men API-key kræves.
-  note: Driftes af Klimadatastyrelsen (fra 1/12/2026 'DMI, Kort og Grunddata'; baseline verificeret). Overgangen til GraphQL betyder, at integrationer
-    mod REST/WMS skal omlægges før 15/1/2027. BBR's registerejer og ressort er ikke afklaret.
+  note: Driftes af DMI, Kort og Grunddata (til 1/12/2026 af Klimadatastyrelsen). Overgangen til GraphQL betyder, at integrationer mod REST/WMS
+    skal omlægges før 15/1/2027. BBR's registerejer og ressort er ikke afklaret.
 - id: kilde-dk-jord
   navn: DK-Jord (kortlægning af jordforurening, V1/V2)
   type: dokumentkilde
@@ -27842,8 +27853,9 @@ nodes:
     vaerdi: 2
     besvaer: 4
     begrundelse: Kildeskiftet til GeoFA/kommunale registre er i gang, og licens og adgang er uafklaret.
-  note: Drives (eller blev drevet) af sty-slots-og-kulturstyrelsen. Status er sat til 'ukendt', fordi det ikke er bekræftet, om registret er lukket
-    pr. 28/10/2026. Baseline-området Bygningsfredning angiver lukningen som ubekræftet (én sekundærkilde).
+  note: Drives (eller blev drevet) af sty-slots-og-kulturstyrelsen. Siden på url oplyser, at den ikke længere vedligeholdes, og henviser til Kulturarvskortet
+    (https://kulturarv.slks.dk/) for fredede bygninger. Status er sat til 'ukendt', fordi det ikke er bekræftet, om registret er lukket pr. 28/10/2026.
+    Baseline-området Bygningsfredning angiver lukningen som ubekræftet (én sekundærkilde).
 - id: kilde-fob-database
   navn: Folketingets Ombudsmands udtalelser
   type: dokumentkilde
@@ -30434,13 +30446,16 @@ nodes:
     tekst: 'Selvstændig lov (LOV nr. 136 af 01/02/2017); der er ikke fundet nogen lovbekendtgørelse. § 2: kommunalbestyrelsen er adressemyndighed
       og fastsætter alle vejnavne, adresser og supplerende bynavne. § 14: adressemyndigheden registrerer i Danmarks Adresseregister. § 16: ministeren
       (energi-, forsynings- og klimaministeren) sikrer, at registrets oplysninger er offentligt tilgængelige. § 19, stk. 1 er hjemmel for henlæggelse
-      af beføjelser til en styrelse: tidligere SDFE og SDFI (BEK 856/2023), nu Klimadatastyrelsen (henlæggelsesbekendtgørelse i kraft 1/6/2025).'
+      af beføjelser til en styrelse: tidligere SDFE og SDFI (BEK 856/2023), Klimadatastyrelsen (BEK 485/2025, i kraft 1/6/2025) og fra 1/1/2027
+      DMI, Kort og Grunddata (BEK 1459/2026).'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2017/136/pdf
     - https://www.lovguiden.dk/loven/adresseloven/14
     - https://www.lovguiden.dk/loven/adresseloven/16
     - https://www.retsinformation.dk/eli/lta/2023/856/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-henlæggelse-af-beføjelser-og-opgaver-til-klimadatastyrelsen
+    - https://www.retsinformation.dk/eli/lta/2025/485
+    - https://www.retsinformation.dk/eli/lta/2026/1459
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -34650,7 +34665,8 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Ressort efter 2024/2026 ikke verificeret (jagtprøvemateriale publiceres på sgavmst.dk). Nyere LBK kan findes.
+  note: Ressorten er sandsynligvis hos Ministeriet for Natur og Dyrevelfærd, som BEK nr. 708/2026 efter lovens § 54, stk. 3, er udstedt fra. Nyere
+    LBK kan findes.
   katalog_id: lta-2023-639
 - id: lov-jordforureningsloven
   navn: Lov om forurenet jord (jordforureningsloven)
@@ -37872,7 +37888,8 @@ nodes:
     vaerdi: 3
     besvaer: 1
     begrundelse: Organisatorisk hjemmel for klageinstansen for kommunale planafgørelser.
-  note: Organisatorisk hjemmel for Planklagenævnet. Ressorten ligger hos Erhvervsministeriet (BEK 1103/2026, §§ 11-13 om beføjelser efter loven).
+  note: Organisatorisk hjemmel for Planklagenævnet. Ressorten ligger hos Erhvervsministeriet (BEK 1103/2026 §§ 11-13, i kraft 1/1/2027, om beføjelser,
+    som loven giver erhvervs- og konkurrencekraftsministeren).
   katalog_id: lta-2016-1658
 - id: lov-planloven
   navn: Lov om planlægning (planloven)
@@ -39643,7 +39660,7 @@ nodes:
   ingest:
     vaerdi: 4
     besvaer: 2
-    begrundelse: Relevant ved byggeri nær vandløb og ved klimatilpasning; ELI ikke fundet. / Hjemmel for kommunale vandløbsregulativer.
+    begrundelse: Relevant ved byggeri nær vandløb og ved klimatilpasning. / Hjemmel for kommunale vandløbsregulativer.
   note: 'Ressort: min-natur-og-dyrevelfaerd (sandsynlig). Et folketingssvar fra juni 2025 (MOF spm. 866) om vandløbsloven er afgivet af Ministeriet
     for Grøn Trepart, som 3/6/2026 blev omdøbt til MNDV (baseline); ingen kilde fra efter 3/6/2026 er set. Udskriften fra nov. 2023 angiver Miljøministeriet
     (før ressortomlægningen 29/8/2024). Kommunerne er vandløbsmyndighed (ft.dk-svar 2025). Gældende LBK pr. 28/10/2026 er ikke bekræftet. | Retsinformation-opslag
@@ -40958,7 +40975,7 @@ nodes:
   krydsref_moenstre: []
   note: 'Minister pr. 2026-10-28: Christina Egelund (M), forsknings-, uddannelses- og digitaliseringsminister. Digitaliseringsministeriet blev
     nedlagt 3/6/2026 (BEK 514 § 4) og lagt ind her. Efterprøvet: Digitaliseringsministeriet ejer ikke Retsinformation (Civilstyrelsen, Justitsministeriet)
-    og heller ikke Datafordeleren (Klimadatastyrelsen, KEFM). Der er ikke fundet et verificeret scope-område her. Placeringen af Digitaliseringsstyrelsen
+    og heller ikke Datafordeleren (DMI, Kort og Grunddata, KEFM). Der er ikke fundet et verificeret scope-område her. Placeringen af Digitaliseringsstyrelsen
     er ikke efterprøvet.'
   baseline:
     kilder:
@@ -41374,7 +41391,7 @@ nodes:
     bygningsreglementet indtil juli 2015 (baseline, sandsynlig), så ældre retsakter kan nævne de tidligere ministertitler. | Scope her: vandsektorens
     organisering og økonomi (vandsektorloven og betalingsloven). Ministeren er Samira Nawa (RV); det er verificeret via kefm.dk''s nyhed fra juni
     2026 (baseline). Kilde: https://www.kefm.dk/aktuelt/nyheder/2026/jun/samira-nawa-er-ny-klima-energi-og-forsyningsminister | I plandomænet:
-    udstykning/matrikel (Geodatastyrelsen), landinspektører, grunddata og Datafordeleren (Klimadatastyrelsen). Det tidligere navn er relevant
+    udstykning/matrikel (Geodatastyrelsen), landinspektører, grunddata og Datafordeleren (DMI, Kort og Grunddata). Det tidligere navn er relevant
     for udstykningsbekendtgørelser fra før 2019.'
   baseline:
     kilder:
@@ -43584,8 +43601,8 @@ nodes:
     tekst: 'Lov om landinspektørvirksomhed (landinspektørloven), LBK nr. 680 af 17/06/2013: § 9 (ministeren nedsætter Landinspektørnævnet), §
       9 a (klageadgang, frist 1 år) og § 10 (sanktioner). Nævnets forhold reguleres nu af BEK nr. 1138 af 04/11/2024 om Landinspektørnævnet (udstedt
       i medfør af lovens § 13, stk. 1, i kraft 7/11/2024), som ophævede BEK nr. 704 af 17/06/2013. Nævnets udgifter afholdes af Geodatastyrelsen.
-      Ministerens beføjelser er henlagt til Geodatastyrelsen (BEK 987/2024, ifølge Lovguiden afløst af en ny henlæggelsesbekendtgørelse med ikrafttræden
-      1/1/2026).'
+      Ministerens beføjelser er henlagt til Geodatastyrelsen, undtagen beføjelsen til at nedsætte nævnet (BEK nr. 1791 af 29/12/2025 § 6, i kraft
+      1/1/2026; afløste BEK 987/2024).'
     kilder:
     - https://www.lovtidende.dk/api/pdf/245743
     - https://www.retsinformation.dk/eli/lta/2013/680/pdf
@@ -43593,6 +43610,7 @@ nodes:
     - https://www.lovguiden.dk/praksisoversigt/branche/landinspektoer/historie
     - https://www.retsinformation.dk/eli/lta/2024/987/pdf
     - https://www.lovguiden.dk/loven/bekendtgørelse-om-henlæggelse-af-opgaver-og-beføjelser-til-geodatastyrelsen
+    - https://www.retsinformation.dk/eli/lta/2025/1791
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -44133,10 +44151,11 @@ nodes:
   note: 'AFVIGER FRA BASELINE: ministerium sat til min-erhverv (baseline: min-by-land-og-transport som udledt ''faglig ressort'', sandsynlig).
     Begrundelse: nævnet nedsættes af erhvervsministeren og sekretariatsbetjenes af Nævnenes Hus under Erhvervsministeriet (årsberetning 2024),
     forretningsordenen BEK 20/2024 er udstedt af Erhvervsministeriet, og ændringsloven LOV 640/2024 blev fremsat af erhvervsministeren – alt efter
-    at planloven forlod Erhvervsministeriet i 2021. Ingen kilde efter 3/6/2026 er fundet, og ingen nævner en flytning; derfor sandsynlig. Behandler
-    især sager efter planloven (lokalplaner, kommuneplantillæg, landzone, dispensationer, ekspropriation efter § 47 med fuld prøvelse) og miljøvurdering
-    af planer (miljøvurderingslovens § 48, stk. 2 henviser til planlovens klageregler). Som hovedregel kun retlige spørgsmål; klagefrist 4 uger.
-    Lovforslaget er L 42 (FT 2016-17) – L 44 var MFKN-loven. Domstolsprøvelse: søgsmålsfrist 6 mdr. efter planlovens § 62 (faglig viden).'
+    at planloven forlod Erhvervsministeriet i 2021. Efter 3/6/2026: ifølge BEK 1103/2026 §§ 11-13 (i kraft 1/1/2027) giver lov om Planklagenævnet
+    erhvervs- og konkurrencekraftsministeren beføjelserne over nævnet. Ressortkanten er fortsat sandsynlig. Behandler især sager efter planloven
+    (lokalplaner, kommuneplantillæg, landzone, dispensationer, ekspropriation efter § 47 med fuld prøvelse) og miljøvurdering af planer (miljøvurderingslovens
+    § 48, stk. 2 henviser til planlovens klageregler). Som hovedregel kun retlige spørgsmål; klagefrist 4 uger. Lovforslaget er L 42 (FT 2016-17)
+    – L 44 var MFKN-loven. Domstolsprøvelse: søgsmålsfrist 6 mdr. efter planlovens § 62 (faglig viden).'
   baseline:
     kilder:
     - https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf
@@ -46326,13 +46345,14 @@ nodes:
     sikkerhed: sandsynlig
     note: Individuelle afgørelser offentliggøres ikke
   identifikatorer:
-    andet: 'UDK; hjemsted Hillerød Kommune; adresse Kongens Vænge 8, 3400 Hillerød; oprettelseslov: lov om Udbetaling Danmark, seneste sete LBK
-      nr. 1034 af 02/09/2024 (https://www.retsinformation.dk/eli/lta/2024/1034/pdf)'
+    andet: 'UDK; hjemsted Hillerød Kommune; adresse Kongens Vænge 8, 3400 Hillerød; oprettelseslov: lov om Udbetaling Danmark, senest bekendtgjort
+      som LBK nr. 975 af 05/11/2026 (https://www.retsinformation.dk/eli/lta/2026/975)'
     kilder:
     - https://www.borger.dk/bolig-og-flytning/boligstoette-oversigt/soeg-boligstoette/boligstoette-kontakt
     - https://lifeindenmark.borger.dk/pension/state-pension/contact-pension
     - https://www.retsinformation.dk/eli/lta/2024/1034/pdf
     - https://eu.dk/ripdf/samling/20101/lovforslag/l57/20101_l57_som_fremsat.pdf
+    - https://www.retsinformation.dk/eli/lta/2026/975
     sikkerhed: verificeret
   licens:
     tekst: ikke relevant
@@ -50755,9 +50775,9 @@ nodes:
       og opgaver var henlagt ved BEK nr. 856 af juni 2023 om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur
       (afløste BEK nr. 236 af 17/02/2021). Det gjaldt bl.a. efter lov om Ledningsejerregistret (LER), adresseloven og lovgivningen om geografisk
       information/infrastruktur for geografisk information. Efter navneskiftet er den afløst af en tilsvarende bekendtgørelse om henlæggelse af
-      beføjelser og opgaver til Klimadatastyrelsen (i kraft 1/6/2025; nummeret er ikke set). Historik: oprettet 1/1/2016 som SDFE ved delingen
+      beføjelser og opgaver til Klimadatastyrelsen (BEK nr. 485 af 14/05/2025, i kraft 1/6/2025). Historik: oprettet 1/1/2016 som SDFE ved delingen
       af Geodatastyrelsen, omdøbt SDFI i juni 2022 og Klimadatastyrelsen i august 2024 (lex.dk: 15/8; styrelsens nyhed er dateret 13/8). Klimadatastyrelsen
-      og DMI lægges sammen til ''DMI, Kort og Grunddata'' pr. 1/12/2026.'
+      og DMI blev 1/12/2026 lagt sammen til ''DMI, Kort og Grunddata''.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/856/pdf
     - https://www.retsinformation.dk/eli/lta/2021/236/pdf
@@ -50767,6 +50787,8 @@ nodes:
     - https://lovguiden.dk/det-offentlige/klimadatastyrelsen/2024-08-13-vi-bliver-til-klimadatastyrelsen
     - https://via.ritzau.dk/pressemeddelelse/15130330/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse?lang=da
     - https://jobbank.dk/job/3133120/klimadatastyrelsen/dmi-kort-og-grunddata-soger-enhedsleder-til-applikationsteam/
+    - https://www.retsinformation.dk/eli/lta/2025/485
+    - https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -50807,8 +50829,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   krydsref_moenstre: []
-  note: 'Efterfølger: sty-klimadatastyrelsen. Tele- og bredbåndsopgaverne gik i august 2024 til Digitaliseringsstyrelsen. Ifølge en pressemeddelelse
-    af 1/9/2026 lægges Klimadatastyrelsen og DMI sammen til ''DMI, Kort og Grunddata'' pr. 1/12/2026.'
+  note: 'Efterfølger: sty-klimadatastyrelsen. Tele- og bredbåndsopgaverne gik i august 2024 til Digitaliseringsstyrelsen. Klimadatastyrelsen og
+    DMI blev 1/12/2026 lagt sammen til ''DMI, Kort og Grunddata'' (sty-dmi-kort-og-grunddata).'
 - id: sty-domstolsstyrelsen
   navn: Domstolsstyrelsen
   type: styrelse
@@ -51362,7 +51384,7 @@ nodes:
   navn: Klimadatastyrelsen
   type: styrelse
   ministerium: min-klima-energi-og-forsyning
-  status: aktiv
+  status: nedlagt
   domaener:
   - datakilder-standarder
   - plan
@@ -51383,14 +51405,16 @@ nodes:
     tekst: Administrativt oprettet styrelse under Klima-, Energi- og Forsyningsministeriet. Den blev udskilt fra Geodatastyrelsen og oprettet
       i 2016 som Styrelsen for Dataforsyning og Effektivisering. Opgaver og beføjelser blev oprindeligt henlagt ved bekendtgørelse nr. 1623 af
       12/12/2015 om henlæggelse af opgaver og beføjelser til Styrelsen for Dataforsyning og Effektivisering (bl.a. efter lov om Geodatastyrelsen
-      og BBR-loven), hvorefter styrelsen udøver ministerens administrative beføjelser efter de nævnte love. Den gældende henlæggelsesbekendtgørelse
-      for Klimadatastyrelsen er ikke fundet. Ifølge KEFM's beslutning af 1/9/2026 sammenlægges styrelsen med DMI til 'DMI, Kort og Grunddata'
-      pr. 1/12/2026.
+      og BBR-loven), hvorefter styrelsen udøver ministerens administrative beføjelser efter de nævnte love. Den seneste henlæggelse til Klimadatastyrelsen
+      er BEK nr. 485 af 14/05/2025, som ophæves 1/1/2027 af BEK nr. 1459 af 18/12/2026 (§ 9, stk. 2). Styrelsen blev 1/12/2026 lagt sammen med
+      DMI til 'DMI, Kort og Grunddata'.
     kilder:
     - https://lex.dk/Klimadatastyrelsen
     - https://via.ritzau.dk/pressemeddelelse/15130330/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse?lang=da
     - https://ft.dk/samling/20161/almdel/EFK/bilag/195/1741391.pdf
     - https://www.retsinformation.dk/api/pdf/176131
+    - https://www.retsinformation.dk/eli/lta/2025/485
+    - https://www.retsinformation.dk/eli/lta/2026/1459
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
@@ -66732,8 +66756,8 @@ nodes:
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
     lovtidende_tidligere: BEK nr. 169 af 27/01/2026
-    katalog_note: Tidligere registreret version BEK nr. 169 af 27/01/2026 er historisk (2026-12-07); gældende version er læst hos Retsinformation
-      (2026-12-20).
+    katalog_note: Tidligere registreret version BEK nr. 169 af 27/01/2026 er historisk (2026-12-07); afløseren er læst hos Retsinformation (2026-12-20)
+      og træder i kraft 1/1/2027; til da gælder BEK nr. 169.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/1182
     - https://www.retsinformation.dk/eli/lta/2026/169
@@ -76482,7 +76506,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Ophæves ved § 31 i LOV nr. 1273 af 15/12/2026, der træder i kraft 1/7/2028.
+  note: Ophæves 1/7/2028 ved § 31 i LOV nr. 1273 af 15/12/2026; resten af den lov træder i kraft 1/1/2027 (§ 29).
   katalog_id: lta-2010-1532
 - id: bek-ankenaevnet-patenter-varemaerker
   navn: Bekendtgørelse om Ankenævnet for Patenter og Varemærker
@@ -90746,8 +90770,8 @@ edges:
   from: min-miljoe
   to: sty-miljoestyrelsen
   beskrivelse: Delegationsbekendtgørelsen (eli/lta/2021/1514) delegerer visse af miljøministerens opgaver og beføjelser efter bl.a. VVM-loven
-    (nr. 18 i § 1) til Miljøstyrelsen. Ved delegationsbrev har miljøministeren desuden delegeret indsigelse mod kommuneplanforslag efter planlovens
-    § 29, stk. 1 (miljø- og klimabeskyttelse) til Miljøstyrelsen.
+    (nr. 18 i § 1) til Miljøstyrelsen. Ved delegationsbrev af 3/3/2025 har den daværende miljø- og ligestillingsminister desuden delegeret indsigelse
+    mod kommuneplanforslag efter planlovens § 29, stk. 1 (miljø- og klimabeskyttelse) til Miljøstyrelsen; brevets status efter 3/6/2026 er ukendt.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1514
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-delegation-af-opgaver-og-beføjelser-til-miljøstyrelsen
@@ -95027,9 +95051,10 @@ edges:
 - type: hjemmel_for
   from: lov-elforsyningsloven
   to: bek-systemansvar
-  beskrivelse: Systemansvarsbekendtgørelsen 2025 er udstedt efter elforsyningsloven.
+  beskrivelse: Systemansvarsbekendtgørelsen (BEK nr. 895 af 09/10/2026) er udstedt efter elforsyningsloven.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1206/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/895
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
@@ -95234,9 +95259,10 @@ edges:
 - type: hjemmel_for
   from: lov-energinetloven
   to: bek-systemansvar
-  beskrivelse: Systemansvarsbekendtgørelsen 2025 har også hjemmel i lov om Energinet.
+  beskrivelse: Systemansvarsbekendtgørelsen (BEK nr. 895 af 09/10/2026) har også hjemmel i lov om Energinet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1206/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/895
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
@@ -95440,7 +95466,8 @@ edges:
 - type: hjemmel_for
   from: lov-jordforureningsloven
   to: bek-jordflytning
-  beskrivelse: BEK nr. 1040 af 24/11/2026 er udstedt i medfør af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord.
+  beskrivelse: BEK nr. 1452 af 07/12/2015 (ophæves 1/1/2027) og afløseren BEK nr. 1040 af 24/11/2026 (i kraft 1/1/2027) er begge udstedt i medfør
+    af § 50, stk. 3 og 4, og § 88, stk. 3, i lov om forurenet jord.
   kilder:
   - https://www.retsinformation.dk/api/pdf/175829
   - https://www.retsinformation.dk/eli/lta/2015/1452
@@ -95921,11 +95948,12 @@ edges:
 - type: hjemmel_for
   from: lov-miljoebeskyttelsesloven
   to: bek-jordflytning
-  beskrivelse: Jordflytningsbekendtgørelsen BEK 1452/2015 havde også hjemmel i lov om miljøbeskyttelse (Retsinformation); paragraffer ikke set.
-    Den gældende BEK 1040/2026 nævner kun lov om forurenet jord i sin præambel (ajour 2026-12-20), så kanten hviler på den ældre version.
+  beskrivelse: BEK nr. 1452 af 07/12/2015, der ophæves 1/1/2027, er også udstedt i medfør af § 45, stk. 2, i lov om miljøbeskyttelse. Afløseren
+    BEK nr. 1040 af 24/11/2026 (i kraft 1/1/2027) nævner kun lov om forurenet jord, så kanten hviler på den ældre version.
   kilder:
   - https://www.retsinformation.dk/api/pdf/175829
   - https://www.retsinformation.dk/eli/lta/2026/1040
+  - https://www.retsinformation.dk/eli/lta/2015/1452
   sikkerhed: sandsynlig
   domaener:
   - miljoe
@@ -97133,9 +97161,10 @@ edges:
 - type: hjemmel_for
   from: lov-ve-loven
   to: bek-systemansvar
-  beskrivelse: Systemansvarsbekendtgørelsen 2025 har også hjemmel i VE-loven.
+  beskrivelse: Systemansvarsbekendtgørelsen (BEK nr. 895 af 09/10/2026) har også hjemmel i VE-loven.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2025/1206/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/895
   sikkerhed: verificeret
   domaener:
   - kritik:energi-forsyning
@@ -97307,7 +97336,8 @@ edges:
   to: eu-dir-2024-1275
   beskrivelse: 'Delvis og indirekte: BR18''s energikrav (oprindeligt gennemførelse af 2010/31/EU) svarer til bestemmelser, der videreføres i omarbejdningen,
     og henvisninger til 2010/31 læses efter 30/5/2026 som henvisninger til 2024/1275 (faglig viden). BEK 1399/2019''s fodnote nævner direktiv
-    2010/31/EU. Seneste ændringsbekendtgørelse er BEK 1228 af 03/12/2026 (i kraft 1/1/2027)'
+    2010/31/EU. Seneste ændringsbekendtgørelse, BEK 1228 af 03/12/2026 (i kraft 1/1/2027), nævner hverken 2024/1275 eller 2010/31/EU; en BR18-ændring,
+    der gennemfører 2024/1275, er ikke set.'
   kilder:
   - https://hoeringsportalen.dk/Hearing/Details/71068
   - https://prodstoragehoeringspo.blob.core.windows.net/fa9cadb9-0b60-4aa9-b5c6-af728172ec75/Bilag%201%20%20Kolonnedokument%20BR18%20%C3%A6ndringer.pdf
@@ -100286,8 +100316,8 @@ edges:
   to: lov-planklagenaevnsloven
   beskrivelse: Erstatter min-by-land-og-transport → lov-planklagenaevnsloven. LOV 640/2024 (ændring af nævnsloven) blev fremsat af erhvervsminister
     Morten Bødskov og behandlet i Erhvervsudvalget; forretningsordenen BEK 20/2024 (§ 9) er udstedt af Erhvervsministeriet. Nævnsloven fulgte
-    altså ikke planloven ved ressortomlægningerne 2021/2022. Efter 3/6/2026 henlægger BEK 1103/2026 §§ 11-13 ministerens beføjelser efter loven
-    til direktøren for Nævnenes Hus.
+    altså ikke planloven ved ressortomlægningerne 2021/2022. BEK 1103/2026 §§ 11-13 henlægger fra 1/1/2027 beføjelser, som loven giver erhvervs-
+    og konkurrencekraftsministeren, til direktøren for Nævnenes Hus.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1103
   - https://www.retsinformation.dk/eli/lta/2024/640/pdf
@@ -100394,12 +100424,13 @@ edges:
   from: min-erhverv
   to: naevn-planklagenaevnet
   beskrivelse: Nævnet nedsættes af erhvervsministeren og sekretariatsbetjenes af Nævnenes Hus, en styrelse under Erhvervsministeriet (lovens §
-    10, stk. 2; årsberetning 2024). Afviger fra baseline, der udleder 'faglig ressort' (min-by-land-og-transport) af planloven. Ingen kilde efter
-    3/6/2026.
+    10, stk. 2; årsberetning 2024). Afviger fra baseline, der udleder 'faglig ressort' (min-by-land-og-transport) af planloven. BEK 1103/2026
+    §§ 11-13 henlægger fra 1/1/2027 erhvervs- og konkurrencekraftsministerens beføjelser over nævnet til direktøren for Nævnenes Hus.
   kilder:
   - https://naevneneshus.dk/media/3bbpwlh5/aarsberetning-planklagenaevnet-2024.pdf
   - https://www.retsinformation.dk/eli/lta/2016/1658
   - https://www.retsinformation.dk/eli/lta/2024/20/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/1103
   sikkerhed: sandsynlig
   domaener:
   - datakilder-standarder
@@ -100727,14 +100758,17 @@ edges:
   from: min-klima-energi-og-forsyning
   to: lov-adresseloven
   beskrivelse: Adresseloven hører under klima-, energi- og forsyningsministeren (i lovteksten energi-, forsynings- og klimaministeren), som driver
-    Danmarks Adresseregister og fastsætter regler. Beføjelserne er efter § 19, stk. 1 henlagt til Klimadatastyrelsen (henlæggelsesbekendtgørelse
-    i kraft 1/6/2025, tidligere SDFI efter BEK 856/2023).
+    Danmarks Adresseregister og fastsætter regler. Beføjelserne er efter § 19, stk. 1 henlagt til Klimadatastyrelsen (BEK 485/2025, i kraft 1/6/2025;
+    tidligere SDFI efter BEK 856/2023), som 1/12/2026 blev en del af DMI, Kort og Grunddata; fra 1/1/2027 er de henlagt til den styrelse ved BEK
+    1459/2026.
   kilder:
   - https://www.lovguiden.dk/loven/adresseloven/16
   - https://www.retsinformation.dk/eli/lta/2023/856/pdf
   - https://www.lovguiden.dk/loven/bekendtgørelse-om-henlæggelse-af-beføjelser-og-opgaver-til-klimadatastyrelsen
   - https://www.retsinformation.dk/eli/lta/2017/136/pdf
   - https://www.lovguiden.dk/loven/adresseloven/kapitel-2
+  - https://www.retsinformation.dk/eli/lta/2025/485
+  - https://www.retsinformation.dk/eli/lta/2026/1459
   sikkerhed: verificeret
   domaener:
   - kritik:plan-kultur-kommunalt
@@ -101028,7 +101062,7 @@ edges:
 - type: ressortansvar
   from: min-klima-energi-og-forsyning
   to: sty-klimadatastyrelsen
-  beskrivelse: Organisatorisk ressortansvar (baseline pr. 2026-10-28)
+  beskrivelse: Organisatorisk ressortansvar (baseline pr. 2026-10-28) – instansen er nedlagt 1/12/2026
   kilder:
   - https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse
   - https://www.klimadatastyrelsen.dk/om-klimadatastyrelsen/nyheder/nyhedsarkiv/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse
@@ -103407,7 +103441,8 @@ edges:
 - type: udsteder
   from: min-miljoe
   to: bek-jordflytning
-  beskrivelse: BEK 1452 af 07/12/2015 gælder til og med 31/12/2026; den ophæves 1/1/2027 af BEK nr. 1040 af 24/11/2026.
+  beskrivelse: BEK nr. 1452 af 07/12/2015 ophæves 1/1/2027 af BEK nr. 1040 af 24/11/2026, men gælder fortsat for jordflytninger anmeldt før den
+    dag (§ 19, stk. 3).
   kilder:
   - https://www.retsinformation.dk/api/pdf/175829
   - https://hoeringsportalen.dk/Hearing/Details/71241
@@ -104855,8 +104890,8 @@ edges:
 - type: udsteder
   from: sty-geodatastyrelsen
   to: kilde-datafordeleren
-  beskrivelse: Registerejer for Matriklen, der udstilles via Datafordeleren (bidragende myndighed; platformen drives af Klimadatastyrelsen). Geodatastyrelsen
-    deltager i overgangen til den nye Datafordeler.
+  beskrivelse: Registerejer for Matriklen, der udstilles via Datafordeleren (bidragende myndighed; platformen drives af DMI, Kort og Grunddata,
+    til 1/12/2026 Klimadatastyrelsen). Geodatastyrelsen deltager i overgangen til den nye Datafordeler.
   kilder:
   - https://gst.dk/Media/639094354020712912/%C3%85rsrapport%202025.pdf
   - https://digst.dk/media/12883/opdateret-aftalegrundlag-for-gd1docx.pdf
@@ -104893,7 +104928,7 @@ edges:
 - type: udsteder
   from: sty-klimadatastyrelsen
   to: kilde-datafordeleren
-  beskrivelse: Driver og moderniserer Datafordeleren; fra 1/12/2026 'DMI, Kort og Grunddata'
+  beskrivelse: Drev Datafordeleren til 1/12/2026; derefter 'DMI, Kort og Grunddata' (sty-dmi-kort-og-grunddata)
   kilder:
   - https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse
   - https://www.klimadatastyrelsen.dk/om-klimadatastyrelsen/nyheder/nyhedsarkiv/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse
@@ -116757,7 +116792,7 @@ edges:
 - type: ressortansvar
   from: min-boern-aeldre-og-bolig
   to: bek-midlertidige-arrangementer
-  beskrivelse: Bekendtgørelsen hører under Børne-, Ældre- og Boligministeriet.
+  beskrivelse: Bekendtgørelsen (i kraft 1/1/2027) hører under Børne-, Ældre- og Boligministeriet.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1320
   sikkerhed: verificeret
@@ -116766,7 +116801,7 @@ edges:
 - type: hjemmel_for
   from: lov-byggeloven
   to: bek-midlertidige-arrangementer
-  beskrivelse: Udstedt i medfør af bl.a. byggelovens § 2, stk. 4, §§ 3 og 5 og § 16 C, stk. 10.
+  beskrivelse: Udstedt i medfør af bl.a. byggelovens § 2, stk. 4, §§ 3 og 5 og § 16 C, stk. 10; i kraft 1/1/2027.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1320
   sikkerhed: verificeret
@@ -116775,7 +116810,7 @@ edges:
 - type: udsteder
   from: sty-social-og-boligstyrelsen
   to: bek-midlertidige-arrangementer
-  beskrivelse: Underskrevet i Social- og Boligstyrelsen.
+  beskrivelse: Underskrevet i Social- og Boligstyrelsen; i kraft 1/1/2027.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1320
   sikkerhed: sandsynlig
@@ -118064,9 +118099,10 @@ huller:
   - Fagtidsskrifter og private ankenævn
 - emne: FBB-lukning og GeoFA som afløser
   type: uklart
-  beskrivelse: KL's notat rev. 3/6/2026 siger, at SLKS nedlægger FBB ultimo 2026 og overdrager SAVE-data til kommunerne. SLKS' egne FBB-sider
-    svarer 404 (22/12/2026), og ingen SLKS-meddelelse om lukningen er fundet. GeoFA-databasens adgang og licens er ikke fundet (søgt 22/12/2026,
-    ingen offentlig vilkårsside). Tinglyste bevaringsdeklarationer er ikke undersøgt.
+  beskrivelse: KL's notat rev. 3/6/2026 siger, at SLKS nedlægger FBB ultimo 2026 og overdrager SAVE-data til kommunerne. SLKS' FBB-vejledningssider
+    svarer 404 (22/12/2026). kulturarv.dk/fbb/omfbb.htm svarer, men oplyser, at den ikke længere vedligeholdes, og henviser til Kulturarvskortet
+    (kulturarv.slks.dk). Ingen SLKS-meddelelse om lukningen er fundet. GeoFA-databasens adgang og licens er ikke fundet (søgt 22/12/2026, ingen
+    offentlig vilkårsside). Tinglyste bevaringsdeklarationer er ikke undersøgt.
   noder:
   - kilde-fbb
   - org-kl
@@ -118074,6 +118110,7 @@ huller:
   - https://backoffice.kl.dk/media/wzip4sgg/bevaringsvaerdige-bygninger-i-geofa.pdf
   - https://dagsordener.randers.dk/vis/pdf/dagsorden/551907f5-c6f8-4822-91cb-50cce997b93f
   - https://www.kl.dk/media/wzip4sgg/ny-database-for-bevaringsvaerdige-bygninger-i-geofa.pdf
+  - https://www.kulturarv.dk/fbb/omfbb.htm
   domaener:
   - kommunalt
   oprindelige_emner:
@@ -118219,11 +118256,9 @@ huller:
   - Byfornyelseslovens gældende konsolidering
 - emne: Gældende LBK for jordforurenings-, kemikalie- og råstofloven
   type: uklart
-  beskrivelse: 'Jordforureningsloven: kun LBK 282/2017 set (citeret 2025, ikke bekræftet); loven består som selvstændig lov (lovprogram 2025/26),
-    men nyere konsolidering og evt. IED-/strafændringer 2026 er ikke fundet. Kemikalieloven: LBK 6/2023 er markeret historisk (udskrift dec. 2025),
-    og den nyere LBK er ikke fundet (LBK 115/2017 og MFKN-lovens LOV 1715/2016 kun set som henvisninger). Råstofloven: en nyere konsolidering
-    end LBK 124/2017 findes efter alt at dømme (Lovtidende api/pdf/246035), men nummeret er ikke set. Vandløbsloven senest set som LBK 1217/2019.
-    Ressort efter 3/6/2026 ikke efterprøvet; lovene mangler ELI. Forsøgt lukket 2026-12-22: 4 af 5 påstande blev verificeret.'
+  beskrivelse: 'Noderne har nu den gældende lovbekendtgørelse med ELI: jordforureningsloven LBK 964/2026, kemikalieloven LBK 1200/2025, råstofloven
+    LBK 1230/2024 og vandløbsloven LBK 1217/2019. MFKN-loven står som LOV 1715/2016 uden lovbekendtgørelse. Åbent: ressorten efter 3/6/2026 er
+    ikke efterprøvet for alle fem. Forsøgt lukket 2026-12-22: 4 af 5 påstande blev verificeret.'
   noder:
   - lov-jordforureningsloven
   - lov-kemikalieloven
@@ -118833,8 +118868,8 @@ huller:
   type: uklart
   beskrivelse: '305/2011 er ophævet ved 2024/3110 fra 8/1/2026 med undtagelser frem til 2040 (sekundære kilder angiver 7. eller 8. januar 2040);
     art. 94 er ikke set. Skemaet har ingen status ''delvist ophævet'', så noden står som ''aktiv'' med note, mens EU-agenten bruger ''ophævet''.
-    Ophævelsesdatoen for byspildevandsdirektivet 91/271/EØF ved 2024/3019 er ikke set (EU Monitor nævner kun delvis anvendelse fra 1/8/2027).
-    Forsøgt lukket 2026-12-22: 0 af 2 påstande blev verificeret.'
+    Byspildevandsdirektivet 91/271/EØF ophæves med virkning fra 1/8/2027 ved art. 32, stk. 1, i 2024/3019. Forsøgt lukket 2026-12-22: 0 af 2 påstande
+    blev verificeret.'
   noder:
   - eu-reg-2011-305
   - eu-reg-2024-3110
@@ -118847,6 +118882,7 @@ huller:
   - https://www.niassembly.gov.uk/assembly-business/brexit-and-beyond/eu-law-scrutiny-tracker/regulation-eu-20243110
   - https://www.eota.eu/sites/default/files/files/OJ_L_202403110_EN_TXT.pdf
   - https://boe.es/doue/2024/3019/L00001-00059.pdf
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
   domaener:
   - datakilder-standarder
   - eu
@@ -120922,12 +120958,16 @@ huller:
 - emne: Registry-noder hvis retsakt er markeret historisk hos Retsinformation
   type: uklart
   beskrivelse: 'Aktive retsakter flyttes til den gældende version af populate.py ajour, og identifikatorer.katalog_note siger hvorfra; fra 2026-11-12
-    gælder det også vejledninger og cirkulærer. To aktive noder peger stadig på et dokument, Retsinformation markerer historisk, og som først
-    ophæves 1. januar 2027: bek-raad-el-og-gasteknisk-sikkerhed og bek-co2-forskningslagring (BEK 261/2026, ophævet ved BEK 1263/2026). Ophævede
-    retsakter uden afløser (bek-driftsmaessige-forskrifter, lov-boligreguleringsloven, lov-christianialoven, lov-lejeloven-1979, bek-autoriserede-arbejdsmiljoeraadgivere)
-    har ophævelsen i katalog_note. Fem samlenoder røres ikke, fordi navnet ikke svarer til det dokument, adressen peger på (bek-varme-prisregulering-indberetning,
-    vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning, vejl-planloven-vejledninger); for to af dem er eksempeldokumentet
-    historisk. Slået op igen 2026-12-22: BEK nr. 1170 af 2024 er markeret historisk fra 2026-11-04 og ophæves ved BEK nr. 962 af 2026.'
+    gælder det også vejledninger og cirkulærer. Ti aktive noder peger på et dokument, som Retsinformation markerer historisk, men som først ophæves
+    senere (set 2026-12-23). 1/1/2027: bek-raad-el-og-gasteknisk-sikkerhed (ved BEK 962/2026), bek-co2-forskningslagring (BEK 1263/2026), bek-graensevaerdier-kemiske-agenser
+    (BEK 1129/2026), bek-vd-opgaver (BEK 1181/2026), lov-masteloven (LOV 1274/2026) samt lov-aktiv-beskaeftigelsesindsats og lov-organisering-beskaeftigelsesindsatsen
+    (LOV 1272/2026). 20/1/2027: bek-maskiner (BEK 961/2026). 1/7/2027: lov-tilbudsloven (LOV 1290/2026, § 3). 1/7/2028: lov-beskikkede-bygningssagkyndige
+    (LOV 1273/2026, § 31). To aktive noder er ændringslove, som Retsinformation markerer historiske uden en kendt afløser: lov-340-2025-arbejdsmiljoe-boeder
+    og lov-302-2026-arbejdsmiljoe-faengsel. Ophævede retsakter uden afløser (bek-driftsmaessige-forskrifter, lov-boligreguleringsloven, lov-christianialoven,
+    lov-lejeloven-1979, bek-autoriserede-arbejdsmiljoeraadgivere) har ophævelsen i katalog_note. Fem samlenoder røres ikke, fordi navnet ikke
+    svarer til det dokument, adressen peger på (bek-varme-prisregulering-indberetning, vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning,
+    vejl-planloven-vejledninger); for to af dem er eksempeldokumentet historisk. Slået op igen 2026-12-22: BEK nr. 1170 af 2024 er markeret historisk
+    fra 2026-11-04 og ophæves ved BEK nr. 962 af 2026.'
   noder:
   - bek-raad-el-og-gasteknisk-sikkerhed
   - bek-co2-forskningslagring
@@ -120941,11 +120981,28 @@ huller:
   - vejl-boligstoette-satser
   - vejl-habitatvejledning
   - vejl-planloven-vejledninger
+  - bek-graensevaerdier-kemiske-agenser
+  - bek-vd-opgaver
+  - lov-masteloven
+  - lov-aktiv-beskaeftigelsesindsats
+  - lov-organisering-beskaeftigelsesindsatsen
+  - bek-maskiner
+  - lov-tilbudsloven
+  - lov-beskikkede-bygningssagkyndige
+  - lov-340-2025-arbejdsmiljoe-boeder
+  - lov-302-2026-arbejdsmiljoe-faengsel
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/962
   - https://www.retsinformation.dk/eli/lta/2024/1170
   - https://www.retsinformation.dk/eli/lta/2026/261
   - https://www.retsinformation.dk/eli/lta/2026/1263
+  - https://www.retsinformation.dk/eli/lta/2026/1129
+  - https://www.retsinformation.dk/eli/lta/2026/1181
+  - https://www.retsinformation.dk/eli/lta/2026/1274
+  - https://www.retsinformation.dk/eli/lta/2026/1272
+  - https://www.retsinformation.dk/eli/lta/2026/961
+  - https://www.retsinformation.dk/eli/lta/2026/1290
+  - https://www.retsinformation.dk/eli/lta/2026/1273
   domaener:
   - datakilder-standarder
   oprindelige_emner:
@@ -122204,7 +122261,8 @@ huller:
   beskrivelse: 'Retsplejelovens § 225, stk. 2, nr. 3 (LBK 1298/2025, læst 2026-12-22): sager, hvor Forbrugerombudsmanden er part og anvendelsen
     af bl.a. markedsføringsloven har væsentlig betydning, kan anlægges ved Sø- og Handelsretten, medmindre parterne har aftalt andet; ellers behandles
     sagen i 1. instans ved byret (§ 224). Reglen er værneting, som ingen kanttype udtrykker; prøvelsen af ombudsmandens påbud (markedsføringslovens
-    § 32, stk. 3) er kanten dom-domstolene|domstolsproevelse|ombud-forbrugerombudsmanden. Åbent: hvor værnetingsreglen skal stå i registry''et.'
+    § 32, stk. 3) er kanten dom-domstolene|domstolsproevelse|ombud-forbrugerombudsmanden. Reglen står i noten på ombud-forbrugerombudsmanden (2026-12-23),
+    så spørgsmålet er besvaret.'
   noder:
   - ombud-forbrugerombudsmanden
   kilder:

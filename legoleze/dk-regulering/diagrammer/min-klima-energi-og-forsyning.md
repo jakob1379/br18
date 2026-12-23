@@ -53,7 +53,6 @@ flowchart LR
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
     tilsyn_forsyningstilsynet["Forsyningstilsynet"]:::instans
     sty_geodatastyrelsen["Geodatastyrelsen"]:::instans
-    sty_klimadatastyrelsen["Klimadatastyrelsen"]:::instans
     raad_klimaraadet["Klimarådet"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
@@ -89,6 +88,7 @@ flowchart LR
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     tilsyn_energitilsynet["Energitilsynet (nedlagt)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
+    sty_klimadatastyrelsen["Klimadatastyrelsen (nedlagt)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     bek_co2_kvoter["Bekendtgørelse om CO2-kvoter m.v. (BEK nr 1386 af 02/12/2024, ændret ved BEK nr 1453 af 01/12/2025)"]:::retsakt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt

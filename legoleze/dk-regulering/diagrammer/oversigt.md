@@ -120,7 +120,7 @@ flowchart LR
     naevn_klagenaevnet_specialundervisning["Klagenævnet for Specialundervisning"]:::klage
     naevn_tilstandsrapporter["Klagenævnet for Tilstandsrapporter"]:::klage
     naevn_klagenaevnet_for_udbud["Klagenævnet for Udbud"]:::klage
-    sty_klimadatastyrelsen["Klimadatastyrelsen"]:::instans
+    sty_klimadatastyrelsen["Klimadatastyrelsen (nedlagt)"]:::nedlagt
     raad_klimaraadet["Klimarådet"]:::instans
     sty_konkurrence_og_forbrugerstyrelsen["Konkurrence- og Forbrugerstyrelsen"]:::instans
     naevn_konkurrenceankenaevnet["Konkurrenceankenævnet"]:::klage

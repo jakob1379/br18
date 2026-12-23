@@ -144,7 +144,8 @@
   ],
   "metadata": {
    "Ministry": "Sundheds- og Kirkeministeriet"
-  }
+  },
+  "efter_review": "Kanten er verificeret på Retsinformations ministeriefelt, selv om dommen er delvist: ministeriet fik sit navn ved regeringsdannelsen 3/6/2026, og bekendtgørelsen er udstedt før, så feltet er skrevet efter den. Det er metadatareglen i populate.py (ressort()); citaterne alene viser det ikke."
  },
  {
   "hvor": "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortnaevnet",
@@ -171,7 +172,8 @@
   ],
   "metadata": {
    "Ministry": "Sundheds- og Kirkeministeriet"
-  }
+  },
+  "efter_review": "Kanten er verificeret på Retsinformations ministeriefelt, selv om dommen er delvist: ministeriet fik sit navn ved regeringsdannelsen 3/6/2026, og bekendtgørelsen er udstedt før, så feltet er skrevet efter den. Det er metadatareglen i populate.py (ressort()); citaterne alene viser det ikke."
  },
  {
   "hvor": "kant lov-sundhedsloven|hjemmel_for|bek-forretningsorden-abortankenaevnet",
