@@ -37,7 +37,8 @@ Single-context, with ADRs in `adr/` at the repo root because `docs/` is the publ
 Run from the repo root:
 
 - Build from the test fixture (small, no LFS): `nix develop -c legoleze/web/build.sh legoleze/web/tests/fixture`
-- Build the real data: `nix develop -c legoleze/web/build.sh`. It needs the LFS data (not pointer files) and about 6 GB of free memory, and runs on a machine, not in CI.
+- Build the real data: `nix develop -c legoleze/web/build.sh`. It needs the LFS data (not pointer files) and about 7 GB of memory, takes about 10 minutes from cold, and runs on a machine, not in CI.
+- Check that build: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/tests/kontrol.py legoleze/web/build/site legoleze`
 - Look at the result: `nix develop -c http-server legoleze/web/build/site`, then open the address it prints.
 - Test (CI runs the same): `nix develop -c uv run --project legoleze/web --locked python -m unittest discover -s legoleze/web/tests`
 
