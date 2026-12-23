@@ -7,13 +7,13 @@ from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, bygget, dokumenter, element, side, soegeindeks, tekst
+from byg import FIXTURE, artikel, bygget, dokumenter, element, side, soegeindeks, tekst, uden_foldede
+from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"
 NODER = {n["id"]: n for n in yaml.safe_load((FIXTURE / "dk-regulering/registry.yaml").read_text(encoding="utf-8"))["nodes"]}
 MED_TEKST = "lta-2022-341"
 ARBEJDSSPOR = re.compile(r"\bJGA-\d+|\braw/|\.(?:jsonl?|py|yaml|xml)\b")
-FOLDET = re.compile(r"(?s)<details\b.*?</details>")
 
 
 def sider(moenster: str = "**/index.html") -> list[str]:
@@ -95,17 +95,20 @@ class VisueltTest(unittest.TestCase):
 
     def test_arbejdsnoter_staar_kun_i_den_foldede_boks(self) -> None:
         for id, node in NODER.items():
-            for mappe in ("myndigheder", "kilder", "eu", "dok"):
-                sti = f"{mappe}/{node.get('katalog_id') if mappe == 'dok' else id}"
-                if not node.get("note") or not (bygget() / "site" / sti / "index.html").is_file():
-                    continue
-                with self.subTest(sti):
-                    html_ = artikel(bygget(), sti)
-                    self.assertIn("Noterne er skrevet, mens registeret blev lavet.", tekst(html_))
-                    self.assertNotIn("Noterne er skrevet", tekst(FOLDET.sub(" ", html_)))
+            if not node.get("note") or not (sti := sted(node)):
+                continue
+            with self.subTest(id):
+                html_, note = artikel(bygget(), sti), kendetegn(node["note"])
+                aaben = tekst(uden_foldede(html_))
+                self.assertNotIn("Noterne er skrevet", aaben)
+                self.assertIn(note, uden_mellemrum(tekst(html_)).casefold())
+                self.assertNotIn(note, uden_mellemrum(aaben).casefold())
+                for punkt in soegeindeks(bygget()):
+                    if punkt["location"].partition("#")[0] == f"{sti}/":
+                        self.assertNotIn(note, uden_mellemrum(tekst(punkt["text"])).casefold())
 
     def test_opgavenumre_og_filnavne_staar_kun_paa_hulsiden_uden_for_foldede_bokse(self) -> None:
-        med_spor = [sti for sti in sider() if ARBEJDSSPOR.search(re.sub(r"https?://\S+", " ", tekst(FOLDET.sub(" ", artikel(bygget(), sti)))))]
+        med_spor = [sti for sti in sider() if ARBEJDSSPOR.search(re.sub(r"https?://\S+", " ", tekst(uden_foldede(artikel(bygget(), sti)))))]
 
         self.assertLessEqual(set(med_spor), {"om/huller"})
 
@@ -129,14 +132,16 @@ class VisueltTest(unittest.TestCase):
                 self.assertNotIn("Intet ministerium", tekst(artikel(bygget(), f"myndigheder/{id}")))
 
     def test_mange_senere_aendringer_er_foldet_og_taellingen_er_synlig(self) -> None:
-        antal = [
-            (tegn, len(re.findall(r"<li>", indhold)))
-            for sti in sider("dok/*/index.html")
-            for tegn, indhold in re.findall(r'(?s)<(details|div) class="(?:admonition )?warning">(.*?)</\1>', artikel(bygget(), sti))
-        ]
-        self.assertTrue(antal)
-        for tegn, raekker in antal:
-            self.assertEqual(tegn == "details", raekker > 2)
+        antal = set()
+        for sti in sider("dok/*/index.html"):
+            for tegn, indhold in re.findall(r'(?s)<(details|div) class="(?:admonition )?warning">(.*?)</\1>', artikel(bygget(), sti)):
+                with self.subTest(sti):
+                    raekker = len(re.findall(r"<li>", indhold))
+                    antal.add(raekker)
+                    self.assertEqual(tegn == "details", raekker > 2)
+                    titel = tekst(re.search(r"(?s)<(summary|p)\b.*?</\1>", indhold)[0])
+                    self.assertEqual(sum(map(int, re.findall(r"\b(\d+) (?:senere )?ændrings", titel))), raekker)
+        self.assertLessEqual({2, 3}, antal)
 
     def test_overskrifter_springer_ikke_et_niveau_over(self) -> None:
         for sti in sider():
@@ -161,6 +166,24 @@ class VisueltTest(unittest.TestCase):
                 with self.subTest(sti):
                     tekster = re.findall(r">([^<]*)</a>", liste)
                     self.assertEqual(len(tekster), len(set(tekster)))
+
+    def test_en_pdf_kilde_navngives_uden_filendelse(self) -> None:
+        navne = [n for sti in sider() for n in re.findall(r'href="[^"]*\.pdf">([^<]*)</a>', artikel(bygget(), sti))]
+
+        self.assertTrue([n for n in navne if "(" in n])
+        self.assertFalse([n for n in navne if ".pdf" in n.lower()])
+
+    def test_markeringer_staar_ikke_i_parentes(self) -> None:
+        for sti in sider():
+            with self.subTest(sti):
+                self.assertNotRegex(artikel(bygget(), sti), r'\(<a href="[^"]*om/#(?:verificeret|sandsynlig|ukendt)">')
+
+    def test_link_bliver_ikke_svagere_naar_det_faar_fokus_i_moerkt_tema(self) -> None:
+        stil = (bygget() / "site/stylesheets/extra.css").read_text(encoding="utf-8")
+        link = re.search(r'\[data-md-color-scheme="slate"\] \{[^}]*--md-typeset-a-color: #(\w{6})', stil)[1]
+        fokus = re.search(r'\[data-md-color-scheme="slate"\] > :is\(\.md-header, \.md-container\) \{[^}]*--md-accent-fg-color: #(\w{6})', stil)[1]
+
+        self.assertTrue(all(f > n for f, n in zip(bytes.fromhex(fokus), bytes.fromhex(link))))
 
     def test_forsidens_soegevejledning_beskriver_filteret_som_det_ser_ud(self) -> None:
         self.assertIn("filterikonet til højre i søgefeltet", tekst(artikel(bygget(), "")))
