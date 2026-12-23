@@ -1,0 +1,210 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "lov-ungdomskriminalitetsloven",
+   "beskrivelse": "Loven (LBK nr. 1492 af 17/12/2026) hører under Justitsministeriet; Politikontoret har bl.a. ansvaret for Ungdomskriminalitet og SSP.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Herved bekendtgøres lov nr. 1705 af 27. december 2018 om bekæmpelse af ungdomskriminalitet med de ændringer"
+    },
+    {
+     "url": "https://www.justitsministeriet.dk/ministeriet/departementet/politi-og-strafferetsafdelingen/",
+     "citat": "Kriminalpræventive indsatser Ungdomskriminalitet og SSP Våben Vagtvirksomhed"
+    }
+   ]
+  },
+  {
+   "from": "lov-ungdomskriminalitetsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-ungdomskriminalitetsnaevnet",
+   "beskrivelse": "LBK nr. 1492 af 17/12/2026 § 1: forebyggelse ved et Ungdomskriminalitetsnævn; § 3: nævnets sammensætning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Formålet med loven er at forebygge ungdomskriminalitet ved et Ungdomskriminalitetsnævn, der skal fastlægge målrettede individuelle forebyggende indsatser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Ungdomskriminalitetsnævnet består af 1 formand og et antal næstformænd (formandskabet) og andre medlemmer."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "naevn-ungdomskriminalitetsnaevnet",
+   "beskrivelse": "Nævnet er oprettet efter lov om bekæmpelse af ungdomskriminalitet (LBK nr. 1492 af 17/12/2026), som hører under Justitsministeriet; nævnets medlemmer er uafhængige (§ 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Formålet med loven er at forebygge ungdomskriminalitet ved et Ungdomskriminalitetsnævn, der skal fastlægge målrettede individuelle forebyggende indsatser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Ungdomskriminalitetsnævnets medlemmer er uafhængige og kan ikke modtage eller søge instruktion fra den beskikkende eller indstillende myndighed eller organisation."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Justitsmin., j.nr. 2026-04285 Justitsministeriet Bekendtgørelse af lov om bekæmpelse af ungdomskriminalitet"
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "naevn-ungdomskriminalitetsnaevnet",
+   "beskrivelse": "LBK nr. 1492 af 17/12/2026 § 55, stk. 2: visse afgørelser (bl.a. anbringelse uden for hjemmet uden samtykke) kan indbringes for Ankestyrelsen inden 4 uger; øvrige afgørelser kan ikke indbringes for anden administrativ myndighed (§ 55, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Følgende afgørelser kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Anbringelse uden for hjemmet uden samtykke, jf. § 14, stk. 2-4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Ungdomskriminalitetsnævnets afgørelser kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-sik-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning (bl.a. maskiner og ATEX-produkter)",
+     "bindende": "ukendt",
+     "note": "indholdet fra sik.dk er samlet i vejledninger på erhvervsstyrelsen.dk"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-maskiner-krav-efter-maskindirektivet-og-maskinforordningen",
+     "citat": "Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-atex-produkter",
+     "citat": "Indholdet er flyttet fra sikkerhedsstyrelsen.dk og omskrevet"
+    }
+   ]
+  },
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API",
+    "bulk"
+   ],
+   "note": "Fagindholdet fra sik.dk (lukket 18/12/2026) er flyttet til erhvervsstyrelsen.dk. Registre, bl.a. autorisationsregistret, kan hentes som CSV og via webservice; autorisationsregistret kan eksporteres i JSON.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Indhold fra sik.dk er nu samlet på siden 'Vejledninger'"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/sites/default/files/2026-12/Vejledning-anvendelsen-maskindirektivet-200642ef-okt2019_U.pdf",
+     "citat": "Det skal understreges, at kun maskindirektivet og retsakter, hvorved dets bestemmelser gennemføres i national lovgivning, er juridisk bindende."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre",
+     "citat": "Søg i autorisationsregistret Hent autorisationsregistret som CSV Webservice til autorisationsregistret"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info",
+     "citat": "Du kan eksportere registreringsdata i JSON-format via URL: https://erhvervsstyrelsen.dk/registries/export/autorisationsregister"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info",
+     "citat": "Link til en komplet eksport af alle poster i registreringsdatabasen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-bygge-og-anlaeg",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant (fortolkningsbidrag)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygge- og anlægsarbejde."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-bygge-og-anlaeg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "vejleder alene om de regler, hvor det er vurderet, at der kan være behov for at forklare, hvordan Arbejdstilsynet fortolker reglerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "Det udelukker ikke, at andre fremgangsmåder, niveauer, vurderinger m.v. kan være i overensstemmelse med reg"
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-bygge-og-anlaeg",
+   "felt": "adgang",
+   "vaerdier": [
+    "ELI",
+    "PDF",
+    "HTML"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/static/api.html",
+     "citat": "Civilstyrelsen stiller disse dokumenter til rådighed som åbne data via en REST API høste-webservice og via ELI channels."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135/pdf",
+     "citat": "AT-vejledning om bygge- og anlægsarbejde Gældende fra den 15. december 2025 Opdateret 1. oktober 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "Denne vejledning oplyser om fortolkning af udvalgte arbejdsmiljøregler inden for bygge- og anlægsarbejde."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ft-oda",
+   "felt": "opdatering",
+   "frekvens": "kontinuerlig (angivet i Datavejvisers post om datasættet)",
+   "versionshistorik": "Datasættet omfatter metadata om sager og dokumenter i Folketingssalen og udvalgene fra oktober 2013 og fremefter.",
+   "belaeg": [
+    {
+     "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad",
+     "citat": "Folketingets åbne data omfatter: metadata om sager og dokumenter i det parlamentariske arbejde i Folketingssalen samt udvalg fra oktober 2013 og fremefter."
+    },
+    {
+     "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad",
+     "citat": "Denne egenskab angiver den aktør der er primært ansvarlig for datasættets skabelse. Folketinget kontinuerlig"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "ft.dk svarer 403; kilde-ft-oda.adgang.note er ikke rettet via fundet (se status). JM's side 'Råd, nævn og udvalg' nævner ikke Ungdomskriminalitetsnævnet. Fletningen: kilde-domsdatabasen.adgang er taget ud; arbejdsmiljoe-1 leverer samme felt med dommen baerer (denne var delvist)."
+}

@@ -1,0 +1,589 @@
+[
+ {
+  "hvor": "eu-dir-2026-2450.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/PE-54-2026-REV-1/en/pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-2026-2450.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-2014-29.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1304",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1304",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dir-1992-58.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/492",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/492",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1304",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "175549",
+   "DocumentTitle": "Bekendtgørelse om indretning m.v. af simple trykbeholdere",
+   "Year": "2015",
+   "DiesSigni": "2015-11-23",
+   "Status": "Valid",
+   "Number": "1304",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-simple-trykbeholdere.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "175549",
+   "DocumentTitle": "Bekendtgørelse om indretning m.v. af simple trykbeholdere",
+   "Year": "2015",
+   "DiesSigni": "2015-11-23",
+   "Status": "Valid",
+   "Number": "1304",
+   "Ministry": "Erhvervsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/1304",
+   "lovtidende": "BEK nr. 1304 af 23/11/2015"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/518",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "67376",
+   "DocumentTitle": "Bekendtgørelse om sikkerhedsskiltning og anden form for signalgivning (* 1) ",
+   "Year": "1994",
+   "DiesSigni": "1994-06-17",
+   "Status": "Valid",
+   "Number": "518",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-sikkerhedsskiltning.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "67376",
+   "DocumentTitle": "Bekendtgørelse om sikkerhedsskiltning og anden form for signalgivning (* 1) ",
+   "Year": "1994",
+   "DiesSigni": "1994-06-17",
+   "Status": "Valid",
+   "Number": "518",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/1994/518",
+   "lovtidende": "BEK nr. 518 af 17/06/1994"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-stoej-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2006/63",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "30402",
+   "DocumentTitle": "Bekendtgørelse om beskyttelse mod udsættelse for støj i forbindelse med arbejdet",
+   "Year": "2006",
+   "DiesSigni": "2006-02-06",
+   "Status": "Valid",
+   "Number": "63",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-stoej-arbejdet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Bekendtgørelse",
+   "UniqueDocumentId": "30402",
+   "DocumentTitle": "Bekendtgørelse om beskyttelse mod udsættelse for støj i forbindelse med arbejdet",
+   "Year": "2006",
+   "DiesSigni": "2006-02-06",
+   "Status": "Valid",
+   "Number": "63",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2006/63",
+   "lovtidende": "BEK nr. 63 af 06/02/2006"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/564",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/564",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "256627",
+   "DocumentTitle": "Bekendtgørelse om anmeldelse af ulykker efter arbejdsskadesikringsloven",
+   "Year": "2026",
+   "DiesSigni": "2026-06-23",
+   "Status": "Valid",
+   "Number": "564",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-anmeldelse-ulykker-arbejdsskade.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "256627",
+   "DocumentTitle": "Bekendtgørelse om anmeldelse af ulykker efter arbejdsskadesikringsloven",
+   "Year": "2026",
+   "DiesSigni": "2026-06-23",
+   "Status": "Valid",
+   "Number": "564",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/564",
+   "lovtidende": "BEK nr. 564 af 23/06/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/688",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/688",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250580",
+   "DocumentTitle": "Bekendtgørelse om offentliggørelse af oplysninger om virksomheder med et internationalt arbejdsmiljøcertifikat efter ISO 45001",
+   "Year": "2025",
+   "DiesSigni": "2025-06-16",
+   "Status": "Valid",
+   "Number": "688",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-offentliggoerelse-iso-45001.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "250580",
+   "DocumentTitle": "Bekendtgørelse om offentliggørelse af oplysninger om virksomheder med et internationalt arbejdsmiljøcertifikat efter ISO 45001",
+   "Year": "2025",
+   "DiesSigni": "2025-06-16",
+   "Status": "Valid",
+   "Number": "688",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/688",
+   "lovtidende": "BEK nr. 688 af 16/06/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant eu-dir-2026-2450|henviser_til|eu-dir-2004-37",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0232%28COD%29",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/PE-54-2026-REV-1/en/pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-simple-trykbeholdere|implementerer_EU|eu-dir-2014-29",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1304",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-simple-trykbeholdere",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/492",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/492",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-sikkerhedsskiltning|implementerer_EU|eu-dir-1992-58",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant eu-dir-1992-58|henviser_til|eu-dir-1989-391",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-sikkerhedsskiltning",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-sikkerhedsskiltning-og-anden-form-for-signalgivning-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-sikkerhedsskiltning",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/518",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  }
+ },
+ {
+  "hvor": "kant bek-stoej-arbejdet|implementerer_EU|eu-dir-2003-10",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-stoej-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-stoej-arbejdet",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/regler/bekendtgoerelse-om-beskyttelse-mod-udsaettelse-for-stoej-i-forbindelse-med-arbejdet-sammenskrivning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-kemiske-agenser|henviser_til|eu-reg-2008-1272",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-arbejdsskadesikring|hjemmel_for|bek-anmeldelse-ulykker-arbejdsskade",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/564",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-anmeldelse-ulykker-arbejdsskade",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/564",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-offentliggoerelse-iso-45001",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/688",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-offentliggoerelse-iso-45001",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/688",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  }
+ },
+ {
+  "hvor": "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://retsinformation.dk/api/pdf/152535",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://retsinformation.dk/api/pdf/152535",
+    "status": "ok",
+    "andel": 0.75
+   },
+   {
+    "url": "https://retsinformation.dk/api/pdf/152535",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

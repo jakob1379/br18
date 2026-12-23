@@ -1,0 +1,47 @@
+[
+ {
+  "note": "m006",
+  "element": "vejl-udstykningskontrol",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Vejledning om udstykningskontrollen (Geodatastyrelsen, pr. 17.6.2021)",
+  "til": "Vejledning om udstykningskontrollen (Geodatastyrelsen, version 7. juli 2025)",
+  "belaeg": [
+   {
+    "url": "https://cdn1.gopublic.dk/geodatastyrelsen/Media/638878133609782154/Vejledning%20om%20udstykningskontrollen%20pr.%2007-07-2025.pdf",
+    "citat": "Version 7. juli 2025 Vejledning om udstykningskontrollen"
+   }
+  ],
+  "begrundelse": "gst.dk's gældende PDF er version 7. juli 2025."
+ },
+ {
+  "note": "m006",
+  "element": "vejl-udstykningskontrol",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url er PDF'en pr. 17/6/2021, og der findes en nyere PDF pr. 7/7/2025.",
+  "til": "url er PDF'en pr. 7/7/2025; PDF'en pr. 17/6/2021 er en tidligere version.",
+  "belaeg": [
+   {
+    "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+    "citat": "Tidligere gældende versioner af vejledningen findes i PDF-version via infoboks med versionshistorik."
+   }
+  ],
+  "begrundelse": "Følger url-rettelsen."
+ },
+ {
+  "note": "m136",
+  "element": "vejl-vindmoeller",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ligger på mst.dk, fordi vejledningen også dækker miljøreglerne for vindmøller.",
+  "til": "Den tidligere PDF på mst.dk svarede 404 den 23/12/2026; url peger på Retsinformation.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "citat": "VEJ nr 9317 af 26/01/2022 (Gældende) Vejledning om planlægning for og tilladelse til opstilling af vindmøller"
+   }
+  ],
+  "begrundelse": "Filen på mst.dk er væk."
+ }
+]

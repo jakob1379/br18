@@ -1,0 +1,129 @@
+[
+ {
+  "hvor": "eu-dec-c-2019-1655.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dec-c-2019-1655.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dec-c-2019-1655.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dec-c-2019-1655.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "eu-dec-c-2019-1655.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant eu-kommissionen|udsteder|eu-dec-c-2019-1655",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant eu-dec-2011-833|hjemmel_for|eu-dec-c-2019-1655",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=58807",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-statstidende.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://faolex.fao.org/docs/pdf/den99497.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.statstidende.dk/robots.txt",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

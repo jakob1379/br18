@@ -1,0 +1,88 @@
+[
+ {
+  "emne": "Tilsynsobjekter",
+  "udfald": "delvist",
+  "paastande": [
+   "kant sty-finanstilsynet|tilsyn|org-atp",
+   "kant sty-finanstilsynet|tilsyn|org-arbejdsmarkedets-erhvervssikring"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Tilsyn-kanter er leveret til de to tilsynsunderlagte, som registry'et har som node: ATP (ATP-loven §§ 27 og 27 a) og Arbejdsmarkedets Erhvervssikring (lov om Arbejdsmarkedets Erhvervssikring § 4, stk. 5). De private tilsynsunderlagte (penge- og realkreditinstitutter, pensions- og forsikringsselskaber, investeringsforeninger, fondsmæglere, betalingstjenester m.fl.; finanstilsynet.dk, Finanstilsynets opgaver) har ingen node. Om de skal have samlenoder ligesom org-almene-boligorganisationer og org-certificeringsorganer, er et valg af konvention, ikke et manglende faktum. Set 23/12/2026.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.finanstilsynet.dk/vores-organisation/finanstilsynets-opgaver",
+   "https://www.retsinformation.dk/eli/lta/2026/976",
+   "https://www.retsinformation.dk/eli/lta/2026/668",
+   "https://www.retsinformation.dk/eli/lta/2026/432"
+  ],
+  "begrundelse": "Konvention: resten kræver et valg om samlenoder. Gennemsøgte registry'et for noder under Finanstilsynet; kørte tekst på ATP-loven, AES-loven og FIL; læste Finanstilsynets opgaveside."
+ },
+ {
+  "emne": "Enkeltreaktioners adressemønster og nummer",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-finanstilsynet-tilsynsreaktioner.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kun genbrugsvilkår (licens) mangler. Adressemønsteret er afklaret: alle 4.067 enkeltsider i sitemap'et følger /tilsyn/inspektionsredegoerelser-og-afgoerelser/<år>/<måned>/<slug>, og /tilsyn/inspektion-og-afgoerelser/ findes ikke i sitemap'et. Et fast sagsnummer blev ikke set på 17 stikprøvesider fra 1984 til 2026; nogle ældre slugs ender på id og et tal. Finanstilsynets sider om hjemmesiden, cookies, privatliv, kontakt og formater har ingen vilkår for genbrug af tekst; kun fotogalleriet kræver kreditering af billeder. Set 23/12/2026. Afgøres kun, hvis Finanstilsynet offentliggør vilkår eller svarer på en henvendelse.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.finanstilsynet.dk/sitemap.xml",
+   "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626",
+   "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/1984/sep/lbs-mv-53-a-stk-1-id938",
+   "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden",
+   "https://www.finanstilsynet.dk/nyheder-og-presse/fotogalleri-finanstilsynet"
+  ],
+  "begrundelse": "Talte mønsteret i sitemap'et, åbnede 17 enkeltsider og sider om hjemmeside, cookies, privatliv og kontakt. Vilkår for tekst findes ikke. WebSearch-kvoten var opbrugt."
+ },
+ {
+  "emne": "Finanstilsynets vejledninger som selvstændig samling",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-finanstilsynet-lovsamling.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kun genbrugsvilkår (licens) mangler. Lovsamlingen siger, at en vejledning ikke er juridisk bindende, og Finanstilsynets formatside, at vejledninger forpligter Finanstilsynet og vejleder virksomhederne; de offentliggøres på Retsinformation. Opdateringen står allerede på noden. Ingen vilkår for genbrug er fundet på siderne om lovsamlingen, hjemmesiden, cookies, privatliv og kontakt; set 23/12/2026. Afgøres kun, hvis Finanstilsynet offentliggør vilkår eller svarer på en henvendelse.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/tvaergaaende",
+   "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+   "https://www.finanstilsynet.dk/vores-organisation/information-paa-hjemmesiden"
+  ],
+  "begrundelse": "Læste lovsamlingens forside, tværgående side, formatsiden og siderne om hjemmesiden. Bindende virkning er belagt, licens findes ikke. WebSearch-kvoten var opbrugt."
+ },
+ {
+  "emne": "Erhvervsankenævnets kendelser på det finansielle område",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-ean-afgoerelser.adgang"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Kun portalens filtre mangler. Årsberetningerne for 2023 og 2024 omtaler samtlige kendelser afsagt i året, inddelt efter de enkelte love, så de finansielle kendelser kan findes dér; om portalen har dem alle, er ikke belagt, og formanden bestemmer, om og hvordan afgørelser offentliggøres (BEK nr. 1135 af 13/10/2017 § 3, stk. 3). Portalens sitemap har siderne /lovomraader, /soeg med tre kategorier og /afgoerelse/<UUID>, men de er tomme uden JavaScript, så kategoriernes navne er ikke læst. Set 23/12/2026. Afgøres ved at åbne ean.naevneneshus.dk/lovomraader i en browser.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+   "https://naevneneshus.dk/media/nlpja1ko/erhvervsankenaevnets-aarsberetning-2023.pdf",
+   "https://www.retsinformation.dk/eli/lta/2017/1135",
+   "https://ean.naevneneshus.dk/sitemap.xml",
+   "https://www.retsinformation.dk/eli/lta/2026/432"
+  ],
+  "begrundelse": "Læste årsberetninger, bekendtgørelsen, FIL § 354 a og portalens sitemap. En browser kunne ikke starte i sandkassen. WebSearch-kvoten var opbrugt."
+ },
+ {
+  "emne": "Finansiel Stabilitets etablering og klagevej",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Klagevejen er fundet, men passer ikke i en kant: efter bemærkningerne til § 60 i lovforslag L 100 (2014-15) indgår Finansiel Stabilitet ikke i den offentlige forvaltning, og der er ikke rekursadgang til ministeren; efter bemærkningerne til § 11 indbringes afviklingsforanstaltninger for domstolene efter retsplejelovens regler uden opsættende virkning. Det er den almindelige domstolsadgang, som ikke føres som domstolsproevelse. Restruktureringslovens § 11 udelukker særskilt prøvelse af værdiansættelser. Af lovens ændringslove og de fem bekendtgørelser, Retsinformation fører under den, har kun BEK nr. 1494 af 29/06/2021 (gældsrådgivning til tidligere minkavlere) en klageregel om Finansiel Stabilitets egne beslutninger: § 20 udelukker klage til anden myndighed. Svaret står nu i noten på org-finansiel-stabilitet. Set 23/12/2026.",
+  "ny_type": "andet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/ft/201412L00100",
+   "https://www.retsinformation.dk/eli/lta/2019/24",
+   "https://www.retsinformation.dk/eli/lta/2024/39",
+   "https://www.retsinformation.dk/eli/lta/2021/1494"
+  ],
+  "begrundelse": "Kørte lov og tekst på restruktureringsloven og dens ændringslove og læste forarbejderne til L 100. Svaret passer kun i en note. fs.dk blev ikke hentet, da vilkårene forbyder genbrug."
+ }
+]

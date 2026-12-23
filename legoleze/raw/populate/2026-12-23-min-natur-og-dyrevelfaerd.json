@@ -1,0 +1,941 @@
+{
+ "omraade": "natur-og-dyrevelfaerd",
+ "noder": [
+  {
+   "id": "raad-vildtforvaltningsraadet",
+   "navn": "Vildtforvaltningsrådet",
+   "type": "råd",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Jagt- og vildtforvaltningslovens § 51: ministeren nedsætter et vildtforvaltningsråd, der er rådgivende i spørgsmål om jagt og vildtforvaltning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/639",
+      "citat": "Miljøministeren nedsætter et vildtforvaltningsråd, der er rådgivende for ministeren i spørgsmål om jagt og vildtforvaltning."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "indstilling",
+      "bindende": "vejledende",
+      "note": "Rådgivende indstillinger til ministeren."
+     },
+     {
+      "type": "referat",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/om-vildtforvaltningsraadet",
+      "citat": "Vildtforvaltningsrådet er rådgivende og afgiver indstilling til miljøministeren i større eller principielle spørgsmål om jagt og vildtforvaltning"
+     },
+     {
+      "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+      "citat": "Referat fra mødet i Vildtforvaltningsrådet den. 20. oktober 2026"
+     }
+    ]
+   },
+   "note": "Rådgivende organ i jagt- og vildtforvaltningen. Rådets egen side og lovteksten nævner stadig miljøministeren; ministeriets side nævner ministeren for natur og dyrevelfærd.",
+   "url": {
+    "vaerdi": "https://vildtforvaltningsraadet.dk/om-vildtforvaltningsraadet",
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/om-vildtforvaltningsraadet",
+      "citat": "Vildtforvaltningsrådet er nedsat i henhold til § 51 i lov om jagt og vildtforvaltning."
+     }
+    ]
+   }
+  },
+  {
+   "id": "raad-skovraadet",
+   "navn": "Skovrådet",
+   "type": "råd",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Skovlovens § 47: ministeren skal nedsætte et rådgivende udvalg (Skovrådet) om skovbrugsfaglige spørgsmål og lovens administration.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/690",
+      "citat": "Miljøministeren skal nedsætte et rådgivende udvalg (Skovrådet), som har til opgave"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "vejledende",
+      "note": "Udtalelser og anbefalinger til ministeren."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://skovraadet.dk/om-skovraadet",
+      "citat": "afgive udtalelser til ministeren på eget initiativ om spørgsmål af betydning for skovene eller lovens administration"
+     },
+     {
+      "url": "https://skovraadet.dk/om-skovraadet",
+      "citat": "Skovrådet er et rådgivende udvalg, der er nedsat af ministeren for natur og dyrevelfærd i henhold til § 47 i Skovloven."
+     }
+    ]
+   },
+   "note": "Rådgivende udvalg for ministeren efter skovloven; offentliggør referater og udtalelser på skovraadet.dk.",
+   "url": {
+    "vaerdi": "https://skovraadet.dk/om-skovraadet",
+    "belaeg": [
+     {
+      "url": "https://skovraadet.dk/om-skovraadet",
+      "citat": "Skovrådet er et rådgivende udvalg, der er nedsat af ministeren for natur og dyrevelfærd i henhold til § 47 i Skovloven."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fond-den-danske-klimaskovfond",
+   "navn": "Den Danske Klimaskovfond",
+   "type": "fond",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Den Danske Klimaskovfond § 1: fonden oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Den Danske Klimaskovfond oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "Tildeling og tilbagebetaling af støtte."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Tildeling af støtte fra fonden skal ske igennem en eller flere årlige ansøgningsrunder, hvor lodsejere kan søge om støtte fra fonden."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Fonden kan i de i stk. 1 nævnte tilfælde bestemme, at støtte fra fonden helt eller delvis skal tilbagebetales."
+     }
+    ]
+   },
+   "note": "Uafhængig statslig fond med egen bestyrelse, der støtter skovrejsning og udtagning af lavbundsjorder.",
+   "url": {
+    "vaerdi": "https://klimaskovfonden.dk/om-klimaskovfonden",
+    "belaeg": [
+     {
+      "url": "https://klimaskovfonden.dk/om-klimaskovfonden",
+      "citat": "Klimaskovfonden er en uafhængig, statslig forvaltningsenhed under Ministeriet for Grøn Trepart med en selvstændig bestyrelse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "naevn-jordfordelingskommissionerne",
+   "navn": "Jordfordelingskommissionerne",
+   "type": "nævn",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Jordfordelingslovens § 2: ministeren nedsætter to jordfordelingskommissioner, der dækker områderne øst og vest for Lillebælt; jordfordeling gennemføres ved deres kendelse.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "nedsætter to jordfordelingskommissioner, der dækker områderne henholdsvis øst og vest for Lillebælt."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "kendelse",
+      "bindende": "bindende",
+      "note": "Bindende for de omfattede lodsejere og rettighedshavere; ingen administrativ klage."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Jordfordelingskommission afsiger kendelse om, at jordfordelingsplanen skal gennemføres efter foranstående bestemmelser. Kendelsen er bindende for samtlige af planen omfattede lodsejere og rettighedshavere i ejendommene."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Afgørelse truffet af jordfordelingskommissionen, jf. §§ 4, 6 og 8, kan ikke indbringes for anden administrativ myndighed."
+     }
+    ]
+   },
+   "note": "Jordfordelingslovens § 2, stk. 4: kommissionen afsiger kendelse om gennemførelse af jordfordelingsplanen; afgørelsen kan ikke indbringes for anden administrativ myndighed. Styrelsen for Grøn Arealomlægning og Vandmiljø står ifølge ministeriet for den konkrete jordfordeling. Egen webside ikke fundet."
+  },
+  {
+   "id": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "navn": "Udvalget for Forsøgsdyr og Alternativer",
+   "type": "råd",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "BEK nr. 556 af 30/05/2013, udstedt efter § 18 i lov om dyreforsøg: udvalget består af en formand og 6 andre medlemmer og rådgiver de kompetente myndigheder og dyrevelfærdsorganer.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "Udvalget for Forsøgsdyr og Alternativer består af en formand og 6 andre medlemmer"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "I medfør af § 18, stk. 1, nr. 8, i lov om dyreforsøg, jf. lovbekendtgørelse nr. 253 af 8. marts 2013"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "vejledende"
+     },
+     {
+      "type": "rapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg"
+     },
+     {
+      "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+      "citat": "Brug af dyr i undervisning (september 2021) Udtalelse om dyrefri core-faciliteter (september 2024) Rapporter:"
+     }
+    ]
+   },
+   "note": "Det nationale udvalg efter direktiv 2010/63/EU; rådgiver Rådet for Dyreforsøg/Dyreforsøgstilsynet.",
+   "url": {
+    "vaerdi": "https://www.natud.dk/om-udvalget",
+    "belaeg": [
+     {
+      "url": "https://www.natud.dk/om-udvalget",
+      "citat": "Udvalget skal rådgive Rådet for Dyreforsøg/Dyreforsøgstilsynet og landets dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af forsøgsdyr"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-den-danske-klimaskovfond",
+   "navn": "Lov om Den Danske Klimaskovfond",
+   "type": "lov",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Lov om Den Danske Klimaskovfond"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2020/2186",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Lov om Den Danske Klimaskovfond"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2020/2186",
+    "lovtidende": "LOV nr. 2186 af 29/12/2020",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+      "citat": "Lov om Den Danske Klimaskovfond"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-jordfordelingsloven",
+   "navn": "Lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)",
+   "type": "lov",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Bekendtgørelse af lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1051",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Bekendtgørelse af lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/1051",
+    "lovtidende": "LBK nr. 1051 af 10/07/2023",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+      "citat": "Bekendtgørelse af lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"
+     }
+    ]
+   },
+   "note": "Retsinformations ministeriefelt viser det nedlagte fødevareministerium; området er overført til ministeriet ved BEK nr. 514 af 08/06/2026 § 2."
+  },
+  {
+   "id": "bek-forretningsorden-udvalget-forsoegsdyr",
+   "navn": "Bekendtgørelse om forretningsorden for Udvalget for Forsøgsdyr og Alternativer (BEK nr. 556 af 30/05/2013)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om dyreforsøg § 18, stk. 1, nr. 8.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "I medfør af § 18, stk. 1, nr. 8, i lov om dyreforsøg, jf. lovbekendtgørelse nr. 253 af 8. marts 2013"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "forretningsorden for Udvalget for Forsøgsdyr og Alternativer"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "lovtidende": "BEK nr. 556 af 30/05/2013",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+      "citat": "forretningsorden for Udvalget for Forsøgsdyr og Alternativer"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-vildtforvaltningsraadet-referater",
+   "navn": "Vildtforvaltningsrådets referater og mødematerialer",
+   "type": "dokumentkilde",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+      "citat": "Referat fra mødet i Vildtforvaltningsrådet den. 20. oktober 2026"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "referat",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+      "citat": "Referat fra mødet i Vildtforvaltningsrådet den. 20. oktober 2026"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/media/cexf2g5k/referat-af-moede-i-vildtforvaltningsraadet-20-oktober-2026.pdf",
+      "citat": "Mødenavn: Vildtforvaltningsrådet Dato: 20. oktober 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Viser rådets indstillinger om jagtregler; små PDF-filer."
+   },
+   "opdatering": {
+    "versionshistorik": "Referater 2026 samt ældre referater og mødematerialer 1999-2018.",
+    "belaeg": [
+     {
+      "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+      "citat": "Referat fra mødet i Vildtforvaltningsrådet den. 20. oktober 2026"
+     },
+     {
+      "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+      "citat": "Ældre referater og mødematerialer (1999-2018)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kilde-skovraadet-udtalelser",
+   "navn": "Skovrådets udtalelser og referater",
+   "type": "dokumentkilde",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://skovraadet.dk/udtalelser-fra-skovraadet",
+    "belaeg": [
+     {
+      "url": "https://skovraadet.dk/udtalelser-fra-skovraadet",
+      "citat": "Skovrådets anbefalinger til implementering af aftaleelementerne inden for skovrejsning i Grøn Trepart, oktober 2024"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://skovraadet.dk/udtalelser-fra-skovraadet",
+      "citat": "Skovrådets anbefalinger til implementering af aftaleelementerne inden for skovrejsning i Grøn Trepart, oktober 2024"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "belaeg": [
+     {
+      "url": "https://skovraadet.dk/media/y2egymy5/referat-fra-skovraadsekskursion-27-august-2026.pdf",
+      "citat": "Referat fra Skovrådets sommerekskursion 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Rådgivende udtalelser om skovloven og skovpolitikken."
+   }
+  },
+  {
+   "id": "kilde-udvalget-forsoegsdyr-udtalelser",
+   "navn": "Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer",
+   "type": "dokumentkilde",
+   "ministerium": "min-natur-og-dyrevelfaerd",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+    "belaeg": [
+     {
+      "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+      "citat": "Udtalelser og Rapporter fra Udvalget for Forsøgsdyr og Alternativer"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "rapport",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+      "citat": "Brug af dyr i undervisning (september 2021) Udtalelse om dyrefri core-faciliteter (september 2024) Rapporter:"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.natud.dk/Media/638435064769828738/Brug_af_dyr_i_undervisning-_til_offentliggoerelse_paa_hjemmeside.pdf",
+      "citat": "Udtalelse af Danmarks 3R-Center og Udvalget for Forsøgsdyr og Alternativer"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 1,
+    "besvaer": 2,
+    "begrundelse": "Faglige udtalelser om forsøgsdyr; få dokumenter."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "raad-vildtforvaltningsraadet",
+   "beskrivelse": "Rådet rådgiver ministeren for natur og dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.mndv.dk/arbejdsomraader/natur-og-biodiversitet/jagt-og-vildtforvaltningen",
+     "citat": "Vildtforvaltningsrådet rådgiver ministeren for natur og dyrevelfærd i principielle spørgsmål om jagt og vildtforvaltning"
+    }
+   ]
+  },
+  {
+   "from": "lov-jagtloven",
+   "type": "hjemmel_for",
+   "to": "raad-vildtforvaltningsraadet",
+   "beskrivelse": "§ 51 nedsætter rådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/639",
+     "citat": "Miljøministeren nedsætter et vildtforvaltningsråd, der er rådgivende for ministeren i spørgsmål om jagt og vildtforvaltning."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "raad-skovraadet",
+   "beskrivelse": "Rådet er nedsat af ministeren for natur og dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://skovraadet.dk/om-skovraadet",
+     "citat": "Skovrådet er et rådgivende udvalg, der er nedsat af ministeren for natur og dyrevelfærd i henhold til § 47 i Skovloven."
+    }
+   ]
+  },
+  {
+   "from": "lov-skovloven",
+   "type": "hjemmel_for",
+   "to": "raad-skovraadet",
+   "beskrivelse": "§ 47 nedsætter Skovrådet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/690",
+     "citat": "Miljøministeren skal nedsætte et rådgivende udvalg (Skovrådet), som har til opgave"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "fond-den-danske-klimaskovfond",
+   "beskrivelse": "Fondens ministerielle ophæng er Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://klimaskovfonden.dk/om-klimaskovfonden/formelt",
+     "citat": "flyttede Klimaskovfondens ministerielle ophæng fra Miljøministeriet til Ministeriet for Grøn Trepart, der med regeringsdannelsen i juni 2026 ændrede navn til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-den-danske-klimaskovfond",
+   "beskrivelse": "Loven hører under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+     "citat": "Lov om Den Danske Klimaskovfond"
+    },
+    {
+     "url": "https://klimaskovfonden.dk/om-klimaskovfonden/formelt",
+     "citat": "flyttede Klimaskovfondens ministerielle ophæng fra Miljøministeriet til Ministeriet for Grøn Trepart, der med regeringsdannelsen i juni 2026 ændrede navn til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "lov-den-danske-klimaskovfond",
+   "type": "hjemmel_for",
+   "to": "fond-den-danske-klimaskovfond",
+   "beskrivelse": "§ 1 opretter fonden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2186",
+     "citat": "Den Danske Klimaskovfond oprettes som en uafhængig forvaltningsenhed inden for den statslige forvaltning."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-jordfordelingsloven",
+   "beskrivelse": "Retsinformations felt viser det nedlagte fødevareministerium. BEK nr. 514 af 08/06/2026 § 2 overfører dets forretninger til Ministeriet for Grøn Trepart (bortset fra opregnede områder, der ikke omfatter jordfordeling), og § 3 omdøber det til Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+     "citat": "Bekendtgørelse af lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "naevn-jordfordelingskommissionerne",
+   "beskrivelse": "Udledt: kommissionerne nedsættes af ministeren efter jordfordelingsloven, og området er overført fra det nedlagte fødevareministerium (BEK nr. 514/2026 §§ 2-3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+     "citat": "nedsætter to jordfordelingskommissioner, der dækker områderne henholdsvis øst og vest for Lillebælt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "lov-jordfordelingsloven",
+   "type": "hjemmel_for",
+   "to": "naevn-jordfordelingskommissionerne",
+   "beskrivelse": "§ 2 om nedsættelse af to jordfordelingskommissioner.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1051",
+     "citat": "nedsætter to jordfordelingskommissioner, der dækker områderne henholdsvis øst og vest for Lillebælt."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "beskrivelse": "Udledt: udvalget rådgiver Rådet for Dyreforsøg/Dyreforsøgstilsynet efter lov om dyreforsøg, der hører under ministeriet (BEK nr. 1422 af 2026).",
+   "belaeg": [
+    {
+     "url": "https://www.natud.dk/om-udvalget",
+     "citat": "Udvalget skal rådgive Rådet for Dyreforsøg/Dyreforsøgstilsynet og landets dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af forsøgsdyr"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "Bekendtgørelse om gebyrer for tilladelser til dyreforsøg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "I medfør af § 15, stk. 1, 2 og 4, i lov om dyreforsøg, jf. lovbekendtgørelse nr. 63 af 19. januar 2024"
+    }
+   ]
+  },
+  {
+   "from": "lov-dyreforsoegsloven",
+   "type": "hjemmel_for",
+   "to": "bek-forretningsorden-udvalget-forsoegsdyr",
+   "beskrivelse": "Udstedt efter § 18, stk. 1, nr. 8.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "I medfør af § 18, stk. 1, nr. 8, i lov om dyreforsøg, jf. lovbekendtgørelse nr. 253 af 8. marts 2013"
+    }
+   ]
+  },
+  {
+   "from": "bek-forretningsorden-udvalget-forsoegsdyr",
+   "type": "hjemmel_for",
+   "to": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "beskrivelse": "§§ 1-2 fastsætter udvalgets sammensætning og opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "Udvalget for Forsøgsdyr og Alternativer består af en formand og 6 andre medlemmer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+     "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg"
+    }
+   ]
+  },
+  {
+   "from": "raad-vildtforvaltningsraadet",
+   "type": "udsteder",
+   "to": "kilde-vildtforvaltningsraadet-referater",
+   "beskrivelse": "Rådet offentliggør referater og mødematerialer på egen side.",
+   "belaeg": [
+    {
+     "url": "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+     "citat": "Referat fra mødet i Vildtforvaltningsrådet den. 20. oktober 2026"
+    }
+   ]
+  },
+  {
+   "from": "raad-skovraadet",
+   "type": "udsteder",
+   "to": "kilde-skovraadet-udtalelser",
+   "beskrivelse": "Skovrådet offentliggør sine udtalelser på egen side.",
+   "belaeg": [
+    {
+     "url": "https://skovraadet.dk/udtalelser-fra-skovraadet",
+     "citat": "Skovrådets anbefalinger til implementering af aftaleelementerne inden for skovrejsning i Grøn Trepart, oktober 2024"
+    }
+   ]
+  },
+  {
+   "from": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "type": "udsteder",
+   "to": "kilde-udvalget-forsoegsdyr-udtalelser",
+   "beskrivelse": "Udvalget offentliggør udtalelser og rapporter.",
+   "belaeg": [
+    {
+     "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+     "citat": "Udtalelser og Rapporter fra Udvalget for Forsøgsdyr og Alternativer"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "delegation",
+   "to": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "beskrivelse": "BEK nr. 1608 af 2024: SGAV har fået delegeret ministeren for grøn treparts kompetence til at træffe afgørelse efter miljøvurderingslovens §§ 21 og 25 for projekter på havet, og SGAV varetager efter § 3 kommunalbestyrelsens opgaver for visse projekter. Ministeriet for Grøn Trepart hedder nu Ministeriet for Natur og Dyrevelfærd (BEK nr. 514 af 2026 § 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø, Kystdirektoratet, og Energistyrelsen, som har fået delegeret henholdsvis ministeren for grøn treparts, miljø- og ligestillingsministerens og klima-, energi- og forsyningsministerens kompetence til at træffe afgørelse efter lovens §§ 21 og 25 for projekter på havet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1608",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø varetager kommunalbestyrelsens opgaver og beføjelser efter loven for følgende projekter omfattet af loven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-miljoevurderingsloven",
+   "beskrivelse": "Bekendtgørelse nr. 1171 af 2026 om ændring af lovens bilag 2 er udstedt under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "Bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Bekendtgørelse nr. 713 af 25/08/2026 efter vandløbsloven er udstedt under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-jagtloven",
+   "beskrivelse": "Vildtskadebekendtgørelsen (BEK nr. 708 af 27/08/2026) efter loven er udstedt under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/708",
+     "citat": "i lov om jagt og vildtforvaltning, jf. lovbekendtgørelse nr. 639 af 26. maj 2023, fastsættes efter bemyndigelse"
+    },
+    {
+     "url": "https://www.mndv.dk/arbejdsomraader/natur-og-biodiversitet/jagt-og-vildtforvaltningen",
+     "citat": "Vildtforvaltningsrådet rådgiver ministeren for natur og dyrevelfærd i principielle spørgsmål om jagt og vildtforvaltning"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-landbrugsstoetteloven",
+   "beskrivelse": "Bekendtgørelse nr. 1047 af 2026 efter landbrugsstøtteloven er udstedt under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1047",
+     "citat": "Den Europæiske Garantifond for Landbruget m.v. (landbrugsstøtteloven), jf. lovbekendtgørelse nr. 115 af 6. februar 2020"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-landbrugsejendomme",
+   "beskrivelse": "Retsinformations felt viser det nedlagte fødevareministerium. BEK nr. 514 af 08/06/2026 § 2 overfører dets forretninger til Ministeriet for Grøn Trepart (undtagelserne omfatter ikke landbrugsejendomme), og § 3 omdøber det til Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/116",
+     "citat": "Bekendtgørelse af lov om landbrugsejendomme"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ministeriet for Fødevarer, Landbrug og Fiskeri nedlægges, således at de til dette ministerium hørende forretninger overføres til Ministeriet for Grøn Trepart"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-dyreforsoegsloven",
+   "beskrivelse": "Gebyrbekendtgørelsen (BEK nr. 1422 af 2026) efter lov om dyreforsøg er udstedt under Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "I medfør af § 15, stk. 1, 2 og 4, i lov om dyreforsøg, jf. lovbekendtgørelse nr. 63 af 19. januar 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "Bekendtgørelse om gebyrer for tilladelser til dyreforsøg"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "tilsyn-dyreforsoegstilsynet",
+   "beskrivelse": "Tilsynets gebyrer fastsættes i BEK nr. 1422 af 2026 under Ministeriet for Natur og Dyrevelfærd, og SGAV’s kundecenter betjener tilsynet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1422",
+     "citat": "Bekendtgørelse om gebyrer for tilladelser til dyreforsøg"
+    },
+    {
+     "url": "https://www.dyreforsoegstilsynet.dk/om",
+     "citat": "Styrelsen for Grønarealomlægning og Vandmiljøs kundecenter kan omstille til en medarbejder i Dyreforsøgstilsynet"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "raad-det-dyreetiske-raad",
+   "beskrivelse": "Rådets postadresse er Ministeriet for Natur og Dyrevelfærd.",
+   "belaeg": [
+    {
+     "url": "https://www.detdyreetiskeraad.dk/kontakt",
+     "citat": "Det Dyreetiske Råd Ministeriet for Natur og Dyrevelfærd Holmens Kanal 22 1060 København K"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "naevn-fredningsnaevn",
+   "beskrivelse": "Sager om fredede områder blev overført til Ministeriet for Grøn Trepart (BEK nr. 1005 af 2024), nu Ministeriet for Natur og Dyrevelfærd (BEK nr. 514 af 2026 § 3); styrelsen SGAV udpeger og honorerer nævnenes formænd.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    },
+    {
+     "url": "https://sgavmst.dk/om-os/persondatabeskyttelse/udbetaling-af-honorarer-vedroerende-fredningsnaevn",
+     "citat": "med henblik på udpegning af formænd og formandssuppleanter for fredningsnævn og med henblik på udbetaling af honorer til formænd"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "url",
+   "vaerdi": "https://www.mndv.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.mndv.dk/ministeriet/organisationen",
+     "citat": "Ministeriet for Natur og Dyrevelfærd blev oprettet 3. juni 2026"
+    }
+   ]
+  }
+ ],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug og nummersystem for de tre rådssamlinger",
+   "type": "uklart",
+   "beskrivelse": "Hverken vildtforvaltningsraadet.dk, skovraadet.dk eller natud.dk viser på de læste sider genbrugsvilkår eller et nummersystem for dokumenterne.",
+   "noder": [
+    "kilde-vildtforvaltningsraadet-referater",
+    "kilde-skovraadet-udtalelser",
+    "kilde-udvalget-forsoegsdyr-udtalelser"
+   ],
+   "kilder": [
+    "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+    "https://skovraadet.dk/udtalelser-fra-skovraadet",
+    "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter"
+   ]
+  },
+  {
+   "emne": "Tilsynet med Den Danske Klimaskovfond",
+   "type": "uklart",
+   "beskrivelse": "Lovens § 18 lægger tilsynet hos miljøministeren; SGAV’s side siger, at Miljøstyrelsen fører det, selv om fondens ministerielle ophæng er flyttet. Ingen tilsyn-kant leveret.",
+   "noder": [
+    "fond-den-danske-klimaskovfond"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2020/2186",
+    "https://sgavmst.dk/skovbrug-og-landbrug/skovbrug/tilsyn-med-den-danske-klimaskovfond"
+   ]
+  },
+  {
+   "emne": "Jordfordelingskommissionernes webside, offentliggørelse af kendelser og domstolsprøvelse",
+   "type": "ikke-fundet",
+   "beskrivelse": "Ingen webside eller samling af kendelser fundet i SGAV’s eller ministeriets sitemap. WebSearch var ikke til rådighed (budgettet for kørslen var brugt).",
+   "noder": [
+    "naevn-jordfordelingskommissionerne"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2023/1051"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste (mndv.dk/ministeriet/organisationen) nævner kun SGAV og Naturstyrelsen; begge findes. Manglende organer, ikke tilføjet: (1) Nationalparkfondene og Biodiversitetsrådet: nationalparker, naturnationalparker og friluftsliv blev ved BEK 1005/2024 § 2 udtrykkeligt i Miljøministeriet, så de hører til min-miljoe-batchen (nationalparkthy.dk/om-os/organisation, biodiversitetsraadet.dk/bag-om-radet). (2) Den Danske Naturfond: privat erhvervsdrivende fond efter lov nr. 1518 af 27/12/2014, udeladt som privat. (3) Ikke undersøgt: landbrugets promille- og produktionsafgiftsfonde, GUDP-bestyrelsen, hegnsyn (mark- og vejfredsloven), jordbrugskommissionerne (BEK fra 1987 står som gældende), Havnaturfonden, zoo-organer. Vigtigt for andre batches: BEK 514/2026 § 2 nr. 2 lægger kontrollen med overholdelse af dyrevelfærdsloven i Justitsministeriet og nr. 4 fiskeri i Miljøministeriet."
+}

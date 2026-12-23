@@ -1,0 +1,42 @@
+[
+ {
+  "emne": "Nuværende ressort er klassificeret, ikke slået op, for 10789 af de 14078 gældende katalog-dokumenter",
+  "udfald": "staar",
+  "resultat": "omskrevet",
+  "grund": ""
+ },
+ {
+  "emne": "Registry-noder hvis retsakt er markeret historisk hos Retsinformation",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: Afløserne og paragrafferne kan læses i de gemte tekster, og de tre vejledninger er gældende i kataloget (VEJ 10076/2018 har adressen eli/retsinfo/2019/10076). Oplysningen om, at samlenodernes navn ikke svarer til adressen, var faldet ud, og arbejdslisten manglede de noder, der peger på regler med en udgave, der først gælder fra 1/1/2027."
+ },
+ {
+  "emne": "Love fra før 1852 (fx Christian V's Danske Lov 1683) er kun i kataloget som metadata",
+  "udfald": "staar",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: Konklusionen gjaldt alle 37, men kun fire er prøvet."
+ },
+ {
+  "emne": "Kobling lov ↔ forarbejder findes kun bag betalingsmur (Jurabibliotek); den åbne vej er Folketingets data",
+  "udfald": "staar",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: At koblingen på paragrafniveau kun findes hos Jurabibliotek, havde intet belæg."
+ },
+ {
+  "emne": "Lovfamilier følger Retsinformations tidslinje for gældende love; en ophævet lov kobles kun til sin afløser, når afløserens tekst er hentet",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: LOV 405/2002 og LBK 310/2003 står i kataloget med titel og status, så den del bliver. Lov 155/2013 er derimod ikke ophævet endnu: § 40 er sat i kraft fra 1/1/2027 (BEK 959/2026)."
+ },
+ {
+  "emne": "Historiske kanter fra før reglen i runde 7",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": ""
+ }
+]

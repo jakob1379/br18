@@ -1,0 +1,168 @@
+{
+ "omraade": "undervisning",
+ "noder": [
+  {
+   "id": "bek-kvalifikationsnaevnet",
+   "navn": "Bekendtgørelse om Kvalifikationsnævnet",
+   "type": "bekendtgørelse",
+   "ministerium": "min-forskning-uddannelse-og-digitalisering",
+   "status": "aktiv",
+   "domaener": [
+    "forskning-videregaaende"
+   ],
+   "hjemmel": {
+    "tekst": "Lov om vurdering af udenlandske uddannelseskvalifikationer m.v. § 5 a, stk. 8: ministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+      "citat": "Uddannelses- og forskningsministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden."
+     },
+     {
+      "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+      "citat": "Der er ved bekendtgørelse fastsat nærmere regler om Kvalifikationsnævnets sammensætning, virksomhed og forretningsorden: Bekendtgørelse om Kvalifikationsnævnet – bekendtgørelse nr. 447 af 10. maj 2007"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+      "citat": "Bekendtgørelse om Kvalifikationsnævnet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/447",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+      "citat": "Bekendtgørelse om Kvalifikationsnævnet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/447",
+    "lovtidende": "BEK nr. 447 af 10/05/2007",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+      "citat": "Bekendtgørelse om Kvalifikationsnævnet"
+     }
+    ]
+   },
+   "note": "Retsinformations XML indeholder kun metadata og ingen paragraftekst (kontrolleret 23/12/2026)."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "naevn-kvalifikationsnaevnet",
+   "beskrivelse": "Nævnet er nedsat af uddannelses- og forskningsministeren og har sekretariat hos en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+     "citat": "Uddannelses- og forskningsministeren nedsætter et klagenævn, Kvalifikationsnævnet."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+     "citat": "Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "bek-kvalifikationsnaevnet",
+   "beskrivelse": "Bekendtgørelsen hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/447",
+     "citat": "Bekendtgørelse om Kvalifikationsnævnet"
+    }
+   ]
+  },
+  {
+   "from": "lov-vurdering-af-udenlandske-uddannelseskvalifikationer",
+   "type": "hjemmel_for",
+   "to": "bek-kvalifikationsnaevnet",
+   "beskrivelse": "§ 5 a, stk. 8: ministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+     "citat": "Uddannelses- og forskningsministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden."
+    },
+    {
+     "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+     "citat": "Der er ved bekendtgørelse fastsat nærmere regler om Kvalifikationsnævnets sammensætning, virksomhed og forretningsorden: Bekendtgørelse om Kvalifikationsnævnet – bekendtgørelse nr. 447 af 10. maj 2007"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-stuk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "tilsynsplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tilsynsberetning",
+     "bindende": "ukendt",
+     "note": "årlig samlet beretning"
+    },
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "sanktion efter loven i tilsyn med skoler"
+    },
+    {
+     "type": "henstilling",
+     "bindende": "vejledende",
+     "note": "gives i tilsyn med skoler"
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "i tilsynssager, fx om tilbagekaldelse af godkendelse"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Hvert år afrapporterer styrelsens sin tilsynsvirksomhed og tilsynenes læringspunkter i en tilsynsberetning."
+    },
+    {
+     "url": "https://stukuvm.dk/tilsyn/tilsynsplaner-og-tilsynsberetninger/",
+     "citat": "Tilsynsplanen præsenteres hvert år for Tilsynsforum og offentliggøres her på siden."
+    },
+    {
+     "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+     "citat": "Det bemærkes, at henstillinger er vejledende, og har til formål at understøtte skolernes administrative eller pædagogiske praksis. Påbud og pålæg er derimod sanktioner efter loven, som gives i tilfælde, hvor vi vurderer, at skolerne ikke lever op til reglerne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "kan ministeren udstede påbud til skolen om at foretage konkrete ændringer af den pågældende virksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "eller undervisningsministerens påbud, jf. § 24 a, tilbageholde tilskud, lade tilskud bortfalde helt eller delvis eller kræve tilskud tilbagebetalt helt eller delvis"
+    },
+    {
+     "url": "https://stukuvm.dk/media/u1ek1kzz/260916-tilsynsberetning-2025.pdf",
+     "citat": "truffet afgørelse om at tilbagekalde godkendelsen af det pågældende gymnasium"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "sty-stuk.note er forældet: den siger, at påbud og tilsynsbegreberne ikke er verificeret (tilsynsberetningen for 2025 viser begge dele), og at styrelsens side bruger det gamle ministerienavn (sidefoden på stukuvm.dk skriver nu Undervisningsministeriet). naevn-klagenaevnet-specialundervisning: STU-loven (LBK 983/2026) § 12, stk. 2 og lov om specialundervisning for voksne (LBK 118/2025) § 7 a giver også klageadgang til nævnet; kanten til kommune-alle nævner kun folkeskoleloven. WebSearch var opbrugt for hele kørslen (0 søgninger udført). naevn-kvalifikationsnaevnet og loven kom ind i registry'et ved en fletning, mens denne batch kørte; fundet leverer derfor kun BEK 447/2007 og løfter ressortkanten til nævnet.\nOrkestrator 2026-12-23: kant bek-kvalifikationsnaevnet|hjemmel_for|naevn-kvalifikationsnaevnet fjernet: Anden kontrollant: Citatet viser regler om sammensætning, virksomhed og forretningsorden, men ikke at bekendtgørelsen opretter nævnet eller giver det dets opgave."
+}

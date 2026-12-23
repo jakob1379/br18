@@ -1,0 +1,488 @@
+{
+ "omraade": "skat-og-vaekst",
+ "noder": [
+  {
+   "id": "raad-terrorforsikringsraadet",
+   "navn": "Terrorforsikringsrådet",
+   "type": "råd",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om en terrorforsikringsordning på skadesforsikringsområdet § 12 (rådet udpeges), § 17 (tilsyn med skadesforsikringsselskabernes behandling af NBCR-terrorskader) og § 19 (klageinstans; rådets afgørelser kan ikke indbringes for anden administrativ myndighed).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "§ 12. Erhvervsministeren udpeger Terrorforsikringsrådet bestående af 1 formand og 3 medlemmer samt suppleanter for disse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "§ 17. Terrorforsikringsrådet fører tilsyn med skadesforsikringsselskabernes behandling af NBCR-terrorskader."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "§ 19. Skadesforsikringsselskabernes afgørelser om NBCR-terrorskader kan indbringes for Terrorforsikringsrådet, senest 3 måneder efter at afgørelsen er meddelt den pågældende."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "Terrorforsikringsrådets afgørelser kan ikke indbringes for anden administrativ myndighed."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "klagesager offentliggøres anonymiseret på Finanstilsynets hjemmeside"
+     },
+     {
+      "type": "påbud",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+      "citat": "Afgørelser i klagesager, jf. kapitel 8, offentliggøres i anonymiseret form på Finanstilsynets hjemmeside."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "Terrorforsikringsrådet kan meddele de påbud, som anses for nødvendige for skadesforsikringsselskabernes overholdelse af loven"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+    "belaeg": [
+     {
+      "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+      "citat": "Læs om Terrorforsikringsrådet, der sekretariatsbetjenes af Finanstilsynet."
+     }
+    ]
+   },
+   "note": "Finanstilsynet er sekretariat. Klageinstans og tilsyn over for skadesforsikringsselskaber, som ikke har noder, derfor ingen klage- eller tilsynskant. Ministeriet er usikkert: Finanstilsynets side siger både, at medlemmerne udpeges af skatte- og vækstministeren, og at rådet hører under Erhvervsministeriets ressort."
+  },
+  {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "navn": "Garantifonden for skadesforsikringsselskaber",
+   "type": "fond",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om en garantifond for skadesforsikringsselskaber § 1: selvejende institution, der yder dækning til forsikringstagere og sikrede, bl.a. når et skadesforsikringsselskab erklæres konkurs; § 10: ledes af en bestyrelse på 5 medlemmer udnævnt af ministeren.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "§ 1. Garantifonden for skadesforsikringsselskaber (Fonden) er en selvejende institution."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "Fonden skal yde dækning til forsikringstagere og de sikrede i henhold til § 5"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "erstatningskrav udspringer af en forsikringsaftale med et skadesforsikringsselskab, som bliver erklæret konkurs"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "§ 10. Fonden ledes af en bestyrelse på 5 medlemmer, der udnævnes af erhvervsministeren."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "afgørelser om udbetalinger"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "Afgørelser om udbetalinger truffet af Fonden kan indbringes for Ankenævnet for Forsikring"
+     }
+    ]
+   },
+   "note": "Oprettet ved lov som selvejende institution. Vedtægter og forretningsorden godkendes af Finanstilsynet (§ 11). Fondens eget site er ikke fundet."
+  },
+  {
+   "id": "bek-finanstilsynets-bestyrelse-forretningsorden",
+   "navn": "Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet (BEK nr. 877 af 2025)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om finansiel virksomhed § 345, stk. 19.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/877",
+      "citat": "I medfør af § 345, stk. 19, i lov om finansiel virksomhed"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/877",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/877",
+      "citat": "Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/877",
+    "lovtidende": "BEK nr. 877 af 2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/877",
+      "citat": "Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-terrorforsikringsordningen",
+   "navn": "Lov om en terrorforsikringsordning på skadesforsikringsområdet",
+   "type": "lov",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "Herved bekendtgøres lov om en terrorforsikringsordning på skadesforsikringsområdet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1540",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "Herved bekendtgøres lov om en terrorforsikringsordning på skadesforsikringsområdet"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1540",
+    "lovtidende": "LBK nr. 1540 af 2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+      "citat": "Herved bekendtgøres lov om en terrorforsikringsordning på skadesforsikringsområdet"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-terrorforsikringsraadet",
+   "navn": "Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader (BEK nr. 942 af 2019)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "§ 12, stk. 5 og 6, og § 17, stk. 5, i lov om en terrorforsikringsordning på skadesforsikringsområdet (lov nr. 367 af 2019).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+      "citat": "I medfør af § 12, stk. 5 og 6, og § 17, stk. 5, i lov nr. 367 af 9. april 2019 om en terrorforsikringsordning på skadesforsikringsområdet"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/942",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+      "citat": "Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2019/942",
+    "lovtidende": "BEK nr. 942 af 2019",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+      "citat": "Bekendtgørelse om Terrorforsikringsrådet, sekretariatsfunktionen og tilsynet med skadesforsikringsselskabernes behandling af NBCR-terrorskader"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lov-garantifond-for-skadesforsikringsselskaber",
+   "navn": "Lov om en garantifond for skadesforsikringsselskaber",
+   "type": "lov",
+   "ministerium": "min-skat-og-vaekst",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "Bekendtgørelse af lov om en garantifond for skadesforsikringsselskaber"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1105",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "Bekendtgørelse af lov om en garantifond for skadesforsikringsselskaber"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/1105",
+    "lovtidende": "LBK nr. 1105 af 2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+      "citat": "Bekendtgørelse af lov om en garantifond for skadesforsikringsselskaber"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-finansiel-virksomhed",
+   "type": "hjemmel_for",
+   "to": "bek-finanstilsynets-bestyrelse-forretningsorden",
+   "beskrivelse": "§ 345, stk. 19.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/877",
+     "citat": "I medfør af § 345, stk. 19, i lov om finansiel virksomhed"
+    }
+   ]
+  },
+  {
+   "from": "sty-finanstilsynet",
+   "type": "udsteder",
+   "to": "bek-finanstilsynets-bestyrelse-forretningsorden",
+   "beskrivelse": "Finanstilsynets bestyrelse fastsætter sin egen forretningsorden (FIL § 345, stk. 19).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Stk. 19. Bestyrelsen fastsætter sin egen forretningsorden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/877",
+     "citat": "Bekendtgørelse om forretningsorden for bestyrelsen for Finanstilsynet"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "bek-finanstilsynets-bestyrelse-forretningsorden",
+   "beskrivelse": "Retsinformations felt viser Erhvervsministeriet (2025); det finansielle område er flyttet ved BEK nr. 514 af 2026 § 14.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/direktion/bestyrelse",
+     "citat": "Bestyrelsen er udpeget af skatte- og vækstministeren og består af medlemmer med særlige kompetencer"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "raad-terrorforsikringsraadet",
+   "beskrivelse": "Medlemmerne udpeges af skatte- og vækstministeren; samme side skriver dog stadig, at rådet hører under Erhvervsministeriets ressort.",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+     "citat": "Medlemmerne, der skal have juridisk eller finansiel indsigt, udpeges af skatte- og vækstministeren for op til 4 år ad gangen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "lov-terrorforsikringsordningen",
+   "beskrivelse": "Retsinformations felt viser Erhvervsministeriet (2025); ministerens beføjelse efter § 12 udøves ifølge Finanstilsynet af skatte- og vækstministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+     "citat": "Medlemmerne, der skal have juridisk eller finansiel indsigt, udpeges af skatte- og vækstministeren for op til 4 år ad gangen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+     "citat": "§ 12. Erhvervsministeren udpeger Terrorforsikringsrådet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "bek-terrorforsikringsraadet",
+   "beskrivelse": "Retsinformations felt viser Erhvervsministeriet (2019); det finansielle område er flyttet ved BEK nr. 514 af 2026 § 14.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+     "citat": "Medlemmerne, der skal have juridisk eller finansiel indsigt, udpeges af skatte- og vækstministeren for op til 4 år ad gangen"
+    }
+   ]
+  },
+  {
+   "from": "lov-terrorforsikringsordningen",
+   "type": "hjemmel_for",
+   "to": "raad-terrorforsikringsraadet",
+   "beskrivelse": "§ 12: rådet udpeges; §§ 17 og 19 giver tilsyn og klagebehandling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1540",
+     "citat": "§ 12. Erhvervsministeren udpeger Terrorforsikringsrådet bestående af 1 formand og 3 medlemmer samt suppleanter for disse."
+    }
+   ]
+  },
+  {
+   "from": "lov-terrorforsikringsordningen",
+   "type": "hjemmel_for",
+   "to": "bek-terrorforsikringsraadet",
+   "beskrivelse": "§ 12, stk. 5 og 6, og § 17, stk. 5.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/942",
+     "citat": "I medfør af § 12, stk. 5 og 6, og § 17, stk. 5, i lov nr. 367 af 9. april 2019 om en terrorforsikringsordning på skadesforsikringsområdet"
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "beskrivelse": "Forsikringsområdet hører til det finansielle område, der er flyttet til Skatte- og Vækstministeriet (BEK nr. 514 af 2026 § 14); Retsinformations felt viser Erhvervsministeriet (2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+     "citat": "Fondens vedtægter og bestyrelsens forretningsorden godkendes af Finanstilsynet."
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "lov-garantifond-for-skadesforsikringsselskaber",
+   "beskrivelse": "Forsikringsområdet hører til det finansielle område, der er flyttet til Skatte- og Vækstministeriet (BEK nr. 514 af 2026 § 14); Retsinformations felt viser Erhvervsministeriet (2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+     "citat": "Fondens vedtægter og bestyrelsens forretningsorden godkendes af Finanstilsynet."
+    }
+   ]
+  },
+  {
+   "from": "lov-garantifond-for-skadesforsikringsselskaber",
+   "type": "hjemmel_for",
+   "to": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "beskrivelse": "§ 1: fonden og dens formål; § 10: bestyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+     "citat": "§ 1. Garantifonden for skadesforsikringsselskaber (Fonden) er en selvejende institution."
+    }
+   ]
+  },
+  {
+   "from": "org-ankenaevnet-for-forsikring",
+   "type": "klageinstans",
+   "to": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "beskrivelse": "§ 17: fondens afgørelser om udbetalinger kan indbringes for Ankenævnet for Forsikring senest 3 måneder efter meddelelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1105",
+     "citat": "§ 17. Afgørelser om udbetalinger truffet af Fonden kan indbringes for Ankenævnet for Forsikring senest 3 måneder efter, at afgørelsen er meddelt den pågældende."
+    }
+   ]
+  },
+  {
+   "from": "min-skat-og-vaekst",
+   "type": "ressortansvar",
+   "to": "raad-det-systemiske-risikoraad",
+   "beskrivelse": "Skatte- og vækstministeren udpeger rådets medlemmer.",
+   "belaeg": [
+    {
+     "url": "https://risikoraad.dk/om-raadet/raadets-medlemmer",
+     "citat": "Medlemmerne udpeges af skatte- og vækstministeren for op til fire år ad gangen og kan genudpeges."
+    },
+    {
+     "url": "https://risikoraad.dk/om-raadet/raadets-medlemmer",
+     "citat": "Skatte- og vækstminister Jakob Engel-Schmidt har den 8. september 2026 genudpeget Nina Smith som uafhængigt medlem af Det Systemiske Risikoråd."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for det finansielle område, inklusive de til området hørende institutioner mv., herunder Finanstilsynet og Finansiel Stabilitet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Terrorforsikringsrådets ministerium",
+   "type": "uklart",
+   "beskrivelse": "Finanstilsynets side skriver både, at rådet hører under Erhvervsministeriets ressort, og at skatte- og vækstministeren udpeger medlemmerne. Ingen bekendtgørelse efter 3/6/2026 om rådet er fundet.",
+   "noder": [
+    "raad-terrorforsikringsraadet",
+    "lov-terrorforsikringsordningen"
+   ],
+   "kilder": [
+    "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ]
+  },
+  {
+   "emne": "Garantifonden for skadesforsikringsselskabers site",
+   "type": "ikke-fundet",
+   "beskrivelse": "Fondens eget site er ikke fundet, så noden har ingen url.",
+   "noder": [
+    "fond-garantifonden-for-skadesforsikringsselskaber"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1105"
+   ]
+  },
+  {
+   "emne": "Skattelovrådet",
+   "type": "uklart",
+   "beskrivelse": "Rådet er nedsat i 2016 med udpegning for 4 år (senest set fra 1. maj 2021). Det er ikke nævnt på ministeriets koncernside, og det er ikke fundet belæg for, at det stadig virker; derfor ingen node.",
+   "noder": [
+    "min-skat-og-vaekst"
+   ],
+   "kilder": [
+    "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/nye-medlemmer-til-skattelovraadet-udpeget",
+    "https://svmn.dk/ministeriet/om-ministeriet/publikationer-fra-skattelovraadet"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste (https://svmn.dk/ministeriet/om-ministeriet/skatte-og-vaekstministeriets-koncern): 10 styrelser, It-tilsynet og Finansiel Stabilitet; alle 12 fandtes. Ikke tilføjet: Garantiformuen og Afviklingsformuen (formuer administreret af Finansiel Stabilitet), Det regnskabskyndige underudvalg under Finanstilsynets bestyrelse (forberedende, FIL § 345, stk. 13), DCIS (enhed i Finanstilsynet, https://www.finanstilsynet.dk/vores-organisation/samarbejdsaftaler-og-raad), Skattelovrådet (se huller). Mulig ny kilde: Det Systemiske Risikoråds observationer, advarsler og henstillinger (https://risikoraad.dk/) har ingen dokumentkilde-node. fs.dk svarede 403 og er ikke hentet videre.\n\nIntegration af runde 12 (23/12/2026): kanten min-skat-og-vaekst|ressortansvar|naevn-finanstilsynets-bestyrelse er taget ud: noden naevn-finanstilsynets-bestyrelse er taget ud; sty-finanstilsynet har sin egen ressortkant; kanten lov-finansiel-virksomhed|hjemmel_for|naevn-finanstilsynets-bestyrelse er taget ud: lov-finansiel-virksomhed|hjemmel_for|sty-finanstilsynet findes allerede verificeret i registry'et; kanten naevn-finanstilsynets-bestyrelse|udsteder|bek-finanstilsynets-bestyrelse-forretningsorden peger nu på sty-finanstilsynet: sty-finanstilsynet|udsteder|bek-finanstilsynets-bestyrelse-forretningsorden; dommen i .dom.json er flyttet med nøglen og beskrivelsen nævner enheden ved navn; kanten naevn-finanstilsynets-bestyrelse|udsteder|kilde-finanstilsynet-tilsynsreaktioner er taget ud: sty-finanstilsynet|udsteder|kilde-finanstilsynet-tilsynsreaktioner findes allerede verificeret i registry'et; noden naevn-finanstilsynets-bestyrelse er taget ud: bestyrelsen er Finanstilsynets øverste ledelse; dens afgørelser er Finanstilsynets, og hjemlen, § 345, står på kanten til sty-finanstilsynet."
+}

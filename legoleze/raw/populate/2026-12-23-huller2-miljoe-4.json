@@ -1,0 +1,114 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "delegation",
+   "to": "sty-naturstyrelsen",
+   "beskrivelse": "BEK nr. 269 af 06/03/2020: Naturstyrelsen varetager administrationen af dele af bl.a. naturbeskyttelsesloven og jagt- og vildtforvaltningsloven (§ 1) og udøver de beføjelser efter naturbeskyttelsesloven, som § 12 opregner. Bekendtgørelsen står hos Retsinformation under Ministeriet for Natur og Dyrevelfærd, som styrelsen hører under.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Naturstyrelsen varetager administrationen af dele af lov om naturbeskyttelse, dele af lov om jagt og vildtforvaltning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Følgende opgaver og beføjelser i henhold til lov om naturbeskyttelse udøves af Naturstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+     "citat": "Naturstyrelsen er en styrelse i Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "sty-naturstyrelsen",
+   "beskrivelse": "Naturbeskyttelseslovens § 70, stk. 1, lader ministeren bemyndige en statslig myndighed under ministeriet til at udøve lovens ministerbeføjelser. BEK nr. 269 af 06/03/2020, udstedt i medfør af bl.a. § 70, lægger i § 12 en række beføjelser hos Naturstyrelsen, fx at lukke egne arealer for offentligheden efter lovens § 27, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "kan bemyndige en under ministeriet oprettet statslig myndighed eller efter forhandling med vedkommende minister andre statslige myndigheder til at udøve de beføjelser, der i denne lov er tillagt ministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "I medfør af § 70, stk. 1 og 2, i lov om naturbeskyttelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Bestemme, at arealer, ejet af Naturstyrelsen, helt eller delvis lukkes for offentlighedens adgang, jf. lovens § 27, stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "lov-naturbeskyttelsesloven",
+   "beskrivelse": "Naturbeskyttelseslovens § 73, stk. 1: kommunalbestyrelsen påser overholdelsen af loven, de regler, der er udstedt efter loven, og fredningsbestemmelser. Undtaget er de regler, stk. 2 lægger hos ministeren: klitfredning, strandbeskyttelseslinjen, kapitel 5 om arter og kapitel 8 a om naturnationalparker.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsen påser overholdelsen af denne lov og af de regler, der er udstedt efter loven, samt af fredningsbestemmelser."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "påser overholdelsen af reglerne i § 8 og § 9 om klitfredning, § 15 om strandbeskyttelseslinjen, kapitel 5 om beskyttelse af plante- og dyrearter m.v. og kapitel 8 a om naturnationalparker."
+    }
+   ]
+  },
+  {
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "type": "tilsyn",
+   "to": "lov-naturbeskyttelsesloven",
+   "beskrivelse": "Tilsynet med naturbeskyttelseslovens kapitel 8 a om naturnationalparker, som § 73, stk. 2, lægger hos ministeren, er ved skrivelse af 16. september 2025 delegeret til SGAV.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+     "citat": "påser overholdensen af reglerne i kapitel 8 a om naturnationalparker, jf. naturbeskyttelsesloven § 73, stk. 2."
+    },
+    {
+     "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+     "citat": "Tilsynskompetencen er ved skrivelse af 16. september 2025 delegeret til SGAV."
+    },
+    {
+     "url": "https://sgavmst.dk/media/exjibzcv/etableringstilladelse-almindingen.pdf",
+     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø (herefter SGAV)"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Direktoratet for FødevareErhverv",
+   "periode": "– senest september 2008 (derefter FødevareErhverv, der 1. oktober 2011 indgik i NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+     "citat": "Overalt i bekendtgørelsen ændres »Direktoratet for FødevareErhverv« til: »FødevareErhverv«, »Direktoratet« til: »FødevareErhverv«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/889",
+     "citat": "Bekendtgørelsen træder i kraft den 10. september 2008."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+     "citat": "Bekendtgørelsen træder i kraft den 1. oktober 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 401 af 3. maj 2011 om FødevareErhvervs opgaver og beføjelser"
+    },
+    {
+     "url": "https://lex.dk/NaturErhvervstyrelsen",
+     "citat": "Styrelsen blev oprettet den 1. oktober 2011 ved en sammenlægning af FødevareErhverv, Fiskeridirektoratet og hovedparten af Plantedirektoratet."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch-grænsen for turen (200 kald, fælles for alle agenter) var brugt, før dette batch søgte; begge søgninger blev afvist, og alt hviler på Retsinformation, sgavmst.dk, naturstyrelsen.dk og lex.dk. Det tidligere navn FødevareErhverv på sty-landbrugsstyrelsen er sandsynlig (kun lex.dk); BEK nr. 952 af 2011 § 13, stk. 2 (ophæver FødevareErhvervs opgavebekendtgørelse BEK 401/2011 og afløses af NaturErhvervstyrelsens) og BEK nr. 76 af 2012 er officielle kilder, men et navn, noden har, kan ikke leveres igen. BEK nr. 401 af 2011 § 29, stk. 2, ophæver BEK nr. 1127 af 2002 om Direktoratet for FødevareErhvervs opgaver og beføjelser, så det er samme myndighed. lov-vandplanlaegningsloven.identifikatorer.andet og eu-dir-2009-147.celex har forældede forbehold. Kanten min-natur-og-dyrevelfaerd|delegation|sty-groen-arealomlaegning-og-vandmiljoe leveres af batch miljoe-2 og er udeladt her."
+}

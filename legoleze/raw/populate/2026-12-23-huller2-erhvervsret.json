@@ -1,0 +1,679 @@
+{
+ "omraade": "erhvervsret",
+ "noder": [
+  {
+   "id": "vejl-pvs-guidelines-patenter",
+   "navn": "Guidelines for patenter (Patent- og Varemærkestyrelsen)",
+   "type": "vejledning",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "guidelines om styrelsens praksis",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://paguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://paguidelines.dkpto.dk/",
+    "belaeg": [
+     {
+      "url": "https://paguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "RSS"
+    ],
+    "note": "Artikler, der er forbundet med links.",
+    "belaeg": [
+     {
+      "url": "https://paguidelines.dkpto.dk/",
+      "citat": "artikler, der er relateret til hinanden via links"
+     },
+     {
+      "url": "https://paguidelines.dkpto.dk/",
+      "citat": "RSS - nyeste artikler Guidelines for patenter"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "belaeg": [
+     {
+      "url": "https://paguidelines.dkpto.dk/",
+      "citat": "Dette sker via den løbende opdatering og videreudvikling af Guidelines for patenter."
+     },
+     {
+      "url": "https://paguidelines.dkpto.dk/aendringer-i-guidelines.aspx",
+      "citat": "Artiklerne vises her i et år efter de er ophørt, derefter vil de blive slettet."
+     }
+    ],
+    "versionshistorik": "tidligere artikler vises i et år, efter at de er ophørt, og slettes derefter"
+   },
+   "note": "Afløser patenthåndbogen. Forsiden er senest opdateret 11/1/2021; enkelte artikler er nyere."
+  },
+  {
+   "id": "vejl-pvs-guidelines-brugsmodeller",
+   "navn": "Guidelines for brugsmodeller (Patent- og Varemærkestyrelsen)",
+   "type": "vejledning",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "guidelines om styrelsens praksis",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://bmguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://bmguidelines.dkpto.dk/",
+    "belaeg": [
+     {
+      "url": "https://bmguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML",
+     "RSS"
+    ],
+    "note": "Artikler, der er forbundet med links.",
+    "belaeg": [
+     {
+      "url": "https://bmguidelines.dkpto.dk/",
+      "citat": "artikler, der er relateret til hinanden via links"
+     },
+     {
+      "url": "https://bmguidelines.dkpto.dk/",
+      "citat": "RSS - nyeste artikler Guidelines for brugsmodeller"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "belaeg": [
+     {
+      "url": "https://bmguidelines.dkpto.dk/",
+      "citat": "Dette sker via den løbende opdatering og videreudvikling af Guidelines for Brugsmodeller."
+     }
+    ]
+   },
+   "note": "Afløser brugsmodelhåndbogen. Forsiden er senest opdateret 19/11/2013."
+  },
+  {
+   "id": "vejl-pvs-guidelines-varemaerker",
+   "navn": "Guidelines for varemærker (Patent- og Varemærkestyrelsen)",
+   "type": "vejledning",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "guidelines om styrelsens praksis",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://vmguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://vmguidelines.dkpto.dk/",
+    "belaeg": [
+     {
+      "url": "https://vmguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Artikler, der er forbundet med links.",
+    "belaeg": [
+     {
+      "url": "https://vmguidelines.dkpto.dk/",
+      "citat": "artikler, der er relateret til hinanden via links"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "belaeg": [
+     {
+      "url": "https://vmguidelines.dkpto.dk/",
+      "citat": "Dette sker via den løbende opdatering og videreudvikling af Guidelines for varemærker og ved udsendelse af brugerbreve"
+     }
+    ]
+   },
+   "note": "Praksisændringer meldes ud i brugerbreve og fællesmeddelelser på samme side (seneste brugerbrev set: 18/12/2026). Forsiden er senest opdateret 20/12/2019."
+  },
+  {
+   "id": "vejl-pvs-guidelines-design",
+   "navn": "Guidelines for design (Patent- og Varemærkestyrelsen)",
+   "type": "vejledning",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "guidelines om styrelsens praksis",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://deguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://deguidelines.dkpto.dk/",
+    "belaeg": [
+     {
+      "url": "https://deguidelines.dkpto.dk/",
+      "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Artikler, der er forbundet med links.",
+    "belaeg": [
+     {
+      "url": "https://deguidelines.dkpto.dk/",
+      "citat": "artikler, der er relateret til hinanden via links"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "belaeg": [
+     {
+      "url": "https://deguidelines.dkpto.dk/",
+      "citat": "Dette sker via den løbende opdatering og videreudvikling af Guidelines for design."
+     }
+    ]
+   },
+   "note": "Afløser designhåndbogen. Brugerbreve om design ligger på samme side."
+  },
+  {
+   "id": "lov-brugsmodelloven",
+   "navn": "Lov om brugsmodeller (brugsmodelloven)",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/91",
+      "citat": "Herved bekendtgøres lov om brugsmodeller, jf. lovbekendtgørelse nr. 220 af 26. februar 2017"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/91",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/91",
+      "citat": "Herved bekendtgøres lov om brugsmodeller, jf. lovbekendtgørelse nr. 220 af 26. februar 2017"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2019/91",
+    "lovtidende": "LBK nr. 91 af 29/01/2019",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/91",
+      "citat": "Herved bekendtgøres lov om brugsmodeller, jf. lovbekendtgørelse nr. 220 af 26. februar 2017"
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof",
+      "citat": "Bekendtgørelse af lov om brugsmodeller LBK nr. 91 af 29.01.2019"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bek-varemaerker-ansoegning-registrering",
+   "navn": "Bekendtgørelse om ansøgning og registrering m.v. af varemærker",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Varemærkelovens § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1685",
+      "citat": "I medfør af § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2, i varemærkeloven, jf. lovbekendtgørelse nr. 223 af 26. februar 2017, som ændret ved lov nr. 1533 af 18. december 2018, fastsættes"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2018/1685",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1685",
+      "citat": "I medfør af § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2, i varemærkeloven, jf. lovbekendtgørelse nr. 223 af 26. februar 2017, som ændret ved lov nr. 1533 af 18. december 2018, fastsættes"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2018/1685",
+    "lovtidende": "BEK nr. 1685 af 18/12/2018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/1685",
+      "citat": "I medfør af § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2, i varemærkeloven, jf. lovbekendtgørelse nr. 223 af 26. februar 2017, som ændret ved lov nr. 1533 af 18. december 2018, fastsættes"
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof",
+      "citat": "Bekendtgørelse om ansøgning og registrering m.v. af varemærker BEK nr. 1685 af 18.12.2018"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "bek-design-ansoegning-registrering",
+   "navn": "Bekendtgørelse om ansøgning og registrering af design",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Designlovens § 17, stk. 3, § 49, stk. 1, og § 59 (lov nr. 1259 af 20/12/2000).",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2008/1099",
+      "citat": "I medfør af § 17, stk. 3, § 49, stk. 1, og § 59, i designlov nr. 1259 af 20. december 2000 samt efter bemyndigelse"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2008/1099",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2008/1099",
+      "citat": "I medfør af § 17, stk. 3, § 49, stk. 1, og § 59, i designlov nr. 1259 af 20. december 2000 samt efter bemyndigelse"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2008/1099",
+    "lovtidende": "BEK nr. 1099 af 20/11/2008",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2008/1099",
+      "citat": "I medfør af § 17, stk. 3, § 49, stk. 1, og § 59, i designlov nr. 1259 af 20. december 2000 samt efter bemyndigelse"
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof",
+      "citat": "Bekendtgørelse om ansøgning og registrering af design BEK nr. 1099 af 20.11.2008"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "bek-brugsmodelansoegninger",
+   "navn": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2006/1605",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2006/1605",
+      "citat": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling 2006 2006-12-08 2006-12-22 2020-07-14 Valid 1605 Lovtidende A 2020-07-14 A20190009129 2019-01-29 Bekendtgørelse af lov om brugsmodeller"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2006/1605",
+    "lovtidende": "BEK nr. 1605 af 08/12/2006",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2006/1605",
+      "citat": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling 2006 2006-12-08 2006-12-22 2020-07-14 Valid 1605 Lovtidende A 2020-07-14 A20190009129 2019-01-29 Bekendtgørelse af lov om brugsmodeller"
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof",
+      "citat": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling BEK nr. 1605 af 08.12.2006"
+     }
+    ]
+   },
+   "note": "Retsinformation har kun metadata, ikke selve teksten, i XML-udgaven; hjemmelsbestemmelsen er derfor ikke læst."
+  },
+  {
+   "id": "bek-laegemiddelpatent-udvidelse",
+   "navn": "Bekendtgørelse om udvidelse af anvendelsesområdet for bekendtgørelse om patent på opfindelser af lægemidler og bekendtgørelse om patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/1999/728",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1999/728",
+      "citat": "patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler 1999 1999-09-16 1999-09-24 2019-01-31 Valid 728 Lovtidende A 2007-01-02 A20190009029 2019-01-29 Bekendtgørelse af patentloven"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/1999/728",
+    "lovtidende": "BEK nr. 728 af 16/09/1999",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/1999/728",
+      "citat": "patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler 1999 1999-09-16 1999-09-24 2019-01-31 Valid 728 Lovtidende A 2007-01-02 A20190009029 2019-01-29 Bekendtgørelse af patentloven"
+     },
+     {
+      "url": "https://www.dkpto.dk/lovstof",
+      "citat": "bekendtgørelse om patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler BEK nr. 728 af 16.09.1999"
+     }
+    ]
+   },
+   "note": "Retsinformation har kun metadata, ikke selve teksten, i XML-udgaven; hjemmelsbestemmelsen er derfor ikke læst."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-pvs-guidelines-patenter",
+   "beskrivelse": "Patent- og Varemærkestyrelsen har udviklet Guidelines for patenter.",
+   "belaeg": [
+    {
+     "url": "https://paguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    },
+    {
+     "url": "https://www.dkpto.dk/til-raadgivere",
+     "citat": "Guidelines Patent Brugsmodel Varemærke Design Søg i registre PVSonline"
+    }
+   ]
+  },
+  {
+   "from": "vejl-pvs-guidelines-patenter",
+   "type": "henviser_til",
+   "to": "lov-patentloven",
+   "beskrivelse": "Guidelines gennemgår, hvordan lovens regler fortolkes i styrelsens praksis.",
+   "belaeg": [
+    {
+     "url": "https://paguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    }
+   ]
+  },
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-pvs-guidelines-brugsmodeller",
+   "beskrivelse": "Patent- og Varemærkestyrelsen har udviklet Guidelines for brugsmodeller.",
+   "belaeg": [
+    {
+     "url": "https://bmguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    },
+    {
+     "url": "https://www.dkpto.dk/til-raadgivere",
+     "citat": "Guidelines Patent Brugsmodel Varemærke Design Søg i registre PVSonline"
+    }
+   ]
+  },
+  {
+   "from": "vejl-pvs-guidelines-brugsmodeller",
+   "type": "henviser_til",
+   "to": "lov-brugsmodelloven",
+   "beskrivelse": "Guidelines gennemgår, hvordan lovens regler fortolkes i styrelsens praksis.",
+   "belaeg": [
+    {
+     "url": "https://bmguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    }
+   ]
+  },
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-pvs-guidelines-varemaerker",
+   "beskrivelse": "Patent- og Varemærkestyrelsen har udviklet Guidelines for varemærker.",
+   "belaeg": [
+    {
+     "url": "https://vmguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    },
+    {
+     "url": "https://www.dkpto.dk/til-raadgivere",
+     "citat": "Guidelines Patent Brugsmodel Varemærke Design Søg i registre PVSonline"
+    }
+   ]
+  },
+  {
+   "from": "vejl-pvs-guidelines-varemaerker",
+   "type": "henviser_til",
+   "to": "lov-varemaerkeloven",
+   "beskrivelse": "Guidelines gennemgår, hvordan lovens regler fortolkes i styrelsens praksis.",
+   "belaeg": [
+    {
+     "url": "https://vmguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    }
+   ]
+  },
+  {
+   "from": "sty-patent-og-varemaerkestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-pvs-guidelines-design",
+   "beskrivelse": "Patent- og Varemærkestyrelsen har udviklet Guidelines for design.",
+   "belaeg": [
+    {
+     "url": "https://deguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    },
+    {
+     "url": "https://www.dkpto.dk/til-raadgivere",
+     "citat": "Guidelines Patent Brugsmodel Varemærke Design Søg i registre PVSonline"
+    }
+   ]
+  },
+  {
+   "from": "vejl-pvs-guidelines-design",
+   "type": "henviser_til",
+   "to": "lov-designloven",
+   "beskrivelse": "Guidelines gennemgår, hvordan lovens regler fortolkes i styrelsens praksis.",
+   "belaeg": [
+    {
+     "url": "https://deguidelines.dkpto.dk/",
+     "citat": "Med Guidelines har Patent- og Varemærkestyrelsen udviklet et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis, illustreret med eksempler"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-brugsmodelloven",
+   "beskrivelse": "Retsinformation fører loven under Erhvervsministeriet, og Patent- og Varemærkestyrelsen, der udformer lovgivningen for immaterielle rettigheder, er en del af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/om-os",
+     "citat": "Patent- og Varemærkestyrelsen er en del af Erhvervsministeriet."
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof",
+     "citat": "Patent- og Varemærkestyrelsen er den myndighed i Danmark, der udformer lovgivningen for immaterielle rettigheder."
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof",
+     "citat": "Bekendtgørelse af lov om brugsmodeller LBK nr. 91 af 29.01.2019"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/91",
+     "citat": "Herved bekendtgøres lov om brugsmodeller, jf. lovbekendtgørelse nr. 220 af 26. februar 2017"
+    }
+   ]
+  },
+  {
+   "from": "lov-varemaerkeloven",
+   "type": "hjemmel_for",
+   "to": "bek-varemaerker-ansoegning-registrering",
+   "beskrivelse": "Udstedt i medfør af varemærkelovens § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1685",
+     "citat": "I medfør af § 11, stk. 10, § 48, stk. 1-2 og 4-7, og § 48 a, stk. 2, i varemærkeloven, jf. lovbekendtgørelse nr. 223 af 26. februar 2017, som ændret ved lov nr. 1533 af 18. december 2018, fastsættes"
+    }
+   ]
+  },
+  {
+   "from": "lov-designloven",
+   "type": "hjemmel_for",
+   "to": "bek-design-ansoegning-registrering",
+   "beskrivelse": "Udstedt i medfør af designlovens § 17, stk. 3, § 49, stk. 1, og § 59.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/1099",
+     "citat": "I medfør af § 17, stk. 3, § 49, stk. 1, og § 59, i designlov nr. 1259 af 20. december 2000 samt efter bemyndigelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-brugsmodelloven",
+   "type": "hjemmel_for",
+   "to": "bek-brugsmodelansoegninger",
+   "beskrivelse": "Retsinformation knytter bekendtgørelsen til bekendtgørelsen af lov om brugsmodeller, og styrelsen opfører den under brugsmodel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2006/1605",
+     "citat": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling 2006 2006-12-08 2006-12-22 2020-07-14 Valid 1605 Lovtidende A 2020-07-14 A20190009129 2019-01-29 Bekendtgørelse af lov om brugsmodeller"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof",
+     "citat": "Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling BEK nr. 1605 af 08.12.2006"
+    }
+   ]
+  },
+  {
+   "from": "lov-patentloven",
+   "type": "hjemmel_for",
+   "to": "bek-laegemiddelpatent-udvidelse",
+   "beskrivelse": "Retsinformation knytter bekendtgørelsen til bekendtgørelsen af patentloven, og styrelsen opfører den under patent.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1999/728",
+     "citat": "patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler 1999 1999-09-16 1999-09-24 2019-01-31 Valid 728 Lovtidende A 2007-01-02 A20190009029 2019-01-29 Bekendtgørelse af patentloven"
+    },
+    {
+     "url": "https://www.dkpto.dk/lovstof",
+     "citat": "bekendtgørelse om patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler BEK nr. 728 af 16.09.1999"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-pvs-haandhaevelse",
+   "beskrivelse": "Bekendtgørelsen står i Patent- og Varemærkestyrelsens lovsamling; styrelsen er en del af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.dkpto.dk/lovstof",
+     "citat": "Bekendtgørelse om en særlig enhed om håndhævelse og piratkopiering i Patent- og Varemærkestyrelsen BEK nr. 1578 af 14.12.2016"
+    },
+    {
+     "url": "https://www.dkpto.dk/om-os",
+     "citat": "Patent- og Varemærkestyrelsen er en del af Erhvervsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "lov-ejendomsformidling",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "§ 5: styrelsen fører registeret over godkendte ejendomsmæglere. § 6: styrelsen godkender ejendomsmæglere. § 10: styrelsen kan fratage godkendelsen ved gæld til det offentlige. § 62 a: styrelsen opkræver gebyr til finansiering af tilsyn efter hvidvaskloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Erhvervsstyrelsen fører et offentligt register over godkendte ejendomsmæglere m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Erhvervsstyrelsen godkender en person som ejendomsmægler, hvis vedkommende"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Erhvervsstyrelsen kan fratage en ejendomsmægler godkendelsen, hvis ejendomsmægleren har forfalden gæld til det offentlige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/510",
+     "citat": "Erhvervsstyrelsen opkræver et gebyr til finansiering af tilsyn med ejendomsmæglere og ejendomsmæglervirksomheder i henhold til hvidvaskloven"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-ejendomsformidling",
+   "beskrivelse": "Retsinformation fører BEK nr. 1212 af 04/12/2026, udstedt i medfør af lovens § 62 a, stk. 2, under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1212",
+     "citat": "Erhvervsstyrelsen, j.nr. 2026-10531 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om gebyr til finansiering af tilsyn med ejendomsmæglere"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1212",
+     "citat": "I medfør af § 62 a, stk. 2, i lov om formidling af fast ejendom m.v., jf. lovbekendtgørelse nr. 510 af 24. februar 2021, fastsættes"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "opdatering",
+   "frekvens": "abonnenter får hver mandag en liste over det, der er publiceret i den seneste uge",
+   "versionshistorik": "alle kendelser fra nævnet",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+     "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+     "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Noten på sty-patent-og-varemaerkestyrelsen er forældet (siger, at bekendtgørelser og retningslinjer ikke er kortlagt). dkpto.dk/lovstof opfører stadig vederlagsbekendtgørelsen fra 2012 (BEK 12/2012); den gældende er BEK 1519/2025. BEK 1212/2026 (gebyr til hvidvasktilsyn med ejendomsmæglere) træder først i kraft 1/1/2027 og er kun brugt som ressortbelæg."
+}

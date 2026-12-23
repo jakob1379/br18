@@ -1,0 +1,157 @@
+[
+ {
+  "emne": "UfR/Karnov og miljøretlige domssamlinger bag betalingsmur",
+  "udfald": "delvist",
+  "ny_type": "betalingsmur",
+  "paastande": [
+   "kilde-mad.adgang",
+   "kilde-mad.dokumenttyper",
+   "kilde-mad.identifikatorer",
+   "kilde-mad.licens",
+   "kilde-mad.opdatering",
+   "kilde-mad.url",
+   "kant org-karnov-group|udsteder|kilde-mad",
+   "rettelse kilde-ugeskrift-for-retsvaesen.licens"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 23/12/2026. Ugeskrift for Retsvæsen (UfR) og MAD – Miljøretlige Afgørelser og Domme sælges af Karnov som årlig licens, og Karnovs licensvilkår (version 3.2) forbyder videregivelse til tredjepart og forbeholder sig retten til tekst- og datamining. Kun metadata og citationsmønstre (UfR-numre, MAD2026.143) kan derfor indgå. Teksterne kræver en betalt licens og en særskilt aftale med Karnov om datamining. Frie kilder til samme praksis er Domsdatabasen, nævnenes afgørelsesportaler og Miljøretlig Forskningsportal.",
+  "kilder": [
+   "https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog/mad-miljoeretlige-afgoerelser-og-domme",
+   "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/"
+  ],
+  "begrundelse": "Læste Karnovs vilkår og produktsider og standsede derefter hentning dér. MAD er oprettet som metadatanode. Selve teksterne ligger bag betaling; ingen officiel side kan lukke hullet. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Digital MiljøAdministration (DMA): kun PDF",
+  "udfald": "delvist",
+  "ny_type": "kun-pdf",
+  "paastande": [
+   "rettelse kilde-dma.adgang",
+   "rettelse kilde-dma.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 23/12/2026. DMA har en offentlig forside med søgning, offentliggørelser og rapporter (Excel, PDF, csv) og en WFS-tjeneste, som forsiden linker til. WFS-laget DMA:Miljoeaktoerer giver stamdata pr. virksomhed (navn, CVR, P-nummer, adresse, virksomhedsgruppe, hovedaktivitet, miljømyndighed), men de to prøvede objekter havde ingen henvisning til dokumenter. Åbent: selve miljøgodkendelserne og tilsynsrapporterne er kun set som enkeltdokumenter under /vis-sag/download/<uuid>; en API, et samlet udtræk eller genbrugsvilkår for dokumenterne er ikke fundet.",
+  "kilder": [
+   "https://dma.mst.dk/",
+   "https://dma.mst.dk/service/geo/DMA/wfs?request=GetCapabilities",
+   "https://dma.mst.dk/rapport",
+   "https://dma.mst.dk/seneste-offentliggoerelser",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/dma-digital-miljoeadministration"
+  ],
+  "begrundelse": "Fulgte forsidens egne links til søgning, rapporter, offentliggørelser og WFS samt Miljøstyrelsens side om DMA. WFS og rapporteksport er fundet; dokument-API er ikke. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Danmarks Miljøportal og DKjord: API og licens",
+  "udfald": "delvist",
+  "ny_type": "ingen-api",
+  "paastande": [
+   "rettelse kilde-dk-jord.licens"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 23/12/2026. Metadata på geodata-info.dk angiver »Ingen restriktioner« for DKjord-temaerne V1 og V2, og org-danmarks-miljoeportal har allerede de dokumenterede webservices. Metadataposten »WFS-service DAIdb« på geodata-info.dk (566450ad-573a-4f7f-8d74-789d8473ea16) angiver en WFS-adresse på arealinformation.miljoeportal.dk, men den viderestiller nu til kortets forside og svarer ikke som WFS. Åbent: en virkende WMS/WFS- eller API-adresse for DKjord og ordlyden af portalens »Vilkår og betingelser«. miljoeportal.dk og support.miljoeportal.dk svarede 403 med botkontrol, og arealdata.miljoeportal.dk viser kun indhold med script. Hullet kan lukkes ved at åbne datasættet dkjord-7 og vilkårssiden i en browser eller spørge support@miljoeportal.dk.",
+  "kilder": [
+   "https://geodata-info.dk/srv/api/records/3b8d9d7b-b840-4e14-82a2-190a67fda4bd",
+   "https://geodata-info.dk/srv/api/records/336a3827-fa2e-401b-8dfc-27e6af726982",
+   "https://geodata-info.dk/srv/api/records/566450ad-573a-4f7f-8d74-789d8473ea16",
+   "https://arealdata.miljoeportal.dk/"
+  ],
+  "begrundelse": "Portalens egne sider gav 403 og blev ikke omgået. Brugte i stedet geodata-info.dk's dokumenterede API; licensfelt fundet, WFS-adressen dér er død. Websøgning var opbrugt."
+ },
+ {
+  "emne": "Nævnenes Hus' afgørelsesportaler: ingen indgang, indeks eller API",
+  "udfald": "delvist",
+  "ny_type": "ingen-api",
+  "paastande": [
+   "rettelse kilde-naevneneshus-afgoerelser.url",
+   "rettelse kilde-naevneneshus-afgoerelser.adgang",
+   "rettelse kilde-mfkn-afgoerelser.adgang",
+   "rettelse kilde-pkn-afgoerelser.adgang",
+   "rettelse kilde-ekn-afgoerelser.adgang",
+   "rettelse kilde-ean-afgoerelser.adgang",
+   "rettelse kilde-bke-afgoerelser.adgang",
+   "rettelse kilde-bke-afgoerelser.url"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 23/12/2026. Indgang, søgeside og indeks er fundet: naevneneshus.dk/afgoerelsesportaler/ linker til alle portaler, hver portal har /soeg, og hver portals sitemap.xml lister adresserne på afgørelserne (/afgoerelse/<UUID>): MFKN 23.460, PKN 13.651, EKN 2.908, EAN 1.170 og Byggeklageenheden 2.421. Sitemap uden datoer (intet lastmod). Afgørelsessiderne udfyldes med script, så teksten står ikke i den rå HTML. Åbent: en dokumenteret API eller bulk-download, strukturerede metadata (dato, lov, udfald), om portalerne ud over MFKN's er fuldstændige, og vilkår for genbrug. Ingen af delene er omtalt på naevneneshus.dk; et svar fra Nævnenes Hus (nh@naevneneshus.dk) vil afgøre det.",
+  "kilder": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/",
+   "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+   "https://mfkn.naevneneshus.dk/sitemap.xml",
+   "https://pkn.naevneneshus.dk/sitemap.xml",
+   "https://ekn.naevneneshus.dk/sitemap.xml",
+   "https://ean.naevneneshus.dk/sitemap.xml",
+   "https://byg.naevneneshus.dk/sitemap.xml"
+  ],
+  "begrundelse": "Læste portalernes sitemap.xml, den fælles portaloversigt, nævnssider og en nyhed om portalernes søgning. Kaldte ikke portalernes interne JSON-ruter. API, metadata og vilkår er ikke omtalt."
+ },
+ {
+  "emne": "Affaldsressort: snitflade KEFM/Energistyrelsen og Miljøministeriet/Miljøstyrelsen (bestridte kanter)",
+  "udfald": "lukket",
+  "paastande": [
+   "kant bek-selektiv-nedrivning|hjemmel_for|sty-miljoestyrelsen",
+   "kant bek-affaldstilsyn|hjemmel_for|sty-miljoestyrelsen",
+   "kant bek-restprodukter|hjemmel_for|kommune-alle",
+   "kant bek-affald|hjemmel_for|sty-energistyrelsen"
+  ],
+  "daekket_af": [
+   "min-klima-energi-og-forsyning|ressortansvar|bek-selektiv-nedrivning",
+   "min-klima-energi-og-forsyning|ressortansvar|bek-restprodukter",
+   "min-klima-energi-og-forsyning|ressortansvar|bek-affaldstilsyn",
+   "min-klima-energi-og-forsyning|ressortansvar|bek-affald"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2024/496",
+   "https://www.retsinformation.dk/eli/lta/2024/1221",
+   "https://www.retsinformation.dk/eli/lta/2016/1672",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/affaldstilsyn",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/affald-og-genanvendelse/klassificering-af-affald"
+  ],
+  "begrundelse": "Kanttypen findes: hjemmel_for fra bekendtgørelse til instans. Miljøstyrelsen er myndighed efter BEK 496 og 1221, Energistyrelsen efter BEK 810. BEK 1672's regler nævner ikke Miljøstyrelsen; kommunen fører tilsyn. mst.dk bekræfter fordelingen."
+ },
+ {
+  "emne": "Dansk gennemførelse af IED 2.0 (direktiv 2024/1785)",
+  "udfald": "delvist",
+  "ny_type": "uklart",
+  "paastande": [
+   "kant bek-husdyrgodkendelse|implementerer_EU|eu-dir-2024-1785",
+   "rettelse bek-husdyrgodkendelse.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Undersøgt 23/12/2026. Husdyrdelen er gennemført ved BEK 721 af 19/08/2026, der ændrer husdyrgodkendelsesbekendtgørelsen (BEK 1089/2024); BEK 1472 af 16/12/2026 ændrer den igen fra 1/1/2027. Industridelen er ikke gennemført: Miljøministeriet skriver, at lovforslaget om miljøbeskyttelses- og jordforureningsloven er forsinket af valget (planlagt ikrafttræden 1/2/2027; høringsnotat af 22/11/2026), og at bekendtgørelserne var i høring 12/10–20/11/2026. BEK 1027/2024 (godkendelse) og BEK 1536/2019 (miljøtilsyn) er stadig gældende uden henvisning til direktivet. Åbent: om lovforslaget er fremsat (ft.dk svarede 403) og de endelige love og bekendtgørelser, som endnu ikke findes. Se efter dem på Retsinformation fra februar 2027.",
+  "kilder": [
+   "https://hoeringsportalen.dk/Hearing/Details/71549",
+   "https://hoeringsportalen.dk/Hearing/0ce7cc61-3c17-4f26-96ba-ba39d90ecd5b/Documents/213563/Lovforslag%2028092026.pdf",
+   "https://hoeringsportalen.dk/Hearing/0ce7cc61-3c17-4f26-96ba-ba39d90ecd5b/Documents/216075/H%C3%B8ringsnotat.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/721",
+   "https://www.retsinformation.dk/eli/lta/2026/1472",
+   "https://www.retsinformation.dk/eli/lta/2024/1027",
+   "https://www.retsinformation.dk/eli/lta/2019/1536"
+  ],
+  "begrundelse": "Læste lovudkast og høringsnotat, kørte lov på de berørte bekendtgørelser og på LBK 842/2026. Husdyrdelen er fundet; industridelen er endnu ikke udstedt. ft.dk gav 403, websøgning var opbrugt."
+ },
+ {
+  "emne": "Gældende LBK for jordforurenings-, kemikalie- og råstofloven",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-erhverv|ressortansvar|lov-mfkn-loven",
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven"
+  ],
+  "daekket_af": [
+   "min-miljoe|ressortansvar|lov-jordforureningsloven",
+   "min-miljoe|ressortansvar|lov-kemikalieloven",
+   "min-miljoe|ressortansvar|lov-raastofloven"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/567",
+   "https://www.retsinformation.dk/eli/lta/2026/713",
+   "https://www.retsinformation.dk/eli/lta/2016/1715",
+   "https://www.retsinformation.dk/eli/lta/2019/1217",
+   "https://mim.dk/miljoe/miljoeregulering-af-produktion-og-erhverv/jordforurening"
+  ],
+  "begrundelse": "To love manglede ressort efter 3/6/2026. Bekendtgørelser udstedt efter den dato i medfør af lovene viser ministeriet. De tre øvrige kanter er allerede verificeret i registry'et.",
+  "ny_beskrivelse": "Noderne har den gældende lovbekendtgørelse med ELI: jordforureningsloven LBK 964/2026, kemikalieloven LBK 1200/2025, råstofloven LBK 1230/2024 og vandløbsloven LBK 1217/2019; MFKN-loven står som LOV 1715/2016 uden lovbekendtgørelse. Åbent: ressorten efter 3/6/2026 er kun sandsynlig for MFKN-loven (Erhvervsministeriet) og vandløbsloven (Ministeriet for Natur og Dyrevelfærd); for de tre øvrige er den verificeret (2026-12-23)."
+ }
+]

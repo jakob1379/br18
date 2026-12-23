@@ -1,0 +1,34 @@
+[
+ {
+  "emne": "Byg og Miljø: ejerskab og dataadgang",
+  "udfald": "foraeldet",
+  "resultat": "fjernet",
+  "grund": ""
+ },
+ {
+  "emne": "bygningsreglementet.dk: intet API og ustabile URL'er",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: localhost-prøven havde intet belæg, og datoen for 'BR25' var skarpere end registry (medio 2025)."
+ },
+ {
+  "emne": "BR18: gældende BEK/ELI, versionskæde og kommende bygningsreglement",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": "",
+  "efter_review": "rettet: Klimadrøftelserne fra januar 2027 og strategiens initiativ 2 havde intet belæg. Varslet af 11/12/2026 står i noten på bek-br18."
+ },
+ {
+  "emne": "Byggeskadeforsikring: bekendtgørelser og udfasning (L 77, 2026-27)",
+  "udfald": "delvist",
+  "resultat": "omskrevet",
+  "grund": ""
+ },
+ {
+  "emne": "Byggevarebekendtgørelserne BEK 1831/2025 og 1832/2025",
+  "udfald": "lukket",
+  "resultat": "fjernet",
+  "grund": ""
+ }
+]

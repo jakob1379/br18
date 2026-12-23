@@ -1,0 +1,203 @@
+[
+ {
+  "hvor": "eu-dir-1989-665.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1989-665.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1989-665.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1989-665.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1992-13.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1992-13.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1992-13.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-1992-13.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-24.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-24.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-24.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-24.identifikatorer",
+  "dom": "delvist",
+  "grund": "CELEX-nummer står kun som metadata i den danske lov; direktivets CELEX-id fremgår ikke eksplicit."
+ },
+ {
+  "hvor": "eu-dir-2014-25.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-25.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-25.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2014-25.identifikatorer",
+  "dom": "delvist",
+  "grund": "CELEX-nummer står kun som metadata i den danske bekendtgørelse; direktivets CELEX-id fremgår ikke eksplicit."
+ },
+ {
+  "hvor": "lov-udbudsloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-udbudsloven.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-udbudsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-udbudsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant eu-dir-2007-66|henviser_til|eu-dir-1989-665",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant eu-dir-2007-66|henviser_til|eu-dir-1992-13",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-udbudsloven|implementerer_EU|eu-dir-2014-24",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|lov-udbudsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|henviser_til|eu-dir-2014-25",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|lov-udbudsloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriet ses kun på dokument fra 2025; konteksten for lov 1290/2026 viser hverken ministerium eller dato.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-konkurrenceankenaevnet|klageinstans|raad-konkurrenceraadet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-kultur|ressortansvar|naevn-tipsungdomsnaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|naevn-ankenaevnet-for-su",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ingen kilde placerer selve nævnet under Socialministeriet i dag; sekretariatsbetjening og ældre dokumenter er kun indirekte.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-byfornyelsesnaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Lovtekst fra 2021 og sidefod med Nævnenes Hus' adresse viser ikke nævnets ressort i dag.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|naevn-ankenaevnet-for-besoegsrestriktioner",
+  "dom": "delvist",
+  "grund": "Lovtekst nævner kun sundhedsministeren (2021); intet belæg viser nævnet under ministeriet i dag."
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|naevn-klagenaevnet-for-udbud",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Plads på Nævnenes Hus' oversigt viser ikke ressort; ministeriefeltet står på et dokument fra 2025.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-ankenaevnet-for-besoegsrestriktioner.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse org-dansk-retursystem.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

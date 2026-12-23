@@ -1,0 +1,966 @@
+{
+ "omraade": "erhverv",
+ "noder": [
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "navn": "Danmarks Eksport- og Investeringsfond (EIFO)",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov nr. 871 af 21. juni 2022 om Danmarks Eksport- og Investeringsfond, § 11: fonden etableres som en selvstændig offentlig virksomhed; § 1 fastlægger formålet.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+      "citat": "Erhvervsministeren træffer beslutning om at etablere Danmarks Eksport- og Investeringsfond som en selvstændig offentlig virksomhed."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+      "citat": "Danmarks Eksport- og Investeringsfond har til formål at skabe størst muligt samfundsmæssigt afkast ved at"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://eifo.dk/",
+    "belaeg": [
+     {
+      "url": "https://eifo.dk/",
+      "citat": "Danmarks Eksport- og Investeringsfond EIFO er danske virksomheders fælles indgang til risikovillig statslig finansiering."
+     }
+    ]
+   },
+   "note": "Statslig finansieringsfond på ministeriets liste over statslige virksomheder. Administrerer ordninger efter bekendtgørelser udstedt efter loven (fx BEK nr. 846 af 30/09/2026 om Grøn Investeringsordning)."
+  },
+  {
+   "id": "fond-nordsoefonden",
+   "navn": "Nordsøfonden",
+   "type": "fond",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Nordsøenheden og Nordsøfonden (LBK nr. 126 af 02/02/2023), § 7: offentlig fond, der varetager statens deltagelse i licenser til kulbrinter og CO2-lagring.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+      "citat": "Nordsøfonden er en offentlig fond, der varetager den statslige deltagelse i licenser til efterforskning og indvinding af kulbrinter"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://nordsoefonden.dk/om/organisation",
+    "belaeg": [
+     {
+      "url": "https://nordsoefonden.dk/om/organisation",
+      "citat": "Nordsøfonden er en offentlig fond og ejes af den danske stat ved erhvervsministeren."
+     }
+    ]
+   },
+   "note": "Administreres af Nordsøenheden (selvstændig offentlig virksomhed), som ikke har egen node og ikke står på ministeriets liste."
+  },
+  {
+   "id": "raad-danmarks-erhvervsfremmebestyrelse",
+   "navn": "Danmarks Erhvervsfremmebestyrelse",
+   "type": "råd",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om erhvervsfremme (LBK nr. 230 af 29/02/2024) §§ 8-9: nedsættes af erhvervsministeren og igangsætter og finansierer decentrale erhvervsfremmeindsatser.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+      "citat": "Erhvervsministeren nedsætter Danmarks Erhvervsfremmebestyrelse."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+      "citat": "Danmarks Erhvervsfremmebestyrelse har til opgave at igangsætte og finansiere decentrale erhvervsfremmeindsatser"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://erhvervsfremmebestyrelsen.dk/mission",
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/mission",
+      "citat": "Danmarks Erhvervsfremmebestyrelse vil styrke produktivitet og bæredygtig vækst i SMV’er gennem enkle og effektfulde indsatser i hele Danmark."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "beslutning",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "mødereferat",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+      "citat": "I materialet kan du læse, hvilke emner bestyrelsen har drøftet og se, hvilke beslutninger bestyrelsen har truffet."
+     }
+    ]
+   },
+   "note": "Sekretariatsbetjenes af Erhvervsstyrelsen. Tildeler midler til erhvervs- og turismeindsatser."
+  },
+  {
+   "id": "naevn-maeglings-og-klageinstitutionen",
+   "navn": "Mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd",
+   "type": "klagenævn",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov nr. 546 af 18/06/2012 §§ 1-4: uafhængigt organ i den offentlige forvaltning, sekretariatsbetjent af Erhvervsstyrelsen; behandler klager over overtrædelser af OECD's retningslinjer for multinationale virksomheder.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "Mæglings- og klageinstitutionen er et uafhængigt organ inden for den offentlige forvaltning."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "På baggrund af en klage eller af egen drift behandler mæglings- og klageinstitutionen sager vedrørende overtrædelser af OECD’s retningslinjer for multinationale virksomheder"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "udtalelse",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "Løses sagen ved mægling, offentliggør mæglings- og klageinstitutionen en udtalelse med en kort beskrivelse af sagen og mæglingsresultatet."
+     }
+    ]
+   },
+   "note": "Dansk klageorgan efter OECD's retningslinjer. Klager kan indbringes af enhver (§ 4). Egen hjemmeside kunne ikke hentes 23/12/2026 (udløbet TLS-certifikat)."
+  },
+  {
+   "id": "naevn-eksamensudvalget-revisorer",
+   "navn": "Eksamensudvalget (revisoreksamen og prøver i bæredygtighedsrapportering)",
+   "type": "nævn",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Revisorlovens § 33, stk. 3 (indsat ved lov nr. 729 af 01/09/2026), og BEK nr. 756 af 02/09/2026: nedsættes af Erhvervsstyrelsen.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+      "citat": "Erhvervsstyrelsen nedsætter et eksamensudvalg, som bistår styrelsen vedrørende eksamenerne, jf. stk. 1."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+      "citat": "Erhvervsstyrelsen nedsætter et eksamensudvalg, som består af 1 formand og 12 andre medlemmer"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "dispensation, eksamensklager og eksamenssnyd (BEK 756/2026 § 6, stk. 3)"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+      "citat": "Eksamensudvalget træffer afgørelse om: 1) Anmodninger om dispensation vedrørende deltagelse i eksamener og prøver."
+     }
+    ]
+   },
+   "note": "Afløser fra 10/09/2026 eksamensudvalget under Revisorrådet (BEK 756/2026 § 10). Afgørelser efter § 6, stk. 3, kan ikke indbringes for anden administrativ myndighed (§ 9)."
+  },
+  {
+   "id": "lov-danmarks-eksport-og-investeringsfond",
+   "navn": "Lov om Danmarks Eksport- og Investeringsfond",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2022/871",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+      "citat": "Lov om Danmarks Eksport- og Investeringsfond"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/871",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+      "citat": "Lov om Danmarks Eksport- og Investeringsfond"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+      "citat": "Lov om Danmarks Eksport- og Investeringsfond"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "lov-nordsoeenheden-og-nordsoefonden",
+   "navn": "Lov om Nordsøenheden og Nordsøfonden",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/126",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+      "citat": "Bekendtgørelse af lov om Nordsøenheden og Nordsøfonden"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/126",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+      "citat": "Bekendtgørelse af lov om Nordsøenheden og Nordsøfonden"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+      "citat": "Bekendtgørelse af lov om Nordsøenheden og Nordsøfonden"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "lov-maeglings-og-klageinstitutionen",
+   "navn": "Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd",
+   "type": "lov",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2012/546",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2012/546",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+      "citat": "Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "bek-eksamensudvalget",
+   "navn": "Bekendtgørelse om Eksamensudvalget",
+   "type": "bekendtgørelse",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/756",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+      "citat": "Bekendtgørelse om Eksamensudvalget"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/756",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+      "citat": "Bekendtgørelse om Eksamensudvalget"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Revisorlovens § 33, stk. 3, og § 35, stk. 3, i lov om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+      "citat": "I medfør af § 33, stk. 3, i revisorloven"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "id": "kilde-erhvervsfremmebestyrelsen-moedemateriale",
+   "navn": "Danmarks Erhvervsfremmebestyrelses mødemateriale (dagsordener, referater og bilag)",
+   "type": "dokumentkilde",
+   "ministerium": "min-erhverv",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+      "citat": "Her finder du materiale fra møderne i Danmarks Erhvervsfremmebestyrelse."
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "mødereferat",
+      "bindende": "ukendt"
+     },
+     {
+      "type": "dagsorden med bilag",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+      "citat": "Her finder du dagsordener, referater og bilag fra bestyrelsens møder i 2026."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "PDF"
+    ],
+    "note": "Referater og bilag som PDF, ordnet efter år og møde.",
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+      "citat": "Referat fra skriftlig procedure den 20.-27. marts 2026 (pdf)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Materialet identificeres ved mødedato; bilag har løbenummer inden for mødet.",
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+      "citat": "Referat fra skriftlig procedure den 20.-27. marts 2026 (pdf)"
+     },
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+      "citat": "Bilag 1.1 - Cover - Velkomst ved formanden (pdf)"
+     }
+    ]
+   },
+   "opdatering": {
+    "frekvens": "løbende",
+    "versionshistorik": "møder fra december 2018",
+    "belaeg": [
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026",
+      "citat": "Materialet offentliggøres løbende."
+     },
+     {
+      "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+      "citat": "Dagsorden, referat og bilag fra bestyrelsens møde i december 2018"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Bevillingsbeslutninger, ikke regler eller praksis; PDF uden API."
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "org-danmarks-eksport-og-investeringsfond",
+   "beskrivelse": "EIFO står på Erhvervsministeriets liste over statslige virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "fond-nordsoefonden",
+   "beskrivelse": "Nordsøfonden ejes af staten ved erhvervsministeren og står på Erhvervsministeriets liste over statslige virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://nordsoefonden.dk/om/organisation",
+     "citat": "Nordsøfonden er en offentlig fond og ejes af den danske stat ved erhvervsministeren."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "raad-danmarks-erhvervsfremmebestyrelse",
+   "beskrivelse": "Nedsættes af erhvervsministeren (erhvervsfremmelovens § 8) og sekretariatsbetjenes af Erhvervsstyrelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf",
+     "citat": "fastlægger Danmarks Erhvervsfremmebestyrelse selv sin forretningsorden, som godkendes af erhvervsministeren."
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/privatlivspolitik",
+     "citat": "Danmarks Erhvervsfremmebestyrelse bliver betjent af et sekretariat i Erhvervsstyrelsen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-maeglings-og-klageinstitutionen",
+   "beskrivelse": "Sekretariatsbetjenes af Erhvervsstyrelsen (lovens § 2), som står på Erhvervsministeriets liste over styrelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "Erhvervsstyrelsen sekretariatsbetjener mæglings- og klageinstitutionen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-eksamensudvalget-revisorer",
+   "beskrivelse": "Nedsættes af Erhvervsstyrelsen (BEK 756/2026 § 1), som står på Erhvervsministeriets liste over styrelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "Erhvervsstyrelsen nedsætter et eksamensudvalg, som består af 1 formand og 12 andre medlemmer"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-danmarks-eksport-og-investeringsfond",
+   "beskrivelse": "Bekendtgørelse nr. 846 af 30/09/2026 efter loven er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/846",
+     "citat": "I medfør af § 10, stk. 1, i lov nr. 871 af 21. juni 2022 om Danmarks Eksport- og Investeringsfond, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-nordsoeenheden-og-nordsoefonden",
+   "beskrivelse": "Fonden efter loven ejes af staten ved erhvervsministeren og står på Erhvervsministeriets liste.",
+   "belaeg": [
+    {
+     "url": "https://nordsoefonden.dk/om/organisation",
+     "citat": "Nordsøfonden er en offentlig fond og ejes af den danske stat ved erhvervsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+     "citat": "Nordsøfonden er en offentlig fond, der varetager den statslige deltagelse"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-maeglings-og-klageinstitutionen",
+   "beskrivelse": "Institutionen efter loven sekretariatsbetjenes af Erhvervsstyrelsen under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "Erhvervsstyrelsen sekretariatsbetjener mæglings- og klageinstitutionen."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "bek-eksamensudvalget",
+   "beskrivelse": "Bekendtgørelsen af 02/09/2026 hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "Erhvervsstyrelsen Bekendtgørelse om Eksamensudvalget I medfør af § 33, stk. 3, i revisorloven"
+    }
+   ]
+  },
+  {
+   "from": "lov-danmarks-eksport-og-investeringsfond",
+   "type": "hjemmel_for",
+   "to": "org-danmarks-eksport-og-investeringsfond",
+   "beskrivelse": "§ 11 giver hjemlen til at etablere fonden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+     "citat": "Erhvervsministeren træffer beslutning om at etablere Danmarks Eksport- og Investeringsfond som en selvstændig offentlig virksomhed."
+    }
+   ]
+  },
+  {
+   "from": "lov-nordsoeenheden-og-nordsoefonden",
+   "type": "hjemmel_for",
+   "to": "fond-nordsoefonden",
+   "beskrivelse": "§ 7 fastlægger Nordsøfonden og dens opgave.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/126",
+     "citat": "Nordsøfonden er en offentlig fond, der varetager den statslige deltagelse i licenser til efterforskning og indvinding af kulbrinter"
+    }
+   ]
+  },
+  {
+   "from": "lov-erhvervsfremmeloven",
+   "type": "hjemmel_for",
+   "to": "raad-danmarks-erhvervsfremmebestyrelse",
+   "beskrivelse": "§ 8: erhvervsministeren nedsætter bestyrelsen; § 9 giver opgaverne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "Erhvervsministeren nedsætter Danmarks Erhvervsfremmebestyrelse."
+    }
+   ]
+  },
+  {
+   "from": "lov-maeglings-og-klageinstitutionen",
+   "type": "hjemmel_for",
+   "to": "naevn-maeglings-og-klageinstitutionen",
+   "beskrivelse": "§ 1 opretter institutionen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "opretter mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd."
+    }
+   ]
+  },
+  {
+   "from": "lov-revisorloven",
+   "type": "hjemmel_for",
+   "to": "naevn-eksamensudvalget-revisorer",
+   "beskrivelse": "§ 33, stk. 3, som indsat ved lov nr. 729 af 01/09/2026: Erhvervsstyrelsen nedsætter eksamensudvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Erhvervsstyrelsen nedsætter et eksamensudvalg, som bistår styrelsen vedrørende eksamenerne, jf. stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "lov-revisorloven",
+   "type": "hjemmel_for",
+   "to": "bek-eksamensudvalget",
+   "beskrivelse": "Udstedt i medfør af revisorlovens § 33, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "I medfør af § 33, stk. 3, i revisorloven"
+    }
+   ]
+  },
+  {
+   "from": "bek-eksamensudvalget",
+   "type": "hjemmel_for",
+   "to": "naevn-eksamensudvalget-revisorer",
+   "beskrivelse": "§ 1 og § 6 fastlægger udvalgets sammensætning og opgaver.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "Eksamensudvalget varetager følgende opgaver for de i § 3, nr. 1, 3 og 4, nævnte eksamener og prøver vedrørende godkendelse som revisor"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-eksamensudvalget",
+   "beskrivelse": "Bekendtgørelsen er udstedt af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "Erhvervsstyrelsen, j.nr. 2026-4850 Erhvervsministeriet Erhvervsstyrelsen Bekendtgørelse om Eksamensudvalget"
+    }
+   ]
+  },
+  {
+   "from": "raad-danmarks-erhvervsfremmebestyrelse",
+   "type": "udsteder",
+   "to": "kilde-erhvervsfremmebestyrelsen-moedemateriale",
+   "beskrivelse": "Bestyrelsen offentliggør sit mødemateriale.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+     "citat": "Her finder du materiale fra møderne i Danmarks Erhvervsfremmebestyrelse."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-mfkn-loven",
+   "beskrivelse": "Erhvervsministeriet har ved bekendtgørelse nr. 567 af 24/06/2026 udstedt regler efter lovens § 11, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "I medfør af § 11, stk. 3, i lov nr. 1715 af 27. december 2016 om Miljø- og Fødevareklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-planklagenaevnsloven",
+   "beskrivelse": "Erhvervsministeriet har ved bekendtgørelse nr. 567 af 24/06/2026 udstedt regler efter lovens § 4 a, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "§ 4 a, stk. 3, i lov nr. 1658 af 20. december 2016 om Planklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Formanden udpeges af erhvervsministeren; Erhvervsministeriet udstedte 24/06/2026 bekendtgørelse om nævnets prøvelse.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/om-naevnet/",
+     "citat": "En formand, der udpeges af Erhvervsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Formanden udpeges af erhvervsministeren; Erhvervsministeriet udstedte 24/06/2026 bekendtgørelse om nævnets prøvelse.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/om-naevnet/",
+     "citat": "Formand Helle Tegner Anker, udpeget af Erhvervsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Erhvervsministeriet har 24/06/2026 udstedt bekendtgørelse om nævnets prøvelse efter lov om Energiklagenævnet § 10, stk. 2.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "§ 10, stk. 2, i lov nr. 468 af 14. maj 2025 om Energiklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-erhvervsankenaevnet",
+   "beskrivelse": "Nævnets formandskab og medlemmer beskikkes af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/om-naevnet/",
+     "citat": "Formandskabet og nævnets medlemmer beskikkes af Erhvervsministeren for en periode af 4 år."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-konkurrenceankenaevnet",
+   "beskrivelse": "Nævnets medlemmer udpeges af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/om-naevnet/",
+     "citat": "Nævnet består af 5 medlemmer, som udpeges af erhvervsministeren."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-tvistighedsnaevnet",
+   "beskrivelse": "Nævnet er nedsat af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/tvistighedsnaevnet/om-naevnet/",
+     "citat": "Nævnet blev oprettet i 1989 og er nedsat af erhvervsministeren."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-teleklagenaevnet",
+   "beskrivelse": "Nævnets medlemmer udpeges af erhvervsministeren.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/om-naevnet/",
+     "citat": "Medlemmerne af Teleklagenævnet udpeges af Erhvervsministeren."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-klagenaevnet-for-udbud",
+   "beskrivelse": "Loven om nævnet er ændret ved en lov af 15/12/2026 under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "Erhvervsministeriet Lov om ændring af udbudsloven og lov om Klagenævnet for Udbud"
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-konkurrenceloven",
+   "beskrivelse": "Bekendtgørelse nr. 688 af 13/08/2026 efter lovens § 10, stk. 1, er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/688",
+     "citat": "Erhvervsministeriet Bekendtgørelse om gruppefritagelse for visse kategorier af teknologioverførselsaftaler I medfør af § 10, stk. 1, i konkurrenceloven"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-soeloven",
+   "beskrivelse": "Bekendtgørelse nr. 952 af 20/10/2026 om ikrafttræden af ændringer i søloven hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/952",
+     "citat": "Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om ikrafttræden af § 1, nr. 17 og 18 i lov nr. 249 af 21. marts 2012 om ændring af søloven"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-sikkerhedsundersoegelse-soeulykker",
+   "beskrivelse": "Anordning nr. 799 af 21/09/2026, der sætter loven i kraft for Grønland, hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/799",
+     "citat": "Erhvervsministeriet Anordning om ikrafttræden for Grønland af lov om sikkerhedsundersøgelse af ulykker til søs"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-revisorloven",
+   "beskrivelse": "Lov nr. 1287 af 15/12/2026, der ændrer revisorloven, hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1287",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Lov om ændring af årsregnskabsloven, lov om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering, selskabsloven og revisorloven"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-selskabsloven",
+   "beskrivelse": "Lov nr. 1289 af 15/12/2026, der ændrer selskabsloven, hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1289",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Lov om ændring af selskabsloven, erhvervsvirksomhedsloven og forskellige andre love"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-ejendomsformidling",
+   "beskrivelse": "Lov nr. 729 af 01/09/2026, der ændrer loven (§ 6), hører under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "I lov om formidling af fast ejendom m.v., jf. lovbekendtgørelse nr. 510 af 24. februar 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "Erhvervsministeriet Erhvervsministeriet Lov om ændring af lov om erhvervsdrivende fonde, årsregnskabsloven og forskellige andre love"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-erhvervsfremmeloven",
+   "beskrivelse": "Erhvervsfremmebestyrelsens forretningsorden efter loven godkendes af erhvervsministeren; bestyrelsen betjenes af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf",
+     "citat": "lov om erhvervsfremme med senere ændringer fastlægger Danmarks Erhvervsfremmebestyrelse selv sin forretningsorden, som godkendes af erhvervsministeren."
+    },
+    {
+     "url": "https://erhvervsfremmebestyrelsen.dk/materiale-fra-bestyrelsesmoedet-den-5-november-er-nu-paa-hjemmesiden",
+     "citat": "Ny formand for Danmarks Erhvervsfremmebestyrelse Sofie Irgens og erhvervs- og konkurrencekraftsminister Martin Lidegaard."
+    },
+    {
+     "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Erhvervsministeriets styrelser og statslige virksomheder. Ministeren Departementet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Fødevarestyrelsen Patent- og Varemærkestyrelsen Nævnenes Hus Søfartsstyrelsen Danmarks Eksport- og Investeringsfond (EIFO) Nordsøfonden"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Mæglings- og klageinstitutionens hjemmeside og udtalelser",
+   "type": "ikke-fundet",
+   "beskrivelse": "Institutionens eget site kunne ikke hentes (udløbet TLS-certifikat 23/12/2026); url og dokumentkilde for udtalelserne mangler.",
+   "noder": [
+    "naevn-maeglings-og-klageinstitutionen"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2012/546"
+   ]
+  },
+  {
+   "emne": "Eksamensudvalgets egen side og afgørelser",
+   "type": "ikke-fundet",
+   "beskrivelse": "Der er ikke fundet en side for det nye udvalg eller en samling af dets afgørelser.",
+   "noder": [
+    "naevn-eksamensudvalget-revisorer"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/756"
+   ]
+  },
+  {
+   "emne": "Dokumenttyper fra EIFO og Nordsøfonden",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet belæg for, at fondene udsteder afgørelser, regler eller praksis.",
+   "noder": [
+    "org-danmarks-eksport-og-investeringsfond",
+    "fond-nordsoefonden"
+   ],
+   "kilder": [
+    "https://eifo.dk/om-os/lovgrundlag",
+    "https://nordsoefonden.dk/om/organisation"
+   ]
+  },
+  {
+   "emne": "Vilkår for genbrug af Erhvervsfremmebestyrelsens mødemateriale",
+   "type": "uklart",
+   "beskrivelse": "Der er ikke fundet vilkårs- eller ophavsretstekst blandt sidens om os-, cookie- og privatlivssider.",
+   "noder": [
+    "kilde-erhvervsfremmebestyrelsen-moedemateriale"
+   ],
+   "kilder": [
+    "https://erhvervsfremmebestyrelsen.dk/om-os"
+   ]
+  },
+  {
+   "emne": "Praksisklagenævnet fra 1. januar 2027",
+   "type": "andet",
+   "beskrivelse": "BEK nr. 997 af 13/11/2026 om Praksisklagenævnet træder i kraft 1/1/2027; nævnet (sundhedslovens § 233 b, sekretariat i Nævnenes Hus) skal optages, når reglerne gælder.",
+   "noder": [
+    "sty-naevnenes-hus"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/997",
+    "https://naevneneshus.dk/naevnsoversigt/praksisklagenaevnet/"
+   ]
+  }
+ ],
+ "noter": "Ministeriets liste (em.dk, koncernens organisation) nævner 6 styrelser og 2 statslige virksomheder; EIFO og Nordsøfonden manglede. Ikke tilføjet: Praksisklagenævnet (i kraft 1/1/2027, naevneneshus.dk/naevnsoversigt/); Helbredsnævnet (naevneneshus.dk/naevnsoversigt/helbredsnaevnet/om-naevnet/: ligger i Medarbejder- og Kompetencestyrelsen, hører til Finansministeriets batch); Rejsegarantifonden (LBK 1419/2024 § 1: privat selvejende institution; dens afgørelser om registrering og garanti kan indbringes for Erhvervsankenævnet); Handelsflådens Arbejdsmiljø- og Velfærdsråd (LBK 389/2020 § 1: privat selvejende institution, shw.dk); Det Veterinære Sundhedsråd (BEK 1711/2015; ingen side på foedevarestyrelsen.dk og intet belæg for dagens ministerium); VisitDenmark (LBK 243/2019, ikke på listen, ministerium ikke undersøgt); Nordsøenheden (LBK 126/2023 § 1). BEK 962/2026 ophæver bekendtgørelsen om Rådet for El- og Gasteknisk Sikkerhed fra 1/1/2027. LOV 1290/2026 ophæver tilbudsloven fra 1/7/2027. LOV 1273/2026 (i kraft 1/1/2027) ophæver lov om beskikkede bygningssagkyndige fra 1/7/2028 og forudsætter Klagenævnet for Tilstandsrapporter (naevn-tilstandsrapporter har status ukendt). WebSearch var opbrugt for hele kørslen, så listen over råd uden for ministeriets side og Nævnenes Hus er ikke søgt systematisk."
+}

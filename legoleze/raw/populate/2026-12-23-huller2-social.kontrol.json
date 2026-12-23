@@ -1,0 +1,422 @@
+[
+ {
+  "hvor": "kant min-social|ressortansvar|raad-socialt-udsatte",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.sm.dk/ministeriet/organisation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|org-dukh",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dukh.dk/ref.aspx?id=76748",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dukh.dk/ref.aspx?id=76748",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|tilsyn|org-dukh",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.dukh.dk/ref.aspx?id=11506",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.dukh.dk/ref.aspx?id=76748",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-serviceloven|hjemmel_for|sty-social-og-boligstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-barnets-lov|hjemmel_for|sty-social-og-boligstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|delegation|sty-social-og-boligstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/520",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-socialfaglige-naevn-magtanvendelse.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/emner/det-socialfaglige-naevn/naevnets-opgave/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1413",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-tilbudsportalen.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tilbudsportalen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Vejledning%20-%20Hent%20data%20fra%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tilbudsportalen.dk/tilbudssoegning/artikel/support-og-hjaelp",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tilbudsportalen.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cms.tilbudsportalen.dk/sites/default/files/2026-02/Standardaftale%20tredjepartsintegration%20til%20Tilbudsportalen%20%28Social-%20og%20Boligstyrelsen%29_0.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-ankestyrelsen.tidligere_navne[De sociale nævn (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsen)]",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/930",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-ankestyrelsen.tidligere_navne[Beskæftigelsesankenævnene (klagebehandlingen; nedlagte klagenævn, opgaven overført til Ankestyrelsens Beskæftigelsesudvalg)]",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/493",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-social-og-boligstyrelsen.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/519",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ast-principmeddelelser.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-ast-principmeddelelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/om-principmeddelelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/tilmeld-dig-nyhedsbrev",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-socialt-udsatte.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/gdrp-cookiepolitik",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

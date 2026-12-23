@@ -1,0 +1,164 @@
+[
+ {
+  "hvor": "bek-delegation-miljoestyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-delegation-miljoestyrelsen.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-delegation-miljoestyrelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-delegation-naturstyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-delegation-naturstyrelsen.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-delegation-naturstyrelsen.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-udpegning-drikkevandsressourcer.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-udpegning-drikkevandsressourcer.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-udpegning-drikkevandsressourcer.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pcb.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pcb.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-pcb.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "vejl-stoej-transformationsomraader.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "vejl-stoej-transformationsomraader.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "vejl-stoej-transformationsomraader.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|bek-delegation-miljoestyrelsen",
+  "dom": "delvist",
+  "grund": "Konteksten slutter før ministeriefeltet, så Miljøministeriet ses ikke; dokumentet er desuden fra 2021.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-miljoe|delegation|sty-miljoestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|bek-delegation-naturstyrelsen",
+  "dom": "delvist",
+  "grund": "Konteksten slutter før ministeriefeltet, så Ministeriet for Natur og Dyrevelfærd ses ikke; dokumentet er desuden fra 2020.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-natur-og-dyrevelfaerd|delegation|sty-naturstyrelsen",
+  "dom": "delvist",
+  "grund": "§ 1 viser Naturstyrelsens opgaver, men intet citat viser Ministeriet for Natur og Dyrevelfærd som den delegerende; teksten nævner kun miljøministeren.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-miljoe|delegation|sty-kystdirektoratet",
+  "dom": "delvist",
+  "grund": "§ 20 viser miljøministerens delegation i 2020, men ikke at beføjelserne og direktoratet i dag hører til Miljøministeriet; påstanden selv placerer bekendtgørelsen under et andet ministerium.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|bek-udpegning-drikkevandsressourcer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-vandforsyningsloven|hjemmel_for|bek-udpegning-drikkevandsressourcer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-pcb",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|vejl-stoej-transformationsomraader",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet viser Miljøministeriet, men dokumentet er dateret 2025-10-03; datoen 2026-11-24 i konteksten er uden forklaring og ikke dokumentets egen dato.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|udsteder|vejl-stoej-transformationsomraader",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-mfkn-forretningsorden",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet viser Erhvervsministeriet, men dokumentet og alle datoer i konteksten er fra 2017 eller før; ressortet efter 2026-06-03 vises ikke.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "rettelse bek-spildevand.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

@@ -1,0 +1,297 @@
+{
+ "omraade": "brand",
+ "noder": [
+  {
+   "id": "lov-cer-loven",
+   "navn": "Lov om kritiske enheders modstandsdygtighed (CER-loven)",
+   "type": "lov",
+   "ministerium": "min-samfundssikkerhed-og-beredskab",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+      "citat": "Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/433",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+      "citat": "Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/433",
+    "lovtidende": "LOV nr. 433 af 06/05/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+      "citat": "Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "lov",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+      "citat": "Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+     }
+    ]
+   },
+   "note": "Gennemfører CER-direktivet (direktiv (EU) 2022/2557). Ændret ved lov nr. 135 af 27/01/2026 § 2."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-samfundssikkerhed-og-beredskab",
+   "type": "ressortansvar",
+   "to": "lov-cer-loven",
+   "beskrivelse": "CER-loven hører under ministeren for samfundssikkerhed og beredskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+     "citat": "Lov om kritiske enheders modstandsdygtighed (CER-loven)"
+    }
+   ]
+  },
+  {
+   "from": "bek-delegation-cer-samsik",
+   "type": "henviser_til",
+   "to": "lov-cer-loven",
+   "beskrivelse": "BEK 936/2026 delegerer ministerens beføjelser efter CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., til Styrelsen for Samfundssikkerhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+     "citat": "Hvor ministeren for samfundssikkerhed og beredskab i henhold til CER-lovens § 3, stk. 1, 1. pkt., stk. 4 og stk. 5, 1. pkt., tillægges beføjelser, udøver Styrelsen for Samfundssikkerhed disse beføjelser på ministerens vegne."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "std-dansk-standard",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. Standarder solgt elektronisk beskyttes med DRM (FileOpen). DS' AI-vilkår: brug af danske standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute; standarderne må kun bruges i et internt, lukket AI-miljø og ikke til at træne offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken en netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag for at bruge dem i fx ChatGPT, Gemini eller Microsoft Copilot.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+     "citat": "Danish Standards Foundation applies a DRM (Digital Rights Management) system to protect our copyright in connection with standards sold electronically."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD)."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-418",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet (Dansk Standard); gengivelse, tilpasning og elektronisk adgang for flere brugere kræver DS' tilladelse; betalingsbelagt. DS' AI-vilkår: brug af danske standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute; standarderne må kun bruges i et internt, lukket AI-miljø og ikke til at træne offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken en netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag for at bruge dem i fx ChatGPT, Gemini eller Microsoft Copilot.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website."
+    },
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Similarly, permission will have to be applied for if the standard is to be made available in electronic form to more than one user."
+    },
+    {
+     "url": "https://www.ds.dk/en/help-support/copyright",
+     "citat": "It requires the consent of Danish Standards to reproduce from a standard. When reproducing a standard adaptation is equated"
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf",
+     "citat": "Standarden findes i Dansk Standards Webshop.ds.dk her Standarden er betalingsbelagt."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD)."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-en-1717",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. DS' AI-vilkår: brug af danske standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute; standarderne må kun bruges i et internt, lukket AI-miljø og ikke til at træne offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken en netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag for at bruge dem i fx ChatGPT, Gemini eller Microsoft Copilot.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD)."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    }
+   ]
+  },
+  {
+   "id": "std-ds-hd-60364",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet. DS' AI-vilkår: brug af danske standarder i AI-applikationer kræver som udgangspunkt en licensaftale via Standard Distribute; standarderne må kun bruges i et internt, lukket AI-miljø og ikke til at træne offentligt tilgængelige eller eksterne AI-værktøjer. Ifølge DS giver hverken en netværkslicens eller reglerne om tekst- og datamining tilstrækkeligt grundlag for at bruge dem i fx ChatGPT, Gemini eller Microsoft Copilot.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "skal som udgangspunkt have indgået en licensaftale med Dansk Standard via licensplatformen Standard Distribute (SD)."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Derudover må standarder udelukkende bruges i et internt, lukket AI-miljø og må ikke anvendes til at træne offentligt tilgængelige eller eksterne AI-værktøjer."
+    },
+    {
+     "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+     "citat": "Hverken en eksisterende netværkslicens eller de juridiske bestemmelser om tekst- og datamining giver et tilstrækkeligt juridisk grundlag for at anvende danske standarder i fx ChatGPT, Gemini eller Microsoft Copilot."
+    }
+   ]
+  },
+  {
+   "id": "std-en-13501",
+   "felt": "licens",
+   "tekst": "Ophavsretligt beskyttet.",
+   "belaeg": [
+    {
+     "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+     "citat": "Danish Standards owns the copyright of all standards and publications that can be ordered from this website."
+    },
+    {
+     "url": "https://www.cencenelec.eu/european-standardization/ipr-and-patents/copyright/",
+     "citat": "CEN and CENELEC Standards documents and other technical deliverables and publications are covered and protected by copyright."
+    }
+   ]
+  },
+  {
+   "id": "std-en-13501",
+   "felt": "identifikatorer",
+   "andet": "Dansk betegnelse: DS/EN 13501-1 (årstallet på DS-udgaven er ikke set) og DS/EN 13501-2:2023 (udgivet af Dansk Standard 08-06-2023, erstatter DS/EN 13501-2:2016). Del 1: EN 13501-1:2018 (CEN/TC 127; publiceret 19.12.2018); revisionsforslaget prEN 13501-1 rev er opgivet 9/3/2026. Del 2: EN 13501-2:2023; tillægget EN 13501-2:2023/FprA1 er under udarbejdelse (2026). Klassifikationen for reaktion på brand har tillægsklasser for røg (s1–s3) og brændende dråber (d0–d2) og fl-klasser for gulvbelægninger.",
+   "belaeg": [
+    {
+     "url": "https://shop.standards.ie/en-ie/standards/ds-en-13501-2-2023-468390_saig_ds_ds_3301941",
+     "citat": "Published date 08-06-2023 Publisher Danish Standards"
+    },
+    {
+     "url": "https://shop.standards.ie/en-ie/standards/ds-en-13501-2-2023-468390_saig_ds_ds_3301941",
+     "citat": "Status Current Supersedes DS EN 13501-2 : 2016 International Equivalents Standards Relationship EN 13501-2:2023 Identical"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-13501-1-2018",
+     "citat": "Current stage: 60.60 Standard published Dec 19, 2018 Originator: CEN"
+    },
+    {
+     "url": "https://genorma.com/en/standards/pren-13501-1-rev",
+     "citat": "Current stage: 00.98 Proposal for new project abandoned Mar 9, 2026"
+    },
+    {
+     "url": "https://genorma.com/en/standards/en-13501-2-2023-fpra1",
+     "citat": "EN 13501-2:2023/FprA1 Publication date: Aug 20, 2026"
+    },
+    {
+     "url": "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/brandkrav/",
+     "citat": "Brændende dråber eller partikler: d0 – Ingen brændende dråber eller partikler d1 – Brændende dråber eller partikler i begrænset omfang"
+    },
+    {
+     "url": "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/brandkrav/",
+     "citat": "For gulvprodukter tilføjes suffikset \"fl\" (floor)."
+    }
+   ]
+  },
+  {
+   "id": "naevn-byggeklageenheden",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Officiel afgørelsesportal (byg.naevneneshus.dk) med en side pr. afgørelse under /afgoerelse/<UUID>; portalens sitemap.xml opregner disse sider. Sitemappet er ikke holdt op mod enhedens samlede sagstal, så portalens fuldstændighed er ukendt. Kommuner gengiver desuden afgørelser i PDF-notater.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenhedens afgørelsesportal Her finder du afgørelser fra Byggeklageenheden."
+    },
+    {
+     "url": "https://byg.naevneneshus.dk/sitemap.xml",
+     "citat": "https://byg.naevneneshus.dk/afgoerelse/77e29751-eed2-45c2-be11-abbb64470b9c never 0.3 https://byg.naevneneshus.dk/afgoerelse/9e5c62f5-64b0-4871-9b29-0382b3a3d370"
+    },
+    {
+     "url": "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf",
+     "citat": "Byggeklageenheden har i deres afgørelse taget stilling til fire klagepunkter om byggetilladelsen til Frederiksborgvej."
+    }
+   ]
+  },
+  {
+   "id": "naevn-byggeklageenheden",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 23, stk. 1: kommunalbestyrelsens afgørelser efter byggeloven eller regler fastsat i medfør heraf kan for så vidt angår retlige spørgsmål påklages til Nævnenes Hus (ændret fra statsforvaltningen ved lov nr. 1711 af 27/12/2018 § 35), hvor Byggeklageenheden behandler dem. Klageberettigede er efter § 23, stk. 3, adressaten og andre med individuel, væsentlig interesse. Søgsmål skal anlægges inden 6 måneder, jf. § 25, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Kommunalbestyrelsens afgørelser truffet i henhold til denne lov eller regler fastsat i medfør heraf kan, for så vidt angår retlige spørgsmål, påklages til statsforvaltningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1711",
+     "citat": "I § 23, stk. 1, og § 24, stk. 1, ændres »statsforvaltningen« til: »Nævnenes Hus«."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+     "citat": "Byggeklageenheden behandler klager over kommunernes afgørelser efter byggeloven og regler udstedt i medfør af byggeloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Kommunalbestyrelsens afgørelser kan påklages af afgørelsens adressat og andre, der har en individuel, væsentlig interesse i sagens udfald."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "skal anlægges inden 6 måneder efter den dag, beslutningen er meddelt den pågældende."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m262: den døde hedensted.dk-PDF står i kilderne på otte verificerede kanter; fjern den (kanterne har andre kilder). m133: ingest.begrundelse på naevn-byggeklageenheden siger, at ingen officiel samling er fundet; det modsiger portalen. Sitemappet havde 2421 /afgoerelse/-adresser 23/12/2026."
+}

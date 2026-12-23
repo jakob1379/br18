@@ -1,0 +1,262 @@
+[
+ {
+  "hvor": "rettelse sty-vejdirektoratet.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden datoen for BEK nr. 1181/2026, som kontrollanten ikke så; resten står på citaterne."
+ },
+ {
+  "hvor": "rettelse sty-vejdirektoratet.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://api.vejdirektoratet.dk/sites/default/files/2025-12/Orientering_nye_aendringer_vejloven_og_privatvejsloven.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-vindmoeller.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-vindmoeller.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-vindmoeller.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-vindmoeller.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-kulturarvsstyrelsen.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: citatet manglede kravet om forfatterens tilladelse til hele tekster, og at det er uklart, om kopieringsforbuddet kun gælder videoer og fotos. Begge dele er føjet til."
+ },
+ {
+  "hvor": "rettelse sty-kulturstyrelsen.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: citatet manglede kravet om forfatterens tilladelse til hele tekster, og at det er uklart, om kopieringsforbuddet kun gælder videoer og fotos. Begge dele er føjet til."
+ },
+ {
+  "hvor": "rettelse vejl-udstykningskontrol.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn1.gopublic.dk/geodatastyrelsen/Media/638878133609782154/Vejledning%20om%20udstykningskontrollen%20pr.%2007-07-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/indkaldelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/wp-content/uploads/2026/12/M-86-Besigtigelsesforretningen-den-26.10.2026-1.-haefte.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/wp-content/uploads/2026/12/1.-haefte-201026-Besigtigelsesforretning.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.taksationssekretariatet.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-ekspropriationskommissionerne.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kommissarius.dk/besigtigelsesprotokoller/page/15/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://komoe.dk/besigtigelsesprotokoller/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.taksationssekretariatet.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-taksation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-masteloven.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/420",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

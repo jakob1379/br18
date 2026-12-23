@@ -1,0 +1,359 @@
+[
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/media/u0vftulj/tdc-net-as-700-900-mhz-tilladelse-h101693-tillaeg-4.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-frekvensregistret.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-frekvensregistret.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-frekvensregistret.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kilde-frekvensregistret.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-digitaliseringsstyrelsen|udsteder|kilde-digst-frekvenstilladelser",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/tele/frekvenser/auktioner-og-udbud/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-digitaliseringsstyrelsen|udsteder|kilde-frekvensregistret",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-digitaliseringsstyrelsen|klageinstans|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1778",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/1778",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|klageinstans|sty-digitaliseringsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/it-loesninger/mitid/klagevejledning/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/om-os/organisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-nis2|hjemmel_for|sty-styrelsen-for-samfundssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://samsik.dk/wp-content/uploads/2026/10/61026_OFFENTLIGE-FORVALTNINGS-ENHEDER-UNDER-DEN-CENTRALE-FORVALTNING.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant sty-sundhedsdatastyrelsen|tilsyn|sty-styrelsen-for-samfundssikkerhed",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/620",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-styrelsen-for-samfundssikkerhed.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/435",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

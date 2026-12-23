@@ -1,0 +1,270 @@
+{
+ "omraade": "byggeri",
+ "noder": [
+  {
+   "id": "eu-reg-2008-765",
+   "navn": "Forordning (EF) nr. 765/2008 om kravene til akkreditering (akkrediteringsforordningen)",
+   "type": "eu-forordning",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+    "belaeg": [
+     {
+      "url": "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+      "citat": "Europa-Parlamentets og Rådets forordning (EF) nr. 765/2008 af 9. juli 2008 om kravene til akkreditering og markedsovervågning i forbindelse med markedsføring af produkter og om ophævelse af Rådets forordning (EØF) nr. 339/93"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "forordning",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+      "citat": "Ifølge artikel 249 i EF-Traktaten gælder en forordning umiddelbart i hver medlemsstat"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "celex": "32008R0765",
+    "eli": "reg/2008/765/oj",
+    "andet": "Vedtaget 9. juli 2008; EU-Tidende 2008 nr. L 218, side 30",
+    "belaeg": [
+     {
+      "url": "https://op.europa.eu/da/publication-detail/-/publication/fdd70f57-7032-4121-92ae-ccf8ef68c15b/language-da",
+      "citat": "CELEX : 32008R0765 ELI : reg/2008/765/oj"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+      "citat": "forordning (EF) Nr. 765/2008 af 9. juli 2008 om kravene til akkreditering og markedsovervågning i forbindelse med markedsføring af produkter og om ophævelse af Rådets forordning (EØF) nr. 339/93, (EU-Tidende 2008 nr. L 218, side 30)"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "forordning (EF) nr. 765/2008",
+    "forordning nr. 765/2008",
+    "32008R0765"
+   ],
+   "note": "EU-rammen for akkreditering. Danmark anvender den gennem produktlovens § 8 b og BEK 1230/2009, der udpeger DANAK. Adressen er EU-Publikationskontorets side, fordi EUR-Lex ikke kunne læses maskinelt 23/12/2026."
+  },
+  {
+   "id": "vejl-bygherrevejledning-2019",
+   "navn": "Vejledning til offentlige bygherrer om byggeri (Bygherrevejledning 2019)",
+   "type": "vejledning",
+   "ministerium": "min-by-land-og-transport",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+    "belaeg": [
+     {
+      "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+      "citat": "Nærværende vejledning til offentlige bygherrer om byggeri (Bygherrevejledning 2019) er en praktisk introduktion til byggeprocessen"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "vejledning",
+      "bindende": "ukendt"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+      "citat": "Vejledningen henvender sig til offentlige bygherrer, dvs. staten, regioner og kommuner"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "Bygherrevejledning 2019",
+    "bygherrevejledningen"
+   ],
+   "note": "Udgivet på Bygningsstyrelsens websted; styrelsen er en del af By-, Land- og Transportministeriet (bygst.dk, set 23/12/2026) og har ingen node. Vejledningen beskriver statslige bygherrers brug af AB 18-systemet efter et følg-eller-forklar-princip (afsnit 2.1.3.1) og erstatter Bygherrevejledning 2008."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "lov-produktloven",
+   "type": "henviser_til",
+   "to": "eu-reg-2008-765",
+   "beskrivelse": "Produktlovens § 8 b, stk. 1: erhvervsministeren fastsætter de regler om akkreditering, som er nødvendige for anvendelsen af forordning 765/2008.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Erhvervsministeren fastsætter regler om akkreditering, som er nødvendige for anvendelsen af Europa-Parlamentets og Rådets forordning (EF) nr. 765/2008 af 9. juli 2008 om kravene til akkreditering"
+    }
+   ]
+  },
+  {
+   "from": "bek-udpegning-akkrediteringsorgan",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2008-765",
+   "beskrivelse": "BEK 1230/2009 indeholder bestemmelser, som er nødvendige for anvendelsen af forordning 765/2008, og udpeger i § 1 DANAK som nationalt akkrediteringsorgan efter forordningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, som er nødvendige for anvendelsen af Europa-Parlamentets og Rådets forordning (EF) Nr. 765/2008 af 9. juli 2008 om kravene til akkreditering"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+     "citat": "DANAK udpeges som Danmarks nationale akkrediteringsorgan efter Europa-Parlamentets og Rådets forordning nr. 765/2008"
+    }
+   ]
+  },
+  {
+   "from": "lov-produktloven",
+   "type": "hjemmel_for",
+   "to": "fond-danak",
+   "beskrivelse": "Produktlovens § 8 b giver hjemmel til regler om udpegning af et nationalt akkrediteringsorgan, dets opgavevaretagelse og kontrollen med det. DANAK varetager opgaven som det danske akkrediteringsorgan i medfør af loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "herunder regler om udpegning af et nationalt akkrediteringsorgan, dets opgavevaretagelse og kontrollen med akkrediteringsorganet"
+    },
+    {
+     "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+     "citat": "om varetagelse af akkrediteringsopgaver som det danske akkrediteringsorgan i medfør af lov om produkter og markedsovervågning"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "klageinstans",
+   "to": "fond-danak",
+   "beskrivelse": "Produktlovens § 35, stk. 1 og 4: klage over det nationale akkrediteringsorgans afgørelser kan indbringes for Erhvervsstyrelsen inden 4 uger, jf. dog stk. 2-4 om afslag på og tilbagekaldelse eller suspension af akkreditering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "det nationale akkrediteringsorgan udpeget i regler fastsat i medfør af § 8 b kan indbringes for Erhvervsstyrelsen, jf. dog stk. 2-4"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Klage efter stk. 1-3 skal indbringes, inden 4 uger efter at afgørelsen er meddelt den pågældende"
+    },
+    {
+     "url": "https://danak.org/DANAK/om-akkreditering/behandling-af-klager-1/klager-over-danaks-afgorelser",
+     "citat": "Andre afgørelser inden for akkreditering end de ovenfor anførte, kan påklages til Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1230",
+     "citat": "DANAK udpeges som Danmarks nationale akkrediteringsorgan efter Europa-Parlamentets og Rådets forordning nr. 765/2008"
+    }
+   ]
+  },
+  {
+   "from": "naevn-klagenaevnet-for-udbud",
+   "type": "klageinstans",
+   "to": "fond-danak",
+   "beskrivelse": "Produktlovens § 35, stk. 2-4: afslag på eller kun delvis imødekommelse af en ansøgning om akkreditering og hel eller delvis tilbagekaldelse eller suspension vurderes først på ny af akkrediteringsorganet. Får klageren ikke fuldt medhold, kan afgørelsen indbringes for Klagenævnet for Udbud inden 4 uger.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Den, der har modtaget en afgørelse om afslag på eller kun delvis imødekommelse af en ansøgning om akkreditering eller en afgørelse om hel eller delvis tilbagekaldelse eller suspension af en meddelt akkreditering, kan anmode akkrediteringsorganet om at foretage en ny vurdering af sagen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Fører den fornyede behandling af sagen efter stk. 2 ikke til, at klageren fuldt ud får medhold, kan afgørelsen indbringes for Klagenævnet for Udbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "Klage efter stk. 1-3 skal indbringes, inden 4 uger efter at afgørelsen er meddelt den pågældende"
+    },
+    {
+     "url": "https://danak.org/DANAK/om-akkreditering/behandling-af-klager-1/klager-over-danaks-afgorelser",
+     "citat": "DANAKs afgørelser kan påklages til Klagenævnet for Udbud"
+    }
+   ]
+  },
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "to": "fond-danak",
+   "beskrivelse": "Rammeaftale 2026-2030, punkt 7.1: Erhvervsstyrelsen fører tilsyn med, at DANAK opfylder kravene til et nationalt akkrediteringsorgan i artikel 9 i forordning 765/2008.",
+   "belaeg": [
+    {
+     "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+     "citat": "Styrelsen fører tilsyn med, at fonden opfylder kravene til et nationalt akkrediteringsorgan, som beskrevet i artikel 9 i Europa-Parlamentets og Rådets forordning nr. 765/2008"
+    },
+    {
+     "url": "https://www2.danak.dk/akkreditering/Informationsmateriale/Rammeaftale2026.pdf",
+     "citat": "Rammeaftale 2026-2030 mellem ERHVERVSSTYRELSEN CVR-nr. 10150817 (herefter benævnt ’styrelsen’) og DANAK – DEN DANSKE AKKREDITERINGSFOND CVR-nr. 26 89 93 89 Dyregårdsvej 7 2740 Skovlunde (herefter benævnt ’fonden’)"
+    }
+   ]
+  },
+  {
+   "from": "vejl-bygherrevejledning-2019",
+   "type": "henviser_til",
+   "to": "vejl-ab18",
+   "beskrivelse": "Afsnit 2.1.3.1: fraviger en statslig bygherre AB 18-systemet helt eller delvist, gælder et følg-eller-forklar-princip; fravigelsen skal begrundes, og begrundelsen offentliggøres sammen med udbudsmaterialet.",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "Hvis den statslige bygherre i forbindelse med sin udbudsstrategi vælger at fravige helt eller delvist fra AB18-systemet, finder \"følg-eller-forklar-princippet\" anvendelse"
+    },
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "at den statslige bygherre tydeligt skal begrunde fravigelsen fra AB18-reglerne, og at begrundelsen skaloffentliggøres sammen med udbudsmaterialet"
+    }
+   ]
+  },
+  {
+   "from": "vejl-bygherrevejledning-2019",
+   "type": "henviser_til",
+   "to": "vejl-abr18",
+   "beskrivelse": "Vejledningen anbefaler, at aftalen mellem bygherre og rådgiver baseres på ABR 18.",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "Rådgiveraftalen bør være baseret på ABR18"
+    }
+   ]
+  },
+  {
+   "from": "vejl-bygherrevejledning-2019",
+   "type": "henviser_til",
+   "to": "vejl-abt18",
+   "beskrivelse": "Vejledningen anbefaler, at aftalen mellem bygherre og totalentreprenør baseres på ABT 18.",
+   "belaeg": [
+    {
+     "url": "https://bygst.dk/media/ieyprkus/bygherrevejledning-2019.pdf",
+     "citat": "regulerer forholdet mellem bygherre og totalentreprenøren. Aftalen bør være baseret på ABT18"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Akkrediteringsbekendtgørelsen (BEK nr. 913 af 25/09/2009 om akkreditering af virksomheder) mangler som node",
+   "type": "andet",
+   "beskrivelse": "Bekendtgørelsen er gældende og regulerer virksomheder, der er eller søger at blive akkrediteret af DANAK. Den er udstedt efter § 14 m.fl. i lov nr. 602/2005 om erhvervsfremme. § 16 gentager klagereglerne og nævner stadig Sikkerhedsstyrelsen, mens produktlovens § 35 nu peger på Erhvervsstyrelsen. Kan leveres som node med kanter fra lov-produktloven og til fond-danak; set 23/12/2026, men uden for hullerne i denne pakke.",
+   "noder": [
+    "fond-danak",
+    "bek-udpegning-akkrediteringsorgan"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2009/913",
+    "https://danak.dk/mappe-3/love-og-regler-1"
+   ]
+  },
+  {
+   "emne": "Bygningsstyrelsen mangler som node",
+   "type": "andet",
+   "beskrivelse": "Bygningsstyrelsen (bygst.dk) er statens ejendomsvirksomhed og bygherre og udgiver Bygherrevejledning 2019, men har ingen node, så vejledningen har ingen udsteder-kant. Styrelsens egen side siger, at den er en del af By-, Land- og Transportministeriet (set 23/12/2026). Hjemmel og dokumenttyper er ikke undersøgt.",
+   "noder": [
+    "vejl-ab18"
+   ],
+   "kilder": [
+    "https://bygst.dk/om-os/organisation-strategi/",
+    "https://bygst.dk/om-os/"
+   ]
+  }
+ ],
+ "noter": "DANAK's afgørelser om GLP for fødevarer påklages til Miljø- og Fødevareklagenævnet (BEK 805/2017 § 23), mens GLP for kemiske stoffer går til Miljøstyrelsen (BEK 1389/2015 § 15, stk. 4). Registry'et har kun Miljøstyrelsen som kant. DANAK's egen klageside angiver nævnet for begge. fond-danak.hjemmel siger 'nummer ikke set' om udpegningsbekendtgørelsen, som er BEK 1230/2009 (egen node). bek-udpegning-akkrediteringsorgan.note siger, at forordning 765/2008 ingen node har, og at klage efter § 35 kun går til Erhvervsstyrelsen; begge dele er forældede efter dette fund. Byggelovens § 31, stk. 3 afskærer klage over DANAK's afgørelser om notificering af organer for byggevarer.\nOrkestrator 2026-12-23: kant cirk-byggestyrelsens-bygherrevejledning|henviser_til|vejl-bygherrevejledning-2019 fjernet: Anden kontrollant: Cirkulæret fra 1983 nævner 'bygherrevejledningen'; intet viser, at det gælder 2019-udgaven, som kun siges at erstatte 2008-udgaven.\nOrkestrator 2026-12-23: node cirk-byggestyrelsens-bygherrevejledning fjernet: noden har ingen kant tilbage, efter at henvisningen til 2019-vejledningen er fjernet"
+}

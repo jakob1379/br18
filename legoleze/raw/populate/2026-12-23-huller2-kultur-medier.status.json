@@ -1,0 +1,81 @@
+[
+ {
+  "emne": "Ophavsretslicensnævnets egen hjemmeside og afgørelsesdatabase",
+  "udfald": "foraeldet",
+  "paastande": [
+   "rettelse kilde-ophavsretslicensnaevnets-kendelser.licens"
+  ],
+  "daekket_af": [
+   "naevn-ophavsretslicensnaevnet",
+   "kilde-ophavsretslicensnaevnets-kendelser",
+   "naevn-ophavsretslicensnaevnet|udsteder|kilde-ophavsretslicensnaevnets-kendelser"
+  ],
+  "kilder": [
+   "https://slks.dk/om-styrelsen/om-slksdk/",
+   "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+   "https://kum.dk/kulturomraader/ophavsret/ophavsretslicensnaevnet/ophavsretslicensnaevnets-kendelser"
+  ],
+  "begrundelse": "Registry'et har allerede vilkår (licens) og PDF (adgang) på kendelseskilden og nævnet. Genåbnede slks.dk's copyright-side og nævnets side; licensen leveres igen med fulde citater for at hæve den fra sandsynlig."
+ },
+ {
+  "emne": "Bindende virkning af retskrivningen for offentlige myndigheder",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse raad-dansk-sprognaevn.dokumenttyper",
+   "rettelse kilde-retskrivningsordbogen.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://dsn.dk/wp-content/uploads/2021/01/ordnede-forhold.pdf",
+   "https://dsn.dk/organisation-og-lovgivning/opgaver/lovgrundlag/",
+   "https://www.retsinformation.dk/eli/lta/2015/217",
+   "https://www.retsinformation.dk/eli/lta/1997/332",
+   "https://www.retsinformation.dk/eli/ft/199612K00080",
+   "https://www.retsinformation.dk/eli/ft/199614K00080"
+  ],
+  "begrundelse": "Dansk Sprognævns egen side gengiver hele lovteksten (Nyt fra Sprognævnet 1997/3), også § 2. Lovforslag og betænkning på Retsinformation har kun metadata."
+ },
+ {
+  "emne": "Radio- og tv-nævnets afgørelser som dokumentkilde",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse kilde-radio-og-tv-naevnets-afgoerelser.adgang"
+  ],
+  "daekket_af": [
+   "kilde-radio-og-tv-naevnets-afgoerelser"
+  ],
+  "kilder": [
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-afgoerelser",
+   "https://slks.dk/omraader/medier/reklamer-i-radio-tv-og-on-demand/afgoerelser-og-verserende-sager/reklameafgoerelser/afgoerelser-205-1/",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Reklamer/Afgoerelser/Afgoerelser_2026/Afgoerelse_vedr._reklame_for_vodka_paa_TV_2.pdf",
+   "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Reklamer/Afgoerelser/Afgoerelser_2026/Afgoerelse_vedr._klage_over_reklame_for_laegemiddel__Vitadora__paa_TV_2_-_9._september_2026.pdf",
+   "https://slks.dk/om-styrelsen/om-slksdk/"
+  ],
+  "begrundelse": "Afgørelserne ligger som PDF; to er åbnet via årslisten 2026. Vilkårene står allerede i nodens licens (verificeret). Om kopiforbuddet gælder tekster, siger slks.dk ikke klart; licensen citerer det ordret."
+ },
+ {
+  "emne": "Pressenævnets førsteinstans: massemediernes egne afgørelser",
+  "udfald": "lukket",
+  "paastande": [
+   "kant naevn-pressenaevnet|klageinstans|org-tv2-danmark",
+   "kant naevn-pressenaevnet|klageinstans|org-regionale-tv2-virksomheder",
+   "kant naevn-pressenaevnet|klageinstans|org-massemedier"
+  ],
+  "daekket_af": [
+   "naevn-pressenaevnet|klageinstans|org-dr"
+  ],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2014/914",
+   "https://www.retsinformation.dk/eli/lta/2020/1350",
+   "https://www.retsinformation.dk/eli/lta/2020/946",
+   "https://www.retsinformation.dk/eli/lta/2024/1530",
+   "https://www.retsinformation.dk/eli/lta/2013/1154",
+   "https://kum.dk/kulturomraader/film-og-medier/public-service",
+   "https://www.pressenaevnet.dk/hvordan-klager-man/",
+   "https://www.pressenaevnet.dk/hvem-kan-man-klage-over/",
+   "https://tv2danmark.dk/organisation/",
+   "https://sr.tv2danmark.dk/klager/"
+  ],
+  "begrundelse": "§ 34, stk. 2 og 3, er nu klageinstans-kanter til fire nye noder. Enkelte aviser og netmedier er samlet i én node, som registry'et gør med a-kasser og teleudbydere."
+ }
+]

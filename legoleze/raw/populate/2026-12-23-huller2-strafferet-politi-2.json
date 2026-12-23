@@ -1,0 +1,64 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-vidensbasen",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har et AM-nr., der består af AM, afgørelsens dato (år.måned.dag) og et bogstav for retten: Ø (Østre Landsret), V (Vestre Landsret), H (Højesteret) eller B (byret), fx AM2016.01.20Ø; nogle numre har et tal efter bogstavet, fx AM2016.10.05H2. Ældre rigsadvokatmeddelelser havde RM-nr. (under udfasning), fx RM 4-2002; Rigsadvokaten Informerer RI-nr., fx RI 9-2004.",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Afgørelserne i Vidensbasen har et AM.nr., f.eks. AM2016.01.20Ø. Hvis du ved, at en dom er af afsagt den 20. januar 2016, men ikke ved, om den er afsagt i Østre- eller Vestre Landsret, skriver du AM2016.01.20* i søgefeltet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9741",
+     "citat": "Østre Landsret har i tilknytning hertil i en dom af 11. marts 2026 (AM2026. 03.11Ø)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9902",
+     "citat": "I Vestre Landsrets kendelse af 9. januar 2020 (AM2020. 01.09V)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9741",
+     "citat": "Højesterets dom af 5. oktober 2016, U 2017.261 H (AM2016. 10.05H2)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9906",
+     "citat": "Ved Retten i Koldings dom af 4. december 2014, gengivet i AM2014. 12.04B"
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "RM-numre er under udfasning. Da mange stadig husker de gamle RM-numre, er det dog indtil videre muligt at søge på et RM-nr. ved at skrive det i søgefeltet, f.eks. RM 4-2002."
+    },
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Det er stadig muligt at søge på RI-nr. ved at skrive det i søgefeltet, f.eks. RI 9-2004."
+    }
+   ]
+  },
+  {
+   "id": "kilde-politiklagemyndigheden-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "løbende",
+   "versionshistorik": "Myndigheden meddelte 9. december 2026, at den fra den dag løbende offentliggør referater af udvalgte sager.",
+   "belaeg": [
+    {
+     "url": "https://politiklagemyndigheden.dk/afgoerelser/",
+     "citat": "Politiklagemyndigheden offentliggør løbende referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/",
+     "citat": "9. december 2026 Løbende offentliggørelse af referater af Politiklagemyndighedens sager"
+    },
+    {
+     "url": "https://politiklagemyndigheden.dk/loebende-offentliggoerelse-af-referater-af-politiklagemyndighedens-sager/",
+     "citat": "Derfor begynder vi fra i dag løbende at offentliggøre referater af udvalgte sager, som Politiklagemyndigheden har undersøgt eller efterforsket."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "AM-numre skrives i Retsinformations udgave af Rigsadvokatmeddelelsen med et mellemrum efter året (AM2016. 10.05H2), i Vidensbasen uden (AM2016.01.20Ø); et krydsref_moenster på kilde-vidensbasen bør tåle begge. BEK nr. 852 af 16/10/2002 (tvangsbehandlingsbekendtgørelsen, gældende, udstedt til straffuldbyrdelsesloven) har ingen node; Retsinformations XML har kun metadata for den, så indholdet kan ikke citeres med populate.py. Websøgning var ikke mulig (turens kvote var brugt)."
+}

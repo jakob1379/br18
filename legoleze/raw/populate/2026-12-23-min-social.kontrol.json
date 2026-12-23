@@ -1,0 +1,245 @@
+[
+ {
+  "hvor": "raad-socialt-udsatte.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-socialt-udsatte.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "raad-socialt-udsatte.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "fond-den-sociale-investeringsfond.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dsi.dk/moed-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "256549",
+   "DocumentTitle": "Bekendtgørelse af lov om Den Sociale Investeringsfond",
+   "Year": "2026",
+   "DiesSigni": "2026-07-01",
+   "Status": "Valid",
+   "Number": "656",
+   "PopularTitle": "DSI-loven",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "256549",
+   "DocumentTitle": "Bekendtgørelse af lov om Den Sociale Investeringsfond",
+   "Year": "2026",
+   "DiesSigni": "2026-07-01",
+   "Status": "Valid",
+   "Number": "656",
+   "PopularTitle": "DSI-loven",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "256549",
+   "DocumentTitle": "Bekendtgørelse af lov om Den Sociale Investeringsfond",
+   "Year": "2026",
+   "DiesSigni": "2026-07-01",
+   "Status": "Valid",
+   "Number": "656",
+   "PopularTitle": "DSI-loven",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-den-sociale-investeringsfond.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LBK H#LOKDOK03",
+   "UniqueDocumentId": "256549",
+   "DocumentTitle": "Bekendtgørelse af lov om Den Sociale Investeringsfond",
+   "Year": "2026",
+   "DiesSigni": "2026-07-01",
+   "Status": "Valid",
+   "Number": "656",
+   "PopularTitle": "DSI-loven",
+   "Ministry": "Socialministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/656",
+   "lovtidende": "LBK nr. 656 af 01/07/2026"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|raad-socialt-udsatte",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://udsatte.dk/kommissorium-raadet-socialt-udsatte",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|fond-den-sociale-investeringsfond",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://sm.dk/ministeriet/organisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|lov-den-sociale-investeringsfond",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Socialministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-den-sociale-investeringsfond|hjemmel_for|fond-den-sociale-investeringsfond",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|tilsyn|fond-den-sociale-investeringsfond",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/656",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sm.dk/ministeriet/organisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-social|ressortansvar|lov-socialtilsynsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00089",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sm.dk/ministeriet/organisation/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ }
+]

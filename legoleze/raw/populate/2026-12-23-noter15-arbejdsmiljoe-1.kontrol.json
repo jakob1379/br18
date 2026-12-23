@@ -1,0 +1,206 @@
+[
+ {
+  "hvor": "rettelse kilde-hoeringsportalen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Syndication",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Syndication",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/About",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Syndication",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/72014",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/efa67206-36a0-4fb3-9feb-70eb525bfade/Documents/216173/H%C3%B8ringsbrev.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-regler-at-dk.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-regler-at-dk.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/om-os/vores-kanaler/om-hjemmesiden/guide-til-retsinformation",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-regler-at-dk.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-domsdatabasen.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: RSS fra det andet bundts rettelse (arbejdsmiljoe-2) manglede. Værdien, en sætning og kilden er føjet til."
+ },
+ {
+  "hvor": "rettelse sty-ankestyrelsen.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-arbejdsmiljoeklagenaevnet.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-at-dk.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/presse/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse vejl-at-vejledninger.licens",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

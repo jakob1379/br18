@@ -1,0 +1,154 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "kilde-at-dk",
+   "type": "henviser_til",
+   "to": "kilde-retsinformation",
+   "beskrivelse": "at.dk's side om nye og ophævede AT-vejledninger henviser til Retsinformation for oversigten over de ophævede vejledninger.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Oversigt over ophævede vejledninger på Retsinformation.dk"
+    }
+   ]
+  },
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "kilde-ministerialtidende",
+   "beskrivelse": "Vejledningens pkt. 8.2: cirkulærer blev tidligere offentliggjort i Ministerialtidende, som ophørte 1/1/2013. Cirkulærer og vejledninger skal nu som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28/02/1996.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "8.2. Cirkulærer og vejledninger - indlæggelse i Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "til gengæld offentliggøres i Ministerialtidende. Udgivelsen af Ministerialtidende er imidlertid ophørt pr. 1. januar 2013"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Cirkulærer og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28. februar 1996 om ministeriernes pligtaflevering til Retsinformation"
+    }
+   ]
+  },
+  {
+   "from": "bek-informationsprocedure-tekniske-forskrifter",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "§ 4: Erhvervsstyrelsen administrerer informationsproceduren; materialet til en notifikation sendes til styrelsen, der foranstalter notifikationen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1087",
+     "citat": "Informationsproceduren administreres af Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1087",
+     "citat": "Fremsendelse af materialet sker til Erhvervsstyrelsen pr. e-mail, der foranstalter notifikationen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-ministerialtidende",
+   "felt": "url",
+   "vaerdi": "https://www.ministerialtidende.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.ministerialtidende.dk/",
+     "citat": "Ministerialtidende You need to enable JavaScript to run this app."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "blev Ministerialtidende udgivet elektronisk på hjemmesiden www.ministerialtidende.dk"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "Forskrifter, der tilhører årgangene 2008-2012, er fortsat tilgængelige på denne hjemmeside"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ministerialtidende",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "ELI"
+   ],
+   "note": "Årgangene 2008-2012 er udgivet elektronisk på www.ministerialtidende.dk og er fortsat tilgængelige dér. Årgangene 1871-2007 er trykte og findes på biblioteker og visse uddannelsesinstitutioner. Enkelte dokumenter fra Ministerialtidende har også en ELI-adresse på Retsinformation, fx /eli/mt/2012/93.",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "blev Ministerialtidende udgivet elektronisk på hjemmesiden www.ministerialtidende.dk"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "Forskrifter, der tilhører årgangene 2008-2012, er fortsat tilgængelige på denne hjemmeside"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/lovtidende",
+     "citat": "Ministerialtidende var frem til 1. januar 2008 en trykt publikation, og årgangene 1871-2007 kan findes på biblioteker og visse uddannelsesinstitutioner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/mt/2012/93",
+     "citat": "Vejledning om kosmetisk behandling 2012 2012-12-28 2013-01-11 2026-11-28 Historic 93 Ministerialtidende"
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "identifikatorer",
+   "andet": "Nye AT-vejledninger har VEJ-nummer på Retsinformation, fx VEJ nr. 10135 af 01/10/2026 om bygge- og anlægsarbejde. De ca. 180 tidligere vejledninger er reduceret til 25. Arbejdstilsynets skrivelse nr. 10233 af 12/12/2025 opregner de vejledninger, der bortfaldt 15/12/2025. En bortfaldet vejledning med gammelt nummer ligger fortsat på Retsinformation med status historisk, fx At-vejledning A.1.1 om procesventilation (VEJ nr. 10820 af 01/08/2007, /eli/retsinfo/2007/10820).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10135",
+     "citat": "AT-vejledning om bygge- og anlægsarbejde 2026 2026-10-01 2026-10-02 2026-10-02 Valid 10135 Retsinformation"
+    },
+    {
+     "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+     "citat": "Arbejdstilsynet havde tidligere ca. 180 vejledninger, som nu er reduceret til 25"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10233",
+     "citat": "Skrivelse om bortfald af visse AT-vejledninger, anvisninger og meddelelser på Arbejdstilsynets område 2025 2025-12-12 2025-12-13 2026-06-23 Valid 10233 Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10233",
+     "citat": "Følgende bortfalder den 15. december 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10233",
+     "citat": "VEJ 10820 af 1. august 2007 At-vejledning A. 1.1 om Ventilation på faste arbejdssteder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2007/10820",
+     "citat": "Vejledning om krav til procesventilation - At-vejledning A.1.1 - Maj 2001 - Erstatter At-meddelelse nr. 1.01.8 af september 1999 - 2. udgave, august 2007 2007 2007-08-01 2009-11-05 2026-06-23 Historic 10820 Retsinformation"
+    }
+   ]
+  },
+  {
+   "id": "std-dansk-standard",
+   "felt": "hjemmel",
+   "tekst": "Erhvervsministeren har i medfør af § 16, stk. 1, i lov om erhvervsfremme udpeget Fonden Dansk Standard som det nationale standardiseringsorgan i Danmark (BEK nr. 85 af 19/01/2024, § 1, stk. 1). Udpegningen sker efter forordning (EU) nr. 1025/2012 om europæisk standardisering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/85",
+     "citat": "Erhvervsministeren har i medfør af § 16, stk. 1, i lov om erhvervsfremme udpeget Fonden Dansk Standard som det nationale standardiseringsorgan i Danmark"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/85",
+     "citat": "Forum for Standardisering 2024 2024-01-19 2024-01-29 2024-03-09 Valid 85 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/230",
+     "citat": "Erhvervsministeren udpeger det eller de organer, der skal udgøre det nationale standardiseringsorgan efter Europa-Parlamentets og Rådets forordning (EU) nr. 1025/2012 af 25. oktober 2012 om europæisk standardisering"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "WebSearch var opbrugt for hele kørslen (0 søgninger gennemført). oda.ft.dk svarer, men viser en side, hvor brugeren skal acceptere vilkår; den er ikke accepteret, og API'et er ikke kaldt. Cirkulære nr. 27 af 28/02/1996 (eli/mt/1996/27, gældende) er hjemmel for indlæggelsen af cirkulærer i Retsinformation og har ingen egen node; Civilstyrelsens side 'Hvad omfatter pligtafleveringen?' beskriver det. kilde-ministerialtidende.note siger, at noden står uden kanter med vilje; det passer ikke længere, hvis kanten fra vejl-administrative-forskrifter flettes. kilde-ministerialtidende.dokumenttyper nævner 'ministerielle bekendtgørelser af generel karakter'; Civilstyrelsens side nævner cirkulærer, vejledninger og skrivelser."
+}

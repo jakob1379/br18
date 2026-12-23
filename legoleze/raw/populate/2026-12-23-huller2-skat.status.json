@@ -1,0 +1,141 @@
+[
+ {
+  "emne": "Adgangsform, nummersystem og genbrugsvilkår for Afgørelsesdatabasen",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-afgoerelsesdatabasen.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Nummersystemet er delvist belagt: journalnummeret bevares, når Landsskatterettens og Skatterådets afgørelser anonymiseres til offentliggørelse (BEK 2373/2021 § 17; BEK 1035/2005 § 15). Stadig åbent: adgangsform (API, eksport, søgning) og genbrugsvilkår. Websiden henter lister og dokumenttekst fra JSON-adresser under /api/ uden login, men de er ikke dokumenteret som et API (runde 11). afgoerelsesdatabasen.dk svarer selv kun med en JavaScript-skal, og robots.txt og sitemap.xml findes ikke (404, 2026-12-23). Afklares ved at læse siden i en almindelig browser eller ved svar fra Skatteankestyrelsen.",
+  "ny_type": "uklart",
+  "kilder": [
+   "https://afgoerelsesdatabasen.dk/",
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/2373",
+   "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+   "https://info.skat.dk/data.aspx?oid=1898813"
+  ],
+  "begrundelse": "Trin 1-4 gjort. Forretningsordenerne viser nummeret. Siden kunne ikke vises med værktøjerne her. Trin 5: WebSearch var opbrugt."
+ },
+ {
+  "emne": "Vilkår for genbrug af Den juridiske vejledning og SKM-databasen",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ingen ophavsrets-, licens- eller genbrugstekst fundet 2026-12-23 på info.skat.dk (indledningen til Den juridiske vejledning, SKM-siderne og spilvejledningen oid=71002) eller på skat.dk; heller ikke i \"Retningslinjer for aktiv information\" på adst.dk, svmn.dk og skatteankestyrelsen.dk. Afklares kun, hvis Skatteforvaltningen offentliggør vilkår eller svarer på en henvendelse. Det samme gælder Spillemyndighedens juridiske vejledning.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://info.skat.dk/data.aspx?oid=124",
+   "https://info.skat.dk/data.aspx?oid=16010",
+   "https://info.skat.dk/data.aspx?oid=80433",
+   "https://info.skat.dk/data.aspx?oid=80437",
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://adst.dk/retningslinjer-for-aktiv-information"
+  ],
+  "begrundelse": "Trin 1 og 4 gjort: sidefod, vejledningens indledning, sitemaps og retningslinjesider er læst uden fund. Trin 5: WebSearch var opbrugt."
+ },
+ {
+  "emne": "Ankenævnsafgørelser uden SKM-nummer",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "BEK 2372/2021 § 1, stk. 4 og § 23: Skatteankestyrelsen offentliggør kun ankenævnsafgørelser af almen interesse, anonymiseret. Skatteankestyrelsens side henviser kun til Afgørelsesdatabasen (Landsskatteretten) og skat.dk. Ombudsmandens udtalelse af 11. juni 2019 om afgørelser uden SKM-nummer er nu læst; den handler om Landsskatteretten og Skatterådet og nævner ingen kilde til øvrige ankenævnsafgørelser. Folketingssvar er ikke læst. Afklares kun ved svar fra Skatteankestyrelsen eller aktindsigt.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://skatteankestyrelsen.dk/footer-sider/afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/2372",
+   "https://www.ombudsmanden.dk/Media/638436681267082822/Skattestyrelsens_anvendelse_af_administrative_afg%C3%B8relser__der_ikke_har_et_SKM-nummer.pdf",
+   "https://info.skat.dk/data.aspx?oid=16010"
+  ],
+  "begrundelse": "Trin 1, 2 og 4 gjort; Ombudsmandens udtalelse læst. Øvrige ankenævnsafgørelser er ikke offentliggjort noget sted, der er fundet. Trin 5: WebSearch var opbrugt."
+ },
+ {
+  "emne": "Skatterådets forretningsorden: brødtekst og hjemmelsbestemmelse",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Retsinformation har kun metadata for BEK 1035/2005. § 15, stk. 1 er gengivet ordret i Skatterådets afgørelse nr. 9120 af 26/03/2008, og Den juridiske vejledning A.A.1.3.2 gengiver indholdet af §§ 4-9, 11, 12 og 15. Hjemlen er belagt i skatteforvaltningslovens § 4, stk. 4. Åbent er kun forskriftens egen indledning og fulde ordlyd; det kræver den trykte Lovtidende 2005 eller en kopi fra ministeriet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2005/1035",
+   "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+   "https://info.skat.dk/data.aspx?oid=1898626"
+  ],
+  "begrundelse": "Trin 1-4 gjort: Retsinformations tekst mangler, og ministeriets side har den ikke. Indholdet er foreslået som note. Trin 5: WebSearch var opbrugt."
+ },
+ {
+  "emne": "Klageveje for inddrivelse (Gældsstyrelsen) og told (Toldstyrelsen)",
+  "udfald": "lukket",
+  "paastande": [
+   "lov-toldloven.hjemmel",
+   "lov-toldloven.dokumenttyper",
+   "lov-toldloven.url",
+   "lov-toldloven.identifikatorer",
+   "lov-inddrivelsesloven.hjemmel",
+   "lov-inddrivelsesloven.dokumenttyper",
+   "lov-inddrivelsesloven.url",
+   "lov-inddrivelsesloven.identifikatorer",
+   "kant min-skat-og-vaekst|ressortansvar|lov-toldloven",
+   "kant min-skat-og-vaekst|ressortansvar|lov-inddrivelsesloven",
+   "kant lov-inddrivelsesloven|hjemmel_for|sty-gaeldsstyrelsen",
+   "kant lov-toldloven|hjemmel_for|sty-skatteforvaltningen",
+   "kant naevn-landsskatteretten|klageinstans|sty-gaeldsstyrelsen",
+   "kant naevn-landsskatteretten|klageinstans|sty-toldstyrelsen",
+   "kant sty-skatteankestyrelsen|klageinstans|sty-toldstyrelsen"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/940",
+   "https://www.retsinformation.dk/eli/lta/2022/29",
+   "https://www.retsinformation.dk/eli/lta/2025/1228",
+   "https://www.retsinformation.dk/eli/lta/2023/967",
+   "https://www.retsinformation.dk/eli/lta/2018/804",
+   "https://info.skat.dk/data.aspx?oid=1949210",
+   "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du"
+  ],
+  "begrundelse": "Toldafgørelser følger skatteforvaltningslovens § 11 og BEK 967/2023 nr. 142; inddrivelse følger inddrivelseslovens § 17. Begge love er leveret som noder. Trin 1, 2 og 4 gjort.",
+  "ny_beskrivelse": "Toldloven (LBK 29/2022) og inddrivelsesloven er nu noder. Klager over inddrivelse går til Landsskatteretten efter inddrivelseslovens § 17 (kant verificeret). Åbent: toldafgørelser følger skatteforvaltningslovens § 11, men kanterne fra Landsskatteretten og Skatteankestyrelsen til Toldstyrelsen er kun sandsynlige, fordi ingen kilde nævner Toldstyrelsens afgørelser direkte (2026-12-23)."
+ },
+ {
+  "emne": "Spillemyndighedens selvstændige vejledning om spil og eget lovsamlings-site",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-spillemyndigheden-juridisk-vejledning.dokumenttyper",
+   "kilde-spillemyndigheden-juridisk-vejledning.url",
+   "kilde-spillemyndigheden-juridisk-vejledning.adgang",
+   "kilde-spillemyndigheden-juridisk-vejledning.identifikatorer",
+   "kilde-spillemyndigheden-juridisk-vejledning.opdatering",
+   "kant sty-spillemyndigheden|udsteder|kilde-spillemyndigheden-juridisk-vejledning",
+   "kant kilde-juridisk-vejledning|henviser_til|kilde-spillemyndigheden-juridisk-vejledning",
+   "kant kilde-spillemyndigheden-juridisk-vejledning|henviser_til|lov-spilleloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://spillemyndigheden.dk/vejledninger/spillemyndighedens-juridiske-vejledning",
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://info.skat.dk/data.aspx?oid=2046885",
+   "https://info.skat.dk/data.aspx?oid=80433",
+   "https://spillemyndigheden.dk/love-og-bekendtgoerelser/lovbekendtgoerelse-nr-1182"
+  ],
+  "begrundelse": "Adresse, udgave og versioner er belagt i en ny kildenode. Lovsamlingen er en sektion på eget site og er foreslået som note. Trin 1 og 4 gjort.",
+  "ny_beskrivelse": "Vejledningen er fundet og er nu node (kilde-spillemyndigheden-juridisk-vejledning) med adresse, adgang og henvisning fra Den juridiske vejledning. Lovsamlingen er en sektion på spillemyndigheden.dk (står i sty-spillemyndighedens note). Åbent: vejledningens versionsordning, identifikatorer og henvisning til spilleloven er kun sandsynlige (2026-12-23)."
+ },
+ {
+  "emne": "It-tilsynets egen hjemmeside og tilsynsudtalelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse tilsyn-it-tilsynet.dokumenttyper"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "It-tilsynet sender en samlet rapport per undersøgelse til Skatteforvaltningen (redegørelse 2025). Sitemap på itti.dk viser kun årsrapporter, årlige redegørelser og tilsynsplaner. Mindst to rapporter om ejendomsvurdering (2023 og 2025) ligger på ministeriets side svmn.dk. Åbent: om alle udtalelser offentliggøres. Lov 2187/2020 § 9 kræver kun, at redegørelsen offentliggøres, og ingen samlet liste er fundet. Afklares ved svar fra It-tilsynet.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://itti.dk/publikationer",
+   "https://itti.dk/media/5h5ptz40/arlig-redegoerelse-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2020/2187",
+   "https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelser/it-tilsynet-kommer-med-anbefalinger-til-faerdigudviklingen-af-systemerne-bag-de-nye-ejendomsvurderinger",
+   "https://svmn.dk/aktuelt/presse-nyheder/nyheder/it-tilsynets-seneste-undersoegelse-af-det-nye-ejendomsvurderingssystem"
+  ],
+  "begrundelse": "Trin 1, 2 og 4 gjort. Forarbejderne på folketingstidende.dk gav 403 og er ikke læst. Trin 5: WebSearch var opbrugt."
+ }
+]

@@ -133,6 +133,7 @@ KAT = REG.parent / "katalog"
 SITEMAP = ROOT / "intermediate" / "corpus" / "retsinformation_sitemap.jsonl"
 UDEN_FOR = ("Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens præambel citerer "
             "som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).")
+UDEN_PRAEAMBEL = "Ingen præambel, der nævner en hjemmel, er læst."
 SENERE, LOVGIVNING, IMPLEMENTERER = "Senere ændringer til forskriften", "Lovgivning forskriften vedrører", "Forskrifter, som implementerer EU direktiv "
 UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
 CACHE = Path(os.environ.get("TMPDIR", "/tmp")) / "legoleze-citatkontrol"
@@ -619,7 +620,7 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
             elif c == "dokumenttyper" and c not in n and doktype(meta):
                 out[c] = from_meta(nid, c, {"liste": doktype(meta)}, meta, None)
             elif c in n:
-                out[c] = claim(f"{nid}.{c}", n[c], nid, felt=c)
+                out[c] = {**copy.deepcopy(EMPTY[c]), **claim(f"{nid}.{c}", n[c], nid, felt=c)}
             elif on_ri and c in RULES:
                 out[c] = rule(c, RULES[c].removesuffix("-forskrifter") + "-vejledninger" if n["type"] == "vejledning" else RULES[c])
             elif c == "licens" and n["type"] in B.INSTANCE_TYPES:
@@ -710,6 +711,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
     ændringer skrives fra kilden; og de ressortansvar-, hjemmel_for- og implementerer_EU-kanter, Retsinformation selv fører mellem
     registry'ets noder, bekræftes eller tilføjes. En node, hvis navn ikke svarer til det dokument, den peger på, røres ikke (titel_afviger).
     Har noden i forvejen en lovtidende-tekst om samme dokument, beholdes teksten og dens sikkerhed; ellers skrives betegnelsen fra kilden.
+    Et dokument uden for Lovtidende A får ikke feltet, når noden ikke har det i forvejen.
     Står det gældende dokument i kataloget (kataloget: dets id'er), peger nodens katalog_id på det. En node uden adresse på Retsinformation
     slås op på det dokument, dens katalog_id peger på.
     Er kataloget {id: lovfamilie}, læses også præamblen i hver forskrift: en lov eller bekendtgørelse, præamblen nævner som hjemmel, og
@@ -717,7 +719,8 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
     forskriften fra en node, hvis lovfamilie præamblen ikke nævner, prøves mod lovens tidslinje hos Retsinformation: citerer præamblen en
     version derfra, bekræftes kanten. Ellers står den i journalen med ikke_i_praeamblen; hviler den kun på Retsinformations relation,
     bliver den sandsynlig med beskrivelsen UDEN_FOR, ellers røres den ikke. Retsinformations relationsliste alene hæver ikke en sandsynlig
-    hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har).
+    hjemmel_for-kant, når forskriftens præambel er læst og ikke nævner nodens lovfamilie (eller noden ingen har), eller når kantens
+    beskrivelse har sætningen UDEN_PRAEAMBEL.
     Returnér journalen over noder og berørte kanter."""
     journal, ri_min, node_af, relationer, citeret, opslag = [], {}, {}, [], {}, {}
     for n in reg["nodes"]:
@@ -745,7 +748,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
             j["samme_dokument_som"] = node_af[nu_eli]
         gammel = str(ids.get("lovtidende") or "")
         behold = not ny and meta["Number"] in numre(gammel) and gammel != betegnelse(nu)
-        nyt = {"eli": nu_eli} if behold else {"lovtidende": betegnelse(nu), "eli": nu_eli}
+        nyt = {"eli": nu_eli} if behold or not (gammel or "/eli/lta/" in nu_eli) else {"lovtidende": betegnelse(nu), "eli": nu_eli}
         if gammel and not behold and gammel != betegnelse(nu):
             nyt["lovtidende_tidligere"] = gammel
         h = henvisninger(nu)
@@ -800,7 +803,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
                                      "domaener": domaener[til if typ == "hjemmel_for" else fra]}
             reg["edges"].append(kanter[fra, typ, til])
             journal.append({"hvor": hvor, "ny": True, **ekstra})
-        elif e["sikkerhed"] != "verificeret" and e.get("beskrivelse") != UDEN_FOR:
+        elif e["sikkerhed"] != "verificeret" and e.get("beskrivelse") != UDEN_FOR and UDEN_PRAEAMBEL not in (e.get("beskrivelse") or ""):
             journal.append({"hvor": hvor, "opgraderet_fra": e["sikkerhed"], **ekstra})
             e["sikkerhed"], e["kilder"] = "verificeret", list(dict.fromkeys([kilde, *e["kilder"]]))
 
@@ -1010,9 +1013,11 @@ def selftest() -> None:
     assert ressort(felt, nu) is None and ressort({**felt, "DiesSigni": "2026-06-03"}, nu) == "X" and ressort({**felt, "DiesSigni": "2012-01-01"}, nu) is None
     nu["nodes"][0]["tidligere_navne"].append({"navn": "Z", "periode": "2021-01-21 – 2026-06-03"})
     assert ressort(felt, nu) == "X" and ressort({**felt, "DiesSigni": "2020-01-01"}, nu) is None and ressort({**felt, "Status": "Historic"}, nu) is None
-    law.update(id="lov-y", navn="Lov om noget helt andet")
+    law.update(id="lov-y", navn="Lov om noget helt andet", opdatering={"versionshistorik": "siden 2014", "belaeg": []})
     merge({"omraade": "x", "noder": [law]}, reg0, {}, set())
     assert reg0["nodes"][2]["url"]["sikkerhed"] == "ukendt"
+    assert reg0["nodes"][2]["opdatering"] == {"frekvens": "ukendt", "versionshistorik": "siden 2014", "kilder": [], "sikkerhed": "ukendt"}
+    del law["opdatering"]
 
     vejl = {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}
     regv = {"nodes": [{"id": i, "type": "vejledning", **{c: {"regel": r, "kilder": [eli], "sikkerhed": "verificeret"} for c, r in vejl.items()}} for i in ("v1", "v2")],
@@ -1187,6 +1192,16 @@ def selftest() -> None:
     ajour({"nodes": [lovs, lovu, bekv], "edges": nye}, {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-14": "lta-2026-14"})
     assert {e["from"]: (e["sikkerhed"], e["beskrivelse"]) for e in nye} == {"lov-s": ("sandsynlig", UDEN_FOR), "lov-u": ("verificeret", relation)}
     assert (raekke[0]["sikkerhed"], raekke[0]["kilder"]) == ("sandsynlig", []) and (raekke[1]["sikkerhed"], raekke[1]["kilder"]) == ("verificeret", [RI + "/eli/lta/2026/14"])
+    put(RI + "/eli/retsinfo/2026/6/xml", meta.format(2026, 6, "Valid").replace("LBK H#X", "BEK H#X") + "</Dokument>")
+    put(RI + "/api/document/6/references/1", json.dumps({"referenceGroups": [{"header": LOVGIVNING, "references": [{"eliPath": "/eli/lta/2026/9"}]}]}))
+    for lovtidende, efter in ({}, None), ({"lovtidende": "gammel"}, "BEK nr. 6 af 01/06/2026"):
+        for grund, sikkerhed in (("§ 1. " + UDEN_PRAEAMBEL, "sandsynlig"), ("§ 1.", "verificeret")):
+            bekr = {**copy.deepcopy(bekp), "id": "bek-r", "navn": "Forretningsorden (BEK nr. 6 af 2026)",
+                    "identifikatorer": {"eli": RI + "/eli/retsinfo/2026/6", **lovtidende, "kilder": [], "sikkerhed": "ukendt"}}
+            kant = {"type": "hjemmel_for", "from": "lov-u", "to": "bek-r", "beskrivelse": grund, "kilder": [], "sikkerhed": "sandsynlig"}
+            ajour({"nodes": [copy.deepcopy(lovu), bekr], "edges": [kant]}, {"lta-2026-9": "lta-2026-9"})
+            assert bekr["identifikatorer"].get("lovtidende") == efter and bekr["identifikatorer"]["sikkerhed"] == "verificeret"
+            assert (kant["sikkerhed"], kant["beskrivelse"]) == (sikkerhed, grund)
     b = [{"url": "https://www.retsinformation.dk/eli/lta/1/1", "citat": q}]
     assert certainty(b, PRIMARY, {b[0]["url"]: ("ok", page)})[0] == "verificeret"
     assert certainty(b, set(), {b[0]["url"]: ("ok", page)})[0] == "sandsynlig"

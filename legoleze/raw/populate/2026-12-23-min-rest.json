@@ -1,0 +1,2248 @@
+[
+ {
+  "batch": "beskaeftigelse-og-ligestilling",
+  "liste_url": "https://bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg (råd, nævn og udvalg, 11) og https://bm.dk/ministeriet/organisationen/vores-organisation (2 styrelser, 1 forskningscenter og 8 selvejende institutioner; navnene står kun i SVG-figurer)",
+  "organer_paa_listen": 22,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Arbejdsmiljøforskningsfonden",
+    "grund": "fonden selv er ikke en node; dens tre udvalg og bekendtgørelsen er"
+   },
+   {
+    "navn": "FerieKonto",
+    "grund": "administreres af ministeren med bistand fra ATP (ferielovens § 36)"
+   },
+   {
+    "navn": "Enheden for Statsligt Udsendtes Arbejdsskader (ESUA)",
+    "grund": "behandler efter aes.dk sager fra 1/1/2027"
+   }
+  ],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant sty-finanstilsynet|tilsyn|fond-loenmodtagernes-feriemidler",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Citatet nævner tilsyn med Lønmodtagernes Dyrtidsfonds forvaltning af 'midlerne', ikke feriemiddelfonden."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "lov-arbejdsmarkedets-fond-for-udstationerede",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
+   },
+   {
+    "id": "lov-loenmodtagernes-dyrtidsfond",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Belæg er lovtekst, der kun nævner ministeren; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
+   },
+   {
+    "id": "lov-ferieloven",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Belæg er lovtekst, der kun nævner ministerens udpegning; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
+   },
+   {
+    "id": "bek-arbejdsmiljoeforskningsfonden",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Belæg er lovtekst med ministeren i definition; intet ministeriefelt eller ressortkilde.",
+    "bemaerkning": "Kanten er verificeret på Retsinformations ministeriefelt, som har dagens ministerium."
+   },
+   {
+    "id": "fond-arbejdsmarkedets-feriefond",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Fondens side nævner kun ministerens vedtægts- og udpegningsbeføjelse, ikke at fonden i dag hører under ministeriet."
+   },
+   {
+    "id": "kilde-erhvervssygdomsudvalget-resumeer",
+    "ministerium": "min-beskaeftigelse-og-ligestilling",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "boern-aeldre-og-bolig",
+  "liste_url": "ikke fundet",
+  "organer_paa_listen": 5,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Nationalt Videnscenter for Demens",
+    "grund": "nævnt på ministeriets side om demens; ikke vist som ministeriets institution"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant tilsyn-aeldretilsynet|tilsyn|kommune-alle",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Tilsynet føres med plejeenheder og leverandører; citaterne viser ikke, at kommunerne som sådan er under tilsyn."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "tilsyn-aeldretilsynet",
+    "ministerium": "min-boern-aeldre-og-bolig",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Siderne viser ministeriets arbejdsområde, ikke at tilsynet, som tre kommuner varetager, hører under ministeriet."
+   }
+  ]
+ },
+ {
+  "batch": "by-land-og-transport",
+  "liste_url": "https://www.bltm.dk/ministeriet/ministeriet-artikler/institutioner (suppleret af https://www.bltm.dk/ministeriet/ministeriet-artikler/selskaber og https://www.bltm.dk/ministeriet/ministeriet-artikler/bestyrelser-raad-mv)",
+  "organer_paa_listen": 21,
+  "paa_listen_uden_node": [
+   {
+    "navn": "PostNord AB",
+    "grund": "svensk selskab, 40 pct. statsejet; står under ministeriets selskaber"
+   },
+   {
+    "navn": "Rådet for Sikker Trafik",
+    "grund": "privat organisation; står under ministeriets råd og nævn"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "naevn-havneklagenaevnet",
+    "ministerium": "min-by-land-og-transport",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun Trafikstyrelsens side nævner nedsættelsen; ministeriets eller nævnets egen side mangler."
+   },
+   {
+    "id": "kilde-kommissarius-jylland-protokoller",
+    "ministerium": "min-by-land-og-transport",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-komoe-protokoller",
+    "ministerium": "min-by-land-og-transport",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-praksisportalen",
+    "ministerium": "min-by-land-og-transport",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "domstole",
+  "liste_url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+  "organer_paa_listen": 10,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Den fælles patentdomstol",
+    "grund": "international domstol"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [
+   {
+    "id": "dom-rigsretten",
+    "navn": "Rigsretten"
+   },
+   {
+    "id": "dom-groenlands-landsret",
+    "navn": "Grønlands Landsret"
+   },
+   {
+    "id": "dom-retten-i-groenland",
+    "navn": "Retten i Grønland"
+   },
+   {
+    "id": "dom-kredsretterne-i-groenland",
+    "navn": "Kredsretterne i Grønland"
+   },
+   {
+    "id": "raad-dommerraadet-i-groenland",
+    "navn": "Dommerrådet (Grønland)"
+   },
+   {
+    "id": "dom-retten-paa-faeroeerne",
+    "navn": "Retten på Færøerne"
+   },
+   {
+    "id": "raad-dommerudnaevnelsesraadet-for-faeroeerne",
+    "navn": "Dommerudnævnelsesrådet for Færøerne"
+   },
+   {
+    "id": "kilde-rigsretten-afgoerelser",
+    "navn": "Rigsrettens afgørelser (rigsretten.dk)"
+   },
+   {
+    "id": "kilde-tinglysningssystemet",
+    "navn": "Tinglysningssystemet: tingbogen, bilbogen, andelsboligbogen og personbogen (tinglysning.dk)"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "lov-rigsretsloven",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Retsinformations ministeriefelt står på et dokument fra 1986; dagens ressort er ikke vist."
+   },
+   {
+    "id": "lov-retsplejeloven-for-groenland",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Loven er fra 2025; at ministeriet i 2026 udstedte en ikrafttrædelsesbekendtgørelse efter en ændringslov, bærer ikke ressorten.; Anden kontrollant: Ministeriefeltet står på et dokument fra 2025, før regeringsdannelsen 3. juni 2026; viser ikke dagens ressort."
+   },
+   {
+    "id": "lov-retsplejeloven-for-faeroeerne",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Lovens ministeriefelt er fra 2025; at ministeriet udstedte en bekendtgørelse efter loven, bærer ikke ressorten.; Anden kontrollant: Ministeriefeltet står på et dokument fra 2025, før regeringsdannelsen 3. juni 2026; viser ikke dagens ressort."
+   },
+   {
+    "id": "lov-tinglysningsloven",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på en lovbekendtgørelse fra 31. januar 2026, før regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "bek-tinglysningssystemet-adgang",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 2009; dagens ressort er ikke vist."
+   },
+   {
+    "id": "bek-tinglysningssystemet-tekniske-krav",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 2021; dagens ressort er ikke vist."
+   },
+   {
+    "id": "bek-bibeskaeftigelsesnaevnet-forretningsorden",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på en bekendtgørelse fra 2007; dagens ressort er ikke vist."
+   }
+  ]
+ },
+ {
+  "batch": "erhverv",
+  "liste_url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+  "organer_paa_listen": 8,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Praksisklagenævnet",
+    "grund": "i kraft 1/1/2027"
+   },
+   {
+    "navn": "Rejsegarantifonden",
+    "grund": "privat selvejende institution; dens afgørelser kan indbringes for Erhvervsankenævnet"
+   },
+   {
+    "navn": "Nordsøenheden",
+    "grund": "LBK 126/2023 § 1"
+   },
+   {
+    "navn": "Naturskaderådet",
+    "grund": "BEK 849/2022; meldt af batchen miljoe"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-danmarks-erhvervsfremmebestyrelse",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ingen kilde sætter bestyrelsen under ministeriet; sekretariat og ministergodkendelse er kun indirekte tegn."
+   },
+   {
+    "id": "naevn-maeglings-og-klageinstitutionen",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget viser kun Erhvervsstyrelsen som sekretariat, ikke at nævnet selv hører under ministeriet."
+   },
+   {
+    "id": "naevn-eksamensudvalget-revisorer",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget viser, at Erhvervsstyrelsen nedsætter udvalget, ikke at udvalget selv hører under ministeriet."
+   },
+   {
+    "id": "lov-danmarks-eksport-og-investeringsfond",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Hviler kun på, at ministeriet har udstedt en bekendtgørelse efter loven."
+   },
+   {
+    "id": "lov-maeglings-og-klageinstitutionen",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget viser sekretariatet (Erhvervsstyrelsen), ikke at loven eller institutionen hører under ministeriet."
+   },
+   {
+    "id": "kilde-erhvervsfremmebestyrelsen-moedemateriale",
+    "ministerium": "min-erhverv",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "lov-nordsoeenheden-og-nordsoefonden",
+    "ministerium": "min-erhverv",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Ministeriets liste nævner fonden, ikke loven, og Retsinformations felt står på en lovbekendtgørelse fra 2023, før regeringsdannelsen 3/6/2026."
+   }
+  ]
+ },
+ {
+  "batch": "finans",
+  "liste_url": "https://fm.dk/ministeriet/organisation/finansministeriets-koncern/",
+  "organer_paa_listen": 5,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Omflytningsnævnet",
+    "grund": "tjenestemandslovens § 13; har efter PAV kapitel 32 ikke været i funktion"
+   },
+   {
+    "navn": "Den Statslige Kompetencefond og Kompetencesekretariatet",
+    "grund": "partsfælles ordning"
+   },
+   {
+    "navn": "Den Kommunale og Regionale Tjenestemandsret",
+    "grund": "egen lov uden for Finansministeriets område"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [
+   {
+    "id": "dom-tjenestemandsretten",
+    "navn": "Tjenestemandsretten"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "kilde-oeav",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "cirk-medarbejder-og-kompetencestyrelsen",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-pav",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-medst-cirkulaerer",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-medst-domme-og-kendelser",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-tjenestemandsrettens-kompetence",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-helbredsnaevnet",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "raad-loenningsraadet",
+    "ministerium": "min-finans",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Rådets tilknytning bygger kun på publikation og cirkulære fra 2023; nutidig placering af rådet vises ikke."
+   },
+   {
+    "id": "cirk-statens-it-raad",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-statens-it-raad-statusrapporter",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-leveringspligt-faellesstatslige-ydelser",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-statslig-fleksjobordning",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-barselsfonden",
+    "ministerium": "min-finans",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "folketinget",
+  "liste_url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+  "organer_paa_listen": 28,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Nordisk Råds danske delegation",
+    "grund": "forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Beskæftigelses- og Ligestillingsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Børne-, Undervisnings- og Forskningsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Erhvervs- og Digitaliseringsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Europaudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Færøudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Grønlandsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Klima-, Energi- og Forsyningsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Indenrigs-, Bolig- og Landdistriktsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Kultur- og Kirkeudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Miljø- og Fødevareudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Retsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Skatteudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Socialudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Sundheds- og Ældreudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Transportudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Udenrigs- og Forsvarsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   },
+   {
+    "navn": "Udlændinge- og Integrationsudvalget",
+    "grund": "stående udvalg; forretningsordenen viser ingen egen afgørelses-, regel- eller klagekompetence"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Undersøgelses- og granskningskommissioner",
+    "grund": "LBK nr. 1146 af 28/05/2021; ikke undersøgt"
+   }
+  ],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant lov-grundloven|hjemmel_for|tilsyn-statsrevisorerne",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Citatet om statsregnskabets forelæggelse efter § 47, stk. 3 opretter ikke Statsrevisorerne eller giver dem opgaven."
+   },
+   {
+    "paastand": "kant bek-instruks-for-rigsrevisor|hjemmel_for|tilsyn-rigsrevisionen",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: § 1 anvender kun forvaltnings- og offentlighedsloven på Rigsrevisionen; den opretter ikke organet eller giver dets opgave."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|region-alle",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   }
+  ],
+  "ministerium_ingen": [
+   {
+    "id": "tilsyn-statsrevisorerne",
+    "navn": "Statsrevisorerne"
+   },
+   {
+    "id": "tilsyn-paragraf-71-tilsynet",
+    "navn": "§ 71-tilsynet (Folketingets Tilsyn i henhold til grundlovens § 71)"
+   },
+   {
+    "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+    "navn": "Udvalget vedrørende Efterretningstjenesterne"
+   },
+   {
+    "id": "raad-udvalget-for-forretningsordenen",
+    "navn": "Folketingets Udvalg for Forretningsordenen"
+   },
+   {
+    "id": "raad-folketingets-praesidium",
+    "navn": "Folketingets formand og Præsidium"
+   },
+   {
+    "id": "raad-granskningsudvalget",
+    "navn": "Granskningsudvalget"
+   },
+   {
+    "id": "raad-finansudvalget",
+    "navn": "Folketingets Finansudvalg"
+   },
+   {
+    "id": "raad-indfoedsretsudvalget",
+    "navn": "Folketingets Indfødsretsudvalg"
+   },
+   {
+    "id": "raad-epidemiudvalget",
+    "navn": "Folketingets Epidemiudvalg"
+   },
+   {
+    "id": "bek-folketingets-forretningsorden",
+    "navn": "Forretningsorden for Folketinget"
+   },
+   {
+    "id": "bek-statsrevisorernes-valg-og-virksomhed",
+    "navn": "Folketingsbeslutning om statsrevisorernes valg og virksomhed"
+   },
+   {
+    "id": "bek-instruks-for-rigsrevisor",
+    "navn": "Bekendtgørelse om instruks for rigsrevisor om Rigsrevisionens forhold til offentligheden samt sagsbehandling"
+   },
+   {
+    "id": "lov-statsrevisorloven",
+    "navn": "Lov om statsrevisorerne"
+   },
+   {
+    "id": "kilde-rigsrevisionen-beretninger",
+    "navn": "Rigsrevisionens beretninger og notater med Statsrevisorernes bemærkninger"
+   },
+   {
+    "id": "kilde-ombudsmanden-tilsynsbesoeg",
+    "navn": "Folketingets Ombudsmands tilsynsbesøg (afsluttende breve)"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "lov-udvalget-vedroerende-efterretningstjenesterne",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Hviler på, at Justitsministeriet udstedte en anordning efter ændringsloven; lovens egen ressort i dag vises ikke."
+   }
+  ]
+ },
+ {
+  "batch": "forskning-uddannelse-og-digitalisering",
+  "liste_url": "https://fudm.dk/ministeriet/organisation/institutioner-under-ministeriet/",
+  "organer_paa_listen": 57,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Arkitektskolen Aarhus",
+    "grund": "videregående kunstnerisk uddannelsesinstitution (LBK nr. 787 af 08/08/2019)"
+   },
+   {
+    "navn": "Designskolen Kolding",
+    "grund": "videregående kunstnerisk uddannelsesinstitution (LBK nr. 787 af 08/08/2019)"
+   },
+   {
+    "navn": "Det Kongelige Danske Kunstakademis Skoler for Arkitektur, Design og Konservering",
+    "grund": "videregående kunstnerisk uddannelsesinstitution (LBK nr. 787 af 08/08/2019)"
+   },
+   {
+    "navn": "Fredericia Maskinmesterskole",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Marstal Navigationsskole",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "MARTEC",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Teknika",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "SIMAC",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Skoleskibet Georg Stage",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Svendborg Søfartsskole",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Århus Maskinmesterskole",
+    "grund": "maritim uddannelsesinstitution (LBK nr. 691 af 11/06/2024)"
+   },
+   {
+    "navn": "Danmarks Medie- og Journalisthøjskole",
+    "grund": "egen lov (LBK nr. 780 af 08/08/2019)"
+   },
+   {
+    "navn": "Den Frie Lærerskole i Ollerup",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Studenterrådgivningen",
+    "grund": "ingen lov fundet"
+   },
+   {
+    "navn": "Forum for Arktisk Forskning",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Forum for læreruddannelsen",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Lektoratsudvalget",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Nationalt Udvalg for Forskningsinfrastruktur",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Partnerskab for børneforskning",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Ph.d.-rådet for uddannelsesforskning",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Uddannelsesrådet for de maritime uddannelser",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Udvalg for opdatering af kodeks",
+    "grund": "styrelsens liste over råd og nævn; ikke undersøgt"
+   },
+   {
+    "navn": "Forum for International Koordination og Samarbejde",
+    "grund": "ministeriets side om råd; ikke undersøgt"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Dansk e-Infrastruktur Konsortium",
+    "grund": "BEK nr. 615 af 29/05/2023"
+   }
+  ],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant raad-ruvu|udsteder|kilde-praekvalifikation-afgoerelser",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Siden viser kun, at RUVU's vurderinger er tilgængelige; den viser ikke, at RUVU udgiver samlingen."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "naevn-videnskabelig-uredelighed",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Loven er fra 2017 og nævner blot ministeriet; ufsn.dk viser ikke nævnet konkret under ministeriet i dag.; Anden kontrollant: Siderne placerer styrelsen under ministeriet og viser sekretariatsbetjening, ikke at nævnet hører under ministeriet."
+   },
+   {
+    "id": "lov-videnskabelig-uredelighed",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "sikkerhed_nu": "verificeret",
+    "grund": "; Belægget er lovens citat og et retsområde-stikord, men intet ministeriefelt der viser ressortet."
+   },
+   {
+    "id": "kilde-nvu-afgoerelser",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-akkrediteringsraadet-afgoerelser",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "naevn-kvalifikationsnaevnet",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Kun sekretariatet placeres under ministeriet; siden siger ikke, at selve nævnet hører under ministeriets ressort."
+   },
+   {
+    "id": "kilde-kvalifikationsnaevnet-beretninger",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-cpr-orienteringsbreve",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "lov-danmarks-statistik",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "sikkerhed_nu": "verificeret",
+    "grund": "; Anden kontrollant: Ministeriefeltet står på en lovbekendtgørelse fra 2018, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "kilde-dff-bevillinger",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-praekvalifikation-afgoerelser",
+    "ministerium": "min-forskning-uddannelse-og-digitalisering",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "forsvar",
+  "liste_url": "https://www.fmn.dk/da/ministeriet/ministeromradet/forsvarsministeriets-myndighedsomrade/",
+  "organer_paa_listen": 13,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Adjudantstaben",
+    "grund": "indgår i Hofstaten"
+   },
+   {
+    "navn": "Jagtkaptajnen",
+    "grund": "indgår i Hofstaten"
+   },
+   {
+    "navn": "Christiansø",
+    "grund": "nævnt i organisationsdiagrammet; regulativet (eli/retsinfo/2015/11097) er ikke læst"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Hjemmeværnets Landsråd",
+    "grund": "set på hjemmevaernet.dk"
+   },
+   {
+    "navn": "Hjemmeværnets distriktsudvalg",
+    "grund": "cirkulære (eli/retsinfo/2008/9101), ikke læst"
+   },
+   {
+    "navn": "Forsvarets Materielnævn",
+    "grund": "nævnt på fmi.dk"
+   }
+  ],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant lov-forsvarsloven|hjemmel_for|sty-forsvarskommandoen",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: § 11 nævner ikke Forsvarskommandoen; den hverken opretter den eller giver den opgaver direkte."
+   },
+   {
+    "paastand": "kant naevn-disciplinarnaevnet|klageinstans|sty-forsvarskommandoen",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Intet citat nævner Forsvarskommandoen; kun disciplinarchefer under forsvarschefens myndighedsområde."
+   },
+   {
+    "paastand": "kant min-forsvar|klageinstans|sty-personelkommandoen",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Ministeren prøver sessionens afgørelser; at Personelkommandoen afholder Forsvarets Dag gør dem ikke til kommandoens."
+   },
+   {
+    "paastand": "kant sty-personelkommandoen|klageinstans|sty-forsvarskommandoen",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Afgørelserne træffes af Forsvarskommandoens underliggende myndigheder, ikke af Forsvarskommandoen selv."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "lov-forsvarsloven",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Lovtekst fra 2017 nævner forsvarsministeren; viser ikke nutidigt ressort."
+   },
+   {
+    "id": "lov-fe-loven",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Lovtekst fra 2017 nævner forsvarsministeren; viser ikke nutidigt ressort.; Anden kontrollant: Ministeriefeltet står på et dokument fra 2017 og viser ikke dagens ressort."
+   },
+   {
+    "id": "lov-hjemmevaernsloven",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Hverken citat eller kontekst nævner Forsvarsministeriet."
+   },
+   {
+    "id": "lov-militaer-retsplejelov",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Ingen ministeriefelt for Militær retsplejelov i belægget; kun lovtekst om forsvarsministerens opgaver, højst delvist"
+   },
+   {
+    "id": "lov-militaer-disciplinarlov",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Ingen ministeriefelt for Militær disciplinarlov i belægget; kun lovtekst om forsvarsministerens regler, højst delvist"
+   },
+   {
+    "id": "kilde-generalauditoermeddelelser",
+    "ministerium": "min-forsvar",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-auditoerkorpset-aarsberetninger",
+    "ministerium": "min-forsvar",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "tilsyn-efterretningstjenesterne",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "verificeret",
+    "grund": "; ; Anden kontrollant: Ministeriets side kalder tilsynet uafhængigt; hverken citat eller kontekst siger, at det hører under ministeriet."
+   },
+   {
+    "id": "kilde-tet-redegoerelser",
+    "ministerium": "min-justits",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-fe-produkter",
+    "ministerium": "min-forsvar",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-forsvarsakademiet-studieordninger",
+    "ministerium": "min-forsvar",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "cirk-hjemmevaernets-inddeling",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et cirkulære fra 2017; udskriftsdatoen ændrer ikke dokumentets alder."
+   },
+   {
+    "id": "naevn-disciplinarnaevnet",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun lovtekst om forsvarsministerens beskikkelse og regler; intet ressortbelæg, højst delvist"
+   },
+   {
+    "id": "bek-disciplinarnaevn",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Kun et dokument fra 2005; viser ikke nutidigt ressort."
+   },
+   {
+    "id": "lov-vaernepligtsloven",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun lovens titel som belæg; intet ministeriefelt eller ressortbelæg viser, at loven hører under forsvarsministeriet"
+   },
+   {
+    "id": "naevn-vaernepligtsnaevnet",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Bekendtgørelse fra 2007 nævner ministeren; viser ikke nutidigt ressort."
+   },
+   {
+    "id": "bek-vaernepligtsnaevnet",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Kun et dokument fra 2007; viser ikke nutidigt ressort."
+   },
+   {
+    "id": "bek-forsvarets-dag",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Kun et dokument fra 2017; viser ikke nutidigt ressort."
+   },
+   {
+    "id": "lov-forsvarets-personel",
+    "ministerium": "min-forsvar",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun lovens titel som belæg; intet ministeriefelt eller ressortbelæg viser, at loven hører under forsvarsministeriet"
+   }
+  ]
+ },
+ {
+  "batch": "justits",
+  "liste_url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/ (råd, nævn og udvalg) og https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/ (myndigheder)",
+  "organer_paa_listen": 37,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Det Færøske Erstatningsnævn for Voldsofre",
+    "grund": "ikke nået (loft på 15 organer)"
+   },
+   {
+    "navn": "Dommerudnævnelsesrådet vedrørende internationale dommerstillinger",
+    "grund": "ikke nået (loft på 15 organer)"
+   },
+   {
+    "navn": "Udvalget for selvstændig kriminalisering af krigsforbrydelser mv.",
+    "grund": "midlertidigt lovudvalg"
+   },
+   {
+    "navn": "Undersøgelseskommissionen om SKAT",
+    "grund": "midlertidig"
+   },
+   {
+    "navn": "FE-kommission II",
+    "grund": "midlertidig"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Retspsykiatrisk Klinik",
+    "grund": "står kun i ministeriets organisationsdiagram"
+   },
+   {
+    "navn": "Dyrevelfærdskontrollen",
+    "grund": "ny styrelse fra 1/1/2027"
+   },
+   {
+    "navn": "Politiets PNR-enhed",
+    "grund": "nævnt af batchen uafhaengige; Tilsynet med Efterretningstjenesterne fører også kontrol med den"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "lov-pet-loven",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "; Anden kontrollant: Ministeriefeltet står på et dokument fra 2017 og viser ikke dagens ressort."
+   },
+   {
+    "id": "raad-politiklageraadet",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Listen nævner Politiklagerådet ikke i uddraget; kun generel ressort-formulering og minister-udnævnelse."
+   },
+   {
+    "id": "naevn-kursusudvalget-advokatuddannelsen",
+    "ministerium": "min-justits",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Lovtekst siger kun, at JM nedsætter udvalget; ressort i dag vises ikke."
+   }
+  ],
+  "bemaerkning": "Dataetisk Råd, som også stod på listen, er en node fra batchen uafhaengige."
+ },
+ {
+  "batch": "klima-energi-og-forsyning",
+  "liste_url": "https://www.kefm.dk/kontakt",
+  "organer_paa_listen": 8,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Ungeklimarådet",
+    "grund": "træffer ikke afgørelser"
+   },
+   {
+    "navn": "NEKST",
+    "grund": "træffer ikke afgørelser"
+   },
+   {
+    "navn": "Klimatiltagsudvalget",
+    "grund": "træffer ikke afgørelser"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "org-miljoemaerkning-danmark",
+    "ministerium": "min-klima-energi-og-forsyning",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": ""
+   },
+   {
+    "id": "bek-miljoemaerke",
+    "ministerium": "min-klima-energi-og-forsyning",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": ""
+   },
+   {
+    "id": "kilde-dpa-dokumenter",
+    "ministerium": "min-klima-energi-og-forsyning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "kommuner-regioner",
+  "liste_url": "ikke fundet",
+  "organer_paa_listen": 32,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Sundhedsråd",
+    "grund": "reglerne gælder først fuldt fra 1/1/2027"
+   },
+   {
+    "navn": "De forberedende sundhedsråd",
+    "grund": "midlertidige frem til 1/1/2027"
+   },
+   {
+    "navn": "Regionale arbejdsmarkedsråd",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Trafikselskaber",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "KommuneKredit",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Kredsråd",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Vandråd",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Integrationsråd (kommunale)",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Udsatteråd (kommunale)",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Vurderingsmænd efter mark- og vejfredsloven",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Landssamarbejdsudvalgene på praksisområdet",
+    "grund": "ikke undersøgt"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [
+   {
+    "id": "naevn-hegnsyn",
+    "navn": "Hegnsyn (kommunale)"
+   },
+   {
+    "id": "naevn-bevillingsnaevn",
+    "navn": "Bevillingsnævn (kommunale)"
+   },
+   {
+    "id": "kilde-odense-bevillingsnaevn-sagsoversigter",
+    "navn": "Odense Kommunes Bevillingsnævn: oversigter over behandlede sager"
+   },
+   {
+    "id": "naevn-valgbestyrelser",
+    "navn": "Valgbestyrelser (kommunal- og regionalvalg)"
+   },
+   {
+    "id": "tilsyn-borgerraadgivere",
+    "navn": "Borgerrådgivere (kommunale borgerrådgiverfunktioner)"
+   },
+   {
+    "id": "kilde-koebenhavn-borgerraadgiver-beretninger",
+    "navn": "Københavns Kommunes Borgerrådgiver: årsberetninger"
+   },
+   {
+    "id": "naevn-regionernes-loennings-og-takstnaevn",
+    "navn": "Regionernes Lønnings- og Takstnævn (RLTN)"
+   },
+   {
+    "id": "naevn-regionale-videnskabsetiske-komiteer",
+    "navn": "De regionale videnskabsetiske komitéer"
+   },
+   {
+    "id": "raad-kommunale-handicapraad",
+    "navn": "Kommunale handicapråd"
+   },
+   {
+    "id": "raad-skolebestyrelser",
+    "navn": "Skolebestyrelser (folkeskolen)"
+   },
+   {
+    "id": "naevn-boligkommissioner",
+    "navn": "Boligkommissioner (kommunale)"
+   },
+   {
+    "id": "raad-folkeoplysningsudvalg",
+    "navn": "Folkeoplysningsudvalg (kommunale)"
+   },
+   {
+    "id": "raad-grundlisteudvalg",
+    "navn": "Grundlisteudvalg (kommunale)"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "lov-hegnsloven",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Udledt af ministeriefelt fra 2023; intet belæg viser, at hegn stadig lå i Fødevareministeriet, da det blev nedlagt."
+   },
+   {
+    "id": "raad-aeldreraad",
+    "ministerium": "min-boern-aeldre-og-bolig",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Siderne viser ministeriets arbejdsområde, ikke at de kommunale råd hører under ministeriet."
+   }
+  ],
+  "bemaerkning": "De Videnskabsetiske Medicinske Komitéer er en node fra batchen sundhed-og-kirke."
+ },
+ {
+  "batch": "kultur",
+  "liste_url": "https://kum.dk/ministeriet/organisation-og-institutioner",
+  "organer_paa_listen": 78,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Akademiraadet",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Det Kongelige Teater",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Statens Værksteder for Kunst",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Den Danske Filmskole",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Den Danske Scenekunstskole",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Det Jyske Musikkonservatorium",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Det Kongelige Danske Musikkonservatorium",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Kunstakademiets Billedkunstskoler",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Rytmisk Musikkonservatorium",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Syddansk Musikkonservatorium",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Den Hirschsprungske Samling",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Det Grønne Museum",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Ordrupgaard",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Statens Museum for Kunst",
+    "grund": "statsinstitution på ministeriets liste; ikke nået"
+   },
+   {
+    "navn": "Aalborg Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Aarhus Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Betty Nansen Teatret",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Copenhagen Phil",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Dansehallerne",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Dansk Danseteater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Den Jyske Kunstfond",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Den Jyske Opera",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Kaj Munks Præstegård",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Det Københavnske Teatersamarbejde",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Folketeatret",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Forfatterskolen",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Fredericia Musicalteater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Idrættens Analyseinstitut",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Institut for Videnskab og Kunst i Rom",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Kulturens Analyseinstitut",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Lokale og Anlægsfonden",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "NIMBI",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Nørrebro Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Odense Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Øernes Kunstfond",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Østerbro Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Randers Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Sønderjyllands Symfoniorkester",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Sport Event Denmark",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "TV 2",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Vendsyssel Teater",
+    "grund": "på ministeriets liste over bestyrelser; ikke nået"
+   },
+   {
+    "navn": "Rådet for Zoologiske Anlæg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Rådet for kulturel modstandskraft",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Medierådets Vurderingsudvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Bladpuljens fordelingsudvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Bogpanelet",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Det Arkæologiske Udvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Fordelingsudvalg for Bibliotekspengene for musik og lyd",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Forfatterpriskomitéen",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Illustratorpriskomitéen",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Kulturministeriets Sikringsudvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Nationalbibliografisk Udvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Nota - Rådgivende Udvalg",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Tilgængelighedsudvalget",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   },
+   {
+    "navn": "Udvalg til udvikling af SARA",
+    "grund": "på ministeriets liste over råd og udvalg; ikke nået"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "kilde-rigsarkivet-bevaringsbestemmelser",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-medienaevnets-aarsrapporter",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-medieraadets-filmvurderinger",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-dfi-stoettetildelinger",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-kulturvaerdiudvalgets-aarsberetninger",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-statens-kunstfonds-tildelinger",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-autoriserede-stednavne",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-biblioteksafgiftsnaevnets-kendelser",
+    "ministerium": "min-kultur",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "miljoe",
+  "liste_url": "https://mim.dk/om-ministeriet/raad-og-udvalg (råd og udvalg) og https://mim.dk/om-ministeriet/organisering (departement og Miljøstyrelsen); fiskeriets råd: https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg",
+  "organer_paa_listen": 12,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Overvågningsudvalget for EHFF",
+    "grund": "på Miljøstyrelsens fiskeriliste; ikke undersøgt"
+   },
+   {
+    "navn": "EHFAF Rådgivende Udvalg",
+    "grund": "på Miljøstyrelsens fiskeriliste; ikke undersøgt"
+   },
+   {
+    "navn": "Dialogforum for Natura 2000 og Havstrategi",
+    "grund": "på Miljøstyrelsens fiskeriliste; ikke undersøgt"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Overvågningsudvalget for EHFAF",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Ad hoc-nævnet efter fiskerilovens §§ 79-80",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "MUDP's fagpaneler",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Havnaturfonden",
+    "grund": "afgørelser kan efter BEK 597/2025 § 15 påklages til Miljø- og Fødevareklagenævnet"
+   },
+   {
+    "navn": "Nationalparkfondene",
+    "grund": "hører til Miljøministeriet efter BEK 1005/2024 § 2; meldt af batchen natur-og-dyrevelfaerd"
+   },
+   {
+    "navn": "Biodiversitetsrådet",
+    "grund": "meldt af batchen natur-og-dyrevelfaerd"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-havnaturfondens-raadgivende-udvalg",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Bekendtgørelsen fra 2025 nævner kun ministeren; oversigtssidens citerede tekst viser ikke, at udvalget står på listen."
+   },
+   {
+    "id": "raad-kosmetikraadet",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger medlemmerne."
+   },
+   {
+    "id": "naevn-mudp-bestyrelsen",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger bestyrelsen."
+   },
+   {
+    "id": "lov-mudp",
+    "ministerium": "min-miljoe",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Citatet viser kun, at miljøministeren udpeger programmets bestyrelse, ikke hvem loven hører under."
+   }
+  ]
+ },
+ {
+  "batch": "natur-og-dyrevelfaerd",
+  "liste_url": "https://www.mndv.dk/ministeriet/organisationen",
+  "organer_paa_listen": 2,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Den Danske Naturfond",
+    "grund": "privat erhvervsdrivende fond efter lov nr. 1518 af 27/12/2014"
+   },
+   {
+    "navn": "Promille- og produktionsafgiftsfondene",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "GUDP-bestyrelsen",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Jordbrugskommissionerne",
+    "grund": "BEK fra 1987 står som gældende; ikke undersøgt"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Udledning: intet citat placerer udvalget under ministeriet; gebyrbekendtgørelsen og udvalgets rådgivning viser ikke udvalgets ressort."
+   },
+   {
+    "id": "bek-forretningsorden-udvalget-forsoegsdyr",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-vildtforvaltningsraadet-referater",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-skovraadet-udtalelser",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-udvalget-forsoegsdyr-udtalelser",
+    "ministerium": "min-natur-og-dyrevelfaerd",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "oekonomi-og-indenrigs",
+  "liste_url": "ikke fundet",
+  "organer_paa_listen": 8,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Det Kommunale og Regionale Løndatakontor",
+    "grund": "selvejende institution, som leverer lønstatistik"
+   },
+   {
+    "navn": "Benchmarkingenheden",
+    "grund": "nedlagt fra 1/10/2025 efter ministeriets side; skal ikke have en node"
+   },
+   {
+    "navn": "Finansieringsudvalget",
+    "grund": "stående embedsmandsudvalg uden fundet lovhjemmel"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant naevn-kommunernes-loenningsnaevn|tilsyn|kommune-alle",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Citaterne viser godkendelseskompetence og udtalelser til andre tilsynsmyndigheder, ikke at nævnet fører tilsyn med kommunerne."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "kilde-valgnaevnet-meddelelser",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-partinavneregistret",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-resumedatabasen",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-valg-generelle-skrivelser",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-kommunernes-loenningsnaevn",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Indenrigsområdet er overført, men intet citat viser, at denne bekendtgørelse eller nævnet hører til indenrigsområdet."
+   },
+   {
+    "id": "kilde-kommunernes-loenningsnaevn-udtalelser",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-dors-rapporter",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-vive-udgivelser",
+    "ministerium": "min-oekonomi-og-indenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ],
+  "bemaerkning": "Regionernes Lønnings- og Takstnævn er en node fra batchen kommuner-regioner."
+ },
+ {
+  "batch": "samfundssikkerhed-og-beredskab",
+  "liste_url": "https://mssb.dk/ministeriet/",
+  "organer_paa_listen": 4,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Redningsberedskabets data- og vidensudvalg",
+    "grund": "permanent udvalg nedsat 2021"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-cybersikkerhedsraadet",
+    "ministerium": "min-samfundssikkerhed-og-beredskab",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget viser sekretariat hos SAMSIK, en styrelse under ministeriet, ikke at rådet selv hører under ministeriet."
+   },
+   {
+    "id": "naevn-disciplinaernaevnet-redningsberedskabet",
+    "ministerium": "min-samfundssikkerhed-og-beredskab",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun lovtekst, der nævner ministeren; intet belæg for at nævnet hører under ministeriet i dag."
+   },
+   {
+    "id": "naevn-ankenaevnet-disciplinaersager-redningsberedskabet",
+    "ministerium": "min-samfundssikkerhed-og-beredskab",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun lovtekst, der nævner ministeren som oprettende myndighed; ressortforholdet i dag er ikke vist."
+   },
+   {
+    "id": "lov-danpilot",
+    "ministerium": "min-samfundssikkerhed-og-beredskab",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Ministeriets side nævner virksomheden, ikke loven, og Retsinformations ministeriefelt på loven fra 2013 viser ikke, om det er opdateret efter 3/6/2026."
+   }
+  ]
+ },
+ {
+  "batch": "skat-og-vaekst",
+  "liste_url": "https://svmn.dk/ministeriet/om-ministeriet/skatte-og-vaekstministeriets-koncern",
+  "organer_paa_listen": 12,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Garantiformuen og Afviklingsformuen",
+    "grund": "formuer, som Finansiel Stabilitet administrerer"
+   },
+   {
+    "navn": "Det regnskabskyndige underudvalg under Finanstilsynets bestyrelse",
+    "grund": "forberedende (FIL § 345, stk. 13)"
+   },
+   {
+    "navn": "DCIS",
+    "grund": "enhed i Finanstilsynet"
+   },
+   {
+    "navn": "Skattelovrådet",
+    "grund": "intet belæg for, at det stadig virker"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-terrorforsikringsraadet",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Udpegning og BEK 514 støtter ressort; siden angiver selv Erhvervsministeriets ressort, og rådets ressort er kun udledt."
+   },
+   {
+    "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "BEK 514 flytter det finansielle område; belægget nævner hverken forsikringsområdet eller fonden under det."
+   },
+   {
+    "id": "bek-terrorforsikringsraadet",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "BEK 514 flytter det finansielle område; BEK 942 og rådets forhold til området udledes kun, ikke fastslås."
+   },
+   {
+    "id": "lov-garantifond-for-skadesforsikringsselskaber",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "BEK 514 flytter det finansielle område; belægget nævner ikke, at loven om fonden hører under det."
+   },
+   {
+    "id": "lov-terrorforsikringsordningen",
+    "ministerium": "min-skat-og-vaekst",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Retsinformation angiver Erhvervsministeriet (2025), og Finanstilsynets side viser kun, at skatte- og vækstministeren bruger beføjelsen efter § 12."
+   }
+  ]
+ },
+ {
+  "batch": "social",
+  "liste_url": "https://sm.dk/ministeriet/organisation/",
+  "organer_paa_listen": 8,
+  "paa_listen_uden_node": [
+   {
+    "navn": "Kofoeds Skole",
+    "grund": "selvejende institution, som hverken udsteder regler eller afgør sager"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": []
+ },
+ {
+  "batch": "statsministeriet",
+  "liste_url": "https://stm.dk/statsministeriet/organisation/",
+  "organer_paa_listen": 2,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Den Grønlandske Fond",
+    "grund": "rigsombudsmanden er formand"
+   },
+   {
+    "navn": "Dansk-Færøsk Kulturfond",
+    "grund": "rigsombudsmanden er formand"
+   },
+   {
+    "navn": "Adoptionssamrådet for Grønland",
+    "grund": "Rigsombuddet er sekretariat"
+   },
+   {
+    "navn": "Nævnet for tvister om kompetence efter selvstyrelovens § 19",
+    "grund": "ingen egen side fundet"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "bek-adoption-groenland",
+    "ministerium": "min-social",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ældre dokuments ministeriefelt; resolutionen viser kun navneskiftet, ikke at adoptionsområdet blev i ministeriet."
+   },
+   {
+    "id": "bek-faderskab-groenland",
+    "ministerium": "min-social",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ældre dokuments ministeriefelt; resolutionen viser kun navneskiftet, ikke at faderskabsområdet blev i ministeriet."
+   },
+   {
+    "id": "vejl-sager-vedroerende-groenland",
+    "ministerium": "min-statsministeriet",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "vejl-sager-vedroerende-faeroeerne",
+    "ministerium": "min-statsministeriet",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-groenlandsk-lovregister",
+    "ministerium": "min-statsministeriet",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-lovregister-for-faeroeerne",
+    "ministerium": "min-statsministeriet",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-retsforskrifter-paa-groenlandsk",
+    "ministerium": "min-statsministeriet",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "sundhed-og-kirke",
+  "liste_url": "https://www.skim.dk/",
+  "organer_paa_listen": 6,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Præsteretten",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Nationalt Center for Etik",
+    "grund": "komitélovens § 34 a"
+   },
+   {
+    "navn": "Nationalt Genom Center",
+    "grund": "lukker 1/1/2027"
+   },
+   {
+    "navn": "Digital Sundhed Danmark",
+    "grund": "lov nr. 1758 af 29/12/2025; etableres 1/1/2027"
+   },
+   {
+    "navn": "Det Rådgivende Udvalg for Tilsyn",
+    "grund": "sundhedslovens § 221"
+   },
+   {
+    "navn": "Det rådgivende udvalg for specialeplanlægning",
+    "grund": "sundhedslovens § 207"
+   },
+   {
+    "navn": "Det nationale råd for lægers videreuddannelse",
+    "grund": "BEK nr. 1005 af 25/06/2018"
+   },
+   {
+    "navn": "Stiftscentrene",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Folkekirkens Arbejdsmiljøråd",
+    "grund": "ikke undersøgt"
+   },
+   {
+    "navn": "Folkekirke & Religionsmøde",
+    "grund": "ikke undersøgt"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "lov-videnskabsetik-medicinsk-udstyr",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Uddraget viser lovens metadata uden ministeriefelt; ressort i dag ikke belagt."
+   },
+   {
+    "id": "lov-epidemiloven",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Uddraget viser lovens metadata uden ministeriefelt; ressort i dag ikke belagt."
+   },
+   {
+    "id": "bek-forretningsorden-medicintilskudsnaevnet",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 2025, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "bek-forretningsorden-epidemikommissionen",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 2022, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "bek-mellemkirkeligt-arbejde",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 2009, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "bek-folkekirkens-uddannelses-og-videnscenter",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 2018, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "bek-folkekirkens-enhed-for-middelalderkirker",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "verificeret",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 2025, ældre end regeringsdannelsen 3. juni 2026."
+   },
+   {
+    "id": "naevn-videnskabsetiske-medicinske-komiteer",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Lovtekst nævner 'sundheds- og ældreministeren' (ældre navn); ressort i dag ikke belagt."
+   },
+   {
+    "id": "naevn-medicintilskudsnaevnet",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Lovtekst nævner sundhedsministeren; skim-forsiden viser ministeriet, ikke nævnet."
+   },
+   {
+    "id": "kilde-medicintilskudsnaevnet-referater",
+    "ministerium": "min-sundhed-og-kirke",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-epidemikommissionens-indstillinger",
+    "ministerium": "min-sundhed-og-kirke",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "uafhaengige",
+  "liste_url": "ikke fundet",
+  "organer_paa_listen": 14,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [
+   {
+    "id": "raad-dataetisk-raad",
+    "navn": "Dataetisk Råd"
+   },
+   {
+    "id": "kilde-dataetisk-raad-pressemeddelelser",
+    "navn": "Dataetisk Råds pressemeddelelser (Via Ritzau)"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "lov-det-etiske-raad",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget er lovens identifikatorfelt uden ministeriefelt; ressortrelationen er ikke belagt."
+   },
+   {
+    "id": "raad-det-etiske-raad",
+    "ministerium": "min-sundhed-og-kirke",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Rådets tilknytning vises kun af nyhed fra 2025; forsidens tekst om ny minister nævner ikke rådet."
+   }
+  ],
+  "bemaerkning": "De tre organer, agenten ikke tilføjede (Rigsarkivet, Valgnævnet og De Økonomiske Råd), er noder fra batchene kultur og oekonomi-og-indenrigs."
+ },
+ {
+  "batch": "udenrigs",
+  "liste_url": "ikke fundet",
+  "organer_paa_listen": 11,
+  "paa_listen_uden_node": [
+   {
+    "navn": "ICARS (International Centre for Antimicrobial Resistance Solutions)",
+    "grund": "selvejende institution; retsgrundlag og offentlig status er ikke undersøgt"
+   }
+  ],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Fondet for Dansk-Svensk Samarbejde",
+    "grund": "cirkulære fra 2003; ikke undersøgt"
+   },
+   {
+    "navn": "Fondet for Dansk-Islandsk Samarbejde",
+    "grund": "cirkulære fra 2003; ikke undersøgt"
+   }
+  ],
+  "fjernede_paastande": [
+   {
+    "paastand": "kant raad-eksternt-fagligt-panel|udsteder|kilde-danida-transparency",
+    "dom": "delvist",
+    "grund": "Anden kontrollant: Referatet offentliggøres på Danida Transparency, men citatet viser ikke, at panelet selv udgiver samlingen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-institut-for-menneskerettigheder",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-diis",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   },
+   {
+    "paastand": "kant tilsyn-rigsrevisionen|tilsyn|org-dipd",
+    "dom": "baerer",
+    "grund": "Blindt review: citatet viser revision af regnskabet, ikke tilsyn med myndigheden.",
+    "bemaerkning": "Registry'et har ingen kanttype for revision; den står i noten på tilsyn-rigsrevisionen."
+   }
+  ],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "lov-institut-for-menneskerettigheder",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Belægget er loven, men viser ingen ministeriefelt eller ressortangivelse; ressortrelationen er ikke belagt.; Kun finanslovforslaget placerer instituttet under UM; ressortkilde mangler."
+   },
+   {
+    "id": "lov-diis",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun finanslovforslag og lovtekst med ministerhoved; at instituttet hører under UM i dag er ikke vist."
+   },
+   {
+    "id": "lov-flerpartisamarbejde",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefelt fra 2010 og regnskab for 2025 viser ikke, hvilket ministerium loven hører under i dag."
+   },
+   {
+    "id": "bek-aabenhed-udviklingssamarbejde",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Ministeriefeltet står på et dokument fra 29. december 2025, altså før regeringen af 3. juni 2026."
+   },
+   {
+    "id": "naevn-eksportfremmebevillingsudvalget",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Placering under UM kun i finanslovforslaget; udpegningen bæres af retningslinjerne."
+   },
+   {
+    "id": "fond-impact-fund-denmark",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Ejerskab nævnes kun i finanslovforslaget, som ikke er en ressortkilde."
+   },
+   {
+    "id": "org-institut-for-menneskerettigheder",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Kun finanslovforslaget viser placering under UM; ressort i dag ikke vist af egen kilde."
+   },
+   {
+    "id": "raad-for-menneskerettigheder",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Lovtekst fra 2012 og finanslovforslag; UM's ressort over Rådet er ikke vist."
+   },
+   {
+    "id": "org-dipd",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Et bidrag på finanslovens § 6 viser tilskud, ikke ressort; regnskabet for 2025 viser ikke ministeriet i dag."
+   },
+   {
+    "id": "raad-forskningsfagligt-udvalg-udviklingsforskning",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "DFC-dokumentet viser kun rådgivning af UM; FFU's ressort under UM er ikke vist."
+   },
+   {
+    "id": "kilde-danida-transparency",
+    "ministerium": "min-udenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-imr-afgoerelsesdatabasen",
+    "ministerium": "min-udenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-imr-hoeringssvar",
+    "ministerium": "min-udenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-faelles-erhvervsfremstoed-retningslinjer",
+    "ministerium": "min-udenrigs",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "org-diis",
+    "ministerium": "min-udenrigs",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Blindt review: Kilden er finanslovsforslaget og instituttets egen side; ingen af dem siger, at instituttet hører under ministeriet i dag."
+   }
+  ]
+ },
+ {
+  "batch": "udlaendinge-og-integration",
+  "liste_url": "https://uim.dk/arbejdsomraader/",
+  "organer_paa_listen": 6,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "Ekspertgruppen for screening af statsborgerskabsansøgere",
+    "grund": "midlertidig"
+   },
+   {
+    "navn": "Repræsentantskabet for Det Nationale Integrationsråd",
+    "grund": "integrationslovens § 43; vælger kun medlemmer til rådet"
+   },
+   {
+    "navn": "Det uafhængige ekspertpanel efter udlændingelovens § 9 a",
+    "grund": "nedsættes af Erhvervsstyrelsen"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [],
+  "ministerium_delvist": [
+   {
+    "id": "raad-det-nationale-integrationsraad",
+    "ministerium": "min-udlaendinge-og-integration",
+    "sikkerhed_nu": "sandsynlig",
+    "grund": "Anden kontrollant: Kun lovtekst med minister og ministeriumsoverskrift; ingen ressortbekendtgørelse, egen side eller ministeriefelt."
+   },
+   {
+    "id": "kilde-nidc-aarsberetninger",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-nidc-landenotater",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-cde-landerapporter",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-cde-forbudsliste",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-us-sanktionsliste-forkyndere",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-maerk-publikationer",
+    "ministerium": "min-udlaendinge-og-integration",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "undervisning",
+  "liste_url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/",
+  "organer_paa_listen": 8,
+  "paa_listen_uden_node": [],
+  "set_uden_for_listen_uden_node": [
+   {
+    "navn": "De lokale uddannelsesudvalg",
+    "grund": "ét pr. skole; rådgivende"
+   },
+   {
+    "navn": "Deutscher Schul- und Sprachverein",
+    "grund": "privat forening, som fordeler tilskud til de tyske mindretalsskoler"
+   },
+   {
+    "navn": "Danmarks Evalueringsinstitut",
+    "grund": "nedlagt 30/6/2026; skal ikke have en node"
+   },
+   {
+    "navn": "Dansk Center for Undervisningsmiljø",
+    "grund": "nedlagt; skal ikke have en node"
+   }
+  ],
+  "fjernede_paastande": [],
+  "ministerium_ingen": [
+   {
+    "id": "naevn-faglige-udvalg-erhvervsuddannelser",
+    "navn": "De faglige udvalg for erhvervsuddannelserne"
+   },
+   {
+    "id": "raad-efteruddannelsesudvalg",
+    "navn": "Efteruddannelsesudvalgene for arbejdsmarkedsuddannelser (AMU)"
+   }
+  ],
+  "ministerium_delvist": [
+   {
+    "id": "bek-afskaering-klageadgang-stuk-stil",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "vejl-klager-over-mobning",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-fordelingssekretariatet-servicenyt",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-reu-udtalelser",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-reu-moeder",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-veu-udtalelser",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "kilde-veu-moeder",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "cirk-soroe-akademis-skole",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   },
+   {
+    "id": "bek-unesco-nationalkommissionen",
+    "ministerium": "min-undervisning",
+    "grund": "ministeriet står på noden uden en ressortansvar-kant"
+   }
+  ]
+ },
+ {
+  "batch": "ajour",
+  "journal": "2026-12-23T1310-ajour.kontrol.json",
+  "punkter": [
+   {
+    "element": "bek-ens-opgaver, bek-co2-forskningslagring og bek-graensevaerdier-kemiske-agenser",
+    "handling": "sat-tilbage",
+    "grund": "populate.py ajour flyttede noderne til BEK nr. 1439 af 08/12/2026, BEK nr. 1263 af 04/12/2026 og BEK nr. 1129 af 01/12/2026, som først træder i kraft 1/1/2027. Retsinformation har markeret de gældende versioner historiske før tiden.",
+    "naeste_skridt": "ajour skal læse ikrafttræden, før den flytter en node; ellers gentager fejlen sig ved hver kørsel før 1/1/2027. Fra den dag er de nye versioner de rigtige."
+   },
+   {
+    "element": "bek-ens-opgaver|hjemmel_for|bek-co2-forskningslagring, bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24, bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-148 og lov-havneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "handling": "kilde-rettet",
+    "grund": "ajour læste kanterne af versionerne fra 1/1/2027. De gældende versioner (BEK 261/2026, 613/2026 og 169/2026) siger det samme hos Retsinformation og er nu kilden."
+   },
+   {
+    "element": "lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680, lov-vandplanlaegningsloven|implementerer_EU|eu-dir-2008-105 og lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+    "handling": "sat-tilbage",
+    "grund": "ajour hævede kanterne til verificeret, men runde 13 har sænket dem, og kataloget har dem ikke med metoden retsinformation-eksport."
+   },
+   {
+    "element": "bek-trafikstyrelsen-opgaver",
+    "handling": "ikke-rettet",
+    "grund": "url og identifikatorer peger på BEK nr. 1182 af 02/12/2026, som først gælder fra 1/1/2027; det stod der før runden, og noten siger det."
+   },
+   {
+    "element": "lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden, lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed og lov-retsplejeloven|hjemmel_for|bek-bibeskaeftigelsesnaevnet-forretningsorden",
+    "handling": "sat-tilbage",
+    "grund": "ajour hævede kanterne til verificeret, fordi Retsinformation fører loven som lovgivning, den anden vedrører. Ingen præambel, der nævner en hjemmel, er læst: Retsinformation har kun metadata for nævnets forretningsorden, og indledningen i de to andre nævner kun vedtagelsen. Det siger beskrivelserne nu, og ajour lader kanter med den sætning (populate.UDEN_PRAEAMBEL) stå som sandsynlig."
+   },
+   {
+    "element": "min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven, lov-effektiv-energianvendelse og lov-energimaerkningsloven",
+    "handling": "kilde-rettet",
+    "grund": "Kanterne byggede på BEK nr. 1439 af 08/12/2026, som først gælder fra 1/1/2027. De bygger nu på BEK nr. 244 af 03/02/2026 § 4, som gælder i dag og siger det samme.",
+    "naeste_skridt": "Fra 1/1/2027 er BEK nr. 1439 kilden."
+   }
+  ]
+ }
+]

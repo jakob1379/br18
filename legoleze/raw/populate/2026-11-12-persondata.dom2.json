@@ -1,0 +1,260 @@
+[
+ {
+  "hvor": "tilsyn-datatilsynet.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "raad-dataraadet.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-dataraadet-forretningsorden.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-dataraadet-forretningsorden.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "bek-dataraadet-forretningsorden.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-databeskyttelsesloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-databeskyttelsesloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-databeskyttelsesloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retshaandhaevelsesloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retshaandhaevelsesloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-retshaandhaevelsesloven.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-tv-overvaagningsloven.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "lov-tv-overvaagningsloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "eu-reg-2016-679.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "eu-dir-2016-680.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "eu-edpb.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "eu-edpb.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-datatilsynet-afgoerelser.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-datatilsynet-afgoerelser.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-datatilsynet-afgoerelser.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun én afgørelse med ét journalnummer og én sti er vist. Skemaet ÅÅÅÅ-NNN-NNNN og \"hver afgørelse\" som fast praksis er ikke vist.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-datatilsynet-vejledninger.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Typen vejledning er vist, men intet siger, at dokumenterne er vejledende. EDPB og dansk oversættelse nævnes hverken i citat eller kontekst.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-datatilsynet-vejledninger.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-datatilsynet-vejledninger.identifikatorer",
+  "dom": "delvist",
+  "grund": "Konteksten viser nummerformen med flere eksempler, men ikke at de er oversatte EDPB-retningslinjer, eller at egne vejledninger kun har titel.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-datatilsynet-vejledninger.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-edpb-oss-register.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Citatet viser endelige afgørelser fra nationale tilsynsmyndigheder, men intet sted at de er bindende.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-edpb-oss-register.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-edpb-oss-register.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kilde-edpb-oss-register.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun ét nummer, EDPBI:EE:OSS:D:2026:4265, står i citat og kontekst; skemaet som praksis er ikke vist.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-edpb-retningslinjer.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Hverken typen anbefalinger eller ordet vejledende står i citat eller kontekst; kun én retningslinje i høring.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-edpb-retningslinjer.url",
+  "dom": "delvist",
+  "grund": "Citat og kontekst viser en høring over én retningslinje; sidens titel, EDPB og samlingen af retningslinjer og anbefalinger nævnes ikke.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kilde-edpb-retningslinjer.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun ét nummer, Guidelines 04/2026, står i citat og kontekst; skemaet som praksis er ikke vist.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|tilsyn-datatilsynet",
+  "dom": "delvist",
+  "grund": "Eneste belæg er årsrapporten for 2024, skrevet før 2026-06-03; ministeriet efter den dato er ikke vist.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant min-justits|ressortansvar|lov-tv-overvaagningsloven",
+  "dom": "delvist",
+  "grund": "Ministeriefeltet står på en lovbekendtgørelse fra 2023; intet dokument fra 2026-06-03 eller senere viser ministeriet.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|tilsyn-datatilsynet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|raad-dataraadet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-dataraadet-forretningsorden",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retshaandhaevelsesloven|hjemmel_for|sty-domstolsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-tv-overvaagningsloven|hjemmel_for|tilsyn-datatilsynet",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant lov-retshaandhaevelsesloven|implementerer_EU|eu-dir-2016-680",
+  "dom": "delvist",
+  "grund": "Konteksten viser direktivets titel, dato og EU-Tidende-henvisning, men hverken nummeret 2016/680 eller at loven gennemfører direktivet.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant tilsyn-datatilsynet|udsteder|kilde-datatilsynet-afgoerelser",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant tilsyn-datatilsynet|udsteder|kilde-datatilsynet-vejledninger",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant eu-edpb|udsteder|kilde-edpb-oss-register",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant eu-edpb|udsteder|kilde-edpb-retningslinjer",
+  "dom": "delvist",
+  "grund": "Citatet er en retningslinje i høring, altså et udkast, og hverken citat eller kontekst nævner EDPB som udsteder.",
+  "dom_dommer": "delvist"
+ }
+]

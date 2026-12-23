@@ -1,0 +1,127 @@
+[
+ {
+  "emne": "Officielle adresser for menighedsråd, kirkegårdsbestyrelser, biskopper, stiftsøvrigheder og provstiudvalg",
+  "udfald": "lukket",
+  "paastande": [
+   "rettelse tilsyn-biskopperne.url",
+   "rettelse tilsyn-stiftsoevrighederne.url",
+   "rettelse tilsyn-provstiudvalgene.url",
+   "rettelse raad-kirkegaardsbestyrelser.url",
+   "kant min-sundhed-og-kirke|ressortansvar|raad-menighedsraadene",
+   "kant min-sundhed-og-kirke|ressortansvar|tilsyn-biskopperne",
+   "kant min-sundhed-og-kirke|ressortansvar|tilsyn-stiftsoevrighederne",
+   "kant min-sundhed-og-kirke|ressortansvar|tilsyn-provstiudvalgene"
+  ],
+  "daekket_af": [
+   "raad-menighedsraadene"
+  ],
+  "ny_beskrivelse": "Ministeriets sider på skim.dk præsenterer biskopper, stiftsøvrigheder og provstiudvalg og er nu url på de tre noder; menighedsrådenes url var verificeret i forvejen. Åbent: kirkegårdsbestyrelser har ingen egen side; adressen er ministeriets side om deres tilladelser og er kun sandsynlig (2026-12-23).",
+  "kilder": [
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/stiftsoevrigheden",
+   "https://www.skim.dk/folkekirken/folkekirkens-organisation/provsti/provstiudvalg",
+   "https://www.skim.dk/folkekirken/folkekirken-og-medlemmerne/begravelse-og-bisaettelse/valg-af-kirkegaard-og-gravsted/flytning-af-kister-og-urner",
+   "https://www.skim.dk/folkekirken/folkekirkens-ejendomme/kirkegaarde"
+  ],
+  "begrundelse": "Ministeriets egne sider på skim.dk præsenterer biskop, stiftsøvrighed og provstiudvalg. Kirkegårdsbestyrelser har ingen egen side; adressen er ministeriets side om deres tilladelser. Menighedsrådenes url var verificeret i forvejen. Fundet via sitemap; WebSearch var opbrugt."
+ },
+ {
+  "emne": "Ministeriets egne afgørelser og vejledninger som dokumentkilde",
+  "udfald": "lukket",
+  "paastande": [
+   "kilde-kirkeministeriets-afgoerelser.url",
+   "kilde-kirkeministeriets-afgoerelser.dokumenttyper",
+   "kilde-kirkeministeriets-afgoerelser.adgang",
+   "kilde-kirkeministeriets-afgoerelser.identifikatorer",
+   "kilde-kirkeministeriets-afgoerelser.opdatering",
+   "kant min-sundhed-og-kirke|udsteder|kilde-kirkeministeriets-afgoerelser"
+  ],
+  "daekket_af": [
+   "kilde-retsinformation"
+  ],
+  "ny_beskrivelse": "Ministeriets offentliggjorte afgørelser ligger på nyhedssider på skim.dk og blkm.dk med PDF og er nu node (kilde-kirkeministeriets-afgoerelser). Åbent: nodens url er kun sandsynlig, fordi der ikke findes én samlet side; den samlede oversigt og licensen har eget hul (2026-12-23).",
+  "kilder": [
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://www.skim.dk/Media/639312784565037474/01-afgoerelse-om-vor-frue-sogns-menighedsraad-ageren-som-arbejdsgiver.pdf",
+   "https://www.skim.dk/Media/639312784568960671/02-afgoerelse-om-biskoppens-varetagelse-af-tilsyn-med-menighedsraad.pdf",
+   "https://blkm.dk/nyheder/2023/kirkeministeriet-traeffer-afgoerelse-i-to-klager-over-biskoppen-over-aarhus-stift",
+   "https://blkm.dk/ministeriet/love-og-regler",
+   "https://www.skim.dk/publikationer-kirke"
+  ],
+  "begrundelse": "Afgørelserne ligger på nyhedssider på skim.dk og blkm.dk med PDF. Vejledninger ligger på Retsinformation. En samlet oversigt og licensvilkår er et nyt hul. Søgt i sitemap, publikationer og lokalt katalog."
+ },
+ {
+  "emne": "Klage over trossamfundsloven-afgørelser (anerkendelse og tilbagekaldelse)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "LBK 338/2026, BEK 1592/2025 og BEK 1593/2025 har ingen klagebestemmelse. Søgning 2026-12-23 i lovforslagene L 19 (2017-18, samling 201712) og L 175 (samling 202412) efter påklage, indbringes for, administrativ myndighed, klageadgang, rekurs og grundlovens § 63 gav ét træf, om Udlændingenævnet. Ministeriet skriver, at kirkeministeren træffer den endelige afgørelse om anerkendelse. Intet er fundet om klage over tilbagekaldelse. Kun en udtalelse fra ministeriet eller en ny lovbestemmelse kan afklare det.",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/338",
+   "https://www.retsinformation.dk/eli/ft/201712L00019",
+   "https://www.retsinformation.dk/eli/ft/202412L00175",
+   "https://www.skim.dk/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder"
+  ],
+  "begrundelse": "Lovteksten og to lovforslag er gennemsøgt uden fund. En manglende klageadgang kan ikke citeres. Ministerens endelige afgørelse om anerkendelse er foreslået som note. WebSearch var opbrugt."
+ },
+ {
+  "emne": "Kirkeministerens egne afgørelser i disse sager",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-sundhed-og-kirke|klageinstans|tilsyn-stiftsoevrighederne",
+   "kant min-sundhed-og-kirke|klageinstans|tilsyn-biskopperne",
+   "kilde-kirkeministeriets-afgoerelser.url",
+   "kant min-sundhed-og-kirke|udsteder|kilde-kirkeministeriets-afgoerelser"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Ministeren er nu lagt som klageinstans over stiftsøvrighederne og biskopperne, og ministeriets offentliggjorte afgørelser er node (kilde-kirkeministeriets-afgoerelser). Åbent er kun, at kildens url er sandsynlig (2026-12-23).",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2026/675",
+   "https://www.retsinformation.dk/eli/lta/2014/330",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2025/1813",
+   "https://www.skim.dk/nyheder/2023/november/kirkeministeriet-traeffer-afgoerelse-i-sag-om-arbejdsgiver-og-tilsynsansvar-ved-vor-frue-kirke-i-koebenhavn",
+   "https://blkm.dk/nyheder/2023/kirkeministeriet-traeffer-afgoerelse-i-to-klager-over-biskoppen-over-aarhus-stift"
+  ],
+  "begrundelse": "Præmissen holder ikke: et ministerium kan stå i en klageinstans-kant. Begge kanter er leveret med lov og ressortbekendtgørelse, og ministeriets offentliggjorte afgørelser er oprettet som kilde."
+ },
+ {
+  "emne": "Nationalmuseets afgørelser om gravminder (påklages til biskoppen)",
+  "udfald": "lukket",
+  "paastande": [
+   "kant tilsyn-biskopperne|klageinstans|org-nationalmuseet",
+   "kant lov-folkekirkens-kirkebygninger-og-kirkegaarde|hjemmel_for|org-nationalmuseet"
+  ],
+  "daekket_af": [
+   "org-nationalmuseet",
+   "min-kultur|ressortansvar|org-nationalmuseet",
+   "lov-museumsloven|hjemmel_for|org-nationalmuseet"
+  ],
+  "ny_beskrivelse": "",
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2016/1156",
+   "https://www.retsinformation.dk/eli/lta/2025/1017",
+   "https://kum.dk/ministeriet/organisation-og-institutioner/statsinstitutioner",
+   "https://nationalmuseet.dk/side/om-nationalmuseet"
+  ],
+  "begrundelse": "Nationalmuseet er oprettet med ressort fra Kulturministeriets egen liste, hjemmel i museumsloven og kirkebygningsloven og klagevej til biskoppen."
+ },
+ {
+  "emne": "Trossamfundsregistret: licens, identifikatorer og opdateringsfrekvens",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-trossamfundsregistret.opdatering"
+  ],
+  "daekket_af": [],
+  "ny_type": "ikke-fundet",
+  "ny_beskrivelse": "Åbent er licens og identifikatorer. tsreg.blkm.dk viser ingen vilkår for genbrug, intet synligt nummersystem og ingen API-dokumentation (2026-12-23). BEK 1592/2025 § 10 opregner registrets oplysninger uden et registreringsnummer. Listens mærke skiftede fra 'Opdateret: 22-12-2026 08:00' til 'Opdateret: 23-12-2026 08:00', men ingen side angiver en fast frekvens. Kun vilkår eller oplysninger fra ministeriet kan afklare resten.",
+  "kilder": [
+   "https://tsreg.blkm.dk",
+   "https://www.retsinformation.dk/eli/lta/2025/1592",
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/adgang-til-trossamfundsregistret",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Indberetningsfristerne og de viste regnskabsår er belagt. Registrets side, bekendtgørelsen og skim.dk er læst for vilkår og numre uden fund. WebSearch var opbrugt."
+ }
+]

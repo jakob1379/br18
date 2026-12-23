@@ -1,0 +1,80 @@
+[
+ {
+  "hvor": "rettelse naevn-teleklagenaevnet.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/y3ehayf3/teleklagenaevnets-aarsberetning-for-2023.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/media/pqidyuei/teleklagenaevnets-aarsberetning-for-2021.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-sund-og-baelt-holding.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/647",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://sundogbaelt.dk/nyheder-presse/publikationer/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse naevn-klagenaevnet-specialundervisning.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/meddelelser-fra-klagenaevnet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

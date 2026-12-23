@@ -26,8 +26,8 @@ flowchart LR
     vejl_nationale_interesser["Oversigt over nationale interesser i kommuneplanlægning (1. oktober 2025)"]:::retsakt
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
     min_by_land_og_kirke -->|delegation| sty_plan_og_landdistriktsstyrelsen
-    min_by_land_og_transport -.->|delegation| sty_plan_og_landdistriktsstyrelsen
-    naevn_planklagenaevnet -.->|klageinstans| sty_plan_og_landdistriktsstyrelsen
+    min_by_land_og_transport -->|delegation| sty_plan_og_landdistriktsstyrelsen
+    naevn_planklagenaevnet -->|klageinstans| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_kirke -->|ressortansvar| sty_plan_og_landdistriktsstyrelsen
     sty_plan_og_landdistriktsstyrelsen -->|tilsyn| kommune_alle
     min_by_land_og_kirke -->|udsteder| plan_kyst_sommerhusomraader_2025

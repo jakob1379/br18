@@ -1,0 +1,95 @@
+[
+ {
+  "emne": "Byg og Miljø: ejerskab og dataadgang",
+  "udfald": "foraeldet",
+  "paastande": [
+   "rettelse kilde-byg-og-miljoe.adgang"
+  ],
+  "daekket_af": [
+   "kilde-byg-og-miljoe",
+   "org-kombit",
+   "org-kombit|udsteder|kilde-byg-og-miljoe"
+  ],
+  "kilder": [
+   "https://kombit.dk/om-os",
+   "https://kombit.dk/loesninger/byg-og-miljoe",
+   "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+   "https://www.bygogmiljoe.dk/",
+   "https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/hjaelp-til-din-byggeansoegning/byg-og-miljoe-bom-ofte-stillede-spoergsmaal"
+  ],
+  "begrundelse": "Portal, domæne, driver og KL's 100 % ejerskab står i registry'et. KOMBIT bekræfter ejerskabet i dag (noteforslag). Snitfladen kræver OCES-certifikat. Læst: KOMBIT's sider, dokumentbibliotek, Københavns FAQ."
+ },
+ {
+  "emne": "bygningsreglementet.dk: intet API og ustabile URL'er",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-bygningsreglementet-dk.identifikatorer"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Åbent: vilkår for genbrug af vejledningerne og et API. 23/12/2026 har bygningsreglementet.dk hverken vilkårs- eller ophavsretstekst (forside, vejledningsoversigter, 7 vejlednings-PDF'er), og robots.txt og sitemap.xml svarer 404; kun SBST kan afgøre det ved at offentliggøre vilkår eller et API. Afklaret: /media/<hash>/ skifter ved nye versioner; arkivet viser BR18 pr. gyldighedsperiode, men ingen changelog; localhost-links blev ikke genfundet på 12 versionsforsider og 30 undersider. BEK 1399/2019 kan hentes maskinlæsbart som XML på Retsinformation, men uden indarbejdede ændringer. 'BR25' er en uformel betegnelse for BR18 med klimakravene fra 1/7/2025 (DI Byggeri).",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://www.bygningsreglementet.dk/",
+   "https://www.bygningsreglementet.dk/historisk/version-18/",
+   "https://www.bygningsreglementet.dk/vejledninger/bygningsreglementets-vejledninger/oversigt_br_vejledninger/",
+   "https://www.bygningsreglementet.dk/media/03bpuk30/bygningsreglementets-vejledning-til-kapitel-29-dokumentation-af-brandforhold_23-01-25.pdf",
+   "https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/strategi-for-helhedsorienteret-bygningsreglement/status-paa-strategi-for-helhedsorienteret-bygningsreglement",
+   "https://www.danskindustri.dk/brancher/di-byggeri/nyheder/arkiv/nyheder/2025/7/de-nye-klimakrav-til-nybyggeri-skal-nu-sta-sin-prove/"
+  ],
+  "begrundelse": "Læst forside, arkiv, vejledninger, PDF-kolofoner, robots og sitemap; to websøgninger om API og BR25. Vilkår og API findes ikke offentligt."
+ },
+ {
+  "emne": "BR18: gældende BEK/ELI, versionskæde og kommende bygningsreglement",
+  "udfald": "delvist",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Gældende BR18 er BEK 1399 af 12/12/2019, senest ændret ved BEK 1228 af 03/12/2026. Åbent: indhold og ikrafttræden for det kommende bygningsreglement, herunder om kap. 5 Brand omlægges; det er ikke politisk besluttet. Boligministeren varslede 11/12/2026 et nyt og forenklet bygningsreglement og indkaldte ordførerne til opstartsmøde samme dag (baebm.dk); klimakrav drøftes fra januar 2027. SBST's plan siger trinvis implementering 2025-2028 og status ultimo 2026; strategiens initiativ 2 (Brandsikkerhed) skal kun kortlægge og analysere brandkravene. Afgøres først af en politisk aftale eller et udkast på Høringsportalen.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://baebm.dk/nyheder/nyhedsarkiv/2026/dec/boligminister-vil-goere-op-med-komplekse-regler-paa-byggeomraadet",
+   "https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/tids-og-handlingsplan",
+   "https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/strategi-for-helhedsorienteret-bygningsreglement/status-paa-strategi-for-helhedsorienteret-bygningsreglement",
+   "https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/samarbejde-med-branchen/tekniske-dialoggrupper",
+   "https://www.retsinformation.dk/eli/lta/2026/1228"
+  ],
+  "begrundelse": "Læst SBST's strategi-, status- og tidsplansider og ministeriets nyhed fra 11/12/2026; en websøgning. Beslutningen findes ikke endnu; det lærte står som noteforslag."
+ },
+ {
+  "emne": "Byggeskadeforsikring: bekendtgørelser og udfasning (L 77, 2026-27)",
+  "udfald": "delvist",
+  "paastande": [
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-byggeskadeforsikring"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "LOV nr. 1284 af 15/12/2026 ophæver byggelovens kapitel 4 A fra 1/1/2027; for ansøgninger om byggetilladelse indgivet inden da gælder de hidtidige regler (§ 2, stk. 2). SBST oplyser i sin FAQ, at bekendtgørelsen om byggeskadeforsikring (BEK 1292 af 24/10/2007) ophæves med virkning fra 1/1/2027. Åbent: nummeret på den bekendtgørelse, der ophæver den. Den er ikke set 23/12/2026: Retsinformation viser BEK 1292 som gældende og fører ingen ophævelse under byggeloven eller BEK 1292. Slå BEK 1292 op igen efter 1/1/2027.",
+  "kilder": [
+   "https://www.sbst.dk/byggeri/byggeriets-regler/byggeskadesforsikring",
+   "https://www.retsinformation.dk/eli/lta/2026/1284",
+   "https://www.retsinformation.dk/eli/lta/2007/1292",
+   "https://www.retsinformation.dk/eli/ft/202612L00077",
+   "https://www.retsinformation.dk/eli/lta/2016/1178",
+   "https://baebm.dk/nyheder/nyhedsarkiv/2026/sep/nyt-lovforslag-laegger-op-til-at-udfase-byggeskadeforsikringen"
+  ],
+  "begrundelse": "lov-kommando på BEK 1292, LBK 1178 og LOV 1284; lovforslagets bemærkninger og SBST's FAQ læst; to websøgninger. Selve ophævelsesbekendtgørelsen er ikke fundet kundgjort."
+ },
+ {
+  "emne": "Byggevarebekendtgørelserne BEK 1831/2025 og 1832/2025",
+  "udfald": "lukket",
+  "paastande": [
+   "kant kilde-tris|henviser_til|bek-byggevarer-cpr2011"
+  ],
+  "daekket_af": [
+   "min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2024",
+   "min-boern-aeldre-og-bolig|ressortansvar|bek-byggevarer-cpr2011"
+  ],
+  "kilder": [
+   "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+   "https://technical-regulation-information-system.ec.europa.eu/en/notification/27262/text/D/DA",
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2025/1831",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2026/887"
+  ],
+  "begrundelse": "TRIS-notifikationens begrundelse og udkast sammenholdt med BEK 1831 og 1832: den vedrører 1832. Ressort: BEK 514/2026 § 11 og byggevarebekendtgørelse fra oktober 2026 under BÆBM."
+ }
+]

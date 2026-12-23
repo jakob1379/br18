@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 279 · kanter: 482
+Noder: 341 · kanter: 613
 
 ```mermaid
 flowchart LR
@@ -27,18 +27,25 @@ flowchart LR
     eu_dir_2009_148["Direktiv 2009/148/EF om beskyttelse af arbejdstagerne mod risici for asbestpåvirkning"]:::eu
     eu_dir_2011_92["Direktiv 2011/92/EU om vurdering af visse offentlige og private projekters indvirkning på miljøet (VVM)"]:::eu
     eu_dir_2013_29["Direktiv 2013/29/EU om tilgængeliggørelse af pyrotekniske artikler på markedet (omarbejdning)"]:::eu
+    eu_dir_2014_29["Direktiv 2014/29/EU om simple trykbeholdere"]:::eu
     eu_dir_2014_33["Direktiv 2014/33/EU om elevatorer og sikkerhedskomponenter til elevatorer"]:::eu
     eu_dir_2014_34["Direktiv 2014/34/EU om materiel og sikringssystemer til anvendelse i eksplosionsfarlig atmosfære (ATEX-produktdirektivet)"]:::eu
     eu_dir_2014_68["Direktiv 2014/68/EU om trykbærende udstyr (PED)"]:::eu
+    eu_dir_2014_89["Direktiv 2014/89/EU om rammerne for maritim fysisk planlægning (havplanlægningsdirektivet)"]:::eu
     eu_dir_2020_2184["Drikkevandsdirektivet – direktiv (EU) 2020/2184 af 16. december 2020 (omarbejdning)"]:::eu
     eu_dir_2014_30["EMC-direktivet 2014/30/EU"]:::eu
     eu_dir_2015_1535["Europa-Parlamentets og Rådets direktiv (EU) 2015/1535 af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter og forskrifter for informationssamfundets tjenester (informationsproceduredirektivet, TRIS)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
     eu_dir_2007_66["Europa-Parlamentets og Rådets direktiv 2007/66/EF om ændring af Rådets direktiv 89/665/EØF og 92/13/EØF om effektiviteten af klageprocedurerne vedrørende indgåelse af offentlige kontrakter (håndhævelsesdirektivet)"]:::eu
+    eu_dir_2014_24["Europa-Parlamentets og Rådets direktiv 2014/24/EU om offentlige udbud"]:::eu
+    eu_dir_2014_25["Europa-Parlamentets og Rådets direktiv 2014/25/EU om indgåelse af kontrakter inden for vand- og energiforsyning, transport samt posttjenester (forsyningsvirksomhedsdirektivet)"]:::eu
     eu_reg_2012_1025["Europa-Parlamentets og Rådets forordning (EU) nr. 1025/2012 af 25. oktober 2012 om europæisk standardisering"]:::eu
+    eu_reg_2002_178["Forordning (EF) nr. 178/2002 (fødevareforordningen)"]:::eu
+    eu_reg_2008_765["Forordning (EF) nr. 765/2008 om kravene til akkreditering (akkrediteringsforordningen)"]:::eu
     eu_reg_2016_425["Forordning (EU) 2016/425 om personlige værnemidler (PPE-forordningen)"]:::eu
     eu_reg_2017_1369["Forordning (EU) 2017/1369 om opstilling af en ramme for energimærkning (energimærkningsforordningen for produkter)"]:::eu
     eu_reg_2023_1230["Forordning (EU) 2023/1230 om maskiner (maskinforordningen)"]:::eu
+    eu_reg_2024_1781["Forordning (EU) 2024/1781 om rammer for krav til miljøvenligt design af bæredygtige produkter (ESPR)"]:::eu
     eu_reg_2016_426["Gasapparatforordningen (EU) 2016/426 (GAR)"]:::eu
     eu_dir_2014_35["Lavspændingsdirektivet 2014/35/EU"]:::eu
     eu_reg_2019_1020["Markedsovervågningsforordningen (EU) 2019/1020"]:::eu
@@ -50,14 +57,17 @@ flowchart LR
     eu_dir_1998_24["Rådets direktiv 98/24/EF om beskyttelse af arbejdstagernes sikkerhed og sundhed under arbejdet mod risici i forbindelse med kemiske agenser"]:::eu
     eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_arbejdstilsynet["Arbejdstilsynet"]:::instans
+    sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     fond_danak["DANAK (nationalt akkrediteringsorgan)"]:::instans
-    org_danmarks_nationalbank["Danmarks Nationalbank"]:::instans
+    org_danmarks_eksport_og_investeringsfond["Danmarks Eksport- og Investeringsfond (EIFO)"]:::instans
+    raad_danmarks_erhvervsfremmebestyrelse["Danmarks Erhvervsfremmebestyrelse"]:::instans
     sty_den_maritime_havarikommission["Den Maritime Havarikommission"]:::instans
     raad_det_veterinaere_sundhedsraad["Det Veterinære Sundhedsråd"]:::instans
     sty_digitaliseringsstyrelsen["Digitaliseringsstyrelsen"]:::instans
     org_energinet["Energinet"]:::instans
     sty_energistyrelsen["Energistyrelsen"]:::instans
     sty_erhvervsstyrelsen["Erhvervsstyrelsen"]:::instans
+    org_evida["Evida"]:::instans
     org_finansiel_stabilitet["Finansiel Stabilitet"]:::instans
     sty_finanstilsynet["Finanstilsynet"]:::instans
     tilsyn_forsyningstilsynet["Forsyningstilsynet"]:::instans
@@ -69,6 +79,7 @@ flowchart LR
     sty_kystdirektoratet["Kystdirektoratet"]:::instans
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
+    fond_nordsoefonden["Nordsøfonden"]:::instans
     sty_naevnenes_hus["Nævnenes Hus"]:::instans
     sty_patent_og_varemaerkestyrelsen["Patent- og Varemærkestyrelsen"]:::instans
     sty_plan_og_landdistriktsstyrelsen["Plan- og Landdistriktsstyrelsen"]:::instans
@@ -81,16 +92,22 @@ flowchart LR
     sty_soefartsstyrelsen["Søfartsstyrelsen"]:::instans
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
     tilsyn_vandsektortilsynet["Vandsektortilsynet"]:::instans
+    org_ankenaevn_for_biler["Ankenævn for biler"]:::kilde
     org_ankenaevnet_for_bus_tog_og_metro["Ankenævnet for Bus, Tog og Metro"]:::kilde
+    org_ankenaevnet_for_feriehusudlejning["Ankenævnet for Feriehusudlejning"]:::kilde
     org_ankenaevnet_for_fondsmaeglerselskaber["Ankenævnet for Fondsmæglerselskaber"]:::kilde
     org_ankenaevnet_for_forsikring["Ankenævnet for Forsikring"]:::kilde
+    org_ankenaevnet_for_hotel_restaurant_og_turisme["Ankenævnet for Hotel, Restaurant og Turisme"]:::kilde
     kilde_apv_afgoerelser["Ankenævnet for Patenter og Varemærkers afgørelsesportal (apv.naevneneshus.dk)"]:::kilde
+    org_ankenaevnet_for_tekniske_installationer["Ankenævnet for Tekniske Installationer"]:::kilde
     kilde_ankenaevn_oplaeringsvirksomheder_aarsberetninger["Ankenævnet vedrørende Oplæringsvirksomheder: årsberetninger med referater af sager (Nævnenes Hus)"]:::kilde
     kilde_autorisationsregister["Autorisationsregister (el, VVS, kloak, gas, asbest)"]:::kilde
+    org_kontrolorganer_elsikkerhed["Bemyndigede kontrolorganer efter elsikkerhedslovens § 24 (andre myndigheder og private virksomheder)"]:::kilde
     kilde_bke_afgoerelser["Byggeklageenhedens afgørelser"]:::kilde
     org_byggeriets_ankenaevn["Byggeriets Ankenævn"]:::kilde
     std_ds_en_50110["DS/EN 50110 Drift af elektriske anlæg"]:::kilde
     std_ds_hd_60364["DS/HD 60364 Elektriske lavspændingsinstallationer"]:::kilde
+    kilde_erhvervsfremmebestyrelsen_moedemateriale["Danmarks Erhvervsfremmebestyrelses mødemateriale (dagsordener, referater og bilag)"]:::kilde
     std_dansk_standard["Dansk Standard (DS)"]:::kilde
     kilde_dmaib_rapporter["Den Maritime Havarikommissions rapporter (dmaib.dk)"]:::kilde
     org_det_finansielle_ankenaevn["Det finansielle ankenævn"]:::kilde
@@ -103,19 +120,25 @@ flowchart LR
     kilde_forbrugerombudsmanden_retningslinjer["Forbrugerombudsmandens retningslinjer og vejledninger (forbrugerombudsmanden.dk)"]:::kilde
     kilde_forbrugerombudsmanden_sager["Forbrugerombudsmandens sager (Find sager, forbrugerombudsmanden.dk)"]:::kilde
     kilde_foedevarestyrelsen_lovstof["Fødevarestyrelsens lovstof og vejledninger"]:::kilde
+    org_kls_kontrolinstanser["Godkendte kontrolinstanser for kvalitetsledelsessystemer (KLS) på el-, vvs-, gas-, kloak- og asbestområdet"]:::kilde
     org_godkendte_private_ankenaevn["Godkendte private ankenævn (godkendelsesordningen i forbrugerklagelovens kapitel 3)"]:::kilde
     org_godkendte_revisorer["Godkendte revisorer og revisionsvirksomheder"]:::kilde
     org_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad["Handelsflådens Arbejdsmiljø- og Velfærdsråd"]:::kilde
+    org_klagenaevnet_for_ejendomsformidling["Klagenævnet for Ejendomsformidling"]:::kilde
     kilde_mfkn_afgoerelser["MFKN afgørelsesportal (mfkn.naevneneshus.dk)"]:::kilde
     kilde_meddelelser_fra_soefartsstyrelsen["Meddelelser fra Søfartsstyrelsen (tekniske forskrifter A, B, E, F)"]:::kilde
     kilde_mrf["Miljøretlig Forskningsportal (MRF), Københavns Universitet"]:::kilde
     kilde_naevneneshus_afgoerelser["Nævnenes Hus – afgørelser fra øvrige nævn (Energiklagenævnet, Byggeklageenheden, Erhvervsankenævnet m.fl.)"]:::kilde
     kilde_godkendte_private_ankenaevn_liste["Nævnenes Hus: oversigt over godkendte private ankenævn (naevneneshus.dk)"]:::kilde
+    kilde_dkpto_pvsonline["PVSonline"]:::kilde
+    org_pakkerejse_ankenaevnet["Pakkerejse-Ankenævnet"]:::kilde
+    org_parkeringsklagenaevnet["Parkeringsklagenævnet"]:::kilde
     kilde_pkn_afgoerelser["Planklagenævnets afgørelser"]:::kilde
     kilde_rn_kendelser["Revisornævnets kendelser (rn.naevneneshus.dk)"]:::kilde
     kilde_soefartsstyrelsen_regler["Søfartsstyrelsens regler og bekendtgørelser (soefartsstyrelsen.dk)"]:::kilde
     bv_tekniq_vejledninger["TEKNIQ's branchevejledninger (bl.a. om overtrædelse af autorisationsloven og elektronisk sameksistens/EMC)"]:::kilde
     kilde_teleklagenaevn_afgoerelser["Teleklagenævnets afgørelsesportal"]:::kilde
+    kilde_dkpto_tidender["Tidender (Patent- og Varemærkestyrelsens digitale arkiv)"]:::kilde
     kilde_tvistighedsnaevnet_kendelser["Tvistighedsnævnets afgørelsesportal (tvist.naevneneshus.dk)"]:::kilde
     kilde_sik_dk["sik.dk (Sikkerhedsstyrelsens site, nu Erhvervsstyrelsen)"]:::kilde
     kilde_virk_nye_regler["virk.dk – Nye regler (oversigt over nye erhvervsrettede regler)"]:::kilde
@@ -123,12 +146,18 @@ flowchart LR
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_ankenaevnet_paa_energiomraadet["Ankenævnet på Energiområdet"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
+    naevn_eudp_bestyrelsen["Bestyrelsen for Energiteknologisk Udviklings- og Demonstrationsprogram (EUDP)"]:::klage
+    naevn_mudp_bestyrelsen["Bestyrelsen for Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP-bestyrelsen)"]:::klage
+    naevn_bevillingsnaevn["Bevillingsnævn (kommunale)"]:::klage
+    naevn_boligkommissioner["Boligkommissioner (kommunale)"]:::klage
     dom_boligretten["Boligretten (ved byretterne)"]:::klage
     naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
+    naevn_faglige_udvalg_erhvervsuddannelser["De faglige udvalg for erhvervsuddannelserne"]:::klage
     naevn_bygningssagkyndige["Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::klage
     naevn_disciplinaernaevnet_ejendomsmaeglere["Disciplinærnævnet for Ejendomsmæglere"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
+    naevn_eksamensudvalget_revisorer["Eksamensudvalget (revisoreksamen og prøver i bæredygtighedsrapportering)"]:::klage
     naevn_energiklagenaevnet["Energiklagenævnet"]:::klage
     naevn_erhvervsankenaevnet["Erhvervsankenævnet"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
@@ -140,7 +169,10 @@ flowchart LR
     naevn_konkurrenceankenaevnet["Konkurrenceankenævnet"]:::klage
     dom_landsretterne["Landsretterne (Østre og Vestre Landsret)"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
+    naevn_maeglings_og_klageinstitutionen["Mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"]:::klage
+    naevn_mink_overerstatningskommissioner["Overerstatnings- og taksationskommissionerne (mink)"]:::klage
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
+    naevn_plantenyhedsnaevnet["Plantenyhedsnævnet"]:::klage
     naevn_revisornaevnet["Revisornævnet"]:::klage
     naevn_taksationskommissionen["Taksationskommissionen (naturbeskyttelsesloven)"]:::klage
     naevn_teleankenaevnet["Teleankenævnet"]:::klage
@@ -152,7 +184,6 @@ flowchart LR
     min_miljoe["Miljøministeriet"]:::ministerium
     bek_planklage_udnyttelse_klagefrist["Bekendtgørelse om udnyttelse af tilladelser, frist for indgivelse af klage, indsendelse af klage til Planklagenævnet og opsættende virkning af klage for visse afgørelser truffet efter lov om planlægning og visse andre love (planklagebekendtgørelsen, BEK nr. 130 af 28/01/2017, ophævet) (ophævet)"]:::nedlagt
     eu_dir_2009_125["Direktiv 2009/125/EF om rammerne for krav til miljøvenligt design af energirelaterede produkter (ecodesigndirektivet) (ophævet)"]:::nedlagt
-    lov_visse_produkter["Lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter (ophævet)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
     bek_skibstilsynsraadet_forretningsorden["Bekendtgørelse af forretningsorden for Skibstilsynsrådet (BEK nr. 883 af 03/10/1996)"]:::retsakt
@@ -161,20 +192,26 @@ flowchart LR
     bek_ankenaevn_praktikvirksomheder["Bekendtgørelse om Ankenævnet vedrørende Praktikvirksomheder (BEK nr. 1517 af 13/12/2007)"]:::retsakt
     bek_disciplinaernaevnet_ejendomsmaeglere["Bekendtgørelse om Disciplinærnævnet for Ejendomsmæglere"]:::retsakt
     bek_informationsprocedure_tekniske_forskrifter["Bekendtgørelse om EU's informationsprocedure for tekniske forskrifter og forskrifter for informationssamfundets tjenester"]:::retsakt
+    bek_eksamensudvalget["Bekendtgørelse om Eksamensudvalget"]:::retsakt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
     bek_faerdselsstyrelsen_opgaver["Bekendtgørelse om Færdselsstyrelsens opgaver og beføjelser samt klageadgang (BEK nr. 787 af 2025)"]:::retsakt
     bek_klagenaevnet_for_udbud["Bekendtgørelse om Klagenævnet for Udbud (klagenævnsbekendtgørelsen)"]:::retsakt
     bek_konkurrenceankenaevnet["Bekendtgørelse om Konkurrenceankenævnet"]:::retsakt
+    bek_landbrugsstyrelsens_opgaver_og_befoejelser["Bekendtgørelse om Landbrugsstyrelsens opgaver og beføjelser"]:::retsakt
     bek_revisornaevnet["Bekendtgørelse om Revisornævnet"]:::retsakt
     bek_raad_el_og_gasteknisk_sikkerhed["Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed (2024)"]:::retsakt
     bek_teleklagenaevnets_virksomhed["Bekendtgørelse om Teleklagenævnets virksomhed"]:::retsakt
     bek_tvistighedsnaevnet["Bekendtgørelse om Tvistighedsnævnet"]:::retsakt
     bek_vandsektortilsynet["Bekendtgørelse om Vandsektortilsynets virksomhed"]:::retsakt
+    bek_design_ansoegning_registrering["Bekendtgørelse om ansøgning og registrering af design"]:::retsakt
+    bek_varemaerker_ansoegning_registrering["Bekendtgørelse om ansøgning og registrering m.v. af varemærker"]:::retsakt
     bek_autorisation["Bekendtgørelse om autorisation og drift af virksomhed på el-, vvs- og kloakinstallationsområdet"]:::retsakt
     bek_asbestautorisation["Bekendtgørelse om autorisation og godkendelse af fagligt ansvarlige på asbestområdet"]:::retsakt
     bek_forbrugerklager_naevnenes_hus["Bekendtgørelse om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet (BEK nr. 65 af 16/01/2019)"]:::retsakt
     bek_tilstandsrapporter["Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020)"]:::retsakt
+    bek_brugsmodelansoegninger["Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling"]:::retsakt
     bek_byggeskadeforsikring["Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)"]:::retsakt
+    bek_gas_certificering_tredjelande["Bekendtgørelse om certificering af transmissionsselskaber, som kontrolleres af en eller flere fysiske eller juridiske personer fra et eller flere lande udenfor EU"]:::retsakt
     bek_delautorisation["Bekendtgørelse om delautorisation på el- og vvs-installationsområdet"]:::retsakt
     bek_bygningssagkyndige_naevn["Bekendtgørelse om disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::retsakt
     bek_elinstallationsrapporter["Bekendtgørelse om elinstallationsrapporter som led i huseftersynsordningen (BEK nr. 626 af 02/06/2017)"]:::retsakt
@@ -183,19 +220,25 @@ flowchart LR
     bek_ekn_forretningsorden["Bekendtgørelse om forretningsorden for Energiklagenævnet"]:::retsakt
     bek_mfkn_forretningsorden["Bekendtgørelse om forretningsorden for Miljø- og Fødevareklagenævnet"]:::retsakt
     bek_pkn_forretningsorden["Bekendtgørelse om forretningsorden for Planklagenævnet (BEK nr. 20 af 11/01/2024)"]:::retsakt
+    bek_fritidsfartoejer_personlige_fartoejer["Bekendtgørelse om fritidsfartøjer og personlige fartøjer"]:::retsakt
     bek_pkn_gebyr["Bekendtgørelse om gebyr for indbringelse af klager for Planklagenævnet (BEK nr. 108 af 28/01/2017)"]:::retsakt
     bek_gebyr_gas["Bekendtgørelse om gebyr på gasområdet"]:::retsakt
     bek_ekn_gebyr["Bekendtgørelse om gebyr ved indbringelse af en klage for Energiklagenævnet (BEK nr 568 af 24/06/2026)"]:::retsakt
     bek_gebyrer_godkendte_private_ankenaevn["Bekendtgørelse om gebyrer ved godkendte private klage- eller ankenævn (BEK nr. 928 af 26/06/2025)"]:::retsakt
+    bek_co2_forskningslagring["Bekendtgørelse om geologisk lagring af CO2 på under 100 kt til forsknings-, udviklings- eller afprøvningsformål (BEK nr 261 af 09/02/2026)"]:::retsakt
     bek_fagligt_ansvarlige_el_vvs_gas["Bekendtgørelse om godkendelse af fagligt ansvarlige på el-, vvs- og kloakinstallationsområdet og på gasområdet m.v."]:::retsakt
     bek_kontrolinstanser_kls["Bekendtgørelse om godkendelse af kontrolinstanser til godkendelse og efterprøvning af kvalitetsledelsessystemer for autoriserede og godkendte virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet"]:::retsakt
     bek_godkendelse_private_tvistloesningsorganer["Bekendtgørelse om godkendelse af private tvistløsningsorganer (BEK nr. 1151 af 30/09/2015)"]:::retsakt
+    bek_sikkerhedsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"]:::retsakt
     bek_co2_kvoter_henlaeggelse_erst["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om CO2-kvoter til Erhvervsstyrelsen (ikrafttræden 1/1/2026)"]:::retsakt
+    bek_brs_soesikkerhed_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang (BEK nr. 634 af 06/06/2025)"]:::retsakt
     bek_soefartsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v. (BEK nr. 261 af 23/03/2020)"]:::retsakt
     bek_elevatorer["Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"]:::retsakt
     bek_personlige_vaernemidler_indretning["Bekendtgørelse om indretning m.v. af personlige værnemidler (BEK nr 210 af 14/03/2018)"]:::retsakt
+    bek_simple_trykbeholdere["Bekendtgørelse om indretning m.v. af simple trykbeholdere"]:::retsakt
     bek_trykbaerende_udstyr["Bekendtgørelse om indretning m.v. af trykbærende udstyr"]:::retsakt
     bek_fyrvaerkeri_krav["Bekendtgørelse om krav til fyrværkeri og andre pyrotekniske artikler (BEK nr. 1799 af 2021)"]:::retsakt
+    bek_kls["Bekendtgørelse om kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet"]:::retsakt
     bek_byggevarer_cpr2011["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer (efter forordning 305/2011)"]:::retsakt
     bek_byggevarer_cpr2024["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer efter den reviderede byggevareforordning"]:::retsakt
     bek_maskiner["Bekendtgørelse om maskiner"]:::retsakt
@@ -204,6 +247,7 @@ flowchart LR
     bek_patenter_og_scc["Bekendtgørelse om patenter og supplerende beskyttelsescertifikater (BEK 2111/2021)"]:::retsakt
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
     bek_atex_produkter["Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 811 af 03/06/2022)"]:::retsakt
+    bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_forbrugerombudsmandens_virksomhed["Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed (BEK nr. 1249 af 25/11/2014)"]:::retsakt
     bek_drift_elanlaeg["Bekendtgørelse om sikkerhed for drift af elektriske anlæg"]:::retsakt
     bek_elmateriel["Bekendtgørelse om sikkerhed for elektrisk materiel (elmaterielbekendtgørelsen)"]:::retsakt
@@ -213,20 +257,29 @@ flowchart LR
     bek_roerledninger_gas["Bekendtgørelse om sikkerhed for rørledninger til gas"]:::retsakt
     bek_elanlaeg["Bekendtgørelse om sikkerhed for udførelse af elektriske anlæg (elanlægsbekendtgørelsen)"]:::retsakt
     bek_elinstallationer["Bekendtgørelse om sikkerhed for udførelse og drift af elektriske installationer (elinstallationsbekendtgørelsen)"]:::retsakt
+    bek_fritidsfartoejer_sejladssikkerhed["Bekendtgørelse om sikkerhed ved sejlads med fritidsfartøjer samt sikkerhedskrav til fritidsfartøjer over 24 meter i længde"]:::retsakt
     bek_maskinforordning_supplerende["Bekendtgørelse om supplerende bestemmelser til maskinforordningen"]:::retsakt
+    bek_gasforordningen_supplerende["Bekendtgørelse om supplerende regler til gasforordningen"]:::retsakt
+    bek_tovbaner["Bekendtgørelse om tovbaneanlæg"]:::retsakt
     bek_udpegning_akkrediteringsorgan["Bekendtgørelse om udpegning af det nationale akkrediteringsorgan (BEK nr. 1230 af 11/12/2009)"]:::retsakt
+    bek_laegemiddelpatent_udvidelse["Bekendtgørelse om udvidelse af anvendelsesområdet for bekendtgørelse om patent på opfindelser af lægemidler og bekendtgørelse om patent på opfindelser af næringsmidler og patent på fremgangsmåder ved tilvirkning af næringsmidler"]:::retsakt
     bek_pvs_vederlag["Bekendtgørelse om vederlag for Patent- og Varemærkestyrelsens opgaveløsning, særlige ekspeditioner, udskrifter m.v. (BEK 1519/2025)"]:::retsakt
     bek_farligt_gods_vejtransport["Bekendtgørelse om vejtransport af farligt gods (BEK nr. 915 af 2025)"]:::retsakt
+    bek_ressortoverfoersel_2023_174["Bekendtgørelse om ændring i forretningernes fordeling mellem ministrene (BEK nr. 174 af 10. februar 2023)"]:::retsakt
     lov_designloven["Designloven"]:::retsakt
     plan_fingerplan_2019["Fingerplan 2019 – Landsplandirektiv for hovedstadsområdets planlægning (BEK nr. 312/2019)"]:::retsakt
     bek_fyrvaerkeri["Fyrværkeribekendtgørelsen (bekendtgørelse om indførsel, fremstilling, opbevaring, overdragelse, erhvervelse og anvendelse af fyrværkeri og andre pyrotekniske artikler), BEK nr. 1798 af 09/09/2021"]:::retsakt
     lov_fyrvaerkeriloven["Fyrværkeriloven (lov om fyrværkeri og andre pyrotekniske artikler)"]:::retsakt
     lov_gassikkerhedsloven["Gassikkerhedsloven (lov om sikkerhed ved gasanlæg, gasinstallationer og rørledninger til gas)"]:::retsakt
+    vejl_pvs_guidelines_brugsmodeller["Guidelines for brugsmodeller (Patent- og Varemærkestyrelsen)"]:::retsakt
+    vejl_pvs_guidelines_design["Guidelines for design (Patent- og Varemærkestyrelsen)"]:::retsakt
+    vejl_pvs_guidelines_patenter["Guidelines for patenter (Patent- og Varemærkestyrelsen)"]:::retsakt
+    vejl_pvs_guidelines_varemaerker["Guidelines for varemærker (Patent- og Varemærkestyrelsen)"]:::retsakt
     lov_konkurrenceloven["Konkurrenceloven"]:::retsakt
     plan_detailhandel_hovedstadsomraadet["Landsplandirektiv for detailhandel i hovedstadsområdet (bekendtgørelse af 11/12/2018, eli/lta/2018/1488)"]:::retsakt
-    lov_lodsloven["Lodsloven (Bekendtgørelse af lodslov)"]:::retsakt
+    lov_visse_produkter["Lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter"]:::retsakt
     lov_co2_kvoteloven["Lov om CO2-kvoter (CO2-kvoteloven), LOV nr 1767 af 28/12/2023"]:::retsakt
-    lov_danmarks_nationalbank["Lov om Danmarks Nationalbank (LOV nr. 116 af 07/04/1936)"]:::retsakt
+    lov_danmarks_eksport_og_investeringsfond["Lov om Danmarks Eksport- og Investeringsfond"]:::retsakt
     lov_dis_loven["Lov om Dansk Internationalt Skibsregister (DIS-loven)"]:::retsakt
     lov_energiklagenaevnsloven["Lov om Energiklagenævnet"]:::retsakt
     lov_energinetloven["Lov om Energinet"]:::retsakt
@@ -234,6 +287,7 @@ flowchart LR
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad["Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"]:::retsakt
     lov_klagenaevn_for_udbud_loven["Lov om Klagenævnet for Udbud (tidl. lov om håndhævelse af udbudsreglerne m.v.)"]:::retsakt
     lov_mfkn_loven["Lov om Miljø- og Fødevareklagenævnet"]:::retsakt
+    lov_nordsoeenheden_og_nordsoefonden["Lov om Nordsøenheden og Nordsøfonden"]:::retsakt
     lov_planklagenaevnsloven["Lov om Planklagenævnet"]:::retsakt
     lov_selskabsloven["Lov om aktie- og anpartsselskaber (selskabsloven)"]:::retsakt
     lov_forbrugerklageloven["Lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven)"]:::retsakt
@@ -242,6 +296,7 @@ flowchart LR
     lov_huseftersyn_autorisation["Lov om autorisation af virksomheder på huseftersynsområdet (LOV nr. 1273 af 15/12/2026)"]:::retsakt
     lov_beskikkede_bygningssagkyndige["Lov om beskikkede bygningssagkyndige m.v."]:::retsakt
     lov_lov_om_betalinger["Lov om betalinger"]:::retsakt
+    lov_brugsmodelloven["Lov om brugsmodeller (brugsmodelloven)"]:::retsakt
     lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
     lov_dyrlaegeloven["Lov om dyrlæger"]:::retsakt
     lov_teleloven["Lov om elektroniske kommunikationsnet og -tjenester (teleloven)"]:::retsakt
@@ -249,6 +304,7 @@ flowchart LR
     lov_erhvervsfremmeloven["Lov om erhvervsfremme (erhvervsfremmeloven)"]:::retsakt
     lov_erhvervsuddannelser["Lov om erhvervsuddannelser (erhvervsuddannelsesloven)"]:::retsakt
     lov_masteloven["Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål m.v. (masteloven)"]:::retsakt
+    lov_fjernkoelingsloven["Lov om fjernkøling (fjernkølingsloven)"]:::retsakt
     lov_forbrugeraftaleloven["Lov om forbrugeraftaler (forbrugeraftaleloven)"]:::retsakt
     lov_forbrugerbeskyttelse_fast_ejendom["Lov om forbrugerbeskyttelse ved erhvervelse af fast ejendom m.v. (huseftersynsordningens lov)"]:::retsakt
     lov_ejendomsformidling["Lov om formidling af fast ejendom m.v."]:::retsakt
@@ -257,14 +313,18 @@ flowchart LR
     lov_foedevareloven["Lov om fødevarer (fødevareloven)"]:::retsakt
     lov_gasforsyningsloven["Lov om gasforsyning (gasforsyningsloven)"]:::retsakt
     lov_revisorloven["Lov om godkendte revisorer og revisionsvirksomheder (revisorloven)"]:::retsakt
+    lov_hold_af_dyr["Lov om hold af dyr"]:::retsakt
     lov_tilbudsloven["Lov om indhentning af tilbud i bygge- og anlægssektoren (tilbudsloven)"]:::retsakt
+    lov_kolonihaveloven["Lov om kolonihaver (kolonihaveloven)"]:::retsakt
     lov_kystbeskyttelsesloven["Lov om kystbeskyttelse (kystbeskyttelsesloven)"]:::retsakt
     lov_lejeloven["Lov om leje (lejeloven)"]:::retsakt
     lov_erhvervslejeloven["Lov om leje af erhvervslokaler m.v. (erhvervslejeloven)"]:::retsakt
+    lov_maritim_fysisk_planlaegning["Lov om maritim fysisk planlægning"]:::retsakt
     lov_markedsfoeringsloven["Lov om markedsføring (markedsføringsloven)"]:::retsakt
     lov_miljoebeskyttelsesloven["Lov om miljøbeskyttelse (miljøbeskyttelsesloven)"]:::retsakt
     lov_ecodesignloven["Lov om miljøvenligt design af energirelaterede produkter (ecodesignloven)"]:::retsakt
     lov_miljoevurderingsloven["Lov om miljøvurderinger (miljøvurderingsloven, VVM/SMV)"]:::retsakt
+    lov_maeglings_og_klageinstitutionen["Lov om mæglings- og klageinstitutionen for ansvarlig virksomhedsadfærd"]:::retsakt
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_produktloven["Lov om produkter og markedsovervågning (produktloven)"]:::retsakt
@@ -284,9 +344,11 @@ flowchart LR
     bek_meddelelser_f["Meddelelser fra Søfartsstyrelsen F (mindre erhvervsfartøjers bygning og udstyr), BEK nr. 1460 af 14/12/2010"]:::retsakt
     lov_museumsloven["Museumsloven"]:::retsakt
     lov_patentloven["Patentloven"]:::retsakt
+    lov_restaurationsloven["Restaurationsloven (bekendtgørelse af lov om restaurationsvirksomhed og alkoholbevilling m.v.)"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
     vejl_sik_vejledninger["Sikkerhedsstyrelsens/Erhvervsstyrelsens vejledninger og fortolkninger (el, gas, VVS, kloak, asbest, autorisation)"]:::retsakt
     lov_soeloven["Søloven"]:::retsakt
+    lov_udbudsloven["Udbudsloven"]:::retsakt
     lov_varemaerkeloven["Varemærkeloven"]:::retsakt
     vejl_fingerplan_2019["Vejledning om Fingerplan 2019 (VEJ nr. 9281 af 27/03/2019)"]:::retsakt
     vejl_erhvervsstyrelsen_notifikation_informationsprocedure["Vejledning om Notifikationer under EU’s Informationsprocedure for varer og digitale tjenester"]:::retsakt
@@ -322,7 +384,7 @@ flowchart LR
     lov_produktloven -->|henviser_til| lov_visse_produkter
     vejl_sik_vejledninger -.->|henviser_til| lov_elsikkerhedsloven
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
     bek_raad_el_og_gasteknisk_sikkerhed -->|hjemmel_for| raad_el_og_gasteknisk_sikkerhed
     bek_vandsektortilsynet -->|hjemmel_for| tilsyn_vandsektortilsynet
     lov_arbejdsmiljoeloven -->|hjemmel_for| sty_erhvervsstyrelsen
@@ -409,17 +471,17 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_kystdirektoratet
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_miljoestyrelsen
     naevn_planklagenaevnet -->|klageinstans| kommune_alle
-    naevn_planklagenaevnet -.->|klageinstans| sty_plan_og_landdistriktsstyrelsen
+    naevn_planklagenaevnet -->|klageinstans| sty_plan_og_landdistriktsstyrelsen
     naevn_taksationskommissionen -->|klageinstans| naevn_miljoe_og_foedevareklagenaevnet
     min_erhverv -->|ressortansvar| bek_atex_produkter
     min_erhverv -->|ressortansvar| bek_fyrvaerkeri
     min_erhverv -->|ressortansvar| bek_maskiner
     min_erhverv -.->|ressortansvar| lov_autorisationsloven
     min_erhverv -->|ressortansvar| lov_elsikkerhedsloven
-    min_erhverv -->|ressortansvar| lov_energiklagenaevnsloven
+    min_erhverv -.->|ressortansvar| lov_energiklagenaevnsloven
     min_erhverv -->|ressortansvar| lov_erhvervsankenaevnsloven
     min_erhverv -.->|ressortansvar| lov_erhvervslejeloven
-    min_erhverv -->|ressortansvar| lov_fyrvaerkeriloven
+    min_erhverv -.->|ressortansvar| lov_fyrvaerkeriloven
     min_erhverv -->|ressortansvar| lov_gassikkerhedsloven
     min_erhverv -->|ressortansvar| lov_klagenaevn_for_udbud_loven
     min_erhverv -.->|ressortansvar| lov_konkurrenceloven
@@ -427,12 +489,12 @@ flowchart LR
     min_erhverv -.->|ressortansvar| lov_planklagenaevnsloven
     min_erhverv -->|ressortansvar| lov_produktloven
     min_erhverv -->|ressortansvar| lov_tilbudsloven
-    min_erhverv -.->|ressortansvar| naevn_energiklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_energiklagenaevnet
     min_erhverv -.->|ressortansvar| naevn_erhvervsankenaevnet
-    min_erhverv -.->|ressortansvar| naevn_klagenaevnet_for_udbud
+    min_erhverv -->|ressortansvar| naevn_klagenaevnet_for_udbud
     min_erhverv -.->|ressortansvar| naevn_konkurrenceankenaevnet
-    min_erhverv -.->|ressortansvar| naevn_miljoe_og_foedevareklagenaevnet
-    min_erhverv -.->|ressortansvar| naevn_planklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_miljoe_og_foedevareklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_planklagenaevnet
     min_erhverv -->|ressortansvar| raad_el_og_gasteknisk_sikkerhed
     min_erhverv -->|ressortansvar| sty_erhvervsstyrelsen
     min_erhverv -->|ressortansvar| sty_konkurrence_og_forbrugerstyrelsen
@@ -493,7 +555,7 @@ flowchart LR
     sty_sikkerhedsstyrelsen -->|udsteder| bek_maskinforordning_supplerende
     sty_sikkerhedsstyrelsen -->|udsteder| kilde_sik_dk
     lov_produktloven -->|hjemmel_for| bek_fyrvaerkeri_krav
-    min_erhverv -.->|ressortansvar| lov_forbrugerklageloven
+    min_erhverv -->|ressortansvar| lov_forbrugerklageloven
     lov_forbrugerklageloven -->|hjemmel_for| org_det_finansielle_ankenaevn
     lov_forbrugerklageloven -->|hjemmel_for| org_ankenaevnet_for_fondsmaeglerselskaber
     naevn_erhvervsankenaevnet -->|klageinstans| sty_finanstilsynet
@@ -503,20 +565,20 @@ flowchart LR
     min_erhverv -->|ressortansvar| lov_dyrlaegeloven
     lov_foedevareloven -->|hjemmel_for| sty_foedevarestyrelsen
     lov_dyrlaegeloven -->|hjemmel_for| raad_det_veterinaere_sundhedsraad
-    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_foedevarestyrelsen
+    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| sty_foedevarestyrelsen
     sty_foedevarestyrelsen -->|udsteder| kilde_findsmiley
     min_erhverv -->|ressortansvar| bek_meddelelser_a
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_meddelelser_a
     sty_soefartsstyrelsen -->|udsteder| bek_meddelelser_a
     min_erhverv -->|ressortansvar| bek_meddelelser_b
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_meddelelser_b
-    sty_soefartsstyrelsen -->|udsteder| bek_meddelelser_b
+    sty_soefartsstyrelsen -.->|udsteder| bek_meddelelser_b
     min_erhverv -->|ressortansvar| bek_meddelelser_e
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_meddelelser_e
-    sty_soefartsstyrelsen -->|udsteder| bek_meddelelser_e
+    sty_soefartsstyrelsen -.->|udsteder| bek_meddelelser_e
     min_erhverv -->|ressortansvar| bek_meddelelser_f
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_meddelelser_f
-    sty_soefartsstyrelsen -->|udsteder| bek_meddelelser_f
+    sty_soefartsstyrelsen -.->|udsteder| bek_meddelelser_f
     min_erhverv -->|ressortansvar| sty_soefartsstyrelsen
     min_erhverv -->|ressortansvar| naevn_ankenaevnet_for_soefartsforhold
     min_erhverv -->|ressortansvar| raad_skibstilsynsraadet
@@ -525,9 +587,9 @@ flowchart LR
     min_erhverv -->|ressortansvar| bek_skibstilsynsraadet_forretningsorden
     min_erhverv -->|ressortansvar| lov_sikkerhed_til_soes
     min_erhverv -.->|ressortansvar| lov_soeloven
-    min_erhverv -->|ressortansvar| lov_skibes_besaetning
+    min_erhverv -.->|ressortansvar| lov_skibes_besaetning
     min_erhverv -->|ressortansvar| lov_soefarendes_ansaettelsesforhold
-    min_erhverv -->|ressortansvar| lov_dis_loven
+    min_erhverv -.->|ressortansvar| lov_dis_loven
     min_erhverv -.->|ressortansvar| lov_sikkerhedsundersoegelse_soeulykker
     lov_sikkerhed_til_soes -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
@@ -535,7 +597,6 @@ flowchart LR
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_ankenaevn_soefartsforhold_forretningsorden
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_skibstilsynsraadet_forretningsorden
     lov_sikkerhedsundersoegelse_soeulykker -->|hjemmel_for| sty_den_maritime_havarikommission
-    lov_lodsloven -->|hjemmel_for| sty_soefartsstyrelsen
     lov_sikkerhed_til_soes -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold
     min_erhverv -->|delegation| sty_soefartsstyrelsen
@@ -584,10 +645,10 @@ flowchart LR
     min_erhverv -->|ressortansvar| ombud_forbrugerombudsmanden
     min_erhverv -.->|ressortansvar| naevn_forbrugerklagenaevnet
     min_erhverv -.->|ressortansvar| lov_markedsfoeringsloven
-    min_erhverv -->|ressortansvar| bek_forbrugerklager_naevnenes_hus
+    min_erhverv -.->|ressortansvar| bek_forbrugerklager_naevnenes_hus
     min_erhverv -->|ressortansvar| bek_godkendelse_private_tvistloesningsorganer
-    min_erhverv -->|ressortansvar| bek_gebyrer_godkendte_private_ankenaevn
-    min_erhverv -->|ressortansvar| bek_forbrugerombudsmandens_virksomhed
+    min_erhverv -.->|ressortansvar| bek_gebyrer_godkendte_private_ankenaevn
+    min_erhverv -.->|ressortansvar| bek_forbrugerombudsmandens_virksomhed
     lov_markedsfoeringsloven -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_forbrugeraftaleloven -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_lov_om_betalinger -->|hjemmel_for| ombud_forbrugerombudsmanden
@@ -598,13 +659,13 @@ flowchart LR
     ombud_forbrugerombudsmanden -->|udsteder| kilde_forbrugerombudsmanden_sager
     ombud_forbrugerombudsmanden -->|udsteder| kilde_forbrugerombudsmanden_retningslinjer
     lov_forbrugerklageloven -->|hjemmel_for| naevn_forbrugerklagenaevnet
-    bek_forbrugerklager_naevnenes_hus -->|hjemmel_for| naevn_forbrugerklagenaevnet
+    bek_forbrugerklager_naevnenes_hus -.->|hjemmel_for| naevn_forbrugerklagenaevnet
     naevn_forbrugerklagenaevnet -->|udsteder| kilde_fkn_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_fkn_afgoerelser
     lov_forbrugerklageloven -->|hjemmel_for| bek_forbrugerklager_naevnenes_hus
     lov_forbrugerklageloven -->|hjemmel_for| org_godkendte_private_ankenaevn
     bek_godkendelse_private_tvistloesningsorganer -->|hjemmel_for| org_godkendte_private_ankenaevn
-    bek_gebyrer_godkendte_private_ankenaevn -->|hjemmel_for| org_godkendte_private_ankenaevn
+    bek_gebyrer_godkendte_private_ankenaevn -.->|hjemmel_for| org_godkendte_private_ankenaevn
     sty_naevnenes_hus -->|tilsyn| org_godkendte_private_ankenaevn
     sty_naevnenes_hus -->|udsteder| kilde_godkendte_private_ankenaevn_liste
     lov_forbrugerklageloven -->|hjemmel_for| org_ankenaevnet_for_forsikring
@@ -619,11 +680,11 @@ flowchart LR
     min_erhverv -->|ressortansvar| lov_patentloven
     min_erhverv -->|ressortansvar| lov_varemaerkeloven
     min_erhverv -.->|ressortansvar| lov_designloven
-    min_erhverv -.->|ressortansvar| lov_revisorloven
+    min_erhverv -->|ressortansvar| lov_revisorloven
     min_erhverv -.->|ressortansvar| lov_ejendomsformidling
-    min_erhverv -.->|ressortansvar| lov_selskabsloven
+    min_erhverv -->|ressortansvar| lov_selskabsloven
     min_erhverv -->|ressortansvar| lov_aarsregnskabsloven
-    min_erhverv -->|ressortansvar| lov_beskikkede_bygningssagkyndige
+    min_erhverv -.->|ressortansvar| lov_beskikkede_bygningssagkyndige
     min_erhverv -->|ressortansvar| bek_ankenaevnet_patenter_varemaerker
     min_erhverv -.->|ressortansvar| bek_revisornaevnet
     min_erhverv -.->|ressortansvar| bek_disciplinaernaevnet_ejendomsmaeglere
@@ -636,7 +697,7 @@ flowchart LR
     lov_revisorloven -->|hjemmel_for| sty_erhvervsstyrelsen
     lov_ejendomsformidling -->|hjemmel_for| naevn_disciplinaernaevnet_ejendomsmaeglere
     lov_ejendomsformidling -->|hjemmel_for| bek_disciplinaernaevnet_ejendomsmaeglere
-    lov_beskikkede_bygningssagkyndige -->|hjemmel_for| naevn_bygningssagkyndige
+    lov_beskikkede_bygningssagkyndige -.->|hjemmel_for| naevn_bygningssagkyndige
     lov_beskikkede_bygningssagkyndige -->|hjemmel_for| bek_bygningssagkyndige_naevn
     naevn_ankenaevnet_patenter_varemaerker -->|klageinstans| sty_patent_og_varemaerkestyrelsen
     dom_domstolene -->|domstolsproevelse| naevn_ankenaevnet_patenter_varemaerker
@@ -683,7 +744,7 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| naevn_konkurrenceankenaevnet
     dom_domstolene -->|domstolsproevelse| sty_konkurrence_og_forbrugerstyrelsen
     dom_domstolene -->|domstolsproevelse| naevn_teleklagenaevnet
-    dom_domstolene -->|domstolsproevelse| naevn_tvistighedsnaevnet
+    dom_domstolene -.->|domstolsproevelse| naevn_tvistighedsnaevnet
     min_erhverv -->|ressortansvar| bek_ophaevelse_maskiner
     bek_ophaevelse_maskiner -->|henviser_til| bek_maskiner
     bek_maskinforordning_supplerende -->|hjemmel_for| sty_erhvervsstyrelsen
@@ -693,10 +754,10 @@ flowchart LR
     lov_huseftersyn_autorisation -->|henviser_til| lov_beskikkede_bygningssagkyndige
     lov_huseftersyn_autorisation -->|henviser_til| lov_forbrugerbeskyttelse_fast_ejendom
     min_erhverv -->|ressortansvar| naevn_tilstandsrapporter
-    min_erhverv -->|ressortansvar| bek_tilstandsrapporter
+    min_erhverv -.->|ressortansvar| bek_tilstandsrapporter
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_tilstandsrapporter
     bek_tilstandsrapporter -->|hjemmel_for| sty_sikkerhedsstyrelsen
-    min_erhverv -->|ressortansvar| bek_elinstallationsrapporter
+    min_erhverv -.->|ressortansvar| bek_elinstallationsrapporter
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_elinstallationsrapporter
     sty_erhvervsstyrelsen -->|tilsyn| lov_fyrvaerkeriloven
     kommune_alle -->|tilsyn| lov_fyrvaerkeriloven
@@ -706,17 +767,17 @@ flowchart LR
     min_erhverv -.->|ressortansvar| lov_erhvervsfremmeloven
     lov_erhvervsfremmeloven -->|hjemmel_for| std_dansk_standard
     lov_erhvervsfremmeloven -->|henviser_til| eu_reg_2012_1025
-    min_erhverv -->|ressortansvar| bek_informationsprocedure_tekniske_forskrifter
+    min_erhverv -.->|ressortansvar| bek_informationsprocedure_tekniske_forskrifter
     lov_erhvervsfremmeloven -->|hjemmel_for| bek_informationsprocedure_tekniske_forskrifter
     bek_informationsprocedure_tekniske_forskrifter -->|implementerer_EU| eu_dir_2015_1535
     sty_erhvervsstyrelsen -->|udsteder| vejl_erhvervsstyrelsen_notifikation_informationsprocedure
     vejl_erhvervsstyrelsen_notifikation_informationsprocedure -->|henviser_til| eu_dir_2015_1535
     naevn_teleklagenaevnet -->|klageinstans| sty_energistyrelsen
-    min_erhverv -->|ressortansvar| bek_delautorisation
-    min_erhverv -->|ressortansvar| bek_fagligt_ansvarlige_el_vvs_gas
-    min_erhverv -->|ressortansvar| bek_asbestautorisation
-    min_erhverv -->|ressortansvar| bek_kontrolinstanser_kls
-    min_erhverv -->|ressortansvar| bek_gebyr_gas
+    min_erhverv -.->|ressortansvar| bek_delautorisation
+    min_erhverv -.->|ressortansvar| bek_fagligt_ansvarlige_el_vvs_gas
+    min_erhverv -.->|ressortansvar| bek_asbestautorisation
+    min_erhverv -.->|ressortansvar| bek_kontrolinstanser_kls
+    min_erhverv -.->|ressortansvar| bek_gebyr_gas
     lov_autorisationsloven -->|hjemmel_for| bek_delautorisation
     lov_autorisationsloven -->|hjemmel_for| bek_fagligt_ansvarlige_el_vvs_gas
     lov_autorisationsloven -->|hjemmel_for| bek_kontrolinstanser_kls
@@ -728,7 +789,7 @@ flowchart LR
     sty_erhvervsstyrelsen -->|tilsyn| eu_reg_2017_1369
     lov_ecodesignproduktloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
     min_erhverv -.->|ressortansvar| bek_pvs_vederlag
-    min_erhverv -.->|ressortansvar| bek_pvs_haandhaevelse
+    min_erhverv -->|ressortansvar| bek_pvs_haandhaevelse
     min_erhverv -->|ressortansvar| bek_patenter_og_scc
     lov_patentloven -->|hjemmel_for| bek_pvs_vederlag
     lov_varemaerkeloven -->|hjemmel_for| bek_pvs_vederlag
@@ -739,16 +800,14 @@ flowchart LR
     lov_patentloven -->|hjemmel_for| bek_patenter_og_scc
     sty_naevnenes_hus -->|udsteder| kilde_dkbb_afgoerelser
     naevn_bygningssagkyndige -->|udsteder| kilde_dkbb_afgoerelser
-    min_erhverv -->|ressortansvar| lov_danmarks_nationalbank
-    lov_danmarks_nationalbank -->|hjemmel_for| org_danmarks_nationalbank
     sty_foedevarestyrelsen -->|udsteder| kilde_foedevarestyrelsen_lovstof
     bek_pkn_forretningsorden -->|henviser_til| bek_planklage_udnyttelse_klagefrist
-    min_erhverv -->|ressortansvar| bek_mfkn_forretningsorden
+    min_erhverv -.->|ressortansvar| bek_mfkn_forretningsorden
     lov_dis_loven -->|hjemmel_for| sty_skibsregistrator
     min_erhverv -.->|ressortansvar| sty_skibsregistrator
     min_erhverv -.->|ressortansvar| lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| org_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad
-    dom_domstolene -->|domstolsproevelse| lov_fyrvaerkeriloven
+    dom_domstolene -.->|domstolsproevelse| lov_fyrvaerkeriloven
     naevn_ankenaevn_oplaeringsvirksomheder -->|udsteder| kilde_ankenaevn_oplaeringsvirksomheder_aarsberetninger
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
     lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
@@ -769,12 +828,146 @@ flowchart LR
     vejl_erhvervsstyrelsen_notifikation_informationsprocedure -->|henviser_til| bek_informationsprocedure_tekniske_forskrifter
     naevn_teleklagenaevnet -->|klageinstans| sty_konkurrence_og_forbrugerstyrelsen
     lov_radioudstyrsloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| kilde_dkpto_pvsonline
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| kilde_dkpto_tidender
+    lov_konkurrenceloven -->|hjemmel_for| naevn_konkurrenceankenaevnet
+    min_erhverv -->|ressortansvar| lov_restaurationsloven
+    lov_restaurationsloven -->|hjemmel_for| naevn_bevillingsnaevn
+    naevn_byfornyelsesnaevnet -->|klageinstans| naevn_boligkommissioner
+    naevn_mink_overerstatningskommissioner -->|klageinstans| sty_foedevarestyrelsen
+    min_erhverv -->|ressortansvar| org_danmarks_eksport_og_investeringsfond
+    min_erhverv -->|ressortansvar| fond_nordsoefonden
+    min_erhverv -.->|ressortansvar| raad_danmarks_erhvervsfremmebestyrelse
+    min_erhverv -.->|ressortansvar| naevn_maeglings_og_klageinstitutionen
+    min_erhverv -.->|ressortansvar| naevn_eksamensudvalget_revisorer
+    min_erhverv -.->|ressortansvar| lov_danmarks_eksport_og_investeringsfond
+    min_erhverv -.->|ressortansvar| lov_nordsoeenheden_og_nordsoefonden
+    min_erhverv -.->|ressortansvar| lov_maeglings_og_klageinstitutionen
+    min_erhverv -->|ressortansvar| bek_eksamensudvalget
+    lov_danmarks_eksport_og_investeringsfond -->|hjemmel_for| org_danmarks_eksport_og_investeringsfond
+    lov_nordsoeenheden_og_nordsoefonden -->|hjemmel_for| fond_nordsoefonden
+    lov_erhvervsfremmeloven -->|hjemmel_for| raad_danmarks_erhvervsfremmebestyrelse
+    lov_maeglings_og_klageinstitutionen -->|hjemmel_for| naevn_maeglings_og_klageinstitutionen
+    lov_revisorloven -.->|hjemmel_for| naevn_eksamensudvalget_revisorer
+    lov_revisorloven -->|hjemmel_for| bek_eksamensudvalget
+    bek_eksamensudvalget -->|hjemmel_for| naevn_eksamensudvalget_revisorer
+    sty_erhvervsstyrelsen -->|udsteder| bek_eksamensudvalget
+    raad_danmarks_erhvervsfremmebestyrelse -->|udsteder| kilde_erhvervsfremmebestyrelsen_moedemateriale
+    naevn_energiklagenaevnet -->|klageinstans| naevn_eudp_bestyrelsen
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_mudp_bestyrelsen
+    naevn_ankenaevn_oplaeringsvirksomheder -->|klageinstans| naevn_faglige_udvalg_erhvervsuddannelser
+    lov_energiklagenaevnsloven -->|hjemmel_for| bek_ekn_gebyr
+    dom_domstolene -->|domstolsproevelse| sty_erhvervsstyrelsen
+    bek_ressortoverfoersel_2023_174 -->|hjemmel_for| min_erhverv
+    bek_simple_trykbeholdere -->|implementerer_EU| eu_dir_2014_29
+    lov_produktloven -->|hjemmel_for| bek_simple_trykbeholdere
+    lov_sikkerhed_til_soes -->|hjemmel_for| bek_brs_soesikkerhed_henlaeggelse
+    sty_erhvervsstyrelsen -.->|tilsyn| bek_risiko
+    lov_produktloven -->|henviser_til| eu_reg_2008_765
+    bek_udpegning_akkrediteringsorgan -->|implementerer_EU| eu_reg_2008_765
+    lov_produktloven -->|hjemmel_for| fond_danak
+    sty_erhvervsstyrelsen -->|klageinstans| fond_danak
+    naevn_klagenaevnet_for_udbud -->|klageinstans| fond_danak
+    sty_erhvervsstyrelsen -->|tilsyn| fond_danak
+    bek_informationsprocedure_tekniske_forskrifter -->|hjemmel_for| sty_erhvervsstyrelsen
+    lov_forbrugerklageloven -->|hjemmel_for| naevn_teleankenaevnet
+    bek_kontrolinstanser_kls -->|hjemmel_for| org_kls_kontrolinstanser
+    sty_erhvervsstyrelsen -->|tilsyn| org_kls_kontrolinstanser
+    min_erhverv -.->|ressortansvar| bek_kls
+    lov_autorisationsloven -->|hjemmel_for| bek_kls
+    lov_arbejdsmiljoeloven -->|hjemmel_for| bek_kls
+    lov_elsikkerhedsloven -->|hjemmel_for| org_kontrolorganer_elsikkerhed
+    sty_erhvervsstyrelsen -->|klageinstans| org_kontrolorganer_elsikkerhed
+    lov_produktloven -->|hjemmel_for| bek_tovbaner
+    min_erhverv -.->|ressortansvar| bek_tovbaner
+    sty_sikkerhedsstyrelsen -.->|udsteder| bek_tovbaner
+    sty_erhvervsstyrelsen -->|tilsyn| bek_tovbaner
+    sty_erhvervsstyrelsen -->|tilsyn| bek_elevatorer
+    sty_erhvervsstyrelsen -->|tilsyn| eu_dir_2014_33
+    sty_erhvervsstyrelsen -.->|tilsyn| bek_trykbaerende_udstyr
+    min_erhverv -.->|ressortansvar| bek_elevatorer
+    lov_radioudstyrsloven -->|hjemmel_for| sty_erhvervsstyrelsen
+    sty_erhvervsstyrelsen -->|tilsyn| lov_radioudstyrsloven
+    sty_erhvervsstyrelsen -->|tilsyn| lov_elsikkerhedsloven
+    sty_erhvervsstyrelsen -->|tilsyn| lov_gassikkerhedsloven
+    sty_erhvervsstyrelsen -->|tilsyn| lov_autorisationsloven
+    lov_gassikkerhedsloven -->|hjemmel_for| org_evida
+    org_evida -->|tilsyn| lov_gassikkerhedsloven
+    sty_erhvervsstyrelsen -->|klageinstans| org_evida
+    min_erhverv -.->|ressortansvar| bek_sikkerhedsstyrelsen_henlaeggelse
+    min_erhverv -.->|udsteder| bek_sikkerhedsstyrelsen_henlaeggelse
+    lov_produktloven -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
+    bek_sikkerhedsstyrelsen_henlaeggelse -->|hjemmel_for| sty_erhvervsstyrelsen
+    min_erhverv -.->|udsteder| bek_elinstallationer
+    lov_fjernkoelingsloven -->|hjemmel_for| naevn_energiklagenaevnet
+    sty_erhvervsstyrelsen -->|tilsyn| eu_reg_2024_1781
+    sty_erhvervsstyrelsen -->|tilsyn| lov_ecodesignproduktloven
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| vejl_pvs_guidelines_patenter
+    vejl_pvs_guidelines_patenter -->|henviser_til| lov_patentloven
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| vejl_pvs_guidelines_brugsmodeller
+    vejl_pvs_guidelines_brugsmodeller -->|henviser_til| lov_brugsmodelloven
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| vejl_pvs_guidelines_varemaerker
+    vejl_pvs_guidelines_varemaerker -->|henviser_til| lov_varemaerkeloven
+    sty_patent_og_varemaerkestyrelsen -->|udsteder| vejl_pvs_guidelines_design
+    vejl_pvs_guidelines_design -->|henviser_til| lov_designloven
+    min_erhverv -->|ressortansvar| lov_brugsmodelloven
+    lov_varemaerkeloven -->|hjemmel_for| bek_varemaerker_ansoegning_registrering
+    lov_designloven -->|hjemmel_for| bek_design_ansoegning_registrering
+    lov_brugsmodelloven -.->|hjemmel_for| bek_brugsmodelansoegninger
+    lov_patentloven -.->|hjemmel_for| bek_laegemiddelpatent_udvidelse
+    lov_ejendomsformidling -->|hjemmel_for| sty_erhvervsstyrelsen
+    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| naevn_plantenyhedsnaevnet
+    min_erhverv -.->|ressortansvar| lov_hold_af_dyr
+    lov_hold_af_dyr -->|hjemmel_for| sty_foedevarestyrelsen
+    lov_foedevareloven -->|henviser_til| eu_reg_2002_178
+    lov_forbrugerklageloven -.->|hjemmel_for| org_ankenaevn_for_biler
+    lov_forbrugerklageloven -.->|hjemmel_for| org_ankenaevnet_for_feriehusudlejning
+    lov_forbrugerklageloven -.->|hjemmel_for| org_ankenaevnet_for_hotel_restaurant_og_turisme
+    lov_forbrugerklageloven -.->|hjemmel_for| org_ankenaevnet_for_tekniske_installationer
+    lov_forbrugerklageloven -.->|hjemmel_for| org_klagenaevnet_for_ejendomsformidling
+    lov_forbrugerklageloven -.->|hjemmel_for| org_pakkerejse_ankenaevnet
+    lov_forbrugerklageloven -.->|hjemmel_for| org_parkeringsklagenaevnet
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
+    lov_naturbeskyttelsesloven -.->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
+    lov_udbudsloven -->|implementerer_EU| eu_dir_2014_24
+    lov_klagenaevn_for_udbud_loven -->|henviser_til| lov_udbudsloven
+    lov_klagenaevn_for_udbud_loven -->|henviser_til| eu_dir_2014_25
+    min_erhverv -.->|ressortansvar| lov_udbudsloven
+    naevn_konkurrenceankenaevnet -->|klageinstans| raad_konkurrenceraadet
+    lov_miljoevurderingsloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
+    lov_maritim_fysisk_planlaegning -->|implementerer_EU| eu_dir_2014_89
+    min_erhverv -.->|ressortansvar| lov_maritim_fysisk_planlaegning
+    lov_kolonihaveloven -->|hjemmel_for| naevn_planklagenaevnet
+    min_erhverv -.->|ressortansvar| bek_fritidsfartoejer_sejladssikkerhed
+    sty_soefartsstyrelsen -->|udsteder| bek_fritidsfartoejer_sejladssikkerhed
+    lov_sikkerhed_til_soes -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
+    min_erhverv -.->|ressortansvar| bek_fritidsfartoejer_personlige_fartoejer
+    sty_soefartsstyrelsen -->|udsteder| bek_fritidsfartoejer_personlige_fartoejer
+    lov_sikkerhed_til_soes -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
+    sty_naevnenes_hus -->|tilsyn| org_parkeringsklagenaevnet
+    lov_produktloven -->|implementerer_EU| eu_dir_2014_29
+    lov_foedevareloven -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
+    lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
+    lov_brugsmodelloven -->|hjemmel_for| bek_pvs_vederlag
+    lov_brugsmodelloven -->|hjemmel_for| bek_pvs_haandhaevelse
+    lov_hold_af_dyr -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
+    lov_beskikkede_bygningssagkyndige -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
+    bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
     bek_ens_opgaver -->|hjemmel_for| bek_affaldsvarmeprisloft
     bek_ens_opgaver -->|hjemmel_for| bek_energisyn
     bek_risiko -->|hjemmel_for| sty_politikredsene
+    bek_ens_opgaver -->|hjemmel_for| bek_co2_forskningslagring
+    bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
+    bek_risiko -->|hjemmel_for| kommune_alle
+    bek_ens_opgaver -->|hjemmel_for| sty_energistyrelsen
+    bek_ens_opgaver -->|hjemmel_for| bek_gas_certificering_tredjelande
+    bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
+    bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
 ```
 
 [← Overblik](oversigt.md)

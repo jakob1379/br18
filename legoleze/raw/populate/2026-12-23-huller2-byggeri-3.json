@@ -1,0 +1,61 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "bek-bbr-ajourfoering",
+   "beskrivelse": "BR18 § 40, stk. 3: bygningsejeren har pligt til at meddele forhold, som er af betydning for drift og ajourføring af BBR, i overensstemmelse med bekendtgørelsen om ajourføring af bygnings- og boligregistret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "Bygningsejeren har pligt til at meddele forhold, som er af betydning for drift og ajourføring af BBR i overensstemmelse med bekendtgørelse om ajourføring af bygnings- og boligregistret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "Bekendtgørelse om ajourføring af Bygnings- og Boligregistret (BBR)"
+    }
+   ]
+  },
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "lov-bygningsfredningsloven",
+   "beskrivelse": "BR18 § 267 a, stk. 3, nævner bygninger, der er udpeget som bevaringsværdige i henhold til bygningsfredningslovens § 19, stk. 1, blandt de bevaringsværdige bygninger, der er undtaget fra § 267 og §§ 268-270, hvis kravene vil være i strid med udpegningen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "bygninger, der af kulturministeren er besluttet udpeget som bevaringsværdige i henhold til bygningsfredningslovens § 19, stk. 1, er ligeledes undtaget fra bestemmelserne i § 267 og §§ 268-270, hvis det vil være i strid med den pågældende planlægning eller udpegning at efterleve kravene."
+    }
+   ]
+  },
+  {
+   "from": "bek-bbr-ajourfoering",
+   "type": "henviser_til",
+   "to": "lov-byggeloven",
+   "beskrivelse": "Er der tvivl om, hvorvidt et areal er en bolig, lægges kommunalbestyrelsens eventuelle afgørelse i henhold til byggeloven til grund for registreringen i BBR.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+     "citat": "Alle boligenheder skal optages i BBR. Hvis der er tvivl om, hvorvidt det pågældende areal er at betragte som bolig, lægges kommunalbestyrelsens eventuelle afgørelse i henhold til byggeloven til grund for registreringen."
+    }
+   ]
+  },
+  {
+   "from": "sty-dmi-kort-og-grunddata",
+   "type": "udsteder",
+   "to": "kilde-datafordeleren",
+   "beskrivelse": "Datafordeleren drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG).",
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "Datafordeleren er udsprunget af en fællesoffentlig digitaliseringsstrategi, implementeret via Grunddataprogrammet og drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "ressortomlaegninger: posten 2015-07 (byggeloven) har 'retsakt ikke efterprøvet' og sikkerhed sandsynlig; BEK nr. 1229 af 03/11/2015 § 2, nr. 1, nævner byggeloven og bygningsreglementet ordret. Posten 2015-06-28 (affald og vand) bæres af samme BEK § 3, nr. 1. Listen mangler overførslen af byggeri fra Erhvervs- og Vækstministeriet til Klima-, Energi- og Bygningsministeriet: BEK nr. 184 af 27/02/2012 § 7, nr. 3 (kgl. resolutioner fra 3. oktober 2011 til 27. januar 2012). Byggeloven: LOV nr. 1284 af 15/12/2026 (L 77) ophæver kapitel 4 A med virkning fra 1/1/2027. Byggelovens eneste henvisning til BBR-loven, § 25 C, stk. 5, falder dermed væk, så kanten lov-byggeloven|henviser_til|lov-bbr-loven er bevidst ikke leveret. naevn-byggeklageenheden: noten siger, at L 77 er fremsat; loven er nu udstedt."
+}

@@ -1,0 +1,73 @@
+[
+ {
+  "id": "m311",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "LBK 1298/2025 er den historiske retsplejelov; arveloven er LBK 1347/2021 (gældende). Forslag flytter hullets kilde."
+ },
+ {
+  "id": "m126",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-teleklagenaevnet.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Årsberetningernes PDF'er viser journalnummerformen. Fjern den gamle kilde tele.naevneneshus.dk/api/publication/... fra naevn-teleklagenaevnet.identifikatorer, hvis den bevares."
+ },
+ {
+  "id": "m253",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "LOV 640/2024 § 6 ændrede ministernavnet overalt i loven."
+ },
+ {
+  "id": "m268",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "ens.dk nævner 15/11/2026; Erhvervsstyrelsens ældre vejledning nævner stadig 1/1/2027. Noten viser begge."
+ },
+ {
+  "id": "m162",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Ingen vilkår fundet på mst.dk (sidefod, sitemap, designguide, to PDF'er, en websøgning). Hul registreret; en skriftlig vilkårstekst fra Miljøstyrelsen ville afgøre det."
+ },
+ {
+  "id": "m013",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Driftsleverandøren Schultz er belagt med udbudsresultat (gengivet på electronic-supply.dk). JSON-adgang findes kun i sidens script og føjes ikke til adgang; url og adgang uændrede."
+ },
+ {
+  "id": "m259",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-sund-og-baelt-holding.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 845/2025 § 13 gælder til 1/1/2027; noten nævner nu Vejdirektoratet."
+ },
+ {
+  "id": "m033",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-klagenaevnet-specialundervisning.url",
+   "rettelse naevn-klagenaevnet-specialundervisning.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Begge adresser omdirigerer til www.ast.dk. Fjern den gamle meddelelser-om-praksis-adresse fra identifikatorer.kilder, hvis den bevares."
+ }
+]

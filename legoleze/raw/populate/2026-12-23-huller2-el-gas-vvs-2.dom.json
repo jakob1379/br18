@@ -1,0 +1,290 @@
+[
+ {
+  "hvor": "org-kontrolorganer-elsikkerhed.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-kontrolorganer-elsikkerhed.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaner.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaner.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaner.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-tovbaner.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-evida.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-evida.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-evida.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsstyrelsen-henlaeggelse.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsstyrelsen-henlaeggelse.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsstyrelsen-henlaeggelse.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-sikkerhedsstyrelsen-henlaeggelse.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-elsikkerhedsloven|hjemmel_for|org-kontrolorganer-elsikkerhed",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|klageinstans|org-kontrolorganer-elsikkerhed",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-tovbaner",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-tovbaner",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Bekendtgørelsens ministeriefelter er fra før 3. juni 2026; BEK 959 er et andet dokument.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-tovbaner",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Hviler på journalnummer og metadata; ingen underskrift viser, i hvis navn bekendtgørelsen er udstedt.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-tovbaner",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Hviler på journalnummer og omtale; kun ændringsbekendtgørelsen, ingen underskrift vist.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-tovbaner",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-elevatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-dir-2014-33",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Siden viser tilsyn med produktområdet trykbærende udstyr, men nævner ikke bekendtgørelsen.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-elevatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Hviler på journalnummer og omtale; gælder kun ændringsbekendtgørelsen, ikke BEK 1540.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-elevatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Hviler på journalnummer og metadata; ingen underskrift eller indledning viser udstederen.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-elevatorer",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefelterne for elevatorreglerne er fra før 3. juni 2026; BEK 959 er et andet dokument.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-radioudstyrsloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-radioudstyrsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-elsikkerhedsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-gassikkerhedsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|lov-autorisationsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|bek-br18",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Intet citat viser, at bygningsreglementet er udstedt efter byggeloven, eller knytter kommunens tilsyn til det.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-finans|ressortansvar|org-evida",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-gassikkerhedsloven|hjemmel_for|org-evida",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-evida|tilsyn|lov-gassikkerhedsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|klageinstans|org-evida",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-evida",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|tilsyn|org-evida",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|ressortansvar|bek-sikkerhedsstyrelsen-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Ministeriefeltet er fra 2021; at BEK 959 udstedes efter bekendtgørelsen viser ikke dens ressort i dag.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-erhverv|udsteder|bek-sikkerhedsstyrelsen-henlaeggelse",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Hviler på journalnummer og ministeriefelt; ingen underskrift viser, at ministeriet udstedte bekendtgørelsen.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-produktloven|hjemmel_for|bek-sikkerhedsstyrelsen-henlaeggelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-sikkerhedsstyrelsen-henlaeggelse|hjemmel_for|sty-erhvervsstyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-erhvervsankenaevnsloven|hjemmel_for|naevn-erhvervsankenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-visse-produkter.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-elevatorer.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-erhvervsankenaevnsloven.tidligere_navne[Lov om Industriministeriets Erhvervsankenævn (lov nr. 858 af 23. december 1987)]",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-erhvervsankenaevnet.tidligere_navne[Industriministeriets Erhvervsankenævn]",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse naevn-erhvervsankenaevnet.tidligere_navne[Erhvervsministeriets Erhvervsankenævn]",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

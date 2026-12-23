@@ -1,0 +1,128 @@
+[
+ {
+  "emne": "Vandløbsloven: ressort og gældende LBK",
+  "udfald": "lukket",
+  "paastande": [
+   "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven"
+  ],
+  "daekket_af": [],
+  "kilder": [
+   "https://www.retsinformation.dk/eli/lta/2019/1217",
+   "https://www.retsinformation.dk/eli/lta/2026/712",
+   "https://www.retsinformation.dk/eli/lta/2026/713",
+   "https://www.retsinformation.dk/eli/lta/2026/355",
+   "https://www.retsinformation.dk/eli/lta/2026/844",
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "ny_beskrivelse": "Ressorten er belagt 2026-12-23 med BEK nr. 712 af 25/08/2026 (udstedt efter vandløbsloven under Ministeriet for Natur og Dyrevelfærd) og Retsinformations ministeriefelt for LBK nr. 1217 af 25/11/2019. LOV nr. 355 af 03/03/2026 er udstedt af Klima-, Energi- og Forsyningsministeriet og siger intet om ressorten. Åbent kun, hvis kanten ikke bliver verificeret: ingen side hos ministeriet nævner selve loven.",
+  "begrundelse": "lov og tekst på loven, afledte forskrifter fra 2026 og ressortbekendtgørelserne. Gældende LBK er verificeret i noden. Regulativer er ikke retsakter og skal ikke have ressortansvar-kant."
+ },
+ {
+  "emne": "Fredningsnævnene: antal, sekretariat og afgørelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse kilde-fredningsregister.url",
+   "rettelse kilde-fredningsregister.adgang",
+   "rettelse kilde-fredningsregister.dokumenttyper",
+   "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister"
+  ],
+  "daekket_af": [],
+  "ny_beskrivelse": "Fundet 2026-12-23: kortet på fredningsnaevn.dk/fredninger/kort-over-fredninger åbner kendelsen for hver fredning, og Danmarks Miljøportal (Arealinformation) har de samme oplysninger. fredningsnaevn.dk har også annonceringer af afgørelser fra 2023 og frem med kendelser som PDF, men listen kræver JavaScript. Et fælles sekretariat er ikke fundet; formanden for hvert nævn sørger for sekretærbistand (BEK nr. 842 af 27/06/2016 § 1, stk. 2), og nævnenes sider har hver sin sekretær. Arbejdsmiljøklagenævnets afgørelser af principiel eller almen interesse ligger på Retsinformation (ast.dk). Åbent: en maskinlæsbar adgang (API eller download) til kendelserne. miljoeportal.dk svarede med botmur, og arealdata.miljoeportal.dk viser kun indhold med JavaScript; datasættets side i Arealdata, åbnet i en browser, ville afgøre det.",
+  "ny_type": "ingen-api",
+  "kilder": [
+   "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/find-fredninger-paa-kort",
+   "https://sgavmst.dk/om-os/persondatabeskyttelse/fredningssager-og-fredningserstatningssager",
+   "https://www.retsinformation.dk/eli/lta/2016/842",
+   "https://fredningsnaevn.dk/fredningsnaevnene/fyn",
+   "https://fredningsnaevn.dk/fredningsnaevnene/koebenhavn",
+   "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet/nyhedsbreve",
+   "https://arealdata.miljoeportal.dk/"
+  ],
+  "begrundelse": "Sitemaps og navigation på fredningsnaevn.dk og sgavmst.dk, forretningsordenen, naturbeskyttelsesloven og ast.dk er gennemgået. Websøgning var opbrugt."
+ },
+ {
+  "emne": "National genopretningsplan (forordning 2024/1991)",
+  "udfald": "staar",
+  "paastande": [],
+  "daekket_af": [],
+  "ny_beskrivelse": "Den endelige plan findes ikke endnu. Udkastet fra Styrelsen for Grøn Arealomlægning og Vandmiljø er i høring 1/12/2026-1/3/2027 på sgavmst.dk og er sendt til Kommissionen; fristen for at indgive planen var 1/9/2026. Den endelige plan skal offentliggøres inden for 6 måneder fra modtagelsen af Kommissionens bemærkninger, som kan komme indtil 6 måneder efter fremsendelsen. Bekendtgørelsen om planen er node (bek-naturgenopretningsplan). Hullet kan lukkes med en plannode, når den endelige plan er offentliggjort.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://sgavmst.dk/natur-og-jagt/naturindsatser/eu-s-naturgenopretningsforordning",
+   "https://sgavmst.dk/media/p23g0xyb/hoeringsbrev.pdf",
+   "https://www.mndv.dk/nyheder/2026/dec/danmarks-foerste-naturgenopretningsplan-sendes-i-hoering",
+   "https://www.mndv.dk/arbejdsomraader/natur-og-biodiversitet/naturbeskyttelse"
+  ],
+  "begrundelse": "SGAV's side, høringsbrevet og ministeriets sider er læst. Et udkast oprettes ikke som gældende plan; status står som noteforslag."
+ },
+ {
+  "emne": "Natura 2000-planer og bekendtgørelse om vandområdeplaner",
+  "udfald": "lukket",
+  "paastande": [
+   "kant plan-natura2000-planer|henviser_til|eu-dir-1992-43",
+   "kant plan-natura2000-planer|henviser_til|eu-dir-2009-147"
+  ],
+  "daekket_af": [
+   "plan-vandomraadeplaner|implementerer_EU|eu-dir-2000-60"
+  ],
+  "ny_beskrivelse": "Kanterne fra Natura 2000-planerne til 92/43/EØF og 2009/147/EF er leveret igen 2026-12-23 med citater fra en plan (N203) og miljømålsloven. Kanten fra vandområdeplanerne til 2000/60/EF er verificeret. Åbent kun, hvis en af de to kanter ikke bliver verificeret.",
+  "kilder": [
+   "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+   "https://sgavmst.dk/natur-og-jagt/naturbeskyttelse/international-naturbeskyttelse/eus-naturbeskyttelsesdirektiver",
+   "https://www.retsinformation.dk/eli/lta/2023/692"
+  ],
+  "begrundelse": "Planens egen tekst henviser til begge direktiver. Kanten til vandrammedirektivet er allerede verificeret i registry."
+ },
+ {
+  "emne": "Retspraksiskilde for EU-Domstolen",
+  "udfald": "lukket",
+  "paastande": [
+   "eu-dom-c-323-17.url",
+   "eu-dom-c-323-17.identifikatorer",
+   "eu-dom-c-473-19.url",
+   "eu-dom-c-473-19.identifikatorer",
+   "kant eu-domstolen|udsteder|eu-dom-c-323-17",
+   "kant eu-domstolen|udsteder|eu-dom-c-473-19",
+   "kant eu-dom-c-323-17|henviser_til|eu-dir-1992-43",
+   "kant eu-dom-c-473-19|henviser_til|eu-dir-1992-43",
+   "kant eu-dom-c-473-19|henviser_til|eu-dir-2009-147"
+  ],
+  "daekket_af": [
+   "kilde-curia"
+  ],
+  "ny_beskrivelse": "Dommene C-323/17 (ECLI:EU:C:2018:244, CELEX 62017CJ0323) og C-473/19 og C-474/19 (ECLI:EU:C:2021:166, CELEX 62019CJ0473) er leveret som noder 2026-12-23 med den danske tekst fra Publikationskontorets Cellar. EUR-Lex svarer med botmur. Åbent kun det, der ikke bliver verificeret.",
+  "kilder": [
+   "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.02/DOC_1",
+   "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/88bb046b-3e30-11e8-b5fe-01aa75ed71a1.0008.04/DOC_1",
+   "http://publications.europa.eu/resource/cellar/3cca0fe4-7ccc-11eb-9ac9-01aa75ed71a1.0005.02/DOC_1",
+   "http://publications.europa.eu/resource/cellar/3cca0fe4-7ccc-11eb-9ac9-01aa75ed71a1.0005.03/DOC_1",
+   "http://publications.europa.eu/resource/cellar/3cca0fe4-7ccc-11eb-9ac9-01aa75ed71a1.0005.04/DOC_1"
+  ],
+  "begrundelse": "Begge domme er hentet på dansk hos Cellar med ECLI og CELEX i dokumentet; EUR-Lex svarede ikke maskinelt."
+ },
+ {
+  "emne": "Taksationskommissionen (naturfredning): rolle, sekretariat og kendelser",
+  "udfald": "delvist",
+  "paastande": [
+   "rettelse naevn-taksationskommissionen.url",
+   "rettelse naevn-taksationskommissionen.adgang"
+  ],
+  "daekket_af": [
+   "min-natur-og-dyrevelfaerd|ressortansvar|naevn-taksationskommissionen",
+   "lov-naturbeskyttelsesloven|hjemmel_for|naevn-taksationskommissionen"
+  ],
+  "ny_beskrivelse": "Fundet 2026-12-23: kommissionen har intet eget websted, som er set; Styrelsen for Grøn Arealomlægning og Vandmiljø beskriver den på sgavmst.dk med sekretariatets adresse (Lerchesgade 35, Odense). En kendelse fra 1990 ligger i den samlede PDF med afgørelser for fredningen reg. nr. 07778.00. Åbent: hvilken myndighed der er sekretariat i dag (borger.dk siger Miljøstyrelsen; styrelsens side siger det ikke), og om nyere kendelser offentliggøres samlet. Forretningsordenen, BEK nr. 549 af 22/06/1992, er gældende, men Retsinformations XML har kun metadata og ingen tekst, og PDF'en findes ikke (404). Dens tekst i Lovtidende A 1992 eller et svar fra sekretariatet ville afgøre det.",
+  "ny_type": "ikke-fundet",
+  "kilder": [
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+   "https://naturstyrelsen.dk/media/wisl0onl/kendelse_0777800_1.pdf",
+   "https://www.retsinformation.dk/eli/lta/1992/549",
+   "https://www.retsinformation.dk/eli/lta/2024/927",
+   "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning"
+  ],
+  "begrundelse": "Styrelsens sider, borger.dk, naturbeskyttelsesloven, kataloget og forretningsordenen er læst. Sekretariatets myndighed kræver tekst eller praksis, der ikke er offentliggjort."
+ }
+]

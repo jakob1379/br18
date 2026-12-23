@@ -1,0 +1,61 @@
+[
+ {
+  "id": "m100",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-hoeringsportalen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Feeds-siden og About tilbyder ATOM/RSS-feeds; RSS tilføjet."
+ },
+ {
+  "id": "m101",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-hoeringsportalen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Sætningen 'Portalens indgang er ikke set' er fjernet. JavaScript bruges til søgning. PDF belægges nu fra portalens egen dokumentadresse; blob-adresserne svarer 409."
+ },
+ {
+  "id": "m247",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: egen brug af lovguiden.dk kræver en beslutning. Vilkårene er ikke læst, fordi briefen forbyder hentning; et vilkårscitat fra en tilladt kilde eller fra udgiveren ville afgøre licensfeltet."
+ },
+ {
+  "id": "m029",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-regler-at-dk.url",
+   "rettelse kilde-regler-at-dk.adgang",
+   "rettelse kilde-regler-at-dk.dokumenttyper"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Regelsider svarer 301 til Retsinformation; forsiden er en domssamling. Fjern nøglen andet på kilde-regler-at-dk.identifikatorer: adressemønstrene for bekendtgørelser og AT-vejledninger viderestiller."
+ },
+ {
+  "id": "m063",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-domsdatabasen.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "REST API, formater og dagsgrænse belagt i vejledning v1.3; lovguiden-kilden udgår af adgang."
+ },
+ {
+  "id": "m031",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-ankestyrelsen.licens",
+   "rettelse naevn-arbejdsmiljoeklagenaevnet.licens",
+   "rettelse kilde-at-dk.licens",
+   "rettelse vejl-at-vejledninger.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Ingen generelle tekstvilkår fundet på ast.dk eller at.dk; § 9 er nu tydeligt markeret som slutning, og sekundærkilderne udgår."
+ }
+]

@@ -1,0 +1,347 @@
+[
+ {
+  "hvor": "lov-cer-loven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249466",
+   "DocumentTitle": "Lov om kritiske enheders modstandsdygtighed (CER-loven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "433",
+   "PopularTitle": "CER-loven",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-cer-loven.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "lov-cer-loven.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249466",
+   "DocumentTitle": "Lov om kritiske enheders modstandsdygtighed (CER-loven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "433",
+   "PopularTitle": "CER-loven",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "lov-cer-loven.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "LOV H#LOKDOK 01",
+   "UniqueDocumentId": "249466",
+   "DocumentTitle": "Lov om kritiske enheders modstandsdygtighed (CER-loven)",
+   "Year": "2025",
+   "DiesSigni": "2025-05-06",
+   "Status": "Valid",
+   "Number": "433",
+   "PopularTitle": "CER-loven",
+   "Ministry": "Ministeriet for Samfundssikkerhed og Beredskab"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/433",
+   "lovtidende": "LOV nr. 433 af 06/05/2025"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-samfundssikkerhed-og-beredskab|ressortansvar|lov-cer-loven",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/433",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-delegation-cer-samsik|henviser_til|lov-cer-loven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/936",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-dansk-standard.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/help-support/digital-rights-and-fileopen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-ds-418.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/en/help-support/copyright",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-ds-en-1717.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-ds-hd-60364.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/kundeservice/ai-vilkaar",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-en-13501.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/en/about-danish-standards/terms-and-conditions",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.cencenelec.eu/european-standardization/ipr-and-patents/copyright/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-en-13501.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://shop.standards.ie/en-ie/standards/ds-en-13501-2-2023-468390_saig_ds_ds_3301941",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://shop.standards.ie/en-ie/standards/ds-en-13501-2-2023-468390_saig_ds_ds_3301941",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://genorma.com/en/standards/en-13501-1-2018",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://genorma.com/en/standards/pren-13501-1-rev",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://genorma.com/en/standards/en-13501-2-2023-fpra1",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/brandkrav/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.danskindustri.dk/medlemsforeninger/gulvbranchen/gulvfakta/tekniske-egenskaber/brandkrav/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden betegnelsen DS/EN 13501-1, som kontrollanten ikke fandt i belægget; resten er bekræftet."
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://byg.naevneneshus.dk/sitemap.xml",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kk.dk/sites/default/files/2025-04/06.12.24%20-%20Orienteringsnotat%20om%20afg%C3%B8relse%20i%20klagesag%20om%20byggeri%20p%C3%A5%20Frederiksborgvej.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Sitemappet og kommunernes PDF-notater er skrevet ind i den gamle note i hånden efter review. Kontrollantens forbehold om PDF er fulgt: noten siger, at det er kommunerne, der gengiver afgørelser i PDF."
+ },
+ {
+  "hvor": "rettelse naevn-byggeklageenheden.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1711",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden datoen for lov nr. 1711/2018, som kontrollanten ikke så; resten står på citaterne."
+ }
+]

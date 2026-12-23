@@ -1,0 +1,160 @@
+[
+ {
+  "hvor": "rettelse reg-byggesagsgebyr.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://horsens.dk/media/o3hb4ko1/gebyrerbyggesag2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.syddjurs.dk/media/tgmfdl4p/takstblad-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: den gamle frekvens 'årligt' fulgte med op til verificeret uden belæg; den er sat til ukendt."
+ },
+ {
+  "hvor": "rettelse kilde-ast-tilsynsudtalelser.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ast-tilsynsudtalelser.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/nov/koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2026/nov/koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ast-tilsynsudtalelser.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/Media/639306728128011668/541_koebenhavns-kommunes-overholdelse-af-forsyningspligten-i-forhold-til-botilbud.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ast.dk/Media/639293806299958284/535_frederikshavn-kommune-praksis-for-placering-af-borgere-i-ikke-godkendte-tilbud-ud-over-den-lovbestemte-maksimale-udstraekning-paa-tre-uger.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden efter review uden løbenumrene i filnavnene, som kontrollanten ikke fandt belagt; journalnumrene står på citaterne."
+ },
+ {
+  "hvor": "rettelse plan-indsatsplan-grundvand.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ishoj.dk/media/jqxfxpyb/vallensbæk-kommune-indsatsplan-25032020-1.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1106",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-varmeplanlaegning.url",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/regulering-af-varmeomraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-raastofplan.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.regionsjaelland.dk/nyheder/2023/april-juni/uventet-afgoerelse-region-sjaellands-raastofplan-2020-annulleret",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.regionsjaelland.dk/klima-og-miljoe/raastoffer/raastofplan-2026",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.regionsjaelland.dk/nyheder/2025/region-sjaelland-sender-forslag-til-raastofplan-2026-i-hoering-med-fokus-paa-genbrug-balance-og-borgere",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1704",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Reviewet: den gamle frekvens stod uden kilde i det nye felt. Den er erstattet af en henvisning til hjemmel, hvor § 5 a er belagt."
+ }
+]

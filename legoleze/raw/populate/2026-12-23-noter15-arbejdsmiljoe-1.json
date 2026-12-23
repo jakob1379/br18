@@ -1,0 +1,203 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-hoeringsportalen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Feeds i ATOM-format (portalen kalder dem også RSS), bl.a. for alle høringer og pr. myndighed, se /Syndication. Portalen bruger JavaScript til søgning i høringer. Høringssider har mønstret /Hearing/Details/<id>, og høringsdokumenter kan åbnes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://hoeringsportalen.dk/Syndication",
+     "citat": "Vi tilbyder mange forskellige feeds, som giver dig de 25 senest opdaterede høringer inden for et område eller en myndighed."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Syndication",
+     "citat": "Høringsportalen benytter ATOM formatet."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/About",
+     "citat": "Det er muligt at tilmelde sig et RSS-feed fra Høringsportalen."
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Syndication",
+     "citat": "Høringsportalen bruger JavaScript til søgning i høringer"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/72014",
+     "citat": "Høringstype Bekendtgørelser Myndighed Fødevarestyrelsen"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/efa67206-36a0-4fb3-9feb-70eb525bfade/Documents/216173/H%C3%B8ringsbrev.pdf",
+     "citat": "Fødevarestyrelsen sender hermed udkast til bekendtgørelse om ændring af bekendtgørelse om betaling for kontrol af fødevarer, foder og levende dyr m.v. i høring."
+    }
+   ]
+  },
+  {
+   "id": "kilde-regler-at-dk",
+   "felt": "url",
+   "vaerdi": "https://regler.at.dk/",
+   "belaeg": [
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    }
+   ]
+  },
+  {
+   "id": "kilde-regler-at-dk",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Forsiden viser en samling af lands- og højesteretsdomme fra arbejdsmiljøstraffesager siden 2000, som kan afgrænses efter emne, årstal og lovens kapitler. De gældende love, bekendtgørelser og AT-vejledninger linker Arbejdstilsynet til på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    },
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Du kan søge i alle lovene eller afgrænse din søgning efter emne, årstal og arbejdsmiljølovens kapitler."
+    },
+    {
+     "url": "https://at.dk/om-os/vores-kanaler/om-hjemmesiden/guide-til-retsinformation",
+     "citat": "Du kan tilgå love, bekendtgørelser og AT-vejledninger på Arbejdstilsynets område direkte fra vores hjemmeside at.dk, hvorfra vi linker til de relevante gældende regler på Retsinformation."
+    }
+   ]
+  },
+  {
+   "id": "kilde-regler-at-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "ukendt",
+     "note": "anonymiserede lands- og højesteretsdomme i straffesager efter arbejdsmiljøloven"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Her er samlet lands- og højesteretsdomme fra straffesager, der er afsagt på arbejdsmiljølovens område siden 2000."
+    },
+    {
+     "url": "https://regler.at.dk/",
+     "citat": "Dommene er fuldt anonymiserede"
+    }
+   ]
+  },
+  {
+   "id": "kilde-domsdatabasen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "API"
+   ],
+   "note": "Opslag er afgiftsfri. Et REST API leverer sager, metadata og ændringer; dokumenterne er som udgangspunkt i HTML, visse historiske i PDF, og ændringer må højst hentes én gang om dagen. API-adgang gives efter ansøgning til Domstolsstyrelsen, kræver et anerkendelsesværdigt formål og opfyldelse af de tekniske krav og gælder i 5 år med mulighed for fornyelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Opslag i og udskrifter fra Domsdatabasen er afgiftsfri."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Domstolsstyrelsen kan tildele adgang til Domsdatabasen via API (Application Programming Interface) til en fysisk eller juridisk person eller en offentlig myndighed, der ansøger om adgang. Ansøgeren skal opfylde de til enhver tid af Domstolsstyrelsen fastsatte tekniske krav."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "Ansøgeren skal kunne godtgøre at have et anerkendelsesværdigt formål med adgangen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+     "citat": "En adgang tildelt efter stk. 1 gælder i 5 år og kan efter ansøgning herom fornys"
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "Tilladelsesindehaveren får mulighed for at tilgå et REST API, hvorfra tilladelsesindehaveren kan hente dokumenter og metadata fra Domsdatabasen"
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "Dokumenter vil som udgangspunkt være i HTML-format, men visse historiske dokumenter vil blive sendt i PDF-format."
+    },
+    {
+     "url": "https://domsdatabasen.dk/webportalmedia/iaund00l/vejledning-om-ans%C3%B8gning-om-api-adgang-til-ddb.pdf",
+     "citat": "forpligter tilladelsesindehaveren sig til højst at foretage ”download af ændringer i databasen” en gang om dagen."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/sagernes-dokumenter-og-oplysninger/",
+     "citat": "Dokumenttypen ”Afgørelse” betegner domme, som er lagt ind i Domsdatabasen som en pseudonymiseret PDF"
+    }
+   ]
+  },
+  {
+   "id": "sty-ankestyrelsen",
+   "felt": "licens",
+   "tekst": "Slutning af ophavsretsloven, ikke et vilkår fra Ankestyrelsen: afgørelser og lignende offentlige aktstykker er efter § 9, stk. 1, ikke genstand for ophavsret; selvstændige bidrag i aktstykkerne er undtaget (stk. 2). Der er ikke fundet vilkår for genbrug på ast.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "naevn-arbejdsmiljoeklagenaevnet",
+   "felt": "licens",
+   "tekst": "Slutning af ophavsretsloven, ikke et vilkår fra nævnet eller Ankestyrelsen: nævnets afgørelser er efter § 9, stk. 1, ikke genstand for ophavsret; selvstændige bidrag i aktstykkerne er undtaget (stk. 2). Der er ikke fundet vilkår for genbrug på ast.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "kilde-at-dk",
+   "felt": "licens",
+   "tekst": "Arbejdstilsynet tillader ikke, at logo eller andre af hjemmesidens billeder downloades og benyttes. Vilkår for genbrug af tekster er ikke fundet. Slutning af ophavsretsloven: bekendtgørelser er efter § 9, stk. 1, ikke genstand for ophavsret; om AT-vejledningerne er 'lignende offentlige aktstykker', er ikke afklaret.",
+   "belaeg": [
+    {
+     "url": "https://at.dk/om-os/presse/",
+     "citat": "Bemærk, at det ikke er tilladt at downloade og benytte Arbejdstilsynet logo eller andre af hjemmesidens billeder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "vejl-at-vejledninger",
+   "felt": "licens",
+   "tekst": "Slutning af ophavsretsloven, ikke et vilkår fra Arbejdstilsynet: AT-vejledningerne er formentlig 'lignende offentlige aktstykker' og dermed efter § 9, stk. 1, ikke genstand for ophavsret; selvstændige bidrag er undtaget (stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "m247: lovguiden.dk må efter briefen ikke hentes; se statusfilen. Jeg kaldte ved en fejl WebFetch én gang på forsiden (svar 429, intet hentet)."
+}

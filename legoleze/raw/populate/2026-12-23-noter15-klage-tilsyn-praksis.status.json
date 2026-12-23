@@ -1,0 +1,71 @@
+[
+ {
+  "id": "m243",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-taksationskommissionen.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Licensteksten gengiver nu ophavsretslovens § 9 med kilde; den egne juridiske vurdering er fjernet."
+ },
+ {
+  "id": "m343",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Hullets kilde flyttes til LBK 1330/2026. katalog_id står fortsat på lta-2025-1298, fordi det lokale katalog ikke har 1330."
+ },
+ {
+  "id": "m245",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-taksationskommissionen.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemlen belagt med naturbeskyttelseslovens §§ 45-46 (LBK 927/2024). Borger.dk-henvisningen udgår."
+ },
+ {
+  "id": "m280",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Sætningen i noten og 'faglig viden' på kanten fjernes."
+ },
+ {
+  "id": "m368",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "domstol.dk svarer 403 (23/12), så Højesterets url kan ikke efterprøves; browseradgang kræves. Kataloget har ikke lta-2026-1330, så katalog_id kan ikke flyttes."
+ },
+ {
+  "id": "m237",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-voldgiftsnaevnet-byggeri.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Samlet regelsæt tilføjet. Statutten siger Social- og Boligstyrelsen, ikke Trafik-, Bygge- og Boligstyrelsen. Den ubelagte sætning om manglende journalnr.-mønster er udeladt."
+ },
+ {
+  "id": "m336",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "hoejesteret.dk giver 302 til domstol.dk/hoejesteret, som svarer 403. Kræver browseradgang; spærringen omgås ikke."
+ },
+ {
+  "id": "m132",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-konkurrenceankenaevnet.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Licens belagt med ophavsretslovens § 9 (LBK 1093/2023)."
+ }
+]

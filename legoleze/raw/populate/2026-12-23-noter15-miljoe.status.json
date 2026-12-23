@@ -1,0 +1,80 @@
+[
+ {
+  "id": "m089",
+  "udfald": "staar",
+  "paastande": [
+   "rettelse eu-echa.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmel rettet med officielle kilder. Adgang står: echa.europa.eu og chem.echa.europa.eu svarer 403, EUR-Lex tom side. Kræver adgang til ECHA's egne sider."
+ },
+ {
+  "id": "m144",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse min-natur-og-dyrevelfaerd.url"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "mgtp.dk viderestiller til www.mndv.dk, som præsenterer sig som ministeriets forside."
+ },
+ {
+  "id": "m298",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [
+   2,
+   3
+  ],
+  "begrundelse": "Ingen officiel dato for navneskiftet. mst.dk bruger 'tidl. Kystdirektoratet' 28/10/2026, men 'Kystdirektoratet' 21/12/2026. Kun sekundær kilde (sommerhusejerne.dk) daterer til september 2026."
+ },
+ {
+  "id": "m300",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse plan-jordforurening-indsatsplaner.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "§§ 18, 19 og 25 belagt i gældende LBK 964/2026; den døde rn.dk-kilde udgår med rettelsen."
+ },
+ {
+  "id": "m191",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-groen-arealomlaegning-og-vandmiljoe.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Annonceringssiden og en annoncering viser HTML-adgang; PDF-afgørelser findes fortsat."
+ },
+ {
+  "id": "m301",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Bekræftet 404. Værktøjet har ingen vej til baseline.kilder. Fjern de to kyst.dk-adresser i sty-kystdirektoratet.baseline.kilder (se noter i fundfilen)."
+ },
+ {
+  "id": "m316",
+  "udfald": "staar",
+  "paastande": [
+   "rettelse sty-miljoestyrelsen.adgang"
+  ],
+  "forslag": [
+   4,
+   5,
+   6
+  ],
+  "begrundelse": "Adgang og kantbeskrivelser rettet. Døde kilder på kanter, huller og identifikatorer kan ikke fjernes via filerne; integrator skal fjerne dem (liste i fundfilens noter)."
+ },
+ {
+  "id": "m011",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [
+   7
+  ],
+  "begrundelse": "Konvention: id-omdøbning har ingen vej i værktøjet og er et navnevalg. Stavefejlen i navn og udgiveren er belagt og foreslået rettet."
+ }
+]

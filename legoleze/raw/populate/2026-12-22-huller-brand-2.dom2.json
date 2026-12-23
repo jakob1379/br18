@@ -1,0 +1,50 @@
+[
+ {
+  "hvor": "org-ramboll-certificering.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "org-ramboll-certificering.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "org-ramboll-certificering.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant tf-braendbare-faste-stoffer|henviser_til|tf-brandfarlig-virksomhed-og-oplag",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "kant bek-risiko|hjemmel_for|sty-politikredsene",
+  "dom": "delvist",
+  "grund": "§ 4, litra d, forudsætter en rolle, politiet har efter våbenloven. Listens indledning er ikke med, så det ses ikke, at bekendtgørelsen selv giver politiet en opgave.",
+  "dom_dommer": "delvist"
+ },
+ {
+  "hvor": "kant fond-danak|tilsyn|org-ramboll-certificering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse tf-braendbare-faste-stoffer.opdatering",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ },
+ {
+  "hvor": "rettelse tf-brandfarlig-virksomhed-og-oplag.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom_dommer": "baerer"
+ }
+]

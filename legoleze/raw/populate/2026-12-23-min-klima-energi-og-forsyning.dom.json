@@ -1,0 +1,304 @@
+[
+ {
+  "hvor": "org-dansk-producentansvar.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-dansk-producentansvar.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Vejledning som dokumenttype fremgår ikke af belægget, kun afgørelse."
+ },
+ {
+  "hvor": "org-dansk-producentansvar.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-geus.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-geus.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Rådgivning og data fremgår; rapporter fremgår ikke af belægget."
+ },
+ {
+  "hvor": "org-geus.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "org-miljoemaerkning-danmark.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "naevn-eudp-bestyrelsen.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-geus.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-geus.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-geus.identifikatorer",
+  "dom": "delvist",
+  "grund": "Lovnummer og dato fremgår; ELI-adressen står ikke i dette belæg."
+ },
+ {
+  "hvor": "lov-eudp.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-eudp.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "lov-eudp.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-miljoemaerke.hjemmel",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-miljoemaerke.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "bek-miljoemaerke.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.dokumenttyper",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.adgang",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-dansk-producentansvar",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-geus",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-geus",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-miljoemaerkning-danmark",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-miljoemaerke",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-eudp-bestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-eudp",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|org-dansk-producentansvar",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-energistyrelsen|klageinstans|org-dansk-producentansvar",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant org-dansk-producentansvar|udsteder|kilde-dpa-dokumenter",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-geus|hjemmel_for|org-geus",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-miljoemaerke|hjemmel_for|org-miljoemaerkning-danmark",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant bek-miljoemaerke|hjemmel_for|naevn-miljoemaerkenaevnet",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-miljoemaerkenaevnet|klageinstans|org-miljoemaerkning-danmark",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-miljoemaerke",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant lov-eudp|hjemmel_for|naevn-eudp-bestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant naevn-energiklagenaevnet|klageinstans|naevn-eudp-bestyrelsen",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-ecodesignloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-effektiv-energianvendelse",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-energimaerkningsloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-varmeforsyningsloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Bygger på, at bekendtgørelser er udstedt med hjemmel i loven; citaterne viser hverken ministeriet eller opgavefordelingen.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-klimaloven",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-landinspektoerloven",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Udpegningskolonne viser ikke lovens ressort; samme side siger, at nævnet er nedsat af miljøministeren efter loven.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-landinspektoernaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Siden er selvmodsigende: medlemmer udpeget af klimaministeren, men nævnet nedsat af miljøministeren. Ressortministerium angives ikke.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-landinspektoernaevnet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Citaterne nævner ikke bekendtgørelsen; udpegningen og miljøministerens nedsættelse viser ikke dens ressort i dag.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-ve-taksationsmyndigheden",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|naevn-miljoemaerkenaevnet",
+  "dom": "delvist",
+  "grund": "Belægget handler om miljømærkerne, ikke om nævnet som instans."
+ }
+]

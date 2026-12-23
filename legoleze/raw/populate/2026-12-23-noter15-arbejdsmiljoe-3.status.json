@@ -1,0 +1,52 @@
+[
+ {
+  "id": "m342",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: skal krydsref_moenstre dække ældre betegnelser? 'emnearbejdsmiljørådgiver' giver 0 træf i BEK 1867/2023 og BEK 258/2007; ældre brug er ikke påvist."
+ },
+ {
+  "id": "m038",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ast-amkn.url",
+   "rettelse kilde-ast-amkn.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Ny url er nævnets side; årsberetning 2024-adressen er død. HTML tilføjet, adgang-noten skrevet om."
+ },
+ {
+  "id": "m248",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "BEK 612/2026 § 17 ophæver BEK 1706 fra 1/7 2026. Dubletten fjernes, 'formentlig' udgår."
+ },
+ {
+  "id": "m030",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "at.dk-siden har 41 firmaer (companyName) i en data-attribut, der først vises med script; intet citat kan verificeres. Afgøres ved konvention: tæller script-gengivet liste som HTML?"
+ },
+ {
+  "id": "m327",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Ikke hentet: briefen forbyder hentning af lovguiden.dk. Afgøres ved, at et menneske læser lovguiden.dk/information/datapolitik i browser."
+ },
+ {
+  "id": "m032",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-arbejdstilsynet.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "url er at.dk-roden, som åbner; sætningen om uobserveret rod er fjernet."
+ }
+]

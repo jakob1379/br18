@@ -1,0 +1,235 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [
+  {
+   "id": "eu-dir-2006-118",
+   "navn": "Grundvandsdirektivet – direktiv 2006/118/EF af 12. december 2006 om beskyttelse af grundvandet mod forurening og forringelse",
+   "type": "eu-direktiv",
+   "ministerium": "ingen",
+   "status": "aktiv",
+   "identifikatorer": {
+    "celex": "32006L0118",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+      "citat": "32000L0060 32006L0118 32008L0105"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+      "citat": "dele af Europa-Parlamentets og Rådets direktiv 2006/118/EF af 12. december 2006 om beskyttelse af grundvandet mod forurening og forringelse"
+     }
+    ]
+   },
+   "krydsref_moenstre": [
+    "direktiv 2006/118/EF",
+    "grundvandsdirektivet"
+   ],
+   "note": "Dele af direktivet gennemføres på bekendtgørelsesniveau (BEK nr. 1668 og 1670 af 08/12/2025), ikke i vandplanlægnings- eller vandforsyningsloven selv."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "bek-miljoemaal",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2006-118",
+   "beskrivelse": "Bekendtgørelsen gennemfører dele af direktiv 2006/118/EF om beskyttelse af grundvandet mod forurening og forringelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2008/105/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1668",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2006/118/EF af 12. december 2006 om beskyttelse af grundvandet mod forurening og forringelse"
+    }
+   ]
+  },
+  {
+   "from": "bek-miljoemaal-overfladevand-grundvand",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2006-118",
+   "beskrivelse": "Bekendtgørelsen gennemfører dele af direktiv 2006/118/EF om beskyttelse af grundvandet mod forurening og forringelse.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2008/105/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1670",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2006/118/EF af 12. december 2006 om beskyttelse af grundvandet mod forurening og forringelse"
+    }
+   ]
+  },
+  {
+   "from": "lov-vandplanlaegningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2008-105",
+   "beskrivelse": "Loven gennemfører dele af direktiv 2008/105/EF om miljøkvalitetskrav inden for vandpolitikken.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2000/60/EF"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2008/105/EF af 16. december 2008 om miljøkvalitetskrav inden for vandpolitikken (direktiv om miljøkvalitetskrav)"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-miljoe-og-foedevareklagenaevnet",
+   "beskrivelse": "Nævnet sekretariatsbetjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet, og beføjelsen til at beskikke dets sagkyndige medlemmer er efter nævnets lov tillagt erhvervs- og konkurrencekraftsministeren.",
+   "belaeg": [
+    {
+     "url": "https://em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Nævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at beskikke sagkyndige medlemmer, suppleanter og ad hoc-medlemmer af Miljø- og Fødevareklagenævnet, som efter § 2, stk. 1, nr. 3, stk. 4, 2. pkt. og § 3, stk. 2, 2. pkt. i lov om Miljø- og Fødevareklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Martin Lidegaard John Grøne Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-planklagenaevnet",
+   "beskrivelse": "Nævnet sekretariatsbetjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet, og beføjelsen til at udpege stedfortrædere for formanden er efter nævnets lov tillagt erhvervs- og konkurrencekraftsministeren.",
+   "belaeg": [
+    {
+     "url": "https://em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1658",
+     "citat": "Planklagenævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udpege én eller flere stedfortrædere for formanden af Planklagenævnet, som efter § 2, stk. 1, nr. 1, i lov om Planklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Martin Lidegaard John Grøne Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "naevn-energiklagenaevnet",
+   "beskrivelse": "Nævnet sekretariatsbetjenes af Nævnenes Hus, som er en styrelse under Erhvervsministeriet, og beføjelsen til at beskikke dets sagkyndige medlemmer er efter nævnets lov tillagt erhvervs- og konkurrencekraftsministeren.",
+   "belaeg": [
+    {
+     "url": "https://em.dk/ministeriet/organisation/koncernens-organisation",
+     "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+     "citat": "Energiklagenævnet sekretariatsbetjenes af Nævnenes Hus."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at beskikke sagkyndige medlemmer af Energiklagenævnet, som efter § 2 stk. 1, i lov om Energiklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Martin Lidegaard John Grøne Erhvervsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-planklagenaevnsloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet: beføjelsen til at udpege stedfortrædere for formanden er efter loven tillagt erhvervs- og konkurrencekraftsministeren, og bekendtgørelsen herom fra november 2026 er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at udpege én eller flere stedfortrædere for formanden af Planklagenævnet, som efter § 2, stk. 1, nr. 1, i lov om Planklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Martin Lidegaard John Grøne Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "nævn i Nævnenes Hus 2026 2026-11-30"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-energiklagenaevnsloven",
+   "beskrivelse": "Loven hører under Erhvervsministeriet: beføjelsen til at beskikke sagkyndige medlemmer er efter loven tillagt erhvervs- og konkurrencekraftsministeren, og bekendtgørelsen herom fra november 2026 er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Beføjelsen til at beskikke sagkyndige medlemmer af Energiklagenævnet, som efter § 2 stk. 1, i lov om Energiklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "Martin Lidegaard John Grøne Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+     "citat": "nævn i Nævnenes Hus 2026 2026-11-30"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "plan-klimatilpasning",
+   "felt": "identifikatorer",
+   "andet": "Lovforslag L 22, fremsat den 7. oktober 2026 og vedtaget af Folketinget den 17. december 2026 (Bedre udviklingsmuligheder for landdistrikterne og skærpede krav om klimatilpasning m.v.), ændrer lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, og træder i kraft den 1. januar 2027. Tidligere lovforslag: L 86, fremsat den 14. november 2017, om forebyggelse af skader ved oversvømmelse eller erosion.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202613L00022",
+     "citat": "Vedtaget af Folketinget ved 3. behandling den 17. december 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202613L00022",
+     "citat": "Loven træder i kraft den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202613L00022",
+     "citat": "(Bedre udviklingsmuligheder for landdistrikterne og skærpede krav om klimatilpasning m.v.)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202613L00022",
+     "citat": "I lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00022",
+     "citat": "Valid 22 1 2026-10-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00022",
+     "citat": "Fremsat den 7. oktober 2026 af by-, land- og transportminister"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201712L00086",
+     "citat": "Forebyggelse af skader ved oversvømmelse eller erosion og mulighed for at etablere kystbeskyttelsesanlæg uden tilvejebringelse af en lokalplan"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201712L00086",
+     "citat": "Fremsat den 14. november 2017 af erhvervsministeren"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "EUR-Lex svarede med en tom side for CELEX 32006L0118, så eu-dir-2006-118 har hverken url, hjemmel eller dokumenttyper. Rettelsen af plan-klimatilpasning.identifikatorer udelader høringsoplysningerne (j.nr. 2025-4338, høring 17/11/2025 og 27/8/2026), som kun stod på sekundære sider. Kanten min-erhverv → sty-naevnenes-hus er verificeret, men dens beskrivelse siger 'Ingen kilde efter 3/6/2026'; em.dk's koncernside viser i dag Nævnenes Hus og Fødevarestyrelsen under Erhvervsministeriet (se noteforslag). WebSearch-budgettet var opbrugt, før opgaven begyndte.\nOrkestrator 2026-12-23: kant min-erhverv|ressortansvar|lov-mfkn-loven fjernet: samme kant leveres i miljoe-1\nOrkestrator 2026-12-23: kant min-miljoe|delegation|sty-kystdirektoratet fjernet: samme kant leveres i miljoe-3"
+}

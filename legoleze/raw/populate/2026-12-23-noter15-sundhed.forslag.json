@@ -1,0 +1,55 @@
+[
+ {
+  "note": "m204",
+  "element": "kilde-stpk-disciplinaernaevn-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "",
+  "til": "Navngivne afgørelser er kun offentlige i to år (BEK nr. 1109/2015 § 9); et korpus skal fjerne dem derefter.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1109",
+    "citat": "Afgørelser omfattet af denne bekendtgørelse forbliver offentlige i 2 år, jf. dog stk. 4 og 5. Afgørelserne fjernes herefter fra www.sundhed.dk og Patientombuddets internetadresse."
+   },
+   {
+    "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+    "citat": "Afgørelserne er offentliggjort i to år."
+   }
+  ],
+  "begrundelse": "Fjernelsesreglen for korpus; ingest.begrundelse har ingen rettelsesvej."
+ },
+ {
+  "note": "m204",
+  "element": "naevn-sundhedsvaesenets-disciplinaernaevn|udsteder|kilde-stpk-disciplinaernaevn-afgoerelser",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "udvalgte afgørelser vises på stpk.dk.",
+  "til": "afgørelser med sundhedspersonens navn er offentlige i to år, bl.a. på stpk.dk.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1109",
+    "citat": "Afgørelser omfattet af denne bekendtgørelse forbliver offentlige i 2 år, jf. dog stk. 4 og 5. Afgørelserne fjernes herefter fra www.sundhed.dk og Patientombuddets internetadresse."
+   },
+   {
+    "url": "https://www.stpk.dk/media/qo0nutay/aarsberetning-for-sundhedsvaesenets-disciplinaernaevn-2025.pdf",
+    "citat": "Offentliggørelsen sker på Styrelsen for Patientklagers hjemmeside www.stpk.dk og på www.sundhed.dk. Afgørelserne er offentliggjort i to år."
+   }
+  ],
+  "begrundelse": "Ikke et udvalg: alle, der opfylder kriterierne, offentliggøres."
+ },
+ {
+  "note": "m196",
+  "element": "naevn-ankenaevnet-for-tilsynsafgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Nyt nævn. ",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/viden/publikationer/",
+    "citat": "Årsberetning 2022 fra Ankenævnet for Tilsynsafgørelser Årsberetning 2021 fra Ankenævnet for Tilsynsafgørelser"
+   }
+  ],
+  "begrundelse": "Nævnet har årsberetninger fra 2021 og er ikke nyt."
+ }
+]
