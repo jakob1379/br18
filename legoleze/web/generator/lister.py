@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from itertools import groupby
 
 import md
@@ -50,7 +50,7 @@ def hub(data: Data, lag: str) -> str:
 
 
 def typesider(data: Data, lag: str, type_: str, ids: list[str]) -> Iterator[tuple[str, str]]:
-    indhold, aarssider = liste(data, ids, f"{lag}/{mappe(type_)}", etiket("dokumenttype", type_))
+    indhold, aarssider = liste(data, ids, f"{lag}/{mappe(type_)}", etiket("dokumenttype", type_), over=[(etiket("lag", lag), f"{lag}/index.md")])
     antal = f"{dokumenter(len(ids))}{' fordelt på år' if len(ids) > MAKS_RAEKKER else ', nyeste først'}."
     yield typeforside(lag, type_, f"{antal}\n\n{indhold}", soegbar=False)
     yield from aarssider
@@ -106,21 +106,33 @@ def raekke(data: Data, id: str, fra: str) -> str:
 
 
 def liste(
-    data: Data, ids: list[str], sti: str, titel: str, fra: str | None = None, raekke: Callable[[Data, str, str], str] = raekke
+    data: Data,
+    ids: list[str],
+    sti: str,
+    titel: str,
+    fra: str | None = None,
+    raekke: Callable[[Data, str, str], str] = raekke,
+    over: Iterable[tuple[str, str]] = (),
 ) -> tuple[str, Iterator[tuple[str, str]]]:
-    """Indholdet til siden `fra` (ellers sti/index.md) og årssiderne i mappen `sti`. Op til 500 rækker giver ingen årssider."""
+    """Indholdet til siden `fra` (ellers sti/index.md) og årssiderne i mappen `sti`. Op til 500 rækker giver ingen årssider.
+
+    `over` er titel og sti på siderne over `fra`, yderste først. De står først i årssidernes brødkrumme.
+    """
     fra = fra or f"{sti}/index.md"
     if len(ids) <= MAKS_RAEKKER:
         return punkter(data, sorter(data, ids), fra, raekke), iter(())
     efter_aar = fordel(data, ids)
-    return aarsindeks(efter_aar, sti, fra), (aarsside(data, aar_, aarets, sti, titel, fra, raekke) for aar_, aarets in efter_aar.items())
+    krummer = [*over, (titel, fra)]
+    return aarsindeks(efter_aar, sti, fra), (aarsside(data, aar_, aarets, sti, krummer, raekke) for aar_, aarets in efter_aar.items())
 
 
-def aarsside(data: Data, aar_: str, ids: list[str], sti: str, titel: str, fra: str, raekke: Callable[[Data, str, str], str]) -> tuple[str, str]:
-    egen = f"{sti}/{aar_}.md"
+def aarsside(
+    data: Data, aar_: str, ids: list[str], sti: str, krummer: list[tuple[str, str]], raekke: Callable[[Data, str, str], str]
+) -> tuple[str, str]:
+    egen, titel = f"{sti}/{aar_}.md", krummer[-1][0]
     dele = [
         md.forside(f"{titel} {aarsnavn(aar_).lower()}", soegbar=False),
-        md.broedkrumme(f"[{md.esc(titel)}]({md.relativ(fra, egen)})", aarsnavn(aar_)),
+        md.broedkrumme(*(f"[{md.esc(navn)}]({md.relativ(side, egen)})" for navn, side in krummer), aarsnavn(aar_)),
         f"# {md.esc(titel)} {aarsnavn(aar_).lower()}",
         punkter(data, ids, egen, raekke),
     ]
@@ -135,7 +147,8 @@ def tid(data: Data, id: str) -> str:
     if dok := data.dokumenter.get(id):
         return udstedt(dok)
     post = data.noder.get(id) or data.eu.get(id)
-    return id.split("-")[2] if post and post["type"] in EU_TYPER else ""
+    aar_ = id.split("-")[2] if post and post["type"] in EU_TYPER else ""
+    return aar_ if aar_.isdigit() else ""
 
 
 def sorter(data: Data, ids: list[str]) -> list[str]:
@@ -169,6 +182,6 @@ def aarsnavn(aar_: str) -> str:
 
 def huller(data: Data, id: str, fra: str) -> str:
     return "\n".join(
-        f"- **{md.esc(hul['emne'])}** ({etiket('hultype', hul['type'])}): {data.prosa(hul['beskrivelse'], fra)} Kilder: {md.kilder(hul.get('kilder') or [])}."
+        f"- **{data.prosa(hul['emne'], fra)}** ({etiket('hultype', hul['type'])}): {data.prosa(hul['beskrivelse'], fra)} Kilder: {md.kilder(hul.get('kilder') or [])}."
         for hul in data.huller_for(id)
     )

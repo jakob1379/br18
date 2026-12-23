@@ -222,6 +222,33 @@ PAASTAND = {
     "identifikatorer": "Identifikatorer",
     "licens": "Licens",
     "opdatering": "Opdatering",
+    "tidligere_navne": "Tidligere navne",
+}
+
+PAASTANDSDEL = {
+    "aendringer_kontrolleret": "Senere ændringer kontrolleret",
+    "andet": "Andet",
+    "celex": "CELEX-nummer",
+    "efterfoelger": "Efterfølger",
+    "eli": "ELI",
+    "formater": "Formater",
+    "frekvens": "Hyppighed",
+    "gaeldende_i_katalog": "Gældende udgave",
+    "hjemmel": "Hjemmel",
+    "identifikator": "Identifikator",
+    "identifikatorer": "Identifikatorer",
+    "journalnr": "Journalnummer",
+    "katalog_note": "Bemærkning om udgaven",
+    "kilde_note": "Bemærkning om kilderne",
+    "licens_kode": "Licens",
+    "lovtidende": "Nummer",
+    "lovtidende_tidligere": "Tidligere nummer",
+    "note": "Bemærkning",
+    "periode": "Periode",
+    "retsgrundlag": "Retsgrundlag",
+    "senere_aendringer": "Senere ændringer",
+    "sprog": "Sprog",
+    "versionshistorik": "Versionshistorik",
 }
 
 ADGANG = {
@@ -261,6 +288,7 @@ GRUPPER = {
     "metode": METODE,
     "hultype": HULTYPE,
     "påstand": PAASTAND,
+    "påstandsdel": PAASTANDSDEL,
     "adgang": ADGANG,
     "bindende": BINDENDE,
     "territorium": TERRITORIUM,

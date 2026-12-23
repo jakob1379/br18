@@ -19,6 +19,7 @@ SAMLINGER_MED_KALDENAVN = ("lta", "ltb", "ltc", "mt", "retsinfo")
 EU_TYPER = {"eu-direktiv", "eu-forordning", "eu-afgørelse"}
 UDEN_DATO = "1753-01-01"
 LFS_POINTER = b"version https://git-lfs"
+EU_NUMMER = re.compile(r"eu-\w+-(\d{4})-(\d+)")
 ID_I_TEKST = re.compile(r"(?<![\w/.-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/]|-\w)")
 
 LAG = {
@@ -171,7 +172,9 @@ class Data:
 
     def nummer(self, dok: dict) -> str:
         if dok["type"] in EU_TYPER:
-            aar_, nummer = dok["id"].split("-")[2:]
+            if not (delt := EU_NUMMER.fullmatch(dok["id"])):
+                return dok["identifikatorer"].get("celex", "")
+            aar_, nummer = delt.groups()
             if dok["type"] == "eu-forordning" and int(aar_) < 2015:
                 return f"{nummer}/{aar_}"
             return f"{aar_[2:] if int(aar_) < 1999 else aar_}/{nummer}"

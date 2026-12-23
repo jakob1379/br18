@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import html
 import json
 import re
@@ -7,8 +8,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
+from xml.etree import ElementTree
 
-from byg import dokumenter, tekst
+from byg import del_ved_lovteksten, dokumenter, laes_linjer, tekst
 
 HREF = re.compile(r'<(?:a|link)\b[^>]*?\shref="([^"]*)"')
 ARTIKEL = re.compile(r"(?s)<article\b.*?</article>")
@@ -19,10 +21,30 @@ RAA = re.compile(
 )
 
 
+def uden_mellemrum(tekst_: str) -> str:
+    return "".join(tekst_.split())
+
+
+def kildetekst(xml: Path) -> str:
+    dokument = ElementTree.fromstring(gzip.decompress(xml.read_bytes()))
+    return uden_mellemrum("".join("".join(del_.itertext()) for del_ in dokument if del_.tag != "Meta"))
+
+
+def raa_opmaerkning(artikel: str, xml: Path | None) -> str | None:
+    """Første rå opmærkning. I lovteksten gælder det kun, hvis tegnene ikke står i kilden."""
+    foer, lovtekst = del_ved_lovteksten(artikel)
+    if fund := RAA.search(tekst(foer)):
+        return fund[0]
+    fundne = [m[0] for m in RAA.finditer(tekst(lovtekst))]
+    kilde = kildetekst(xml) if fundne and xml else ""
+    return next((f for f in fundne if uden_mellemrum(f) not in kilde), None)
+
+
 def kontroller(site: Path, data: Path) -> list[str]:
     alle = dokumenter(data)
     gaeldende = {id for id, dok in alle.items() if dok["status"]["vaerdi"] == "gældende"}
     sider = {f.parent.relative_to(site).as_posix().removeprefix(".") + "/": f for f in site.rglob("index.html")}
+    xml = {f"dok/{t['id']}/": data / t["xml"] for t in laes_linjer(data / "dk-regulering/katalog/tekst.jsonl")}
     fejl = []
 
     steder = defaultdict(list)
@@ -52,8 +74,8 @@ def kontroller(site: Path, data: Path) -> list[str]:
             elif not (site / sti).is_file():
                 doede.setdefault(sti, side)
         fundne |= {(side, anker) for anker in ankre[side] if f'id="{anker}"' in kilde}
-        if raa := RAA.search(tekst(" ".join(ARTIKEL.findall(kilde)))):
-            fejl.append(f"{side}: rå opmærkning i teksten: {raa[0]!r}")
+        if raa := raa_opmaerkning(" ".join(ARTIKEL.findall(kilde)), xml.get(side)):
+            fejl.append(f"{side}: rå opmærkning i teksten: {raa!r}")
     fejl += [f"{side}: link til {sti}, som ikke findes" for sti, side in sorted(doede.items())]
     fejl += [f"{side}#{anker}: søgeindekset peger på et anker, der ikke findes" for side in ankre for anker in sorted(ankre[side]) if side in sider and (side, anker) not in fundne]
 

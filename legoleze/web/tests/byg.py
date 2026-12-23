@@ -111,5 +111,11 @@ def artikel(ud: Path, sti: str) -> str:
     return re.search(r"(?s)<article\b.*?</article>", side(ud, sti))[0]
 
 
+def del_ved_lovteksten(artikel_: str) -> tuple[str, str]:
+    """Lovteksten kan selv indeholde det, der ligner rå opmærkning, fx (*)."""
+    foer, *lovtekst = re.split(r'(?=<h2\b[^>]*\bid="tekst")', artikel_, maxsplit=1)
+    return foer, "".join(lovtekst)
+
+
 def soegeindeks(ud: Path) -> list[dict]:
     return json.loads((ud / "site/search.json").read_text(encoding="utf-8"))["items"]

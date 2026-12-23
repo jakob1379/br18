@@ -17,6 +17,7 @@ from byg import (
     bygget,
     dokumenter,
     ny_mappe,
+    ret_register,
     side,
     soegeindeks,
     tekst,
@@ -24,6 +25,7 @@ from byg import (
 )
 
 LEJELOVEN = "lta-2022-341"
+STJERNE_I_TEKSTEN = "lta-2015-1369"
 
 
 def kontrol(ud: Path, data: Path = FIXTURE) -> subprocess.CompletedProcess[str]:
@@ -60,6 +62,8 @@ class ListerTest(unittest.TestCase):
         def ny_side(sti: str) -> Callable[[Path], object]:
             return lambda site: shutil.copytree(site / "dok" / LEJELOVEN, site / sti)
 
+        stjerne = f"dok/{STJERNE_I_TEKSTEN}/index.html"
+        lovtekst = '<article><h2 id="tekst">Tekst</h2>%s</article>'
         tilfaelde = {
             "slettet dokumentside": (lambda s: (s / lov).unlink(), LEJELOVEN),
             "slettet årsside": (lambda s: next(s.glob("praksis/dom/*/index.html")).unlink(), dom),
@@ -69,6 +73,8 @@ class ListerTest(unittest.TestCase):
             "forældreløs side": (ny_side("forladt"), "forladt/"),
             "side for historisk dokument": (ny_side(f"dok/{historisk}"), historisk),
             "rå opmærkning": (tilfoej(lov, "<article>[Lov](../lov.md)</article>"), lov.removesuffix("index.html")),
+            "rå opmærkning i lovtekst": (tilfoej(stjerne, lovtekst % "(*) [^n1]"), "[^"),
+            "stjerne uden for lovteksten": (lambda s: (s / stjerne).write_text((s / stjerne).read_text(encoding="utf-8").replace("</h1>", " (*)</h1>"), encoding="utf-8"), "(*)"),
         }
         for navn, (aendring, forventet) in tilfaelde.items():
             with self.subTest(navn):
@@ -79,6 +85,29 @@ class ListerTest(unittest.TestCase):
                 self.assertNotEqual(resultat.returncode, 0)
                 self.assertIn(forventet, resultat.stderr)
                 self.assertNotIn("Traceback", resultat.stderr)
+
+    def test_kontrollen_godtager_tegn_der_staar_i_lovtekstens_kilde(self) -> None:
+        ud = ny_mappe()
+        shutil.copytree(bygget() / "site", ud / "site")
+        with (ud / "site/dok" / STJERNE_I_TEKSTEN / "index.html").open("a", encoding="utf-8") as fh:
+            fh.write('<article><h2 id="tekst">Tekst</h2>VOC g/l (*)</article>')
+
+        resultat = kontrol(ud)
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+
+    def test_id_i_et_huls_overskrift_bliver_til_navn_og_link(self) -> None:
+        maal = {}
+
+        def ret(register: dict) -> None:
+            node = next(n for n in register["nodes"] if n.get("katalog_id") == LEJELOVEN and n["status"] == "aktiv")
+            maal.update(next(n for n in register["nodes"] if n["type"] == "ministerium"))
+            next(h for h in register["huller"] if node["id"] in h.get("noder", []))["emne"] = f"Opdigtet hul om {maal['id']}"
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        self.assertRegex(artikel(ud, f"dok/{LEJELOVEN}"), rf'Opdigtet hul om <a href="../../myndigheder/{maal["id"]}/">{maal["navn"]}</a>')
 
     def test_dokumentsiden_og_dens_liste_linker_til_hinanden(self) -> None:
         for id in set(self.gaeldende) - set(self.praksis_og_forarbejder):
@@ -155,6 +184,8 @@ class ListerTest(unittest.TestCase):
         fordelt = Counter(l for aar in aarssider for l in links(ud, f"regler/bekendtgoerelse/{aar}") if l.startswith("../../../dok/"))
         self.assertEqual((len(fordelt), set(fordelt.values())), (501, {1}))
         for id in nye["bekendtgoerelse"][:3]:
+            krumme = re.search(r'(?s)<p class="broedkrumme".*?</p>', side(ud, f"regler/bekendtgoerelse/{id.split('-')[1]}"))[0]
+            self.assertEqual(re.findall(r'href="([^"]*)"', krumme), ["../../", "../"])
             self.assertIn(f"../../../dok/{id}/", links(ud, f"regler/bekendtgoerelse/{id.split('-')[1]}"))
             self.assertIn(f"../../regler/bekendtgoerelse/{id.split('-')[1]}/", links(ud, f"dok/{id}"))
 
