@@ -1,0 +1,126 @@
+[
+ {
+  "id": "n381",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-rigspolitiet.hjemmel",
+   "rettelse sty-rigspolitiet.dokumenttyper",
+   "rettelse sty-politikredsene.hjemmel",
+   "rettelse sty-statsadvokaterne.hjemmel",
+   "rettelse sty-statsadvokaterne.dokumenttyper",
+   "rettelse sty-politiklagemyndigheden.hjemmel",
+   "rettelse sty-politiklagemyndigheden.dokumenttyper",
+   "rettelse org-advokatsamfundet.hjemmel",
+   "rettelse raad-advokatraadet.hjemmel",
+   "rettelse raad-advokatraadet.dokumenttyper",
+   "rettelse dom-soe-og-handelsretten.dokumenttyper",
+   "rettelse dom-tinglysningsretten.dokumenttyper",
+   "rettelse dom-den-saerlige-klageret.hjemmel",
+   "rettelse dom-den-saerlige-klageret.dokumenttyper",
+   "rettelse raad-dommerudnaevnelsesraadet.dokumenttyper",
+   "rettelse bek-advokatnaevnets-virksomhed.hjemmel",
+   "rettelse kilde-advokatnaevnet-afgoerelser.dokumenttyper",
+   "rettelse tilsyn-bevismiddeltilsynet.hjemmel"
+  ],
+  "forslag": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "begrundelse": "Bestemmelserne er ordret uændrede i LBK 1330/2026. Noder rettet via rettelser, kanter via forslag (kilden skal udskiftes i hånden). bindende er ukendt, hvor kun endelighed er belagt."
+ },
+ {
+  "id": "n637",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-danmarks-faengsler.dokumenttyper"
+  ],
+  "forslag": [
+   30
+  ],
+  "begrundelse": "LBK 982/2026 er gældende; dokumenttyper-kilde flyttet og note omskrevet. bindende sat til ukendt, da loven kun siger, at der ikke kan påklages."
+ },
+ {
+  "id": "n053",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "ungdomskriminalitetsnaevnet.dk svarer fortsat ikke (502 og timeout), domstol.dk-folderen giver 403. Kræver at siden kan åbnes fra et andet net."
+ },
+ {
+  "id": "n639",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-vidensbasen.url",
+   "rettelse kilde-vidensbasen.adgang",
+   "rettelse kilde-vidensbasen.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Vejledningssiden bærer url, adgang og versionshistorik. Fjern ikke noget; opdatering.frekvens 'løbende' står ikke på siden og hviler fortsat på FAQ-PDF'en."
+ },
+ {
+  "id": "n608",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-rigspolitiet.hjemmel",
+   "rettelse sty-rigspolitiet.dokumenttyper",
+   "rettelse sty-politikredsene.hjemmel",
+   "rettelse sty-statsadvokaterne.hjemmel",
+   "rettelse sty-statsadvokaterne.dokumenttyper",
+   "rettelse sty-politiklagemyndigheden.hjemmel",
+   "rettelse sty-politiklagemyndigheden.dokumenttyper",
+   "rettelse tilsyn-bevismiddeltilsynet.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Verificerede hjemmel- og dokumenttyper-felter belagt med LBK 1330/2026; ændret ordlyd får apply til at droppe 1298-kilden."
+ },
+ {
+  "id": "n609",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   31
+  ],
+  "begrundelse": "anklagemyndigheden.dk/om-os viser tre statsadvokaturer; noten omskrevet via forslag."
+ },
+ {
+  "id": "n635",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-ungdomskriminalitetsnaevnet.dokumenttyper",
+   "rettelse lov-ungdomskriminalitetsloven.hjemmel",
+   "rettelse lov-ungdomskriminalitetsloven.dokumenttyper",
+   "rettelse lov-ungdomskriminalitetsloven.url",
+   "rettelse lov-ungdomskriminalitetsloven.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "LBK 1492/2026 er gældende. Fjern nøglen senere_aendringer på lov-ungdomskriminalitetsloven.identifikatorer: ændringerne er indarbejdet i LBK 1492."
+ }
+]

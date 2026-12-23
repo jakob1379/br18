@@ -1,0 +1,59 @@
+[
+ {
+  "note": "n072",
+  "element": "BR18 og byggevarebekendtgørelserne: hjemmels-§§ og EU-note",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Hjemmelsparagrafferne er ikke set i søgeuddrag, så kanterne er 'sandsynlig'. Det er ikke set, om BEK 1399/2019 i en fodnote angiver at gennemføre direktiv 2010/31/EU (kun BR10 er set med en sådan note), præamblens konkrete byggelovs-§§ er ikke set, og nummeret på 2018-delegationsbekendtgørelsen (formentlig BEK 982/2018) er ikke bekræftet. Forsøgt lukket 2026-12-22: 3 af 4 påstande blev verificeret, heraf 2 om kanter, der i forvejen stod som verificeret.",
+  "til": "Afklaret 23/12/2026: BEK 1399/2019 er udstedt efter byggeloven (LBK 1178/2016) og § 18 i BEK 1197/2018, og dens fodnote nævner direktiv 2010/31/EU. BEK 1831/2025 og 1832/2025 anfører byggelovens § 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D samt § 12 i BEK 519/2023.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "fastsættes efter bemyndigelse og efter bemyndigelse i henhold til § 18 i bekendtgørelse nr. 1197 af 28. september 2018"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+    "citat": "dele af Europa- Parlamentets og Rådets direktiv 2010/31/EU af 19. maj 2010 om bygningers energimæssige ydeevne"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+    "citat": "§ 30, stk. 2, § 30 C, § 31, stk. 1, 1. pkt., § 31 A, stk. 1, § 31 B, stk. 5, § 31 C, stk. 1 og § 31 D, i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "citat": "fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 519 af 16. maj 2023"
+   }
+  ],
+  "begrundelse": "Alt, hullet kalder uset, er nu set; hullet kan også slettes helt."
+ },
+ {
+  "note": "n177",
+  "element": "bek-br18|henviser_til|bek-skorstensfejer",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "BR18 krydsrefererer skorstensfejerbekendtgørelsen (xref-laws.toml), formentlig ved fyringsanlæg/skorstene.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/12/vejledninger/generel_vejledning/kap-1_1/",
+    "citat": "skal renses af skorstensfejeren, jf. bekendtgørelse for brandværnsforanstaltninger for aftrækssystemer og fyringsanlæg."
+   }
+  ],
+  "begrundelse": "Henvisningen står i BR18-vejledningen, ikke i BEK 1399/2019 eller dens 18 ændringer (fuldtekstsøgt, nul træf). Vejledningskanten vejl-br18-vejledninger findes allerede."
+ },
+ {
+  "note": "n411",
+  "element": "kilde-danskelove",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Vurderet ud fra søgeresultater, da domænet var blokeret.",
+  "til": "Forside, vilkårsside og lovsider er hentet direkte 23/12/2026.",
+  "belaeg": [
+   {
+    "url": "https://danskelove.dk/vilkår",
+    "citat": "Danske Love er et gratis opslagsværk, som kan kan benyttes af alle uden begrænsninger."
+   }
+  ],
+  "begrundelse": "Domænet er ikke længere blokeret."
+ }
+]

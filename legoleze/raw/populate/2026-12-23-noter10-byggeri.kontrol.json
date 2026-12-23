@@ -1,0 +1,42 @@
+[
+ {
+  "hvor": "rettelse kilde-bke-afgoerelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/til-klager/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-danskelove.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://danskelove.dk/register/a",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danskelove.dk/hvidvaskloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danskelove.dk/hvidvaskloven/46d",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

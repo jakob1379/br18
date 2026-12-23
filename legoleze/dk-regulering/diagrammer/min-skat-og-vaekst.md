@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 59 · kanter: 121
+Noder: 61 · kanter: 123
 
 ```mermaid
 flowchart LR
@@ -33,6 +33,7 @@ flowchart LR
     raad_skatteraadet["Skatterådet"]:::instans
     sty_skattestyrelsen["Skattestyrelsen"]:::instans
     sty_spillemyndigheden["Spillemyndigheden"]:::instans
+    org_sund_og_baelt_holding["Sund og Bælt Holding A/S"]:::instans
     tilsyn_it_tilsynet["Tilsynet med told- og skatteforvaltningens it-område (It-tilsynet)"]:::instans
     sty_toldstyrelsen["Toldstyrelsen"]:::instans
     sty_udviklings_og_forenklingsstyrelsen["Udviklings- og Forenklingsstyrelsen"]:::instans
@@ -71,6 +72,7 @@ flowchart LR
     lov_forsikringsvirksomhed["Lov om forsikringsvirksomhed i tværgående pensionskasser, livsforsikringsselskaber og skadesforsikringsselskaber m.v. (lov om forsikringsvirksomhed)"]:::retsakt
     lov_kapitalmarkedsloven["Lov om kapitalmarkeder (kapitalmarkedsloven)"]:::retsakt
     lov_restrukturering_og_afvikling["Lov om restrukturering og afvikling af visse finansielle virksomheder"]:::retsakt
+    lov_vejafgift["Lov om vejafgift"]:::retsakt
     lov_skatteforvaltningsloven["Skatteforvaltningsloven"]:::retsakt
     lov_spilleloven["Spilleloven (lov om spil)"]:::retsakt
     lov_bbr_loven -->|hjemmel_for| bek_bbr_ajourfoering
@@ -194,6 +196,8 @@ flowchart LR
     lov_bbr_loven -->|hjemmel_for| bek_bbr_finansiering_kombit
     bek_bbr_finansiering_kombit -.->|hjemmel_for| org_kombit
     sty_skatteankestyrelsen -->|klageinstans| sty_gaeldsstyrelsen
+    min_skat_og_vaekst -->|ressortansvar| lov_vejafgift
+    lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
 ```
 
 [← Overblik](oversigt.md)

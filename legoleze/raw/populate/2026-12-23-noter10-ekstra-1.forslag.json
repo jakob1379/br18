@@ -1,0 +1,116 @@
+[
+ {
+  "note": "n629",
+  "element": "bek-gst-opgaver",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Bekendtgørelse om Geodatastyrelsens opgaver og beføjelser (BEK nr. 987/2024)",
+  "til": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen (BEK nr. 1791 af 29/12/2025)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen 2025 2025-12-29"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791/pdf",
+    "citat": "Stk. 2. Bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen ophæves."
+   }
+  ],
+  "begrundelse": "BEK 987/2024 er ophævet; url og identifikatorer viser allerede 1791."
+ },
+ {
+  "note": "n629",
+  "element": "min-klima-energi-og-forsyning|delegation|sty-geodatastyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 987/2024 om Geodatastyrelsens opgaver og beføjelser",
+  "til": "BEK 1791/2025 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen 2025 2025-12-29"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791/pdf",
+    "citat": "Stk. 2. Bekendtgørelse nr. 987 af 27. august 2024 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1791/pdf",
+    "citat": "§ 4. Geodatastyrelsen varetager opgaver og alle administrative beføjelser, som klima-, energi- og forsyningsministeren er tillagt i lov om udstykning og anden registrering i matriklen m.v., jf. dog stk. 2."
+   }
+  ],
+  "begrundelse": "Kantens kilde skal også skiftes fra 987/2024-PDF'en til eli/lta/2025/1791."
+ },
+ {
+  "note": "n463",
+  "element": "kilde-dfa-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Største samlede praksissamling om forbrugerklager over banker, realkredit og fonde; vejledende, men tungt vejende i praksis.",
+  "til": "Største samlede praksissamling om forbrugerklager over banker, realkredit og fonde; en afgørelse er bindende for virksomheden, medmindre den inden 30 kalenderdage skriftligt meddeler, at den ikke vil være bundet.",
+  "belaeg": [
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "citat": "Ønsker den finansielle virksomhed ikke at være bundet af Ankenævnets afgørelse, skal det skriftligt meddele dette til Ankenævnet inden 30 kalenderdage fra forkyndelsen af afgørelsen"
+   },
+   {
+    "url": "https://fanke.dk/media/oexkutfl/vedtaegter-dfa-2025-det-finansielle-ankenaevn.pdf",
+    "citat": "Ankenævnets afgørelse kan tvangsfuldbyrdes over for den finansielle virksomhed efter udløbet af fristerne i § 20, stk. 4, og § 24, stk. 2"
+   }
+  ],
+  "begrundelse": "Feltet ingest har ingen rettelsesvej; påføres i hånden."
+ },
+ {
+  "note": "n439",
+  "element": "lov-radioudstyrsloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ressorten er en slutning (sandsynlig): ændringsforslaget fra 2023 blev fremsat af klima-, energi- og forsyningsministeren med SDFI som myndighed; tele- og bredbåndsreguleringen flyttede til Digitaliseringsstyrelsen i aug. 2024 (lex.dk), og den beslægtede frekvenslov (LBK nr. 119 af 21/01/2026), som også dækker tilsyn med elektromagnetiske forstyrrelser, er registreret under Digitaliseringsministeriet/Digitaliseringsstyrelsen (j.nr. 2026-471). Digitaliseringsministeriet blev 3/6/2026 lagt ind i min-forskning-uddannelse-og-digitalisering (BEK 514/2026 § 4). Radioudstyrsloven selv er ikke set med ressortangivelse efter 2023, så der er ingen ressortkant, og kontrolmyndigheden er ukendt.",
+  "til": "Ressort: Forsknings-, Uddannelses- og Digitaliseringsministeriet (Retsinformations ministeriefelt, også på BEK 1037 af 23/11/2026 udstedt efter lovens § 30). Kontrolmyndighed: Sikkerhedsstyrelsen (§ 32), medmindre andet følger af loven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, fastsættes"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+   }
+  ],
+  "begrundelse": "Ressortkanten er verificeret, og § 32 udpeger kontrolmyndigheden."
+ },
+ {
+  "note": "n439",
+  "element": "Radioudstyrsloven (EMC/RED): ressort og kontrolmyndighed",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Ressort er sat til min-forskning-uddannelse-og-digitalisering via en slutningskæde (SDFI administrerede området; tele- og bredbåndsregulering flyttede til Digitaliseringsstyrelsen aug. 2024; Digitaliseringsministeriet lagt ind i FUDM 3/6/2026; frekvensloven LBK 119/2026 registreret under Digitaliseringsministeriet), mens verifikator A pegede på KEFM (seneste direkte kilde 2023). Kontrolmyndigheden efter § 32 for EMC/RED-markedsovervågning er ikke fundet; ingen ressortkant.",
+  "til": "Afklaret: ressort er min-forskning-uddannelse-og-digitalisering (verificeret ressortkant), og Sikkerhedsstyrelsen er kontrolmyndighed efter § 32, medmindre andet følger af loven. Hullet kan lukkes.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+    "citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, fastsættes"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Sikkerhedsstyrelsen er kontrolmyndighed, medmindre andet følger af denne lov."
+   }
+  ],
+  "begrundelse": "Begge åbne punkter er besvaret."
+ },
+ {
+  "note": "n409",
+  "element": "naevn-arbejdsmiljoeklagenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "(ifølge et søgeresumé linker de til fuldtekst på Retsinformation – ikke efterprøvet)",
+  "til": "(nyhedsbrevene linker til afgørelserne i fuld længde på Retsinformation, jf. årsberetning 2025)",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/Media/639231745925411849/arbejdsmiljoeklagenaevnets-aarsberetning-2025.pdf",
+    "citat": "Nyhedsbrevene indeholder et kort resumé af den offentliggjorte afgørelse og links til Retsinformation, hvor afgørelserne kan læses i deres helhed."
+   }
+  ],
+  "begrundelse": "Forbeholdet er nu efterprøvet."
+ }
+]

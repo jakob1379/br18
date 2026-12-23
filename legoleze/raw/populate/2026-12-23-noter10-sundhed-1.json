@@ -1,0 +1,123 @@
+{
+ "omraade": "sundhed",
+ "noder": [
+  {
+   "id": "kilde-stpk-abortankenaevnet-resumeer",
+   "navn": "Resuméer af afgørelser fra Abortankenævnet (stpk.dk)",
+   "type": "dokumentkilde",
+   "ministerium": "min-sundhed-og-kirke",
+   "status": "aktiv",
+   "domaener": [
+    "sundhed"
+   ],
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "resumé af afgørelse",
+      "bindende": "ukendt",
+      "note": "udvalgte resuméer"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+      "citat": "Resuméer af afgørelser fra Abortankenævnet Se udvalgte resuméer af afgørelser fra Abortankenævnet."
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+      "citat": "Resuméer af afgørelser fra Abortankenævnet Se udvalgte resuméer af afgørelser fra Abortankenævnet."
+     }
+    ]
+   },
+   "adgang": {
+    "vaerdier": [
+     "HTML"
+    ],
+    "note": "Oversigtsside med filtre (år, alder, afgørelse, juridisk tema) og en HTML-side pr. resumé.",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+      "citat": "År Vælg Alder Vælg Afgørelse Vælg Juridisk tema Vælg Nulstil filter"
+     },
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+      "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "andet": "Resuméerne har et sagsnummer, fx 26AN13 (ét eksempel).",
+    "belaeg": [
+     {
+      "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/26an13/",
+      "citat": "Sagsnummer: 26AN13 Offentliggørelsesdato: tirsdag den 3. november 2026"
+     }
+    ]
+   },
+   "ingest": {
+    "vaerdi": 2,
+    "besvaer": 2,
+    "begrundelse": "Udvalgte resuméer af abortsager; uden betydning for bygge- og forvaltningsretten i øvrigt."
+   },
+   "note": "Oversigten viste ingen resultater ved hentning 2026-12-23; enkelte resuméer kan åbnes direkte."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-abortankenaevnet",
+   "type": "udsteder",
+   "to": "kilde-stpk-abortankenaevnet-resumeer",
+   "beskrivelse": "Udvalgte resuméer af nævnets afgørelser offentliggøres på stpk.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+     "citat": "Resuméer af afgørelser fra Abortankenævnet Se udvalgte resuméer af afgørelser fra Abortankenævnet."
+    }
+   ]
+  },
+  {
+   "from": "lov-sundhedsloven",
+   "type": "hjemmel_for",
+   "to": "sty-sundhedsstyrelsen",
+   "beskrivelse": "§ 212: Sundhedsstyrelsen er en styrelse under sundhedsministeren, der bistår sundhedsministeren og ældreministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Sundhedsstyrelsen er en styrelse under sundhedsministeren, der bistår henholdsvis sundhedsministeren og ældreministeren med den centrale forvaltning af sundhedsmæssige anliggender"
+    }
+   ]
+  },
+  {
+   "from": "lov-sundhedsloven",
+   "type": "hjemmel_for",
+   "to": "sty-styrelsen-for-patientsikkerhed",
+   "beskrivelse": "§ 213: Styrelsen for Patientsikkerhed fører det overordnede tilsyn med sundhedsforholdene og den sundhedsfaglige virksomhed.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+     "citat": "Styrelsen for Patientsikkerhed fører det overordnede tilsyn med sundhedsforholdene og den sundhedsfaglige virksomhed på sundhedsområdet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Vilkår for genbrug af Abortankenævnets resuméer på stpk.dk",
+   "type": "uklart",
+   "beskrivelse": "Oversigtssiden har ingen tekst om ophavsret, genbrug eller opdateringsfrekvens; kun links til tilgængelighed, privatliv og cookies.",
+   "noder": [
+    "kilde-stpk-abortankenaevnet-resumeer"
+   ],
+   "kilder": [
+    "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/"
+   ]
+  }
+ ],
+ "noter": "Ingen node for Digital Sundhed Danmark eller lov nr. 1758/2025. sty-sundhedsdatastyrelsen skal have ny status 1/1/2027."
+}

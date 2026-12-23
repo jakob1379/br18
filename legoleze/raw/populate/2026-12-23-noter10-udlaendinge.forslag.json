@@ -1,0 +1,36 @@
+[
+ {
+  "note": "n021",
+  "element": "Tidligere navne og stiftelsesdatoer for Udlændingestyrelsen, SIRI og Hjemrejsestyrelsen",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "SIRI's stiftelsesdato ikke fundet.",
+  "til": "SIRI blev etableret som ny styrelse, da Udlændinge-, Integrations- og Boligministeriet blev oprettet ved kongelig resolution af 28. juni 2015; der er derfor intet tidligere navn at registrere for SIRI.",
+  "belaeg": [
+   {
+    "url": "https://uim.dk/media/fhmcrjqo/tal-og-fakta-paa-udl-omr-2015.pdf",
+    "citat": "ations- og Boligministeriet blev oprettet ved kongelig resolution af 28. juni 2015 og fik ansvaret for udlændingeområdet"
+   },
+   {
+    "url": "https://uim.dk/media/fhmcrjqo/tal-og-fakta-paa-udl-omr-2015.pdf",
+    "citat": "Samtidig blev der etableret en ny styrelse \"Styrelsen for International Rekruttering og Integration\" til varetagelse af sager om erhverv, studie, au pair, mv."
+   }
+  ],
+  "begrundelse": "Officiel publikation viser, at SIRI var en ny styrelse i 2015; hulets SIRI-del er løst."
+ },
+ {
+  "note": "n611",
+  "element": "naevn-udlaendingenaevnet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Sekretariat i Hjemrejsestyrelsen.",
+  "til": "Sekretariatsbistand stilles til rådighed af Hjemrejsestyrelsen, dog af Udlændingestyrelsen, hvis Hjemrejsestyrelsen har truffet afgørelse i 1. instans (BEK nr. 248 af 5/2/2026 § 25).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+    "citat": "Hjemrejsestyrelsen, dog Udlændingestyrelsen, hvis Hjemrejsestyrelsen har truffet afgørelse i 1. instans, stiller sekretariatsbistand til rådighed for Udlændingenævnet."
+   }
+  ],
+  "begrundelse": "Forretningsordenens § 25 har en undtagelse, som noten udelader."
+ }
+]

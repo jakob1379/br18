@@ -1,0 +1,89 @@
+[
+ {
+  "note": "n445",
+  "element": "bv-build-anvisning-213",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kun metadata, bygger på faglig viden.",
+  "til": "Anvisningen beskriver den beregningsmetode, som energibestemmelserne i BR18 henviser til, og består af beregningsprogrammet Be18 og vejledningen til det. Efter BR18 § 251 skal eftervisning ske på grundlag af anvisningen.",
+  "belaeg": [
+   {
+    "url": "https://www.anvisninger.dk/sbi/213",
+    "citat": "SBi-anvisning 213, Bygningers energibehov, beskriver den beregningsmetode, som energibestemmelserne i Bygningsreglement 2018 henviser til. Anvisningen består af beregningsprogrammet Be18 og vejledningen til det"
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/251_256/",
+    "citat": "Eftervisning skal ske på grundlag af SBi-anvisning 213 Bygningers energibehov."
+   }
+  ],
+  "begrundelse": "Noten er forældet: indholdet er nu belagt på anvisningens egen side og i BR18 § 251."
+ },
+ {
+  "note": "n470",
+  "element": "lov-energinetloven|hjemmel_for|bek-systemansvar",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Systemansvarsbekendtgørelsen (BEK nr. 895 af 09/10/2026) har også hjemmel i lov om Energinet.",
+  "til": "Systemansvarsbekendtgørelsen (BEK nr. 895 af 09/10/2026) har også hjemmel i lov om Energinet (§ 4, stk. 8 og 10, § 4 e, stk. 3, § 19 a, stk. 1, og § 21, stk. 2).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "§ 4, stk. 8 og 10, § 4 e, stk. 3, § 19 a, stk. 1, og § 21, stk. 2, i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Bekendtgørelse nr. 1206 af 8. oktober 2025 om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. ophæves."
+   }
+  ],
+  "begrundelse": "Fjern også kilden https://www.retsinformation.dk/eli/lta/2025/1206/pdf fra kantens kilder; kilden 2026/895 bliver."
+ },
+ {
+  "note": "n222",
+  "element": "bek-tilslutning-varme|henviser_til|bek-projektbekendtgoerelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Efter varmeforsyningsloven kan tilslutningspligt kun pålægges på grundlag af et godkendt projekt efter projektbekendtgørelsen. BEK 1179/2025 omfatter pligter pålagt før 1/1/2019. En direkte henvisning i 1179-teksten er ikke set.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, som ændret ved lov nr. 468 af 14. maj 2025 og lov nr. 736 af 20. juni 2025, fastsættes efter forhandling med de kommunale organisationer og efter bemyndigelse i henhold til § 5, stk. 1, i bekendtgørelse nr. 840"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1179",
+    "citat": "træffer kommunalbestyrelsen samtidig med projektgodkendelsen beslutning om, at de omhandlede opvarmningssystemer ikke må etableres"
+   }
+  ],
+  "begrundelse": "Fuldtekstsøgning på 'projekt' i BEK 1179 giver kun 'projektgodkendelsen' (§ 8, stk. 2); projektbekendtgørelsen nævnes ikke. Kanttypen kræver en henvisning."
+ },
+ {
+  "note": "n472",
+  "element": "lov-energinetloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Nyt id (ikke på konventionslisten). Der er ikke fundet nogen LBK, der indarbejder ændringerne fra 2025. Retsinformation-id 213035 blev i den oprindelige kortlægning koblet til LBK 997/2018, men id-rækkefølgen (213286 = BEK 181 af 05/03/2020) peger på en konsolidering fra ca. februar 2020; koblingen skal efterprøves.",
+  "til": "Nyt id (ikke på konventionslisten). Der er ikke fundet nogen LBK, der indarbejder ændringerne fra 2025.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "i lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023, som ændret ved lov nr. 341 af 3. april 2025, fastsættes"
+   }
+  ],
+  "begrundelse": "Passagen om id 213035 og LBK 997/2018 er forældet; LBK 271/2023 er gældende (Retsinformation: Valid)."
+ },
+ {
+  "note": "n505",
+  "element": "sty-faerdselsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "url er en emneside om AFIR, ikke styrelsens forside. ",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/",
+    "citat": "Færdselsstyrelsen Åbningstider Information Find Sorsigvej 35 6760 Ribe"
+   }
+  ],
+  "begrundelse": "Sætningen bortfalder, når url rettes til forsiden https://www.fstyr.dk/."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 276 · kanter: 478
+Noder: 279 · kanter: 482
 
 ```mermaid
 flowchart LR
@@ -123,6 +123,7 @@ flowchart LR
     naevn_ankenaevnet_for_soefartsforhold["Ankenævnet for Søfartsforhold"]:::klage
     naevn_ankenaevnet_paa_energiomraadet["Ankenævnet på Energiområdet"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
+    dom_boligretten["Boligretten (ved byretterne)"]:::klage
     naevn_byfornyelsesnaevnet["Byfornyelsesnævnet (et nævn i hver region)"]:::klage
     naevn_byggeklageenheden["Byggeklageenheden"]:::klage
     naevn_bygningssagkyndige["Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::klage
@@ -137,6 +138,7 @@ flowchart LR
     naevn_tilstandsrapporter["Klagenævnet for Tilstandsrapporter"]:::klage
     naevn_klagenaevnet_for_udbud["Klagenævnet for Udbud"]:::klage
     naevn_konkurrenceankenaevnet["Konkurrenceankenævnet"]:::klage
+    dom_landsretterne["Landsretterne (Østre og Vestre Landsret)"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     naevn_planklagenaevnet["Planklagenævnet"]:::klage
     naevn_revisornaevnet["Revisornævnet"]:::klage
@@ -266,6 +268,7 @@ flowchart LR
     lov_naturbeskyttelsesloven["Lov om naturbeskyttelse (naturbeskyttelsesloven)"]:::retsakt
     lov_planloven["Lov om planlægning (planloven)"]:::retsakt
     lov_produktloven["Lov om produkter og markedsovervågning (produktloven)"]:::retsakt
+    lov_radioudstyrsloven["Lov om radioudstyr og elektromagnetiske forhold"]:::retsakt
     lov_elsikkerhedsloven["Lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven)"]:::retsakt
     lov_sikkerhed_til_soes["Lov om sikkerhed til søs"]:::retsakt
     lov_sikkerhedsundersoegelse_soeulykker["Lov om sikkerhedsundersøgelse af ulykker til søs"]:::retsakt
@@ -370,7 +373,6 @@ flowchart LR
     lov_vandsektorloven -->|hjemmel_for| tilsyn_vandsektortilsynet
     lov_varmeforsyningsloven -->|hjemmel_for| naevn_energiklagenaevnet
     lov_ve_loven -->|hjemmel_for| naevn_energiklagenaevnet
-    lov_visse_produkter -->|hjemmel_for| bek_personlige_vaernemidler_indretning
     bek_atex_produkter -->|implementerer_EU| eu_dir_2014_34
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_elmateriel -->|implementerer_EU| eu_dir_2014_35
@@ -661,11 +663,10 @@ flowchart LR
     min_erhverv -.->|ressortansvar| naevn_teleklagenaevnet
     lov_teleloven -->|hjemmel_for| naevn_teleklagenaevnet
     lov_teleloven -->|hjemmel_for| bek_teleklagenaevnets_virksomhed
-    naevn_teleklagenaevnet -->|klageinstans| sty_erhvervsstyrelsen
     naevn_teleklagenaevnet -->|udsteder| kilde_teleklagenaevn_afgoerelser
     sty_naevnenes_hus -->|tilsyn| naevn_teleankenaevnet
     lov_ecodesignloven -->|hjemmel_for| bek_ens_opgaver
-    lov_produktloven -.->|hjemmel_for| bek_personlige_vaernemidler_indretning
+    lov_produktloven -->|hjemmel_for| bek_personlige_vaernemidler_indretning
     naevn_energiklagenaevnet -->|klageinstans| sty_arbejdstilsynet
     naevn_energiklagenaevnet -->|klageinstans| min_klima_energi_og_forsyning
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| min_miljoe
@@ -762,6 +763,12 @@ flowchart LR
     sty_erhvervsstyrelsen -->|tilsyn| bek_byggevarer_cpr2011
     min_erhverv -.->|ressortansvar| lov_ecodesignloven
     dom_domstolene -->|domstolsproevelse| lov_ecodesignloven
+    naevn_ankenaevnet_for_soefartsforhold -->|klageinstans| sty_den_maritime_havarikommission
+    dom_landsretterne -->|domstolsproevelse| sty_skibsregistrator
+    dom_boligretten -->|domstolsproevelse| naevn_byfornyelsesnaevnet
+    vejl_erhvervsstyrelsen_notifikation_informationsprocedure -->|henviser_til| bek_informationsprocedure_tekniske_forskrifter
+    naevn_teleklagenaevnet -->|klageinstans| sty_konkurrence_og_forbrugerstyrelsen
+    lov_radioudstyrsloven -->|hjemmel_for| sty_sikkerhedsstyrelsen
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

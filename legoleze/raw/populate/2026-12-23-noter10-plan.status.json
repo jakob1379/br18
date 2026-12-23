@@ -1,0 +1,55 @@
+[
+ {
+  "id": "n580",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-miljoevurdering-planer.url"
+  ],
+  "forslag": [],
+  "begrundelse": "mim.dk-PDF er død; VEJ 9094 står som Valid på Retsinformation."
+ },
+ {
+  "id": "n582",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Guidens forside viser titlen og 'Opdateret 23. juli 2019'."
+ },
+ {
+  "id": "n631",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-beskikkelse-landinspektoer.hjemmel",
+   "bek-beskikkelse-landinspektoer.dokumenttyper",
+   "bek-beskikkelse-landinspektoer.url",
+   "bek-beskikkelse-landinspektoer.identifikatorer",
+   "kant lov-landinspektoerloven|hjemmel_for|bek-beskikkelse-landinspektoer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 63/2016 er Valid; node og hjemmel_for-kant leveret."
+ },
+ {
+  "id": "n634",
+  "udfald": "rettet",
+  "paastande": [
+   "naevn-museumsnaevnet.hjemmel",
+   "naevn-museumsnaevnet.dokumenttyper",
+   "naevn-museumsnaevnet.url",
+   "kant min-kultur|ressortansvar|naevn-museumsnaevnet",
+   "kant lov-museumsloven|hjemmel_for|naevn-museumsnaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "Museumsnævnet oprettet som node. Ingen kant til museerne: tilsynet føres efter § 14, stk. 5, af Kulturministeriet, så ingen kanttype passer på statsanerkendelsen."
+ },
+ {
+  "id": "n579",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-geodatastyrelsen.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1791/2025 er gældende og ophæver BEK 987/2024."
+ }
+]

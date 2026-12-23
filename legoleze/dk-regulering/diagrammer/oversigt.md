@@ -47,6 +47,7 @@ flowchart LR
     naevn_ankenaevnet_for_tilsynsafgoerelser["Ankenævnet for Tilsynsafgørelser"]:::klage
     naevn_ankenaevn_oplaeringsvirksomheder["Ankenævnet vedrørende Oplæringsvirksomheder (tidl. Ankenævnet vedrørende Praktikvirksomheder)"]:::klage
     sty_ankestyrelsen["Ankestyrelsen"]:::instans
+    org_arbejdsgivernes_uddannelsesbidrag["Arbejdsgivernes Uddannelsesbidrag (AUB)"]:::instans
     org_arbejdsmarkedets_erhvervssikring["Arbejdsmarkedets Erhvervssikring (AES)"]:::instans
     org_atp["Arbejdsmarkedets Tillægspension (ATP)"]:::instans
     raad_arbejdsmarkedsraadet["Arbejdsmarkedsrådet"]:::instans
@@ -134,6 +135,7 @@ flowchart LR
     naevn_ligebehandlingsnaevnet["Ligebehandlingsnævnet"]:::klage
     raad_laegemiddelnaevnet["Lægemiddelnævnet"]:::instans
     sty_laegemiddelstyrelsen["Lægemiddelstyrelsen"]:::instans
+    fond_loenmodtagernes_feriemidler["Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)"]:::instans
     fond_loenmodtagernes_garantifond["Lønmodtagernes Garantifond (LG)"]:::instans
     raad_menighedsraadene["Menighedsrådene"]:::instans
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
@@ -141,6 +143,7 @@ flowchart LR
     sty_miljoestyrelsen["Miljøstyrelsen"]:::instans
     naevn_motorankenaevn["Motorankenævn"]:::klage
     sty_motorstyrelsen["Motorstyrelsen"]:::instans
+    naevn_museumsnaevnet["Museumsnævnet"]:::klage
     naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
     sty_naturstyrelsen["Naturstyrelsen"]:::instans
     sty_naevnenes_hus["Nævnenes Hus"]:::instans
@@ -154,6 +157,7 @@ flowchart LR
     naevn_pressenaevnet["Pressenævnet"]:::klage
     tilsyn_provstiudvalgene["Provstiudvalgene"]:::instans
     naevn_radio_og_tv_naevnet["Radio- og tv-nævnet"]:::klage
+    raad_retslaegeraadet["Retslægerådet"]:::instans
     naevn_revisornaevnet["Revisornævnet"]:::klage
     sty_rigsadvokaten["Rigsadvokaten"]:::instans
     sty_rigspolitiet["Rigspolitiet"]:::instans
@@ -200,6 +204,7 @@ flowchart LR
     naevn_tvangsbehandlingsnaevnet["Tvangsbehandlingsnævnet"]:::klage
     naevn_tvistighedsnaevnet["Tvistighedsnævnet"]:::klage
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
+    sty_uddannelses_og_forskningsstyrelsen["Uddannelses- og Forskningsstyrelsen"]:::instans
     naevn_udlaendingenaevnet["Udlændingenævnet"]:::klage
     sty_udlaendingestyrelsen["Udlændingestyrelsen"]:::instans
     sty_udviklings_og_forenklingsstyrelsen["Udviklings- og Forenklingsstyrelsen"]:::instans
@@ -376,7 +381,6 @@ flowchart LR
     min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
     min_erhverv -.->|ressortansvar| naevn_byfornyelsesnaevnet
     min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
-    min_miljoe -->|ressortansvar| naevn_miljoemaerkenaevnet
     min_by_land_og_transport -->|ressortansvar| org_sund_og_baelt_holding
     min_kultur -.->|ressortansvar| naevn_tipsungdomsnaevnet
     min_erhverv -->|ressortansvar| naevn_tilstandsrapporter
@@ -387,6 +391,12 @@ flowchart LR
     min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
     min_klima_energi_og_forsyning -->|ressortansvar| sty_dmi_kort_og_grunddata
     min_justits -.->|ressortansvar| raad_det_veterinaere_sundhedsraad
+    min_undervisning -->|ressortansvar| org_arbejdsgivernes_uddannelsesbidrag
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_feriemidler
+    min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen
+    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
+    min_kultur -.->|ressortansvar| naevn_museumsnaevnet
+    min_justits -->|ressortansvar| raad_retslaegeraadet
 ```
 
 ## Ministerområder

@@ -1,0 +1,238 @@
+[
+ {
+  "hvor": "bek-jordforureningsdata.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-jordforureningsdata.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "163504",
+   "DocumentTitle": "Bekendtgørelse om indberetning og registrering af jordforureningsdata",
+   "Year": "2014",
+   "DiesSigni": "2014-06-18",
+   "Status": "Valid",
+   "Number": "658",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-jordforureningsdata.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "163504",
+   "DocumentTitle": "Bekendtgørelse om indberetning og registrering af jordforureningsdata",
+   "Year": "2014",
+   "DiesSigni": "2014-06-18",
+   "Status": "Valid",
+   "Number": "658",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-jordforureningsdata.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "163504",
+   "DocumentTitle": "Bekendtgørelse om indberetning og registrering af jordforureningsdata",
+   "Year": "2014",
+   "DiesSigni": "2014-06-18",
+   "Status": "Valid",
+   "Number": "658",
+   "Ministry": "Miljøministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2014/658",
+   "lovtidende": "BEK nr. 658 af 18/06/2014"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant min-miljoe|ressortansvar|bek-jordforureningsdata",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-jordforureningsloven|hjemmel_for|bek-jordforureningsdata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-jordforureningsdata|henviser_til|kilde-dk-jord",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-plan-og-landdistriktsstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-datafordeleren.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nyhedsbrev.ens.dk/archive/1281215/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/analyser-og-statistik",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ens.dk/media/435/download",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-ens-dk.opdatering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.hbemo.dk/nyhedsbrev",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.hbemo.dk/nyhedsbrev",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse org-teknologisk-institut.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://gts-net.dk/institutter/teknologisk-institut/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/forskning-og-innovation/forsknings-og-testfaciliteter/godkendt-teknologisk-service/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/160",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/160",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/256544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/256544",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://ufsn.dk/forskning-og-innovation/forsknings-og-testfaciliteter/godkendt-teknologisk-service/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.teknologisk.dk/om",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

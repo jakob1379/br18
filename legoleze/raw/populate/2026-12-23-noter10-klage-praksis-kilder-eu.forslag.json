@@ -1,0 +1,36 @@
+[
+ {
+  "note": "n524",
+  "element": "cirk-retsinformation-afgoerelser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om cirkulæret stadig gælder, kommer kun fra en sekundær kilde (Lovguiden).",
+  "til": "Retsinformation har cirkulæret (CIR nr. 85) med status Valid, og Civilstyrelsen henviser til det for de nærmere regler om indlæggelse og ajourføring af afgørelser. En hjemmelsbestemmelse er ikke fundet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/mt/1988/85",
+    "citat": "1997-09-25 2002-04-08 Valid 85 Ministerialtidende"
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/retsinformation/konkrete-afgoerelser-i-retsinformation",
+    "citat": "De nærmere regler om indlæggelse og ajourføring af afgørelser i Retsinformation findes i: Cirkulære nr. 85 af 8. juli 1988 om indlæggelse af afgørelser i Retsinformation"
+   }
+  ],
+  "begrundelse": "Gyldigheden fremgår nu af primære kilder."
+ },
+ {
+  "note": "n526",
+  "element": "lov-klagenaevn-for-udbud-loven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Naevn-klagenaevnet-for-udbud findes i registry'et, men uden hjemmelslov.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+    "citat": "§ 9. Klagenævnet for Udbud består af en formand og et antal næstformænd (formandskabet) samt et antal sagkyndige medlemmer."
+   }
+  ],
+  "begrundelse": "Loven er nævnets hjemmelslov, og hjemmel_for-kanten findes."
+ }
+]

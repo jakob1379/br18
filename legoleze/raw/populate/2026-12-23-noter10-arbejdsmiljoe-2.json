@@ -1,0 +1,118 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [
+  {
+   "id": "bek-paabud-psykisk-arbejdsmiljoe",
+   "navn": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø",
+   "type": "bekendtgørelse",
+   "ministerium": "min-beskaeftigelse-og-ligestilling",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Udstedt i medfør af § 21, stk. 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+      "citat": "I medfør af § 21, stk. 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+      "citat": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+      "citat": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+      "citat": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "bek-personlige-vaernemidler",
+   "type": "implementerer_EU",
+   "to": "eu-dir-1989-656",
+   "beskrivelse": "Bekendtgørelsen gennemfører dele af Rådets direktiv 89/656/EØF om arbejdstagernes brug af personlige værnemidler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Rådets direktiv 89/656/EØF af 30. november 1989 om minimumsforskrifter for sikkerhed og sundhed i forbindelse med arbejdstagernes brug af personlige værnemidler under arbejdet"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "bek-paabud-psykisk-arbejdsmiljoe",
+   "beskrivelse": "Bekendtgørelsen hører under Beskæftigelses- og Ligestillingsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-paabud-psykisk-arbejdsmiljoe",
+   "beskrivelse": "Bekendtgørelsen er udstedt i medfør af § 21, stk. 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "I medfør af § 21, stk. 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret ved lov nr. 1540 af 12. december 2023"
+    }
+   ]
+  },
+  {
+   "from": "bek-paabud-psykisk-arbejdsmiljoe",
+   "type": "hjemmel_for",
+   "to": "org-autoriserede-arbejdsmiljoeraadgivere",
+   "beskrivelse": "§ 4: en arbejdsgiver med påbud om undersøgelse af det psykiske arbejdsmiljø skal anvende en rådgivningsvirksomhed, der er autoriseret til det psykosociale område.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Arbejdsgiver skal opfylde et påbud om undersøgelse af det psykiske arbejdsmiljø ved at anvende en rådgivningsvirksomhed, der er autoriseret til det psykosociale område."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-erhvervsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://erhvervsstyrelsen.dk/",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/",
+     "citat": "Erhvervsstyrelsen arbejder for at gøre det enkelt og attraktivt at drive ansvarlig virksomhed i hele Danmark"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Direktiv 2010/32/EU og 2019/1832 er ikke oprettet som noder. Orkestrator 2026-12-23: Fjernet ved fletningen (trin 2, dom baerer-ikke): ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn."
+}

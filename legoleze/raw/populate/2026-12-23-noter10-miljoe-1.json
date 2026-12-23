@@ -1,0 +1,73 @@
+{
+ "omraade": "miljoe",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-stoej-transformationsomraader",
+   "type": "henviser_til",
+   "to": "lov-planloven",
+   "beskrivelse": "Tillægget knytter sig til planlovens § 15 a, stk. 3, der giver mulighed for, at de vejledende grænseværdier i en lokalplan kan overskrides i transformationsområder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "Den nye bestemmelse § 15 a, stk. 3 i planloven giver derfor mulighed for, at de vejledende grænseværdier"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
+     "citat": "fremgår det af bemærkningerne til planloven, at der som følge af stk. 3 vil ske en supplering af anvisningerne i et tillæg til Miljøstyrelsens vejledning om støj fra virksomheder"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "naevn-miljoemaerkenaevnet",
+   "beskrivelse": "Miljømærkerne blev ved kgl. resolution af 3. juni (2026) flyttet til klima-, energi- og forsyningsministerens område, jf. Miljømærkenævnets årsberetning 2025.",
+   "belaeg": [
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+    },
+    {
+     "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+     "citat": "Miljømærkenævnets årlige beretning omhandler nævnets godkendelser af kriterier for det nordiske miljømærke, Svanemærket"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-kystdirektoratet",
+   "felt": "hjemmel",
+   "tekst": "Kompetencen hviler på delegation i BEK nr. 269 af 06/03/2020 om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet: § 19 giver direktoratet myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse og klitfredning, og § 21 henlægger en række af miljøministerens beføjelser efter kystbeskyttelsesloven til det. BEK nr. 580 af 29/05/2013 om Kystdirektoratets opgaver og beføjelser er ændret ved BEK nr. 797 af 21/06/2016, der bl.a. ophævede § 1 og §§ 3-6. Direktoratet overgik i 2024 fra Naturstyrelsen til Miljøstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Kystdirektoratet rådgiver miljøministeren og varetager myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse samt klitfredning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "i lov om kystbeskyttelse m.v., jf. lovbekendtgørelse nr. 57 af 21. januar 2019, (herefter kystbeskyttelsesloven) udøves af Kystdirektoratet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+     "citat": "I bekendtgørelse nr. 580 af 29. maj 2013 om Kystdirek"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+     "citat": "§ 1, §§ 3 - 6, § 10, stk. 2, og § 14 ophæves."
+    },
+    {
+     "url": "https://mst.dk/media/w3einhnl/miljoestyrelsens-aarsrapport-2024.pdf",
+     "citat": "Med ændringen overgik Kystdirektoratet ligeledes fra Natur- til Miljøstyrelsen"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se forslag: ressort for Miljømærkenævnet flyttet til KEFM; BEK 580/2013 bærer ikke længere Kystdirektoratets kystopgaver."
+}

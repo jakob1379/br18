@@ -1,0 +1,51 @@
+[
+ {
+  "note": "n545",
+  "element": "kilde-byg-og-miljoe",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "KL's rolle er indirekte: KOMBIT blev dannet 2009 på basis af Kommune Holding A/S ejet af KL (ældre sekundærkilde), så den tidligere kant 'KL administrerer platformen' er fjernet.",
+  "til": "KL's rolle er uafklaret: Københavns Kommunes FAQ skriver, at platformen administreres af KL, mens KOMBITs materiale til leverandørmødet 22/6/2026 viser, at KOMBIT forestår genudbuddet og prioriterer videreudviklingen (KOMBIT blev dannet 2009 på basis af Kommune Holding A/S ejet af KL, ældre sekundærkilde). Der er derfor ingen kant fra KL til portalen.",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/hjaelp-til-din-byggeansoegning/byg-og-miljoe-bom-ofte-stillede-spoergsmaal",
+    "citat": "Platformen administreres af KL og bruges af kommuner i hele landet til behandling af bygge- og miljøsager."
+   },
+   {
+    "url": "https://cdn.kombit.dk/kombit/Media/639179267906208165/leverandoermoede-vedr-udbud-handouts.pdf",
+    "citat": "KOMBIT prioriterer løbende via POrollen"
+   }
+  ],
+  "begrundelse": "FAQ'ens KL-udsagn omtales nu som forbehold. KOMBIT-kanten står."
+ },
+ {
+  "note": "n539",
+  "element": "reg-vandloebsregulativer",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "ingen",
+  "til": "min-natur-og-dyrevelfaerd",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+    "citat": "I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019, fastsættes efter bemyndigelse"
+   }
+  ],
+  "begrundelse": "BEK 713 af 25/08/2026 efter vandløbsloven har ministeriefeltet Natur og Dyrevelfærd; lov-vandloebsloven og bek-vandloebsregulativer står allerede der."
+ },
+ {
+  "note": "n539",
+  "element": "reg-vandloebsregulativer",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "ministerium følger hjemmelsloven og er sat til min-natur-og-dyrevelfaerd med sikkerhed sandsynlig (faglig slutning fra ressortomlægningen af vandmiljøet 29/8/2024; min-miljoe kan ikke udelukkes).",
+  "til": "ministerium følger hjemmelsloven (vandløbsloven): min-natur-og-dyrevelfaerd.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+    "citat": "I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb, jf. lovbekendtgørelse nr. 1217 af 25. november 2019, fastsættes efter bemyndigelse"
+   }
+  ],
+  "begrundelse": "Noten bringes i overensstemmelse med feltet."
+ }
+]

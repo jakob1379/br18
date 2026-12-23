@@ -1,0 +1,70 @@
+[
+ {
+  "id": "n420",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-huslejenaevn-dk.adgang"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "Begge registre har API ifølge siderne. Adgang rettet, node-noten ajourført og hullet omskrevet."
+ },
+ {
+  "id": "n022",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse lov-almenboligloven.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "L 18 er vedtaget 27/8/2026 og udstedt som LOV 724. identifikatorer.andet omskrevet til kun belagte oplysninger; ældre LBK'er står allerede i opdatering.versionshistorik."
+ },
+ {
+  "id": "n422",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Landsbyggefonden kalder den 'den lovbestemte konto'. Noten rettet; typen fond beholdt, da ingen type passer bedre."
+ },
+ {
+  "id": "n424",
+  "udfald": "rettet",
+  "paastande": [
+   "kant dom-boligretten|domstolsproevelse|naevn-byfornyelsesnaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "Byfornyelseslovens § 92 nævner boligretten og fristen på 4 uger; kanten manglede."
+ },
+ {
+  "id": "n432",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse reg-lbf-regulativer.url"
+  ],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "November 2023-PDF'en er død. url peger nu på Landsbyggefondens samlingsside; hullet omskrevet."
+ },
+ {
+  "id": "n433",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse reg-lbf-regulativer.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Dokumenttyper udvidet med de øvrige regulativer. bindende sat til ukendt (før blandet): intet fundet citat siger bindende; den gamle vejlednings-PDF er død."
+ },
+ {
+  "id": "n435",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-huslejenaevn.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "§ 78 i lov om boligforhold nedsætter huslejenævnene; forbeholdet slettet. Ingen af de senere ændringslove, der blev søgt, ændrer § 78."
+ }
+]

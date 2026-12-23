@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 100 · kanter: 145
+Noder: 102 · kanter: 149
 
 ```mermaid
 flowchart LR
@@ -36,7 +36,9 @@ flowchart LR
     org_seniorpensionsenheden["Seniorpensionsenheden"]:::instans
     sty_social_og_boligstyrelsen["Social- og Boligstyrelsen"]:::instans
     sty_star["Styrelsen for Arbejdsmarked og Rekruttering (STAR)"]:::instans
+    sty_stuk["Styrelsen for Undervisning og Kvalitet (STUK)"]:::instans
     org_udbetaling_danmark["Udbetaling Danmark"]:::instans
+    sty_uddannelses_og_forskningsstyrelsen["Uddannelses- og Forskningsstyrelsen"]:::instans
     sty_udlaendingestyrelsen["Udlændingestyrelsen"]:::instans
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     org_almene_boligorganisationer["Almene boligorganisationer og afdelinger"]:::kilde
@@ -241,6 +243,10 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
     sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
     lov_barnets_lov -->|hjemmel_for| org_dukh
+    naevn_ankenaevnet_for_su -->|klageinstans| org_udbetaling_danmark
+    naevn_ankenaevnet_for_su -->|klageinstans| sty_uddannelses_og_forskningsstyrelsen
+    naevn_ankenaevnet_for_su -->|klageinstans| sty_stuk
+    lov_retssikkerhedsloven_social -->|hjemmel_for| naevn_boerne_og_ungeudvalg
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen

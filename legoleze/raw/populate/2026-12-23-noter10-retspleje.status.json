@@ -1,0 +1,81 @@
+[
+ {
+  "id": "n564",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-advokatnaevnet-afgoerelser.dokumenttyper",
+   "rettelse kilde-advokatnaevnet-afgoerelser.adgang",
+   "rettelse kilde-advokatnaevnet-afgoerelser.identifikatorer",
+   "rettelse kilde-advokatnaevnet-afgoerelser.opdatering"
+  ],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "Praksissamling og årsberetninger beskrevet. /afgorelser/-siderne er tomme i HTML, fordi listen hentes som JSON; 2025 har afgørelser, 2026 ingen."
+ },
+ {
+  "id": "n566",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-indsamlingsnaevnets-afgoerelser.adgang"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Siden linker til de fulde afgørelser på Retsinformation."
+ },
+ {
+  "id": "n584",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-advokatsamfundet.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemlen flyttet til LBK 1330/2026."
+ },
+ {
+  "id": "n585",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-advokatraadet.hjemmel",
+   "rettelse raad-advokatraadet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Hjemmel og dokumenttyper flyttet til LBK 1330/2026."
+ },
+ {
+  "id": "n586",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse raad-dommerudnaevnelsesraadet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "§ 43 d fundet i LBK 1330/2026."
+ },
+ {
+  "id": "n563",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse dom-den-saerlige-klageret.hjemmel",
+   "rettelse dom-den-saerlige-klageret.dokumenttyper",
+   "rettelse dom-soe-og-handelsretten.dokumenttyper",
+   "rettelse dom-tinglysningsretten.dokumenttyper",
+   "rettelse kilde-advokatnaevnet-afgoerelser.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "De nævnte noder er flyttet til LBK 1330/2026. Øvrige noder og kanter med 1298 er ikke rørt; de står i andre batches' noter."
+ },
+ {
+  "id": "n587",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-justits|ressortansvar|raad-retslaegeraadet"
+  ],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "Civilstyrelsens sider: rådet har siden 2014 hørt under styrelsen, som er en del af Justitsministeriet."
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "note": "n420",
+  "element": "kilde-huslejenaevn-dk",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Type ændret fra 'praksissamling' til 'dokumentkilde' i overensstemmelse med id-konventionen. Webstedet er udviklet og drives af Social- og Boligstyrelsen; oplysningerne om oprettelsen er fra 2011-2015.",
+  "til": "Webstedet er udviklet og drives af Social- og Boligstyrelsen. Husleje- og beboerklagenævnenes afgørelser offentliggøres i to databaser på webstedet; oplysningerne i Afgørelsesregistret og Huslejeregistret kan fås via API.",
+  "belaeg": [
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+    "citat": "Webstedet huslejenaevn.dk er udviklet og drevet af Social- og Boligstyrelsen."
+   },
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/om-os",
+    "citat": "N\\u00E6vnenes afg\\u00F8relser offentligg\\u00F8res i to databaser, som er tilg\\u00E6ngelige p\\u00E5 webstedet."
+   },
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/afgoerelser",
+    "citat": "Adgang til afg\\u00F8relsesregistrets oplysninger kan f\\u00E5s via API."
+   },
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/huslejer",
+    "citat": "Adgang til huslejeregistrets oplysninger kan f\\u00E5s via API."
+   }
+  ],
+  "begrundelse": "Noten om oprettelsen 2011-2015 er forældet; databaserne er i drift med API."
+ },
+ {
+  "note": "n420",
+  "element": "Huslejenævns og beboerklagenævns afgørelser: ingen central samling",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent: hvilke år og nævn databaserne dækker, og om de kan hentes samlet (API, licens).",
+  "til": "Oplysningerne i Afgørelsesregistret og Huslejeregistret kan fås via API. Åbent: hvilke år og nævn databaserne dækker, om de kan hentes samlet (bulk), og vilkårene for genbrug.",
+  "belaeg": [
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/afgoerelser",
+    "citat": "Adgang til afg\\u00F8relsesregistrets oplysninger kan f\\u00E5s via API."
+   },
+   {
+    "url": "https://cms.huslejenaevn.dk/umbraco/delivery/api/v2/content/item/huslejer",
+    "citat": "Adgang til huslejeregistrets oplysninger kan f\\u00E5s via API."
+   }
+  ],
+  "begrundelse": "API-adgang er nu belagt."
+ },
+ {
+  "note": "n422",
+  "element": "fond-blandede-byer",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Om fonden er en selvstændig retlig enhed eller en pulje administreret af Landsbyggefonden eller SBST, er uafklaret.",
+  "til": "Landsbyggefonden kalder fonden 'den lovbestemte konto, Fonden for blandede byer' og administrerer puljer under den; den er altså en konto, ikke en instans med egne afgørelser. Typen 'fond' er beholdt, da registry ikke har en type for konti.",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/selvbetjeninger/grundkoebslaan",
+    "citat": "I forbindelse med etablering af den lovbestemte konto, Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+   },
+   {
+    "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+    "citat": "Landsbyggefonden administrerer en række puljer under ’Fonden for blandede byer’."
+   }
+  ],
+  "begrundelse": "Uafklaretheden er afklaret af Landsbyggefondens egen betegnelse."
+ },
+ {
+  "note": "n432",
+  "element": "Landsbyggefondens gældende renoveringsregulativ",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "lbf.dk/om-landsbyggefonden/regler-og-satser viser kun det historiske opretningsregulativ; november 2023-PDF'en (nodens url) svarer 404. Et gældende renoveringsregulativ er ikke fundet.",
+  "til": "lbf.dk/om-landsbyggefonden/regler-og-satser opfører regulativet om støtte til opretning m.v. som historisk, mens vejledningen om samme støtte stadig står blandt vejledningerne. Et gældende renoveringsregulativ er ikke fundet.",
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+    "citat": "Oversigt over historiske regulativer og vejledninger Historisk regulativ Støtte fra Landsbyggefonden til opretning m.v."
+   },
+   {
+    "url": "https://lbf.dk/om-landsbyggefonden/regler-og-satser",
+    "citat": "Oversigt over vejledninger Vejledning Støtte fra Landsbyggefonden til opretning m.v."
+   }
+  ],
+  "begrundelse": "Nodens url rettes, så 404-sætningen gælder ikke længere."
+ }
+]

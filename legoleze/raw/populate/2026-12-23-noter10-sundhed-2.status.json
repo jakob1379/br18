@@ -1,0 +1,40 @@
+[
+ {
+  "id": "n605",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "BEK 916/2026 ændrer forretningsordenen BEK 921/2024; i kraft 1. december 2026."
+ },
+ {
+  "id": "n359",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "URL giver fortsat 404 og ingen erstatningsside i sitemap; ingen afløser fundet. Status aktiv holder. Fjern nøglen vaerdi på kilde-stpk-erstatningsdomme.url: siden findes ikke. En oversigtsside fra stpk.dk ville afgøre det."
+ },
+ {
+  "id": "n336",
+  "udfald": "rettet",
+  "paastande": [
+   "kant naevn-ankenaevnet-for-patienterstatningen|udsteder|kilde-stpk-erstatningsdomme",
+   "rettelse kilde-stpk-erstatningsdomme.adgang",
+   "rettelse kilde-stpk-erstatningsdomme.opdatering"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Nævnet offentliggør fortsat domme på stpk.dk; noden og udsteder-kanten består. Adgang og opdatering får levende kilder. Den døde url behandles under n359."
+ },
+ {
+  "id": "n603",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-abortnaevnet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 552/2025 § 20 pålægger en årsberetning, offentliggjort hos Styrelsen for Patientklager."
+ }
+]

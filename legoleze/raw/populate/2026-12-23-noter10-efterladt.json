@@ -1,0 +1,159 @@
+[
+ {
+  "node": "bek-tekniske-hjaelpemidler-indretning",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-tekniske-hjaelpemidler-indretning",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "eli",
+  "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1791",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "lovtidende",
+  "vaerdi": "BEK nr. 1791 af 29/12/2025",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "gaeldende_i_katalog",
+  "vaerdi": "lta-2025-1791",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "lovtidende_tidligere",
+  "vaerdi": "BEK nr. 987 af 27/08/2024",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [],
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "beholdt",
+  "grund": "Skrevet af værktøjet fra Retsinformations egne oplysninger."
+ },
+ {
+  "node": "bek-gst-opgaver",
+  "felt": "identifikatorer",
+  "noegle": "katalog_note",
+  "vaerdi": "Tidligere registreret version BEK nr. 987 af 27/08/2024 er historisk (2025-12-29); gældende version er læst hos Retsinformation (2026-11-12).",
+  "handling": "beholdt",
+  "grund": "Citatet viser, at BEK 1791/2025 ophæver BEK 987/2024, så noten er rigtig."
+ },
+ {
+  "node": "cirk-retsinformation-afgoerelser",
+  "felt": "identifikatorer",
+  "noegle": "lovtidende",
+  "vaerdi": "CIR nr. 85 af 08/07/1988",
+  "handling": "beholdt",
+  "grund": "Nummer og adresse på selve cirkulæret; rettelsen gælder kun de relaterede cirkulærer i andet."
+ },
+ {
+  "node": "cirk-retsinformation-afgoerelser",
+  "felt": "identifikatorer",
+  "noegle": "eli",
+  "vaerdi": "https://www.retsinformation.dk/eli/mt/1988/85",
+  "handling": "beholdt",
+  "grund": "Nummer og adresse på selve cirkulæret; rettelsen gælder kun de relaterede cirkulærer i andet."
+ },
+ {
+  "node": "org-tekniq",
+  "felt": "url",
+  "noegle": "kilde_note",
+  "vaerdi": "Ingen kanonisk URL fundet; de angivne kilder omtaler noden, men er ikke dens kanoniske side.",
+  "handling": "fjernet",
+  "grund": "Noten siger, at adressen manglede; feltet er nu belagt med et citat fra forsiden."
+ },
+ {
+  "node": "lov-ungdomskriminalitetsloven",
+  "felt": "identifikatorer",
+  "noegle": "senere_aendringer",
+  "vaerdi": [
+   {
+    "betegnelse": "LOV nr 2394 af 14/12/2021 § 3",
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/2394"
+   },
+   {
+    "betegnelse": "LOV nr 897 af 21/06/2022 § 6",
+    "eli": "https://www.retsinformation.dk/eli/lta/2022/897"
+   },
+   {
+    "betegnelse": "LOV nr 753 af 13/06/2023 § 34",
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/753"
+   },
+   {
+    "betegnelse": "LOV nr 754 af 13/06/2023 § 23",
+    "eli": "https://www.retsinformation.dk/eli/lta/2023/754"
+   },
+   {
+    "betegnelse": "LOV nr 716 af 20/06/2025 § 6",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/716"
+   },
+   {
+    "betegnelse": "LOV nr 734 af 20/06/2025 § 3",
+    "eli": "https://www.retsinformation.dk/eli/lta/2025/734"
+   },
+   {
+    "betegnelse": "LOV nr 263 af 11/02/2026 § 13",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/263"
+   }
+  ],
+  "handling": "rettet",
+  "grund": "Listen hørte til LOV 1705/2018; alle syv love er indarbejdet i LBK 1492/2026, så listen er nu tom."
+ },
+ {
+  "node": "lov-ungdomskriminalitetsloven",
+  "felt": "identifikatorer",
+  "noegle": "aendringer_kontrolleret",
+  "vaerdi": "2026-12-22",
+  "handling": "rettet",
+  "grund": "Slået op igen hos Retsinformation 2026-12-23."
+ },
+ {
+  "node": "kilde-vidensbasen",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "løbende",
+  "handling": "felt-saenket",
+  "grund": "Frekvensen står ikke på den citerede side og hviler fortsat på den gamle FAQ-PDF, som er sat tilbage blandt kilderne."
+ },
+ {
+  "node": "kilde-statstidende",
+  "felt": "opdatering",
+  "noegle": "frekvens",
+  "vaerdi": "Hverdage kl. 04.00 som PDF-fil, undtagen mandage og dagen efter 2. påskedag, 2. pinsedag og 2. juledag (BEK 349/2014 § 2, stk. 2).",
+  "handling": "beholdt",
+  "grund": "Teksten citerer selv BEK 349/2014 § 2, stk. 2, og feltet var verificeret; bekendtgørelsen er sat tilbage blandt kilderne, fordi fletningen havde fjernet den."
+ }
+]

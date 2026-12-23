@@ -1,0 +1,125 @@
+[
+ {
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.dokumenttyper",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "241227",
+   "DocumentTitle": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø",
+   "Year": "2023",
+   "DiesSigni": "2023-12-19",
+   "Status": "Valid",
+   "Number": "1842",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "241227",
+   "DocumentTitle": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø",
+   "Year": "2023",
+   "DiesSigni": "2023-12-19",
+   "Status": "Valid",
+   "Number": "1842",
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2023/1842"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant bek-personlige-vaernemidler|implementerer_EU|eu-dir-1989-656",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/612",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-paabud-psykisk-arbejdsmiljoe",
+  "sikkerhed": "verificeret",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "metadata": {
+   "Ministry": "Beskæftigelses- og Ligestillingsministeriet"
+  }
+ },
+ {
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-paabud-psykisk-arbejdsmiljoe",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-paabud-psykisk-arbejdsmiljoe|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

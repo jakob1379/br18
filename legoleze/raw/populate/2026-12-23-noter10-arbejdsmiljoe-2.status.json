@@ -1,0 +1,71 @@
+[
+ {
+  "id": "n356",
+  "udfald": "rettet",
+  "paastande": [
+   "kant bek-personlige-vaernemidler|implementerer_EU|eu-dir-1989-656"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "implementerer_EU til 89/656 leveret og note rettet. 2010/32 og 2019/1832 oprettes ikke som noder."
+ },
+ {
+  "id": "n176",
+  "udfald": "rettet",
+  "paastande": [
+   "kant ombud-folketingets-ombudsmand|tilsyn|naevn-huslejenaevn"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Ombudsmandens vejledning nævner huslejenævn som undtaget fra klager (§ 7, stk. 3). Beboerklagenævn nævnes ikke; kantens forbehold står allerede."
+ },
+ {
+  "id": "n405",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-paabud-psykisk-arbejdsmiljoe.hjemmel",
+   "bek-paabud-psykisk-arbejdsmiljoe.dokumenttyper",
+   "bek-paabud-psykisk-arbejdsmiljoe.url",
+   "bek-paabud-psykisk-arbejdsmiljoe.identifikatorer",
+   "kant min-beskaeftigelse-og-ligestilling|ressortansvar|bek-paabud-psykisk-arbejdsmiljoe",
+   "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-paabud-psykisk-arbejdsmiljoe",
+   "kant bek-paabud-psykisk-arbejdsmiljoe|hjemmel_for|org-autoriserede-arbejdsmiljoeraadgivere"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1842/2023 oprettet som node; § 4 bærer kanten til rådgiverne."
+ },
+ {
+  "id": "n203",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: må henviser_til bære ren overlappende dækning? Ingen krydshenvisning fundet på domsdatabasen.dk (forside, spørgsmål og svar) eller lex.dk, og intet citat viser kanten forkert."
+ },
+ {
+  "id": "n408",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "bfa-ba.dk bekræfter navn og sammensætning; forældede sætninger fjernes."
+ },
+ {
+  "id": "n402",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-erhvervsstyrelsen.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Adressen videresender til en emneside; for en instans leveres forsiden, som briefen foreskriver."
+ },
+ {
+  "id": "n403",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Fjern nøglen andet på sty-erhvervsstyrelsen.identifikatorer: en lukkedato er ikke en identifikator, og den står allerede i adgang.note."
+ }
+]

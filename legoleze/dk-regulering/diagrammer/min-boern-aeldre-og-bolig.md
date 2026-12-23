@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 111 · kanter: 255
+Noder: 112 · kanter: 256
 
 ```mermaid
 flowchart LR
@@ -88,6 +88,7 @@ flowchart LR
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_bsf_eftersyn["Bekendtgørelse om eftersyn under Byggeskadefonden (BEK nr. 2137 af 21/12/2020)"]:::retsakt
     bek_friplejeboliger_etablering["Bekendtgørelse om etablering af friplejeboliger (2025-udgave; afløser BEK nr. 1066/2015)"]:::retsakt
+    bek_faste_arbejdssteder["Bekendtgørelse om faste arbejdssteders indretning"]:::retsakt
     bek_byggesagsgebyr["Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen (byggesagsgebyr)"]:::retsakt
     bek_individuel_maaling["Bekendtgørelse om individuel måling af el, gas, vand, varme og køling (BEK nr. 563 af 02/06/2014, ændret ved BEK 1291/2014, 1383/2020 og 1147/2025)"]:::retsakt
     bek_ladestandere["Bekendtgørelse om ladestandere og tomrør i forbindelse med bygninger (ladestanderbekendtgørelsen)"]:::retsakt
@@ -380,6 +381,7 @@ flowchart LR
     bek_br18 -->|henviser_til| bek_midlertidige_arrangementer
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_andelsboligloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_ejerlejlighedsloven
+    bek_faste_arbejdssteder -->|henviser_til| bek_br18
 ```
 
 [← Overblik](oversigt.md)

@@ -1,0 +1,60 @@
+{
+ "omraade": "kultur-medier",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-dansk-retskrivning",
+   "type": "hjemmel_for",
+   "to": "kilde-retskrivningsordbogen",
+   "beskrivelse": "Dansk Sprognævn redigerer og udgiver den officielle danske retskrivningsordbog, jf. retskrivningsloven.",
+   "belaeg": [
+    {
+     "url": "https://dsn.dk/organisation-og-lovgivning/opgaver/",
+     "citat": "at fastlægge den danske retskrivning og redigere og udgive den officielle danske retskrivningsordbog, jf. retskrivningsloven"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Biblioteksafgiftslovens § 7 (lovbekendtgørelse nr. 1175 af 17/12/2002): nævnet har den endelige administrative afgørelse, jf. § 7, stk. 1, over Slots- og Kulturstyrelsens afgørelser efter § 23 i bekendtgørelse nr. 1448 af 30/11/2017, jf. dens § 24. Bekendtgørelsen ophæves 1/1/2027 af bekendtgørelse nr. 1262 af 02/12/2026 (§ 26 om klage).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2008/683",
+     "citat": "Biblioteksafgiftsnævnet er nedsat i henhold til § 7 i lovbekendtgørelse nr. 1175 af 17. december 2002 om biblioteksafgift."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1448",
+     "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 23 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1448 af 30. november 2017 om biblioteksafgift ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen efter § 25 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "naevn-radio-og-tv-naevnet",
+   "felt": "hjemmel",
+   "tekst": "Nævnet meddeler efter udbud tilladelser til distribution via jordbaserede digitale sendenet (radio- og fjernsynsloven § 3, stk. 1-2) og er klageinstans over Slots- og Kulturstyrelsens afgørelser efter kulturbidragsloven (§ 10, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1350",
+     "citat": "Distribution af danske og udenlandske lyd- og billedprogrammer ved hjælp af jordbaserede digitale radio- og tv-sendenet kan kun ske med tilladelse fra Radio- og tv-nævnet. Stk. 2. Tilladelse meddeles af Radio- og tv-nævnet efter udbud."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/615",
+     "citat": "Afgørelser truffet af Slots- og Kulturstyrelsen i henhold til denne lov eller regler udstedt i medfør heraf kan indbringes for Radio- og tv-nævnet, senest 4 uger efter at styrelsens afgørelse er meddelt medietjenesteudbyderen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Retsinformation markerer BEK 1448/2017 som Historic (14/12/2026), men den gælder til 31/12/2026. Kanterne klageinstans for nævnene rettes via forslag, da apply ikke erstatter beskrivelsen på en verificeret kant."
+}

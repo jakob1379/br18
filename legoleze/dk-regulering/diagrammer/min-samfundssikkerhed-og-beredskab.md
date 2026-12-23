@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 43 · kanter: 79
+Noder: 44 · kanter: 82
 
 ```mermaid
 flowchart LR
@@ -34,6 +34,7 @@ flowchart LR
     bek_eksplosiv_atmosfaere["Bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære"]:::retsakt
     tf_brandfarlige_vaesker["Bekendtgørelse om brandfarlige og brændbare væsker (BEK nr. 1639 af 06/12/2016), tidligere 'tekniske forskrifter for brandfarlige væsker'"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
+    bek_delegation_cer_samsik["Bekendtgørelse om delegation af visse af ministeren for samfundssikkerhed og beredskabs beføjelser i medfør af CER-loven"]:::retsakt
     bek_brs_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1913 af 2015)"]:::retsakt
     bek_soefartsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v. (BEK nr. 261 af 23/03/2020)"]:::retsakt
     bek_eksplosionsfarlige_omraader["Bekendtgørelse om klassifikation af eksplosionsfarlige områder (BEK nr. 590 af 26/06/2003)"]:::retsakt
@@ -134,6 +135,9 @@ flowchart LR
     lov_beredskabsloven -.->|hjemmel_for| sty_politikredsene
     sty_styrelsen_for_samfundssikkerhed -->|tilsyn| org_teleudbydere
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| bek_delegation_cer_samsik
+    min_samfundssikkerhed_og_beredskab -->|delegation| sty_styrelsen_for_samfundssikkerhed
+    bek_delegation_cer_samsik -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_risiko -->|hjemmel_for| sty_politikredsene
 ```

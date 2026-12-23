@@ -1,0 +1,80 @@
+[
+ {
+  "id": "n364",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "DS 418 (§ 256) og DS 447/428 (§ 421) står i gældende krav på bygningsreglementet.dk. DS/EN 13501-1 er ikke efterprøvet. Hjemmel er uændret."
+ },
+ {
+  "id": "n092",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Vejledningen: Erhvervsstyrelsen er kontaktpunkt og modtager notifikationen; ressortmyndigheden vurderer og har ansvaret."
+ },
+ {
+  "id": "n367",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-plan-og-landdistriktsstyrelsen.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Forsiden plst.dk er åbnet og præsenterer styrelsen."
+ },
+ {
+  "id": "n455",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-datafordeleren.url"
+  ],
+  "forslag": [],
+  "begrundelse": "Ny url; DMIKG driver. Integrator: slet sætningen 'url er adgangsvejledningen (PDF), ikke forsiden.' i kilde-datafordeleren.adgang.note."
+ },
+ {
+  "id": "n228",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "BEK 1439/2026 § 21: 'Bekendtgørelsen træder i kraft den 1. januar 2027.' BEK 244/2026 gælder i dag, selv om Retsinformation markerer den historisk siden 18/12/2026."
+ },
+ {
+  "id": "n457",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-ens-dk.dokumenttyper",
+   "rettelse kilde-ens-dk.adgang",
+   "rettelse kilde-ens-dk.opdatering"
+  ],
+  "forslag": [],
+  "begrundelse": "Døde PDF'er erstattet af levende sider, også i opdatering. bindende sat til ukendt, da ingen kilde siger vejledende."
+ },
+ {
+  "id": "n418",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse org-teknologisk-institut.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Ministeriet omdøbt ved kgl. res. juni 2026; loven nævner fortsat uddannelses- og forskningsministeren."
+ },
+ {
+  "id": "n459",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-jordforureningsdata.hjemmel",
+   "bek-jordforureningsdata.url",
+   "bek-jordforureningsdata.identifikatorer",
+   "kant min-miljoe|ressortansvar|bek-jordforureningsdata",
+   "kant lov-jordforureningsloven|hjemmel_for|bek-jordforureningsdata",
+   "kant bek-jordforureningsdata|henviser_til|kilde-dk-jord"
+  ],
+  "forslag": [],
+  "begrundelse": "Node og kanter leveret. kilde-miljoeportals ministerium ikke afklaret: miljoeportal.dk svarer 403; uændret."
+ }
+]

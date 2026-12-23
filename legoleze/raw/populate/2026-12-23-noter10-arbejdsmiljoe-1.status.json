@@ -1,0 +1,68 @@
+[
+ {
+  "id": "n216",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-sik-dk.url"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "url rettet, status foreslået nedlagt. Ældre sik.dk-kilder (fx vejl-sik-vejledninger.dokumenttyper) står; ingen afløsende sider fundet pr. punkt."
+ },
+ {
+  "id": "n404",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Note ajourført efter BEK 1867/2023. Fjern værdien 'autoriseret emnearbejdsmiljørådgiver' fra krydsref_moenstre på org-autoriserede-arbejdsmiljoeraadgivere: kategorien findes ikke i BEK 1867."
+ },
+ {
+  "id": "n357",
+  "udfald": "rettet",
+  "paastande": [
+   "kant bek-faste-arbejdssteder|henviser_til|bek-br18"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "BEK 607 § 60 gør bygningsreglementet til mindstekrav; kant leveret og note foreslået rettet."
+ },
+ {
+  "id": "n406",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "civilstyrelsen.dk/om-os siger i dag, at styrelsen er en del af Justitsministeriet; note og kantbeskrivelse foreslået rettet."
+ },
+ {
+  "id": "n384",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Datapolitikken gav HTTP 429 (botværn) to gange; ikke åbnet. Søgeresultat bekræfter forbud uden skriftlig aftale, API/MCP-vilkår findes. Afgøres ved at læse lovguiden.dk/information/datapolitik i browser."
+ },
+ {
+  "id": "n354",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-tekniske-hjaelpemidler-indretning.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Lovtidende-datoen 30/06/2026 fjernet; metadata viser 2026-09-22. Mulig genoffentliggørelse ikke afklaret (feltet Republished er 'Nej')."
+ },
+ {
+  "id": "n148",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-skiftende-arbejdssteder.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Indledningen i BEK 618/2026 citeret direkte fra Retsinformation."
+ }
+]

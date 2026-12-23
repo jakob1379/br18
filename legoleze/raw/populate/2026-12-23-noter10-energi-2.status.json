@@ -1,0 +1,49 @@
+[
+ {
+  "id": "n445",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Noten omskrevet ud fra anvisninger.dk og BR18 § 251."
+ },
+ {
+  "id": "n470",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "BEK 1206 ophæves af BEK 895 § 64, stk. 2. Fjern kilden eli/lta/2025/1206/pdf fra kantens kilder (ingen værktøjsvej; i hånden)."
+ },
+ {
+  "id": "n222",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Fuld tekst søgt: ingen henvisning til projektbekendtgørelsen, kun 'projektgodkendelsen' i § 8, stk. 2. Kanten foreslås fjernet; fraværet efterprøves med populate.py tekst på 'projekt'."
+ },
+ {
+  "id": "n472",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "LBK 271/2023 er gældende; BEK 895/2026 bygger på den. Forældet passage fjernes."
+ },
+ {
+  "id": "n505",
+  "udfald": "rettet",
+  "paastande": [
+   "sty-faerdselsstyrelsen.url"
+  ],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "url rettet til forsiden; sætningen i noten fjernes."
+ }
+]

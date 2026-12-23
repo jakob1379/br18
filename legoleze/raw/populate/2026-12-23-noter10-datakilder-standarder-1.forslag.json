@@ -1,0 +1,67 @@
+[
+ {
+  "note": "n364",
+  "element": "std-ds-standarder-br18",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Eksemplerne er faglig viden og ikke efterprøvet. Listen bør genereres automatisk fra BR18-teksten.",
+  "til": "DS 418 (§ 256) og DS 447 og DS 428 (§ 421) er bekræftet i BR18. DS/EN 13501-1 er ikke efterprøvet. Listen bør genereres automatisk fra BR18-teksten.",
+  "belaeg": [
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/22/krav/421_429/",
+    "citat": "DS 447 Ventilation i bygninger – Mekaniske, naturlige og hybride ventilationssystemer. DS 428 Brandsikring af ventilationsanlæg."
+   },
+   {
+    "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/251_256/",
+    "citat": "skal DS 418 Beregning af bygningers varmetab benyttes."
+   }
+  ],
+  "begrundelse": "DS 418, DS 428 og DS 447 står i de gældende krav på bygningsreglementet.dk."
+ },
+ {
+  "note": "n092",
+  "element": "eu-dir-2015-1535",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministerium-felt sat til 'ingen'; national notifikationsmyndighed formodentlig Erhvervsstyrelsen (ikke efterprøvet).",
+  "til": "Ministerium-felt sat til 'ingen'. Erhvervsstyrelsen er nationalt kontaktpunkt for notifikationsproceduren; den ressortansvarlige myndighed vurderer selv, om et udkast skal notificeres, og har ansvaret for at notificere korrekt. Notifikationen fremsendes til Erhvervsstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "Erhvervsstyrelsen varetager rollen som nationalt kontaktpunkt ift. notifikationsprocedurerne i Informationsproceduredirektivet, i Servicedirektivet og i TBT-aftalen, imens den ressortansvarlige myndighed på sit respektive område bærer ansvaret for at notificere korrekt"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "Vurderingen af, om et konkret udkast skal notificeres, foretages af den ressortansvarlige myndighed selv."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "4.1.3. Fremsendelse af notifikationen til Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "Erhvervsstyrelsens vejledning fastlægger rollerne."
+ },
+ {
+  "note": "n092",
+  "element": "Dansk notifikationsmyndighed efter direktiv 2015/1535 (TRIS)",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Myndigheden, der notificerer tekniske forskrifter i TRIS, er ikke bekræftet (tidligere formodet Erhvervsstyrelsen); eu-dir-2015-1535 har derfor ministerium 'ingen'. Forsøgt lukket 2026-12-22: 9 af 10 påstande blev verificeret.",
+  "til": "Erhvervsstyrelsen er nationalt kontaktpunkt for notifikationsproceduren efter direktiv (EU) 2015/1535. Den ressortansvarlige myndighed vurderer selv, om et udkast skal notificeres, og har ansvaret for at notificere korrekt; notifikationen fremsendes til Erhvervsstyrelsen. eu-dir-2015-1535 har ministerium 'ingen'.",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "Erhvervsstyrelsen varetager rollen som nationalt kontaktpunkt ift. notifikationsprocedurerne i Informationsproceduredirektivet, i Servicedirektivet og i TBT-aftalen, imens den ressortansvarlige myndighed på sit respektive område bærer ansvaret for at notificere korrekt"
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "Vurderingen af, om et konkret udkast skal notificeres, foretages af den ressortansvarlige myndighed selv."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+    "citat": "4.1.3. Fremsendelse af notifikationen til Erhvervsstyrelsen"
+   }
+  ],
+  "begrundelse": "Erhvervsstyrelsens vejledning fastlægger rollerne."
+ }
+]

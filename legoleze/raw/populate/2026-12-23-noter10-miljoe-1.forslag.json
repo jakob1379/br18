@@ -1,0 +1,66 @@
+[
+ {
+  "note": "n122",
+  "element": "min-natur-og-dyrevelfaerd|ressortansvar|lov-miljoevurderingsloven",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "[BESTRIDT af completeness-kritiker: Retsinformations vejledning fra 2024, efter ressortomlægningen 29/8/2024, angiver Miljø- og Ligestillingsministeriet (nu Miljøministeriet) som ansvarligt for miljøvurderingsloven. Der er ikke fundet kilde for, at loven er flyttet til Grøn Trepart eller Natur og Dyrevelfærd. Den kendte 2024-overførse]",
+  "til": "Ministeriet for Natur og Dyrevelfærd står også for BEK nr. 1171 af 02/12/2026 om ændring af lovens bilag 2.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+    "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
+   }
+  ],
+  "begrundelse": "Bekendtgørelse udstedt efter 3/6/2026 i medfør af loven viser ministeriet; bestridelsen er afklaret."
+ },
+ {
+  "note": "n550",
+  "element": "min-miljoe|ressortansvar|naevn-miljoemaerkenaevnet",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Miljømærkenævnets formand og medlemmer udpeges af miljøministeren, der også nedsætter nævnet (BEK nr. 1277 af 2021 § 8).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+   }
+  ],
+  "begrundelse": "Ressortet er flyttet; bekendtgørelsens ordlyd fra 2021 er ikke opdateret."
+ },
+ {
+  "note": "n550",
+  "element": "naevn-miljoemaerkenaevnet",
+  "aendring": "topfelt",
+  "felt": "ministerium",
+  "fra": "min-miljoe",
+  "til": "min-klima-energi-og-forsyning",
+  "belaeg": [
+   {
+    "url": "https://cdn.sanity.io/files/7zsy1l8a/production/57107c99ccb85db04a43727621e90a836b5345b7.pdf",
+    "citat": "Med kgl. resolution af 3. juni er miljømærkerne ressortomlagt fra Miljøstyrelsen til Energistyrelsen, hvorfor miljømærkerne fremover vil være klima-, energi- og forsyningsministerens ansvarsområde."
+   }
+  ],
+  "begrundelse": "Nævnets årsberetning 2025 oplyser ressortomlægningen."
+ },
+ {
+  "note": "n552",
+  "element": "lov-kystbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Kystbeskyttelseslovens § 19, stk. 1 er hjemmel for BEK nr. 580/2013 om Kystdirektoratets opgaver og beføjelser og om klageadgang (gældende).",
+  "til": "BEK nr. 269 af 06/03/2020 § 21 henlægger en række af miljøministerens beføjelser efter kystbeskyttelsesloven til Kystdirektoratet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "i lov om kystbeskyttelse m.v., jf. lovbekendtgørelse nr. 57 af 21. januar 2019, (herefter kystbeskyttelsesloven) udøves af Kystdirektoratet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/797",
+    "citat": "I medfør af § 17 a i lov om havne, jf. lovbekendtgørelse nr. 457 af 23. maj 2012, og § 27 i lov om Metroselskabet I/S"
+   }
+  ],
+  "begrundelse": "BEK 797/2016 nyaffattede indledningen i BEK 580; kystbeskyttelseslovens § 19 er ikke længere hjemmel."
+ }
+]

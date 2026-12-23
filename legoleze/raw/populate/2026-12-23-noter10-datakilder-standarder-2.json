@@ -1,0 +1,106 @@
+{
+ "omraade": "datakilder-standarder",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "type": "henviser_til",
+   "to": "bek-informationsprocedure-tekniske-forskrifter",
+   "beskrivelse": "Vejledningen henviser til § 7 i BEK nr. 1087 af 08/07/2016 om EU's informationsprocedure for tekniske forskrifter.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Jf. artikel 9 i Informationsproceduredirektivet og § 7 i BEK nr. 1087 af 08/07/2016 om EU's informationsprocedure for tekniske forskrifter"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-plan-og-landdistriktsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "publikation og vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "oversigt over nationale interesser i kommuneplanlægning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "datasæt (Plandata.dk)",
+     "bindende": "blandet"
+    },
+    {
+     "type": "indsigelse mod kommuneplanforslag (planlovens § 29, stk. 1)",
+     "bindende": "bindende",
+     "note": "kun for de nationale interesser, styrelsen fører tilsyn med; efter lov nr. 203/2025 fremsætter de enkelte ministre selv indsigelse. Planforslaget kan ikke vedtages endeligt, før der er enighed (planlovens § 28); henlagt ved BEK nr. 470/2023 § 2"
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "afgørelser efter BEK nr. 470/2023 §§ 2-11 kan ikke påklages til ministeren (§ 12)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "Her kan du søge i publikationer og vejledninger om planlov, planlægning og Plandata.dk."
+    },
+    {
+     "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+     "citat": "Efter planlovens § 2 a offentliggør ministeren for byer og landdistrikter hvert fjerde år en oversigt over nationale interesser i kommuneplanlægningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/508",
+     "citat": "Registeret indeholder dels de i stk. 1 nævnte planer, afgørelser og beslutninger m.v., der har retsvirkning efter planloven, og dels registrerede oplysninger af vejledende karakter"
+    },
+    {
+     "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+     "citat": "Lovændringen betyder, at beføjelsen til at fremsætte indsigelse mod kommuneplanforslag nu varetages af de enkelte ministre."
+    },
+    {
+     "url": "https://cdn.plst.dk/plst/Media/638948380322712686/Oversigt%20over%20nationale%20interesser%20i%20kommuneplanl%C3%A6gning%202025.pdf",
+     "citat": "Plan- og Landdistriktsstyrelsen under By-, Land- og Kirkeministeriet varetager den nationale interesse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Fremsætte indsigelse over for forslag til en kommuneplan og ændringer til en kommuneplan, jf. lovens § 29, stk. 1."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Et planforslag kan ikke vedtages endeligt, hvis en myndighed efter reglerne i §§ 29, 29 a, 29 b eller 29 c har modsat sig dette skriftligt"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/470",
+     "citat": "Afgørelser truffet af Plan- og Landdistriktsstyrelsen efter §§ 2-11 kan ikke påklages til ministeren for landdistrikter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-statstidende",
+   "felt": "opdatering",
+   "versionshistorik": "Udgivet elektronisk siden 2000; kun elektronisk siden 15/10/2005.",
+   "belaeg": [
+    {
+     "url": "https://e-justice.europa.eu/pdf-export/1456_da",
+     "citat": "Statstidende har været udgivet elektronisk siden 2000. Fra den 15. oktober 2005 udgives Statstidende kun i elektronisk form."
+    }
+   ]
+  },
+  {
+   "id": "org-tekniq",
+   "felt": "url",
+   "vaerdi": "https://www.tekniq.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.tekniq.dk/",
+     "citat": "TEKNIQ - erhvervsorganisation for det tekniske erhvervsliv"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Fjern nøglen kilde_note på org-tekniq.url. ft.dk og miljoeportal.dk gav 403."
+}

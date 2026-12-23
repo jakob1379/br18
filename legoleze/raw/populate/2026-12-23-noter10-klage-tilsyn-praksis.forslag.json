@@ -1,0 +1,59 @@
+[
+ {
+  "note": "n519",
+  "element": "naevn-taksationskommissionen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "sekretariat og URL er ikke fundet.",
+  "til": "egen URL er ikke fundet. Sekretariatet har adresse Lerchesgade 35, 5000 Odense C, e-mail taksationskommissionen@mgtp.dk, og Styrelsen for Grøn Arealomlægning og Vandmiljø yder teknisk bistand efter anmodning (sgavmst.dk). borger.dk angiver Miljøstyrelsen som sekretariat; hvilken myndighed der er sekretariat i dag, er ikke afklaret.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Taksationskommissionen Sekretariatet Lerchesgade 35 5000 Odense C E-mail: taksationskommissionen@mgtp.dk"
+   },
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Taksationskommissionen ydes efter anmodning teknisk bistand af Styrelsen for Grøn Arealomlægning og Vandmiljø"
+   },
+   {
+    "url": "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning",
+    "citat": "Miljøstyrelsen er sekretariat for kommissionen."
+   }
+  ],
+  "begrundelse": "sgavmst.dk giver adresse og e-mail, men navngiver ikke sekretariatsmyndigheden."
+ },
+ {
+  "note": "n521",
+  "element": "naevn-fredningsnaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Antallet af nævn og sekretariatet er ikke fundet.",
+  "til": "Der er 13 fredningsnævn. Den fælles side https://fredningsnaevn.dk/fredningsnaevnene har en side for hvert nævn; siden for Fyn angiver fx adresse c/o Retten i Svendborg og en sekretær.",
+  "belaeg": [
+   {
+    "url": "https://fredningsnaevn.dk/",
+    "citat": "Danmark har 13 fredningsnævn."
+   },
+   {
+    "url": "https://fredningsnaevn.dk/fredningsnaevnene/fyn",
+    "citat": "Fredningsnævnet for Fyn c/o Retten i Svendborg Christiansvej 41, 5700 Svendborg"
+   }
+  ],
+  "begrundelse": "Antal og sekretariat fremgår af nævnenes fælles side og undersider."
+ },
+ {
+  "note": "n521",
+  "element": "Fredningsnævnene: antal, sekretariat og afgørelser",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Sekretariat for fredningsnævnene og central maskinlæsbar kilde til fredningskendelser er stadig ikke fundet;",
+  "til": "Sekretariat fremgår af det enkelte nævns side på fredningsnaevn.dk (set for Fyn: c/o Retten i Svendborg). Central maskinlæsbar kilde til fredningskendelser er stadig ikke fundet;",
+  "belaeg": [
+   {
+    "url": "https://fredningsnaevn.dk/fredningsnaevnene/fyn",
+    "citat": "Fredningsnævnet for Fyn c/o Retten i Svendborg Christiansvej 41, 5700 Svendborg"
+   }
+  ],
+  "begrundelse": "Gap-teksten siger, at sekretariatet ikke er fundet."
+ }
+]

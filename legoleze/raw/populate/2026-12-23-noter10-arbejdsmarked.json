@@ -1,0 +1,274 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [
+  {
+   "id": "org-arbejdsgivernes-uddannelsesbidrag",
+   "navn": "Arbejdsgivernes Uddannelsesbidrag (AUB)",
+   "type": "offentlig-virksomhed",
+   "ministerium": "min-undervisning",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Lov om Arbejdsgivernes Uddannelsesbidrag § 1, stk. 1: selvejende institution, der administrerer refusions- og tilskudsordninger.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+      "citat": "Arbejdsgivernes Uddannelsesbidrag er en selvejende institution, der har til formål at administrere refusions- og tilskudsordninger"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "Kan inden 4 uger indbringes for ankenævnet efter ATP-lovens § 28 (AUB-loven § 27)."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+      "citat": "Klager over Arbejdsgivernes Uddannelsesbidrags eller Arbejdsmarkedets Tillægspensions afgørelser efter denne lov kan, inden for en frist på 4 uger"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+    "belaeg": [
+     {
+      "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+      "citat": "AUB er en selvejende institution, der administreres af ATP."
+     }
+    ]
+   },
+   "note": "Administreres af ATP. url er Undervisningsministeriets side om AUB."
+  },
+  {
+   "id": "fond-loenmodtagernes-feriemidler",
+   "navn": "Lønmodtagernes Fond for Tilgodehavende Feriemidler (Lønmodtagernes Feriemidler)",
+   "type": "fond",
+   "ministerium": "min-beskaeftigelse-og-ligestilling",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "Feriemidlerloven § 1, stk. 2: fonden oprettes som en særskilt økonomisk enhed i Lønmodtagernes Dyrtidsfond.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+      "citat": "oprettes Lønmodtagernes Fond for Tilgodehavende Feriemidler (fonden) som en særskilt økonomisk enhed i Lønmodtagernes Dyrtidsfond"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "afgørelse",
+      "bindende": "ukendt",
+      "note": "Klageinstans er Ankestyrelsens Beskæftigelsesudvalg, dog ankenævnet for ATP for arbejdsgivers indbetaling, indeksering, renter og arbejdsgiverbidrag (§ 26)."
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+      "citat": "Afgørelser efter denne lov kan indbringes for Ankestyrelsens Beskæftigelsesudvalg"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+      "citat": "Giver fonden ikke klageren fuldt ud medhold, sender fonden klagen og begrundelsen for afgørelsen og genvurderingen videre til ankenævnet for Arbejdsmarkedets Tillægspension"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.ld.dk/lonmodtagernes-feriemidler/om-lonmodtagernes-feriemidler/",
+    "belaeg": [
+     {
+      "url": "https://www.ld.dk/lonmodtagernes-feriemidler/om-lonmodtagernes-feriemidler/",
+      "citat": "Lønmodtagernes Feriemidler er en fond, der forvalter lønmodtageres opsparede feriemidler"
+     }
+    ]
+   },
+   "note": "Forvaltes af LD Fonde."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "naevn-ankenaevn-atp",
+   "type": "klageinstans",
+   "to": "org-atp",
+   "beskrivelse": "Klager over ATP's afgørelser efter ATP-lovens § 28, AUB-lovens § 27, barselsudligningslovens § 6, stk. 3, ferielovens § 35, stk. 6, og § 13 i BEK nr. 1665/2023 (finansieringsbidrag, bl.a. til LG).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Arbejdsmarkedets Tillægspensions afgørelser i henhold til denne lov om 1) medlemskab, 2) bidrag, herunder om beregning og opkrævning, eller 3) pension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+     "citat": "Klager over Arbejdsgivernes Uddannelsesbidrags eller Arbejdsmarkedets Tillægspensions afgørelser efter denne lov kan, inden for en frist på 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1002",
+     "citat": "Klager over Arbejdsmarkedets Tillægspensions afgørelser efter denne lov eller regler fastsat i medfør af loven kan inden for en frist på 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/152",
+     "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension, om opkrævning og indbetaling af beløb m.v., der indgår i fællesopkrævningen efter stk. 2, kan inden for en frist på 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1665",
+     "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension om finansieringsbidragspligt og beregning af finansieringsbidrag, kan inden for en frist af 4 uger"
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevn-atp",
+   "type": "klageinstans",
+   "to": "org-arbejdsgivernes-uddannelsesbidrag",
+   "beskrivelse": "AUB-lovens § 27: klager over AUB's afgørelser indbringes inden 4 uger for ankenævnet efter ATP-lovens § 28.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1046",
+     "citat": "Klager over Arbejdsgivernes Uddannelsesbidrags eller Arbejdsmarkedets Tillægspensions afgørelser efter denne lov kan, inden for en frist på 4 uger"
+    }
+   ]
+  },
+  {
+   "from": "naevn-ankenaevn-atp",
+   "type": "klageinstans",
+   "to": "fond-loenmodtagernes-feriemidler",
+   "beskrivelse": "Feriemidlerlovens § 26, stk. 4: klager over afgørelser om arbejdsgivers indbetaling, indeksering, renter og arbejdsgiverbidrag går til ankenævnet for ATP. Øvrige afgørelser går som udgangspunkt til Ankestyrelsens Beskæftigelsesudvalg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+     "citat": "Klage over afgørelser om arbejdsgivers indbetaling samt fondens beregning af indeksering og renter af tilgodehavende feriemidler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+     "citat": "Giver fonden ikke klageren fuldt ud medhold, sender fonden klagen og begrundelsen for afgørelsen og genvurderingen videre til ankenævnet for Arbejdsmarkedets Tillægspension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+     "citat": "Afgørelser efter denne lov kan indbringes for Ankestyrelsens Beskæftigelsesudvalg"
+    }
+   ]
+  },
+  {
+   "from": "min-undervisning",
+   "type": "ressortansvar",
+   "to": "org-arbejdsgivernes-uddannelsesbidrag",
+   "beskrivelse": "Undervisningsministeriet varetager lovopgaverne vedrørende AUB-ordningerne.",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+     "citat": "Ministeriet varetager lovopgaver relateret til AUB-ordningerne"
+    },
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/arbejdsgivernes-uddannelsesbidrag/",
+     "citat": "Arbejdsgivernes Uddannelsesbidrag (AUB) | Undervisningsministeriet"
+    }
+   ]
+  },
+  {
+   "from": "min-beskaeftigelse-og-ligestilling",
+   "type": "ressortansvar",
+   "to": "fond-loenmodtagernes-feriemidler",
+   "beskrivelse": "Feriemidlerlovens område hører under Beskæftigelses- og Ligestillingsministeriet (Retsinformations ministeriefelt, BEK nr. 1186 af 03/12/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1186",
+     "citat": "Bekendtgørelse om størrelsen pr. 1. januar 2027 af bidrag til Lønmodtagernes Fond for Tilgodehavende Feriemidler"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "fond-loenmodtagernes-garantifond",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om udbetaling fra fonden",
+     "bindende": "bindende",
+     "note": "Intet ankenævn; sag kan anlægges mod LG ved retten i Hillerød. Fonden kan henvise lønmodtageren til domstolene (§ 6)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.borger.dk/arbejde-dagpenge-ferie/Konkurs-og-ophoer/LG-hvis-din-arbejdsgiver-er-konkurs",
+     "citat": "Hvis du fortsat er uenig i vores afgørelse, kan du anlægge sag mod LG ved retten i Hillerød. LG har ikke noget ankenævn"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "kan fonden henvise lønmodtageren til at søge kravet fastslået ved domstolene"
+    }
+   ]
+  },
+  {
+   "id": "org-atp",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om medlemskab, bidrag og pension",
+     "bindende": "bindende",
+     "note": "Kan indbringes for ankenævn inden 4 uger (ATP-loven § 28)."
+    },
+    {
+     "type": "afgørelse om finansieringsbidragspligt og finansieringsbidrag",
+     "bindende": "bindende",
+     "note": "Bl.a. bidrag til Lønmodtagernes Garantifond; kan indbringes for Ankenævnet for ATP inden 4 uger (BEK nr. 1665/2023 § 13; LG-loven § 9, stk. 10)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/976",
+     "citat": "Arbejdsmarkedets Tillægspensions afgørelser i henhold til denne lov om 1) medlemskab, 2) bidrag, herunder om beregning og opkrævning, eller 3) pension"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1665",
+     "citat": "Afgørelser, der er truffet af Arbejdsmarkedets Tillægspension om finansieringsbidragspligt og beregning af finansieringsbidrag, kan inden for en frist af 4 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1244",
+     "citat": "Arbejdsmarkedets Tillægspension har udpantningsret for finansieringsbidrag og renter og omkostninger forbundet med inddrivelse heraf"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "url",
+   "vaerdi": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+     "citat": "Seniorpension er en offentlig myndighed, der hører under ATP-koncernen og har ansvar for at tilkende seniorpension."
+    }
+   ]
+  },
+  {
+   "id": "raad-tilsynsraadet",
+   "felt": "hjemmel",
+   "tekst": "Ingen gældende hjemmel: Tilsynsrådet havde hjemmel i § 26 a i LBK nr. 254/2024. Afsnit III blev nyaffattet uden Tilsynsrådet ved § 1, nr. 9, i lov nr. 1656 af 30. december 2024, i kraft 1. marts 2025 (BEK nr. 218/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/254",
+     "citat": "Tilsynsrådet er rådgivende for beskæftigelsesministeren i spørgsmål vedrørende Styrelsen for Arbejdsmarked og Rekrutterings tilsynsvirksomhed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/254",
+     "citat": "Afsnit III Beskæftigelsesrådets, Tilsynsrådets og de regionale arbejdsmarkedsråds samspil med myndighederne om beskæftigelsesindsatsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1656",
+     "citat": "Afsnit III affattes således: Afsnit III Arbejdsmarkedsrådet og de regionale beskæftigelsesråd Kapitel 4 Arbejdsmarkedsrådet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+     "citat": "§ 1, nr. 1, 4, 5, 7 og 9, § 2, nr. 1, 2 og 5-15, §§ 3-6, § 7, nr. 1, og §§ 8 og 10-12, i lov nr. 1656 af 30. december 2024"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/218",
+     "citat": "Bekendtgørelsen træder i kraft den 1. marts 2025."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "atp-anke.dk nævner også AFU-loven § 13, VEU-loven §§ 13, stk. 21, og 19 samt BEK 1360/2019; ikke undersøgt. FerieKonto og barsel.dk har ingen noder. BEK 1665/2023 afløses 1/1/2027 af BEK 1399/2026 (§ 12, samme klageregel)."
+}
