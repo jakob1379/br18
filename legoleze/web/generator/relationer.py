@@ -149,10 +149,15 @@ def aendringer(data: Data, id: str, fra: str) -> list[tuple[dict, str]]:
     """Alle kendte ændringer af dokumentet, hver med sin linje, så advarslen og rækkerne viser den samme liste."""
     linjer = []
     for dok, metode in data.aendret_af(id):
-        if dok["type"] not in IKRAFTTYPER:
+        if not saetter_i_kraft(dok, metode):
             usikker = f"{md.sikkerhed('sandsynlig', fra)}, " if metode == "titel-navnematch" else ""
             linjer.append((dok, f"{lister.raekke(data, dok['id'], fra)}, {usikker}{etiket('metode', metode)}"))
     return linjer
+
+
+def saetter_i_kraft(dok: dict, metode: str) -> bool:
+    """Står en ikrafttrædelsesbekendtgørelse i Retsinformations liste over senere ændringer, er den en ændring som de andre."""
+    return dok["type"] in IKRAFTTYPER and metode == "titel-navnematch"
 
 
 def senere(dok: dict, aendret: list[tuple[dict, str]]) -> str:

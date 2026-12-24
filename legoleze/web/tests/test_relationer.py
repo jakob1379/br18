@@ -35,6 +35,7 @@ DOKUMENTER = dokumenter()
 GAELDENDE = {id for id, d in DOKUMENTER.items() if d["status"]["vaerdi"] == "gældende"}
 LEJELOVEN = "lta-2022-341"
 SKABELON = "lta-2013-1604"
+IKRAFT = "lta-2023-1699"
 UDEN_EGNE_REGLER = {25: "lta-2003-89", 26: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 MED_TEKST_UDEN_EGNE_REGLER = {10: "lta-2014-1249", 11: "lta-2025-1641"}
 REGLER = "Regler udstedt med hjemmel i denne"
@@ -138,6 +139,7 @@ def aendret() -> tuple[Path, list[str]]:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
         ret_linjer(data / KANTER, lambda k: k.update(kilder=[*k["kilder"], "https://example.org/note"]) if k["metode"] == "fodnote" else None)
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=nye[:3]) if (k["from"], k["to"]) == ("naevn-huslejenaevn", LEJELOVEN) else None)
+        ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=[LEJELOVEN, IKRAFT]) if (k["from"], k["to"]) == ("dom-boligretten", "lta-2019-929") else None)
 
     resultat, ud = byg_aendret(ret)
     if resultat.returncode or "No issues found" not in resultat.stdout + resultat.stderr:
@@ -270,6 +272,11 @@ class RelationerTest(unittest.TestCase):
             self.assertEqual([[m for m in maal(p, sti) if m.startswith("dok/")] for p in raekker(foldet)], [[f"dok/{i}"] for i in ventede])
             self.assertFalse(set(maal(aaben, sti)) & {f"dok/{i}" for i in ventede})
             self.assertIn("sandsynlig", tekst(aaben))
+
+    def test_en_ikrafttraedelsesbekendtgoerelse_i_retsinformations_liste_vises_i_raekken(self) -> None:
+        sti = "myndigheder/dom-boligretten"
+        raekke = self.raekke(aendret()[0], sti, "Prøver afgørelser efter eller fra", "lta-2019-929")
+        self.assertEqual({f"dok/{LEJELOVEN}", f"dok/{IKRAFT}"} - set(maal(raekke, sti)), set())
 
     def test_advarslen_og_raekkerne_viser_den_samme_liste_over_aendringer(self) -> None:
         sammenlignet = 0

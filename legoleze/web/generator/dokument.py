@@ -16,6 +16,8 @@ AENDRINGSTYPER = {
     "ændringsbekendtgørelse": ("ændringsbekendtgørelse", "ændringsbekendtgørelser"),
     "ændringsanordning": ("ændringsanordning", "ændringsanordninger"),
     "lov": ("lov", "love"),
+    "ikrafttrædelsesbekendtgørelse": ("ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesbekendtgørelser"),
+    "ikrafttrædelsesanordning": ("ikrafttrædelsesanordning", "ikrafttrædelsesanordninger"),
 }
 
 
@@ -74,7 +76,7 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
     ]
     if dok["territorium"] != "DK":
         raekker.append(("Område", etiket("territorium", dok["territorium"])))
-    if ikraft := [d for d, _ in data.aendret_af(dok["id"]) if d["type"] in relationer.IKRAFTTYPER]:
+    if ikraft := [d for d, metode in data.aendret_af(dok["id"]) if relationer.saetter_i_kraft(d, metode)]:
         raekker.append(("Sat i kraft ved", "<br>".join(lister.raekke(data, d["id"], fra) for d in ikraft)))
     return "\n".join([f"## Oplysninger {md.SKJUL}", "", "| Felt | Oplysning |", "|---|---|", *(f"| {felt} | {vaerdi} |" for felt, vaerdi in raekker)])
 
