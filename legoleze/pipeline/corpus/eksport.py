@@ -22,6 +22,9 @@ Retsinformations ressortfelt på alle gældende dokumenter, hvor feltet med sikk
 dokumenter uden et sådant felt får ministerium og retsområde fra den lov, de er udstedt efter eller ændrer. Resten står i
 eksport/klassifikation_job.json; svarene læses fra eksport/klassifikation.json. Ressortkanter til dokumenter, der ikke længere gælder, fjernes.
 
+En ændringsforskrift fra bulk-høsten har feltet aendrer fra et navnematch på titlen. Siger Retsinformations felter ÆndrerI og SenereAendringer noget andet, fjernes dokumentet fra
+aendrer (ret_titelmatch), og kanten bliver stående som en henvisning uden ordet ændrer (titelkant).
+
 De øvrige samlinger (ANDRE: Lovtidende B og C, Ministerialtidende, administrative forskrifter og afgørelser, Folketingets Ombudsmand og
 Folketingstidende) skrives som katalog/retsinformation_<samling>.jsonl direkte fra eksporten. Hjemmelsfeltet kobler dem til lovgivningen
 (hjemmelkant), og gældende dokumenter får ministerium fra ressortfeltet efter samme regel eller arver ministerium og retsområde fra den
@@ -124,6 +127,7 @@ METODE = "retsinformation-eksport"
 PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
 XMLTEKST = "xml-tekst"
+TITELMATCH = "titel-navnematch"
 SAMFOREKOMST = "tekst-samforekomst"
 BESTEMMELSE = "bestemmelse"
 PROEVELSE = "domstolsproevelse"
@@ -221,6 +225,31 @@ def henvist(tekst: str | None, ids: dict) -> list[str]:
     """Katalog-id'er for de dokumenter i Lovtidende A, en liste af betegnelser ("LBK nr 1031 af 06/09/2024,…") nævner."""
     fundet = (f"lta-{m[2]}-{m[1]}" for m in re.finditer(r"\b[A-ZÆØÅ]{3} nr (\d+) af \d\d/\d\d/(\d{4})", tekst or ""))
     return list(dict.fromkeys(i for i in fundet if i in ids))
+
+
+def ret_titelmatch(docs: list[dict], eks: dict, ids: dict) -> int:
+    """Fjern et dokument, som titlen alene pegede på, fra en ændringsforskrifts aendrer, når Retsinformations ÆndrerI er udfyldt uden at nævne det, og dokumentets SenereAendringer heller ikke nævner
+    ændringsforskriften: titlen nævner også love, der ikke ændres ("Konsekvensrettelser som følge af lov om leje"). Returnerer antallet af fjernede."""
+    fjernet = 0
+    for d in docs:
+        felt = eks.get(d["id"], {}).get("ÆndrerI")
+        if d["dokumentrolle"] != "ændring" or not d.get("aendrer") or not felt:
+            continue
+        maal = henvist(felt, ids)
+        rigtige = [i for i in d["aendrer"] if i in maal or d["id"] in henvist(eks.get(i, {}).get("SenereAendringer"), ids)]
+        fjernet += len(d["aendrer"]) - len(rigtige)
+        d["aendrer"] = rigtige
+        if not rigtige:
+            del d["aendrer"]
+    return fjernet
+
+
+def titelkant(e: dict, ids: dict) -> dict:
+    """En kant fra titlen siger kun, at titlen nævner dokumentet, når det ikke står i ændringsforskriftens aendrer (ret_titelmatch)."""
+    d = ids.get(e["from"], {})
+    if e.get("metode") != TITELMATCH or d.get("dokumentrolle") != "ændring" or e["to"] in d.get("aendrer", []):
+        return e
+    return {**e, "beskrivelse": "nævnt i titlen (navnematch; Retsinformation nævner ingen ændring af dokumentet)"}
 
 
 def post(r: dict, idag: str) -> dict:
@@ -1339,6 +1368,7 @@ def katalog() -> dict:
     for d in nye:
         if d["dokumentrolle"] == "ændring" and (maal := henvist(eks[d["id"]].get("ÆndrerI"), ids)):
             d["aendrer"] = maal
+    stats["ændringer læst af titlen, som Retsinformation modsiger, fjernet"] = ret_titelmatch(docs, eks, ids)
     familie = lambda i: ids[i].get("gaeldende_version") or ids[i].get("nyeste_version_afloeser_mangler") or i
     tls = [r["tidslinje"] for r in tidslinjer()]
     nulstil_afloeser(docs)
@@ -1388,7 +1418,7 @@ def katalog() -> dict:
         [{"id": d["id"], "navn": d["navn"], "type": d["type"], "ressortfelt": eks.get(d["id"], {}).get("Ressort"), "myndighed": eks.get(d["id"], {}).get("AdministrerendeMyndighed"),
           "ministerium": (d.get("ministerium") or {}).get("vaerdi"), "retsomraade": d.get("retsomraade")} for d in rest], ensure_ascii=False, indent=1), encoding="utf-8")
 
-    kanter = [e for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)
+    kanter = [titelkant(e, ids) for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)
               and not (e["type"] == "ressortansvar" and (e["to"] in ri or ids.get(e["to"], {}).get("status", {}).get("vaerdi") == "historisk"))]
     for e in kanter:
         if e["type"] == "henviser_til" and (e.get("gaeldende_version") or e["to"]) in ompeg:
@@ -1664,6 +1694,17 @@ def selftest() -> None:
                                                                            ("l3", "Lov om pærer", "2026-06-20"), ("l4", "Lov om æbler (Flere æbler)", "2025-06-09"))]
     assert lovkobling(ft, love) == {"ft-202523LB0017": "l1"}
     assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020", {"lta-2024-1031": 1, "lta-2020-7": 1}) == ["lta-2024-1031", "lta-2020-7"]
+    lovene = {i: {"id": i} for i in ("lta-2019-928", "lta-2022-341", "lta-2010-5")}
+    aendring = lambda i, *maal: {"id": i, "dokumentrolle": "ændring", "aendrer": list(maal)}
+    titler = [aendring("lta-2022-344", "lta-2019-928", "lta-2022-341", "lta-2010-5"), aendring("lta-2022-345", "lta-2022-341"), aendring("lta-2022-346", "lta-2022-341"),
+              {**aendring("lta-2022-347", "lta-2022-341"), "dokumentrolle": "ikrafttræden"}]
+    ids = {**lovene, **{d["id"]: d for d in titler}}
+    felter = {"lta-2022-344": {"ÆndrerI": "LBK nr 928 af 04/09/2019"}, "lta-2022-346": {"ÆndrerI": "LBK nr 1 af 01/01/2001"}, "lta-2022-347": {"ÆndrerI": "LBK nr 928 af 04/09/2019"},
+              "lta-2010-5": {"SenereAendringer": "LOV nr 344 af 22/03/2022"}}
+    assert ret_titelmatch(titler, felter, ids) == 2 and ret_titelmatch(titler, felter, ids) == 0
+    assert [d.get("aendrer") for d in titler] == [["lta-2019-928", "lta-2010-5"], ["lta-2022-341"], None, ["lta-2022-341"]]
+    kant = lambda fra, til: titelkant({"from": fra, "type": "henviser_til", "to": til, "beskrivelse": "ændrer (ifølge titlen)", "metode": TITELMATCH}, ids)["beskrivelse"]
+    assert kant("lta-2022-344", "lta-2022-341").startswith("nævnt i titlen") and {kant("lta-2022-344", "lta-2019-928"), kant("lta-2022-347", "lta-2022-341")} == {"ændrer (ifølge titlen)"}
 
     def lov(i, navn, aar, status, **mere):
         return {"id": i, "navn": navn, "type": "lovbekendtgørelse", "dokumentrolle": "hoved", "status": {"vaerdi": status}, "datoer": {"udstedt": f"{aar}-01-01"}, **mere}
