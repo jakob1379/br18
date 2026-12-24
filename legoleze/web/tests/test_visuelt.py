@@ -1,13 +1,17 @@
 from __future__ import annotations
 
 import html
+import json
+import os
 import re
+import shutil
+import subprocess
 import unittest
 from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, bygget, dokumenter, element, side, soegeindeks, tekst, uden_foldede
+from byg import FIXTURE, artikel, bygget, dokumenter, element, ny_mappe, side, soegeindeks, tekst, uden_foldede
 from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"
@@ -23,6 +27,24 @@ def sider(moenster: str = "**/index.html") -> list[str]:
 
 def overskrifter(html_: str) -> list[tuple[int, str]]:
     return [(int(niveau), tekst(titel)) for niveau, titel in re.findall(r"(?s)<h([1-6])\b[^>]*>(.*?)</h\1>", html_)]
+
+
+def maal_i_telefonbredde(sti: str, udtryk: str) -> list:
+    """Siden vises i en ramme på 390 px, fordi Chromium ikke kan gøre sit eget vindue så smalt."""
+    rod = ny_mappe() / "site"
+    shutil.copytree(bygget() / "site", rod)
+    (rod / "maal.html").write_text(
+        f"""<iframe src="{sti}/index.html" style="width:390px;height:844px" onload="const doc = this.contentDocument;
+        doc.querySelectorAll('details').forEach(d => d.open = true);
+        document.body.dataset.maal = JSON.stringify({udtryk})"></iframe>""",
+        encoding="utf-8",
+    )
+    dom = subprocess.run(
+        [os.environ["CHROMIUM_PATH"], "--headless", "--no-sandbox", "--disable-gpu", "--allow-file-access-from-files",
+         f"--user-data-dir={rod.parent / 'profil'}", "--virtual-time-budget=5000", "--dump-dom", (rod / "maal.html").as_uri()],
+        check=True, capture_output=True, text=True, timeout=120,
+    ).stdout
+    return json.loads(html.unescape(re.search(r'data-maal="([^"]*)"', dom)[1]))
 
 
 class VisueltTest(unittest.TestCase):
@@ -178,6 +200,14 @@ class VisueltTest(unittest.TestCase):
 
         self.assertTrue([n for n in navne if ", PDF)" in n])
         self.assertFalse([n for n in navne if re.search(r"/pdf\b|\bpdf\b", n)])
+
+    def test_foldede_linjer_kan_rammes_med_en_finger_paa_en_telefon(self) -> None:
+        sti = next(s for s in sider("myndigheder/*/index.html") if "Periode og kilder</summary>" in artikel(bygget(), s))
+
+        hoejder = maal_i_telefonbredde(sti, "[...doc.querySelectorAll('details.diskret > summary')].map(s => s.getBoundingClientRect().height)")
+
+        self.assertTrue(hoejder)
+        self.assertGreaterEqual(min(hoejder), 44)
 
     def test_markeringer_staar_ikke_i_parentes(self) -> None:
         for sti in sider():

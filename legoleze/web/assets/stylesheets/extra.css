@@ -183,4 +183,11 @@ html .md-typeset details.diskret > :is(p, ul) {
   .md-typeset .headerlink {
     display: none;
   }
+  .md-typeset details.diskret > summary {
+    align-content: center;
+    min-height: 44px;
+  }
+  .md-typeset details.diskret > summary::after {
+    top: calc(50% - 0.4rem);
+  }
 }
