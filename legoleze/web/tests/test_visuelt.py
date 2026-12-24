@@ -210,13 +210,14 @@ class VisueltTest(unittest.TestCase):
         self.assertGreaterEqual(min(hoejder), 44)
 
     def test_indholdsknappen_daekker_ikke_teksten_paa_en_telefon(self) -> None:
-        knap, top = maal_i_telefonbredde(
+        knap, top, titel = maal_i_telefonbredde(
             f"dok/{MED_TEKST}",
-            "['.md-sidebar--secondary .md-sidebar-button', '.md-header'].map(v => doc.querySelector(v).getBoundingClientRect())",
+            "['.md-sidebar--secondary .md-sidebar-button', '.md-header', '.md-header__title'].map(v => doc.querySelector(v).getBoundingClientRect())",
         )
 
         self.assertGreater(knap["height"], 0)
         self.assertLessEqual(knap["bottom"], top["bottom"])
+        self.assertTrue(knap["left"] >= titel["right"] or knap["right"] <= titel["left"], (knap, titel))
 
     def test_markeringer_staar_ikke_i_parentes(self) -> None:
         for sti in sider():
