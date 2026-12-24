@@ -221,6 +221,11 @@ def nid(eli: str) -> str:
     return eli.rstrip("/").split("/eli/")[1].replace("/", "-")
 
 
+def eliside(i: str) -> str:
+    """Dokumentets side hos Retsinformation, hvor felterne i eksporten også står; for Lovtidende A er katalogpostens kilde dokumentets XML."""
+    return f"{P.RI}/eli/{i.replace('-', '/')}"
+
+
 def titelnoegle(navn: str) -> str:
     return P.norm(re.sub(r"\(\*\s*\d+\)", " ", navn)).removeprefix("bekendtgørelse af ")
 
@@ -273,7 +278,8 @@ def ret_aendrer(docs: list[dict], titler: dict, eks: dict, ids: dict, xml) -> co
 
 def titelkant(e: dict, ids: dict, eks: dict) -> dict:
     """En kant fra en ændringsforskrifts titel er verificeret, når Retsinformations ÆndrerI også nævner dokumentet, og ellers sandsynlig, og det er en kant fra en ikrafttrædelsesforskrifts titel altid. Den
-    siger kun, at navnet står i titlen, når dokumentet ikke er med i forskriftens aendrer (ret_aendrer). Metoden er den samme i alle tilfælde, for ret_aendrer læser titlens dokumenter ved den."""
+    siger kun, at navnet står i titlen, når dokumentet ikke er med i forskriftens aendrer (ret_aendrer). Kilden til en verificeret kant er forskriftens side, hvor ÆndrerI står, som for hjemmelsfeltet
+    (hjemmelkant). Metoden er den samme i alle tilfælde, for ret_aendrer læser titlens dokumenter ved den."""
     fra, til = e["from"], e["to"]
     d = ids.get(fra, {})
     if e.get("metode") != TITELMATCH or d.get("dokumentrolle") not in ("ændring", "ikrafttræden"):
@@ -283,13 +289,13 @@ def titelkant(e: dict, ids: dict, eks: dict) -> dict:
         tekst = "sætter i kraft (ifølge titlen; versionen der gjaldt på tidspunktet)"
     elif til in d.get("aendrer", []):
         if til in henvist(eks.get(fra, {}).get("ÆndrerI"), ids):
-            return {**e, "beskrivelse": "ændrer (ifølge titlen og Retsinformations felt ÆndrerI)", "sikkerhed": "verificeret"}
+            return {**e, "beskrivelse": "ændrer (ifølge titlen og Retsinformations felt ÆndrerI)", "kilder": [eliside(fra)], "sikkerhed": "verificeret"}
         tekst = "ændrer (ifølge titlen; versionen der gjaldt på tidspunktet)"
     elif senere_udstedt(til, fra, ids, eks):
         tekst = f"navnet står i titlen (navnematch); dokumentet er udstedt efter {'ikrafttrædelses' if ikraft else 'ændrings'}forskriften"
     else:
         tekst = "navnet står i titlen (navnematch); hverken ÆndrerI eller SenereAendringer hos Retsinformation nævner ændringen"
-    return {**e, "beskrivelse": tekst, "sikkerhed": "sandsynlig"}
+    return {**e, "beskrivelse": tekst, "kilder": d["kilder"], "sikkerhed": "sandsynlig"}
 
 
 def post(r: dict, idag: str) -> dict:
@@ -310,7 +316,7 @@ def post(r: dict, idag: str) -> dict:
     datoer = {"udstedt": u, "historisk_markeret": dato(r.get("HistoriskDato")), "ri_registreret": dato(r.get("PubliceretTidspunkt")),
               "ri_aendret": dato(r.get("SidstPubliceretTidspunkt"))}
     return {
-        "id": i, "navn": r["Titel"], "type": typ, "kilder": [f"{P.RI}/eli/{i.replace('-', '/')}" + "/xml" * lta],
+        "id": i, "navn": r["Titel"], "type": typ, "kilder": [eliside(i) + "/xml" * lta],
         "status": {"vaerdi": "historisk" if r.get("Historisk") == "True" else "gældende", "pr": hentedag(r, idag), "sikkerhed": "verificeret"},
         "identifikatorer": {**({"lovtidende": f"{X.ABBR[typ]} nr. {nr} af {u[8:]}/{u[5:7]}/{u[:4]}"} if lta else {}), "document_id": r.get("DokumentId"),
                             "accession": r.get("ACCN"), "sikkerhed": "verificeret"},
@@ -353,7 +359,7 @@ def hjemmelkant(d: dict, lov: dict, citeret: list | None = None, ved: list | Non
     fra = {"from_bestemmelse": list(dict.fromkeys(b for _, bs in citeret for b in bs)),
            **({"citeret_version": citeret[0][0]} if citeret[0][0] != lov["id"] else {})} if citeret and not praksis else {}
     return {"from": d["id"] if praksis else lov["id"], "type": "henviser_til" if praksis else "hjemmel_for", "to": lov["id"] if praksis else d["id"],
-            "beskrivelse": tekst, "kilder": [f"{P.RI}/eli/{d['id'].replace('-', '/')}", *(k for v in (ved or []) if fra for k in v["kilder"][:1])], "sikkerhed": "verificeret", "metode": METODE,
+            "beskrivelse": tekst, "kilder": [eliside(d["id"]), *(k for v in (ved or []) if fra for k in v["kilder"][:1])], "sikkerhed": "verificeret", "metode": METODE,
             **({"gaeldende_version": gv} if gv else {}), **fra, **({"affattet_ved": ved[0]["id"]} if ved else {})}
 
 
@@ -1739,7 +1745,7 @@ def selftest() -> None:
     lovene = {i: {"id": i, "datoer": {"udstedt": dag}} for i, dag in (("lta-2019-928", "2019-09-04"), ("lta-2022-341", "2022-03-22"), ("lta-2010-5", "2010-01-07"), ("lta-2011-885", "2011-08-08"),
                                                                         ("lta-2024-335", "2024-04-09"))}
     lovene |= {"lta-2004-1429": {"id": "lta-2004-1429", "type": "lov", "datoer": {"udstedt": "2004-12-22"}}}
-    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle, "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
+    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle, "kilder": [i + "/xml"], "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
     lbk, leje = "LBK nr 928 af 04/09/2019", "lta-2022-341"
     titler = {"lta-2022-344": ["lta-2019-928", leje, "lta-2010-5"], "lta-2022-345": [leje], "lta-2022-346": [leje], "lta-2022-347": [leje], "lta-2022-348": [leje], "lta-2012-557": ["lta-2011-885"],
               "lta-2012-558": ["lta-2011-885"], "lta-2022-351": [leje], "lta-2022-352": ["lta-2019-928", "lta-2024-335"],
@@ -1764,6 +1770,8 @@ def selftest() -> None:
         assert [d.get("aendrer") for d in titeldocs] == [["lta-2019-928", "lta-2010-5"], [leje], [leje], [leje], ["lta-2019-928"], ["lta-2019-928"], ["lta-2011-885", "lta-2010-5"], ["lta-2010-5"], None,
                                                         [leje], ["lta-2019-928"], None, ["lta-2004-1429"], [leje], None]
     foer = {"beskrivelse": "x", "sikkerhed": "x", "metode": TITELMATCH}
+    kilde = lambda fra, til: titelkant({"from": fra, "to": til, **foer, "kilder": ["x"]}, ids, felter)["kilder"]
+    assert kilde("lta-2022-344", "lta-2019-928") == [P.RI + "/eli/lta/2022/344"] and kilde("lta-2022-344", leje) == ["lta-2022-344/xml"] and kilde("lta-2004-1467", "lta-2004-1429") == ["lta-2004-1467/xml"]
     kant = lambda fra, til: tuple(titelkant({"from": fra, "to": til, **foer}, ids, felter)[k] for k in foer)
     gaettet = "ændrer (ifølge titlen; versionen der gjaldt på tidspunktet)", "sandsynlig", TITELMATCH
     assert kant("lta-2022-344", "lta-2019-928") == kant("lta-2022-352", "lta-2019-928") == ("ændrer (ifølge titlen og Retsinformations felt ÆndrerI)", "verificeret", TITELMATCH)
