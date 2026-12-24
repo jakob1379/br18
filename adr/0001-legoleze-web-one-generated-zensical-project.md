@@ -20,7 +20,7 @@ The catalog marks 104,071 documents `gældende`. That means "not marked historic
 - **One zensical project**, `legoleze/web/`, separate from the br18 site and with its own uv project (zensical 0.1.7). A generator writes Markdown from the data. The pages are not committed.
 - **A page per document for Regler and Vejledning** (27,902). **A row with its own anchor for Praksis and Forarbejder** (76,169): a bill or a ruling is not law in force, but must be findable. A row has a search hit and a link to the source.
 - **The theme's own search**, with one heading per row. It finds titles and numbers, not law text. No patched index, no own JavaScript, no template overrides.
-- **CI tests a small fixture. The full build runs outside CI**, because it needs the LFS data and about 7 GB of memory.
+- **CI tests a small fixture. The full build runs outside CI**, because it needs the LFS data and about 5 GB of memory (about 7 GB before the tags plugin was dropped and the HTML minified, 2026-12-24).
 
 ## Measured
 

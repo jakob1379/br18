@@ -124,7 +124,7 @@ class ListerTest(unittest.TestCase):
         faner = re.search(r'(?s)<nav class="md-tabs".*?</nav>', side(bygget(), ""))[0]
 
         self.assertEqual(
-            [(tekst(f), re.search(r'href="([^"]*)"', f)[1]) for f in re.findall(r"(?s)<li.*?</li>", faner)],
+            [(tekst(f), re.search(r'href(?:="([^"]*)")?', f)[1] or "") for f in re.findall(r"(?s)<li.*?</li>", faner)],
             [
                 ("Forside", ""),
                 ("Emner", "./emner/"),
