@@ -224,9 +224,10 @@ def titelnoegle(navn: str) -> str:
 
 
 def henvist(tekst: str | None, ids: dict) -> list[str]:
-    """Katalog-id'er for de dokumenter i Lovtidende A, en liste af betegnelser ("LBK nr 1031 af 06/09/2024,…") nævner."""
-    fundet = (f"lta-{m[2]}-{m[1]}" for m in re.finditer(r"\b[A-ZÆØÅ]{3} nr (\d+) af \d\d/\d\d/(\d{4})", tekst or ""))
-    return list(dict.fromkeys(i for i in fundet if i in ids))
+    """Katalog-id'er for de dokumenter i Lovtidende A, en liste af betegnelser ("LBK nr 1031 af 06/09/2024,…") nævner med nummer og dato. Et cirkulære eller en vejledning uden for Lovtidende A
+    ("CIR nr 100 af 11/06/1979") kan have samme nummer og år som et dokument i Lovtidende A, men ikke samme dato."""
+    fundet = ((f"lta-{m[4]}-{m[1]}", f"{m[4]}-{m[3]}-{m[2]}") for m in re.finditer(r"\b[A-ZÆØÅ]{3} nr (\d+) af (\d\d)/(\d\d)/(\d{4})", tekst or ""))
+    return list(dict.fromkeys(i for i, dag in fundet if i in ids and ids[i]["datoer"].get("udstedt") == dag))
 
 
 def aendrede(xml: str) -> set[tuple[str, str]]:
@@ -1703,9 +1704,10 @@ def selftest() -> None:
     love = [{"id": i, "navn": n, "datoer": {"udstedt": u}} for i, n, u in (("l1", "Lov om æbler (Flere æbler)", "2026-06-09"), ("l2", "Lov om pærer", "2026-06-02"),
                                                                            ("l3", "Lov om pærer", "2026-06-20"), ("l4", "Lov om æbler (Flere æbler)", "2025-06-09"))]
     assert lovkobling(ft, love) == {"ft-202523LB0017": "l1"}
-    assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020", {"lta-2024-1031": 1, "lta-2020-7": 1}) == ["lta-2024-1031", "lta-2020-7"]
+    udstedt = {i: {"datoer": {"udstedt": dag}} for i, dag in (("lta-2024-1031", "2024-09-06"), ("lta-2020-7", "2020-01-01"), ("lta-1979-100", "1979-03-14"))}
+    assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020,CIR nr 100 af 11/06/1979", udstedt) == ["lta-2024-1031", "lta-2020-7"]
     lovene = {i: {"id": i, "datoer": {"udstedt": dag}} for i, dag in (("lta-2019-928", "2019-09-04"), ("lta-2022-341", "2022-03-22"), ("lta-2010-5", "2010-01-07"), ("lta-2011-885", "2011-08-08"))}
-    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle}
+    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle, "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
     lbk, leje = "LBK nr 928 af 04/09/2019", "lta-2022-341"
     titler = {"lta-2022-344": ["lta-2019-928", leje, "lta-2010-5"], "lta-2022-345": [leje], "lta-2022-346": [leje], "lta-2022-347": [leje], "lta-2022-348": [leje], "lta-2012-557": ["lta-2011-885"],
               "lta-2012-558": ["lta-2011-885"]}
