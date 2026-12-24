@@ -131,6 +131,9 @@
 .md-typeset h3[id^="ressort-"] ~ p:not(.daempet) {
   margin: 0.4em 0 0;
 }
+.md-typeset h3[id^="ressort-"] ~ p.daempet + p.omraade {
+  margin-top: 1.2em;
+}
 .md-typeset .daempet {
   color: var(--md-default-fg-color--light);
   font-size: 0.7rem;
@@ -179,5 +182,25 @@ html .md-typeset details.diskret > :is(p, ul) {
   }
   .md-typeset .headerlink {
     display: none;
+  }
+  .md-typeset details.diskret > summary {
+    align-content: center;
+    min-height: 44px;
+  }
+  .md-typeset details.diskret > summary::after {
+    top: calc(50% - 0.4rem);
+  }
+  body:has(.md-sidebar--secondary .md-sidebar-button) .md-header__inner {
+    padding-inline-end: 2.8rem;
+  }
+  .md-sidebar--secondary {
+    bottom: auto;
+    right: 0.4rem;
+    top: 0.25rem;
+    z-index: 4;
+  }
+  .md-sidebar--secondary .md-sidebar__inner {
+    bottom: auto;
+    top: 2.4rem;
   }
 }

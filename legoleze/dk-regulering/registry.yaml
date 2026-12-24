@@ -177239,7 +177239,8 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/1508
   - https://www.retsinformation.dk/eli/lta/2026/999
-  - https://www.retsinformation.dk/eli/lta/2024/474 - https://www.retsinformation.dk/eli/lta/2020/357
+  - https://www.retsinformation.dk/eli/lta/2024/474
+  - https://www.retsinformation.dk/eli/lta/2020/357
   - https://www.retsinformation.dk/eli/lta/2025/710
   - https://www.retsinformation.dk/eli/lta/2025/1643
   - https://www.retsinformation.dk/eli/lta/2025/409
@@ -180089,3 +180090,43 @@ huller:
   - arbejdsmarked
   oprindelige_emner:
   - BEK 34/2026, BEK 486/2021, VEJ 10078/2018
+- emne: Aktive noder, hvis katalogdokument ikke står som gældende
+  type: ikke-fundet
+  beskrivelse: 'Tjekket 2026-12-24 kun mod kataloget (status 2026-11-12 og 2026-11-23): en afløser, der er i kraft, er ikke fundet for otte aktive
+    noder, hvis katalog_id peger på et dokument med status historisk. katalog_id er derfor uændret, og noderne har ingen side på sitet. bek-asbest
+    og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i kataloget, men træder først i kraft 1/1/2027. bek-maskiner
+    (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves
+    1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; katalogets gaeldende_version på LOV 155/2013 er produktloven (LBK 22/2026), som er en
+    anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel:
+    ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.'
+  noder:
+  - bek-asbest
+  - bek-bygherrens-pligter
+  - bek-maskiner
+  - bek-raad-el-og-gasteknisk-sikkerhed
+  - bek-trykbaerende-udstyr
+  - lov-visse-produkter
+  - lov-340-2025-arbejdsmiljoe-boeder
+  - lov-302-2026-arbejdsmiljoe-faengsel
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1328
+  - https://www.retsinformation.dk/eli/lta/2026/1002
+  - https://www.retsinformation.dk/eli/lta/2013/117
+  - https://www.retsinformation.dk/eli/lta/2026/1003
+  - https://www.retsinformation.dk/eli/lta/2021/1094
+  - https://www.retsinformation.dk/eli/lta/2026/961
+  - https://www.retsinformation.dk/eli/lta/2024/1170
+  - https://www.retsinformation.dk/eli/lta/2026/962
+  - https://www.retsinformation.dk/eli/lta/2013/155/pdf
+  - https://www.retsinformation.dk/eli/lta/2026/22
+  - https://www.retsinformation.dk/eli/lta/2026/959
+  - https://www.retsinformation.dk/eli/lta/2015/190
+  - https://www.retsinformation.dk/eli/lta/2025/340
+  - https://www.retsinformation.dk/eli/lta/2026/302
+  - https://www.retsinformation.dk/eli/lta/2025/1108
+  - https://www.retsinformation.dk/eli/lta/2026/442
+  - https://www.retsinformation.dk/eli/lta/2026/681
+  domaener:
+  - arbejdsmiljoe
+  oprindelige_emner:
+  - JGA-615

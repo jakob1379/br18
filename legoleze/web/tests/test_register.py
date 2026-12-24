@@ -145,7 +145,9 @@ class RegisterTest(unittest.TestCase):
                         for notefelt in NOTEFELTER:
                             self.vist(arbejdsnoter(indhold), node[felt].get(notefelt) or "")
                 if navne := node.get("tidligere_navne"):
-                    punkter = re.findall(r"(?s)<li>.*?</li>", afsnit["Tidligere navne"])
+                    oeverst = s.startswith(("myndigheder/", "kilder/"))
+                    self.assertEqual("Tidligere navne" in afsnit, not oeverst)
+                    punkter = re.findall(r"(?s)<li>.*?</li>", indhold.split("<h2")[0] if oeverst else afsnit["Tidligere navne"])
                     self.assertEqual(len(punkter), len(navne))
                     for punkt, navn in zip(punkter, navne):
                         self.vist(punkt, navn["navn"])
@@ -237,6 +239,8 @@ class RegisterTest(unittest.TestCase):
                 linje = foer[foer.index("Tidligere navne") :]
                 marker = re.findall(r'<a href="[^"]*om/#(\w+)">\1</a>', linje)
                 self.assertEqual(marker, [navn["sikkerhed"] for navn in node["tidligere_navne"]])
+                self.assertEqual(linje.count("<summary>Periode og kilder</summary>"), antal)
+                self.assertEqual(tekst(artikel(bygget(), s)).count("Tidligere navne"), 1)
 
     def test_boksen_med_arbejdsnoter_taeller_noter_og_huller(self) -> None:
         proevet = set()
