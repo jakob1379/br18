@@ -119,6 +119,7 @@ def forklaring(data: Data, kanter: Collection[dict]) -> str:
 
 
 def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
+    id = data.egen_id(id)
     dele = [lister.raekke(data, fjern, fra)]
     for ende in ("from", "to"):
         if steder := kant.get(f"{ende}_bestemmelse"):
