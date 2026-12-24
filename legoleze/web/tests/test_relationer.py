@@ -397,7 +397,7 @@ class RelationerTest(unittest.TestCase):
         markerede = [
             punkt
             for fil in (bygget() / "site").rglob("index.html")
-            for punkt in re.findall(r"(?s)<li>.*?</li>", fil.read_text(encoding="utf-8"))
+            for punkt in re.findall(r"(?s)<(?:li|td)>.*?</(?:li|td)>", fil.read_text(encoding="utf-8"))
             if re.search(r'om/#\w+">\w+</a>', punkt)
         ]
 
