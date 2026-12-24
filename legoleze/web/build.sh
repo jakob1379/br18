@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# Byggeriet af de rigtige data bruger omkring 5,6 GB; uden loft sender det maskinen i swap. Uden systemd (CI) bygges der uden loft.
+# Zensical kræver mindst 6,5 GB på de rigtige data; uden loft sender det maskinen i swap. Er under 9 GB ledige, bruges det lave loft. Uden systemd (CI) bygges der uden loft.
 if [[ -z ${LEGOLEZE_BUILD_LOFT:-} ]]; then
-  loft=(systemd-run --user --scope --quiet -p MemoryHigh=5G -p MemoryMax=6G -p MemorySwapMax=1G -p CPUQuota=400%)
-  cgroup=$(cat /proc/self/cgroup 2>/dev/null || true)
-  [[ $cgroup == */user@*.service/*.slice/* ]] && loft+=(--slice="$(grep -o '[^/]*\.slice' <<<"$cgroup" | tail -1)")
+  graenser=(-p MemoryHigh=7G -p MemoryMax=8G -p MemorySwapMax=2G)
+  ledig=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo 2>/dev/null || true)
+  if ((${ledig:-0} < 9 * 1024 * 1024)); then
+    graenser=(-p MemoryHigh=5G -p MemoryMax=6G -p MemorySwapMax=1G)
+  fi
+  loft=(systemd-run --user --scope --quiet --slice-inherit "${graenser[@]}" -p CPUQuota=400%)
   if "${loft[@]}" -- true 2>/dev/null; then
+    echo "build.sh: ${graenser[*]} (MemAvailable ${ledig:-0} kB)" >&2
     LEGOLEZE_BUILD_LOFT=1 exec "${loft[@]}" -- bash "$0" "$@"
   fi
 fi
