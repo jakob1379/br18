@@ -30,8 +30,6 @@ invalid_link_anchors = true
 [project.extra]
 generator = false
 
-[project.plugins.tags]
-
 [project.theme]
 language = "da"
 font = false
