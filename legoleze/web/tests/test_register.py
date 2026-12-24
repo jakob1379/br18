@@ -79,7 +79,7 @@ def underafsnit(html_: str) -> dict[str, str]:
 
 
 def arbejdsnoter(html_: str) -> str:
-    fundet = re.search(r"(?s)<details class=\"note\">\s*<summary>(?:\d+ arbejdsnoter? fra registeret|\d+ kendte? hul).*?</details>", html_)
+    fundet = re.search(r"(?s)<details class=\"note\">\s*<summary>(?:\d+ noter? fra registeret|\d+ kendte? hul).*?</details>", html_)
     return fundet[0] if fundet else ""
 
 
@@ -206,7 +206,7 @@ class RegisterTest(unittest.TestCase):
                 self.assertEqual(len(punkter), 1)
                 self.assertEqual(punkter[0]["title"], node["navn"])
                 self.assertNotIn("Sikkerhed:", tekst(punkter[0]["text"]))
-                self.assertNotIn("Noterne er skrevet", tekst(punkter[0]["text"]))
+                self.assertNotRegex(tekst(punkter[0]["text"]), r"\d+ noter? fra registeret")
                 if note := node.get("note"):
                     self.assertNotIn(kendetegn(note), uden_mellemrum(tekst(punkter[0]["text"])).casefold())
                 maerke = "Myndigheder" if s.startswith("myndigheder/") else "Kilder"
@@ -225,6 +225,14 @@ class RegisterTest(unittest.TestCase):
                     self.assertNotIn(token, synlig)
                 if begrundelse := (node.get("ingest") or {}).get("begrundelse"):
                     self.assertNotIn(uden_mellemrum(begrundelse), uden_mellemrum(synlig))
+
+    def test_sporet_bag_teksten_vises_ikke(self) -> None:
+        spor = [p["tekst"] for liste in ("nodes", "edges", "huller") for post in REGISTER[liste] for p in post.get("proveniens", [])]
+
+        self.assertEqual(len(spor), 3)
+        for fil in (bygget() / "site").rglob("*.html"):
+            for linje in spor:
+                self.assertNotIn(linje, fil.read_text(encoding="utf-8"), fil)
 
     def test_tidligere_navn_oeverst_paa_siden_har_markering(self) -> None:
         sider = {s: n for n in NODER.values() if n.get("tidligere_navne") and (s := sted(n)) and s.startswith(("myndigheder/", "kilder/"))}
@@ -254,7 +262,7 @@ class RegisterTest(unittest.TestCase):
                 continue
             with self.subTest(id):
                 proevet.add((noter > 0, huller > 0))
-                dele = [f"{noter} {'arbejdsnote' if noter == 1 else 'arbejdsnoter'} fra registeret"] if noter else []
+                dele = [f"{noter} {'note' if noter == 1 else 'noter'} fra registeret"] if noter else []
                 dele += [f"{huller} {'kendt hul' if huller == 1 else 'kendte huller'}"] if huller else []
                 self.assertIn(f"<summary>{' og '.join(dele)}</summary>", artikel(bygget(), s))
         self.assertLessEqual({(True, True), (True, False)}, proevet)

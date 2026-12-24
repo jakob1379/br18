@@ -122,7 +122,7 @@ class VisueltTest(unittest.TestCase):
             with self.subTest(id):
                 html_, note = artikel(bygget(), sti), kendetegn(node["note"])
                 aaben = tekst(uden_foldede(html_))
-                self.assertNotIn("Noterne er skrevet", aaben)
+                self.assertNotRegex(aaben, r"\d+ noter? fra registeret")
                 self.assertIn(note, uden_mellemrum(tekst(html_)).casefold())
                 self.assertNotIn(note, uden_mellemrum(aaben).casefold())
                 for punkt in soegeindeks(bygget()):

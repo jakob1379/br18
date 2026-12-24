@@ -54,8 +54,8 @@ ressortomlaegninger:
 uafklarede_konflikter:
 - 'Social- og Boligstyrelsen (sty-social-og-boligstyrelsen): sm.dk''s organisationsdiagram pr. 3/6/2026 placerer styrelsen under Socialministeriet,
   mens BEK 734/2026 er registreret under BÆBM med SBST som myndighed. Byens Ejendom skriver, at byggeridelen flytter til BÆBM, og lex.dk at styrelsen
-  ''forventes opdelt''. Der er ikke fundet nogen ny styrelse pr. 28/10/2026. Valgt: ministerium_id=min-social (organisatorisk), og scope-opgaverne
-  er henført til min-boern-aeldre-og-bolig (sandsynlig).'
+  ''forventes opdelt''. Der er ikke fundet nogen ny styrelse pr. 28/10/2026. Valgt: styrelsen er organisatorisk placeret under min-social, og
+  bygge- og boligopgaverne er henført til min-boern-aeldre-og-bolig (sandsynlig).'
 nodes:
 - id: bek-raad-el-og-gasteknisk-sikkerhed
   navn: Bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed (2024)
@@ -256,10 +256,12 @@ nodes:
   krydsref_moenstre: []
   note: 'I kraft 1/7/2022 og erstatter BEK nr. 28 af 8/1/2016. Udstedt af Indenrigs- og Boligministeriet; retsinformation angiver nu Social- og
     Boligministeriet. Gælder private udlejningsejendomme i regulerede kommuner med en 10-årig vedligeholdelsesplan, der revideres årligt. Den
-    eksakte URL er ikke identificeret i søgeresultatet. | Retsinformation-opslag 2026-11-12 via katalogposten: BEK nr. 752 af 30/05/2022 er gældende
-    (lta/2022/752).'
+    præcise adresse er ikke fundet. Slået op hos Retsinformation 12/11/2026: BEK nr. 752 af 30/05/2022 er gældende (lta/2022/752).'
   katalog_id: lta-2022-752
 - id: dom-boligretten
+  proveniens:
+  - fil: raw/populate/fixture.json
+    tekst: Sporet bag noden i fixturen.
   navn: Boligretten (ved byretterne)
   type: domstol
   ministerium: ingen
@@ -343,10 +345,10 @@ nodes:
     besvaer: 4
     begrundelse: Central lejeretlig praksis, men kun et udvalg offentliggøres
   note: 'Domstolene er uafhængige, og administrationen varetages af sty-domstolsstyrelsen. Hjemlen er afklaret: lejelovens § 202 (ikke § 207)
-    samt lov om boligforhold §§ 88-97 (danskelove, Lovguiden og kk.dk). Kanten hjemmel_for fra retsplejeloven er fjernet, fordi retsplejeloven
-    kun indeholder de almindelige procesregler og ikke opretter boligretten. Krydsreferencemønstrene for TBB, UfR og sagsnumre er faglig viden.
-    Anke og kære går til landsretten (dom-landsretterne). Forenklet proces (småsagsproces): retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026),
-    gælder for boligretssager med en værdi på højst 50.000 kr. (øvrige byretssager 100.000 kr.).'
+    samt lov om boligforhold §§ 88-97 (danskelove, Lovguiden og kk.dk). Retsplejeloven er ikke hjemlen: den indeholder kun de almindelige procesregler
+    og opretter ikke boligretten. Krydsreferencemønstrene for TBB, UfR og sagsnumre er faglig viden. Anke og kære går til landsretten (dom-landsretterne).
+    Forenklet proces (småsagsproces): retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026), gælder for boligretssager med en værdi på højst 50.000
+    kr. (øvrige byretssager 100.000 kr.).'
   baseline:
     kilder:
     - https://lex.dk/Lejeloven
@@ -517,10 +519,9 @@ nodes:
     vaerdi: 1
     besvaer: 4
     begrundelse: Historisk kundgørelsesmedie; kun relevant for ældre forskrifter. Cirkulærer findes i dag normalt på Retsinformation.
-  note: 'Status rettet fra ''aktiv'' til ''nedlagt'' (søgning 28/10/2026): Ministerialtidende er ophørt, og lovtidendelovens gældende titel (LBK
-    1098/2016) nævner kun Lovtidende. LOV nr. 1245 af 18/12/2012 § 2 tog Ministerialtidende ud af lovens titel og § 1 og ophævede §§ 5 og 6 med
-    virkning fra 1/1/2013 (§ 5, stk. 1). Hjemlen var den tidligere lov (senest LBK nr. 608 af 2008), og Civilstyrelsen var udgiver. Noden står
-    med vilje uden kanter.'
+  note: 'Nedlagt: Ministerialtidende er ophørt, og lovtidendelovens gældende titel (LBK 1098/2016) nævner kun Lovtidende. LOV nr. 1245 af 18/12/2012
+    § 2 tog Ministerialtidende ud af lovens titel og § 1 og ophævede §§ 5 og 6 med virkning fra 1/1/2013 (§ 5, stk. 1). Hjemlen var den tidligere
+    lov (senest LBK nr. 608 af 2008), og Civilstyrelsen var udgiver. Der er med vilje ingen forbindelser til andre dele af registeret.'
 - id: kilde-retsinformation
   navn: Retsinformation
   type: dokumentkilde
@@ -567,7 +568,7 @@ nodes:
     kilder:
     - https://retsinformation.dk
     sikkerhed: verificeret
-    kilde_note: Forsiden optrådte selv i søgeresultaterne (manuelt efterset).
+    kilde_note: Forsiden er set i en søgning.
   adgang:
     vaerdier:
     - ELI
@@ -657,16 +658,14 @@ nodes:
     besvaer: 2
     begrundelse: 'Rygraden i alle hjemmelskæder: stabile ELI''er og PDF/HTML. Der findes formentlig et høst-API, men dokumentation og ratebegrænsninger
       skal efterprøves.'
-  note: 'Drives af Civilstyrelsen (sty-civilstyrelsen, min-justits; sandsynlig i baseline, se udsteder-kanten). Primær kilde for love, lovbekendtgørelser,
-    bekendtgørelser og vejledninger i alle domæner og rygraden i hjemmelskæderne. Portalens forside-URL er ikke set i søgeresultater og er derfor
-    ikke konstrueret. Tidligere url-værdier pegede på enkeltdokumenter (bl.a. byggelovens og planlovens ELI, almenboliglovens LBK, elsikkerhedslovens
-    PDF og miljøbeskyttelsesloven) og er fjernet. Eksempel-ELI: https://www.retsinformation.dk/eli/lta/2024/927 (naturbeskyttelsesloven). Civilstyrelsens
-    betingelser og høsteservicens beskrivelse er læst 2026-11-12 (se adgang og licens). Sitemap (/sitemap.xml?page=1–21) lister ELI-adresser for
-    alle samlinger med ændringsdato (intermediate/corpus/retsinformation_sitemap.jsonl). Søgeresultater kan eksporteres som CSV (api/documentsearch/csv?ppm=<samling>&yl=<år>&yh=<år>,
-    fundet i sidens JavaScript og afprøvet 2026-11-12): ét kald giver metadata for alle dokumenter i samlingen for årsintervallet. pipeline/corpus/eksport.py
-    hentede alle syv samlinger, 194.553 dokumenter, på 90 kald (intermediate/corpus/eksport/). Sitemap lister 7.671 administrative adresser, som
-    eksporten ikke har; fem prøvede gav 404. Retsinformation og Lovtidende bruger samme dokument-id. VERIFIKATION 28/10/2026 (byggeri): url.sikkerhed
-    er rettet fra ''verificeret'' til ''ukendt'', da værdien er ''ikke fundet''.'
+  note: 'Drives af Civilstyrelsen (sty-civilstyrelsen, min-justits; sandsynlig). Primær kilde for love, lovbekendtgørelser, bekendtgørelser og
+    vejledninger i alle domæner og rygraden i hjemmelskæderne. Portalens forside er ikke set, og adressen er derfor ikke angivet. Tidligere url-værdier
+    pegede på enkeltdokumenter (bl.a. byggelovens og planlovens ELI, almenboliglovens LBK, elsikkerhedslovens PDF og miljøbeskyttelsesloven) og
+    er fjernet. Eksempel-ELI: https://www.retsinformation.dk/eli/lta/2024/927 (naturbeskyttelsesloven). Civilstyrelsens betingelser og høsteservicens
+    beskrivelse er læst 2026-11-12 (se adgang og licens). Sitemappet (/sitemap.xml?page=1–21) lister ELI-adresser for alle samlinger med ændringsdato.
+    Søgeresultater kan eksporteres som CSV (api/documentsearch/csv?ppm=<samling>&yl=<år>&yh=<år>, afprøvet 12/11/2026): ét kald giver metadata
+    for alle dokumenter i samlingen for årsintervallet. Alle syv samlinger, 194.553 dokumenter, kunne hentes på 90 kald. Sitemap lister 7.671
+    administrative adresser, som eksporten ikke har; fem prøvede gav 404. Retsinformation og Lovtidende bruger samme dokument-id.'
 - id: lov-almenlejeloven
   navn: Lov om leje af almene boliger (almenlejeloven)
   type: lov
@@ -891,9 +890,8 @@ nodes:
     begrundelse: Gældende lov findes som PDF-udskrift på Retsinformation
   note: 'URL og nummer er nu verificeret (Retsinformation 215128, Lovguiden og themis). Ressorten ligger efter 3/6/2026 hos BÆBM: BEK 514/2026
     § 11 overfører sager vedrørende loven dertil. LOV 1641/2025 ændrede ejerlejlighedsloven sammen med lejeloven, almenlejeloven og andelsboligloven;
-    lovforslaget blev fremsat i okt. 2025 af social- og boligministeren, hvilket viser, at lovene havde fælles ressort før 3/6/2026. | Retsinformation-opslag
-    2026-11-13 via katalogposten: LOV nr. 908 af 18/06/2020 er gældende (lta/2020/908). Ældre forbehold i noden om manglende ELI eller ubekræftet
-    version er dermed overhalet.'
+    lovforslaget blev fremsat i okt. 2025 af social- og boligministeren, hvilket viser, at lovene havde fælles ressort før 3/6/2026. Slået op
+    hos Retsinformation 13/11/2026: LOV nr. 908 af 18/06/2020 er gældende (lta/2020/908).'
   katalog_id: lta-2020-908
 - id: lov-kommunestyrelsesloven
   navn: Kommunestyrelsesloven (lov om kommunernes styrelse)
@@ -986,14 +984,13 @@ nodes:
     vaerdi: 4
     besvaer: 1
     begrundelse: Hjemmel for kommunaltilsynet. / Grundlaget for kommunal kompetence, offentliggørelse og tilsyn.
-  note: 'Hovedansvar hos en anden agent. Medtaget for at vise tilsynsvejen over kommunale byggesager. LBK 13/2026 nævner endnu indenrigs- og sundhedsministeren.
-    | LBK''en nævner stadig indenrigs- og sundhedsministeren (fra før 3/6/2026). Tilsynet står i kapitel VI; ifølge søgeuddrag angiver § 47, at
-    Ankestyrelsen varetager tilsynet uden instruktionsbeføjelse for ministeren. Et lovforslag om et nyt tilsyn er planlagt til 1/7/2027. | Regionsloven
-    er kortlagt som lov-regionsloven. Ressorthistorik: min-indenrigs-og-bolig (21/1/2021–15/12/2022) → Indenrigs- og Sundhedsministeriet, nu min-sundhed-og-kirke
+  note: 'Medtaget for at vise tilsynsvejen over kommunale byggesager. LBK 13/2026 nævner endnu indenrigs- og sundhedsministeren. LBK''en nævner
+    stadig indenrigs- og sundhedsministeren (fra før 3/6/2026). Tilsynet står i kapitel VI; ifølge søgeuddrag angiver § 47, at Ankestyrelsen varetager
+    tilsynet uden instruktionsbeføjelse for ministeren. Et lovforslag om et nyt tilsyn er planlagt til 1/7/2027. Regionsloven er kortlagt som
+    lov-regionsloven. Ressorthistorik: min-indenrigs-og-bolig (21/1/2021–15/12/2022) → Indenrigs- og Sundhedsministeriet, nu min-sundhed-og-kirke
     (15/12/2022–3/6/2026) → min-oekonomi-og-indenrigs (fra 3/6/2026; kgl. res. 3/6/2026, BEK 514/2026). Kommunale fællesskaber (fx fælleskommunale
-    redningsberedskaber) godkendes efter faglig viden efter lovens § 60; det er ikke efterprøvet. | Kant mod brand: § 60 er grundlaget for de
-    fælleskommunale redningsberedskaber; tilsynskapitlet for Ankestyrelsens tilsyn. LBK 13/2026 nævner stadig indenrigs- og sundhedsministeren
-    (baseline).'
+    redningsberedskaber) godkendes efter faglig viden efter lovens § 60; det er ikke efterprøvet. På brandområdet: § 60 er grundlaget for de fælleskommunale
+    redningsberedskaber; tilsynskapitlet for Ankestyrelsens tilsyn. LBK 13/2026 nævner stadig indenrigs- og sundhedsministeren.'
   katalog_id: lta-2026-13
 - id: lov-lejeloven
   navn: Lov om leje (lejeloven)
@@ -1003,7 +1000,7 @@ nodes:
   domaener:
   - bolig
   tidligere_navne:
-  - navn: Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; egen node lov-lejeloven-1979)
+  - navn: Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; lov-lejeloven-1979)
     periode: –2022-06-30
     efterfoelger: lov-lejeloven
     kilder:
@@ -1132,9 +1129,9 @@ nodes:
     begrundelse: Kernelov, men kun en PDF-udskrift er set; der er hverken LBK eller værks-ELI
   note: 'Paragraffen om boligretten er afklaret: det er lejelovens § 202 (kap. 25 Boligretten, §§ 202-203), suppleret af lov om boligforhold §§
     88-97. Lovguidens ''/lejeloven/207'' handler om ophævelsen af boligreguleringsloven, ikke om boligretten. Lejeloven fra 2022 og lov om boligforhold
-    afløste tilsammen den tidligere lejelov og boligreguleringsloven pr. 1/7/2022. Ressorten ligger hos BÆBM fra 3/6/2026 (baseline). LOV 1641/2025
-    blev fremsat i okt. 2025 af social- og boligministeren og ændrede samtidig lejeloven, almenlejeloven, andelsboligloven og ejerlejlighedsloven
-    (Lovguiden). | Retsinformation-opslag 2026-11-13 via katalogposten: LOV nr. 341 af 22/03/2022 er gældende (lta/2022/341).'
+    afløste tilsammen den tidligere lejelov og boligreguleringsloven pr. 1/7/2022. Ressorten ligger hos BÆBM fra 3/6/2026. LOV 1641/2025 blev
+    fremsat i okt. 2025 af social- og boligministeren og ændrede samtidig lejeloven, almenlejeloven, andelsboligloven og ejerlejlighedsloven (Lovguiden).
+    Slået op hos Retsinformation 13/11/2026: LOV nr. 341 af 22/03/2022 er gældende (lta/2022/341).'
   katalog_id: lta-2022-341
 - id: lov-lejeloven-1979
   navn: Lov om leje (den tidligere lejelov fra 1979; senest LBK 927/2019)
@@ -1189,8 +1186,8 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2022/341/xml
     sikkerhed: verificeret
     gaeldende_i_katalog: lta-2022-341
-    katalog_note: 'Retsinformation-høsten (danish-law-mcp, 2026-06-12) markerer LBK nr. 927 af 04/09/2019 som historisk (markeret 2022-03-29).
-      Gældende version i høsten: LOV nr. 341 af 22/03/2022 (lta-2022-341).'
+    katalog_note: 'LBK nr. 927 af 04/09/2019 er historisk hos Retsinformation (markeret 29/3/2022; oplysningen er hentet 12/6/2026). Gældende
+      version i høsten: LOV nr. 341 af 22/03/2022 (lta-2022-341).'
   licens:
     tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
       aktstykker). Teksten kan frit gengives og genbruges. Undtagelse: værker der fremtræder som selvstændige bidrag i aktstykket (fx bilag med
@@ -1220,9 +1217,9 @@ nodes:
     vaerdi: 3
     besvaer: 3
     begrundelse: Nødvendig for at læse ældre praksis og henvisninger; ELI ikke set
-  note: 'Ny node: den tidligere lejelov er en selvstændig, ophævet lov (som boligreguleringsloven) og ikke blot et tidligere navn. Ældre praksis
-    henviser til den. Almenlejelovens § 107, stk. 2, henviste til dens kapitel XVIII om boligretten, indtil LOV 344/2022 ændrede henvisningen
-    til kapitel 10 i lov om boligforhold. Noden står med vilje uden kanter. Ressortfeltet angiver ressortefterfølgeren.'
+  note: Den tidligere lejelov er en selvstændig, ophævet lov (som boligreguleringsloven) og ikke blot et tidligere navn. Ældre praksis henviser
+    til den. Almenlejelovens § 107, stk. 2, henviste til dens kapitel XVIII om boligretten, indtil LOV 344/2022 ændrede henvisningen til kapitel
+    10 i lov om boligforhold. Der er med vilje ingen forbindelser til andre dele af registeret. Det angivne ministerium er ressortefterfølgeren.
   katalog_id: lta-2022-341
 - id: min-beskaeftigelse-og-ligestilling
   navn: Beskæftigelses- og Ligestillingsministeriet
@@ -1297,16 +1294,16 @@ nodes:
   - beskæftigelsesministeren og ministeren for ligestilling
   - Beskæftigelses- og Ligestillingsministeriet
   - Beskæftigelsesministeriet (før 3/6/2026)
-  note: 'Minister pr. 2026-10-28: Ane Halsboe-Jørgensen (S), beskæftigelsesminister og minister for ligestilling. Scope: arbejdsmiljø (Arbejdstilsynet
-    og Arbejdsmiljøklagenævnet) samt boligstøtte. Retsinformation registrerede ved udskrift i okt. 2026 boligstøtteloven (LBK 995/2025) under
-    dette ministerium. Ligestilling er tilført fra Miljø- og Ligestillingsministeriet 3/6/2026. | Ressort for arbejdsmiljø (Arbejdstilsynet og
-    Arbejdsmiljøklagenævnet). I domænet er det relevant for arbejde ved elektriske anlæg og for anvendelse af elevatorer, maskiner og trykudstyr.
-    Produktsiden for disse ligger hos Erhvervsstyrelsen. Den tidligere kilde (LBK 442/2026) er fra før omdøbningen og er erstattet af baseline-kilderne
-    BEK 608 og 581/2026. | Ressortministerium for arbejdsmiljø (Arbejdstilsynet, Arbejdsmiljøklagenævnet og arbejdsmiljøloven). Minister: Ane
-    Halsboe-Jørgensen (S) (baseline). Retsinformation registrerer LBK 442/2026 og BEK 581, 595 og 608/2026 under ministeriet, mens udskriften
-    af BEK 2107/2021 fra jan. 2026 bruger det gamle navn. Bekendtgørelsen om forretningernes fordeling er BEK 514/2026; at den nævner omdøbningen
-    udtrykkeligt, er ikke set (sandsynlig). Klager, der alene angår Arbejdstilsynets sagsbehandling, kan efter behandling hos Arbejdstilsynets
-    direktør indbringes for ministeren (Ankestyrelsens årsberetning for Arbejdsmiljøklagenævnet 2023).'
+  note: 'Minister pr. 2026-10-28: Ane Halsboe-Jørgensen (S), beskæftigelsesminister og minister for ligestilling. Relevant her for arbejdsmiljø
+    (Arbejdstilsynet og Arbejdsmiljøklagenævnet) samt boligstøtte. Retsinformation registrerede ved udskrift i okt. 2026 boligstøtteloven (LBK
+    995/2025) under dette ministerium. Ligestilling er tilført fra Miljø- og Ligestillingsministeriet 3/6/2026. Ressort for arbejdsmiljø (Arbejdstilsynet
+    og Arbejdsmiljøklagenævnet). Også relevant for arbejde ved elektriske anlæg og for anvendelse af elevatorer, maskiner og trykudstyr. Produktsiden
+    for disse ligger hos Erhvervsstyrelsen. Navnet bygger på BEK 608 og 581/2026; den tidligere kilde (LBK 442/2026) er fra før omdøbningen. Ressortministerium
+    for arbejdsmiljø (Arbejdstilsynet, Arbejdsmiljøklagenævnet og arbejdsmiljøloven). Minister: Ane Halsboe-Jørgensen (S). Retsinformation registrerer
+    LBK 442/2026 og BEK 581, 595 og 608/2026 under ministeriet, mens udskriften af BEK 2107/2021 fra jan. 2026 bruger det gamle navn. Bekendtgørelsen
+    om forretningernes fordeling er BEK 514/2026; at den nævner omdøbningen udtrykkeligt, er ikke set (sandsynlig). Klager, der alene angår Arbejdstilsynets
+    sagsbehandling, kan efter behandling hos Arbejdstilsynets direktør indbringes for ministeren (Ankestyrelsens årsberetning for Arbejdsmiljøklagenævnet
+    2023).'
   baseline:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/608
@@ -1400,21 +1397,20 @@ nodes:
     besvaer: 3
     begrundelse: Selve retsakterne hentes fra Retsinformation. Ministeriets site rummer politik, nyheder og publikationer, bl.a. juridiske vejledninger
       som PDF.
-  note: 'Minister pr. 2026-10-28: Jacob Mark (SF), børne-, ældre- og boligminister. Scope: byggeloven og bygningsreglementet (BR18), certificering,
-    byggeskadeforsikring, byggevareregler og ladestandere i bygninger (de to sidste sandsynlig). Desuden almene boliger, ældre-, studie-, ungdoms-
-    og friplejeboliger, Landsbyggefonden (sandsynlig), privat udlejning, andelsboliger og ejerlejligheder (sandsynlig) samt byfornyelse. Ministeriet
-    har en Afdeling for Bolig og Byggeri. Styrelsesopgaverne løses af Social- og Boligstyrelsen, der organisatorisk ligger under Socialministeriet
-    (se konflikter). Domæne: baebm.dk. Boligstøtte hører ikke hertil, men under Beskæftigelses- og Ligestillingsministeriet. | Baseline-id. Medtaget
-    i energidomænet kun på grund af kanterne til BR18''s energikrav, ladestanderbekendtgørelsen og den kommende byggelovsændring (EPBD: ladepunkter,
-    solenergi). Selve noderne ejes af byggeri-domænet. | Sendte 1/9/2026 et lovforslag i høring om at udfase byggeskadeforsikringen pr. 1/1/2027.
-    Ministeriet har efter 3/6/2026 en ''Afdeling for Bolig og Byggeri'' (baseline B; https://baebm.dk/ministeriet/organisation). Lovforslag L
-    18 (samling 2025/2, fremsat 25/6/2026 af Jacob Mark) ændrer almenboligloven og almenlejeloven og er ikke byggelovsforslaget om bygningsdirektivet
-    (https://www.retsinformation.dk/eli/ft/202522L00018). Ressorthistorik for byggeloven/bygningsreglementet (baseline): Energistyrelsen/Klima-,
-    Energi- og Bygningsministeriet til juli 2015 → Transport- og Bygningsministeriet / Transport-, Bygnings- og Boligministeriet / Transport-
-    og Boligministeriet via TBST (2015–2021; ressortefterfølger min-by-land-og-transport) → min-indenrigs-og-bolig via Bolig- og Planstyrelsen
-    (21/1/2021–15/12/2022) → Social-, Bolig- og Ældreministeriet / Social- og Boligministeriet via SBST (min-social, 15/12/2022–3/6/2026) → min-boern-aeldre-og-bolig.
-    Ministerbetegnelserne for 2015–2016 er sandsynlige. Historiske ressortkanter er ikke modelleret, fordi skemaet ikke har gyldig_til. | Ressort
-    for byggeloven/BR18 inkl. kap. 21 vandinstallationer og byggevareregler (sidstnævnte sandsynlig, baseline).'
+  note: 'Minister pr. 2026-10-28: Jacob Mark (SF), børne-, ældre- og boligminister. Relevant her for byggeloven og bygningsreglementet (BR18),
+    certificering, byggeskadeforsikring, byggevareregler og ladestandere i bygninger (de to sidste sandsynlig). Desuden almene boliger, ældre-,
+    studie-, ungdoms- og friplejeboliger, Landsbyggefonden (sandsynlig), privat udlejning, andelsboliger og ejerlejligheder (sandsynlig) samt
+    byfornyelse. Ministeriet har en Afdeling for Bolig og Byggeri. Styrelsesopgaverne løses af Social- og Boligstyrelsen, der organisatorisk ligger
+    under Socialministeriet (se konflikter). Domæne: baebm.dk. Boligstøtte hører ikke hertil, men under Beskæftigelses- og Ligestillingsministeriet.
+    På energiområdet er det BR18''s energikrav, ladestanderbekendtgørelsen og den kommende byggelovsændring (EPBD: ladepunkter, solenergi), der
+    hører hertil. Sendte 1/9/2026 et lovforslag i høring om at udfase byggeskadeforsikringen pr. 1/1/2027. Ministeriet har efter 3/6/2026 en ''Afdeling
+    for Bolig og Byggeri'' (https://baebm.dk/ministeriet/organisation). Lovforslag L 18 (samling 2025/2, fremsat 25/6/2026 af Jacob Mark) ændrer
+    almenboligloven og almenlejeloven og er ikke byggelovsforslaget om bygningsdirektivet (https://www.retsinformation.dk/eli/ft/202522L00018).
+    Ressorthistorik for byggeloven/bygningsreglementet: Energistyrelsen/Klima-, Energi- og Bygningsministeriet til juli 2015 → Transport- og Bygningsministeriet
+    / Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet via TBST (2015–2021; ressortefterfølger min-by-land-og-transport)
+    → min-indenrigs-og-bolig via Bolig- og Planstyrelsen (21/1/2021–15/12/2022) → Social-, Bolig- og Ældreministeriet / Social- og Boligministeriet
+    via SBST (min-social, 15/12/2022–3/6/2026) → min-boern-aeldre-og-bolig. Ministerbetegnelserne for 2015–2016 er sandsynlige. Tidligere ressortforhold
+    er ikke angivet. Ressort for byggeloven/BR18 inkl. kap. 21 vandinstallationer og byggevareregler (sidstnævnte sandsynlig).'
   baseline:
     kilder:
     - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
@@ -1505,23 +1501,22 @@ nodes:
   - Erhvervs- og Konkurrencekraftsministeriet
   - Erhvervs- og Konkurrencekraftministeriet
   - Erhvervs- og Vækstministeriet
-  note: 'Minister pr. 2026-10-28: Martin Lidegaard (RV), erhvervs- og konkurrencekraftsminister. Scope: el- og gassikkerhed, autorisation (el/VVS/kloak)
-    og markedsovervågning af byggevarer, alt i Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen). Desuden Nævnenes Hus og
-    Konkurrence- og Forbrugerstyrelsen med Vandsektortilsynet. Ministeroverdragelsen 3/6/2026 (Ritzau-pressemeddelelse) og em.dk bruger navnet
-    ''Erhvervsministeriet''. Lex.dk og Rigsarkivet bruger ''Erhvervs- og Konkurrencekraft(s)ministeriet'' (se konflikter). Pr. 3/6/2026 fik ministeriet
-    fødevaresikkerhed og afgav det finansielle område; begge er uden for scope. | Baseline-id. Har betydning for energidomænet, fordi Nævnenes
-    Hus (sekretariat for Energiklagenævnet) hører hertil. Det samme gør Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen,
-    fusioneret 1/1/2026; baseline-id sty-erhvervsstyrelsen) med markedsovervågning af produkter, og Konkurrence- og Forbrugerstyrelsen (baseline-id
-    sty-konkurrence-og-forbrugerstyrelsen), som sandsynligvis godkender private ankenævn efter forbrugerklageloven (ikke efterprøvet). Hvem der
-    er markedsovervågningsmyndighed for ecodesign og energimærkning af produkter, er ikke afklaret (se huller). | Ressort for el- og gassikkerhed,
-    autorisation (el/VVS/kloak), produktloven og markedsovervågning (Erhvervsstyrelsen) samt Nævnenes Hus og Erhvervsankenævnet. Ministertitlen
-    efter 3/6/2026 er ''erhvervs- og konkurrencekraftsminister'' (baseline). Navnet ''Erhvervs- og Konkurrencekraft(s)ministeriet'' (lex.dk/Rigsarkivet)
-    er en uafklaret navnekonflikt, og mønstrene er tilføjet, så krydsreferencer i bekendtgørelser fra efter juni 2026 fanges (sandsynlig). Baseline
-    mærker el/gas/autorisation under ministeriet som sandsynlig. Retsinformation-udskrifter fra aug.-okt. 2026 registrerer dog LBK 57/2026 og
-    BEK 1702/1703/2025 under Erhvervsministeriet. | Navnet følger baseline; baseline registrerer en uafklaret konflikt om det officielle navn
-    (Erhvervsministeriet vs. Erhvervs- og Konkurrencekraftsministeriet). I arbejdsmiljødomænet har ministeriet produktsiden: konstruktion, CE-mærkning
-    og markedsovervågning af maskiner, trykbærende udstyr, elevatorer, ATEX-produkter og personlige værnemidler. Opgaverne ligger i Erhvervsstyrelsen
-    (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen).'
+  note: 'Minister pr. 2026-10-28: Martin Lidegaard (RV), erhvervs- og konkurrencekraftsminister. Relevant her for el- og gassikkerhed, autorisation
+    (el/VVS/kloak) og markedsovervågning af byggevarer, alt i Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen). Desuden
+    Nævnenes Hus og Konkurrence- og Forbrugerstyrelsen med Vandsektortilsynet. Ministeroverdragelsen 3/6/2026 (Ritzau-pressemeddelelse) og em.dk
+    bruger navnet ''Erhvervsministeriet''. Lex.dk og Rigsarkivet bruger ''Erhvervs- og Konkurrencekraft(s)ministeriet'' (se konflikter). Pr. 3/6/2026
+    fik ministeriet fødevaresikkerhed og afgav det finansielle område. Har betydning for energidomænet, fordi Nævnenes Hus (sekretariat for Energiklagenævnet)
+    hører hertil. Det samme gør Erhvervsstyrelsen (afd. Markedsovervågning, tidl. Sikkerhedsstyrelsen, fusioneret 1/1/2026; sty-erhvervsstyrelsen)
+    med markedsovervågning af produkter, og Konkurrence- og Forbrugerstyrelsen (sty-konkurrence-og-forbrugerstyrelsen), som sandsynligvis godkender
+    private ankenævn efter forbrugerklageloven (ikke efterprøvet). Hvem der er markedsovervågningsmyndighed for ecodesign og energimærkning af
+    produkter, er ikke afklaret (se huller). Ressort for el- og gassikkerhed, autorisation (el/VVS/kloak), produktloven og markedsovervågning
+    (Erhvervsstyrelsen) samt Nævnenes Hus og Erhvervsankenævnet. Ministertitlen efter 3/6/2026 er ''erhvervs- og konkurrencekraftsminister''.
+    Navnet ''Erhvervs- og Konkurrencekraft(s)ministeriet'' (lex.dk/Rigsarkivet) er en uafklaret navnekonflikt, og mønstrene er tilføjet, så krydsreferencer
+    i bekendtgørelser fra efter juni 2026 fanges (sandsynlig). At el, gas og autorisation hører under ministeriet, er sandsynligt. Retsinformation-udskrifter
+    fra aug.-okt. 2026 registrerer dog LBK 57/2026 og BEK 1702/1703/2025 under Erhvervsministeriet. Det officielle navn er uafklaret (Erhvervsministeriet
+    vs. Erhvervs- og Konkurrencekraftsministeriet). I arbejdsmiljødomænet har ministeriet produktsiden: konstruktion, CE-mærkning og markedsovervågning
+    af maskiner, trykbærende udstyr, elevatorer, ATEX-produkter og personlige værnemidler. Opgaverne ligger i Erhvervsstyrelsen (afd. Markedsovervågning,
+    tidl. Sikkerhedsstyrelsen).'
   baseline:
     kilder:
     - https://www.em.dk/ministeriet/ministeren
@@ -1589,11 +1584,11 @@ nodes:
   krydsref_moenstre:
   - indenrigs- og boligministeren
   - Indenrigs- og Boligministeriet
-  note: 'Historisk id. Oprettet ved kgl. res. 21/1/2021 og havde bolig, byggeri, plan og indenrigsområdet (Bolig- og Planstyrelsen). Nedlagt 15/12/2022.
-    Efterfølgere: bolig og byggeri til Social-, Bolig- og Ældreministeriet (nu min-social, siden 2026 min-boern-aeldre-og-bolig), plan til Kirkeministeriet
-    (min-by-land-og-kirke, nu min-by-land-og-transport) og indenrigs til Indenrigs- og Sundhedsministeriet (nu min-oekonomi-og-indenrigs). | Baseline-id.
-    Havde bolig, byggeri, plan og indenrigsområdet 21/1/2021–15/12/2022 (Bolig- og Planstyrelsen). Efterfølger for plan: min-by-land-og-kirke
-    (dengang Kirkeministeriet), nu min-by-land-og-transport.'
+  note: 'Oprettet ved kgl. res. 21/1/2021 og havde bolig, byggeri, plan og indenrigsområdet (Bolig- og Planstyrelsen). Nedlagt 15/12/2022. Efterfølgere:
+    bolig og byggeri til Social-, Bolig- og Ældreministeriet (nu min-social, siden 2026 min-boern-aeldre-og-bolig), plan til Kirkeministeriet
+    (min-by-land-og-kirke, nu min-by-land-og-transport) og indenrigs til Indenrigs- og Sundhedsministeriet (nu min-oekonomi-og-indenrigs). Havde
+    bolig, byggeri, plan og indenrigsområdet 21/1/2021–15/12/2022 (Bolig- og Planstyrelsen). Efterfølger for plan: min-by-land-og-kirke (dengang
+    Kirkeministeriet), nu min-by-land-og-transport.'
   baseline:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/15
@@ -1675,14 +1670,13 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - justitsministeren
-  note: 'Minister pr. 2026-10-28: Nicolai Wammen (S), justitsminister. Ministeren er verificeret. Scope-delen er kun sandsynlig: Retsinformation
+  note: 'Minister pr. 2026-10-28: Nicolai Wammen (S), justitsminister. Ministeren er verificeret. Ministeriets rolle her er kun sandsynlig: Retsinformation
     og Lovtidende drives af Civilstyrelsen (EU''s Publikationskontor og civilstyrelsen.dk), og Domsdatabasen drives af Domstolsstyrelsen (domstolsstyrelseslovens
     § 9 a, BEK 2021/2708). At begge hører under Justitsministeriets ressort, er ikke set direkte i et søgeuddrag. Boligretssager behandles ved
-    domstolene. Overtog håndhævelse af dyrevelfærd 3/6/2026 (uden for scope). | Medtaget som ressort for Civilstyrelsen (Retsinformation/Lovtidende),
-    Domstolsstyrelsen (Domsdatabasen) og Rigsadvokaten (anklage i arbejdsmiljøstraffesager). At de tre hører under ministeriet, er kun sandsynligt
-    (baseline). | Minister Nicolai Wammen (S) (baseline verificeret). I dette domæne: Civilstyrelsen og Domstolsstyrelsen. Ressorttilknytningen
-    er sandsynlig. Domænet justitsministeriet.dk er set i et søgeresultat (Civilstyrelsens mål- og resultatplan 2024), men forsidens URL er ikke
-    set.'
+    domstolene. Overtog håndhævelse af dyrevelfærd 3/6/2026. Medtaget som ressort for Civilstyrelsen (Retsinformation/Lovtidende), Domstolsstyrelsen
+    (Domsdatabasen) og Rigsadvokaten (anklage i arbejdsmiljøstraffesager). At de tre hører under ministeriet, er kun sandsynligt. Minister Nicolai
+    Wammen (S). Civilstyrelsen og Domstolsstyrelsen hører til ministeriets område. Ressorttilknytningen er sandsynlig. Adressen justitsministeriet.dk
+    er set i Civilstyrelsens mål- og resultatplan 2024, men forsiden er ikke set.'
   baseline:
     kilder:
     - https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/
@@ -1700,7 +1694,7 @@ nodes:
   - plan
   tidligere_navne: []
   hjemmel:
-    tekst: Se baseline
+    tekst: Ikke beskrevet nærmere
     kilder:
     - https://www.altinget.dk/kultur/artikel/zenia-stampe-bliver-ny-kulturminister
     sikkerhed: verificeret
@@ -1748,12 +1742,10 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - kulturministeren
-  note: 'Minister pr. 2026-10-28: Zenia Stampe (RV), kulturminister. Scope: bygningsfredning og bevaring (Slots- og Kulturstyrelsen og Det Særlige
-    Bygningssyn). Arkitekturpolitik hører med (sandsynlig). Jakob Engel-Schmidt var kulturminister fra dec. 2022 til 3/6/2026. | Minister Zenia
-    Stampe (RV) fra 3/6/2026. | Minister Zenia Stampe (RV) (baseline verificeret). Baselines scope for ministeriet er bygningsfredning; at ophavsretsloven
-    hører hertil, er faglig viden (sandsynlig). | Fase 7 (2026-11-12): medieansvar ligger hos Justitsministeriet, mens radio og tv, kulturbidrag,
-    ophavsret, biblioteksafgift og Dansk Sprognævn er kortlagt under Kulturministeriet (se området kultur-medier); baselines scope gælder kun
-    de otte oprindelige domæner.'
+  note: 'Minister pr. 2026-10-28: Zenia Stampe (RV), kulturminister. Relevant her for bygningsfredning og bevaring (Slots- og Kulturstyrelsen
+    og Det Særlige Bygningssyn). Arkitekturpolitik hører med (sandsynlig). Jakob Engel-Schmidt var kulturminister fra dec. 2022 til 3/6/2026.
+    Minister Zenia Stampe (RV) fra 3/6/2026. Minister Zenia Stampe (RV). At ophavsretsloven hører hertil, er faglig viden (sandsynlig). Medieansvar
+    ligger hos Justitsministeriet, mens radio og tv, kulturbidrag, ophavsret, biblioteksafgift og Dansk Sprognævn hører under Kulturministeriet.'
   baseline:
     kilder:
     - https://www.altinget.dk/kultur/artikel/zenia-stampe-bliver-ny-kulturminister
@@ -1846,19 +1838,19 @@ nodes:
   - Miljø- og Ligestillingsministeriet (tekster 2024-2026)
   - miljø- og fødevareministeren (tekster 2015-2020)
   - miljø- og fødevareministeren
-  note: 'Minister pr. 2026-10-28: Maria Reumert Gjerding (SF), miljøminister. Scope: miljøbeskyttelse inkl. støj, drikkevand, spildevand, jordforurening
-    og kemikalier samt kystbeskyttelse (Kystdirektoratet i Miljøstyrelsen). Affaldet blev afgivet til KEFM 3/6/2026, men snitfladen er uafklaret.
-    Fiskeri blev tilført (uden for scope). Miljøstyrelsen er fortsat VVM-myndighed for visse projekter på delegation fra miljøministeren, men
-    selve miljøvurderingsloven står nu under Ministeriet for Natur og Dyrevelfærd. | Ressort (baseline): miljøbeskyttelse inkl. støj, jordforurening,
-    kemikalier, drikkevand, spildevand, kystbeskyttelse (Kystdirektoratet i Miljøstyrelsen) samt faglig ressort for MFKN (udledt). Affald afgivet
-    til KEFM 3/6/2026, men miljøbeskyttelsesloven (der hjemler affaldsreglerne) er genbekendtgjort af Miljøministeriet (LBK 842/2026) – delt ressort
-    på samme lov; snitfladen (bl.a. affaldsoverførsel/Cirkulær Økonomi i MST) er en uafklaret baseline-konflikt. Miljø- og Fødevareministeriet
-    blev delt 19/11/2020; Ministeriet for Fødevarer, Landbrug og Fiskeri er efterfølger for fødevaredelen (uden for scope). | Scope: kystbeskyttelse
-    (Kystdirektoratet i MST), strandbeskyttelse efter naturbeskyttelseslovens §§ 15 og 65 b (kun sagsbehandlingen; ressortet for loven ligger
-    hos min-natur-og-dyrevelfaerd), drikkevand, vandforsyning, spildevand og klimatilpasning. Statens part i Danmarks Miljøportal er min-natur-og-dyrevelfaerd.
-    Navnet ''Miljøministeriet'' blev også brugt i perioden 19/11/2020 – 29/8/2024. Ministeren er Maria Reumert Gjerding (SF), verificeret i baseline
-    via mim.dk. | I domænet: drikkevand, spildevand og olietanke (miljøbeskyttelsesloven og vandforsyningsloven). ''Miljø- og Fødevareministeriet''
-    er medtaget som krydsref-mønster, fordi ældre olietank-, spildevands- og drikkevandsbekendtgørelser bruger det.'
+  note: 'Minister pr. 2026-10-28: Maria Reumert Gjerding (SF), miljøminister. Relevant her for miljøbeskyttelse inkl. støj, drikkevand, spildevand,
+    jordforurening og kemikalier samt kystbeskyttelse (Kystdirektoratet i Miljøstyrelsen). Affaldet blev afgivet til KEFM 3/6/2026, men snitfladen
+    er uafklaret. Fiskeri blev tilført. Miljøstyrelsen er fortsat VVM-myndighed for visse projekter på delegation fra miljøministeren, men selve
+    miljøvurderingsloven står nu under Ministeriet for Natur og Dyrevelfærd. Ressort: miljøbeskyttelse inkl. støj, jordforurening, kemikalier,
+    drikkevand, spildevand, kystbeskyttelse (Kystdirektoratet i Miljøstyrelsen) samt faglig ressort for MFKN (udledt). Affald afgivet til KEFM
+    3/6/2026, men miljøbeskyttelsesloven (der hjemler affaldsreglerne) er genbekendtgjort af Miljøministeriet (LBK 842/2026) – delt ressort på
+    samme lov; snitfladen (bl.a. affaldsoverførsel/Cirkulær Økonomi i MST) er uafklaret. Miljø- og Fødevareministeriet blev delt 19/11/2020; Ministeriet
+    for Fødevarer, Landbrug og Fiskeri er efterfølger for fødevaredelen. På vand- og naturområdet: kystbeskyttelse (Kystdirektoratet i MST), strandbeskyttelse
+    efter naturbeskyttelseslovens §§ 15 og 65 b (kun sagsbehandlingen; ressortet for loven ligger hos min-natur-og-dyrevelfaerd), drikkevand,
+    vandforsyning, spildevand og klimatilpasning. Statens part i Danmarks Miljøportal er min-natur-og-dyrevelfaerd. Navnet ''Miljøministeriet''
+    blev også brugt i perioden 19/11/2020 – 29/8/2024. Ministeren er Maria Reumert Gjerding (SF) (mim.dk). Drikkevand, spildevand og olietanke
+    hører hertil efter miljøbeskyttelsesloven og vandforsyningsloven. Ældre olietank-, spildevands- og drikkevandsbekendtgørelser bruger navnet
+    ''Miljø- og Fødevareministeriet''.'
   baseline:
     kilder:
     - https://mim.dk/om-ministeriet/miljoeministeren
@@ -1950,9 +1942,9 @@ nodes:
     - https://www.oim.dk/publikationer/indenrigs-publikationer/1995
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: 'Minister pr. 2026-10-28: Pia Olsen Dyhr (SF), økonomi- og indenrigsminister. Scope: kommunaltilsyn. Ministeriet er overordnet tilsynsmyndighed,
-    og Ankestyrelsen fører tilsynet. Domæne: oim.dk; mailadresser er fortsat på oem.dk. LBK nr. 13 af 05/01/2026 (kommunestyrelsesloven) nævner
-    stadig indenrigs- og sundhedsministeren, fordi den er fra før omlægningen.'
+  note: 'Minister pr. 2026-10-28: Pia Olsen Dyhr (SF), økonomi- og indenrigsminister. Relevant her for kommunaltilsyn. Ministeriet er overordnet
+    tilsynsmyndighed, og Ankestyrelsen fører tilsynet. Domæne: oim.dk; mailadresser er fortsat på oem.dk. LBK nr. 13 af 05/01/2026 (kommunestyrelsesloven)
+    nævner stadig indenrigs- og sundhedsministeren, fordi den er fra før omlægningen.'
   baseline:
     kilder:
     - https://hoeringsportalen.dk/Hearing/Details/71479
@@ -2036,11 +2028,11 @@ nodes:
   - Ministeriet for Samfundssikkerhed og Beredskab
   - Ministeriet for Samfundssikkerhed og Beredskab, Beredskabsstyrelsen
   - forsvarsministeren (i forskrifter udstedt før 29/8/2024)
-  note: 'Minister pr. 2026-10-28: Lisbeth Bech-Nielsen (SF), minister for samfundssikkerhed og beredskab (baseline); forgænger Torsten Schack
-    Pedersen (2024–2026). Siden 29/1/2025 er opgaverne fordelt mellem departementet, Styrelsen for Samfundssikkerhed og Beredskabsstyrelsen (BRS''
-    årsrapport 2025), og Styrelsen for Forsyningssikkerhed er nedlagt. Ministeren fører tilsyn med det kommunale redningsberedskab (beredskabslovens
-    § 4, stk. 2) og kan bemyndige BRS hertil. Der er ingen ressortændring i 2026 (baseline). De bygningsmæssige brandkrav (BR18 kap. 5) og skorstensfejerordningen
-    (byggelovens § 15) hører IKKE hertil, men under min-boern-aeldre-og-bolig; fyrværkeriloven ligger under min-erhverv.'
+  note: 'Minister pr. 2026-10-28: Lisbeth Bech-Nielsen (SF), minister for samfundssikkerhed og beredskab; forgænger Torsten Schack Pedersen (2024–2026).
+    Siden 29/1/2025 er opgaverne fordelt mellem departementet, Styrelsen for Samfundssikkerhed og Beredskabsstyrelsen (BRS'' årsrapport 2025),
+    og Styrelsen for Forsyningssikkerhed er nedlagt. Ministeren fører tilsyn med det kommunale redningsberedskab (beredskabslovens § 4, stk. 2)
+    og kan bemyndige BRS hertil. Der er ingen ressortændring i 2026. De bygningsmæssige brandkrav (BR18 kap. 5) og skorstensfejerordningen (byggelovens
+    § 15) hører IKKE hertil, men under min-boern-aeldre-og-bolig; fyrværkeriloven ligger under min-erhverv.'
   baseline:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1005/pdf
@@ -2117,9 +2109,8 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - skatteministeren
-  note: 'Minister pr. 2026-10-28: Jakob Engel-Schmidt (M), skatte- og vækstminister. Intet scope-område. Har overtaget det finansielle område.
-    | BBR-ressort afvigelse fra baseline (som angiver ''intet scope-område''): BEK 1315/2016 flyttede BBR-ajourføringsbekendtgørelsen til skatteministeren;
-    ingen kilde om senere flytning fundet. Sandsynlig.'
+  note: 'Minister pr. 2026-10-28: Jakob Engel-Schmidt (M), skatte- og vækstminister. Har overtaget det finansielle område. BBR: BEK 1315/2016
+    flyttede BBR-ajourføringsbekendtgørelsen til skatteministeren; ingen kilde om senere flytning fundet. Sandsynlig.'
   baseline:
     kilder:
     - https://www.retsinformation.dk/api/pdf/256544
@@ -2219,11 +2210,11 @@ nodes:
   - Social- og Boligministeriet
   - Social-, Bolig- og Ældreministeriet
   - Social- og Ældreministeriet
-  note: 'Minister pr. 2026-10-28: Monika Rubin (M), socialminister og minister for nordisk samarbejde. Scope: Ankestyrelsen hører organisatorisk
-    hertil (kommunaltilsynet føres på vegne af Økonomi- og Indenrigsministeriet). Det gør Social- og Boligstyrelsen også ifølge organisationsdiagrammet
-    pr. 3/6/2026, selv om den løser bolig- og byggeopgaver for Børne-, Ældre- og Boligministeriet. | Medtaget kun fordi Ankestyrelsen hører organisatorisk
-    hertil. Ankestyrelsen huser Arbejdsmiljøklagenævnets sekretariat. De tidligere navne (baseline-afstemt) er nødvendige, fordi ældre dokumenter
-    fra nævnet og Ankestyrelsen nævner dem.'
+  note: 'Minister pr. 2026-10-28: Monika Rubin (M), socialminister og minister for nordisk samarbejde. Ankestyrelsen hører organisatorisk hertil
+    (kommunaltilsynet føres på vegne af Økonomi- og Indenrigsministeriet). Det gør Social- og Boligstyrelsen også ifølge organisationsdiagrammet
+    pr. 3/6/2026, selv om den løser bolig- og byggeopgaver for Børne-, Ældre- og Boligministeriet. Medtaget kun fordi Ankestyrelsen hører organisatorisk
+    hertil. Ankestyrelsen huser Arbejdsmiljøklagenævnets sekretariat. De tidligere navne er medtaget, fordi ældre dokumenter fra nævnet og Ankestyrelsen
+    nævner dem.'
   baseline:
     kilder:
     - https://www.sm.dk/ministeriet/organisation
@@ -2288,8 +2279,7 @@ nodes:
     - https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/norge/
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: 'Minister pr. 2026-10-28: Lars Løkke Rasmussen (M), udenrigsminister. Intet scope-område. Medtaget for at gøre baseline komplet. Har overtaget
-    europaministerens områder (BEK 514 § 1).'
+  note: 'Minister pr. 2026-10-28: Lars Løkke Rasmussen (M), udenrigsminister. Har overtaget europaministerens områder (BEK 514 § 1).'
   baseline:
     kilder:
     - https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/
@@ -2386,7 +2376,7 @@ nodes:
   - byggeri
   - plan
   tidligere_navne:
-  - navn: Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; egen node sty-trafik-bygge-og-boligstyrelsen)
+  - navn: Trafik-, Bygge- og Boligstyrelsen (bygge- og boligopgaverne overført 2021; sty-trafik-bygge-og-boligstyrelsen)
     periode: ca. 2016 – 2021-01-21
     efterfoelger: sty-bolig-og-planstyrelsen
     kilder:
@@ -2431,7 +2421,7 @@ nodes:
     vaerdi: ikke fundet
     kilder: []
     sikkerhed: ukendt
-    kilde_note: Tidligere angivet URL (https://www.bpst.dk) optrådte ikke i noget søgeresultat og er fjernet.
+    kilde_note: Hjemmesiden https://www.bpst.dk er ikke set.
   adgang:
     vaerdier:
     - PDF
@@ -2446,7 +2436,7 @@ nodes:
       ligger nu på plst.dk og admin.plst.dk
     kilder: []
     sikkerhed: sandsynlig
-    kilde_note: 'Angivne kilder er fjernet: de optrådte ikke i noget søgeresultat (påstanden bygger på modelviden).'
+    kilde_note: Der er ikke fundet en kilde til påstanden, og den er ikke efterprøvet.
   licens:
     tekst: ukendt
     kilder: []
@@ -2466,13 +2456,12 @@ nodes:
     besvaer: 2
     begrundelse: Historisk afsender af bekendtgørelser, vejledninger og gebyrfastsættelse 2021–2022. Er kun relevant for at tolke ældre dokumenter.
   note: 'Oprettet i 2021 efter kgl. res. 21/1/2021; den præcise startdato er ikke fundet. Blev nedlagt og delt 15/12/2022. Efterfølgere: sty-social-og-boligstyrelsen
-    (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter). | Baseline-node, medtaget så ældre boligvejledninger og
-    -bekendtgørelser kan følges bagud. Efterfølgere: sty-social-og-boligstyrelsen (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen (plan
-    og landdistrikter). | Historisk node. Efterfølgere: sty-social-og-boligstyrelsen (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen
-    (plan og landdistrikter). Lå under min-indenrigs-og-bolig, der blev nedlagt 15/12/2022. Den præcise oprettelsesdato i 2021 er ikke fundet.
-    Planområdet kom fra Erhvervsstyrelsen (2015–2021), som stadig er en aktiv instans. | Lå under min-indenrigs-og-bolig (baseline). Efterfølgere:
-    sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter) og sty-social-og-boligstyrelsen (bolig/byggeri). Ældre plan-vejledninger og årsrapporter
-    (admin.plst.dk, plst.dk) kan bære denne afsender.'
+    (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter). Medtaget, så ældre boligvejledninger og -bekendtgørelser
+    kan følges bagud. Efterfølgere: sty-social-og-boligstyrelsen (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter).
+    Efterfølgere: sty-social-og-boligstyrelsen (bolig og byggeri) og sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter). Lå under min-indenrigs-og-bolig,
+    der blev nedlagt 15/12/2022. Den præcise oprettelsesdato i 2021 er ikke fundet. Planområdet kom fra Erhvervsstyrelsen (2015–2021), som stadig
+    er en aktiv instans. Lå under min-indenrigs-og-bolig. Efterfølgere: sty-plan-og-landdistriktsstyrelsen (plan og landdistrikter) og sty-social-og-boligstyrelsen
+    (bolig/byggeri). Ældre plan-vejledninger og årsrapporter (admin.plst.dk, plst.dk) kan bære denne afsender.'
   baseline:
     kilder:
     - https://www.ft.dk/samling/20201/almdel/bou/spm/192/svar/1779491/2388822.pdf
@@ -2497,14 +2486,14 @@ nodes:
     - https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger
     - https://www.retsinformation.dk/eli/lta/2023/176/pdf
     sikkerhed: verificeret
-  - navn: Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, egen node sty-bolig-og-planstyrelsen)
+  - navn: Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, sty-bolig-og-planstyrelsen)
     periode: 2021 – 2022-12-15
     efterfoelger: sty-social-og-boligstyrelsen
     kilder:
     - https://www.ft.dk/samling/20201/almdel/bou/spm/192/svar/1779491/2388822.pdf
     - https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger
     sikkerhed: verificeret
-  - navn: Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med egen node)
+  - navn: Bolig- og Planstyrelsen (bygge- og boligdelen)
     periode: 2021 – 2022-12-15 (betegnelsen ændret i regelsæt med virkning 27/2/2023)
     efterfoelger: sty-social-og-boligstyrelsen
     kilder:
@@ -2512,7 +2501,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/176/pdf
     - https://ft.dk/samling/20222/almdel/BOU/bilag/6/2645149.pdf
     sikkerhed: verificeret
-  - navn: Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen; forgænger med egen node)
+  - navn: Trafik-, Bygge- og Boligstyrelsen (bygge- og boligdelen)
     periode: ca. 2016 – 2021-01-21
     efterfoelger: sty-bolig-og-planstyrelsen
     kilder:
@@ -2601,14 +2590,14 @@ nodes:
       på bygningsreglementet.dk (HTML/PDF). Vilkårene på sbst.dk: teksten er beskyttet af ophavsret og kan citeres med kildeangivelse.'
   note: 'Ligger organisatorisk under min-social (organisationsdiagrammer pr. 3/6/2026 og 1/7/2026), men administrerer bolig- og byggeriregler
     for min-boern-aeldre-og-bolig; BEK 734/2026 er registreret under ''Børne-, Ældre- og Boligmin., Social- og Boligstyrelsen''. Ifølge Byens
-    Ejendom flytter byggeridelen, og lex.dk skriver, at styrelsen ''forventes opdelt'' (uafklaret baseline-konflikt). Pr. 28/10/2026 er der ikke
-    fundet nogen ny styrelse; status aktiv er bekræftet af materiale på sbst.dk fra 3. kvartal 2026. Hovedsæde i Odense. Styrelsen er under nedskæringer:
-    ca. 550 årsværk i 2024, forventet ca. 330 i 2028 (https://www.sbst.dk/Media/638925715378882240/Budgetanalyse_SBST_Sammenfatning_SEP25.pdf).
-    Et folketingssvar fra 2023 kalder SBST tilsynsmyndighed efter almenboligloven; rækkevidden er uafklaret. Forgængerne sty-bolig-og-planstyrelsen
-    og sty-trafik-bygge-og-boligstyrelsen har egne noder. Delegationsbekendtgørelsen er bek-sbst-opgaver (BEK 519/2023). VERIFIKATION 28/10/2026:
-    Delegationsgrundlaget BEK 519/2023 er fundet; tidligere stod der fejlagtigt ''ingen delegationsbekendtgørelse fundet''. SBST er bemyndigende
-    myndighed efter forordning 2024/3110 art. 43, stk. 1, og har delegeret notifikationsopgaverne til DANAK ved BEK 1744/2025. Styrelsen driver
-    bygningsreglementet.dk (baseline) og udarbejder de danske nationale annekser til Eurocodes.'
+    Ejendom flytter byggeridelen, og lex.dk skriver, at styrelsen ''forventes opdelt'' (uafklaret). Pr. 28/10/2026 er der ikke fundet nogen ny
+    styrelse; status aktiv er bekræftet af materiale på sbst.dk fra 3. kvartal 2026. Hovedsæde i Odense. Styrelsen er under nedskæringer: ca.
+    550 årsværk i 2024, forventet ca. 330 i 2028 (https://www.sbst.dk/Media/638925715378882240/Budgetanalyse_SBST_Sammenfatning_SEP25.pdf). Et
+    folketingssvar fra 2023 kalder SBST tilsynsmyndighed efter almenboligloven; rækkevidden er uafklaret. Forgængerne er sty-bolig-og-planstyrelsen
+    og sty-trafik-bygge-og-boligstyrelsen. Delegationsbekendtgørelsen er bek-sbst-opgaver (BEK 519/2023). Kontrolleret 28/10/2026: Delegationsgrundlaget
+    BEK 519/2023 er fundet; tidligere stod der fejlagtigt ''ingen delegationsbekendtgørelse fundet''. SBST er bemyndigende myndighed efter forordning
+    2024/3110 art. 43, stk. 1, og har delegeret notifikationsopgaverne til DANAK ved BEK 1744/2025. Styrelsen driver bygningsreglementet.dk og
+    udarbejder de danske nationale annekser til Eurocodes.'
   baseline:
     kilder:
     - https://www.sm.dk/ministeriet/organisation
@@ -3318,7 +3307,7 @@ nodes:
     sikkerhed: ukendt
   krydsref_moenstre: []
   note: 'Efterfølger: sty-geodatastyrelsen. Ældre udgaver af udstykningsloven og matrikelregler nævner KMS. Dataopgaverne blev i 2016 udskilt
-    til SDFE, senere SDFI og fra 2024 Klimadatastyrelsen. (foreslået ministerium ''ukendt'' findes ikke i registry)'
+    til SDFE, senere SDFI og fra 2024 Klimadatastyrelsen.'
 - id: lov-boligreguleringsloven
   navn: Lov om midlertidig regulering af boligforholdene (boligreguleringsloven)
   type: lov
@@ -3422,6 +3411,9 @@ nodes:
   katalog_id: lta-2019-929
 edges:
 - type: delegation
+  proveniens:
+  - fil: raw/populate/fixture.json
+    tekst: Sporet bag kanten i fixturen.
   from: min-boern-aeldre-og-bolig
   to: sty-social-og-boligstyrelsen
   beskrivelse: 'BEK nr. 519 af 16/05/2023 om SBST''s opgaver og beføjelser er fortsat bemyndigelsesgrundlag: BEK nr. 734 af 01/09/2026 fra Børne-,
@@ -3443,7 +3435,7 @@ edges:
   from: lov-almenlejeloven
   to: lov-lejeloven
   beskrivelse: Almenlejeloven henviser i § 86, stk. 9, til bestemmelser i lov om leje; LOV 344/2022 ændrede henvisningen til §§ 176-180. § 107,
-    stk. 2, om boligretten henviser nu til kapitel 10 i lov om boligforhold (se kanten til lov-boligforholdsloven).
+    stk. 2, om boligretten henviser nu til kapitel 10 i lov om boligforhold (lov-boligforholdsloven).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2019/928
   - https://www.retsinformation.dk/eli/lta/2022/344
@@ -3554,7 +3546,7 @@ edges:
 - type: ressortansvar
   from: min-indenrigs-og-bolig
   to: sty-bolig-og-planstyrelsen
-  beskrivelse: Organisatorisk ressortansvar (baseline pr. 2026-10-28) – instansen er nedlagt
+  beskrivelse: Organisatorisk ressortansvar pr. 28/10/2026 – instansen er nedlagt
   kilder:
   - https://www.ft.dk/samling/20201/almdel/bou/spm/192/svar/1779491/2388822.pdf
   - https://ft.dk/samling/20222/almdel/BOU/bilag/13/2649406.pdf
@@ -3781,6 +3773,9 @@ edges:
   - bolig
 huller:
 - emne: Boligrettens hjemmelsparagraf og småsagsgrænsen
+  proveniens:
+  - fil: raw/populate/fixture.json
+    tekst: Sporet bag hullet i fixturen.
   type: uklart
   beskrivelse: 'Hjemmelen er afklaret: lejelovens § 202 (LOV 341/2022, kap. 25), ikke § 207; § 207 er en anden bestemmelse. Småsagsgrænsen er
     fundet i retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026): forenklet proces for boligretssager med værdi højst 50.000 kr. (100.000 kr.
@@ -3798,10 +3793,10 @@ huller:
   - bolig
   oprindelige_emner:
   - Boligrettens hjemmelsparagraf og småsagsgrænsen
-- emne: Social- og Boligstyrelsens sociale opgaver (VISO, rolle over for socialtilsynene) i registry-noden
+- emne: Social- og Boligstyrelsens sociale opgaver (VISO, rolle over for socialtilsynene)
   type: andet
   beskrivelse: 'Barnets lov kap. 20 (§ 160: Social- og Boligstyrelsen skal følge udviklingen i målgrupper, tilbud og indsatser; §§ 165-172 om
-    VISO) viser opgaverne, men nodens hjemmel/dokumenttyper er ikke rettet, fordi en rettelse erstatter hele feltet og kræver mindst samme sikkerhed.'
+    VISO) viser opgaverne, men de er endnu ikke med under styrelsens hjemmel og dokumenttyper.'
   noder:
   - sty-social-og-boligstyrelsen
   kilder:
@@ -3825,8 +3820,8 @@ huller:
 - emne: AB 18/ABR 18/ABT 18
   type: ikke-fundet
   beskrivelse: 'Udgiver (Trafik-, Bygge- og Boligstyrelsen) og status (gældende på Retsinformation: VEJ 9632/2018, 9021/2019, 9022/2019) er nu
-    kortlagt. Åbent: cirkulære om statslig anvendelse af AB 18, ABR 18 og ABT 18; kun cirkulærer om AB 72 og AB 92 findes i kataloget (søgt 2026-12-22
-    i kataloget og på nettet).'
+    kortlagt. Åbent: cirkulære om statslig anvendelse af AB 18, ABR 18 og ABT 18; kun cirkulærer om AB 72 og AB 92 er fundet (søgt 22/12/2026
+    hos Retsinformation og på nettet).'
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2018/9632
@@ -3838,7 +3833,7 @@ huller:
   - AB 18/ABR 18/ABT 18 (udgiver, status, eventuelt cirkulære om statslig anvendelse)
 - emne: Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.
   type: andet
-  beskrivelse: Lov om hold af dyr (LBK 62/2024) og EU-retsakterne er ikke oprettet som noder i denne runde (tid og belægsbudget).
+  beskrivelse: Lov om hold af dyr (LBK 62/2024) og EU-retsakterne er ikke med i registeret.
   noder: []
   kilder: []
   domaener:
@@ -3851,11 +3846,10 @@ huller:
     brugsret og nævner to kanaler: høsteservicen på api.retsinformation.dk og ELI channels (ELI sitemap og Atom-feed). Høsteservicen giver ændrede
     dokumenter for ét døgn, datoen skal ligge inden for de seneste 10 dage, åbningstiden er 03:00–23:45, og der må kaldes én gang pr. 10 sekunder.
     Et egentligt bulk-dump findes ikke, men sidens søgeeksport (api/documentsearch/csv) giver metadata for alle dokumenter i en samling pr. årsinterval;
-    alle syv samlinger er hentet på 90 kald (intermediate/corpus/eksport/). Fuld tekst kræver stadig ét kald pr. dokument (<ELI>/xml). Tilbage:
-    tidspunktskonsolidering (teksten, som den gjaldt på en given dato) er ikke fundet, Atom-feedets adresse er ikke set, og der er ingen dokumenteret
-    API for at.dk/regler.at.dk. En delvis hentning (eksport.py hent SAMLING ÅR [TIL], 2026-11-23 for Lovtidende A 2013, 2023, 2025 og 2026) ajourfører
-    kun de hentede års dokumenter: har en lov ingen tidslinje, kan en ældre version fra et år uden for hentningen stå som gældende ved siden af
-    den nyere, indtil dens år hentes igen. Det er ikke rettet.'
+    alle syv samlinger er hentet på 90 kald. Fuld tekst kræver stadig ét kald pr. dokument (<ELI>/xml). Tilbage: tidspunktskonsolidering (teksten,
+    som den gjaldt på en given dato) er ikke fundet, Atom-feedets adresse er ikke set, og der er ingen dokumenteret API for at.dk/regler.at.dk.
+    En delvis hentning (23/11/2026 for Lovtidende A 2013, 2023, 2025 og 2026) ajourfører kun de hentede års dokumenter: har en lov ingen tidslinje,
+    kan en ældre version fra et år uden for hentningen stå som gældende ved siden af den nyere, indtil dens år hentes igen. Det er ikke rettet.'
   noder:
   - kilde-retsinformation
   kilder:
@@ -3890,7 +3884,7 @@ huller:
   beskrivelse: 'Standardtekster sælges af Dansk Standard/CEN og er ophavsretligt beskyttede (ophavsretslovens § 9, stk. 2); kun referencer (EUT)
     og metadata er åbne. Berører bl.a. DS 418, DS 432, DS 439, DS 469, DS/HD 60364, DS/EN 50110, DS/EN 1717, DS/EN 13501, Eurocodes med nationale
     annekser (bl.a. brandparter) og harmoniserede standarder; BUILD-anvisning 213 kræver Pro-abonnement på anvisninger.dk. Dansk Standard kræver
-    som udgangspunkt en licensaftale, før standarder bruges med AI (runde 11, 2026-12-23). Ikke fundet: om DS eller ministerier giver gratis læseadgang
+    som udgangspunkt en licensaftale, før standarder bruges med AI (23/12/2026). Ikke fundet: om DS eller ministerier giver gratis læseadgang
     til standarder henvist i BR18 eller elinstallationsreglerne, om de nationale annekser er gratis, og om EU-Domstolens dom C-588/21 P (5/3/2024)
     om adgang til harmoniserede standarder har ændret dansk praksis. Kun metadata (nummer, titel, version, nationalt anneks) registreres.'
   noder:
