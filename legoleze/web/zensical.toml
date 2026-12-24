@@ -30,7 +30,11 @@ invalid_link_anchors = true
 [project.extra]
 generator = false
 
-[project.plugins.tags]
+[project.plugins.minify]
+minify_html = true
+
+[project.plugins.minify.htmlmin_opts]
+remove_optional_attribute_quotes = false
 
 [project.theme]
 language = "da"
