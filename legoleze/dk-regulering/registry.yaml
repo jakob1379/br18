@@ -3024,8 +3024,8 @@ nodes:
   krydsref_moenstre:
   - bekendtgørelse om brug af autoriserede arbejdsmiljørådgivere
   - kap. 2 og 3 i bekendtgørelse om brug af autoriserede arbejdsmiljørådgivere
-  note: BEK 259/2007 er ophævet ved BEK 59/2013, og ordningen er siden afløst (hvad der afløste rådgivningspåbuddet, er ikke afklaret). Medtaget
-    for ældre henvisninger; der er med vilje ingen forbindelser til andre dele af registeret.
+  note: BEK 259/2007 er ophævet ved BEK 59/2013, og ordningen er siden afløst (se huller om rådgivningspåbud). Medtaget for ældre henvisninger;
+    der er med vilje ingen forbindelser til andre dele af registeret.
   katalog_id: lta-2007-259
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -28252,8 +28252,8 @@ nodes:
     - https://eu.dk/samling/20231/lovforslag/L105/bilag/3/2829643.pdf
     sikkerhed: verificeret
   identifikatorer:
-    andet: 'URL-/sagsstruktur: /samling/<ÅÅÅÅX>/<sagstype: lovforslag. Kommissionsforslag. Raadsmoede. Almdel. Beslutningsforslag>/<sags-id, fx
-      L44, KOM(2024)0014, rådsmøde-nr.>/bilag/<nr>/<dokument-id>.pdf. Spørgsmål og svar ligger under /spm/<nr>/svar/<id>/<dokument-id>.pdf.'
+    andet: 'URL-/sagsstruktur: /samling/<ÅÅÅÅX>/<sagstype: lovforslag, kommissionsforslag, raadsmoede, almdel eller beslutningsforslag>/<sags-id,
+      fx L44, KOM(2024)0014, rådsmøde-nr.>/bilag/<nr>/<dokument-id>.pdf. Spørgsmål og svar ligger under /spm/<nr>/svar/<id>/<dokument-id>.pdf.'
     kilder:
     - https://www.eu.dk/samling/20241/raadsmoede/586056/bilag/2/3033930.pdf
     - https://www.eu.dk/samling/20111/beslutningsforslag/b85/spm/3/svar/891518/1132680.pdf
@@ -36782,7 +36782,7 @@ nodes:
   - landinspektørlovens § 9 a
   - landinspektørlovens § 10
   note: '§ 9 a: klage over praktiserende landinspektører/landinspektørassistenter til Landinspektørnævnet (frist 1 år); § 10: irettesættelse,
-    bøde op til 55.000 kr. eller frakendelse af beskikkelse (Lovguiden). Retsinformation viser LBK 680/2013 som gældende (23/11/2026).'
+    bøde op til 55.000 kr. eller frakendelse af beskikkelse (Lovguiden). Registerets dokumentfortegnelse viser LBK 680/2013 som gældende (23/11/2026).'
   katalog_id: lta-2013-680
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -44109,9 +44109,9 @@ nodes:
     2019, så ældre afgørelser kan have Statsforvaltningen som afsender. Fagligt ressort: byggeloven, dvs. min-boern-aeldre-og-bolig fra 3/6/2026.
     Det understøttes af, at L 77 (2026-27) om byggeloven er fremsat af børne-, ældre- og boligministeren. Organisatorisk ligger enheden i sty-naevnenes-hus
     (min-erhverv; årsrapport 2023 og 2024), og der er ingen organisationsændring fundet i 2026; at enheden ligger under et andet ministerium end
-    byggeloven, er ikke forklaret i kilderne. Kontrolleret 28/10/2026: Der findes en officiel afgørelsesportal (byg.naevneneshus.dk). Klagefristen
-    er 4 uger via kpo.naevneneshus.dk (kommunal klagevejledning), og søgsmålsfristen er 6 måneder. Nævnenes Hus'' egen side: er klager eller ejer
-    ikke enig i enhedens afgørelse, kan sagen prøves ved domstolene; der kan ikke klages til en anden offentlig myndighed.'
+    byggeloven, er uafklaret. Kontrolleret 28/10/2026: Der findes en officiel afgørelsesportal (byg.naevneneshus.dk). Klagefristen er 4 uger via
+    kpo.naevneneshus.dk (kommunal klagevejledning), og søgsmålsfristen er 6 måneder. Nævnenes Hus'' egen side: er klager eller ejer ikke enig
+    i enhedens afgørelse, kan sagen prøves ved domstolene; der kan ikke klages til en anden offentlig myndighed.'
   baseline:
     kilder:
     - https://naevneneshus.dk/media/ouihtugx/aarsrapport-2019-naevnenes-hus.pdf
@@ -53744,8 +53744,8 @@ nodes:
       afgørelser er spredte.
   note: 'Ligger i Viborg (Toldboden 2) og var aktiv i 2026 (stillingsopslag med frist 5/11/2026). Placeringen under min-erhverv bygger på, at
     Erhvervsministeriet udsteder nævnenes forretningsordener og sagsbehandlingsbekendtgørelser som ''Erhvervsmin., Nævnenes Hus'' (BEK 20/2024
-    og BEK 1555/2025), og at en kommunal kilde kalder den ''en styrelse under Erhvervsministeriet''. Direktør: John Grøne er angivet som direktør
-    fra juli 2025 efter Christian Hesthaven, mens Nævnenes Hus'' årsrapport 2021 nævner Christian Lützen (2022); det er ikke efterprøvet. Huset
+    og BEK 1555/2025), og at en kommunal kilde kalder den ''en styrelse under Erhvervsministeriet''. Direktør: John Grøne er angivet som efterfølger
+    for Christian Hesthaven fra juli 2025, mens Nævnenes Hus'' årsrapport 2021 nævner Christian Lützen (2022); det er ikke efterprøvet. Huset
     træffer ikke selv afgørelser; de træffes af nævnene. Huset er sekretariat for nævnene. Erhvervsministeriets side om koncernens organisation
     opregner Nævnenes Hus blandt styrelserne under ministeriet.'
   baseline:
@@ -55131,10 +55131,9 @@ nodes:
   - tekniske forskrifter for visse brandfarlige virksomheder og oplag
   - brandfarlig virksomhed
   - oplag af brandbare materialer
-  note: Dækker TF-visse (1990). Status 'ukendt', fordi BEK 1070/2020 (tf-braendbare-faste-stoffer) kan have afløst den helt eller delvist; kilden
-    om affaldsoplag er et ældre kommunalt dokument. Den oprindelige hjemmel er ikke set; forskrifterne var knyttet til BEK 613/1982 fra før beredskabsloven
-    (1992). BEK nr. 1070 af 29/06/2020 om tekniske forskrifter for brændbare faste stoffer ophæver i § 10, stk. 2, nr. 4, BEK nr. 613 af 3/12/1982
-    om visse brandfarlige virksomheder og oplag (og nr. 614/1982).
+  note: Dækker TF-visse (1990). Kilden om affaldsoplag er et ældre kommunalt dokument. Den oprindelige hjemmel er ikke set; forskrifterne var
+    knyttet til BEK 613/1982 fra før beredskabsloven (1992). BEK nr. 1070 af 29/06/2020 om tekniske forskrifter for brændbare faste stoffer (tf-braendbare-faste-stoffer)
+    ophæver i § 10, stk. 2, nr. 4, BEK nr. 613 af 3/12/1982 om visse brandfarlige virksomheder og oplag (og nr. 614/1982). Status er derfor ophævet.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -56463,7 +56462,7 @@ nodes:
     vaerdi: 5
     besvaer: 3
     begrundelse: Fortolker forskrifterne; HTML/PDF fra brs.dk uden API og med uigennemsigtige URL'er.
-  note: Dækker flere forskrifter under ét. Vejledningerne om driftsmæssige forskrifter er historiske, fordi forskrifterne blev ophævet 1/1/2022.
+  note: Dækker flere vejledninger under ét. Vejledningerne om driftsmæssige forskrifter er historiske, fordi forskrifterne blev ophævet 1/1/2022.
     Den aktuelle brandsynsvejledning er udgaven af 26/5/2026 (brs.dk/link/f209cd2eb9e0492eb03de08c75cdf637.aspx); udgaven af 9/10/2025 er mærket
     historisk.
   proveniens:
@@ -57897,7 +57896,7 @@ nodes:
     vaerdi: 4
     besvaer: 2
     begrundelse: Ligger på Retsinformation med ELI.
-  note: Dækker flere forskrifter under ét. Datoen for landzonevejledningen er afklaret (05/06/2018). De historiske afsendere er Erhvervsstyrelsen
+  note: Dækker flere vejledninger under ét. Datoen for landzonevejledningen er afklaret (05/06/2018). De historiske afsendere er Erhvervsstyrelsen
     og By- og Landskabsstyrelsen; nyere vejledninger kommer fra PLST.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -58382,7 +58381,7 @@ nodes:
     vaerdi: 5
     besvaer: 1
     begrundelse: Hele Lovtidende A som struktureret JSON i ét git-repo; ingen rate limits. Grundlaget for katalog-laget (katalog/).
-  note: Fortegnelsen over Lovtidende A er bygget på denne kilde.
+  note: Registerets dokumentfortegnelse er bygget på denne kilde uden opslag hos Retsinformation.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -59004,7 +59003,7 @@ nodes:
     - https://adst.dk/om-styrelsen/arsrapporter
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Intern service og administration for koncernen; ingen borgerrettet afgørelsespraksis.
+  note: Intern service og administration for koncernen; ingen borgerrettet afgørelsespraksis af betydning for registeret.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -59780,7 +59779,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Loven er ikke lovbekendtgjort; selve loven er angivet som gældende.
+  note: Loven er ikke lovbekendtgjort i registerets dokumentfortegnelse; selve loven er angivet som gældende.
   katalog_id: lta-2020-2187
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -60348,7 +60347,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Ændret ved BEK nr. 132 af 23/01/2026 (gældende).
+  note: Ændret ved BEK nr. 132 af 23/01/2026 (status gældende i registerets dokumentfortegnelse).
   katalog_id: lta-2022-1041
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -61656,8 +61655,8 @@ nodes:
     - https://www.stpk.dk/viden/publikationer/
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Forretningsordenen er ikke fundet (se huller). Resuméer offentliggøres på stpk.dk. Efter årsberetningen for 2025 træffes afgørelserne
-    alt efter sagens karakter af sekretariatet, af formanden eller af nævnet.
+  note: Forretningsordenen er ikke fundet i registerets dokumentfortegnelse (se huller). Resuméer offentliggøres på stpk.dk. Efter årsberetningen
+    for 2025 træffes afgørelserne alt efter sagens karakter af sekretariatet, af formanden eller af nævnet.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -63792,8 +63791,8 @@ nodes:
     - https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/dec/paatale-til-widex-dk-as-vedroerende-ulovlig-forsikringsvirksomhed
     sikkerhed: sandsynlig
   identifikatorer:
-    andet: Adressen er /tilsyn/inspektionsredegoerelser-og-afgoerelser/<år>/<måned>/<titel>, fx jun/danske_bank_290626 (2026) og sep/lbs-mv-53-a-stk-1-id938
-      (1984). Den enkelte side viser titel og dato (dd-mm-åååå).
+    andet: Adressen er /tilsyn/inspektionsredegoerelser-og-afgoerelser/<år>/<måned>/<titel>, fx .../2026/jun/danske_bank_290626 og .../1984/sep/lbs-mv-53-a-stk-1-id938.
+      Den enkelte side viser titel og dato (dd-mm-åååå).
     kilder:
     - https://www.finanstilsynet.dk/sitemap.xml
     - https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/jun/danske_bank_290626
@@ -77559,9 +77558,9 @@ nodes:
     vaerdi: 3
     besvaer: 2
     begrundelse: Samlenode for ordningen; de enkelte nævns praksis er det, der besvarer spørgsmål.
-  note: 'Dækker flere forskrifter under ét. Godkendelsen ligger i forbrugerklagelovens kapitel 3 (§ 6), ikke kapitel 2 som et tidligere spor hævdede,
-    og det er erhvervsministeren, der godkender, ikke Konkurrence- og Forbrugerstyrelsen. Den officielle liste på naevneneshus.dk har pr. 12/11/2026
-    14 godkendte private nævn under punkt 2 (ikke 18): Ankenævn for biler, Ankenævnet for Bus, Tog og Metro (org-ankenaevnet-for-bus-tog-og-metro),
+  note: 'Dækker de godkendte private ankenævn under ét. Godkendelsen ligger i forbrugerklagelovens kapitel 3 (§ 6), ikke kapitel 2, og det er
+    erhvervsministeren, der godkender, ikke Konkurrence- og Forbrugerstyrelsen. Den officielle liste på naevneneshus.dk har pr. 12/11/2026 14
+    godkendte private nævn under punkt 2 (ikke 18): Ankenævn for biler, Ankenævnet for Bus, Tog og Metro (org-ankenaevnet-for-bus-tog-og-metro),
     Ankenævnet for Feriehusudlejning, Ankenævnet for Fondsmæglerselskaber (org-ankenaevnet-for-fondsmaeglerselskaber), Ankenævnet for Forsikring
     (org-ankenaevnet-for-forsikring), Ankenævnet for hotel, restaurant og turisme, Ankenævnet for Tekniske Installationer, Ankenævnet på Energiområdet
     (naevn-ankenaevnet-paa-energiomraadet), Byggeriets Ankenævn (org-byggeriets-ankenaevn), Klagenævnet for Ejendomsformidling, Pakkerejse-Ankenævnet,
@@ -86461,7 +86460,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Status Valid, ministeriefelt Kulturministeriet (tekst-kommandoen). Erstatter BEK nr. 178 af 2009.
+  note: Status Valid, ministeriefelt Kulturministeriet (tekst-kommandoen). Erstatter BEK nr. 178 af 2009 (registerets dokumentfortegnelse).
   katalog_id: lta-2024-1059
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -88256,7 +88255,7 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: Retsinformation fører bekendtgørelsen under Erhvervsministeriet, ikke BÆBM; ændret ved BEK 772/2024 og BEK 196/2025.
+  note: Retsinformation fører bekendtgørelsen under Erhvervsministeriet (registeret havde før BÆBM); ændret ved BEK 772/2024 og BEK 196/2025.
   katalog_id: lta-2020-1587
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -156227,7 +156226,7 @@ edges:
   from: lov-ejendomsformidling
   to: bek-bygningssagkyndige-naevn
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/510
   sikkerhed: sandsynlig
@@ -160659,7 +160658,7 @@ edges:
   from: lov-ejendomsformidling
   to: bek-byggeskadeforsikring
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/510
   sikkerhed: sandsynlig
@@ -160672,7 +160671,7 @@ edges:
   from: lov-huseftersyn-autorisation
   to: bek-bygningssagkyndige-naevn
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2011/20
   sikkerhed: sandsynlig
@@ -160693,7 +160692,7 @@ edges:
   from: lov-huseftersyn-autorisation
   to: bek-tilstandsrapporter
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/1273
   sikkerhed: sandsynlig
@@ -168901,7 +168900,7 @@ edges:
   from: lov-den-danske-klimaskovfond
   to: bek-delegation-miljoestyrelsen
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/1514
   sikkerhed: sandsynlig
@@ -173275,7 +173274,7 @@ edges:
   from: lov-databeskyttelsesloven
   to: bek-personoplysninger-politisamarbejde-eu-schengen
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2024/289
   - https://www.retsinformation.dk/eli/lta/2010/1287
@@ -174404,7 +174403,7 @@ edges:
   from: lov-plantesundhedsloven
   to: bek-landbrugsstyrelsens-opgaver-og-befoejelser
   beskrivelse: Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens
-    præambel citerer som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).
+    præambel citerer som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).
   kilder:
   - https://www.retsinformation.dk/eli/lta/2017/1273
   sikkerhed: sandsynlig
@@ -174650,9 +174649,9 @@ huller:
   beskrivelse: 'Der er sandsynligvis indekssider hos Energinet: Forsyningstilsynet henviser til siden Regler for elmarkedet (energinet.dk/regler/el/elmarked/)
     for de gældende markedsforskrifter, og energinet.dk/regler/el/nettilslutning/ er tidligere set med de tekniske forskrifter for el. Efter BEK
     nr. 895 af 09/10/2026 § 8, stk. 2, skal gældende og historiske forskrifter være offentligt tilgængelige og anmeldes til Forsyningstilsynet.
-    Åbent: selve listen over gældende versioner er ikke udtrukket. Sidernes tekst kræver JavaScript, og energinet.dk/robots.txt afviser automatiske
-    opslag, så siderne er ikke læst (23/12/2026). Listen kræver, at et menneske læser siderne, eller at Energinet giver tilladelse. En liste hos
-    Forsyningstilsynet over anmeldte tekniske forskrifter er ikke fundet i sitemappet.'
+    Åbent: selve listen over gældende versioner er ikke udtrukket. Sidernes tekst kræver JavaScript, og energinet.dk/robots.txt afviser bl.a.
+    AI-robotterne ClaudeBot, anthropic-ai og Claude-Web, så siderne er ikke læst (23/12/2026). Listen kræver, at et menneske læser siderne, eller
+    at Energinet giver tilladelse. En liste hos Forsyningstilsynet over anmeldte tekniske forskrifter er ikke fundet i sitemappet.'
   noder:
   - tf-energinet-forskrifter
   - org-energinet
@@ -175003,8 +175002,8 @@ huller:
   beskrivelse: 'Civilstyrelsens betingelser giver fri brugsret og nævner to kanaler: høsteservicen (api.retsinformation.dk) og ELI channels. Åbent:
     (1) ELI Atom-feedets adresse. Betingelserne henviser til www.retsinformation.dk/eli/technicaldocumentation/eli-channels, som kræver JavaScript
     og skal læses i en browser. (2) Teksten, som den gjaldt på en given dato, er ikke fundet som tjeneste. (3) En dokumenteret API for at.dk eller
-    regler.at.dk er ikke fundet. (4) Kendt begrænsning i registeret, ikke hos kilden: når kun enkelte år er hentet igen, kan en ældre lovversion
-    uden tidslinje stå som gældende ved siden af den nyere.'
+    regler.at.dk er ikke fundet. (4) Kendt begrænsning i registerets dokumentfortegnelse, ikke hos kilden: når kun enkelte år er hentet igen,
+    kan en ældre lovversion uden tidslinje stå som gældende ved siden af den nyere.'
   noder:
   - kilde-retsinformation
   - kilde-lovtidende
@@ -175075,8 +175074,9 @@ huller:
   type: ikke-fundet
   beskrivelse: 'Åbent pr. 2026-12-23: kun hjemmelsparagraffen i indledningen til BEK 590/2003 (Retsinformation fører den under beredskabsloven).
     Retsinformations XML er ren metadata, og ELI-adressen med /pdf svarer 404; Beredskabsstyrelsens ATEX-vejledning og meddelelse nr. 1 nævner
-    ikke hjemlen. Afklaret: BEK 478/2003 fik ny indledning ved BEK 1878/2023, § 1, nr. 1, og er gældende; en afløser pr. 1/7/2026 er ikke fundet.
-    Resten afgøres kun af Lovtidende A 2003 eller af Retsinformations websidevisning læst i en browser (ikke efterprøvet).'
+    ikke hjemlen. Afklaret: BEK 478/2003 fik ny indledning ved BEK 1878/2023, § 1, nr. 1, og står som gældende i registerets dokumentfortegnelse;
+    en afløser pr. 1/7/2026 er ikke fundet. Resten afgøres kun af Lovtidende A 2003 eller af Retsinformations websidevisning læst i en browser
+    (ikke efterprøvet).'
   noder:
   - eu-dir-2014-34
   - eu-dir-1999-92
@@ -175159,10 +175159,10 @@ huller:
   beskrivelse: 'Den sandsynlige hjemmel er fundet 23/12/2026: arbejdsmiljølovens § 73 (LBK 442/2026) lader ministeren bemyndige direktøren for
     Arbejdstilsynet til at udøve ministerens beføjelser, og § 72 nævner som opgave at udstede forskrifter i henhold til bemyndigelse fra ministeren.
     Bekendtgørelserne (fx BEK 594 og 609/2026) er ''fastsat efter bemyndigelse'' uden at nævne bemyndigelsens dato eller nummer. Åbent: selve
-    bemyndigelsen efter § 73; den eksisterende delegationskant har kun offshoresikkerhedsbekendtgørelsen (BEK 1354/2019) som kilde. Retsinformation
-    har ingen gældende bekendtgørelse med den i titlen. Nærmeste er BEK 254 af 20/03/2007 om Arbejdstilsynets organisatoriske struktur (gældende),
-    men Retsinformation leverer kun metadata og ingen tekst. Lovtidendes trykte udgave af BEK 254/2007 eller et svar fra Arbejdstilsynet eller
-    ministeriet kan afgøre det.'
+    bemyndigelsen efter § 73; den eksisterende delegationskant har kun offshoresikkerhedsbekendtgørelsen (BEK 1354/2019) som kilde. Registerets
+    dokumentfortegnelse har ingen gældende bekendtgørelse med den i titlen. Nærmeste er BEK 254 af 20/03/2007 om Arbejdstilsynets organisatoriske
+    struktur (gældende), men Retsinformation leverer kun metadata og ingen tekst. Lovtidendes trykte udgave af BEK 254/2007 eller et svar fra
+    Arbejdstilsynet eller ministeriet kan afgøre det.'
   noder:
   - min-beskaeftigelse-og-ligestilling
   - sty-arbejdstilsynet
@@ -175253,7 +175253,7 @@ huller:
   beskrivelse: 'Løst 23/12/2026: L 39 (2025-26) blev til LOV 1641 af 16/12/2025, i kraft 1/1/2026, som gennemfører dele af direktivet (ladepunkter)
     i leje-, almenleje-, ejerlejligheds- og andelsboligloven. Åbent: fristen 29/5/2026 er overskredet, og Danmark fik 16/12/2026 en begrundet
     udtalelse, INFR(2026)0331. De to lovforslag på lovprogrammet til november 2026 (lov om fremme af energibesparelser i bygninger og byggeloven)
-    er ikke set med L-nummer: de er ikke fundet hos Retsinformation, og ft.dk afviser automatiske opslag. Ikke udstedt: ny energimærkningsbekendtgørelse
+    er ikke set med L-nummer: de er ikke fundet i registerets dokumentfortegnelse, og ft.dk afviser automatiske opslag. Ikke udstedt: ny energimærkningsbekendtgørelse
     og HB2026 (BEK 549/2023 gælder stadig), ladepunktbekendtgørelse (BEK 181/2020), MEPS-bekendtgørelse og BR18-ændring; BEK 1228/2026 har ingen
     direktivfodnote. Udkast om gebyr, renoveringspas og ikke-offentlige ladepunkter har været set i høring, men numre og frister er ikke belagt.
     De tilføjes ved udstedelsen.'
@@ -176670,11 +176670,12 @@ huller:
   - Ressort og indhold af LOV 355/2026
 - emne: AB 18/ABR 18/ABT 18
   type: ikke-fundet
-  beskrivelse: 'Intet cirkulære om statslig anvendelse af AB 18, ABR 18 eller ABT 18 er fundet (Retsinformation, bygst.dk''s regeloversigt og
-    to websøgninger 23/12/2026). CIR 9006/2019 ophævede AB 92-cirkulæret (nr. 21/1993) og ABR 89-cirkulæret (nr. 30/1990) fra 4/1/2019. Statslige
-    bygherrers brug er beskrevet i Bygherrevejledning 2019 (følg-eller-forklar), og CIR 144/1983 om Byggestyrelsens bygherrevejledning er gældende
-    hos Retsinformation. Åbent: om CIR 144/1983 pålægger statslige bygherrer at følge vejledningen, og om det også gælder 2019-udgaven; dets tekst
-    findes ikke maskinlæsbart på Retsinformation, så det kræver den trykte Ministerialtidende eller svar fra Bygningsstyrelsen.'
+  beskrivelse: 'Intet cirkulære om statslig anvendelse af AB 18, ABR 18 eller ABT 18 er fundet (registerets dokumentfortegnelse, Retsinformation,
+    bygst.dk''s regeloversigt og to websøgninger 23/12/2026). CIR 9006/2019 ophævede AB 92-cirkulæret (nr. 21/1993) og ABR 89-cirkulæret (nr.
+    30/1990) fra 4/1/2019. Statslige bygherrers brug er beskrevet i Bygherrevejledning 2019 (følg-eller-forklar), og CIR 144/1983 om Byggestyrelsens
+    bygherrevejledning er gældende i dokumentfortegnelsen. Åbent: om CIR 144/1983 pålægger statslige bygherrer at følge vejledningen, og om det
+    også gælder 2019-udgaven; dets tekst findes ikke maskinlæsbart på Retsinformation, så det kræver den trykte Ministerialtidende eller svar
+    fra Bygningsstyrelsen.'
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2018/9632
@@ -176892,11 +176893,11 @@ huller:
     - beskrivelse
 - emne: Delegationsbekendtgørelser for Miljøstyrelsen, Kystdirektoratet, SGAV og Naturstyrelsen
   type: ikke-fundet
-  beskrivelse: 'Leveret 2026-12-23: Miljøstyrelsens side med delegationsbreve som kilde og BEK 1608/2024 (miljøvurdering) som hjemmel for SGAV''s
+  beskrivelse: 'Belagt 23/12/2026: Miljøstyrelsens side med delegationsbreve som kilde og BEK 1608/2024 (miljøvurdering) som hjemmel for SGAV''s
     og Kystdirektoratets opgaver. BEK 1514/2021 og BEK 269/2020 er stadig gældende. Åbent: en generel delegationsbekendtgørelse for SGAV og en
-    tilpasning af BEK 269/2020 efter Kystdirektoratets flytning er ikke fundet hos Retsinformation (udstedelser til 20/11/2026), i Retsinformations
-    henvisninger fra kystbeskyttelses- og naturbeskyttelsesloven, blandt Miljøstyrelsens delegationsbreve eller i sitemaps for sgav.dk, mim.dk
-    og naturstyrelsen.dk. Kun en ny bekendtgørelse eller et offentliggjort delegationsbrev kan afklare det.'
+    tilpasning af BEK 269/2020 efter Kystdirektoratets flytning er ikke fundet i registerets dokumentfortegnelse (udstedelser til 20/11/2026),
+    i Retsinformations henvisninger fra kystbeskyttelses- og naturbeskyttelsesloven, blandt Miljøstyrelsens delegationsbreve eller i sitemaps
+    for sgav.dk, mim.dk og naturstyrelsen.dk. Kun en ny bekendtgørelse eller et offentliggjort delegationsbrev kan afklare det.'
   noder:
   - sty-miljoestyrelsen
   - min-natur-og-dyrevelfaerd
@@ -177123,7 +177124,7 @@ huller:
 - emne: Jordovervågningsdirektivet (Soil Monitoring Law)
   type: ikke-fundet
   beskrivelse: 'Direktivet er med i registeret (eu-dir-2025-2360), men uden forbindelse til dansk ret. Åbent: et dansk dokument, der gennemfører
-    eller henviser til direktivet. Kommissionens side om direktivet angiver gennemførelsesfristen 17/12/2028. Ingen titel hos Retsinformation
+    eller henviser til direktivet. Kommissionens side om direktivet angiver gennemførelsesfristen 17/12/2028. Ingen titel i registerets dokumentfortegnelse
     (udstedelser til og med 20/11/2026) nævner direktivet (søgt 23/12/2026; kun titler, ikke tekster). Det er afklaret, når en dansk lov eller
     bekendtgørelse med direktivet i sin EU-note er kundgjort.'
   noder: []
@@ -177619,15 +177620,15 @@ huller:
     - beskrivelse
 - emne: Retsinformations øvrige samlinger er kun med som metadata; tekst og fuld klassifikation mangler
   type: andet
-  beskrivelse: 'Registeret har én post pr. dokument i Retsinformations øvrige samlinger, skrevet fra søgeeksporten: administrative forskrifter
-    og afgørelser (75.237, heraf 39.868 ikke markeret historiske), Ministerialtidende (6.421), Lovtidende C (4.778), Lovtidende B (45) og Folketingets
-    Ombudsmand (2.869). Optalt 2026-12-23 for disse fem samlinger mangler: (1) teksten: der er tekst for 735 af Retsinformations øvrige dokumenter,
-    16 i Ministerialtidende og 19 fra ombudsmanden, ingen i Lovtidende B og C; for resten er koblingen på dokumentniveau uden paragraf; (2) kobling
-    til lovgivning for 16.666 af de 48.240 ikke-historiske dokumenter; (3) ministerium for 12.891 og retsområde for 20.101 af de ikke-historiske.
-    Desuden: (4) i Folketingstidende (41.730 dokumenter, 176 med tekst) er 17.839 dokumenter koblet til den lov, lovforslaget blev til; skriftlige
-    fremsættelser, beslutningsforslag og lovforslag uden vedtaget tekst hos Retsinformation (før 1998) er ikke koblet, og bemærkningerne er ikke
-    delt op pr. paragraf; (5) 7.671 administrative adresser i Retsinformations sitemap mangler i søgeeksporten; fem er prøvet, og ingen af dem
-    fandtes. Det kræver, at flere tekster hentes fra Retsinformation.'
+  beskrivelse: 'Registerets dokumentfortegnelse har én post pr. dokument i Retsinformations øvrige samlinger, skrevet fra søgeeksporten: administrative
+    forskrifter og afgørelser (75.237, heraf 39.868 ikke markeret historiske), Ministerialtidende (6.421), Lovtidende C (4.778), Lovtidende B
+    (45) og Folketingets Ombudsmand (2.869). Optalt 2026-12-23 for disse fem samlinger mangler: (1) teksten: der er tekst for 735 af Retsinformations
+    øvrige dokumenter, 16 i Ministerialtidende og 19 fra ombudsmanden, ingen i Lovtidende B og C; for resten er koblingen på dokumentniveau uden
+    paragraf; (2) kobling til lovgivning for 16.666 af de 48.240 ikke-historiske dokumenter; (3) ministerium for 12.891 og retsområde for 20.101
+    af de ikke-historiske. Desuden: (4) i Folketingstidende (41.730 dokumenter, 176 med tekst) er 17.839 dokumenter koblet til den lov, lovforslaget
+    blev til; skriftlige fremsættelser, beslutningsforslag og lovforslag uden vedtaget tekst hos Retsinformation (før 1998) er ikke koblet, og
+    bemærkningerne er ikke delt op pr. paragraf; (5) 7.671 administrative adresser i Retsinformations sitemap mangler i søgeeksporten; fem er
+    prøvet, og ingen af dem fandtes. Det kan afklares ved at hente flere tekster fra Retsinformation.'
   noder:
   - kilde-retsinformation
   - kilde-danish-law-mcp
@@ -177643,11 +177644,12 @@ huller:
     felter:
     - emne
     - beskrivelse
-- emne: Katalogdokumenter udstedt efter 2026-02-12 har kun metadata
+- emne: Dokumenter udstedt efter 2026-02-12 har kun metadata
   type: andet
-  beskrivelse: Registeret rækker nu til udstedelser 20/11/2026. Optalt 2026-12-23 er 739 dokumenter i Lovtidende A udstedt efter 2026-02-12 (671
-    gældende). 267 af dem har tekst; de øvrige 472 har kun metadata fra Retsinformations søgeeksport (titel, type, nummer, datoer, status, myndighed
-    og relationer), så henvisninger og EU-gennemførelse fra teksten mangler for dem. Teksten kan hentes fra Retsinformations ELI-XML.
+  beskrivelse: Registerets dokumentfortegnelse rækker nu til udstedelser 20/11/2026. Optalt 2026-12-23 er 739 dokumenter i Lovtidende A udstedt
+    efter 2026-02-12 (671 gældende). 267 af dem har tekst; de øvrige 472 har kun metadata fra Retsinformations søgeeksport (titel, type, nummer,
+    datoer, status, myndighed og relationer), så henvisninger og EU-gennemførelse fra teksten mangler for dem. Teksten kan hentes fra Retsinformations
+    ELI-XML.
   noder:
   - kilde-danish-law-mcp
   - kilde-retsinformation
@@ -177661,22 +177663,24 @@ huller:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
     - beskrivelse
+    - emne
 - emne: Hjemmel er Retsinformations kobling på dokumentniveau; præambel, EU-noter og henvisninger er kun læst for et udsnit af forskrifterne
   type: andet
-  beskrivelse: 'Den samling af lovtekster, registeret er bygget på, har kun paragraftekst, ikke præamblen ("I medfør af § … i lov om …"), underskrift
-    eller EU-noten. Hjemlen kommer derfor fra Retsinformations søgeeksport (feltet HjemmelVedroerer, det samme som ''Lovgivning forskriften vedrører''
-    på dokumentets side), ikke fra en læsning af præamblen. Feltet peger på den version af loven, Retsinformation fører forskriften under (i 53.616
-    af 88.226 tilfælde udstedt senere end forskriften selv, optalt 2026-11-28, så det er ikke den version, forskriften citerer), kan også nævne
-    ændringslove og andre forskrifter og har ingen paragraf. 6.182 af 6.515 gældende danske forskrifter (95 %) har mindst én hjemmel, heraf 298
-    kun til dokumenter uden for Lovtidende A (296 af dem tekstanmærkninger til finansloven; alle fire tal optalt 2026-11-28); resten har et tomt
-    felt eller peger på dokumenter, der ikke er med. EU-gennemførelse er kun med, hvor teksten nævner direktivet, eller hvor Retsinformation fører
-    relationen. Til sammenligning ramte den mest nævnte lov i teksten kun hjemmelsloven i 34 af 113 kendte tilfælde og er ikke brugt. For et udsnit
-    af forskrifterne er teksten hentet fra 13/11/2026, og for dem er præamblens bestemmelser vist ved hjemlen. Fra 15/11/2026 er EU-noten læst
-    for udsnittets dokumenter i Lovtidende A; EU-gennemførelse, der kun bygger på omtale i teksten, er fjernet for de dokumenter og sat til ukendt
-    for resten. Meta-feltet EuReferences er ikke brugt: det fører alle EU-retsakter, dokumentet nævner, også ændringsretsakter og informationsproceduren,
-    og ramte i evalueringssættet kun de gennemførte retsakter i 56 og 84 % af tilfældene. Retsinformations hjemmelsfelt har fejl: lov om formidling
-    af fast ejendom (LBK nr. 510 af 2021) står som hjemmel for to bekendtgørelser i evalueringssættet (BEK nr. 477 af 2011 og BEK nr. 1292 af
-    2007), hvis præambler nævner lov om almene boliger og byggeloven. Uden for udsnittet er præamblen ikke læst.'
+  beskrivelse: 'Den samling af lovtekster, registerets dokumentfortegnelse er bygget på, har kun paragraftekst, ikke præamblen ("I medfør af §
+    … i lov om …"), underskrift eller EU-noten. Hjemlen kommer derfor fra Retsinformations søgeeksport (feltet HjemmelVedroerer, det samme som
+    ''Lovgivning forskriften vedrører'' på dokumentets side), ikke fra en læsning af præamblen. Feltet peger på den version af loven, Retsinformation
+    fører forskriften under (i 53.616 af 88.226 tilfælde udstedt senere end forskriften selv, optalt 2026-11-28, så det er ikke den version, forskriften
+    citerer), kan også nævne ændringslove og andre forskrifter og har ingen paragraf. 6.182 af 6.515 gældende danske forskrifter (95 %) har mindst
+    én hjemmel, heraf 298 kun til dokumenter uden for Lovtidende A (296 af dem tekstanmærkninger til finansloven; alle fire tal optalt 2026-11-28);
+    resten har et tomt felt eller peger på dokumenter, der ikke er med i dokumentfortegnelsen. EU-gennemførelse er kun med, hvor teksten nævner
+    direktivet, eller hvor Retsinformation fører relationen. Til sammenligning ramte den mest nævnte lov i teksten kun hjemmelsloven i 34 af 113
+    kendte tilfælde og er ikke brugt. For et udsnit af forskrifterne er teksten hentet fra 13/11/2026, og for dem er præamblens bestemmelser vist
+    ved hjemlen. Fra 15/11/2026 er EU-noten læst for udsnittets dokumenter i Lovtidende A; EU-gennemførelse, der kun bygger på omtale i teksten,
+    er fjernet for de dokumenter og sat til ukendt for resten. Meta-feltet EuReferences er ikke brugt: det fører alle EU-retsakter, dokumentet
+    nævner, også ændringsretsakter og informationsproceduren, og ramte i en kontrol kun de gennemførte retsakter i 56 og 84 % af tilfældene. Retsinformations
+    hjemmelsfelt har fejl: lov om formidling af fast ejendom (LBK nr. 510 af 2021) står som hjemmel for to bekendtgørelser i samme kontrol (BEK
+    nr. 477 af 2011 og BEK nr. 1292 af 2007), hvis præambler nævner lov om almene boliger og byggeloven. Uden for udsnittet er præamblen ikke
+    læst.'
   noder:
   - kilde-danish-law-mcp
   - kilde-retsinformation
@@ -177693,12 +177697,12 @@ huller:
     - beskrivelse
 - emne: 5726 gældende dokumenter fra Lovtidende A (41 %) har ingen tekst
   type: andet
-  beskrivelse: 'Optalt 2026-12-23: 5.765 af 14.101 gældende dokumenter i Lovtidende A har ingen paragraffer i bulk-høsten eller søgeeksporten.
-    For 1.479 af dem er teksten siden hentet fra Retsinformation. For 625 er XML-filen hentet, men har kun metadata; 506 af dem er fra før 2005
-    og ingen fra efter 2007, så for dem giver ELI-XML ikke teksten. 3.661 er ikke hentet. I alt mangler teksten for 4.286 gældende dokumenter
-    (30 %), så henvisninger, EU-referencer og ministertitler ikke kan læses af den. Åbent: (1) at hente teksten til de 3.661; (2) en anden officiel
-    kilde til teksten for de 625. For ét af de dokumenter, der kun har metadata (lov nr. 419 af 2000 om Statstidende), fandtes heller ingen PDF
-    hos Retsinformation.'
+  beskrivelse: 'Optalt 2026-12-23: 5.765 af 14.101 gældende dokumenter i Lovtidende A har ingen paragraffer i den samling af lovtekster, dokumentfortegnelsen
+    er bygget på (kilde-danish-law-mcp), eller i Retsinformations søgeeksport. For 1.479 af dem er teksten siden hentet fra Retsinformation. For
+    625 er XML-filen hentet, men har kun metadata; 506 af dem er fra før 2005 og ingen fra efter 2007, så for dem giver ELI-XML ikke teksten.
+    3.661 er ikke hentet. I alt mangler teksten for 4.286 gældende dokumenter (30 %), så henvisninger, EU-referencer og ministertitler ikke kan
+    læses af den. Åbent: (1) at hente teksten til de 3.661; (2) en anden officiel kilde til teksten for de 625. For ét af de dokumenter, der kun
+    har metadata (lov nr. 419 af 2000 om Statstidende), fandtes heller ingen PDF hos Retsinformation.'
   noder:
   - kilde-danish-law-mcp
   kilder:
@@ -177719,10 +177723,10 @@ huller:
     og det føres ikke altid ajour. Feltet er derfor kun brugt, når det med sikkerhed er sat efter regeringsdannelsen 2026-06-03: 3289 gældende
     dokumenter i Lovtidende A har ministerium herfra (verificeret). De øvrige 10789 er klassificeret af en sprogmodel ud fra titel, udsteder og
     kgl. res. 3/6/2026; hvor registeret angiver ressortansvaret direkte, går det forud. Målt kvalitet: 91 % mod Retsinformations ressortfelt (2532
-    af 2780; de 248 er rettet), 88 % mod registeret og 93 % i en kontrol af 437 tilfældige. Undersøgt 2026-12-23: Et kald pr. dokument hjælper
-    ikke. Dagtilbudsloven (LBK 1038/2025), fødevareloven (LBK 32/2025), økologiloven (LBK 1203/2022), lov om finansiel virksomhed (LBK 432/2026)
-    og BEK 1007/2016 om byggevarer i kontakt med drikkevand viser stadig det gamle ministerium. Datoen for seneste publicering kan heller ikke
-    bruges som tegn på et ajourført felt: af 158 gældende dokumenter i eksporten, der er udstedt før 3/6/2026 og genpubliceret 4/6/2026 eller
+    af 2780; de 248 er rettet), 88 % mod registeret og 93 % i en sprogmodels kontrol af 437 tilfældige. Undersøgt 2026-12-23: Et kald pr. dokument
+    hjælper ikke. Dagtilbudsloven (LBK 1038/2025), fødevareloven (LBK 32/2025), økologiloven (LBK 1203/2022), lov om finansiel virksomhed (LBK
+    432/2026) og BEK 1007/2016 om byggevarer i kontakt med drikkevand viser stadig det gamle ministerium. Datoen for seneste publicering kan heller
+    ikke bruges som tegn på et ajourført felt: af 158 gældende dokumenter i eksporten, der er udstedt før 3/6/2026 og genpubliceret 4/6/2026 eller
     senere, bærer 70 navnet på et ministerium, der blev nedlagt eller omdøbt 3/6/2026. De fem usikre zoner er afklaret på områdeniveau ved kgl.
     res. 3/6/2026 og dokumenter udstedt efter den. Klagenævn betjent af Nævnenes Hus: Erhvervsministeriet (BEK 567/2026 om Miljø- og Fødevareklagenævnet,
     Planklagenævnet og Energiklagenævnet). Dagtilbud: Børne-, Ældre- og Boligministeriet (LOV 1286/2026). Finansiel regulering: Skatte- og Vækstministeriet
@@ -177766,10 +177770,10 @@ huller:
     (BEK 1372/2026), lov-masteloven, lov-aktiv-beskaeftigelsesindsats, lov-organisering-beskaeftigelsesindsatsen), 20/1/2027 (bek-maskiner), 1/7/2027
     (lov-tilbudsloven) og 1/7/2028 (lov-beskikkede-bygningssagkyndige). De skal flyttes til afløseren, når datoen er nået; det sker automatisk
     for bekendtgørelser med uændret titel, så snart Retsinformation mærker dem historiske, også før afløseren er i kraft. Eksempeldokumenterne
-    under de samlede vejledninger (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende hos Retsinformation (status 12/11/2026), men
-    fire af dem ajourføres ikke automatisk, fordi navnet ikke svarer til det dokument, adressen peger på (vejl-at-vejledninger, vejl-boligstoette-satser,
-    vejl-habitatvejledning, vejl-planloven-vejledninger). Seks retsakter får desuden en ny bekendtgørelse, der er kundgjort og træder i kraft
-    1/1/2027: bek-asbest (BEK 1002/2026), bek-bygherrens-pligter (BEK 1003/2026), bek-energisyn (BEK 1092/2026), bek-skatteankestyrelsen-visse-klager
+    under de samlede vejledninger (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende i registerets dokumentfortegnelse (status
+    12/11/2026), men fire af dem ajourføres ikke automatisk, fordi navnet ikke svarer til det dokument, adressen peger på (vejl-at-vejledninger,
+    vejl-boligstoette-satser, vejl-habitatvejledning, vejl-planloven-vejledninger). Seks retsakter får desuden en ny bekendtgørelse, der er kundgjort
+    og træder i kraft 1/1/2027: bek-asbest (BEK 1002/2026), bek-bygherrens-pligter (BEK 1003/2026), bek-energisyn (BEK 1092/2026), bek-skatteankestyrelsen-visse-klager
     (BEK 1094/2026), bek-affald-import-eksport (BEK 1006/2026) og bek-import-af-planter; registeret viser i dag den gældende.'
   noder:
   - bek-raad-el-og-gasteknisk-sikkerhed
@@ -177836,11 +177840,11 @@ huller:
   type: ikke-fundet
   beskrivelse: 'Lovtidende A starter i 1852. Ældre retsakter ligger hos Retsinformation i den administrative samling (eli/retsinfo): 64 dokumenter
     fra før 1852, heraf 37 ikke markeret historiske, bl.a. Danske Lov (eli/retsinfo/1683/11000) og Kongeloven (eli/retsinfo/1665/20001). De har
-    været med siden 12/11/2026, men deres versioner er ikke koblet sammen. Prøvet 2026-12-23: XML-filen har kun metadata og ingen lovtekst for
-    Danske Lov, Kongeloven, forordningen af 1693 om auktionsværket (1693/11100) og forordningen af 1736 om juridiske eksaminer (1736/22000), og
-    adressen med /pdf for Danske Lov giver 404. De øvrige 33 gældende er ikke prøvet. For de fire kan teksten altså ikke hentes hos Retsinformation
-    på den måde. Det kan afklares ved at prøve de øvrige 33 og, hvor teksten mangler, af en officiel tekstudgave med faste adresser; en sådan
-    er ikke fundet.'
+    været med i registerets dokumentfortegnelse siden 12/11/2026, men deres versioner er ikke koblet sammen. Prøvet 2026-12-23: XML-filen har
+    kun metadata og ingen lovtekst for Danske Lov, Kongeloven, forordningen af 1693 om auktionsværket (1693/11100) og forordningen af 1736 om
+    juridiske eksaminer (1736/22000), og adressen med /pdf for Danske Lov giver 404. De øvrige 33 gældende er ikke prøvet. For de fire kan teksten
+    altså ikke hentes ad den vej, dokumentfortegnelsen bruger. Det kan afklares ved at prøve de øvrige 33 og, hvor teksten mangler, af en officiel
+    tekstudgave med faste adresser; en sådan er ikke fundet.'
   noder:
   - kilde-danish-law-mcp
   - kilde-jurabibliotek
@@ -178078,9 +178082,9 @@ huller:
   type: andet
   beskrivelse: 'Fire vejledninger er med i registeret: abort og fosterreduktion (VEJ 9738/2025) og gratis vaccination (VEJ 9956/2025) fra Sundhedsstyrelsen,
     registrering af behandlingssteder (VEJ 9566/2025) og tavshedspligt over for pårørende (VEJ 10248/2025) fra Styrelsen for Patientsikkerhed.
-    Åbent er, om de øvrige vejledninger, som Retsinformation (status 12/11/2026, udstedelser til 20/11/2026) viser som gældende, skal stå hver
-    for sig eller samlet pr. styrelse. Retsinformation har 48 gældende vejledninger fra Sundhedsstyrelsen og 9 fra Styrelsen for Patientsikkerhed.
-    VEJ 10248/2025 står hos Retsinformation under ministeriets navn, så tallene er mindstetal.'
+    Åbent er, om de øvrige vejledninger, som registerets dokumentfortegnelse (status 12/11/2026, udstedelser til 20/11/2026) viser som gældende,
+    skal stå hver for sig, samlet pr. styrelse eller kun i dokumentfortegnelsen. Den har 48 gældende vejledninger fra Sundhedsstyrelsen og 9 fra
+    Styrelsen for Patientsikkerhed. VEJ 10248/2025 står dér under ministeriets navn, så tallene er mindstetal.'
   noder:
   - sty-sundhedsstyrelsen
   - sty-styrelsen-for-patientsikkerhed
@@ -179123,10 +179127,10 @@ huller:
     - beskrivelse
 - emne: Ligebehandlingsnævnets vilkår for genbrug og afgørelsernes ældste år
   type: ikke-fundet
-  beskrivelse: 'Alder: loven om nævnet trådte i kraft 1/1/2009, og den ældste daterede afgørelse fra nævnet hos Retsinformation (pr. 12/11/2026)
-    er fra 25/02/2009. At der ikke findes ældre afgørelser, er kun sandsynligt. Årsfilteret på ast.dk viser ikke afgørelsernes alder. Åbent: enkeltafgørelsers
-    adresser på ast.dk er ikke åbnet, og ast.dk har ingen vilkårs-, licens- eller ophavsretstekst for afgørelserne (nævnets side og afgørelsessiden
-    læst 2026-12-23). Kun et svar fra Ankestyrelsen eller en ny vilkårstekst kan afgøre det.'
+  beskrivelse: 'Alder: loven om nævnet trådte i kraft 1/1/2009, og den ældste daterede afgørelse fra nævnet i registerets dokumentfortegnelse
+    (pr. 12/11/2026) er fra 25/02/2009. At der ikke findes ældre afgørelser, er kun sandsynligt. Årsfilteret på ast.dk viser ikke afgørelsernes
+    alder. Åbent: enkeltafgørelsers adresser på ast.dk er ikke åbnet, og ast.dk har ingen vilkårs-, licens- eller ophavsretstekst for afgørelserne
+    (nævnets side og afgørelsessiden læst 2026-12-23). Kun et svar fra Ankestyrelsen eller en ny vilkårstekst kan afgøre det.'
   noder:
   - kilde-ligebehandlingsnaevnet-afgoerelser
   kilder:
@@ -179515,10 +179519,10 @@ huller:
   beskrivelse: 'De tolv centrale vejledninger på Familieretshusets område er med i registeret (forældremyndighed, ægteskabssager, separation og
     skilsmisse, bidrag, faderskab, registrering af faderskab, adoption, national adoption, voksenadoption, navne, Familieretshuset og samarbejdet
     med kommunerne). Lovsamlingens undersider på familieretshuset.dk nævner flere, som ikke er med: VEJ nr. 9277, 9274, 9261, 9262, 9257, 9258
-    og 9275 fra 2019, 9399 og 9402 fra 2020, 9526/2023 og 11344/2015 (alle gældende hos Retsinformation), 10377/2026 (ikke fundet hos Retsinformation)
-    og værgevejledningen VEJ nr. 9094/2009 (historisk hos Retsinformation); de er ikke læst. Afgørelser fra Familieretshuset er ikke fundet på
-    familieretshuset.dk (set 23/12/2026: emner, lovsamling, klagesider, organisation). Det afgøres kun, hvis Familieretshuset offentliggør sin
-    praksis.'
+    og 9275 fra 2019, 9399 og 9402 fra 2020, 9526/2023 og 11344/2015 (alle gældende i registerets dokumentfortegnelse), 10377/2026 (ikke i dokumentfortegnelsen)
+    og værgevejledningen VEJ nr. 9094/2009 (historisk i dokumentfortegnelsen); de er ikke læst. Afgørelser fra Familieretshuset er ikke fundet
+    på familieretshuset.dk (set 23/12/2026: emner, lovsamling, klagesider, organisation). Det afgøres kun, hvis Familieretshuset offentliggør
+    sin praksis.'
   noder:
   - sty-familieretshuset
   kilder:
@@ -180348,8 +180352,8 @@ huller:
   beskrivelse: 'Byggeloven er afklaret: Nævnenes Hus er klageinstans efter LBK 1178/2016 § 24 (navneskift ved lov 1711/2018 § 35), og Byggeklageenheden
     er klageinstans for kommunerne. Åbent er kun forbrugerklageloven (lov 524/2015) § 9: § 9 lader forbrugere indbringe klager over erhvervsdrivende,
     og § 10 giver mediation, ikke prøvelse af en myndigheds afgørelse. § 19 (Forbrugerklagenævnet) har samme sætningsform og angår samme slags
-    klager. Registeret bruger ikke klageinstans om disse klager (se naevn-forbrugerklagenaevnet). Valget er, om de klageveje, der er læst maskinelt
-    af forskrifterne, skal følge samme regel; så skal både § 9 og § 19 ud.'
+    klager. Registeret bruger ikke klageinstans om disse klager (se naevn-forbrugerklagenaevnet). Valget er, om klagevejene i registerets dokumentfortegnelse,
+    som er læst maskinelt af forskrifterne, skal følge samme regel; så skal både § 9 og § 19 ud.'
   noder:
   - sty-naevnenes-hus
   - lov-byggeloven
@@ -180370,13 +180374,13 @@ huller:
     felter:
     - emne
     - beskrivelse
-- emne: Lov nr. 456 af 2011 står som gældende i registeret, selv om den er ophævet
+- emne: Lov nr. 456 af 2011 står som gældende i registerets dokumentfortegnelse, selv om den er ophævet
   type: andet
-  beskrivelse: 'Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet, men Retsinformation fører den som gældende, og registeret tager
-    status derfra. Tvivlen om LBK nr. 333 af 2013 er afklaret 23/12/2026: LBK nr. 935 af 17/9/2012 bekendtgør lov nr. 456 af 18/5/2011, LBK nr.
-    333 af 20/3/2013 bekendtgør loven efter LBK nr. 935, og lov nr. 597 af 2013 § 193, stk. 5, ophæver loven, jf. LBK nr. 333, den 22/7/2014.
-    At Erhvervsankenævnet er klageinstans (§ 220), er derfor forældet, ligesom tilsynet og domstolsprøvelsen, der er fjernet. Åbent er, om registeret
-    skal afvige fra Retsinformations status, når en anden lov har ophævet en lov i sin helhed.'
+  beskrivelse: 'Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet, men Retsinformation fører den som gældende, og registerets dokumentfortegnelse
+    tager status derfra. Tvivlen om LBK nr. 333 af 2013 er afklaret 23/12/2026: LBK nr. 935 af 17/9/2012 bekendtgør lov nr. 456 af 18/5/2011,
+    LBK nr. 333 af 20/3/2013 bekendtgør loven efter LBK nr. 935, og lov nr. 597 af 2013 § 193, stk. 5, ophæver loven, jf. LBK nr. 333, den 22/7/2014.
+    At Erhvervsankenævnet er klageinstans (§ 220), er derfor forældet, ligesom tilsynet og domstolsprøvelsen, der er fjernet. Åbent er, om dokumentfortegnelsen
+    skal afvige fra Retsinformations status, når en anden lov har ophævet en lov i sin helhed, og i så fald efter en regel eller en håndført liste.'
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/lta/2011/456
@@ -181401,9 +181405,9 @@ huller:
   type: kun-pdf
   beskrivelse: Regionsloven føres under Økonomi- og Indenrigsministeriet, men § 37 lægger reglerne om nævnet til finansministeren, og bekendtgørelsen
     (BEK nr. 1369 af 12/12/2006 med ændring ved BEK nr. 805 af 18/07/2008) føres under Finansministeriet. Der er ikke fundet en kilde, som siger,
-    hvilket ministerium nævnet hører under i dag; ministerium er sat til ingen. Bekendtgørelsens tekst findes ikke hos Retsinformation, så den
-    er ikke med i registeret. Reglerne i § 37, stk. 2-4, om sammensætningen får ny ordlyd 1. januar 2027. Nævnet finansieres over Økonomi- og
-    Indenrigsministeriets paragraf (§ 10.71.06) på finanslovsforslaget for 2027.
+    hvilket ministerium nævnet hører under i dag; ministerium er sat til ingen. Bekendtgørelsens tekst findes ikke i Retsinformations XML-udgave,
+    så den er ikke med i registeret. Reglerne i § 37, stk. 2-4, om sammensætningen får ny ordlyd 1. januar 2027. Nævnet finansieres over Økonomi-
+    og Indenrigsministeriets paragraf (§ 10.71.06) på finanslovsforslaget for 2027.
   noder:
   - naevn-regionernes-loennings-og-takstnaevn
   - min-oekonomi-og-indenrigs
@@ -182132,7 +182136,7 @@ huller:
   - Udsteder af ældre miljøbekendtgørelser
 - emne: Hjemmel for Kosmetikrådet og Kemikalieforum
   type: ikke-fundet
-  beskrivelse: Ingen bestemmelse, der opretter rådene, er fundet på siderne eller hos Retsinformation.
+  beskrivelse: Ingen bestemmelse, der opretter rådene, er fundet på siderne eller i registerets dokumentfortegnelse.
   noder:
   - raad-kosmetikraadet
   - raad-kemikalieforum
@@ -182509,8 +182513,8 @@ huller:
   - Vilkår og identifikatorer for Statens Kunstfonds tildelinger
 - emne: Retsgrundlaget for Stednavneudvalget
   type: ikke-fundet
-  beskrivelse: Udvalgets side henviser til »den seneste bekendtgørelse fra 1978«. Den bekendtgørelse er ikke fundet hos Retsinformation, så hjemlen
-    er ikke angivet.
+  beskrivelse: Udvalgets side henviser til »den seneste bekendtgørelse fra 1978«. Den bekendtgørelse er ikke fundet i registerets dokumentfortegnelse,
+    så hjemlen er ikke angivet.
   noder:
   - raad-stednavneudvalget
   kilder:
@@ -182968,8 +182972,8 @@ huller:
   beskrivelse: Lodsområdet er overgået fra Søfartsstyrelsen til Beredskabsstyrelsen (Søfartsstyrelsens og Beredskabsstyrelsens sider, 2026-12-23).
     BEK nr. 634 af 06/06/2025 henlægger kun beføjelser efter § 6, nr. 1-7, i lov om sikkerhed til søs til Beredskabsstyrelsen og siger intet om
     lodsloven. Lodslovens § 33 a, stk. 2, og BEK nr. 261/2020 § 12 sender kun Søfartsstyrelsens afgørelser om bl.a. lodscertifikater og registrering
-    af lodserier til Ankenævnet for Søfartsforhold. Der er ikke fundet en bekendtgørelse, der henlægger lodsloven til Beredskabsstyrelsen, så
-    det er uklart, om nævnet også behandler klager over Beredskabsstyrelsens afgørelser efter lodsloven.
+    af lodserier til Ankenævnet for Søfartsforhold. Der er i registerets dokumentfortegnelse ikke fundet en bekendtgørelse, der henlægger lodsloven
+    til Beredskabsstyrelsen, så det er uklart, om nævnet også behandler klager over Beredskabsstyrelsens afgørelser efter lodsloven.
   noder:
   - lov-lodsloven
   - sty-beredskabsstyrelsen
@@ -183087,8 +183091,9 @@ huller:
     - beskrivelse
 - emne: 'Beredskabsloven: ændringer 2025/2026'
   type: uklart
-  beskrivelse: 'Pr. 2026-12-23 viser Retsinformation ingen senere ændringer til LBK 1741/2025 og ingen ændringslov til beredskabsloven fra 2026.
-    Åbent: det er ikke efterprøvet på Folketingets side (ft.dk afviser automatiske opslag), om et forslag om ændring af beredskabsloven er fremsat.'
+  beskrivelse: 'Pr. 2026-12-23 viser Retsinformation ingen senere ændringer til LBK 1741/2025, og registerets dokumentfortegnelse har ingen ændringslov
+    til beredskabsloven fra 2026. Åbent: det er ikke efterprøvet på Folketingets side (ft.dk afviser automatiske opslag), om et forslag om ændring
+    af beredskabsloven er fremsat.'
   noder:
   - lov-beredskabsloven
   kilder:
@@ -183168,8 +183173,8 @@ huller:
   type: uklart
   beskrivelse: 'Delvist lukket 2026-12-23: BEK 1701, 1702 og 1703/2025 på gasområdet er identificeret, og gasanlæg og rørledninger får nye bekendtgørelser
     fra 1/1/2027 (BEK 1251 og 1252/2026). Åbent: for bek-elinstallationer, bek-elanlaeg, bek-drift-elanlaeg, bek-gasinstallationer og bek-gasmateriel
-    fremgår det kun af Retsinformations metadata, at de er gældende; det er ikke belagt med citat. En ny bekendtgørelse om gasinstallationer har
-    været i høring og er ikke udstedt.'
+    fremgår det kun af metadata i registerets dokumentfortegnelse, at de er gældende; det er ikke belagt med citat. En ny bekendtgørelse om gasinstallationer
+    har været i høring og er ikke udstedt.'
   noder:
   - bek-elinstallationer
   - bek-elanlaeg
@@ -183296,7 +183301,7 @@ huller:
 - emne: 'BBR-ajourføringsbekendtgørelsen: gældende version'
   type: uklart
   beskrivelse: 'Delvist lukket 2026-12-23: BEK 1010/2012 er gældende med ændringerne 1338/2013, 74/2016 og 1315/2016. Åbent: udfaldet af udkastet
-    fra 2022 til en ny ajourføringsbekendtgørelse er ikke fundet; Retsinformation har ingen nyere bekendtgørelse.'
+    fra 2022 til en ny ajourføringsbekendtgørelse er ikke fundet; registerets dokumentfortegnelse har ingen nyere bekendtgørelse.'
   noder:
   - bek-bbr-ajourfoering
   kilder:
@@ -183370,13 +183375,13 @@ huller:
     - beskrivelse
 - emne: Retsakter, der står som aktive i registeret, men ikke som gældende hos Retsinformation
   type: ikke-fundet
-  beskrivelse: 'Kontrolleret 24/12/2026 mod Retsinformations status pr. 12/11/2026 og 23/11/2026: en afløser, der er i kraft, er ikke fundet for
-    otte retsakter, der står som aktive i registeret, men som historiske hos Retsinformation. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026
-    og BEK 1003/2026 står som gældende hos Retsinformation, men træder først i kraft 1/1/2027. bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026),
-    bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves 1/1/2027, jf. BEK 959/2026): retsakten
-    gælder endnu; for LOV 155/2013 angiver registeret produktloven (LBK 22/2026) som gældende version, og det er en anden lov. bek-trykbaerende-udstyr:
-    en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet
-    i lovbekendtgørelser, som ikke er de samme dokumenter.'
+  beskrivelse: 'Kontrolleret 24/12/2026 kun mod registerets dokumentfortegnelse (status 12/11/2026 og 23/11/2026): en afløser, der er i kraft,
+    er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske dér; de har derfor ingen side på dette websted. bek-asbest
+    og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027. bek-maskiner
+    (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves
+    1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som gældende
+    version, og det er en anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og
+    lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.'
   noder:
   - bek-asbest
   - bek-bygherrens-pligter

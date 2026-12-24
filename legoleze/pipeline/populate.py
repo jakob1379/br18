@@ -132,7 +132,7 @@ RI = "https://www.retsinformation.dk"
 KAT = REG.parent / "katalog"
 SITEMAP = ROOT / "intermediate" / "corpus" / "retsinformation_sitemap.jsonl"
 UDEN_FOR = ("Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens præambel citerer "
-            "som hjemmel (den kan være citeret i en ældre version, som Retsinformation ikke kobler til den gældende).")
+            "som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).")
 UDEN_PRAEAMBEL = "Ingen præambel, der nævner en hjemmel, er læst."
 SENERE, LOVGIVNING, IMPLEMENTERER = "Senere ændringer til forskriften", "Lovgivning forskriften vedrører", "Forskrifter, som implementerer EU direktiv "
 UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
