@@ -122,8 +122,17 @@ class ListerTest(unittest.TestCase):
         faner = re.search(r'(?s)<nav class="md-tabs".*?</nav>', side(bygget(), ""))[0]
 
         self.assertEqual(
-            [tekst(f) for f in re.findall(r"(?s)<li.*?</li>", faner)],
-            ["Forside", "Emner", "Regler", "Vejledning", "Praksis og forarbejder", "Myndigheder", "EU", "Om data"],
+            [(tekst(f), re.search(r'href="([^"]*)"', f)[1]) for f in re.findall(r"(?s)<li.*?</li>", faner)],
+            [
+                ("Forside", ""),
+                ("Emner", "./emner/"),
+                ("Regler", "./regler/"),
+                ("Vejledning", "./vejledning/"),
+                ("Praksis og forarbejder", "./praksis/"),
+                ("Myndigheder", "./myndigheder/"),
+                ("EU", "./eu/"),
+                ("Om data", "./om/"),
+            ],
         )
 
     def test_aendringer_staar_for_sig_paa_siden_med_regler(self) -> None:

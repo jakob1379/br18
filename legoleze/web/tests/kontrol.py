@@ -15,7 +15,7 @@ from byg import del_ved_lovteksten, dokumenter, laes_linjer, tekst
 HREF = re.compile(r'<(?:a|link)\b[^>]*?\shref="([^"]*)"')
 ARTIKEL = re.compile(r"(?s)<article\b.*?</article>")
 RAA = re.compile(
-    r"data-search-exclude|\{ ?[#.:][\w-]|\]\(|\[\^|\*\*\w|\|---|\\n|\(\* ?\d*\)|(?:^| )(?:!!!|\?\?\?) "
+    r"data-search-exclude|\{ ?[#.:][\w-]|\]\(|\[\^|\*\*\w|\|---|\\n|\(\* ?\d*\)|(?:^| )(?:!!!|\?\?\?)(?: |$)"
     r"|&(?:amp|quot|lt|gt|nbsp|#\d+);|</?(?:a|b|br|div|em|i|li|ol|p|span|strong|sub|sup|table|td|th|tr|u|ul)\b[^>]*>",
     re.IGNORECASE,
 )

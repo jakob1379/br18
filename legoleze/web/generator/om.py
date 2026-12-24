@@ -4,13 +4,11 @@ import re
 from collections import Counter, defaultdict
 from collections.abc import Iterator
 
-import emner
 import md
 from data import Data, gaeldende, mappe
 from etiketter import etiket
 from lister import dokumenter
 
-EMNEHUB = re.compile(r"emner/(?!uden-emne/)[^/]+/index\.md")
 ID_I_PARENTES = re.compile(r" \([a-z0-9]+(?:-[a-z0-9]+)+\)")
 MARKERINGER = {
     "verificeret": "Oplysningen er fundet i en officiel eller primær kilde. I dele af registeret er den kun set i et uddrag fra en søgning, ikke på selve siden.",
@@ -70,7 +68,7 @@ def soegeeksempler(data: Data) -> list[str]:
 
 def forsiden(data: Data, pr: str) -> str:
     lag = lagtal(data)
-    emnehubs = sum(bool(EMNEHUB.fullmatch(sti)) for sti, _ in emner.sider(data))
+    emnehubs = len({dok["retsomraade"] for dok in data.gaeldende.values() if dok.get("retsomraade") and data.har_side(dok)})
     med_tekst, med_side = tekstdaekning(data)
     myndigheder, eu, kilder = (len(data.ids_i_mappe(m)) for m in ("myndigheder", "eu", "kilder"))
     kort = [
