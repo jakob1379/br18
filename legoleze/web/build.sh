@@ -10,7 +10,8 @@ if [[ -z ${LEGOLEZE_BUILD_LOFT:-} ]]; then
   loft=(systemd-run --user --scope --quiet --slice-inherit "${graenser[@]}" -p CPUQuota=400%)
   if "${loft[@]}" -- true 2>/dev/null; then
     echo "build.sh: ${graenser[*]} (MemAvailable ${ledig:-0} kB)" >&2
-    LEGOLEZE_BUILD_LOFT=1 exec "${loft[@]}" -- bash "$0" "$@"
+    LEGOLEZE_BUILD_LOFT=1 "${loft[@]}" -- bash "$0" "$@"
+    exit
   fi
 fi
 web=$(realpath "$(dirname "$0")")
