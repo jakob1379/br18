@@ -150,15 +150,15 @@ class BygTest(unittest.TestCase):
 
     def test_cachen_gemmes_men_ikke_naar_laasefilen_er_nyere(self) -> None:
         ud = ny_mappe()
-        byg(FIXTURE, ud)
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
         maerke = ud / ".cache/maerke"
         maerke.touch()
 
-        byg(FIXTURE, ud)
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
         self.assertTrue(maerke.exists())
 
         os.utime(ud / ".cache", (0, 0))
-        byg(FIXTURE, ud)
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
         self.assertFalse(maerke.exists())
         self.assertTrue((ud / "site/index.html").exists())
 
