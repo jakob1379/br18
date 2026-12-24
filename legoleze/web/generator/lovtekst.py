@@ -1,0 +1,254 @@
+from __future__ import annotations
+
+import gzip
+import html
+import re
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+import md
+from data import Data
+
+MAKS_TEGN = 2_000_000
+OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
+IKKE_HENTET = "Teksten er ikke hentet."
+FOR_LANG = "Teksten er for lang til at blive vist her."
+FODNOTER_HER = "///Footnotes Go Here///"
+UDEN_MARKERING = set(
+    "Dokument DokumentIndhold TitelGruppe ParagrafGruppe TekstGruppe BilagIndhold Indledning Resume Hymne Praeambel Index "
+    "Aendring AendringAktion AendringDefinition Bemaerkninger BemaerkningIndhold AlmindeligeBemaerkninger "
+    "BemaerkningerTilForslagetsEnkelteBestemmelser BemaerkningerTilParagraf DokumentHoved UnderTitel TitelPrefiks "
+    "UnderskriftGruppe UnderskriftStedDato Underskriver Segl Rykningsklausul".split()
+)
+NIVEAUER = {"Bog": "bog", "Afsnit": "afs", "Kapitel": "kap", "Bilag": "bilag", "BilagTilBemaerkninger": "bembilag"}
+PARAGRAFFER = {"Paragraf", "IkraftCentreretParagraf", "AendringCentreretParagraf"}
+FORMATER = {"Bold": "strong", "Italic": "em", "Underline": "u", "Superscript": "sup", "Subscript": "sub"}
+# Entiteter, fordi en tabel i en liste eller et citat ikke læses som rå HTML, men som markdown.
+TEGN = str.maketrans({**{t: f"&#{ord(t)};" for t in "\\`*_[]{}#|~^"}, "&": "&amp;", "<": "&lt;", ">": "&gt;"})
+USYNLIG = re.compile("[\u00ad\u200b-\u200d\u2060\ufeff]")
+ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde femte sjette syvende ottende niende tiende".split(), 1)}
+
+
+def afsnit(data: Data, id: str) -> str:
+    post = data.tekst.get(id)
+    tekst = omsaet(data.rod / post["xml"], id) if post else ""
+    if tekst and len(tekst) <= MAKS_TEGN:
+        return f"{OVERSKRIFT}\n\n{tekst}"
+    grund = FOR_LANG if tekst else IKKE_HENTET
+    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(data.dokumenter[id]['kilder'][0], 'Retsinformation')}."
+
+
+def er_vist(afsnit_: str) -> bool:
+    return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
+
+
+def omsaet(fil: Path, id: str) -> str:
+    omsaetter = Omsaetter()
+    rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
+    blokke = omsaetter.blokke(rod)
+    omsaetter.ukendte |= {barn.tag for blad in rod.iter() if blad.tag in ("Char", "Explicatus") for barn in blad}
+    if omsaetter.ukendte:
+        raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
+    noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
+    return "\n\n".join([*filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+
+
+def ren(tekst: str | None) -> str:
+    return re.sub(r"\s+", " ", USYNLIG.sub("", tekst or ""))
+
+
+def esc(tekst: str | None) -> str:
+    return ren(tekst).translate(TEGN)
+
+
+def linje(tekst: str) -> str:
+    tekst = re.sub(r"^[-+=!?]", lambda m: f"&#{ord(m[0])};", tekst.strip())
+    return re.sub(r"^(\d+)\.", r"\1&#46;", tekst)
+
+
+def indryk(tekst: str) -> str:
+    return re.sub(r"\n(?=.)", "\n    ", tekst)
+
+
+def numre(betegnelse: str) -> list[str]:
+    dele = re.split(r"[-–,]| og ", re.sub(r"§|stk\.?|\bbog\b|kapitel|bilag|afsnit", "", betegnelse.lower()))
+    return [ORDENSTAL.get(nummer, nummer) for del_ in dele if (nummer := re.sub(r"[^0-9a-zæøå]", "", del_))]
+
+
+def fed(tekst: str, klasse: str = "") -> list[str]:
+    return [f"<strong{f' class="{klasse}"' if klasse else ''}>{tekst}</strong>"] if tekst else []
+
+
+def markeret(maerke: str, blokke: list[str]) -> list[str]:
+    if not maerke:
+        return blokke
+    if blokke and not blokke[0].startswith(("- ", "<table", "#", ">")):
+        return [f"{maerke} {blokke[0]}", *blokke[1:]]
+    return [maerke, *blokke]
+
+
+class Omsaetter:
+    def __init__(self) -> None:
+        self.noter: list[str] = []
+        self.ankre: Counter[str] = Counter()
+        self.ukendte: set[str] = set()
+        self.ikraft = 0
+        self.over = [(2, 2)]
+
+    def overskrift(self, niveau: int, titel: str, anker: str = "") -> str:
+        """Overskriften på kildens niveau, men aldrig mere end ét niveau under den, den hører til."""
+        while len(self.over) > 1 and self.over[-1][0] >= niveau:
+            self.over.pop()
+        vist = min(niveau, self.over[-1][1] + 1)
+        self.over.append((niveau, vist))
+        return f"{'#' * vist} {titel} {{ {f'#{anker} ' if anker else ''}data-search-exclude }}"
+
+    def anker(self, navn: str) -> str:
+        self.ankre[navn] += 1
+        return navn if self.ankre[navn] == 1 else f"{navn}-x{self.ankre[navn]}"
+
+    def inline(self, e: ElementTree.Element, raa: bool = False) -> str:
+        if e.tag == "Char":
+            tekst = esc(e.text)
+            if raa:  # ¬ er et linjeskift i tabeller; i brødtekst er det ofte et orddelingstegn og står urørt
+                tekst = tekst.replace("¬", "<br>")
+            for format_, tag in FORMATER.items():
+                if tekst.strip() and format_ in e.get("formaChar", ""):
+                    tekst = f"<{tag}>{tekst}</{tag}>"
+            return tekst
+        if e.tag == "Image":
+            return f"<em>{esc(f'[Figur ikke medtaget: {e.get('src', '?')}]')}</em>"
+        if e.tag == "Table":
+            return self.tabel(e)
+        if e.tag == "Nota":
+            indhold = [barn for barn in e if barn.tag != "Explicatus"]
+            if raa:
+                note = " ".join(map(self.celle, indhold))
+                return f"<sup>{esc(e.findtext('Explicatus'))}</sup> <small>&#91;{note}&#93;</small>"
+            blokke = [blok for barn in indhold for blok in self.blokke(barn, citat=True)]
+            self.noter.append(indryk("\n\n".join(filter(None, blokke))))
+            return f"[^n{len(self.noter)}]"
+        if e.tag not in ("Linea", "Rubrica", "Titel", "Exitus"):
+            self.ukendte.add(e.tag)
+        return ("" if e.tag == "Linea" else " ").join(self.inline(barn, raa) for barn in e)
+
+    def tabel(self, e: ElementTree.Element) -> str:
+        titler, raekker = [], []
+        kolonner = max((sum(int(felt.get("colspan", 1)) for felt in tr) for tr in e.findall("Tr")), default=1)
+        for barn in e:
+            if barn.tag == "Rubrica":
+                titler.append(self.inline(barn, raa=True))
+            elif barn.tag == "Tr":
+                raekker.append(f"<tr>{''.join(map(self.felt, barn))}</tr>")
+            elif barn.tag == "Exitus":  # tabelfod uden egen række
+                raekker.append(f'<tr><td colspan="{kolonner}">{self.celle(barn)}</td></tr>')
+            else:
+                self.ukendte.add(barn.tag)
+        titel = f"<caption>{'<br>'.join(titler)}</caption>" if titler else ""
+        return f"<table>{titel}{''.join(raekker)}</table>"
+
+    def felt(self, e: ElementTree.Element) -> str:
+        if e.tag not in ("Td", "Th"):
+            self.ukendte.add(e.tag)
+        tag = e.tag.lower()
+        spaend = "".join(f' {navn}="{html.escape(e.get(navn))}"' for navn in ("colspan", "rowspan") if e.get(navn))
+        return f"<{tag}{spaend}>{'<br>'.join(map(self.celle, e))}</{tag}>"
+
+    def celle(self, e: ElementTree.Element) -> str:
+        if e.tag == "Table":
+            return self.tabel(e)
+        if e.tag in ("Index", "Indentatio"):
+            return "<br>".join(map(self.celle, e))
+        if e.tag == "Explicatus":
+            return esc(e.text)
+        if e.tag != "Exitus":
+            return self.inline(e, raa=True)
+        return " ".join(self.celle(barn) if barn.tag in ("Index", "Table") else self.inline(barn, raa=True) for barn in e)
+
+    def blokke(self, e: ElementTree.Element, sti: str = "", citat: bool = False) -> list[str]:
+        """Markdownblokke. sti er ankeret udefra; citeret ny tekst får hverken overskrifter eller ankre."""
+        tag = e.tag
+        betegnelse = ren(e.findtext("Explicatus")).strip()
+        nummer = next(iter(numre(betegnelse)), "")
+        i_paragraf = re.search(r"(^|-)p\d", sti) and not citat
+
+        def boern(sti: str = sti, citat: bool = citat, uden: tuple[str, ...] = ("Explicatus",)) -> list[str]:
+            return [blok for barn in e if barn.tag not in uden for blok in self.blokke(barn, sti, citat)]
+
+        if tag == "Meta":
+            return []
+        if tag in ("Linea", "Char", "Nota", "Image"):
+            return [linje(self.inline(e))]
+        if tag == "Table":
+            return [self.tabel(e)]
+        if tag == "Titel":
+            return fed(self.inline(e).strip())
+        if tag == "Explicatus":
+            return fed(esc(e.text).strip())
+        if tag == "Rubrica":
+            titel = self.inline(e).strip()
+            if titel and not citat and "verskrift" in e.get("formaForma", ""):
+                return [self.overskrift(3, titel)]
+            return fed(titel, "" if citat else "mellemrubrik")
+        if tag in NIVEAUER:
+            rubrikker = [self.inline(r).strip() for r in e.findall("Rubrica")]
+            if not (betegnelse or rubrikker or tag == "Bilag"):
+                return boern()
+            titel = " – ".join(filter(None, [esc(betegnelse), *rubrikker])) or "Bilag"
+            uden = ("Explicatus", "Rubrica")
+            if citat:
+                return [*fed(titel), *boern(uden=uden)]
+            anker = self.anker(sti + NIVEAUER[tag] + nummer)
+            return [self.overskrift(2, titel, anker), *boern(f"{anker}-" if tag == "Bilag" else sti, uden=uden)]
+        if tag == "Ikraft":
+            self.ikraft += 1
+            return boern(f"ikraft{self.ikraft}-")
+        if tag in PARAGRAFFER:
+            if citat or not nummer:
+                return [*fed(esc(betegnelse)), *boern()]
+            anker = self.anker(f"{sti}p{nummer}")
+            flere = numre(betegnelse)[1:] if betegnelse.startswith("§§") else []
+            ekstra = "".join(f'<span id="{self.anker(f"{sti}p{n}")}"></span>' for n in flere)
+            return [self.overskrift(3, esc(betegnelse), anker), ekstra, *boern(anker)]
+        if tag == "Stk":
+            anker = f"{sti}-stk{nummer or 1}"
+            attribut = f' id="{(anker := self.anker(anker))}"' if i_paragraf else ""
+            indhold = f"<em>{esc(betegnelse)}</em>" if betegnelse else ""
+            return markeret(f"<span{attribut}>{indhold}</span>" if attribut or indhold else "", boern(anker))
+        if tag == "AendringsNummer":
+            attribut = f' id="{self.anker(f"{sti}-nr{nummer}")}"' if i_paragraf and nummer else ""
+            return markeret(f"<span{attribut}><strong>{esc(betegnelse)}</strong></span>" if betegnelse else "", boern())
+        if tag == "Indentatio":
+            anker = f"{sti}-{'nr' if betegnelse[:1].isdigit() else 'lit'}{nummer}"
+            attribut = f' id="{(anker := self.anker(anker))}"' if i_paragraf and nummer else ""
+            punkt = markeret(f'<span class="nr"{attribut}>{esc(betegnelse)}</span>' if betegnelse else "", boern(anker))
+            return ["- " + indryk("\n\n".join(filter(None, punkt)))]
+        if tag == "AendringNyTekst":
+            ny = "\n\n".join(filter(None, boern(citat=True, uden=())))
+            return ["\n".join(f"> {del_}".rstrip() for del_ in ny.split("\n"))] if ny else []
+        if tag == "Exitus":
+            return self.exitus(e, sti, citat)
+        if tag not in UDEN_MARKERING:
+            self.ukendte.add(tag)
+        return boern(uden=())
+
+    def exitus(self, e: ElementTree.Element, sti: str, citat: bool) -> list[str]:
+        niveau = re.search(r"(?:Overskriftstekst|Tekstoverskrift|Afsnitsoverskrift|Kapiteloverskrift)(\d?)", e.get("formaForma", ""))
+        ud, loeb = [], []
+
+        def toem() -> None:
+            if tekst := " ".join(loeb).strip():
+                ud.append(self.overskrift(min(int(niveau[1] or 1) + 1, 4), tekst) if niveau and not citat else linje(tekst))
+            loeb.clear()
+
+        for barn in e:
+            if barn.tag in ("Linea", "Image"):
+                loeb.append(self.inline(barn))
+            elif barn.tag == "Nota":
+                loeb[-1:] = [(loeb[-1] if loeb else "") + self.inline(barn)]
+            else:
+                toem()
+                ud += self.blokke(barn, sti, citat)
+        toem()
+        return ud

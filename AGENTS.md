@@ -29,3 +29,7 @@ The five default triage labels, in the Linear label group `triage`. See `.agents
 ### Domain docs
 
 Single-context, with ADRs in `adr/` at the repo root because `docs/` is the published site. See `.agents/domain.md`.
+
+## Generated site for legoleze
+
+`legoleze/web/` is a second zensical site, generated from the data in `legoleze/`. Commands and rules: `legoleze/AGENTS.md`.

@@ -1,0 +1,268 @@
+from __future__ import annotations
+
+import gzip
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+from byg import WEB, artikel, byg_aendret, bygget, dokumenter, side, soegeindeks, tekst
+
+sys.path.insert(0, str(WEB / "generator"))
+
+import lovtekst
+from data import Data
+
+ID = "lta-2000-1"
+URL = "https://www.retsinformation.dk/eli/lta/2000/1"
+OVERSKRIFT = "## Tekst { #tekst data-search-exclude }"
+
+
+def linea(*chars: str) -> str:
+    return "<Linea>" + "".join(f"<Char>{c}</Char>" for c in chars) + "</Linea>"
+
+
+def exitus(tekst_: str, forma: str = "") -> str:
+    return f'<Exitus formaForma="{forma}">{linea(tekst_)}</Exitus>'
+
+
+def paragraf(nummer: str, *indhold: str) -> str:
+    return f"<Paragraf><Explicatus>{nummer}</Explicatus>{''.join(indhold)}</Paragraf>"
+
+
+def stk(nummer: str, *indhold: str) -> str:
+    betegnelse = f"<Explicatus>{nummer}</Explicatus>" if nummer else ""
+    return f"<Stk>{betegnelse}{''.join(indhold)}</Stk>"
+
+
+def punkt(nummer: str, *indhold: str) -> str:
+    return f"<Indentatio><Explicatus>{nummer}</Explicatus>{''.join(indhold)}</Indentatio>"
+
+
+def celle(*indhold: str, attributter: str = "") -> str:
+    return f"<Td {attributter}>{''.join(indhold)}</Td>"
+
+
+def afsnit(indhold: str, bilag: str = "") -> str:
+    xml = f"<Dokument><Meta><Year>2000</Year></Meta><DokumentIndhold>{indhold}</DokumentIndhold>{bilag}</Dokument>"
+    with tempfile.TemporaryDirectory() as mappe:
+        (Path(mappe) / "t.xml.gz").write_bytes(gzip.compress(xml.encode()))
+        dok = {"id": ID, "status": {"vaerdi": "gældende"}, "kilder": [f"{URL}/xml"]}
+        katalog = {"docs": [dok], "edges": [], "eu": [], "tekst": [{"id": ID, "xml": "t.xml.gz"}]}
+        data = Data(Path(mappe), {"nodes": [], "edges": [], "huller": []}, katalog, {}, [])
+        return lovtekst.afsnit(data, ID)
+
+
+class AfsnitTest(unittest.TestCase):
+    def test_kapitel_paragraf_og_stk_faar_overskrifter_og_ankre(self) -> None:
+        kapitel = f"<Kapitel><Explicatus>Kapitel 1</Explicatus><Rubrica>{linea('Formål')}</Rubrica>{{}}</Kapitel>"
+
+        ud = afsnit(kapitel.format(paragraf("§ 12 a.", stk("", exitus("Første.")), stk("Stk. 2.", exitus("Andet.")))))
+
+        self.assertEqual(ud.split("\n\n"), [
+            OVERSKRIFT,
+            "## Kapitel 1 – Formål { #kap1 data-search-exclude }",
+            "### § 12 a. { #p12a data-search-exclude }",
+            '<span id="p12a-stk1"></span> Første.',
+            '<span id="p12a-stk2"><em>Stk. 2.</em></span> Andet.',
+        ])
+
+    def test_overskrift_springer_aldrig_et_niveau_over_og_ens_overskrifter_faar_ens_niveau(self) -> None:
+        ud = afsnit(exitus("a", "Overskriftstekst3") + exitus("b", "Overskriftstekst3") + exitus("c", "Overskriftstekst2") + exitus("d", "Overskriftstekst3"))
+
+        self.assertEqual(re.findall(r"^(#+) (\w)", ud, re.MULTILINE), [("##", "T"), ("###", "a"), ("###", "b"), ("###", "c"), ("####", "d")])
+
+    def test_mellemrubrik_kan_kendes_fra_anden_fed_tekst(self) -> None:
+        ud = afsnit(f"<ParagrafGruppe><Rubrica>{linea('Formål')}</Rubrica>{paragraf('§ 1.')}</ParagrafGruppe>")
+
+        self.assertIn('<strong class="mellemrubrik">Formål</strong>\n\n### § 1.', ud)
+
+    def test_liste_beholder_sine_egne_numre_og_indlejres(self) -> None:
+        under = f"<Exitus><Index>{punkt('a)', exitus('dybt'))}</Index></Exitus>"
+        liste = f"<Index>{punkt('1)', exitus('et'), under)}{punkt('2)', exitus('to'))}</Index>"
+
+        ud = afsnit(paragraf("§ 2.", stk("Stk. 3.", f"<Exitus>{linea('Der gælder:')}{liste}</Exitus>")))
+
+        self.assertIn('- <span class="nr" id="p2-stk3-nr1">1)</span> et\n\n    - <span class="nr" id="p2-stk3-nr1-lita">a)</span> dybt', ud)
+        self.assertIn('\n\n- <span class="nr" id="p2-stk3-nr2">2)</span> to', ud)
+
+    def test_interval_af_paragraffer_faar_et_anker_pr_naevnt_nummer(self) -> None:
+        ud = afsnit(paragraf("§§ 3-5.") + paragraf("§§ 9 a-9 c."))
+
+        self.assertIn('### §§ 3-5. { #p3 data-search-exclude }\n\n<span id="p5"></span>', ud)
+        self.assertIn('### §§ 9 a-9 c. { #p9a data-search-exclude }\n\n<span id="p9c"></span>', ud)
+
+    def test_tabel_bliver_html_med_sammenlagte_felter_fod_og_tabelnote(self) -> None:
+        note = f"<Nota><Explicatus>*)</Explicatus>{exitus('brugsklart')}</Nota>"
+        hoved = celle(f"<Exitus>{linea('VOC')}{note}</Exitus>", attributter='colspan="2" rowspan="2" align="left"')
+        tabel = f"<Table><Rubrica>{linea('Grænser')}</Rubrica><Tr>{hoved}</Tr><Exitus>{linea('Fod')}</Exitus></Table>"
+
+        ud = afsnit(f"<Exitus>{tabel}</Exitus>")
+
+        self.assertIn(
+            '<table><caption>Grænser</caption><tr><td colspan="2" rowspan="2">VOC <sup>&#42;)</sup> <small>&#91;brugsklart&#93;</small></td></tr>'
+            '<tr><td colspan="2">Fod</td></tr></table>',
+            ud,
+        )
+
+    def test_liste_i_tabelnote_og_tabelfod(self) -> None:
+        liste = f"<Exitus><Index>{punkt('1)', exitus('et'))}</Index></Exitus>"
+        note = f"<Nota><Explicatus>*)</Explicatus>{liste}</Nota>"
+        hoved = celle(f"<Exitus>{linea('VOC')}{note}</Exitus>")
+
+        ud = afsnit(f"<Exitus><Table><Tr>{hoved}</Tr>{liste}</Table></Exitus>")
+
+        self.assertIn(
+            "<table><tr><td>VOC <sup>&#42;)</sup> <small>&#91;1)<br>et&#93;</small></td></tr>"
+            '<tr><td colspan="1">1)<br>et</td></tr></table>',
+            ud,
+        )
+
+    def test_linjeskifttegn_bryder_linjen_i_tabeller_men_ikke_i_broedteksten(self) -> None:
+        ud = afsnit(exitus("syg¬dom") + f"<Exitus><Table><Tr>{celle(exitus('75¬400'))}</Tr></Table></Exitus>")
+
+        self.assertIn("syg¬dom", ud)
+        self.assertIn("<td>75<br>400</td>", ud)
+
+    def test_bog_og_stk_uden_punktum_faar_nummer_i_ankeret(self) -> None:
+        boeger = "".join(f"<Bog><Explicatus>{b}</Explicatus></Bog>" for b in ("Første bog.", "Bog 2"))
+
+        ud = afsnit(boeger + paragraf("§ 3.", stk("Stk 1.", exitus("a"))))
+
+        for anker in ("#bog1 ", "#bog2 ", 'id="p3-stk1"'):
+            self.assertIn(anker, ud)
+
+    def test_tabel_i_tabel(self) -> None:
+        indre = f"<Table><Tr>{celle(exitus('inde'))}</Tr></Table>"
+
+        ud = afsnit(f"<Exitus><Table><Tr>{celle(f'<Exitus>{indre}</Exitus>')}</Tr></Table></Exitus>")
+
+        self.assertIn("<table><tr><td><table><tr><td>inde</td></tr></table></td></tr></table>", ud)
+
+    def test_fodnote_i_teksten_nummereres_og_staar_nederst(self) -> None:
+        note = f"<Nota><Explicatus>1)</Explicatus>{exitus('Gennemfører direktivet.')}</Nota>"
+        tabelnote = f"<Nota><Explicatus>2)</Explicatus><Exitus><Table><Tr>{celle(exitus('celle'))}</Tr></Table></Exitus></Nota>"
+
+        ud = afsnit(f"<Exitus>{linea('Loven.')}{note}{linea('Mere.')}{tabelnote}</Exitus>")
+
+        self.assertIn("Loven.[^n1] Mere.[^n2]", ud)
+        self.assertTrue(ud.endswith("[^n1]: Gennemfører direktivet.\n\n[^n2]: <table><tr><td>celle</td></tr></table>"), ud)
+
+    def test_bilag_med_gentagne_paragraffer_faar_entydige_ankre(self) -> None:
+        indhold = paragraf("§ 1.", stk("", exitus("a"))) + paragraf("§ 1.", stk("", exitus("b")))
+        bilag = f"<Bilag><Explicatus>Bilag 1</Explicatus><BilagIndhold>{indhold}</BilagIndhold></Bilag>"
+
+        ud = afsnit(paragraf("§ 1."), bilag + bilag)
+
+        for anker in ("p1", "bilag1", "bilag1-p1", "bilag1-p1-x2", "bilag1-x2", "bilag1-x2-p1"):
+            self.assertIn(f"{{ #{anker} data-search-exclude }}", ud)
+        self.assertIn('<span id="bilag1-p1-x2-stk1"></span> b', ud)
+        ankre = re.findall(r'\{ #([\w-]+)|id="([^"]+)"', ud)
+        self.assertEqual(len(ankre), len(set(ankre)))
+
+    def test_citeret_ny_tekst_er_et_citat_uden_overskrifter_og_ankre(self) -> None:
+        ny = f"<Kapitel><Explicatus>Kapitel 2</Explicatus>{paragraf('§ 9.', stk('Stk. 2.', exitus('ny tekst')))}</Kapitel>"
+        aendring = f"<AendringsNummer><Explicatus>1.</Explicatus><Aendring><AendringAktion><AendringNyTekst>{ny}</AendringNyTekst></AendringAktion></Aendring></AendringsNummer>"
+
+        ud = afsnit(f"<AendringCentreretParagraf><Explicatus>§ 1</Explicatus>{aendring}</AendringCentreretParagraf>")
+
+        self.assertIn('<span id="p1-nr1"><strong>1.</strong></span>', ud)
+        citat = ud[ud.index("\n> ") :]
+        self.assertIn("> <strong>Kapitel 2</strong>\n>\n> <strong>§ 9.</strong>\n>\n> <span><em>Stk. 2.</em></span> ny tekst", citat)
+        self.assertNotIn("{ #", citat)
+        self.assertNotIn("id=", citat)
+
+    def test_tegn_med_betydning_i_markdown_og_html_undslippes(self) -> None:
+        ud = afsnit(exitus("1. *a* [b](c) {d} | &lt;e&gt; &amp;amp;") + exitus("- f") + exitus("!!! g") + exitus("h\u00ad\u200bi\u00a0j"))
+
+        self.assertEqual(ud.split("\n\n")[1:], [
+            "1&#46; &#42;a&#42; &#91;b&#93;(c) &#123;d&#125; &#124; &lt;e&gt; &amp;amp;",
+            "&#45; f",
+            "&#33;!! g",
+            "hi j",
+        ])
+
+    def test_ukendt_element_stopper_med_navn_og_dokument(self) -> None:
+        ukendt = "<Trylleformular>bare tekst</Trylleformular>"
+        i_felt = f"<Exitus><Table><Tr>{celle(ukendt)}</Tr></Table></Exitus>"
+        for xml in (ukendt, f"<Exitus>{ukendt}</Exitus>", f"<Table>{ukendt}</Table>", i_felt, f"<Exitus><Linea><Char>{ukendt}</Char></Linea></Exitus>"):
+            with self.subTest(xml), self.assertRaises(SystemExit) as fejl:
+                afsnit(xml)
+            self.assertIn("Trylleformular", str(fejl.exception))
+            self.assertIn(ID, str(fejl.exception))
+
+    def test_uden_tekst_og_for_lang_tekst_henviser_til_retsinformation(self) -> None:
+        link = f"Læs den på [Retsinformation]({URL})."
+
+        self.assertEqual(afsnit(""), f"{OVERSKRIFT}\n\nTeksten er ikke hentet. {link}")
+        self.assertEqual(afsnit(exitus("x" * 2_000_001)), f"{OVERSKRIFT}\n\nTeksten er for lang til at blive vist her. {link}")
+
+
+def lovtekstdel(id: str) -> str:
+    html = artikel(bygget(), f"dok/{id}")
+    return html[html.index('<h2 id="tekst"') :]
+
+
+class BygningTest(unittest.TestCase):
+    def test_loven_viser_kapitler_og_paragraffer_i_raekkefoelge_og_kapitlerne_i_indholdsfortegnelsen(self) -> None:
+        overskrifter = re.findall(r'<h[23] id="((?:kap|p)\w+)">\s*(?:§ |Kapitel )', lovtekstdel("lta-2022-341"))
+        numre = [int(re.match(r"p(\d+)", a)[1]) for a in overskrifter if a.startswith("p")]
+
+        self.assertEqual(overskrifter[:3], ["kap1", "p1", "p2"])
+        self.assertEqual(numre, sorted(numre))
+        self.assertIn("kap2", overskrifter)
+        html = side(bygget(), "dok/lta-2022-341")
+        menu = html[html.index("md-sidebar--secondary") : html.index("<article")]
+        self.assertEqual([a for a in overskrifter if a.startswith("kap")], re.findall(r'href="#(kap[^"]+)"', menu))
+
+    def test_anker_aabner_paragraffen(self) -> None:
+        self.assertRegex(lovtekstdel("lta-2022-341"), r'<h3 id="p2">§ 2\.')
+
+    def test_tabel_med_sammenlagte_felter_og_fodnote_med_link(self) -> None:
+        html = lovtekstdel("lta-2015-1369")
+
+        self.assertRegex(html, r'<td colspan="\d+"')
+        maal = re.findall(r'class="footnote-ref" href="#([^"]+)"', html)
+        self.assertTrue(maal)
+        for id in maal:
+            self.assertIn(f'<li id="{id}">', html)
+
+    def test_aendringslov_viser_den_nye_tekst_som_citat(self) -> None:
+        citater = re.findall(r"(?s)<blockquote>.*?</blockquote>", lovtekstdel("lta-2025-1641"))
+
+        self.assertTrue(any("§ 144 a" in tekst(c) for c in citater))
+        self.assertNotRegex("".join(citater), r"<h\d|id=\"p\d")
+
+    def test_side_uden_tekst_siger_det(self) -> None:
+        for id in ("lta-1938-247", "lta-2013-1604"):
+            with self.subTest(id):
+                html = lovtekstdel(id)
+                self.assertIn("Teksten er ikke hentet. Læs den på Retsinformation", tekst(html))
+                self.assertIn(f'href="{dokumenter()[id]["kilder"][0].removesuffix("/xml")}"', html)
+
+    def test_lovteksten_vises_bogstaveligt_og_er_ikke_i_soegeindekset(self) -> None:
+        id = "lta-2014-1249"
+        ond = "a *b* _c_ [d](e) {#f} # | &lt;script&gt; &amp;amp; `g` qzxord"
+        vist = "a *b* _c_ [d](e) {#f} # | <script> &amp; `g` qzxord"
+        tabel = f"<Table><Tr>{celle(exitus(ond))}</Tr></Table>"
+        ny = f"<Aendring><AendringNyTekst><Exitus>{tabel}</Exitus></AendringNyTekst></Aendring>"
+        liste = f"<Index>{punkt('1)', exitus(ond), f'<Exitus>{tabel}</Exitus>')}</Index>"
+        note = f"<Nota><Explicatus>1)</Explicatus>{exitus(ond)}</Nota>"
+        indhold = exitus(ond, "Tekstoverskrift") + f"<Exitus>{linea(ond)}{note}{tabel}{liste}</Exitus>" + ny
+        xml = f"<Dokument><DokumentIndhold>{indhold}</DokumentIndhold></Dokument>"
+        fil = f"intermediate/corpus/xml/{id.replace('-', '/', 1)}.xml.gz"
+
+        resultat, ud = byg_aendret(lambda data: (data / fil).write_bytes(gzip.compress(xml.encode())))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        html = artikel(ud, f"dok/{id}")
+        html = html[html.index('<h2 id="tekst"') :]
+        self.assertEqual(tekst(html).count(vist), 7)
+        self.assertNotRegex(html, r"<script|<pre|<code")
+        self.assertEqual(html.count("<table"), 3)
+        self.assertNotIn("qzxord", str(soegeindeks(ud)))
+
+
+if __name__ == "__main__":
+    unittest.main()

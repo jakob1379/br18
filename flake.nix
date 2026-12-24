@@ -30,6 +30,7 @@
             lychee
             agent-browser
             git-lfs
+            nodejs
           ];
 
           shellHook = ''

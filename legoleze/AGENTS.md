@@ -2,6 +2,8 @@
 
 A map of Danish authorities and legal sources. `MANIFEST.md` says what each file is; the `meta` block of `dk-regulering/registry.yaml` says how the data was made and what its limits are. Read the part that covers your area before you change it.
 
+The site in `web/` is generated from this data: a new field, type or label can stop its build. The site's tests read only their fixture, so after such a change run the site's generator on this data (LFS files, not pointers), from the repo root: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/generator/generate.py legoleze legoleze/web/build`.
+
 ## Source and generated files
 
 - **Source**: `dk-regulering/registry.yaml` (the registry, written only by `pipeline/populate.py` or by hand), `pipeline/`, `raw/`, `raw/populate/2026-12-17-foraeldede-kanter.tsv` (the hand-kept list of stale catalog edges, see below), `dk-regulering/eval/rettelser.json`, `dk-regulering/eval/instruks.md`, `dk-regulering/eval/aendringer-domme.jsonl` (verdicts; re-judge an item by appending a line with `runde`, the last line per `slags` and `id` counts; a verdict given after 2026-11-28 carries its day in `dato`), `dk-regulering/eval/genfinding.jsonl` (the recall measures: per measure a header line without `id` and one line per judged item; `eval.py maal` computes the numbers from it, and a measure is re-measured by replacing its lines), `dashboard/mangler.json` (one line of JSON; keep it one line).
@@ -57,3 +59,23 @@ Large files are in Git LFS, so run git inside the dev shell, outside the sandbox
     nix develop -c bash -c 'git add legoleze && git commit -q -F <message file>'
 
 Stage `legoleze` (or named paths), never everything. Conventional commit messages. Pushing is the user's step.
+
+## The generated site (`web/`)
+
+`legoleze/web/` is a second zensical site, about current Danish law, generated from the data in `legoleze/`. It is separate from the br18 clone and has its own uv project. Why it is built this way: [`adr/0001-legoleze-web-one-generated-zensical-project.md`](../adr/0001-legoleze-web-one-generated-zensical-project.md).
+
+Run from the repo root:
+
+- Build from the test fixture (small, no LFS): `nix develop -c legoleze/web/build.sh legoleze/web/tests/fixture`
+- Build the real data: `nix develop -c legoleze/web/build.sh`. It needs the LFS data (not pointer files) and about 7 GB of memory, takes about 10 minutes from cold, and runs on a machine, not in CI.
+- Check that build: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/tests/kontrol.py legoleze/web/build/site legoleze`
+- Look at the result: `nix develop -c http-server legoleze/web/build/site`, then open the address it prints.
+- Test (CI runs the same): `nix develop -c uv run --project legoleze/web --locked python -m unittest discover -s legoleze/web/tests`
+
+`build.sh [DATA_DIR] [BUILD_DIR]` writes to `legoleze/web/build/` by default, which git ignores. Never commit generated pages.
+
+A value the generator does not know stops the build and is named in the error. Add it where it belongs:
+
+- document type: its layer in `LAG` in `legoleze/web/generator/data.py` and its label in `legoleze/web/generator/etiketter.py`
+- any other label (node type, edge type, method and so on): `etiketter.py`
+- topic: `legoleze/dashboard/omraader.json`; a registry domain tag that is not a topic slug also needs a line in `EMNER_AF_DOMAENE` in `etiketter.py`
