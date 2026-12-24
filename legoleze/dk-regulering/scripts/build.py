@@ -64,12 +64,12 @@ URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
 ARBEJDSNOTE = re.compile(
-    r"JGA-\d+|\b(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi)\b|\b[Rr]unde \d{1,2}\b"
-    r"|\b(?:Haiku|Opus|Sonnet)\b|\bmeta\.\w|\b[\w-]+\.(?:py|jsonl|tsv)\b|\bLeveret (?:\d{4}-|\d{1,2}/)|\b(?:RETTET|RETTELSE|VERIFIKATION)\b(?=:| \d)|\bRAG-|\bKortlægning [AB]\b"
-    r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.\w)"
-    r"|\b\w+-agenten\b|\b\w*[a-zæøå]-verifikator|\borkestrator|\bscope\b|\bid-konvention|\bnyt (?:samle-)?id\b|\bhullet lukkes\b|\bdenne (?:kørsel|pakke|kortlægning)\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
+    r"JGA[- ]\d+|(?<![\w/.-])(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi|[a-z]+_[a-z_]+)\b|\beksport\.\w|\bregistry\.yaml\b|\.(?:dom|status|kontrol|forslag|review)\.json\b|\b[Rr]unde \d{1,2}\b"
+    r"|\b(?:Haiku|Opus|Sonnet|Claude|curl)\b(?!-)|\bregistry\b(?!\.\w)|\bmeta\.\w|\b[\w-]+\.(?:py|jsonl|tsv)\b|\bLeveret (?:\d{4}-|\d{1,2}/)|\b(?:RETTET|RETTELSE|VERIFIKATION)\b(?=:| \d)|\bRAG-|\bKortlægning [AB]\b"
+    r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\b(?:delegations|klageinstans|klage|tilsyns|hjemmels|ressortansvars|ressort)kant|\bregistry(?:\'?et|-)"
+    r"|\b(?:\w+-)?agenten\b|\bsubagent|\bkontrollant|\b(?!emas-)\w*[a-zæøå]-verifikator|(?<![\w-])verifikator|\borkestrator|\bscope\b(?! \d)|\bid-konvention|\bnyt (?:samle-)?id\b(?!-)|\bhullet lukkes\b|\bdenne (?:pakke|kortlægning)\b|\b(?:denne|tidligere|senere|næste) (?:runde|kørsel)\b|\b(?:i|af) værktøjet\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
     r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| ")
-IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "eli", "celex", "katalog_id", "oprindelige_emner",
+IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "katalog_id", "oprindelige_emner",
                     "krydsref_moenstre", "ingest", "proveniens"}
 
 
@@ -182,7 +182,7 @@ def _check_proveniens(where: str, proveniens) -> list[str]:
     if not isinstance(proveniens, list):
         return [f"{where}: proveniens skal være en liste"]
     return [f"{where}: proveniens skal have fil (en sti i raw/) og kan have felter (liste) og tekst, fik {p!r}" for p in proveniens
-            if not (isinstance(p, dict) and set(p) <= {"fil", "felter", "tekst"} and str(p.get("fil")).startswith("raw/")
+            if not (isinstance(p, dict) and set(p) <= {"fil", "felter", "tekst"} and str(p.get("fil")).startswith("raw/") and ".." not in str(p.get("fil"))
                     and isinstance(p.get("felter", []), list) and isinstance(p.get("tekst", ""), str))]
 
 
@@ -778,15 +778,17 @@ def selftest() -> None:
     node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
     hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
-    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01).", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, en EMAS-verifikator, Union Registry, nyt ID-kort, forkanten af taget og example.dk/pipeline/x.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
     for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Hentet fra danish-law-mcp.", "Flyttet til adgang.note.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note.",
                  "Tilføjet af miljø-verifikator.", "Rettet i denne kørsel.", "Hovedbehandling hos natur-agenten.", "Haiku har klassificeret.", "Opus har rettet.", "Se meta.metode.", "Regnet af eksport.py.",
                  "Dommene er i aendringer-domme.jsonl.", "Afviger fra baseline.", "AFVIGER FRA BASELINE: nyt ressort.", "Leveret 2026-12-23: kilden.", "Leveret 23/12/2026: kilden.", "Kortlægning A er uenig.",
                  "Orkestratoren valgte typen.", "Ikke i facit.", "Set med lov-kommandoen.", "Auditsporet antog det.", "Ny domstolsnode.", "Gruppenode for skolerne.", "RETTELSE: en anden lov.", "Uden for scope.",
-                 "Slået op via katalogposten."):
+                 "Slået op via katalogposten.", "Kontrollanten har godkendt citatet.", "En subagent har læst den.", "Agenten fandt ikke siden.", "Claude har gættet typen.", "Fundet i en tidligere runde.",
+                 "Rettet i en senere kørsel.", "Se registry.yaml.", "Dommene er i x.dom.json.", "Set i JGA 205.", "Rettet af verifikator: status er aktiv.", "Siden gav 404 i værktøjet.", "Se eksport.ALIAS.",
+                 "Den eksisterende delegationskant har kun én kilde.", "Står i identifikatorer.senere_aendringer.", "Registry'et mangler den."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
-    for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
+    for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/../x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
         assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
     print("selftest ok")
@@ -806,7 +808,7 @@ def main() -> int:
     errors = validate(reg)
     if kat is not None:
         errors += validate_katalog(reg, kat)
-    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens", []) if isinstance(p, dict) and "fil" in p}
+    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens") or [] if isinstance(p, dict) and "fil" in p}
     errors += [f"proveniens: filen findes ikke: {fil}" for fil in sorted(spor) if not (ROOT.parent / fil).is_file()]
     if errors:
         print(f"registry.yaml: {len(errors)} fejl", file=sys.stderr)

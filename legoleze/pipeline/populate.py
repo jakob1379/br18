@@ -78,7 +78,7 @@ RULE_TEXT = {
         "vaerdier": ["ELI", "HTML", "PDF"],
         "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
                 "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives pr. node.",
+                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives for hvert dokument.",
         "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
                    "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
                    "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
@@ -1177,7 +1177,7 @@ def selftest() -> None:
     assert log[-3] == {"hvor": "kant lov-q|hjemmel_for|bek-p", "ikke_i_praeamblen": ["lta-2020-44", "lta-2025-7"], "nedgraderet_fra": "verificeret"}
     assert (hjemler[0]["sikkerhed"], hjemler[0]["beskrivelse"]) == ("sandsynlig", UDEN_FOR)
     skrevet = [{k: v for k, v in x.items() if k != "navn"} for x in (*reg0["nodes"], *reg0["edges"], gl, bek, kun_katalog, lovr, bekp, *kant, *hjemler)]
-    assert "historisk" in str(skrevet) and B.arbejdsnoter("skrevet af merge og ajour", skrevet) == []
+    assert "historisk" in str(skrevet) and B.arbejdsnoter("skrevet af merge og ajour", skrevet) == [] == B.arbejdsnoter("RULE_TEXT", RULE_TEXT)
     assert log[-2] == {"hvor": "kant lov-r|hjemmel_for|bek-p", "opgraderet_fra": "sandsynlig", "praeambel": ["§ 3"]}
     assert (hjemler[1]["sikkerhed"], hjemler[1]["beskrivelse"], hjemler[1]["kilder"]) == ("verificeret", relation, [RI + "/eli/lta/2026/11"])
     assert log[-1] == {"hvor": "kant lov-c|hjemmel_for|bek-p", "ny": True, "praeambel": ["§ 5, stk. 2"]} and hjemler[2]["kilder"] == [RI + "/eli/lta/2026/11"]
