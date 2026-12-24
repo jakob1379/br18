@@ -65,7 +65,7 @@ NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
 ARBEJDSNOTE = re.compile(
     r"JGA-\d+|\b(?:raw|intermediate|pipeline)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b|\b[Rr]unde \d{1,2}\b"
-    r"|(?i:(?<![\w/])(?:\w+-)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.))|\A[^©]*? \| ")
+    r"|(?i:(?<![\w/])(?:\w+-)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.\w))|\A[^©]*? \| ")
 IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "eli", "celex", "katalog_id", "oprindelige_emner",
                     "krydsref_moenstre", "ingest", "proveniens"}
 
@@ -775,8 +775,8 @@ def selftest() -> None:
     node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
     hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
-    assert med() == [] == med({"note": "Se kilde-danish-law-mcp og sik.dk/node/987; runde 2024-2029; © 2026 | DANVA.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
-    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Kanttyperne dækker det ikke.", "Første note. | Anden note."):
+    assert med() == [] == med({"note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
     for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):

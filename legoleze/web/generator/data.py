@@ -24,7 +24,6 @@ ID_I_TEKST = re.compile(r"(?<![\w/.-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/]|-\w)")
 # "ukendt" er også et almindeligt ord, så det er kun en markering, når det står alene.
 PARENTES_ELLER_MARKERING = re.compile(r"[()]|(?<![\w/#-])(?:verificeret|sandsynlig)(?![\w-])|(?:(?<=\()|(?<=[,;] ))ukendt(?=[),;])")
 MODELNAVN = re.compile(r"\b(?:Haiku|Opus|Sonnet)\b(-?)")
-REGISTRY = re.compile(r"\b([Rr])egistry(-|'ets\b|'et\b|\b)")
 FELTNAVN = re.compile(r"(?<![\w/.-])[a-z]+(?:_[A-Za-z]+)+(?![\w/]|\.\w)")
 
 LAG = {
@@ -242,7 +241,6 @@ class Data:
     def prosa(self, tekst: str, fra: str) -> str:
         """Registerets prosa med navne og links i stedet for id'er, danske ord for datakoder og links på markeringer i parentes."""
         tekst = MODELNAVN.sub(lambda m: "sprogmodel-" if m[1] else "en sprogmodel", tekst)
-        tekst = REGISTRY.sub(lambda m: f"{m[1]}egister{ {'-': '-', "'ets": 'ets'}.get(m[2], 'et')}", tekst)
         tekst = tekst.replace("domstolsproevelse", "domstolsprøvelse")
         tekst = md.esc(FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", tekst))
         dybde = 0
