@@ -177,6 +177,7 @@ Alle værdier, adresser og citater i eksemplet er opdigtede, også rettelsen. Ko
 
 ### Felter
 
+- **Tekst til læseren:** `navn`, `note`, `beskrivelse`, `emne` og de andre tekstfelter vises, som de er, på sitet. Skriv det, læseren har brug for, på almindeligt dansk. Sagsnumre, filstier, værktøjer, kørsler, grafbegreber (node, kant, registry) og noter sat sammen med ` | ` hører til i fundets `noter`; `apply` afviser et fund, der har dem i et tekstfelt.
 - **Node:** `id`, `navn`, `type`, `ministerium`, `status` er påkrævet. Derudover de påstandsfelter, du har belæg for: `hjemmel` (`tekst`), `dokumenttyper` (`liste` af `{type, bindende, note}`), `url` (`vaerdi`), `adgang` (`vaerdier`, `note`), `identifikatorer` (`eli`, `lovtidende`, `celex`, `journalnr`, `andet`), `licens` (`tekst`), `opdatering` (`frekvens`, `versionshistorik`). Hvert påstandsfelt skal have `belaeg`; udelad feltet, hvis du ikke har belæg. Frie felter: `tidligere_navne`, `krydsref_moenstre` (typiske henvisningsmønstre i tekst, brugbare som regex), `ingest` (`vaerdi` og `besvaer` 1–5 samt `begrundelse`), `note`, `domaener`.
 - **Mindstekrav pr. nodetype.** Første runde efterlod de fleste af disse felter tomme, så udfyld dem, eller skriv et hul, der siger, hvad du ledte efter:
   - instans: `hjemmel` (bestemmelsen, der opretter instansen eller giver den kompetencen), `url` og `dokumenttyper` (hvad instansen udsteder: afgørelse, bekendtgørelse, vejledning, principmeddelelse osv., og om det binder).

@@ -63,6 +63,11 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
+ARBEJDSNOTE = re.compile(
+    r"JGA-\d+|\b(?:raw|intermediate|pipeline)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b|\b[Rr]unde \d{1,2}\b"
+    r"|(?i:(?<![\w/])(?:\w+-)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.))|\A[^©]*? \| ")
+IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "eli", "celex", "katalog_id", "oprindelige_emner",
+                    "krydsref_moenstre", "ingest", "proveniens"}
 
 
 def load() -> dict:
@@ -150,7 +155,32 @@ def validate(reg: dict) -> list[str]:
         for nid in h.get("noder", []) or []:
             if nid not in ids:
                 err(f"huller[{i}]: node {nid!r} findes ikke")
+
+    poster = [*ids.items(), *(("kant " + "|".join(str(e.get(k)) for k in ("from", "type", "to")), e) for e in reg["edges"]),
+              *((f"hul {h.get('emne')!r}", h) for h in reg["huller"])]
+    for hvor, post in poster:
+        errors.extend(_check_proveniens(hvor, post.get("proveniens", [])))
+    for hvor, post in [*poster, *((k, reg.get(k, [])) for k in ("regering", "ressortomlaegninger", "uafklarede_konflikter"))]:
+        errors.extend(arbejdsnoter(hvor, post))
     return errors
+
+
+def arbejdsnoter(where: str, post) -> list[str]:
+    """Én fejl for hver tekst til læseren med et sagsnummer, en filsti, et værktøj, en kørsel, et grafbegreb eller flere noter sat sammen med '|'."""
+    if isinstance(post, dict):
+        return [x for k, v in post.items() if k not in IKKE_LAESERTEKST for x in arbejdsnoter(f"{where}.{k}", v)]
+    if isinstance(post, list):
+        return [x for i, v in enumerate(post) for x in arbejdsnoter(f"{where}[{i}]", v)]
+    m = ARBEJDSNOTE.search(post) if isinstance(post, str) else None
+    return [f"{where}: arbejdsnote i teksten til læseren: {m.group(0).strip()[-60:]!r}"] if m else []
+
+
+def _check_proveniens(where: str, proveniens) -> list[str]:
+    if not isinstance(proveniens, list):
+        return [f"{where}: proveniens skal være en liste"]
+    return [f"{where}: proveniens skal have fil (en sti i raw/) og kan have felter (liste) og tekst, fik {p!r}" for p in proveniens
+            if not (isinstance(p, dict) and set(p) <= {"fil", "felter", "tekst"} and str(p.get("fil")).startswith("raw/")
+                    and isinstance(p.get("felter", []), list) and isinstance(p.get("tekst", ""), str))]
 
 
 def _check_claim(where: str, claim: dict) -> list[str]:
@@ -741,6 +771,16 @@ def selftest() -> None:
     assert validate_katalog(reg, ved) == [] and "1 af dem følger et gennemgående navneskift" in (t2 := gen_katalog({"nodes": [{"id": "naevn-x", "type": "nævn", "navn": "X"}]}, ved))
     assert "1 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in t2 and "læst af den nye tekst); 1 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant." in t2
     assert "2 kanter fra dokumentets egne bestemmelser i 1 dokumenter er fjernet efter listen over forældede kanter" in t2 and "1 af de nye instanser har fået kanten" in t2 and "0 kanter fra dokumentets egne bestemmelser i 0 dokumenter" in tekst
+    paastand = {"kilder": [], "sikkerhed": "ukendt"}
+    node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
+    hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
+    med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
+    assert med() == [] == med({"note": "Se kilde-danish-law-mcp og sik.dk/node/987; runde 2024-2029; © 2026 | DANVA.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Kanttyperne dækker det ikke.", "Første note. | Anden note."):
+        for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
+            assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
+    for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
+        assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
     print("selftest ok")
 
@@ -759,6 +799,8 @@ def main() -> int:
     errors = validate(reg)
     if kat is not None:
         errors += validate_katalog(reg, kat)
+    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens", []) if isinstance(p, dict) and "fil" in p}
+    errors += [f"proveniens: filen findes ikke: {fil}" for fil in sorted(spor) if not (ROOT.parent / fil).is_file()]
     if errors:
         print(f"registry.yaml: {len(errors)} fejl", file=sys.stderr)
         for e in errors:
