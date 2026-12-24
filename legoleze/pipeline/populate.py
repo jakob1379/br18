@@ -78,7 +78,7 @@ RULE_TEXT = {
         "vaerdier": ["ELI", "HTML", "PDF"],
         "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
                 "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives pr. node.",
+                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives for hvert dokument.",
         "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
                    "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
                    "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],
@@ -132,7 +132,7 @@ RI = "https://www.retsinformation.dk"
 KAT = REG.parent / "katalog"
 SITEMAP = ROOT / "intermediate" / "corpus" / "retsinformation_sitemap.jsonl"
 UDEN_FOR = ("Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens præambel citerer "
-            "som hjemmel (den kan være citeret i en version, kataloget ikke kobler til den gældende).")
+            "som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).")
 UDEN_PRAEAMBEL = "Ingen præambel, der nævner en hjemmel, er læst."
 SENERE, LOVGIVNING, IMPLEMENTERER = "Senere ændringer til forskriften", "Lovgivning forskriften vedrører", "Forskrifter, som implementerer EU direktiv "
 UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
@@ -272,6 +272,8 @@ def check(f: dict, ids: dict, edges: set) -> list[str]:
         for nid in h.get("noder", []):
             if nid not in known:
                 err(f"huller[{i}]: node {nid!r} findes ikke")
+    for liste in ("noder", "kanter", "rettelser", "huller"):
+        errs += [f"{x}; skriv den i fundets noter" for x in B.arbejdsnoter(liste, f.get(liste, []))]
     return errs
 
 
@@ -604,9 +606,8 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 given = {k: v for k, v in n.get(c, {}).items() if k != "belaeg"}
                 ids.update({k: v for k, v in given.items() if k not in ids})
                 if hist:
-                    ids["katalog_note"] = (f"Fundet citerede {betegnelse(hist)}, som Retsinformation markerer som historisk "
-                                           f"({hist.get('DateOfHistoricMark', 'dato ukendt')}); gældende version er læst hos Retsinformation "
-                                           f"({datetime.date.today()}).")
+                    ids["katalog_note"] = (f"Den tidligere version {betegnelse(hist)} er historisk ({hist.get('DateOfHistoricMark', 'dato ukendt')}); "
+                                           f"gældende version er læst hos Retsinformation ({datetime.date.today()}).")
                 elif meta.get("Status") == "Historic":
                     ids["katalog_note"] = (f"Retsinformation markerer denne version som historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
                                            f"den gældende afløser er ikke identificeret (kontrolleret {datetime.date.today()}).")
@@ -931,6 +932,8 @@ def huller(paths: list[str]) -> int:
                 errs.append(f"{path}: {s.get('emne')!r}: ukendt udfald {s.get('udfald')!r}")
             elif "ny_type" in s and s["ny_type"] not in HUL_TYPES:
                 errs.append(f"{path}: {s.get('emne')!r}: ny_type skal være i {sorted(HUL_TYPES)}")
+            elif noter := B.arbejdsnoter(f"{path}: {s.get('emne')!r}: ny_beskrivelse", s.get("ny_beskrivelse")):
+                errs += [f"{x}; skriv den i begrundelse" for x in noter]
             else:
                 gyldige.append(s)
         tidligere = {j.get("emne"): j for j in json.loads(egen.read_text(encoding="utf-8")) if j.get("resultat") == "fjernet"} if egen.exists() else {}
@@ -961,7 +964,7 @@ def huller(paths: list[str]) -> int:
                 if s.get("ny_beskrivelse"):
                     hul["beskrivelse"] = s["ny_beskrivelse"]
                 elif faldt:
-                    hul["beskrivelse"] = f"{hul['beskrivelse']} Forsøgt lukket {datetime.date.today()}: {len(paa) - len(ikke)} af {len(paa)} påstande blev verificeret."
+                    hul.setdefault("proveniens", []).append({"fil": f"raw/populate/{egen.name}", "tekst": f"Forsøgt lukket {datetime.date.today()}: {len(paa) - len(ikke)} af {len(paa)} påstande blev verificeret."})
                 if s.get("ny_type"):
                     hul["type"] = s["ny_type"]
                 hul["kilder"] = list(dict.fromkeys([*hul.get("kilder", []), *(k for k in s.get("kilder") or [] if B.URL_RE.match(str(k)))]))
@@ -1173,6 +1176,8 @@ def selftest() -> None:
                 {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-8": "lta-2026-8", "lta-2026-11": "lta-2026-11", "lta-2026-12": "lta-2026-12"})
     assert log[-3] == {"hvor": "kant lov-q|hjemmel_for|bek-p", "ikke_i_praeamblen": ["lta-2020-44", "lta-2025-7"], "nedgraderet_fra": "verificeret"}
     assert (hjemler[0]["sikkerhed"], hjemler[0]["beskrivelse"]) == ("sandsynlig", UDEN_FOR)
+    skrevet = [{k: v for k, v in x.items() if k != "navn"} for x in (*reg0["nodes"], *reg0["edges"], gl, bek, kun_katalog, lovr, bekp, *kant, *hjemler)]
+    assert "historisk" in str(skrevet) and B.arbejdsnoter("skrevet af merge og ajour", skrevet) == [] == B.arbejdsnoter("RULE_TEXT", RULE_TEXT)
     assert log[-2] == {"hvor": "kant lov-r|hjemmel_for|bek-p", "opgraderet_fra": "sandsynlig", "praeambel": ["§ 3"]}
     assert (hjemler[1]["sikkerhed"], hjemler[1]["beskrivelse"], hjemler[1]["kilder"]) == ("verificeret", relation, [RI + "/eli/lta/2026/11"])
     assert log[-1] == {"hvor": "kant lov-c|hjemmel_for|bek-p", "ny": True, "praeambel": ["§ 5, stk. 2"]} and hjemler[2]["kilder"] == [RI + "/eli/lta/2026/11"]
@@ -1214,6 +1219,14 @@ def selftest() -> None:
     assert any("findes allerede" in e for e in check(dup, ids, edges))
     wrong = {"omraade": "x", "kanter": [{"from": "sty-ankestyrelsen", "type": "henviser_til", "to": "sty-civilstyrelsen", "beskrivelse": "x", "belaeg": b}]}
     assert any("skal være dokument" in e for e in check(wrong, ids, edges))
+    sty = {"id": "sty-ny", "navn": "Ny", "type": "styrelse", "ministerium": "ingen", "status": "aktiv", "note": "Fører tilsyn.", "url": {"vaerdi": "https://ny.dk/pipeline/", "belaeg": b}}
+    tilsyn = {"from": "sty-ny", "type": "tilsyn", "to": "sty-ankestyrelsen", "beskrivelse": "§ 1.", "belaeg": [{**b[0], "citat": "ordret citat med node 3 | JGA-1"}]}
+    ren = {"omraade": "x", "noter": "Fundet i JGA-205, runde 11.", "noder": [sty], "kanter": [tilsyn], "huller": [{"emne": "Vilkår", "type": "uklart", "beskrivelse": "Ikke fundet."}]}
+    assert check(ren, ids, edges) == []
+    for galt in ("Set i JGA-205.", "Se raw/populate/x.json.", "Siden har en botmur.", "Har egen node.", "Første note. | Anden note.", "Haiku har klassificeret.", "Regnet af eksport.py."):
+        for snavs in ({"noder": [{**sty, "note": galt}]}, {"noder": [{**sty, "url": {**sty["url"], "note": galt}}]}, {"kanter": [{**tilsyn, "beskrivelse": galt}]},
+                      {"huller": [{**ren["huller"][0], "beskrivelse": galt}]}, {"huller": [{**ren["huller"][0], "emne": galt}]}):
+            assert any("arbejdsnote" in e for e in check({**ren, **snavs}, ids, edges)), (galt, snavs)
     fix = {"omraade": "x", "rettelser": [{"id": "sty-ankestyrelsen", "felt": "url", "vaerdi": "https://ast.dk/", "belaeg": b}]}
     assert check(fix, ids, edges) == [] and check({"omraade": "x", "rettelser": [{"id": "findes-ikke", "felt": "url", "belaeg": b}]}, ids, edges)
     reg = {"nodes": [{"id": "n", "type": "styrelse", "url": {"vaerdi": "ikke fundet", "kilder": [], "sikkerhed": "ukendt"}}], "edges": [], "huller": []}
@@ -1250,6 +1263,8 @@ def selftest() -> None:
         (d / "Z.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar"}, {"emne": "findes-ikke", "udfald": "staar"}]), encoding="utf-8")
         (d / "Y.status.json").write_text(json.dumps([{"emne": "g1", "udfald": "lukkt"}, {"emne": "g2", "udfald": "staar", "ny_type": "xx"}, {"emne": "g3", "udfald": "staar", "kilder": None}, {"emne": "g4", "udfald": "lukket", "paastande": ["a.licens"]}]), encoding="utf-8")
         foer = REG.read_text(encoding="utf-8")
+        (d / "N.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar", "ny_beskrivelse": "Ikke fundet (JGA-205). | Søgt igen i runde 11."}]), encoding="utf-8")
+        assert huller([str(d / "N.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer
         assert huller([str(d / "Y.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Y.huller.kontrol.json").exists()
         (d / "Y.status.json").write_text(json.dumps([{"emne": "g3", "udfald": "staar", "kilder": None}]), encoding="utf-8")
         assert huller([str(d / "Y.status.json")]) == 0
@@ -1261,7 +1276,8 @@ def selftest() -> None:
         assert huller([str(d / "Z.status.json")]) == 1 and REG.read_text(encoding="utf-8") == foer and not (d / "Z.huller.kontrol.json").exists()
         assert huller([str(d / "X.status.json")]) == 0
         got = {h["emne"]: h for h in yaml.safe_load(REG.read_text(encoding="utf-8"))["huller"]}
-        assert sorted(got) == ["g2", "g3", "g4"] and got["g2"]["beskrivelse"] == f"gammel Forsøgt lukket {datetime.date.today()}: 1 af 2 påstande blev verificeret."
+        assert sorted(got) == ["g2", "g3", "g4"] and got["g2"]["beskrivelse"] == "gammel"
+        assert got["g2"]["proveniens"] == [{"fil": "raw/populate/X.huller.kontrol.json", "tekst": f"Forsøgt lukket {datetime.date.today()}: 1 af 2 påstande blev verificeret."}]
         assert got["g3"]["beskrivelse"] == "gammel" and (got["g4"]["beskrivelse"], got["g4"]["type"], got["g4"]["kilder"]) == ("ny", "uklart", ["https://k.dk/"])
         assert got["g4"]["oprindelige_emner"] == ["g4"] and got["g4"]["domaener"] == ["d"]
         assert [(j["emne"], j["resultat"]) for j in json.loads((d / "X.huller.kontrol.json").read_text(encoding="utf-8"))] == [("g1", "fjernet"), ("g2", "omskrevet"), ("g3", "uaendret"), ("g4", "omskrevet")]

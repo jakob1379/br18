@@ -100,7 +100,7 @@ class OmTest(unittest.TestCase):
         self.assertEqual(len(sektioner), len(self.register["huller"]) + len(self.register["uafklarede_konflikter"]))
         for hul in self.register["huller"]:
             with self.subTest(hul["emne"]):
-                sektion = efter_titel[hul["emne"].replace("registry-", "register-")]
+                sektion = efter_titel[hul["emne"]]
                 self.assertRegex(sektion, r'<h3 id="hul-')
                 self.assertLessEqual({adresse(u) for u in hul["kilder"]}, links(sektion))
                 for node in hul["noder"]:
@@ -113,7 +113,7 @@ class OmTest(unittest.TestCase):
 
     def test_soegning_paa_et_ord_i_et_hul_aabner_hullet(self) -> None:
         sektioner = afsnit(artikel(self.ud, "om/huller"))
-        for ord_ in ("belægsbudget", "rådgivnings"):
+        for ord_ in ("tidspunktskonsolidering", "rådgivnings"):
             with self.subTest(ord_):
                 [hul] = [d for d in sektioner.values() if ord_ in tekst(d)]
                 anker = re.search(r'<h3 id="([^"]+)"', hul)[1]
@@ -172,19 +172,26 @@ class OmTest(unittest.TestCase):
 
     def test_registerets_noter_vises_uden_datakoder_og_med_markeringer_som_links(self) -> None:
         note = (
-            "Sat ud fra henviser_til-kanter (lex.dk, sandsynlig), (verificeret kant) og (ukendt). "
-            "Haiku-agenter gættede, og Opus rettede. Se katalog/retsinformation_ft.jsonl. Se org-evida. "
-            "Registry'et har en registry-node; registry'ets domstolsproevelse mangler i registry."
+            "Sat ud fra henviser_til (lex.dk, sandsynlig), (verificeret af styrelsen) og (ukendt). "
+            "Se org-evida. "
+            "Kun domstolsproevelse mangler; siden viderestiller til registry.danak.dk."
         )
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse=note)))
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
         [sektion] = [d for d in afsnit(artikel(ud, "om/huller")).values() if "Sat ud fra" in tekst(d)]
 
-        self.assertIn("»henviser til«-kanter", tekst(sektion))
-        self.assertIn("sprogmodel-agenter gættede, og en sprogmodel rettede", tekst(sektion))
-        self.assertIn("katalog/retsinformation_ft.jsonl. Se Evida.", tekst(sektion))
-        self.assertIn("Registeret har en register-node; registerets domstolsprøvelse mangler i registeret.", tekst(sektion))
+        self.assertIn("»henviser til« (lex.dk", tekst(sektion))
+        self.assertIn("Se Evida.", tekst(sektion))
+        self.assertIn("Kun domstolsprøvelse mangler; siden viderestiller til registry.danak.dk.", tekst(sektion))
         self.assertLessEqual({f"../#{m}" for m in MARKERINGER}, links(sektion))
+
+    def test_en_arbejdsnote_i_registerets_tekst_stopper_bygget(self) -> None:
+        resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse="Set i JGA-205. | Se raw/populate/x.json.")))
+
+        self.assertNotEqual(resultat.returncode, 0)
+        self.assertIn(self.register["huller"][0]["emne"], resultat.stderr)
+        self.assertIn("arbejdsnote", resultat.stderr)
+        self.assertFalse((ud / "site").exists())
 
     def test_ingen_id_er_eller_datakoder_er_synlige(self) -> None:
         koder = [*self.navne, "ingen-api", "kun-pdf", "ikke-fundet"]

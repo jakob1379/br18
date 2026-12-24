@@ -197,7 +197,6 @@ def huller(data: Data) -> str:
         "# Huller i data",
         (f"Det, vi ved, at oversigten mangler eller ikke har kunnet afklare: {antal(len(alle), 'hul', 'huller')} og "
          f"{antal(len(konflikter), 'uafklaret konflikt', 'uafklarede konflikter')}."),
-        "Beskrivelserne er registerets egne arbejdsnoter. De kan nævne filer, opgavenumre og værktøjer fra arbejdet med registeret.",
     ]
     for type_, gruppe in sorted(grupper.items(), key=lambda g: etiket("hultype", g[0])):
         dele.append(f"## {etiket('hultype', type_)} ({md.tal(len(gruppe))}) {{ #type-{type_} data-search-exclude }}")

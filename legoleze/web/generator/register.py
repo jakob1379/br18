@@ -19,7 +19,7 @@ UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
 MAKS_NAVNELINJE = 120
 OPHOERT = ("nedlagt", "omdøbt", "ophævet")
 OPHOERTE = "Nedlagte og omdøbte"
-HUL_UDEN_GAELDENDE = "Aktive noder, hvis katalogdokument ikke står som gældende"
+HUL_UDEN_GAELDENDE = "Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse"
 
 
 def fra_registeret(data: Data, noder: list[dict], id: str, fra: str, foerst: str = "") -> str:
@@ -39,15 +39,14 @@ def arbejdsnoter(data: Data, noder: list[dict], id: str, fra: str) -> str:
         ]
         noter += bool(note) + len(feltnoter)
         dele += [note, "\n".join(feltnoter)]
-    titler = [f"{noter} {'arbejdsnote' if noter == 1 else 'arbejdsnoter'} fra registeret"] if noter else []
+    titler = [f"{noter} {'note' if noter == 1 else 'noter'} fra registeret"] if noter else []
     if huller := lister.huller(data, id, fra):
         antal = len(data.huller_for(id))
         titler.append(f"{antal} {'kendt hul' if antal == 1 else 'kendte huller'}")
         dele += ["Kendte huller:", huller]
     if not (dele := list(filter(None, dele))):
         return ""
-    forbehold = "Noterne er skrevet, mens registeret blev lavet. De kan nævne filer, opgavenumre og værktøjer, der ikke findes på sitet her."
-    indhold = "\n\n".join([forbehold, *dele])
+    indhold = "\n\n".join(dele)
     return "\n".join([f'??? note "{" og ".join(titler)}"', "", *(f"    {linje}" if linje else "" for linje in indhold.splitlines())])
 
 

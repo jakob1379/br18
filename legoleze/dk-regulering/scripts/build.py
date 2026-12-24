@@ -63,6 +63,14 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
+ARBEJDSNOTE = re.compile(
+    r"(?i:JGA)[- ]\d+|(?:(?<![\w/.-])|(?<=legoleze/)|(?<=\./))(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi|[a-z]+_[a-z_]+)\b|\beksport\.\w|\bregistry\.yaml\b|\.(?:dom|status|kontrol|forslag|review)\.json\b|\b[Rr]unde \d{1,2}\b"
+    r"|(?<!KMD )(?<!-)\b(?:Haiku|Opus|Sonnet|Claude|curl)\b(?!-)|(?<![Uu]nion )\bregistry\b(?!\.\w)|\bmeta\.(?!com\b)\w|\bForsøgt lukket \d{4}-|\b[\w-]+\.(?:py|jsonl|tsv)\b|\bLeveret (?:\d{4}-|\d{1,2}/)|\b(?:RETTET|RETTELSE|VERIFIKATION)\b(?=:| \d)|\bRAG-|\bKortlægning [AB]\b"
+    r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\b(?:delegations|klageinstans|klage|tilsyns|hjemmels|ressortansvars|ressort)kant|(?<!union )\bregistry(?:\'?et|-)"
+    r"|\b\w+-agent(?:en|er|erne)?\b|\bsubagent|\bkontrolagent|\b(?!(?:emas|ets)-)\w*[a-zæøå]-verifikator|\baf verifikator:|\borkestrator|\bscope\b(?![ -]\d)|\bid-konvention|\bnyt (?:samle-)?id\b(?!-)|\bhullet lukkes\b|\bdenne (?:pakke|kortlægning)\b|\b(?:denne|tidligere|senere) (?:runde|kørsel)\b|\bkørslens\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
+    r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| ")
+IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "katalog_id", "oprindelige_emner",
+                    "krydsref_moenstre", "ingest", "proveniens"}
 
 
 def load() -> dict:
@@ -150,7 +158,32 @@ def validate(reg: dict) -> list[str]:
         for nid in h.get("noder", []) or []:
             if nid not in ids:
                 err(f"huller[{i}]: node {nid!r} findes ikke")
+
+    poster = [*ids.items(), *(("kant " + "|".join(str(e.get(k)) for k in ("from", "type", "to")), e) for e in reg["edges"]),
+              *((f"hul {h.get('emne')!r}", h) for h in reg["huller"])]
+    for hvor, post in poster:
+        errors.extend(_check_proveniens(hvor, post.get("proveniens", [])))
+    for hvor, post in [*poster, *((k, reg.get(k, [])) for k in ("regering", "ressortomlaegninger", "uafklarede_konflikter"))]:
+        errors.extend(arbejdsnoter(hvor, post))
     return errors
+
+
+def arbejdsnoter(where: str, post) -> list[str]:
+    """Én fejl for hver tekst til læseren med et sagsnummer, en filsti, et værktøj, en model, en kørsel, et grafbegreb eller flere noter sat sammen med '|'."""
+    if isinstance(post, dict):
+        return [x for k, v in post.items() if k not in IKKE_LAESERTEKST for x in arbejdsnoter(f"{where}.{k}", v)]
+    if isinstance(post, list):
+        return [x for i, v in enumerate(post) for x in arbejdsnoter(f"{where}[{i}]", v)]
+    m = ARBEJDSNOTE.search(post) if isinstance(post, str) and not URL_RE.match(post) else None
+    return [f"{where}: arbejdsnote i teksten til læseren: {m.group(0).strip()[-60:]!r}"] if m else []
+
+
+def _check_proveniens(where: str, proveniens) -> list[str]:
+    if not isinstance(proveniens, list):
+        return [f"{where}: proveniens skal være en liste"]
+    return [f"{where}: proveniens skal have fil (en sti i raw/) og kan have felter (liste) og tekst, fik {p!r}" for p in proveniens
+            if not (isinstance(p, dict) and set(p) <= {"fil", "felter", "tekst"} and str(p.get("fil")).startswith("raw/") and ".." not in str(p.get("fil"))
+                    and isinstance(p.get("felter", []), list) and isinstance(p.get("tekst", ""), str))]
 
 
 def _check_claim(where: str, claim: dict) -> list[str]:
@@ -758,6 +791,23 @@ def selftest() -> None:
     assert validate_katalog(reg, ved) == [] and "1 af dem følger et gennemgående navneskift" in (t2 := gen_katalog({"nodes": [{"id": "naevn-x", "type": "nævn", "navn": "X"}]}, ved))
     assert "1 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift" in t2 and "læst af den nye tekst); 1 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant." in t2
     assert "2 kanter fra dokumentets egne bestemmelser i 1 dokumenter er fjernet efter listen over forældede kanter" in t2 and "1 af de nye instanser har fået kanten" in t2 and "0 kanter fra dokumentets egne bestemmelser i 0 dokumenter" in tekst
+    paastand = {"kilder": [], "sikkerhed": "ukendt"}
+    node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
+    hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
+    med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
+    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, Scope-3-udledninger, en EMAS-verifikator, registret over verifikatorer, Union Registry-systemet, the Union registry, nyt ID-kort, forkanten af taget, example.dk/pipeline/x, KMD Opus, Jean-Claude Juncker, transparency.meta.com, beregnet i værktøjet Be18; agenten har krav på provision, og kontrollanten skal være uafhængig.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Hentet fra danish-law-mcp.", "Flyttet til adgang.note.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note.",
+                 "Tilføjet af miljø-verifikator.", "Rettet i denne kørsel.", "Hovedbehandling hos natur-agenten.", "Haiku har klassificeret.", "Opus har rettet.", "Se meta.metode.", "Regnet af eksport.py.",
+                 "Dommene er i aendringer-domme.jsonl.", "Afviger fra baseline.", "AFVIGER FRA BASELINE: nyt ressort.", "Leveret 2026-12-23: kilden.", "Leveret 23/12/2026: kilden.", "Kortlægning A er uenig.",
+                 "Orkestratoren valgte typen.", "Ikke i facit.", "Set med lov-kommandoen.", "Auditsporet antog det.", "Ny domstolsnode.", "Gruppenode for skolerne.", "RETTELSE: en anden lov.", "Uden for scope.",
+                 "Slået op via katalogposten.", "Fundet af research-agent.", "En subagent har læst den.", "Kontrolagenten afviste citatet.", "Claude har gættet typen.", "Fundet i en tidligere runde.",
+                 "Rettet i en senere kørsel.", "Se registry.yaml.", "Dommene er i x.dom.json.", "Set i JGA 205.", "Rettet af verifikator: status er aktiv.", "Kørslens søgninger var brugt.", "Se eksport.ALIAS.", "Se legoleze/raw/populate/x.json.", "Set i jga-205.", "Forsøgt lukket 2026-12-25: 1 af 2.",
+                 "Den eksisterende delegationskant har kun én kilde.", "Står i identifikatorer.senere_aendringer.", "Registry'et mangler den."):
+        for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
+            assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
+    assert arbejdsnoter("n", {"licens": {"vaerdi": "Set i JGA-205."}}) and not arbejdsnoter("n", {"url": {"vaerdi": "https://github.com/x/danish-law-mcp"}})
+    for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/../x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
+        assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
     print("selftest ok")
 
@@ -776,6 +826,8 @@ def main() -> int:
     errors = validate(reg)
     if kat is not None:
         errors += validate_katalog(reg, kat)
+    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens") or [] if isinstance(p, dict) and isinstance(p.get("fil"), str)}
+    errors += [f"proveniens: filen findes ikke: {fil}" for fil in sorted(spor) if not (ROOT.parent / fil).is_file()]
     if errors:
         print(f"registry.yaml: {len(errors)} fejl", file=sys.stderr)
         for e in errors:
