@@ -11,4 +11,5 @@ web=$(realpath "$(dirname "$0")")
 data=$(realpath "${1:-$web/..}")
 ud=$(realpath -m "${2:-$web/build}")
 uv run --project "$web" --locked python "$web/generator/generate.py" "$data" "$ud"
+[[ $ud/.cache -nt $web/uv.lock ]] || rm -rf "$ud/.cache"
 uv run --project "$web" --locked zensical build --strict -f "$ud/zensical.toml"
