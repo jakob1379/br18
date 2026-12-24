@@ -46,7 +46,9 @@ meta:
       dokumentrolle (hoved/ændring/ikrafttræden/ophævelse), udstedt_af{vaerdi, metode, praefiks, sikkerhed}, ministerium{vaerdi, sikkerhed, metode,
       pr} og retsomraade/domaener (kun gældende), gaeldende_version / nyeste_version_afloeser_mangler / afloeser_mangler, familie_metode (tidslinje,
       når lovens versioner er samlet efter Retsinformations tidslinje for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse,
-      paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], eu_referencer[],
+      paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], aendrer_grundlag[{til,
+      metode, sikkerhed, kilder}] (kun for de dokumenter i aendrer, der ikke kommer fra en ændringsforskrifts
+      ÆndrerI eller titel, altså dem, kun det ændrede dokuments SenereAendringer nævner, og dem, en hovedlov ændrer), eu_referencer[],
       registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner og titelfodnote_affattet_ved (katalog-id for den
       gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter
       uden for Lovtidende A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver og bindestreger, når den ikke er en af katalogets),

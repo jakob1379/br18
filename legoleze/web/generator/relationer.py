@@ -151,7 +151,7 @@ def aendringer(data: Data, id: str, fra: str) -> list[tuple[dict, str]]:
     linjer = []
     for dok, metode in data.aendret_af(id):
         if not saetter_i_kraft(dok, metode):
-            usikker = f"{md.sikkerhed('sandsynlig', fra)} " if metode == "titel-navnematch" else ""
+            usikker = f"{md.sikkerhed('sandsynlig', fra)} " if metode != "retsinformation" else ""
             linjer.append((dok, f"{lister.raekke(data, dok['id'], fra)}, {usikker}{etiket('metode', metode)}"))
     return linjer
 

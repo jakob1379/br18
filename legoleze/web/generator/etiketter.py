@@ -173,6 +173,7 @@ KANT_IND = {
 }
 
 METODE = {
+    "aendrer-i": "oplyst af Retsinformation",
     "arvet": "overtaget fra den lovgivning, dokumentet hører under",
     "bestemmelse": "læst i dokumentets egne bestemmelser",
     "fodnote": "læst i dokumentets fodnote",
@@ -198,6 +199,7 @@ METODE = {
     "registry": "fra registeret",
     "retsinformation": "oplyst af Retsinformation",
     "retsinformation-eksport": "oplyst af Retsinformation",
+    "senere-aendringer": "oplyst af Retsinformation på det ændrede dokument",
     "tekst": "læst i teksten",
     "tekst-regex": "fundet i teksten",
     "tekst-samforekomst": "nævnt i samme bestemmelse i teksten",
