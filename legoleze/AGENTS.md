@@ -66,13 +66,13 @@ Stage `legoleze` (or named paths), never everything. Conventional commit message
 
 Run from the repo root:
 
-- Build from the test fixture (small, no LFS): `nix develop -c legoleze/web/build.sh legoleze/web/tests/fixture`
+- Build from the test fixture (small, no LFS): `flock /tmp/legoleze-web.lock nix develop -c legoleze/web/build.sh legoleze/web/tests/fixture`
 - Build the real data: `flock /tmp/legoleze-web.lock nix develop -c legoleze/web/build.sh`. It needs the LFS data (not pointer files) and about 5.6 GB of memory, takes about 10 minutes from cold, and runs on a machine, not in CI.
 - Memory limit: where systemd's user manager is reachable (outside the command sandbox), `build.sh` runs itself in a scope with `MemoryHigh=5G`, `MemoryMax=6G`, `MemorySwapMax=1G` and `CPUQuota=400%`, in the slice of its caller. A build that the limit kills is a result: report it, do not raise the limit and retry. Ask the user before going above 6G.
 - One at a time: run every full build, and every test run (the tests call `build.sh`), under the lock `flock /tmp/legoleze-web.lock <command>`, across all checkouts on the machine. Tell every subagent both rules.
 - Check that build: `nix develop -c uv run --project legoleze/web --locked python legoleze/web/tests/kontrol.py legoleze/web/build/site legoleze`
 - Look at the result: `nix develop -c http-server legoleze/web/build/site`, then open the address it prints.
-- Test (CI runs the same): `nix develop -c uv run --project legoleze/web --locked python -m unittest discover -s legoleze/web/tests`
+- Test: `flock /tmp/legoleze-web.lock nix develop -c uv run --project legoleze/web --locked python -m unittest discover -s legoleze/web/tests` (CI runs the same without the lock: a runner holds one job)
 
 `build.sh [DATA_DIR] [BUILD_DIR]` writes to `legoleze/web/build/` by default, which git ignores. Never commit generated pages.
 
