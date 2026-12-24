@@ -186,6 +186,9 @@ class RegisterTest(unittest.TestCase):
             with self.subTest(sti):
                 naevnt = artikel(bygget(), sti)
                 self.assertTrue(any(h.endswith(f"{IKKE_GAELDENDE}/") for h in links(naevnt)))
+        [punkt] = [p for p in soegeindeks(bygget()) if p["location"] == f"kilder/{IKKE_GAELDENDE}/"]
+        self.assertNotIn("Retsinformation markerer", tekst(punkt["text"]))
+        self.assertNotIn("Registerets kendte hul", tekst(punkt["text"]))
 
     def test_dokument_der_ikke_gaelder_har_ingen_side_uden_aktiv_node(self) -> None:
         def ret(register: dict) -> None:

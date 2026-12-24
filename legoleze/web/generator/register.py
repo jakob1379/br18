@@ -70,7 +70,7 @@ def ikke_gaeldende(data: Data, node: dict, fra: str) -> str:
         )
     ]
     linjer += [f"Registerets kendte hul: {data.prosa(hul['beskrivelse'], fra)}" for hul in data.huller_for(node["id"]) if hul["emne"] == HUL_UDEN_GAELDENDE]
-    return "\n".join(['!!! warning "Dokumentet står ikke som gældende"', *(f"\n    {linje}" for linje in linjer)])
+    return "\n".join(['!!! warning "Dokumentet står ikke som gældende"', *(f"\n    {linje}\n    {md.SKJUL}" for linje in linjer)])
 
 
 def paastande(data: Data, node: dict, fra: str) -> str:
