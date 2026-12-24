@@ -29030,7 +29030,7 @@ nodes:
       er ukendte.
   note: Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder
     ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). 'L 77 (2026-27)' er fjernet som mønster, fordi
-    L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. Den tidligere URL var én konkret PDF og er flyttet til adgang.note som eksempel.
+    L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. Den tidligere adresse var én konkret PDF og står nu som eksempel under adgang.
     API'ets eksistens er understøttet af tredjepartskilder (sandsynlig); samlet hentning er ikke fundet. Folketingets side for åben data ligger
     på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.
   proveniens:
@@ -52910,11 +52910,11 @@ nodes:
       en del ligger som PDF på sgavmst.dk. Intet API er set. Begrænset værdi for byggeriets hjemmelskæder.
   note: Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven
     og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser
-    og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Url.vaerdi (sgav.dk) er styrelsens forside; styrelsen
-    har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer
-    afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og
-    vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen.
-    SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens
+    og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Sgav.dk er styrelsens forside; styrelsen har også siden
+    sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser
+    efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner,
+    er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV
+    træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens
     § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation
     fra miljøministeren af 16. september 2025.
   baseline:
@@ -58307,7 +58307,7 @@ nodes:
     miljøreglerne for vindmøller.
   katalog_id: retsinfo-2022-9317
 - id: kilde-danish-law-mcp
-  navn: 'Danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A'
+  navn: 'danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A'
   type: dokumentkilde
   ministerium: ingen
   status: aktiv
@@ -58386,7 +58386,6 @@ nodes:
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
-    - navn
     - dokumenttyper.note
     - adgang.note
     - licens.tekst
@@ -178427,7 +178426,7 @@ huller:
   type: andet
   beskrivelse: 'De sociale opgaver er med i registeret fra 23/12/2026 (servicelovens §§ 13 og 14, barnets lov §§ 160 og 165, BEK nr. 520 af 09/06/2026).
     Rollen over for socialtilsynene er afklaret: auditfunktionen ophørte ved lov nr. 1689 af 30/12/2024, og LBK nr. 242/2026 nævner kun styrelsen
-    i § 21 om kommunikation. Åbent: feltet dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen,
+    i § 21 om kommunikation. Åbent: listen over dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen,
     VISO-ydelser). En rettelse erstatter hele listen og kræver et citat for, at styrelsens vejledninger, spørgsmål og svar og høringsudkast er
     vejledende; et sådant er ikke fundet.'
   noder:
@@ -181145,7 +181144,7 @@ huller:
 - emne: Genbrugsvilkår for um.dk og menneskeret.dk
   type: uklart
   beskrivelse: Der er ikke fundet vilkår for genbrug af tekster på de to sider. um.dk har en privatlivspolitik og menneskeret.dk en cookie-politik
-    og en privatlivsmeddelelse, men der er ikke fundet noget om ophavsret eller genbrug. Feltet licens er derfor udeladt på de fire dokumentkilder.
+    og en privatlivsmeddelelse, men der er ikke fundet noget om ophavsret eller genbrug. Licensen er derfor ikke angivet for de fire dokumentkilder.
   noder:
   - kilde-danida-transparency
   - kilde-imr-afgoerelsesdatabasen
@@ -181161,6 +181160,10 @@ huller:
   - erhvervsret
   oprindelige_emner:
   - Genbrugsvilkår for um.dk og menneskeret.dk
+  proveniens:
+  - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - beskrivelse
 - emne: DIIS’ publikationer bag botkontrol
   type: andet
   beskrivelse: https://www.diis.dk/publikationer viser en kontrol mod bots. Den er ikke omgået, så DIIS’ redegørelser og udredninger er ikke tilføjet
@@ -181641,8 +181644,8 @@ huller:
 - emne: Vilkår for genbrug af og nummersystem i rigsombudsmændenes lovregistre og retsforskrifter
   type: uklart
   beskrivelse: Hverken rigsombudsmanden.gl eller rigsombudsmanden.fo har på de læste sider (registrenes sider, databeskyttelse og cookies) en
-    tekst om ophavsret eller genbrug; feltet licens er derfor udeladt. Lovregister for Færøerne og de grønlandske retsforskrifter har heller ikke
-    et nummersystem, der er fundet på siderne (feltet identifikatorer).
+    tekst om ophavsret eller genbrug; licensen er derfor ikke angivet. Lovregister for Færøerne og de grønlandske retsforskrifter har heller ikke
+    et nummersystem, der er fundet på siderne.
   noder:
   - kilde-groenlandsk-lovregister
   - kilde-lovregister-for-faeroeerne
@@ -181655,6 +181658,10 @@ huller:
   - statsret
   oprindelige_emner:
   - Vilkår for genbrug af og nummersystem i rigsombudsmændenes lovregistre og retsforskrifter
+  proveniens:
+  - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - beskrivelse
 - emne: Lovhjemmel for klage over Rigsombudsmanden i Grønlands afslag på fri proces
   type: uklart
   beskrivelse: Klageadgangen til Civilstyrelsen står i Rigsombudsmandens ansøgningsblanket. I retsplejelov for Grønland er ingen bestemmelse om
@@ -182922,8 +182929,8 @@ huller:
 - emne: Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider
   type: ikke-fundet
   beskrivelse: Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger
-    (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Feltet licens mangler derfor på fire af de nye dokumentkilder,
-    og opdateringstakten er kun belagt for BREF-listen (2026-12-23).
+    (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Licensen mangler derfor for fire af de nye dokumentkilder, og
+    opdateringstakten er kun belagt for BREF-listen (2026-12-23).
   noder:
   - kilde-danva-publikationer
   - kilde-dansk-fjernvarme-vejledninger
@@ -182940,6 +182947,10 @@ huller:
   - miljoe
   oprindelige_emner:
   - Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider
+  proveniens:
+  - fil: raw/populate/2026-12-24-jga-614.json
+    felter:
+    - beskrivelse
 - emne: Hjemmelsbestemmelse og tekst for BEK nr. 531 af 15/06/2000 om pengeinstitutters videregivelse af kreditoplysninger
   type: ikke-fundet
   beskrivelse: Retsinformations XML for bekendtgørelsen har kun metadata og ingen tekst (set 2026-12-23), så hjemmelsbestemmelsen kan ikke citeres.

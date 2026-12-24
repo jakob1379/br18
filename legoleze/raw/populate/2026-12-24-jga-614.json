@@ -1496,7 +1496,7 @@
    "hvor": "kilde-ft-oda",
    "felt": "note",
    "foer": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). | Hovedansvar hos en anden agent. 'L 77 (2026-27)' er fjernet som mønster, fordi L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. | Den tidligere URL var én konkret PDF og er flyttet til adgang.note som eksempel. | Konsolideret 2026-10-28: API'ets eksistens er nu understøttet af tredjepartskilder (sandsynlig); bulk er fjernet, da det ikke er fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
-   "efter": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). 'L 77 (2026-27)' er fjernet som mønster, fordi L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. Den tidligere URL var én konkret PDF og er flyttet til adgang.note som eksempel. API'ets eksistens er understøttet af tredjepartskilder (sandsynlig); samlet hentning er ikke fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
+   "efter": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). 'L 77 (2026-27)' er fjernet som mønster, fordi L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. Den tidligere adresse var én konkret PDF og står nu som eksempel under adgang. API'ets eksistens er understøttet af tredjepartskilder (sandsynlig); samlet hentning er ikke fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3040,7 +3040,7 @@
    "hvor": "sty-groen-arealomlaegning-og-vandmiljoe",
    "felt": "note",
    "foer": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. | Eget domæne sgavmst.dk (set via afgørelses-PDF i baseline). Medtaget pga. VVM-screeningsafgørelser og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. | url.vaerdi (sgav.dk) er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere (baseline B/C). Den træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.",
-   "efter": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Url.vaerdi (sgav.dk) er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.",
+   "efter": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Sgav.dk er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3409,14 +3409,6 @@
    "felt": "note",
    "foer": "Web-udgaven på gst.dk knytter sig til BEK nr. 601 af 28/05/2025 om udstykningskontrol; url er PDF'en pr. 7/7/2025; der findes også en ældre PDF pr. 17/6/2021. Efter udstykningsloven § 12 kan Geodatastyrelsens afgørelser ikke påklages til anden administrativ myndighed og kan derfor kun prøves ved domstolene.",
    "efter": "Web-udgaven på gst.dk knytter sig til BEK nr. 601 af 28/05/2025 om udstykningskontrol; adressen er PDF'en pr. 7/7/2025; der findes også en ældre PDF pr. 17/6/2021. Efter udstykningsloven § 12 kan Geodatastyrelsens afgørelser ikke påklages til anden administrativ myndighed og kan derfor kun prøves ved domstolene.",
-   "proveniens_til": "nodens proveniens og denne fil"
-  },
-  {
-   "slags": "node",
-   "hvor": "kilde-danish-law-mcp",
-   "felt": "navn",
-   "foer": "danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A",
-   "efter": "Danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -6552,7 +6544,7 @@
    "hvor": "Social- og Boligstyrelsens sociale opgaver (VISO, rolle over for socialtilsynene)",
    "felt": "beskrivelse",
    "foer": "De sociale opgaver er leveret 2026-12-23 som hjemmel og kanter (servicelovens §§ 13 og 14, barnets lov §§ 160 og 165, BEK nr. 520 af 09/06/2026). Rollen over for socialtilsynene er afklaret: auditfunktionen ophørte ved lov nr. 1689 af 30/12/2024, og LBK nr. 242/2026 nævner kun styrelsen i § 21 om kommunikation. Åbent: feltet dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen, VISO-ydelser). En rettelse erstatter hele listen og kræver et citat for, at styrelsens vejledninger, spørgsmål og svar og høringsudkast er vejledende; et sådant er ikke fundet.",
-   "efter": "De sociale opgaver er med i registeret fra 23/12/2026 (servicelovens §§ 13 og 14, barnets lov §§ 160 og 165, BEK nr. 520 af 09/06/2026). Rollen over for socialtilsynene er afklaret: auditfunktionen ophørte ved lov nr. 1689 af 30/12/2024, og LBK nr. 242/2026 nævner kun styrelsen i § 21 om kommunikation. Åbent: feltet dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen, VISO-ydelser). En rettelse erstatter hele listen og kræver et citat for, at styrelsens vejledninger, spørgsmål og svar og høringsudkast er vejledende; et sådant er ikke fundet.",
+   "efter": "De sociale opgaver er med i registeret fra 23/12/2026 (servicelovens §§ 13 og 14, barnets lov §§ 160 og 165, BEK nr. 520 af 09/06/2026). Rollen over for socialtilsynene er afklaret: auditfunktionen ophørte ved lov nr. 1689 af 30/12/2024, og LBK nr. 242/2026 nævner kun styrelsen i § 21 om kommunikation. Åbent: listen over dokumenttyper mangler styrelsens afgørelser på socialområdet (påbud og markering i Tilbudsportalen, VISO-ydelser). En rettelse erstatter hele listen og kræver et citat for, at styrelsens vejledninger, spørgsmål og svar og høringsudkast er vejledende; et sådant er ikke fundet.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7633,6 +7625,30 @@
    "felt": "beskrivelse",
    "foer": "Tjekket 2026-12-24 kun mod kataloget (status 2026-11-12 og 2026-11-23): en afløser, der er i kraft, er ikke fundet for otte aktive noder, hvis katalog_id peger på et dokument med status historisk. katalog_id er derfor uændret, og noderne har ingen side på sitet. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i kataloget, men træder først i kraft 1/1/2027. bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; katalogets gaeldende_version på LOV 155/2013 er produktloven (LBK 22/2026), som er en anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.",
    "efter": "Kontrolleret 24/12/2026 mod Retsinformations status pr. 12/11/2026 og 23/11/2026: en afløser, der er i kraft, er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske hos Retsinformation. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende hos Retsinformation, men træder først i kraft 1/1/2027. bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver registeret produktloven (LBK 22/2026) som gældende version, og det er en anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.",
+   "proveniens_til": "hullets proveniens og denne fil"
+  },
+  {
+   "slags": "hul",
+   "hvor": "Genbrugsvilkår for um.dk og menneskeret.dk",
+   "felt": "beskrivelse",
+   "foer": "Der er ikke fundet vilkår for genbrug af tekster på de to sider. um.dk har en privatlivspolitik og menneskeret.dk en cookie-politik og en privatlivsmeddelelse, men der er ikke fundet noget om ophavsret eller genbrug. Feltet licens er derfor udeladt på de fire dokumentkilder.",
+   "efter": "Der er ikke fundet vilkår for genbrug af tekster på de to sider. um.dk har en privatlivspolitik og menneskeret.dk en cookie-politik og en privatlivsmeddelelse, men der er ikke fundet noget om ophavsret eller genbrug. Licensen er derfor ikke angivet for de fire dokumentkilder.",
+   "proveniens_til": "hullets proveniens og denne fil"
+  },
+  {
+   "slags": "hul",
+   "hvor": "Vilkår for genbrug af og nummersystem i rigsombudsmændenes lovregistre og retsforskrifter",
+   "felt": "beskrivelse",
+   "foer": "Hverken rigsombudsmanden.gl eller rigsombudsmanden.fo har på de læste sider (registrenes sider, databeskyttelse og cookies) en tekst om ophavsret eller genbrug; feltet licens er derfor udeladt. Lovregister for Færøerne og de grønlandske retsforskrifter har heller ikke et nummersystem, der er fundet på siderne (feltet identifikatorer).",
+   "efter": "Hverken rigsombudsmanden.gl eller rigsombudsmanden.fo har på de læste sider (registrenes sider, databeskyttelse og cookies) en tekst om ophavsret eller genbrug; licensen er derfor ikke angivet. Lovregister for Færøerne og de grønlandske retsforskrifter har heller ikke et nummersystem, der er fundet på siderne.",
+   "proveniens_til": "hullets proveniens og denne fil"
+  },
+  {
+   "slags": "hul",
+   "hvor": "Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider",
+   "felt": "beskrivelse",
+   "foer": "Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Feltet licens mangler derfor på fire af de nye dokumentkilder, og opdateringstakten er kun belagt for BREF-listen (2026-12-23).",
+   "efter": "Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Licensen mangler derfor for fire af de nye dokumentkilder, og opdateringstakten er kun belagt for BREF-listen (2026-12-23).",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
