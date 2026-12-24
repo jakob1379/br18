@@ -11,7 +11,7 @@ refs = defaultdict(list); eus = defaultdict(list); titel = set()
 for l in open(KD / "kanter.jsonl", encoding="utf-8"):
     e = json.loads(l)
     if e["from"] not in gd: continue
-    if e.get("metode") == "titel-navnematch": titel.add((e["from"], e["to"]))
+    if e.get("metode") == "titel-navnematch" and e["sikkerhed"] != "verificeret": titel.add((e["from"], e["to"]))
     if e["type"] == "henviser_til" and e["to"].startswith("lta-") and e.get("beskrivelse", "").startswith("nævner loven"):
         refs[e["from"]].append((e.get("gaeldende_version") or e["to"], e["sikkerhed"]))  # show the version in force today
     elif e["to"].startswith("eu-"):
