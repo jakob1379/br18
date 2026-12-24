@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
+import yaml
 from byg import del_ved_lovteksten, dokumenter, laes_linjer, tekst
 
 HREF = re.compile(r'<(?:a|link)\b[^>]*?\shref="([^"]*)"')
@@ -91,6 +92,12 @@ def kontroller(site: Path, data: Path) -> list[str]:
             fejl.append(f"{id}: dokumentet står {len(steder[id])} gange i søgeindekset")
         elif (side := steder[id][0][0]) not in sider:
             fejl.append(f"{id}: siden {side} findes ikke")
+    register = yaml.load((data / "dk-regulering/registry.yaml").read_text(encoding="utf-8"), Loader=yaml.CSafeLoader)
+    for node in register["nodes"]:
+        id = node["id"]
+        har_side = any(f"{mappe}/{id}/" in sider for mappe in ("kilder", "myndigheder", "eu"))
+        if node["status"] == "aktiv" and node.get("katalog_id") and node["katalog_id"] not in gaeldende and not har_side:
+            fejl.append(f"{id}: aktiv registernode uden side")
     med_side = {side.split("/")[1] for side in sider if side.startswith("dok/")}
     fejl += [f"{id}: dokumentet er ikke gældende, men har en side eller står i søgeindekset" for id in sorted((steder.keys() | med_side) - gaeldende)]
     return fejl
@@ -99,7 +106,7 @@ def kontroller(site: Path, data: Path) -> list[str]:
 def main(site: str, data: str) -> None:
     if fejl := kontroller(Path(site), Path(data)):
         raise SystemExit("\n".join([f"{len(fejl)} fejl i {site}:", *(f"  - {f}" for f in fejl)]))
-    print(f"OK: alle gældende dokumenter i {data} kan findes i {site}")
+    print(f"OK: alle gældende dokumenter og aktive registernoder med katalog_id i {data} kan findes i {site}")
 
 
 if __name__ == "__main__":

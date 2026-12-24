@@ -159,6 +159,15 @@ class Data:
             for n in register["nodes"]
             if n.get("katalog_id") and not (n["status"] == "ophævet" and n["katalog_id"] in self.gaeldende)
         }
+        self._node_uden_gaeldende = {
+            n["katalog_id"]: n["id"]
+            for n in register["nodes"]
+            if n["status"] == "aktiv" and n.get("katalog_id") in self.dokumenter.keys() - self.gaeldende.keys()
+        }
+
+    def egen_id(self, id: str) -> str:
+        """Id'et, som en nodes kanter og huller står under: dokumentets, når noden har et."""
+        return self._dokument_for.get(id, id)
 
     def lag(self, dok: dict) -> str:
         noegle = (samling(dok), dok["type"])
@@ -212,10 +221,11 @@ class Data:
         return self.emner[slug]["navn"]
 
     def sti(self, id: str) -> str | None:
-        id = self._dokument_for.get(id, id)
+        id = self.egen_id(id)
         if dok := self.dokumenter.get(id):
             if not gaeldende(dok):
-                return None
+                node = self._node_uden_gaeldende.get(id)
+                return f"kilder/{node}.md" if node else None
             if self.har_side(dok):
                 return f"dok/{id}.md"
             return f"{self.lag(dok)}/{mappe(dok['type'])}/{aar(dok)}.md#{id}"
@@ -228,13 +238,13 @@ class Data:
         return f"eu/{id}.md" if id in self._eu_i_brug else None
 
     def link(self, id: str, fra: str) -> str:
-        id = self._dokument_for.get(id, id)
+        id = self.egen_id(id)
         navn = md.esc(self.navn(id))
         if sti := self.sti(id):
-            return f"[{navn}]({md.relativ(sti, fra)})"
-        if dok := self.dokumenter.get(id):
+            navn = f"[{navn}]({md.relativ(sti, fra)})"
+        if (dok := self.dokumenter.get(id)) and not gaeldende(dok):
             return f"{navn}, {md.esc(self.nummer(dok))} (ikke gældende), {md.kilder(dok['kilder'])}"
-        if node := self.noder.get(id):
+        if not sti and (node := self.noder.get(id)):
             adresse = node["url"].get("vaerdi")
             return f"{navn} (ikke gældende)" + (f", {md.kilde(adresse)}" if adresse and adresse not in build.NO_URL else "")
         return navn
@@ -265,7 +275,7 @@ class Data:
         return "et ministerium, der ikke er i registeret" if id.startswith("min-") else UDGAAEDE_ID.get(id, id)
 
     def ids_i_mappe(self, mappe_: str) -> list[str]:
-        return [id for id in sorted({*self.noder, *self.eu}) if (self.sti(id) or "").startswith(f"{mappe_}/")]
+        return [id for id in sorted({*self.noder, *self.eu}) if self.sti(id) == f"{mappe_}/{id}.md"]
 
     @cached_property
     def typer(self) -> dict[tuple[str, str], list[str]]:
@@ -309,7 +319,7 @@ class Data:
         return indeks
 
     def kanter(self, id: str) -> dict[tuple[str, str], list[dict]]:
-        id = self._dokument_for.get(id, id)
+        id = self.egen_id(id)
         flettet = {}
         for kant in self._kantindeks.get(id, []):
             fra, til = (self._dokument_for.get(kant[e], kant[e]) for e in ("from", "to"))
@@ -342,7 +352,7 @@ class Data:
         return self._noder_for.get(dok_id, [])
 
     def huller_for(self, id: str) -> list[dict]:
-        id = self._dokument_for.get(id, id)
+        id = self.egen_id(id)
         return [h for h in self.register["huller"] if any(self._dokument_for.get(n, n) == id for n in h.get("noder") or [])]
 
     @cached_property
