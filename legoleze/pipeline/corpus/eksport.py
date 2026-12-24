@@ -243,7 +243,7 @@ def aendrede(xml: str) -> set[tuple[str, str]]:
     """(katalog-id, dato) for de forskrifter, en ændringsforskrift ændrer efter sin egen tekst: basisforskriften i hver linje "I ... foretages følgende ændring(er):" (basisforskrift), også når ledsætningen
     er delt i to linjer ("I lov nr. 460 af 12. juni 2009 om ændring af ... andre love." og "(Konsekvenser af ...) foretages følgende ændringer:")."""
     linjer = [ren(x) for x in re.findall(r"(?s)<Linea\b[^>/]*>(.*?)</Linea>", egen(xml))]
-    return {b for foer, x in zip(["", *linjer], linjer) if INDLEDT.search(x) and (b := basisforskrift(x) or (basisforskrift(f"{foer} {x}") if foer.startswith("I ") else None))}
+    return {b for foer, x in zip(["", *linjer], linjer) if INDLEDT.search(x) and (b := basisforskrift(x) or (basisforskrift(f"{foer} {x}") if foer.startswith("I ") and not foer.endswith(":") else None))}
 
 
 def bekraeftet(maal: str, xml: str | None, ids: dict) -> bool | None:
