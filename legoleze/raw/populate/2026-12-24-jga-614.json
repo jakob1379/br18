@@ -144,7 +144,7 @@
    "hvor": "bek-byggesagsgebyr",
    "felt": "note",
    "foer": "Kun kommunale sekundærkilder; søgebudgettet var opbrugt, før den gældende bekendtgørelse kunne findes. Byggeklageenheden behandler gebyrsager (fx 7/10/2025): https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret | VERIFIKATION 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse. L 77 (2026-27) om udfasning af byggeskadeforsikringen er vedtaget som LOV nr. 1284 af 15/12/2026, der fra 1/1/2027 ophæver byggelovens kapitel 4 A og dermed § 25 F. BEK 1164/2026 træder i kraft samme dag og har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2); at det bortfalder, er en slutning.",
-   "efter": "Kun kommunale sekundærkilder; den gældende bekendtgørelse er ikke fundet. Byggeklageenheden behandler gebyrsager (fx 7/10/2025): https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret. Kontrolleret 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse. L 77 (2026-27) om udfasning af byggeskadeforsikringen er vedtaget som LOV nr. 1284 af 15/12/2026, der fra 1/1/2027 ophæver byggelovens kapitel 4 A og dermed § 25 F. BEK 1164/2026 træder i kraft samme dag og har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2); at det bortfalder, er en slutning.",
+   "efter": "Kun kommunale sekundærkilder; søgningen stoppede, før den gældende bekendtgørelse kunne findes. Byggeklageenheden behandler gebyrsager (fx 7/10/2025): https://www.lovguiden.dk/dokument/byggeklageenheden/07-10-2025-byggesagsgebyr-paa-15-167-6-kr-for-ombygning-til-to-boliger-ejerforening-var-rette-adressat-og-kommunens-tidsregistrering-var-tilstraekkeligt-specificeret. Kontrolleret 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse. L 77 (2026-27) om udfasning af byggeskadeforsikringen er vedtaget som LOV nr. 1284 af 15/12/2026, der fra 1/1/2027 ophæver byggelovens kapitel 4 A og dermed § 25 F. BEK 1164/2026 træder i kraft samme dag og har stadig gebyret for oplysninger efter § 25 F, stk. 3 (§ 2); at det bortfalder, er en slutning.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -208,7 +208,7 @@
    "hvor": "bek-domsdatabasen",
    "felt": "note",
    "foer": "Fastlægger rammerne for offentliggørelse; Domstolsstyrelsen er dataansvarlig. Nummer og dato (BEK nr. 2708 af 02/12/2021) er set i Retsinformation og hos Lovguiden. Udsteder: bemyndigelsen i § 9 a, stk. 4 ligger hos Domstolsstyrelsen (udsteder-kanten er sandsynlig). Det er sandsynligt, at bekendtgørelsen stadig gælder pr. 28/10/2026: der er ikke set nogen afløser, og Domsdatabasen er i drift i 2026 (domsdatabasen.dk).",
-   "efter": "Fastlægger rammerne for offentliggørelse; Domstolsstyrelsen er dataansvarlig. Nummer og dato (BEK nr. 2708 af 02/12/2021) er set i Retsinformation og hos Lovguiden. Udsteder: bemyndigelsen i § 9 a, stk. 4 ligger hos Domstolsstyrelsen (sandsynligt). Det er sandsynligt, at bekendtgørelsen stadig gælder pr. 28/10/2026: der er ikke set nogen afløser, og Domsdatabasen er i drift i 2026 (domsdatabasen.dk).",
+   "efter": "Fastlægger rammerne for offentliggørelse; Domstolsstyrelsen er dataansvarlig. Nummer og dato (BEK nr. 2708 af 02/12/2021) er set i Retsinformation og hos Lovguiden. Udsteder: bemyndigelsen i § 9 a, stk. 4 ligger hos Domstolsstyrelsen (at styrelsen er udsteder, er sandsynligt). Det er sandsynligt, at bekendtgørelsen stadig gælder pr. 28/10/2026: der er ikke set nogen afløser, og Domsdatabasen er i drift i 2026 (domsdatabasen.dk).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -408,7 +408,7 @@
    "hvor": "bek-ladestandere",
    "felt": "note",
    "foer": "Hjemmel (byggelovens § 4 D) og gennemførelse af direktiv 2018/844/EU (revision af 2010/31/EU) er nu set i SBST's vejledning om ladestandere. Kravene gælder nye bygninger og større ombygninger; bygningen skal være opvarmet. Offentligt tilgængelige ladepunkter (AFIR) hører under By-, Land- og Transportministeriet/Færdselsstyrelsen (baseline). Selve elinstallationen af ladestandere følger elinstallationsreglerne (faglig slutning, ingen henviser_til-kant). Opdatering nedgraderet til sandsynlig, fordi seed kun dækker ELI/gældende version, ikke påstanden om manglende EPBD-revision.",
-   "efter": "Hjemmel (byggelovens § 4 D) og gennemførelse af direktiv 2018/844/EU (revision af 2010/31/EU) er nu set i SBST's vejledning om ladestandere. Kravene gælder nye bygninger og større ombygninger; bygningen skal være opvarmet. Offentligt tilgængelige ladepunkter (AFIR) hører under By-, Land- og Transportministeriet/Færdselsstyrelsen. Selve elinstallationen af ladestandere følger elinstallationsreglerne (faglig slutning). Påstanden om manglende EPBD-revision er kun sandsynlig, fordi registerets oprindelige kilde kun dækker ELI og gældende version, ikke den påstand.",
+   "efter": "Hjemmel (byggelovens § 4 D) og gennemførelse af direktiv 2018/844/EU (revision af 2010/31/EU) er nu set i SBST's vejledning om ladestandere. Kravene gælder nye bygninger og større ombygninger; bygningen skal være opvarmet. Offentligt tilgængelige ladepunkter (AFIR) hører under By-, Land- og Transportministeriet/Færdselsstyrelsen. Selve elinstallationen af ladestandere følger elinstallationsreglerne (faglig slutning). At bekendtgørelsen ikke er revideret efter EPBD, er kun sandsynligt, fordi registerets oprindelige kilde kun dækker ELI og gældende version, ikke den påstand.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -584,7 +584,7 @@
    "hvor": "bek-skorstensfejer",
    "felt": "opdatering.versionshistorik",
    "foer": "BEK 541/2017 → ændret ved BEK 1245/2023 (i kraft 1/1/2024; anerkendelse og etablering af skorstensfejere hos Social- og Boligstyrelsen). Gældende pr. 26/10/2026 ifølge seed. Konsolideret version ikke set.",
-   "efter": "BEK 541/2017 → ændret ved BEK 1245/2023 (i kraft 1/1/2024; anerkendelse og etablering af skorstensfejere hos Social- og Boligstyrelsen). Gældende pr. 26/10/2026. Konsolideret version ikke set.",
+   "efter": "BEK 541/2017 → ændret ved BEK 1245/2023 (i kraft 1/1/2024; anerkendelse og etablering af skorstensfejere hos Social- og Boligstyrelsen). Gældende pr. 26/10/2026 ifølge registerets oprindelige kilde. Konsolideret version ikke set.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -984,7 +984,7 @@
    "hvor": "eu-dir-2015-1535",
    "felt": "note",
    "foer": "Frist/anvendelse: gældende (kodifikation af direktiv 98/34/EF); standstill-periode på 3 måneder for notificerede udkast. Dansk gennemførelse/administration: udkast til tekniske forskrifter (fx BR18-ændringer, byggevarebekendtgørelsen) notificeres i TRIS; den danske byggevarebekendtgørelse blev notificeret (notifikation 27262, baseline). Danske bekendtgørelser bærer typisk fodnoten 'Et udkast til bekendtgørelsen har været notificeret i overensstemmelse med ... direktiv (EU) 2015/1535' (faglig viden). | Verifikation 28/10/2026: EUR-Lex-ELI, CELEX og EUT-reference set; status i kraft. Ministerium-felt sat til 'ingen'. Erhvervsstyrelsen er nationalt kontaktpunkt for notifikationsproceduren; den ressortansvarlige myndighed vurderer selv, om et udkast skal notificeres, og har ansvaret for at notificere korrekt. Notifikationen fremsendes til Erhvervsstyrelsen.",
-   "efter": "Frist/anvendelse: gældende (kodifikation af direktiv 98/34/EF); standstill-periode på 3 måneder for notificerede udkast. Dansk gennemførelse/administration: udkast til tekniske forskrifter (fx BR18-ændringer, byggevarebekendtgørelsen) notificeres i TRIS; den danske byggevarebekendtgørelse blev notificeret (notifikation 27262). Danske bekendtgørelser bærer typisk fodnoten 'Et udkast til bekendtgørelsen har været notificeret i overensstemmelse med ... direktiv (EU) 2015/1535' (faglig viden). Kontrolleret 28/10/2026: EUR-Lex-ELI, CELEX og EUT-reference set; status i kraft. Ministerium er sat til 'ingen'. Erhvervsstyrelsen er nationalt kontaktpunkt for notifikationsproceduren; den ressortansvarlige myndighed vurderer selv, om et udkast skal notificeres, og har ansvaret for at notificere korrekt. Notifikationen fremsendes til Erhvervsstyrelsen.",
+   "efter": "Frist/anvendelse: gældende (kodifikation af direktiv 98/34/EF); standstill-periode på 3 måneder for notificerede udkast. Dansk gennemførelse/administration: udkast til tekniske forskrifter (fx BR18-ændringer, byggevarebekendtgørelsen) notificeres i TRIS; den danske byggevarebekendtgørelse blev notificeret (notifikation 27262). Danske bekendtgørelser bærer typisk fodnoten 'Et udkast til bekendtgørelsen har været notificeret i overensstemmelse med ... direktiv (EU) 2015/1535' (faglig viden). Kontrolleret 28/10/2026: EUR-Lex-ELI, CELEX og EUT-reference set; status i kraft. Der er ikke angivet noget ministerium for direktivet. Erhvervsstyrelsen er nationalt kontaktpunkt for notifikationsproceduren; den ressortansvarlige myndighed vurderer selv, om et udkast skal notificeres, og har ansvaret for at notificere korrekt. Notifikationen fremsendes til Erhvervsstyrelsen.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1008,7 +1008,7 @@
    "hvor": "eu-dir-2019-944",
    "felt": "note",
    "foer": "Tilføjet for at dække elforsyningsloven. Direktivet er gennemført i dansk ret ved ændringslove til elforsyningsloven: L 67 (2020-21, vedtaget 18/12/2020; aggregatorer og borgerenergifællesskaber), LOV nr. 2605 af 28/12/2021 (fodnote: gennemfører dele af 2019/944) og LOV nr. 1677 af 30/12/2024 (gennemførelse af elmarkedsdirektivet, også 2024/1711). Alle er indarbejdet i LBK 544/2026. Den oprindelige gennemførelsesfrist var 31/12/2020. Ændringsdirektivet 2024/1711 er egen node (eu-dir-2024-1711). CELEX er udledt af standardformatet.",
-   "efter": "Tilføjet for at dække elforsyningsloven. Direktivet er gennemført i dansk ret ved ændringslove til elforsyningsloven: L 67 (2020-21, vedtaget 18/12/2020; aggregatorer og borgerenergifællesskaber), LOV nr. 2605 af 28/12/2021 (fodnote: gennemfører dele af 2019/944) og LOV nr. 1677 af 30/12/2024 (gennemførelse af elmarkedsdirektivet, også 2024/1711). Alle er indarbejdet i LBK 544/2026. Den oprindelige gennemførelsesfrist var 31/12/2020. Ændringsdirektivet 2024/1711 er eu-dir-2024-1711. CELEX er udledt af standardformatet.",
+   "efter": "Direktivet er gennemført i dansk ret ved ændringslove til elforsyningsloven: L 67 (2020-21, vedtaget 18/12/2020; aggregatorer og borgerenergifællesskaber), LOV nr. 2605 af 28/12/2021 (fodnote: gennemfører dele af 2019/944) og LOV nr. 1677 af 30/12/2024 (gennemførelse af elmarkedsdirektivet, også 2024/1711). Alle er indarbejdet i LBK 544/2026. Den oprindelige gennemførelsesfrist var 31/12/2020. Ændringsdirektivet 2024/1711 er eu-dir-2024-1711. CELEX er udledt af standardformatet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1104,7 +1104,7 @@
    "hvor": "eu-publikationskontoret",
    "felt": "note",
    "foer": "Driver EUR-Lex og Cellar. Baseline-URL'en op.europa.eu/en/web/forum/denmark-oj angiver Civilstyrelsen som ansvarlig for den danske lovtidende (EU-forum om nationale lovtidender). | Rettet: url-feltet var 'ikke fundet' med sikkerhed verificeret; sat til ukendt. Forsiden op.europa.eu er ikke set i søgeresultat (kun undersider som op.europa.eu/web/cellar/).",
-   "efter": "Driver EUR-Lex og Cellar. Siden op.europa.eu/en/web/forum/denmark-oj angiver Civilstyrelsen som ansvarlig for den danske lovtidende (EU-forum om nationale lovtidender). Hjemmesidens adresse er ikke fundet. Forsiden op.europa.eu er ikke set (kun undersider som op.europa.eu/web/cellar/).",
+   "efter": "Driver EUR-Lex og Cellar. Siden op.europa.eu/en/web/forum/denmark-oj angiver Civilstyrelsen som ansvarlig for den danske lovtidende (EU-forum om nationale lovtidender). Forsiden op.europa.eu er ikke set i søgeresultater (kun undersider som op.europa.eu/web/cellar/).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1216,7 +1216,7 @@
    "hvor": "fond-danak",
    "felt": "note",
    "foer": "Typen 'fond' er nu understøttet af lex.dk (erhvervsdrivende fond siden 2002) og af Retsinformation-uddrag ('DANAK: Den Danske Akkrediteringsfond'). ministerium er 'ingen' (selvejende fond); erhvervsministeren har ressortansvaret for akkreditering (lex.dk), men DANAK hører ikke organisatorisk under ministeriet. På byggeområdet fører SBST tilsyn med DANAK's varetagelse af de delegerede opgaver efter BEK 1744/2025 (sandsynlig). Den tidligere kant bek-certificering → fond-danak (hjemmel_for) er fortsat fjernet; ny kant bek-danak-byggevarer → fond-danak (hjemmel_for).",
-   "efter": "Typen 'fond' er nu understøttet af lex.dk (erhvervsdrivende fond siden 2002) og af Retsinformation-uddrag ('DANAK: Den Danske Akkrediteringsfond'). Der er ikke angivet noget ministerium (selvejende fond); erhvervsministeren har ressortansvaret for akkreditering (lex.dk), men DANAK hører ikke organisatorisk under ministeriet. På byggeområdet fører SBST tilsyn med DANAK's varetagelse af de delegerede opgaver efter BEK 1744/2025 (sandsynlig). bek-certificering er ikke længere angivet som hjemmel for DANAK; bek-danak-byggevarer er angivet som hjemmel.",
+   "efter": "Typen 'fond' er nu understøttet af lex.dk (erhvervsdrivende fond siden 2002) og af Retsinformation-uddrag ('DANAK: Den Danske Akkrediteringsfond'). Der er ikke angivet noget ministerium (selvejende fond); erhvervsministeren har ressortansvaret for akkreditering (lex.dk), men DANAK hører ikke organisatorisk under ministeriet. På byggeområdet fører SBST tilsyn med DANAK's varetagelse af de delegerede opgaver efter BEK 1744/2025 (sandsynlig). bek-danak-byggevarer er angivet som hjemmel for DANAK; det er bek-certificering ikke.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1320,7 +1320,7 @@
    "hvor": "kilde-dma",
    "felt": "note",
    "foer": "Domænet dma.mst.dk peger på Miljøstyrelsen (min-miljoe, verificeret i baseline) som driver; selve driften er kun udledt af domænet (sandsynlig). Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.",
-   "efter": "Domænet dma.mst.dk peger på Miljøstyrelsen (min-miljoe) som driver; selve driften er kun udledt af domænet (sandsynlig). Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.",
+   "efter": "Domænet dma.mst.dk peger på Miljøstyrelsen (hører under min-miljoe, verificeret) som driver; selve driften er kun udledt af domænet (sandsynlig). Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1400,7 +1400,7 @@
    "hvor": "kilde-eu-dk",
    "felt": "note",
    "foer": "Grundnotaterne beskriver forventede danske gennemførelsesretsakter og konsekvenser – nyttigt til at forudsige implementerer_EU-kanter for nye direktiver. | Verifikation 28/10/2026: der er ikke fundet oplysninger om, at EU-Oplysningen er lukket; status aktiv bevares (sandsynlig).",
-   "efter": "Grundnotaterne beskriver forventede danske gennemførelsesretsakter og konsekvenser. Kontrolleret 28/10/2026: der er ikke fundet oplysninger om, at EU-Oplysningen er lukket; status aktiv bevares (sandsynlig).",
+   "efter": "Grundnotaterne beskriver forventede danske gennemførelsesretsakter og konsekvenser – nyttigt til at forudsige, hvilke danske regler der gennemfører nye direktiver. Kontrolleret 28/10/2026: der er ikke fundet oplysninger om, at EU-Oplysningen er lukket; status aktiv bevares (sandsynlig).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1488,7 +1488,7 @@
    "hvor": "kilde-ft-oda",
    "felt": "note",
    "foer": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). | Hovedansvar hos en anden agent. 'L 77 (2026-27)' er fjernet som mønster, fordi L-nummeret for byggeskadeforsikringsforslaget ikke er bekræftet. | Den tidligere URL var én konkret PDF og er flyttet til adgang.note som eksempel. | Konsolideret 2026-10-28: API'ets eksistens er nu understøttet af tredjepartskilder (sandsynlig); bulk er fjernet, da det ikke er fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
-   "efter": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). At L 77 (2026-27) er nummeret på byggeskadeforsikringsforslaget, er ikke bekræftet. Pr. 28/10/2026 er API'ets eksistens understøttet af tredjepartskilder (sandsynlig); samlet hentning (bulk) er ikke fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
+   "efter": "Bemærkninger til lovforslag er vigtige fortolkningskilder i hjemmelskæden. Bruges til at følge EPBD-lovforslagets status. Lovforslag bortfalder ved valgudskrivelse, hvilket er relevant for status pr. 2026 (regeringsdannelse 3/6/2026). L 77 (2026-27) er ikke med blandt kildens henvisningsmønstre, fordi det ikke var bekræftet, at det er nummeret på byggeskadeforsikringsforslaget. Pr. 28/10/2026 er API'ets eksistens understøttet af tredjepartskilder (sandsynlig); samlet hentning (bulk) er ikke fundet. Folketingets side for åben data ligger på oda.ft.dk. Siden oplyser, at Folketinget har vilkår, som gælder for enhver brug af de åbne data, og beder brugeren acceptere dem.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1648,7 +1648,7 @@
    "hvor": "lov-afi-loven",
    "felt": "note",
    "foer": "Medtaget kun for kanten til ladestandere og AFIR. Indholdet af LBK 1043/2024 er set i et Retsinformation-resultat. At den stadig er gældende pr. 28/10/2026, er sandsynligt, da der ikke er fundet en nyere LBK. Ressort: By-, Land- og Transportministeriet (baseline, sandsynlig). Delegationen til Færdselsstyrelsen sker ved BEK 787/2025 (Lovguiden). Lovens oprindelige EU-grundlag var direktiv 2014/94/EU (AFID).",
-   "efter": "Medtaget på grund af ladestandere og AFIR. Indholdet af LBK 1043/2024 er set i et Retsinformation-resultat. At den stadig er gældende pr. 28/10/2026, er sandsynligt, da der ikke er fundet en nyere LBK. Ressort: By-, Land- og Transportministeriet (sandsynlig). Delegationen til Færdselsstyrelsen sker ved BEK 787/2025 (Lovguiden). Lovens oprindelige EU-grundlag var direktiv 2014/94/EU (AFID).",
+   "efter": "Kun medtaget på grund af relationen til ladestandere og AFIR. Indholdet af LBK 1043/2024 er set i et Retsinformation-resultat. At den stadig er gældende pr. 28/10/2026, er sandsynligt, da der ikke er fundet en nyere LBK. Ressort: By-, Land- og Transportministeriet (sandsynlig). Delegationen til Færdselsstyrelsen sker ved BEK 787/2025 (Lovguiden). Lovens oprindelige EU-grundlag var direktiv 2014/94/EU (AFID).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1784,7 +1784,7 @@
    "hvor": "lov-elforsyningsloven",
    "felt": "note",
    "foer": "LBK 544/2026 er genbekendtgjort af KEFM efter ressortomlægningen 3/6/2026 (baseline, verificeret). Elmarkedsdirektivet 2019/944 er gennemført ved flere ændringslove: L 67 (2020-21), LOV 2605/2021 og LOV 1677/2024 (verificeret af verifikator). Loven er snitflade til energidomænet, fx ved nettilslutning af solceller, varmepumper og ladestandere. Forsyningstilsynet fører tilsyn, og Energiklagenævnet behandler klager (formandsbemyndigelse af 19/12/2025 'efter lov om elforsyning').",
-   "efter": "LBK 544/2026 er genbekendtgjort af KEFM efter ressortomlægningen 3/6/2026. Elmarkedsdirektivet 2019/944 er gennemført ved flere ændringslove: L 67 (2020-21), LOV 2605/2021 og LOV 1677/2024. Loven er snitflade til energidomænet, fx ved nettilslutning af solceller, varmepumper og ladestandere. Forsyningstilsynet fører tilsyn, og Energiklagenævnet behandler klager (formandsbemyndigelse af 19/12/2025 'efter lov om elforsyning').",
+   "efter": "LBK 544/2026 er genbekendtgjort af KEFM efter ressortomlægningen 3/6/2026 (verificeret). Elmarkedsdirektivet 2019/944 er gennemført ved flere ændringslove: L 67 (2020-21), LOV 2605/2021 og LOV 1677/2024 (verificeret). Loven er snitflade til energidomænet, fx ved nettilslutning af solceller, varmepumper og ladestandere. Forsyningstilsynet fører tilsyn, og Energiklagenævnet behandler klager (formandsbemyndigelse af 19/12/2025 'efter lov om elforsyning').",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1944,7 +1944,7 @@
    "hvor": "lov-lejeloven",
    "felt": "tidligere_navne.0.navn",
    "foer": "Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; egen node lov-lejeloven-1979)",
-   "efter": "Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; lov-lejeloven-1979)",
+   "efter": "Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; eget opslag i registeret: lov-lejeloven-1979)",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -1992,7 +1992,7 @@
    "hvor": "lov-miljoemaalsloven",
    "felt": "note",
    "foer": "Ressort MNDV (sandsynlig). Habitat og Natura 2000 ligger under MNDV (baseline-området 'Natur', verificeret). Natura 2000-planerne 2022-27 udgives på SGAV's domæne og angiver miljømålsloven og skovloven som grundlag. 2023-lovteksten nævner miljøministeren, fordi den er fra før ressortoverførslen i 2024. Loven er hjemmel for plan-natura2000-planer og for de kommunale handleplaner.",
-   "efter": "Ressort MNDV (sandsynlig). Habitat og Natura 2000 ligger under MNDV. Natura 2000-planerne 2022-27 udgives på SGAV's domæne og angiver miljømålsloven og skovloven som grundlag. 2023-lovteksten nævner miljøministeren, fordi den er fra før ressortoverførslen i 2024. Loven er hjemmel for plan-natura2000-planer og for de kommunale handleplaner.",
+   "efter": "Ressort MNDV (sandsynlig). Habitat og Natura 2000 ligger under MNDV (området 'Natur', verificeret). Natura 2000-planerne 2022-27 udgives på SGAV's domæne og angiver miljømålsloven og skovloven som grundlag. 2023-lovteksten nævner miljøministeren, fordi den er fra før ressortoverførslen i 2024. Loven er hjemmel for plan-natura2000-planer og for de kommunale handleplaner.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2192,7 +2192,7 @@
    "hvor": "lov-videreanvendelsesloven",
    "felt": "note",
    "foer": "Ny node (verifikation 28/10/2026) for den danske gennemførelse af direktiv 2019/1024. Ressort: lovforslagene er behandlet i Folketingets Digitaliseringsudvalg (DIU-bilag), hvilket peger på Digitaliseringsministeriet, der ved kgl. res. 3/6/2026 blev lagt ind i min-forskning-uddannelse-og-digitalisering (baseline). Ressortplaceringen er en slutning (sandsynlig); baseline har ikke verificeret et scope-område for ministeriet.",
-   "efter": "Den danske gennemførelse af direktiv 2019/1024 (kontrolleret 28/10/2026). Ressort: lovforslagene er behandlet i Folketingets Digitaliseringsudvalg (DIU-bilag), hvilket peger på Digitaliseringsministeriet, der ved kgl. res. 3/6/2026 blev lagt ind i min-forskning-uddannelse-og-digitalisering. Ressortplaceringen er en slutning (sandsynlig).",
+   "efter": "Den danske gennemførelse af direktiv 2019/1024 (kontrolleret 28/10/2026). Ressort: lovforslagene er behandlet i Folketingets Digitaliseringsudvalg (DIU-bilag), hvilket peger på Digitaliseringsministeriet, der ved kgl. res. 3/6/2026 blev lagt ind i min-forskning-uddannelse-og-digitalisering. Ressortplaceringen er en slutning (sandsynlig); det er ikke verificeret, at et af registerets oprindelige områder hører under ministeriet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2216,7 +2216,7 @@
    "hvor": "min-by-land-og-kirke",
    "felt": "note",
    "foer": "Historisk id. Havde plan og landdistrikter (Plan- og Landdistriktsstyrelsen) fra 15/12/2022 til 3/6/2026. Efterfølgere: min-by-land-og-transport (by, land, plan og turisme) og min-sundhed-og-kirke (folkekirke og trossamfund). | Havde planområdet 15/12/2022–3/6/2026 (ved overtagelsen under navnet Kirkeministeriet). Efterfølger for plan: min-by-land-og-transport; for kirke: min-sundhed-og-kirke. Landsplandirektiverne fra 2025, BEK 508/2025 og PLST-henlæggelsesbekendtgørelsen (i kraft 11/5/2023) er udstedt i denne periode.",
-   "efter": "Havde plan og landdistrikter (Plan- og Landdistriktsstyrelsen) fra 15/12/2022 til 3/6/2026. Efterfølgere: min-by-land-og-transport (by, land, plan og turisme) og min-sundhed-og-kirke (folkekirke og trossamfund). Havde planområdet 15/12/2022–3/6/2026 (ved overtagelsen under navnet Kirkeministeriet). Efterfølger for plan: min-by-land-og-transport; for kirke: min-sundhed-og-kirke. Landsplandirektiverne fra 2025, BEK 508/2025 og PLST-henlæggelsesbekendtgørelsen (i kraft 11/5/2023) er udstedt i denne periode.",
+   "efter": "Havde plan og landdistrikter (Plan- og Landdistriktsstyrelsen) fra 15/12/2022 til 3/6/2026 (ved overtagelsen under navnet Kirkeministeriet). Efterfølgere: min-by-land-og-transport (by, land, plan og turisme) og min-sundhed-og-kirke (folkekirke og trossamfund). Landsplandirektiverne fra 2025, BEK 508/2025 og PLST-henlæggelsesbekendtgørelsen (i kraft 11/5/2023) er udstedt i denne periode.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2256,7 +2256,7 @@
    "hvor": "min-forskning-uddannelse-og-digitalisering",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Christina Egelund (M), forsknings-, uddannelses- og digitaliseringsminister. Digitaliseringsministeriet blev nedlagt 3/6/2026 (BEK 514 § 4) og lagt ind her. Efterprøvet: Digitaliseringsministeriet ejer ikke Retsinformation (Civilstyrelsen, Justitsministeriet) og heller ikke Datafordeleren (DMI, Kort og Grunddata, KEFM). Der er ikke fundet et verificeret scope-område her.",
-   "efter": "Minister pr. 2026-10-28: Christina Egelund (M), forsknings-, uddannelses- og digitaliseringsminister. Digitaliseringsministeriet blev nedlagt 3/6/2026 (BEK 514 § 4) og lagt ind her. Efterprøvet: Digitaliseringsministeriet ejer ikke Retsinformation (Civilstyrelsen, Justitsministeriet) og heller ikke Datafordeleren (DMI, Kort og Grunddata, KEFM).",
+   "efter": "Minister pr. 2026-10-28: Christina Egelund (M), forsknings-, uddannelses- og digitaliseringsminister. Digitaliseringsministeriet blev nedlagt 3/6/2026 (BEK 514 § 4) og lagt ind her. Efterprøvet: Digitaliseringsministeriet ejer ikke Retsinformation (Civilstyrelsen, Justitsministeriet) og heller ikke Datafordeleren (DMI, Kort og Grunddata, KEFM). Blandt registerets oprindelige områder er der ikke fundet et verificeret område, der hører under ministeriet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2264,7 +2264,7 @@
    "hvor": "min-forsvar",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Jeppe Bruus (S), forsvarsminister. Intet aktuelt scope-område. Havde beredskabsområdet (Beredskabsstyrelsen) indtil 29/8/2024.",
-   "efter": "Minister pr. 2026-10-28: Jeppe Bruus (S), forsvarsminister. Havde beredskabsområdet (Beredskabsstyrelsen) indtil 29/8/2024.",
+   "efter": "Minister pr. 2026-10-28: Jeppe Bruus (S), forsvarsminister. Ingen af registerets oprindelige områder hører aktuelt under ministeriet. Havde beredskabsområdet (Beredskabsstyrelsen) indtil 29/8/2024.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2328,7 +2328,7 @@
    "hvor": "min-natur-og-dyrevelfaerd",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Christian Rabjerg Madsen (S), minister for natur og dyrevelfærd. Scope: naturbeskyttelse og habitat/Natura 2000 (Naturstyrelsen og SGAV), vandmiljø og vandplanlægning samt miljøvurderingsloven (VVM/SMV). Retsinformation registrerer i dag miljøvurderingsloven under dette ministerium, og Lovkompas angiver det samme (se konflikter). En kgl. res. af 2/9/2026 (BEK 806 af 24/09/2026) flyttede GUDP til Erhvervsministeriet (uden for scope). | I miljø-domænet ressort for miljøvurderingsloven (VVM/SMV; retsinformation registrerer loven under ministeriet – baseline-afgørelse) og for naturbeskyttelse/habitat (naturbeskyttelsesloven, habitatbekendtgørelsen, Naturstyrelsen, SGAV). Vandmiljø og vandplanlægning hører også hertil (baseline, ikke kortlagt her). Domænet mgtp.dk stammer fra før omdøbningen. | Scope: hovedressort for naturbeskyttelse (strandbeskyttelse og klitfredning administreres under min-miljoe), habitat/Natura 2000, skov og vandmiljø/vandplanlægning. Ifølge baseline ligger miljøvurderingsloven også her; den kortlægges i et andet domæne. Ministeren er Christian Rabjerg Madsen (S), verificeret i baseline. url er ministeriets forside på mndv.dk.",
-   "efter": "Minister pr. 2026-10-28: Christian Rabjerg Madsen (S), minister for natur og dyrevelfærd. Hovedressort for naturbeskyttelse og habitat/Natura 2000 (naturbeskyttelsesloven, habitatbekendtgørelsen, Naturstyrelsen og SGAV), skov samt vandmiljø og vandplanlægning; strandbeskyttelse og klitfredning administreres under min-miljoe. Også ressort for miljøvurderingsloven (VVM/SMV): Retsinformation registrerer i dag loven under dette ministerium, og Lovkompas angiver det samme (se konflikter). En kgl. res. af 2/9/2026 (BEK 806 af 24/09/2026) flyttede GUDP til Erhvervsministeriet. Domænet mgtp.dk stammer fra før omdøbningen. Linket går til ministeriets forside på mndv.dk.",
+   "efter": "Minister pr. 2026-10-28: Christian Rabjerg Madsen (S), minister for natur og dyrevelfærd (verificeret). Hovedressort for naturbeskyttelse og habitat/Natura 2000 (naturbeskyttelsesloven, habitatbekendtgørelsen, Naturstyrelsen og SGAV), skov samt vandmiljø og vandplanlægning; strandbeskyttelse og klitfredning administreres under min-miljoe. Også ressort for miljøvurderingsloven (VVM/SMV): Retsinformation registrerer i dag loven under dette ministerium, og Lovkompas angiver det samme (se konflikter). En kgl. res. af 2/9/2026 (BEK 806 af 24/09/2026) flyttede GUDP til Erhvervsministeriet. Domænet mgtp.dk stammer fra før omdøbningen. Linket går til ministeriets forside på mndv.dk.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2352,7 +2352,7 @@
    "hvor": "min-skat-og-vaekst",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Jakob Engel-Schmidt (M), skatte- og vækstminister. Intet scope-område. Har overtaget det finansielle område. BBR hørte under skatteministeren indtil 1/11/2026, hvor BEK 958/2026 § 1 flyttede BBR-loven til Klima-, Energi- og Forsyningsministeriet.",
-   "efter": "Minister pr. 2026-10-28: Jakob Engel-Schmidt (M), skatte- og vækstminister. Har overtaget det finansielle område. BBR hørte under skatteministeren indtil 1/11/2026, hvor BEK 958/2026 § 1 flyttede BBR-loven til Klima-, Energi- og Forsyningsministeriet.",
+   "efter": "Minister pr. 2026-10-28: Jakob Engel-Schmidt (M), skatte- og vækstminister. Ingen af registerets oprindelige områder hører under ministeriet. Har overtaget det finansielle område. BBR hørte under skatteministeren indtil 1/11/2026, hvor BEK 958/2026 § 1 flyttede BBR-loven til Klima-, Energi- og Forsyningsministeriet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2368,7 +2368,7 @@
    "hvor": "min-statsministeriet",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Mette Frederiksen (S), statsminister. Har intet fagligt scope-område. Udsteder bekendtgørelserne om forretningernes fordeling. Den seneste er BEK nr. 514 af 08/06/2026, som bygger på kgl. res. af 3. og 5. juni 2026 og står som gældende ved udskrift 18/10/2026. En senere kgl. res. af 2. september 2026 flyttede GUDP til Erhvervsministeriet (uden for scope).",
-   "efter": "Minister pr. 2026-10-28: Mette Frederiksen (S), statsminister. Udsteder bekendtgørelserne om forretningernes fordeling. Den seneste er BEK nr. 514 af 08/06/2026, som bygger på kgl. res. af 3. og 5. juni 2026 og står som gældende ved udskrift 18/10/2026. En senere kgl. res. af 2. september 2026 flyttede GUDP til Erhvervsministeriet.",
+   "efter": "Minister pr. 2026-10-28: Mette Frederiksen (S), statsminister. Ingen af registerets oprindelige fagområder hører under ministeriet. Udsteder bekendtgørelserne om forretningernes fordeling. Den seneste er BEK nr. 514 af 08/06/2026, som bygger på kgl. res. af 3. og 5. juni 2026 og står som gældende ved udskrift 18/10/2026. En senere kgl. res. af 2. september 2026 flyttede GUDP til Erhvervsministeriet (uden for registerets oprindelige områder).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2384,7 +2384,7 @@
    "hvor": "min-udenrigs",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Lars Løkke Rasmussen (M), udenrigsminister. Intet scope-område. Medtaget for at gøre baseline komplet. Har overtaget europaministerens områder (BEK 514 § 1).",
-   "efter": "Minister pr. 2026-10-28: Lars Løkke Rasmussen (M), udenrigsminister. Har overtaget europaministerens områder (BEK 514 § 1).",
+   "efter": "Minister pr. 2026-10-28: Lars Løkke Rasmussen (M), udenrigsminister. Ingen af registerets oprindelige områder hører under ministeriet, som er medtaget for fuldstændighedens skyld. Har overtaget europaministerens områder (BEK 514 § 1).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2400,7 +2400,7 @@
    "hvor": "min-undervisning",
    "felt": "note",
    "foer": "Minister pr. 2026-10-28: Magnus Heunicke (S), undervisningsminister. Intet scope-område. Dagtilbud er overført til Børne-, Ældre- og Boligministeriet.",
-   "efter": "Minister pr. 2026-10-28: Magnus Heunicke (S), undervisningsminister. Dagtilbud er overført til Børne-, Ældre- og Boligministeriet.",
+   "efter": "Minister pr. 2026-10-28: Magnus Heunicke (S), undervisningsminister. Ingen af registerets oprindelige områder hører under ministeriet. Dagtilbud er overført til Børne-, Ældre- og Boligministeriet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2528,7 +2528,7 @@
    "hvor": "naevn-miljoeklagenaevnet",
    "felt": "note",
    "foer": "Parallel forgænger for naevn-natur-og-miljoeklagenaevnet sammen med Naturklagenævnet. Det var klageinstans for bl.a. kommunernes afgørelser efter miljøbeskyttelsesloven, indtil LOV 484/2010 ændrede »Miljøklagenævnet« til »Natur- og Miljøklagenævnet« i loven; for vandforsyningssager bygger det på faglig viden. Nævnet er medtaget, så ældre afgørelsesreferencer kan opløses, og står med vilje uden kanter; i dag er naevn-miljoe-og-foedevareklagenaevnet klageinstans.",
-   "efter": "Parallel forgænger for naevn-natur-og-miljoeklagenaevnet sammen med Naturklagenævnet. Det var klageinstans for bl.a. kommunernes afgørelser efter miljøbeskyttelsesloven, indtil LOV 484/2010 ændrede »Miljøklagenævnet« til »Natur- og Miljøklagenævnet« i loven; for vandforsyningssager bygger det på faglig viden. Medtaget, så ældre henvisninger til nævnets afgørelser kan forstås; i dag er naevn-miljoe-og-foedevareklagenaevnet klageinstans.",
+   "efter": "Parallel forgænger for naevn-natur-og-miljoeklagenaevnet sammen med Naturklagenævnet. Det var klageinstans for bl.a. kommunernes afgørelser efter miljøbeskyttelsesloven, indtil LOV 484/2010 ændrede »Miljøklagenævnet« til »Natur- og Miljøklagenævnet« i loven; for vandforsyningssager bygger det på faglig viden. Nævnet er medtaget, så ældre henvisninger til nævnets afgørelser kan forstås; der er med vilje ingen forbindelser til andre dele af registeret. I dag er naevn-miljoe-og-foedevareklagenaevnet klageinstans.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2552,7 +2552,7 @@
    "hvor": "naevn-planklagenaevnet",
    "felt": "note",
    "foer": "AFVIGER FRA BASELINE: ministerium sat til min-erhverv (baseline: min-by-land-og-transport som udledt 'faglig ressort', sandsynlig). Begrundelse: nævnet nedsættes af erhvervsministeren og sekretariatsbetjenes af Nævnenes Hus under Erhvervsministeriet (årsberetning 2024), forretningsordenen BEK 20/2024 er udstedt af Erhvervsministeriet, og ændringsloven LOV 640/2024 blev fremsat af erhvervsministeren – alt efter at planloven forlod Erhvervsministeriet i 2021. Efter 3/6/2026: ifølge BEK 1103/2026 §§ 11-13 (i kraft 1/1/2027) giver lov om Planklagenævnet erhvervs- og konkurrencekraftsministeren beføjelserne over nævnet. Behandler især sager efter planloven (lokalplaner, kommuneplantillæg, landzone, dispensationer, ekspropriation efter § 47 med fuld prøvelse) og miljøvurdering af planer (miljøvurderingslovens § 48, stk. 2 henviser til planlovens klageregler). Som hovedregel kun retlige spørgsmål; klagefrist 4 uger. Lovforslaget er L 42 (FT 2016-17) – L 44 var MFKN-loven. Domstolsprøvelse: søgsmålsfrist 6 mdr. efter planlovens § 62 (faglig viden).",
-   "efter": "Nævnet hører under min-erhverv, selv om planloven hører under min-by-land-og-transport. Begrundelse: nævnet nedsættes af erhvervsministeren og sekretariatsbetjenes af Nævnenes Hus under Erhvervsministeriet (årsberetning 2024), forretningsordenen BEK 20/2024 er udstedt af Erhvervsministeriet, og ændringsloven LOV 640/2024 blev fremsat af erhvervsministeren – alt efter at planloven forlod Erhvervsministeriet i 2021. Efter 3/6/2026: ifølge BEK 1103/2026 §§ 11-13 (i kraft 1/1/2027) giver lov om Planklagenævnet erhvervs- og konkurrencekraftsministeren beføjelserne over nævnet. Behandler især sager efter planloven (lokalplaner, kommuneplantillæg, landzone, dispensationer, ekspropriation efter § 47 med fuld prøvelse) og miljøvurdering af planer (miljøvurderingslovens § 48, stk. 2 henviser til planlovens klageregler). Som hovedregel kun retlige spørgsmål; klagefrist 4 uger. Lovforslaget er L 42 (FT 2016-17) – L 44 var MFKN-loven. Domstolsprøvelse: søgsmålsfrist 6 mdr. efter planlovens § 62 (faglig viden).",
+   "efter": "Det angivne ministerium er min-erhverv. Det afviger fra registerets egen oversigt over ministerier og myndigheder, som angav min-by-land-og-transport, udledt som 'faglig ressort' (sandsynlig). Begrundelse: nævnet nedsættes af erhvervsministeren og sekretariatsbetjenes af Nævnenes Hus under Erhvervsministeriet (årsberetning 2024), forretningsordenen BEK 20/2024 er udstedt af Erhvervsministeriet, og ændringsloven LOV 640/2024 blev fremsat af erhvervsministeren – alt efter at planloven forlod Erhvervsministeriet i 2021. Efter 3/6/2026: ifølge BEK 1103/2026 §§ 11-13 (i kraft 1/1/2027) giver lov om Planklagenævnet erhvervs- og konkurrencekraftsministeren beføjelserne over nævnet. Behandler især sager efter planloven (lokalplaner, kommuneplantillæg, landzone, dispensationer, ekspropriation efter § 47 med fuld prøvelse) og miljøvurdering af planer (miljøvurderingslovens § 48, stk. 2 henviser til planlovens klageregler). Som hovedregel kun retlige spørgsmål; klagefrist 4 uger. Lovforslaget er L 42 (FT 2016-17) – L 44 var MFKN-loven. Domstolsprøvelse: søgsmålsfrist 6 mdr. efter planlovens § 62 (faglig viden).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -2648,7 +2648,7 @@
    "hvor": "org-energinet",
    "felt": "note",
    "foer": "Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand. Den nye bestyrelse tiltrådte 15/8/2026. | Baseline-id (org-energinet bibeholdt, type offentlig-virksomhed). Selvejende offentlig virksomhed og TSO for el og gas. Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand, og den nye bestyrelse tiltrådte 15/8/2026 (baseline). Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager Energinet forundersøgelser. Vindstød A/S udbetaler på vegne af Energinet markedsprisen for overskudsproduktion fra støttede VE-anlæg, mens Energistyrelsen afregner forskellen mellem markedsprisen og den faste afregningspris.",
-   "efter": "Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand. Den nye bestyrelse tiltrådte 15/8/2026. Registreret som offentlig virksomhed. Selvejende offentlig virksomhed og TSO for el og gas. Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand, og den nye bestyrelse tiltrådte 15/8/2026. Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager Energinet forundersøgelser. Vindstød A/S udbetaler på vegne af Energinet markedsprisen for overskudsproduktion fra støttede VE-anlæg, mens Energistyrelsen afregner forskellen mellem markedsprisen og den faste afregningspris.",
+   "efter": "Selvejende offentlig virksomhed og TSO for el og gas. Ministeren udpegede i juli 2026 Tommy Ahlers som bestyrelsesformand, og den nye bestyrelse tiltrådte 15/8/2026. Efter VE-lovens § 23 (ændret med virkning fra 1/1/2026) foretager Energinet forundersøgelser. Vindstød A/S udbetaler på vegne af Energinet markedsprisen for overskudsproduktion fra støttede VE-anlæg, mens Energistyrelsen afregner forskellen mellem markedsprisen og den faste afregningspris.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3008,7 +3008,7 @@
    "hvor": "sty-erhvervsstyrelsen",
    "felt": "note",
    "foer": "Afdelingen Markedsovervågning (Esbjerg, tidl. Sikkerhedsstyrelsen) varetager siden 1/1/2026 el- og gassikkerhed, autorisation og godkendelse af fagligt ansvarlige/KLS (el, VVS, kloak, gas, asbest) og markedsovervågning af produkter inkl. byggevarer (baseline). Et jobopslag fra 2026 beskriver styrelsens autorisationsteam for VVS- og gasområdet. Produktsiden for elevatorer, tovbaner, maskiner, trykbærende udstyr og ATEX blev 1/12/2018 overført fra Arbejdstilsynet til Sikkerhedsstyrelsen og ligger nu her (sandsynlig). Styrelsen er sekretariat for Rådet for El- og Gasteknisk Sikkerhed og anmelder overtrædelser af autorisationsloven til politiet (TEKNIQ). Styrelsen administrerede planloven 2015-2021 (uden for domænet). Bekendtgørelser udstedt før 1/1/2026 er modelleret med Sikkerhedsstyrelsen som udsteder. Tidligere navne-poster er konsolideret (fire dubletter → én). Produktlovens § 34, stk. 1 (LBK 22/2026): kontrolmyndighedens afgørelser efter loven eller regler fastsat i medfør af den kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2. Erhvervsstyrelsen er kontrolmyndighed, medmindre andet følger af § 9, stk. 2 (§ 9, stk. 1).",
-   "efter": "Afdelingen Markedsovervågning (Esbjerg, tidl. Sikkerhedsstyrelsen) varetager siden 1/1/2026 el- og gassikkerhed, autorisation og godkendelse af fagligt ansvarlige/KLS (el, VVS, kloak, gas, asbest) og markedsovervågning af produkter inkl. byggevarer. Et jobopslag fra 2026 beskriver styrelsens autorisationsteam for VVS- og gasområdet. Produktsiden for elevatorer, tovbaner, maskiner, trykbærende udstyr og ATEX blev 1/12/2018 overført fra Arbejdstilsynet til Sikkerhedsstyrelsen og ligger nu her (sandsynlig). Styrelsen er sekretariat for Rådet for El- og Gasteknisk Sikkerhed og anmelder overtrædelser af autorisationsloven til politiet (TEKNIQ). Styrelsen administrerede planloven 2015-2021 (uden for domænet). Bekendtgørelser udstedt før 1/1/2026 står i registeret med Sikkerhedsstyrelsen som udsteder. Produktlovens § 34, stk. 1 (LBK 22/2026): kontrolmyndighedens afgørelser efter loven eller regler fastsat i medfør af den kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2. Erhvervsstyrelsen er kontrolmyndighed, medmindre andet følger af § 9, stk. 2 (§ 9, stk. 1).",
+   "efter": "Afdelingen Markedsovervågning (Esbjerg, tidl. Sikkerhedsstyrelsen) varetager siden 1/1/2026 el- og gassikkerhed, autorisation og godkendelse af fagligt ansvarlige/KLS (el, VVS, kloak, gas, asbest) og markedsovervågning af produkter inkl. byggevarer. Et jobopslag fra 2026 beskriver styrelsens autorisationsteam for VVS- og gasområdet. Produktsiden for elevatorer, tovbaner, maskiner, trykbærende udstyr og ATEX blev 1/12/2018 overført fra Arbejdstilsynet til Sikkerhedsstyrelsen og ligger nu her (sandsynlig). Styrelsen er sekretariat for Rådet for El- og Gasteknisk Sikkerhed og anmelder overtrædelser af autorisationsloven til politiet (TEKNIQ). Styrelsen administrerede planloven 2015-2021. Bekendtgørelser udstedt før 1/1/2026 står i registeret med Sikkerhedsstyrelsen som udsteder. Produktlovens § 34, stk. 1 (LBK 22/2026): kontrolmyndighedens afgørelser efter loven eller regler fastsat i medfør af den kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2. Erhvervsstyrelsen er kontrolmyndighed, medmindre andet følger af § 9, stk. 2 (§ 9, stk. 1).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3112,7 +3112,7 @@
    "hvor": "sty-slots-og-kulturstyrelsen",
    "felt": "note",
    "foer": "Fredningsmyndighed efter bygningsfredningsloven (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn. Afgørelser kan indbringes for kulturministeren. | Fredningsmyndighed (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn (baseline). Klagefrist 4 uger; klagen sendes via SLKS til kulturministeren. Kulturarvskortet har erstattet FBB-databasen, som ikke længere vedligeholdes (kilde-fbb).",
-   "efter": "Fredningsmyndighed efter bygningsfredningsloven (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn. Afgørelser kan indbringes for kulturministeren. Fredningsmyndighed (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn. Klagefrist 4 uger; klagen sendes via SLKS til kulturministeren. Kulturarvskortet har erstattet FBB-databasen, som ikke længere vedligeholdes (kilde-fbb).",
+   "efter": "Fredningsmyndighed efter bygningsfredningsloven (enheden Bygningsfredning og Arkitektur) og sekretariat for Det Særlige Bygningssyn. Afgørelser kan indbringes for kulturministeren. Klagefrist 4 uger; klagen sendes via SLKS til kulturministeren. Kulturarvskortet har erstattet FBB-databasen, som ikke længere vedligeholdes (kilde-fbb).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3120,7 +3120,7 @@
    "hvor": "sty-social-og-boligstyrelsen",
    "felt": "tidligere_navne.1.navn",
    "foer": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, egen node sty-bolig-og-planstyrelsen)",
-   "efter": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, sty-bolig-og-planstyrelsen)",
+   "efter": "Bolig- og Planstyrelsen (bolig- og byggeridelen; styrelsen blev nedlagt og delt, eget opslag i registeret: sty-bolig-og-planstyrelsen)",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3128,7 +3128,7 @@
    "hvor": "sty-social-og-boligstyrelsen",
    "felt": "tidligere_navne.2.navn",
    "foer": "Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med egen node)",
-   "efter": "Bolig- og Planstyrelsen (bygge- og boligdelen)",
+   "efter": "Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med eget opslag i registeret)",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3160,7 +3160,7 @@
    "hvor": "sty-styrelsen-for-samfundssikkerhed",
    "felt": "note",
    "foer": "Nævnt i begge kortlægninger som styrelse under ministeriet. Styrelsen beskriver selv sine opgaver som rådgivning og kommunikation til myndigheder, virksomheder og borgere om forebyggelse og håndtering af trusler mod samfundet samt beredskabsplanlægning og opgaver vedrørende koordination af den nationale krisestyring. Ved kongelig resolution af 29. august 2024 (BEK nr. 1005/2024, § 1) blev sager om cybersikkerhed, herunder Center for Cybersikkerhed, overført til Ministeriet for Samfundssikkerhed og Beredskab, bortset fra Netsikkerhedstjenesten og de øvrige dele af centret, som varetager den operative defensive cyberindsats samt opgaver vedrørende Forsvaret. Styrelsens årsrapport 2025 omtaler styrelsen som 'dengang Center for Cybersikkerhed' ved en afgørelse om TDC Net fra foråret 2023.",
-   "efter": "Styrelsen hører under ministeriet. Styrelsen beskriver selv sine opgaver som rådgivning og kommunikation til myndigheder, virksomheder og borgere om forebyggelse og håndtering af trusler mod samfundet samt beredskabsplanlægning og opgaver vedrørende koordination af den nationale krisestyring. Ved kongelig resolution af 29. august 2024 (BEK nr. 1005/2024, § 1) blev sager om cybersikkerhed, herunder Center for Cybersikkerhed, overført til Ministeriet for Samfundssikkerhed og Beredskab, bortset fra Netsikkerhedstjenesten og de øvrige dele af centret, som varetager den operative defensive cyberindsats samt opgaver vedrørende Forsvaret. Styrelsens årsrapport 2025 omtaler styrelsen som 'dengang Center for Cybersikkerhed' ved en afgørelse om TDC Net fra foråret 2023.",
+   "efter": "Styrelsen er nævnt i to gennemgange som styrelse under ministeriet. Styrelsen beskriver selv sine opgaver som rådgivning og kommunikation til myndigheder, virksomheder og borgere om forebyggelse og håndtering af trusler mod samfundet samt beredskabsplanlægning og opgaver vedrørende koordination af den nationale krisestyring. Ved kongelig resolution af 29. august 2024 (BEK nr. 1005/2024, § 1) blev sager om cybersikkerhed, herunder Center for Cybersikkerhed, overført til Ministeriet for Samfundssikkerhed og Beredskab, bortset fra Netsikkerhedstjenesten og de øvrige dele af centret, som varetager den operative defensive cyberindsats samt opgaver vedrørende Forsvaret. Styrelsens årsrapport 2025 omtaler styrelsen som 'dengang Center for Cybersikkerhed' ved en afgørelse om TDC Net fra foråret 2023.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3168,7 +3168,7 @@
    "hvor": "sty-trafik-bygge-og-boligstyrelsen",
    "felt": "note",
    "foer": "Styrelsen hørte dengang under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet, som nu er min-by-land-og-transport. I 2021 gik bygge- og boligopgaverne til sty-bolig-og-planstyrelsen, som er efterfølgeren for scope-opgaverne. Transportdelen fortsatte som Trafikstyrelsen. BEK 945/2022 ophævede TBST-bekendtgørelsen. Ældre vejledninger om certificering nævner stadig TBST. | Baseline-node. Status 'omdøbt' følger baseline (transportdelen fortsatte som Trafikstyrelsen). Efterfølger for bolig- og byggeopgaverne: sty-bolig-og-planstyrelsen (2021) og siden sty-social-og-boligstyrelsen. Hørte dengang under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet (nu min-by-land-og-transport). | Historisk node. Efterfølgere: sty-bolig-og-planstyrelsen (bygge og bolig, 2021) og Trafikstyrelsen (transport; sty-trafikstyrelsen). Ressortefterfølger: min-by-land-og-transport. Baseline compact har status 'omdøbt', baseline B 'nedlagt (opdelt)'; 'omdøbt' er bevaret, fordi transportdelen fortsatte under nyt navn. Materiale fra 2019 viser styrelsen delt i en 'Trafikstyrelsen'-side og en 'Bygge- og Boligstyrelsen'-side under hhv. transport- og boligministeren. Nyere vejledninger på bygningsreglementet.dk kan stadig nævne TBST som regeludstedende myndighed. BEK nr. 581 af 27/05/2016 § 1, nr. 2, ændrede »Erhvervs- og Byggestyrelsen« til »Trafik- og Byggestyrelsen« overalt i bekendtgørelsen om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007).",
-   "efter": "Styrelsen hørte dengang under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet, som nu er min-by-land-og-transport. I 2021 gik bygge- og boligopgaverne til sty-bolig-og-planstyrelsen. Transportdelen fortsatte som Trafikstyrelsen. BEK 945/2022 ophævede TBST-bekendtgørelsen. Ældre vejledninger om certificering nævner stadig TBST. Omdøbt: transportdelen fortsatte som Trafikstyrelsen. Efterfølger for bolig- og byggeopgaverne: sty-bolig-og-planstyrelsen (2021) og siden sty-social-og-boligstyrelsen. Hørte dengang under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet (nu min-by-land-og-transport). Efterfølgere: sty-bolig-og-planstyrelsen (bygge og bolig, 2021) og Trafikstyrelsen (transport; sty-trafikstyrelsen). Ressortefterfølger: min-by-land-og-transport. Den kan også beskrives som nedlagt og opdelt; 'omdøbt' er valgt, fordi transportdelen fortsatte under nyt navn. Materiale fra 2019 viser styrelsen delt i en 'Trafikstyrelsen'-side og en 'Bygge- og Boligstyrelsen'-side under hhv. transport- og boligministeren. Nyere vejledninger på bygningsreglementet.dk kan stadig nævne TBST som regeludstedende myndighed. BEK nr. 581 af 27/05/2016 § 1, nr. 2, ændrede »Erhvervs- og Byggestyrelsen« til »Trafik- og Byggestyrelsen« overalt i bekendtgørelsen om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007).",
+   "efter": "Styrelsen hørte dengang under Transport-, Bygnings- og Boligministeriet / Transport- og Boligministeriet; ressortefterfølgeren er nu min-by-land-og-transport. I 2021 gik bygge- og boligopgaverne til sty-bolig-og-planstyrelsen, som er efterfølgeren for de opgaver, og siden til sty-social-og-boligstyrelsen. Transportdelen fortsatte som Trafikstyrelsen (sty-trafikstyrelsen). BEK 945/2022 ophævede TBST-bekendtgørelsen. Ældre vejledninger om certificering nævner stadig TBST. Status har været angivet både som 'omdøbt' og som 'nedlagt (opdelt)'; 'omdøbt' er bevaret, fordi transportdelen fortsatte under nyt navn. Materiale fra 2019 viser styrelsen delt i en 'Trafikstyrelsen'-side og en 'Bygge- og Boligstyrelsen'-side under hhv. transport- og boligministeren. Nyere vejledninger på bygningsreglementet.dk kan stadig nævne TBST som regeludstedende myndighed. BEK nr. 581 af 27/05/2016 § 1, nr. 2, ændrede »Erhvervs- og Byggestyrelsen« til »Trafik- og Byggestyrelsen« overalt i bekendtgørelsen om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3504,7 +3504,7 @@
    "hvor": "lov-lov-om-betalinger",
    "felt": "note",
    "foer": "Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet i denne lov (ikke 'betalingsloven', som i registry er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026 som ovenfor.",
-   "efter": "Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet i denne lov (ikke 'betalingsloven', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026 som ovenfor.",
+   "efter": "Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet i denne lov (ikke 'betalingsloven', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026: loven er ændret ved lov nr. 764 af 8/9/2026 udstedt af Skatte- og Vækstministeriet, men metadata for LBK nr. 463 af 26/4/2026 siger Erhvervsministeriet.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3512,7 +3512,7 @@
    "hvor": "sty-star",
    "felt": "note",
    "foer": "Tilsyn med a-kasser (ALFL § 88) og opfølgning på kommunernes beskæftigelsesindsats (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet). Klagekæde for a-kasser: medlem -> a-kassens hovedledelse (genvurdering) -> direktøren for STAR (§ 98, i praksis CKA, en enhed i STAR) -> Ankestyrelsens Beskæftigelsesudvalg (§ 99), hvis afgørelse ikke kan indbringes for anden administrativ myndighed (§ 99, stk. 2). CKA har ikke egen lovhjemmel og er ikke oprettet som node. Beskæftigelsesministeren (ikke STAR) fører tilsyn med bestyrelserne for Udbetaling Danmark og Seniorpensionsenheden (star.dk tilsynssider). BEK 34/2026 og VEJ 10078/2018 er egne noder (bek-a-kassers-vejledningspligt og vejl-klage-over-a-kassernes-afgoerelser).",
-   "efter": "Tilsyn med a-kasser (ALFL § 88) og opfølgning på kommunernes beskæftigelsesindsats (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet). Klagekæde for a-kasser: medlem -> a-kassens hovedledelse (genvurdering) -> direktøren for STAR (§ 98, i praksis CKA, en enhed i STAR) -> Ankestyrelsens Beskæftigelsesudvalg (§ 99), hvis afgørelse ikke kan indbringes for anden administrativ myndighed (§ 99, stk. 2). CKA har ikke egen lovhjemmel og er ikke med som selvstændig instans. Beskæftigelsesministeren (ikke STAR) fører tilsyn med bestyrelserne for Udbetaling Danmark og Seniorpensionsenheden (star.dk tilsynssider). BEK 34/2026 og VEJ 10078/2018 står for sig selv (bek-a-kassers-vejledningspligt og vejl-klage-over-a-kassernes-afgoerelser).",
+   "efter": "Tilsyn med a-kasser (ALFL § 88) og opfølgning på kommunernes beskæftigelsesindsats (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet). Klagekæde for a-kasser: medlem -> a-kassens hovedledelse (genvurdering) -> direktøren for STAR (§ 98, i praksis CKA, en enhed i STAR) -> Ankestyrelsens Beskæftigelsesudvalg (§ 99), hvis afgørelse ikke kan indbringes for anden administrativ myndighed (§ 99, stk. 2). CKA har ikke egen lovhjemmel og er ikke med som selvstændig instans. Beskæftigelsesministeren (ikke STAR) fører tilsyn med bestyrelserne for Udbetaling Danmark og Seniorpensionsenheden (star.dk tilsynssider). BEK 34/2026 og VEJ 10078/2018 har egne opslag i registeret (bek-a-kassers-vejledningspligt og vejl-klage-over-a-kassernes-afgoerelser).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3552,7 +3552,7 @@
    "hvor": "sty-trafikstyrelsen",
    "felt": "tidligere_navne.2.periode",
    "foer": "dec. 2016–ca. 2021 (nuværende registry-node: sty-trafik-bygge-og-boligstyrelsen)",
-   "efter": "Dec. 2016–ca. 2021 (sty-trafik-bygge-og-boligstyrelsen)",
+   "efter": "dec. 2016–ca. 2021 (nuværende opslag i registeret: sty-trafik-bygge-og-boligstyrelsen)",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3760,7 +3760,7 @@
    "hvor": "dom-den-saerlige-klageret",
    "felt": "note",
    "foer": "Klagevej: klager over advarsler efter § 48 (§ 1 a, nr. 4). Ministerium er ikke belagt som ressort, så noden er sat til ingen. Klageretten er et kollegialt organ med dommere og en advokat; type klagenævn er et valg, ikke en fast afgrænsning. URL og afgørelsespraksis ikke belagt. Orkestratoren har ændret typen fra klagenævn til domstol: klageretten står i retsplejelovens første bog om retterne og er sammensat af dommere, en professor og en advokat. En klageinstans-kant til domstolene er udeladt: § 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem. Klagerettens sekretariatsopgaver udføres af Højesteret efter aftale mellem Højesterets præsident og Klagerettens formand (retsplejelovens § 1 a, stk. 5).",
-   "efter": "Klagevej: klager over advarsler efter § 48 (§ 1 a, nr. 4). Ressortministeriet er ikke belagt og står derfor som 'ingen'. Klageretten er et kollegialt organ med dommere og en advokat. Den stod før som klagenævn, hvilket var et valg, ikke en fast afgrænsning. Nu står den som domstol, fordi den står i retsplejelovens første bog om retterne og er sammensat af dommere, en professor og en advokat. URL og afgørelsespraksis ikke belagt. § 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem; en klagevej fra domstolene er derfor ikke angivet ud fra den bestemmelse. Klagerettens sekretariatsopgaver udføres af Højesteret efter aftale mellem Højesterets præsident og Klagerettens formand (retsplejelovens § 1 a, stk. 5).",
+   "efter": "Klagevej: klager over advarsler efter § 48 (§ 1 a, nr. 4). Ressortministeriet er ikke belagt og står derfor som 'ingen'. Klageretten er et kollegialt organ med dommere og en advokat; at kalde den et klagenævn er et valg, ikke en fast afgrænsning. Her er den angivet som domstol, fordi den står i retsplejelovens første bog om retterne og er sammensat af dommere, en professor og en advokat. URL og afgørelsespraksis ikke belagt. § 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem; en klagevej fra domstolene er derfor ikke angivet ud fra den bestemmelse. Klagerettens sekretariatsopgaver udføres af Højesteret efter aftale mellem Højesterets præsident og Klagerettens formand (retsplejelovens § 1 a, stk. 5).",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3832,7 +3832,7 @@
    "hvor": "naevn-radio-og-tv-naevnet",
    "felt": "note",
    "foer": "Sekretariat: Slots- og Kulturstyrelsen, jf. nævnets årsberetning 2024 (sekretariatsrelation, derfor ikke en kant). Nævnet blev beskikket på ny pr. 1. januar 2025 til 31. december 2028 (årsberetning 2024). Reklameklager (radio/tv-reklame, jf. medieansvarsloven § 35) hører under radio- og fjernsynsloven, men nævnet har ingen førsteinstans-node i registry. DR, TV 2 og de regionale TV 2-virksomheder er noder (org-dr, org-tv2-danmark, org-regionale-tv2-virksomheder); de øvrige radio- og tv-udbydere er ikke. En tilsynskant fra nævnet til DR er ikke belagt.",
-   "efter": "Sekretariat: Slots- og Kulturstyrelsen, jf. nævnets årsberetning 2024. Nævnet blev beskikket på ny pr. 1. januar 2025 til 31. december 2028 (årsberetning 2024). Reklameklager (radio/tv-reklame, jf. medieansvarsloven § 35) hører under radio- og fjernsynsloven; førsteinstansen er ikke med i registeret. DR, TV 2 og de regionale TV 2-virksomheder står for sig selv (org-dr, org-tv2-danmark, org-regionale-tv2-virksomheder); de øvrige radio- og tv-udbydere er ikke med. At nævnet fører tilsyn med DR, er ikke belagt.",
+   "efter": "Sekretariat: Slots- og Kulturstyrelsen, jf. nævnets årsberetning 2024. Nævnet blev beskikket på ny pr. 1. januar 2025 til 31. december 2028 (årsberetning 2024). Reklameklager (radio/tv-reklame, jf. medieansvarsloven § 35) hører under radio- og fjernsynsloven; førsteinstansen er ikke med i registeret. DR, TV 2 og de regionale TV 2-virksomheder har egne opslag i registeret (org-dr, org-tv2-danmark, org-regionale-tv2-virksomheder); det har de øvrige radio- og tv-udbydere ikke. At nævnet fører tilsyn med DR, er ikke belagt.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3912,7 +3912,7 @@
    "hvor": "tilsyn-rigsrevisionen",
    "felt": "note",
    "foer": "Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn efter rigsrevisorlovens §§ 5 og 6. Fundet via målingen af navne, klage- og tilsynslæseren ikke kendte (JGA-542/JGA-544). Rigsrevisor reviderer regnskaberne for Institut for Menneskerettigheder (lov nr. 553/2012 § 9, stk. 2), DIIS (lov nr. 554/2012 § 8, stk. 2) og DIPD (lov nr. 530/2010 § 8, stk. 3) og kan kræve regionernes regnskaber forelagt (rigsrevisorlovens § 4, stk. 1, nr. 1); revision er ikke lagt som tilsynskanter.",
-   "efter": "Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn efter rigsrevisorlovens §§ 5 og 6. Rigsrevisor reviderer regnskaberne for Institut for Menneskerettigheder (lov nr. 553/2012 § 9, stk. 2), DIIS (lov nr. 554/2012 § 8, stk. 2) og DIPD (lov nr. 530/2010 § 8, stk. 3) og kan kræve regionernes regnskaber forelagt (rigsrevisorlovens § 4, stk. 1, nr. 1); revision er ikke angivet som tilsyn.",
+   "efter": "Uafhængig institution under Folketinget, uden for ministerierne. Bekendtgørelser om regnskab og revision henviser til rigsrevisors tilsyn efter rigsrevisorlovens §§ 5 og 6. Rigsrevisor reviderer regnskaberne for Institut for Menneskerettigheder (lov nr. 553/2012 § 9, stk. 2), DIIS (lov nr. 554/2012 § 8, stk. 2) og DIPD (lov nr. 530/2010 § 8, stk. 3) og kan kræve regionernes regnskaber forelagt (rigsrevisorlovens § 4, stk. 1, nr. 1); revision er ikke angivet som tilsyn i registeret.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -3944,7 +3944,7 @@
    "hvor": "bek-tilstandsrapporter",
    "felt": "note",
    "foer": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet (kataloget havde BÆBM); ændret ved BEK 772/2024 og BEK 196/2025.",
-   "efter": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet (registeret havde før BÆBM); ændret ved BEK 772/2024 og BEK 196/2025.",
+   "efter": "Retsinformation fører bekendtgørelsen under Erhvervsministeriet (registerets dokumentfortegnelse havde BÆBM); ændret ved BEK 772/2024 og BEK 196/2025.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -4320,7 +4320,7 @@
    "hvor": "sty-nationalt-id-center",
    "felt": "note",
    "foer": "Center i Hjemrejsestyrelsen, ikke en selvstændig styrelse; typen er den nærmeste i registry'et. Udtalelserne er ikke forvaltningsretlige afgørelser, så der er ingen klagevej over dem at registrere.",
-   "efter": "Center i Hjemrejsestyrelsen, ikke en selvstændig styrelse. Udtalelserne er ikke forvaltningsretlige afgørelser, så der er ingen klagevej over dem at registrere.",
+   "efter": "Center i Hjemrejsestyrelsen, ikke en selvstændig styrelse; typen er den nærmeste i registeret. Udtalelserne er ikke forvaltningsretlige afgørelser, så der er ingen klagevej over dem at registrere.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -4336,7 +4336,7 @@
    "hvor": "naevn-faglige-udvalg-erhvervsuddannelser",
    "felt": "note",
    "foer": "Samlenode for alle faglige udvalg; adressen er ministeriets side om dem, for hvert udvalg har sin egen sekretariatsside. Førsteinstans for to nævn: Ankenævnet vedrørende Oplæringsvirksomheder (§ 47) og Tvistighedsnævnet, hvor udvalget først skal prøve at forlige elev og virksomhed (§ 63). Udvalgenes afgørelser efter § 38, stk. 6, nr. 3-6, kan ikke indbringes for anden administrativ myndighed. Udvalgene behandler også klager over skolers afgørelser om optagelse til eller ophør med skoleoplæring (nr. 6); skolerne har ingen node. Udvalgene nedsættes af arbejdsmarkedets organisationer og hører ikke under et ministerium.",
-   "efter": "Dækker alle faglige udvalg under ét; adressen er ministeriets side om dem, for hvert udvalg har sin egen sekretariatsside. Førsteinstans for to nævn: Ankenævnet vedrørende Oplæringsvirksomheder (§ 47) og Tvistighedsnævnet, hvor udvalget først skal prøve at forlige elev og virksomhed (§ 63). Udvalgenes afgørelser efter § 38, stk. 6, nr. 3-6, kan ikke indbringes for anden administrativ myndighed. Udvalgene behandler også klager over skolers afgørelser om optagelse til eller ophør med skoleoplæring (nr. 6). Udvalgene nedsættes af arbejdsmarkedets organisationer og hører ikke under et ministerium.",
+   "efter": "Dækker alle faglige udvalg under ét; adressen er ministeriets side om dem, for hvert udvalg har sin egen sekretariatsside. Førsteinstans for to nævn: Ankenævnet vedrørende Oplæringsvirksomheder (§ 47) og Tvistighedsnævnet, hvor udvalget først skal prøve at forlige elev og virksomhed (§ 63). Udvalgenes afgørelser efter § 38, stk. 6, nr. 3-6, kan ikke indbringes for anden administrativ myndighed. Udvalgene behandler også klager over skolers afgørelser om optagelse til eller ophør med skoleoplæring (nr. 6); skolerne er ikke med i registeret. Udvalgene nedsættes af arbejdsmarkedets organisationer og hører ikke under et ministerium.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -4824,7 +4824,7 @@
    "hvor": "naevn-pressenaevnet",
    "felt": "note",
    "foer": "Klagevej (medieansvarsloven § 34 stk. 2): klage rettes til mediet selv eller direkte til nævnet inden 12 uger; mediets afgørelse kan indbringes for nævnet. Nævnets sekretariat: § 52 stk. 2. Forretningsorden: BEK nr. 86 af 09/02/1998, ministeriefelt Justitsministeriet (lov-kommandoen). Kendelser ligger også som KEN-poster på Retsinformation (set i lov-kommandoen for LBK 914/2014). Audit-påstanden om over 4.000 kendelser er ikke talt op.",
-   "efter": "Klagevej (medieansvarsloven § 34 stk. 2): klage rettes til mediet selv eller direkte til nævnet inden 12 uger; mediets afgørelse kan indbringes for nævnet. Nævnets sekretariat: § 52 stk. 2. Forretningsorden: BEK nr. 86 af 09/02/1998, ministeriefelt Justitsministeriet (Retsinformation). Kendelser ligger også som KEN-poster på Retsinformation (set ved opslag på LBK 914/2014). At der er over 4.000 kendelser, er ikke talt op.",
+   "efter": "Klagevej (medieansvarsloven § 34 stk. 2): klage rettes til mediet selv eller direkte til nævnet inden 12 uger; mediets afgørelse kan indbringes for nævnet. Nævnets sekretariat: § 52 stk. 2. Forretningsorden: BEK nr. 86 af 09/02/1998, ministeriefelt Justitsministeriet (Retsinformation). Kendelser ligger også som KEN-poster på Retsinformation (set ved opslag på LBK 914/2014). Påstanden om over 4.000 kendelser er ikke talt op.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -4864,7 +4864,7 @@
    "hvor": "lov-dansk-sprognaevn",
    "felt": "note",
    "foer": "Lovbekendtgørelsen er ikke set via lov-kommandoen; ELI og lovtidende-nummer er hentet fra BEK nr. 1059/2024 og tekst-kommandoen på ELI-adressen.",
-   "efter": "Lovbekendtgørelsen er ikke set ved opslag hos Retsinformation; ELI og lovtidende-nummer er hentet fra BEK nr. 1059/2024 og teksten på ELI-adressen.",
+   "efter": "Lovbekendtgørelsens status, gældende version, ministerium og henvisninger er ikke set ved opslag hos Retsinformation; ELI og lovtidende-nummer er hentet fra BEK nr. 1059/2024 og teksten på ELI-adressen.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -5017,6 +5017,54 @@
    "felt": "note",
    "foer": "Tilslutningspligt forudsætter et godkendt projekt og skal besluttes samtidig med eller lige efter godkendelsen. Der er 4 ugers høring af ejerne (§ 4), undtagelser efter § 15 og dispensation efter § 17 (2016-versionen). Tidligere versioner står i versionshistorikken, ikke som tidligere navne.",
    "efter": "Tilslutningspligt forudsætter et godkendt projekt og skal besluttes samtidig med eller lige efter godkendelsen. Der er 4 ugers høring af ejerne (§ 4), undtagelser efter § 15 og dispensation efter § 17 (2016-versionen).",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "eu-dir-2015-849",
+   "felt": "note",
+   "foer": "Ændret og suppleret af direktiv (EU) 2018/843; hvidvaskforordningen (EU) 2024/1624 er ikke medtaget (højst fem retsakter).",
+   "efter": "Ændret og suppleret af direktiv (EU) 2018/843; hvidvaskforordningen (EU) 2024/1624 er ikke medtaget.",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "eu-reg-2019-943",
+   "felt": "note",
+   "foer": "Den manglede, selvom eu-dir-2019-944 findes. Den er direkte gældende og suppleres af elforsyningsloven og regulerer Energinet og Forsyningstilsynet. Er ikke søgt specifikt.",
+   "efter": "Forordningen er direkte gældende og suppleres af elforsyningsloven og regulerer Energinet og Forsyningstilsynet. Den er ikke søgt specifikt.",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "lov-co2-kvoteloven",
+   "felt": "note",
+   "foer": "Central lov på energi/klima-området, som manglede. Delt administration: Energistyrelsen (tilladelser, ETS2-omfattethed) og Erhvervsstyrelsen (EU's CO2-kvoteregister). ETS2-konti: ifølge Energistyrelsen (ens.dk) skal eksisterende brændstofoperatører have en kvotekonto 15/11/2026; Erhvervsstyrelsens vejledning (senest opdateret 27/6/2025) skriver, at konti kan åbnes fra 1/1/2027.",
+   "efter": "Central lov på energi/klima-området. Delt administration: Energistyrelsen (tilladelser, ETS2-omfattethed) og Erhvervsstyrelsen (EU's CO2-kvoteregister). ETS2-konti: ifølge Energistyrelsen (ens.dk) skal eksisterende brændstofoperatører have en kvotekonto 15/11/2026; Erhvervsstyrelsens vejledning (senest opdateret 27/6/2025) skriver, at konti kan åbnes fra 1/1/2027.",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "lov-forsikringsvirksomhed",
+   "felt": "note",
+   "foer": "Tilsyn: § 259 (Finanstilsynet). Klage: § 309, stk. 1 (4 uger til Erhvervsankenævnet); fælles beslutninger kan ikke indbringes. Tilføjet fordi loven selvstændigt fastlægger tilsyns- og klagevej for forsikringsområdet. Firmapensionskasser har egen lov (LBK 427 af 6/4/2026), ikke gennemgået.",
+   "efter": "Tilsyn: § 259 (Finanstilsynet). Klage: § 309, stk. 1 (4 uger til Erhvervsankenævnet); fælles beslutninger kan ikke indbringes. Loven fastlægger selvstændigt tilsyns- og klagevej for forsikringsområdet. Firmapensionskasser har egen lov (LBK 427 af 6/4/2026), ikke gennemgået.",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "vejl-forsyningstilsynet-vejledninger",
+   "felt": "note",
+   "foer": "Vejledningsniveauet for Forsyningstilsynet manglede. kilde-forsyningstilsynet-afgoerelser dækker kun afgørelser.",
+   "efter": "Dette er vejledningsniveauet for Forsyningstilsynet; kilde-forsyningstilsynet-afgoerelser dækker kun afgørelser.",
+   "proveniens_til": "nodens proveniens og denne fil"
+  },
+  {
+   "slags": "node",
+   "hvor": "bek-systemansvar",
+   "felt": "note",
+   "foer": "Forbindelsen mellem lov og Energinets forskrifter manglede. BEK nr. 895 af 09/10/2026 trådte i kraft 19/10/2026 og ophævede BEK nr. 1206 af 08/10/2025.",
+   "efter": "BEK nr. 895 af 09/10/2026 trådte i kraft 19/10/2026 og ophævede BEK nr. 1206 af 08/10/2025.",
    "proveniens_til": "nodens proveniens og denne fil"
   },
   {
@@ -5200,7 +5248,7 @@
    "hvor": "lov-kemikalieloven|implementerer_EU|eu-reg-2008-1272",
    "felt": "beskrivelse",
    "foer": "Supplerende regler og sanktioner til CLP (forordningen er umiddelbart gældende; kanttypen bruges i mangel af bedre)",
-   "efter": "Supplerende regler og sanktioner til CLP (forordningen er umiddelbart gældende)",
+   "efter": "Supplerende regler og sanktioner til CLP (forordningen er umiddelbart gældende; relationen 'gennemfører EU-ret' bruges i mangel af bedre)",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -5288,7 +5336,7 @@
    "hvor": "min-boern-aeldre-og-bolig|ressortansvar|bek-administration-private-udlejningsejendomme",
    "felt": "beskrivelse",
    "foer": "Boligområdet, herunder privat udlejning, blev overført fra Social- og Boligministeriet til det omdøbte Børne-, Ældre- og Boligministerium ved kgl. resolution af 3/6/2026 (jf. BEK nr. 514 af 08/06/2026). Baseline lister BEK 750/2022 blandt de vigtigste retsakter.",
-   "efter": "Boligområdet, herunder privat udlejning, blev overført fra Social- og Boligministeriet til det omdøbte Børne-, Ældre- og Boligministerium ved kgl. resolution af 3/6/2026 (jf. BEK nr. 514 af 08/06/2026). BEK 750/2022 er blandt de vigtigste retsakter på området.",
+   "efter": "Boligområdet, herunder privat udlejning, blev overført fra Social- og Boligministeriet til det omdøbte Børne-, Ældre- og Boligministerium ved kgl. resolution af 3/6/2026 (jf. BEK nr. 514 af 08/06/2026). I registerets egen oversigt over ministerier og myndigheder er BEK 750/2022 opført blandt de vigtigste retsakter.",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -5424,7 +5472,7 @@
    "hvor": "min-forsvar|ressortansvar|lov-beredskabsloven",
    "felt": "beskrivelse",
    "foer": "HISTORISK, gælder ikke pr. 2026-10-28. Beredskabsloven lå under Forsvarsministeriet; LBK nr. 314 af 03/04/2017 er således udstedt af Forsvarsministeriet. I 2024 blev ressorten overført til Ministeriet for Samfundssikkerhed og Beredskab (kgl. res. 29/8/2024 jf. tidligere registreret BEK 1005/2024), og gældende LBK nr. 1741 af 19/12/2025 er udstedt af MSSB (j.nr. 2025-2227). Startåret 2004 bygger på lex.dk og er ikke efterprøvet. Gældende kant: min-samfundssikkerhed-og-beredskab → ressortansvar → lov-beredskabsloven. [HISTORISK – gælder ikke pr. 2026-10-28: Forældet ressort: ved kgl. resolution af 29/8/2024 overført til Ministeriet for Samfundssikkerhed og Beredskab; gældende LBK nr 1741 af 19/12/2025 er udstedt under MSSB. Korrekt kant (min-samfundssikkerhed-og-beredskab|ressortansvar|lov-beredskabslov]",
-   "efter": "HISTORISK, gælder ikke pr. 2026-10-28. Beredskabsloven lå under Forsvarsministeriet; LBK nr. 314 af 03/04/2017 er således udstedt af Forsvarsministeriet. I 2024 blev ressorten overført til Ministeriet for Samfundssikkerhed og Beredskab (kgl. res. 29/8/2024 jf. tidligere registreret BEK 1005/2024), og gældende LBK nr. 1741 af 19/12/2025 er udstedt af MSSB (j.nr. 2025-2227). Startåret 2004 bygger på lex.dk og er ikke efterprøvet. I dag ligger ressorten hos min-samfundssikkerhed-og-beredskab. [HISTORISK – gælder ikke pr. 2026-10-28: Forældet ressort: ved kgl. resolution af 29/8/2024 overført til Ministeriet for Samfundssikkerhed og Beredskab; gældende LBK nr 1741 af 19/12/2025 er udstedt under MSSB.]",
+   "efter": "HISTORISK, gælder ikke pr. 2026-10-28. Beredskabsloven lå under Forsvarsministeriet; LBK nr. 314 af 03/04/2017 er således udstedt af Forsvarsministeriet. I 2024 blev ressorten overført til Ministeriet for Samfundssikkerhed og Beredskab (kgl. res. 29/8/2024 jf. tidligere registreret BEK 1005/2024), og gældende LBK nr. 1741 af 19/12/2025 er udstedt af MSSB (j.nr. 2025-2227). Startåret 2004 bygger på lex.dk og er ikke efterprøvet. I dag ligger ressorten hos min-samfundssikkerhed-og-beredskab.",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -5464,7 +5512,7 @@
    "hvor": "min-klima-energi-og-forsyning|ressortansvar|lov-forsyningstilsynsloven",
    "felt": "beskrivelse",
    "foer": "Lov om Forsyningstilsynet hører under KEFM (baseline-område 'Forsyningstilsyn', verificeret)",
-   "efter": "Lov om Forsyningstilsynet hører under KEFM",
+   "efter": "Lov om Forsyningstilsynet hører under KEFM (området 'Forsyningstilsyn', verificeret)",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -5480,7 +5528,7 @@
    "hvor": "min-klima-energi-og-forsyning|ressortansvar|lov-ve-loven",
    "felt": "beskrivelse",
    "foer": "VE-loven hører under KEFM (baseline-område 'El- og gasforsyning og vedvarende energi (VE)', verificeret; baseline-afstemt)",
-   "efter": "VE-loven hører under KEFM",
+   "efter": "VE-loven hører under KEFM (området 'El- og gasforsyning og vedvarende energi (VE)', verificeret).",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -5736,7 +5784,7 @@
    "hvor": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
    "felt": "beskrivelse",
    "foer": "LOV 1637/2025 erstatter Sikkerhedsstyrelsen med Erhvervsstyrelsen i gassikkerhedsloven; verifikatorer uenige og gasmateriels placering efter ændringen uafklaret – derfor sandsynlig.",
-   "efter": "LOV 1637/2025 erstatter Sikkerhedsstyrelsen med Erhvervsstyrelsen i gassikkerhedsloven; gasmateriels placering efter ændringen er uafklaret – derfor sandsynlig.",
+   "efter": "LOV 1637/2025 erstatter Sikkerhedsstyrelsen med Erhvervsstyrelsen i gassikkerhedsloven; kontrollerne af oplysningen var uenige, og gasmateriels placering efter ændringen er uafklaret – derfor sandsynlig.",
    "proveniens_til": "kantens proveniens og denne fil"
   },
   {
@@ -6096,7 +6144,7 @@
    "hvor": "Klage over regionale V1/V2-kortlægningsafgørelser",
    "felt": "beskrivelse",
    "foer": "Besvaret, men passer ikke i node, kant eller rettelse. LBK 964/2026 § 16: regionsrådets og kommunalbestyrelsens afgørelser efter kapitel 2 (kortlægning) kan ikke påklages til anden administrativ myndighed; der er altså ingen klage til MFKN, selv om § 77 ellers giver klage til MFKN over regionsrådets afgørelser efter loven. Svaret står nu i noten på region-alle. Tilbage er kun, at beskrivelsen af kanten naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle skal følge det.",
-   "efter": "Besvaret. LBK 964/2026 § 16: regionsrådets og kommunalbestyrelsens afgørelser efter kapitel 2 (kortlægning) kan ikke påklages til anden administrativ myndighed; der er altså ingen klage til MFKN, selv om § 77 ellers giver klage til MFKN over regionsrådets afgørelser efter loven. Svaret står nu i noten på region-alle. Åbent: beskrivelsen af naevn-miljoe-og-foedevareklagenaevnet som klageinstans for region-alle siger stadig, at klagevejen for kortlægningsafgørelser ikke er afklaret, og skal følge det.",
+   "efter": "Besvaret. LBK 964/2026 § 16: regionsrådets og kommunalbestyrelsens afgørelser efter kapitel 2 (kortlægning) kan ikke påklages til anden administrativ myndighed; der er altså ingen klage til MFKN, selv om § 77 ellers giver klage til MFKN over regionsrådets afgørelser efter loven. Svaret står nu i noten på region-alle. Beskrivelsen af naevn-miljoe-og-foedevareklagenaevnet som klageinstans for region-alle siger stadig, at klagevejen for kortlægningsafgørelser ikke er afklaret, men spørgsmålet er altså besvaret ved § 16.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -6280,7 +6328,7 @@
    "hvor": "Tekniske forskrifter for brandfarlige væsker, gasser og oplag",
    "felt": "beskrivelse",
    "foer": "Afklaret 2026-12-23: oplag af brændbart affald er omfattet af BEK 1070/2020 (BRS' vejledning fra 2020 nævner det udtrykkeligt); zoneklassificering følger bekendtgørelsen om klassifikation af eksplosionsfarlige områder, som alle tre tekniske forskrifter henviser til. BEK 703/2022 er læst: § 1 ophæver bl.a. BEK 514/1981 (Gasreglementet) og afsnit B-20, B-40 og B-41 fra 1/7/2022. Tilbage står kun snitfladen til gassikkerhedsreglerne, som ikke passer i en påstandsform (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19). Den foreslåede sætning til tf-gasser blev afvist som for bred: undtagelsen gælder kun anlæg fra det angivne punkt, ikke forskrifterne om oplag.",
-   "efter": "Afklaret 2026-12-23: oplag af brændbart affald er omfattet af BEK 1070/2020 (BRS' vejledning fra 2020 nævner det udtrykkeligt); zoneklassificering følger bekendtgørelsen om klassifikation af eksplosionsfarlige områder, som alle tre tekniske forskrifter henviser til. BEK 703/2022 er læst: § 1 ophæver bl.a. BEK 514/1981 (Gasreglementet) og afsnit B-20, B-40 og B-41 fra 1/7/2022. Tilbage står kun snitfladen til gassikkerhedsreglerne (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19). Den foreslåede sætning til tf-gasser blev afvist som for bred: undtagelsen gælder kun anlæg fra det angivne punkt, ikke forskrifterne om oplag.",
+   "efter": "Afklaret 2026-12-23: oplag af brændbart affald er omfattet af BEK 1070/2020 (BRS' vejledning fra 2020 nævner det udtrykkeligt); zoneklassificering følger bekendtgørelsen om klassifikation af eksplosionsfarlige områder, som alle tre tekniske forskrifter henviser til. BEK 703/2022 er læst: § 1 ophæver bl.a. BEK 514/1981 (Gasreglementet) og afsnit B-20, B-40 og B-41 fra 1/7/2022. Tilbage står kun snitfladen til gassikkerhedsreglerne (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19). For tf-gasser gælder undtagelsen kun anlæg fra det angivne punkt, ikke forskrifterne om oplag.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -6288,7 +6336,7 @@
    "hvor": "Tilsyn med el-, VVS- og gasinstallationer og Evida",
    "felt": "beskrivelse",
    "foer": "Erhvervsstyrelsens tilsyn er lagt på elsikkerhedsloven og gassikkerhedsloven, og Evida er node (org-evida) med ejer, ressort og tilsynsrolle efter gassikkerhedsloven. Åbent: kommunernes tilsyn med VVS og kloak er lagt som tilsyn med BR18 og er kun sandsynligt (2026-12-23).",
-   "efter": "Erhvervsstyrelsen fører tilsyn efter elsikkerhedsloven og gassikkerhedsloven, og Evida (org-evida) er med i registeret med ejer, ressort og tilsynsrolle efter gassikkerhedsloven. Åbent: kommunernes tilsyn med VVS og kloak er lagt som tilsyn med BR18 og er kun sandsynligt (2026-12-23).",
+   "efter": "Erhvervsstyrelsen fører tilsyn efter elsikkerhedsloven og gassikkerhedsloven, og Evida (org-evida) er med i registeret med ejer, ressort og tilsynsrolle efter gassikkerhedsloven. Åbent: kommunernes tilsyn med VVS og kloak er angivet som tilsyn med BR18 og er kun sandsynligt (2026-12-23).",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -6504,7 +6552,7 @@
    "hvor": "Europa-Parlamentet og Rådet er ikke angivet som udstedere",
    "felt": "beskrivelse",
    "foer": "Udsteder fremgår af retsakternes titler ('Europa-Parlamentets og Rådets …'/'Rådets …'); noder og ~80 trivielle udsteder-kanter er udeladt af pladshensyn og kan genereres maskinelt fra navn-feltet.",
-   "efter": "Udsteder fremgår af retsakternes titler ('Europa-Parlamentets og Rådets …'/'Rådets …'). De to institutioner og ca. 80 enkle forhold til de retsakter, de har udstedt, er udeladt af pladshensyn og kan dannes maskinelt ud fra retsakternes navne.",
+   "efter": "Udsteder fremgår af retsakternes titler ('Europa-Parlamentets og Rådets …'/'Rådets …'). De to institutioner og ca. 80 trivielle angivelser af dem som udstedere er udeladt af pladshensyn og kan dannes maskinelt ud fra retsakternes navne.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -6928,7 +6976,7 @@
    "hvor": "Ligebehandlingsnævnets vilkår for genbrug og afgørelsernes ældste år",
    "felt": "beskrivelse",
    "foer": "Alder: loven om nævnet trådte i kraft 1/1/2009, og den ældste daterede afgørelse fra nævnet i kataloget over Retsinformation (pr. 12/11/2026) er fra 25/02/2009. At der ikke findes ældre afgørelser, er kun sandsynligt. Årsfilteret på ast.dk viser ikke afgørelsernes alder. Åbent: enkeltafgørelsers adresser på ast.dk er ikke åbnet, og ast.dk har ingen vilkårs-, licens- eller ophavsretstekst for afgørelserne (nævnets side og afgørelsessiden læst 2026-12-23). Kun et svar fra Ankestyrelsen eller en ny vilkårstekst kan afgøre det.",
-   "efter": "Alder: loven om nævnet trådte i kraft 1/1/2009, og den ældste daterede afgørelse fra nævnet i registerets dokumentfortegnelse (pr. 12/11/2026) er fra 25/02/2009. At der ikke findes ældre afgørelser, er kun sandsynligt. Årsfilteret på ast.dk viser ikke afgørelsernes alder. Åbent: enkeltafgørelsers adresser på ast.dk er ikke åbnet, og ast.dk har ingen vilkårs-, licens- eller ophavsretstekst for afgørelserne (nævnets side og afgørelsessiden læst 2026-12-23). Kun et svar fra Ankestyrelsen eller en ny vilkårstekst kan afgøre det.",
+   "efter": "Alder: loven om nævnet trådte i kraft 1/1/2009, og den ældste daterede afgørelse fra nævnet i registerets dokumentfortegnelse over Retsinformation (pr. 12/11/2026) er fra 25/02/2009. At der ikke findes ældre afgørelser, er kun sandsynligt. Årsfilteret på ast.dk viser ikke afgørelsernes alder. Åbent: enkeltafgørelsers adresser på ast.dk er ikke åbnet, og ast.dk har ingen vilkårs-, licens- eller ophavsretstekst for afgørelserne (nævnets side og afgørelsessiden læst 2026-12-23). Kun et svar fra Ankestyrelsen eller en ny vilkårstekst kan afgøre det.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7024,7 +7072,7 @@
    "hvor": "Civilstyrelsens rolle ud over værgemålsloven § 22 a",
    "felt": "beskrivelse",
    "foer": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter, fondsmyndighed for ikke-erhvervsdrivende fonde og sekretariat for Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet (Civilstyrelsens sider; står i styrelsens note). Fondsloven, lov om fremtidsfuldmagter og Offerfonden er noder. Åbent: fondsloven og retsplejeloven som hjemmel for styrelsen er kun sandsynlige, og ingen kanttype udtrykker sekretariatsrollen (2026-12-23).",
-   "efter": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter, fondsmyndighed for ikke-erhvervsdrivende fonde og sekretariat for Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet (Civilstyrelsens sider; står i styrelsens note). Fondsloven, lov om fremtidsfuldmagter og Offerfonden er med i registeret. Åbent: fondsloven og retsplejeloven som hjemmel for styrelsen er kun sandsynlige, og sekretariatsrollen er ikke vist (23/12/2026).",
+   "efter": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter, fondsmyndighed for ikke-erhvervsdrivende fonde og sekretariat for Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet (Civilstyrelsens sider; står i styrelsens note). Fondsloven, lov om fremtidsfuldmagter og Offerfonden er med i registeret. Åbent: fondsloven og retsplejeloven som hjemmel for styrelsen er kun sandsynlige, og registeret har ingen relation, der udtrykker sekretariatsrollen (23/12/2026).",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7040,7 +7088,7 @@
    "hvor": "Afgørelsesportal: adgangsform, licens og sagsnummer",
    "felt": "beskrivelse",
    "foer": "Url er belagt. Et nummersystem er ikke set i årsberetningen for 2025, og et dokumenteret API er ikke set. Portalens tilgængelighedserklæring (was.digst.dk) viser, at afgørelserne findes som PDF og html-sider. En tidligere runde noterede journalnumre på formen ÅÅ/NNNNN og en JSON-adresse på formen /api/publication/{id}; ingen af delene er belagt. Åbent er nummersystem, API og licens: 2026-12-23 blev portalens forside, søgetips, kontaktside og tilgængelighedserklæring læst i browser, og Nævnenes Hus' sitemap gennemgået; ingen af dem har vilkår for genbrug eller en ophavsretstekst. Ophavsretslovens § 9, stk. 1, undtager retsafgørelser og lignende offentlige aktstykker, men om nævnets afgørelser er omfattet, er en faglig slutning. Kun en vilkårstekst fra Nævnenes Hus eller et skriftligt svar derfra kan afgøre licensen.",
-   "efter": "Adressen er belagt. Et nummersystem er ikke set i årsberetningen for 2025, og et dokumenteret API er ikke set. Portalens tilgængelighedserklæring (was.digst.dk) viser, at afgørelserne findes som PDF og html-sider. Journalnumre på formen ÅÅ/NNNNN og en JSON-adresse på formen /api/publication/{id} er tidligere set; ingen af delene er belagt. Åbent er nummersystem, API og licens: 2026-12-23 blev portalens forside, søgetips, kontaktside og tilgængelighedserklæring læst i browser, og Nævnenes Hus' sitemap gennemgået; ingen af dem har vilkår for genbrug eller en ophavsretstekst. Ophavsretslovens § 9, stk. 1, undtager retsafgørelser og lignende offentlige aktstykker, men om nævnets afgørelser er omfattet, er en faglig slutning. Kun en vilkårstekst fra Nævnenes Hus eller et skriftligt svar derfra kan afgøre licensen.",
+   "efter": "Adressen er belagt. Et nummersystem er ikke set i årsberetningen for 2025, og et dokumenteret API er ikke set. Portalens tilgængelighedserklæring (was.digst.dk) viser, at afgørelserne findes som PDF og html-sider. Journalnumre på formen ÅÅ/NNNNN og en JSON-adresse på formen /api/publication/{id} er tidligere noteret; ingen af delene er belagt. Åbent er nummersystem, API og licens: 2026-12-23 blev portalens forside, søgetips, kontaktside og tilgængelighedserklæring læst i browser, og Nævnenes Hus' sitemap gennemgået; ingen af dem har vilkår for genbrug eller en ophavsretstekst. Ophavsretslovens § 9, stk. 1, undtager retsafgørelser og lignende offentlige aktstykker, men om nævnets afgørelser er omfattet, er en faglig slutning. Kun en vilkårstekst fra Nævnenes Hus eller et skriftligt svar derfra kan afgøre licensen.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7048,7 +7096,7 @@
    "hvor": "Frekvens-, radioudstyrs- og MitID-afgørelser: klageinstans og dokumentkilde",
    "felt": "beskrivelse",
    "foer": "Klageveje set 2026-12-23: radioudstyrsloven (LBK 958/2022) § 45, stk. 1: Teleklagenævnet (kun sandsynligt på kanten fra loven til styrelsen); MitID (BEK 1778/2021 § 10 og BEK 1256/2022 § 7): Digitaliseringsstyrelsen, og fastholder styrelsen en afgørelse fra sin egen support, sendes klagen videre til ministeriet; Digital Post (BEK 2017/2021 § 10, stk. 3): kommunens afslag på fritagelse kan ikke indbringes for anden administrativ myndighed. Frekvenstilladelser ligger på digst.dk og i Frekvensregistret. Åbent: ingen offentlig samling af styrelsens MitID-klageafgørelser eller afgørelser efter radioudstyrsloven er set på digst.dk's MitID- og radioudstyrssider, og klageinstansen for styrelsens afgørelser efter BEK 2017/2021 § 5 (hvem der er offentlig afsender) er ikke angivet i bekendtgørelsen eller loven. Det kan kun afgøres ved en side eller et svar fra styrelsen.",
-   "efter": "Klageveje set 2026-12-23: radioudstyrsloven (LBK 958/2022) § 45, stk. 1: Teleklagenævnet (kun sandsynligt for styrelsen); MitID (BEK 1778/2021 § 10 og BEK 1256/2022 § 7): Digitaliseringsstyrelsen, og fastholder styrelsen en afgørelse fra sin egen support, sendes klagen videre til ministeriet; Digital Post (BEK 2017/2021 § 10, stk. 3): kommunens afslag på fritagelse kan ikke indbringes for anden administrativ myndighed. Frekvenstilladelser ligger på digst.dk og i Frekvensregistret. Åbent: ingen offentlig samling af styrelsens MitID-klageafgørelser eller afgørelser efter radioudstyrsloven er set på digst.dk's MitID- og radioudstyrssider, og klageinstansen for styrelsens afgørelser efter BEK 2017/2021 § 5 (hvem der er offentlig afsender) er ikke angivet i bekendtgørelsen eller loven. Det kan kun afgøres ved en side eller et svar fra styrelsen.",
+   "efter": "Klageveje set 2026-12-23: radioudstyrsloven (LBK 958/2022) § 45, stk. 1: Teleklagenævnet (kun sandsynligt i hjemmelsrelationen fra loven til styrelsen); MitID (BEK 1778/2021 § 10 og BEK 1256/2022 § 7): Digitaliseringsstyrelsen, og fastholder styrelsen en afgørelse fra sin egen support, sendes klagen videre til ministeriet; Digital Post (BEK 2017/2021 § 10, stk. 3): kommunens afslag på fritagelse kan ikke indbringes for anden administrativ myndighed. Frekvenstilladelser ligger på digst.dk og i Frekvensregistret. Åbent: ingen offentlig samling af styrelsens MitID-klageafgørelser eller afgørelser efter radioudstyrsloven er set på digst.dk's MitID- og radioudstyrssider, og klageinstansen for styrelsens afgørelser efter BEK 2017/2021 § 5 (hvem der er offentlig afsender) er ikke angivet i bekendtgørelsen eller loven. Det kan kun afgøres ved en side eller et svar fra styrelsen.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7168,7 +7216,7 @@
    "hvor": "Straffuldbyrdelsesloven § 45, stk. 3: klage til Patientombuddet over tvangsbehandling i Anstalten ved Herstedvester",
    "felt": "beskrivelse",
    "foer": "Forarbejdet er læst 2026-12-23: lov nr. 113 af 03/02/2012 § 1, nr. 8, ændrede »patientklagenævnet« til »Patientombuddet« i straffuldbyrdelseslovens § 45, stk. 3, og bemærkningerne (L 9, 2011-12, til nr. 7) kalder det en konsekvens af, at Patientklagenævnet pr. 1. januar 2011 skiftede navn til Patientombuddet. Lovgiver så altså ændringen som et navneskifte, og navnet fører i dag til Styrelsen for Patientklager (lov nr. 656 af 2016 og lov nr. 730 af 2018). § 45, stk. 3, henviser samtidig til psykiatrilovens regler, hvor § 35 lægger klager over tvangsbehandling hos Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager (LBK nr. 1045 af 2024). Åbent: om det er styrelsen selv eller nævnet, der afgør klagerne fra Herstedvester; ingen læst kilde siger det, og der er derfor ikke leveret en klagekant. BEK nr. 852 af 16/10/2002 (tvangsbehandlingsbekendtgørelsen, gældende, ikke i registry) regulerer ordningen, men Retsinformations XML har kun metadata, og /pdf svarer 404. Nævnets årsberetning for 2025, stpk.dk's side om nævnet og Danmarks Fængslers side om Herstedvester omtaler ikke klagevejen. Hullet lukkes af bekendtgørelsens tekst (læst i browser på eli/lta/2002/852), et svar fra Styrelsen for Patientklager eller en ændring af § 45.",
-   "efter": "Forarbejdet er læst 2026-12-23: lov nr. 113 af 03/02/2012 § 1, nr. 8, ændrede »patientklagenævnet« til »Patientombuddet« i straffuldbyrdelseslovens § 45, stk. 3, og bemærkningerne (L 9, 2011-12, til nr. 7) kalder det en konsekvens af, at Patientklagenævnet pr. 1. januar 2011 skiftede navn til Patientombuddet. Lovgiver så altså ændringen som et navneskifte, og navnet fører i dag til Styrelsen for Patientklager (lov nr. 656 af 2016 og lov nr. 730 af 2018). § 45, stk. 3, henviser samtidig til psykiatrilovens regler, hvor § 35 lægger klager over tvangsbehandling hos Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager (LBK nr. 1045 af 2024). Åbent: om det er styrelsen selv eller nævnet, der afgør klagerne fra Herstedvester; ingen læst kilde siger det, og klagevejen er derfor ikke vist. BEK nr. 852 af 16/10/2002 (tvangsbehandlingsbekendtgørelsen, gældende, ikke med i registeret) regulerer ordningen, men Retsinformation har kun metadata og ingen PDF. Nævnets årsberetning for 2025, stpk.dk's side om nævnet og Danmarks Fængslers side om Herstedvester omtaler ikke klagevejen. Det kan afklares af bekendtgørelsens tekst (eli/lta/2002/852, i en browser), et svar fra Styrelsen for Patientklager eller en ændring af § 45.",
+   "efter": "Forarbejdet er læst 2026-12-23: lov nr. 113 af 03/02/2012 § 1, nr. 8, ændrede »patientklagenævnet« til »Patientombuddet« i straffuldbyrdelseslovens § 45, stk. 3, og bemærkningerne (L 9, 2011-12, til nr. 7) kalder det en konsekvens af, at Patientklagenævnet pr. 1. januar 2011 skiftede navn til Patientombuddet. Lovgiver så altså ændringen som et navneskifte, og navnet fører i dag til Styrelsen for Patientklager (lov nr. 656 af 2016 og lov nr. 730 af 2018). § 45, stk. 3, henviser samtidig til psykiatrilovens regler, hvor § 35 lægger klager over tvangsbehandling hos Det Psykiatriske Patientklagenævn ved Styrelsen for Patientklager (LBK nr. 1045 af 2024). Åbent: om det er styrelsen selv eller nævnet, der afgør klagerne fra Herstedvester; ingen læst kilde siger det, og klagevejen er derfor ikke vist. BEK nr. 852 af 16/10/2002 (tvangsbehandlingsbekendtgørelsen, gældende, ikke med i registeret) regulerer ordningen, men Retsinformations XML har kun metadata, og adressen med /pdf svarer 404. Nævnets årsberetning for 2025, stpk.dk's side om nævnet og Danmarks Fængslers side om Herstedvester omtaler ikke klagevejen. Det kan afklares af bekendtgørelsens tekst (læst i en browser på eli/lta/2002/852), et svar fra Styrelsen for Patientklager eller en ændring af § 45.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7264,7 +7312,7 @@
    "hvor": "Lov nr. 456 af 2011 står som gældende i registerets dokumentfortegnelse, selv om den er ophævet",
    "felt": "beskrivelse",
    "foer": "Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet, men Retsinformation fører den som gældende, og kataloget tager status derfra. Tvivlen om LBK nr. 333 af 2013 er afklaret 23/12/2026: LBK nr. 935 af 17/9/2012 bekendtgør lov nr. 456 af 18/5/2011, LBK nr. 333 af 20/3/2013 bekendtgør loven efter LBK nr. 935, og lov nr. 597 af 2013 § 193, stk. 5, ophæver loven, jf. LBK nr. 333, den 22/7/2014. Klagekanten fra Erhvervsankenævnet (§ 220) er derfor forældet på samme grundlag som tilsyns- og domstolsprøvelseskanten, der er fjernet. Åbent er et valg: skal kataloget afvige fra Retsinformations status, når en anden lov har ophævet en lov i sin helhed, og i så fald efter en regel eller en håndført liste.",
-   "efter": "Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet, men Retsinformation fører den som gældende, og registerets dokumentfortegnelse tager status derfra. Tvivlen om LBK nr. 333 af 2013 er afklaret 23/12/2026: LBK nr. 935 af 17/9/2012 bekendtgør lov nr. 456 af 18/5/2011, LBK nr. 333 af 20/3/2013 bekendtgør loven efter LBK nr. 935, og lov nr. 597 af 2013 § 193, stk. 5, ophæver loven, jf. LBK nr. 333, den 22/7/2014. At Erhvervsankenævnet er klageinstans (§ 220), er derfor forældet, ligesom tilsynet og domstolsprøvelsen, der er fjernet. Åbent er, om dokumentfortegnelsen skal afvige fra Retsinformations status, når en anden lov har ophævet en lov i sin helhed, og i så fald efter en regel eller en håndført liste.",
+   "efter": "Lov nr. 456 af 2011 om investeringsforeninger m.v. er ophævet, men Retsinformation fører den som gældende, og registerets dokumentfortegnelse tager status derfra. Tvivlen om LBK nr. 333 af 2013 er afklaret 23/12/2026: LBK nr. 935 af 17/9/2012 bekendtgør lov nr. 456 af 18/5/2011, LBK nr. 333 af 20/3/2013 bekendtgør loven efter LBK nr. 935, og lov nr. 597 af 2013 § 193, stk. 5, ophæver loven, jf. LBK nr. 333, den 22/7/2014. At Erhvervsankenævnet er klageinstans (§ 220), er derfor forældet på samme grundlag som tilsynet og domstolsprøvelsen, der er fjernet fra registeret. Åbent er, om dokumentfortegnelsen skal afvige fra Retsinformations status, når en anden lov har ophævet en lov i sin helhed, og i så fald efter en regel eller en håndført liste.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7456,7 +7504,7 @@
    "hvor": "Folketingets egne sider (ft.dk)",
    "felt": "beskrivelse",
    "foer": "ft.dk og folketingstidende.dk svarer 403 med botkontrol, også på robots.txt (ft.dk), og statsrevisorerne.dk viderestiller til ft.dk. Folketingsorganernes egne sider er derfor ikke åbnet, og feltet url er tomt på de nye instanser.",
-   "efter": "ft.dk og folketingstidende.dk svarer 403 med botkontrol, også på robots.txt (ft.dk), og statsrevisorerne.dk viderestiller til ft.dk. Folketingsorganernes egne sider er derfor ikke åbnet, og adressen er tom for de nye instanser.",
+   "efter": "ft.dk og folketingstidende.dk svarer 403 med botkontrol, også på robots.txt (ft.dk), og statsrevisorerne.dk viderestiller til ft.dk. Folketingsorganernes egne sider er derfor ikke åbnet, og der er ikke angivet nogen adresse for de instanser, der er nye i registeret.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7520,7 +7568,7 @@
    "hvor": "Garantifonden for skadesforsikringsselskabers site",
    "felt": "beskrivelse",
    "foer": "Fondens eget site er ikke fundet, så noden har ingen url.",
-   "efter": "Fondens eget site er ikke fundet, så der er ingen adresse.",
+   "efter": "Fondens eget site er ikke fundet, så der er ikke angivet nogen adresse.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7632,7 +7680,7 @@
    "hvor": "BEK 27/1994: tilsynet med det kommunale redningsberedskab og henlæggelse af beføjelser til Beredskabsstyrelsen",
    "felt": "beskrivelse",
    "foer": "Retsinformation fører BEK nr. 27 af 14/01/1994 om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen som gældende (Valid) under Ministeriet for Samfundssikkerhed og Beredskab, ændret ved BEK 999 af 27/11/1996. Bekendtgørelsen er node (bek-brs-tilsyn-henlaeggelse) fra runde 12, men Retsinformations XML indeholder kun metadata, så paragrafferne og den præcise hjemmelsbestemmelse er ikke læst; at beredskabsloven er den lov, bekendtgørelsen vedrører, fremgår af Retsinformation. Den kan vise, i hvilket omfang tilsynsbemyndigelsen i beredskabslovens § 4, stk. 2, er udnyttet, hvilket noten på sty-beredskabsstyrelsen kalder uafklaret.",
-   "efter": "Retsinformation fører BEK nr. 27 af 14/01/1994 om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen som gældende (Valid) under Ministeriet for Samfundssikkerhed og Beredskab, ændret ved BEK 999 af 27/11/1996. Bekendtgørelsen er med i registeret (bek-brs-tilsyn-henlaeggelse), men Retsinformation har kun metadata, så paragrafferne og den præcise hjemmelsbestemmelse er ikke læst; at beredskabsloven er den lov, bekendtgørelsen vedrører, fremgår af Retsinformation. Den kan vise, i hvilket omfang tilsynsbemyndigelsen i beredskabslovens § 4, stk. 2, er udnyttet, hvilket noten på sty-beredskabsstyrelsen kalder uafklaret.",
+   "efter": "Retsinformation fører BEK nr. 27 af 14/01/1994 om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen som gældende (Valid) under Ministeriet for Samfundssikkerhed og Beredskab, ændret ved BEK 999 af 27/11/1996. Bekendtgørelsen er med i registeret (bek-brs-tilsyn-henlaeggelse), men Retsinformations XML indeholder kun metadata, så paragrafferne og den præcise hjemmelsbestemmelse er ikke læst; at beredskabsloven er den lov, bekendtgørelsen vedrører, fremgår af Retsinformation. Den kan vise, i hvilket omfang tilsynsbemyndigelsen i beredskabslovens § 4, stk. 2, er udnyttet, hvilket noten på sty-beredskabsstyrelsen kalder uafklaret.",
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
@@ -7900,6 +7948,14 @@
    "proveniens_til": "hullets proveniens og denne fil"
   },
   {
+   "slags": "hul",
+   "hvor": "Afgørelser fra Den Nationale Klageinstans mod Mobning",
+   "felt": "beskrivelse",
+   "foer": "Klageinstansens sider på uvm.dk nævner ingen offentliggjorte afgørelser, praksisoversigt eller sagsnumre. Søgning på nettet var ikke mulig, fordi kørslens samlede antal søgninger var brugt.",
+   "efter": "Klageinstansens sider på uvm.dk nævner ingen offentliggjorte afgørelser, praksisoversigt eller sagsnumre. Søgning på nettet var ikke mulig.",
+   "proveniens_til": "hullets proveniens og denne fil"
+  },
+  {
    "slags": "konflikt",
    "hvor": "0",
    "felt": "uafklarede_konflikter.0",
@@ -7944,7 +8000,7 @@
    "hvor": "16",
    "felt": "uafklarede_konflikter.16",
    "foer": "Metodebegrænsning: Søgebudgettet (WebSearch) blev opbrugt under afstemningen. Landsbyggefondens ressort, andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren/Digitaliseringsstyrelsen efter 3/6/2026 kunne derfor ikke efterprøves yderligere.",
-   "efter": "Metodebegrænsning: muligheden for flere søgninger var brugt op, mens uoverensstemmelserne blev afklaret. Landsbyggefondens ressort, andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren/Digitaliseringsstyrelsen efter 3/6/2026 kunne derfor ikke efterprøves yderligere.",
+   "efter": "Metodebegrænsning: der kunne ikke søges mere, mens uoverensstemmelserne blev afklaret. Landsbyggefondens ressort, andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren/Digitaliseringsstyrelsen efter 3/6/2026 kunne derfor ikke efterprøves yderligere.",
    "proveniens_til": "denne fil"
   },
   {
