@@ -346,12 +346,20 @@ class Data:
         return [h for h in self.register["huller"] if any(self._dokument_for.get(n, n) == id for n in h.get("noder") or [])]
 
     @cached_property
-    def _aendret_af(self) -> dict[str, list[dict]]:
-        indeks = defaultdict(list)
-        for dok in self.gaeldende.values():
+    def _aendret_af(self) -> dict[str, dict[str, str]]:
+        """Metoden bag hver ændring. Retsinformations egen liste (senere_aendret_ved) går forud for katalogets sammenligning af titler."""
+        indeks = defaultdict(dict)
+        for id, dok in self.gaeldende.items():
             for maal in dok.get("aendrer") or []:
-                indeks[maal].append(dok)
+                indeks[maal][id] = "retsinformation"
+        for kant in self._katalogkanter:
+            if kant["metode"] == "titel-navnematch" and kant["from"] in indeks.get(kant["to"], {}):
+                indeks[kant["to"]][kant["from"]] = kant["metode"]
+        for kant in self._katalogkanter:
+            if senere := kant.get("senere_aendret_ved"):
+                indeks[kant["to"]].update(dict.fromkeys(senere, "retsinformation"))
         return indeks
 
-    def aendret_af(self, dok_id: str) -> list[dict]:
-        return sorted(self._aendret_af.get(dok_id, []), key=lambda d: (udstedt(d), d["id"]), reverse=True)
+    def aendret_af(self, dok_id: str) -> list[tuple[dict, str]]:
+        fundet = [(self.dokumenter[id], metode) for id, metode in self._aendret_af.get(dok_id, {}).items()]
+        return sorted(fundet, key=lambda par: (udstedt(par[0]), par[0]["id"]), reverse=True)

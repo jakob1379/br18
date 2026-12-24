@@ -254,21 +254,50 @@ class RelationerTest(unittest.TestCase):
         for kant in aendrede:
             sti = sted(bygget(), kant["from"])
             raekke = self.raekke(bygget(), sti, overskrifter(kant)[0], kant["to"])
-            self.assertIn("dokumentet er senere ændret ved", tekst(raekke))
+            self.assertIn("dokumentet er senere ændret ved", tekst(raekke).lower())
             for id in kant["senere_aendret_ved"]:
                 self.assertIn(f"dok/{id}", maal(raekke, sti))
             self.assertEqual("(ikke gældende)" in tekst(raekke), "dokumentstatus" in kant)
 
     def test_mange_senere_aendringer_i_en_raekke_er_foldet_med_antal(self) -> None:
         ud, nye = aendret()
+        ventede = ["lta-2025-1641", "lta-2023-1793", "lta-2022-1311", *reversed(nye[:3])]
         for sti, titel, id in ((f"dok/{LEJELOVEN}", "Klageinstans", "naevn-huslejenaevn"), ("myndigheder/naevn-huslejenaevn", "Behandler klager efter eller over", LEJELOVEN)):
             raekke = self.raekke(ud, sti, titel, id)
             aaben, foldet = raekke.split("<details", 1)
-            self.assertIn("<summary>Dokumentet er senere ændret ved 3 regler</summary>", foldet)
+            self.assertIn(f"<summary>Dokumentet er ændret ved {len(ventede)} regler</summary>", foldet)
             self.assertNotIn('class="note"', raekke)
-            self.assertEqual([[m for m in maal(p, sti) if m.startswith("dok/")] for p in raekker(foldet)], [[f"dok/{i}"] for i in nye[:3]])
-            self.assertFalse(set(maal(aaben, sti)) & {f"dok/{i}" for i in nye[:3]})
+            self.assertEqual([[m for m in maal(p, sti) if m.startswith("dok/")] for p in raekker(foldet)], [[f"dok/{i}"] for i in ventede])
+            self.assertFalse(set(maal(aaben, sti)) & {f"dok/{i}" for i in ventede})
             self.assertIn("sandsynlig", tekst(aaben))
+
+    def test_advarslen_og_raekkerne_viser_den_samme_liste_over_aendringer(self) -> None:
+        sammenlignet = 0
+        for ud in (bygget(), aendret()[0]):
+            for fil in sorted((ud / "site/dok").glob("*/index.html")):
+                sti = f"dok/{fil.parent.name}"
+                html_ = artikel(ud, sti)
+                fundet = re.search(r'(?s)<(details|div) class="(?:admonition )?warning">(.*?)</\1>', html_)
+                advarsel = [(maal(r, sti), tekst(r)) for r in raekker(fundet[2])] if fundet else []
+                titel = tekst(re.search(r"(?s)<(summary|p)\b.*?</\1>", fundet[2])[0]) if fundet else ""
+                with self.subTest(sti):
+                    self.assertEqual(sum(map(int, re.findall(r"\b\d+\b", titel))), len(advarsel))
+                    for antal, liste in re.findall(r"(?s)<summary>Dokumentet er (?:senere )?ændret ved (\d+) regler</summary><ul>(.*?)</ul>", html_):
+                        self.assertEqual(int(antal), len(advarsel))
+                        self.assertEqual([(maal(r, sti), tekst(r)) for r in raekker(liste)], advarsel)
+                        sammenlignet += 1
+                    for r in re.findall(r"(?s)dokumentet er (?:senere )?ændret ved (.*?)(?: · |</li>)", html_):
+                        self.assertEqual("; ".join(t for _, t in advarsel), tekst(r))
+                        sammenlignet += 1
+        self.assertGreaterEqual(sammenlignet, 4)
+
+    def test_hver_aendring_har_sin_kilde(self) -> None:
+        html_ = artikel(aendret()[0], f"dok/{LEJELOVEN}")
+        linjer = [tekst(r) for r in raekker(re.search(r'(?s)<details class="warning">.*?</details>', html_)[0])]
+        titelmatch = [r for r in linjer if "sandsynlig" in r and r.endswith("fundet ved at sammenligne titler")]
+        self.assertEqual(len(titelmatch), 3)
+        self.assertTrue(all(r.endswith("oplyst af Retsinformation") for r in linjer if r not in titelmatch))
+        self.assertIn("Ændret af 3 ændringslove og 3 love", tekst(html_))
 
     def test_registerets_begrundelse_staar_foldet_under_raekken_paa_begge_sider(self) -> None:
         egne_ord = [k for k in kanter() if k["metode"] == "bestemmelse" or "domaener" in k]
