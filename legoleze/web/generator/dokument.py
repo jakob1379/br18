@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from collections import Counter
 from collections.abc import Iterator
 
 import lister
@@ -14,8 +15,10 @@ AENDRINGSTYPER = {
     "ændringslov": ("ændringslov", "ændringslove"),
     "ændringsbekendtgørelse": ("ændringsbekendtgørelse", "ændringsbekendtgørelser"),
     "ændringsanordning": ("ændringsanordning", "ændringsanordninger"),
+    "lov": ("lov", "love"),
+    "ikrafttrædelsesbekendtgørelse": ("ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesbekendtgørelser"),
+    "ikrafttrædelsesanordning": ("ikrafttrædelsesanordning", "ikrafttrædelsesanordninger"),
 }
-IKRAFTTYPER = {"ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesanordning"}
 
 
 def sider(data: Data) -> Iterator[tuple[str, str]]:
@@ -49,17 +52,17 @@ def side(data: Data, dok: dict, fra: str) -> str:
 
 
 def advarsel(data: Data, dok: dict, fra: str) -> str:
-    aendringer = [d for d in data.aendret_af(dok["id"]) if d["type"] in AENDRINGSTYPER]
-    if not aendringer:
+    linjer = relationer.aendringer(data, dok["id"], fra)
+    if not linjer:
         return ""
-    alle_senere = all(udstedt(d) >= udstedt(dok) for d in aendringer)
-    antal = []
-    for type_, navne in AENDRINGSTYPER.items():
-        if n := sum(d["type"] == type_ for d in aendringer):
-            antal.append(f"{n} {'senere ' if alle_senere else ''}{navne[n > 1]}")
+    typer = Counter(d["type"] for d, _ in linjer)
+    if ukendte := typer.keys() - AENDRINGSTYPER.keys():
+        raise SystemExit(f"Ukendt type ændring: {', '.join(sorted(ukendte))} mangler i AENDRINGSTYPER i generator/dokument.py ({dok['id']})")
+    senere = relationer.senere(dok, linjer)
+    antal = [f"{n} {senere}{navne[n > 1]}" for type_, navne in AENDRINGSTYPER.items() if (n := typer[type_])]
     tekst = " og ".join(filter(None, [", ".join(antal[:-1]), antal[-1]]))
-    boks = "???" if len(aendringer) > relationer.MAKS_AABNE_AENDRINGER else "!!!"
-    return "\n".join([f'{boks} warning "Ændret af {tekst}. Teksten er som udstedt."', "", *(f"    - {lister.raekke(data, d['id'], fra)}" for d in aendringer)])
+    boks = "???" if len(linjer) > relationer.MAKS_AABNE_AENDRINGER else "!!!"
+    return "\n".join([f'{boks} warning "Ændret af {tekst}. Teksten er som udstedt."', "", *(f"    - {linje}" for _, linje in linjer)])
 
 
 def oplysninger(data: Data, dok: dict, fra: str) -> str:
@@ -73,7 +76,7 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
     ]
     if dok["territorium"] != "DK":
         raekker.append(("Område", etiket("territorium", dok["territorium"])))
-    if ikraft := [d for d in data.aendret_af(dok["id"]) if d["type"] in IKRAFTTYPER]:
+    if ikraft := [d for d, metode in data.aendret_af(dok["id"]) if relationer.saetter_i_kraft(d, metode)]:
         raekker.append(("Sat i kraft ved", "<br>".join(lister.raekke(data, d["id"], fra) for d in ikraft)))
     return "\n".join([f"## Oplysninger {md.SKJUL}", "", "| Felt | Oplysning |", "|---|---|", *(f"| {felt} | {vaerdi} |" for felt, vaerdi in raekker)])
 

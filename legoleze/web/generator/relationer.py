@@ -9,12 +9,13 @@ from itertools import product
 import lister
 import lovtekst
 import md
-from data import EU_TYPER, Data, mappe, samling
+from data import EU_TYPER, Data, mappe, samling, udstedt
 from etiketter import etiket
 
 MAKS_AABNE_RAEKKER = 25
 MAKS_AABNE_OVER_TEKST = 10
 MAKS_AABNE_AENDRINGER = 2
+IKRAFTTYPER = {"ikrafttrædelsesbekendtgørelse", "ikrafttrædelsesanordning"}
 RAEKKEFOELGE = [
     ("hjemmel_for", "ind"),
     ("hjemmel_for", "ud"),
@@ -128,9 +129,10 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     if (version := kant.get("gaeldende_version")) and fjern == ejer != id:
         udgave = "gældende udgave" if version in data.gaeldende else "seneste udgave"
         dele.append(f"{udgave}: {'dette dokument' if version == id else lister.raekke(data, version, fra)}")
-    senere = [lister.raekke(data, i, fra) for i in kant.get("senere_aendret_ved") or []]
-    if 0 < len(senere) <= MAKS_AABNE_AENDRINGER:
-        dele.append(f"dokumentet er senere ændret ved {'; '.join(senere)}")
+    aendret = aendringer(data, kant["to"], fra) if kant.get("senere_aendret_ved") else []
+    tidspunkt = senere(data.dokumenter[kant["to"]], aendret) if aendret else ""
+    if 0 < len(aendret) <= MAKS_AABNE_AENDRINGER:
+        dele.append(f"dokumentet er {tidspunkt}ændret ved {'; '.join(linje for _, linje in aendret)}")
     if kant["sikkerhed"] != "verificeret":
         dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)} {metoder(kant)}")
     elif "registry" in kant["metoder"]:
@@ -138,9 +140,28 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     if kildetekst := vis_kilder(data, kant):
         dele.append(kildetekst)
     linje = " · ".join(dele)
-    if len(senere) > MAKS_AABNE_AENDRINGER:
-        linje += md.foldet(f"Dokumentet er senere ændret ved {len(senere)} regler", f"<ul>{''.join(f'<li>{i}</li>' for i in senere)}</ul>")
+    if len(aendret) > MAKS_AABNE_AENDRINGER:
+        linje += md.foldet(f"Dokumentet er {tidspunkt}ændret ved {len(aendret)} regler", f"<ul>{''.join(f'<li>{i}</li>' for _, i in aendret)}</ul>")
     return linje + begrundelse(data, kant, fra)
+
+
+def aendringer(data: Data, id: str, fra: str) -> list[tuple[dict, str]]:
+    """Alle kendte ændringer af dokumentet, hver med sin linje, så advarslen og rækkerne viser den samme liste."""
+    linjer = []
+    for dok, metode in data.aendret_af(id):
+        if not saetter_i_kraft(dok, metode):
+            usikker = f"{md.sikkerhed('sandsynlig', fra)}, " if metode == "titel-navnematch" else ""
+            linjer.append((dok, f"{lister.raekke(data, dok['id'], fra)}, {usikker}{etiket('metode', metode)}"))
+    return linjer
+
+
+def saetter_i_kraft(dok: dict, metode: str) -> bool:
+    """Står en ikrafttrædelsesbekendtgørelse i Retsinformations liste over senere ændringer, er den en ændring som de andre."""
+    return dok["type"] in IKRAFTTYPER and metode == "titel-navnematch"
+
+
+def senere(dok: dict, aendret: list[tuple[dict, str]]) -> str:
+    return "senere " if all(udstedt(d) > udstedt(dok) for d, _ in aendret) else ""
 
 
 def gyldig_fra(kant: dict) -> list[str]:
