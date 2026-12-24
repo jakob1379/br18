@@ -69,7 +69,7 @@ ARBEJDSNOTE = re.compile(
     r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\b(?:delegations|klageinstans|klage|tilsyns|hjemmels|ressortansvars|ressort)kant|(?<!union )\bregistry(?:\'?et|-)"
     r"|\b\w+-agent(?:en|er|erne)?\b|\bsubagent|\bkontrolagent|\b(?!(?:emas|ets)-)\w*[a-zæøå]-verifikator|\baf verifikator:|\borkestrator|\bscope\b(?![ -]\d)|\bid-konvention|\bnyt (?:samle-)?id\b(?!-)|\bhullet lukkes\b|\bdenne (?:pakke|kortlægning)\b|\b(?:denne|tidligere|senere) (?:runde|kørsel)\b|\bkørslens\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
     r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| ")
-IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "katalog_id", "oprindelige_emner",
+IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "katalog_id", "oprindelige_emner",
                     "krydsref_moenstre", "ingest", "proveniens"}
 
 
@@ -174,7 +174,7 @@ def arbejdsnoter(where: str, post) -> list[str]:
         return [x for k, v in post.items() if k not in IKKE_LAESERTEKST for x in arbejdsnoter(f"{where}.{k}", v)]
     if isinstance(post, list):
         return [x for i, v in enumerate(post) for x in arbejdsnoter(f"{where}[{i}]", v)]
-    m = ARBEJDSNOTE.search(post) if isinstance(post, str) else None
+    m = ARBEJDSNOTE.search(post) if isinstance(post, str) and not URL_RE.match(post) else None
     return [f"{where}: arbejdsnote i teksten til læseren: {m.group(0).strip()[-60:]!r}"] if m else []
 
 
@@ -805,6 +805,7 @@ def selftest() -> None:
                  "Den eksisterende delegationskant har kun én kilde.", "Står i identifikatorer.senere_aendringer.", "Registry'et mangler den."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
+    assert arbejdsnoter("n", {"licens": {"vaerdi": "Set i JGA-205."}}) and not arbejdsnoter("n", {"url": {"vaerdi": "https://github.com/x/danish-law-mcp"}})
     for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/../x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
         assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
@@ -825,7 +826,7 @@ def main() -> int:
     errors = validate(reg)
     if kat is not None:
         errors += validate_katalog(reg, kat)
-    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens") or [] if isinstance(p, dict) and "fil" in p}
+    spor = {p["fil"] for post in (*reg["nodes"], *reg["edges"], *reg["huller"]) for p in post.get("proveniens") or [] if isinstance(p, dict) and isinstance(p.get("fil"), str)}
     errors += [f"proveniens: filen findes ikke: {fil}" for fil in sorted(spor) if not (ROOT.parent / fil).is_file()]
     if errors:
         print(f"registry.yaml: {len(errors)} fejl", file=sys.stderr)

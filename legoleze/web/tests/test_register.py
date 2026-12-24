@@ -273,7 +273,7 @@ class RegisterTest(unittest.TestCase):
         self.assertEqual(len(spor), 3)
         for fil in (bygget() / "site").rglob("*.html"):
             for linje in spor:
-                self.assertNotIn(linje, fil.read_text(encoding="utf-8"), fil)
+                self.assertNotIn(html.unescape(linje), html.unescape(fil.read_text(encoding="utf-8")), fil)
 
     def test_tidligere_navn_oeverst_paa_siden_har_markering(self) -> None:
         sider = {s: n for n in NODER.values() if n.get("tidligere_navne") and (s := sted(n)) and s.startswith(("myndigheder/", "kilder/"))}
