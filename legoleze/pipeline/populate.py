@@ -1223,7 +1223,7 @@ def selftest() -> None:
     tilsyn = {"from": "sty-ny", "type": "tilsyn", "to": "sty-ankestyrelsen", "beskrivelse": "§ 1.", "belaeg": [{**b[0], "citat": "ordret citat med node 3 | JGA-1"}]}
     ren = {"omraade": "x", "noter": "Fundet i JGA-205, runde 11.", "noder": [sty], "kanter": [tilsyn], "huller": [{"emne": "Vilkår", "type": "uklart", "beskrivelse": "Ikke fundet."}]}
     assert check(ren, ids, edges) == []
-    for galt in ("Set i JGA-205.", "Se raw/populate/x.json.", "Siden har en botmur.", "Har egen node.", "Første note. | Anden note."):
+    for galt in ("Set i JGA-205.", "Se raw/populate/x.json.", "Siden har en botmur.", "Har egen node.", "Første note. | Anden note.", "Haiku har klassificeret.", "Regnet af eksport.py."):
         for snavs in ({"noder": [{**sty, "note": galt}]}, {"noder": [{**sty, "url": {**sty["url"], "note": galt}}]}, {"kanter": [{**tilsyn, "beskrivelse": galt}]},
                       {"huller": [{**ren["huller"][0], "beskrivelse": galt}]}, {"huller": [{**ren["huller"][0], "emne": galt}]}):
             assert any("arbejdsnote" in e for e in check({**ren, **snavs}, ids, edges)), (galt, snavs)

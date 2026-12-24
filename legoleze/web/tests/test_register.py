@@ -26,7 +26,7 @@ NODER = {n["id"]: n for n in REGISTER["nodes"]}
 EU = {e["id"] for e in laes_linjer(FIXTURE / "dk-regulering/katalog/eu_index.jsonl")}
 KENDTE_ID = "|".join(map(re.escape, sorted({*NODER, *EU, *dokumenter()}, key=len, reverse=True)))
 ID = re.compile(rf"(?<![\w/.-])(?:{KENDTE_ID})(?![\w/]|-\w)")
-OMSKREVET = re.compile(rf"{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b(?:Haiku|Opus|Sonnet)\b|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
+OMSKREVET = re.compile(rf"{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
 BINDENDE = {
     "bindende": "bindende",
     "vejledende": "vejledende",

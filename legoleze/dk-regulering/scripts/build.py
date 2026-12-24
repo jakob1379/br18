@@ -64,8 +64,11 @@ URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
 ARBEJDSNOTE = re.compile(
-    r"JGA-\d+|\b(?:raw|intermediate|pipeline)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi)\b|\b[Rr]unde \d{1,2}\b"
-    r"|(?i:(?<![\w/])(?:\w+-)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.\w))|\A[^©]*? \| ")
+    r"JGA-\d+|\b(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi)\b|\b[Rr]unde \d{1,2}\b"
+    r"|\b(?:Haiku|Opus|Sonnet)\b|\bmeta\.\w|\b[\w-]+\.(?:py|jsonl|tsv)\b|\bLeveret (?:\d{4}-|\d{1,2}/)|\b(?:RETTET|RETTELSE|VERIFIKATION)\b(?=:| \d)|\bRAG-|\bKortlægning [AB]\b"
+    r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\bregistry\b(?!\.\w)"
+    r"|\b\w+-agenten\b|\b\w*[a-zæøå]-verifikator|\borkestrator|\bscope\b|\bid-konvention|\bnyt (?:samle-)?id\b|\bhullet lukkes\b|\bdenne (?:kørsel|pakke|kortlægning)\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
+    r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| ")
 IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "vaerdi", "eli", "celex", "katalog_id", "oprindelige_emner",
                     "krydsref_moenstre", "ingest", "proveniens"}
 
@@ -166,7 +169,7 @@ def validate(reg: dict) -> list[str]:
 
 
 def arbejdsnoter(where: str, post) -> list[str]:
-    """Én fejl for hver tekst til læseren med et sagsnummer, en filsti, et værktøj, en kørsel, et grafbegreb eller flere noter sat sammen med '|'."""
+    """Én fejl for hver tekst til læseren med et sagsnummer, en filsti, et værktøj, en model, en kørsel, et grafbegreb eller flere noter sat sammen med '|'."""
     if isinstance(post, dict):
         return [x for k, v in post.items() if k not in IKKE_LAESERTEKST for x in arbejdsnoter(f"{where}.{k}", v)]
     if isinstance(post, list):
@@ -775,8 +778,12 @@ def selftest() -> None:
     node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
     hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
-    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
-    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Hentet fra danish-law-mcp.", "Flyttet til adgang.note.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note."):
+    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01).", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Hentet fra danish-law-mcp.", "Flyttet til adgang.note.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note.",
+                 "Tilføjet af miljø-verifikator.", "Rettet i denne kørsel.", "Hovedbehandling hos natur-agenten.", "Haiku har klassificeret.", "Opus har rettet.", "Se meta.metode.", "Regnet af eksport.py.",
+                 "Dommene er i aendringer-domme.jsonl.", "Afviger fra baseline.", "AFVIGER FRA BASELINE: nyt ressort.", "Leveret 2026-12-23: kilden.", "Leveret 23/12/2026: kilden.", "Kortlægning A er uenig.",
+                 "Orkestratoren valgte typen.", "Ikke i facit.", "Set med lov-kommandoen.", "Auditsporet antog det.", "Ny domstolsnode.", "Gruppenode for skolerne.", "RETTELSE: en anden lov.", "Uden for scope.",
+                 "Slået op via katalogposten."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
     for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):

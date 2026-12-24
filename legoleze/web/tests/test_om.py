@@ -173,7 +173,7 @@ class OmTest(unittest.TestCase):
     def test_registerets_noter_vises_uden_datakoder_og_med_markeringer_som_links(self) -> None:
         note = (
             "Sat ud fra henviser_til (lex.dk, sandsynlig), (verificeret af styrelsen) og (ukendt). "
-            "Haiku-agenter gættede, og Opus rettede. Se katalog/retsinformation_ft.jsonl. Se org-evida. "
+            "Se org-evida. "
             "Kun domstolsproevelse mangler; siden viderestiller til registry.danak.dk."
         )
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(beskrivelse=note)))
@@ -181,8 +181,7 @@ class OmTest(unittest.TestCase):
         [sektion] = [d for d in afsnit(artikel(ud, "om/huller")).values() if "Sat ud fra" in tekst(d)]
 
         self.assertIn("»henviser til« (lex.dk", tekst(sektion))
-        self.assertIn("sprogmodel-agenter gættede, og en sprogmodel rettede", tekst(sektion))
-        self.assertIn("katalog/retsinformation_ft.jsonl. Se Evida.", tekst(sektion))
+        self.assertIn("Se Evida.", tekst(sektion))
         self.assertIn("Kun domstolsprøvelse mangler; siden viderestiller til registry.danak.dk.", tekst(sektion))
         self.assertLessEqual({f"../#{m}" for m in MARKERINGER}, links(sektion))
 
