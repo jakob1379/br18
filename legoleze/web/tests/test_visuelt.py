@@ -173,6 +173,12 @@ class VisueltTest(unittest.TestCase):
         self.assertTrue([n for n in navne if "(" in n])
         self.assertFalse([n for n in navne if ".pdf" in n.lower()])
 
+    def test_en_adresse_der_slutter_paa_pdf_kaldes_pdf(self) -> None:
+        navne = [n for sti in sider() for n in re.findall(r'href="[^"]*/(?:pdf|PDF)(?:\?[^"]*)?">([^<]*)</a>', artikel(bygget(), sti)) if not n.startswith("http")]
+
+        self.assertTrue([n for n in navne if ", PDF)" in n])
+        self.assertFalse([n for n in navne if re.search(r"/pdf\b|\bpdf\b", n)])
+
     def test_markeringer_staar_ikke_i_parentes(self) -> None:
         for sti in sider():
             with self.subTest(sti):
