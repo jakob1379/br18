@@ -61,7 +61,7 @@ def trin(d: dict) -> str | None:
 def aendringer(ids: dict, kanter) -> list[str]:
     """Trinnet aendring ud fra Lovtidende A-posterne og katalogets kanter: de forskrifter, senere_aendret_ved nævner på en kant på et gældende dokument (en kant uden
     dokumentstatus), og de dokumenter, hvis aendrer peger på et gældende hoveddokument i Lovtidende A. Kanternes først, så de gældende ændringsforskrifter, så resten
-    (historiske og ikrafttrædelsesbekendtgørelser, som eksport.py katalog ikke læser); nyeste først inden for hver."""
+    (historiske, ikrafttrædelsesbekendtgørelser og hovedlove, som eksport.py katalog ikke læser); nyeste først inden for hver."""
     kant = {a for e in kanter if "dokumentstatus" not in e for a in e.get("senere_aendret_ved", [])}
     hoved = lambda b: b in ids and ids[b].get("dokumentrolle") == "hoved" and ids[b]["status"]["vaerdi"] == "gældende"
     laest = lambda i: ids[i].get("dokumentrolle") == "ændring" and ids[i]["status"]["vaerdi"] == "gældende"

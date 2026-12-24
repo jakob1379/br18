@@ -173,6 +173,7 @@ KANT_IND = {
 }
 
 METODE = {
+    "aendrer-i": "oplyst af Retsinformation",
     "arvet": "overtaget fra den lovgivning, dokumentet hører under",
     "bestemmelse": "læst i dokumentets egne bestemmelser",
     "fodnote": "læst i dokumentets fodnote",
