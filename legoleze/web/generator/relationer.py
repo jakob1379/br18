@@ -132,7 +132,7 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     if 0 < len(senere) <= MAKS_AABNE_AENDRINGER:
         dele.append(f"dokumentet er senere ændret ved {'; '.join(senere)}")
     if kant["sikkerhed"] != "verificeret":
-        dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)}, {metoder(kant)}")
+        dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)} {metoder(kant)}")
     elif "registry" in kant["metoder"]:
         dele.append(metoder(kant))
     if kildetekst := vis_kilder(data, kant):
