@@ -3409,6 +3409,79 @@ nodes:
     begrundelse: Nødvendig for at læse ældre praksis; besvær 2, fordi API/bulk og licens ikke er dokumenteret
   note: ''
   katalog_id: lta-2019-929
+- id: raad-el-og-gasteknisk-sikkerhed
+  navn: Rådet for El- og Gasteknisk Sikkerhed
+  type: råd
+  ministerium: min-erhverv
+  status: aktiv
+  domaener:
+  - el-gas-vvs
+  tidligere_navne: []
+  hjemmel:
+    tekst: 'Elsikkerhedslovens § 25 (kapitel 5 ''Rådet for El- og Gasteknisk Sikkerhed''), som affattet ved lov nr. 637 af 11/06/2024 og indarbejdet
+      i LBK nr. 57 af 19/01/2026: ''Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren
+      vedrørende den sikkerhedstekniske udvikling på el- og gasområdet''. Den tidligere § 26 (10 medlemmer) er ophævet. Udmøntet ved BEK nr. 1170
+      af 2024 om Rådet for El- og Gasteknisk Sikkerhed, udstedt i medfør af § 25: erhvervsministeren nedsætter rådet, som er uafhængigt og sagkyndigt
+      og har 7 medlemmer, heraf én forperson. Rådet fastsætter selv sin forretningsorden, som ministeren godkender (§ 6). Rådet blev første gang
+      nedsat med virkning fra 1/1/2016. Sekretariatet er Sikkerhedsstyrelsen, der fra 1/1/2026 er en afdeling (Markedsovervågning) i Erhvervsstyrelsen.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+    - https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3
+    - https://www.lovguiden.dk/loven/elsikkerhedsloven
+    - https://sik.dk/nyheder/884
+    - https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen
+    sikkerhed: verificeret
+  dokumenttyper:
+    liste:
+    - type: rådgivning til erhvervsministeren om den sikkerhedstekniske udvikling på el- og gasområdet (bl.a. ved nye el- og gasforskrifter)
+      bindende: vejledende
+    - type: forretningsorden (fastsat af rådet, godkendt af ministeren)
+      bindende: bindende
+      note: kun internt for rådet
+    kilder:
+    - https://www.lovguiden.dk/loven/lov-nr-637-af-11-06-2024/3
+    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+    sikkerhed: verificeret
+  url:
+    vaerdi: ikke fundet
+    kilder: []
+    sikkerhed: ukendt
+  adgang:
+    vaerdier:
+    - ukendt
+    note: Rådets sider lå på sik.dk, som lukkede 18/12/2026. Erhvervsstyrelsen har samlet indhold fra sik.dk i vejledninger på erhvervsstyrelsen.dk;
+      en side om rådet er ikke fundet der.
+    kilder:
+    - https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed
+    sikkerhed: ukendt
+  identifikatorer:
+    andet: 'Hjemmel: elsikkerhedslovens § 25 (LBK nr. 57/2026). 7 medlemmer inkl. forperson, udpeget for op til 2 år (BEK 1170/2024 § 3); rådet
+      fik ny sammensætning fra 1. januar 2025.'
+    eli: eli/lta/2024/1170 (set som retsinformation.dk/eli/lta/2024/1170/pdf)
+    lovtidende: BEK nr. 1170 af 14/11/2024 om Rådet for El- og Gasteknisk Sikkerhed
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/57
+    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+    - https://via.ritzau.dk/pressemeddelelse/14232311/radet-for-el-og-gasteknisk-sikkerhed-oger-fokus-pa-den-gronne-omstilling?publisherId=90703
+    sikkerhed: verificeret
+  licens:
+    tekst: ukendt
+    kilder: []
+    sikkerhed: ukendt
+  opdatering:
+    frekvens: ikke angivet; rådet fik ny sammensætning fra 1. januar 2025, og medlemmerne udpeges for op til 2 år ad gangen
+    versionshistorik: Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves 1. januar 2027 ved BEK 962/2026.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+    - https://via.ritzau.dk/pressemeddelelse/14232311/radet-for-el-og-gasteknisk-sikkerhed-oger-fokus-pa-den-gronne-omstilling?publisherId=90703
+    - https://www.retsinformation.dk/eli/lta/2026/962
+    sikkerhed: verificeret
+  krydsref_moenstre:
+  - Rådet for El- og Gasteknisk Sikkerhed
+  note: Giver råd ved nye el- og gasforskrifter. Hjemlen er nu identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen
+    oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar
+    2027 ved BEK nr. 962 af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, læst 2026-11-12); elsikkerhedslovens § 25 er en kan-bestemmelse,
+    og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.
 edges:
 - type: delegation
   proveniens:
@@ -3771,6 +3844,15 @@ edges:
   sikkerhed: verificeret
   domaener:
   - bolig
+- type: hjemmel_for
+  from: bek-raad-el-og-gasteknisk-sikkerhed
+  to: raad-el-og-gasteknisk-sikkerhed
+  beskrivelse: Fastsætter rådets sammensætning (7 medlemmer), opgaver og sekretariat.
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1170/pdf
+  sikkerhed: verificeret
+  domaener:
+  - kritik:arbejdsmiljoe-brand-elgasvvs
 huller:
 - emne: Boligrettens hjemmelsparagraf og småsagsgrænsen
   proveniens:
@@ -3904,3 +3986,17 @@ huller:
   - DS-standarder
   - Harmoniserede standarder og Eurocodes bag betalingsmur
   - 'Dansk Standard: betalingsmur og adgang til standarder, der henvises til i lovgivning'
+- emne: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse
+  type: ikke-fundet
+  beskrivelse: 'Kontrolleret 24/12/2026 kun mod registerets dokumentfortegnelse (status 12/11/2026): en afløser, der er i kraft, er ikke fundet
+    for retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter. bek-raad-el-og-gasteknisk-sikkerhed
+    (ophæves 1/1/2027 ved BEK 962/2026): retsakten gælder endnu.'
+  noder:
+  - bek-raad-el-og-gasteknisk-sikkerhed
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1170
+  - https://www.retsinformation.dk/eli/lta/2026/962
+  domaener:
+  - datakilder-standarder
+  oprindelige_emner:
+  - JGA-615

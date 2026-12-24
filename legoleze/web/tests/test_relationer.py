@@ -20,6 +20,7 @@ from byg import (
     bygget,
     dokumenter,
     laes_linjer,
+    ret_dokument,
     ret_linjer,
     side,
     soegeindeks,
@@ -37,6 +38,7 @@ LEJELOVEN = "lta-2022-341"
 SKABELON = "lta-2013-1604"
 IKRAFT = "lta-2023-1699"
 NAEVNT_I_FELTET = "lta-2022-1311"
+KUN_I_SENERE = "lta-2017-472"
 UDEN_EGNE_REGLER = {25: "lta-2003-89", 26: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 MED_TEKST_UDEN_EGNE_REGLER = {10: "lta-2014-1249", 11: "lta-2025-1641"}
 REGLER = "Regler udstedt med hjemmel i denne"
@@ -140,6 +142,9 @@ def aendret() -> tuple[Path, list[str]]:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
         ret_linjer(data / KANTER, lambda k: k.update(kilder=[*k["kilder"], "https://example.org/note"]) if k["metode"] == "fodnote" else None)
         ret_linjer(data / KANTER, lambda k: k.update(sikkerhed="verificeret") if (k["from"], k["to"], k["metode"]) == (NAEVNT_I_FELTET, LEJELOVEN, "titel-navnematch") else None)
+        for id, sikkerhed, metode in ((NAEVNT_I_FELTET, "sandsynlig", "senere-aendringer"), ("lta-2023-1793", "verificeret", "senere-aendringer+tekst")):
+            grundlag = {"til": KUN_I_SENERE, "metode": metode, "sikkerhed": sikkerhed, "kilder": DOKUMENTER[KUN_I_SENERE]["kilder"]}
+            ret_dokument(data, id, aendrer=[*DOKUMENTER[id]["aendrer"], KUN_I_SENERE], aendrer_grundlag=[grundlag])
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=nye[:3]) if (k["from"], k["to"]) == ("naevn-huslejenaevn", LEJELOVEN) else None)
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=[LEJELOVEN, IKRAFT]) if (k["from"], k["to"]) == ("dom-boligretten", "lta-2019-929") else None)
 
@@ -316,6 +321,12 @@ class RelationerTest(unittest.TestCase):
             self.assertEqual("oplyst af Retsinformation" in tekst(linje), not gaet)
             for raekke in (linje, self.raekke(aendret()[0], sti, "Henvist til af", id)):
                 self.assertEqual("sandsynlig" in tekst(raekke), gaet)
+
+    def test_en_aendring_som_kun_det_aendrede_dokument_naevner_er_sandsynlig_indtil_teksten_bekraefter_den(self) -> None:
+        advarsel = re.search(r'(?s)<div class="admonition warning">.*?</div>', artikel(aendret()[0], f"dok/{KUN_I_SENERE}"))[0]
+        linjer = {id: tekst(next(r for r in raekker(advarsel) if viser(r, f"dok/{KUN_I_SENERE}", id))) for id in (NAEVNT_I_FELTET, "lta-2023-1793")}
+        self.assertTrue(linjer[NAEVNT_I_FELTET].endswith("sandsynlig oplyst af Retsinformation på det ændrede dokument"))
+        self.assertTrue(linjer["lta-2023-1793"].endswith(", oplyst af Retsinformation"))
 
     def test_registerets_begrundelse_staar_foldet_under_raekken_paa_begge_sider(self) -> None:
         egne_ord = [k for k in kanter() if k["metode"] == "bestemmelse" or "domaener" in k]

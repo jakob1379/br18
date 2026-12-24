@@ -7,7 +7,7 @@ from collections.abc import Iterator
 import lister
 import md
 import relationer
-from data import Data
+from data import Data, gaeldende
 from etiketter import etiket
 
 PAASTANDE = ("url", "hjemmel", "dokumenttyper", "adgang", "identifikatorer", "licens", "opdatering")
@@ -19,6 +19,7 @@ UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
 MAKS_NAVNELINJE = 120
 OPHOERT = ("nedlagt", "omdøbt", "ophævet")
 OPHOERTE = "Nedlagte og omdøbte"
+HUL_UDEN_GAELDENDE = "Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse"
 
 
 def fra_registeret(data: Data, noder: list[dict], id: str, fra: str, foerst: str = "") -> str:
@@ -53,6 +54,22 @@ def statusboks(node: dict) -> str:
     adresse = node["url"].get("vaerdi") or ""
     link = f" · Officiel adresse: {md.kilde(adresse)}" if adresse.startswith(("http://", "https://")) else ""
     return f'!!! {STATUSBOKS.get(node["status"], "warning")} "Status: {etiket("nodestatus", node["status"])} ifølge registeret{link}"'
+
+
+def ikke_gaeldende(data: Data, node: dict, fra: str) -> str:
+    dok = data.dokumenter.get(node.get("katalog_id"))
+    if not dok or gaeldende(dok):
+        return ""
+    status = dok["status"]
+    linjer = [
+        (
+            f"Retsinformation markerer dokumentet som ikke gældende pr. {md.dato(status['pr'])}: "
+            f"{md.kilde(dok['kilder'][0], 'Læs på Retsinformation')} · {md.sikkerhed(status['sikkerhed'], fra)}. "
+            "Registeret fører stadig retskilden som aktiv."
+        )
+    ]
+    linjer += [f"Registerets kendte hul: {data.prosa(hul['beskrivelse'], fra)}" for hul in data.huller_for(node["id"]) if hul["emne"] == HUL_UDEN_GAELDENDE]
+    return "\n".join(['!!! warning "Dokumentet står ikke som gældende"', *(f"\n    {linje}\n    {md.SKJUL}" for linje in linjer)])
 
 
 def paastande(data: Data, node: dict, fra: str) -> str:
@@ -187,6 +204,7 @@ def side(data: Data, node: dict, titel: str, fra: str) -> str:
         md.forside(navn, titel),
         md.broedkrumme(f"[{titel}](index.md)", etiket("nodetype", node["type"])),
         md.h1(navn),
+        ikke_gaeldende(data, node, fra),
         statusboks(node),
         navnelinje(data, node, fra),
         "" if node["type"] == "ministerium" else f"Ministerium: {ministerium}",

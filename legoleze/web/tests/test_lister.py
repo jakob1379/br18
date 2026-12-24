@@ -64,7 +64,9 @@ class ListerTest(unittest.TestCase):
 
         stjerne = f"dok/{STJERNE_I_TEKSTEN}/index.html"
         lovtekst = '<article><h2 id="tekst">Tekst</h2>%s</article>'
+        node = "bek-raad-el-og-gasteknisk-sikkerhed"
         tilfaelde = {
+            "slettet side for aktiv node uden gældende dokument": (lambda s: (s / f"kilder/{node}/index.html").unlink(), f"{node}: aktiv registernode uden side"),
             "slettet dokumentside": (lambda s: (s / lov).unlink(), LEJELOVEN),
             "slettet årsside": (lambda s: next(s.glob("praksis/dom/*/index.html")).unlink(), dom),
             "manglende anker": (lambda s: next(s.glob("praksis/dom/*/index.html")).write_text("<article></article>"), dom),
@@ -122,7 +124,7 @@ class ListerTest(unittest.TestCase):
         faner = re.search(r'(?s)<nav class="md-tabs".*?</nav>', side(bygget(), ""))[0]
 
         self.assertEqual(
-            [(tekst(f), re.search(r'href="([^"]*)"', f)[1]) for f in re.findall(r"(?s)<li.*?</li>", faner)],
+            [(tekst(f), re.search(r'href(?:="([^"]*)")?', f)[1] or "") for f in re.findall(r"(?s)<li.*?</li>", faner)],
             [
                 ("Forside", ""),
                 ("Emner", "./emner/"),

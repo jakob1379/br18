@@ -46,7 +46,9 @@ meta:
       dokumentrolle (hoved/ændring/ikrafttræden/ophævelse), udstedt_af{vaerdi, metode, praefiks, sikkerhed}, ministerium{vaerdi, sikkerhed, metode,
       pr} og retsomraade/domaener (kun gældende), gaeldende_version / nyeste_version_afloeser_mangler / afloeser_mangler, familie_metode (tidslinje,
       når lovens versioner er samlet efter Retsinformations tidslinje for loven; uden feltet er de samlet på titlen), afloeser{vaerdi, ophaevelse,
-      paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], eu_referencer[],
+      paragraf, paragraf_tekst, bevarer_regler, kilder, sikkerhed, metode} og afloeser_fra (den afløste families nyeste version), aendrer[], aendrer_grundlag[{til,
+      metode, sikkerhed, kilder}] (kun for de dokumenter i aendrer, der ikke kommer fra en ændringsforskrifts
+      ÆndrerI eller titel, altså dem, kun det ændrede dokuments SenereAendringer nævner, og dem, en hovedlov ændrer), eu_referencer[],
       registry_ids[], seed_fil (kun dokumenter fra bulk-høsten), n_paragraffer, n_definitioner og titelfodnote_affattet_ved (katalog-id for den
       gældende ændringsforskrift, der har affattet, ændret en del af eller ophævet dokumentets titelfodnote; kun på de dokumenter). Dokumenter
       uden for Lovtidende A har id, navn, type (Retsinformations egen dokumenttype med små bogstaver og bindestreger, når den ikke er en af katalogets),
@@ -183649,8 +183651,8 @@ huller:
 - emne: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse
   type: ikke-fundet
   beskrivelse: 'Kontrolleret 24/12/2026 kun mod registerets dokumentfortegnelse (status 12/11/2026 og 23/11/2026): en afløser, der er i kraft,
-    er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske dér; de har derfor ingen side på dette websted. bek-asbest
-    og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027. bek-maskiner
+    er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme
+    dokumenter. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027. bek-maskiner
     (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves
     1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som gældende
     version, og det er en anden lov. bek-trykbaerende-udstyr: en afløser for BEK 190/2015 er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og
