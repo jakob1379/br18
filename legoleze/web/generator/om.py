@@ -3,6 +3,7 @@ from __future__ import annotations
 import re
 from collections import Counter, defaultdict
 from collections.abc import Iterator
+from itertools import groupby
 
 import emner
 import md
@@ -223,14 +224,15 @@ def regeringen(data: Data) -> str:
     regering = data.register["regering"]
     aendringer = sorted(data.register["ressortomlaegninger"], key=lambda a: str(a["dato"]), reverse=True)
     brugte: set[str] = set()
-    poster = [
-        "\n\n".join([
-            f"### {md.dato(str(a['dato']))}: {data.prosa(a['omraade'], fra)} {{ #{anker('ressort', str(a['dato']), brugte)} }}",
-            f"Fra: {data.prosa(a['fra'], fra)} → Til: {data.prosa(a['til'], fra)}",
-            f"Retsakt: {data.prosa(a['retsakt'], fra)} · {md.sikkerhed(a['sikkerhed'], fra)} · {md.kildeliste(a.get('kilder') or [])}\n{{ .daempet }}",
-        ])
-        for a in aendringer
-    ]
+    poster = []
+    for dag, gruppe in groupby(aendringer, key=lambda a: str(a["dato"])):
+        poster.append(f"### {md.dato(dag)} {{ #{anker('ressort', dag, brugte)} }}")
+        for a in gruppe:
+            poster += [
+                f"Område: {data.prosa(a['omraade'], fra)}\n{{ .omraade }}",
+                f"Fra: {data.prosa(a['fra'], fra)} → Til: {data.prosa(a['til'], fra)}",
+                f"Retsakt: {data.prosa(a['retsakt'], fra)} · {md.sikkerhed(a['sikkerhed'], fra)} · {md.kildeliste(a.get('kilder') or [])}\n{{ .daempet }}",
+            ]
     dele = [
         md.forside("Regeringen"),
         "# Regeringen",

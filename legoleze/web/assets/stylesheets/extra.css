@@ -131,6 +131,9 @@
 .md-typeset h3[id^="ressort-"] ~ p:not(.daempet) {
   margin: 0.4em 0 0;
 }
+.md-typeset h3[id^="ressort-"] ~ p.daempet + p.omraade {
+  margin-top: 1.2em;
+}
 .md-typeset .daempet {
   color: var(--md-default-fg-color--light);
   font-size: 0.7rem;

@@ -122,15 +122,17 @@ class OmTest(unittest.TestCase):
     def test_regeringen_og_alle_ressortaendringer_staar_med_kilder(self) -> None:
         side_ = artikel(self.ud, "om/regeringen")
         synlig, regering = tekst(side_), self.register["regering"]
-        poster = {tekst(titel): html_ for titel, html_ in afsnit(side_).items() if re.match(r"\d\d-", titel)}
+        datoer = {tekst(titel): html_ for titel, html_ in afsnit(side_).items() if re.match(r"\d\d-", titel)}
 
         for parti in regering["partier"]:
             self.assertIn(parti, synlig)
         self.assertLessEqual({adresse(u) for u in regering["kilder"]}, links(side_))
         self.assertNotIn("<table", side_)
+        poster = {(dag, post) for dag, html_ in datoer.items() for post in re.split(r'(?=<p class="omraade">)', html_)[1:]}
+        self.assertEqual(set(datoer), {dato(a["dato"]) for a in self.register["ressortomlaegninger"]})
         self.assertEqual(len(poster), len(self.register["ressortomlaegninger"]))
         for aendring in self.register["ressortomlaegninger"]:
-            raekke = poster[f"{dato(aendring['dato'])}: {aendring['omraade']}"]
+            [raekke] = [p for dag, p in poster if dag == dato(aendring["dato"]) and f"Område: {aendring['omraade']}" in tekst(p)]
             self.assertRegex(tekst(raekke), r"Fra: .+ → Til: .+ Retsakt: .+ · kilder?: ")
             self.assertIn(aendring["retsakt"], tekst(raekke))
             self.assertLessEqual({adresse(u) for u in aendring["kilder"]}, links(raekke))
