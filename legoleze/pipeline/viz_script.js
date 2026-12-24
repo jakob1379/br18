@@ -652,7 +652,7 @@ const KROWS = K.rows.map(r => ({
   reg: r[9] ? r[9].split(',') : [],
   refs: r[10] ? r[10].split(',').map(x => ({ id: 'lta-' + x.replace('~', ''), c: x.endsWith('~') ? 'sandsynlig' : 'verificeret' })) : [],
   eu: r[11] ? r[11].split(',').map(x => ({ id: 'eu-' + x.replace('*', ''), imp: x.endsWith('*') })) : [],
-  am: r[12] ? r[12].split(',').map(x => 'lta-' + x) : [], lt: r[13],
+  am: r[12] ? r[12].split(',').map(x => ({ id: 'lta-' + x.replace('~', ''), c: x.endsWith('~') ? 'sandsynlig' : 'verificeret' })) : [], lt: r[13],
 }));
 const KIDX = new Map(KROWS.map(r => [r.id, r]));
 const katState = { q: '', min: 'alle', omr: 'alle', type: 'alle', limit: 200, sel: null };
@@ -732,7 +732,8 @@ function renderKatDetail(id) {
     katField('Nuværende ressort', r.mc, NODES.has(r.m) ? nodeLink(r.m) : katMinName(r.m), el('div', { class: 'knote', text: 'Klassificeret (Haiku) ud fra titel, udsteder og ressortfordelingen efter kgl. res. 3. juni 2026.' })),
     katField('Retsområde', null, KOMR[r.o] || r.o));
   if (r.reg.length) fields.append(katField('I registry', null, el('div', { class: 'nodes' }, r.reg.filter(x => NODES.has(x)).map(x => nodeLink(x)))));
-  if (r.am.length) fields.append(katField('Ændrer (ifølge titlen)', 'sandsynlig', el('ul', { style: 'margin:0;padding-left:18px' }, r.am.map(x => el('li', {}, katLink(x))))));
+  if (r.am.length) fields.append(katField('Ændrer', null, el('ul', { style: 'margin:0;padding-left:18px' }, r.am.map(x => el('li', {}, katLink(x.id), ' ', certMark(x.c)))),
+    el('div', { class: 'knote', text: '✓ = står i Retsinformations felt ÆndrerI; ≈ = fundet ved navnematch på titlen.' })));
   if (r.refs.length) fields.append(katField('Nævner disse love', null, el('ul', { style: 'margin:0;padding-left:18px' }, r.refs.map(x => el('li', {}, katLink(x.id), ' ', certMark(x.c)))),
     el('div', { class: 'knote', text: '✓ = nævnt med nummer og dato; ≈ = nævnt ved navn (titelmatch). Hjemmel kan ikke udledes, fordi præamblen mangler i bulk-kilden.' })));
   if (inb.length) fields.append(katField(`Nævnt af ${plural(inb.length, 'gældende dokument', 'gældende dokumenter')}`, null,
