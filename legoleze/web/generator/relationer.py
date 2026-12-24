@@ -134,7 +134,7 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     if 0 < len(aendret) <= MAKS_AABNE_AENDRINGER:
         dele.append(f"dokumentet er {tidspunkt}ændret ved {'; '.join(linje for _, linje in aendret)}")
     if kant["sikkerhed"] != "verificeret":
-        dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)}, {metoder(kant)}")
+        dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)} {metoder(kant)}")
     elif "registry" in kant["metoder"]:
         dele.append(metoder(kant))
     if kildetekst := vis_kilder(data, kant):
@@ -150,7 +150,7 @@ def aendringer(data: Data, id: str, fra: str) -> list[tuple[dict, str]]:
     linjer = []
     for dok, metode in data.aendret_af(id):
         if not saetter_i_kraft(dok, metode):
-            usikker = f"{md.sikkerhed('sandsynlig', fra)}, " if metode == "titel-navnematch" else ""
+            usikker = f"{md.sikkerhed('sandsynlig', fra)} " if metode == "titel-navnematch" else ""
             linjer.append((dok, f"{lister.raekke(data, dok['id'], fra)}, {usikker}{etiket('metode', metode)}"))
     return linjer
 

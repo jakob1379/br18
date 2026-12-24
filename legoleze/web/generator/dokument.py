@@ -105,4 +105,4 @@ def ressort(data: Data, dok: dict, fra: str) -> str:
 
 
 def paastand(vaerdi: str, sikkerhed: str, metode: str, fra: str) -> str:
-    return f"{vaerdi} · {md.sikkerhed(sikkerhed, fra)}, {metode}"
+    return f"{vaerdi} · {md.sikkerhed(sikkerhed, fra)} {metode}"

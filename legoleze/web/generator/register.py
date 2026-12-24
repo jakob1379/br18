@@ -88,12 +88,23 @@ def kort_svar(felt: str, indhold: dict, vaerdier: list[tuple[str, str]]) -> str:
 
 
 def navnelinje(data: Data, node: dict, fra: str) -> str:
-    """Tidligere navne står øverst, fordi det er dér, søgningen finder dem. Mange navne foldes sammen."""
+    """Tidligere navne står øverst, fordi det er dér, søgningen finder dem. Periode og kilder er foldet og søges ikke."""
     navne = node.get("tidligere_navne") or []
-    linje = "; ".join(f"{data.prosa(t['navn'], fra)} {md.sikkerhed(t['sikkerhed'], fra)}" for t in navne)
+    punkter = []
+    for post in navne:
+        belaeg_ = " · ".join([*navnedetaljer(data, post, fra), f"Kilder: {md.kilder(post.get('kilder') or [])}"])
+        punkter += [
+            f"- {data.prosa(post['navn'], fra)} {md.sikkerhed(post['sikkerhed'], fra)}",
+            f'    ??? diskret "Periode og kilder"\n\n        {belaeg_}\n        {md.SKJUL}',
+        ]
+    liste_ = "\n\n".join(punkter)
     if sum(len(t["navn"]) for t in navne) > MAKS_NAVNELINJE:
-        return f'??? diskret "Tidligere navne ({len(navne)})"\n\n    {linje}'
-    return f"Tidligere navne: {linje}" if navne else ""
+        return "\n".join([f'??? diskret "Tidligere navne ({len(navne)})"', "", *(f"    {linje}" if linje else "" for linje in liste_.splitlines())])
+    return f"Tidligere navne:\n\n{liste_}" if navne else ""
+
+
+def navnedetaljer(data: Data, post: dict, fra: str) -> list[str]:
+    return [f"{etiket('påstandsdel', k)}: {vaerdi(data, k, v, fra)}" for k, v in post.items() if k not in ARBEJDSFELTER | {"navn"} and v]
 
 
 def paastand(felt: str, vaerdier: list[tuple[str, str]], belaeg_: str) -> str:
@@ -106,8 +117,7 @@ def paastand(felt: str, vaerdier: list[tuple[str, str]], belaeg_: str) -> str:
 def tidligere_navne(data: Data, navne: list[dict], fra: str) -> str:
     punkter = []
     for post in navne:
-        dele = [f"**{data.prosa(post['navn'], fra)}**"]
-        dele += [f"{etiket('påstandsdel', k)}: {vaerdi(data, k, v, fra)}" for k, v in post.items() if k not in ARBEJDSFELTER | {"navn"} and v]
+        dele = [f"**{data.prosa(post['navn'], fra)}**", *navnedetaljer(data, post, fra)]
         punkter.append(f"- {' · '.join([*dele, belaeg(post, fra)])}")
     return "\n".join([f"### {etiket('påstand', 'tidligere_navne')} {md.SKJUL}", "", *punkter])
 
@@ -182,6 +192,6 @@ def side(data: Data, node: dict, titel: str, fra: str) -> str:
         navnelinje(data, node, fra),
         "" if node["type"] == "ministerium" else f"Ministerium: {ministerium}",
         relationer.sektioner(data, id, fra),
-        fra_registeret(data, [node], id, fra),
+        fra_registeret(data, [{**node, "tidligere_navne": []}], id, fra),
     ]
     return "\n\n".join(filter(None, dele)) + "\n"

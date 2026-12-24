@@ -53,7 +53,11 @@ def dokumenter_under(ud: Path, hub: str) -> list[str]:
 def henvisninger(data: Path, id: str) -> int:
     alle = dokumenter(data)
     register = yaml.safe_load((data / "dk-regulering/registry.yaml").read_text(encoding="utf-8"))
-    dokument = {n["id"]: n["katalog_id"] for n in register["nodes"] if n.get("katalog_id") and n["status"] != "ophævet"}
+    dokument = {
+        n["id"]: n["katalog_id"]
+        for n in register["nodes"]
+        if n.get("katalog_id") and not (n["status"] == "ophævet" and alle.get(n["katalog_id"], {}).get("status", {}).get("vaerdi") == "gældende")
+    }
     kanter = [*register["edges"], *laes_linjer(data / "dk-regulering/katalog/kanter.jsonl")]
     fra = {
         dokument.get(k["from"], k["from"])

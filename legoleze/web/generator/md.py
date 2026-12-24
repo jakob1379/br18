@@ -97,8 +97,11 @@ def kildelinks(urler: Iterable[str]) -> list[str]:
 
 def sidenavn(url: str) -> str:
     dele = [del_ for del_ in unquote(urlsplit(url).path).split("/") if del_]
+    pdf = bool(dele) and dele[-1].lower() == "pdf"
     if fra_retsinformation(url) and dele[:1] == ["eli"]:
-        return "/".join(dele[1:])
+        return f"{'/'.join(dele[1:-1])}, PDF" if pdf else "/".join(dele[1:])
+    if pdf:
+        return "PDF"
     navn = " ".join(re.split(r"[-_\s]+", re.sub(r"(?i)\.pdf$", "", dele[-1]))).strip() if dele else ""
     return f"{navn[:MAKS_KILDENAVN].rstrip()}…" if len(navn) > MAKS_KILDENAVN else navn or "forside"
 

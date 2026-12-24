@@ -393,6 +393,17 @@ class RelationerTest(unittest.TestCase):
         antal, indhold = sektion(ud, "dok/lta-2017-472", "Henvist til af")
         self.assertEqual((antal, tekst(indhold)), (0, udeladt))
 
+    def test_en_raekkes_markering_efterfoelges_ikke_af_komma(self) -> None:
+        markerede = [
+            punkt
+            for fil in (bygget() / "site").rglob("index.html")
+            for punkt in re.findall(r"(?s)<(?:li|td)>.*?</(?:li|td)>", fil.read_text(encoding="utf-8"))
+            if re.search(r'om/#\w+">\w+</a>', punkt)
+        ]
+
+        self.assertTrue(markerede)
+        self.assertFalse([p for p in markerede if re.search(r'om/#\w+">\w+</a>,', p)])
+
     def test_relationerne_er_ikke_i_soegeindekset(self) -> None:
         for ud in (bygget(), aendret()[0]):
             for punkt in soegeindeks(ud):

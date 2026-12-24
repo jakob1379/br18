@@ -3,14 +3,13 @@ from __future__ import annotations
 import re
 from collections import Counter, defaultdict
 from collections.abc import Iterator
+from itertools import groupby
 
-import emner
 import md
 from data import Data, gaeldende, mappe
 from etiketter import etiket
 from lister import dokumenter
 
-EMNEHUB = re.compile(r"emner/(?!uden-emne/)[^/]+/index\.md")
 ID_I_PARENTES = re.compile(r" \([a-z0-9]+(?:-[a-z0-9]+)+\)")
 MARKERINGER = {
     "verificeret": "Oplysningen er fundet i en officiel eller primær kilde. I dele af registeret er den kun set i et uddrag fra en søgning, ikke på selve siden.",
@@ -70,7 +69,7 @@ def soegeeksempler(data: Data) -> list[str]:
 
 def forsiden(data: Data, pr: str) -> str:
     lag = lagtal(data)
-    emnehubs = sum(bool(EMNEHUB.fullmatch(sti)) for sti, _ in emner.sider(data))
+    emnehubs = len({dok["retsomraade"] for dok in data.gaeldende.values() if dok.get("retsomraade") and data.har_side(dok)})
     med_tekst, med_side = tekstdaekning(data)
     myndigheder, eu, kilder = (len(data.ids_i_mappe(m)) for m in ("myndigheder", "eu", "kilder"))
     kort = [
@@ -223,14 +222,15 @@ def regeringen(data: Data) -> str:
     regering = data.register["regering"]
     aendringer = sorted(data.register["ressortomlaegninger"], key=lambda a: str(a["dato"]), reverse=True)
     brugte: set[str] = set()
-    poster = [
-        "\n\n".join([
-            f"### {md.dato(str(a['dato']))}: {data.prosa(a['omraade'], fra)} {{ #{anker('ressort', str(a['dato']), brugte)} }}",
-            f"Fra: {data.prosa(a['fra'], fra)} → Til: {data.prosa(a['til'], fra)}",
-            f"Retsakt: {data.prosa(a['retsakt'], fra)} · {md.sikkerhed(a['sikkerhed'], fra)} · {md.kildeliste(a.get('kilder') or [])}\n{{ .daempet }}",
-        ])
-        for a in aendringer
-    ]
+    poster = []
+    for dag, gruppe in groupby(aendringer, key=lambda a: str(a["dato"])):
+        poster.append(f"### {md.dato(dag)} {{ #{anker('ressort', dag, brugte)} }}")
+        for a in gruppe:
+            poster += [
+                f"Område: {data.prosa(a['omraade'], fra)}\n{{ .omraade }}",
+                f"Fra: {data.prosa(a['fra'], fra)} → Til: {data.prosa(a['til'], fra)}",
+                f"Retsakt: {data.prosa(a['retsakt'], fra)} · {md.sikkerhed(a['sikkerhed'], fra)} · {md.kildeliste(a.get('kilder') or [])}\n{{ .daempet }}",
+            ]
     dele = [
         md.forside("Regeringen"),
         "# Regeringen",

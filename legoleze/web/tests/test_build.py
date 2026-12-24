@@ -115,8 +115,12 @@ class BygTest(unittest.TestCase):
                     self.assertEqual("Sat i kraft ved" in tekst(html), any(x["type"].startswith("ikrafttrædelse") for x in aendret_af))
                 love = sum(d["type"] == "ændringslov" for d in aendret_af)
                 bekendtgoerelser = sum(d["type"] == "ændringsbekendtgørelse" for d in aendret_af)
-                forventet = f"{love} senere ændringslov" if love else f"{bekendtgoerelser} senere ændringsbekendtgørelse"
-                self.assertIn(f"Ændret af {forventet}", tekst(advarsel))
+                forventet = (
+                    f"{love} senere ændrings{'lov' if love == 1 else 'love'}"
+                    if love
+                    else f"{bekendtgoerelser} senere ændringsbekendtgørelse{'' if bekendtgoerelser == 1 else 'r'}"
+                )
+                self.assertRegex(tekst(advarsel), rf"Ændret af {forventet}\b")
 
     def test_ingen_raa_vaerdier_paa_siderne(self) -> None:
         raa = re.compile(r"haiku|opus|praefiks|retsinformation-eksport|\bmin-[a-z]|\\n|\(\s*\*|&quot;|&amp;|None|\{ ", re.IGNORECASE)

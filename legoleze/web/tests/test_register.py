@@ -27,6 +27,12 @@ EU = {e["id"] for e in laes_linjer(FIXTURE / "dk-regulering/katalog/eu_index.jso
 KENDTE_ID = "|".join(map(re.escape, sorted({*NODER, *EU, *dokumenter()}, key=len, reverse=True)))
 ID = re.compile(rf"(?<![\w/.-])(?:{KENDTE_ID})(?![\w/]|-\w)")
 OMSKREVET = re.compile(rf"{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b(?:Haiku|Opus|Sonnet)\b|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
+BINDENDE = {
+    "bindende": "bindende",
+    "vejledende": "vejledende",
+    "blandet": "både bindende og vejledende",
+    "ukendt": "ukendt, om de er bindende",
+}
 OVERSKRIFT = {
     "url": "Officiel adresse",
     "hjemmel": "Hjemmel",
@@ -80,7 +86,7 @@ def arbejdsnoter(html_: str) -> str:
 def vaerdier(noegle: str, v) -> tuple[list[str], list[str]]:
     """Det, læseren skal kunne se, og det, der skal kunne klikkes på."""
     if noegle == "liste":
-        return [s for post in v for s in (post["type"], post.get("note", ""))], []
+        return [s for post in v for s in (post["type"], BINDENDE[post["bindende"]], post.get("note", ""))], []
     if noegle == "senere_aendringer":
         return [a["betegnelse"] for a in v], [a["eli"] for a in v]
     if noegle == "vaerdier":
@@ -139,7 +145,9 @@ class RegisterTest(unittest.TestCase):
                         for notefelt in NOTEFELTER:
                             self.vist(arbejdsnoter(indhold), node[felt].get(notefelt) or "")
                 if navne := node.get("tidligere_navne"):
-                    punkter = re.findall(r"(?s)<li>.*?</li>", afsnit["Tidligere navne"])
+                    oeverst = s.startswith(("myndigheder/", "kilder/"))
+                    self.assertEqual("Tidligere navne" in afsnit, not oeverst)
+                    punkter = re.findall(r"(?s)<li>.*?</li>", indhold.split("<h2")[0] if oeverst else afsnit["Tidligere navne"])
                     self.assertEqual(len(punkter), len(navne))
                     for punkt, navn in zip(punkter, navne):
                         self.vist(punkt, navn["navn"])
@@ -231,6 +239,8 @@ class RegisterTest(unittest.TestCase):
                 linje = foer[foer.index("Tidligere navne") :]
                 marker = re.findall(r'<a href="[^"]*om/#(\w+)">\1</a>', linje)
                 self.assertEqual(marker, [navn["sikkerhed"] for navn in node["tidligere_navne"]])
+                self.assertEqual(linje.count("<summary>Periode og kilder</summary>"), antal)
+                self.assertEqual(tekst(artikel(bygget(), s)).count("Tidligere navne"), 1)
 
     def test_boksen_med_arbejdsnoter_taeller_noter_og_huller(self) -> None:
         proevet = set()
