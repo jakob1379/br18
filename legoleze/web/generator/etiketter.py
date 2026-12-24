@@ -198,6 +198,7 @@ METODE = {
     "registry": "fra registeret",
     "retsinformation": "oplyst af Retsinformation",
     "retsinformation-eksport": "oplyst af Retsinformation",
+    "senere-aendringer": "oplyst af Retsinformation på det ændrede dokument",
     "tekst": "læst i teksten",
     "tekst-regex": "fundet i teksten",
     "tekst-samforekomst": "nævnt i samme bestemmelse i teksten",

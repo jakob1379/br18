@@ -239,6 +239,10 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
         for t in [d.get("gaeldende_version"), d.get("lov"), d.get("afloeser_fra"), d.get("titelfodnote_affattet_ved")] + list(d.get("aendrer") or []):
             if t and t not in docs:
                 err(f"katalog {i}: henvisning til ukendt dokument {t!r}")
+        for g in d.get("aendrer_grundlag") or []:
+            if g.get("til") not in (d.get("aendrer") or []) or not g.get("metode") or not g.get("kilder"):
+                err(f"katalog {i}: aendrer_grundlag skal nævne et dokument i aendrer og have metode og kilder")
+            errors.extend(_check_claim(f"katalog {i}.aendrer_grundlag", g))
         for r in d.get("foraeldede_kanter") or []:
             if not (r.get("from") in reg_ids and r.get("type") in ("klageinstans", "tilsyn", "domstolsproevelse") and r.get("aendret_ved") and all(a in docs for a in r["aendret_ved"])
                     and r.get("ny_instans", r.get("from")) in reg_ids):
@@ -710,6 +714,12 @@ def selftest() -> None:
     for galt in (fjernet(aendret_ved=["lta-2099-1"]), fjernet(aendret_ved=[]), fjernet(ny_instans="naevn-y"), fjernet(type="hjemmel_for"), fjernet(**{"from": "naevn-y"})):
         fejl = validate_katalog(reg, galt)
         assert len(fejl) == 1 and "foraeldede_kanter" in fejl[0], (galt["docs"][0], fejl)
+    grundlag = lambda aendrer=("lta-2018-734",), **g: {**kat(), "docs": [{**doc("lta-2016-1178"), "aendrer": list(aendrer), "aendrer_grundlag": [
+        {"til": "lta-2018-734", "metode": "senere-aendringer", "sikkerhed": "sandsynlig", "kilder": ["https://www.retsinformation.dk/eli/lta/2018/734"], **g}]}, doc("lta-2018-734")]}
+    assert validate_katalog(reg, grundlag()) == []
+    for galt in (grundlag(aendrer=()), grundlag(metode=""), grundlag(kilder=[]), grundlag(sikkerhed="gæt")):
+        fejl = validate_katalog(reg, galt)
+        assert len(fejl) == 1 and "aendrer_grundlag" in fejl[0], (galt["docs"][0], fejl)
     hist = lambda **e: {**kat(metode="bestemmelse", **e), "docs": [{**doc("lta-2016-1178"), "status": {"vaerdi": "historisk", "sikkerhed": "sandsynlig"}}, doc("lta-2018-734")]}
     assert validate_katalog(reg, hist(dokumentstatus="historisk")) == [] == validate_katalog(reg, kat(metode="bestemmelse"))
     for galt in (hist(dokumentstatus="gældende"), hist(dokumentstatus="ophævet"), hist(dokumentstatus=["historisk"]), hist(dokumentstatus=None), hist(),

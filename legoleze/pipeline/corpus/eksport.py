@@ -27,7 +27,8 @@ En ændringsforskrifts felt aendrer (ret_aendrer) er de dokumenter, Retsinformat
 ændringsforskriftens egen hentede tekst siger, at det er ændret; kanten bliver så stående som en henvisning uden ordet ændrer (titelkant). ÆndrerI er ikke altid fuldstændigt: LOV nr. 557 af 2012
 ændrer efter sin § 2 LBK nr. 885 af 2011, som feltet udelader. Et dokument, der er udstedt efter ændringsforskriften, er aldrig med, heller ikke når ÆndrerI nævner det: feltet nævner nogle gange en
 senere lovbekendtgørelse. Det samme gælder en ikrafttrædelsesforskrifts aendrer, som kun kommer fra titlen (undtagelsen er en lov, hjemmelsfeltet nævner; senere_udstedt). En titelkant er verificeret,
-når ÆndrerI også nævner dokumentet, og ellers sandsynlig.
+når ÆndrerI også nævner dokumentet, og ellers sandsynlig. Et dokument, hvis SenereAendringer nævner ændringsforskriften, uden at ÆndrerI eller titlen nævner det, er også med, når forskriftens egen tekst
+bekræfter det (verificeret), eller når teksten ikke er læst og titlen ikke siger "ophævelse af" (sandsynlig). Feltet aendrer_grundlag har metode, sikkerhed og kilder for de par, der kommer sådan med.
 
 De øvrige samlinger (ANDRE: Lovtidende B og C, Ministerialtidende, administrative forskrifter og afgørelser, Folketingets Ombudsmand og
 Folketingstidende) skrives som katalog/retsinformation_<samling>.jsonl direkte fra eksporten. Hjemmelsfeltet kobler dem til lovgivningen
@@ -132,6 +133,7 @@ PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
 XMLTEKST = "xml-tekst"
 TITELMATCH = "titel-navnematch"
+SENEREFELT = "senere-aendringer"
 SAMFOREKOMST = "tekst-samforekomst"
 BESTEMMELSE = "bestemmelse"
 PROEVELSE = "domstolsproevelse"
@@ -238,8 +240,26 @@ def henvist(tekst: str | None, ids: dict) -> list[str]:
 
 
 def aendrede(xml: str) -> set[tuple[str, str]]:
-    """(katalog-id, dato) for de forskrifter, en ændringsforskrift ændrer efter sin egen tekst: basisforskriften i hver linje "I ... foretages følgende ændring(er):" (basisforskrift)."""
-    return {b for x in re.findall(r"(?s)<Linea\b[^>/]*>(.*?)</Linea>", egen(xml)) if INDLEDT.search(linje_ := ren(x)) and (b := basisforskrift(linje_))}
+    """(katalog-id, dato) for de forskrifter, en ændringsforskrift ændrer efter sin egen tekst: basisforskriften i hver linje "I ... foretages følgende ændring(er):" (basisforskrift), også når ledsætningen
+    er delt i to linjer ("I lov nr. 460 af 12. juni 2009 om ændring af ... andre love." og "(Konsekvenser af ...) foretages følgende ændringer:")."""
+    linjer = [ren(x) for x in re.findall(r"(?s)<Linea\b[^>/]*>(.*?)</Linea>", egen(xml))]
+    return {b for foer, x in zip(["", *linjer], linjer) if INDLEDT.search(x) and (b := basisforskrift(x) or (basisforskrift(f"{foer} {x}") if foer.startswith("I ") else None))}
+
+
+def bekraeftet(maal: str, xml: str | None, ids: dict) -> bool | None:
+    """Ændrer en forskrift maal efter sin egen hentede tekst (aendrede)? Også når teksten nævner en anden version af samme lov (samme titel), for en ændringslov ændrer loven og kan være skrevet, før den
+    nyeste lovbekendtgørelse kom: LOV nr. 1322 af 20. november 2025 ændrer lov om ejendomskreditselskaber, "jf. lovbekendtgørelse nr. 285 af 1. marts 2023", også som LBK nr. 1539 af 18. november 2025.
+    None, når forskriften ikke er hentet eller er uden tekst."""
+    if "<Linea" not in egen(xml or ""):
+        return None
+    baser = [ids[b] for b, dag in aendrede(xml) if b in ids and ids[b]["datoer"].get("udstedt") == dag]
+    return any(b["id"] == maal or {b["type"], ids[maal]["type"]} <= set(LOVE) and titelnoegle(b["navn"]) == titelnoegle(ids[maal]["navn"]) for b in baser)
+
+
+def grundlag(d: dict, maal: str, felt: str, laest: bool | None) -> dict:
+    """Et led i dokumentfeltet aendrer_grundlag: hvor et dokument i aendrer kommer fra, når det ikke er ÆndrerI eller titlen. Kilden er siden for det dokument, hvis felt siger det, og så forskriftens tekst,
+    når den bekræfter det (bekraeftet); ellers er ledet sandsynligt."""
+    return {"til": maal, "metode": felt + "+tekst" * bool(laest), "sikkerhed": "verificeret" if laest else "sandsynlig", "kilder": [eliside(maal), *(d["kilder"][:1] if laest else [])]}
 
 
 def senere_udstedt(maal: str, fra: str, ids: dict, eks: dict) -> bool:
@@ -253,9 +273,15 @@ def ret_aendrer(docs: list[dict], titler: dict, eks: dict, ids: dict, xml) -> co
     nævner dokumenter i kataloget, men ikke det, dets SenereAendringer ikke nævner ændringsforskriften, og ændringsforskriftens hentede tekst (xml(id), None når den ikke er hentet) ikke ændrer det med
     nummer og dato (aendrede): titlen nævner også love, der ikke ændres ("Konsekvensrettelser som følge af lov om leje"). Et dokument udstedt efter ændringsforskriften
     udelades fra begge kilder, for det kan den ikke have ændret. En ikrafttrædelsesforskrifts aendrer er de dokumenter, titlen peger på, uden dem, der er udstedt efter den.
+    Dokumenter, kun deres egen SenereAendringer siger, at ændringsforskriften har ændret, er også med (aendrer_grundlag, grundlag): verificeret, når forskriftens tekst bekræfter det (bekraeftet), udeladt, når
+    teksten er læst uden at gøre det (feltet nævner også forskrifter, der ophæver dokumentet), og ellers sandsynlig, medmindre forskriftens titel siger "ophævelse af".
     Returnerer antallet af par fra hver kilde og af udeladte par."""
-    tal = collections.Counter()
+    tal, senere = collections.Counter(), collections.defaultdict(list)
+    for m in ids:
+        for i in henvist(eks.get(m, {}).get("SenereAendringer"), ids) if m.startswith("lta-") else ():
+            senere[i].append(m)
     for d in docs:
+        d.pop("aendrer_grundlag", None)
         if d["dokumentrolle"] == "ikrafttræden" and (titel := titler.get(d["id"])):
             d["aendrer"] = [m for m in titel if not senere_udstedt(m, d["id"], ids, eks)]
             tal["ikrafttrædelsesforskriftens titel"] += len(d["aendrer"])
@@ -267,10 +293,19 @@ def ret_aendrer(docs: list[dict], titler: dict, eks: dict, ids: dict, xml) -> co
         i = d["id"]
         kilder = [m for m in henvist(eks.get(i, {}).get("ÆndrerI"), ids) if m != i], titler.get(i, [])
         maal, titel = ([m for m in k if not senere_udstedt(m, i, ids, eks)] for k in kilder)
-        beholdt = [m for m in titel if not maal or m in maal or i in henvist(eks.get(m, {}).get("SenereAendringer"), ids) or (m, ids[m]["datoer"].get("udstedt")) in aendrede(xml(i) or "")]
+        beholdt = [m for m in titel if not maal or m in maal or m in senere[i] or (m, ids[m]["datoer"].get("udstedt")) in aendrede(xml(i) or "")]
         d["aendrer"] = list(dict.fromkeys(beholdt + maal))
         tal.update({"fra ÆndrerI": len(maal), "kun fra titlen": len(set(beholdt) - set(maal)), "fra titlen, modsagt og udeladt": len(titel) - len(beholdt),
                     "udstedt efter ændringsforskriften og udeladt": len(set().union(*kilder) - {*maal, *titel})})
+        for m in senere[i]:
+            if m in (i, *d["aendrer"]) or senere_udstedt(m, i, ids, eks):
+                continue
+            laest = bekraeftet(m, xml(i), ids)
+            med = laest or laest is None and "ophævelse af" not in d["navn"].lower()
+            tal["kun fra SenereAendringer, " + ("bekræftet af teksten" if laest else "teksten ikke læst" if med else "udeladt, teksten eller titlen siger andet")] += 1
+            if med:
+                d["aendrer"].append(m)
+                d.setdefault("aendrer_grundlag", []).append(grundlag(d, m, SENEREFELT, laest))
         if not d["aendrer"]:
             del d["aendrer"]
     return tal
@@ -1742,10 +1777,10 @@ def selftest() -> None:
     assert lovkobling(ft, love) == {"ft-202523LB0017": "l1"}
     udstedt = {i: {"datoer": {"udstedt": dag}} for i, dag in (("lta-2024-1031", "2024-09-06"), ("lta-2020-7", "2020-01-01"), ("lta-1979-100", "1979-03-14"))}
     assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020,CIR nr 100 af 11/06/1979", udstedt) == ["lta-2024-1031", "lta-2020-7"]
-    lovene = {i: {"id": i, "datoer": {"udstedt": dag}} for i, dag in (("lta-2019-928", "2019-09-04"), ("lta-2022-341", "2022-03-22"), ("lta-2010-5", "2010-01-07"), ("lta-2011-885", "2011-08-08"),
-                                                                        ("lta-2024-335", "2024-04-09"))}
-    lovene |= {"lta-2004-1429": {"id": "lta-2004-1429", "type": "lov", "datoer": {"udstedt": "2004-12-22"}}}
-    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle, "kilder": [i + "/xml"], "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
+    lovene = {i: {"id": i, "navn": "Lov " + i, "type": "lov", "datoer": {"udstedt": dag}} for i, dag in (("lta-2019-928", "2019-09-04"), ("lta-2022-341", "2022-03-22"), ("lta-2010-5", "2010-01-07"), ("lta-2011-885", "2011-08-08"),
+                                                                        ("lta-2024-335", "2024-04-09"), ("lta-2004-1429", "2004-12-22"))}
+    lovene["lta-2024-335"]["type"] = "lovbekendtgørelse"
+    aendring = lambda i, rolle="ændring": {"id": i, "navn": "Lov om ændring af lov om pærer", "type": "ændringslov", "dokumentrolle": rolle, "kilder": [i + "/xml"], "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
     lbk, leje = "LBK nr 928 af 04/09/2019", "lta-2022-341"
     titler = {"lta-2022-344": ["lta-2019-928", leje, "lta-2010-5"], "lta-2022-345": [leje], "lta-2022-346": [leje], "lta-2022-347": [leje], "lta-2022-348": [leje], "lta-2012-557": ["lta-2011-885"],
               "lta-2012-558": ["lta-2011-885"], "lta-2022-351": [leje], "lta-2022-352": ["lta-2019-928", "lta-2024-335"],
@@ -1769,6 +1804,26 @@ def selftest() -> None:
                                                                                 "udstedt efter ikrafttrædelsesforskriften og udeladt": 2}
         assert [d.get("aendrer") for d in titeldocs] == [["lta-2019-928", "lta-2010-5"], [leje], [leje], [leje], ["lta-2019-928"], ["lta-2019-928"], ["lta-2011-885", "lta-2010-5"], ["lta-2010-5"], None,
                                                         [leje], ["lta-2019-928"], None, ["lta-2004-1429"], [leje], None]
+    todelt = ("<Linea><Char>I lov nr. 460 af 12. juni 2009 om ændring af lov om pærer og andre love.</Char></Linea><Linea><Char>(Konsekvenser) foretages følgende ændringer:</Char></Linea>"
+              "<Linea><Char>I medfør af lov nr. 5 af 7. januar 2010 fastsættes:</Char></Linea><Linea><Char>Der foretages følgende ændring:</Char></Linea>")
+    assert aendrede(todelt) == {("lta-2009-460", "2009-06-12")}
+    fig = {i: {"id": i, "navn": navn, "type": typ, "datoer": {"udstedt": dag}} for i, navn, typ, dag in (
+        ("lta-2018-9", "Lov om figner", "lov", "2018-01-02"), ("lta-2020-9", "Bekendtgørelse af lov om figner", "lovbekendtgørelse", "2020-01-02"), ("lta-2020-8", "Bekendtgørelse om figner", "bekendtgørelse", "2020-01-02"),
+        ("lta-2023-9", "Bekendtgørelse af lov om figner", "lovbekendtgørelse", "2023-01-02"))}
+    figner = lambda henvisning: f"<Linea><Char>I lov om figner, jf. {henvisning}, foretages følgende ændring:</Char></Linea>"
+    tekster = {"lta-2022-1": figner("lovbekendtgørelse nr. 9 af 2. januar 2020"), "lta-2022-2": figner("lov nr. 9 af 2. januar 2018"), "lta-2022-3": "<Linea><Char>Lovbekendtgørelse nr. 9 af 2. januar 2020 ophæves.</Char></Linea>",
+               "lta-2022-5": "<Titel>Kun metadata</Titel>"}
+    figdocs = [aendring(f"lta-2022-{n}") for n in range(1, 7)]
+    figdocs[5]["navn"] = "Lov om ændring af lov om pærer og om ophævelse af lov om figner"
+    felter_fig = {"lta-2022-1": {"ÆndrerI": "BEK nr 8 af 02/01/2020"}, **{m: {"SenereAendringer": ",".join(f"LOV nr {n} af 22/03/2022" for n in range(1, 7))} for m in ("lta-2020-9", "lta-2023-9")},
+                  "lta-2020-8": {"SenereAendringer": "LOV nr 1 af 22/03/2022"}}
+    for _ in range(2):
+        assert ret_aendrer(figdocs, {}, felter_fig, fig | {d["id"]: d for d in figdocs}, tekster.get) == {"fra ÆndrerI": 1, "kun fra titlen": 0, "fra titlen, modsagt og udeladt": 0, "udstedt efter ændringsforskriften og udeladt": 0,
+                                                                                                          "kun fra SenereAendringer, bekræftet af teksten": 2, "kun fra SenereAendringer, teksten ikke læst": 2,
+                                                                                                          "kun fra SenereAendringer, udeladt, teksten eller titlen siger andet": 2}
+        assert [d.get("aendrer") for d in figdocs] == [["lta-2020-8", "lta-2020-9"], ["lta-2020-9"], None, ["lta-2020-9"], ["lta-2020-9"], None]
+        assert [d.get("aendrer_grundlag") for d in figdocs[:4]] == [*([{"til": "lta-2020-9", "metode": "senere-aendringer+tekst", "sikkerhed": "verificeret", "kilder": [P.RI + "/eli/lta/2020/9", f"lta-2022-{n}/xml"]}] for n in (1, 2)), None,
+                                                                    [{"til": "lta-2020-9", "metode": "senere-aendringer", "sikkerhed": "sandsynlig", "kilder": [P.RI + "/eli/lta/2020/9"]}]]
     foer = {"beskrivelse": "x", "sikkerhed": "x", "metode": TITELMATCH}
     kilde = lambda fra, til: titelkant({"from": fra, "to": til, **foer, "kilder": ["x"]}, ids, felter)["kilder"]
     assert kilde("lta-2022-344", "lta-2019-928") == [P.RI + "/eli/lta/2022/344"] and kilde("lta-2022-344", leje) == ["lta-2022-344/xml"] and kilde("lta-2004-1467", "lta-2004-1429") == ["lta-2004-1467/xml"]
