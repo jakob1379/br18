@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import re
 import unittest
 from collections import Counter
@@ -146,6 +147,20 @@ class BygTest(unittest.TestCase):
         self.assertEqual(byg(FIXTURE, ud).returncode, 0)
 
         self.assertEqual(filer(ud / "docs"), filer(bygget() / "docs"))
+
+    def test_cachen_gemmes_men_ikke_naar_laasefilen_er_nyere(self) -> None:
+        ud = ny_mappe()
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
+        maerke = ud / ".cache/maerke"
+        maerke.touch()
+
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
+        self.assertTrue(maerke.exists())
+
+        os.utime(ud / ".cache", (0, 0))
+        self.assertEqual(byg(FIXTURE, ud).returncode, 0)
+        self.assertFalse(maerke.exists())
+        self.assertTrue((ud / "site/index.html").exists())
 
     def test_aendret_titel_slaar_igennem_og_vises_ren(self) -> None:
         raa = r"Lov om <B>&QUOT;prøve&QUOT;</B>\nog [mere]_her_ | {med} `tegn` * & 1 < 2 # (*1) (* 2)"
