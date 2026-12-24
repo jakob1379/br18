@@ -43,6 +43,7 @@ OVERSKRIFT = {
     "opdatering": "Opdatering",
 }
 NOTEFELTER = ("note", "katalog_note", "kilde_note")
+IKKE_GAELDENDE = "bek-raad-el-og-gasteknisk-sikkerhed"
 
 
 def findes(ud: Path, sti: str) -> bool:
@@ -52,7 +53,10 @@ def findes(ud: Path, sti: str) -> bool:
 def sted(node: dict) -> str | None:
     dok = dokumenter().get(node.get("katalog_id"))
     if dok and not (node["status"] == "ophævet" and dok["status"]["vaerdi"] == "gældende"):
-        return f"dok/{dok['id']}" if dok["status"]["vaerdi"] == "gældende" else None
+        if dok["status"]["vaerdi"] == "gældende":
+            return f"dok/{dok['id']}"
+        if node["status"] != "aktiv":
+            return None
     return next((s for s in (f"{m}/{node['id']}" for m in ("myndigheder", "kilder", "eu")) if findes(bygget(), s)), None)
 
 
@@ -159,7 +163,41 @@ class RegisterTest(unittest.TestCase):
                         self.vist(arbejdsnoter(indhold), hul["beskrivelse"])
         for node in uden_side:
             dok = dokumenter().get(node.get("katalog_id"))
-            self.assertTrue(node["status"] == "ophævet" or (dok and dok["status"]["vaerdi"] != "gældende"), node["id"])
+            self.assertTrue(node["status"] == "ophævet" or (dok and dok["status"]["vaerdi"] != "gældende" and node["status"] != "aktiv"), node["id"])
+
+    def test_aktiv_node_med_dokument_der_ikke_gaelder_har_side_med_banner(self) -> None:
+        dok = dokumenter()[NODER[IKKE_GAELDENDE]["katalog_id"]]
+        self.assertNotEqual(dok["status"]["vaerdi"], "gældende")
+        html_ = artikel(bygget(), f"kilder/{IKKE_GAELDENDE}")
+        banner = re.search(r'(?s)<div class="admonition warning">.*?</div>', html_)[0]
+
+        self.assertIn("Retsinformation markerer dokumentet som ikke gældende", tekst(banner))
+        self.assertIn("Registeret fører stadig retskilden som aktiv", tekst(banner))
+        self.assertIn(dok["kilder"][0].removesuffix("/xml"), links(banner))
+        self.assertIn(f">{dok['status']['sikkerhed']}</a>", banner)
+        [hul] = [h for h in REGISTER["huller"] if h["emne"] == "Aktive noder, hvis katalogdokument ikke står som gældende"]
+        self.vist(banner, hul["beskrivelse"])
+        kanter = [k for k in REGISTER["edges"] if IKKE_GAELDENDE in (k["from"], k["to"])]
+        self.assertTrue(kanter)
+        for kant in kanter:
+            for kilde in kant["kilder"]:
+                self.assertIn(kilde.removesuffix("/xml"), links(html_))
+        for sti in ("kilder", "myndigheder/raad-el-og-gasteknisk-sikkerhed", "om"):
+            with self.subTest(sti):
+                naevnt = artikel(bygget(), sti)
+                self.assertTrue(any(h.endswith(f"{IKKE_GAELDENDE}/") for h in links(naevnt)))
+
+    def test_dokument_der_ikke_gaelder_har_ingen_side_uden_aktiv_node(self) -> None:
+        def ret(register: dict) -> None:
+            next(n for n in register["nodes"] if n["id"] == IKKE_GAELDENDE)["status"] = "ophævet"
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        for dok in (d for d in dokumenter().values() if d["status"]["vaerdi"] != "gældende"):
+            self.assertFalse(findes(ud, f"dok/{dok['id']}"), dok["id"])
+        self.assertFalse(findes(ud, f"kilder/{IKKE_GAELDENDE}"))
+        self.assertNotIn(IKKE_GAELDENDE, " ".join(p["location"] for p in soegeindeks(ud)))
 
     def test_lov_med_registernode_har_kun_en_side(self) -> None:
         med_dokument = {id: s for id, n in NODER.items() if (s := sted(n)) and s.startswith("dok/")}

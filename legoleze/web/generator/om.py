@@ -102,7 +102,7 @@ def forsiden(data: Data, pr: str) -> str:
              "i Regler og Vejledning."),
             "- **Domme, afgørelser, lovforslag og betænkninger har ikke egne sider**, kun en linje på en liste med link til Retsinformation.",
             (f"- **Historiske dokumenter er ikke med.** Retsinformation har markeret {dokumenter(len(data.dokumenter) - len(data.gaeldende))} "
-             "i vores udtræk som historiske."),
+             "i vores udtræk som historiske. Fører registeret stadig en retskilde som aktiv, har den en side under Kilder uden dokumentets tekst."),
             (f"- **Der er kendte huller.** Se [{antal(len(data.register['huller']), 'hul', 'huller')} og "
              f"{antal(len(data.register['uafklarede_konflikter']), 'uafklaret konflikt', 'uafklarede konflikter')}](om/huller.md)."),
         ]),
@@ -133,7 +133,7 @@ def udgaaede(data: Data, fra: str) -> list[str]:
     return [
         f"## Retskilder med et dokument, der ikke længere gælder {md.SKJUL}",
         (f"{antal(len(noder), 'retskilde', 'retskilder')} i registeret peger på et dokument, som Retsinformation har markeret som historisk. "
-         f"{md.tal(aktive)} af dem står stadig som aktiv. De har ikke en egen side."),
+         f"{md.tal(aktive)} af dem står stadig som aktiv og har en side under Kilder. De øvrige har ikke en egen side."),
         "\n".join(linjer),
     ]
 
