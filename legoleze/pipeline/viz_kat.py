@@ -7,10 +7,11 @@ SP = Path(__file__).resolve().parent
 KD = SP / "dk-regulering" / "katalog"
 docs = [json.loads(l) for l in open(KD / "retsinformation_lta.jsonl", encoding="utf-8")]
 gd = {d["id"]: d for d in docs if d["status"]["vaerdi"] == "gældende"}
-refs = defaultdict(list); eus = defaultdict(list)
+refs = defaultdict(list); eus = defaultdict(list); titel = set()
 for l in open(KD / "kanter.jsonl", encoding="utf-8"):
     e = json.loads(l)
     if e["from"] not in gd: continue
+    if e.get("metode") == "titel-navnematch" and e["sikkerhed"] != "verificeret": titel.add((e["from"], e["to"]))
     if e["type"] == "henviser_til" and e["to"].startswith("lta-") and e.get("beskrivelse", "").startswith("nævner loven"):
         refs[e["from"]].append((e.get("gaeldende_version") or e["to"], e["sikkerhed"]))  # show the version in force today
     elif e["to"].startswith("eu-"):
@@ -30,7 +31,7 @@ for d in sorted(gd.values(), key=lambda d: (d["datoer"].get("udstedt") or ""), r
                  ",".join(d.get("registry_ids") or []),
                  ",".join(t[4:] + ("" if c == "verificeret" else "~") for t, c in refs[d["id"]][:8]),
                  ",".join(t[3:] + ("*" if imp else "") for t, imp in eus[d["id"]][:8]),
-                 ",".join(t[4:] for t in (d.get("aendrer") or [])[:6]),
+                 ",".join(t[4:] + "~" * ((d["id"], t) in titel) for t in d.get("aendrer") or []),
                  d["identifikatorer"]["lovtidende"] or ""])
 out = {"n_total": len(docs), "n_hist": len(docs) - len(gd), "pr": max(d["status"]["pr"] or "" for d in docs), "max_udstedt": max(d["datoer"].get("udstedt") or "" for d in docs),
        "types": types, "udst": udst, "mins": mins, "omr": omr, "rows": rows,

@@ -152,7 +152,7 @@
 | Kanttype | verificeret | sandsynlig | ukendt |
 |---|---:|---:|---:|
 | domstolsproevelse | 0 | 118 | 0 |
-| henviser_til | 104136 | 92122 | 0 |
+| henviser_til | 120433 | 75825 | 0 |
 | hjemmel_for | 88816 | 0 | 0 |
 | implementerer_EU | 0 | 1642 | 1118 |
 | klageinstans | 0 | 557 | 0 |

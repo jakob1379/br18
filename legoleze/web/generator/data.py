@@ -347,13 +347,13 @@ class Data:
 
     @cached_property
     def _aendret_af(self) -> dict[str, dict[str, str]]:
-        """Metoden bag hver ændring. Retsinformations egen liste (senere_aendret_ved) går forud for katalogets sammenligning af titler."""
+        """Metoden bag hver ændring. Retsinformations egne lister (ÆndrerI, der gør en titelkant verificeret, og senere_aendret_ved) går forud for katalogets sammenligning af titler."""
         indeks = defaultdict(dict)
         for id, dok in self.gaeldende.items():
             for maal in dok.get("aendrer") or []:
                 indeks[maal][id] = "retsinformation"
         for kant in self._katalogkanter:
-            if kant["metode"] == "titel-navnematch" and kant["from"] in indeks.get(kant["to"], {}):
+            if kant["metode"] == "titel-navnematch" and kant["sikkerhed"] != "verificeret" and kant["from"] in indeks.get(kant["to"], {}):
                 indeks[kant["to"]][kant["from"]] = kant["metode"]
         for kant in self._katalogkanter:
             if senere := kant.get("senere_aendret_ved"):

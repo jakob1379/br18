@@ -22,6 +22,12 @@ Retsinformations ressortfelt på alle gældende dokumenter, hvor feltet med sikk
 dokumenter uden et sådant felt får ministerium og retsområde fra den lov, de er udstedt efter eller ændrer. Resten står i
 eksport/klassifikation_job.json; svarene læses fra eksport/klassifikation.json. Ressortkanter til dokumenter, der ikke længere gælder, fjernes.
 
+En ændringsforskrifts felt aendrer (ret_aendrer) er de dokumenter, Retsinformations felt ÆndrerI nævner, og for ændringsforskrifter fra bulk-høsten desuden dem, et navnematch på titlen peger på
+(kanterne med metode titel-navnematch). Et dokument, kun titlen peger på, er ikke med, når ÆndrerI nævner andre dokumenter i kataloget, og hverken dokumentets SenereAendringer eller
+ændringsforskriftens egen hentede tekst siger, at det er ændret; kanten bliver så stående som en henvisning uden ordet ændrer (titelkant). ÆndrerI er ikke altid fuldstændigt: LOV nr. 557 af 2012
+ændrer efter sin § 2 LBK nr. 885 af 2011, som feltet udelader. Et dokument, der er udstedt efter ændringsforskriften, er aldrig med, heller ikke når ÆndrerI nævner det: feltet nævner nogle gange en
+senere lovbekendtgørelse. En titelkant er verificeret, når ÆndrerI også nævner dokumentet, og ellers sandsynlig.
+
 De øvrige samlinger (ANDRE: Lovtidende B og C, Ministerialtidende, administrative forskrifter og afgørelser, Folketingets Ombudsmand og
 Folketingstidende) skrives som katalog/retsinformation_<samling>.jsonl direkte fra eksporten. Hjemmelsfeltet kobler dem til lovgivningen
 (hjemmelkant), og gældende dokumenter får ministerium fra ressortfeltet efter samme regel eller arver ministerium og retsområde fra den
@@ -124,6 +130,7 @@ METODE = "retsinformation-eksport"
 PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
 XMLTEKST = "xml-tekst"
+TITELMATCH = "titel-navnematch"
 SAMFOREKOMST = "tekst-samforekomst"
 BESTEMMELSE = "bestemmelse"
 PROEVELSE = "domstolsproevelse"
@@ -218,9 +225,58 @@ def titelnoegle(navn: str) -> str:
 
 
 def henvist(tekst: str | None, ids: dict) -> list[str]:
-    """Katalog-id'er for de dokumenter i Lovtidende A, en liste af betegnelser ("LBK nr 1031 af 06/09/2024,…") nævner."""
-    fundet = (f"lta-{m[2]}-{m[1]}" for m in re.finditer(r"\b[A-ZÆØÅ]{3} nr (\d+) af \d\d/\d\d/(\d{4})", tekst or ""))
-    return list(dict.fromkeys(i for i in fundet if i in ids))
+    """Katalog-id'er for de dokumenter i Lovtidende A, en liste af betegnelser ("LBK nr 1031 af 06/09/2024,…") nævner med nummer og dato. Et cirkulære eller en vejledning uden for Lovtidende A
+    ("CIR nr 100 af 11/06/1979") kan have samme nummer og år som et dokument i Lovtidende A, men ikke samme dato."""
+    fundet = ((f"lta-{m[4]}-{m[1]}", f"{m[4]}-{m[3]}-{m[2]}") for m in re.finditer(r"\b[A-ZÆØÅ]{3} nr (\d+) af (\d\d)/(\d\d)/(\d{4})", tekst or ""))
+    return list(dict.fromkeys(i for i, dag in fundet if i in ids and ids[i]["datoer"].get("udstedt") == dag))
+
+
+def aendrede(xml: str) -> set[tuple[str, str]]:
+    """(katalog-id, dato) for de forskrifter, en ændringsforskrift ændrer efter sin egen tekst: basisforskriften i hver linje "I ... foretages følgende ændring(er):" (basisforskrift)."""
+    return {b for x in re.findall(r"(?s)<Linea\b[^>/]*>(.*?)</Linea>", egen(xml)) if INDLEDT.search(linje_ := ren(x)) and (b := basisforskrift(linje_))}
+
+
+def senere_udstedt(maal: str, fra: str, ids: dict) -> bool:
+    return ids[maal]["datoer"].get("udstedt", "") > ids[fra]["datoer"].get("udstedt", "9")
+
+
+def ret_aendrer(docs: list[dict], titler: dict, eks: dict, ids: dict, xml) -> collections.Counter:
+    """Sæt aendrer på ændringsforskrifterne: de dokumenter, titlen peger på (titler), når de ikke er modsagt, og så dem, Retsinformations ÆndrerI nævner. Et dokument fra titlen er modsagt, når ÆndrerI
+    nævner dokumenter i kataloget, men ikke det, dets SenereAendringer ikke nævner ændringsforskriften, og ændringsforskriftens hentede tekst (xml(id), None når den ikke er hentet) ikke ændrer det med
+    nummer og dato (aendrede): titlen nævner også love, der ikke ændres ("Konsekvensrettelser som følge af lov om leje"). Et dokument udstedt efter ændringsforskriften
+    udelades fra begge kilder, for det kan den ikke have ændret. Returnerer antallet af par fra hver kilde og af udeladte par."""
+    tal = collections.Counter()
+    for d in docs:
+        if d["dokumentrolle"] != "ændring":
+            continue
+        i = d["id"]
+        kilder = [m for m in henvist(eks.get(i, {}).get("ÆndrerI"), ids) if m != i], titler.get(i, [])
+        maal, titel = ([m for m in k if not senere_udstedt(m, i, ids)] for k in kilder)
+        beholdt = [m for m in titel if not maal or m in maal or i in henvist(eks.get(m, {}).get("SenereAendringer"), ids) or (m, ids[m]["datoer"].get("udstedt")) in aendrede(xml(i) or "")]
+        d["aendrer"] = list(dict.fromkeys(beholdt + maal))
+        tal.update({"fra ÆndrerI": len(maal), "kun fra titlen": len(set(beholdt) - set(maal)), "fra titlen, modsagt og udeladt": len(titel) - len(beholdt),
+                    "udstedt efter ændringsforskriften og udeladt": len(set().union(*kilder) - {*maal, *titel})})
+        if not d["aendrer"]:
+            del d["aendrer"]
+    return tal
+
+
+def titelkant(e: dict, ids: dict, eks: dict) -> dict:
+    """En kant fra en ændringsforskrifts titel er verificeret, når Retsinformations ÆndrerI også nævner dokumentet, og ellers sandsynlig. Den siger kun, at navnet står i titlen, når dokumentet ikke er
+    med i ændringsforskriftens aendrer (ret_aendrer). Metoden er den samme i alle tilfælde, for ret_aendrer læser titlens dokumenter ved den."""
+    fra, til = e["from"], e["to"]
+    d = ids.get(fra, {})
+    if e.get("metode") != TITELMATCH or d.get("dokumentrolle") != "ændring":
+        return e
+    if til in d.get("aendrer", []):
+        if til in henvist(eks.get(fra, {}).get("ÆndrerI"), ids):
+            return {**e, "beskrivelse": "ændrer (ifølge titlen og Retsinformations felt ÆndrerI)", "sikkerhed": "verificeret"}
+        tekst = "ændrer (ifølge titlen; versionen der gjaldt på tidspunktet)"
+    elif senere_udstedt(til, fra, ids):
+        tekst = "navnet står i titlen (navnematch); dokumentet er udstedt efter ændringsforskriften"
+    else:
+        tekst = "navnet står i titlen (navnematch); hverken ÆndrerI eller SenereAendringer hos Retsinformation nævner ændringen"
+    return {**e, "beskrivelse": tekst, "sikkerhed": "sandsynlig"}
 
 
 def post(r: dict, idag: str) -> dict:
@@ -1336,16 +1392,19 @@ def katalog() -> dict:
     alle = andre + docs
     ids = {d["id"]: d for d in alle}
     accession = {d["identifikatorer"].get("accession"): d["id"] for d in alle}
-    for d in nye:
-        if d["dokumentrolle"] == "ændring" and (maal := henvist(eks[d["id"]].get("ÆndrerI"), ids)):
-            d["aendrer"] = maal
+    T, titler, laest_xml = modul("tekst", HERE / "tekst.py"), collections.defaultdict(list), {}
+    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
+    for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")):
+        if e.get("metode") == TITELMATCH:
+            titler[e["from"]].append(e["to"])
+    stats["ændrede dokumenter (aendrer)"] = dict(ret_aendrer(docs, titler, eks, ids, laes))
     familie = lambda i: ids[i].get("gaeldende_version") or ids[i].get("nyeste_version_afloeser_mangler") or i
     tls = [r["tidslinje"] for r in tidslinjer()]
     nulstil_afloeser(docs)
     ompeg = familier(docs, blev_historisk, [lovversioner(tl) for tl in tls])
     stats["lovfamilier flyttet til ny gældende version"] = len(ompeg)
     stats["love samlet efter Retsinformations tidslinje"] = sum(d.get("familie_metode") == "tidslinje" for d in docs)
-    T, fund, udfald = modul("tekst", HERE / "tekst.py"), {}, collections.Counter()
+    fund, udfald = {}, collections.Counter()
     oprydning = {tuple(r.split("\t")[:2]) for r in OPRYDNING.read_text(encoding="utf-8").splitlines()[1:]}
     for o, cs in kandidater(ids, eks).items():
         u = [afloeser(ids[o], ids[c], T.afsnit(T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace"))) if T.sti(c).exists() else "ikke-hentet" for c in cs]
@@ -1388,7 +1447,7 @@ def katalog() -> dict:
         [{"id": d["id"], "navn": d["navn"], "type": d["type"], "ressortfelt": eks.get(d["id"], {}).get("Ressort"), "myndighed": eks.get(d["id"], {}).get("AdministrerendeMyndighed"),
           "ministerium": (d.get("ministerium") or {}).get("vaerdi"), "retsomraade": d.get("retsomraade")} for d in rest], ensure_ascii=False, indent=1), encoding="utf-8")
 
-    kanter = [e for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)
+    kanter = [titelkant(e, ids, eks) for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)
               and not (e["type"] == "ressortansvar" and (e["to"] in ri or ids.get(e["to"], {}).get("status", {}).get("vaerdi") == "historisk"))]
     for e in kanter:
         if e["type"] == "henviser_til" and (e.get("gaeldende_version") or e["to"]) in ompeg:
@@ -1402,8 +1461,7 @@ def katalog() -> dict:
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     aendrer = [t["id"] for t in hentet if t.get("indsat") and t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"]
     bekendtgjort = lambda a: dato(eks.get(a, {}).get("BekendtgørelsesDato")) or ids[a]["datoer"].get("udstedt")
-    udstedt, laest_xml = lambda i: ids[i]["datoer"].get("udstedt", ""), {}
-    laes = lambda c: laest_xml[c] if c in laest_xml else laest_xml.setdefault(c, T.gzip.decompress(T.sti(c).read_bytes()).decode("utf-8", "replace") if T.sti(c).exists() else None)
+    udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
     sat = {b.split("|")[0]: dag for t in hentet if ids[t["id"]].get("dokumentrolle") == "ikrafttræden" and ids[t["id"]]["status"]["vaerdi"] == "gældende" and laes(t["id"])
            for b, dag in sat_i_kraft(laes(t["id"]), bekendtgjort(t["id"])).items() if b.split("|")[0] in ids and udstedt(b.split("|")[0]) == b.split("|")[1]}
     stats["love sat i kraft i deres helhed ved en hentet ikrafttrædelsesbekendtgørelse"] = sat
@@ -1663,7 +1721,38 @@ def selftest() -> None:
     love = [{"id": i, "navn": n, "datoer": {"udstedt": u}} for i, n, u in (("l1", "Lov om æbler (Flere æbler)", "2026-06-09"), ("l2", "Lov om pærer", "2026-06-02"),
                                                                            ("l3", "Lov om pærer", "2026-06-20"), ("l4", "Lov om æbler (Flere æbler)", "2025-06-09"))]
     assert lovkobling(ft, love) == {"ft-202523LB0017": "l1"}
-    assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020", {"lta-2024-1031": 1, "lta-2020-7": 1}) == ["lta-2024-1031", "lta-2020-7"]
+    udstedt = {i: {"datoer": {"udstedt": dag}} for i, dag in (("lta-2024-1031", "2024-09-06"), ("lta-2020-7", "2020-01-01"), ("lta-1979-100", "1979-03-14"))}
+    assert henvist("LBK nr 1031 af 06/09/2024,VEJ nr 9139 af 25/02/2019,LOV nr 7 af 01/01/2020,CIR nr 100 af 11/06/1979", udstedt) == ["lta-2024-1031", "lta-2020-7"]
+    lovene = {i: {"id": i, "datoer": {"udstedt": dag}} for i, dag in (("lta-2019-928", "2019-09-04"), ("lta-2022-341", "2022-03-22"), ("lta-2010-5", "2010-01-07"), ("lta-2011-885", "2011-08-08"),
+                                                                        ("lta-2024-335", "2024-04-09"))}
+    aendring = lambda i, rolle="ændring": {"id": i, "dokumentrolle": rolle, "datoer": {"udstedt": f"{i[4:8]}-03-22"}}
+    lbk, leje = "LBK nr 928 af 04/09/2019", "lta-2022-341"
+    titler = {"lta-2022-344": ["lta-2019-928", leje, "lta-2010-5"], "lta-2022-345": [leje], "lta-2022-346": [leje], "lta-2022-347": [leje], "lta-2022-348": [leje], "lta-2012-557": ["lta-2011-885"],
+              "lta-2012-558": ["lta-2011-885"], "lta-2022-351": [leje], "lta-2022-352": ["lta-2019-928", "lta-2024-335"]}
+    felter = {**{i: {"ÆndrerI": lbk} for i in ("lta-2022-344", "lta-2022-347", "lta-2022-348", "lta-2022-349")}, **{i: {"ÆndrerI": "LOV nr 5 af 07/01/2010"} for i in ("lta-2012-557", "lta-2012-558")},
+              "lta-2022-346": {"ÆndrerI": "DSK nr 18105 af 27/11/1986"},
+              "lta-2010-5": {"SenereAendringer": "LOV nr 344 af 22/03/2022"}, "lta-2022-351": {"ÆndrerI": "LBK nr 335 af 09/04/2024"}, "lta-2022-352": {"ÆndrerI": lbk + ",LBK nr 335 af 09/04/2024"},
+              "lta-2022-353": {"ÆndrerI": "LBK nr 335 af 09/04/2024"}}
+    paragraf2 = lambda dag: (f"<Linea><Char>I lov om finansiel virksomhed, jf. lovbekendtgørelse nr. 885 af {dag}, som ændret ved lov nr. 341 af 22. marts 2022, foretages følgende ændringer:</Char></Linea>"
+                             "<AendringNyTekst><Linea><Char>I lov nr. 5 af 7. januar 2010 om pærer foretages følgende ændring:</Char></Linea></AendringNyTekst>")
+    tekster = {"lta-2012-557": paragraf2("8. august 2011"), "lta-2012-558": paragraf2("9. august 2011")}
+    assert aendrede(tekster["lta-2012-557"]) == {("lta-2011-885", "2011-08-08")}
+    titeldocs = [{**aendring("lta-2022-344"), "aendrer": ["lta-1999-1"]}, *map(aendring, ("lta-2022-345", "lta-2022-346")), {**aendring("lta-2022-347", "ikrafttræden"), "aendrer": [leje]},
+                 *map(aendring, ("lta-2022-348", "lta-2022-349", "lta-2012-557", "lta-2012-558", "lta-2022-350", "lta-2022-351", "lta-2022-352", "lta-2022-353"))]
+    ids = {**lovene, **{d["id"]: d for d in titeldocs}}
+    for _ in range(2):
+        assert ret_aendrer(titeldocs, titler, felter, ids, tekster.get) == {"fra ÆndrerI": 6, "kun fra titlen": 5, "fra titlen, modsagt og udeladt": 3,
+                                                                                "udstedt efter ændringsforskriften og udeladt": 3}
+        assert [d.get("aendrer") for d in titeldocs] == [["lta-2019-928", "lta-2010-5"], [leje], [leje], [leje], ["lta-2019-928"], ["lta-2019-928"], ["lta-2011-885", "lta-2010-5"], ["lta-2010-5"], None,
+                                                        [leje], ["lta-2019-928"], None]
+    foer = {"beskrivelse": "x", "sikkerhed": "x", "metode": TITELMATCH}
+    kant = lambda fra, til: tuple(titelkant({"from": fra, "to": til, **foer}, ids, felter)[k] for k in foer)
+    gaettet = "ændrer (ifølge titlen; versionen der gjaldt på tidspunktet)", "sandsynlig", TITELMATCH
+    assert kant("lta-2022-344", "lta-2019-928") == kant("lta-2022-352", "lta-2019-928") == ("ændrer (ifølge titlen og Retsinformations felt ÆndrerI)", "verificeret", TITELMATCH)
+    assert kant("lta-2012-557", "lta-2011-885") == kant("lta-2022-346", leje) == kant("lta-2022-344", "lta-2010-5") == kant("lta-2022-351", leje) == gaettet
+    assert kant("lta-2022-344", leje) == ("navnet står i titlen (navnematch); hverken ÆndrerI eller SenereAendringer hos Retsinformation nævner ændringen", *gaettet[1:])
+    assert kant("lta-2022-352", "lta-2024-335") == ("navnet står i titlen (navnematch); dokumentet er udstedt efter ændringsforskriften", *gaettet[1:])
+    assert kant("lta-2022-347", leje) == tuple(foer.values())
 
     def lov(i, navn, aar, status, **mere):
         return {"id": i, "navn": navn, "type": "lovbekendtgørelse", "dokumentrolle": "hoved", "status": {"vaerdi": status}, "datoer": {"udstedt": f"{aar}-01-01"}, **mere}

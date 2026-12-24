@@ -36,6 +36,7 @@ GAELDENDE = {id for id, d in DOKUMENTER.items() if d["status"]["vaerdi"] == "gæ
 LEJELOVEN = "lta-2022-341"
 SKABELON = "lta-2013-1604"
 IKRAFT = "lta-2023-1699"
+NAEVNT_I_FELTET = "lta-2022-1311"
 UDEN_EGNE_REGLER = {25: "lta-2003-89", 26: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 MED_TEKST_UDEN_EGNE_REGLER = {10: "lta-2014-1249", 11: "lta-2025-1641"}
 REGLER = "Regler udstedt med hjemmel i denne"
@@ -138,6 +139,7 @@ def aendret() -> tuple[Path, list[str]]:
         with (data / KANTER).open("a", encoding="utf-8") as fh:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
         ret_linjer(data / KANTER, lambda k: k.update(kilder=[*k["kilder"], "https://example.org/note"]) if k["metode"] == "fodnote" else None)
+        ret_linjer(data / KANTER, lambda k: k.update(sikkerhed="verificeret") if (k["from"], k["to"], k["metode"]) == (NAEVNT_I_FELTET, LEJELOVEN, "titel-navnematch") else None)
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=nye[:3]) if (k["from"], k["to"]) == ("naevn-huslejenaevn", LEJELOVEN) else None)
         ret_linjer(data / KANTER, lambda k: k.update(senere_aendret_ved=[LEJELOVEN, IKRAFT]) if (k["from"], k["to"]) == ("dom-boligretten", "lta-2019-929") else None)
 
@@ -302,9 +304,18 @@ class RelationerTest(unittest.TestCase):
         html_ = artikel(aendret()[0], f"dok/{LEJELOVEN}")
         linjer = [tekst(r) for r in raekker(re.search(r'(?s)<details class="warning">.*?</details>', html_)[0])]
         titelmatch = [r for r in linjer if "sandsynlig" in r and r.endswith("fundet ved at sammenligne titler")]
-        self.assertEqual(len(titelmatch), 3)
+        self.assertEqual(len(titelmatch), 2)
         self.assertTrue(all(r.endswith("oplyst af Retsinformation") for r in linjer if r not in titelmatch))
         self.assertIn("Ændret af 3 ændringslove og 3 love", tekst(html_))
+
+    def test_en_titelkant_som_retsinformation_bekraefter_er_ikke_et_gaet(self) -> None:
+        sti = f"dok/{LEJELOVEN}"
+        advarsel = re.search(r'(?s)<details class="warning">.*?</details>', artikel(aendret()[0], sti))[0]
+        for id, gaet in ((NAEVNT_I_FELTET, False), ("lta-2023-1793", True)):
+            linje = next(r for r in raekker(advarsel) if viser(r, sti, id))
+            self.assertEqual("oplyst af Retsinformation" in tekst(linje), not gaet)
+            for raekke in (linje, self.raekke(aendret()[0], sti, "Henvist til af", id)):
+                self.assertEqual("sandsynlig" in tekst(raekke), gaet)
 
     def test_registerets_begrundelse_staar_foldet_under_raekken_paa_begge_sider(self) -> None:
         egne_ord = [k for k in kanter() if k["metode"] == "bestemmelse" or "domaener" in k]
