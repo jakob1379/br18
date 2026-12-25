@@ -1,0 +1,43 @@
+{
+ "omraade": "arbejdsmarked",
+ "noder": [],
+ "kanter": [],
+ "huller": [],
+ "noter": "",
+ "rettelser": [
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "bindende",
+     "note": "Arbejdsretten og tjenestemandsretterne"
+    },
+    {
+     "type": "kendelse",
+     "bindende": "bindende",
+     "note": "Faglige voldgiftsretter og Afskedigelsesnævnet"
+    },
+    {
+     "type": "protokollat med tilkendegivelse og forlig",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside"
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Tjenestemandsretternes domme offentliggøres på Arbejdsrettens hjemmeside www.arbejdsretten.dk."
+    },
+    {
+     "url": "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+     "citat": "En skriftlig tilkendegivelse sidestilles med en kendelse."
+    }
+   ]
+  }
+ ]
+}

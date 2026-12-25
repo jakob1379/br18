@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 68 · kanter: 107
+Noder: 58 · kanter: 82
 
 ```mermaid
 flowchart LR
@@ -15,8 +15,6 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_forsvar["Forsvarsministeriet"]:::ministerium
-    eu_dir_1999_92["Direktiv 1999/92/EF om minimumsforskrifter for sikkerhed og sundhed for arbejdstagere, som kan udsættes for risiko for eksplosiv atmosfære (ATEX-brugerdirektivet)"]:::eu
-    eu_dir_2012_18["Seveso III-direktivet (direktiv 2012/18/EU om kontrol med risikoen for større uheld med farlige stoffer)"]:::eu
     sty_auditoeren["Auditøren (Auditørkontoret)"]:::instans
     sty_beredskabsstyrelsen["Beredskabsstyrelsen"]:::instans
     org_dansk_dekommissionering["Dansk Dekommissionering"]:::instans
@@ -32,9 +30,7 @@ flowchart LR
     sty_hjemmevaernskommandoen["Hjemmeværnskommandoen (Hjemmeværnet)"]:::instans
     kommune_alle["Kommunerne (98 kommunalbestyrelser)"]:::instans
     sty_personelkommandoen["Personelkommandoen"]:::instans
-    sty_politikredsene["Politikredsene (politidirektørerne)"]:::instans
     sty_styrelsen_for_patientklager["Styrelsen for Patientklager"]:::instans
-    sty_styrelsen_for_samfundssikkerhed["Styrelsen for Samfundssikkerhed"]:::instans
     tilsyn_efterretningstjenesterne["Tilsynet med Efterretningstjenesterne (TET)"]:::instans
     tilsyn_udvalget_vedroerende_efterretningstjenesterne["Udvalget vedrørende Efterretningstjenesterne"]:::instans
     org_veterancentret["Veterancentret"]:::instans
@@ -43,9 +39,7 @@ flowchart LR
     kilde_forsvarsakademiet_studieordninger["Forsvarsakademiets studie- og uddannelsesordninger"]:::kilde
     kilde_generalauditoermeddelelser["Generalauditørmeddelelser"]:::kilde
     kilde_brs_dk["brs.dk (Beredskabsstyrelsen)"]:::kilde
-    naevn_ankenaevnet_disciplinaersager_redningsberedskabet["Ankenævnet for disciplinarsager i redningsberedskabet"]:::klage
     naevn_disciplinarnaevnet["Disciplinarnævnet for militære disciplinarsager"]:::klage
-    naevn_disciplinaernaevnet_redningsberedskabet["Disciplinarnævnet i redningsberedskabet"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
     naevn_vaernepligtsnaevnet["Værnepligtsnævnet"]:::klage
@@ -55,16 +49,12 @@ flowchart LR
     bek_vaernepligtsnaevnet["Bekendtgørelse om Værnepligtsnævnet"]:::retsakt
     bek_personoplysninger_forsvarets_internationale_virke["Bekendtgørelse om behandling af personoplysninger i forbindelse med Forsvarets internationale operative virke (BEK nr. 594 af 29/05/2018)"]:::retsakt
     tf_brandfarlige_vaesker["Bekendtgørelse om brandfarlige og brændbare væsker (BEK nr. 1639 af 06/12/2016), tidligere 'tekniske forskrifter for brandfarlige væsker'"]:::retsakt
-    bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_disciplinarnaevn["Bekendtgørelse om disciplinarnævn"]:::retsakt
     bek_brs_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang (BEK nr. 1913 af 2015)"]:::retsakt
     bek_brs_soesikkerhed_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang (BEK nr. 634 af 06/06/2025)"]:::retsakt
-    bek_eksplosionsfarlige_omraader["Bekendtgørelse om klassifikation af eksplosionsfarlige områder (BEK nr. 590 af 26/06/2003)"]:::retsakt
     bek_brs_ophaevelse_2021["Bekendtgørelse om ophævelse af visse bekendtgørelser på Beredskabsstyrelsens område (BEK nr 2340 af 2021)"]:::retsakt
-    bek_risikobaseret_dimensionering["Bekendtgørelse om risikobaseret dimensionering og planer for det kommunale redningsberedskab (dimensioneringsbekendtgørelsen)"]:::retsakt
     tf_braendbare_faste_stoffer["Bekendtgørelse om tekniske forskrifter for brændbare faste stoffer (BEK nr. 1070 af 29/06/2020)"]:::retsakt
     tf_gasser["Bekendtgørelse om tekniske forskrifter for gasser (BEK nr. 1444 af 15/12/2010), herunder F-gas (flaskegas)"]:::retsakt
-    bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
     bek_brs_tilsyn_henlaeggelse["Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen (BEK nr. 27 af 14/01/1994)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     vejl_brs_vejledninger["Beredskabsstyrelsens vejledninger og meddelelser (bl.a. om brandsyn, tekniske forskrifter, eksplosionsfarlige områder og risikobaseret dimensionering)"]:::retsakt
@@ -75,31 +65,16 @@ flowchart LR
     lov_forsvarsloven["Forsvarsloven (bekendtgørelse af lov om forsvarets formål, opgaver og organisation m.v.)"]:::retsakt
     lov_hjemmevaernsloven["Hjemmeværnsloven (bekendtgørelse af lov om hjemmeværnet)"]:::retsakt
     lov_lodsloven["Lodsloven (Bekendtgørelse af lodslov)"]:::retsakt
+    lov_center_for_cybersikkerhed["Lov om Center for Cybersikkerhed"]:::retsakt
     lov_militaer_disciplinarlov["Militær disciplinarlov"]:::retsakt
     lov_militaer_retsplejelov["Militær retsplejelov"]:::retsakt
     lov_forsvarets_personel["Personelloven (bekendtgørelse af lov om forsvarets personel)"]:::retsakt
-    plan_risikobaseret_dimensionering["Plan for risikobaseret dimensionering af det kommunale redningsberedskab"]:::retsakt
     lov_retsplejeloven["Retsplejeloven"]:::retsakt
     bek_risiko["Risikobekendtgørelsen (bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer)"]:::retsakt
     lov_vaernepligtsloven["Værnepligtsloven (bekendtgørelse af værnepligtsloven)"]:::retsakt
     min_samfundssikkerhed_og_beredskab -->|delegation| sty_beredskabsstyrelsen
-    bek_br18 -->|henviser_til| lov_beredskabsloven
-    bek_risiko -->|henviser_til| lov_beredskabsloven
     bek_brs_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
-    lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
-    lov_beredskabsloven -->|hjemmel_for| bek_brs_henlaeggelse
-    lov_beredskabsloven -.->|hjemmel_for| bek_brs_ophaevelse_2021
-    lov_beredskabsloven -.->|hjemmel_for| bek_driftsmaessige_forskrifter
-    lov_beredskabsloven -->|hjemmel_for| bek_eksplosionsfarlige_omraader
-    lov_beredskabsloven -->|hjemmel_for| bek_risiko
-    lov_beredskabsloven -->|hjemmel_for| bek_risikobaseret_dimensionering
-    lov_beredskabsloven -->|hjemmel_for| kommune_alle
-    lov_beredskabsloven -->|hjemmel_for| kommune_redningsberedskaber
     lov_beredskabsloven -->|hjemmel_for| sty_beredskabsstyrelsen
-    lov_beredskabsloven -->|hjemmel_for| tf_braendbare_faste_stoffer
-    lov_beredskabsloven -->|hjemmel_for| tf_brandfarlige_vaesker
-    lov_beredskabsloven -->|hjemmel_for| tf_gasser
-    min_forsvar -.->|ressortansvar| lov_beredskabsloven
     min_forsvar -->|ressortansvar| sty_beredskabsstyrelsen
     ombud_folketingets_ombudsmand -->|tilsyn| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| kommune_alle
@@ -112,8 +87,6 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_brandfarlige_vaesker
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
-    lov_beredskabsloven -->|hjemmel_for| bek_campingreglement
-    lov_beredskabsloven -->|hjemmel_for| sty_politikredsene
     min_forsvar -.->|ressortansvar| lov_forsvarsloven
     min_forsvar -.->|ressortansvar| lov_fe_loven
     min_forsvar -.->|ressortansvar| lov_hjemmevaernsloven
@@ -170,25 +143,17 @@ flowchart LR
     naevn_vaernepligtsnaevnet -->|klageinstans| sty_personelkommandoen
     min_forsvar -.->|ressortansvar| lov_forsvarets_personel
     lov_forsvarets_personel -->|hjemmel_for| sty_personelkommandoen
-    lov_beredskabsloven -->|hjemmel_for| naevn_disciplinaernaevnet_redningsberedskabet
-    lov_beredskabsloven -->|hjemmel_for| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_forsvarets_efterretningstjeneste
-    lov_beredskabsloven -.->|hjemmel_for| bek_brs_tilsyn_henlaeggelse
     bek_brs_tilsyn_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| bek_risiko
-    lov_beredskabsloven -->|hjemmel_for| sty_styrelsen_for_samfundssikkerhed
     min_forsvar -.->|ressortansvar| bek_personoplysninger_forsvarets_internationale_virke
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
     lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen
+    min_forsvar -.->|ressortansvar| lov_center_for_cybersikkerhed
     bek_brandsyn -->|hjemmel_for| kommune_alle
-    bek_risikobaseret_dimensionering -->|hjemmel_for| plan_risikobaseret_dimensionering
-    bek_eksplosionsfarlige_omraader -->|implementerer_EU| eu_dir_1999_92
-    bek_risiko -->|implementerer_EU| eu_dir_2012_18
-    bek_risiko -->|hjemmel_for| sty_politikredsene
-    bek_risiko -->|hjemmel_for| kommune_alle
 ```
 
 [← Overblik](oversigt.md)

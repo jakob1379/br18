@@ -1,0 +1,52 @@
+[
+ {
+  "hvor": "rettelse bek-bbr-ajourfoering.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1010",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse plan-fingerplan-2019.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1087",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9281",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9790",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ }
+]

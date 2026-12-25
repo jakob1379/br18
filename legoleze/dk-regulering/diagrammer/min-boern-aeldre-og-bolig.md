@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 132 · kanter: 293
+Noder: 134 · kanter: 298
 
 ```mermaid
 flowchart LR
@@ -22,6 +22,7 @@ flowchart LR
     eu_kommissionen["Europa-Kommissionen"]:::eu
     eu_dir_2015_1535["Europa-Parlamentets og Rådets direktiv (EU) 2015/1535 af 9. september 2015 om en informationsprocedure med hensyn til tekniske forskrifter og forskrifter for informationssamfundets tjenester (informationsproceduredirektivet, TRIS)"]:::eu
     eu_dir_2005_36["Europa-Parlamentets og Rådets direktiv 2005/36/EF af 7. september 2005 om anerkendelse af erhvervsmæssige kvalifikationer"]:::eu
+    eu_dec_2025_2630["Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 om statsstøtte i form af kompensation for offentlig tjeneste (SGEI)"]:::eu
     eu_reg_2019_1020["Markedsovervågningsforordningen (EU) 2019/1020"]:::eu
     eu_reg_2024_3110["Revideret byggevareforordning (EU) 2024/3110"]:::eu
     fond_byggeskadefonden["Byggeskadefonden"]:::instans
@@ -96,12 +97,14 @@ flowchart LR
     bek_byggeskadeforsikring["Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
+    bek_friplejeboligleverandoerer_certificering["Bekendtgørelse om certificering af friplejeboligleverandører (BEK nr. 580 af 15/05/2025)"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_bsf_eftersyn["Bekendtgørelse om eftersyn under Byggeskadefonden (BEK nr. 2137 af 21/12/2020)"]:::retsakt
     bek_friplejeboliger_etablering["Bekendtgørelse om etablering af friplejeboliger (2025-udgave; afløser BEK nr. 1066/2015)"]:::retsakt
     bek_faste_arbejdssteder["Bekendtgørelse om faste arbejdssteders indretning"]:::retsakt
     bek_byggesagsgebyr["Bekendtgørelse om gebyrer på byggeområdet fastsat af Social- og Boligstyrelsen (byggesagsgebyr)"]:::retsakt
+    bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber["Bekendtgørelse om henlæggelse af visse beføjelser til Erhvervsstyrelsen efter lov om andelsboligforeninger og andre boligfællesskaber, lov om ejerlejligheder samt lov om leje af erhvervslokaler m.v. (BEK nr. 1084 af 11/07/2016)"]:::retsakt
     bek_individuel_maaling["Bekendtgørelse om individuel måling af el, gas, vand, varme og køling (BEK nr. 563 af 02/06/2014, ændret ved BEK 1291/2014, 1383/2020 og 1147/2025)"]:::retsakt
     bek_ladestandere["Bekendtgørelse om ladestandere og tomrør i forbindelse med bygninger (ladestanderbekendtgørelsen)"]:::retsakt
     bek_byggevarer_cpr2011["Bekendtgørelse om markedsføring og markedsovervågning af byggevarer (efter forordning 305/2011)"]:::retsakt
@@ -128,7 +131,6 @@ flowchart LR
     lov_byfornyelsesloven["Lov om byfornyelse og udvikling af byer (byfornyelsesloven)"]:::retsakt
     lov_bygningsfredningsloven["Lov om bygningsfredning og bevaring af bygninger og bymiljøer"]:::retsakt
     lov_ejerlejlighedsloven["Lov om ejerlejligheder (ejerlejlighedsloven)"]:::retsakt
-    lov_ejendomsformidling["Lov om formidling af fast ejendom m.v."]:::retsakt
     lov_friplejeboligloven["Lov om friplejeboliger (friplejeboligloven)"]:::retsakt
     lov_lejeloven["Lov om leje (lejeloven)"]:::retsakt
     lov_almenlejeloven["Lov om leje af almene boliger (almenlejeloven)"]:::retsakt
@@ -176,7 +178,7 @@ flowchart LR
     kilde_fob_database -->|henviser_til| lov_byggeloven
     kilde_lovguiden -->|henviser_til| kilde_bke_afgoerelser
     kilde_mrf -->|henviser_til| lov_byggeloven
-    lov_almenboligloven -.->|henviser_til| eu_dec_2012_21
+    lov_almenboligloven -->|henviser_til| eu_dec_2012_21
     lov_almenlejeloven -.->|henviser_til| lov_lejeloven
     lov_erhvervslejeloven -.->|henviser_til| lov_lejeloven
     vejl_almen_vejledninger -->|henviser_til| bek_almen_udlejning
@@ -387,7 +389,6 @@ flowchart LR
     bek_almen_udlejning -->|hjemmel_for| vejl_almen_udlejning
     lov_almenboligloven -->|hjemmel_for| vejl_almen_udlejning
     lov_almenboligloven -->|hjemmel_for| vejl_ab18
-    lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
     lov_almenlejeloven -.->|henviser_til| lov_boligforholdsloven
     sty_social_og_boligstyrelsen -->|udsteder| kilde_huslejenaevn_dk
     sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
@@ -439,6 +440,12 @@ flowchart LR
     lov_serviceloven -->|hjemmel_for| sty_social_og_boligstyrelsen
     lov_barnets_lov -->|hjemmel_for| sty_social_og_boligstyrelsen
     min_social -->|delegation| sty_social_og_boligstyrelsen
+    lov_andelsboligloven -->|hjemmel_for| bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber
+    bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber -->|henviser_til| lov_erhvervslejeloven
+    bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber -->|henviser_til| lov_ejerlejlighedsloven
+    lov_friplejeboligloven -->|hjemmel_for| bek_friplejeboligleverandoerer_certificering
+    min_boern_aeldre_og_bolig -->|ressortansvar| bek_friplejeboligleverandoerer_certificering
+    lov_almenboligloven -.->|henviser_til| eu_dec_2025_2630
 ```
 
 [← Overblik](oversigt.md)

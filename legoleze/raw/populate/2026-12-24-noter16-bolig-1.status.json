@@ -1,0 +1,58 @@
+[
+ {
+  "id": "p011",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse naevn-beboerklagenaevn.hjemmel"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Hjemlen er belagt med LBK 928/2019 §§ 96-97, 100-101 og 105-106."
+ },
+ {
+  "id": "p015",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Teksten har henvisningen i § 2, stk. 2."
+ },
+ {
+  "id": "p028",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "BEK 514/2026 § 11 overfører almene boliger til BÆBM."
+ },
+ {
+  "id": "p034",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-friplejeboligleverandoerer-certificering.hjemmel",
+   "kant lov-friplejeboligloven|hjemmel_for|bek-friplejeboligleverandoerer-certificering",
+   "kant min-boern-aeldre-og-bolig|ressortansvar|bek-friplejeboligleverandoerer-certificering"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 580/2025 er gældende og har fået node med hjemmel og ressortkant."
+ },
+ {
+  "id": "p334",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: om Retsinformations 'vedrører' alene må bære hjemmel_for til vejledninger, er en regel i populate.py, som jeg ikke må redigere."
+ },
+ {
+  "id": "p377",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse fond-landsbyggefonden.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel adresse videresender til find-medarbejder. CVR-nummer tilføjet, så rettelsen erstatter kilderne i stedet for at flette dem."
+ }
+]

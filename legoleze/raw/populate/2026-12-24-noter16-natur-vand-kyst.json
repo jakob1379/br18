@@ -1,0 +1,87 @@
+{
+ "omraade": "natur-vand-kyst",
+ "noder": [],
+ "kanter": [],
+ "huller": [],
+ "rettelser": [
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Administrativt oprettet styrelse. NaturErhvervstyrelsen fik 1/2/2017 navnet Landbrugs- og Fiskeristyrelsen, som ved kgl. res. af 7/8/2017 ophørte som institution; Landbrugsstyrelsen blev rammen for landbrugsområdet. Ved kgl. res. af 29/8/2024 blev hovedparten sammenlagt med omkring halvdelen af Miljøstyrelsen i Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV), og dele blev overført til en ny Landbrugs- og Fiskeristyrelse. Den blev 1/1/2026 lagt sammen med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri, hvis opgaver 6/7/2026 blev fordelt på fem ministerområder. Planter og biosikkerhed ligger nu i SGAV.",
+   "belaeg": [
+    {
+     "url": "https://lex.dk/NaturErhvervstyrelsen",
+     "citat": "Fra 1. februar 2017 blev navnet ændret til Landbrugs- og Fiskeristyrelsen og enkelte opgaver omlagt til andre styrelser."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+    },
+    {
+     "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+     "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+    },
+    {
+     "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+     "citat": "Som følge af den kongelige resolution af 29. august 2024 blev dele af Landbrugsstyrelsen overført til den nye Landbrugsog Fiskeristyrelse, mens hovedparten af Landbrugsstyrelsen blev sammenlagt med omkring halvdelen af Miljøstyrelsen i den nye Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+     "citat": "Fødevarestyrelsen og Landbrugs- og Fiskeristyrelsen er fra 1. januar 2026 én samlet styrelse med navnet: Styrelsen for Fødevarer, Landbrug og Fiskeri."
+    },
+    {
+     "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+     "citat": "Fra den 6. juli 2026 er ressortomlægningen af Styrelsen for Fødevarer, Landbrug og Fiskeri trådt i kraft. Det betyder, at styrelsens opgaver fremover er fordelt på fem ministerområder."
+    },
+    {
+     "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+     "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+    }
+   ]
+  },
+  {
+   "id": "sty-landbrugsstyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "FødevareErhverv",
+   "periode": "–2011-09-30 (sammenlagt i NaturErhvervstyrelsen)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+     "citat": "Samtidig ophæves bekendtgørelse nr. 401 af 3. maj 2011 om FødevareErhvervs opgaver og beføjelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/76",
+     "citat": "Overalt i bekendtgørelsen ændres »FødevareErhverv« til: »NaturErhvervstyrelsen«"
+    },
+    {
+     "url": "https://lex.dk/NaturErhvervstyrelsen",
+     "citat": "Styrelsen blev oprettet den 1. oktober 2011 ved en sammenlægning af FødevareErhverv, Fiskeridirektoratet og hovedparten af Plantedirektoratet."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-vandsektortilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelser om økonomiske rammer findes via kfst.dk/vandtilsyn; årsberetningerne er PDF-filer, som siden Årsberetning 2025 linker til.",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/vandtilsyn",
+     "citat": "Her kan du finde afgørelser om økonomiske rammer og prislofter for drikke- og spildevandsselskaber omfattet af vandsektorloven."
+    },
+    {
+     "url": "https://kfst.dk/vandtilsyn/om-os/aarsberetning-for-vandsektortilsynet",
+     "citat": "Vandsektortilsynets årsberetning for 2025 (pdf) Læs også tidligere årsberetninger: Vandsektortilsynets årsberetning for 2024 (pdf)"
+    },
+    {
+     "url": "https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf",
+     "citat": "Årsberetningen er udarbejdet af Vandsektortilsynet i Konkurrence- og Forbrugerstyrelsen."
+    }
+   ]
+  }
+ ],
+ "noter": "p347: kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025.pdf giver 404; samme dokument ligger nu på https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf (linket fra https://kfst.dk/vandtilsyn/om-os/aarsberetning-for-vandsektortilsynet). Erstat adressen i alle kilder og baseline-kilder i registry.yaml (felter på tilsyn-vandsektortilsynet og sty-konkurrence-og-forbrugerstyrelsen, fire kanter m.fl.). p226: apply afviser FødevareErhverv som allerede kendt navn; flyt kilder og sikkerhed i hånden."
+}

@@ -210,7 +210,6 @@ flowchart LR
     bek_forbrugerklager_naevnenes_hus["Bekendtgørelse om behandling af forbrugerklager i Nævnenes Hus samt Forbrugerklagenævnet (BEK nr. 65 af 16/01/2019)"]:::retsakt
     bek_tilstandsrapporter["Bekendtgørelse om beskikkelse af bygningssagkyndige og udarbejdelse af tilstandsrapporter som led i huseftersynsordningen (BEK nr. 1587 af 10/11/2020)"]:::retsakt
     bek_brugsmodelansoegninger["Bekendtgørelse om brugsmodelansøgningers og registrerede brugsmodellers behandling"]:::retsakt
-    bek_byggeskadeforsikring["Bekendtgørelse om byggeskadeforsikring (BEK nr. 1292 af 24/10/2007)"]:::retsakt
     bek_gas_certificering_tredjelande["Bekendtgørelse om certificering af transmissionsselskaber, som kontrolleres af en eller flere fysiske eller juridiske personer fra et eller flere lande udenfor EU"]:::retsakt
     bek_delautorisation["Bekendtgørelse om delautorisation på el- og vvs-installationsområdet"]:::retsakt
     bek_bygningssagkyndige_naevn["Bekendtgørelse om disciplinær- og klagenævnet for beskikkede bygningssagkyndige"]:::retsakt
@@ -232,6 +231,7 @@ flowchart LR
     bek_sikkerhedsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"]:::retsakt
     bek_co2_kvoter_henlaeggelse_erst["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om CO2-kvoter til Erhvervsstyrelsen (ikrafttræden 1/1/2026)"]:::retsakt
     bek_brs_soesikkerhed_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser efter lov om sikkerhed til søs til Beredskabsstyrelsen og om klageadgang (BEK nr. 634 af 06/06/2025)"]:::retsakt
+    bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber["Bekendtgørelse om henlæggelse af visse beføjelser til Erhvervsstyrelsen efter lov om andelsboligforeninger og andre boligfællesskaber, lov om ejerlejligheder samt lov om leje af erhvervslokaler m.v. (BEK nr. 1084 af 11/07/2016)"]:::retsakt
     bek_soefartsstyrelsen_henlaeggelse["Bekendtgørelse om henlæggelse af visse beføjelser til Søfartsstyrelsen og om klageadgang m.v. (BEK nr. 261 af 23/03/2020)"]:::retsakt
     bek_elevatorer["Bekendtgørelse om indretning m.v. af elevatorer og sikkerhedskomponenter til elevatorer"]:::retsakt
     bek_personlige_vaernemidler_indretning["Bekendtgørelse om indretning m.v. af personlige værnemidler (BEK nr 210 af 14/03/2018)"]:::retsakt
@@ -246,7 +246,7 @@ flowchart LR
     bek_ophaevelse_maskiner["Bekendtgørelse om ophævelse af bekendtgørelse om maskiner"]:::retsakt
     bek_patenter_og_scc["Bekendtgørelse om patenter og supplerende beskyttelsescertifikater (BEK 2111/2021)"]:::retsakt
     bek_affaldsvarmeprisloft["Bekendtgørelse om prisloft for affaldsvarme (affaldsvarmeprisloftbekendtgørelsen), BEK nr 1479 af 02/12/2025"]:::retsakt
-    bek_atex_produkter["Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 811 af 03/06/2022)"]:::retsakt
+    bek_atex_produkter["Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 484 af 28/05/2026)"]:::retsakt
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_forbrugerombudsmandens_virksomhed["Bekendtgørelse om regler for Forbrugerombudsmandens virksomhed (BEK nr. 1249 af 25/11/2014)"]:::retsakt
     bek_drift_elanlaeg["Bekendtgørelse om sikkerhed for drift af elektriske anlæg"]:::retsakt
@@ -518,7 +518,6 @@ flowchart LR
     sty_erhvervsstyrelsen -.->|tilsyn| eu_reg_2016_426
     sty_erhvervsstyrelsen -->|tilsyn| eu_reg_2023_1230
     sty_erhvervsstyrelsen -->|tilsyn| eu_reg_2024_3110
-    sty_sikkerhedsstyrelsen -->|tilsyn| eu_reg_2017_1369
     min_erhverv -->|udsteder| bek_co2_kvoter_henlaeggelse_erst
     min_erhverv -->|udsteder| bek_ekn_forretningsorden
     min_erhverv -->|udsteder| bek_klagenaevn_sagsbehandlingslofter
@@ -810,7 +809,6 @@ flowchart LR
     dom_domstolene -.->|domstolsproevelse| lov_fyrvaerkeriloven
     naevn_ankenaevn_oplaeringsvirksomheder -->|udsteder| kilde_ankenaevn_oplaeringsvirksomheder_aarsberetninger
     lov_handelsflaadens_arbejdsmiljoe_og_velfaerdsraad -->|hjemmel_for| bek_soefartsstyrelsen_henlaeggelse
-    lov_ejendomsformidling -.->|hjemmel_for| bek_byggeskadeforsikring
     lov_huseftersyn_autorisation -.->|hjemmel_for| bek_bygningssagkyndige_naevn
     lov_huseftersyn_autorisation -.->|hjemmel_for| bek_tilstandsrapporter
     lov_erhvervsfremmeloven -->|hjemmel_for| bek_udpegning_akkrediteringsorgan
@@ -954,6 +952,8 @@ flowchart LR
     lov_beskikkede_bygningssagkyndige -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_sejladssikkerhed
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
+    bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber -->|henviser_til| lov_erhvervslejeloven
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| fond_danak
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

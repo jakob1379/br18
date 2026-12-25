@@ -1,0 +1,94 @@
+[
+ {
+  "hvor": "rettelse kilde-eurlex-nim.adgang",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/ST-9192-2015-INIT/en/pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://op.europa.eu/en/web/cellar/cellar-data/metadata/knowledge-graph",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%28count%28distinct%20%3Fw%29%20as%20%3Fposter_fra_Danmark_i_alt%29%20where%20%7B%20%3Fw%20cdm%3Ameasure_national_implementing_implemented_by_country%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fauthority%2Fcountry%2FDNK%3E%20%7D&format=text%2Fcsv",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse bek-spildevand.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse lov-vandplanlaegningsloven.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/126",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse eu-dir-2009-147.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse eu-dir-2000-60.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

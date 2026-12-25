@@ -1,0 +1,105 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "region-alle",
+   "felt": "hjemmel",
+   "tekst": "Jordforureningsloven (LBK nr. 964 af 19/10/2026) § 3: regionsrådet foretager i samarbejde med kommunalbestyrelsen kortlægning af forurenede arealer. § 18: regionsrådet udarbejder en oversigt over den offentlige indsats, som skal revideres en gang om året.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet foretager i samarbejde med kommunalbestyrelsen kortlægning, eventuelt gennem tekniske undersøgelser, af forurenede arealer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats. Oversigten skal revideres en gang om året."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Bekendtgørelse af lov om forurenet jord"
+    }
+   ]
+  },
+  {
+   "id": "region-alle",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (kortlægning V1/V2)",
+     "bindende": "bindende",
+     "note": "Efter underretning om kortlægning skal ejer eller bruger have kommunalbestyrelsens tilladelse til visse ændringer af arealanvendelsen (jordforureningsloven § 8, stk. 1)."
+    },
+    {
+     "type": "plan (oversigt over den offentlige indsats, § 18)",
+     "bindende": "vejledende",
+     "note": "Oversigten medfører ingen rettigheder eller pligter for ejere (§ 18, stk. 3)."
+    },
+    {
+     "type": "datasæt (register over kortlagte arealer, § 14)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Ejere skal underrette lejere om regionsrådets afgørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Når en ejer har modtaget underretning om kortlægning, jf. § 12, stk. 1, skal ejer eller bruger ansøge kommunalbestyrelsen om tilladelse, før den pågældende ændrer anvendelsen af det kortlagte areal"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet udarbejder en oversigt over den offentlige indsats."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Oversigten medfører ingen rettigheder eller pligter for ejere."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/964",
+     "citat": "Regionsrådet skal lade oplysninger om kortlagte arealer indføre i et digitalt, offentligt register og løbende opdatere registeret."
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "identifikatorer",
+   "andet": "Udstedt af Klima-, Energi- og Forsyningsministeriet. Tidligere bekendtgørelser om affaldsregulativer, -gebyrer og -aktører m.v.: BEK nr. 938 af 20/06/2022, BEK nr. 1536 af 16/12/2022 og BEK nr. 539 af 28/05/2024, samt BEK nr. 1753 af 27/12/2018 og BEK nr. 2097 af 14/12/2020. eli/lta/2025/1066 er bekendtgørelsen om Affaldsregistret (BEK nr. 1066 af 26/08/2025), ikke denne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Lars Aagaard Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Bekendtgørelse nr. 539 af 28. maj 2024 om affaldsregulativer, -gebyrer og -aktører m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/539",
+     "citat": "Bekendtgørelse nr. 1536 af 16. december 2022 om affaldsregulativer, -gebyrer og -aktører m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1536",
+     "citat": "Bekendtgørelse nr. 938 af 20. juni 2022 om affaldsregulativer, -gebyrer og -aktører m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 3 i bekendtgørelse nr. 1753 af 27. december 2018 om affaldsregulativer, -gebyrer og -aktører m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "§ 3 i bekendtgørelse nr. 2097 af 14. december 2020 om affaldsregulativer, -gebyrer og -aktør"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1066",
+     "citat": "Bekendtgørelse om Affaldsregistret"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

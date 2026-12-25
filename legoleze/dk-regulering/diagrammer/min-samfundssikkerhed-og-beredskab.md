@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 58 · kanter: 117
+Noder: 58 · kanter: 116
 
 ```mermaid
 flowchart LR
@@ -91,7 +91,6 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
     lov_beredskabsloven -->|hjemmel_for| bek_brs_henlaeggelse
     lov_beredskabsloven -.->|hjemmel_for| bek_brs_ophaevelse_2021
-    lov_beredskabsloven -.->|hjemmel_for| bek_driftsmaessige_forskrifter
     lov_beredskabsloven -->|hjemmel_for| bek_eksplosionsfarlige_omraader
     lov_beredskabsloven -->|hjemmel_for| bek_risiko
     lov_beredskabsloven -->|hjemmel_for| bek_risikobaseret_dimensionering

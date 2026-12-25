@@ -1,0 +1,166 @@
+{
+ "omraade": "miljoe",
+ "noder": [
+  {
+   "id": "bek-stoej-vindmoeller",
+   "navn": "Bekendtgørelse om støj fra vindmøller",
+   "type": "bekendtgørelse",
+   "ministerium": "min-miljoe",
+   "status": "aktiv",
+   "domaener": [
+    "miljoe"
+   ],
+   "hjemmel": {
+    "tekst": "Miljøbeskyttelseslovens § 7, stk. 1, nr. 1, 2 og 8, § 7 a, stk. 1, § 92 og § 110, stk. 3, og havmiljølovens § 33, stk. 1 og 4, § 48, stk. 1 og 2, og § 61, stk. 1",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+      "citat": "I medfør af § 7, stk. 1, nr. 1, 2 og 8, § 7 a, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024, og § 33, stk. 1 og 4, § 48, stk. 1 og 2, og § 61, stk. 1, i lov om beskyttelse af havmiljøet, jf. lovbekendtgørelse nr. 147 af 19. februar 2024, fastsættes:"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/995",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+      "citat": "Bekendtgørelse om støj fra vindmøller I medfør af § 7, stk. 1, nr. 1, 2 og 8"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2024/995",
+    "lovtidende": "BEK nr. 995 af 26/08/2024",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+      "citat": "Bekendtgørelse nr. 995 af 26. august 2024. Ikrafttræden 1. september 2024."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+      "citat": "Bekendtgørelse om støj fra vindmøller I medfør af § 7, stk. 1, nr. 1, 2 og 8"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+      "citat": "Bekendtgørelsen træder i kraft den 1. september 2024. Stk. 2. Bekendtgørelse nr. 135 af 7. februar 2019 om støj fra vindmøller ophæves."
+     }
+    ]
+   },
+   "note": "Afløser BEK nr. 135 af 7. februar 2019; trådte i kraft 1. september 2024."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-stoej-vindmoeller",
+   "beskrivelse": "Retsinformation fører bekendtgørelsen under Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om støj fra vindmøller"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-stoej-vindmoeller",
+   "beskrivelse": "Udstedt bl.a. i medfør af § 7, stk. 1, § 7 a, stk. 1, § 92 og § 110, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+     "citat": "I medfør af § 7, stk. 1, nr. 1, 2 og 8, § 7 a, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024, og § 33, stk. 1 og 4, § 48, stk. 1 og 2, og § 61, stk. 1, i lov om beskyttelse af havmiljøet, jf. lovbekendtgørelse nr. 147 af 19. februar 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "lov-havmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-stoej-vindmoeller",
+   "beskrivelse": "Udstedt tillige i medfør af havmiljølovens § 33, stk. 1 og 4, § 48, stk. 1 og 2, og § 61, stk. 1.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/995",
+     "citat": "I medfør af § 7, stk. 1, nr. 1, 2 og 8, § 7 a, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 928 af 28. juni 2024, og § 33, stk. 1 og 4, § 48, stk. 1 og 2, og § 61, stk. 1, i lov om beskyttelse af havmiljøet, jf. lovbekendtgørelse nr. 147 af 19. februar 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "vejl-stoej-vindmoeller",
+   "type": "henviser_til",
+   "to": "bek-stoej-vindmoeller",
+   "beskrivelse": "Vejledningen om støj fra vindmøller omtaler bekendtgørelse nr. 995 af 26. august 2024.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+     "citat": "Bekendtgørelse nr. 995 af 26. august 2024. Ikrafttræden 1. september 2024."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-selektiv-nedrivning",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/496",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde I medfør af § 44, stk. 1"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1272",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Miljøministeriet Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg 1) Bekendtgørelsen indeholder bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "bek-drikkevand",
+   "felt": "identifikatorer",
+   "andet": "Udstedt af Miljø- og Ligestillingsministeriet, j.nr. 2021-814. I kraft 01/12/2025 og ophæver BEK nr. 221 af 25/02/2025. Den ledsagende bekendtgørelse om kvalitetssikring af vandforsyningssystemer er BEK nr. 1271 af 31/10/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Miljø- og Ligestillingsmin., j.nr. 2021-814"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1272",
+     "citat": "Bekendtgørelsen træder i kraft den 1. december 2025. Stk. 2. Bekendtgørelse nr. 221 af 25. februar 2025 om vandkvalitet og tilsyn med vandforsyningsanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1271",
+     "citat": "2025-10-31 2025-11-05 2026-11-24 Valid 1271 Kvalitetssikringsbekendtgørelsen"
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoevurderingsloven",
+   "felt": "identifikatorer",
+   "andet": "eli/lta/2023/4 er LBK nr. 4 af 03/01/2023; eli/lta/2021/1976 er en historisk LBK. BEK nr. 1171 af 02/12/2026 ændrer lovens bilag 2, træder i kraft 01/01/2027 og ophæver da BEK nr. 1375 af 25/11/2025, som gælder indtil da.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "I medfør af § 44, stk. 4, i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter bemyndigelse: § 1. Lovens bilag 2 ændres"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1375 af 25. november 2025 om ændring af bilag 2 til lov om miljøvurderinger ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1976",
+     "citat": "2026-06-23 Historic 1976 Miljøvurderingsloven"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

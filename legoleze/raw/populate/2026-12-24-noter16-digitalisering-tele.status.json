@@ -1,0 +1,6 @@
+[
+ {"id": "p097", "udfald": "rettet", "paastande": [], "forslag": [0, 1], "begrundelse": "Radioudstyrslovens § 45 nævner stadig Styrelsen for Dataforsyning og Infrastruktur, men Digitaliseringsstyrelsen fører i dag tilsynet; hulteksten rettes to steder. Kanten står allerede."},
+ {"id": "p098", "udfald": "rettet", "paastande": ["sty-digitaliseringsstyrelsen.url", "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|sty-digitaliseringsstyrelsen"], "forslag": [], "begrundelse": "Gammel adresse giver 301. Integrator: skift i hånden kantens kilde til https://digst.dk/om-os/organisation/, da apply afviser en genlevering med samme sikkerhed."},
+ {"id": "p100", "udfald": "staar", "paastande": [], "forslag": [], "begrundelse": "Konvention: om en gruppenode uden egen side får url 'ikke relevant' eller 'ikke fundet', kan ingen kilde afgøre. Ensretning til 'ikke relevant' anbefales, hvorefter hullet kan fjernes."},
+ {"id": "p117", "udfald": "rettet", "paastande": ["kilde-teleklagenaevn-afgoerelser.adgang"], "forslag": [], "begrundelse": "Portalens tilgængelighedserklæring nævner PDF-filer og html-sider."}
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "note": "p408",
+  "element": "min-oekonomi-og-indenrigs",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "LBK nr. 13 af 05/01/2026 (kommunestyrelsesloven) nævner stadig indenrigs- og sundhedsministeren, fordi den er fra før omlægningen.",
+  "til": "LBK nr. 13 af 05/01/2026 (kommunestyrelsesloven) nævner stadig indenrigs- og sundhedsministeren, fordi den er fra før omlægningen. BEK nr. 514 af 08/06/2026 flyttede udgivelsen af Økonomisk Redegørelse (§ 14) samt ECOFIN og international økonomi (§ 22) til Skatte- og Vækstministeriet, selv om oim.dk/ministeriet stadig nævner opgaverne (set 24/12/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "2) fra Økonomiministeriet: ressortansvaret for sager vedrørende udarbejdelse af konjunkturovervågning og -vurdering og sager vedrørende udgivelse af Økonomisk Redegørelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Ressortansvaret for sager vedrørende deltagelse i det økonomisk-politiske samarbejde i EU (ECOFIN) samt international økonomi overføres fra Økonomi- og Indenrigsministeriet til Skatte- og Vækstministeriet."
+   },
+   {
+    "url": "https://www.oim.dk/ministeriet",
+    "citat": "Ministeriet varetager overvågning og vurdering af dansk økonomi og udgiver Økonomisk Redegørelse."
+   },
+   {
+    "url": "https://www.oim.dk/ministeriet",
+    "citat": "Endelig står Økonomi- og Indenrigsministeriet for Danmarks samarbejde på EU’s økonomisk-politiske område (ECOFIN) samt en række øvrige område af international økonomi."
+   }
+  ],
+  "begrundelse": "Kgl. res. og BEK 514 går forud for ministeriets forældede sidetekst."
+ },
+ {
+  "note": "p418",
+  "element": "min-forsvar|ressortansvar|lov-beredskabsloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "HISTORISK, gælder ikke pr. 2026-10-28.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "1) fra Forsvarsministeriet: ressortansvaret for beredskabsområdet, herunder Beredskabsstyrelsen"
+   }
+  ],
+  "begrundelse": "Regel runde 7: loven findes, og gældende kant fra min-samfundssikkerhed-og-beredskab er verificeret."
+ }
+]

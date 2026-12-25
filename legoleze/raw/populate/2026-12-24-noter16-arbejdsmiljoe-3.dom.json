@@ -1,0 +1,37 @@
+[
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark",
+  "dom": "delvist",
+  "grund": "Lovtekst nævner beskæftigelsesministeren; intet ministeriefelt eller ressortbekendtgørelse viser ressortansvar i dag."
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-sik-dk",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Siden kalder sik.dk Sikkerhedsstyrelsens hjemmeside; at Erhvervsstyrelsen drev sitet efter fusionen, siges ikke direkte.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+  "dom": "delvist",
+  "grund": "Anden kontrollant: Resultatplanen afspejler ikke dagens ministerium, og lovbekendtgørelsens ministeriefelt har ingen synlig dato fra 3/6-2026 eller senere.",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-at-dk",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.identifikatorer",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ },
+ {
+  "hvor": "rettelse lov-arbejdsmiljoeloven.url",
+  "dom": "baerer",
+  "grund": "",
+  "dom1": "baerer"
+ }
+]

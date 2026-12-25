@@ -1,0 +1,80 @@
+[
+ {
+  "id": "p193",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Undersiden Adoption lister vejledninger; forslag retter ingest.begrundelse."
+ },
+ {
+  "id": "p139",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Alle 14 nævn står stadig på listen; de 8 manglende node-id'er er tilføjet."
+ },
+ {
+  "id": "p035",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.hjemmel",
+   "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.dokumenttyper",
+   "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.url",
+   "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.identifikatorer",
+   "kant lov-andelsboligloven|hjemmel_for|bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber",
+   "kant bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber|henviser_til|lov-erhvervslejeloven",
+   "kant bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber|henviser_til|lov-ejerlejlighedsloven"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1084/2016 er gældende; node og kanter oprettet. Ressorten er ikke belagt."
+ },
+ {
+  "id": "p271",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-husdyrgodkendelse.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1472/2026 tilføjet med ikrafttræden 1/1/2027."
+ },
+ {
+  "id": "p199",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-retskrivningsordbogen.url"
+  ],
+  "forslag": [],
+  "begrundelse": "ro.dsn.dk er ordbogens egen side."
+ },
+ {
+  "id": "p429",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "§ 48, stk. 2: retspræsidenten behandler advarselssagerne."
+ },
+ {
+  "id": "p317",
+  "udfald": "rettet",
+  "paastande": [
+   "kant org-dsb|klageinstans|sty-banedanmark"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 913/2026 § 4, i kraft 1/11/2026."
+ },
+ {
+  "id": "p311",
+  "udfald": "rettet",
+  "paastande": [
+   "kant naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle"
+  ],
+  "forslag": [],
+  "begrundelse": "STU-loven § 12, stk. 2, og LBK 118/2025 § 7 a tilføjet."
+ }
+]

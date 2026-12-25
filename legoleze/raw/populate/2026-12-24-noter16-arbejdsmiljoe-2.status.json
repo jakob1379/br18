@@ -1,0 +1,74 @@
+[
+ {
+  "id": "p064",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-beskaeftigelse-og-ligestilling|tilsyn|org-seniorpensionsenheden"
+  ],
+  "forslag": [],
+  "begrundelse": "Lovens § 9 bærer tilsynskanten."
+ },
+ {
+  "id": "p081",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Numrene i dokumenttyper er BEK 727/2024's, som gælder indtil 20/1/2027. Kun noten rettes."
+ },
+ {
+  "id": "p110",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-elevatorer.url"
+  ],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Retsinformation viser Valid. Fjern nøglen note på bek-elevatorer.adgang: ELI uden /pdf er nu set."
+ },
+ {
+  "id": "p192",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-civilstyrelsen.hjemmel",
+   "rettelse sty-civilstyrelsen.dokumenttyper"
+  ],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Arv, fonde, fri proces, værgemål og sekretariat er belagt. Arvesagerne overgik 1/1/2019; 15/11/2026 gælder Grønland."
+ },
+ {
+  "id": "p340",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-hoeringsportalen.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Blob-adressen erstattet af høringssiden 70855, som linker til PDF'en. Høringssvar sat til ukendt: intet citat siger vejledende."
+ },
+ {
+  "id": "p366",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper",
+   "rettelse naevn-arbejdsmiljoeklagenaevnet.identifikatorer"
+  ],
+  "forslag": [
+   3,
+   4
+  ],
+  "begrundelse": "Fjern døde ast.dk/publikationer- og nyhedsbreve-2014-kilder: bek-autoriserede.identifikatorer (nodens øvrige kilder består), naevn-amk.dokumenttyper (cdn2-årsberetningen består) og hullet Arbejdsmiljøklagenævnets afgørelser."
+ },
+ {
+  "id": "p463",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   5
+  ],
+  "begrundelse": "Lov 1272/2026 §§ 156 og 219 bekræftet. Gældende hjemmel står; arbejdslisten er orkestratorens."
+ }
+]

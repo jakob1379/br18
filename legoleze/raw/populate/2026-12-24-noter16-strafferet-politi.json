@@ -1,0 +1,138 @@
+{
+ "omraade": "strafferet-politi",
+ "noder": [
+  {
+   "id": "bek-tvangsbehandling-herstedvester",
+   "navn": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)",
+   "type": "bekendtgørelse",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "domaener": [
+    "strafferet-politi"
+   ],
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2002/852",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+      "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2002/852",
+    "lovtidende": "BEK nr. 852 af 16/10/2002",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+      "citat": "(tvangsbehandlingsbekendtgørelsen) 2002 2002-10-16"
+     }
+    ]
+   },
+   "hjemmel": {
+    "tekst": "Straffuldbyrdelseslovens § 45, stk. 2: justitsministeren kan efter forhandling med sundhedsministeren fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+      "citat": "Justitsministeren kan efter forhandling med sundhedsministeren fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester af indsatte"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+      "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "bekendtgørelse",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+      "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+     }
+    ]
+   }
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-justits",
+   "type": "ressortansvar",
+   "to": "bek-tvangsbehandling-herstedvester",
+   "beskrivelse": "Bekendtgørelsen hører under Justitsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+     "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "from": "lov-straffuldbyrdelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-tvangsbehandling-herstedvester",
+   "beskrivelse": "§ 45, stk. 2: justitsministeren kan fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Justitsministeren kan efter forhandling med sundhedsministeren fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester af indsatte"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+     "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "klageinstans",
+   "to": "sty-danmarks-faengsler",
+   "beskrivelse": "Straffuldbyrdelseslovens § 2, stk. 7: Styrelsen for Danmarks Fængslers afgørelser i ansættelses- og personalesager kan ikke påklages til justitsministeren, medmindre styrelsen i første instans har truffet afgørelse i en disciplinærsag, eller der i andre sager er truffet afgørelse om afsked.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "I ansættelses- og personalesager kan Styrelsen for Danmarks Fængslers afgørelser ikke påklages til justitsministeren. Det gælder dog ikke, hvor Styrelsen for Danmarks Fængsler i første instans har truffet afgørelse i disciplinærsager, og i andre sager, hvor der er truffet afgørelse om afsked."
+    },
+    {
+     "url": "https://xn--danmarksfngsler-5lb.dk/manglende-klageadgang/",
+     "citat": "Personaleretlige afgørelser om afskedigelse og disciplinære sanktioner truffet af Styrelsen for Danmarks Fængsler i 1. instans kan påklages til Justitsministeriet"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-straffuldbyrdelsesloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Bekendtgørelse af lov om fuldbyrdelse af straf m.v. Herved bekendtgøres lov om fuldbyrdelse af straf m.v., jf. lovbekendtgørelse nr. 201 af 28. februar 2023"
+    }
+   ]
+  },
+  {
+   "id": "lov-straffuldbyrdelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+     "citat": "Bekendtgørelse af lov om fuldbyrdelse af straf m.v. Herved bekendtgøres lov om fuldbyrdelse af straf m.v., jf. lovbekendtgørelse nr. 201 af 28. februar 2023"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

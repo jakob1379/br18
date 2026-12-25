@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 98 · kanter: 198
+Noder: 99 · kanter: 201
 
 ```mermaid
 flowchart LR
@@ -77,6 +77,7 @@ flowchart LR
     bek_patientklager_screening_af_klager["Bekendtgørelse om Styrelsen for Patientklagers screening af klager og videregivelse af sagsakter til Styrelsen for Patientsikkerhed"]:::retsakt
     bek_klageadgang_ansaettelse_praester_provster["Bekendtgørelse om afskæring af klageadgang for visse afgørelser i ansættelses- og personalesager for folkekirkens præster og provster"]:::retsakt
     bek_mellemkirkeligt_arbejde["Bekendtgørelse om folkekirkens deltagelse i mellemkirkeligt arbejde"]:::retsakt
+    bek_folkekirkens_kirkebygninger_og_kirkegaarde["Bekendtgørelse om folkekirkens kirkebygninger og kirkegårde (BEK nr. 1813 af 29/12/2025)"]:::retsakt
     bek_forretningsorden_abortankenaevnet["Bekendtgørelse om forretningsorden for Abortankenævnet (BEK nr. 553 af 26/05/2025)"]:::retsakt
     bek_forretningsorden_abortnaevnet["Bekendtgørelse om forretningsorden for Abortnævnet (BEK nr. 552 af 26/05/2025)"]:::retsakt
     bek_forretningsorden_ankenaevnet_for_patienterstatningen["Bekendtgørelse om forretningsorden for Ankenævnet for Patienterstatningen"]:::retsakt
@@ -310,6 +311,9 @@ flowchart LR
     lov_sundhedsloven -->|hjemmel_for| vejl_abort_og_fosterreduktion
     lov_komiteloven -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
     lov_videnskabsetik_medicinsk_udstyr -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
+    min_sundhed_og_kirke -->|ressortansvar| bek_folkekirkens_kirkebygninger_og_kirkegaarde
+    lov_folkekirkens_kirkebygninger_og_kirkegaarde -->|hjemmel_for| bek_folkekirkens_kirkebygninger_og_kirkegaarde
+    tilsyn_provstiudvalgene -->|klageinstans| raad_menighedsraadene
 ```
 
 [← Overblik](oversigt.md)

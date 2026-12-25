@@ -235,7 +235,6 @@ flowchart LR
     lov_arbejdsmiljoeloven -->|hjemmel_for| org_autoriserede_arbejdsmiljoeraadgivere
     lov_arbejdsmiljoeloven -->|hjemmel_for| org_bfa_bygge_og_anlaeg
     lov_arbejdsmiljoeloven -->|hjemmel_for| raad_arbejdsmarkedsraadet
-    lov_arbejdsmiljoeloven -->|hjemmel_for| raad_arbejdsmiljoeraadet
     lov_arbejdsmiljoeloven -->|hjemmel_for| sty_arbejdstilsynet
     lov_arbejdsmiljoeloven -->|hjemmel_for| sty_erhvervsstyrelsen
     lov_boligstoetteloven -->|hjemmel_for| org_udbetaling_danmark
@@ -505,6 +504,7 @@ flowchart LR
     sty_finanstilsynet -->|tilsyn| org_arbejdsmarkedets_erhvervssikring
     lov_arbejdsloeshedsforsikring -->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
     bek_klage_over_a_kassernes_afgoerelser -.->|hjemmel_for| vejl_klage_over_a_kassernes_afgoerelser
+    min_beskaeftigelse_og_ligestilling -->|tilsyn| org_seniorpensionsenheden
     bek_elevatorer -->|implementerer_EU| eu_dir_2014_33
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| naevn_ankenaevnet_for_soefartsforhold

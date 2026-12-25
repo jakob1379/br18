@@ -1,0 +1,90 @@
+[
+ {
+  "hvor": "rettelse sty-landbrugsstyrelsen.hjemmel",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://lex.dk/NaturErhvervstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+ },
+ {
+  "hvor": "rettelse sty-landbrugsstyrelsen.tidligere_navne[FødevareErhverv]",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/952",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/76",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://lex.dk/NaturErhvervstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "noden har allerede navnet"
+ },
+ {
+  "hvor": "rettelse tilsyn-vandsektortilsynet.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/vandtilsyn",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kfst.dk/vandtilsyn/om-os/aarsberetning-for-vandsektortilsynet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

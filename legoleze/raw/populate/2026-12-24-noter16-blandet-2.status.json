@@ -1,0 +1,97 @@
+[
+ {
+  "id": "p296",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-tilbudsportalen-delegation.hjemmel",
+   "bek-tilbudsportalen-delegation.dokumenttyper",
+   "bek-tilbudsportalen-delegation.url",
+   "bek-tilbudsportalen-delegation.identifikatorer",
+   "bek-viso.hjemmel",
+   "bek-viso.dokumenttyper",
+   "bek-viso.url",
+   "bek-viso.identifikatorer",
+   "bek-klageafskaering-sbst-tilskud.hjemmel",
+   "bek-klageafskaering-sbst-tilskud.dokumenttyper",
+   "bek-klageafskaering-sbst-tilskud.url",
+   "bek-klageafskaering-sbst-tilskud.identifikatorer",
+   "kant min-social|ressortansvar|bek-tilbudsportalen-delegation",
+   "kant bek-tilbudsportalen-delegation|henviser_til|lov-serviceloven",
+   "kant min-social|ressortansvar|bek-viso",
+   "kant lov-serviceloven|hjemmel_for|bek-viso",
+   "kant lov-barnets-lov|hjemmel_for|bek-viso",
+   "kant min-social|ressortansvar|bek-klageafskaering-sbst-tilskud"
+  ],
+  "forslag": [],
+  "begrundelse": "Alle tre er Valid på Retsinformation og leveret som noder. Ministeriet bygger på BEK 520's felt og sbst.dk's organisationsside. Ældreministerens del af BEK 163 står som hul."
+ },
+ {
+  "id": "p160",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-finanstilsynet-tilsynsreaktioner.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Finanstilsynets formatside siger, at praksis er bindende for Finanstilsynet, og at virksomhederne kan støtte ret på den."
+ },
+ {
+  "id": "p157",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-folkekirkens-kirkebygninger-og-kirkegaarde.hjemmel",
+   "bek-folkekirkens-kirkebygninger-og-kirkegaarde.dokumenttyper",
+   "bek-folkekirkens-kirkebygninger-og-kirkegaarde.url",
+   "bek-folkekirkens-kirkebygninger-og-kirkegaarde.identifikatorer",
+   "kant min-sundhed-og-kirke|ressortansvar|bek-folkekirkens-kirkebygninger-og-kirkegaarde",
+   "kant lov-folkekirkens-kirkebygninger-og-kirkegaarde|hjemmel_for|bek-folkekirkens-kirkebygninger-og-kirkegaarde",
+   "kant tilsyn-provstiudvalgene|klageinstans|raad-menighedsraadene"
+  ],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "Node og § 46-kant leveret. § 46 omtaler menighedsrådenes afgørelser, ikke kirkegårdsbestyrelsens egne; derfor ingen kant til raad-kirkegaardsbestyrelser."
+ },
+ {
+  "id": "p447",
+  "udfald": "ikke-fejl",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Listen siger: 'I henhold til almenboliglovens § 61 a offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund.' Udgivet efter BEK 514, så ressorten for listen står. Hullet om almenboligloven bevares uændret."
+ },
+ {
+  "id": "p466",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1,
+   2
+  ],
+  "begrundelse": "Retsinformation: Valid, intet historisk mærke. Status og note rettes via forslag."
+ },
+ {
+  "id": "p281",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "Ministeriets side opfører Datatilsynet på Justitsministeriets område; noten rettes."
+ },
+ {
+  "id": "p294",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   4,
+   5
+  ],
+  "begrundelse": "Retssikkerhedslovens § 50, stk. 4: Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed. Noten og hullet rettes."
+ },
+ {
+  "id": "p327",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: registry'et fører Beskæftigelsesudvalget som del af sty-ankestyrelsen (klagekanter og forretningsorden peger dér). En egen node er et modelvalg, der bør gælde alle udvalgets klagekanter."
+ }
+]

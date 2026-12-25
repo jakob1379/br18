@@ -1,0 +1,81 @@
+[
+ {
+  "id": "p119",
+  "udfald": "rettet",
+  "paastande": [
+   "lov-center-for-cybersikkerhed.hjemmel",
+   "lov-center-for-cybersikkerhed.url",
+   "lov-center-for-cybersikkerhed.identifikatorer",
+   "kant min-forsvar|ressortansvar|lov-center-for-cybersikkerhed",
+   "kant lov-center-for-cybersikkerhed|hjemmel_for|sty-forsvarets-efterretningstjeneste"
+  ],
+  "forslag": [],
+  "begrundelse": "Node oprettet under Forsvarsministeriet; netsikkerhedstjenesten blev ikke overført i 2024."
+ },
+ {
+  "id": "p159",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-finanstilsynet.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Vejledning sat til vejledende efter Finanstilsynets side: forpligter tilsynet, vejleder virksomhederne."
+ },
+ {
+  "id": "p140",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-fkn-afgoerelser.url",
+   "rettelse kilde-fkn-afgoerelser.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Fjern kilden https://fkn.naevneneshus.dk/api/sitesettings fra kilde-fkn-afgoerelser.url.kilder: værdien er uændret, så apply beholder de gamle kilder."
+ },
+ {
+  "id": "p357",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse kilde-parallelsamfundslister.licens",
+   "rettelse vejl-indsatsprogrammer.licens"
+  ],
+  "forslag": [],
+  "begrundelse": "Kilderne erstattet med LBK 1093/2023 § 9. LOV 1302/2026 (i kraft 2027) ses ikke at ændre § 9."
+ },
+ {
+  "id": "p365",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse vejl-indsatsprogrammer.licens",
+   "rettelse vejl-indsatsprogrammer.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "Licens bygger nu på Retsinformation; dokumenttyper bygger på vejledningen selv, uden lovguiden.dk."
+ },
+ {
+  "id": "p200",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "LBK 914/2014 § 34, stk. 3, har særreglen."
+ },
+ {
+  "id": "p261",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "BEK 2372/2021 § 1, stk. 4: 'af almen interesse'."
+ },
+ {
+  "id": "p325",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "§ 3 a ophævet, og § 22, stk. 7, handler nu om § 18-afgørelser."
+ }
+]

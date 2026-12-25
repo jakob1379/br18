@@ -1,0 +1,47 @@
+[
+ {
+  "id": "p206",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-landbrugsstyrelsen.hjemmel"
+  ],
+  "forslag": [],
+  "begrundelse": "Delingen 6/7/2026 og placeringen af planter og biosikkerhed i SGAV tilføjet; kæden er samtidig belagt med årsrapporter."
+ },
+ {
+  "id": "p226",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse sty-landbrugsstyrelsen.tidligere_navne[FødevareErhverv]"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 952/2011 og 76/2012 bekræfter navnet. Værktøjet afviser et kendt navn: føj kilderne til tidligere_navne FødevareErhverv og hæv sikkerheden i hånden."
+ },
+ {
+  "id": "p235",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "BEK 1042/2010 er udstedt efter oversvømmelsesloven og dækker kun det internationale vanddistrikt."
+ },
+ {
+  "id": "p267",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "PDF'erne viser Miljøstyrelsen som udgiver, og § 3-vejledningen ligger på sgavmst.dk."
+ },
+ {
+  "id": "p347",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse tilsyn-vandsektortilsynet.adgang"
+  ],
+  "forslag": [],
+  "begrundelse": "Gammel PDF giver 404. Erstat overalt https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025.pdf med https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf (værktøjet kan ikke skifte kilder på kanter og øvrige felter)."
+ }
+]

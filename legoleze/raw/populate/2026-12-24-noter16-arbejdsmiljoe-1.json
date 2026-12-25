@@ -1,0 +1,133 @@
+{
+ "omraade": "arbejdsmiljoe",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-maskiner",
+   "felt": "hjemmel",
+   "tekst": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026 (indledningen som affattet ved BEK nr. 494 af 28/05/2026, i kraft 30. maj 2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-maskiner",
+   "felt": "identifikatorer",
+   "andet": "BEK nr. 494 af 28/05/2026 (i kraft 30. maj 2026) ændrer bekendtgørelsen og ændrer overalt »Sikkerhedsstyrelsen« til »Erhvervsstyrelsen«. BEK nr. 1094/2021 ophævede bl.a. BEK nr. 681 af 10. juni 2013 om skæreudstyr til buskryddere.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+     "citat": "Bekendtgørelse nr. 681 af 10. juni 2013 om forbud mod at bringe skæreudstyr af slagletypen til bærbare håndholdte buskryddere i omsætning ophæves."
+    }
+   ]
+  },
+  {
+   "id": "sty-sikkerhedsstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (produkt- og sikkerhedsregler, fx om maskiner; myndighedsnavnet ændres løbende til Erhvervsstyrelsen ved ændringsbekendtgørelser fra 2026)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "afgørelse/påbud (markedsovervågning efter produktloven)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning (tidligere på sik.dk, som lukkede 18/12/2026; indholdet er samlet i vejledninger på erhvervsstyrelsen.dk)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "register/offentliggjort liste (fx registrerede e-cigaretprodukter) og offentliggjorte kontrolresultater",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "kan kontrolmyndigheden udstede påbud til enhver, der har bragt et produkt i omsætning"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Sikkerhedsstyrelsens hjemmeside sik.dk lukkede fredag 18. december 2026, fordi Sikkerhedsstyrelsens ansvarsområder er lagt ind under Erhvervsstyrelsen"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+     "citat": "Erhvervsstyrelsen har gennemgået, opdateret og samlet indholdet fra sik.dk i færre og mere dækkende vejledninger"
+    }
+   ]
+  },
+  {
+   "id": "kilde-autorisationsregister",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (register over autoriserede virksomheder og fagligt ansvarlige), kan eksporteres i JSON-format",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info",
+     "citat": "Detaljeret information for eksport af data i JSON format fra registreringsdatabasen Autorisationsregister"
+    }
+   ]
+  },
+  {
+   "id": "kilde-autorisationsregister",
+   "felt": "identifikatorer",
+   "andet": "JSON-eksporten har bl.a. nøgleordene cvr (CVR-nummer), autnr (autorisationsnummer) og forretningsomr (forretningsområde).",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/registre/autorisationsregister/export-info",
+     "citat": "Tilgængelige nøgleord til at finde specifikke data i registreringsdatabasen navn adresse1 adresse2 adresse3 landkode postnr postdst cvr autnr forretningsomr binavn"
+    }
+   ]
+  },
+  {
+   "id": "kilde-domsdatabasen",
+   "felt": "opdatering",
+   "versionshistorik": "Databasen har offentliggjort afgørelser siden januar 2022; den indeholder afgørelser afsagt i 2020 og frem samt en række ældre afgørelser fra aktindsigtsanmodninger. Den 8. juli 2026 lå der ca. 8.415 afgørelser i den. Domme fra Højesteret, landsretterne og Sø- og Handelsretten prioriteres, og fra byretterne indgår et mindre udvalg.",
+   "belaeg": [
+    {
+     "url": "https://domsdatabasen.dk/nyheder/brug-af-domsdatabasen-andet-kvartal-2026/",
+     "citat": "Domsdatabasen har offentliggjort afgørelser siden januar 2022. Den 8. juli 2026 lå der ca. 8.415 afgørelser i Domsdatabasen"
+    },
+    {
+     "url": "https://domsdatabasen.dk/nyheder/afgoerelserne-i-domsdatabasen/",
+     "citat": "Afgørelserne består af nyere afgørelser afsagt af retterne i 2020 og frem. Herudover er der offentliggjort en række ældre afgørelser, som stammer fra aktindsigtsanmodninger ved retterne."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Indholdet opbygges løbende med prioritering af domme fra de overordnede retter, det vil sige domme fra Højesteret, landsretterne og Sø- og Handelsretten."
+    },
+    {
+     "url": "https://domsdatabasen.dk/spoergsmaal-og-svar/indholdet-i-domsdatabasen/",
+     "citat": "Det betyder, at Domsdatabasen også vil indeholde et mindre udvalg af afgørelser fra byretterne."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

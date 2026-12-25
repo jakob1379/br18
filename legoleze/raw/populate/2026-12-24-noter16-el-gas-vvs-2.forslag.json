@@ -1,0 +1,51 @@
+[
+ {
+  "note": "p088",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-olietanke",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 1257/2019 er udstedt efter miljøbeskyttelsesloven (og jordforureningsloven) ifølge Retsinformation-udskriften (dec. 2025); konkrete §§ ikke set.",
+  "til": "BEK 1257/2019 er udstedt i medfør af § 7, stk. 1, nr. 1, 2, 5 og 7, og stk. 5-7, § 7 a, § 19, stk. 4 og 5, § 35, stk. 2, § 67, § 80, stk. 1 og 2, § 83, stk. 3, § 88, stk. 1, og § 110, stk. 3, i miljøbeskyttelsesloven, jf. LBK nr. 1218 af 25/11/2019.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "citat": "I medfør af § 7, stk. 1, nr. 1, 2, 5 og 7, og stk. 5-7, § 7 a, § 19, stk. 4 og 5, § 35, stk. 2, § 67, § 80, stk. 1 og 2, § 83, stk. 3, § 88, stk. 1, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1218 af 25. november 2019, og § 49, stk. 9, i lov om forurenet jord, jf. lovbekendtgørelse nr. 282 af 27. marts 2017"
+   }
+  ],
+  "begrundelse": "Indledningen angiver paragrafferne; kanten er allerede verificeret, så værktøjet kan ikke erstatte beskrivelsen."
+ },
+ {
+  "note": "p088",
+  "element": "lov-jordforureningsloven|hjemmel_for|bek-olietanke",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 1257/2019 er også udstedt efter jordforureningsloven ifølge Retsinformation-udskriften (dec. 2025); konkrete §§ ikke set.",
+  "til": "BEK 1257/2019 er også udstedt i medfør af § 49, stk. 9, i jordforureningsloven, jf. LBK nr. 282 af 27/03/2017.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "citat": "I medfør af § 7, stk. 1, nr. 1, 2, 5 og 7, og stk. 5-7, § 7 a, § 19, stk. 4 og 5, § 35, stk. 2, § 67, § 80, stk. 1 og 2, § 83, stk. 3, § 88, stk. 1, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1218 af 25. november 2019, og § 49, stk. 9, i lov om forurenet jord, jf. lovbekendtgørelse nr. 282 af 27. marts 2017"
+   }
+  ],
+  "begrundelse": "Indledningen angiver paragrafferne; kanten er allerede verificeret, så værktøjet kan ikke erstatte beskrivelsen."
+ },
+ {
+  "note": "p131",
+  "element": "lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "LOV 61/2018 + BEK 239/2018 fastsætter GAR's nationale elementer; om gasmateriel fortsat er omfattet efter LOV 1637/2025, er uafklaret.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Erhvervsministeren kan fastsætte regler om straf af bøde for overtrædelse af Europa-Parlamentets og Rådets forordning 2016/426/EU af 9. marts 2016"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016"
+   }
+  ],
+  "begrundelse": "Gældende lov nævner kun forordningen i bødehjemlen (§ 31, stk. 3), dækket af henviser_til; gennemførelsen står i bek-gasmateriel."
+ }
+]

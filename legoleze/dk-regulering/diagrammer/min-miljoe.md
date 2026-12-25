@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 184 · kanter: 372
+Noder: 183 · kanter: 375
 
 ```mermaid
 flowchart LR
@@ -81,7 +81,6 @@ flowchart LR
     naevn_bierhvervsfiskernaevnet["Bierhvervsfiskernævnet"]:::klage
     dom_domstolene["Domstolene (byret, landsret, Højesteret)"]:::klage
     ombud_folketingets_ombudsmand["Folketingets Ombudsmand"]:::klage
-    naevn_fredningsnaevn["Fredningsnævnene"]:::klage
     naevn_klagenaevnet_for_udbud["Klagenævnet for Udbud"]:::klage
     naevn_miljoe_og_foedevareklagenaevnet["Miljø- og Fødevareklagenævnet"]:::klage
     naevn_miljoemaerkenaevnet["Miljømærkenævnet"]:::klage
@@ -89,7 +88,6 @@ flowchart LR
     sty_by_og_landskabsstyrelsen["By- og Landskabsstyrelsen (nedlagt)"]:::nedlagt
     min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
-    naevn_naturklagenaevnet["Naturklagenævnet (nedlagt)"]:::nedlagt
     sty_planstyrelsen["Planstyrelsen (nedlagt)"]:::nedlagt
     lov_arbejdsmiljoeloven["Arbejdsmiljøloven"]:::retsakt
     bek_danak_byggevarer["Bekendtgørelse om DANAK's opgaver vedrørende notificerede organer, der fører 3. partskontrol med byggevarer, og om tekniske vurderingsorganer (BEK nr. 1744 af 2025)"]:::retsakt
@@ -128,6 +126,7 @@ flowchart LR
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_oversvoemmelse_dk_tyskland["Bekendtgørelse om samarbejde mellem Danmark og Tyskland om vurdering og styring af oversvømmelsesrisikoen fra vandløb og søer i det internationale vanddistrikt (BEK nr. 1042 af 01/09/2010)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
+    bek_stoej_vindmoeller["Bekendtgørelse om støj fra vindmøller"]:::retsakt
     bek_gasforordningen_supplerende["Bekendtgørelse om supplerende regler til gasforordningen"]:::retsakt
     bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
     bek_pop_opgaver["Bekendtgørelse om udførelse af opgaver i henhold til POP-forordningen (EU) 2019/1021"]:::retsakt
@@ -299,8 +298,6 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_kystdirektoratet
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_miljoestyrelsen
     naevn_natur_og_miljoeklagenaevnet -->|klageinstans| kommune_alle
-    naevn_natur_og_miljoeklagenaevnet -->|klageinstans| naevn_fredningsnaevn
-    naevn_naturklagenaevnet -->|klageinstans| naevn_fredningsnaevn
     min_miljoe -->|ressortansvar| bek_risiko
     min_miljoe -->|ressortansvar| lov_havmiljoeloven
     min_miljoe -->|ressortansvar| lov_jordforureningsloven
@@ -549,6 +546,11 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| vejl_stoej_virksomheder_1984
     lov_planloven -->|hjemmel_for| vejl_stoej_jernbaner
     vejl_kystbeskyttelse_fravigelse -->|implementerer_EU| eu_dir_1992_43
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| fond_danak
+    min_miljoe -.->|ressortansvar| bek_stoej_vindmoeller
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
+    lov_havmiljoeloven -->|hjemmel_for| bek_stoej_vindmoeller
+    vejl_stoej_vindmoeller -->|henviser_til| bek_stoej_vindmoeller
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

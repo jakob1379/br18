@@ -1,0 +1,132 @@
+[
+ {
+  "note": "p018",
+  "element": "org-ramboll-certificering",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "En samlet officiel liste over akkrediterede certificeringsorganer er ikke fundet.",
+  "til": "DANAKs register over akkrediterede virksomheder (kilde-danak-register) kan søges på området certificering af personer.",
+  "belaeg": [
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed",
+    "citat": "Søg i DANAKs register Du kan søge i produktområder eller anvende fritekstsøgning."
+   },
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed",
+    "citat": "Certificering af personer Certificering af produkter"
+   }
+  ],
+  "begrundelse": "Registeret er en officiel samlet indgang med området certificering af personer."
+ },
+ {
+  "note": "p026",
+  "element": "tf-gasser",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Snitfladen til gassikkerhedsreglerne (Erhvervsstyrelsen, afd. Markedsovervågning) er ikke efterprøvet.",
+  "til": "Snitflade til gassikkerhedsreglerne: gassikkerhedsloven (LBK nr. 257/2026) gælder ikke for gastanke, hvis sikkerhed er reguleret i anden lovgivning (§ 1, stk. 4). De tekniske forskrifter finder anvendelse for beholdere, tanke og anlæg med gasser under tryk over 0,5 bar i de situationer og med de undtagelser, bilag 1 angiver (punkt 1.2.1). Gasinstallationer, distributionsledninger og øvrige gasforsyningssystemer skal være udført efter Arbejdstilsynets og gasreglementets bestemmelser, medmindre sikkerheden er omfattet af særlige bestemmelser efter anden lovgivning (punkt 1.3.19).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Stk. 4. Loven gælder ikke for gastanke, hvis sikkerhed er reguleret i anden lovgivning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1444/pdf",
+    "citat": "Disse tekniske forskrifter finder anvendelse for beholdere, tanke og anlæg med gasser, som er under et tryk, der er større end 0,5 bar ved 15 °C"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1444/pdf",
+    "citat": "Gasinstallationer, distributionsledninger og øvrige gasforsyningssystemer skal være udført i overensstemmelse med Arbejdstilsynets og gasreglementets bestemmelser, medmindre sikkerheden ved disse anlæg er omfattet af særlige bestemmelser udstedt i medfør af anden lovgivning."
+   }
+  ],
+  "begrundelse": "Snævrere sætning, der kun gengiver de tre bestemmelser."
+ },
+ {
+  "note": "p026",
+  "element": "Tekniske forskrifter for brandfarlige væsker, gasser og oplag",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Tilbage står kun snitfladen til gassikkerhedsreglerne, som ikke passer i en påstandsform (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19). Den foreslåede sætning til tf-gasser blev afvist som for bred: undtagelsen gælder kun anlæg fra det angivne punkt, ikke forskrifterne om oplag.",
+  "til": "Snitfladen til gassikkerhedsreglerne står i noten på tf-gasser (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "citat": "Stk. 4. Loven gælder ikke for gastanke, hvis sikkerhed er reguleret i anden lovgivning."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1444/pdf",
+    "citat": "Disse tekniske forskrifter finder anvendelse for beholdere, tanke og anlæg med gasser, som er under et tryk, der er større end 0,5 bar ved 15 °C"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1444/pdf",
+    "citat": "Gasinstallationer, distributionsledninger og øvrige gasforsyningssystemer skal være udført i overensstemmelse med Arbejdstilsynets og gasreglementets bestemmelser, medmindre sikkerheden ved disse anlæg er omfattet af særlige bestemmelser udstedt i medfør af anden lovgivning."
+   }
+  ],
+  "begrundelse": "Anvendes kun sammen med forslaget til noten på tf-gasser; hullet har derefter intet åbent punkt."
+ },
+ {
+  "note": "p049",
+  "element": "min-samfundssikkerhed-og-beredskab|delegation|sty-beredskabsstyrelsen",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Om BEK 1913/2015 er afløst af en MSSB-bekendtgørelse, er ikke set.",
+  "til": "BEK 1913/2015 står som gældende på Retsinformation. Opgaver og beføjelser er også henlagt til Beredskabsstyrelsen ved BEK nr. 27 af 14/01/1994 om tilsynet med det kommunale redningsberedskab og ved BEK nr. 634 af 06/06/2025 (beføjelser efter § 6, nr. 1-7, i lov om sikkerhed til søs); begge står som gældende.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1913",
+    "citat": "Valid 1913 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "citat": "Bekendtgørelse om tilsynet med det kommunale redningsberedskab og om henlæggelse af visse opgaver og beføjelser til Beredskabsstyrelsen"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1994/27",
+    "citat": "Valid 27 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "citat": "som efter § 6, nr. 1-7, i lov om sikkerhed til søs er tillagt ministeren for samfundssikkerhed og beredskab, udøves af Beredskabsstyrelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "citat": "Valid 634 Lovtidende A"
+   }
+  ],
+  "begrundelse": "Kanten er verificeret, så en ny levering ville ikke erstatte beskrivelsen."
+ },
+ {
+  "note": "p299",
+  "element": "sty-beredskabsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "domaener",
+  "fra": "brand, datakilder-standarder",
+  "til": "brand, datakilder-standarder, soefart",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "citat": "som efter § 6, nr. 1-7, i lov om sikkerhed til søs er tillagt ministeren for samfundssikkerhed og beredskab, udøves af Beredskabsstyrelsen."
+   }
+  ],
+  "begrundelse": "Styrelsen udøver ministerens beføjelser efter lov om sikkerhed til søs."
+ },
+ {
+  "note": "p299",
+  "element": "sty-beredskabsstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Beredskabsstyrelsen er myndighed på lodsområdet, som er overgået fra Søfartsstyrelsen.",
+  "til": "Beredskabsstyrelsen er myndighed på lodsområdet, som er overgået fra Søfartsstyrelsen. Efter BEK nr. 634 af 06/06/2025 udøver styrelsen ministerens beføjelser efter § 6, nr. 1-7, i lov om sikkerhed til søs til bl.a. at sikre sejladsen; afgørelserne kan ikke påklages til ministeren.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "citat": "som efter § 6, nr. 1-7, i lov om sikkerhed til søs er tillagt ministeren for samfundssikkerhed og beredskab, udøves af Beredskabsstyrelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/634",
+    "citat": "Stk. 2. Afgørelser truffet af Beredskabsstyrelsen i medfør af stk. 1 kan ikke påklages til ministeren for samfundssikkerhed og beredskab."
+   }
+  ],
+  "begrundelse": "Sejladssikkerhedsopgaven mangler i noten."
+ }
+]

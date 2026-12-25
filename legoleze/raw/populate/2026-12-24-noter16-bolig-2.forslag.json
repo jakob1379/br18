@@ -1,0 +1,142 @@
+[
+ {
+  "note": "p016",
+  "element": "sty-social-og-boligstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ifølge Byens Ejendom flytter byggeridelen, og lex.dk skriver, at styrelsen 'forventes opdelt' (uafklaret baseline-konflikt). Pr. 28/10/2026 er der ikke fundet nogen ny styrelse; status aktiv er bekræftet af materiale på sbst.dk fra 3. kvartal 2026.",
+  "til": "Finanslovforslaget for 2027 fører CVR-nr. 26144698 som Socialstyrelsen under § 15 (Socialministeriet) og har bolig- og byggekontoen 18.11.13 Bolig, byggeri og Christiania under § 18 (Børne-, Ældre- og Boligministeriet), hvor Social- og Boligstyrelsen stadig nævnes. En formel deling eller et navneskift er ikke belagt.",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/gldl33cb/15-socialministeriet.pdf",
+    "citat": "Virksomhedsstruktur 15.11.30. Socialstyrelsen, CVR-nr. 26144698."
+   },
+   {
+    "url": "https://fm.dk/media/qkcexdli/18-boerne-aeldre-og-boligministeriet.pdf",
+    "citat": "18.11.13. Bolig, byggeri og Christiania (Driftsbev.)"
+   },
+   {
+    "url": "https://fm.dk/media/qkcexdli/18-boerne-aeldre-og-boligministeriet.pdf",
+    "citat": "der fagligt understøttes af henholdsvis Social- og Boligstyrelsen, Sundhedsstyrelsen og Styrelsen for Undervisning og Kvalitet"
+   }
+  ],
+  "begrundelse": "FFL 2027 viser fordelingen på paragraffer, men er et forslag."
+ },
+ {
+  "note": "p016",
+  "element": "uafklarede_konflikter: Social- og Boligstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Byens Ejendom skriver, at byggeridelen flytter til BÆBM, og lex.dk at styrelsen 'forventes opdelt'. Der er ikke fundet nogen ny styrelse pr. 28/10/2026.",
+  "til": "Finanslovforslaget for 2027 fører CVR-nr. 26144698 som Socialstyrelsen under § 15 (Socialministeriet) og har bolig- og byggekontoen 18.11.13 Bolig, byggeri og Christiania under § 18 (Børne-, Ældre- og Boligministeriet), hvor Social- og Boligstyrelsen stadig nævnes. En formel deling eller et navneskift er ikke belagt.",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/gldl33cb/15-socialministeriet.pdf",
+    "citat": "Virksomhedsstruktur 15.11.30. Socialstyrelsen, CVR-nr. 26144698."
+   },
+   {
+    "url": "https://fm.dk/media/qkcexdli/18-boerne-aeldre-og-boligministeriet.pdf",
+    "citat": "18.11.13. Bolig, byggeri og Christiania (Driftsbev.)"
+   },
+   {
+    "url": "https://fm.dk/media/qkcexdli/18-boerne-aeldre-og-boligministeriet.pdf",
+    "citat": "der fagligt understøttes af henholdsvis Social- og Boligstyrelsen, Sundhedsstyrelsen og Styrelsen for Undervisning og Kvalitet"
+   }
+  ],
+  "begrundelse": "Tekst på topniveau i registry.yaml, ikke i en node; valget af ministerium_id ændres ikke."
+ },
+ {
+  "note": "p030",
+  "element": "lov-boligstoetteloven",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ældre forbehold i noden om manglende ELI eller ubekræftet version er dermed overhalet.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+    "citat": "Bekendtgørelse af lov om individuel boligstøtte"
+   }
+  ],
+  "begrundelse": "Sætningen er overflødig, når forbeholdet i identifikatorer.andet er fjernet."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "topfelt",
+  "felt": "navn",
+  "fra": "Ankestyrelsens principmeddelelser og tilsynsudtalelser",
+  "til": "Ankestyrelsens principmeddelelser",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+    "citat": "Ankestyrelsen udsender og offentliggør visse afgørelser i anonymiseret form som principmeddelelser."
+   },
+   {
+    "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser",
+    "citat": "Tilsynets udtalelser"
+   }
+  ],
+  "begrundelse": "Udtalelserne har egen side og egen node kilde-ast-tilsynsudtalelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser|henviser_til|lov-kommunestyrelsesloven",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Tilsynsudtalelser afgives efter kommunestyrelseslovens kapitel VI om Ankestyrelsens tilsyn",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+    "citat": "Tilsynsudtalelse om Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+   }
+  ],
+  "begrundelse": "Kanten handler om tilsynsudtalelser; leveret i stedet fra kilde-ast-tilsynsudtalelser."
+ },
+ {
+  "note": "p171",
+  "element": "sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Principmeddelelser (fx 34-23) og tilsynsudtalelser",
+  "til": "Principmeddelelser (fx 34-23)",
+  "belaeg": [
+   {
+    "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+    "citat": "Ankestyrelsen udsender og offentliggør visse afgørelser i anonymiseret form som principmeddelelser."
+   }
+  ],
+  "begrundelse": "Udtalelserne dækkes af kanten til kilde-ast-tilsynsudtalelser."
+ },
+ {
+  "note": "p349",
+  "element": "sty-social-og-boligstyrelsen",
+  "aendring": "topfelt",
+  "felt": "tidligere_navne",
+  "fra": "Bolig- og Planstyrelsen (bygge- og boligdelen; forgænger med egen node)",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+    "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+   }
+  ],
+  "begrundelse": "Dublet: fjern posten og flyt dens kilder til posten 'bolig- og byggeridelen'."
+ },
+ {
+  "note": "p349",
+  "element": "sty-social-og-boligstyrelsen",
+  "aendring": "topfelt",
+  "felt": "tidligere_navne",
+  "fra": "Bolig- og Planstyrelsen (bolig- og byggedelen, forgænger)",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/nyheder/2023/nyt-aar-nyt-navn-og-nye-kolleger",
+    "citat": "De nye opgaver vedrører områderne bolig og byggeri, som før er blevet varetaget i Bolig- og Planstyrelsen."
+   }
+  ],
+  "begrundelse": "Dublet: fjern posten; kilden (ft.dk) står allerede i den blivende post."
+ }
+]

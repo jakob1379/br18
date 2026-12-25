@@ -13,7 +13,6 @@ flowchart LR
     classDef kilde fill:#eee,stroke:#666,color:#222
     classDef nedlagt fill:#fff,stroke:#999,color:#999,stroke-dasharray:4 3
     min_beskaeftigelse_og_ligestilling["Beskæftigelses- og Ligestillingsministeriet"]:::ministerium
-    min_by_land_og_kirke["By-, Land- og Kirkeministeriet (nedlagt)"]:::nedlagt
     min_by_land_og_transport["By-, Land- og Transportministeriet"]:::ministerium
     min_boern_aeldre_og_bolig["Børne-, Ældre- og Boligministeriet"]:::ministerium
     min_erhverv["Erhvervsministeriet"]:::ministerium
@@ -24,7 +23,6 @@ flowchart LR
     min_justits["Justitsministeriet"]:::ministerium
     min_klima_energi_og_forsyning["Klima-, Energi- og Forsyningsministeriet"]:::ministerium
     min_kultur["Kulturministeriet"]:::ministerium
-    min_miljoe_og_ligestilling["Miljø- og Ligestillingsministeriet (2024-3/6/2026) (omdøbt)"]:::nedlagt
     min_miljoe["Miljøministeriet"]:::ministerium
     min_natur_og_dyrevelfaerd["Ministeriet for Natur og Dyrevelfærd"]:::ministerium
     min_samfundssikkerhed_og_beredskab["Ministeriet for Samfundssikkerhed og Beredskab"]:::ministerium
@@ -394,7 +392,6 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|ressortansvar| naevn_beboerklagenaevn
     min_boern_aeldre_og_bolig -.->|ressortansvar| naevn_byggeklageenheden
     min_boern_aeldre_og_bolig -->|ressortansvar| naevn_huslejenaevn
-    min_by_land_og_kirke -->|ressortansvar| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|ressortansvar| naevn_taksationsmyndighederne
     min_by_land_og_transport -->|ressortansvar| sty_faerdselsstyrelsen
     min_by_land_og_transport -->|ressortansvar| sty_plan_og_landdistriktsstyrelsen
@@ -433,8 +430,6 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
     min_miljoe -->|ressortansvar| sty_planstyrelsen
-    min_miljoe_og_ligestilling -->|ressortansvar| sty_kystdirektoratet
-    min_miljoe_og_ligestilling -->|ressortansvar| sty_miljoestyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
