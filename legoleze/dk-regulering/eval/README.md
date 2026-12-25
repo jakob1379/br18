@@ -77,7 +77,7 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet
 | Mål | Rigtige | Forkerte | Mangler | Præcision | Genfinding |
 |---|---:|---:|---:|---:|---:|
 | hjemmel_for | 46 | 2 | 1 | 96 % | 98 % |
-| hjemmel_for, kun Retsinformations felt | 44 | 2 | 10 | 96 % | 81 % |
+| hjemmel_for, kun Retsinformations felt | 42 | 4 | 12 | 91 % | 78 % |
 | implementerer_EU | 52 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 58 | 1 | 8 | 98 % | 88 % |
 | klageinstans pr. forskrift | 20 | 0 | 2 | 100 % | 91 % |

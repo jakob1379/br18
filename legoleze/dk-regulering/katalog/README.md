@@ -2,22 +2,22 @@
 
 > Genereret af `scripts/build.py` fra `katalog/*.jsonl`. Redigér ikke i hånden.
 
-- Lovtidende A: **63997** dokumenter (gældende: 14483, historiske: 49514); tabellerne herunder gælder Lovtidende A, hvor andet ikke står
+- Lovtidende A: **63997** dokumenter (gældende: 14503, historiske: 49494); tabellerne herunder gælder Lovtidende A, hvor andet ikke står
 - Øvrige samlinger: **131622** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)
 - Seneste udstedelsesdato i datasættet: 2026-12-22
 - Status høstet: 2026-12-25 – 2026-12-25
-- I kraft, men historiske hos Retsinformation: **338** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
-- Kanter: 352885 · EU-retsakter refereret: 2023 · koblet til registry-noder: 730
+- I kraft, men historiske hos Retsinformation: **365** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
+- Kanter: 354082 · EU-retsakter refereret: 2033 · koblet til registry-noder: 730
 
 ## Dokumenttyper
 
 | Type | Gældende | Historisk |
 |------|---------:|----------:|
-| bekendtgørelse | 8417 | 26887 |
-| ændringsbekendtgørelse | 1933 | 9924 |
+| bekendtgørelse | 8430 | 26874 |
+| ændringsbekendtgørelse | 1939 | 9918 |
 | ændringslov | 1323 | 5523 |
 | lovbekendtgørelse | 704 | 4609 |
-| lov | 834 | 1619 |
+| lov | 835 | 1618 |
 | ikrafttrædelsesbekendtgørelse | 582 | 660 |
 | ikrafttrædelsesanordning | 348 | 74 |
 | anordning | 138 | 178 |
@@ -30,20 +30,20 @@
 
 | Ministerium | Antal | heraf sandsynlig | heraf ukendt |
 |---|---:|---:|---:|
-| Erhvervsministeriet (`min-erhverv`) | 1753 | 1605 | 148 |
-| Skatte- og Vækstministeriet (`min-skat-og-vaekst`) | 1702 | 679 | 1023 |
+| Erhvervsministeriet (`min-erhverv`) | 1760 | 1611 | 149 |
+| Skatte- og Vækstministeriet (`min-skat-og-vaekst`) | 1703 | 680 | 1023 |
 | Justitsministeriet (`min-justits`) | 1489 | 1386 | 103 |
 | Ministeriet for Natur og Dyrevelfærd (`min-natur-og-dyrevelfaerd`) | 1208 | 1023 | 185 |
-| Beskæftigelses- og Ligestillingsministeriet (`min-beskaeftigelse-og-ligestilling`) | 1104 | 82 | 1022 |
-| Sundheds- og Kirkeministeriet (`min-sundhed-og-kirke`) | 1089 | 707 | 382 |
-| By-, Land- og Transportministeriet (`min-by-land-og-transport`) | 884 | 452 | 432 |
+| Beskæftigelses- og Ligestillingsministeriet (`min-beskaeftigelse-og-ligestilling`) | 1109 | 87 | 1022 |
+| Sundheds- og Kirkeministeriet (`min-sundhed-og-kirke`) | 1090 | 707 | 383 |
+| By-, Land- og Transportministeriet (`min-by-land-og-transport`) | 889 | 453 | 436 |
 | Klima-, Energi- og Forsyningsministeriet (`min-klima-energi-og-forsyning`) | 656 | 565 | 91 |
 | Forsknings-, Uddannelses- og Digitaliseringsministeriet (`min-forskning-uddannelse-og-digitalisering`) | 564 | 39 | 525 |
 | Undervisningsministeriet (`min-undervisning`) | 537 | 481 | 56 |
 | Miljøministeriet (`min-miljoe`) | 496 | 381 | 115 |
 | Kulturministeriet (`min-kultur`) | 454 | 440 | 14 |
 | Udlændinge- og Integrationsministeriet (`min-udlaendinge-og-integration`) | 380 | 345 | 35 |
-| Socialministeriet (`min-social`) | 378 | 342 | 36 |
+| Socialministeriet (`min-social`) | 379 | 343 | 36 |
 | Udenrigsministeriet (`min-udenrigs`) | 369 | 366 | 3 |
 | Børne-, Ældre- og Boligministeriet (`min-boern-aeldre-og-bolig`) | 353 | 279 | 74 |
 | Statsministeriet (`min-statsministeriet`) | 304 | 299 | 5 |
@@ -58,17 +58,17 @@
 
 | Retsområde | Antal |
 |---|---:|
-| erhvervsret | 925 |
-| sundhed | 922 |
+| erhvervsret | 928 |
+| sundhed | 923 |
 | skat | 919 |
 | landbrug-dyr | 841 |
-| transport | 779 |
-| finansiel | 715 |
+| transport | 784 |
+| finansiel | 716 |
 | strafferet-politi | 632 |
 | undervisning | 572 |
 | arbejdsmarked | 567 |
 | energi-forsyning | 526 |
-| soefart | 493 |
+| soefart | 497 |
 | kultur-medier | 465 |
 | international | 447 |
 | retspleje | 393 |
@@ -76,12 +76,12 @@
 | natur-vandmiljoe | 389 |
 | udlaendinge | 383 |
 | forskning-videregaaende | 341 |
-| arbejdsmiljoe | 323 |
+| arbejdsmiljoe | 328 |
 | miljoe | 305 |
 | statsret | 293 |
 | andet | 268 |
 | kommuner | 243 |
-| familie-person | 221 |
+| familie-person | 222 |
 | fiskeri | 218 |
 | forbruger-konkurrence | 192 |
 | bolig | 190 |
@@ -150,16 +150,16 @@
 
 | Kanttype | verificeret | sandsynlig | ukendt |
 |---|---:|---:|---:|
-| domstolsproevelse | 0 | 125 | 0 |
-| henviser_til | 123218 | 74417 | 0 |
-| hjemmel_for | 89507 | 0 | 0 |
-| implementerer_EU | 0 | 1838 | 1118 |
-| klageinstans | 0 | 585 | 0 |
-| ressortansvar | 20455 | 10025 | 245 |
-| tilsyn | 0 | 606 | 0 |
+| domstolsproevelse | 0 | 133 | 0 |
+| henviser_til | 124219 | 74417 | 0 |
+| hjemmel_for | 89551 | 0 | 0 |
+| implementerer_EU | 0 | 1917 | 1117 |
+| klageinstans | 0 | 621 | 0 |
+| ressortansvar | 20465 | 10026 | 245 |
+| tilsyn | 0 | 625 | 0 |
 | udsteder | 30256 | 490 | 0 |
 
-Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 547 af 1316. 17 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 803 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 102 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 10 kanter fra dokumentets egne bestemmelser i 7 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
+Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 551 af 1379. 17 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 810 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 103 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 10 kanter fra dokumentets egne bestemmelser i 7 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
 
 ## Øvrige samlinger
 
@@ -170,7 +170,7 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | Lovtidende B | `retsinformation_ltb.jsonl` | 45 | 7 | 0 | 2 | 1 | 1 |
 | Lovtidende C | `retsinformation_ltc.jsonl` | 4778 | 4416 | 1 | 305 | 1 | 1 |
 | Ministerialtidende | `retsinformation_mt.jsonl` | 6421 | 1024 | 697 | 763 | 545 | 626 |
-| Retsinformation (administrative forskrifter og afgørelser) | `retsinformation_retsinfo.jsonl` | 75431 | 39573 | 30350 | 33767 | 18884 | 26978 |
+| Retsinformation (administrative forskrifter og afgørelser) | `retsinformation_retsinfo.jsonl` | 75431 | 39580 | 30354 | 33772 | 18884 | 26982 |
 | Folketingets Ombudsmand | `retsinformation_fob.jsonl` | 2871 | 2871 | 241 | 241 | 241 | 241 |
 | Folketingstidende (lovforslag, betænkninger, beslutningsforslag) | `retsinformation_ft.jsonl` | 42076 | 42076 | 17991 | 7560 | 6697 | 6763 |
 
@@ -179,7 +179,7 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | Type | Gældende | Historisk | Gældende koblet til lovgivning |
 |------|---------:|----------:|---------:|
 | endelig-adm-afgørelse | 23928 | 6097 | 21099 |
-| cirkulære | 1786 | 9299 | 730 |
+| cirkulære | 1789 | 9296 | 730 |
 | lovforslag-som-fremsat | 9844 | 0 | 5459 |
 | betænkning-over-lovforslag | 8248 | 0 | 5392 |
 | vejledning | 1670 | 6131 | 1317 |
@@ -190,7 +190,7 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | skriftlig-fremsættelse-af-lovforslag | 5381 | 0 | 0 |
 | bekendtgørelse-international | 4438 | 370 | 1 |
 | registerforskriftsbekendtgørelse | 0 | 4550 | 0 |
-| cirkulæreskrivelse | 713 | 3094 | 411 |
+| cirkulæreskrivelse | 717 | 3090 | 415 |
 | bekendtgørelse | 295 | 2452 | 278 |
 | stor-vejledning | 2411 | 0 | 0 |
 | udtalelser | 2397 | 0 | 241 |
@@ -211,13 +211,14 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 
 ## Tekst
 
-Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 150 af de 1316 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
+Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 148 af de 1379 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
 
 | Samling | XML hentet | heraf med tekst | heraf gældende med tekst | Tegn (mio.) | med præambel | med EU-retsakt |
 |---|---:|---:|---:|---:|---:|---:|
-| Lovtidende A | 5300 | 4244 | 4030 | 127.1 | 1777 | 906 |
+| Lovtidende A | 5447 | 4390 | 4178 | 133.2 | 1892 | 938 |
+| Lovtidende C | 1 | 0 | 0 | 0.0 | 0 | 0 |
 | Ministerialtidende | 120 | 16 | 16 | 0.7 | 2 | 0 |
-| Retsinformation (administrative forskrifter og afgørelser) | 1383 | 825 | 814 | 29.2 | 25 | 17 |
+| Retsinformation (administrative forskrifter og afgørelser) | 1499 | 941 | 930 | 33.3 | 67 | 18 |
 | Folketingets Ombudsmand | 19 | 19 | 19 | 0.9 | 0 | 0 |
 | Folketingstidende (lovforslag, betænkninger, beslutningsforslag) | 198 | 176 | 176 | 42.8 | 0 | 0 |
 
@@ -232,9 +233,9 @@ Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/t
 | `eu-dir-1992-43` | 31992L0043 | 151 | 44 | 115 | ja |
 | `eu-reg-2014-651` | 32014R0651 | 151 | 68 | 0 |  |
 | `eu-reg-2009-987` | 32009R0987 | 140 | 23 | 0 |  |
-| `eu-dir-2005-36` | 32005L0036 | 127 | 48 | 70 | ja |
+| `eu-dir-2005-36` | 32005L0036 | 127 | 48 | 74 | ja |
 | `eu-reg-2002-178` | 32002R0178 | 108 | 19 | 0 |  |
-| `eu-dir-2009-138` | 32009L0138 | 106 | 31 | 17 |  |
+| `eu-dir-2009-138` | 32009L0138 | 106 | 31 | 18 |  |
 | `eu-reg-2009-1069` | 32009R1069 | 104 | 30 | 0 |  |
 | `eu-reg-2001-999` | 32001R0999 | 103 | 13 | 0 |  |
 | `eu-reg-2008-1272` | 32008R1272 | 100 | 22 | 0 | ja |
@@ -250,8 +251,8 @@ Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/t
 | `eu-dir-2013-36` | 32013L0036 | 87 | 30 | 33 |  |
 | `eu-reg-2013-1307` | 32013R1307 | 85 | 20 | 0 |  |
 | `eu-reg-2013-1407` | 32013R1407 | 82 | 38 | 0 |  |
-| `eu-reg-2017-625` | 32017R0625 | 82 | 18 | 0 |  |
-| `eu-dir-2014-65` | 32014L0065 | 80 | 24 | 53 |  |
+| `eu-reg-2017-625` | 32017R0625 | 82 | 18 | 1 |  |
+| `eu-dir-2014-65` | 32014L0065 | 80 | 24 | 54 |  |
 | `eu-reg-2004-882` | 32004R0882 | 79 | 1 | 0 |  |
 | `eu-reg-2004-852` | 32004R0852 | 75 | 4 | 0 |  |
 | `eu-reg-2013-1306` | 32013R1306 | 73 | 20 | 0 |  |
