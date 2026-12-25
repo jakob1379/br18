@@ -1,0 +1,570 @@
+[
+ {
+  "id": "a18-0832",
+  "hvor": "kilde-aes-love-og-praksis.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at AES skal offentliggøre lovstof, vejledninger og praksis",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "https://aes.dk/love-og-praksis/lovstof-om-arbejdsskader",
+   "WebSearch: arbejdsskadesikringsloven, offentliggørelse af vejledninger og praksis"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel. Søgningen viste kun en regel om offentliggørelse af sanktioner og domme, som ikke angår kilden."
+ },
+ {
+  "id": "a18-0834",
+  "hvor": "kilde-aes-love-og-praksis.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://aes.dk/love-og-praksis",
+   "https://aes.dk/love-og-praksis/lovstof-om-arbejdsskader",
+   "https://aes.dk/om-arbejdsmarkedets-erhvervssikring",
+   "https://aes.dk/cookiepolitik",
+   "https://aes.dk/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1214",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+    "citat": "Ankenævnet vedrørende Oplæringsvirksomheder er nedsat af erhvervsministeren, jf. § 47, stk. 2, i lov om erhvervsuddannelser."
+   }
+  ],
+  "mangler": "En regel om, at Ankenævnet vedrørende Oplæringsvirksomheder afgiver eller offentliggør en årsberetning",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+   "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2007/1517"
+  ],
+  "begrundelse": "Kun nævnets nedsættelse er vist; nævnets bekendtgørelse omtaler ingen beretning."
+ },
+ {
+  "id": "a18-1215",
+  "hvor": "kilde-ankenaevn-oplaeringsvirksomheder-aarsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://naevneneshus.dk/naevnsoversigt/ankenaevnet-vedr-oplaeringsvirksomheder/aarsberetninger/",
+   "https://naevneneshus.dk/media/1dzbwn3t/aarsberetning-2025.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1387",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Auditørkorpset skal udgive en årsberetning",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/ledelse/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+   "https://www.fauk.dk/da/lovstof/militar-straffelov-mm/",
+   "https://www.retsinformation.dk/eli/lta/2005/531"
+  ],
+  "begrundelse": "Beretningen nævner ingen hjemmel for udgivelsen. Den militære retsplejelov kunne kun læses som metadata."
+ },
+ {
+  "id": "a18-1388",
+  "hvor": "kilde-auditoerkorpset-aarsberetninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/ledelse/",
+   "https://www.fauk.dk/da/om-os/andre-publikationer/",
+   "https://www.fauk.dk/da/servicemappe/cookiepolitik/",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-2245",
+  "hvor": "kilde-autoriserede-stednavne.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet på udvalgets egen side, som ikke giver bekendtgørelsens nummer; linket til Retsinformation kunne ikke læses."
+ },
+ {
+  "id": "a18-2246",
+  "hvor": "kilde-autoriserede-stednavne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "En identifikator for de enkelte autoriserede stednavne",
+  "soegt": [
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/",
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/AUTORISEREDE_STEDNAVNE_pr._300523.xlsx",
+   "https://www.stednavneudvalget.ku.dk/autorisering/"
+  ],
+  "begrundelse": "Excel-listen har navn, lokalitetstype og koder for sogn, kommune og region, men ingen kolonne med et nummer for selve navnet; filen kan ikke citeres."
+ },
+ {
+  "id": "a18-2134",
+  "hvor": "kilde-cde-forbudsliste.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for forbudslisten eller dens poster",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/udgivelser/"
+  ],
+  "begrundelse": "Listen har kun løbende rækkenumre i tabellen og datoer for optagelse."
+ },
+ {
+  "id": "a18-2135",
+  "hvor": "kilde-cde-forbudsliste.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://cde.dk/indsats-mod-ekstremisme/forbudsliste-mod-modtagelse-af-donationer/personer-paa-forbudslisten/",
+   "https://cde.dk/om-cde/",
+   "https://cde.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-2131",
+  "hvor": "kilde-cde-landerapporter.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at landerapporterne udarbejdes eller offentliggøres",
+  "soegt": [
+   "https://cde.dk/udgivelser/",
+   "https://cde.dk/landedokumentation/landerapporter/",
+   "https://cde.dk/media/0cjd5ygb/ukraine-sikkerhedsopdateringer.pdf",
+   "https://cde.dk/om-cde/"
+  ],
+  "begrundelse": "Hverken siderne eller den åbnede rapport nævner en hjemmel."
+ },
+ {
+  "id": "a18-2132",
+  "hvor": "kilde-cde-landerapporter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for landerapporterne",
+  "soegt": [
+   "https://cde.dk/udgivelser/",
+   "https://cde.dk/udgivelser/2026/september/sikkerhedssituationen-for-civile-i-ukraines-regioner/",
+   "https://cde.dk/media/0cjd5ygb/ukraine-sikkerhedsopdateringer.pdf"
+  ],
+  "begrundelse": "Rapporterne vises med titel og dato; der er ikke set et rapportnummer, ISBN eller ISSN."
+ },
+ {
+  "id": "a18-2391",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. BEK nr. 1255 af 02/12/2026 ændrer bekendtgørelsen fra 1. januar 2027."
+ },
+ {
+  "id": "a18-2392",
+  "hvor": "kilde-certificerede-brandraadgivere-statikere.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://certificering.sbst.dk/",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1334",
+  "hvor": "kilde-cpr-orienteringsbreve.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at CPR-kontoret udsender eller offentliggør orienteringsbreve til kommunerne",
+  "soegt": [
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/lovgivning/lovstof",
+   "https://www.cpr.dk/om-cpr-kontoret"
+  ],
+  "begrundelse": "Siderne knytter ingen lov eller bekendtgørelse til orienteringsbrevene."
+ },
+ {
+  "id": "a18-1335",
+  "hvor": "kilde-cpr-orienteringsbreve.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.cpr.dk/lovgivning/orienteringsbreve-til-kommunerne",
+   "https://www.cpr.dk/om-cpr-kontoret",
+   "https://www.cpr.dk/om-cookies",
+   "https://www.cpr.dk/lovgivning/lovstof"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-2655",
+  "hvor": "kilde-danva-publikationer.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel eller vedtægt, hvorefter DANVAs publikationer udgives",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/om-danva/privatlivspolitik/"
+  ],
+  "begrundelse": "DANVA er en forening; siderne nævner ingen hjemmel for publikationerne."
+ },
+ {
+  "id": "a18-2657",
+  "hvor": "kilde-danva-publikationer.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvornår publikationssiden opdateres, eller hvilken periode den dækker",
+  "soegt": [
+   "https://www.danva.dk/publikationer/",
+   "https://www.danva.dk/om-danva/privatlivspolitik/"
+  ],
+  "begrundelse": "Siden har hverken frekvensord eller oplysning om periode."
+ },
+ {
+  "id": "a18-1248",
+  "hvor": "kilde-dkpto-pvsonline.hjemmel",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://onlineweb.dkpto.dk/pvsonline/",
+    "citat": "Patent- og Varemærkestyrelsen giver her adgang til sagsoplysninger og dokumenter fra danske rettighedssager indenfor områderne patent, brugsmodel, varemærke og design."
+   }
+  ],
+  "mangler": "En regel, der siger, at sagsoplysningerne skal offentliggøres i PVSonline",
+  "soegt": [
+   "https://onlineweb.dkpto.dk/pvsonline/",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.retsinformation.dk/eli/lta/2021/2111"
+  ],
+  "begrundelse": "Styrelsens sider viser, at den giver adgangen, men nævner ingen hjemmel. Patentbekendtgørelsen fra 2021 nævner ikke PVSonline."
+ },
+ {
+  "id": "a18-1249",
+  "hvor": "kilde-dkpto-pvsonline.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i styrelsens søgevejledning."
+ },
+ {
+  "id": "a18-1546",
+  "hvor": "kilde-dors-rapporter.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Loven bruger ordet redegørelse; rådets side kalder dem formandskabets rapporter."
+ },
+ {
+  "id": "a18-1548",
+  "hvor": "kilde-dors-rapporter.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://dors.dk/vismandsrapporter",
+   "https://dors.dk/sekretariatet/hjemmesiden",
+   "https://dors.dk/files/media/_E26_Rapport.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1914",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i forretningsordenen på bestyrelsens eget websted."
+ },
+ {
+  "id": "a18-1915",
+  "hvor": "kilde-erhvervsfremmebestyrelsen-moedemateriale.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+   "https://erhvervsfremmebestyrelsen.dk/om-os",
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsens-forretningsorden",
+   "https://erhvervsfremmebestyrelsen.dk/sites/default/files/2026-11/Forretningsorden-for-Danmarks-Erhvervsfremmebestyrelse-a.pdf"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1203",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/773",
+    "citat": "Nævnet afgiver hvert år inden den 1. juli en beretning til justitsministeren om nævnets virksomhed det foregående kalenderår. Beretningen offentliggøres på Civilstyrelsens hjemmeside."
+   }
+  ],
+  "mangler": "En regel, der siger, at Erstatningsnævnet offentliggør resuméer af konkrete afgørelser",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773",
+   "https://www.retsinformation.dk/eli/lta/2025/360"
+  ],
+  "begrundelse": "Forretningsordenen kræver kun en årsberetning på Civilstyrelsens hjemmeside, ikke resuméer."
+ },
+ {
+  "id": "a18-1204",
+  "hvor": "kilde-erstatningsnaevnet-konkrete-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.civilstyrelsen.dk/sagsomraader/erstatningsnaevnet/aarsberetninger/konkrete-afgoerelser",
+   "https://www.retsinformation.dk/eli/lta/2021/773"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-0749",
+  "hvor": "kilde-finanstilsynet-lovsamling.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Finanstilsynet fører eller offentliggør en lovsamling",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "WebSearch: Finanstilsynet lovsamling, hjemmel for offentliggørelse"
+  ],
+  "begrundelse": "Lovsamlingssiden nævner ingen hjemmel, og søgningen gav ingen regel om samlingen."
+ },
+ {
+  "id": "a18-0750",
+  "hvor": "kilde-finanstilsynet-lovsamling.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling",
+   "https://www.finanstilsynet.dk/vores-organisation/cookies",
+   "https://www.finanstilsynet.dk/vores-organisation/privatlivspolitik"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1181",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at Fødevarestyrelsen offentliggør lovstof og vejledninger på sit websted",
+  "soegt": [
+   "https://www.foedevarestyrelsen.dk/lovstof",
+   "https://www.foedevarestyrelsen.dk/lovstof/vejledninger"
+  ],
+  "begrundelse": "Siderne linker til lovgivning og vejledninger, men nævner ingen regel om at offentliggøre dem."
+ },
+ {
+  "id": "a18-1182",
+  "hvor": "kilde-foedevarestyrelsen-lovstof.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.foedevarestyrelsen.dk/lovstof",
+   "https://www.foedevarestyrelsen.dk/om-os",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/cookies"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1413",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for masteruddannelsen. Reglerne for akademiets øvrige studieordninger er ikke undersøgt."
+ },
+ {
+  "id": "a18-1414",
+  "hvor": "kilde-forsvarsakademiet-studieordninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fak.dk/da/uddannelse/studieadministration/ressourcer/studieordninger/",
+   "https://www.fak.dk/da/servicemappe/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1385",
+  "hvor": "kilde-generalauditoermeddelelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om generalauditørmeddelelser",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/organisation/",
+   "https://www.fauk.dk/da/lovstof/militar-straffelov-mm/",
+   "https://www.fauk.dk/da/lovstof/bekendtgorelser-mv/",
+   "https://www.retsinformation.dk/eli/lta/2005/531"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel for meddelelserne. Den militære retsplejelov kunne kun læses som metadata."
+ },
+ {
+  "id": "a18-1386",
+  "hvor": "kilde-generalauditoermeddelelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/da/om-os/organisation/",
+   "https://www.fauk.dk/da/om-os/andre-publikationer/",
+   "https://www.fauk.dk/da/servicemappe/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1726",
+  "hvor": "kilde-groenlandsk-lovregister.hjemmel",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+    "citat": "Grønlandsk Lovregister 2026 Opdateret pr. 1. juli 2026 Rigsombudsmanden i Grønland"
+   }
+  ],
+  "mangler": "En regel, der siger, at Rigsombudsmanden fører eller udgiver Grønlandsk Lovregister",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/groenlandsk-lovregister/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf"
+  ],
+  "begrundelse": "Registret viser udgiveren, men hverken siden eller de søgte steder i forordet nævner en hjemmel for registret."
+ },
+ {
+  "id": "a18-1727",
+  "hvor": "kilde-groenlandsk-lovregister.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://rigsombudsmanden.gl/lovgivning/groenlandsk-lovregister/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+   "https://rigsombudsmanden.gl/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-0677",
+  "hvor": "kilde-juridisk-vejledning.hjemmel",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?chk=219882&oid=80434",
+    "citat": "Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus."
+   }
+  ],
+  "mangler": "En regel, der siger, at Skatteforvaltningen skal udgive Den juridiske vejledning",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=124",
+   "https://info.skat.dk/data.aspx?chk=219882&oid=80434"
+  ],
+  "begrundelse": "Vejledningens indledning angiver cirkulærestatus, men ingen hjemmel for udgivelsen."
+ },
+ {
+  "id": "a18-0678",
+  "hvor": "kilde-juridisk-vejledning.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=124",
+   "https://info.skat.dk/data.aspx?chk=219882&oid=80434"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1857",
+  "hvor": "kilde-kommissarius-jylland-protokoller.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1858",
+  "hvor": "kilde-kommissarius-jylland-protokoller.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Ord om, hvornår protokollerne lægges ud, eller hvilken periode arkivet dækker",
+  "soegt": [
+   "https://kommissarius.dk/besigtigelsesprotokoller/",
+   "https://kommissarius.dk/kommissariatet/",
+   "https://kommissarius.dk/vejledning/",
+   "https://kommissarius.dk/wp-content/uploads/2026/10/H-97-Besigtigelsesforretningen-den-16.09.2026-1.-haefte.pdf"
+  ],
+  "begrundelse": "Listen har kun datoer for de enkelte protokoller."
+ },
+ {
+  "id": "a18-1859",
+  "hvor": "kilde-komoe-protokoller.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1860",
+  "hvor": "kilde-komoe-protokoller.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet fast dokument- eller journalnummer er set."
+ },
+ {
+  "id": "a18-2631",
+  "hvor": "kilde-kulturarvskortet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for de arkæologiske fundsteder. Hjemlen for registreringen af fredede bygninger er ikke fundet og er ikke med."
+ },
+ {
+  "id": "a18-2634",
+  "hvor": "kilde-kulturarvskortet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/faq-fund-og-fortidsminder/",
+    "citat": "Hvis lokaliteten er beskyttet (har fredningsnummer) eller er oprettet før d. 1. maj 2006, skal du anmode om opdateringen via vores henvendelsesblanket."
+   }
+  ],
+  "mangler": "Et nummersystem for posterne i Kulturarvskortet",
+  "soegt": [
+   "https://kulturarv.slks.dk/",
+   "https://slks.dk/nyt-kulturarvskort-giver-lettere-adgang-til-oplysninger-om-landets-fredede-bygninger-og-fortidsminder/",
+   "https://slks.dk/omraader/kulturarv/arkaeologi-og-havbundens-fortidsminder/vejledning-til-museer/faq-fund-og-fortidsminder/",
+   "https://slks.dk/omraader/kulturarv/kulturarvsdatabaserne/fund-og-fortidsminder/vejledning-til-fund-og-fortidsminder/"
+  ],
+  "begrundelse": "Fredningsnummer nævnes kun for det afløste Fund og Fortidsminder. Intet er fundet om numre i Kulturarvskortet; kortets forside kunne ikke læses."
+ },
+ {
+  "id": "a18-1320",
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1321",
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/mere-om-anerkendelse/beretninger/",
+   "https://ufsn.dk/om-os/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/",
+   "https://ufsn.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1932",
+  "hvor": "kilde-medst-cirkulaerer.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at styrelsen offentliggør cirkulærer og aftaler i denne samling",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+   "WebSearch: cirkulære om udsendelse og offentliggørelse af cirkulærer, cirkulaere.medst.dk"
+  ],
+  "begrundelse": "Siden beskriver indholdet uden hjemmel, og søgningen gav ingen regel om samlingen."
+ },
+ {
+  "id": "a18-1933",
+  "hvor": "kilde-medst-cirkulaerer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/kontakt/om-cookies/",
+   "https://medst.dk/privatlivspolitik/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ },
+ {
+  "id": "a18-1934",
+  "hvor": "kilde-medst-domme-og-kendelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at styrelsen offentliggør domme og kendelser",
+  "soegt": [
+   "https://medst.dk/domme-og-kendelser/",
+   "https://medst.dk/privatlivspolitik/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/"
+  ],
+  "begrundelse": "Siderne nævner ingen hjemmel for samlingen."
+ },
+ {
+  "id": "a18-1936",
+  "hvor": "kilde-medst-domme-og-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://medst.dk/domme-og-kendelser/",
+   "https://medst.dk/privatlivspolitik/",
+   "https://medst.dk/cookies/"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug er fundet på de åbnede sider."
+ }
+]

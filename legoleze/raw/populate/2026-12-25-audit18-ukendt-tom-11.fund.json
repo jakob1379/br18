@@ -1,0 +1,714 @@
+{
+ "omraade": "audit18-ukendt-tom-11",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-lovregister-for-faeroeerne",
+   "felt": "identifikatorer",
+   "andet": "Bestemmelserne i registeret er anført med dato og årstal og eventuelt nummer i Lovtidende eller Føroya Kunngerðasavn, i enkelte tilfælde kun med nummer og årstal.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.fo/media/wl0c2lqy/udgivet-lovregister-for-faeroeerne-2-kvt-2026.pdf",
+     "citat": "Bestemmelserne er anført med dato og årstal og eventuelt nummer i Lovtidende eller Føroya Kunngerðasavn, i enkelte tilfælde kun med nummer og årstal."
+    }
+   ]
+  },
+  {
+   "id": "raad-voksen-og-efteruddannelse",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Oversigten over udtalelser og høringssvar står på ministeriets side; dokumenterne er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/udtalelser-og-hoeringssvar/",
+     "citat": "Oversigt over VEUs udtalelser og høringssvar fra de seneste år."
+    },
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/udtalelser-og-hoeringssvar/",
+     "citat": "Indstilling vedrørende FVU og OBU (pdf)."
+    }
+   ]
+  },
+  {
+   "id": "raad-voksen-og-efteruddannelse",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Udtalelser, høringssvar, dagsordener og referater fra de seneste år ligger på ministeriets side om rådet.",
+   "belaeg": [
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/udtalelser-og-hoeringssvar/",
+     "citat": "Oversigt over VEUs udtalelser og høringssvar fra de seneste år."
+    },
+    {
+     "url": "https://uvm.dk/ministeriet/om-ministeriet/organisationen-i-ministeriet/oversigt-over-raad-naevn-og-udvalg/om-veu-raadet/moeder-i-veu/",
+     "citat": "Oversigt over planlagte rådsmøder samt dagsordener og referater fra rådsmøder, som er afholdt de seneste år."
+    }
+   ]
+  },
+  {
+   "id": "sty-auditoeren",
+   "felt": "identifikatorer",
+   "andet": "Auditørkontoret har CVR-nr. 25 77 56 35, P-nr. 1020543120 og EAN-nr. 5798000201996.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/kontakt/",
+     "citat": "Auditørkontoret Toldboden 1, 3. sal C 8800 Viborg Tlf.: +45 7281 1080 E-mail: fauk-ktp-au@mil.dk Sikker mail: fauk-ktp-aukt@mil.dk CVR: 25 77 56 35 P. nr. 1020543120 EAN: 5798000201996"
+    }
+   ]
+  },
+  {
+   "id": "sty-by-og-landskabsstyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Styrelsens journalnumre begyndte med BLS, fx BLS-100-00082 og BLS-300-00016.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/mt/2008/67",
+     "citat": "By- og Landskabsstyrelsen, j.nr. BLS-100-00082"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+     "citat": "By- og Landskabsstyrelsen, j.nr. BLS-300-00016"
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-statistik",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "bulk",
+    "HTML",
+    "PDF"
+   ],
+   "note": "Statistikbanken har et åbent API og bulkdownload; ældre trykte udgivelser kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.dst.dk/da/Statistik/hjaelp-til-statistikbanken/api",
+     "citat": "Med Danmarks Statistiks API til Statistikbanken er det muligt programmatisk at tilgå alle publicerede data i Statistikbanken."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/hjaelp-til-statistikbanken/api",
+     "citat": "Data kan downloades i tabelform, grafik, på landkort, i en række dataformater eller som bulk download- afhængigt af om det er brugergrænsefladen eller API indgangen, der benyttes."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/udgivelser",
+     "citat": "Her finder du alle vores udgivelser."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/historiske-publikationsserier",
+     "citat": "Mange af de gamle udgivelser er blevet skannet og kan hentes i pdf-format."
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-statistik",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 17150413 og EAN-nr. 5798000017009.",
+   "belaeg": [
+    {
+     "url": "https://www.dst.dk/da/kontakt",
+     "citat": "CVR-nummer: 17150413 EAN-nummer: 5798000017009"
+    }
+   ]
+  },
+  {
+   "id": "sty-danmarks-statistik",
+   "felt": "opdatering",
+   "frekvens": "Statistikbanken har altid de senest opdaterede data.",
+   "versionshistorik": "Ældre trykte publikationsserier er digitalt tilgængelige, fx Statistisk Årbog 1896-2017.",
+   "belaeg": [
+    {
+     "url": "https://www.dst.dk/da/Statistik/hjaelp-til-statistikbanken/api",
+     "citat": "I Statistikbanken finder man altid de senest opdaterede data."
+    },
+    {
+     "url": "https://www.dst.dk/da/Statistik/historiske-publikationsserier",
+     "citat": "Statistisk Årbog Udkom i perioden 1896-2017 med overordnet statistik om alle emner. Der er digital adgang til alle årgange."
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarets-efterretningstjeneste",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Uklassificerede rapporter og vurderinger på tjenestens eget site.",
+   "belaeg": [
+    {
+     "url": "https://www.fe-ddis.dk/da/produkter/",
+     "citat": "Her finder du vores ikke-klassificerede situations- og trusselsvurderinger"
+    },
+    {
+     "url": "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2025/-fe-intelligenceoutlook-25-.pdf",
+     "citat": "INTELLIGENCE OUTLOOK 2025 An intelligence-based assessment of the external conditions for the security of the Kingdom of Denmark"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarets-efterretningstjeneste",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 27186823 og EAN-nr. 5798000201231.",
+   "belaeg": [
+    {
+     "url": "https://www.fe-ddis.dk/da/om-os/fakturering/",
+     "citat": "Alle fakturaer udstedes til: Forsvarets Efterretningstjeneste Kastellet 30 2100 København Ø EAN-nr. 5798000201231 CVR.: 27186823"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarets-efterretningstjeneste",
+   "felt": "opdatering",
+   "frekvens": "Risikovurderingen er årlig, og beretningen udgives hvert andet år.",
+   "versionshistorik": "Tidligere risikovurderinger ligger på tjenestens side.",
+   "belaeg": [
+    {
+     "url": "https://www.fe-ddis.dk/da/produkter/",
+     "citat": "I vores årlige risikovurdering giver vi en efterretningsbaseret vurdering"
+    },
+    {
+     "url": "https://www.fe-ddis.dk/da/produkter/",
+     "citat": "Beretningen udgives hvert andet år."
+    },
+    {
+     "url": "https://www.fe-ddis.dk/da/produkter/Risikovurdering/",
+     "citat": "Seneste risikovurderinger Tidligere risikovurderinger"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-auditoerkorps",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Årsberetninger og andre publikationer på korpsets site.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/om-os/ledelse/",
+     "citat": "Årsberetninger for perioden 2005-2025"
+    },
+    {
+     "url": "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+     "citat": "Auditørkorpset Årsberetning 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-auditoerkorps",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 25 77 56 35 og EAN-nr. 5798000201996.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/kontakt/",
+     "citat": "Forsvarsministeriets Auditørkorps omfatter Generalauditoriatet og Auditørkontoret."
+    },
+    {
+     "url": "https://www.fauk.dk/da/kontakt/",
+     "citat": "Sikker mail: fauk-digital@mil.dk CVR: 25 77 56 35 P. nr. 1017416460 EAN: 5798000201996"
+    }
+   ]
+  },
+  {
+   "id": "sty-forsvarsministeriets-auditoerkorps",
+   "felt": "opdatering",
+   "frekvens": "Årsberetningen udgives hvert år.",
+   "versionshistorik": "Årsberetninger for 2005-2025 ligger på korpsets side.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/om-os/ledelse/",
+     "citat": "Auditørkorpset udgiver hvert år en beretning om det forrige års begivenheder"
+    },
+    {
+     "url": "https://www.fauk.dk/da/om-os/ledelse/",
+     "citat": "Årsberetninger for perioden 2005-2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-generalauditoeren",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Generalauditørmeddelelser på korpsets site.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/om-os/organisation/",
+     "citat": "Her finder du generalauditørmeddelelser."
+    },
+    {
+     "url": "https://www.fauk.dk/globalassets/fauk/dokumenter/general-meddelelser/-gm-3-2025-.pdf",
+     "citat": "Meddelelse nr. 3/2025 Auditørens adgang til at frafalde tiltale"
+    }
+   ]
+  },
+  {
+   "id": "sty-generalauditoeren",
+   "felt": "identifikatorer",
+   "andet": "Generalauditoriatet har CVR-nr. 25 77 56 35, P-nr. 1017416460 og EAN-nr. 5798000201996. Generalauditørmeddelelser nummereres med løbenummer og år, fx 2/2025 og 3/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/kontakt/",
+     "citat": "Generalauditoriatet Kastellet 14A 2100 København Ø Tlf.: +45 7281 1040 Fax: 72 81 04 03 E-mail: fauk-myn@mil.dk Sikker mail: fauk-digital@mil.dk CVR: 25 77 56 35 P. nr. 1017416460 EAN: 5798000201996"
+    },
+    {
+     "url": "https://www.fauk.dk/da/om-os/organisation/",
+     "citat": "Generalauditørmeddelelse 2/2025 - Forskrifter om underretning og indberetning i militære straffesager"
+    },
+    {
+     "url": "https://www.fauk.dk/da/om-os/organisation/",
+     "citat": "Generalauditørmeddelelse 3/2025 - Auditørens adgang til at frafalde tiltale"
+    }
+   ]
+  },
+  {
+   "id": "sty-generalauditoeren",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Siden med generalauditørmeddelelser var sidst opdateret 15. maj 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.fauk.dk/da/om-os/organisation/",
+     "citat": "Her finder du generalauditørmeddelelser."
+    },
+    {
+     "url": "https://www.fauk.dk/da/om-os/organisation/",
+     "citat": "Sidst opdateret 15. maj, 2026 - Kl. 10.36"
+    }
+   ]
+  },
+  {
+   "id": "sty-kommissarius-jylland",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Protokoller og indkaldelser vises på kommissariatets site; årsrapporten er en PDF-fil.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/besigtigelsesprotokoller/",
+     "citat": "150 kV Dybvad st., besigtigelses- og ekspropriationsforretningen den 01.12.2026 (1. hæfte)"
+    },
+    {
+     "url": "https://kommissarius.dk/wp-content/uploads/2026/03/Aarsrapport-2025-3.pdf",
+     "citat": "ÅRSRAPPORT FOR KOMMISSARIUS VED STATENS EKSPROPRIATIONER I JYLLAND"
+    }
+   ]
+  },
+  {
+   "id": "sty-kommissarius-jylland",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 12 75 89 28 og EAN-nr. 5798 000 893276.",
+   "belaeg": [
+    {
+     "url": "https://kommissarius.dk/kommissariatet/",
+     "citat": "CVR.nr.: 12 75 89 28 EAN-nr.: 5798 000 893276"
+    }
+   ]
+  },
+  {
+   "id": "sty-kommissarius-oeerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Protokoller og indkaldelser listes på kommissariatets site; årsrapporten er en PDF-fil.",
+   "belaeg": [
+    {
+     "url": "https://komoe.dk/besigtigelsesprotokoller/2026-besigtigelsesprotokoller/",
+     "citat": "2026 Besigtigelsesprotokoller Titel Forretningstype Dato Etablering af højspændingsstation på Bornholm den 20. oktober 2026"
+    },
+    {
+     "url": "https://komoe.dk/wp-content/uploads/2026/03/Aarsrapport-2025-4.pdf",
+     "citat": "Kommissarius ved Statens Ekspropriationer på Øerne Årsrapport 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-kommissarius-oeerne",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 26 14 51 71 og EAN-nr. 5798 000 893 283.",
+   "belaeg": [
+    {
+     "url": "https://komoe.dk/kommissariatet/aarsrapport/",
+     "citat": "EAN-nr.: 5798 000 893 283 CVR-nr.: 26 14 51 71"
+    }
+   ]
+  },
+  {
+   "id": "sty-kommissarius-oeerne",
+   "felt": "opdatering",
+   "frekvens": "Årsrapporten udarbejdes hvert år.",
+   "versionshistorik": "Besigtigelsesprotokoller vises årsvis fra 2023 og frem.",
+   "belaeg": [
+    {
+     "url": "https://komoe.dk/kommissariatet/aarsrapport/",
+     "citat": "Kommissarius ved Statens Ekspropriationer udarbejder hvert år en årsrapport."
+    },
+    {
+     "url": "https://komoe.dk/kommissariatet/aarsrapport/",
+     "citat": "Besigtigelsesprotokoller 2027 Besigtigelsesprotokoller 2026 Besigtigelsesprotokoller 2025 Besigtigelsesprotokoller 2024 Besigtigelsesprotokoller 2023"
+    }
+   ]
+  },
+  {
+   "id": "sty-medarbejder-og-kompetencestyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Regler, aftaler og cirkulærer på styrelsens cirkulæresite; bl.a. årsrapporten er en PDF-fil.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/cirkulaerer/",
+     "citat": "Her kan du finde de fleste af de love, bekendtgørelser, cirkulærer og andre regelsæt, der gælder på statens område."
+    },
+    {
+     "url": "https://medst.dk/media/jblfv1ix/aarsrapport-2025-medarbejder-og-kompetencestyrelsen.pdf",
+     "citat": "Medarbejder- og Kompetencestyrelsen er statens arbejdsgiverorganisation"
+    }
+   ]
+  },
+  {
+   "id": "sty-medarbejder-og-kompetencestyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 40 78 64 49 og EAN-nr. 5798000033917. Cirkulærer har et Perst-nummer, fx 091-26 og 092-26.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/kontakt/",
+     "citat": "EAN: 5798000033917 CVR: 40 78 64 49"
+    },
+    {
+     "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+     "citat": "Publiceret 21.12.2026 Perst Nr: 091-26 Status: Gældende"
+    },
+    {
+     "url": "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+     "citat": "Publiceret 21.12.2026 Perst Nr: 092-26 Status: Gældende"
+    }
+   ]
+  },
+  {
+   "id": "sty-medarbejder-og-kompetencestyrelsen",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Den kronologiske oversigt over cirkulærer rummer både gældende og historiske cirkulærer.",
+   "belaeg": [
+    {
+     "url": "https://medst.dk/cirkulaerer/",
+     "citat": "Oversigten rummer både gældende og historiske cirkulærer."
+    }
+   ]
+  },
+  {
+   "id": "sty-nationalt-id-center",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "betalingsmur"
+   ],
+   "note": "Årsberetningerne er offentlige PDF-filer. Dokumentguides, alerts og generelle guides kræver login.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides/Generelle-guides-og-information",
+     "citat": "Notat om digital manipulation med digitale kopier af identitets- og rejsedokumenter."
+    },
+    {
+     "url": "https://nidc.dk/-/media/nidc/Dokumentbibliotek/Aarsberetninger/18062026-NIDC-rsberetning-2025.pdf",
+     "citat": "Årsberetning 2025 Nationalt ID-center INDHOLDSFORTEGNELSE"
+    },
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides",
+     "citat": "Dokumentguides kan kun tilgås efter login."
+    },
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides/Alerts",
+     "citat": "Bemærk at visning af alerts kræver login."
+    },
+    {
+     "url": "https://nidc.dk/da/Notater-oo-guides/Generelle-guides-og-information",
+     "citat": "Bemærk at visning af generelle guides og information kræver login."
+    }
+   ]
+  },
+  {
+   "id": "sty-nationalt-id-center",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 41 33 82 10 og EAN-nr. 5798 000 408630.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Kontakt",
+     "citat": "CVR-nr.: 41 33 82 10 EAN-nr.: 5798 000 408630"
+    }
+   ]
+  },
+  {
+   "id": "sty-nationalt-id-center",
+   "felt": "opdatering",
+   "frekvens": "Årsberetningen udgives årligt.",
+   "versionshistorik": "Årsberetninger for 2018-2025 ligger på centerets hjemmeside.",
+   "belaeg": [
+    {
+     "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+     "citat": "Nationalt ID-center udgiver årligt en beretning om centerets virksomhed til udlændinge- og integrationsministeren."
+    },
+    {
+     "url": "https://nidc.dk/da/Om-Nationalt-ID-center",
+     "citat": "Tidligere årsberetninger: Se NIDC årsberetning 2024 , Se NIDC årsberetning 2023 , Se NIDC årsberetning 2022 , Se NIDC årsberetning 2021 , Se NIDC årsberetning 2020 , Se NIDC årsberetning 2019 , Se NIDC årsberetning 2018 ."
+    }
+   ]
+  },
+  {
+   "id": "sty-oekonomistyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledninger og publikationer på styrelsens site, flere som PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/",
+     "citat": "ØAV indeholder det formelle regelsæt på økonomi- og regnskabsområdet i form af love, bekendtgørelser og cirkulærer"
+    },
+    {
+     "url": "https://oes.dk/statsregnskab/statens-regnskaber/",
+     "citat": "Statens Regnskab 2025 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "sty-oekonomistyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 10213231, EAN-nr. 5798009814401 og VAT-nr. DK 33467826.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/om-os/",
+     "citat": "CVR nr. 10213231 EAN nr. 5798009814401 VAT nr. DK 33467826"
+    }
+   ]
+  },
+  {
+   "id": "sty-oekonomistyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Årsrapporten udarbejdes hvert år.",
+   "versionshistorik": "Tidligere års årsrapporter kan læses på styrelsens side.",
+   "belaeg": [
+    {
+     "url": "https://oes.dk/om-os/vores-kerneopgaver/aarsrapport/",
+     "citat": "Økonomistyrelsen udarbejder hvert år en rapport som led i mål- og resultatstyringen."
+    },
+    {
+     "url": "https://oes.dk/om-os/vores-kerneopgaver/aarsrapport/",
+     "citat": "Du kan endvidere læse tidligere års årsrapporter her:"
+    }
+   ]
+  },
+  {
+   "id": "sty-personelkommandoen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Publikationssider på forsvaret.dk; årsberetningerne er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/personelkommandoen/publikationer2/",
+     "citat": "Find bl.a. arbejdsmiljørapporter, rapporter og statistik ang. krænkende adfærd, lønanalyser og mål- og resultatplaner"
+    },
+    {
+     "url": "https://www.forsvaret.dk/globalassets/pkom/dokumenter/2025/-fps-arsberetning-2023-.pdf",
+     "citat": "Årsberetning Forsvarsministeriets Personalestyrelse 2023"
+    },
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/personelkommandoen/om-os/",
+     "citat": "blev vi en styrelse direkte under Forsvarsministeriet og hed Forsvarsministeriets Personalestyrelse"
+    }
+   ]
+  },
+  {
+   "id": "sty-personelkommandoen",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 16 28 71 80 og EAN-nr. 5798000201576.",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/personelkommandoen/om-os/organisation/",
+     "citat": "EAN-nr. 5798000201576 Ved anvendelse af EAN-nummer bedes kontaktperson påført. CVR-nr. 16 28 71 80"
+    }
+   ]
+  },
+  {
+   "id": "sty-personelkommandoen",
+   "felt": "opdatering",
+   "frekvens": "Undersøgelser og rapporter om arbejdsmiljø og trivsel udarbejdes jævnligt.",
+   "versionshistorik": "Årsberetninger for 2019-2023 ligger på kommandoens side.",
+   "belaeg": [
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/personelkommandoen/publikationer2/",
+     "citat": "Der gennemføres jævnligt undersøgelser og udarbejdes rapporter inden for arbejdsmiljø og trivsel"
+    },
+    {
+     "url": "https://www.forsvaret.dk/da/organisation/personelkommandoen/publikationer2/arsberetning-og-mal--og-resultatplan/",
+     "citat": "Årsberetninger FPS' årsberetning 2023 FPS' årsberetning 2022 FPS' årsberetning 2021 FPS' årsberetning 2020 FPS' årsberetning 2019"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiets-efterretningstjeneste",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Publikationsoversigt på pet.dk; redegørelser og vurderinger er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://pet.dk/publikationer",
+     "citat": "PET udgiver løbende en række publikationer, vurderinger, analyser og vejledninger."
+    },
+    {
+     "url": "https://pet.dk/-/media/mediefiler/pet/dokumenter/aarlig-redegoerelse/aarlig-redegoerelse-2025.pdf",
+     "citat": "Årlig redegørelse 2025 Indhold Truslen fra fremmede staters efterretningsvirksomhed"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiets-efterretningstjeneste",
+   "felt": "identifikatorer",
+   "andet": "EAN-nr. 5798000095007.",
+   "belaeg": [
+    {
+     "url": "https://pet.dk/om-pet",
+     "citat": "Klausdalsbrovej 1 2860 Søborg Telefon: 4515 9007 EAN-nummer: 5798000095007"
+    }
+   ]
+  },
+  {
+   "id": "sty-politiets-efterretningstjeneste",
+   "felt": "opdatering",
+   "frekvens": "PET udgiver løbende publikationer; nogle udgives årligt, andre efter behov.",
+   "versionshistorik": "Årlige redegørelser for 2015-2025 ligger på pet.dk.",
+   "belaeg": [
+    {
+     "url": "https://pet.dk/publikationer",
+     "citat": "PET udgiver løbende en række publikationer, vurderinger, analyser og vejledninger. Nogle bliver udgivet årligt, mens andre bliver udgivet for at dække et aktuelt behov."
+    },
+    {
+     "url": "https://pet.dk/publikationer/aarlige-redegoerelser",
+     "citat": "Årlig redegørelse 2025 Årlig redegørelse 2024 Årlig redegørelse 2023 Årlig redegørelse 2022 Årlig redegørelse 2021 Årlig redegørelse 2020 Årlig redegørelse 2019 Årlig redegørelse 2018 Årlig redegørelse 2017 Årlig redegørelse 2016 Årlig redegørelse 2015"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-i-groenland",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Retsforskrifter listes på rigsombudsmandens site; bl.a. de finansielle regnskaber er PDF-filer.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Her kan man finde den grønlandske version af retsforskrifter fra 2008 og fremefter"
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/rigsombuddet/finansielt-regnskab/",
+     "citat": "Download finansielt regnskab for regnskabsåret 2025: Download PDF 739,5 kb"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-i-groenland",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 11861563.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.gl/media/ikbkwo3c/finansielt-regnskab-2025.pdf",
+     "citat": "Rigsombudsmanden i Grønland, CVR-nr. 11861563, er ansvarlig for"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-i-groenland",
+   "felt": "opdatering",
+   "frekvens": "Retsforskrifterne lægges løbende ud i takt med oversættelserne.",
+   "versionshistorik": "Grønlandsk version af retsforskrifter fra 2008 og frem; til og med 2007 er de ikke tilgængelige elektronisk.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Retsforskrifterne bliver løbende lagt ud på hjemmesiden i takt med oversættelserne."
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Her kan man finde den grønlandske version af retsforskrifter fra 2008 og fremefter"
+    },
+    {
+     "url": "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+     "citat": "Retsforskrifter til og med 2007 er ikke tilgængelige elektronisk, men kan findes i de trykte udgaver af Nalunaarutit A."
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-paa-faeroeerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Uddrag af love vises på siden; lovregisteret udkommer som PDF-fil.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.fo/rigsombuddet/lovgivning-vedroerende-faeroeerne/",
+     "citat": "Lov nr. 579 af 24. juni 2005 om Færøernes landsstyres indgåelse af folkeretlige aftaler"
+    },
+    {
+     "url": "https://rigsombudsmanden.fo/publikationer/hvad-udgiver-vi/",
+     "citat": "Lovregister for Færøerne ajourføres løbende og udkommer kvartalsvis i PDF-format her på hjemmesiden."
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-paa-faeroeerne",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 11861628.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.fo/media/dbnhrp05/aarsrapport-2025-rigsombudsmanden-paa-faeroeerne.pdf",
+     "citat": "Rigsombudsmanden på Færøerne, CVR-nr. 11861628, er ansvarlig for"
+    }
+   ]
+  },
+  {
+   "id": "sty-rigsombudsmanden-paa-faeroeerne",
+   "felt": "opdatering",
+   "frekvens": "Lovregister for Færøerne ajourføres løbende og udkommer kvartalsvis; årsberetningen udkommer én gang årligt.",
+   "versionshistorik": "Tidligere udgaver af årsberetningen kan hentes på siden.",
+   "belaeg": [
+    {
+     "url": "https://rigsombudsmanden.fo/publikationer/hvad-udgiver-vi/",
+     "citat": "Årsberetningen udkommer én gang årligt i bogform, mens Lovregister for Færøerne ajourføres løbende og udkommer kvartalsvis i PDF-format her på hjemmesiden."
+    },
+    {
+     "url": "https://rigsombudsmanden.fo/publikationer/beretning/",
+     "citat": "Tidligere udgaver af Beretningen kan downloades via menuen til højre."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

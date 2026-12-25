@@ -144,7 +144,7 @@ flowchart LR
     naevn_landsskatteretten -->|klageinstans| sty_spillemyndigheden
     sty_skatteankestyrelsen -->|klageinstans| sty_skatteforvaltningen
     naevn_skatteankenaevn -->|klageinstans| sty_skatteforvaltningen
-    naevn_vurderingsankenaevn -.->|klageinstans| sty_vurderingsstyrelsen
+    naevn_vurderingsankenaevn -->|klageinstans| sty_vurderingsstyrelsen
     naevn_motorankenaevn -->|klageinstans| sty_motorstyrelsen
     dom_domstolene -->|domstolsproevelse| naevn_landsskatteretten
     dom_domstolene -->|domstolsproevelse| sty_skatteforvaltningen
@@ -207,15 +207,15 @@ flowchart LR
     lov_vejafgift -->|hjemmel_for| org_sund_og_baelt_holding
     sty_finanstilsynet -->|tilsyn| fond_ld_fonde
     lov_finansiel_virksomhed -->|hjemmel_for| bek_finanstilsynets_bestyrelse_forretningsorden
-    sty_finanstilsynet -.->|udsteder| bek_finanstilsynets_bestyrelse_forretningsorden
+    sty_finanstilsynet -->|udsteder| bek_finanstilsynets_bestyrelse_forretningsorden
     min_skat_og_vaekst -->|ressortansvar| bek_finanstilsynets_bestyrelse_forretningsorden
     min_skat_og_vaekst -.->|ressortansvar| raad_terrorforsikringsraadet
-    min_skat_og_vaekst -.->|ressortansvar| lov_terrorforsikringsordningen
+    min_skat_og_vaekst -->|ressortansvar| lov_terrorforsikringsordningen
     min_skat_og_vaekst -.->|ressortansvar| bek_terrorforsikringsraadet
     lov_terrorforsikringsordningen -->|hjemmel_for| raad_terrorforsikringsraadet
     lov_terrorforsikringsordningen -->|hjemmel_for| bek_terrorforsikringsraadet
-    min_skat_og_vaekst -.->|ressortansvar| fond_garantifonden_for_skadesforsikringsselskaber
-    min_skat_og_vaekst -.->|ressortansvar| lov_garantifond_for_skadesforsikringsselskaber
+    min_skat_og_vaekst -->|ressortansvar| fond_garantifonden_for_skadesforsikringsselskaber
+    min_skat_og_vaekst -->|ressortansvar| lov_garantifond_for_skadesforsikringsselskaber
     lov_garantifond_for_skadesforsikringsselskaber -->|hjemmel_for| fond_garantifonden_for_skadesforsikringsselskaber
     org_ankenaevnet_for_forsikring -->|klageinstans| fond_garantifonden_for_skadesforsikringsselskaber
     lov_vejafgift -->|hjemmel_for| bek_vd_opgaver
@@ -232,11 +232,11 @@ flowchart LR
     min_skat_og_vaekst -->|ressortansvar| lov_inddrivelsesloven
     lov_inddrivelsesloven -->|hjemmel_for| sty_gaeldsstyrelsen
     lov_toldloven -->|hjemmel_for| sty_skatteforvaltningen
-    naevn_landsskatteretten -.->|klageinstans| sty_toldstyrelsen
+    naevn_landsskatteretten -->|klageinstans| sty_toldstyrelsen
     sty_skatteankestyrelsen -.->|klageinstans| sty_toldstyrelsen
     sty_spillemyndigheden -->|udsteder| kilde_spillemyndigheden_juridisk_vejledning
     kilde_juridisk_vejledning -->|henviser_til| kilde_spillemyndigheden_juridisk_vejledning
-    kilde_spillemyndigheden_juridisk_vejledning -.->|henviser_til| lov_spilleloven
+    kilde_spillemyndigheden_juridisk_vejledning -->|henviser_til| lov_spilleloven
     sty_danmarks_faengsler -->|klageinstans| sty_gaeldsstyrelsen
     lov_inddrivelsesloven -->|hjemmel_for| bek_skatteankestyrelsen
 ```

@@ -51,7 +51,7 @@ flowchart LR
     lov_statsregnskabsloven["Lov om statens regnskabsvæsen m.v. (statsregnskabsloven)"]:::retsakt
     lov_tjenestemandspensionsloven["Lov om tjenestemandspension (tjenestemandspensionsloven)"]:::retsakt
     lov_tjenestemandsloven["Lov om tjenestemænd (tjenestemandsloven)"]:::retsakt
-    min_finans -.->|ressortansvar| lov_rigsrevisorloven
+    min_finans -->|ressortansvar| lov_rigsrevisorloven
     lov_rigsrevisorloven -->|hjemmel_for| tilsyn_rigsrevisionen
     lov_rigsrevisorloven -->|hjemmel_for| tilsyn_statsrevisorerne
     lov_rigsrevisorloven -->|hjemmel_for| raad_udvalget_for_forretningsordenen

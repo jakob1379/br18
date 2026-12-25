@@ -1,0 +1,425 @@
+[
+ {
+  "id": "a18-1512",
+  "hvor": "kilde-imr-afgoerelsesdatabasen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelse, der giver instituttet opgaven at føre afgørelsesdatabasen.",
+  "soegt": [
+   "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+   "https://www.retsinformation.dk/eli/lta/2012/553"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/553",
+    "citat": "6) forestå information om menneskerettigheder, 7) sikre biblioteksfaciliteter vedrørende menneskerettigheder"
+   }
+  ],
+  "begrundelse": "Hverken siden eller loven nævner databasen; at den hører under informationsopgaven, er en slutning."
+ },
+ {
+  "id": "a18-1513",
+  "hvor": "kilde-imr-afgoerelsesdatabasen.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af databasens indhold.",
+  "soegt": [
+   "https://menneskeret.dk/monitorering/afgoerelsesdatabasen",
+   "https://menneskeret.dk/cookie-politik-menneskeretdk",
+   "https://menneskeret.dk/om-os/privatlivsmeddelelse"
+  ],
+  "begrundelse": "Ingen ophavsrets- eller genbrugstekst på siden, i cookiepolitikken eller privatlivsmeddelelsen, og en søgning på webstedet viste ingen vilkårsside."
+ },
+ {
+  "id": "a18-1514",
+  "hvor": "kilde-imr-afgoerelsesdatabasen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden siger ikke, hvor ofte databasen opdateres; frekvensen er udeladt."
+ },
+ {
+  "id": "a18-1515",
+  "hvor": "kilde-imr-hoeringssvar.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelse, der nævner høringssvar eller siger, at de afgives efter den.",
+  "soegt": [
+   "https://menneskeret.dk/viden/hoeringssvar",
+   "https://www.retsinformation.dk/eli/lta/2012/553",
+   "https://menneskeret.dk/files/media/document/H%C3%B8ringssvar%20over%20udkast%20til%20lovforslag%20om%20%C3%A6ndring%20af%20lov%20om%20Institut%20for%20Menneskerettigheder.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/553",
+    "citat": "3) rådgive Folketinget, regeringen, andre offentlige myndigheder og private aktører om menneskerettigheder"
+   },
+   {
+    "url": "https://menneskeret.dk/viden/hoeringssvar",
+    "citat": "Institut for Menneskerettigheder udarbejder høringssvar til offentlige myndigheder."
+   }
+  ],
+  "begrundelse": "Loven giver en rådgivningsopgave, men hverken lov eller side kobler høringssvarene til bestemmelsen."
+ },
+ {
+  "id": "a18-1516",
+  "hvor": "kilde-imr-hoeringssvar.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Nummerformen er vist med to høringssvar."
+ },
+ {
+  "id": "a18-1517",
+  "hvor": "kilde-imr-hoeringssvar.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af høringssvarene.",
+  "soegt": [
+   "https://menneskeret.dk/viden/hoeringssvar",
+   "https://menneskeret.dk/cookie-politik-menneskeretdk",
+   "https://menneskeret.dk/om-os/privatlivsmeddelelse"
+  ],
+  "begrundelse": "Ingen ophavsrets- eller genbrugstekst på siden, i cookiepolitikken eller privatlivsmeddelelsen, og en søgning på webstedet viste ingen vilkårsside."
+ },
+ {
+  "id": "a18-1469",
+  "hvor": "org-institut-for-menneskerettigheder.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. ELI, API og bulk er ikke set tilbudt."
+ },
+ {
+  "id": "a18-1470",
+  "hvor": "org-institut-for-menneskerettigheder.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. CVR- og EAN-nummer står i sidefoden."
+ },
+ {
+  "id": "a18-1472",
+  "hvor": "org-institut-for-menneskerettigheder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Loven giver den årlige beretning; årstallene er sidens filter for høringssvar. Øvrige udgivelsers hyppighed er ikke oplyst."
+ },
+ {
+  "id": "a18-2776",
+  "hvor": "org-trafikselskaber.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En adresse, der er trafikselskabernes egen som samlet gruppe.",
+  "soegt": [
+   "https://www.trafikselskaberne.dk",
+   "WebSearch: fælles hjemmeside for trafikselskaberne efter lov om trafikselskaber"
+  ],
+  "begrundelse": "Noden er en gruppe af selskaber uden fælles egen side; den fundne side tilhører deres forening.",
+  "belaeg": [
+   {
+    "url": "https://www.trafikselskaberne.dk",
+    "citat": "medlemmerne er de seks danske regionale trafikselskaber NT, Midttrafik, Sydtrafik, FynBus, Movia og BAT."
+   }
+  ]
+ },
+ {
+  "id": "a18-2777",
+  "hvor": "org-trafikselskaber.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformer for trafikselskabernes dokumenter.",
+  "soegt": [
+   "https://www.trafikselskaberne.dk",
+   "WebSearch: fælles hjemmeside for trafikselskaberne efter lov om trafikselskaber"
+  ],
+  "begrundelse": "Noden er en gruppe af selskaber uden fælles egen side; den fundne side tilhører deres forening."
+ },
+ {
+  "id": "a18-2778",
+  "hvor": "org-trafikselskaber.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Numre eller identifikatorer for trafikselskaberne.",
+  "soegt": [
+   "https://www.trafikselskaberne.dk",
+   "WebSearch: fælles hjemmeside for trafikselskaberne efter lov om trafikselskaber"
+  ],
+  "begrundelse": "Noden er en gruppe af selskaber uden fælles egen side; den fundne side tilhører deres forening."
+ },
+ {
+  "id": "a18-2780",
+  "hvor": "org-trafikselskaber.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed for trafikselskabernes dokumenter.",
+  "soegt": [
+   "https://www.trafikselskaberne.dk",
+   "WebSearch: fælles hjemmeside for trafikselskaberne efter lov om trafikselskaber"
+  ],
+  "begrundelse": "Noden er en gruppe af selskaber uden fælles egen side; den fundne side tilhører deres forening."
+ },
+ {
+  "id": "a18-1880",
+  "hvor": "org-visitdenmark.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet siger, om typerne binder. Statusanalysen udgives af National Turismeforum og er ikke talt med som egen type."
+ },
+ {
+  "id": "a18-1881",
+  "hvor": "org-visitdenmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1882",
+  "hvor": "org-visitdenmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i VisitDenmarks databeskyttelsesmeddelelse."
+ },
+ {
+  "id": "a18-1884",
+  "hvor": "org-visitdenmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun årspublikationen har en angivet hyppighed."
+ },
+ {
+  "id": "a18-1700",
+  "hvor": "raad-dataetisk-raad.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside dataetiskraad.dk kunne ikke hentes, og nationaltcenterforetik.dk heller ikke. Værdien kan kun vises på rådets egne sider."
+ },
+ {
+  "id": "a18-1701",
+  "hvor": "raad-dataetisk-raad.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside dataetiskraad.dk kunne ikke hentes, og nationaltcenterforetik.dk heller ikke. Værdien kan kun vises på rådets egne sider."
+ },
+ {
+  "id": "a18-1702",
+  "hvor": "raad-dataetisk-raad.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside dataetiskraad.dk kunne ikke hentes, og nationaltcenterforetik.dk heller ikke. Værdien kan kun vises på rådets egne sider."
+ },
+ {
+  "id": "a18-1704",
+  "hvor": "raad-dataetisk-raad.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside dataetiskraad.dk kunne ikke hentes, og nationaltcenterforetik.dk heller ikke. Værdien kan kun vises på rådets egne sider."
+ },
+ {
+  "id": "a18-1693",
+  "hvor": "raad-det-etiske-raad.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside etiskraad.dk afviser hentning, og nationaltcenterforetik.dk kunne ikke hentes. Intet andet officielt sted viser værdien."
+ },
+ {
+  "id": "a18-1694",
+  "hvor": "raad-det-etiske-raad.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside etiskraad.dk afviser hentning, og nationaltcenterforetik.dk kunne ikke hentes. Intet andet officielt sted viser værdien."
+ },
+ {
+  "id": "a18-1695",
+  "hvor": "raad-det-etiske-raad.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside etiskraad.dk afviser hentning, og nationaltcenterforetik.dk kunne ikke hentes. Intet andet officielt sted viser værdien."
+ },
+ {
+  "id": "a18-1697",
+  "hvor": "raad-det-etiske-raad.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets hjemmeside etiskraad.dk afviser hentning, og nationaltcenterforetik.dk kunne ikke hentes. Intet andet officielt sted viser værdien."
+ },
+ {
+  "id": "a18-1281",
+  "hvor": "raad-dommerraadet-i-groenland.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning; domstol.gl kunne heller ikke hentes."
+ },
+ {
+  "id": "a18-1282",
+  "hvor": "raad-dommerraadet-i-groenland.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning; domstol.gl kunne heller ikke hentes."
+ },
+ {
+  "id": "a18-1283",
+  "hvor": "raad-dommerraadet-i-groenland.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning; domstol.gl kunne heller ikke hentes."
+ },
+ {
+  "id": "a18-1285",
+  "hvor": "raad-dommerraadet-i-groenland.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning; domstol.gl kunne heller ikke hentes."
+ },
+ {
+  "id": "a18-1291",
+  "hvor": "raad-dommerudnaevnelsesraadet-for-faeroeerne.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning. Søgning viste ingen anden officiel side."
+ },
+ {
+  "id": "a18-1292",
+  "hvor": "raad-dommerudnaevnelsesraadet-for-faeroeerne.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning. Søgning viste ingen anden officiel side."
+ },
+ {
+  "id": "a18-1293",
+  "hvor": "raad-dommerudnaevnelsesraadet-for-faeroeerne.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning. Søgning viste ingen anden officiel side."
+ },
+ {
+  "id": "a18-1295",
+  "hvor": "raad-dommerudnaevnelsesraadet-for-faeroeerne.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Rådets oplysninger ligger på domstol.dk, som afviser hentning. Søgning viste ingen anden officiel side."
+ },
+ {
+  "id": "a18-2010",
+  "hvor": "raad-eu-fiskeriudvalget.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er EU-fiskeriudvalgets egen.",
+  "soegt": [
+   "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden/overvaagningsudvalget-for-ehfaf",
+   "https://lfst.dk/om-os/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+   "WebSearch: EU-fiskeriudvalget, råd og udvalg hos fiskerimyndigheden"
+  ],
+  "begrundelse": "Ingen side for udvalget fundet. Udvalgssiden om erhvervsfiskeriudvalget kunne ikke hentes (død adresse), og den åbnede side nævner ikke udvalget."
+ },
+ {
+  "id": "a18-2011",
+  "hvor": "raad-eu-fiskeriudvalget.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformer for udvalgets dokumenter.",
+  "soegt": [
+   "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden/overvaagningsudvalget-for-ehfaf",
+   "https://lfst.dk/om-os/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+   "WebSearch: EU-fiskeriudvalget, råd og udvalg hos fiskerimyndigheden"
+  ],
+  "begrundelse": "Ingen side for udvalget fundet. Udvalgssiden om erhvervsfiskeriudvalget kunne ikke hentes (død adresse), og den åbnede side nævner ikke udvalget."
+ },
+ {
+  "id": "a18-2012",
+  "hvor": "raad-eu-fiskeriudvalget.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Numre eller identifikatorer for udvalget eller dets dokumenter.",
+  "soegt": [
+   "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden/overvaagningsudvalget-for-ehfaf",
+   "https://lfst.dk/om-os/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+   "WebSearch: EU-fiskeriudvalget, råd og udvalg hos fiskerimyndigheden"
+  ],
+  "begrundelse": "Ingen side for udvalget fundet. Udvalgssiden om erhvervsfiskeriudvalget kunne ikke hentes (død adresse), og den åbnede side nævner ikke udvalget."
+ },
+ {
+  "id": "a18-2014",
+  "hvor": "raad-eu-fiskeriudvalget.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Opdateringshyppighed for udvalgets dokumenter.",
+  "soegt": [
+   "https://www.lfst.dk/tilskud/hav-fiskeri-og-akvakulturfonden/overvaagningsudvalget-for-ehfaf",
+   "https://lfst.dk/om-os/raad-og-udvalg/det-raadgivende-erhvervsfiskeriudvalg",
+   "WebSearch: EU-fiskeriudvalget, råd og udvalg hos fiskerimyndigheden"
+  ],
+  "begrundelse": "Ingen side for udvalget fundet. Udvalgssiden om erhvervsfiskeriudvalget kunne ikke hentes (død adresse), og den åbnede side nævner ikke udvalget."
+ },
+ {
+  "id": "a18-1767",
+  "hvor": "raad-finansudvalget.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1768",
+  "hvor": "raad-finansudvalget.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1769",
+  "hvor": "raad-finansudvalget.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1771",
+  "hvor": "raad-finansudvalget.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1616",
+  "hvor": "raad-folkeoplysningsudvalg.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles adresse for folkeoplysningsudvalgene.",
+  "soegt": [
+   "WebSearch: landsdækkende side for kommunale folkeoplysningsudvalg"
+  ],
+  "begrundelse": "Kommunale udvalg uden fælles side; søgningen viste kun sider hos de enkelte kommuner."
+ },
+ {
+  "id": "a18-1617",
+  "hvor": "raad-folkeoplysningsudvalg.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Fælles adgangsformer for udvalgenes dokumenter.",
+  "soegt": [
+   "WebSearch: landsdækkende side for kommunale folkeoplysningsudvalg"
+  ],
+  "begrundelse": "Kommunale udvalg uden fælles side; søgningen viste kun sider hos de enkelte kommuner."
+ },
+ {
+  "id": "a18-1618",
+  "hvor": "raad-folkeoplysningsudvalg.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Fælles numre eller identifikatorer for udvalgene.",
+  "soegt": [
+   "WebSearch: landsdækkende side for kommunale folkeoplysningsudvalg"
+  ],
+  "begrundelse": "Kommunale udvalg uden fælles side; søgningen viste kun sider hos de enkelte kommuner."
+ },
+ {
+  "id": "a18-1620",
+  "hvor": "raad-folkeoplysningsudvalg.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Fælles opdateringshyppighed for udvalgenes dokumenter.",
+  "soegt": [
+   "WebSearch: landsdækkende side for kommunale folkeoplysningsudvalg"
+  ],
+  "begrundelse": "Kommunale udvalg uden fælles side; søgningen viste kun sider hos de enkelte kommuner."
+ },
+ {
+  "id": "a18-1756",
+  "hvor": "raad-folketingets-praesidium.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præsidiets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1757",
+  "hvor": "raad-folketingets-praesidium.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præsidiets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1758",
+  "hvor": "raad-folketingets-praesidium.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præsidiets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1760",
+  "hvor": "raad-folketingets-praesidium.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præsidiets egne sider ligger på ft.dk, som afviser hentning."
+ },
+ {
+  "id": "a18-1473",
+  "hvor": "raad-for-menneskerettigheder.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden siger ikke, hvem der vedtager forretningsordenen. Bestemmelsen om medlemskab er ikke talt med."
+ },
+ {
+  "id": "a18-1474",
+  "hvor": "raad-for-menneskerettigheder.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1475",
+  "hvor": "raad-for-menneskerettigheder.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i to referater."
+ },
+ {
+  "id": "a18-1477",
+  "hvor": "raad-for-menneskerettigheder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden oplyser mødedatoer, ikke hvor ofte den ajourføres; frekvensen er udeladt."
+ }
+]

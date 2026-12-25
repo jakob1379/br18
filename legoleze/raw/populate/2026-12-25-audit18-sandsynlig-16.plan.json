@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "a18-3072",
+  "hvor": "kant bek-aabenhed-udviklingssamarbejde|hjemmel_for|kilde-danida-transparency",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2889",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-elinstallationer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (min-erhverv udsteder bekendtgørelsen findes allerede)",
+  "begrundelse": "Bekendtgørelsen er underskrevet af ministeren i Erhvervs- og Vækstministeriet; styrelsen står kun ved journalnummeret. Kanttypen udsteder kan ikke bære det.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1082",
+    "citat": "Troels Lund Poulsen Lone Saaby Erhvervs- og Vækstministeriet"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen er underskrevet af ministeren i Erhvervs- og Vækstministeriet; styrelsen står kun ved journalnummeret, ikke som udsteder."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-3159",
+  "hvor": "kant min-erhverv|udsteder|bek-elinstallationer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0022",
+  "hvor": "bek-faste-arbejdssteder.tidligere_navne[BEK nr. 835 af 16/06/2023 om faste arbejdssteders indretning]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-faste-arbejdssteder",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 835 af 16/06/2023 om faste arbejdssteders indretning",
+    "periode": "2023 – 2026-06-30",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/835",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2023."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/835",
+      "citat": "Bekendtgørelse om faste arbejdssteders indretning 2023 2023-06-16 2023-06-20"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/607",
+      "citat": "Bekendtgørelsen træder i kraft 1. juli 2026. Stk. 2. Bekendtgørelse nr. 835 af 16. juni 2023 om faste arbejdssteders indretning ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0023",
+  "hvor": "bek-faste-arbejdssteder.tidligere_navne[BEK nr. 96 af 13/02/2001 om faste arbejdssteders indretning]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket; ret perioden til 2001 – 2023-06-30",
+  "begrundelse": "Startdagen 15/2 2001 er ikke vist (kopien af BEK 96 har kun metadata), så kun året står; slutdagen er 30/6 2023.",
+  "grunde": [
+   "Startåret er ikke vist: kopien af BEK 96/2001 har kun metadata og ingen ikrafttrædelse. Den gamle startdag 15/2 2001 er taget ud, uden at en side modsiger den."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-3115",
+  "hvor": "kant sty-finanstilsynet|udsteder|bek-finanstilsynets-bestyrelse-forretningsorden",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0030",
+  "hvor": "bek-hvileperiode.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Intet sted siges det, at AT-meddelelserne er vejledende eller bindende; derfor ukendt, og \"(vejledning)\" er udeladt af typen.",
+  "grunde": [
+   "Vejledende er skåret bort, uden at en side modsiger det. Arbejdstilsynets egen side, som posten henviser til, siger, at vejledninger ikke er bindende, og ligestiller At-meddelelser; Retsinformation fører dem som VEJ."
+  ],
+  "tredje_citat": "Arbejdstilsynet's guidelines are not binding upon enterprises, safety organisations or other bodies",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2834",
+  "hvor": "kant bek-hvileperiode|implementerer_EU|eu-dir-2003-88",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bekendtgørelsen siger selv, at den gennemfører direktiv 93/104/EF; 2003/88/EF nævnes kun som grænse for fravigelser og har afløst 93/104/EF.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0033",
+  "hvor": "bek-kraeftrisiko.tidligere_navne[BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til 2016 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+  "begrundelse": "Bekendtgørelsen trådte i kraft 1. januar 2016, ikke i 2015.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-kraeftrisiko",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen)",
+    "periode": "2016 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1795",
+      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2016."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/1795",
+      "citat": "Bekendtgørelse om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer 2015 2015-12-18"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2023/822",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2023. Stk. 2. Bekendtgørelse nr. 1795 af 18. december 2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0034",
+  "hvor": "bek-kraeftrisiko.tidligere_navne[BEK nr. 1347 af 24/11/2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til 2026-01-01 – 2026-06-26 (afløst af BEK nr. 582 af 2026, i kraft 27/6/2026)",
+  "begrundelse": "Bekendtgørelsen trådte i kraft 1/1 2026, ikke 2025-11, og BEK 582/2026 ophæver den fra 27/6 2026; \"formentlig\" udgår.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-kraeftrisiko",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1347 af 24/11/2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer",
+    "periode": "2026-01-01 – 2026-06-26 (afløst af BEK nr. 582 af 2026, i kraft 27/6/2026)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1347",
+      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2026."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/582",
+      "citat": "Bekendtgørelsen træder i kraft den 27. juni 2026 . Stk. 2. Bekendtgørelse nr. 1347 af 24. november 2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2794",
+  "hvor": "bek-kvalifikationsnaevnet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: Retsinformations kopi af BEK 447/2007 har ingen indledning, så hjemlen i præamblen kan ikke ses.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "citat": "Uddannelses- og forskningsministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden."
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "citat": "Der er ved bekendtgørelse fastsat nærmere regler om Kvalifikationsnævnets sammensætning, virksomhed og forretningsorden: Bekendtgørelse om Kvalifikationsnævnet – bekendtgørelse nr. 447 af 10. maj 2007"
+   }
+  ],
+  "grunde": [
+   "Kunne ikke kontrolleres: kopien af BEK 447/2007 har ingen indledning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2795",
+  "hvor": "bek-kvalifikationsnaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0035",
+  "hvor": "bek-offentliggoerelse-arbejdsmiljoe.tidligere_navne[BEK nr. 877 af 28/06/2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø (ændret ved BEK nr. 1304 af 2025)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til 2024-07-01 – 2026-06-30",
+  "begrundelse": "Slutdatoen er sikker: BEK 611/2026 ophæver den fra 1/7 2026; \"formentlig\" udgår.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-offentliggoerelse-arbejdsmiljoe",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 877 af 28/06/2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø (ændret ved BEK nr. 1304 af 2025)",
+    "periode": "2024-07-01 – 2026-06-30",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/877",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2024."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/877",
+      "citat": "Bekendtgørelse om offentliggørelse af oplysninger om virksomheders arbejdsmiljø 2024 2024-06-28 2024-06-28 2026-06-30 Historic 877"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1304",
+      "citat": "I bekendtgørelse nr. 877 af 28. juni 2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø foretages"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/611",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2026. Stk. 2. Bekendtgørelse nr. 877 af 28. juni 2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0036",
+  "hvor": "bek-offentliggoerelse-arbejdsmiljoe.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2887",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|bek-olietanke",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (min-miljoe udsteder bekendtgørelsen findes allerede)",
+  "begrundelse": "Bekendtgørelsen er underskrevet af ministeren i Miljø- og Fødevareministeriet; styrelsen står kun ved journalnummeret. Kanttypen udsteder kan ikke bære det.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1257",
+    "citat": "Lea Wermelin Christian Bruhn Rieper Miljø- og Fødevareministeriet"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen er underskrevet i Miljø- og Fødevareministeriet; styrelsen står kun ved journalnummeret, ikke som udsteder."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-3158",
+  "hvor": "kant min-miljoe|udsteder|bek-olietanke",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3202",
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: Retsinformations kopi af BEK 531/2000 har ingen indledning. Bekendtgørelsen er fra 2000 og dermed ældre end databeskyttelsesloven fra 2018.",
+  "grunde": [
+   "Kunne ikke kontrolleres: kopien af BEK 531/2000 har ingen indledning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3200",
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-personoplysninger-politisamarbejde-eu-schengen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Indledningen nævner § 72 a i persondataloven (lov nr. 429 af 2000), ikke databeskyttelsesloven. Persondataloven har ingen node.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1287",
+    "citat": "I medfør af § 72 a i lov nr. 429 af 31. maj 2000 om behandling af personoplysninger, som ændret ved lov nr. 188 af 18. marts 2009"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "Lov nr. 429 af 31. maj 2000 om behandling af personoplysninger ophæves."
+   }
+  ],
+  "grunde": [
+   "Indledningen angiver persondatalovens § 72 a som hjemmel; databeskyttelsesloven er senere og ophævede persondataloven."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0041",
+  "hvor": "bek-spildevand.tidligere_navne[BEK nr. 1393 af 21/06/2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til 2021-06-30 – 2024-06-30 (afløst af BEK nr. 532 af 2024, i kraft 1/7/2024)",
+  "begrundelse": "BEK 1393/2021 blev ophævet af BEK 532/2024 fra 1/7 2024, ikke af BEK 866/2025.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-spildevand",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1393 af 21/06/2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4",
+    "periode": "2021-06-30 – 2024-06-30 (afløst af BEK nr. 532 af 2024, i kraft 1/7/2024)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1393",
+      "citat": "Bekendtgørelsen træder i kraft den 30. juni 2021."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2021/1393",
+      "citat": "Bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 2021 2021-06-21"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/532",
+      "citat": "Bekendtgørelsen træder i kraft den 1. juli 2024. Stk. 2. Bekendtgørelse nr. 1393 af 21. juni 2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0042",
+  "hvor": "bek-spildevand.tidligere_navne[BEK nr. 1317 af 04/12/2019 (spildevandsbekendtgørelsen, tidligere version)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til 2019-12-15 – 2020-12-31 (afløst af BEK nr. 2292 af 2020, i kraft 1/1/2021)",
+  "begrundelse": "Perioden sluttede 31/12 2020, da BEK 2292/2020 trådte i kraft; ikke i 2021.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-spildevand",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1317 af 04/12/2019 (spildevandsbekendtgørelsen, tidligere version)",
+    "periode": "2019-12-15 – 2020-12-31 (afløst af BEK nr. 2292 af 2020, i kraft 1/1/2021)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/1317",
+      "citat": "Bekendtgørelsen træder i kraft den 15. december 2019."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2020/2292",
+      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2021. Stk. 2. Bekendtgørelse nr. 1317 af 4. december 2019 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-3197",
+  "hvor": "kant tilsyn-datatilsynet|udsteder|bek-videregivelse-personoplysninger-forskning",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0063",
+  "hvor": "dom-boligretten.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "domstol.dk afviser værktøjet, så adressen kan ikke åbnes og vises at være boligrettens side.",
+  "grunde": [
+   "Kunne ikke kontrolleres: domstol.dk afviser værktøjet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0064",
+  "hvor": "dom-boligretten.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+    "citat": "Tvister om lejeforhold, der er omfattet af denne lov, kan i 1. instans indbringes for byretten"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+    "citat": "Retten benævnes boligretten."
+   }
+  ],
+  "grunde": [
+   "Ingen tekst siger, at boligretten ikke hører under et ministerium (ministerium = ingen); resten er vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2873",
+  "hvor": "kant dom-byretterne|udsteder|kilde-domsdatabasen",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (sty-domstolsstyrelsen udsteder kilde-domsdatabasen findes allerede)",
+  "begrundelse": "Domstolsstyrelsen driver Domsdatabasen og er dataansvarlig; domstolene indlægger kun domme. Retten udgiver altså ikke kilden.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   }
+  ],
+  "grunde": [
+   "Domstolsstyrelsen driver Domsdatabasen, er dataansvarlig og prioriterer offentliggørelsen; byretterne udgiver eller driver den ikke."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0065",
+  "hvor": "dom-hoejesteret.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Eksemplet 'BS-31573/2025-HJR' stod kun i en advokatfirma-PDF; byttet ud med to numre fra officielle sider.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2874",
+  "hvor": "kant dom-hoejesteret|udsteder|kilde-domsdatabasen",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (sty-domstolsstyrelsen udsteder kilde-domsdatabasen findes allerede)",
+  "begrundelse": "Domstolsstyrelsen driver Domsdatabasen og er dataansvarlig; domstolene indlægger kun domme. Retten udgiver altså ikke kilden.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   }
+  ],
+  "grunde": [
+   "Domstolsstyrelsen driver Domsdatabasen, er dataansvarlig og prioriterer offentliggørelsen; Højesteret udgiver eller driver den ikke."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-2875",
+  "hvor": "kant dom-landsretterne|udsteder|kilde-domsdatabasen",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant (sty-domstolsstyrelsen udsteder kilde-domsdatabasen findes allerede)",
+  "begrundelse": "Domstolsstyrelsen driver Domsdatabasen og er dataansvarlig; domstolene indlægger kun domme. Retten udgiver altså ikke kilden.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen forestår driften af Domsdatabasen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
+    "citat": "Domstolsstyrelsen er dataansvarlig."
+   }
+  ],
+  "grunde": [
+   "Domstolsstyrelsen driver Domsdatabasen, er dataansvarlig og prioriterer offentliggørelsen; landsretterne udgiver eller driver den ikke."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-0082",
+  "hvor": "eu-dom-c-588-21-p.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Intet sted siger, at dommen ikke har en hjemmel, eller at feltet ikke er relevant.",
+  "mangler": "En udtalelse om, at dommen ingen hjemmel har.",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CA0588",
+    "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024 – Public.Resource.Org Inc., Right to Know CLG v European Commission and Others"
+   }
+  ],
+  "grunde": [
+   "Dommen er ikke en retsakt, og ingen tekst siger, at hjemmel ikke er relevant."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2812",
+  "hvor": "kant eu-dom-c-588-21-p|henviser_til|eu-reg-2012-1025",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dommens egen tekst kunne ikke hentes. Kommissionens evaluering og generaladvokatens udtalelse nævner 1025/2012 i sagen, men viser ikke dommens henvisning eller beskrivelsens udsagn.",
+  "mangler": "Dommens egen henvisning til forordning 1025/2012 og udsagnet om standarder vedtaget efter den.",
+  "belaeg": [
+   {
+    "url": "https://single-market-economy.ec.europa.eu/document/download/b78c705e-e945-49fe-8e9e-4cfe940aedd4_en?filename=SWD_EVALUATION.PDF",
+    "citat": "There, the Court emphasised the “central role” of the Commission in the European standardisation system and drawing up harmonised standards in the sense of Regulation (EU) 1025/2012."
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+    "citat": "The request for access concerned four HTS adopted by CEN, in accordance with Regulation (EU) No 1025/2012"
+   }
+  ],
+  "grunde": [
+   "Dommens egen henvisning til 1025/2012 er kun gengivet indirekte, og udsagnet om EU-ret er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2555",
+  "hvor": "eu-reg-2002-178.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2556",
+  "hvor": "eu-reg-2002-178.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Forordningen siger selv, at den er bindende i alle enkeltheder; \"ukendt\" kan derfor rettes til \"bindende\".",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0095",
+  "hvor": "fond-byggeskadefonden.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0096",
+  "hvor": "fond-byggeskadefonden.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+    "citat": "Byggeskadefonden er en selvejende institution, der har til formål at yde støtte til udbedring af skader, som har deres årsag i forhold ved opførelsen eller renovering af byggeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+   }
+  ],
+  "tredje_citat": "Kapitel 11 Byggeskadefonden",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0097",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun eftersyn og støtte til udbedring er vist; årsberetning som dokumenttype for denne fond og \"eftersynsrapport\" nævnes ikke.",
+  "mangler": "Typen årsberetning og typen eftersynsrapport som dokumenter fra fonden.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+    "citat": "Byggeskadefonden skal forestå og afholde udgiften ved gennemførelse af eftersyn af bygningen med henblik på at vurdere bygningens tilstand og registrere eventuelle skader."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+    "citat": "Byggeskadefonden er en selvejende institution, der yder støtte til udbedring af skader, der skyldes forhold ved ombygningen m.v. i forbindelse med bygningsfornyelse efter denne lov."
+   }
+  ],
+  "grunde": [
+   "Eftersyn og støtte er vist, men dokumenttyperne eftersynsrapport og årsberetning nævnes ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1508",
+  "hvor": "kilde-danida-transparency.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Participate in public consultations",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1509",
+  "hvor": "kilde-danida-transparency.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdierne holder; noten rummede en arbejdsbemærkning om, at en fil var åbnet, og er skrevet om.",
+  "tredje_citat": "/media/gd4iqr2z/e1-business-explorer-project-document.pdf",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2659",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden kalder dem vejledninger, ikke branchevejledninger.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2660",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Siderne viser medlemslogin til låste sider, men intet om betaling; værdien betalingsmur er ikke vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0906",
+  "hvor": "kilde-datatilsynet-afgoerelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "ret til effektive retsmidler over for en juridisk bindende afgørelse truffet af en tilsynsmyndighed vedrørende vedkommende",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0907",
+  "hvor": "kilde-datatilsynet-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Mønstret ÅÅÅÅ-NNN-NNNN modsiges af journalnummeret 2025-31-2882, hvor midterleddet har to cifre.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0909",
+  "hvor": "kilde-datatilsynet-vejledninger.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet sted siges det, at vejledningerne er vejledende eller bindende; derfor ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0910",
+  "hvor": "kilde-datatilsynet-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "EDPB-dokumenter har også wp-numre, og egne vejledninger står med udgivelsesmåned, ikke kun titel.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0911",
+  "hvor": "kilde-edpb-oss-register.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Art. 70, stk. 1, litra y, gælder sammenhængsmekanismen; registersiden taler om one-stop-shop og nævner ikke bestemmelsen.",
+  "mangler": "En udtalelse om, at one-stop-shop-registret føres efter art. 70, stk. 1, litra y.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "føre et offentligt tilgængeligt elektronisk register over afgørelser truffet af tilsynsmyndigheder og domstole om spørgsmål, der er blevet behandlet i sammenhængsmekanismen."
+   },
+   {
+    "url": "https://www.edpb.europa.eu/registers/register-of-final-one-stop-shop-decisions_en",
+    "citat": "The EDPB promotes transparency by publishing this register of all the final decisions taken by national data protection authorities under the “one-stop-shop” cooperation mechanism"
+   }
+  ],
+  "grunde": [
+   "Intet viser, at one-stop-shop-registret føres efter art. 70, stk. 1, litra y; registersiden nævner ikke bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0746",
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0747",
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdien holder; noten er kun omformuleret til det, siderne viser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2828",
+  "hvor": "kant lov-byfornyelsesloven|hjemmel_for|fond-byggeskadefonden",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "Kapitel 10 hører til den ældre lov om byfornyelse (LBK 260/2003), ikke byfornyelsesloven. Fondens grundlag for Afdeling C er almenboliglovens § 151 e; byfornyelseslovens kapitel 7 er ophævet, og § 51 handlede om en anden fond."
+  ],
+  "tredje_citat": "omfattet af kapitel 10 i lov om byfornyelse, jf. lovbekendtgørelse nr. 260 af 7. april 2003",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-3216",
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|vejl-personoplysninger-rocker-bandeindsats",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Vejledningen er fra 2017 og ældre end databeskyttelsesloven, der trådte i kraft 25. maj 2018, så loven kan ikke være hjemmel.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+    "citat": "rocker- og bandekriminalitet 2017 2017-06-29 2017-07-01"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/289",
+    "citat": "Loven træder i kraft den 25. maj 2018."
+   }
+  ],
+  "grunde": [
+   "Vejledningen er fra juni 2017, før databeskyttelsesloven fandtes (i kraft 25. maj 2018)."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-3215",
+  "hvor": "kant lov-vurdering-af-udenlandske-uddannelseskvalifikationer|hjemmel_for|bek-kvalifikationsnaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: Retsinformations kopi af BEK 447/2007 har ingen indledning, så hjemlen i præamblen kan ikke ses.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/579",
+    "citat": "Uddannelses- og forskningsministeren fastsætter regler om nævnets sammensætning, virksomhed, sagsbehandling af klager og forretningsorden."
+   },
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "citat": "Der er ved bekendtgørelse fastsat nærmere regler om Kvalifikationsnævnets sammensætning, virksomhed og forretningsorden: Bekendtgørelse om Kvalifikationsnævnet – bekendtgørelse nr. 447 af 10. maj 2007"
+   }
+  ],
+  "grunde": [
+   "Kunne ikke kontrolleres: kopien af BEK 447/2007 har ingen indledning, så hjemlen ses ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0500",
+  "hvor": "sty-domstolsstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/",
+    "citat": "Domstolsstyrelsen har til opgave at varetage domstolenes bevillingsmæssige og administrative forhold, herunder spørgsmål om domstolenes bygninger, IT og personale."
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/",
+    "citat": "Domstolsstyrelsen hører under Justitsministeriet, men justitsministeren har ingen instruktionsbeføjelser over for styrelsen og kan ikke ændre styrelsens afgørelser."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0891",
+  "hvor": "tilsyn-datatilsynet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet sted siges det, at Datatilsynets vejledninger er vejledende eller bindende; derfor ukendt. Resten holder.",
+  "tredje_citat": "ret til effektive retsmidler over for en juridisk bindende afgørelse truffet af en tilsynsmyndighed vedrørende vedkommende",
+  "handling": "loeft"
+ }
+]

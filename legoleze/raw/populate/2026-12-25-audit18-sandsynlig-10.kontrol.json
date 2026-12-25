@@ -1,0 +1,456 @@
+[
+ {
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|bek-risiko",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-risiko",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-reg-2019-1020",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2166",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/257",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/485",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://danishbusinessauthority.dk/electrical-installations-and-equipment-executive-orders-and-electrical-safety-act",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig"
+ },
+ {
+  "hvor": "rettelse kilde-sik-dk.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse lov-fyrvaerkeriloven.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/23",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-danmarks-faengsler.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/nyt-og-presse/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/manglende-klageadgang/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/om-os/tal-og-fakta/udgivelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://xn--danmarksfngsler-5lb.dk/wp-content/uploads/2026/11/styrelsen-for-danmarks-faengslers-udtalelse-om-indsattes-adgang-til-proeveloesladelse.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/Media/638822017827472110/vejledning%20-%20endelig%20udgave%2013%20okt%202023.PDF",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/Media/638822017827472110/vejledning%20-%20endelig%20udgave%2013%20okt%202023.PDF",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-dmi-kort-og-grunddata.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2026/dec/dataforsyningen-er-flyttet-til-ny-driftsplatform-2",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2016/jan/en-ny-danmarks-hoejdemodel-er-klar",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/nyheder/nyhedsarkiv/2016/jan/en-ny-danmarks-hoejdemodel-er-klar",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse sty-erhvervsstyrelsen.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-og-sanktioner-efter-produktloven",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/365",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/365",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

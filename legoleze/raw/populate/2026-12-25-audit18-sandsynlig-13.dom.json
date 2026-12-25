@@ -1,0 +1,264 @@
+[
+ {
+  "hvor": "kant bek-br18|henviser_til|vejl-br18-brandvejledninger",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant kommune-alle|tilsyn|bek-br18",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-grundloven|hjemmel_for|bek-folketingets-forretningsorden",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-lejeloven",
+  "dom": "delvist",
+  "grund": "Intet viser, at §§ 176-180 i almenlejelovens § 86, stk. 9, er paragraffer i lov om leje; de øvrige ændringer flytter henvisninger væk derfra."
+ },
+ {
+  "hvor": "kant lov-almenlejeloven|henviser_til|lov-boligforholdsloven",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-landsskatteretten|klageinstans|sty-toldstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kant naevn-vurderingsankenaevn|klageinstans|sty-vurderingsstyrelsen",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-folketingets-forretningsorden.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-folketingets-forretningsorden.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-statsrevisorernes-valg-og-virksomhed.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse bek-tvangsbehandling-herstedvester.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-afgoerelsesdatabasen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-byg-og-miljoe.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-folketingstidende.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forbrugerombudsmanden-retningslinjer.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forbrugerombudsmanden-retningslinjer.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forbrugerombudsmanden-sager.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-forbrugerombudsmanden-sager.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kommune-alle.opdatering",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse lov-radioudstyrsloven.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-landsskatteretten.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-motorankenaevn.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-skatteankenaevn.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse naevn-vurderingsankenaevn.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-forbrugerombudsmanden.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse ombud-forbrugerombudsmanden.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse org-folkekirkens-enhed-for-middelalderkirker.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse raad-finansudvalget.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse raad-indfoedsretsudvalget.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse raad-indfoedsretsudvalget.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-klimadatastyrelsen.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-skatteforvaltningen.tidligere_navne[Told- og skatteforvaltningen]",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-toldstyrelsen.dokumenttyper",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse sty-toldstyrelsen.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse tilsyn-provstiudvalgene.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse vejl-naturbeskyttelse-vejledninger.hjemmel",
+  "dom": "delvist",
+  "grund": "Ingen tekst siger, at vejledningerne er uden selvstændig hjemmel; citaterne viser kun, hvilke paragraffer de handler om."
+ },
+ {
+  "hvor": "kant bek-br18|implementerer_EU|eu-dir-2024-1275",
+  "dom": "delvist",
+  "grund": "Kun direktiv 2010/31/EU nævnes; intet viser, at BR18 gennemfører direktiv (EU) 2024/1275.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "bek-statsrevisorernes-valg-og-virksomhed.hjemmel",
+  "dom": "delvist",
+  "grund": "Ingen bestemmelse eller præambel viser loven som hjemmel; kun ikrafttræden sammen med loven og en metadatahenvisning.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-statsrevisorloven|hjemmel_for|bek-statsrevisorernes-valg-og-virksomhed",
+  "dom": "delvist",
+  "grund": "Præambel eller tekst, der angiver lov om statsrevisorerne som hjemmel for folketingsbeslutningen, mangler.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "bek-tvangsbehandling-herstedvester.hjemmel",
+  "dom": "delvist",
+  "grund": "Ordlyden af § 45, stk. 2 (bemyndigelse, forhandling med sundhedsministeren) er ikke vist; \"jf.\" viser ikke hjemlen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant lov-straffuldbyrdelsesloven|hjemmel_for|bek-tvangsbehandling-herstedvester",
+  "dom": "delvist",
+  "grund": "Ingen præambel eller tekst angiver § 45, stk. 2, som hjemmel for bekendtgørelsen; \"jf.\" sidestiller blot.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-afgoerelsesdatabasen.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg; siden kan kun vises med JavaScript.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-folketingstidende.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg; ft.dk afviser hentning af vilkårene.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "dom": "baerer-ikke",
+  "grund": "BEK 845/2025 lægger klager efter vejlovens § 132 og privatvejslovens § 87 til Vejdirektoratet; ministeriet afgør kun, hvor Vejdirektoratet er part.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.dokumenttyper",
+  "dom": "delvist",
+  "grund": "Vejledning nævnes kun som opgave, ikke som dokumenttype, og intet viser, at den er vejledende.",
+  "undersoegt": "nej"
+ },
+ {
+  "hvor": "sty-klimadatastyrelsen.adgang",
+  "dom": "delvist",
+  "grund": "Intet viser, at styrelsen udstiller API eller HTML; citatet beskriver kun Datafordeleren som distributionsplatform.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "tilsyn-provstiudvalgene.url",
+  "dom": "delvist",
+  "grund": "Siden omtaler provstiudvalg, men intet viser, at den er udvalgenes egen.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "vejl-naturbeskyttelse-vejledninger.url",
+  "dom": "delvist",
+  "grund": "Adressen er én vejledning om § 3, ikke en side for hele gruppen af vejledninger.",
+  "undersoegt": "ja"
+ }
+]

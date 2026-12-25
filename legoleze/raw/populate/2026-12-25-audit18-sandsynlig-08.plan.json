@@ -1,0 +1,1312 @@
+[
+ {
+  "id": "a18-3161",
+  "hvor": "kant lov-brugsmodelloven|hjemmel_for|bek-brugsmodelansoegninger",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopien af bekendtgørelsen på retsinformation.dk har ingen præambel, så hjemlen kan ikke læses.",
+  "grunde": [
+   "Intet belæg; bekendtgørelsens kopi har ingen præambel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3162",
+  "hvor": "kant lov-patentloven|hjemmel_for|bek-laegemiddelpatent-udvidelse",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopien af bekendtgørelsen på retsinformation.dk har ingen præambel, så hjemlen kan ikke læses.",
+  "grunde": [
+   "Intet belæg; bekendtgørelsens kopi har ingen præambel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2430",
+  "hvor": "eu-dec-2024-365.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+    "citat": "Deċiżjoni ta’ Implimentazzjoni tal-Kummissjoni (UE) 2024/365 tat-23 ta’ Jannar 2024 li tistabbilixxi r-regoli għall-applikazzjoni tad-Direttiva (UE) 2020/2184"
+   },
+   {
+    "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+    "citat": "CELEX : 32024D0365 ELI : dec_impl/2024/365/oj"
+   }
+  ],
+  "tredje_citat": "Kommissionens gennemførelsesafgørelse (EU) 2024/365 af 23. januar 2024",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2866",
+  "hvor": "kant eu-kommissionen|tilsyn|min-boern-aeldre-og-bolig",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kommissionens side viser kun en sag mod Danmark, ikke noget tilsyn med ministeriet.",
+  "mangler": "At Kommissionen fører tilsyn med ministeriet; sagen er rettet mod Danmark.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 )"
+   }
+  ],
+  "grunde": [
+   "Sagen er rettet mod Danmark; intet tilsyn med ministeriet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2867",
+  "hvor": "kant eu-kommissionen|tilsyn|min-klima-energi-og-forsyning",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kommissionens side viser kun en sag mod Danmark, ikke noget tilsyn med ministeriet.",
+  "mangler": "At Kommissionen fører tilsyn med ministeriet; sagen er rettet mod Danmark.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Today the European Commission decided to send a reasoned opinion to Belgium ( INFR(2026)0283 ), Denmark ( INFR(2026)0331 )"
+   }
+  ],
+  "grunde": [
+   "Sagen er rettet mod Danmark; intet tilsyn med ministeriet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3156",
+  "hvor": "kant eu-kommissionen|udsteder|eu-dec-2024-365",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+    "citat": "Deċiżjoni ta’ Implimentazzjoni tal-Kummissjoni (UE) 2024/365 tat-23 ta’ Jannar 2024 li tistabbilixxi r-regoli għall-applikazzjoni tad-Direttiva (UE) 2020/2184"
+   },
+   {
+    "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+    "citat": "Institutionele auteur(s): Directoraat-generaal Milieu ( Europese Commissie ) , Europese Commissie"
+   }
+  ],
+  "tredje_citat": "Kommissionens gennemførelsesafgørelse (EU) 2024/365 af 23. januar 2024",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3157",
+  "hvor": "kant eu-kommissionen|udsteder|eu-reg-2024-369",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+    "citat": "Kommissionens delegerede forordning (EU) 2024/369 af 23. januar 2024 om supplerende regler til Europa-Parlamentets og Rådets direktiv (EU) 2020/2184"
+   },
+   {
+    "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+    "citat": "Instituce, která je autorem: Evropská komise , Generální ředitelství pro životní prostředí ( Evropská komise )"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2444",
+  "hvor": "eu-reg-2024-369.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+    "citat": "Kommissionens delegerede forordning (EU) 2024/369 af 23. januar 2024 om supplerende regler til Europa-Parlamentets og Rådets direktiv (EU) 2020/2184"
+   },
+   {
+    "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+    "citat": "CELEX : 32024R0369 ELI : reg_del/2024/369/oj"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1009",
+  "hvor": "kilde-apv-afgoerelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kendelsen er sat til ukendt bindende: kilderne siger kun, at afgørelsen ikke kan indbringes administrativt.",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+    "citat": "Ankenævnet for Patenter og Varemærker KENDELSE afsagt den 7. december 2023 Sag AN 2023 00025"
+   },
+   {
+    "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+    "citat": "RESUMÉ Afslag vedr. VA 2023 00319 SOLID <w> - AN 2023 00025"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+    "citat": "Ankenævnets afgørelser kan ikke indbringes for højere administrativ myndighed."
+   },
+   {
+    "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+    "citat": "SØ- OG HANDELSRETTEN DOM afsagt den 29. august 2019 Sag BS-1448/2016-SHR"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1010",
+  "hvor": "kilde-apv-afgoerelser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/api/sitesettings",
+    "citat": "\"site_name\":\"Ankenævnet for Patenter og Varemærker\",\"site_description\":\" Her kan du finde Ankenævnet for Patenter og Varemærkers afgørelser. \""
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1011",
+  "hvor": "kilde-apv-afgoerelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF ses, men ingen afgørelse kunne læses som HTML.",
+  "mangler": "HTML: afgørelsessiderne viser uden browser kun en tom skal.",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+    "citat": "Ankenævnet for Patenter og Varemærker KENDELSE afsagt den 7. december 2023 Sag AN 2023 00025"
+   }
+  ],
+  "grunde": [
+   "Værdien HTML er ikke vist; kun PDF."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1012",
+  "hvor": "kilde-apv-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "To eksempler på hver nummerform tilføjet; VA-nummeret gælder kun varemærkesager.",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+    "citat": "Sag AN 2023 00025 Klage over Patent- og Varemærkestyrelsens afgørelse af 26. juni 2023 vedr. afslag på ansøgning om registrering af VA 2023 00319 SOLID <w>."
+   },
+   {
+    "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+    "citat": "kendelse i sagen AN 2016 00008"
+   },
+   {
+    "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+    "citat": "dansk varemærkeansøgning VA 2013 00101 CREAM <W> skal føres til endelig registrering"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1014",
+  "hvor": "kilde-apv-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden siger ikke, at der publiceres løbende; ordet er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/api/sitesettings",
+    "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1021",
+  "hvor": "kilde-dnfe-kendelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bindende sat til ukendt: siden siger kun, at afgørelsen ikke kan indbringes administrativt.",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+    "citat": "afsagt sålydende Kendelse"
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+    "citat": "Du kan ikke indbringe afgørelser fra Disciplinærnævnet for Ejendomsmæglere for anden administrativ myndighed."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1022",
+  "hvor": "kilde-dnfe-kendelser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+    "citat": "\"site_name\":\"Disciplinærnævnet for Ejendomsmæglere\",\"site_description\":\" Her kan du finde Disciplinærnævnet for Ejendomsmægleres afgørelser."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1023",
+  "hvor": "kilde-dnfe-kendelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF ses, men ingen afgørelse kunne læses som HTML.",
+  "mangler": "HTML: afgørelsessiderne på portalen viser uden browser kun en tom skal.",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+    "citat": "afsagt sålydende Kendelse"
+   }
+  ],
+  "grunde": [
+   "Værdien HTML er ikke vist; kun PDF."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1024",
+  "hvor": "kilde-dnfe-kendelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "To eksempler givet; kilderne kalder ikke det andet nummer for et journalnummer.",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+    "citat": "Disciplinærnævnet for Ejendomsmæglere i sag 489 – 19/03151"
+   },
+   {
+    "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_837_Kendelse_af_den_10._december_2025_-_Delvis_anonymiseret.pdf",
+    "citat": "Den 10. december 2025 har Disciplinærnævnet for Ejendomsmæglere i sag 837 - 25/01966"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1026",
+  "hvor": "kilde-dnfe-kendelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+    "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+    "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0156",
+  "hvor": "kilde-ft-oda.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Datavejviseren henviser kun til vilkårene på ft.dk, som værktøjet ikke kan hente.",
+  "mangler": "At Folketinget skal angives som kilde ved brug af dataene.",
+  "belaeg": [
+   {
+    "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+    "citat": "Udgivet under følgende licensbetingelser: https://www.ft.dk/da/dokumenter/aabne_data"
+   }
+  ],
+  "grunde": [
+   "Kravet om kildeangivelse ses ikke; søgt kun i samme datasætpost i to formater."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0157",
+  "hvor": "kilde-ft-oda.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "CONT er EU-kodelistens værdi for kontinuerlig.",
+  "belaeg": [
+   {
+    "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+    "citat": "\"dct:accrualPeriodicity\": { \"@id\": \"http://publications.europa.eu/resource/authority/frequency/CONT\" }"
+   },
+   {
+    "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+    "citat": "metadata om sager og dokumenter i det parlamentariske arbejde i Folketingssalen samt udvalg fra oktober 2013 og fremefter."
+   }
+  ],
+  "tredje_citat": "Skaber Denne egenskab angiver den aktør der er primært ansvarlig for datasættets skabelse. Folketinget kontinuerlig",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2815",
+  "hvor": "kant kilde-ft-oda|henviser_til|kilde-folketingstidende",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kilden nævner PDF-filer på ft.dk, ikke Folketingstidende ved navn.",
+  "belaeg": [
+   {
+    "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+    "citat": "data om dokumenter indeholder links til PDF-filer på ft.dk, som viser selve dokumentet."
+   },
+   {
+    "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+    "citat": "metadata om sager og dokumenter i det parlamentariske arbejde i Folketingssalen samt udvalg fra oktober 2013 og fremefter."
+   }
+  ],
+  "grunde": [
+   "Intet citat nævner Folketingstidende eller viser, at dokumentfilerne på ft.dk er Folketingstidende."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1015",
+  "hvor": "kilde-rn-kendelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kendelsen er sat til ukendt bindende: bekendtgørelsen siger kun, at afgørelsen ikke kan indbringes administrativt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "Revisornævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "Revisornævnets kendelser i klager, jf. § 1, stk. 1, offentliggøres"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "Nævnets formand kan beslutte at offentliggøre beslutninger eller kendelser vedrørende en sags formalitet truffet under sagens forberedelse"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1016",
+  "hvor": "kilde-rn-kendelser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://rn.naevneneshus.dk/api/sitesettings",
+    "citat": "\"site_name\":\"Revisornævnet\",\"site_description\":\" Her kan du finde Revisornævnets kendelser."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1017",
+  "hvor": "kilde-rn-kendelser.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sætningen om visning i browser er taget ud, da den ikke kan citeres.",
+  "belaeg": [
+   {
+    "url": "https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf",
+    "citat": "Den 21. april 2020 blev der i sag nr. 017/2019 Erhvervsstyrelsen (tidl. Revisortilsynet) mod forhenværende statsautoriseret revisor A afsagt sålydende kendelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "Offentliggørelse sker i alle tilfælde uden angivelse af tredjemands identitet."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1018",
+  "hvor": "kilde-rn-kendelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf",
+    "citat": "i sag nr. 017/2019 Erhvervsstyrelsen (tidl. Revisortilsynet)"
+   },
+   {
+    "url": "https://rn.naevneneshus.dk/media/documents/016-2019_endelig_kendelse_fuldt_anonymiseret_xjCEGgh.pdf",
+    "citat": "Den 10. februar 2020 blev der i sag nr. 016/2019 A ApS mod registreret revisor B afsagt sålydende kendelse"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1020",
+  "hvor": "kilde-rn-kendelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden siger ikke, at der publiceres løbende; ordet er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://rn.naevneneshus.dk/api/sitesettings",
+    "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0994",
+  "hvor": "naevn-ankenaevnet-patenter-varemaerker.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bekendtgørelsens anden hjemmel i topografiloven manglede.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+    "citat": "Ankenævnet for Patenter og Varemærker nedsættes af erhvervsministeren til behandling af klager over styrelsens afgørelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/892",
+    "citat": "I medfør af patentlovens § 7, stk. 2 og 4, jf. lovbekendtgørelse nr. 91 af 28. januar 2009 samt § 17, stk. 1 og 2, i lov nr. 778 af 9. december 1987 om beskyttelse af halvlederprodukters udformning (topografi) fastsættes:"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0995",
+  "hvor": "naevn-ankenaevnet-patenter-varemaerker.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kendelsen er sat til ukendt bindende: loven siger kun, at afgørelsen ikke kan indbringes administrativt.",
+  "belaeg": [
+   {
+    "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+    "citat": "Ankenævnet for Patenter og Varemærker KENDELSE afsagt den 7. december 2023 Sag AN 2023 00025"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+    "citat": "Ankenævnets afgørelser kan ikke indbringes for højere administrativ myndighed."
+   },
+   {
+    "url": "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-patenter-og-varemaerker/",
+    "citat": "Årsberetninger Her finder du nævnets årsberetninger."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1001",
+  "hvor": "naevn-disciplinaernaevnet-ejendomsmaeglere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sanktionerne står i kilderne, men intet citat siger, at kendelserne er bindende.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+    "citat": "Nævnet kan tildele advarsler og pålægge bøder til henholdsvis den enkelte ejendomsmægler og til ejendomsmæglervirksomheden. En ejendomsmægler kan pålægges en personlig bøde på op til 300.000 kr., mens ejendomsmæglervirksomheden kan pålægges en bøde på op til 750.000 kr."
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+    "citat": "nævnet begrænse ejendomsmæglerens adgang til at udøve ejendomsformidling eller frakende ejendomsmægleren sin godkendelse som ejendomsmægler i en periode fra 6 måneder til 5 år eller indtil videre."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+    "citat": "I § 53, stk. 1, 1. pkt., indsættes efter »disciplinærnævnet«: »få udtalt kritik,«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+    "citat": "kan disciplinærnævnet betinget frakende vedkommende godkendelsen som ejendomsmægler."
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+    "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1002",
+  "hvor": "naevn-disciplinaernaevnet-ejendomsmaeglere.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/aarsberetninger/",
+    "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf) Årsberetning 2022 (pdf) Årsberetning 2021 (pdf) Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+    "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0997",
+  "hvor": "naevn-revisornaevnet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bekendtgørelsens anden hjemmel i lov nr. 52 af 2025 manglede.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "citat": "§ 43. Erhvervsstyrelsen nedsætter et revisornævn."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "I medfør af § 47, stk. 1, i revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, og § 48, stk. 1, i lov nr. 52 af 28. januar 2025 om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering, fastsættes:"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0998",
+  "hvor": "naevn-revisornaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sanktionerne står i loven, men intet citat siger, at kendelserne er bindende.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "citat": "kan af Revisornævnet tildeles en advarsel eller pålægges en bøde på ikke over 300.000 kr."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "citat": "kan Revisornævnet betinget frakende vedkommende godkendelsen som revisor."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "citat": "kan Revisornævnet nedlægge forbud mod, at vedkommende i op til 3 år"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+    "citat": "kan Revisornævnet frakende godkendelsen for en periode på 6 måneder og indtil 5 år eller indtil videre."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+    "citat": "Revisornævnets kendelser i klager"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0999",
+  "hvor": "naevn-revisornaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/vejledning/",
+    "citat": "Det koster 500 kr. at klage til Revisornævnet."
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+    "citat": "Årsberetning 2025 (pdf)"
+   },
+   {
+    "url": "https://rn.naevneneshus.dk/api/sitesettings",
+    "citat": "Her kan du finde Revisornævnets kendelser."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1197",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.tidligere_navne[Søfartens Arbejdsmiljøråd]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "2018 2018-02-28 2018-02-28 2023-12-08 Historic 139 Lovtidende A"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+    "felt": "tidligere_navne",
+    "navn": "Søfartens Arbejdsmiljøråd",
+    "periode": "sammenlagt med Handelsflådens Velfærdsråd ved lov nr. 139 af 28/02/2018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "2018 2018-02-28 2018-02-28 2023-12-08 Historic 139 Lovtidende A"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-1198",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.tidligere_navne[Handelsflådens Velfærdsråd]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "2018 2018-02-28 2018-02-28 2023-12-08 Historic 139 Lovtidende A"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+    "citat": "Overalt i loven ændres »Handelsflådens Velfærdsråd« til: »Handelsflådens Arbejdsmiljø- og Velfærdsråd«."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+    "felt": "tidligere_navne",
+    "navn": "Handelsflådens Velfærdsråd",
+    "periode": "sammenlagt med Søfartens Arbejdsmiljøråd ved lov nr. 139 af 28/02/2018",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "Sammenlægning af Handelsflådens Velfærdsråd og Søfartens Arbejdsmiljøråd"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "Lov om Handelsflådens Arbejdsmiljø- og Velfærdsråd"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "2018 2018-02-28 2018-02-28 2023-12-08 Historic 139 Lovtidende A"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2018/139",
+      "citat": "Overalt i loven ændres »Handelsflådens Velfærdsråd« til: »Handelsflådens Arbejdsmiljø- og Velfærdsråd«."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-1199",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://shw.dk/nyheder",
+    "citat": "Invitation til temadage med efteruddannelse for § 16-instruktører Troels Leth 21. december 2026"
+   },
+   {
+    "url": "https://shw.dk/magasinet-at-sea",
+    "citat": "'at sea' er magasinet for søfarende, der udkommer TRE gange om året."
+   },
+   {
+    "url": "https://shw.dk/magasinet-at-sea",
+    "citat": "2016 1. udgave 2016 🇩🇰 Download 🇬🇧 Download"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1201",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://shw.dk/vilkaar-og-betingelser",
+    "citat": "11. Intellektuel ejendomsret Alt indhold, billeder, design og tekst er Handelsflådens Arbejdsmiljø- og Velfærdsråd’s (SEA HEALTH & WELFARE) intellektuelle ejendom og må ikke anvendes uden udtrykkelig tilladelse. Alle rettigheder er forbeholdt."
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1202",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "belaeg": [
+   {
+    "url": "https://shw.dk/magasinet-at-sea",
+    "citat": "'at sea' er magasinet for søfarende, der udkommer TRE gange om året."
+   },
+   {
+    "url": "https://shw.dk/magasinet-at-sea",
+    "citat": "2016 1. udgave 2016 🇩🇰 Download 🇬🇧 Download"
+   },
+   {
+    "url": "https://shw.dk/nyheder",
+    "citat": "Invitation til temadage med efteruddannelse for § 16-instruktører Troels Leth 21. december 2026"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0399",
+  "hvor": "plan-national-bygningsrenoveringsplan.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sætningen om en foreslået dansk lovhjemmel byggede kun på et høringsudkast og er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+    "citat": "Under Article 3 of the revised Energy Performance of Buildings Directive (EPBD), EU countries are required to establish and submit the first draft of their NBRPs by the end of 2025."
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+    "citat": "It will then be up to EU countries to update their plans to take into account the Commission assessment and submit the final version by 31 December 2026."
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+    "citat": "Revised Energy Performance of Buildings Directive (EU/2024/1275)"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "citat": "Member States had to notify their national transposition measures by 29 May 2026"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0400",
+  "hvor": "plan-national-bygningsrenoveringsplan.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Intet citat siger vejledende; bemærkningen om manglende endelig plan er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Energistyrelsen sender hermed vedlagte udkast til Danmarks Nationale Bygningsrenoveringsplan (Bygningsrenoveringsplanen) i offentlig høring."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Publiceringsdato 08-12-2025"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/national-building-renovation-plans_en?prefLang=fi",
+    "citat": "Denmark Commission feedback and assessment on the draft National Building Renovation Plan (14 July 2026) Draft National Building Renovation Plan – in English (26 February 2026)"
+   },
+   {
+    "url": "https://ens.dk/media/7859/download",
+    "citat": "Roadmap for 2030, 2040 and 2050"
+   }
+  ],
+  "grunde": [
+   "Typen »plan« er ikke vist: siderne viser kun udkast, og målene for 2030, 2040 og 2050 står i udkastet. Forbeholdet om, at den endelige plan ikke er offentliggjort, er taget ud, uden at en side modsiger det."
+  ],
+  "tredje_citat": "Den endelige Bygningsrenoveringsplan forventes ligeledes at blive sendt i offentlig høring i løbet af 2026 forud for forelæggelse for Kommissionen.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0401",
+  "hvor": "plan-national-bygningsrenoveringsplan.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Adressen er det engelske udkast.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/media/7859/download",
+    "citat": "The draft National Building Renovation Plan of Denmark 26. February 2026"
+   },
+   {
+    "url": "https://ens.dk/media/7859/download",
+    "citat": "The following is Denmark’s draft National Building Renovation Plan (draft NBRP)"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0402",
+  "hvor": "plan-national-bygningsrenoveringsplan.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sætningen om, at den endelige plan ikke er fundet, er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://ens.dk/media/7859/download",
+    "citat": "The draft National Building Renovation Plan of Denmark 26. February 2026"
+   },
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering",
+    "citat": "Udkast til Danmark Nationale bygningsrenoveringsplan"
+   }
+  ],
+  "grunde": [
+   "Hverken citat eller kontekst angiver, at filen på ens.dk/media/7859/download er en PDF."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0403",
+  "hvor": "plan-national-bygningsrenoveringsplan.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Sætningerne om JRC's vurdering og om ingen endelig plan er taget ud.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+    "citat": "Lovtidende A 2025-12-16 32024L1275 Nej"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1641",
+    "citat": "direktiv (EU) 2024/1275 af 24. april 2024 om bygningers energimæssige ydeevne"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Bygningsrenoveringsplanen implementerer artikel 3 i det omarbejdede EU-direktiv 2024/1275"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Publiceringsdato 08-12-2025"
+   },
+   {
+    "url": "https://bl.dk/media/uvgbbzoi/20260113-hoeringssvar-hoering-over-udkast-til-national-bygningsrenoveringsplan-ifm-implementering-af-bygningsdirektivet.pdf",
+    "citat": "13. januar 2026 Høringssvar – Høring over udkast til National Bygningsrenoveringsplan"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/national-building-renovation-plans_en?prefLang=fi",
+    "citat": "Denmark Commission feedback and assessment on the draft National Building Renovation Plan (14 July 2026) Draft National Building Renovation Plan – in English (26 February 2026)"
+   }
+  ],
+  "grunde": [
+   "CELEX 32024L1275 er nummeret på bygningsdirektivet, ikke på planen. Citatet med nummeret står i en lov om ladepunkter (lov 1641/2025) og siger intet om planen."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0405",
+  "hvor": "plan-national-bygningsrenoveringsplan.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Frekvens uden kilde og 'ikke fundet' er taget ud; vurderingen er Kommissionens, ikke JRC's.",
+  "belaeg": [
+   {
+    "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+    "citat": "submit the final version by 31 December 2026"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "senest ved udgangen af den 13. januar 2026"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Publiceringsdato 08-12-2025"
+   },
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering",
+    "citat": "Den 26. februar 2026 fremsendte Danmark udkastet til Danmarks Nationale bygningsrenoveringsplan samt dertilhørende dataark til Europa-Kommissionen."
+   },
+   {
+    "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/national-building-renovation-plans_en?prefLang=fi",
+    "citat": "Denmark Commission feedback and assessment on the draft National Building Renovation Plan (14 July 2026) Draft National Building Renovation Plan – in English (26 February 2026)"
+   }
+  ],
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2884",
+  "hvor": "kant sty-energistyrelsen|udsteder|plan-national-bygningsrenoveringsplan",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kanten hviler på udkastet; endelig plan er ikke udstedt. JRC, 'ikke fundet' og KEFM-notifikation taget ud.",
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Energistyrelsen sender hermed vedlagte udkast til Danmarks Nationale Bygningsrenoveringsplan (Bygningsrenoveringsplanen) i offentlig høring."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "senest ved udgangen af den 13. januar 2026"
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+    "citat": "Publiceringsdato 08-12-2025"
+   },
+   {
+    "url": "https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering",
+    "citat": "Den 26. februar 2026 fremsendte Danmark udkastet til Danmarks Nationale bygningsrenoveringsplan samt dertilhørende dataark til Europa-Kommissionen."
+   }
+  ],
+  "grunde": [
+   "Kanten hviler kun på høringsudkastet; udsteder af selve planen er ikke vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0551",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Planstyrelsen (historisk statslig planmyndighed under Miljøministeriet)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen fra 1986 viser kun, at Planstyrelsen fandtes; ingen officiel kilde viser forløbet.",
+  "mangler": "At Planstyrelsen er et tidligere navn for styrelsen, og årstallene 1970'erne og 1992.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ],
+  "grunde": [
+   "Viser kun, at Planstyrelsen fandtes i 1986; hverken forgængerforholdet eller årstallene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0552",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Naturstyrelsen (planområdet)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "hæv mærket",
+  "begrundelse": "Planloven lå hos Naturstyrelsen 1/1-2011 til 2/10-2015; Naturstyrelsen findes fortsat.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+    "citat": "Naturstyrelsen varetager administrationen af lov om naturbeskyttelse, lov om skove, lov om planlægning"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2010/1411",
+    "citat": "Bekendtgørelsen træder i kraft den 1. januar 2011."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1137",
+    "citat": "Erhvervsstyrelsen varetager administrationen af lov om planlægning, lov om sommerhuse og campering m.v., samt lov om kolonihaver."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1137",
+    "citat": "Bekendtgørelsen træder i kraft den 2. oktober 2015."
+   }
+  ],
+  "grunde": [
+   "Forbindelsen fra Naturstyrelsens planområde til Plan- og Landdistriktsstyrelsen er ikke vist; 2015 gik opgaven til Erhvervsstyrelsen."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0553",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Skov- og Naturstyrelsen (landsplanområdet)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen lægger landsplanlægning hos By- og Landskabsstyrelsen fra 10/10-2007 uden at nævne en forgænger.",
+  "mangler": "At Skov- og Naturstyrelsen havde landsplanområdet fra ca. 2005 til 30/9-2007.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1128",
+    "citat": "By- og Landskabsstyrelsen tilvejebringer forudsætningerne for en sammenfattende fysisk landsplanlægning"
+   }
+  ],
+  "grunde": [
+   "Citatet gælder By- og Landskabsstyrelsen; intet om Skov- og Naturstyrelsens landsplanområde eller perioden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0554",
+  "hvor": "sty-plan-og-landdistriktsstyrelsen.tidligere_navne[Landsplanafdelingen (Miljøministeriets departement)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af de åbnede kilder nævner en landsplanafdeling.",
+  "mangler": "At Landsplanafdelingen i departementet havde området fra 1992 til ca. 2005.",
+  "grunde": [
+   "Intet belæg for Landsplanafdelingen eller perioden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0603",
+  "hvor": "tilsyn-vandsektortilsynet.tidligere_navne[Forsyningssekretariatet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; fjern noten om, at ikrafttrædelsesdatoen kun er set i lovforslaget",
+  "begrundelse": "Startåret 2009 har intet citat og er taget ud; omdøbningen i § 1 er ikke undtaget fra 1/7-2024.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/668",
+    "citat": "Overalt i loven ændres »Forsyningssekretariatet« til: »Vandsektortilsynet«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/668",
+    "citat": "Loven træder i kraft den 1. juli 2024, jf. dog stk. 2."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "tilsyn-vandsektortilsynet",
+    "felt": "tidligere_navne",
+    "navn": "Forsyningssekretariatet",
+    "periode": "indtil 2024-07-01",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/668",
+      "citat": "Overalt i loven ændres »Forsyningssekretariatet« til: »Vandsektortilsynet«"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/668",
+      "citat": "Loven træder i kraft den 1. juli 2024, jf. dog stk. 2."
+     }
+    ]
+   }
+  ]
+ }
+]

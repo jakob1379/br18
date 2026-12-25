@@ -1,0 +1,787 @@
+[
+ {
+  "id": "a18-0057",
+  "hvor": "bv-tekniq-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningssiderne viser ingen nummerering eller anden identifikation af TEKNIQ's branchevejledninger.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg; ingen tekst viser identifikatorer eller siger, at vejledningerne ingen har."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0058",
+  "hvor": "bv-tekniq-vejledninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken vejledningssiden eller siden om hjemmesiden indeholder vilkår om genbrug eller ophavsret.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0715",
+  "hvor": "naevn-tvangsbehandlingsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-nummeret i sidefoden hører til Styrelsen for Patientklager, ikke til nævnet.",
+  "mangler": "værdien (nævnets eget CVR-, EAN- eller sagsnummersystem)",
+  "grunde": [
+   "Intet belæg om nævnets identifikatorer eller om, at det ingen har."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2563",
+  "hvor": "org-ankenaevn-for-biler.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne siger intet om, hvor ofte afgørelser offentliggøres, eller hvilken periode de dækker.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2571",
+  "hvor": "org-ankenaevnet-for-hotel-restaurant-og-turisme.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder kun listen over manglende efterlevelse, ikke afgørelsessamlingen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0816",
+  "hvor": "org-arbejdsmarkedets-erhvervssikring.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0821",
+  "hvor": "org-atp.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0312",
+  "hvor": "org-autoriserede-arbejdsmiljoeraadgivere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af private rådgivere; CVR- og EAN-nummeret på siden er Arbejdstilsynets.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om gruppens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1145",
+  "hvor": "org-dansk-retursystem.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0333",
+  "hvor": "org-danske-regioner.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på regioner.dk gav heller ingen.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1200",
+  "hvor": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2577",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet. Kun den dækkede periode; ingen hyppighed er angivet på siderne.",
+  "grunde": [
+   "Hverken citater eller kontekst nævner Klagenævnet for Ejendomsformidling; domænet ejendomsmaeglernaevnet.dk viser ikke, at siden tilhører netop dette nævn."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2417",
+  "hvor": "org-kls-kontrolinstanser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af private kontrolinstanser. Erhvervsstyrelsens oversigt er dateret, men er ikke gruppens eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+    "citat": "Opdateret 15. december 2026"
+   }
+  ],
+  "grunde": [
+   "Kun dato for seneste opdatering af Erhvervsstyrelsens oversigt; hyppighed og versionshistorik vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0354",
+  "hvor": "org-kombit.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på kombit.dk gav kun samarbejdsvilkår for kommuner.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2580",
+  "hvor": "org-pakkerejse-ankenaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Arkivet har udvalgte afgørelser uden oplysning om hyppighed eller dækket periode.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0713",
+  "hvor": "org-patienterstatningen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0362",
+  "hvor": "org-praktiserende-landinspektoerer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af beskikkede personer; numrene på siden er Geodatastyrelsens.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om gruppens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0812",
+  "hvor": "org-seniorpensionsenheden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-nummeret på siden er ATP's; intet nummer angives for Seniorpensionsenheden.",
+  "mangler": "værdien (enhedens eget nummer)",
+  "grunde": [
+   "Intet belæg om enhedens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0381",
+  "hvor": "org-tekniq.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på tekniq.dk gav heller ingen.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0382",
+  "hvor": "org-teknologisk-institut.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun vilkår for logoer er fundet; Almindelige vilkår-siden har intet om ophavsret i sin tekst.",
+  "mangler": "vilkår for genbrug af instituttets tekster og anvisninger",
+  "belaeg": [
+   {
+    "url": "https://www.teknologisk.dk/presse/logoer-og-brandguide/5385,4",
+    "citat": "Teknologisk Instituts logoer er ophavsretligt beskyttet."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder kun logoer; vilkår for tekster og anvisninger vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0404",
+  "hvor": "plan-national-bygningsrenoveringsplan.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i ens.dk's vilkår. Dokumentet på nodens adresse er udkastet af 26. februar 2026, ikke en endelig plan.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0798",
+  "hvor": "raad-boerneraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0894",
+  "hvor": "raad-dataraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kontaktsiden angiver kun Datatilsynets CVR- og EAN-nummer; intet nummer angives for Datarådet.",
+  "mangler": "værdien (Datarådets eget nummer)",
+  "belaeg": [
+   {
+    "url": "https://www.datatilsynet.dk/kontakt",
+    "citat": "EAN 5798000066014 CVR 11883729"
+   }
+  ],
+  "grunde": [
+   "CVR- og EAN-nummeret er Datatilsynets, ikke Datarådets."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0801",
+  "hvor": "raad-det-centrale-handicapraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0430",
+  "hvor": "raad-klimaraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på klimaraadet.dk gav heller ingen.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0723",
+  "hvor": "raad-laegemiddelnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-nummeret på siden er Lægemiddelstyrelsens.",
+  "mangler": "værdien (nævnets eget nummer)",
+  "grunde": [
+   "Intet belæg om nævnets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1091",
+  "hvor": "raad-retslaegeraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden viser, at rådet bruger Civilstyrelsens CVR-nummer til digital post.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0436",
+  "hvor": "reg-lbf-regulativer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2382",
+  "hvor": "reg-lbf-renoveringsstoette.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken regulativet eller webstedet angiver vilkår om genbrug eller ophavsret.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0503",
+  "hvor": "sty-erhvervsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0506",
+  "hvor": "sty-faerdselsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun en copyrightlinje i sidefoden; ingen vilkår om genbrug. En søgning på fstyr.dk gav heller ingen.",
+  "mangler": "vilkår for genbrug",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/",
+    "citat": "© Færdselsstyrelsen 2026"
+   }
+  ],
+  "grunde": [
+   "Kun en copyrightlinje; vilkår for genbrug vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1043",
+  "hvor": "sty-familieretshuset.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0949",
+  "hvor": "sty-forligsinstitutionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Institutionens sider angiver intet CVR- eller EAN-nummer; en søgning på forligsinstitutionen.dk og bm.dk gav intet eget nummer.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om institutionens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0772",
+  "hvor": "sty-hjemrejsestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0701",
+  "hvor": "sty-laegemiddelstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0543",
+  "hvor": "sty-landbrugsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Styrelsen er nedlagt; lbst.dk viser i dag samme nummer for Styrelsen for Grøn Arealomlægning og Vandmiljø.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0916",
+  "hvor": "sty-politikredsene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af politikredse; der søges ikke et fælles nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om gruppens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0769",
+  "hvor": "sty-siri.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1031",
+  "hvor": "sty-stil.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1027",
+  "hvor": "sty-stuk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0694",
+  "hvor": "sty-styrelsen-for-patientsikkerhed.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0580",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på samsik.dk gav heller ingen for webstedet.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1233",
+  "hvor": "sty-uddannelses-og-forskningsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Øvrige EAN-numre til særlige formål er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0767",
+  "hvor": "sty-udlaendingestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0653",
+  "hvor": "sty-udviklings-og-forenklingsstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. PDF er vist med styrelsens egen årsrapport for 2024.",
+  "grunde": [
+   "Noten siger, at vejledninger vises som tekst på siden. Siden viser ingen vejledningstekst, kun omtale af én vejledning, der ligger hos Vurderingsstyrelsen, og et link dertil."
+  ],
+  "tredje_citat": "Du finder den nyeste vejledning hos Vurderingsstyrelsen. Se vejledning",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1137",
+  "hvor": "tilsyn-bevismiddeltilsynet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0792",
+  "hvor": "tilsyn-socialtilsynene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fem socialtilsyn; der søges ikke et fælles nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om gruppens identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0611",
+  "hvor": "vejl-ens-energivejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningerne viser titel og dato, men intet fælles nummersystem; kun et enkelt journalnummer er set, på et notat.",
+  "mangler": "værdien (et nummersystem for vejledningerne)",
+  "grunde": [
+   "Intet belæg om nummersystem eller om, at der intet findes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1162",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår om genbrug eller ophavsret på siderne; en søgning på erhvervsstyrelsen.dk gav ingen generelle vilkår.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om licens eller genbrugsvilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0632",
+  "hvor": "vejl-sik-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Oversigten og vejledningssiden viser ingen nummerering af vejledninger eller fortolkninger.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg om identifikatorer eller om, at der ingen findes."
+  ],
+  "handling": "uaendret"
+ }
+]

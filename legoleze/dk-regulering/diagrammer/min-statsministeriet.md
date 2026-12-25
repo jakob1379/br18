@@ -99,22 +99,22 @@ flowchart LR
     bek_adoption_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     bek_faderskab_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     naevn_procesbevillingsnaevnet -->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
-    min_forskning_uddannelse_og_digitalisering -.->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
+    min_forskning_uddannelse_og_digitalisering -->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
     sty_ankestyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
-    min_social -.->|klageinstans| sty_rigsombudsmanden_i_groenland
+    min_social -->|klageinstans| sty_rigsombudsmanden_i_groenland
     sty_civilstyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
     min_justits -->|delegation| sty_rigsombudsmanden_i_groenland
     sty_rigsombudsmanden_i_groenland -->|udsteder| kilde_groenlandsk_lovregister
     sty_rigsombudsmanden_paa_faeroeerne -->|udsteder| kilde_lovregister_for_faeroeerne
-    sty_rigsombudsmanden_i_groenland -.->|udsteder| kilde_retsforskrifter_paa_groenlandsk
+    sty_rigsombudsmanden_i_groenland -->|udsteder| kilde_retsforskrifter_paa_groenlandsk
     min_statsministeriet -->|udsteder| vejl_sager_vedroerende_groenland
     vejl_sager_vedroerende_groenland -->|henviser_til| lov_groenlands_selvstyre
     min_statsministeriet -->|udsteder| vejl_sager_vedroerende_faeroeerne
     vejl_sager_vedroerende_faeroeerne -->|henviser_til| lov_faeroeernes_hjemmestyre
     vejl_sager_vedroerende_faeroeerne -->|henviser_til| lov_overtagelsesloven_faeroeerne
     lov_grundloven -->|hjemmel_for| tilsyn_paragraf_71_tilsynet
-    lov_grundloven -.->|hjemmel_for| bek_folketingets_forretningsorden
-    min_statsministeriet -.->|ressortansvar| bek_ressortoverfoersel_2023_174
+    lov_grundloven -->|hjemmel_for| bek_folketingets_forretningsorden
+    min_statsministeriet -->|ressortansvar| bek_ressortoverfoersel_2023_174
     min_statsministeriet -->|udsteder| bek_ressortoverfoersel_2023_174
     bek_ressortoverfoersel_2023_174 -->|hjemmel_for| min_erhverv
     min_statsministeriet -->|udsteder| bek_ressortoverfoersel_bbr_2026

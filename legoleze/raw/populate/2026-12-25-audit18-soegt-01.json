@@ -1,0 +1,534 @@
+{
+ "omraade": "audit18-soegt-01",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-naevnenes-hus",
+   "type": "udsteder",
+   "to": "kilde-pkn-afgoerelser",
+   "beskrivelse": "Nævnenes Hus' afgørelsesportal pkn.naevneneshus.dk, hvor Planklagenævnet offentliggør sine afgørelser i anonymiseret form (forretningsordenen BEK nr. 20/2024 § 8).",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/afgoerelsesportaler/",
+     "citat": "Nævnenes Hus afgørelsesportaler: Forbrugerklagenævnet Planklagenævnet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/20",
+     "citat": "§ 8. Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "Planklagenævnets side på afgørelsesportalen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "identifikatorer",
+   "andet": "Retningslinjenummer på tre cifre, evt. med del- eller dobbeltnummer (fx 001, 232, 251/4001, 253/4008, 254-1, 010-1), plus udgavenummer og måned/år (fx '5. udgave, maj 2021').",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinje 251/4001 Aut. Sprinkleranlæg 3. udgave. december 2021 175 sider (A4)"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinje 253/4008 Automatiske rumsluknings- anlæg - Projektering, installation og vedligeholde 1. udgave. januar 2023"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinje 254-1, Vandtågeanlæg, projektering 1. udgave. April 2013 142 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinje 010-1 El-termografering. Udførelse. 2. udgave. Juli 2019 34 sider"
+    }
+   ]
+  },
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "opdatering",
+   "frekvens": "Udgaver dateres med måned og år, fx maj 2021 (001), marts 2024 (006) og august 2026 (232)",
+   "versionshistorik": "Udgaver nummereres. Rettelser og tolkninger pr. retningslinje (også for ældre udgaver) offentliggøres separat på brandogsikring.dk og via DBI Teknisk Nyhedsmail. 001, 002 og 027 kom i opdaterede versioner i 2021.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Ønsker du løbende at modtage information om rettelser og tolkninger til DBI's retningslinjer, kan du tilmelde dig DBI Teknisk Nyhedsmail"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Rettelser til DBI Retningslinje 253/4008 (10-12-2024) Download Rettelser til tidligere udgaver DBI-publikation Rettelser og tolkninger"
+    },
+    {
+     "url": "https://brandogsikring.dk/nyhed/2021/opdaterede-versioner-af-dbi-retningslinjer-001-002-027/",
+     "citat": "Opdaterede versioner af DBI retningslinjer: 001, 002, 027 Udgivet: 7. juni 2021"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinie 006 Sammenkoblede installationer - herunder systemintegrationstest 4. udgave. marts 2024 35 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinje 232, Automatiske Brandalarmanlæg Projektering, installation og vedligehold 5. udgave. august 2026 (A4) 66 sider"
+    }
+   ]
+  },
+  {
+   "id": "kilde-folketingstidende",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/ft/<samling><dokumentkode><nr> (fx 202522L00018 for lovforslag L 18 som fremsat og 202523L00018 som vedtaget)",
+   "andet": "Samling + lovforslagsnummer, fx 20252 L 18. Adresser på ft.dk har formen ft.dk/samling/<samling>/lovforslag/<L-nr>/…",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "202522L00018 DT000004 256670 Forslag til Lov om ændring af lov om almene boliger m.v. og lov om leje af almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202523L00018",
+     "citat": "Vedtaget af Folketinget ved 3. behandling den 27. august 2026 Forslag til Lov om ændring af lov om almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18 2025 2026-06-25"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+     "citat": "Se http://www.ft.dk/samling/20151/lovforslag/l91/index.htm"
+    },
+    {
+     "url": "https://menneskeret.dk/files/media/document/H%C3%B8ringssvar%20over%20udkast%20til%20lovforslag%20om%20%C3%A6ndring%20af%20lov%20om%20Institut%20for%20Menneskerettigheder.pdf",
+     "citat": "https://www.ft.dk/samling/20241/lovforslag/l200/bilag/1/index.htm"
+    }
+   ]
+  },
+  {
+   "id": "kilde-folketingstidende",
+   "felt": "opdatering",
+   "frekvens": "Ved de enkelte trin i behandlingen af et lovforslag: fremsættelse, efter 2. behandling (når der vedtages ændringsforslag) og vedtagelse",
+   "versionshistorik": "Lovforslag findes i stadier: som fremsat, efter 2. behandling og som vedtaget",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Hvis der vedtages ændringsforslag, offentliggøres der kort tid efter afstemningen en version af lovforslaget, hvor de vedtagne ændringsforslag med tilhørende konsekvensændringer er indarbejdet (den såkaldte indredaktion)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Fremsat den 25. juni 2026 af børne-, ældre- og boligministeren (Jacob Mark)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202523L00018",
+     "citat": "Vedtaget af Folketinget ved 3. behandling den 27. august 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Lovforslaget og den skriftlige fremsættelsestale skal være klar til offentliggørelse på folketingstidende.dk, når formanden anmelder forslaget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "sørger Folketingets Lovsekretariat for, at det vedtagne lovforslag offentliggøres umiddelbart efter, at 3. behandlingen er foretaget."
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "url",
+   "vaerdi": "https://mgtp.dk/",
+   "belaeg": [
+    {
+     "url": "https://mgtp.dk/arbejdsomraader/natur-og-biodiversitet/naturbeskyttelse",
+     "citat": "Ministeriet for Grøn Trepart arbejder for at sikre og styrke den danske natur gennem nationale og internationale indsatser."
+    },
+    {
+     "url": "https://fm.dk/media/r0pisd0q/27-ministeriet-for-groen-trepart.pdf",
+     "citat": "Der kan findes yderligere oplysninger om Ministeriet for Grøn Trepart på www.mgtp.dk."
+    }
+   ]
+  },
+  {
+   "id": "min-groen-trepart",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 45067009 (departementet)",
+   "belaeg": [
+    {
+     "url": "https://mgtp.dk/ministeriet/organisationen",
+     "citat": "På denne side kan du se departementets afdelinger og kontorer. Ministeriet for Natur og Dyrevelfærd blev oprettet 3. juni 2026"
+    },
+    {
+     "url": "https://mgtp.dk/ministeriet/organisationen",
+     "citat": "EAN: 5798000000506 CVR-nr: 45 06 70 09"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
+    }
+   ]
+  },
+  {
+   "id": "naevn-planklagenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelsesportalen pkn.naevneneshus.dk har en søgefunktion (/soeg, filtrering på afgørelser, sortering efter dato), en HTML-side pr. afgørelse (/afgoerelse/<UUID>) og anonymiserede PDF'er under /media/documents/. Nyheder og orienteringer ligger under /nyhed/<UUID>, og praksisside og årsberetninger på naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://pkn.naevneneshus.dk/sitemap.xml",
+     "citat": "https://pkn.naevneneshus.dk/soeg?sort=desc&types=ruling"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+     "citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser, som hedder ”PKNO” samt principielle afgørelser fra Natur- og Miljøklagenævnet"
+    },
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.265.pdf",
+     "citat": "https://pkn.naevneneshus.dk/afgoerelse/55652884-4813-4813-9270-cd3c7645970c?highlight="
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/media/documents/cleardox_aa2cJSJ.pdf",
+     "citat": "Sagsnr.:20/10812 Klagenr.: 1013667 Afvisning af klage over Jammerbugt Kommunes"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/yahnbgqm/aarsrberetning-2023.pdf",
+     "citat": "ændringer til afgørelsesportalen, da der er et ønske om at gøre det lettere at finde og søge i Planklagenævnets afgørelser og nyheder."
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/sitemap.xml",
+     "citat": "https://pkn.naevneneshus.dk/nyhed/35ec8b50-eb7c-409e-bfc9-4fac958f6875"
+    },
+    {
+     "url": "https://pkn.naevneneshus.dk/sitemap.xml",
+     "citat": "https://pkn.naevneneshus.dk/afgoerelse/d61825d3-becf-4cd6-9a21-2a0bd0200bb9"
+    }
+   ]
+  },
+  {
+   "id": "org-build-aau",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "branchevejledning (SBi-/BUILD-anvisninger)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "forskningsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://molio.dk/produkter/digitale-vaerktojer/sbi-anvisninger/",
+     "citat": "Anvisningerne udarbejdes af BUILD ved Aalborg Universitet"
+    },
+    {
+     "url": "https://molio.dk/produkter/digitale-vaerktojer/sbi-anvisninger/",
+     "citat": "De er ikke lovgivning, og det er derfor frivilligt at følge dem."
+    },
+    {
+     "url": "https://www.build.aau.dk/",
+     "citat": "Det gør vi med anvisninger, rapporter, software og kurser."
+    }
+   ]
+  },
+  {
+   "id": "sty-by-og-landskabsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Styrelse under Miljøministeriet fra 1/10/2007; opgaverne var henlagt til styrelsen ved BEK nr. 1128 af 26/09/2007. Lagt sammen med Skov- og Naturstyrelsen til Naturstyrelsen med virkning fra 1/1/2011.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9076",
+     "citat": "Jens Brøgger Jensen fra Miljøstyrelsen (fra 1. oktober 2007 By- og Landskabsstyrelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9294",
+     "citat": "By- og Landskabsstyrelsen (før 1. oktober 2007: Skov- og Naturstyrelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1128",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til By- og Landskabsstyrelsen og Miljøministeriets miljøcentre 2007 2007-09-26 2007-10-03"
+    },
+    {
+     "url": "https://edit.mst.dk/media/jhpp2mnd/er-der-beskyttet-3-natur-paa-din-ejendom-pjece.pdf",
+     "citat": "Naturstyrelsen er en del af Miljøministeriet, og udgør en sammenlægning af Skov- og Naturstyrelsen og By- og Landskabsstyrelsen med virkning fra 1. januar 2011."
+    }
+   ]
+  },
+  {
+   "id": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "felt": "hjemmel",
+   "tekst": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen ved etableringen af Ministeriet for Grøn Trepart",
+   "belaeg": [
+    {
+     "url": "https://www.sgav.dk/om-styrelsen",
+     "citat": "Styrelsen blev etableret under det daværende Ministeriet for Grøn Trepart i september 2024."
+    },
+    {
+     "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+     "citat": "mens hovedparten af Landbrugsstyrelsen blev sammenlagt med omkring halvdelen af Miljøstyrelsen i den nye Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV) under det nye ministerie."
+    },
+    {
+     "url": "https://sgavmst.dk/media/e0nnugtq/retningslinjer-for-udarbejdelse-af-vandomraadeplaner-2021-2027-efter-genbesoeget.pdf",
+     "citat": "september 2024 blev dele af Miljøstyrelsen flyttet til den nyoprettede Styrelsen for Grøn Arealomlægning og Vandmiljø."
+    }
+   ]
+  },
+  {
+   "id": "sty-konkurrence-og-forbrugerstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Der udkommer bl.a. mål- og resultatplan 2026 (dateret 8/12/2025, gælder hele 2026), årsrapport 2025 (marts 2026), årsberetning for Vandsektortilsynet 2024 (april 2025) og 2025 (juni 2026) og Konkurrencerådets beretning (januar 2026).",
+   "versionshistorik": "Styrelsen overtog 1/10/2025 ansvaret for telekonkurrence efter Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://kfst.dk/media/javdmtpc/maal-og-resultatplan-2026.pdf",
+     "citat": "Mål- og resultatplan 2026 8/12-2025"
+    },
+    {
+     "url": "https://kfst.dk/media/javdmtpc/maal-og-resultatplan-2026.pdf",
+     "citat": "Mål- og resultatplanen træder i kraft den 1. januar og gælder for hele 2026."
+    },
+    {
+     "url": "https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf",
+     "citat": "Årsrapport 2025 Marts 2026"
+    },
+    {
+     "url": "https://kfst.dk/media/bsbl51gi/20250411-aarsberetning-for-vandsektortilsynet-2024.pdf",
+     "citat": "Årsberetning for Vandsektortilsynet 2024 April 2025"
+    },
+    {
+     "url": "https://kfst.dk/media/2tjf4m4b/vands-aarsberetning-2025-a.pdf",
+     "citat": "Årsberetning for Vandsektortilsynet 2025 Juni 2026"
+    },
+    {
+     "url": "https://kfst.dk/",
+     "citat": "Konkurrencerådets beretning januar 2026"
+    },
+    {
+     "url": "https://kfst.dk/tele/afgoerelser/tilsynsafgoerelser",
+     "citat": "Pr. 1. oktober 2025 har Konkurrence- og Forbrugerstyrelsen overtaget ansvaret for telekonkurrence efter Erhvervsstyrelsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-kort-og-matrikelstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Lov om Kort- og Matrikelstyrelsen (lov nr. 749 af 1988). Styrelsen blev omdøbt til Geodatastyrelsen pr. 1/1/2013 ved lov nr. 1392 af 23/12/2012 (L 71, folketingsåret 2012-13), fremsat af miljøministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1988/749",
+     "citat": "Lov om Kort- og Matrikelstyrelsen 1988 1988-12-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201213L00071",
+     "citat": "2012-11-21 2012-12-14 2012-12-19 1392 Miljøministeren (Ida Auken (SF))."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "Overalt i loven ændres »Kort- og Matrikelstyrelsen« til: »Geodatastyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "§ 6 Loven træder i kraft den 1. januar 2013."
+    }
+   ]
+  },
+  {
+   "id": "sty-kort-og-matrikelstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Navneskiftelov: lov nr. 1392 af 23/12/2012 (L 71, folketingsåret 2012-13), med virkning fra 1/1/2013",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201213L00071",
+     "citat": "201213L00071 AX014648 144805 Forslag til Lov om ændring af lov om Kort- og Matrikelstyrelsen og forskellige andre love"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201213L00071",
+     "citat": "Valid 71 1 2012-11-21 2012-12-14 2012-12-19 1392 Miljøministeren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "2012 2012-12-23 2012-12-27 2021-01-08 Historic 1392 Lovtidende A"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "Overalt i loven ændres »Kort- og Matrikelstyrelsen« til: »Geodatastyrelsen«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "§ 6 Loven træder i kraft den 1. januar 2013."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturarvsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Styrelsen administrerede bygningsfredningsloven og museumsloven efter BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen, udstedt af Kulturministeriet. Nedlagt pr. 1/1/2012 ved fusion med Kunststyrelsen og Styrelsen for Bibliotek og Medier til Kulturstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+     "citat": "§ 1. Kulturarvsstyrelsen varetager, medmindre andet bestemmes, administrationen af lov om bygningsfredning og bevaring af bygninger og bymiljøer samt museumsloven."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/AArsrapport_2014._Kulturstyrelsen.pdf",
+     "citat": "Kulturstyrelsen hører under Kulturministeriet og er oprettet pr. 1. januar 2012 som en fusion af Kunststyrelsen, Kulturarvsstyrelsen og Styrelsen for Bibliotek og medier."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen 2010 2010-12-12 2010-12-17 2024-12-31 Historic 1442"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+     "citat": "Per Stig Møller Katrine Tarp Kulturministeriet"
+    }
+   ]
+  },
+  {
+   "id": "sty-miljoestyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Format <år>-<løbenr.>, fx 2026-37050",
+   "andet": "CVR 25798376 (Miljøstyrelsen, som også dækker Kystdirektoratets myndighedsopgaver).",
+   "belaeg": [
+    {
+     "url": "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
+     "citat": "Årsrapporten omfatter de hovedkonti på finansloven, som Miljøstyrelsen, CVR-nummer 25798376, er ansvarlig for"
+    },
+    {
+     "url": "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
+     "citat": "omfatter Miljøstyrelsens opgaveportefølje også Kystdirektoratets myndighedsopgaver på kyst- og søterritorieområdet."
+    },
+    {
+     "url": "https://mst.dk/media/dlwpx0os/2026-37050-afgoerelse.pdf",
+     "citat": "Kystdirektoratet J.nr. 2026 - 37050"
+    },
+    {
+     "url": "https://mst.dk/media/3hgc2dfw/20240626-stoejhandlingsplan-2024-for-koebenhavns-lufthavn-a_s-kastrup.pdf",
+     "citat": "J.nr. 2023-97428 Den 24. 06. 2024 Støjhandlingsplan 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-naturstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Oprettet pr. 1/1/2011 ved sammenlægning af Skov- og Naturstyrelsen og By- og Landskabsstyrelsen; opgaverne er henlagt ved BEK nr. 269/2020. Overført fra Miljøministeriet til Ministeriet for Grøn Trepart ved ressortomlægningen i 2024 (kgl. res. af 29/8/2024, BEK 1005/2024), ifølge Naturstyrelsen den 25/9/2024; ministeriet omdøbt 3/6/2026.",
+   "belaeg": [
+    {
+     "url": "https://edit.mst.dk/media/jhpp2mnd/er-der-beskyttet-3-natur-paa-din-ejendom-pjece.pdf",
+     "citat": "udgør en sammenlægning af Skov- og Naturstyrelsen og By- og Landskabsstyrelsen med virkning fra 1. januar 2011."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "§ 1. Naturstyrelsen varetager administrationen af dele af lov om naturbeskyttelse, dele af lov om jagt og vildtforvaltning,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "ved kongelig resolution af 29. august 2024 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 2. Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "1) fra Miljøministeriet: sager vedrørende beskyttede områder, fredede områder, strandbeskyttelseslinje, sager vedrørende skove,"
+    },
+    {
+     "url": "https://naturstyrelsen.dk/om-naturstyrelsen",
+     "citat": "Naturstyrelsen er i forbindelse med en ressortomlægning overført til Ministeriet for Natur og Dyrevelfærd den 25. september 2024."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet 2020 2020-03-06 2020-03-26 2026-06-23 Valid 269"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-forsyningstilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelsesdatabasen samler tilsynets og det tidligere Energitilsynets afgørelser og tilkendegivelser. Øvrige dokumenter ligger som PDF på forsyningstilsynet.dk og cdn1.gopublic.dk, og nyheder er ordnet efter år og måned.",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/Media/639156359018602059/H%C3%B8ringsliste.pdf",
+     "citat": "21. maj 2026 Høringsliste J.nr.: 26/00132"
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194875728426419/2018-aarsberetning.pdf",
+     "citat": "Årsberetning 2018 RAPPORT DEN 5. AUGUST 2019 FORSYNINGSTILSYNET"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/nyheder/2026/apr/forsyningstilsynet-ophaever-vejledning-paa-varmeomraadet",
+     "citat": "Forsyningstilsynet ophæver vejledning på varmeområdet 10-04-2026 Nyhed Varme"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-forsyningstilsynet",
+   "felt": "opdatering",
+   "frekvens": "Afgørelser og tilkendegivelser offentliggøres i afgørelsesdatabasen, nyheder på forsyningstilsynet.dk/nyheder og et nyhedsbrev opdelt på emner (affald, el, gas, varme, presse)",
+   "versionshistorik": "Afgørelsesdatabasen åbnede 1. april 2022 og samler alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet.",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "§ 78 b. Forsyningstilsynet offentliggør sine afgørelser truffet i henhold til regler i denne lov eller regler udstedt i henhold til loven på tilsynets hjemmeside."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/nyheder",
+     "citat": "Forside Nyheder Nyheder Søg Søg Ryd Forsyningsarter El Gas Varme Affald Brint CO₂ Vælg år 2026 (45) 2025 (43)"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/abonner-paa-nyhedsbrev",
+     "citat": "Vælg de emner, du ønsker at følge. Nyhedskategorier: * Affald El Gas Varme Presse"
+    }
+   ]
+  },
+  {
+   "id": "vejl-fob-myndighedsguiden",
+   "felt": "identifikatorer",
+   "andet": "Indholdet er nummererede overblik (#1, #2 …) i to sektioner: 'Generel forvaltningsret' (fx #9 Partshøring, #10 Begrundelse) og 'Specifikke sagsområder' (fx #14 Partshøring af naboer i byggesager, #23 aktindsigtsanmodninger).",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/9-partshoering",
+     "citat": "Myndighedsguiden Generel forvaltningsret #9 Partshøring"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/10-begrundelse",
+     "citat": "Myndighedsguiden Generel forvaltningsret #10 Begrundelse"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/14-partshoering-af-naboer-i-byggesager",
+     "citat": "Myndighedsguiden Specifikke sagsområder #14 Partshøring af naboer i byggesager"
+    },
+    {
+     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/23-afgraensning-og-indledende-sagsbehandling-af-en-aktindsigtsanmodning",
+     "citat": "Myndighedsguiden Specifikke sagsområder #23 Afgrænsning og indledende sagsbehandling af en aktindsigtsanmodning"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Teksten om By- og Landskabsstyrelsen siger nu, hvornår navnet er brugt fra, ikke at styrelsen blev oprettet den dag. Finanslovforslaget er taget ud af belægget for CVR-nummeret, som står på ministeriets egen side. Belæg er suppleret med citater, som den anden læser fandt eller efterspurgte."
+}

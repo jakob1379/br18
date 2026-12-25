@@ -1,0 +1,552 @@
+[
+ {
+  "id": "a18-1892",
+  "hvor": "fond-nordsoefonden.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun de to udgivelser, siden siger fonden udsender; vedtægter og forretningsorden er udeladt."
+ },
+ {
+  "id": "a18-1893",
+  "hvor": "fond-nordsoefonden.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-en af årsrapporten 2025 er åbnet."
+ },
+ {
+  "id": "a18-1894",
+  "hvor": "fond-nordsoefonden.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1896",
+  "hvor": "fond-nordsoefonden.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2393",
+  "hvor": "kilde-danak-register.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "DANAK skriver, at navn og akkrediterede aktiviteter offentliggøres, men nævner ingen regel; bek. 913/2009 og 1230/2009 viser ingen registerpligt.",
+  "mangler": "En regel, der siger, at DANAK skal føre eller offentliggøre registeret over akkrediterede virksomheder.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/mappe-3/love-og-regler-1",
+   "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+   "https://www.retsinformation.dk/eli/lta/2009/913",
+   "https://www.retsinformation.dk/eli/lta/2009/1230"
+  ],
+  "belaeg": [
+   {
+    "url": "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+    "citat": "Samtidig bliver virksomhedens navn, kontaktoplysninger og en fortegnelse over de aktiviteter, som virksomheden er akkrediteret til, offentliggjort på DANAKs hjemmeside."
+   }
+  ]
+ },
+ {
+  "id": "a18-2394",
+  "hvor": "kilde-danak-register.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2395",
+  "hvor": "kilde-danak-register.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på registersiden eller DANAKs sider om fonden.",
+  "mangler": "Vilkår for genbrug af oplysningerne i DANAKs register.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/mappe-3",
+   "https://danak.dk/mappe-3/love-og-regler-1",
+   "https://danak.dk/mappe-3/akkreditering-og-persondataforordningen-1"
+  ]
+ },
+ {
+  "id": "a18-2396",
+  "hvor": "kilde-danak-register.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2658",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne viser kun login til medlemssider; privat forening, ingen regel eller vedtægt nævnt.",
+  "mangler": "En regel, der pålægger Dansk Fjernvarme at udgive eller opbevare vejledningerne.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ]
+ },
+ {
+  "id": "a18-2661",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningerne ligger bag login; ingen numre vist.",
+  "mangler": "Et nummersystem for Dansk Fjernvarmes vejledninger.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ]
+ },
+ {
+  "id": "a18-2662",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cookie- og persondatapolitikken siger intet om genbrug.",
+  "mangler": "Vilkår for genbrug af vejledningerne.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger",
+   "https://danskfjernvarme.dk/cookie-og-persondatapolitik"
+  ]
+ },
+ {
+  "id": "a18-2663",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Datoen 'Sidst opdateret' gælder selve oversigtssiden, ikke vejledningerne.",
+  "mangler": "Hvor ofte vejledningerne opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ],
+  "belaeg": [
+   {
+    "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+    "citat": "Sidst opdateret 30. nov. 2026, 10.34"
+   }
+  ]
+ },
+ {
+  "id": "a18-2224",
+  "hvor": "kilde-dfi-stoettetildelinger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken filmloven eller instituttets vedtægt viser en offentliggørelsespligt.",
+  "mangler": "En regel om, at Filminstituttet skal offentliggøre sine støttetildelinger.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.retsinformation.dk/eli/lta/2020/1354",
+   "https://www.retsinformation.dk/eli/lta/2004/401"
+  ]
+ },
+ {
+  "id": "a18-2225",
+  "hvor": "kilde-dfi-stoettetildelinger.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for oversigten. Formatet af selve tildelingslisterne kunne ikke ses; en underside viser kun indledning."
+ },
+ {
+  "id": "a18-2226",
+  "hvor": "kilde-dfi-stoettetildelinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Oversigten og en underside viser ingen numre.",
+  "mangler": "Et nummersystem for støttetildelingerne.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/branche-og-stoette/stoette/spillefilm-konsulentordningen-stottetildeling-voksne-2019"
+  ]
+ },
+ {
+  "id": "a18-2227",
+  "hvor": "kilde-dfi-stoettetildelinger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Privatlivssiden linker til 'Om websitet', men den side findes ikke længere (heller ikke på adressen fra en søgning).",
+  "mangler": "Vilkår for genbrug af støttetildelingerne.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/node/44790",
+   "https://www.dfi.dk/omdfi/om-websitet",
+   "https://www.dfi.dk/node/42137"
+  ]
+ },
+ {
+  "id": "a18-1250",
+  "hvor": "kilde-dkpto-tidender.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for patent og design. Hjemmel for varemærke- og brugsmodeltidende er ikke medtaget."
+ },
+ {
+  "id": "a18-1252",
+  "hvor": "kilde-dkpto-tidender.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i styrelsens tidendearkiv."
+ },
+ {
+  "id": "a18-1253",
+  "hvor": "kilde-dkpto-tidender.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forretningsbetingelserne handler om betaling; ingen vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af tidenderne.",
+  "soegt": [
+   "https://www.dkpto.dk/lovstof/tidender",
+   "https://tidender.dkpto.dk/",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser"
+  ]
+ },
+ {
+  "id": "a18-1254",
+  "hvor": "kilde-dkpto-tidender.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for dækningen; ingen udgivelsesfrekvens er nævnt."
+ },
+ {
+  "id": "a18-1990",
+  "hvor": "kilde-dpa-dokumenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun DPA's eget retsgrundlag er nævnt; bekendtgørelser pålægger offentliggørelse af enkelte oplysninger, ikke af samlingen.",
+  "mangler": "En regel om, at dokumentsamlingen skal føres eller offentliggøres.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "citat": "DPA er en selvejende non-profit organisation, oprettet i medfør af Miljøbeskyttelsesloven til at administrere det nationale register og den danske lovgivning om producentansvar."
+   }
+  ]
+ },
+ {
+  "id": "a18-1991",
+  "hvor": "kilde-dpa-dokumenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Dokumenterne vises med titel, type, udgiver og år, uden numre.",
+  "mangler": "Et nummersystem for dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ]
+ },
+ {
+  "id": "a18-1992",
+  "hvor": "kilde-dpa-dokumenter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår i privatlivs- eller cookiepolitikken.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/privatlivspolitik/",
+   "https://producentansvar.dk/cookiepolitik/"
+  ]
+ },
+ {
+  "id": "a18-1993",
+  "hvor": "kilde-dpa-dokumenter.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser kun årstal på de enkelte dokumenter.",
+  "mangler": "Hvor ofte samlingen opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ]
+ },
+ {
+  "id": "a18-1400",
+  "hvor": "kilde-fe-produkter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "FE-loven viser kun en offentliggjort redegørelse fra Tilsynet med Efterretningstjenesterne, ikke fra FE.",
+  "mangler": "En regel om, at FE skal udgive vurderingerne eller beretningen.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.retsinformation.dk/eli/lta/2017/1287"
+  ]
+ },
+ {
+  "id": "a18-1401",
+  "hvor": "kilde-fe-produkter.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Den grønlandske PDF af trusselsbilledet 2026 er åbnet."
+ },
+ {
+  "id": "a18-1402",
+  "hvor": "kilde-fe-produkter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Publikationerne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for FE's vurderinger og beretninger.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/produkter/Risikovurdering/risikovurdering/trusselsbillede2026/",
+   "https://www.fe-ddis.dk/da/produkter/beretning/"
+  ]
+ },
+ {
+  "id": "a18-1403",
+  "hvor": "kilde-fe-produkter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på produktsiden eller om-siden.",
+  "mangler": "Vilkår for genbrug af FE's publikationer.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/om-os/"
+  ]
+ },
+ {
+  "id": "a18-2666",
+  "hvor": "kilde-mst-delegationsbreve.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsens hjemmel dækker ikke brevene, og ingen regel om offentliggørelse eller udstedelse af brevene er fundet.",
+  "mangler": "En regel, der dækker både delegationsbrevene og delegationsbekendtgørelsen som samling.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://www.retsinformation.dk/eli/lta/2021/1514"
+  ],
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+   }
+  ]
+ },
+ {
+  "id": "a18-2667",
+  "hvor": "kilde-mst-delegationsbreve.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Brevene har emne som titel og ingen numre.",
+  "mangler": "Et nummersystem for delegationsbrevene.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://www.retsinformation.dk/eli/lta/2021/1514"
+  ]
+ },
+ {
+  "id": "a18-2668",
+  "hvor": "kilde-mst-delegationsbreve.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på oversigtssiden eller cookiesiden.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://mst.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2669",
+  "hvor": "kilde-mst-delegationsbreve.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt."
+ },
+ {
+  "id": "a18-1861",
+  "hvor": "kilde-praksisportalen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er tom uden JavaScript; Trafikstyrelsens nyhed nævner ingen regel, og ingen hentet bekendtgørelsestekst nævner portalen.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres på Praksisportalen.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ]
+ },
+ {
+  "id": "a18-1863",
+  "hvor": "kilde-praksisportalen.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner intet format.",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+    "citat": "Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige."
+   }
+  ]
+ },
+ {
+  "id": "a18-1864",
+  "hvor": "kilde-praksisportalen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner ingen numre.",
+  "mangler": "Et nummersystem for afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ]
+ },
+ {
+  "id": "a18-1865",
+  "hvor": "kilde-praksisportalen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår for genbrug set.",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+   "https://www.trafikstyrelsen.dk/om-trafikstyrelsen"
+  ]
+ },
+ {
+  "id": "a18-2068",
+  "hvor": "kilde-skovraadet-udtalelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for udtalelserne; hjemmel for referaterne er ikke medtaget."
+ },
+ {
+  "id": "a18-2069",
+  "hvor": "kilde-skovraadet-udtalelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for udtalelser og referater.",
+  "soegt": [
+   "https://skovraadet.dk/udtalelser-fra-skovraadet",
+   "https://skovraadet.dk/referater-og-moedemateriale"
+  ]
+ },
+ {
+  "id": "a18-2070",
+  "hvor": "kilde-skovraadet-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af udtalelser og referater.",
+  "soegt": [
+   "https://skovraadet.dk/udtalelser-fra-skovraadet",
+   "https://skovraadet.dk/om-skovraadet",
+   "https://skovraadet.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2071",
+  "hvor": "kilde-skovraadet-udtalelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt."
+ },
+ {
+  "id": "a18-2343",
+  "hvor": "kilde-star-arvid.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "STAR's årsstatistik nævner opgaven, men ingen regel; ingen hentet gældende tekst nævner ARVID.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/808"
+  ],
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+    "citat": "Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID."
+   }
+  ]
+ },
+ {
+  "id": "a18-2345",
+  "hvor": "kilde-star-arvid.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "ARVID kræver JavaScript; STAR's sider viser ingen numre.",
+  "mangler": "Et nummersystem for afgørelserne i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "http://arvid.star.dk/",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf"
+  ]
+ },
+ {
+  "id": "a18-2346",
+  "hvor": "kilde-star-arvid.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://www.star.dk/om-styrelsen/om-stardk",
+   "https://www.star.dk/om-styrelsen/om-stardk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2347",
+  "hvor": "kilde-star-arvid.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun omtale af nye sager i ARVID-Nyt uden frekvens; 'Sidst opdateret' gælder STAR's side.",
+  "mangler": "Hvor ofte ARVID opdateres, eller hvilken periode databasen dækker.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://www.star.dk/om-styrelsen/nyt/abonner",
+   "http://arvid.star.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID."
+   }
+  ]
+ },
+ {
+  "id": "a18-2072",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forretningsordenen giver udvalget en rådgivningsopgave, men nævner hverken udtalelser, rapporter eller offentliggørelse.",
+  "mangler": "En regel om udvalgets udtalelser og rapporter eller deres offentliggørelse.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.retsinformation.dk/eli/lta/2013/556",
+   "https://www.natud.dk/om-udvalget/opfordringer"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg og sikre udveksling af bedste praksis."
+   }
+  ]
+ },
+ {
+  "id": "a18-2073",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/Media/638611223026395292/Udtalelse%20om%20dyrefri%20core-faciliteter.pdf"
+  ]
+ },
+ {
+  "id": "a18-2074",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2075",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser kun datoer på de enkelte dokumenter.",
+  "mangler": "Hvor ofte udtalelser og rapporter udgives, eller hvilken periode siden dækker.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget/arbejdsopgaver",
+   "https://www.retsinformation.dk/eli/lta/2013/556"
+  ]
+ },
+ {
+  "id": "a18-2061",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF-en med udtalelsen fra 2024 er åbnet."
+ },
+ {
+  "id": "a18-2062",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen numre på udvalgets sider.",
+  "mangler": "CVR-, EAN- eller journalnummer eller andet nummersystem for udvalget.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget",
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder"
+  ]
+ },
+ {
+  "id": "a18-2064",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ }
+]

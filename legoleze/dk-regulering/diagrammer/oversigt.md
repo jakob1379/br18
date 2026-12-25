@@ -397,9 +397,9 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|ressortansvar| sty_vejdirektoratet
     min_erhverv -->|ressortansvar| naevn_energiklagenaevnet
-    min_erhverv -.->|ressortansvar| naevn_erhvervsankenaevnet
+    min_erhverv -->|ressortansvar| naevn_erhvervsankenaevnet
     min_erhverv -->|ressortansvar| naevn_klagenaevnet_for_udbud
-    min_erhverv -.->|ressortansvar| naevn_konkurrenceankenaevnet
+    min_erhverv -->|ressortansvar| naevn_konkurrenceankenaevnet
     min_erhverv -->|ressortansvar| naevn_miljoe_og_foedevareklagenaevnet
     min_erhverv -->|ressortansvar| naevn_planklagenaevnet
     min_erhverv -->|ressortansvar| raad_el_og_gasteknisk_sikkerhed
@@ -435,7 +435,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_groen_arealomlaegning_og_vandmiljoe
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_landbrugsstyrelsen
     min_natur_og_dyrevelfaerd -->|ressortansvar| sty_naturstyrelsen
-    min_social -.->|ressortansvar| org_statsforvaltningen
+    min_social -->|ressortansvar| org_statsforvaltningen
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_beredskabsstyrelsen
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_forsyningssikkerhed
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| sty_styrelsen_for_samfundssikkerhed
@@ -479,23 +479,23 @@ flowchart LR
     min_udlaendinge_og_integration -->|ressortansvar| sty_hjemrejsestyrelsen
     min_udlaendinge_og_integration -->|ressortansvar| naevn_udlaendingenaevnet
     min_udlaendinge_og_integration -->|ressortansvar| naevn_flygtningenaevnet
-    min_social -.->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
+    min_social -->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
     min_social -->|ressortansvar| raad_boerneraadet
     min_social -->|ressortansvar| raad_det_centrale_handicapraad
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| sty_star
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_seniorpensionsenheden
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_seniorpensionsenheden
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_arbejdsmarkedets_erhvervssikring
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_garantifond
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| org_atp
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| naevn_ankenaevn_atp
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| org_atp
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ankenaevn_atp
     min_beskaeftigelse_og_ligestilling -.->|ressortansvar| raad_tilsynsraadet
     min_by_land_og_transport -->|ressortansvar| sty_trafikstyrelsen
-    min_by_land_og_transport -.->|ressortansvar| sty_banedanmark
+    min_by_land_og_transport -->|ressortansvar| sty_banedanmark
     min_by_land_og_transport -->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_erhverv -->|ressortansvar| sty_foedevarestyrelsen
     min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| tilsyn_dyreforsoegstilsynet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| tilsyn_dyreforsoegstilsynet
     min_erhverv -->|ressortansvar| sty_soefartsstyrelsen
     min_erhverv -->|ressortansvar| naevn_ankenaevnet_for_soefartsforhold
     min_erhverv -->|ressortansvar| raad_skibstilsynsraadet
@@ -509,25 +509,25 @@ flowchart LR
     min_justits -->|ressortansvar| sty_danmarks_faengsler
     min_justits -->|ressortansvar| naevn_erstatningsnaevnet
     min_justits -->|ressortansvar| naevn_ungdomskriminalitetsnaevnet
-    min_erhverv -.->|ressortansvar| naevn_tvistighedsnaevnet
+    min_erhverv -->|ressortansvar| naevn_tvistighedsnaevnet
     min_erhverv -->|ressortansvar| ombud_forbrugerombudsmanden
-    min_erhverv -.->|ressortansvar| naevn_forbrugerklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_forbrugerklagenaevnet
     min_erhverv -->|ressortansvar| sty_patent_og_varemaerkestyrelsen
-    min_erhverv -.->|ressortansvar| naevn_ankenaevnet_patenter_varemaerker
-    min_erhverv -.->|ressortansvar| naevn_revisornaevnet
-    min_erhverv -.->|ressortansvar| naevn_disciplinaernaevnet_ejendomsmaeglere
-    min_erhverv -.->|ressortansvar| naevn_bygningssagkyndige
+    min_erhverv -->|ressortansvar| naevn_ankenaevnet_patenter_varemaerker
+    min_erhverv -->|ressortansvar| naevn_revisornaevnet
+    min_erhverv -->|ressortansvar| naevn_disciplinaernaevnet_ejendomsmaeglere
+    min_erhverv -->|ressortansvar| naevn_bygningssagkyndige
     min_undervisning -->|ressortansvar| sty_stuk
     min_undervisning -->|ressortansvar| sty_stil
     min_undervisning -->|ressortansvar| naevn_klagenaevnet_specialundervisning
-    min_erhverv -.->|ressortansvar| naevn_ankenaevn_oplaeringsvirksomheder
+    min_erhverv -->|ressortansvar| naevn_ankenaevn_oplaeringsvirksomheder
     min_social -->|ressortansvar| sty_familieretshuset
     min_social -->|ressortansvar| naevn_adoptionsnaevnet
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_digitaliseringsstyrelsen
-    min_erhverv -.->|ressortansvar| naevn_teleklagenaevnet
+    min_erhverv -->|ressortansvar| naevn_teleklagenaevnet
     min_justits -->|ressortansvar| naevn_indsamlingsnaevnet
     min_sundhed_og_kirke -->|ressortansvar| raad_menighedsraadene
-    min_sundhed_og_kirke -.->|ressortansvar| raad_kirkegaardsbestyrelser
+    min_sundhed_og_kirke -->|ressortansvar| raad_kirkegaardsbestyrelser
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_biskopperne
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_stiftsoevrighederne
     min_sundhed_og_kirke -->|ressortansvar| tilsyn_provstiudvalgene
@@ -537,11 +537,11 @@ flowchart LR
     min_kultur -->|ressortansvar| naevn_ophavsretslicensnaevnet
     min_kultur -->|ressortansvar| naevn_biblioteksafgiftsnaevnet
     min_kultur -->|ressortansvar| raad_dansk_sprognaevn
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_abortnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_abortankenaevnet
-    min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
-    min_erhverv -.->|ressortansvar| naevn_byfornyelsesnaevnet
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
+    min_sundhed_og_kirke -->|ressortansvar| naevn_abortnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_abortankenaevnet
+    min_justits -->|ressortansvar| tilsyn_bevismiddeltilsynet
+    min_erhverv -->|ressortansvar| naevn_byfornyelsesnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_ankenaevnet_for_besoegsrestriktioner
     min_by_land_og_transport -->|ressortansvar| org_sund_og_baelt_holding
     min_kultur -->|ressortansvar| naevn_tipsungdomsnaevnet
     min_erhverv -->|ressortansvar| naevn_tilstandsrapporter
@@ -549,16 +549,16 @@ flowchart LR
     min_social -->|ressortansvar| naevn_adoptionssamraadet
     min_erhverv -.->|ressortansvar| sty_skibsregistrator
     min_natur_og_dyrevelfaerd -->|ressortansvar| org_danmarks_miljoeportal
-    min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
+    min_social -->|ressortansvar| naevn_ankenaevnet_for_su
     min_klima_energi_og_forsyning -->|ressortansvar| sty_dmi_kort_og_grunddata
     min_justits -->|ressortansvar| raad_det_veterinaere_sundhedsraad
     min_undervisning -->|ressortansvar| org_arbejdsgivernes_uddannelsesbidrag
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_loenmodtagernes_feriemidler
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_uddannelses_og_forskningsstyrelsen
-    min_klima_energi_og_forsyning -.->|ressortansvar| naevn_miljoemaerkenaevnet
+    min_klima_energi_og_forsyning -->|ressortansvar| naevn_miljoemaerkenaevnet
     min_kultur -->|ressortansvar| naevn_museumsnaevnet
     min_justits -->|ressortansvar| raad_retslaegeraadet
-    min_sundhed_og_kirke -.->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
+    min_sundhed_og_kirke -->|ressortansvar| org_det_forberedende_digital_sundhed_danmark
     min_justits -->|ressortansvar| naevn_bibeskaeftigelsesnaevnet
     min_justits -->|ressortansvar| raad_dommerudnaevnelsesraadet
     min_justits -->|ressortansvar| naevn_procesbevillingsnaevnet
@@ -589,13 +589,13 @@ flowchart LR
     min_forsvar -->|ressortansvar| sty_forsvarsministeriets_materiel_og_indkoebsstyrelse
     min_forsvar -->|ressortansvar| sty_forsvarsministeriets_regnskabsstyrelse
     min_forsvar -.->|ressortansvar| naevn_disciplinarnaevnet
-    min_forsvar -.->|ressortansvar| naevn_vaernepligtsnaevnet
+    min_forsvar -->|ressortansvar| naevn_vaernepligtsnaevnet
     min_udenrigs -->|ressortansvar| sty_eksportraadet
     min_udenrigs -.->|ressortansvar| naevn_eksportfremmebevillingsudvalget
     min_udenrigs -.->|ressortansvar| fond_impact_fund_denmark
     min_udenrigs -.->|ressortansvar| org_institut_for_menneskerettigheder
     min_udenrigs -.->|ressortansvar| raad_for_menneskerettigheder
-    min_udenrigs -.->|ressortansvar| org_diis
+    min_udenrigs -->|ressortansvar| org_diis
     min_udenrigs -.->|ressortansvar| org_dipd
     min_udenrigs -->|ressortansvar| raad_eksternt_fagligt_panel
     min_udenrigs -->|ressortansvar| raad_partnerskab_for_global_udvikling
@@ -606,12 +606,12 @@ flowchart LR
     min_oekonomi_og_indenrigs -->|ressortansvar| raad_de_oekonomiske_raad
     min_oekonomi_og_indenrigs -->|ressortansvar| org_vive
     min_sundhed_og_kirke -->|ressortansvar| naevn_national_videnskabsetisk_komite
-    min_boern_aeldre_og_bolig -.->|ressortansvar| raad_aeldreraad
-    min_boern_aeldre_og_bolig -.->|ressortansvar| tilsyn_aeldretilsynet
+    min_boern_aeldre_og_bolig -->|ressortansvar| raad_aeldreraad
+    min_boern_aeldre_og_bolig -->|ressortansvar| tilsyn_aeldretilsynet
     min_boern_aeldre_og_bolig -->|ressortansvar| raad_aldersvenligt_danmark
-    min_justits -.->|ressortansvar| raad_politiklageraadet
+    min_justits -->|ressortansvar| raad_politiklageraadet
     min_justits -->|ressortansvar| raad_offerfonden
-    min_justits -.->|ressortansvar| naevn_kursusudvalget_advokatuddannelsen
+    min_justits -->|ressortansvar| naevn_kursusudvalget_advokatuddannelsen
     min_justits -->|ressortansvar| naevn_erstatningsnaevnet_groenland
     min_justits -->|ressortansvar| raad_retsplejeraadet
     min_justits -->|ressortansvar| raad_straffelovraadet
@@ -627,14 +627,14 @@ flowchart LR
     min_statsministeriet -->|ressortansvar| sty_rigsombudsmanden_paa_faeroeerne
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_arbejdsmarkedets_fond_for_udstationerede
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_ld_fonde
-    min_beskaeftigelse_og_ligestilling -.->|ressortansvar| fond_arbejdsmarkedets_feriefond
+    min_beskaeftigelse_og_ligestilling -->|ressortansvar| fond_arbejdsmarkedets_feriefond
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_erhvervssygdomsudvalget
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_offshoresikkerhedsraadet
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_regionale_beskaeftigelsesraad
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_strategiske_arbejdsmiljoeforskningsudvalg
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_udvalget_for_udvikling_og_udredning
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| raad_videnskabelige_arbejdsmiljoeforskningsudvalg
-    min_by_land_og_transport -.->|ressortansvar| naevn_havneklagenaevnet
+    min_by_land_og_transport -->|ressortansvar| naevn_havneklagenaevnet
     min_by_land_og_transport -->|ressortansvar| naevn_mink_erstatningskommissioner
     min_by_land_og_transport -->|ressortansvar| naevn_mink_overerstatningskommissioner
     min_by_land_og_transport -->|ressortansvar| sty_kommissarius_jylland
@@ -645,9 +645,9 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| org_visitdenmark
     min_erhverv -->|ressortansvar| org_danmarks_eksport_og_investeringsfond
     min_erhverv -->|ressortansvar| fond_nordsoefonden
-    min_erhverv -.->|ressortansvar| raad_danmarks_erhvervsfremmebestyrelse
-    min_erhverv -.->|ressortansvar| naevn_maeglings_og_klageinstitutionen
-    min_erhverv -.->|ressortansvar| naevn_eksamensudvalget_revisorer
+    min_erhverv -->|ressortansvar| raad_danmarks_erhvervsfremmebestyrelse
+    min_erhverv -->|ressortansvar| naevn_maeglings_og_klageinstitutionen
+    min_erhverv -->|ressortansvar| naevn_eksamensudvalget_revisorer
     min_finans -->|ressortansvar| sty_oekonomistyrelsen
     min_finans -->|ressortansvar| sty_medarbejder_og_kompetencestyrelsen
     min_finans -->|ressortansvar| naevn_helbredsnaevnet
@@ -665,11 +665,11 @@ flowchart LR
     min_miljoe -->|ressortansvar| raad_muslingeudvalget
     min_miljoe -->|ressortansvar| raad_paragraf_7_udvalget_fiskeri
     min_miljoe -->|ressortansvar| raad_eu_fiskeriudvalget
-    min_miljoe -.->|ressortansvar| naevn_mudp_bestyrelsen
-    min_miljoe -.->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
+    min_miljoe -->|ressortansvar| naevn_mudp_bestyrelsen
+    min_miljoe -->|ressortansvar| raad_havnaturfondens_raadgivende_udvalg
     min_miljoe -->|ressortansvar| raad_kemikalieforum
     min_miljoe -->|ressortansvar| raad_miljoeskadeudvalget
-    min_miljoe -.->|ressortansvar| raad_kosmetikraadet
+    min_miljoe -->|ressortansvar| raad_kosmetikraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| raad_vildtforvaltningsraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| raad_skovraadet
     min_natur_og_dyrevelfaerd -->|ressortansvar| fond_den_danske_klimaskovfond
@@ -678,14 +678,14 @@ flowchart LR
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_danpilot
     min_samfundssikkerhed_og_beredskab -->|ressortansvar| org_dansk_dekommissionering
     min_samfundssikkerhed_og_beredskab -.->|ressortansvar| raad_cybersikkerhedsraadet
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
-    min_samfundssikkerhed_og_beredskab -.->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_disciplinaernaevnet_redningsberedskabet
+    min_samfundssikkerhed_og_beredskab -->|ressortansvar| naevn_ankenaevnet_disciplinaersager_redningsberedskabet
     min_skat_og_vaekst -.->|ressortansvar| raad_terrorforsikringsraadet
-    min_skat_og_vaekst -.->|ressortansvar| fond_garantifonden_for_skadesforsikringsselskaber
+    min_skat_og_vaekst -->|ressortansvar| fond_garantifonden_for_skadesforsikringsselskaber
     min_social -->|ressortansvar| raad_socialt_udsatte
     min_social -->|ressortansvar| fond_den_sociale_investeringsfond
     min_udlaendinge_og_integration -->|ressortansvar| sty_nationalt_id_center
-    min_udlaendinge_og_integration -.->|ressortansvar| raad_det_nationale_integrationsraad
+    min_udlaendinge_og_integration -->|ressortansvar| raad_det_nationale_integrationsraad
     min_undervisning -->|ressortansvar| org_fordelingssekretariatet
     min_undervisning -->|ressortansvar| raad_grundlaeggende_erhvervsrettede_uddannelser
     min_undervisning -->|ressortansvar| raad_voksen_og_efteruddannelse
@@ -707,8 +707,8 @@ flowchart LR
     min_kultur -->|ressortansvar| org_team_danmark
     min_kultur -->|ressortansvar| naevn_sydslesvigudvalget
     min_kultur -->|ressortansvar| naevn_europa_naevnet
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_videnskabsetiske_medicinske_komiteer
-    min_sundhed_og_kirke -.->|ressortansvar| naevn_medicintilskudsnaevnet
+    min_sundhed_og_kirke -->|ressortansvar| naevn_videnskabsetiske_medicinske_komiteer
+    min_sundhed_og_kirke -->|ressortansvar| naevn_medicintilskudsnaevnet
     min_sundhed_og_kirke -->|ressortansvar| raad_epidemikommissionen
     min_sundhed_og_kirke -->|ressortansvar| raad_stiftsraadene
     min_sundhed_og_kirke -->|ressortansvar| raad_det_mellemkirkelige_raad
@@ -718,7 +718,7 @@ flowchart LR
     min_beskaeftigelse_og_ligestilling -->|ressortansvar| naevn_ligebehandlingsnaevnet
     min_justits -.->|ressortansvar| sty_statens_brandinspektion
     min_finans -->|ressortansvar| org_evida
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_plantenyhedsnaevnet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_plantenyhedsnaevnet
     min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_jordkoebsnaevn
     min_kultur -->|ressortansvar| org_tv2_danmark
     min_kultur -->|ressortansvar| org_regionale_tv2_virksomheder

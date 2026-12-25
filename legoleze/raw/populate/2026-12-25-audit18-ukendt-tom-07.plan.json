@@ -1,0 +1,879 @@
+[
+ {
+  "id": "a18-1443",
+  "hvor": "naevn-disciplinarnaevnet.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1444",
+  "hvor": "naevn-disciplinarnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1445",
+  "hvor": "naevn-disciplinarnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1447",
+  "hvor": "naevn-disciplinarnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1909",
+  "hvor": "naevn-eksamensudvalget-revisorer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Udvalget har kun et afsnit på Erhvervsstyrelsens oversigt over komiteer, råd og udvalg.",
+  "mangler": "Udvalgets egen hjemmeside",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+    "citat": "Eksamensudvalget er nedsat af Erhvervsstyrelsen og fastsætter retningslinjer for afholdelse og bedømmelse af eksamener m.v. for revisorer"
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun, at Erhvervsstyrelsen nedsætter udvalget; ingen tekst siger, at udvalget ikke har egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1910",
+  "hvor": "naevn-eksamensudvalget-revisorer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Udvalget har ingen egen side; dokumenterne ligger hos sekretariatet, Erhvervsstyrelsen.",
+  "tredje_citat": "Retningslinjer fastsat og udnævnelser af eksaminatorer og censorer foretaget af Eksamensudvalget nedsat af Revisorrådet, jf. § 9 i bekendtgørelse nr. 1265 af 27. oktober 2025 om Revisorrådet, efter § 11 i samme bekendtgørelse, finder fortsat anvendelse, indtil Eksamensudvalget nedsat af Erhvervsstyrelsen efter § 1 træffer anden beslutning.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1911",
+  "hvor": "naevn-eksamensudvalget-revisorer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af siderne viser numre for udvalgets afgørelser eller dokumenter.",
+  "mangler": "Udvalgets nummerering af afgørelser eller dokumenter",
+  "grunde": [
+   "Der er intet belæg om udvalgets nummerering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1913",
+  "hvor": "naevn-eksamensudvalget-revisorer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for versionshistorik, knyttet til vejledningen med udvalgets retningslinjer. Ingen side siger, hvor ofte der opdateres.",
+  "tredje_citat": "Retningslinjer fastsat og udnævnelser af eksaminatorer og censorer foretaget af Eksamensudvalget nedsat af Revisorrådet, jf. § 9 i bekendtgørelse nr. 1265 af 27. oktober 2025 om Revisorrådet, efter § 11 i samme bekendtgørelse, finder fortsat anvendelse, indtil Eksamensudvalget nedsat af Erhvervsstyrelsen efter § 1 træffer anden beslutning.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1555",
+  "hvor": "naevn-hegnsyn.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1556",
+  "hvor": "naevn-hegnsyn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1557",
+  "hvor": "naevn-hegnsyn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1559",
+  "hvor": "naevn-hegnsyn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2055",
+  "hvor": "naevn-jordfordelingskommissionerne.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Kommissionernes egen hjemmeside",
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ],
+  "grunde": [
+   "Citatet omtaler kommissionen og dens kendelser; intet viser, at den ikke har egen hjemmeside."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2056",
+  "hvor": "naevn-jordfordelingskommissionerne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "En side med kommissionernes kendelser",
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ],
+  "grunde": [
+   "Citatet om stadfæstelse ved kendelse siger intet om adgang til kommissionernes dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2057",
+  "hvor": "naevn-jordfordelingskommissionerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Kommissionernes nummerering af kendelser",
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ],
+  "grunde": [
+   "Citatet siger intet om nummerering af kendelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2059",
+  "hvor": "naevn-jordfordelingskommissionerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Hvor ofte eller hvordan kendelser offentliggøres og opdateres",
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ],
+  "grunde": [
+   "Citatet siger intet om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2550",
+  "hvor": "naevn-jordkoebsnaevn.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302).",
+  "grunde": [
+   "Ingen egen side; kommunernes dagsordener kunne ikke læses (HTTP 302)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2551",
+  "hvor": "naevn-jordkoebsnaevn.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302).",
+  "grunde": [
+   "Ingen egen side; kommunernes dagsordener kunne ikke læses (HTTP 302)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2552",
+  "hvor": "naevn-jordkoebsnaevn.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302).",
+  "grunde": [
+   "Ingen egen side; kommunernes dagsordener kunne ikke læses (HTTP 302)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2554",
+  "hvor": "naevn-jordkoebsnaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302).",
+  "grunde": [
+   "Ingen egen side; kommunernes dagsordener kunne ikke læses (HTTP 302)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1903",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden linkes fra erhvervsstyrelsen.dk. Noten om udløbet certifikat og hullet om hjemmesiden er forældede.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1904",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. API og RSS ses ikke på de åbnede sider.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1905",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sagerne nævnes ved klagerens og virksomhedens navn; ingen sagsnumre ses.",
+  "mangler": "Institutionens nummerering af sager eller udtalelser",
+  "grunde": [
+   "Der er intet belæg om institutionens nummerering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1907",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for versionshistorik. Ingen side siger, hvor ofte der opdateres.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1839",
+  "hvor": "naevn-mink-erstatningskommissioner.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden ligger hos Minksekretariatet, som sekretariatsbetjener kommissionerne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1840",
+  "hvor": "naevn-mink-erstatningskommissioner.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelserne ligger på Praksisportalen, som kræver scripts og ikke kunne læses, så formatet er ikke set.",
+  "mangler": "En side, der viser førsteinstanskommissionernes afgørelser som tekst eller fil",
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Praksisportalen indeholder både afgørelser fra Taksationssekretariatet, Erstatnings- og taksationskommissionen og Overerstatnings- og taksationskommissionen."
+   }
+  ],
+  "grunde": [
+   "Citatet viser, at afgørelser ligger på Praksisportalen, men intet om format eller at adgangen er ukendt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1841",
+  "hvor": "naevn-mink-erstatningskommissioner.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "De sete sagsnumre gælder overerstatningskommissionen; Praksisportalens dokumentsider kunne ikke læses.",
+  "mangler": "Sagsnumre eller anden nummerering for førsteinstanskommissionernes afgørelser",
+  "grunde": [
+   "Der er intet belæg om nummerering af førsteinstansens afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1843",
+  "hvor": "naevn-mink-erstatningskommissioner.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet for frekvens (Trafikstyrelsens nyhed fra april 2024 om Praksisportalen). Versionshistorik ikke fundet for første instans.",
+  "grunde": [
+   "\"Løbende\" hviler på en nyhed fra april 2024 om, hvad portalen \"vil\" blive. Minksekretariatets side siger kun løbende offentliggørelse om Overerstatnings- og taksationskommissionen. Intet viser frekvensen for første instans i dag."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1844",
+  "hvor": "naevn-mink-overerstatningskommissioner.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden ligger hos Minksekretariatet, som sekretariatsbetjener kommissionerne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1845",
+  "hvor": "naevn-mink-overerstatningskommissioner.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF, API og RSS ses ikke. Praksisportalen kræver scripts og kunne ikke læses.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1846",
+  "hvor": "naevn-mink-overerstatningskommissioner.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: to sagsnumre fra kommissionens praksistekst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1848",
+  "hvor": "naevn-mink-overerstatningskommissioner.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1590",
+  "hvor": "naevn-national-videnskabsetisk-komite.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1591",
+  "hvor": "naevn-national-videnskabsetisk-komite.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1592",
+  "hvor": "naevn-national-videnskabsetisk-komite.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1594",
+  "hvor": "naevn-national-videnskabsetisk-komite.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1448",
+  "hvor": "naevn-vaernepligtsnaevnet.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Nævnets egen hjemmeside",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ],
+  "grunde": [
+   "Citatet viser nævnets hjemmel og opgaver; intet viser, at det ikke har egen hjemmeside."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1449",
+  "hvor": "naevn-vaernepligtsnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "En side med nævnets afgørelser eller andre dokumenter",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ],
+  "grunde": [
+   "Citatet om hjemmel og opgaver siger intet om adgang til nævnets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1450",
+  "hvor": "naevn-vaernepligtsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Nævnets nummerering af afgørelser",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ],
+  "grunde": [
+   "Citatet siger intet om nummerering af afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1452",
+  "hvor": "naevn-vaernepligtsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Hvor ofte eller hvordan nævnets dokumenter opdateres",
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ],
+  "grunde": [
+   "Citatet siger intet om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1568",
+  "hvor": "naevn-valgbestyrelser.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1569",
+  "hvor": "naevn-valgbestyrelser.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1570",
+  "hvor": "naevn-valgbestyrelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1572",
+  "hvor": "naevn-valgbestyrelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2283",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2284",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2285",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2287",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere.",
+  "grunde": [
+   "Egne sider kunne ikke hentes (HTTP 429, nvk.dk utilgængelig)."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0306",
+  "hvor": "org-almene-boligorganisationer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0307",
+  "hvor": "org-almene-boligorganisationer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0308",
+  "hvor": "org-almene-boligorganisationer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0309",
+  "hvor": "org-almene-boligorganisationer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL.",
+  "grunde": [
+   "Søgning uden fund er ingen reel hindring for kontrol."
+  ],
+  "handling": "uaendret"
+ }
+]

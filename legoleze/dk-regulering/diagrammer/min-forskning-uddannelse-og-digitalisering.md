@@ -99,8 +99,8 @@ flowchart LR
     lov_teleloven -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_radiofrekvenser -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_mitid -->|hjemmel_for| sty_digitaliseringsstyrelsen
-    lov_digital_post -.->|hjemmel_for| sty_digitaliseringsstyrelsen
-    sty_digitaliseringsstyrelsen -.->|tilsyn| org_teleudbydere
+    lov_digital_post -->|hjemmel_for| sty_digitaliseringsstyrelsen
+    sty_digitaliseringsstyrelsen -->|tilsyn| org_teleudbydere
     naevn_teleklagenaevnet -->|klageinstans| sty_digitaliseringsstyrelsen
     sty_digitaliseringsstyrelsen -->|tilsyn| org_dns_topdomaeneudbydere
     lov_teleloven -->|hjemmel_for| bek_cookiebekendtgoerelsen
@@ -135,25 +135,25 @@ flowchart LR
     lov_universitetsloven -->|hjemmel_for| org_universiteterne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_universiteterne
     sty_uddannelses_og_forskningsstyrelsen -->|tilsyn| org_universiteterne
-    sty_uddannelses_og_forskningsstyrelsen -.->|klageinstans| org_universiteterne
+    sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| org_universiteterne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_erhvervsakademier
     lov_erhvervsakademier -->|hjemmel_for| org_erhvervsakademierne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_erhvervsakademierne
     sty_uddannelses_og_forskningsstyrelsen -->|tilsyn| org_erhvervsakademierne
-    sty_uddannelses_og_forskningsstyrelsen -.->|klageinstans| org_erhvervsakademierne
+    sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| org_erhvervsakademierne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_professionshoejskoler
     lov_professionshoejskoler -->|hjemmel_for| org_professionshoejskolerne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| org_professionshoejskolerne
     sty_uddannelses_og_forskningsstyrelsen -->|tilsyn| org_professionshoejskolerne
-    sty_uddannelses_og_forskningsstyrelsen -.->|klageinstans| org_professionshoejskolerne
+    sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| org_professionshoejskolerne
     naevn_kvalifikationsnaevnet -->|klageinstans| org_universiteterne
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_cpr_loven
     min_forskning_uddannelse_og_digitalisering -->|klageinstans| kommune_alle
-    min_forskning_uddannelse_og_digitalisering -.->|udsteder| kilde_cpr_orienteringsbreve
+    min_forskning_uddannelse_og_digitalisering -->|udsteder| kilde_cpr_orienteringsbreve
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_danmarks_statistik
     lov_danmarks_statistik -->|hjemmel_for| sty_danmarks_statistik
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| sty_danmarks_statistik
-    min_forskning_uddannelse_og_digitalisering -.->|tilsyn| sty_danmarks_statistik
+    min_forskning_uddannelse_og_digitalisering -->|tilsyn| sty_danmarks_statistik
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| lov_dfir_og_dff
     lov_dfir_og_dff -->|hjemmel_for| fond_danmarks_frie_forskningsfond
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| fond_danmarks_frie_forskningsfond
@@ -179,7 +179,7 @@ flowchart LR
     lov_akkrediteringsloven -->|hjemmel_for| raad_ruvu
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| raad_ruvu
     sty_uddannelses_og_forskningsstyrelsen -->|udsteder| kilde_praekvalifikation_afgoerelser
-    min_forskning_uddannelse_og_digitalisering -.->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
+    min_forskning_uddannelse_og_digitalisering -->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
     lov_danmarks_statistik -->|hjemmel_for| bek_andelsbolig_oplysningspligt
     lov_vurdering_af_udenlandske_uddannelseskvalifikationer -->|hjemmel_for| bek_delegation_uddannelses_og_forskningsstyrelsen
     lov_videnskabelig_uredelighed -->|hjemmel_for| bek_delegation_uddannelses_og_forskningsstyrelsen
@@ -193,7 +193,7 @@ flowchart LR
     sty_digitaliseringsstyrelsen -->|udsteder| kilde_frekvensregistret
     sty_digitaliseringsstyrelsen -->|klageinstans| kommune_alle
     min_forskning_uddannelse_og_digitalisering -->|klageinstans| sty_digitaliseringsstyrelsen
-    lov_radioudstyrsloven -.->|hjemmel_for| sty_digitaliseringsstyrelsen
+    lov_radioudstyrsloven -->|hjemmel_for| sty_digitaliseringsstyrelsen
     lov_radioudstyrsloven -->|hjemmel_for| sty_erhvervsstyrelsen
     sty_erhvervsstyrelsen -->|tilsyn| lov_radioudstyrsloven
     min_forskning_uddannelse_og_digitalisering -->|ressortansvar| bek_cookiebekendtgoerelsen

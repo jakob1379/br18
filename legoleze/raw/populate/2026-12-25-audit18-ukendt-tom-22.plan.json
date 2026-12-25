@@ -1,0 +1,863 @@
+[
+ {
+  "id": "a18-1648",
+  "hvor": "bek-offererstatning-groenland.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Bekendtgørelsen har ingen \"I medfør af\"-indledning; hjemlen er den, anordningen bygger på (lovens § 20).",
+  "grunde": [
+   "Ingen ord på siden siger, at anordning nr. 472 bygger på § 20; anordningens indledning er ikke gengivet. § 20 giver kun muligheden, og koblingen er læserens egen slutning."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1649",
+  "hvor": "bek-offererstatning-groenland.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1151",
+  "hvor": "bek-ophaevelse-maskiner.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen har kun §§ 1-2 uden indledning med hjemmel; Retsinformations oplysninger nævner kun den ophævede BEK 1094/2021.",
+  "mangler": "hvilken bestemmelse ophævelsesbekendtgørelsen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves."
+   }
+  ],
+  "grunde": [
+   "Kun ophævelsens §§ vises; intet siger \"ikke undersøgt\" eller angiver, hvilken bestemmelse bekendtgørelsen er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1927",
+  "hvor": "cirk-medarbejder-og-kompetencestyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Cirkulæret går direkte til § 1 uden indledning med hjemmel.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9475",
+    "citat": "Medarbejder- og Kompetencestyrelsen træffer afgørelse på finansministerens vegne."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om afgørelser på finansministerens vegne; ingen hjemmel for cirkulæret vises."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1928",
+  "hvor": "cirk-medarbejder-og-kompetencestyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2797",
+  "hvor": "cirk-retsinformation-pligtaflevering.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopien af cirkulære 27/1996 har hverken indledning eller bestemmelser.",
+  "grunde": [
+   "Intet belæg; kopien har kun metadata, så hjemmelen kan ikke bedømmes."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2188",
+  "hvor": "cirk-soroe-akademis-skole.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Cirkulæret går direkte til § 1 uden indledning med hjemmel.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9377",
+    "citat": "Dette cirkulære regulerer Sorø Akademis Skoles styrings- og ledelsesforhold."
+   }
+  ],
+  "grunde": [
+   "Citatet viser cirkulærets emne, men ingen bestemmelse, det er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2189",
+  "hvor": "cirk-soroe-akademis-skole.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1954",
+  "hvor": "cirk-statens-it-raad.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen hjemmel angivet; cirkulæret siger kun, at det uddyber reglerne i Budgetvejledningen.",
+  "mangler": "en bestemmelse, som cirkulæret er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10064",
+    "citat": "Cirkulæret uddyber reglerne for afholdelse af udgifter i staten til it og reglerne for forelæggelse ved Statens It-råd, som fremgår af Budgetvejledningens pkt. 2.2.18 It"
+   }
+  ],
+  "grunde": [
+   "Henvisningen til Budgetvejledningen viser, hvad cirkulæret uddyber, ikke hvilken hjemmel det er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1955",
+  "hvor": "cirk-statens-it-raad.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1225",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. AUB's egen side om personoplysninger. CVR 43405810 på atp.dk er ATP-koncernens og er ikke brugt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1227",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun en enkelt sides opdateringsdato på virk.dk; ingen ord om ajourføring af en kilde.",
+  "mangler": "hvor ofte AUB's offentliggørelser ajourføres, og hvilken periode de dækker",
+  "grunde": [
+   "Intet belæg om, hvor ofte AUB's offentliggørelser ajourføres, eller hvilken periode de dækker."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0330",
+  "hvor": "org-dansk-fjernvarme.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0331",
+  "hvor": "org-dansk-fjernvarme.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken forsiden, cookie- og persondatapolitikken eller udgivelsessiden har vilkår for genbrug.",
+  "mangler": "foreningens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg om Dansk Fjernvarmes vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2385",
+  "hvor": "org-danske-beredskaber.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2387",
+  "hvor": "org-danske-beredskaber.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nyhedsbrevssiden viser kun breve for enkelte måneder i 2026, ingen hyppighed.",
+  "mangler": "ord om, hvor ofte foreningens udgivelser ajourføres",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/nyhedsbrev/",
+    "citat": "Læs vores nyhedsbreve fra 2026, og få indblik i nyheder, aktiviteter og begivenheder fra Danske Beredskaber."
+   }
+  ],
+  "grunde": [
+   "Nyhedsbrevssiden viser måneder i 2026, men ingen oplyst hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2581",
+  "hvor": "org-parkeringsklagenaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2582",
+  "hvor": "org-parkeringsklagenaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Hyppigheden gælder årsrapporten; for de udvalgte afgørelser oplyses ingen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1157",
+  "hvor": "org-ramboll-certificering.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne nævner akkrediteringen af DANAK uden nummer.",
+  "mangler": "akkrediteringsnummer, CVR-nummer eller anden nummerering",
+  "belaeg": [
+   {
+    "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+    "citat": "Rambøll er akkrediteret af DANAK til at certificere brandrådgivere inden for brandklasse 2, brandklasse 3 og 4 og til at foretage tredjepartskontrol."
+   }
+  ],
+  "grunde": [
+   "Akkrediteringen hos DANAK nævnes, men intet nummer og ingen tekst om, at numre mangler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1158",
+  "hvor": "org-ramboll-certificering.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om ajourføring eller dækket periode.",
+  "mangler": "hvor ofte ordningens sider eller dokumenter ajourføres",
+  "grunde": [
+   "Intet belæg om ajourføringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0394",
+  "hvor": "plan-jordforurening-indsatsplaner.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; kun Region Nordjyllands side er åbnet, og der nævnes ingen konkret manglende oplysning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0395",
+  "hvor": "plan-jordforurening-indsatsplaner.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg; kun Region Nordjyllands side er åbnet, og der nævnes ingen konkret manglende oplysning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1088",
+  "hvor": "raad-dommerudnaevnelsesraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets egen side og årsberetninger ligger på domstol.dk, som afviser værktøjet. Justitsministeriets side viser hverken rådets dokumenter eller numre for rådet (kun ministeriets CVR og EAN).",
+  "grunde": [
+   "Intet belæg; domstol.dk afviser værktøjet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1089",
+  "hvor": "raad-dommerudnaevnelsesraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets egen side og årsberetninger ligger på domstol.dk, som afviser værktøjet. Justitsministeriets side viser hverken rådets dokumenter eller numre for rådet (kun ministeriets CVR og EAN).",
+  "grunde": [
+   "Intet belæg; domstol.dk afviser værktøjet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1122",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets side beskriver udvalget, men viser ingen dokumenter fra det.",
+  "mangler": "hvor og i hvilket format udvalgets udtalelser eller retningslinjer kan læses",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+    "citat": "Udvalget mødes to gange årligt og afgiver blandt andet indstilling til kirkeministeren om, hvorvidt et trossamfund kan anerkendes."
+   }
+  ],
+  "grunde": [
+   "Udvalgets møder og indstillinger beskrives, men ikke hvor eller i hvilket format dokumenter kan læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1123",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen numre for udvalget på siderne.",
+  "mangler": "nummerering af udvalgets sager eller udtalelser, CVR- eller EAN-nummer",
+  "grunde": [
+   "Intet belæg om numre for udvalget eller dets sager."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2110",
+  "hvor": "raad-socialt-udsatte.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. API, RSS og bulk er ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2112",
+  "hvor": "raad-socialt-udsatte.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Høringssvar 14. oktober 2026 Rådet støtter lovforslag om gratis tandpleje, men ønsker socialtandplejen styrket",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0655",
+  "hvor": "sty-administrations-og-servicestyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne beskriver interne service- og administrationsopgaver, ingen dokumenttyper.",
+  "mangler": "hvilke dokumenttyper styrelsen udsteder",
+  "belaeg": [
+   {
+    "url": "https://adst.dk/om-styrelsen/vores-opgaver",
+    "citat": "Vi løfter opgaven ved effektivt at varetage en lang række fælles administrations- og servicefunktioner."
+   }
+  ],
+  "grunde": [
+   "Citatet om administrations- og servicefunktioner siger intet om, hvilke dokumenttyper styrelsen udsteder eller ikke udsteder."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0656",
+  "hvor": "sty-administrations-og-servicestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Styrelsens side angiver numrene som Skatteforvaltningens.",
+  "grunde": [
+   "Siden kalder både CVR- og EAN-nummer Skatteforvaltningens. Værdien sætter kun det mærke ved CVR og fremstiller dermed SE- og EAN-nummer som styrelsens egne; det siger siden ikke."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0496",
+  "hvor": "sty-dataforsyning-og-infrastruktur.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Styrelsens egne vilkår fra december 2022 (styrelsen under navnet SDFI).",
+  "grunde": [
+   "Styrelsen er omdøbt og findes ikke længere under navnet, men værdien står i nutid uden slutår. Intet viser, at vilkårene fra 2022 gælder i dag; GeoDanmarks side henviser til Klimadatastyrelsens vilkår."
+  ],
+  "tredje_citat": "De generelle vilkår findes på Klimadatastyrelsens hjemmeside.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0497",
+  "hvor": "sty-dataforsyning-og-infrastruktur.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Den anførte side findes ikke længere; vilkårene nævner ingen hyppighed.",
+  "mangler": "hvor ofte styrelsens kilder blev ajourført, eller hvilken periode de dækkede",
+  "grunde": [
+   "Intet belæg om ajourføringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0524",
+  "hvor": "sty-kort-og-matrikelstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kort- og Matrikelstyrelsens websted findes ikke længere, og nodens adresse (lex.dk) kan ikke bruges som belæg. Én søgning gav ingen officiel side fra styrelsen.",
+  "grunde": [
+   "Intet belæg; styrelsens websted findes ikke længere."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0525",
+  "hvor": "sty-kort-og-matrikelstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kort- og Matrikelstyrelsens websted findes ikke længere, og nodens adresse (lex.dk) kan ikke bruges som belæg. Én søgning gav ingen officiel side fra styrelsen.",
+  "grunde": [
+   "Intet belæg; styrelsens websted findes ikke længere."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0590",
+  "hvor": "sty-vurderingsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0591",
+  "hvor": "sty-vurderingsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken forsiden eller cookiesiden har vilkår for genbrug.",
+  "mangler": "styrelsens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg om styrelsens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0593",
+  "hvor": "tf-brandfarlig-virksomhed-og-oplag.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: adgang for et dokument på retsinformation.dk udfyldes af registrets regel; kopien kan ikke vise PDF.",
+  "grunde": [
+   "Intet belæg; feltet udfyldes af registrets regel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2750",
+  "hvor": "vejl-abort-og-fosterreduktion.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1187",
+  "hvor": "vejl-bygge-anlaegsaffald-2019.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen nævner de regelsæt, den handler om, men ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "citat": "Reglerne om håndtering af bygge- og anlægsaffald findes bl.a. i miljøbeskyttelsesloven"
+   }
+  ],
+  "grunde": [
+   "Citatet nævner regelsæt, vejledningen handler om, ikke hvilken bestemmelse den er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2754",
+  "hvor": "vejl-gratis-vaccination.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen gengiver BEK 1139/2025, men hverken den eller bekendtgørelsen angiver en hjemmel til vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+    "citat": "Ifølge bekendtgørelse nr. 1139 af 17. september 2025 om gratis vaccination mod visse smitsomme sygdomme m.v., tilbydes gratis vaccination mod nedenstående sygdomme:"
+   }
+  ],
+  "grunde": [
+   "Vejledningen gengiver bekendtgørelse 1139/2025, men ingen hjemmel for selve vejledningen vises."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2755",
+  "hvor": "vejl-gratis-vaccination.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2636",
+  "hvor": "vejl-koelebekendtgoerelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2721",
+  "hvor": "vejl-kystbeskyttelse-fravigelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen beskriver en proces efter kysthabitatbekendtgørelsen, men angiver ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "citat": "Formålet med denne vejledning er at beskrive processen i forbindelse med habitatvurderinger og i særlige tilfælde fravigelse i relation til kystbeskyttelsesprojekter"
+   }
+  ],
+  "grunde": [
+   "Formålet med vejledningen vises, men ingen bestemmelse, den er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2759",
+  "hvor": "vejl-registrering-af-behandlingssteder.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen siger, hvilke regler den præciserer, men ikke, hvilken bestemmelse den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+    "citat": "Denne vejledning præciserer reglerne i bekendtgørelse nr. 519 af 19. maj 2025 om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v."
+   }
+  ],
+  "grunde": [
+   "Vejledningen præciserer bekendtgørelse 519/2025; hjemmel for selve vejledningen vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2760",
+  "hvor": "vejl-registrering-af-behandlingssteder.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1721",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hjemmestyreloven er grundlag for ordningen, ikke angivet som hjemmel for vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+    "citat": "Hjemmestyreordningen blev etableret ved lov nr. 137 af 23. marts 1948 om Færøernes Hjemmestyre (hjemmestyreloven), som stadig er gældende."
+   }
+  ],
+  "grunde": [
+   "Hjemmestyreloven omtales som grundlag for ordningen, ikke som hjemmel for vejledningen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1722",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2708",
+  "hvor": "vejl-spildevand.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen beskriver reglerne i den daværende spildevandsbekendtgørelse og miljøbeskyttelsesloven uden at angive en hjemmel.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "citat": "Denne vejledning beskriver med udgangspunkt i spildevandsbekendtgørelsen"
+   }
+  ],
+  "grunde": [
+   "Vejledningen tager udgangspunkt i spildevandsbekendtgørelsen, men angiver ingen hjemmel for sig selv."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2685",
+  "hvor": "vejl-stoej-vindmoeller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen henviser til BEK 995/2024, men angiver ingen bestemmelse, den er udstedt efter.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+    "citat": "Den seneste bekendtgørelse om støj fra vindmøller trådte i kraft den 1. september 2024, og det er denne bekendtgørelse, der generelt refereres til i vejledningen her"
+   }
+  ],
+  "grunde": [
+   "Vejledningen henviser til vindmøllebekendtgørelsen, men angiver ingen bestemmelse, den er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2765",
+  "hvor": "vejl-tavshedspligt-over-for-paaroerende.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Teksten siger ikke, om den binder.",
+  "handling": "loeft"
+ }
+]

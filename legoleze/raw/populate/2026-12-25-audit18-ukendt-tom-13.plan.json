@@ -1,0 +1,804 @@
+[
+ {
+  "id": "a18-1542",
+  "hvor": "raad-de-oekonomiske-raad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1543",
+  "hvor": "raad-de-oekonomiske-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1545",
+  "hvor": "raad-de-oekonomiske-raad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2123",
+  "hvor": "raad-det-nationale-integrationsraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2124",
+  "hvor": "raad-det-nationale-integrationsraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets sider viser ingen numre.",
+  "mangler": "Et CVR-, EAN- eller dokumentnummer for Det Nationale Integrationsråd.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2126",
+  "hvor": "raad-det-nationale-integrationsraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet i forretningsordenen (BEK 2679/2021, gældende). Ministeriet har foreslået at nedlægge rådet; bekendtgørelsen står stadig som gældende.",
+  "grunde": [
+   "Citatet siger kun 'Rådet'; intet vist navngiver Det Nationale Integrationsråd eller viser, at bekendtgørelse 2679/2021 er rådets forretningsorden."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1345",
+  "hvor": "raad-dfir.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1346",
+  "hvor": "raad-dfir.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1348",
+  "hvor": "raad-dfir.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2178",
+  "hvor": "raad-efteruddannelsesudvalg.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet for udvalgenes redegørelser; udvalgenes egne hjemmesider er ikke undersøgt.",
+  "grunde": [
+   "Noden er en gruppe på 11 udvalg uden fælles websted. Citaterne viser samlinger på ministeriets side; udvalgenes egne sider er ikke undersøgt, så PDF som eneste adgang er ikke vist."
+  ],
+  "tredje_citat": "De 11 efteruddannelsesudvalg er nedsat af arbejdsmarkedets parter",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2179",
+  "hvor": "raad-efteruddannelsesudvalg.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken aktørsiden eller redegørelserne og vejledningen viser numre for udvalgene. De 11 udvalgs egne hjemmesider er ikke åbnet.",
+  "mangler": "Et nummer eller en nummerserie for efteruddannelsesudvalgene eller deres dokumenter.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2181",
+  "hvor": "raad-efteruddannelsesudvalg.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet for dækket periode; en fast frekvens nævnes ikke.",
+  "grunde": [
+   "Noden er en gruppe på 11 udvalg uden fælles websted. Citaterne viser, hvad styrelsen offentliggør i forbindelse med en tilskudspulje, ikke hvornår udvalgenes egne kilder opdateres."
+  ],
+  "tredje_citat": "De 11 efteruddannelsesudvalg er nedsat af arbejdsmarkedets parter",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2292",
+  "hvor": "raad-epidemikommissionen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. PDF udeladt: temasiden linker til risikovurderinger på et andet domæne, men ingen indstilling som PDF er åbnet.",
+  "grunde": [
+   "HTML er ikke vist: hverken siden eller det samlede arkiv viser en eneste indstilling eller en liste over dem; arkivets årstal står alle med 0. Indstillingernes format fremgår ikke."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2293",
+  "hvor": "raad-epidemikommissionen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "EAN-nummeret på siden er ministeriets, ikke kommissionens.",
+  "mangler": "Et nummer eller en nummerserie for Epidemikommissionen eller dens indstillinger.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2295",
+  "hvor": "raad-epidemikommissionen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1998",
+  "hvor": "raad-erhvervsfiskeriudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1999",
+  "hvor": "raad-erhvervsfiskeriudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-numrene på siden og i referatet tilhører styrelsen og ministeriet, ikke udvalget.",
+  "mangler": "Et nummer eller en nummerserie for udvalget eller dets referater.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2001",
+  "hvor": "raad-erhvervsfiskeriudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Forretningsordenen nævner Fiskeristyrelsens hjemmeside; referaterne ligger i dag på mst.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1804",
+  "hvor": "raad-erhvervssygdomsudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet. Orienteringen er åbnet og er en PDF, selv om adressen ikke ender på .pdf.",
+  "grunde": [
+   "PDF-formatet er ikke vist: orienteringens adresse og tekst viser intet om filtype; kun finderens egen påstand."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1805",
+  "hvor": "raad-erhvervssygdomsudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-nummeret på siden er AES’, ikke udvalgets.",
+  "mangler": "Et nummer eller en nummerserie for udvalget eller dets udtalelser.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1807",
+  "hvor": "raad-erhvervssygdomsudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2156",
+  "hvor": "raad-grundlaeggende-erhvervsrettede-uddannelser.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Oversigt over REUs udtalelser og høringssvar fra de seneste år. 2022 Februar REUs udtalelse af 11. februar 2022 vedr. den forberedende grunduddannelse (pdf)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2157",
+  "hvor": "raad-grundlaeggende-erhvervsrettede-uddannelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2159",
+  "hvor": "raad-grundlaeggende-erhvervsrettede-uddannelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for dækket periode; en frekvens for offentliggørelse nævnes ikke.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1596",
+  "hvor": "raad-kommunale-handicapraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden hos Det Centrale Handicapråd giver vejledning til rådene, men viser ingen af deres dokumenter.",
+  "mangler": "Hvordan de kommunale handicapråds egne dokumenter offentliggøres.",
+  "grunde": [
+   "Intet belæg. Kun dch.dk åbnet; hverken kommunernes sider eller en anden officiel kilde er søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1597",
+  "hvor": "raad-kommunale-handicapraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-numrene på siden er Det Centrale Handicapråds.",
+  "mangler": "Et nummer eller en nummerserie for de kommunale handicapråd.",
+  "grunde": [
+   "Intet belæg; tomt felt. Kun dch.dk åbnet; ingen kommunale sider eller anden officiel kilde søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1599",
+  "hvor": "raad-kommunale-handicapraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne siger intet om opdatering.",
+  "mangler": "Hvor tit de kommunale handicapråd offentliggør dokumenter.",
+  "grunde": [
+   "Intet belæg. Kun dch.dk åbnet; hverken kommunernes sider eller en anden officiel kilde er søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1666",
+  "hvor": "raad-konkursraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1667",
+  "hvor": "raad-konkursraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun ét eksempel, så der er ikke angivet en fast nummerpraksis.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1669",
+  "hvor": "raad-konkursraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden siger kun, at rådet afgiver indstilling efter anmodning; intet om opdatering.",
+  "mangler": "Hvor tit Konkursrådets side eller udgivelser opdateres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+    "citat": "afgiver efter Justitsministeriets anmodning indstilling om ændringer i konkursloven"
+   }
+  ],
+  "grunde": [
+   "Citatet om indstillinger efter anmodning siger intet om opdatering eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1675",
+  "hvor": "raad-kriminalpraeventive-raad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1676",
+  "hvor": "raad-kriminalpraeventive-raad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1678",
+  "hvor": "raad-kriminalpraeventive-raad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationssiden har kun et filter på udgivelsesår, og selve listen vises ikke. Ingen ord om opdatering.",
+  "mangler": "Hvor tit DKR opdaterer sine udgivelser, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://dkr.dk/kommende-publikationer-fra-dkr",
+    "citat": "Det Kriminalpræventive Råd arbejder løbende på at udvikle ny viden om kriminalitet og forebyggelse."
+   }
+  ],
+  "grunde": [
+   "Citatet om løbende vidensudvikling siger intet om opdatering af udgivelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1946",
+  "hvor": "raad-loenningsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1947",
+  "hvor": "raad-loenningsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "EAN- og CVR-numrene på siden er styrelsens.",
+  "mangler": "Et nummer eller en nummerserie for Lønningsrådet eller dets udtalelser.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1949",
+  "hvor": "raad-loenningsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun udgivelsesdatoen for én publikation; rådets sager er interne dokumenter.",
+  "mangler": "Hvor tit Lønningsrådet udgiver eller opdaterer materiale.",
+  "grunde": [
+   "Intet belæg for opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2212",
+  "hvor": "raad-medieraadet-boern-unge.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2213",
+  "hvor": "raad-medieraadet-boern-unge.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser ingen numre.",
+  "mangler": "Et nummer eller en nummerserie for Medierådet eller dets vurderinger.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2215",
+  "hvor": "raad-medieraadet-boern-unge.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om opdatering; kun datoer på enkelte høringssvar.",
+  "mangler": "Hvor tit filmdatabasen eller de øvrige sider opdateres, eller hvilken periode de dækker.",
+  "grunde": [
+   "Intet belæg for opdatering eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1096",
+  "hvor": "raad-menighedsraadene.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven kræver offentliggørelse så vidt muligt, men nævner ikke format eller sted. Der er ikke søgt på de enkelte sognes sider.",
+  "mangler": "I hvilket format menighedsrådenes dagsordener og protokoller offentliggøres.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+    "citat": "en udskrift af beslutningsprotokollen skal med de begrænsninger, der følger af lovgivningens regler om tavshedspligt, så vidt muligt offentliggøres."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelse så vidt muligt er vist, men intet om format eller sted."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1097",
+  "hvor": "raad-menighedsraadene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken folkekirken.dk eller menighedsrådsloven angiver numre.",
+  "mangler": "Et nummer eller en nummerserie for menighedsrådene.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1099",
+  "hvor": "raad-menighedsraadene.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Noden er gruppen af alle menighedsråd uden eget websted. Lovens § 22, stk. 4, giver en pligt til offentliggørelse så vidt muligt, men siger intet om hyppighed, opdatering eller dækket periode."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2002",
+  "hvor": "raad-muslingeudvalget.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2003",
+  "hvor": "raad-muslingeudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR-numrene på siden og i referatet tilhører styrelsen og ministeriet.",
+  "mangler": "Et nummer eller en nummerserie for udvalget eller dets referater.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2005",
+  "hvor": "raad-muslingeudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen nævner referat af møderne og mindst to møder om året, men intet om offentliggørelse; siden viser kun datoer.",
+  "mangler": "Hvor tit referaterne offentliggøres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/t3flwdtb/forretningsorden_muslingeudvalget_12-06-2018.pdf",
+    "citat": "Der afholdes minimum 2 årlige møder"
+   },
+   {
+    "url": "https://mst.dk/media/t3flwdtb/forretningsorden_muslingeudvalget_12-06-2018.pdf",
+    "citat": "Gruppens sekretariat udarbejder referat af møderne."
+   }
+  ],
+  "grunde": [
+   "Mødehyppighed og referater er vist, men intet om offentliggørelse eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1640",
+  "hvor": "raad-offerfonden.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1641",
+  "hvor": "raad-offerfonden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR- og EAN-numrene på siden er Civilstyrelsens.",
+  "mangler": "Et nummer eller en nummerserie for Rådet for Offerfonden eller dets afgørelser.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1643",
+  "hvor": "raad-offerfonden.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1811",
+  "hvor": "raad-offshoresikkerhedsraadet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1812",
+  "hvor": "raad-offshoresikkerhedsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne og bekendtgørelsen angiver ingen numre.",
+  "mangler": "Et nummer eller en nummerserie for rådet eller dets referater.",
+  "grunde": [
+   "Intet belæg; tomt felt, og ingen tekst siger, at der ikke findes numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1814",
+  "hvor": "raad-offshoresikkerhedsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen viser datoer på enkelte referater; forretningsordenen siger kun, at referaterne sendes til medlemmerne.",
+  "mangler": "Hvor tit referaterne offentliggøres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/542",
+    "citat": "Formanden påser, at der udarbejdes et kortfattet referat af rådets møder. Referaterne udsendes til rådets medlemmer."
+   }
+  ],
+  "grunde": [
+   "Referater sendes til medlemmerne; intet om offentliggørelseshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ }
+]

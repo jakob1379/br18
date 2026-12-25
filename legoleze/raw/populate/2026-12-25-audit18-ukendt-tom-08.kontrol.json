@@ -1,0 +1,175 @@
+[
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/nyheder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skadesgarantifonden.dk/sb/f/294488300188410/x/bb6a86b6c8/vedtaegter-for-garantifonden-for-skadesforsikringsselskaber-pr-8-oktober-2024.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://djoefforlag.dk/policies/terms-of-service",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-kfe.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://djoefforlag.dk/products/kfe",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/licensvilkaar/link",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-tbb.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.karnovgroup.dk/loesninger/tbb",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

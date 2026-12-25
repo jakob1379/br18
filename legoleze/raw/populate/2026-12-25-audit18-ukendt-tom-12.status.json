@@ -1,0 +1,462 @@
+[
+ {
+  "id": "a18-2065",
+  "hvor": "kilde-vildtforvaltningsraadet-referater.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Forretningsordenen (linket fra rådets side) regulerer dagsorden, bilag og referater; den siger intet om offentliggørelse på webstedet, så det er ikke med i værdien."
+ },
+ {
+  "id": "a18-2066",
+  "hvor": "kilde-vildtforvaltningsraadet-referater.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Journalnummeret er styrelsens; ikke alle referater har det på skrift (to andre åbnede havde intet)."
+ },
+ {
+  "id": "a18-2067",
+  "hvor": "kilde-vildtforvaltningsraadet-referater.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken referatsiden eller cookiesiden siger noget om genbrug eller ophavsret.",
+  "mangler": "Webstedets egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer",
+   "https://vildtforvaltningsraadet.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-2006",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF udeladt: sidens synlige tekst viser ikke filtypen, og PDF-filerne kunne ikke hentes."
+ },
+ {
+  "id": "a18-2007",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden viser kun Miljøstyrelsens CVR-nummer; intet nummer for udvalget. Referat-PDF'er kunne ikke hentes.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets dokumenter.",
+  "soegt": [
+   "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget",
+   "WebSearch: § 7-udvalget referat forretningsorden (retsinformation.dk, fiskepleje.dk, lfst.dk, mim.dk)"
+  ]
+ },
+ {
+  "id": "a18-2009",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden har kun datoer på enkelte referater og planer.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget",
+   "WebSearch: § 7-udvalget referat forretningsorden (retsinformation.dk, fiskepleje.dk, lfst.dk, mim.dk)"
+  ]
+ },
+ {
+  "id": "a18-1654",
+  "hvor": "raad-retsplejeraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1655",
+  "hvor": "raad-retsplejeraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Betænkningsnumre fra rådets eget katalog."
+ },
+ {
+  "id": "a18-1657",
+  "hvor": "raad-retsplejeraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets side siger intet om opdatering; ministeriets betænkningsside viser ingen liste i teksten.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/retsplejeraadet/",
+   "https://www.justitsministeriet.dk/betaenkninger-2/"
+  ]
+ },
+ {
+  "id": "a18-1361",
+  "hvor": "raad-ruvu.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1362",
+  "hvor": "raad-ruvu.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne viser styrelsens EAN- og CVR-henvisning og et enkelt ISBN på én årsrapport, intet nummersystem.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets dokumenter.",
+  "soegt": [
+   "https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/det-raadgivende-udvalg-for-vurdering-af-udbud-af-videregaaende-uddannelser-ruvu/",
+   "https://ufsn.dk/institutioner-og-drift/styring-af-uddannelsesudbud/praekvalifikation/",
+   "https://ufsn.dk/publikationer/2024/maj/ruvus-aarsrapport-2023/"
+  ]
+ },
+ {
+  "id": "a18-1364",
+  "hvor": "raad-ruvu.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet frekvensord for offentliggørelsen, så frekvensen står uændret."
+ },
+ {
+  "id": "a18-0877",
+  "hvor": "raad-skibstilsynsraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Søfartsstyrelsens side viser rådets opgave, formandskab og et link til forretningsordenen, ingen dokumenter fra rådet.",
+  "mangler": "Dokumenter fra rådet (referater, udtalelser eller lignende) eller en liste over dem.",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "WebSearch: Skibstilsynsrådet referat møde dagsorden (soefartsstyrelsen.dk, dma.dk, retsinformation.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+    "citat": "Skibstilsynsrådets opgave er at rådgive Erhvervsministeriet og Søfartsstyrelsen i spørgsmål inden for lov om sikkerhed til søs."
+   }
+  ]
+ },
+ {
+  "id": "a18-0878",
+  "hvor": "raad-skibstilsynsraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun styrelsens CVR- og EAN-nummer står på siden.",
+  "mangler": "Et nummer eller nummersystem for rådet eller dets dokumenter.",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "WebSearch: Skibstilsynsrådet referat møde dagsorden (soefartsstyrelsen.dk, dma.dk, retsinformation.dk)"
+  ]
+ },
+ {
+  "id": "a18-0880",
+  "hvor": "raad-skibstilsynsraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger intet om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.soefartsstyrelsen.dk/om-os/raad-naevn-og-udvalg",
+   "https://www.retsinformation.dk/eli/lta/1996/883",
+   "WebSearch: Skibstilsynsrådet referat møde dagsorden (soefartsstyrelsen.dk, dma.dk, retsinformation.dk)"
+  ]
+ },
+ {
+  "id": "a18-1606",
+  "hvor": "raad-skolebestyrelser.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle folkeskolers skolebestyrelser; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1607",
+  "hvor": "raad-skolebestyrelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle folkeskolers skolebestyrelser; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-1609",
+  "hvor": "raad-skolebestyrelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle folkeskolers skolebestyrelser; efter reglen for grupper er der ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "Ingen søgning: noden er en gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-2047",
+  "hvor": "raad-skovraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2048",
+  "hvor": "raad-skovraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets sider viser intet nummer for rådet; referatets J.nr. er styrelsens sagsnummer.",
+  "mangler": "Et nummer eller nummersystem for rådet.",
+  "soegt": [
+   "https://skovraadet.dk/om-skovraadet",
+   "https://skovraadet.dk/referater-og-moedemateriale",
+   "https://skovraadet.dk/udtalelser-fra-skovraadet"
+  ]
+ },
+ {
+  "id": "a18-2050",
+  "hvor": "raad-skovraadet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet frekvensord."
+ },
+ {
+  "id": "a18-1950",
+  "hvor": "raad-statens-it-raad.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1951",
+  "hvor": "raad-statens-it-raad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne viser kun Økonomistyrelsens CVR- og EAN-numre; rapporterne navngives efter år og halvår.",
+  "mangler": "Et nummer eller nummersystem for rådet eller dets rapporter.",
+  "soegt": [
+   "https://oes.dk/it-og-oekonomistyring/statens-it-raad/",
+   "https://oes.dk/it-og-oekonomistyring/statens-it-raad/statusrapporter-og-publikationer/"
+  ]
+ },
+ {
+  "id": "a18-1953",
+  "hvor": "raad-statens-it-raad.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2241",
+  "hvor": "raad-stednavneudvalget.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2242",
+  "hvor": "raad-stednavneudvalget.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen nummer på udvalgets sider.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets udgivelser.",
+  "soegt": [
+   "https://www.stednavneudvalget.ku.dk/",
+   "https://www.stednavneudvalget.ku.dk/om_snu/",
+   "https://www.stednavneudvalget.ku.dk/autoriserede_stednavne/"
+  ]
+ },
+ {
+  "id": "a18-2244",
+  "hvor": "raad-stednavneudvalget.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet frekvensord."
+ },
+ {
+  "id": "a18-1658",
+  "hvor": "raad-straffelovraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1659",
+  "hvor": "raad-straffelovraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. To eksempler fra bemærkningerne til et lovforslag på Retsinformation."
+ },
+ {
+  "id": "a18-1661",
+  "hvor": "raad-straffelovraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets side siger intet om opdatering; ministeriets betænkningsside viser ingen liste i teksten.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/straffelovraadet/",
+   "https://www.justitsministeriet.dk/betaenkninger-2/"
+  ]
+ },
+ {
+  "id": "a18-1662",
+  "hvor": "raad-strafferetsplejeudvalget.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1663",
+  "hvor": "raad-strafferetsplejeudvalget.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Betænkningsnumre fra udvalgets kommissorium."
+ },
+ {
+  "id": "a18-1665",
+  "hvor": "raad-strafferetsplejeudvalget.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets side siger intet om opdatering; ministeriets betænkningsside viser ingen liste i teksten.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/strafferetsplejeudvalget/",
+   "https://www.justitsministeriet.dk/betaenkninger-2/"
+  ]
+ },
+ {
+  "id": "a18-1822",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1823",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen nummer for udvalget; redegørelserne navngives efter år.",
+  "mangler": "Et nummer eller nummersystem for udvalget eller dets redegørelser.",
+  "soegt": [
+   "https://amff.dk/om-fonden/det-strategiske-arbejdsmiljoeforskningsudvalg-dsu",
+   "https://amff.dk/strategi-og-baggrund/aarlig-redegoerelse-til-arbejdsmiljoeraadet"
+  ]
+ },
+ {
+  "id": "a18-1825",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2101",
+  "hvor": "raad-terrorforsikringsraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden beskriver rådet og medlemmerne og linker til love og bekendtgørelser; ingen dokumenter fra rådet.",
+  "mangler": "Dokumenter fra rådet (afgørelser, referater eller lignende) eller en liste over dem.",
+  "soegt": [
+   "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+   "https://www.retsinformation.dk/eli/lta/2019/941"
+  ]
+ },
+ {
+  "id": "a18-2102",
+  "hvor": "raad-terrorforsikringsraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun Finanstilsynets CVR- og EAN-nummer.",
+  "mangler": "Et nummer eller nummersystem for rådet.",
+  "soegt": [
+   "https://www.finanstilsynet.dk/finansielle-temaer/forsikring-og-pension/terrorforsikringsraadet",
+   "https://www.retsinformation.dk/eli/lta/2019/941"
+  ]
+ },
+ {
+  "id": "a18-2104",
+  "hvor": "raad-terrorforsikringsraadet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet frekvensord."
+ },
+ {
+  "id": "a18-1826",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden beskriver opgave og medlemmer; fondens strategiside viser ingen dokumenter fra udvalget.",
+  "mangler": "Dokumenter fra udvalget eller en liste over dem.",
+  "soegt": [
+   "https://amff.dk/om-fonden/udvalget-for-udvikling-og-udredning-uuu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-1827",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen nummer på siderne.",
+  "mangler": "Et nummer eller nummersystem for udvalget.",
+  "soegt": [
+   "https://amff.dk/om-fonden/udvalget-for-udvikling-og-udredning-uuu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-1829",
+  "hvor": "raad-udvalget-for-udvikling-og-udredning.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun medlemmernes udpegningsperiode står på siden; den siger intet om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://amff.dk/om-fonden/udvalget-for-udvikling-og-udredning-uuu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-2196",
+  "hvor": "raad-unesco-nationalkommissionen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2197",
+  "hvor": "raad-unesco-nationalkommissionen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen nummer på siderne.",
+  "mangler": "Et nummer eller nummersystem for kommissionen.",
+  "soegt": [
+   "https://www.unesco.dk/",
+   "https://www.unesco.dk/vores-arbejde/den-danske-unesco-nationalkommission-og-protektor/om-den-danske-unesco-nationalkommision-og-protektor/",
+   "https://www.retsinformation.dk/eli/lta/2010/1702"
+  ]
+ },
+ {
+  "id": "a18-2199",
+  "hvor": "raad-unesco-nationalkommissionen.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun strategiens periode og mødehyppigheden i statutterne; intet om opdatering.",
+  "mangler": "Ord om, hvor ofte webstedet opdateres, eller hvilken periode det dækker.",
+  "soegt": [
+   "https://www.unesco.dk/",
+   "https://www.unesco.dk/vores-arbejde/den-danske-unesco-nationalkommission-og-protektor/om-den-danske-unesco-nationalkommision-og-protektor/",
+   "https://www.retsinformation.dk/eli/lta/2010/1702"
+  ]
+ },
+ {
+  "id": "a18-1831",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden beskriver opgave og medlemmer; fondens strategiside viser ingen dokumenter fra udvalget.",
+  "mangler": "Dokumenter fra udvalget eller en liste over dem.",
+  "soegt": [
+   "https://amff.dk/om-fonden/det-videnskabelige-arbejdsmiljoeforskningsudvalg-dvu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-1832",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen nummer på siderne.",
+  "mangler": "Et nummer eller nummersystem for udvalget.",
+  "soegt": [
+   "https://amff.dk/om-fonden/det-videnskabelige-arbejdsmiljoeforskningsudvalg-dvu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-1834",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun medlemmernes udpegningsperiode står på siden; den siger intet om opdatering.",
+  "mangler": "Ord om, hvor ofte siden opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://amff.dk/om-fonden/det-videnskabelige-arbejdsmiljoeforskningsudvalg-dvu",
+   "https://amff.dk/strategi-og-baggrund"
+  ]
+ },
+ {
+  "id": "a18-2043",
+  "hvor": "raad-vildtforvaltningsraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2044",
+  "hvor": "raad-vildtforvaltningsraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets sider viser intet nummer for rådet; referaternes J.nr. er styrelsens sagsnummer.",
+  "mangler": "Et nummer eller nummersystem for rådet.",
+  "soegt": [
+   "https://vildtforvaltningsraadet.dk/om-vildtforvaltningsraadet",
+   "https://vildtforvaltningsraadet.dk/referater-og-moedematerialer"
+  ]
+ },
+ {
+  "id": "a18-2046",
+  "hvor": "raad-vildtforvaltningsraadet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Intet frekvensord."
+ }
+]

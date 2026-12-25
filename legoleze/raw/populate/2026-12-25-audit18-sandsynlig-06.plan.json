@@ -1,0 +1,1085 @@
+[
+ {
+  "id": "a18-2878",
+  "hvor": "kant min-miljoe|udsteder|bek-oversvoemmelsesrisiko",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Formodningen om dagens udstederrolle er erstattet af det dokumenterede navneskift.",
+  "grunde": [
+   "Teksten siger udstedt af Kystdirektoratet, men bekendtgørelsen er underskrevet af ministeren (Esben Lunde Larsen) i Miljø- og Fødevareministeriet; Kystdirektoratet står kun ved journalnummeret. Udstederen i teksten er altså ikke belagt."
+  ],
+  "tredje_citat": "Esben Lunde Larsen Hans Erik Cutoi-Toft Miljø- og Fødevareministeriet",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0128",
+  "hvor": "kilde-ean-afgoerelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0129",
+  "hvor": "kilde-ean-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9 vises, men ikke at nævnets afgørelser udsendes som kendelser eller er omfattet af bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0990",
+  "hvor": "kilde-godkendte-private-ankenaevn-liste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Listens tre afsnit ses, men ingen tekst siger, at der ikke findes en nummerering.",
+  "mangler": "Et udsagn om, at listen over godkendte private ankenævn er uden nummerering.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "1. Nævnenes Hus Nævnenes Hus skal foretage mediation i klager"
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren"
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "3. Lovbestemte tvistløsningsorganer Disciplinær- og klagenævnet for beskikkede bygningssagkyndige"
+   }
+  ],
+  "grunde": [
+   "Tre afsnit ses, men ingen tekst siger, at listen er uden nummerering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2938",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-bus-tog-og-metro",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3172",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevn-for-biler",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3173",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-feriehusudlejning",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3174",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-hotel-restaurant-og-turisme",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3175",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-ankenaevnet-for-tekniske-installationer",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3176",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-klagenaevnet-for-ejendomsformidling",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3177",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-pakkerejse-ankenaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3178",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-parkeringsklagenaevnet",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0203",
+  "hvor": "lov-mfkn-loven.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0243",
+  "hvor": "naevn-byggeklageenheden.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0244",
+  "hvor": "naevn-byggeklageenheden.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Type og virke ses, men ingen side placerer enheden under Børne-, Ældre- og Boligministeriet.",
+  "mangler": "Et udsagn om, hvilket ministerium Byggeklageenheden hører under.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/byggeklageenheden/",
+    "citat": "Byggeklageenheden behandler klager over kommunernes afgørelser efter byggeloven og regler udstedt i medfør af byggeloven."
+   }
+  ],
+  "grunde": [
+   "Ingen tekst placerer Byggeklageenheden under Børne-, Ældre- og Boligministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0247",
+  "hvor": "naevn-energiklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Anvendelsen af § 9 på nævnets afgørelser og anonymiseringen vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0248",
+  "hvor": "naevn-energiklagenaevnet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Ressorten er vist med bekendtgørelse af 30/11 2026, der træder i kraft 1/1 2027, men beskriver ministerens beføjelse efter gældende lov.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+    "citat": "§ 1. Energiklagenævnet er klageinstans for administrative afgørelser, når det er fastsat ved lov eller i henhold til lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/468",
+    "citat": "§ 2. Energiklagenævnet nedsættes af erhvervsministeren."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+    "citat": "§ 3. Beføjelsen til at beskikke sagkyndige medlemmer af Energiklagenævnet, som efter § 2 stk. 1, i lov om Energiklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes hus."
+   }
+  ],
+  "tredje_citat": "Martin Lidegaard John Grøne Erhvervsministeriet",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0249",
+  "hvor": "naevn-erhvervsankenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9 vises, men ikke at nævnets afgørelser udsendes som kendelser eller er omfattet af bestemmelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0250",
+  "hvor": "naevn-erhvervsankenaevnet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Ressorten er vist med bekendtgørelse af 30/11 2026, der træder i kraft 1/1 2027, men beskriver ministerens beføjelse efter gældende lov.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/1374",
+    "citat": "§ 1. Erhvervsankenævnet er klageinstans for administrative afgørelser i det omfang, det fastsættes ved lov eller i henhold til lov."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+    "citat": "§ 4. Beføjelsen til at beskikke sagkyndige medlemmer af Erhvervsankenævnet, som efter § 2, stk. 2, 1. pkt., i lov om Erhvervsankenævnet, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes hus."
+   }
+  ],
+  "tredje_citat": "Martin Lidegaard John Grøne Erhvervsministeriet",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0255",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.tidligere_navne[Sekretariatet for Fødevare- og Veterinærklager]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Bemærkningen »kortvarigt« er forkert: navnet blev brugt til 31. januar 2011.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+    "felt": "tidligere_navne",
+    "navn": "Sekretariatet for Fødevare- og Veterinærklager",
+    "periode": "fra februar 2008 til 31. januar 2011, hvorefter navnet var Fødevare- og Veterinærklager og fra april 2011 Fødevareministeriets Klagecenter",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2008/58",
+      "citat": "§ 1. Sekretariatet for Fødevare- og Veterinærklager er en myndighed under Ministeriet for Fødevarer, Landbrug og Fiskeri."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2008/58",
+      "citat": "§ 5. Bekendtgørelsen træder i kraft den 9. februar 2008."
+     },
+     {
+      "url": "https://www.retsinformation.dk/api/pdf/132810",
+      "citat": "Ved brev af 13. marts 2008 oplyste Sekretariatet for Fødevare- og Veterinærklager Dem om, at Fødevarestyrelsen pr. 1. februar 2008 havde overdraget Deres klagesag til sekretariatet for videre behandling"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/48",
+      "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. februar 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 58 af 6. februar 2008 om Sekretariatet for Fødevare- og Veterinærklager."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/48",
+      "citat": "§ 1. Fødevare- og Veterinærklager er en myndighed under Ministeriet for Fødevarer, Landbrug og Fiskeri."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2013/252",
+      "citat": "Sekretariatet for Fødevare- og Veterinærklager har ændret navn til: »Fødevareministeriets Klagecenter«."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0256",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.tidligere_navne[Fødevareministeriets Klagecenter]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Navnet begyndte i april 2011, ikke ca. 2008, og blev brugt efter januar 2015.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+    "felt": "tidligere_navne",
+    "navn": "Fødevareministeriets Klagecenter",
+    "periode": "fra april 2011; brugt mindst til maj 2015 og i april 2016 omtalt som det tidligere navn",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/282",
+      "citat": "Bekendtgørelsen træder i kraft den 8. april 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 48 af 19. januar 2011 om Fødevare- og Veterinærklager."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2011/48",
+      "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. februar 2011. Stk. 2. Samtidig ophæves bekendtgørelse nr. 58 af 6. februar 2008 om Sekretariatet for Fødevare- og Veterinærklager."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/513",
+      "citat": "Bekendtgørelsen træder i kraft den 1. maj 2015. Stk. 2. Bekendtgørelse nr. 560 af 28. maj 2014 om Fødevareministeriets Klagecenters opgaver og beføjelser ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2015/68",
+      "citat": "§ 29. Afgørelser truffet af NaturErhvervstyrelsen kan påklages til Fødevareministeriets Klagecenter."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/retsinfo/2016/9371",
+      "citat": "afgørelser fra Klagecenteret for Fødevarer, Landbrug og Fiskeri (tidligere Fødevareministeriets Klagecenter)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0257",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Teksten udelod mellemnavnet Fødevare- og Veterinærklager, som myndigheden havde fra 1/2 2011 indtil april 2011.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0260",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Arbejdsbemærkning om FAOLEX og ukendte årstal er erstattet af numre og årstal fra bekendtgørelserne selv.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0261",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0262",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0269",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0270",
+  "hvor": "naevn-miljoe-og-foedevareklagenaevnet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Ressorten er vist med bekendtgørelse af 30/11 2026, der træder i kraft 1/1 2027, men beskriver ministerens beføjelse efter gældende lov.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet",
+    "citat": "Nævnet behandler klager over afgørelser truffet efter, natur-, miljø-, landbrug-, fiskeri- og fødevareområdet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+    "citat": "§ 8. Beføjelsen til at beskikke sagkyndige medlemmer, suppleanter og ad hoc-medlemmer af Miljø- og Fødevareklagenævnet, som efter § 2, stk. 1, nr. 3, stk. 4, 2. pkt. og § 3, stk. 2, 2. pkt. i lov om Miljø- og Fødevareklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes Hus."
+   }
+  ],
+  "tredje_citat": "Martin Lidegaard John Grøne Erhvervsministeriet",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-2912",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-foedevarestyrelsen",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Lovene har forbeholdet »hvis ikke andet er fastsat«, og nævnslovens § 17 har et tilsvarende forbehold; begge manglede.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3169",
+  "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|naevn-plantenyhedsnaevnet",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0276",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet og Miljøklagenævnet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "naevn-natur-og-miljoeklagenaevnet",
+    "felt": "tidligere_navne",
+    "navn": "Naturklagenævnet og Miljøklagenævnet",
+    "periode": "–31/12/2010 (to selvstændige nævn, sammenlagt 1/1/2011)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 4. Verserende sager i Miljøklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 5. Verserende sager i Naturklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "I lov nr. 484 af 11. maj 2010 om ændring af lov om naturbeskyttelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "1. § 28, stk. 1, affattes således: Stk. 1. Loven træder i kraft den 1. januar 2011"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "»Miljøklagenævnet« ændres til: »Natur- og Miljøklagenævnet«"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "»Naturklagenævnet« til: »Natur- og Miljøklagenævnet«"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0277",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Naturklagenævnet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "naevn-natur-og-miljoeklagenaevnet",
+    "felt": "tidligere_navne",
+    "navn": "Naturklagenævnet",
+    "periode": "–31/12/2010 (sammenlagt med Miljøklagenævnet til Natur- og Miljøklagenævnet pr. 1/1/2011)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 4. Verserende sager i Miljøklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 5. Verserende sager i Naturklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "I lov nr. 484 af 11. maj 2010 om ændring af lov om naturbeskyttelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "1. § 28, stk. 1, affattes således: Stk. 1. Loven træder i kraft den 1. januar 2011"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "»Naturklagenævnet« til: »Natur- og Miljøklagenævnet«"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0278",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.tidligere_navne[Miljøklagenævnet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "naevn-natur-og-miljoeklagenaevnet",
+    "felt": "tidligere_navne",
+    "navn": "Miljøklagenævnet",
+    "periode": "–31/12/2010 (sammenlagt med Naturklagenævnet til Natur- og Miljøklagenævnet pr. 1/1/2011)",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 4. Verserende sager i Miljøklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "Stk. 5. Verserende sager i Naturklagenævnet, der ikke er færdigbehandlet ved lovens ikrafttræden, færdigbehandles efter lov om Natur- og Miljøklagenævnet af Natur- og Miljøklagenævnet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "I lov nr. 484 af 11. maj 2010 om ændring af lov om naturbeskyttelse"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/1608",
+      "citat": "1. § 28, stk. 1, affattes således: Stk. 1. Loven træder i kraft den 1. januar 2011"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2010/484",
+      "citat": "»Miljøklagenævnet« ændres til: »Natur- og Miljøklagenævnet«"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0280",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF er vist; ingen HTML-liste eller afgørelser som tekst er set, da portalen kræver script.",
+  "mangler": "At nævnets afgørelser eller en liste over dem findes som HTML.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+    "citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser, som hedder ”PKNO” samt principielle afgørelser fra Natur- og Miljøklagenævnet, som hed ”NoMo”."
+   },
+   {
+    "url": "https://naevneneshus.dk/media/jwxhyxka/nomo-oversigt.pdf",
+    "citat": "Samlet oversigt over Natur- og miljøklagenævnets principielle afgørelser Nr. 1 – 185"
+   }
+  ],
+  "grunde": [
+   "PDF vises; at nævnets afgørelser eller en liste findes som HTML, siger intet citat udtrykkeligt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0281",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0290",
+  "hvor": "naevn-planklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0291",
+  "hvor": "naevn-planklagenaevnet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "begrundelse": "Ressorten er vist med bekendtgørelse af 30/11 2026, der træder i kraft 1/1 2027, men beskriver ministerens beføjelse efter gældende lov.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf",
+    "citat": "Planklagenævnet er et uafhængigt domstolslignende klagenævn."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1103",
+    "citat": "§ 12. Beføjelsen til at udpege sagkyndige medlemmer og suppleanter for disse af Planklagenævnet, som efter § 2, stk. 1, nr. 3-6 og stk. 3, 2. pkt., 2. led, i lov om Planklagenævnet, er tillagt erhvervs- og konkurrencekraftsministeren, udøves af direktøren for Nævnenes Hus."
+   }
+  ],
+  "tredje_citat": "Martin Lidegaard John Grøne Erhvervsministeriet",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0976",
+  "hvor": "org-ankenaevnet-for-forsikring.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "kendelsen ikke indeholder oplysninger om dit eller tredjemands navn",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0971",
+  "hvor": "org-godkendte-private-ankenaevn.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Parentesen om Erhvervs- og vækstministeren er forældet; lov 640/2024 har ændret betegnelsen til erhvervsministeren.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0509",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2886",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|plan-natura2000-planer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "ny_hvor": [
+   "kant sty-miljoestyrelsen|udsteder|plan-natura2000-planer"
+  ],
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Planerne har Miljøstyrelsen som udgiver, ikke Styrelsen for Grøn Arealomlægning og Vandmiljø.",
+  "tredje_citat": "Miljøstyrelsen har derfor udarbejdet en strategisk miljøvurdering (SMV) for hver af de 257 Natura 2000-planer",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3186",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|delegation|kommune-alle",
+  "felt": "kant:delegation",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3191",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|tilsyn|lov-naturbeskyttelsesloven",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Miljøministeren påser overholdelsen af reglerne i § 8 og § 9 om klitfredning, § 15 om strandbeskyttelseslinjen, kapitel 5 om beskyttelse af plante- og dyrearter m.v. og kapitel 8 a om naturnationalparker.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3192",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsen offentliggør afgørelser på Danmarks Miljøportal; intet siger, at den udgiver eller driver fredningsregisteret.",
+  "mangler": "Et udsagn om, at Styrelsen for Grøn Arealomlægning og Vandmiljø udgiver eller driver fredningsregisteret.",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/om-os/persondatabeskyttelse/fredningssager-og-fredningserstatningssager",
+    "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø offentliggør fredningsforslag og fredningsafgørelser på Danmarks Miljøportal"
+   }
+  ],
+  "grunde": [
+   "Styrelsen offentliggør afgørelser på Danmarks Miljøportal, men intet viser, at den udgiver eller driver fredningsregisteret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0534",
+  "hvor": "sty-kystdirektoratet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden nævner ikke Kystdirektoratet, så den kan ikke vises at være direktoratets egen.",
+  "mangler": "En tekst på mst.dk, der siger, at siden er Kystdirektoratets.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+    "citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet. Fremover vil hele organisationen derfor optræde under navnet Miljøstyrelsen."
+   }
+  ],
+  "grunde": [
+   "Intet viser, at siden mst.dk/erhverv/kyster-og-klimatilpasning er Kystdirektoratets egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0535",
+  "hvor": "sty-kystdirektoratet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0536",
+  "hvor": "sty-kystdirektoratet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "»Seneste« og »mindst tilbage til« kan ikke ses af to enkeltafgørelser; værdien angiver nu de viste datoer.",
+  "grunde": [
+   "Datoer på to enkelte afgørelser siger hverken, at siden opdateres, eller hvilken periode den dækker. Værdien under frekvens indeholder ingen frekvens, og versionshistorikken er kun én afgørelses dato."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0537",
+  "hvor": "sty-kystdirektoratet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Direktoratet optræder efter september 2026 under navnet Miljøstyrelsen; ingen side viser det som aktiv, selvstændig styrelse af typen direktorat.",
+  "mangler": "Et udsagn om, at Kystdirektoratet i dag er et aktivt direktorat.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+    "citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet. Fremover vil hele organisationen derfor optræde under navnet Miljøstyrelsen."
+   },
+   {
+    "url": "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
+    "citat": "Som følge af ressortændringer i medfør af den kgl. resolution af 29. august 2024 omfatter Miljøstyrelsens opgaveportefølje også Kystdirektoratets myndighedsopgaver på kyst- og søterritorieområdet."
+   }
+  ],
+  "grunde": [
+   "Intet viser Kystdirektoratet som aktivt, selvstændigt direktorat i dag; det er fuldt integreret i Miljøstyrelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2806",
+  "hvor": "kant min-miljoe|delegation|sty-kystdirektoratet",
+  "felt": "kant:delegation",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "grunde": [
+   "Delegationen fra 2020 lå til Kystdirektoratet under Naturstyrelsen; intet viser, at den stadig gælder efter overførslen til Miljøstyrelsen i 2024."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2872",
+  "hvor": "kant sty-kystdirektoratet|tilsyn|kommune-alle",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Direktoratet modtager og sammenfatter planerne; ingen side siger, at det fører tilsyn med kommunerne.",
+  "mangler": "Et udsagn om, at Kystdirektoratet fører tilsyn med kommunerne eller er kompetent myndighed over for dem.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf",
+    "citat": "Risikostyringsplanerne skal vedtages og afleveres til Kystdirektoratet med deadline den 22. oktober 2027. De sammenfattes derefter af Kystdirektoratet og indgives til EU Kommissionen den 22. december 2027."
+   }
+  ],
+  "grunde": [
+   "Planer afleveres til og sammenfattes af direktoratet, men intet siger, at det fører tilsyn med kommunerne eller er kompetent myndighed."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0548",
+  "hvor": "sty-naevnenes-hus.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; ingen vilkår fra kilden selv er fundet på den åbnede side.",
+  "mangler": "Kildens egne vilkår eller en officiel tekst, der siger, at netop disse afgørelser er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun ophavsretslovens § 9 vises; ingen vilkår eller officiel tekst siger, at netop disse afgørelser er uden ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0549",
+  "hvor": "sty-naevnenes-hus.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.em.dk/ministeriet/organisation/koncernens-organisation",
+    "citat": "Styrelser under Erhvervsministeriet Erhvervsstyrelsen Konkurrence- og Forbrugerstyrelsen Patent- og Varemærkestyrelsen Søfartsstyrelsen Nævnenes Hus Fødevarestyrelsen"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ }
+]

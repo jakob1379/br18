@@ -1,0 +1,736 @@
+[
+ {
+  "id": "a18-3045",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|udsteder|kilde-cpr-orienteringsbreve",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1251",
+  "hvor": "kilde-dkpto-tidender.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "grunde": [
+   "Siden viser særtidender og årsregistre til 2017, men siger ikke, at den er det digitale arkiv Tidender. Styrelsens nyhed 22-10-2026 beskriver Tidender som et selvstændigt system med meddelelser om rettigheder; dets adresse er ikke vist."
+  ],
+  "tredje_citat": "Tidender er Patent- og Varemærkestyrelsens digitale arkiv og indeholder meddelelser om offentliggjorte rettigheder inden for patent, varemærke og design.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0127",
+  "hvor": "kilde-ds-webshop.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'Ikke angivet' og 'hvor langt tilbage det går, er ukendt' (arbejdsbemærkninger om fravær, som ingen side udsiger).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2250",
+  "hvor": "org-nationalmuseet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "natmus.dk henviser til det nye websted www.nationalmuseet.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2578",
+  "hvor": "org-pakkerejse-ankenaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0712",
+  "hvor": "org-patienterstatningen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: '(listen vises først, når siden åbnes i en browser)', en arbejdsbemærkning uden belæg.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3124",
+  "hvor": "kant min-kultur|klageinstans|org-rigsarkivet",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Loven træder i kraft den 1. januar 2021.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2182",
+  "hvor": "org-soroe-akademis-skole.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2270",
+  "hvor": "org-team-danmark.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2775",
+  "hvor": "org-trafikselskaber.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Lov og standardvedtægt viser, at selskaberne fastsætter og beslutter takster og kontrolafgift, men nævner ingen dokumenttype.",
+  "mangler": "At trafikselskaberne udsteder dokumenter af typerne takster/billetteringssystemer og kontrolafgift/ekspeditionsgebyr (kilderne viser opgaver og beføjelser, ikke dokumenttyper).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+    "citat": "§ 29. Et trafikselskab kan fastsætte kontrolafgift og ekspeditionsgebyr for passagerer, der ikke foreviser gyldig rejsehjemmel (billet eller kort)."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/955",
+    "citat": "4. takster og billetteringssystemer for den trafik, der varetages af selskabet, herunder kontrolafgift"
+   }
+  ],
+  "grunde": [
+   "Loven viser beføjelser til takster og kontrolafgift, men ingen af de angivne dokumenttyper."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0387",
+  "hvor": "plan-affaldsplan.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0393",
+  "hvor": "plan-jordforurening-indsatsplaner.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser kun Region Nordjyllands planer. Ingen fælles side for regionerne fundet.",
+  "mangler": "En side, der er de regionale indsatsplaners egen; den registrerede er kun Region Nordjyllands oversigt.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0407",
+  "hvor": "plan-raastofplan.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1600",
+  "hvor": "raad-aeldreraad.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Borger.dk er en generel borgerside, ikke ældrerådenes egen. Ældrerådene er kommunale; ingen fælles egen side fundet.",
+  "mangler": "En side, der er ældrerådenes egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1630",
+  "hvor": "raad-aldersvenligt-danmark.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'ikke ved lov', et fravær som ingen side udsiger.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2086",
+  "hvor": "raad-cybersikkerhedsraadet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: '(ikke ved lov)', et fravær som siden ikke udsiger.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1897",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0800",
+  "hvor": "raad-det-centrale-handicapraad.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: at årsberetningerne hentes som PDF; kun en årsrapport er åbnet som PDF.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2122",
+  "hvor": "raad-det-nationale-integrationsraad.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0868",
+  "hvor": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1615",
+  "hvor": "raad-folkeoplysningsudvalg.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven siger, at virksomheden inddrages ved udvalget før politik, budget og tilskudsregler; hverken udtalelse eller et andet dokument nævnes.",
+  "mangler": "En udtalelse (eller anden dokumenttype) fra folkeoplysningsudvalget til kommunalbestyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1115",
+    "citat": "§ 35. Kommunalbestyrelsen skal sikre, at den folkeoplysende virksomhed i kommunen inddrages ved det i stk. 2 nævnte udvalg i alle sammenhænge af generel betydning for denne virksomhed"
+   }
+  ],
+  "grunde": [
+   "§ 35 viser udvalgets inddragelse, men hverken udtalelse eller anden dokumenttype til kommunalbestyrelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2020",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets fælles oversigt over råd og udvalg; ingen egen udvalgsside fundet.",
+  "mangler": "En side, der er det rådgivende udvalgs egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2027",
+  "hvor": "raad-kemikalieforum.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun ministeriets oversigts- og emnesider omtaler forummet.",
+  "mangler": "En side, der er Kemikalieforums egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1100",
+  "hvor": "raad-kirkegaardsbestyrelser.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1595",
+  "hvor": "raad-kommunale-handicapraad.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Begge sider omtaler rådene; ingen er deres egen.",
+  "mangler": "En side, der er de kommunale handicapråds egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2038",
+  "hvor": "raad-kosmetikraadet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fælles side om videncentre og råd; ingen egen side fundet.",
+  "mangler": "En side, der er Kosmetikrådets egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1945",
+  "hvor": "raad-loenningsraadet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er en publikationsside om rådet, ikke rådets egen side.",
+  "mangler": "En side, der er Lønningsrådets egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2032",
+  "hvor": "raad-miljoeskadeudvalget.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets fælles oversigt over råd og udvalg; ingen egen udvalgsside fundet.",
+  "mangler": "En side, der er Miljøskadeudvalgets egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1121",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets vejledningsside om anerkendelse; ingen henvisning til en egen udvalgsside.",
+  "mangler": "En side, der er udvalgets egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1605",
+  "hvor": "raad-skolebestyrelser.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets emneside; skolebestyrelserne er lokale organer uden en fælles egen side.",
+  "mangler": "En side, der er skolebestyrelsernes egen.",
+  "grunde": [
+   "Intet belæg for, at adressen er organets eller planernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1821",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2060",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2195",
+  "hvor": "raad-unesco-nationalkommissionen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1830",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0435",
+  "hvor": "reg-lbf-regulativer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'uden numre', som siden ikke siger.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0441",
+  "hvor": "std-dansk-standard.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'Ikke angivet' og 'hvor langt tilbage det går, er ukendt' (arbejdsbemærkninger om fravær, som ingen side udsiger).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0445",
+  "hvor": "std-ds-418.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dansk Standards nyheder viser kun revisionen i 2026, den første siden 2011.",
+  "mangler": "Udgavehistorikken før 2011 (5. udgave 1986 og fire tillæg), udgivelsesdatoen, Ret.1:2026 og et ord for hyppighed.",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+    "citat": "Den danske standard DS 418, Beregning af bygningers varmetab, er netop udkommet i en opdateret version for første gang siden 2011."
+   }
+  ],
+  "grunde": [
+   "Kun 2026-revisionen efter 2011 er vist; udgaver før 2011, Ret.1:2026, udgivelsesdato og hyppighed mangler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0456",
+  "hvor": "std-ds-en-1717.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dansk Standard viser 2025-udgaven (tilbagetrukket) og 2025+A1:2026. De øvrige kilder er private forhandlere og tæller ikke.",
+  "mangler": "Udgaverne fra 2001 og 2002 (2. udgave, IDT EN 1717:2000) og at hyppigheden følger CEN-revisioner.",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS/EN 1717:2025+A1:2026"
+   },
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS/EN 1717:2025 (Tilbagetrukket)"
+   }
+  ],
+  "grunde": [
+   "2025 og 2025+A1:2026 er vist; udgaverne 2001 og 2002 og hyppigheden efter CEN-revisioner mangler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0462",
+  "hvor": "std-ds-en-iso-iec-17024.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden blokeret: iso.org afviste værktøjet (ukendt) på begge adresser; der er ingen kopi, og citatet skal stå på iso.org selv.",
+  "grunde": [
+   "Intet belæg: iso.org afviste værktøjet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0464",
+  "hvor": "std-ds-standarder-br18.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden blokeret: webshop.ds.dk gav ukendt (tom side eller robotkontrol), og citatet skal stå på dette domæne.",
+  "grunde": [
+   "Intet belæg: webshop.ds.dk var tom eller bag robotkontrol."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3046",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|tilsyn|sty-danmarks-statistik",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "3) fra Indenrigs- og Boligministeriet: Danmarks Statistik",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0494",
+  "hvor": "sty-dataforsyning-og-infrastruktur.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden mangler: begge sider på klimadatastyrelsen.dk fra registret findes ikke længere (død). Styrelsen er omdøbt, og intet andet officielt sted viser dens egen side.",
+  "grunde": [
+   "Intet belæg: de registrerede sider findes ikke længere."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2961",
+  "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "§ 4. Digitaliseringsministeren kan fastsætte regler med henblik på at forpligte udbydere af elektroniske kommunikationsnet eller -tjenester",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1042",
+  "hvor": "sty-familieretshuset.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0948",
+  "hvor": "sty-forligsinstitutionen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Siden siger intet om bindende virkning ('vejledende' ændret til ukendt). Taget ud: bemærkningen om 'Meddelelser (ikke gennemgået)'.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0771",
+  "hvor": "sty-hjemrejsestyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0652",
+  "hvor": "sty-motorstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: 'Seneste sete', en arbejdsbemærkning; ingen side viser, at nyheden er den seneste.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0993",
+  "hvor": "sty-patent-og-varemaerkestyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: at de to nyheder er de seneste; det viser ingen side.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3086",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|klageinstans|sty-rigsombudsmanden-paa-faeroeerne",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0645",
+  "hvor": "sty-skattestyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: bemærkningerne om browser og sitemap.xml, arbejdsnoter uden belæg.",
+  "handling": "loeft"
+ }
+]

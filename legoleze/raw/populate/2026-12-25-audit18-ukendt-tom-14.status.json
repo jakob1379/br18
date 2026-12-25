@@ -1,0 +1,439 @@
+[
+ {
+  "id": "a18-2607",
+  "hvor": "org-pandektes.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2608",
+  "hvor": "org-pandektes.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. HTML og PDF udeladt: ikke vist, indholdet ligger bag login."
+ },
+ {
+  "id": "a18-2611",
+  "hvor": "org-pandektes.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kilden er virksomhedens egen produktside."
+ },
+ {
+  "id": "a18-1330",
+  "hvor": "org-professionshoejskolerne.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Styrelsens side viser ingen adgang til dokumenter. Professionshøjskolernes fælles videndatabase (www.ucviden.dk) afviste hentning, så adgangsformerne kunne ikke aflæses."
+ },
+ {
+  "id": "a18-1331",
+  "hvor": "org-professionshoejskolerne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppen har intet eget nummer på styrelsens side; videndatabasen afviste hentning.",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for professionshøjskolerne som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "WebSearch: professionshøjskolerne samlet publikationer database fælles identifikator"
+  ]
+ },
+ {
+  "id": "a18-1333",
+  "hvor": "org-professionshoejskolerne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen oplysning på styrelsens side; videndatabasen afviste hentning.",
+  "mangler": "Ord om, hvor ofte professionshøjskolernes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/professionshoejskoler/",
+   "WebSearch: professionshøjskolerne samlet publikationer database fælles identifikator"
+  ]
+ },
+ {
+  "id": "a18-2785",
+  "hvor": "org-raadet-for-sikker-trafik.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2786",
+  "hvor": "org-raadet-for-sikker-trafik.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2788",
+  "hvor": "org-raadet-for-sikker-trafik.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun årstal på de enkelte rapporter; 'følger løbende med' handler om trafiksikkerheden, ikke om kilden.",
+  "belaeg": [
+   {
+    "url": "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/",
+    "citat": "Rådet for Sikker Trafik følger løbende med i udviklingen i trafiksikkerheden i Danmark."
+   }
+  ],
+  "mangler": "Ord om, hvor ofte analyser og faktaark opdateres, eller hvilken periode oversigten dækker.",
+  "soegt": [
+   "https://www.sikkertrafik.dk/om-os/det-gor-vi/",
+   "https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/"
+  ]
+ },
+ {
+  "id": "a18-2644",
+  "hvor": "org-regionale-tv2-virksomheder.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne; virksomhedernes egne sider er ikke gennemgået."
+ },
+ {
+  "id": "a18-2645",
+  "hvor": "org-regionale-tv2-virksomheder.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppen af otte virksomheder har intet fælles nummer på styrelsens side.",
+  "mangler": "CVR-, EAN- eller andet nummer for de regionale TV 2-virksomheder som gruppe.",
+  "soegt": [
+   "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser/radio-og-tv-naevnets-udtalelser/",
+   "WebSearch: regionale TV 2-virksomheder CVR årsrapport public service-redegørelser"
+  ]
+ },
+ {
+  "id": "a18-2647",
+  "hvor": "org-regionale-tv2-virksomheder.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Gælder kun public service-redegørelserne."
+ },
+ {
+  "id": "a18-2200",
+  "hvor": "org-rigsarkivet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF, API og bulk udeladt: ikke vist på de åbnede sider."
+ },
+ {
+  "id": "a18-2201",
+  "hvor": "org-rigsarkivet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2203",
+  "hvor": "org-rigsarkivet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen opdateringsoplysning på siderne. Siden om Arkivalieronline kunne ikke hentes, og siden blev derefter ikke brugt mere.",
+  "mangler": "Ord om, hvor ofte Rigsarkivets samlinger eller vejledninger opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.rigsarkivet.dk/om-os/",
+   "https://www.rigsarkivet.dk/vejledninger-i-samlinger/",
+   "https://www.rigsarkivet.dk/vejledning/rigsarkivets-vejledninger-a-z/",
+   "https://www.rigsarkivet.dk/om-os/strategi/"
+  ]
+ },
+ {
+  "id": "a18-0372",
+  "hvor": "org-statsanerkendte-museer.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Nummerering af museernes arkæologiske beretninger, ikke CVR-numre."
+ },
+ {
+  "id": "a18-0373",
+  "hvor": "org-statsanerkendte-museer.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Vilkårene gælder styrelsens kort og register, hvor museernes dokumentation ligger; museernes egne sider kan have andre."
+ },
+ {
+  "id": "a18-0374",
+  "hvor": "org-statsanerkendte-museer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Versionshistorik ikke vist."
+ },
+ {
+  "id": "a18-2271",
+  "hvor": "org-team-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2272",
+  "hvor": "org-team-danmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2274",
+  "hvor": "org-team-danmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst."
+ },
+ {
+  "id": "a18-2640",
+  "hvor": "org-tv2-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2641",
+  "hvor": "org-tv2-danmark.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2642",
+  "hvor": "org-tv2-danmark.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen hyppighed oplyst."
+ },
+ {
+  "id": "a18-1322",
+  "hvor": "org-universiteterne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Adgangsformer til de otte universiteters dokumenter som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ]
+ },
+ {
+  "id": "a18-1323",
+  "hvor": "org-universiteterne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Et fælles nummersystem, CVR- eller EAN-nummer for universiteterne som gruppe.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ]
+ },
+ {
+  "id": "a18-1325",
+  "hvor": "org-universiteterne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Otte selvstændige institutioner; styrelsens side oplyser intet om dette, og der er ikke fundet en fælles kilde fra universiteterne.",
+  "mangler": "Ord om, hvor ofte universiteternes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://ufsn.dk/uddannelse/de-videregaaende-uddannelsesinstitutioner/universiteter/",
+   "WebSearch: otte danske universiteter fælles adgang til publikationer forskningsportal opdateres CVR"
+  ]
+ },
+ {
+  "id": "a18-1549",
+  "hvor": "org-vive.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1550",
+  "hvor": "org-vive.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1552",
+  "hvor": "org-vive.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun datoer på enkelte udgivelser; 'hver uge' gælder nyhedsbrevet.",
+  "mangler": "Ord om, hvor ofte udgivelsesoversigten opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://www.vive.dk/da/om-vive/",
+   "https://www.vive.dk/da/udgivelser/"
+  ]
+ },
+ {
+  "id": "a18-1601",
+  "hvor": "raad-aeldreraad.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Adgangsformer til de kommunale ældreråds dokumenter som gruppe.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ]
+ },
+ {
+  "id": "a18-1602",
+  "hvor": "raad-aeldreraad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Et nummersystem eller CVR-nummer for ældrerådene.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ]
+ },
+ {
+  "id": "a18-1604",
+  "hvor": "raad-aeldreraad.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Et råd pr. kommune uden fælles side; borger.dk oplyser intet om dette.",
+  "mangler": "Ord om, hvor ofte ældrerådenes dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch: kommunale ældreråd offentliggørelse af høringssvar og referater hjemmeside CVR"
+  ]
+ },
+ {
+  "id": "a18-1309",
+  "hvor": "raad-akkrediteringsraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1310",
+  "hvor": "raad-akkrediteringsraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Numrene er styrelsens, ikke rådets egne; det står i værdien."
+ },
+ {
+  "id": "a18-1312",
+  "hvor": "raad-akkrediteringsraadet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1631",
+  "hvor": "raad-aldersvenligt-danmark.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1632",
+  "hvor": "raad-aldersvenligt-danmark.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Sidens CVR- og EAN-numre er Ældreministeriets, ikke rådets.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "Hjemmesiden Aldersvenligt.dk er drevet og ejet af Ældreministeriet. Ældreministeriet Holbergsgade 6, 1057 København K CVR-nr.: 45067033"
+   }
+  ],
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets papirer.",
+  "soegt": [
+   "https://aldersvenligt.dk/raadet/",
+   "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf"
+  ]
+ },
+ {
+  "id": "a18-1634",
+  "hvor": "raad-aldersvenligt-danmark.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden siger kun, at den ikke opdateres under folketingsvalget; det er en forbigående pause, ikke en opdateringspraksis.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget."
+   }
+  ],
+  "mangler": "En hyppighed eller en dækket periode for rådets side og papirer.",
+  "soegt": [
+   "https://aldersvenligt.dk/raadet/",
+   "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-alderisme.pdf"
+  ]
+ },
+ {
+  "id": "a18-0422",
+  "hvor": "raad-arbejdsmiljoeraadet.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Rådet er nedlagt; siden står som historisk hjemmeside."
+ },
+ {
+  "id": "a18-0423",
+  "hvor": "raad-arbejdsmiljoeraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Beskriver den historiske hjemmeside efter nedlæggelsen."
+ },
+ {
+  "id": "a18-0424",
+  "hvor": "raad-arbejdsmiljoeraadet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken om-siden, privatlivspolitikken eller årsberetningen 2020 siger noget om genbrug.",
+  "mangler": "Sidens egne vilkår for genbrug eller ophavsret.",
+  "soegt": [
+   "https://www.amr.dk/om-arbejdsmiljoeraadet",
+   "https://amr.dk/privatlivspolitik",
+   "https://amr.dk/media/18594/aarsberetning-2020.pdf"
+  ]
+ },
+ {
+  "id": "a18-2087",
+  "hvor": "raad-cybersikkerhedsraadet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rådets side beskriver opgaver og medlemmer, men lister ingen dokumenter fra rådet.",
+  "mangler": "Rådets egne dokumenter eller en liste over dem (tekst eller PDF).",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/",
+   "WebSearch: Cybersikkerhedsrådet anbefalinger publikation pdf samsik.dk"
+  ]
+ },
+ {
+  "id": "a18-2088",
+  "hvor": "raad-cybersikkerhedsraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Sidernes CVR- og EAN-numre er Styrelsen for Samfundssikkerheds.",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+    "citat": "Styrelsen for Samfundssikkerhed Datavej 20 3460 Birkerød Tlf. +45 4516 1666 samsik@samsik.dk CVR: 41575727"
+   }
+  ],
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets dokumenter.",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/"
+  ]
+ },
+ {
+  "id": "a18-2090",
+  "hvor": "raad-cybersikkerhedsraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun funktionsperioder og medlemmer; intet om opdatering af en kilde.",
+  "mangler": "Ord om, hvor ofte rådet offentliggør eller opdaterer, eller hvilken periode materialet dækker.",
+  "soegt": [
+   "https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/artikler/2026/12/cybersikkerhedsraadet-nedsaettes-for-en-ny-periode/"
+  ]
+ },
+ {
+  "id": "a18-1898",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1899",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen numre på siderne.",
+  "mangler": "CVR-, EAN- eller andet nummer for bestyrelsen eller en nummerering af dens materiale.",
+  "soegt": [
+   "https://erhvervsfremmebestyrelsen.dk/mission",
+   "https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder",
+   "https://erhvervsfremmebestyrelsen.dk/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-1901",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2255",
+  "hvor": "raad-dansk-tegnsprogsraad.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. HTML udeladt: ingen liste over rådets dokumenter som tekst på siden."
+ },
+ {
+  "id": "a18-2256",
+  "hvor": "raad-dansk-tegnsprogsraad.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken rådets side eller forretningsordenen har numre.",
+  "mangler": "CVR-, EAN- eller andet nummer for rådet eller en nummerering af dets dokumenter.",
+  "soegt": [
+   "https://dsn.dk/dansk-tegnsprog/organisation/dansk-tegnsprogsraad/",
+   "https://dsn.dk/wp-content/uploads/2022/12/Forretningsorden_revideret2022_endeligt.pdf"
+  ]
+ },
+ {
+  "id": "a18-2258",
+  "hvor": "raad-dansk-tegnsprogsraad.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bygger på forretningsordenen af 24. oktober 2022, som rådets side stadig henviser til; offentliggjorte referater er ikke set."
+ }
+]

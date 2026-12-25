@@ -1,0 +1,723 @@
+[
+ {
+  "id": "a18-1728",
+  "hvor": "kilde-lovregister-for-faeroeerne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kildens egne sider og registerets forord nævner udgivelsen, men ingen regel om den.",
+  "mangler": "En regel om, at lovregisteret skal udgives, eller under hvilken det udgives",
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.fo/media/wl0c2lqy/udgivet-lovregister-for-faeroeerne-2-kvt-2026.pdf",
+    "citat": "Lovregister for Færøerne er en videreførelse af Færøsk Lovregister, som gennem en længere årrække blev udgivet af Færøernes landsstyre og Rigsombudsmanden på Færøerne i fællesskab."
+   }
+  ],
+  "grunde": [
+   "Ingen regel om registerets udgivelse; citatet fortæller kun, at det viderefører Færøsk Lovregister."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1729",
+  "hvor": "kilde-lovregister-for-faeroeerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Beskriver registerets egen henvisningsform, ikke et selvstændigt nummer for kilden.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1730",
+  "hvor": "kilde-lovregister-for-faeroeerne.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken registerets side, PDF-udgaven eller udgivelsessiderne har vilkår om ophavsret eller genbrug.",
+  "mangler": "Sidens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Ingen vilkår om ophavsret eller genbrug vist; intet belæg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2166",
+  "hvor": "raad-voksen-og-efteruddannelse.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2167",
+  "hvor": "raad-voksen-og-efteruddannelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen CVR- eller EAN-nummer for rådet; siderne er ministeriets.",
+  "mangler": "CVR- eller EAN-nummer eller et nummersystem for rådet",
+  "grunde": [
+   "Intet belæg; hverken CVR-, EAN-nummer eller nummersystem for rådet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2169",
+  "hvor": "raad-voksen-og-efteruddannelse.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Værdien \"fra de seneste år\" passer ikke i dag: sidens egne lister stopper i 2024 (udtalelser kun 2024, møder 2022-2024). Intet fra 2025 eller 2026; perioden skulle være angivet med årstal."
+  ],
+  "tredje_citat": "Dagsorden (pdf) Referat (pdf) 19. juni Dagsorden (pdf) 17. september 5. november 10. december 2023 1. marts 2023",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1381",
+  "hvor": "sty-auditoeren.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser korpsets publikationer, ingen udgivet af Auditørkontoret.",
+  "mangler": "Dokumenter udgivet af Auditørkontoret og deres format",
+  "grunde": [
+   "Intet belæg for adgangen til Auditørkontorets dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1382",
+  "hvor": "sty-auditoeren.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1384",
+  "hvor": "sty-auditoeren.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun korpsets samlede årsberetning og enkeltsiders opdateringsdato; intet om Auditørkontorets egne dokumenter.",
+  "mangler": "Opdatering af dokumenter fra Auditørkontoret",
+  "belaeg": [
+   {
+    "url": "https://www.fauk.dk/da/om-os/ledelse/",
+    "citat": "Auditørkorpset udgiver hvert år en beretning om det forrige års begivenheder"
+   }
+  ],
+  "grunde": [
+   "Citatet handler om Auditørkorpsets årsberetning, ikke om opdatering af dokumenter fra Auditørkontoret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0480",
+  "hvor": "sty-by-og-landskabsstyrelsen.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsen er nedlagt. Adressen www.blst.dk, som ældre Retsinformation-dokumenter nævner, gav 'ukendt'.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2009/9922",
+    "citat": "findes på By- og Landskabsstyrelsens hjemmeside, www.blst.dk."
+   }
+  ],
+  "grunde": [
+   "Intet at bedømme; citatet nævner kun den tidligere adresse www.blst.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0481",
+  "hvor": "sty-by-og-landskabsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Journalnummerpræfiks fra to dokumenter; CVR- og EAN-nummer er ikke set. Styrelsen er nedlagt.",
+  "tredje_citat": "By- og Landskabsstyrelsen, j.nr. BLS-100-00001",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0482",
+  "hvor": "sty-by-og-landskabsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsen er nedlagt, og dens site www.blst.dk gav 'ukendt'; ingen vilkårstekst kunne læses.",
+  "grunde": [
+   "Intet at bedømme; ingen vilkårstekst læst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1336",
+  "hvor": "sty-danmarks-statistik.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1337",
+  "hvor": "sty-danmarks-statistik.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1339",
+  "hvor": "sty-danmarks-statistik.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1389",
+  "hvor": "sty-forsvarets-efterretningstjeneste.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1390",
+  "hvor": "sty-forsvarets-efterretningstjeneste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1392",
+  "hvor": "sty-forsvarets-efterretningstjeneste.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1373",
+  "hvor": "sty-forsvarsministeriets-auditoerkorps.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1374",
+  "hvor": "sty-forsvarsministeriets-auditoerkorps.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1376",
+  "hvor": "sty-forsvarsministeriets-auditoerkorps.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1377",
+  "hvor": "sty-generalauditoeren.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1378",
+  "hvor": "sty-generalauditoeren.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1380",
+  "hvor": "sty-generalauditoeren.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun sidens opdateringsdato; ingen hyppighed angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1849",
+  "hvor": "sty-kommissarius-jylland.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Rute 26 Sallingsund – Hanstholm, besigtigelsesforretning den 9. februar 2027",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1850",
+  "hvor": "sty-kommissarius-jylland.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1852",
+  "hvor": "sty-kommissarius-jylland.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne har daterede dokumenter, men intet ord om opdatering eller dækket periode.",
+  "mangler": "Ord om, hvor tit kommissariatet opdaterer, eller hvilken periode siderne dækker",
+  "grunde": [
+   "Intet belæg om opdateringshyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1853",
+  "hvor": "sty-kommissarius-oeerne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1854",
+  "hvor": "sty-kommissarius-oeerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1856",
+  "hvor": "sty-kommissarius-oeerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1923",
+  "hvor": "sty-medarbejder-og-kompetencestyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1924",
+  "hvor": "sty-medarbejder-og-kompetencestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1926",
+  "hvor": "sty-medarbejder-og-kompetencestyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2118",
+  "hvor": "sty-nationalt-id-center.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Værdien betalingsmur vises ikke: siderne kræver login, men intet sted nævner betaling."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2119",
+  "hvor": "sty-nationalt-id-center.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2121",
+  "hvor": "sty-nationalt-id-center.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1916",
+  "hvor": "sty-oekonomistyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1917",
+  "hvor": "sty-oekonomistyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1919",
+  "hvor": "sty-oekonomistyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1404",
+  "hvor": "sty-personelkommandoen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1405",
+  "hvor": "sty-personelkommandoen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1407",
+  "hvor": "sty-personelkommandoen.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1689",
+  "hvor": "sty-politiets-efterretningstjeneste.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "tredje_citat": "Vurdering af terrortruslen Vurdering af terrortruslen mod Kongeriget Danmark 2026 Vurdering af terrortruslen mod Danmark 2025",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1690",
+  "hvor": "sty-politiets-efterretningstjeneste.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. CVR-nummer ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1692",
+  "hvor": "sty-politiets-efterretningstjeneste.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1708",
+  "hvor": "sty-rigsombudsmanden-i-groenland.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1709",
+  "hvor": "sty-rigsombudsmanden-i-groenland.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1711",
+  "hvor": "sty-rigsombudsmanden-i-groenland.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1712",
+  "hvor": "sty-rigsombudsmanden-paa-faeroeerne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1713",
+  "hvor": "sty-rigsombudsmanden-paa-faeroeerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1715",
+  "hvor": "sty-rigsombudsmanden-paa-faeroeerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ }
+]

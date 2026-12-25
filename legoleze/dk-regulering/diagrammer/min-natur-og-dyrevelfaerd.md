@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 140 · kanter: 264
+Noder: 140 · kanter: 265
 
 ```mermaid
 flowchart LR
@@ -230,7 +230,7 @@ flowchart LR
     min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_miljoevurderingsloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_naturbeskyttelsesloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_skovloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_vandloebsloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_vandloebsloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_vandplanlaegningsloven
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_fredningsnaevn
     min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_taksationskommissionen
@@ -256,10 +256,10 @@ flowchart LR
     sty_miljoestyrelsen -->|udsteder| vejl_naturbeskyttelse_vejledninger
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyrevelfaerdsloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| raad_det_dyreetiske_raad
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| tilsyn_dyreforsoegstilsynet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| tilsyn_dyreforsoegstilsynet
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_dyreforsoegsloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsstoetteloven
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_landbrugsejendomme
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_landbrugsstoetteloven
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_landbrugsejendomme
     lov_dyrevelfaerdsloven -->|hjemmel_for| raad_det_dyreetiske_raad
     lov_dyreforsoegsloven -->|hjemmel_for| tilsyn_dyreforsoegstilsynet
     lov_husdyrbrugloven -->|hjemmel_for| bek_brugerbetaling_miljoe
@@ -296,7 +296,7 @@ flowchart LR
     sty_miljoestyrelsen -->|tilsyn| bek_olietanke
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoevurdering
     sty_miljoestyrelsen -->|udsteder| vejl_bygge_anlaegsaffald_2019
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_delegation_naturstyrelsen
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_delegation_naturstyrelsen
     sty_miljoestyrelsen -->|udsteder| vejl_stoej_transformationsomraader
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_skovloven_digital_selvbetjening
     lov_skovloven -->|hjemmel_for| bek_skovloven_digital_selvbetjening
@@ -331,8 +331,8 @@ flowchart LR
     lov_vandforsyningsloven -->|hjemmel_for| bek_miljoemaal_overfladevand_grundvand
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal_overfladevand_grundvand
     plan_vandomraadeplaner -->|henviser_til| bek_miljoemaal
-    sty_groen_arealomlaegning_og_vandmiljoe -.->|udsteder| vejl_indsatsprogrammer
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| lov_hegnsloven
+    sty_groen_arealomlaegning_og_vandmiljoe -->|udsteder| vejl_indsatsprogrammer
+    min_natur_og_dyrevelfaerd -->|ressortansvar| lov_hegnsloven
     lov_hegnsloven -->|hjemmel_for| naevn_hegnsyn
     min_natur_og_dyrevelfaerd -->|ressortansvar| raad_vildtforvaltningsraadet
     lov_jagtloven -->|hjemmel_for| raad_vildtforvaltningsraadet
@@ -355,21 +355,21 @@ flowchart LR
     vejl_miljoevurdering_planer -->|implementerer_EU| eu_dir_2001_42
     lov_den_danske_klimaskovfond -.->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_miljoemaal_overfladevand_grundvand -->|implementerer_EU| eu_dir_2008_105
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_landbrugsstyrelsens_opgaver_og_befoejelser
+    min_natur_og_dyrevelfaerd -->|ressortansvar| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_plantesundhedsloven
     min_natur_og_dyrevelfaerd -.->|ressortansvar| bek_import_af_planter
     lov_landbrugsstoetteloven -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_plantesundhedsloven -->|hjemmel_for| bek_import_af_planter
-    min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_plantenyhedsnaevnet
-    naevn_miljoe_og_foedevareklagenaevnet -.->|klageinstans| naevn_plantenyhedsnaevnet
+    min_natur_og_dyrevelfaerd -->|ressortansvar| naevn_plantenyhedsnaevnet
+    naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_plantenyhedsnaevnet
     min_natur_og_dyrevelfaerd -.->|ressortansvar| naevn_jordkoebsnaevn
     kommune_alle -->|tilsyn| naevn_jordkoebsnaevn
-    lov_naturbeskyttelsesloven -.->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
+    lov_naturbeskyttelsesloven -->|hjemmel_for| naevn_miljoe_og_foedevareklagenaevnet
     bek_selektiv_nedrivning -->|hjemmel_for| sty_miljoestyrelsen
     bek_affaldstilsyn -->|hjemmel_for| sty_miljoestyrelsen
     bek_husdyrgodkendelse -->|implementerer_EU| eu_dir_2024_1785
-    min_natur_og_dyrevelfaerd -.->|delegation| sty_miljoestyrelsen
-    sty_groen_arealomlaegning_og_vandmiljoe -.->|delegation| kommune_alle
+    min_natur_og_dyrevelfaerd -->|delegation| sty_miljoestyrelsen
+    sty_groen_arealomlaegning_og_vandmiljoe -->|delegation| kommune_alle
     sty_miljoestyrelsen -->|udsteder| kilde_mst_bref
     sty_miljoestyrelsen -->|udsteder| kilde_mst_delegationsbreve
     bek_miljoevurdering -->|hjemmel_for| sty_groen_arealomlaegning_og_vandmiljoe
@@ -407,6 +407,7 @@ flowchart LR
     lov_hold_af_dyr -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     min_miljoe -->|udsteder| bek_habitat
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_habitat
+    sty_miljoestyrelsen -->|udsteder| plan_natura2000_planer
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2010_75
     bek_miljoetilsyn -->|implementerer_EU| eu_dir_2003_4

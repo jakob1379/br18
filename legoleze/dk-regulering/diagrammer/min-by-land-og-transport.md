@@ -235,7 +235,7 @@ flowchart LR
     min_miljoe -->|udsteder| vejl_landzoneadministration
     min_by_land_og_kirke -->|udsteder| bek_plst_henlaeggelse
     min_by_land_og_transport -->|ressortansvar| sty_trafikstyrelsen
-    min_by_land_og_transport -.->|ressortansvar| sty_banedanmark
+    min_by_land_og_transport -->|ressortansvar| sty_banedanmark
     min_by_land_og_transport -->|ressortansvar| naevn_jernbanenaevnet
     min_by_land_og_transport -->|ressortansvar| sty_havarikommissionen
     min_by_land_og_transport -->|ressortansvar| lov_jernbaneloven
@@ -263,7 +263,7 @@ flowchart LR
     lov_faerdselsloven -->|hjemmel_for| bek_farligt_gods_vejtransport
     lov_godskoerselsloven -->|hjemmel_for| bek_farligt_gods_vejtransport
     naevn_jernbanenaevnet -->|klageinstans| sty_banedanmark
-    min_by_land_og_transport -.->|klageinstans| sty_faerdselsstyrelsen
+    min_by_land_og_transport -->|klageinstans| sty_faerdselsstyrelsen
     sty_trafikstyrelsen -->|tilsyn| sty_banedanmark
     sty_trafikstyrelsen -.->|udsteder| kilde_trafikstyrelsen_bl_bj
     naevn_jernbanenaevnet -->|udsteder| kilde_jernbanenaevnet_afgoerelser
@@ -302,7 +302,7 @@ flowchart LR
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abr18
     sty_trafik_bygge_og_boligstyrelsen -->|udsteder| vejl_abt18
     bek_planlov_habitat -->|implementerer_EU| eu_dir_2009_147
-    min_by_land_og_transport -.->|ressortansvar| bek_planlov_habitat
+    min_by_land_og_transport -->|ressortansvar| bek_planlov_habitat
     lov_landdistriktsfonden -->|hjemmel_for| bek_delegation_miljoestyrelsen
     bek_planlaegning_risikovirksomheder -->|implementerer_EU| eu_dir_2012_18
     lov_planloven -->|hjemmel_for| bek_planlaegning_risikovirksomheder
@@ -319,7 +319,7 @@ flowchart LR
     min_by_land_og_transport -->|ressortansvar| lov_dsb
     min_by_land_og_transport -->|ressortansvar| lov_naviair
     min_by_land_og_transport -->|ressortansvar| lov_visitdenmark
-    min_by_land_og_transport -.->|ressortansvar| naevn_havneklagenaevnet
+    min_by_land_og_transport -->|ressortansvar| naevn_havneklagenaevnet
     lov_havneloven -->|hjemmel_for| naevn_havneklagenaevnet
     min_by_land_og_transport -->|ressortansvar| naevn_mink_erstatningskommissioner
     bek_mink_erstatningskommissioner -->|hjemmel_for| naevn_mink_erstatningskommissioner

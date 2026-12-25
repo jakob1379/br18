@@ -153,7 +153,7 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|klageinstans| sty_social_og_boligstyrelsen
     sty_ankestyrelsen -->|klageinstans| kommune_alle
     sty_ankestyrelsen -->|klageinstans| org_udbetaling_danmark
-    min_social -.->|ressortansvar| org_statsforvaltningen
+    min_social -->|ressortansvar| org_statsforvaltningen
     min_social -->|ressortansvar| lov_retssikkerhedsloven_social
     min_social -->|ressortansvar| sty_ankestyrelsen
     min_social -->|ressortansvar| sty_social_og_boligstyrelsen
@@ -185,9 +185,9 @@ flowchart LR
     sty_ankestyrelsen -->|klageinstans| sty_udlaendingestyrelsen
     min_social -->|ressortansvar| lov_serviceloven
     min_social -->|ressortansvar| lov_barnets_lov
-    min_social -.->|ressortansvar| lov_socialtilsynsloven
-    min_social -.->|ressortansvar| lov_voksenansvarsloven
-    min_social -.->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
+    min_social -->|ressortansvar| lov_socialtilsynsloven
+    min_social -->|ressortansvar| lov_voksenansvarsloven
+    min_social -->|ressortansvar| naevn_socialfaglige_naevn_magtanvendelse
     min_social -->|ressortansvar| raad_boerneraadet
     min_social -->|ressortansvar| raad_det_centrale_handicapraad
     lov_socialtilsynsloven -->|hjemmel_for| tilsyn_socialtilsynene
@@ -220,11 +220,11 @@ flowchart LR
     min_social -->|ressortansvar| lov_familieretshusloven
     min_social -->|ressortansvar| lov_foraeldreansvarsloven
     min_social -->|ressortansvar| lov_aegteskabsloven
-    min_social -.->|ressortansvar| lov_boerneloven
+    min_social -->|ressortansvar| lov_boerneloven
     min_social -->|ressortansvar| lov_adoptionsloven
     min_social -->|ressortansvar| lov_boerns_forsoergelse
     min_social -->|ressortansvar| lov_navneloven
-    min_social -.->|ressortansvar| lov_bidragsopkraevningsloven
+    min_social -->|ressortansvar| lov_bidragsopkraevningsloven
     min_social -->|ressortansvar| bek_adoptionsnaevnet_forretningsorden
     min_social -->|ressortansvar| bek_adoption
     lov_familieretshusloven -->|hjemmel_for| sty_familieretshuset
@@ -260,7 +260,7 @@ flowchart LR
     lov_serviceloven -->|hjemmel_for| org_dukh
     lov_foraeldreansvarsloven -->|hjemmel_for| vejl_boernesagkyndige_undersoegelser
     sty_social_og_boligstyrelsen -->|udsteder| kilde_huslejenaevn_dk
-    min_social -.->|ressortansvar| naevn_ankenaevnet_for_su
+    min_social -->|ressortansvar| naevn_ankenaevnet_for_su
     sty_social_og_boligstyrelsen -->|tilsyn| fond_landsbyggefonden
     sty_social_og_boligstyrelsen -.->|udsteder| bek_midlertidige_arrangementer
     lov_barnets_lov -->|hjemmel_for| org_dukh
@@ -271,15 +271,15 @@ flowchart LR
     naevn_adoptionsnaevnet -->|udsteder| kilde_adoptionsnaevnets_afgoerelser
     lov_su_loven -->|hjemmel_for| naevn_ankenaevnet_for_su
     lov_retssikkerhedsloven_social -->|hjemmel_for| raad_kommunale_handicapraad
-    min_social -.->|ressortansvar| bek_adoption_groenland
-    min_social -.->|ressortansvar| bek_faderskab_groenland
+    min_social -->|ressortansvar| bek_adoption_groenland
+    min_social -->|ressortansvar| bek_faderskab_groenland
     bek_adoption_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     bek_faderskab_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     bek_adoption_groenland -->|henviser_til| lov_adoptionsloven
     bek_faderskab_groenland -->|henviser_til| lov_boerneloven
     sty_ankestyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
-    min_social -.->|klageinstans| sty_rigsombudsmanden_i_groenland
-    sty_ankestyrelsen -.->|klageinstans| fond_loenmodtagernes_feriemidler
+    min_social -->|klageinstans| sty_rigsombudsmanden_i_groenland
+    sty_ankestyrelsen -->|klageinstans| fond_loenmodtagernes_feriemidler
     min_social -->|ressortansvar| raad_socialt_udsatte
     min_social -->|ressortansvar| fond_den_sociale_investeringsfond
     min_social -->|ressortansvar| lov_den_sociale_investeringsfond
@@ -288,7 +288,7 @@ flowchart LR
     lov_retssikkerhedsloven_social -->|hjemmel_for| bek_forretningsorden_ankestyrelsens_beskaeftigelsesudvalg
     bek_forretningsorden_ankestyrelsens_beskaeftigelsesudvalg -->|hjemmel_for| sty_ankestyrelsen
     sty_ankestyrelsen -->|klageinstans| sty_sundhedsstyrelsen
-    sty_social_og_boligstyrelsen -.->|udsteder| kilde_christiania_aftaler
+    sty_social_og_boligstyrelsen -->|udsteder| kilde_christiania_aftaler
     bek_skorstensfejer -->|hjemmel_for| sty_social_og_boligstyrelsen
     sty_social_og_boligstyrelsen -->|udsteder| kilde_certificerede_brandraadgivere_statikere
     min_social -->|ressortansvar| vejl_foraeldremyndighed_bopael_samvaer
@@ -310,7 +310,7 @@ flowchart LR
     vejl_frigivelse_til_national_adoption -->|henviser_til| lov_adoptionsloven
     min_social -->|ressortansvar| vejl_voksenadoption
     vejl_voksenadoption -->|henviser_til| lov_adoptionsloven
-    min_social -.->|ressortansvar| vejl_navne
+    min_social -->|ressortansvar| vejl_navne
     vejl_navne -->|henviser_til| lov_navneloven
     min_social -->|ressortansvar| vejl_familieretshuset
     vejl_familieretshuset -->|henviser_til| lov_familieretshusloven
@@ -347,7 +347,7 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_almen_udlejning
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
-    bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
+    bek_byggevarer_cpr2024 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
     bek_br18 -->|implementerer_EU| eu_dir_2010_31

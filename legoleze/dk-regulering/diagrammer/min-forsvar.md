@@ -87,10 +87,10 @@ flowchart LR
     sty_beredskabsstyrelsen -->|udsteder| tf_brandfarlige_vaesker
     sty_beredskabsstyrelsen -->|udsteder| tf_gasser
     sty_beredskabsstyrelsen -->|udsteder| vejl_brs_vejledninger
-    min_forsvar -.->|ressortansvar| lov_forsvarsloven
-    min_forsvar -.->|ressortansvar| lov_fe_loven
-    min_forsvar -.->|ressortansvar| lov_hjemmevaernsloven
-    min_forsvar -.->|ressortansvar| lov_militaer_retsplejelov
+    min_forsvar -->|ressortansvar| lov_forsvarsloven
+    min_forsvar -->|ressortansvar| lov_fe_loven
+    min_forsvar -->|ressortansvar| lov_hjemmevaernsloven
+    min_forsvar -->|ressortansvar| lov_militaer_retsplejelov
     lov_militaer_retsplejelov -->|henviser_til| lov_retsplejeloven
     min_forsvar -.->|ressortansvar| lov_militaer_disciplinarlov
     min_forsvar -->|ressortansvar| sty_forsvarskommandoen
@@ -121,7 +121,7 @@ flowchart LR
     sty_styrelsen_for_patientklager -->|klageinstans| org_veterancentret
     min_forsvar -->|ressortansvar| sty_hjemmevaernskommandoen
     lov_hjemmevaernsloven -.->|hjemmel_for| sty_hjemmevaernskommandoen
-    min_forsvar -.->|ressortansvar| cirk_hjemmevaernets_inddeling
+    min_forsvar -->|ressortansvar| cirk_hjemmevaernets_inddeling
     lov_hjemmevaernsloven -->|hjemmel_for| cirk_hjemmevaernets_inddeling
     cirk_hjemmevaernets_inddeling -->|hjemmel_for| sty_hjemmevaernskommandoen
     min_forsvar -->|ressortansvar| sty_forsvarsministeriets_materiel_og_indkoebsstyrelse
@@ -132,16 +132,16 @@ flowchart LR
     min_forsvar -.->|ressortansvar| bek_disciplinarnaevn
     lov_militaer_disciplinarlov -->|hjemmel_for| bek_disciplinarnaevn
     bek_disciplinarnaevn -->|hjemmel_for| naevn_disciplinarnaevnet
-    min_forsvar -.->|ressortansvar| lov_vaernepligtsloven
-    min_forsvar -.->|ressortansvar| naevn_vaernepligtsnaevnet
+    min_forsvar -->|ressortansvar| lov_vaernepligtsloven
+    min_forsvar -->|ressortansvar| naevn_vaernepligtsnaevnet
     lov_vaernepligtsloven -->|hjemmel_for| bek_vaernepligtsnaevnet
-    min_forsvar -.->|ressortansvar| bek_vaernepligtsnaevnet
+    min_forsvar -->|ressortansvar| bek_vaernepligtsnaevnet
     bek_vaernepligtsnaevnet -->|hjemmel_for| naevn_vaernepligtsnaevnet
-    min_forsvar -.->|ressortansvar| bek_forsvarets_dag
+    min_forsvar -->|ressortansvar| bek_forsvarets_dag
     lov_vaernepligtsloven -->|hjemmel_for| bek_forsvarets_dag
     bek_forsvarets_dag -->|hjemmel_for| sty_personelkommandoen
     naevn_vaernepligtsnaevnet -->|klageinstans| sty_personelkommandoen
-    min_forsvar -.->|ressortansvar| lov_forsvarets_personel
+    min_forsvar -->|ressortansvar| lov_forsvarets_personel
     lov_forsvarets_personel -->|hjemmel_for| sty_personelkommandoen
     sty_beredskabsstyrelsen -->|tilsyn| org_dansk_dekommissionering
     tilsyn_udvalget_vedroerende_efterretningstjenesterne -->|tilsyn| sty_forsvarets_efterretningstjeneste
@@ -149,10 +149,10 @@ flowchart LR
     bek_brs_soesikkerhed_henlaeggelse -->|hjemmel_for| sty_beredskabsstyrelsen
     bek_risiko -->|hjemmel_for| sty_beredskabsstyrelsen
     sty_beredskabsstyrelsen -->|tilsyn| bek_risiko
-    min_forsvar -.->|ressortansvar| bek_personoplysninger_forsvarets_internationale_virke
+    min_forsvar -->|ressortansvar| bek_personoplysninger_forsvarets_internationale_virke
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
-    lov_lodsloven -.->|hjemmel_for| sty_beredskabsstyrelsen
-    min_forsvar -.->|ressortansvar| lov_center_for_cybersikkerhed
+    lov_lodsloven -->|hjemmel_for| sty_beredskabsstyrelsen
+    min_forsvar -->|ressortansvar| lov_center_for_cybersikkerhed
     bek_brandsyn -->|hjemmel_for| kommune_alle
 ```
 

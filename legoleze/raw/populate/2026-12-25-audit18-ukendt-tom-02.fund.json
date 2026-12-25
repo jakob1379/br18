@@ -1,0 +1,146 @@
+{
+ "omraade": "audit18-ukendt-tom-02",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "fond-fristaden-christiania",
+   "felt": "url",
+   "vaerdi": "https://www.christiania.org/fonden/",
+   "belaeg": [
+    {
+     "url": "https://www.christiania.org/fonden/",
+     "citat": "Fonden Fristaden Christiania blev officielt stiftet af skuespiller Anne Marie Helger på Christianias fyrre års fødselsdag d. 26/9 – 2011"
+    },
+    {
+     "url": "https://www.christiania.org/fonden/",
+     "citat": "Sekretariatet er etableret af Christianias Kontaktgruppe til at bistå Fonden Fristaden Christiania (herefter Fonden)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "ukendt",
+     "note": "Dom i en sag fra Ankenævnet for Patienterstatningen, offentliggjort i fuld, anonymiseret form."
+    },
+    {
+     "type": "referat af dom",
+     "bindende": "ukendt",
+     "note": "Kort referat af dommen."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Titel på udgivelsen: Årsberetning – Ankenævnet for Patienterstatningen 2025 Udgivet af: Styrelsen for Patientklager"
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager. Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    }
+   ]
+  },
+  {
+   "id": "kilde-stpk-erstatningsdomme",
+   "felt": "identifikatorer",
+   "andet": "Dommene har rettens sagsnummer (BS-nummer), fx BS-22191/2023-ESB og BS-59488/2023-ROS.",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/media/es2fcstz/esbjerg110925-anonymiseret-dom.pdf",
+     "citat": "DOM afsagt den 11. september 2025 Sag BS-22191/2023-ESB A (advokat Anne Katrine Bay) mod Ankenævnet for Patienterstatningen"
+    },
+    {
+     "url": "https://www.stpk.dk/media/durgjl0s/roskilde191125.pdf",
+     "citat": "DOM afsagt den 19. november 2025 Sag BS-59488/2023-ROS A (advokat Cecilie Christophersen Ravn) mod Ankenævnet for Patienterstatningen"
+    },
+    {
+     "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+     "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-paragraf-71-tilsynet",
+   "felt": "identifikatorer",
+   "andet": "Tilsynets bilag og spørgsmål er nummereret efter folketingssamling, fx »§ 71-tilsynet alm. del – bilag 13, folketingsåret 2025-26, 1. samling« og »§ 71-tilsynet alm. del – svar på spørgsmål 1, folketingsåret 2025-26, 1. samling«.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Se § 71-tilsynet alm. del – svar på spørgsmål 1, folketingsåret 2025-26, 1. samling."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Se § 71-tilsynet alm. del – bilag 13, folketingsåret 2025-26, 1. samling."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Rigsrevisionen viser Statsrevisorernes bemærkning til en beretning som tekst på beretningens side, og hele beretningen kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager",
+     "citat": "Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00."
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+     "citat": "Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin Statsrevisorerne afgav beretningen til Folketinget med følgende bemærkning:"
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+     "citat": "Kort fortalt (PDF) Hele beretningen (PDF)"
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/Media/639319837311886536/sr0526.pdf",
+     "citat": "Rigsrevisionens beretning afgivet til Folketinget med Statsrevisorernes bemærkninger"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "identifikatorer",
+   "andet": "De beretninger, Statsrevisorerne behandler og knytter bemærkninger til, har numre af formen nummer/år, fx beretning nr. 5/2026 og nr. 22/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/dec/beretning-om-forvaltning-af-tilskud-til-medicin",
+     "citat": "Den 4. december 2026 behandlede Statsrevisorerne Beretning nr. 5/2026 om forvaltning af tilskud til medicin"
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2026/sep/beretning-om-forvaltning-af-tilladelser-til-og-tilsyn-med-havbrug",
+     "citat": "Den 7. september 2026 behandlede Statsrevisorerne Beretning nr. 22/2025 om forvaltning af tilladelser til og tilsyn med havbrug"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-statsrevisorerne",
+   "felt": "opdatering",
+   "frekvens": "Statsrevisorerne mødes en gang om måneden undtagen i juli; deres bemærkninger kan ses på offentliggørelsesdagen, når mødet er slut.",
+   "versionshistorik": "Rigsrevisionen viser de beretninger og notater, den har offentliggjort siden 2000.",
+   "belaeg": [
+    {
+     "url": "https://www.rigsrevisionen.dk/statsrevisorerne",
+     "citat": "Kollegiet består af 6 politikere, som er valgt for en 4-års periode, uafhængigt af folketingsvalg. De mødes én gang om måneden (bortset fra juli)."
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager",
+     "citat": "Beretningerne og Statsrevisorernes bemærkninger kan på offentliggørelsesdagen ses på Rigsrevisionens hjemmeside, når statsrevisormødet er afsluttet ca. kl. 14.00."
+    },
+    {
+     "url": "https://www.rigsrevisionen.dk/revisionssager",
+     "citat": "Her kan du finde alle de beretninger og notater, som Rigsrevisionen har offentliggjort siden 2000."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

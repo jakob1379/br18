@@ -1,0 +1,343 @@
+[
+ {
+  "id": "a18-1230",
+  "hvor": "bek-paabud-psykisk-arbejdsmiljoe.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1126",
+  "hvor": "bek-pressenaevn-forretningsorden.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: den hentede kopi af bekendtgørelsen (1998/86) indeholder ingen paragraftekst, så hjemlen kan ikke kontrolleres.",
+  "belaeg": []
+ },
+ {
+  "id": "a18-0956",
+  "hvor": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Værdien \"bindende\" hviler på § 34 om fuldbyrdelse som domme; ingen læst side bruger selve ordet bindende."
+ },
+ {
+  "id": "a18-1192",
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siden viser afgørelser med de to datoer, men det er ikke vist, at de er de seneste. Ordet \"seneste\" er fjernet."
+ },
+ {
+  "id": "a18-1059",
+  "hvor": "kilde-teleklagenaevn-afgoerelser.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "\"Endelig administrativ afgørelse\" siger ikke, at afgørelsen er bindende. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-3102",
+  "hvor": "kant lov-revisorloven|hjemmel_for|naevn-eksamensudvalget-revisorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1260",
+  "hvor": "naevn-bibeskaeftigelsesnaevnet.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Den anførte adresse er ministeriets side om nævnet, ikke nævnets egen. Siden henviser til en side på domstol.dk, som ikke kan hentes.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+    "citat": "Nævnets sekretariatsopgaver varetages af Højesteret. https://www.domstol.dk/bibeskaeftigelsesnaevnet"
+   }
+  ],
+  "mangler": "En hentet side, der viser nævnets egen hjemmeside.",
+  "soegt": "Justitsministeriets side om nævnet; domstol.dk afviser hentning og er ikke åbnet."
+ },
+ {
+  "id": "a18-1131",
+  "hvor": "naevn-biblioteksafgiftsnaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0719",
+  "hvor": "naevn-det-psykiatriske-ankenaevn.url",
+  "udfald": "rettet",
+  "begrundelse": "Den anførte adresse er oversigten over nævnets afgørelser. Nævnets egen side ligger under om-os/naevn."
+ },
+ {
+  "id": "a18-1908",
+  "hvor": "naevn-eksamensudvalget-revisorer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0245",
+  "hvor": "naevn-ekspropriationskommissionerne.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "kommissarius.dk er kommissariatet for Jylland, som er sekretariat for én kommission, ikke en fælles side for ekspropriationskommissionerne.",
+  "belaeg": [
+   {
+    "url": "https://kommissarius.dk/kommissariatet/",
+    "citat": "Kommissarius er formand for statsekspropriationskommissionen. Kommissariatet fungerer som sekretariat for kommissionen"
+   }
+  ],
+  "mangler": "En fælles side for ekspropriationskommissionerne.",
+  "soegt": "kommissarius.dk forside og siden om kommissariatet; websøgning var ikke mulig."
+ },
+ {
+  "id": "a18-0251",
+  "hvor": "naevn-fredningsnaevn.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af de læste sider angiver vilkår for genbrug eller ophavsret.",
+  "belaeg": [],
+  "mangler": "Kilde for, at indholdet er ophavsretsfrit efter ophavsretslovens § 9.",
+  "soegt": "fredningsnaevn.dk forside, cookiesiden og siden om behandling af personoplysninger."
+ },
+ {
+  "id": "a18-1094",
+  "hvor": "naevn-indsamlingsnaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siden viser afgørelser med de to datoer, men det er ikke vist, at de er de seneste. Ordet \"seneste\" er fjernet."
+ },
+ {
+  "id": "a18-0264",
+  "hvor": "naevn-klagenaevnet-for-udbud.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen licens eller vilkår for genbrug er fundet; antagelsen om ophavsretslovens § 9 har stadig ingen kilde.",
+  "belaeg": [],
+  "mangler": "Kilde for licens eller for, at afgørelserne er uden ophavsret.",
+  "soegt": "klfu.naevneneshus.dk forside og naevneneshus.dk/cookies/."
+ },
+ {
+  "id": "a18-1033",
+  "hvor": "naevn-klagenaevnet-specialundervisning.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet belæg for, at K-meddelelser delvis binder; de beskrives som vejledning om praksis. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-1902",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2015",
+  "hvor": "naevn-mudp-bestyrelsen.url",
+  "udfald": "rettet",
+  "begrundelse": "Den anførte adresse er ministeriets side om puljen. Bestyrelsen har sin egen side på mudp.dk."
+ },
+ {
+  "id": "a18-3075",
+  "hvor": "kant naevn-national-videnskabsetisk-komite|klageinstans|naevn-regionale-videnskabsetiske-komiteer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1125",
+  "hvor": "naevn-pressenaevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Loven siger, at nævnet træffer afgørelse og kan pålægge offentliggørelse, men ikke at kendelsen er bindende. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-0293",
+  "hvor": "naevn-procesbevillingsnaevnet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Værdien bygger på sider hos domstol.dk og ft.dk, som afviser hentning.",
+  "belaeg": []
+ },
+ {
+  "id": "a18-1128",
+  "hvor": "naevn-radio-og-tv-naevnet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "At afgørelsen ikke kan indbringes for anden administrativ myndighed, siger ikke, at den er bindende. Bindende er sat til ukendt for første type."
+ },
+ {
+  "id": "a18-0708",
+  "hvor": "naevn-sundhedsvaesenets-disciplinaernaevn.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"Ældste sete afgørelse\" var egen søgning og kan ikke vises på en side. Teksten siger nu kun, hvad siderne viser."
+ },
+ {
+  "id": "a18-1050",
+  "hvor": "naevn-teleklagenaevnet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Kun 2025-beretningen er set som PDF; formatet for 2019-2024 er ikke vist."
+ },
+ {
+  "id": "a18-0929",
+  "hvor": "naevn-ungdomskriminalitetsnaevnet.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Adressen viderestiller til domstol.dk, som afviser hentning.",
+  "belaeg": []
+ },
+ {
+  "id": "a18-1169",
+  "hvor": "naevn-ve-taksationsmyndigheden.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om, at den nuværende form ikke er set, handler om søgningen og kan ikke vises på en side. Den er fjernet."
+ },
+ {
+  "id": "a18-0806",
+  "hvor": "org-a-kasser.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Den anførte side er STAR's oversigt over a-kasser, ikke a-kassernes egen side.",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/opfoelgning-paa-a-kassers-indsats/oversigt-over-a-kasser",
+    "citat": "Oversigten indeholder kontaktinformation til de statsanerkendte arbejdsløshedskasser og brancheorganisationen Danske A-kasser"
+   }
+  ],
+  "mangler": "En fælles side, der er a-kassernes egen.",
+  "soegt": "STAR's oversigt; websøgning var ikke mulig."
+ },
+ {
+  "id": "a18-0945",
+  "hvor": "org-afskedigelsesnaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0305",
+  "hvor": "org-almene-boligorganisationer.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Kravene til vedtægternes indhold viser ikke, at vedtægter er bindende som dokumenttype efter registrets regel. Bindende er sat til ukendt."
+ },
+ {
+  "id": "a18-2569",
+  "hvor": "org-ankenaevnet-for-hotel-restaurant-og-turisme.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1224",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.url",
+  "udfald": "rettet",
+  "begrundelse": "Den anførte adresse er ministeriets side om AUB. AUB har egne sider på virk.dk."
+ },
+ {
+  "id": "a18-0815",
+  "hvor": "org-arbejdsmarkedets-erhvervssikring.tidligere_navne[Arbejdsskadestyrelsen]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0310",
+  "hvor": "org-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0317",
+  "hvor": "org-bl.tidligere_navne[Boligselskabernes Landsforening (B.L.)]",
+  "udfald": "rettet",
+  "begrundelse": "Stiftelsesåret 1919 er ikke vist her. Perioden siger nu, hvornår det gamle navn dokumenteret var i brug; året for navneskiftet er stadig ukendt.",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0321",
+  "hvor": "org-build-aau.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af de læste sider har ophavsretsmærke eller vilkår.",
+  "belaeg": [],
+  "mangler": "Kilde for, at indholdet er ophavsretligt beskyttet.",
+  "soegt": "build.aau.dk forside og aau.dk/om-websitet."
+ },
+ {
+  "id": "a18-2937",
+  "hvor": "kant lov-forbrugerklageloven|hjemmel_for|org-byggeriets-ankenaevn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2470",
+  "hvor": "org-certificerende-organer-energimaerkning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1885",
+  "hvor": "org-danmarks-eksport-og-investeringsfond.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0328",
+  "hvor": "org-danmarks-miljoeportal.baseline",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Portalen er et fællesoffentligt partnerskab; ingen læst side viser dagens ministerium eller typen offentlig virksomhed.",
+  "belaeg": [
+   {
+    "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+    "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab mellem Miljøministeriet, KL og Danske Re­gioner."
+   }
+  ],
+  "mangler": "Hvilket ministerium portalen hører under i dag (min-natur-og-dyrevelfaerd), og at den er en offentlig virksomhed.",
+  "soegt": "KL's side om Danmarks Miljøportal; miljoeportal.dk svarede uventet og blev ikke forsøgt igen."
+ },
+ {
+  "id": "a18-1972",
+  "hvor": "org-dansk-producentansvar.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0332",
+  "hvor": "org-danske-regioner.tidligere_navne[Amtsrådsforeningen (i Danmark)]",
+  "udfald": "rettet",
+  "begrundelse": "Nyt navn i 2006 og startåret 1913 er ikke vist. Vedtægterne, vedtaget 23/3/2006, trådte i kraft 1/1/2007, hvor Danske Regioner overtog.",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0334",
+  "hvor": "org-danva.licens",
+  "udfald": "rettet",
+  "begrundelse": "Teksten er omformuleret uden \"kun\", som er en påstand om fravær, en side ikke kan vise."
+ },
+ {
+  "id": "a18-0943",
+  "hvor": "org-faglige-voldgiftsretter.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Værdien \"bindende\" hviler på § 34 om fuldbyrdelse som domme; ingen læst side bruger selve ordet bindende."
+ },
+ {
+  "id": "a18-0741",
+  "hvor": "org-finansiel-stabilitet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2307",
+  "hvor": "org-folkekirkens-uddannelses-og-videnscenter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2148",
+  "hvor": "org-fordelingssekretariatet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1408",
+  "hvor": "org-forsvarsakademiet.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kilderne viser klagereglen og akademiets placering, men ingen bestemmelse, der opretter akademiet eller giver det opgaven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/582",
+    "citat": "§ 8 c. Afgørelser truffet af forsvarets uddannelsesinstitutioner kan ikke påklages til institutionernes overordnede myndigheder, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.fak.dk/da/om-os/",
+    "citat": "Forsvarsakademiet er en selvstændig og uafhængig uddannelsesinstitution under Forsvarskommandoen."
+   }
+  ],
+  "mangler": "En bestemmelse, der opretter Forsvarsakademiet eller fastlægger dets opgave.",
+  "soegt": "Forsvarsloven (2017/582) og fak.dk/da/om-os/."
+ },
+ {
+  "id": "a18-1977",
+  "hvor": "org-geus.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0350",
+  "hvor": "org-kl.tidligere_navne[Kommunernes Landsforening (registreret navn i CVR: 'Kommunernes Landsforening S/Lp')]",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til lex.dk er fjernet, da lex.dk ikke bruges som kilde.",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-2575",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Kun ét journalnummer er set, så en generel regel for alle sager er ikke vist."
+ },
+ {
+  "id": "a18-2415",
+  "hvor": "org-kls-kontrolinstanser.hjemmel",
+  "udfald": "holder"
+ }
+]

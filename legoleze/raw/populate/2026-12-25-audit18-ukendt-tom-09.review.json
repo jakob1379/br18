@@ -1,0 +1,984 @@
+[
+ {
+  "hvor": "rettelse fond-nordsoefonden.dokumenttyper",
+  "paastand": "fond-nordsoefonden: dokumenttyper = {\"liste\": [{\"type\": \"årsrapport\", \"bindende\": \"ukendt\"}, {\"type\": \"CSR-rapport\", \"bindende\": \"ukendt\"}]}",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "citat": "Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk.",
+    "genfundet": true,
+    "kontekst": "dsøfonden - rapporter Spring hovednavigationen over Kontakt English menu Om Formål og historie Organisation Selskabsdokumenter Rapporter Job CO2-lagring CO2-lagringsaktiviteter Spørgsmål og svar om CCS Olie og gas Olie- og gasaktiviteter Olie- og gasproduktion Nyheder Forside Om Rapporter Rapporter Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk. Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter CSR-rapporter CSR-rapport 2025 CSR-rapport 2024 CSR-rapport 2023 CSR-rapport 2022 CSR-rapport 2021 CSR-rapport 2020 Tidligere CSR-rapporter Læs mere Selskabsdokumente"
+   }
+  ],
+  "id": "a18-1892",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-nordsoefonden",
+   "felt": "dokumenttyper",
+   "liste": []
+  },
+  "begrundelse": "Værdi fundet. Kun de to udgivelser, siden siger fonden udsender; vedtægter og forretningsorden er udeladt."
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.adgang",
+  "paastand": "fond-nordsoefonden: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"]}",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "citat": "Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter",
+    "genfundet": true,
+    "kontekst": "oduktion Nyheder Forside Om Rapporter Rapporter Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk. Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter CSR-rapporter CSR-rapport 2025 CSR-rapport 2024 CSR-rapport 2023 CSR-rapport 2022 CSR-rapport 2021 CSR-rapport 2020 Tidligere CSR-rapporter Læs mere Selskabsdokumenter Adresse Sankt Kjelds Plads 11 2100 København Ø Tlf.: +45 7226 5750 nordsoeen@nordsoefonden.dk Kontakt os Databeskyttelsesrådgiver W"
+   },
+   {
+    "url": "https://nordsoefonden.dk/Media/639137329155766882/Nords%C3%B8fonden%20Nords%C3%B8enheden%20%C3%A5rsrapport%202025.pdf",
+    "citat": "Oplysninger om Nordsøfonden Nordsøfonden Sankt Kjelds Plads 11 2100 København Ø Telefon: 72 26 57 50 Hjemmeside: www.nordsoefonden.dk CVR-nr: 29 43 50 65",
+    "genfundet": true,
+    "kontekst": "n, marts 2026 Adrian Lübbert CEO FORORD 3 ÅRSRAPPORT 2025 NORDSØFONDEN INDHOLD NORDSØFONDEN Oplysninger om Nordsøfonden 2 Hovedtal 3 Ledelsesberetning 5 Regnskabspraksis 13 Regnskab 17 Ledelsespåtegning 27 Revisionspåtegninger 28 Licenser og kort 34 Fotos og illustrationer: INEOS og Nordsøfonden. 1 Oplysninger om Nordsøfonden Nordsøfonden Sankt Kjelds Plads 11 2100 København Ø Telefon: 72 26 57 50 Hjemmeside: www.nordsoefonden.dk CVR-nr: 29 43 50 65 Hjemstedskommune: København Regnskabsperiode: 1. januar 2025 - 31. december 2025, 20. regnskabsår Nordsøfonden administreres af Nordsøenheden Revision: Rigsrevisionen (ekstern revisor) og PricewaterhouseCoopers, Statsautoriseret Revisionspartnerselskab (intern revisor) Om Nordsøfonden Nordsøfonden "
+   }
+  ],
+  "id": "a18-1893",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-nordsoefonden",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. PDF-en af årsrapporten 2025 er åbnet."
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.identifikatorer",
+  "paastand": "fond-nordsoefonden: identifikatorer = {\"andet\": \"CVR-nr. 29 43 50 65\"}",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/Media/639137329155766882/Nords%C3%B8fonden%20Nords%C3%B8enheden%20%C3%A5rsrapport%202025.pdf",
+    "citat": "Oplysninger om Nordsøfonden Nordsøfonden Sankt Kjelds Plads 11 2100 København Ø Telefon: 72 26 57 50 Hjemmeside: www.nordsoefonden.dk CVR-nr: 29 43 50 65",
+    "genfundet": true,
+    "kontekst": "n, marts 2026 Adrian Lübbert CEO FORORD 3 ÅRSRAPPORT 2025 NORDSØFONDEN INDHOLD NORDSØFONDEN Oplysninger om Nordsøfonden 2 Hovedtal 3 Ledelsesberetning 5 Regnskabspraksis 13 Regnskab 17 Ledelsespåtegning 27 Revisionspåtegninger 28 Licenser og kort 34 Fotos og illustrationer: INEOS og Nordsøfonden. 1 Oplysninger om Nordsøfonden Nordsøfonden Sankt Kjelds Plads 11 2100 København Ø Telefon: 72 26 57 50 Hjemmeside: www.nordsoefonden.dk CVR-nr: 29 43 50 65 Hjemstedskommune: København Regnskabsperiode: 1. januar 2025 - 31. december 2025, 20. regnskabsår Nordsøfonden administreres af Nordsøenheden Revision: Rigsrevisionen (ekstern revisor) og PricewaterhouseCoopers, Statsautoriseret Revisionspartnerselskab (intern revisor) Om Nordsøfonden Nordsøfonden "
+   }
+  ],
+  "id": "a18-1894",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-nordsoefonden",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.opdatering",
+  "paastand": "fond-nordsoefonden: opdatering = {\"frekvens\": \"Årsrapport og CSR-rapport udgives hvert år.\", \"versionshistorik\": \"Siden viser årsrapporter for 2020-2025 og henviser til tidligere årsrapporter.\"}",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "citat": "Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk.",
+    "genfundet": true,
+    "kontekst": "dsøfonden - rapporter Spring hovednavigationen over Kontakt English menu Om Formål og historie Organisation Selskabsdokumenter Rapporter Job CO2-lagring CO2-lagringsaktiviteter Spørgsmål og svar om CCS Olie og gas Olie- og gasaktiviteter Olie- og gasproduktion Nyheder Forside Om Rapporter Rapporter Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk. Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter CSR-rapporter CSR-rapport 2025 CSR-rapport 2024 CSR-rapport 2023 CSR-rapport 2022 CSR-rapport 2021 CSR-rapport 2020 Tidligere CSR-rapporter Læs mere Selskabsdokumente"
+   },
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "citat": "Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter",
+    "genfundet": true,
+    "kontekst": "oduktion Nyheder Forside Om Rapporter Rapporter Nordsøfonden og Nordsøenheden udgiver hvert år en fælles årsrapport, hvor vi informerer om årets aktiviteter og resultater. Desuden udgiver vi hvert år som led i vores CSR-politik en CSR-rapport, der redegør for vores miljø- og samfundsmæssige aftryk. Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Tidligere årsrapporter CSR-rapporter CSR-rapport 2025 CSR-rapport 2024 CSR-rapport 2023 CSR-rapport 2022 CSR-rapport 2021 CSR-rapport 2020 Tidligere CSR-rapporter Læs mere Selskabsdokumenter Adresse Sankt Kjelds Plads 11 2100 København Ø Tlf.: +45 7226 5750 nordsoeen@nordsoefonden.dk Kontakt os Databeskyttelsesrådgiver W"
+   }
+  ],
+  "id": "a18-1896",
+  "udfald": "rettet",
+  "foer": {
+   "id": "fond-nordsoefonden",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-danak-register.identifikatorer",
+  "paastand": "kilde-danak-register: identifikatorer = {\"andet\": \"Hver akkrediteret virksomhed har et registernummer (akkrediteringsnummer), fx 0485 og 5016.\"}",
+  "belaeg": [
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed/sog-pa-akkrediterings-nummer",
+    "citat": "Hvis du kender virksomhedens registernummer, kan du her komme direkte til virksomhedens registerside Akkrediteringsnummer",
+    "genfundet": true,
+    "kontekst": "tal DANAKNyt English Forside Find en akkrediteret virksomhed Søg på Akkrediterings nummer Søg på Akkrediteringsnummer https://danak.dk/find-en-akkrediteret-virksomhed/sog-pa-akkrediterings-nummer https://danak.dk/@@site-logo/new-logo.png Søg på Akkrediteringsnummer Søg efter akkrediteret virksomhed Hvis du kender virksomhedens registernummer, kan du her komme direkte til virksomhedens registerside Akkrediteringsnummer Indhold Om DANAK Om akkreditering Kravdokumenter Om ordninger/schemes Internationalt Akkrediteringsområder Kurser Find en akkrediteret virksomhed Søg på Kalibrering Søg på Prøvning Søg på Medicinsk undersøgelse Søg på Akkrediterings nummer Ophørte akkrediteringer Suspendering af hele eller dele af "
+   },
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed/ophorte-og-suspenderede-akkrediteringer",
+    "citat": "Ophørsdato Standard Reg. nr. Navn Område 2026-11-10 DS/EN ISO/IEC 17021-1:2015 5016 BALTIC SYSTEM",
+    "genfundet": true,
+    "kontekst": "ANAKNyt English Forside Find en akkrediteret virksomhed Ophørte akkrediteringer Ophørte akkrediteringer https://danak.dk/find-en-akkrediteret-virksomhed/ophorte-og-suspenderede-akkrediteringer https://danak.dk/@@site-logo/new-logo.png Ophørte akkrediteringer Ophørte DANAK akkrediteringer siden 2019 Ophørsdato Standard Reg. nr. Navn Område 2026-11-10 DS/EN ISO/IEC 17021-1:2015 5016 BALTIC SYSTEM Certificering af ledelsessystemer: fødevaresikkerhed 2026-09-25 DS/EN ISO/IEC 17025:2017 0485 Electro-Energy Akkreditering til kalibrering 2026-08-31 DS/EN ISO/IEC 17025:2017 0625 Eurofins Gen DTC Akkreditering til prøvning 2026-07-29 DS/EN ISO/IEC 17020:2012 9058 C&P Inspec. A/S Inspektion: metode"
+   },
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed/ophorte-og-suspenderede-akkrediteringer",
+    "citat": "2026-09-25 DS/EN ISO/IEC 17025:2017 0485 Electro-Energy Akkreditering til kalibrering",
+    "genfundet": true,
+    "kontekst": "d/ophorte-og-suspenderede-akkrediteringer https://danak.dk/@@site-logo/new-logo.png Ophørte akkrediteringer Ophørte DANAK akkrediteringer siden 2019 Ophørsdato Standard Reg. nr. Navn Område 2026-11-10 DS/EN ISO/IEC 17021-1:2015 5016 BALTIC SYSTEM Certificering af ledelsessystemer: fødevaresikkerhed 2026-09-25 DS/EN ISO/IEC 17025:2017 0485 Electro-Energy Akkreditering til kalibrering 2026-08-31 DS/EN ISO/IEC 17025:2017 0625 Eurofins Gen DTC Akkreditering til prøvning 2026-07-29 DS/EN ISO/IEC 17020:2012 9058 C&P Inspec. A/S Inspektion: metoder til at udføre endelige sammenføjninger 2026-07-01 DS/EN ISO/IEC 17024:2012 3003 DELTALYD Personcertificering: Miljømåling - ekstern støj "
+   }
+  ],
+  "id": "a18-2394",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-danak-register",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-danak-register.opdatering",
+  "paastand": "kilde-danak-register: opdatering = {\"frekvens\": \"løbende\", \"versionshistorik\": \"Ændringer i en akkrediteringstekst fremgår af akkrediteringsdokumentet ved næste udstedelse. Ophørte og suspenderede akkrediteringer vises for sig, de ophørte fra 2019.\"}",
+  "belaeg": [
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed",
+    "citat": "Der kan være redaktionelle forskelle mellem den viste tekst for en akkreditering på hjemmesiden, og den tekst der er angivet på det udstedte akkrediteringsdokument, da DANAK løbende kan tilrette tekster mhp. tydeliggørelse og forbedret angivelse. Ændringen vil fremgå af akkrediteringsdokument ved næste udstedelse heraf.",
+    "genfundet": true,
+    "kontekst": "d Søg i DANAKs register Du kan søge i produktområder eller anvende fritekstsøgning. Et mere afgrænset resultat opnås ved at kombinere de to former for søgning Du kan finde mere specialiserede søgninger i menuen til venstre Ophørte akkrediteringer kan ses her Suspenderede akkrediteringer kan ses her Der kan være redaktionelle forskelle mellem den viste tekst for en akkreditering på hjemmesiden, og den tekst der er angivet på det udstedte akkrediteringsdokument, da DANAK løbende kan tilrette tekster mhp. tydeliggørelse og forbedret angivelse. Ændringen vil fremgå af akkrediteringsdokument ved næste udstedelse heraf. Hvis der opstår tvivl, om et forevist akkrediteringsdokument er gældende, kan der rettes henvendelse til DANAK. Datalinjer på registersiden er opdaterede, men det er pt ikke muligt via detailsøgesiderne, https://danak.dk/find-en-akkrediteret-virksomhed , at fremsøge linjer ændret eller oprettet ef"
+   },
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed",
+    "citat": "Ophørte akkrediteringer kan ses her Suspenderede akkrediteringer kan ses her",
+    "genfundet": true,
+    "kontekst": "mhed https://danak.dk/@@site-logo/new-logo.png Find en akkrediteret virksomhed Søg i DANAKs register Du kan søge i produktområder eller anvende fritekstsøgning. Et mere afgrænset resultat opnås ved at kombinere de to former for søgning Du kan finde mere specialiserede søgninger i menuen til venstre Ophørte akkrediteringer kan ses her Suspenderede akkrediteringer kan ses her Der kan være redaktionelle forskelle mellem den viste tekst for en akkreditering på hjemmesiden, og den tekst der er angivet på det udstedte akkrediteringsdokument, da DANAK løbende kan tilrette tekster mhp. tydeliggørelse og forbedret angivelse. Ændringen vil fremgå af akkrediteringsdokument ved n"
+   },
+   {
+    "url": "https://danak.dk/find-en-akkrediteret-virksomhed/ophorte-og-suspenderede-akkrediteringer",
+    "citat": "Ophørte DANAK akkrediteringer siden 2019",
+    "genfundet": true,
+    "kontekst": "TERINGSFOND Log ind Kontakt Kundeportal DANAKNyt English Forside Find en akkrediteret virksomhed Ophørte akkrediteringer Ophørte akkrediteringer https://danak.dk/find-en-akkrediteret-virksomhed/ophorte-og-suspenderede-akkrediteringer https://danak.dk/@@site-logo/new-logo.png Ophørte akkrediteringer Ophørte DANAK akkrediteringer siden 2019 Ophørsdato Standard Reg. nr. Navn Område 2026-11-10 DS/EN ISO/IEC 17021-1:2015 5016 BALTIC SYSTEM Certificering af ledelsessystemer: fødevaresikkerhed 2026-09-25 DS/EN ISO/IEC 17025:2017 0485 Electro-Energy Akkreditering til kalibrering 2026-08-31 DS/EN ISO/IEC 17025:2017 0625 Eurofins Gen DTC Akkr"
+   }
+  ],
+  "id": "a18-2396",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-danak-register",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "rettelse kilde-dfi-stoettetildelinger.adgang",
+  "paastand": "kilde-dfi-stoettetildelinger: adgang = {\"vaerdier\": [\"HTML\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+    "citat": "Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger.",
+    "genfundet": true,
+    "kontekst": " Danish Film Database Festivals Funding Numbers Children & youth Cinematheque About the DFI Det Danske Filminstituts website Se alle DFI's universer English Nyheder Podcast Presserum Søg Støtte Creative Europe Desk Støtteordninger Støtteportalen Støtte Støtteordninger Støttetildelinger oversigt Del Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger. SPILLEFILM Konsulentordningen Støttetildelinger 2014-nu Konsulentordningen (børn og unge) Støttetildelinger 2014-nu Markedsordningen Støttetildelinger 2014-nu Minor koproduktioner Støttetildelinger 2014-nu Lancering og distribution af udenlandske arthousefilm Støttetildelinger 2014-nu Dokumentar o"
+   },
+   {
+    "url": "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+    "citat": "SPILLEFILM Konsulentordningen Støttetildelinger 2014-nu Konsulentordningen (børn og unge) Støttetildelinger 2014-nu Markedsordningen Støttetildelinger 2014-nu",
+    "genfundet": true,
+    "kontekst": "DFI Det Danske Filminstituts website Se alle DFI's universer English Nyheder Podcast Presserum Søg Støtte Creative Europe Desk Støtteordninger Støtteportalen Støtte Støtteordninger Støttetildelinger oversigt Del Oversigt over Filminstituttets støttetildelinger fordelt på de enkelte støtteordninger. SPILLEFILM Konsulentordningen Støttetildelinger 2014-nu Konsulentordningen (børn og unge) Støttetildelinger 2014-nu Markedsordningen Støttetildelinger 2014-nu Minor koproduktioner Støttetildelinger 2014-nu Lancering og distribution af udenlandske arthousefilm Støttetildelinger 2014-nu Dokumentar og kort fiktion Konsulentordningen Støttetildelinger 2014-nu Konsulentordningen (børn og unge) Støttetildelinger 2014-nu Minor koproduktioner Støttetildelinger 2"
+   }
+  ],
+  "id": "a18-2225",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dfi-stoettetildelinger",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet for oversigten. Formatet af selve tildelingslisterne kunne ikke ses; en underside viser kun indledning."
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-tidender.hjemmel",
+  "paastand": "kilde-dkpto-tidender: hjemmel = {\"tekst\": \"Patentlovens § 69, stk. 1 (LBK nr. 90 af 29/01/2019): erhvervsministeren fastsætter regler om Patenttidendes udgivelse og indhold. Designlovens § 49 (LBK nr. 89 af 29/01/2019) giver tilsvarende hjemmel for Dansk Designtidende.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+    "citat": "§ 69. Erhvervsministeren fastsætter nærmere regler om patentansøgninger og deres behandling, om behandling af indsigelser, om administrativ omprøvning, om genoprettelse, om afkald på patent, om patentregistrets indretning og førelse, om Patenttidendes udgivelse og indhold",
+    "genfundet": true,
+    "kontekst": "tk. 1 nævnte frist skal det for klagen fastsatte gebyr betales. Sker dette ikke, skal klagen afvises. Stk. 3. Bestemmelserne i § 25, stk. 2-4, finder tilsvarende anvendelse. § 68. Erhvervsministeren kan fastsætte regler om betaling for særlige ekspeditioner, publikationer, udskrifter, kurser m.v. § 69. Erhvervsministeren fastsætter nærmere regler om patentansøgninger og deres behandling, om behandling af indsigelser, om administrativ omprøvning, om genoprettelse, om afkald på patent, om patentregistrets indretning og førelse, om Patenttidendes udgivelse og indhold, om udveksling af elektroniske data med patentmyndigheden samt om styrelsens forretningsgang. Det kan herunder bestemmes, at patentmyndighedens journaler over indkomne ansøgninger skal være tilgængelige for enhver. Erhvervsministeren kan fastsætte nærmere regler til bestemmelse af, hvilke dage der ",
+    "paragraf": "§ 69"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+    "citat": "§ 49. Erhvervsministeren fastsætter nærmere bestemmelser om designansøgninger og deres behandling",
+    "genfundet": true,
+    "kontekst": "betalt senest 6 måneder efter fristens udløb. Stk. 3. Bestemmelsen i stk. 1 og 2 finder tilsvarende anvendelse på frister over for Patentankenævnet. Genoprettelse af rettighederne sker ved Patentankenævnet. Stk. 4. Bestemmelserne i stk. 1 finder ikke anvendelse på de frister, som er nævnt i § 16. § 49. Erhvervsministeren fastsætter nærmere bestemmelser om designansøgninger og deres behandling, prioritet, deling af designansøgninger og -registreringer, fornyelse af og afkald på samt anmodning om hel eller delvis udslettelse af designregistreringer, designregistrets førelse, udveksling af elektroniske data med Patent- og Varemærkestyrelsen og Patentankenævnet, udgivelse og indhold af Dans",
+    "paragraf": "§ 49"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+    "citat": "udveksling af elektroniske data med Patent- og Varemærkestyrelsen og Patentankenævnet, udgivelse og indhold af Dansk Designtidende samt Patent- og Varemærkestyrelsens forretningsgang.",
+    "genfundet": true,
+    "kontekst": " er nævnt i § 16. § 49. Erhvervsministeren fastsætter nærmere bestemmelser om designansøgninger og deres behandling, prioritet, deling af designansøgninger og -registreringer, fornyelse af og afkald på samt anmodning om hel eller delvis udslettelse af designregistreringer, designregistrets førelse, udveksling af elektroniske data med Patent- og Varemærkestyrelsen og Patentankenævnet, udgivelse og indhold af Dansk Designtidende samt Patent- og Varemærkestyrelsens forretningsgang. Det kan herunder bestemmes, at Patent- og Varemærkestyrelsens journaler over indkomne ansøgninger skal være tilgængelige for enhver. Erhvervsministeren kan fastsætte nærmere regler til bestemmelse af, hvilke dage der betragtes som lukkedage for Patent- og Varemærkestyrelsen. Stk. 2. Erhvervsminist",
+    "paragraf": "§ 49"
+   },
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "citat": "Digitale tidender - Patent- og Varemærkestyrelsen Til toppen Vælg tidende Vælg rettighedsområde Brugsmodel Design Patent Varemærke",
+    "genfundet": true,
+    "kontekst": "Digitale tidender - Patent- og Varemærkestyrelsen Til toppen Vælg tidende Vælg rettighedsområde Brugsmodel Design Patent Varemærke Vælg årgang Årgang 2026 Årgang 2025 Årgang 2024 Årgang 2023 Årgang 2022 Årgang 2021 Årgang 2020 Årgang 2019 Årgang 2018 Årgang 2017 Årgang 2016 Årgang 2015 Årgang 2014 Årgang 2013 Årgang 2012 Vælg udgave Udgave 51 Udgave 50 Udgave 49 Udgave 48 Udgave 47 Udgave 46 Udgave 45 Udgave 44 Udgave 43 Udgav"
+   }
+  ],
+  "id": "a18-1250",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dkpto-tidender",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet for patent og design. Hjemmel for varemærke- og brugsmodeltidende er ikke medtaget."
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-tidender.identifikatorer",
+  "paastand": "kilde-dkpto-tidender: identifikatorer = {\"andet\": \"Tidenderne har udgivelsesdato og et nummer, der begynder forfra hvert år, fx Brugsmodeltidende 14. januar 2000, nr. 01, og 28. januar 2000, nr. 02.\"}",
+  "belaeg": [
+   {
+    "url": "http://tidender.dkpto.dk/tidende-arkiv/",
+    "citat": "Brugsmodeltidende 14. januar 2000 - Nr.: 01 Brugsmodeltidende 28. januar 2000 - Nr.: 02",
+    "genfundet": true,
+    "kontekst": "Patent og Varemærkestyrelsen - Tidende arkiv Brugsmodeltidende Brugsmodeltidende 14. januar 2000 - Nr.: 01 Brugsmodeltidende 28. januar 2000 - Nr.: 02 Brugsmodeltidende 11. februar 2000 - Nr.: 03 Brugsmodeltidende 25. februar 2000 - Nr.: 04 Brugsmodeltidende 10. marts 2000 - Nr.: 05 Brugsmodeltidende 24. marts 2000 - Nr.: 06 Brugsmodeltidende 14. april 2000 - Nr.: 07 Brugsmodeltidende 28. april 2000 - Nr.: 08 Brugsmodeltidende 12. maj 2000 - Nr.:"
+   },
+   {
+    "url": "http://tidender.dkpto.dk/tidende-arkiv/",
+    "citat": "Brugsmodeltidende 22. december 2000 - Nr.: 24 Brugsmodeltidende 12. januar 2001 - Nr.: 01",
+    "genfundet": true,
+    "kontekst": " september 2000 - Nr.: 17 Brugsmodeltidende 22. september 2000 - Nr.: 18 Brugsmodeltidende 13. oktober 2000 - Nr.: 19 Brugsmodeltidende 27. oktober 2000 - Nr.: 20 Brugsmodeltidende 10. november 2000 - Nr.: 21 Brugsmodeltidende 24. november 2000 - Nr.: 22 Brugsmodeltidende 8. december 2000 - Nr.: 23 Brugsmodeltidende 22. december 2000 - Nr.: 24 Brugsmodeltidende 12. januar 2001 - Nr.: 01 Brugsmodeltidende 26. januar 2001 - Nr.: 02 Brugsmodeltidende 9. februar 2001 - Nr.: 03 Brugsmodeltidende 23. februar 2001 - Nr.: 04 Brugsmodeltidende 9. marts 2001 - Nr.: 05 Brugsmodeltidende 23. marts 2001 - Nr.: 06 Brugsmodeltidende 17. april 2001 - Nr.: 07 Brugsmodeltidende 27. april 2001 - Nr."
+   }
+  ],
+  "id": "a18-1252",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dkpto-tidender",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet i styrelsens tidendearkiv."
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-tidender.opdatering",
+  "paastand": "kilde-dkpto-tidender: opdatering = {\"frekvens\": \"ukendt\", \"versionshistorik\": \"Publiceringer for danske patenter og brugsmodeller er siden 25. juni 2018 og for danske designs siden 4. februar 2025 flyttet til tidender2.dkpto.dk. Ældre tidender findes i en arkivliste.\"}",
+  "belaeg": [
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "citat": "Bemærk: Publiceringer for danske designs, patenter og brugsmodeller er flyttet til https://tidender2.dkpto.dk - danske designs per 04/02-2025 - patenter og brugsmodeller per 25/6-2018",
+    "genfundet": true,
+    "kontekst": " Udgave 12 Udgave 11 Udgave 10 Udgave 09 Udgave 08 Udgave 07 Udgave 06 Udgave 05 Udgave 04 Udgave 03 Udgave 02 Udgave 01 Vælg udgave Udgave 12 Udgave 11 Udgave 10 Udgave 09 Udgave 08 Udgave 07 Udgave 06 Udgave 05 Udgave 04 Udgave 03 Udgave 02 Udgave 01 Vælg årgang Vælg udgave Intet tidende valgt... Bemærk: Publiceringer for danske designs, patenter og brugsmodeller er flyttet til https://tidender2.dkpto.dk - danske designs per 04/02-2025 - patenter og brugsmodeller per 25/6-2018 Følg med i aktuel driftstatus via https://www.dkpto.dk/om-os/praktisk/it-systemer-aktuel-status Udgives af Patent- og Varemærkestyrelsen - Publiceringer for danske patenter og brugsmodeller efter 25/6/2018 findes her tidender2.dkpto.dk - Ældre tidender kan findes i arkiv listen"
+   },
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "citat": "Ældre tidender kan findes i arkiv listen",
+    "genfundet": true,
+    "kontekst": "igns per 04/02-2025 - patenter og brugsmodeller per 25/6-2018 Følg med i aktuel driftstatus via https://www.dkpto.dk/om-os/praktisk/it-systemer-aktuel-status Udgives af Patent- og Varemærkestyrelsen - Publiceringer for danske patenter og brugsmodeller efter 25/6/2018 findes her tidender2.dkpto.dk - Ældre tidender kan findes i arkiv listen"
+   }
+  ],
+  "id": "a18-1254",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-dkpto-tidender",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet for dækningen; ingen udgivelsesfrekvens er nævnt."
+ },
+ {
+  "hvor": "rettelse kilde-fe-produkter.adgang",
+  "paastand": "kilde-fe-produkter: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.fe-ddis.dk/da/produkter/",
+    "citat": "Men vi udgiver også uklassificerede rapporter, f.eks. vores årlige efterretningsmæssige risikovurdering, vores beretning og en række situations- og trusselsvurderinger.",
+    "genfundet": true,
+    "kontekst": "ion Beretning Produkter Her finder du vores forskellige ikke-klassificerede... Karriere Job og karriere i FE En særlig arbejdsplads Mød en FE'er Ansættelsesproces i FE Ledige stillinger Søg Søg FE Produkter De fleste af vores produkter er fortrolige, og det kræver sikkerhedsgodkendelse at læse dem. Men vi udgiver også uklassificerede rapporter, f.eks. vores årlige efterretningsmæssige risikovurdering, vores beretning og en række situations- og trusselsvurderinger. Situations- og trusselsvurderinger Her finder du vores ikke-klassificerede situations- og trusselsvurderinger, udarbejdet specielt i forbindelse med Folketingets drøftelser af udsendelse af danske militære styrker til internationale operationer. Risikovurdering I vores årlige risikovurdering giver"
+   },
+   {
+    "url": "https://www.fe-ddis.dk/da/produkter/Risikovurdering/risikovurdering/trusselsbillede2026/",
+    "citat": "Læs publikationen på grønlandsk her.",
+    "genfundet": true,
+    "kontekst": "litiske udfordringer, som Kongeriget Danmark står overfor. Læs hele artiklen De ydre trusler mod Kongeriget Danmark er FE's årlige bidrag til den offentlige debat om Danmarks sikkerhedspolitik. Publikationen er derfor skrevet til såvel interesserede borgere som politikere, journalister og forskere. Læs publikationen på grønlandsk her. Læs publikationen på færøsk her. Udgiver FE Udgivelsesdato 16. december, 2026 Hent publikation Del på Facebook Del på X Del på LinkedIn Del på Bluesky Når du deler indhold på sociale medier forlader du hjemmesiden og er dermed ikke længere omfattet af vores privatlivspolitik. Kontakt Kastellet 30 "
+   },
+   {
+    "url": "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2026/-fe-trusselsbilledet-26_grl-.pdf",
+    "citat": "Kunngeqarfimmut Danmarkimut avataanit aarlerisaarutit 2026-mi aarlerisaarinerit",
+    "genfundet": true,
+    "kontekst": "Kunngeqarfimmut Danmarkimut avataanit aarlerisaarutit 2026-mi aarlerisaarinerit Naalagaaffiup isertortumik paasiniaasartuisa Kunngeqarfimmut Danmarkimut aarlerisaarutit pillugit naliliineri pingaarnerit Danmarkimut avataanit sioorasaarutit-mi nunap avataani pisut tunngavigalugit Kunngeqarfiup Danmarkip sillimaniarnera pillugu allaaserinnippoq. Kunngeqarfik Danmarkimi avataanil"
+   }
+  ],
+  "id": "a18-1401",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-fe-produkter",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. Den grønlandske PDF af trusselsbilledet 2026 er åbnet."
+ },
+ {
+  "hvor": "rettelse kilde-mst-delegationsbreve.opdatering",
+  "paastand": "kilde-mst-delegationsbreve: opdatering = {\"frekvens\": \"ukendt\", \"versionshistorik\": \"Siden har delegationsbekendtgørelsen og de delegationsbreve, der er udarbejdet efter dens seneste opdatering.\"}",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen.",
+    "genfundet": true,
+    "kontekst": "Delegationsbreve og delegationsbekendtgørelsen - Miljøstyrelsen Gå til indholdet Erhverv Borger Luk søgning Søg Søg Din browser understøtter ikke JavaScript hvilket kræves for, at alle denne hjemmesides komponenter fungerer optimalt. Delegationsbreve og delegationsbekendtgørelsen På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen. Henlæggelse af visse miljøministerens opgaver og beføjelser efter kysthabitatbekendtgørelsen Miljøministeren henlægger til Miljøstyrelsen kompetencen til at afgive udtalelse i fravigelsessager ved høring efter kysthabitatbekendtgørelsen, samt varetage kontakten med Europa-Kommissionen. Se delegati"
+   }
+  ],
+  "id": "a18-2669",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-mst-delegationsbreve",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt."
+ },
+ {
+  "hvor": "rettelse kilde-skovraadet-udtalelser.hjemmel",
+  "paastand": "kilde-skovraadet-udtalelser: hjemmel = {\"tekst\": \"Skovlovens § 47, stk. 1 (LBK nr. 690 af 26/05/2023): Skovrådet har til opgave bl.a. at afgive udtalelser til ministeren på eget initiativ om spørgsmål af betydning for skovene eller lovens administration.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/690",
+    "citat": "§ 47. Miljøministeren skal nedsætte et rådgivende udvalg (Skovrådet), som har til opgave 1) at rådgive ministeren i skovbrugsfaglige og andre spørgsmål vedrørende skove, 2) at afgive udtalelser til ministeren på eget initiativ om spørgsmål af betydning for skovene eller lovens administration",
+    "genfundet": true,
+    "kontekst": "lutninger på naturbeskyttelsesområdet regler om, i hvilke tilfælde og på hvilke vilkår 1) tilladelser kan meddeles efter § 6, 2) dispensationer kan meddeles efter lovens § 8, § 9, nr. 1 og 2, § 10, nr. 4, § 11, stk. 1, og §§ 26-28 og 3) godkendelser kan meddeles efter § 11, stk. 3 og 4. Skovrådet § 47. Miljøministeren skal nedsætte et rådgivende udvalg (Skovrådet), som har til opgave 1) at rådgive ministeren i skovbrugsfaglige og andre spørgsmål vedrørende skove, 2) at afgive udtalelser til ministeren på eget initiativ om spørgsmål af betydning for skovene eller lovens administration og 3) at følge udviklingen i skovene og lovens administration. Stk. 2. Formanden udnævnes af ministeren. Rådet skal i øvrigt bestå af medlemmer, der udnævnes af ministeren efter indstilling fra myndigheder, foreninger og organisationer med interesse inden for lovens område. Kapitel 8 Tilsyn, besigt",
+    "paragraf": "§ 47"
+   },
+   {
+    "url": "https://skovraadet.dk/om-skovraadet",
+    "citat": "Skovrådet er et rådgivende udvalg, der er nedsat af ministeren for natur og dyrevelfærd i henhold til § 47 i Skovloven.",
+    "genfundet": true,
+    "kontekst": "Om Skovrådet - Skovrådet Gå til indholdet Om Skovrådet Referater og mødemateriale Udtalelser fra Skovrådet Kontakt os Din browser understøtter ikke JavaScript hvilket kræves for, at alle denne hjemmesides komponenter fungerer optimalt. Forside Om Skovrådet Om Skovrådet Skovrådet er et rådgivende udvalg, der er nedsat af ministeren for natur og dyrevelfærd i henhold til § 47 i Skovloven. Skovrådet har til opgave, at: rådgive ministeren i skovbrugsfaglige og andre spørgsmål vedrørende skove, afgive udtalelser til ministeren på eget initiativ om spørgsmål af betydning for skovene eller lovens administration og følge udviklingen i skovene og lovens administration. Formanden udnævnes "
+   }
+  ],
+  "id": "a18-2068",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-skovraadet-udtalelser",
+   "felt": "hjemmel",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet for udtalelserne; hjemmel for referaterne er ikke medtaget."
+ },
+ {
+  "hvor": "rettelse kilde-skovraadet-udtalelser.opdatering",
+  "paastand": "kilde-skovraadet-udtalelser: opdatering = {\"frekvens\": \"ukendt\", \"versionshistorik\": \"Referater og mødemateriale ligger på siden fra 2019 og frem; ældre fås ved henvendelse til rådets sekretær.\"}",
+  "belaeg": [
+   {
+    "url": "https://skovraadet.dk/referater-og-moedemateriale",
+    "citat": "Ønskes der adgang til mødemateriale eller referater fra før 2019, ret da henvendelse til Skovrådets sekretær",
+    "genfundet": true,
+    "kontekst": "vrådsmøde d. 28. april 2021 2020 Referat fra skovrådsmøde d. 24. juni 2020 Referat fra skovrådsmøde d. 28. februar 2020 2019 Referat fra skovrådsmøde d. 13. november 2019 Referat fra skovrådsmøde d. 2. oktober 2019 Referat fra skovrådsmøde d. 14. maj 2019 Referat fra skovrådsmøde d. 4. februar 2019 Ønskes der adgang til mødemateriale eller referater fra før 2019, ret da henvendelse til Skovrådets sekretær Ingolf Troensegaard via E-mail: ingtro@sgav.dk Adresse Lerchesgade 35 5000 Odense C E-mail: mail@sgav.dk Cookies Tilgængelighedserklæring Elektronisk fakturering Styrelsen for Grøn Arealomlægning og Vandmiljø"
+   },
+   {
+    "url": "https://skovraadet.dk/referater-og-moedemateriale",
+    "citat": "Referater og mødemateriale 2026 Referat fra skovrådsmøde d. 27. august 2026",
+    "genfundet": true,
+    "kontekst": " mødemateriale - Skovrådet Gå til indholdet Om Skovrådet Referater og mødemateriale Udtalelser fra Skovrådet Kontakt os Din browser understøtter ikke JavaScript hvilket kræves for, at alle denne hjemmesides komponenter fungerer optimalt. Forside Referater og mødemateriale Referater og mødemateriale Referater og mødemateriale 2026 Referat fra skovrådsmøde d. 27. august 2026 Referat fra skovrådsmøde d. 15. juni 2026 Referat fra skovrådsmøde d. 23. Januar 2026 2025 Referat fra skovrådsmøde d. 14. august 2025 Referat fra skovrådsmøde d. 6. marts 2025 2024 Referat fra skovrådsmøde d. 24. oktober 2024 Referat fra skovrådsmøde d. 22. august 2024 Referat fra skovrådsmøde d."
+   }
+  ],
+  "id": "a18-2071",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-skovraadet-udtalelser",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt."
+ },
+ {
+  "hvor": "rettelse raad-udvalget-for-forsoegsdyr-og-alternativer.adgang",
+  "paastand": "raad-udvalget-for-forsoegsdyr-og-alternativer: adgang = {\"vaerdier\": [\"HTML\", \"PDF\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+    "citat": "Udtalelser: Dyrevelfærdsorganerne i Danmark er særdeles velfungerende (september 2021) Anbefaling vedr. antistoffer (september 2021)",
+    "genfundet": true,
+    "kontekst": " of Care (omsorgskultur) Nyheder 2024 2023 2025 2026 Du er her: Forside Om udvalget Udtalelser og Rapporter Om udvalget Udvalgets medlemmer Sekretariatet Udtalelser og Rapporter Opfordringer Referater af udvalgsmøder Arbejdsopgaver Udtalelser og Rapporter fra Udvalget for Forsøgsdyr og Alternativer Udtalelser: Dyrevelfærdsorganerne i Danmark er særdeles velfungerende (september 2021) Anbefaling vedr. antistoffer (september 2021) Brug af dyr i undervisning (september 2021) Udtalelse om dyrefri core-faciliteter (september 2024) Rapporter: Dyrevelfærdsorganernes organisering, kommunikation og arbejdsopgaver (september 2021) Forsøgsdyrsfaciliteterne og COVID-19 (marts 2022) Forsøgsdyr i højeste belastnings-kategori i 2021 (Ra"
+   },
+   {
+    "url": "https://www.natud.dk/Media/638611223026395292/Udtalelse%20om%20dyrefri%20core-faciliteter.pdf",
+    "citat": "5. september 2024 Udtalelse om dyrefri core-faciliteter",
+    "genfundet": true,
+    "kontekst": "5. september 2024 Udtalelse om dyrefri core-faciliteter Et helt grundlæggende princip i forskning og udvikling er, at man tager udgangspunkt i et videnskabeligt spørgsmål, som man ønsker at få besvaret, hvorefter man fra bunden planlægger et forsøg, der kan besvare dette spørgsmål. Efter at Russell and Burch introducerede de 3R’er i The Principles of Hu"
+   }
+  ],
+  "id": "a18-2061",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "felt": "adgang",
+   "vaerdier": [
+    "ukendt"
+   ]
+  },
+  "begrundelse": "Værdi fundet. PDF-en med udtalelsen fra 2024 er åbnet."
+ },
+ {
+  "hvor": "rettelse raad-udvalget-for-forsoegsdyr-og-alternativer.opdatering",
+  "paastand": "raad-udvalget-for-forsoegsdyr-og-alternativer: opdatering = {\"frekvens\": \"Referat af hvert møde offentliggøres inden for en måned efter mødet.\", \"versionshistorik\": \"Siden viser referater fra møder afholdt 2020-2025.\"}",
+  "belaeg": [
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "citat": "Referat af det enkelte møde offentliggøres inden for en måned efter afholdelsen af mødet.",
+    "genfundet": true,
+    "kontekst": "lture of Care (omsorgskultur) Nyheder 2024 2023 2025 2026 Du er her: Forside Om udvalget Referater af udvalgsmøder Om udvalget Udvalgets medlemmer Sekretariatet Udtalelser og Rapporter Opfordringer Referater af udvalgsmøder Arbejdsopgaver Referater af møder i Udvalget for Forsøgsdyr og Alternativer Referat af det enkelte møde offentliggøres inden for en måned efter afholdelsen af mødet. Referater af møder afholdt i 2025 4. februar 1. april 10. juni 19. august (aflyst) 7. oktober Referater af møder afholdt i 2024 6. februar 9. april 18. juni 29. august Referater af møder afholdt i 2023 7. februar 7. juni 5. september 14. november Referater af møder afholdt i 2022 1. marts 19. apri"
+   },
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "citat": "Referater af møder afholdt i 2025 4. februar 1. april 10. juni 19. august (aflyst) 7. oktober",
+    "genfundet": true,
+    "kontekst": "eferater af udvalgsmøder Om udvalget Udvalgets medlemmer Sekretariatet Udtalelser og Rapporter Opfordringer Referater af udvalgsmøder Arbejdsopgaver Referater af møder i Udvalget for Forsøgsdyr og Alternativer Referat af det enkelte møde offentliggøres inden for en måned efter afholdelsen af mødet. Referater af møder afholdt i 2025 4. februar 1. april 10. juni 19. august (aflyst) 7. oktober Referater af møder afholdt i 2024 6. februar 9. april 18. juni 29. august Referater af møder afholdt i 2023 7. februar 7. juni 5. september 14. november Referater af møder afholdt i 2022 1. marts 19. april 28. juni 6. september 1. november 13. december Referater af møder afholdt i 2021 23. februar "
+   },
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "citat": "Referater af møder afholdt i 2020 6. februar 2. april (aflyst) 9. juni",
+    "genfundet": true,
+    "kontekst": ". juni 29. august Referater af møder afholdt i 2023 7. februar 7. juni 5. september 14. november Referater af møder afholdt i 2022 1. marts 19. april 28. juni 6. september 1. november 13. december Referater af møder afholdt i 2021 23. februar 20. april 15. juni 7. september 13. oktober 14. december Referater af møder afholdt i 2020 6. februar 2. april (aflyst) 9. juni 3. september 20. oktober 15. december Danmarks 3R-Center Referater af bestyrelsesmøder i Danmarks 3R-Center kan du finde her. Udvalget for Forsøgsdyr og Alternativer Udvalget for Forsøgsdyr og Alternativer (det nationale udvalg) arbejder for at fremme anvendelsen af 3R-principperne – Replacement, R"
+   }
+  ],
+  "id": "a18-2064",
+  "udfald": "rettet",
+  "foer": {
+   "id": "raad-udvalget-for-forsoegsdyr-og-alternativer",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "hvor": "kilde-danak-register.hjemmel",
+  "paastand": "DANAKs register over akkrediterede virksomheder (Find en akkrediteret virksomhed): {\"id\": \"kilde-danak-register\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+    "citat": "Samtidig bliver virksomhedens navn, kontaktoplysninger og en fortegnelse over de aktiviteter, som virksomheden er akkrediteret til, offentliggjort på DANAKs hjemmeside.",
+    "genfundet": true,
+    "kontekst": "ning af afvigelserne til DANAK’s akkrediteringskomité - sammen med en indstilling om akkreditering. Komiteen træffer afgørelse om akkreditering af virksomheden. UDSTEDELSE AF AKKREDITERING Når afgørelsen om akkreditering er truffet, sendes afgørelsen samt et akkrediteringsdokument til virksomheden. Samtidig bliver virksomhedens navn, kontaktoplysninger og en fortegnelse over de aktiviteter, som virksomheden er akkrediteret til, offentliggjort på DANAKs hjemmeside. En akkreditering gælder normalt for 4 år. OPRETHOLDELSE AF AKKREDITERING DANAK fastsætter et antal tilsynsbesøg, som skal gennemføres i løbet af akkrediteringsperioden for at vurdere, om virksomheden fortsat lever op til kravene. Der planlægges typisk et besøg om året i den første akkrediteringspe"
+   }
+  ],
+  "id": "a18-2393",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der siger, at DANAK skal føre eller offentliggøre registeret over akkrediterede virksomheder.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/mappe-3/love-og-regler-1",
+   "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+   "https://www.retsinformation.dk/eli/lta/2009/913",
+   "https://www.retsinformation.dk/eli/lta/2009/1230"
+  ],
+  "begrundelse": "DANAK skriver, at navn og akkrediterede aktiviteter offentliggøres, men nævner ingen regel; bek. 913/2009 og 1230/2009 viser ingen registerpligt."
+ },
+ {
+  "hvor": "kilde-danak-register.licens",
+  "paastand": "DANAKs register over akkrediterede virksomheder (Find en akkrediteret virksomhed): {\"id\": \"kilde-danak-register\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2395",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af oplysningerne i DANAKs register.",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/mappe-3",
+   "https://danak.dk/mappe-3/love-og-regler-1",
+   "https://danak.dk/mappe-3/akkreditering-og-persondataforordningen-1"
+  ],
+  "begrundelse": "Ingen vilkår på registersiden eller DANAKs sider om fonden."
+ },
+ {
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.hjemmel",
+  "paastand": "Dansk Fjernvarmes vejledninger (medlemssider): {\"id\": \"kilde-dansk-fjernvarme-vejledninger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2658",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der pålægger Dansk Fjernvarme at udgive eller opbevare vejledningerne.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ],
+  "begrundelse": "Siderne viser kun login til medlemssider; privat forening, ingen regel eller vedtægt nævnt."
+ },
+ {
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.identifikatorer",
+  "paastand": "Dansk Fjernvarmes vejledninger (medlemssider): {\"id\": \"kilde-dansk-fjernvarme-vejledninger\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2661",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for Dansk Fjernvarmes vejledninger.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ],
+  "begrundelse": "Vejledningerne ligger bag login; ingen numre vist."
+ },
+ {
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.licens",
+  "paastand": "Dansk Fjernvarmes vejledninger (medlemssider): {\"id\": \"kilde-dansk-fjernvarme-vejledninger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2662",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af vejledningerne.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger",
+   "https://danskfjernvarme.dk/cookie-og-persondatapolitik"
+  ],
+  "begrundelse": "Cookie- og persondatapolitikken siger intet om genbrug."
+ },
+ {
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.opdatering",
+  "paastand": "Dansk Fjernvarmes vejledninger (medlemssider): {\"id\": \"kilde-dansk-fjernvarme-vejledninger\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+    "citat": "Sidst opdateret 30. nov. 2026, 10.34",
+    "genfundet": true,
+    "kontekst": "Lukket Åben Cookie- og Persondatapolitik Personligt login Praktisk information Whistleblowerordning Kontakt Find vej til Fjernvarmens Hus Dansk Fjernvarmes sekretariat Pressekontakt Fjernvarmens Hus Fjernvarmeskolen Følg os Instagram Linkedin BlueSky Nyhedsbreve Rediger denne side (åbner i ny fane) Sidst opdateret 30. nov. 2026, 10.34 Vis kvalitetstjek"
+   }
+  ],
+  "id": "a18-2663",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte vejledningerne opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+   "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger"
+  ],
+  "begrundelse": "Datoen 'Sidst opdateret' gælder selve oversigtssiden, ikke vejledningerne."
+ },
+ {
+  "hvor": "kilde-dfi-stoettetildelinger.hjemmel",
+  "paastand": "Det Danske Filminstituts støttetildelinger: {\"id\": \"kilde-dfi-stoettetildelinger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2224",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Filminstituttet skal offentliggøre sine støttetildelinger.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.retsinformation.dk/eli/lta/2020/1354",
+   "https://www.retsinformation.dk/eli/lta/2004/401"
+  ],
+  "begrundelse": "Hverken filmloven eller instituttets vedtægt viser en offentliggørelsespligt."
+ },
+ {
+  "hvor": "kilde-dfi-stoettetildelinger.identifikatorer",
+  "paastand": "Det Danske Filminstituts støttetildelinger: {\"id\": \"kilde-dfi-stoettetildelinger\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2226",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for støttetildelingerne.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/branche-og-stoette/stoette/spillefilm-konsulentordningen-stottetildeling-voksne-2019"
+  ],
+  "begrundelse": "Oversigten og en underside viser ingen numre."
+ },
+ {
+  "hvor": "kilde-dfi-stoettetildelinger.licens",
+  "paastand": "Det Danske Filminstituts støttetildelinger: {\"id\": \"kilde-dfi-stoettetildelinger\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2227",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af støttetildelingerne.",
+  "soegt": [
+   "https://www.dfi.dk/stoette/stoette/stoettetildelinger-oversigt",
+   "https://www.dfi.dk/node/44790",
+   "https://www.dfi.dk/omdfi/om-websitet",
+   "https://www.dfi.dk/node/42137"
+  ],
+  "begrundelse": "Privatlivssiden linker til 'Om websitet', men den side findes ikke længere (heller ikke på adressen fra en søgning)."
+ },
+ {
+  "hvor": "kilde-dkpto-tidender.licens",
+  "paastand": "Tidender (Patent- og Varemærkestyrelsens digitale arkiv): {\"id\": \"kilde-dkpto-tidender\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1253",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af tidenderne.",
+  "soegt": [
+   "https://www.dkpto.dk/lovstof/tidender",
+   "https://tidender.dkpto.dk/",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser"
+  ],
+  "begrundelse": "Forretningsbetingelserne handler om betaling; ingen vilkår for genbrug."
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.hjemmel",
+  "paastand": "Dansk Producentansvars dokumentsamling: {\"id\": \"kilde-dpa-dokumenter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "citat": "DPA er en selvejende non-profit organisation, oprettet i medfør af Miljøbeskyttelsesloven til at administrere det nationale register og den danske lovgivning om producentansvar.",
+    "genfundet": true,
+    "kontekst": " fiskeredskaber. DPA-publikationer , Download title Dansk Producentansvar S/I Vester Farimagsgade 3, 2. DK-1606 København V CVR: 29028842 EAN: 5790002305924 Kontakt os Miljøstyrelsen – Producentansvar Øvrige EU-producentansvarsregistre for elektronik Øvrige EU-producentansvarsregistre for emballage DPA er en selvejende non-profit organisation, oprettet i medfør af Miljøbeskyttelsesloven til at administrere det nationale register og den danske lovgivning om producentansvar. DPA indsamler, behandler og formidler data og viden til alle aktører involveret i den cirkulære økonomi. Om os Anmeld Cookiepolitik Privatlivspolitik Driftsstatus Tilgængelighedserklæring Luk Søg vejledning på hjemmesiden Søg vejledning på hjemmesiden"
+   }
+  ],
+  "id": "a18-1990",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at dokumentsamlingen skal føres eller offentliggøres.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ],
+  "begrundelse": "Kun DPA's eget retsgrundlag er nævnt; bekendtgørelser pålægger offentliggørelse af enkelte oplysninger, ikke af samlingen."
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.identifikatorer",
+  "paastand": "Dansk Producentansvars dokumentsamling: {\"id\": \"kilde-dpa-dokumenter\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1991",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ],
+  "begrundelse": "Dokumenterne vises med titel, type, udgiver og år, uden numre."
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.licens",
+  "paastand": "Dansk Producentansvars dokumentsamling: {\"id\": \"kilde-dpa-dokumenter\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1992",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/privatlivspolitik/",
+   "https://producentansvar.dk/cookiepolitik/"
+  ],
+  "begrundelse": "Ingen vilkår i privatlivs- eller cookiepolitikken."
+ },
+ {
+  "hvor": "kilde-dpa-dokumenter.opdatering",
+  "paastand": "Dansk Producentansvars dokumentsamling: {\"id\": \"kilde-dpa-dokumenter\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-1993",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte samlingen opdateres, eller hvilken periode den dækker.",
+  "soegt": [
+   "https://producentansvar.dk/dokumenter/",
+   "https://producentansvar.dk/om-os/"
+  ],
+  "begrundelse": "Siden viser kun årstal på de enkelte dokumenter."
+ },
+ {
+  "hvor": "kilde-fe-produkter.hjemmel",
+  "paastand": "FE's offentlige vurderinger og beretninger: {\"id\": \"kilde-fe-produkter\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1400",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at FE skal udgive vurderingerne eller beretningen.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.retsinformation.dk/eli/lta/2017/1287"
+  ],
+  "begrundelse": "FE-loven viser kun en offentliggjort redegørelse fra Tilsynet med Efterretningstjenesterne, ikke fra FE."
+ },
+ {
+  "hvor": "kilde-fe-produkter.identifikatorer",
+  "paastand": "FE's offentlige vurderinger og beretninger: {\"id\": \"kilde-fe-produkter\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1402",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for FE's vurderinger og beretninger.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/produkter/Risikovurdering/risikovurdering/trusselsbillede2026/",
+   "https://www.fe-ddis.dk/da/produkter/beretning/"
+  ],
+  "begrundelse": "Publikationerne har titel og dato, ingen numre."
+ },
+ {
+  "hvor": "kilde-fe-produkter.licens",
+  "paastand": "FE's offentlige vurderinger og beretninger: {\"id\": \"kilde-fe-produkter\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1403",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af FE's publikationer.",
+  "soegt": [
+   "https://www.fe-ddis.dk/da/produkter/",
+   "https://www.fe-ddis.dk/da/om-os/"
+  ],
+  "begrundelse": "Ingen vilkår på produktsiden eller om-siden."
+ },
+ {
+  "hvor": "kilde-mst-delegationsbreve.hjemmel",
+  "paastand": "Miljøstyrelsens delegationsbreve og delegationsbekendtgørelse: {\"id\": \"kilde-mst-delegationsbreve\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen.",
+    "genfundet": true,
+    "kontekst": "Delegationsbreve og delegationsbekendtgørelsen - Miljøstyrelsen Gå til indholdet Erhverv Borger Luk søgning Søg Søg Din browser understøtter ikke JavaScript hvilket kræves for, at alle denne hjemmesides komponenter fungerer optimalt. Delegationsbreve og delegationsbekendtgørelsen På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen. Henlæggelse af visse miljøministerens opgaver og beføjelser efter kysthabitatbekendtgørelsen Miljøministeren henlægger til Miljøstyrelsen kompetencen til at afgive udtalelse i fravigelsessager ved høring efter kysthabitatbekendtgørelsen, samt varetage kontakten med Europa-Kommissionen. Se delegati"
+   }
+  ],
+  "id": "a18-2666",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel, der dækker både delegationsbrevene og delegationsbekendtgørelsen som samling.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://www.retsinformation.dk/eli/lta/2021/1514"
+  ],
+  "begrundelse": "Bekendtgørelsens hjemmel dækker ikke brevene, og ingen regel om offentliggørelse eller udstedelse af brevene er fundet."
+ },
+ {
+  "hvor": "kilde-mst-delegationsbreve.identifikatorer",
+  "paastand": "Miljøstyrelsens delegationsbreve og delegationsbekendtgørelse: {\"id\": \"kilde-mst-delegationsbreve\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2667",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for delegationsbrevene.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://www.retsinformation.dk/eli/lta/2021/1514"
+  ],
+  "begrundelse": "Brevene har emne som titel og ingen numre."
+ },
+ {
+  "hvor": "kilde-mst-delegationsbreve.licens",
+  "paastand": "Miljøstyrelsens delegationsbreve og delegationsbekendtgørelse: {\"id\": \"kilde-mst-delegationsbreve\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2668",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "soegt": [
+   "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+   "https://mst.dk/cookies"
+  ],
+  "begrundelse": "Ingen vilkår på oversigtssiden eller cookiesiden."
+ },
+ {
+  "hvor": "kilde-praksisportalen.hjemmel",
+  "paastand": "Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning): {\"id\": \"kilde-praksisportalen\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1861",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres på Praksisportalen.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "begrundelse": "Portalen er tom uden JavaScript; Trafikstyrelsens nyhed nævner ingen regel, og ingen hentet bekendtgørelsestekst nævner portalen."
+ },
+ {
+  "hvor": "kilde-praksisportalen.adgang",
+  "paastand": "Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning): {\"id\": \"kilde-praksisportalen\", \"felt\": \"adgang\", \"vaerdier\": [\"ukendt\"]}",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+    "citat": "Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige.",
+    "genfundet": true,
+    "kontekst": "n feb mar apr maj jun jul aug sep okt nov dec 2023 2022 2021 2020 2019 Ny hjemmeside giver mere åbenhed i sager om ekspropriation og minkerstatninger 05-04-2024 Statistik og data Fremover bliver det nemmere at finde ud af, hvordan sager om ekspropriation, taksation og minkerstatninger er faldet ud. Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige. Når der skal bygges veje eller laves større anlægsprojekter, kan det være nødvendigt at ekspropriere boligejere eller andre, der har en ejendom i området. Men det kan være svært for den enkelte at gennemskue, hvor meget man kan forvente i kompensation. Derfor lancerer Trafikstyrelsen nu Praksispor"
+   }
+  ],
+  "id": "a18-1863",
+  "udfald": "ikke-fundet",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner intet format."
+ },
+ {
+  "hvor": "kilde-praksisportalen.identifikatorer",
+  "paastand": "Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning): {\"id\": \"kilde-praksisportalen\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-1864",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner ingen numre."
+ },
+ {
+  "hvor": "kilde-praksisportalen.licens",
+  "paastand": "Praksisportalen (kendelser og afgørelser om ekspropriation, taksation og minkerstatning): {\"id\": \"kilde-praksisportalen\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1865",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "soegt": [
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+   "https://www.trafikstyrelsen.dk/om-trafikstyrelsen"
+  ],
+  "begrundelse": "Ingen vilkår for genbrug set."
+ },
+ {
+  "hvor": "kilde-skovraadet-udtalelser.identifikatorer",
+  "paastand": "Skovrådets udtalelser og referater: {\"id\": \"kilde-skovraadet-udtalelser\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2069",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for udtalelser og referater.",
+  "soegt": [
+   "https://skovraadet.dk/udtalelser-fra-skovraadet",
+   "https://skovraadet.dk/referater-og-moedemateriale"
+  ],
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre."
+ },
+ {
+  "hvor": "kilde-skovraadet-udtalelser.licens",
+  "paastand": "Skovrådets udtalelser og referater: {\"id\": \"kilde-skovraadet-udtalelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2070",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af udtalelser og referater.",
+  "soegt": [
+   "https://skovraadet.dk/udtalelser-fra-skovraadet",
+   "https://skovraadet.dk/om-skovraadet",
+   "https://skovraadet.dk/cookies"
+  ],
+  "begrundelse": "Ingen vilkår på siderne."
+ },
+ {
+  "hvor": "kilde-star-arvid.hjemmel",
+  "paastand": "ARVID: afgørelser m.m. i klagesager om arbejdsløshedsforsikring og efterløn (STAR): {\"id\": \"kilde-star-arvid\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+    "citat": "Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID.",
+    "genfundet": true,
+    "kontekst": "elvstændig virksomhed Gruppe 3: Rådighed og selvforskyldt ledighed Gruppe 4: Efterløn og pensioner Gruppe 5: Tilbagebetaling og sanktion Gruppe 6: EØS og udland CKA har derudover en række andre opgaver: Vejlede a-kasser og borgere generelt om reglerne, både mundtligt og ved skriftlige udtalelser. • Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID. • Udarbejde svar på høringer om regelændringer med videre. • Definitioner og afgrænsninger Udtrykket \"omgørelser\" omfatter ændringer og hjemvisninger. En hjemvisning betyder en underkendelse, som medfører at underinstansens afgørelse ophæves, og at det overlades til dem at træffe ny afgørelse i sa"
+   }
+  ],
+  "id": "a18-2343",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/808"
+  ],
+  "begrundelse": "STAR's årsstatistik nævner opgaven, men ingen regel; ingen hentet gældende tekst nævner ARVID."
+ },
+ {
+  "hvor": "kilde-star-arvid.identifikatorer",
+  "paastand": "ARVID: afgørelser m.m. i klagesager om arbejdsløshedsforsikring og efterløn (STAR): {\"id\": \"kilde-star-arvid\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2345",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for afgørelserne i ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "http://arvid.star.dk/",
+   "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf"
+  ],
+  "begrundelse": "ARVID kræver JavaScript; STAR's sider viser ingen numre."
+ },
+ {
+  "hvor": "kilde-star-arvid.licens",
+  "paastand": "ARVID: afgørelser m.m. i klagesager om arbejdsløshedsforsikring og efterløn (STAR): {\"id\": \"kilde-star-arvid\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2346",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af ARVID.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://www.star.dk/om-styrelsen/om-stardk",
+   "https://www.star.dk/om-styrelsen/om-stardk/cookies"
+  ],
+  "begrundelse": "Ingen vilkår på siderne."
+ },
+ {
+  "hvor": "kilde-star-arvid.opdatering",
+  "paastand": "ARVID: afgørelser m.m. i klagesager om arbejdsløshedsforsikring og efterløn (STAR): {\"id\": \"kilde-star-arvid\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID.",
+    "genfundet": true,
+    "kontekst": "terløn. Du kan i ARVID finde både principielle og typiske afgørelser. Sondringen mellem om en sag er principiel eller generel er ikke skarp. Overordnet kan man sige, at typiske afgørelser beskriver praksis. Principielle afgørelser fastslår, ændrer eller supplerer gældende fortolkning eller praksis. I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID. ARVID Sidst opdateret: 13-08-2025 Kontakt Presse Digital Post Whistleblowerordning Ledige stillinger Følg os på LinkedIn Om styrelsen Organisation og strategi Styrelsens forskellige hjemmesider Privatlivspolitik Cookies på star.dk Ændre samtykke til cookies Blanketter Publikationer Tilgængeligheds"
+   }
+  ],
+  "id": "a18-2347",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte ARVID opdateres, eller hvilken periode databasen dækker.",
+  "soegt": [
+   "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+   "https://www.star.dk/om-styrelsen/nyt/abonner",
+   "http://arvid.star.dk/"
+  ],
+  "begrundelse": "Kun omtale af nye sager i ARVID-Nyt uden frekvens; 'Sidst opdateret' gælder STAR's side."
+ },
+ {
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.hjemmel",
+  "paastand": "Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer: {\"id\": \"kilde-udvalget-forsoegsdyr-udtalelser\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg og sikre udveksling af bedste praksis.",
+    "genfundet": true,
+    "kontekst": ". 5. Rådet for Dyreforsøg kan deltage med et medlem på udvalgets møder. Rådets medlem har status som observatør. § 2. Udvalget skal arbejde for at fremme anvendelsen af principperne om Replacement, Reduction og Refinement (erstatning, begrænsning og forfinelse) i forbindelse med dyreforsøg. Stk. 2. Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg og sikre udveksling af bedste praksis. Stk. 3. Udvalget skal udveksle oplysninger om dyrevelfærdsorganers virksomhed og projektevaluering i forbindelse med dyreforsøg og udveksle bedste praksis inden for Unionen. Kapitel 2 Udvalgsmøder m.v. § 3. Udvalget afholder mindst 3 møder årligt. Stk. 2. Udvalgets formand tilrettelægger med sekre",
+    "paragraf": "§ 2"
+   }
+  ],
+  "id": "a18-2072",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om udvalgets udtalelser og rapporter eller deres offentliggørelse.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.retsinformation.dk/eli/lta/2013/556",
+   "https://www.natud.dk/om-udvalget/opfordringer"
+  ],
+  "begrundelse": "Forretningsordenen giver udvalget en rådgivningsopgave, men nævner hverken udtalelser, rapporter eller offentliggørelse."
+ },
+ {
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.identifikatorer",
+  "paastand": "Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer: {\"id\": \"kilde-udvalget-forsoegsdyr-udtalelser\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2073",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/Media/638611223026395292/Udtalelse%20om%20dyrefri%20core-faciliteter.pdf"
+  ],
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre."
+ },
+ {
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.licens",
+  "paastand": "Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer: {\"id\": \"kilde-udvalget-forsoegsdyr-udtalelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2074",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af udtalelser og rapporter.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/cookies"
+  ],
+  "begrundelse": "Ingen vilkår på siderne."
+ },
+ {
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.opdatering",
+  "paastand": "Udtalelser og rapporter fra Udvalget for Forsøgsdyr og Alternativer: {\"id\": \"kilde-udvalget-forsoegsdyr-udtalelser\", \"felt\": \"opdatering\", \"frekvens\": \"ukendt\", \"versionshistorik\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-2075",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte udtalelser og rapporter udgives, eller hvilken periode siden dækker.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget/arbejdsopgaver",
+   "https://www.retsinformation.dk/eli/lta/2013/556"
+  ],
+  "begrundelse": "Siden viser kun datoer på de enkelte dokumenter."
+ },
+ {
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.identifikatorer",
+  "paastand": "Udvalget for Forsøgsdyr og Alternativer: {\"id\": \"raad-udvalget-for-forsoegsdyr-og-alternativer\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-2062",
+  "udfald": "ikke-fundet",
+  "mangler": "CVR-, EAN- eller journalnummer eller andet nummersystem for udvalget.",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget",
+   "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+   "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder"
+  ],
+  "begrundelse": "Ingen numre på udvalgets sider."
+ }
+]

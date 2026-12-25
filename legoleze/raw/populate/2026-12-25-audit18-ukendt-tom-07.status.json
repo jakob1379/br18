@@ -1,0 +1,456 @@
+[
+ {
+  "id": "a18-1443",
+  "hvor": "naevn-disciplinarnaevnet.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser."
+ },
+ {
+  "id": "a18-1444",
+  "hvor": "naevn-disciplinarnaevnet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser."
+ },
+ {
+  "id": "a18-1445",
+  "hvor": "naevn-disciplinarnaevnet.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser."
+ },
+ {
+  "id": "a18-1447",
+  "hvor": "naevn-disciplinarnaevnet.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og to søgninger (bl.a. forsvaret.dk, forpers.dk, fmn.dk, fauk.dk) fandt ingen side for nævnet eller samling af dets afgørelser."
+ },
+ {
+  "id": "a18-1909",
+  "hvor": "naevn-eksamensudvalget-revisorer.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Udvalget har kun et afsnit på Erhvervsstyrelsens oversigt over komiteer, råd og udvalg.",
+  "mangler": "Udvalgets egen hjemmeside",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+   "https://erhvervsstyrelsen.dk/vejledning-eksamen-revisorer"
+  ],
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+    "citat": "Eksamensudvalget er nedsat af Erhvervsstyrelsen og fastsætter retningslinjer for afholdelse og bedømmelse af eksamener m.v. for revisorer"
+   }
+  ]
+ },
+ {
+  "id": "a18-1910",
+  "hvor": "naevn-eksamensudvalget-revisorer.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Udvalget har ingen egen side; dokumenterne ligger hos sekretariatet, Erhvervsstyrelsen."
+ },
+ {
+  "id": "a18-1911",
+  "hvor": "naevn-eksamensudvalget-revisorer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af siderne viser numre for udvalgets afgørelser eller dokumenter.",
+  "mangler": "Udvalgets nummerering af afgørelser eller dokumenter",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/sekretariatsbetjening",
+   "https://erhvervsstyrelsen.dk/vejledning-eksamen-revisorer"
+  ]
+ },
+ {
+  "id": "a18-1913",
+  "hvor": "naevn-eksamensudvalget-revisorer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for versionshistorik, knyttet til vejledningen med udvalgets retningslinjer. Ingen side siger, hvor ofte der opdateres."
+ },
+ {
+  "id": "a18-1555",
+  "hvor": "naevn-hegnsyn.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne."
+ },
+ {
+  "id": "a18-1556",
+  "hvor": "naevn-hegnsyn.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne."
+ },
+ {
+  "id": "a18-1557",
+  "hvor": "naevn-hegnsyn.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne."
+ },
+ {
+  "id": "a18-1559",
+  "hvor": "naevn-hegnsyn.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning fandt ingen fælles officiel side for hegnsynene, kun de enkelte kommuners egne."
+ },
+ {
+  "id": "a18-2055",
+  "hvor": "naevn-jordfordelingskommissionerne.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Kommissionernes egen hjemmeside",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "søgning efter Jordfordelingskommissionernes side og kendelser (sgav.dk, lbst.dk, domstol.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ]
+ },
+ {
+  "id": "a18-2056",
+  "hvor": "naevn-jordfordelingskommissionerne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "En side med kommissionernes kendelser",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "søgning efter Jordfordelingskommissionernes side og kendelser (sgav.dk, lbst.dk, domstol.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ]
+ },
+ {
+  "id": "a18-2057",
+  "hvor": "naevn-jordfordelingskommissionerne.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Kommissionernes nummerering af kendelser",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "søgning efter Jordfordelingskommissionernes side og kendelser (sgav.dk, lbst.dk, domstol.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ]
+ },
+ {
+  "id": "a18-2059",
+  "hvor": "naevn-jordfordelingskommissionerne.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne er Landbrugsstyrelsens og beskriver ordningen; de er ikke kommissionernes egne og viser ikke værdien.",
+  "mangler": "Hvor ofte eller hvordan kendelser offentliggøres og opdateres",
+  "soegt": [
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+   "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/har-du-vaeret-med-i-en-jordfordeling",
+   "søgning efter Jordfordelingskommissionernes side og kendelser (sgav.dk, lbst.dk, domstol.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.lbst.dk/bedrift/arealer-og-ejendomme/jordfordeling/hvad-er-jordfordeling",
+    "citat": "Handlerne i en jordfordeling stadfæstes ved, at Jordfordelingskommissionen afsiger en jordfordelingskendelse."
+   }
+  ]
+ },
+ {
+  "id": "a18-2550",
+  "hvor": "naevn-jordkoebsnaevn.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302)."
+ },
+ {
+  "id": "a18-2551",
+  "hvor": "naevn-jordkoebsnaevn.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302)."
+ },
+ {
+  "id": "a18-2552",
+  "hvor": "naevn-jordkoebsnaevn.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302)."
+ },
+ {
+  "id": "a18-2554",
+  "hvor": "naevn-jordkoebsnaevn.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen egen side. Søgningen viser kun dagsordener i Sønderborg og Tønder Kommuners dagsordensystemer, som svarede værktøjet med en omdirigeringsfejl (HTTP 302)."
+ },
+ {
+  "id": "a18-1903",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden linkes fra erhvervsstyrelsen.dk. Noten om udløbet certifikat og hullet om hjemmesiden er forældede."
+ },
+ {
+  "id": "a18-1904",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. API og RSS ses ikke på de åbnede sider."
+ },
+ {
+  "id": "a18-1905",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Sagerne nævnes ved klagerens og virksomhedens navn; ingen sagsnumre ses.",
+  "mangler": "Institutionens nummerering af sager eller udtalelser",
+  "soegt": [
+   "https://ncp-danmark.dk/klagesager",
+   "https://ncp-danmark.dk/aarsberetninger",
+   "https://ncp-danmark.dk/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-1907",
+  "hvor": "naevn-maeglings-og-klageinstitutionen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for versionshistorik. Ingen side siger, hvor ofte der opdateres."
+ },
+ {
+  "id": "a18-1839",
+  "hvor": "naevn-mink-erstatningskommissioner.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden ligger hos Minksekretariatet, som sekretariatsbetjener kommissionerne."
+ },
+ {
+  "id": "a18-1840",
+  "hvor": "naevn-mink-erstatningskommissioner.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Afgørelserne ligger på Praksisportalen, som kræver scripts og ikke kunne læses, så formatet er ikke set.",
+  "mangler": "En side, der viser førsteinstanskommissionernes afgørelser som tekst eller fil",
+  "soegt": [
+   "https://www.minksekretariatet.dk/1-instans/erstatnings-og-taksationskommissioner/erstatnings-og-taksationskommissioner",
+   "https://www.minksekretariatet.dk/",
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.minksekretariatet.dk/2-instans/praksisportalen",
+    "citat": "Praksisportalen indeholder både afgørelser fra Taksationssekretariatet, Erstatnings- og taksationskommissionen og Overerstatnings- og taksationskommissionen."
+   }
+  ]
+ },
+ {
+  "id": "a18-1841",
+  "hvor": "naevn-mink-erstatningskommissioner.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "De sete sagsnumre gælder overerstatningskommissionen; Praksisportalens dokumentsider kunne ikke læses.",
+  "mangler": "Sagsnumre eller anden nummerering for førsteinstanskommissionernes afgørelser",
+  "soegt": [
+   "https://www.minksekretariatet.dk/1-instans/erstatnings-og-taksationskommissioner/erstatnings-og-taksationskommissioner",
+   "https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/principielle-klagetemaer-i-minksekretariatet-2-instans",
+   "https://praksisportalen.trafikstyrelsen.dk/h/88f76f74-b3fd-4bf5-8bf9-2d752988eb2b/501f29c22b5d47bd9d247f9dd25b47d5"
+  ]
+ },
+ {
+  "id": "a18-1843",
+  "hvor": "naevn-mink-erstatningskommissioner.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for frekvens (Trafikstyrelsens nyhed fra april 2024 om Praksisportalen). Versionshistorik ikke fundet for første instans."
+ },
+ {
+  "id": "a18-1844",
+  "hvor": "naevn-mink-overerstatningskommissioner.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Siden ligger hos Minksekretariatet, som sekretariatsbetjener kommissionerne."
+ },
+ {
+  "id": "a18-1845",
+  "hvor": "naevn-mink-overerstatningskommissioner.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. PDF, API og RSS ses ikke. Praksisportalen kræver scripts og kunne ikke læses."
+ },
+ {
+  "id": "a18-1846",
+  "hvor": "naevn-mink-overerstatningskommissioner.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: to sagsnumre fra kommissionens praksistekst."
+ },
+ {
+  "id": "a18-1848",
+  "hvor": "naevn-mink-overerstatningskommissioner.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1590",
+  "hvor": "naevn-national-videnskabsetisk-komite.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-1591",
+  "hvor": "naevn-national-videnskabsetisk-komite.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-1592",
+  "hvor": "naevn-national-videnskabsetisk-komite.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-1594",
+  "hvor": "naevn-national-videnskabsetisk-komite.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-1448",
+  "hvor": "naevn-vaernepligtsnaevnet.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Nævnets egen hjemmeside",
+  "soegt": [
+   "https://www.borger.dk/politi-retsvaesen-forsvar/Forsvar-og-beredskab/Vaernepligt",
+   "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+   "søgning efter Værnepligtsnævnets side og afgørelser (forsvaret.dk, forpers.dk, fmn.dk, borger.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ]
+ },
+ {
+  "id": "a18-1449",
+  "hvor": "naevn-vaernepligtsnaevnet.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "En side med nævnets afgørelser eller andre dokumenter",
+  "soegt": [
+   "https://www.borger.dk/politi-retsvaesen-forsvar/Forsvar-og-beredskab/Vaernepligt",
+   "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+   "søgning efter Værnepligtsnævnets side og afgørelser (forsvaret.dk, forpers.dk, fmn.dk, borger.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ]
+ },
+ {
+  "id": "a18-1450",
+  "hvor": "naevn-vaernepligtsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Nævnets nummerering af afgørelser",
+  "soegt": [
+   "https://www.borger.dk/politi-retsvaesen-forsvar/Forsvar-og-beredskab/Vaernepligt",
+   "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+   "søgning efter Værnepligtsnævnets side og afgørelser (forsvaret.dk, forpers.dk, fmn.dk, borger.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ]
+ },
+ {
+  "id": "a18-1452",
+  "hvor": "naevn-vaernepligtsnaevnet.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Officielle sider omtaler nævnet, men ingen af de åbnede er nævnets egen eller viser værdien.",
+  "mangler": "Hvor ofte eller hvordan nævnets dokumenter opdateres",
+  "soegt": [
+   "https://www.borger.dk/politi-retsvaesen-forsvar/Forsvar-og-beredskab/Vaernepligt",
+   "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+   "søgning efter Værnepligtsnævnets side og afgørelser (forsvaret.dk, forpers.dk, fmn.dk, borger.dk)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.forsvaret.dk/globalassets/hr-portal/dokumenter/2020/jura/-oplysningsbrev_vaernepligtige-og-militaernaegtere-.pdf",
+    "citat": "Værnepligtsnævnet er nedsat i henhold til værnepligtslovens § 10 og behandler blandt andet spørgsmål om fritagelse fra værnepligtstjeneste og visse klager over sessionsafgørelser"
+   }
+  ]
+ },
+ {
+  "id": "a18-1568",
+  "hvor": "naevn-valgbestyrelser.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne."
+ },
+ {
+  "id": "a18-1569",
+  "hvor": "naevn-valgbestyrelser.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne."
+ },
+ {
+  "id": "a18-1570",
+  "hvor": "naevn-valgbestyrelser.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne."
+ },
+ {
+  "id": "a18-1572",
+  "hvor": "naevn-valgbestyrelser.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Ingen adresse, og en søgning (valg.im.dk, kl.dk m.fl.) fandt ingen fælles side for valgbestyrelserne."
+ },
+ {
+  "id": "a18-2283",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-2284",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-2285",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-2287",
+  "hvor": "naevn-videnskabsetiske-medicinske-komiteer.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "videnskabsetik.dk svarede HTTP 429, og nvk.dk kunne ikke hentes. Egne sider er ikke læst; prøv igen senere."
+ },
+ {
+  "id": "a18-0306",
+  "hvor": "org-almene-boligorganisationer.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL."
+ },
+ {
+  "id": "a18-0307",
+  "hvor": "org-almene-boligorganisationer.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL."
+ },
+ {
+  "id": "a18-0308",
+  "hvor": "org-almene-boligorganisationer.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL."
+ },
+ {
+  "id": "a18-0309",
+  "hvor": "org-almene-boligorganisationer.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Samlebetegnelse uden adresse; en søgning fandt ingen fælles side for organisationerne, kun de enkeltes og interesseorganisationen BL."
+ }
+]

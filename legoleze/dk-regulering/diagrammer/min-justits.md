@@ -281,9 +281,9 @@ flowchart LR
     min_justits -->|ressortansvar| tilsyn_datatilsynet
     min_justits -->|ressortansvar| raad_dataraadet
     min_justits -->|ressortansvar| lov_databeskyttelsesloven
-    min_justits -.->|ressortansvar| lov_retshaandhaevelsesloven
-    min_justits -.->|ressortansvar| lov_tv_overvaagningsloven
-    min_justits -.->|ressortansvar| bek_dataraadet_forretningsorden
+    min_justits -->|ressortansvar| lov_retshaandhaevelsesloven
+    min_justits -->|ressortansvar| lov_tv_overvaagningsloven
+    min_justits -->|ressortansvar| bek_dataraadet_forretningsorden
     lov_databeskyttelsesloven -->|hjemmel_for| tilsyn_datatilsynet
     lov_databeskyttelsesloven -->|hjemmel_for| raad_dataraadet
     lov_databeskyttelsesloven -->|hjemmel_for| bek_dataraadet_forretningsorden
@@ -292,7 +292,7 @@ flowchart LR
     lov_retshaandhaevelsesloven -->|hjemmel_for| sty_domstolsstyrelsen
     lov_tv_overvaagningsloven -->|hjemmel_for| tilsyn_datatilsynet
     lov_databeskyttelsesloven -->|henviser_til| eu_reg_2016_679
-    lov_retshaandhaevelsesloven -.->|implementerer_EU| eu_dir_2016_680
+    lov_retshaandhaevelsesloven -->|implementerer_EU| eu_dir_2016_680
     sty_domstolsstyrelsen -->|tilsyn| dom_domstolene
     tilsyn_datatilsynet -->|udsteder| kilde_datatilsynet_afgoerelser
     tilsyn_datatilsynet -->|udsteder| kilde_datatilsynet_vejledninger
@@ -306,7 +306,7 @@ flowchart LR
     min_justits -->|ressortansvar| lov_straffeloven
     min_justits -->|ressortansvar| lov_politiloven
     min_justits -->|ressortansvar| lov_straffuldbyrdelsesloven
-    min_justits -.->|ressortansvar| lov_offererstatningsloven
+    min_justits -->|ressortansvar| lov_offererstatningsloven
     min_justits -->|ressortansvar| lov_ungdomskriminalitetsloven
     lov_retsplejeloven -->|hjemmel_for| sty_rigspolitiet
     lov_retsplejeloven -->|hjemmel_for| sty_politikredsene
@@ -338,17 +338,17 @@ flowchart LR
     min_justits -->|ressortansvar| lov_koebeloven
     lov_forbrugeraftaleloven -->|hjemmel_for| ombud_forbrugerombudsmanden
     lov_forbrugeraftaleloven -->|henviser_til| lov_markedsfoeringsloven
-    min_justits -.->|ressortansvar| lov_vaergemaalsloven
+    min_justits -->|ressortansvar| lov_vaergemaalsloven
     lov_vaergemaalsloven -->|hjemmel_for| sty_familieretshuset
     sty_civilstyrelsen -->|klageinstans| sty_familieretshuset
     min_justits -->|ressortansvar| lov_indsamlingsloven
-    min_justits -.->|ressortansvar| lov_retslaegeraadet
-    min_justits -.->|ressortansvar| bek_advokatnaevnets_virksomhed
+    min_justits -->|ressortansvar| lov_retslaegeraadet
+    min_justits -->|ressortansvar| bek_advokatnaevnets_virksomhed
     min_justits -->|ressortansvar| naevn_indsamlingsnaevnet
     lov_retsplejeloven -->|hjemmel_for| org_advokatsamfundet
     lov_retsplejeloven -->|hjemmel_for| raad_advokatraadet
     lov_retsplejeloven -->|hjemmel_for| naevn_advokatnaevnet
-    bek_advokatnaevnets_virksomhed -.->|hjemmel_for| naevn_advokatnaevnet
+    bek_advokatnaevnets_virksomhed -->|hjemmel_for| naevn_advokatnaevnet
     lov_retsplejeloven -->|hjemmel_for| dom_soe_og_handelsretten
     lov_retsplejeloven -->|hjemmel_for| dom_tinglysningsretten
     lov_retsplejeloven -->|hjemmel_for| raad_dommerudnaevnelsesraadet
@@ -365,12 +365,12 @@ flowchart LR
     lov_offentlighedsloven -->|hjemmel_for| bek_lag
     lov_offentlighedsloven -->|hjemmel_for| vejl_offentlighedsloven
     lov_retsplejeloven -->|hjemmel_for| bek_advokatnaevnets_virksomhed
-    min_justits -.->|ressortansvar| tilsyn_bevismiddeltilsynet
+    min_justits -->|ressortansvar| tilsyn_bevismiddeltilsynet
     lov_retsplejeloven -->|hjemmel_for| tilsyn_bevismiddeltilsynet
     min_justits -->|klageinstans| sty_rigsadvokaten
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_340_2025_arbejdsmiljoe_boeder
     cirk_rigsadvokatmeddelelsen_arbejdsmiljoe -->|henviser_til| lov_302_2026_arbejdsmiljoe_faengsel
-    min_justits -.->|ressortansvar| lov_forbrugerbeskyttelse_fast_ejendom
+    min_justits -->|ressortansvar| lov_forbrugerbeskyttelse_fast_ejendom
     lov_huseftersyn_autorisation -->|henviser_til| lov_forbrugerbeskyttelse_fast_ejendom
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_tilstandsrapporter
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_elinstallationsrapporter
@@ -385,7 +385,7 @@ flowchart LR
     naevn_indsamlingsnaevnet -->|udsteder| kilde_indsamlingsnaevnets_afgoerelser
     dom_domstolene -->|domstolsproevelse| naevn_indsamlingsnaevnet
     min_justits -->|ressortansvar| lov_vaabenloven
-    min_justits -.->|ressortansvar| lov_vagtvirksomhed
+    min_justits -->|ressortansvar| lov_vagtvirksomhed
     min_justits -->|ressortansvar| bek_vaaben_og_ammunition
     min_justits -->|ressortansvar| bek_vagtvirksomhed
     lov_vaabenloven -->|hjemmel_for| bek_vaaben_og_ammunition
@@ -405,21 +405,21 @@ flowchart LR
     lov_retsplejeloven -->|hjemmel_for| naevn_bibeskaeftigelsesnaevnet
     naevn_bibeskaeftigelsesnaevnet -->|udsteder| bek_bibeskaeftigelsesnaevnet_forretningsorden
     lov_retsplejeloven -.->|hjemmel_for| bek_bibeskaeftigelsesnaevnet_forretningsorden
-    min_justits -.->|ressortansvar| bek_bibeskaeftigelsesnaevnet_forretningsorden
-    min_justits -.->|ressortansvar| lov_retsplejeloven_for_groenland
+    min_justits -->|ressortansvar| bek_bibeskaeftigelsesnaevnet_forretningsorden
+    min_justits -->|ressortansvar| lov_retsplejeloven_for_groenland
     lov_retsplejeloven_for_groenland -->|hjemmel_for| dom_groenlands_landsret
     lov_retsplejeloven_for_groenland -->|hjemmel_for| dom_retten_i_groenland
     lov_retsplejeloven_for_groenland -->|hjemmel_for| dom_kredsretterne_i_groenland
     lov_retsplejeloven_for_groenland -->|hjemmel_for| raad_dommerraadet_i_groenland
-    min_justits -.->|ressortansvar| lov_retsplejeloven_for_faeroeerne
+    min_justits -->|ressortansvar| lov_retsplejeloven_for_faeroeerne
     lov_retsplejeloven_for_faeroeerne -->|hjemmel_for| dom_retten_paa_faeroeerne
     lov_retsplejeloven_for_faeroeerne -->|hjemmel_for| raad_dommerudnaevnelsesraadet_for_faeroeerne
-    min_justits -.->|ressortansvar| lov_tinglysningsloven
+    min_justits -->|ressortansvar| lov_tinglysningsloven
     lov_tinglysningsloven -->|hjemmel_for| dom_tinglysningsretten
     lov_tinglysningsloven -->|hjemmel_for| bek_tinglysningssystemet_adgang
     lov_tinglysningsloven -->|hjemmel_for| bek_tinglysningssystemet_tekniske_krav
-    min_justits -.->|ressortansvar| bek_tinglysningssystemet_adgang
-    min_justits -.->|ressortansvar| bek_tinglysningssystemet_tekniske_krav
+    min_justits -->|ressortansvar| bek_tinglysningssystemet_adgang
+    min_justits -->|ressortansvar| bek_tinglysningssystemet_tekniske_krav
     bek_tinglysningssystemet_adgang -->|hjemmel_for| kilde_tinglysningssystemet
     sty_domstolsstyrelsen -->|tilsyn| kilde_tinglysningssystemet
     naevn_procesbevillingsnaevnet -->|klageinstans| sty_civilstyrelsen
@@ -432,15 +432,15 @@ flowchart LR
     tilsyn_efterretningstjenesterne -->|tilsyn| sty_forsvarets_efterretningstjeneste
     tilsyn_efterretningstjenesterne -->|udsteder| kilde_tet_redegoerelser
     lov_retsplejeloven -->|hjemmel_for| raad_grundlisteudvalg
-    min_justits -.->|ressortansvar| lov_pet_loven
-    min_justits -.->|ressortansvar| raad_politiklageraadet
+    min_justits -->|ressortansvar| lov_pet_loven
+    min_justits -->|ressortansvar| raad_politiklageraadet
     lov_retsplejeloven -->|hjemmel_for| raad_politiklageraadet
     min_justits -->|ressortansvar| lov_offerfonden
     min_justits -->|ressortansvar| raad_offerfonden
     lov_offerfonden -->|hjemmel_for| raad_offerfonden
     min_justits -->|ressortansvar| bek_advokatuddannelsen
     lov_retsplejeloven -->|hjemmel_for| bek_advokatuddannelsen
-    min_justits -.->|ressortansvar| naevn_kursusudvalget_advokatuddannelsen
+    min_justits -->|ressortansvar| naevn_kursusudvalget_advokatuddannelsen
     bek_advokatuddannelsen -->|hjemmel_for| naevn_kursusudvalget_advokatuddannelsen
     min_justits -->|ressortansvar| bek_offererstatning_groenland
     min_justits -->|ressortansvar| naevn_erstatningsnaevnet_groenland
@@ -466,11 +466,11 @@ flowchart LR
     bek_faderskab_groenland -->|hjemmel_for| sty_rigsombudsmanden_i_groenland
     naevn_procesbevillingsnaevnet -->|klageinstans| sty_rigsombudsmanden_paa_faeroeerne
     sty_ankestyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
-    min_social -.->|klageinstans| sty_rigsombudsmanden_i_groenland
+    min_social -->|klageinstans| sty_rigsombudsmanden_i_groenland
     sty_civilstyrelsen -->|klageinstans| sty_rigsombudsmanden_i_groenland
     min_justits -->|delegation| sty_rigsombudsmanden_i_groenland
     sty_rigsombudsmanden_i_groenland -->|udsteder| kilde_groenlandsk_lovregister
-    sty_rigsombudsmanden_i_groenland -.->|udsteder| kilde_retsforskrifter_paa_groenlandsk
+    sty_rigsombudsmanden_i_groenland -->|udsteder| kilde_retsforskrifter_paa_groenlandsk
     min_justits -.->|ressortansvar| lov_udvalget_vedroerende_efterretningstjenesterne
     lov_udvalget_vedroerende_efterretningstjenesterne -->|hjemmel_for| tilsyn_udvalget_vedroerende_efterretningstjenesterne
     naevn_pressenaevnet -->|klageinstans| org_dr
@@ -491,27 +491,27 @@ flowchart LR
     lov_doedsboskifteloven -->|hjemmel_for| dom_byretterne
     min_justits -->|delegation| sty_civilstyrelsen
     dom_byretterne -->|domstolsproevelse| sty_civilstyrelsen
-    lov_fondsloven -.->|hjemmel_for| sty_civilstyrelsen
+    lov_fondsloven -->|hjemmel_for| sty_civilstyrelsen
     lov_fremtidsfuldmagtsloven -->|hjemmel_for| sty_civilstyrelsen
-    lov_retsplejeloven -.->|hjemmel_for| sty_civilstyrelsen
+    lov_retsplejeloven -->|hjemmel_for| sty_civilstyrelsen
     raad_det_veterinaere_sundhedsraad -->|udsteder| kilde_det_veterinaere_sundhedsraads_sagsarkiv
     naevn_pressenaevnet -->|klageinstans| org_tv2_danmark
     naevn_pressenaevnet -->|klageinstans| org_regionale_tv2_virksomheder
     naevn_pressenaevnet -->|klageinstans| org_massemedier
     lov_medieansvarsloven -->|hjemmel_for| org_massemedier
-    min_justits -.->|ressortansvar| bek_personoplysninger_opbevaring_her_i_landet
+    min_justits -->|ressortansvar| bek_personoplysninger_opbevaring_her_i_landet
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_opbevaring_her_i_landet
     lov_retshaandhaevelsesloven -->|hjemmel_for| bek_personoplysninger_opbevaring_her_i_landet
     lov_databeskyttelsesloven -->|hjemmel_for| bek_tilbagemelding_helbredsmaessige_fund_forskning
-    min_justits -.->|ressortansvar| bek_videregivelse_personoplysninger_forskning
+    min_justits -->|ressortansvar| bek_videregivelse_personoplysninger_forskning
     lov_databeskyttelsesloven -->|hjemmel_for| bek_videregivelse_personoplysninger_forskning
-    tilsyn_datatilsynet -.->|udsteder| bek_videregivelse_personoplysninger_forskning
+    tilsyn_datatilsynet -->|udsteder| bek_videregivelse_personoplysninger_forskning
     lov_databeskyttelsesloven -->|hjemmel_for| bek_personoplysninger_forsvarets_internationale_virke
-    min_justits -.->|ressortansvar| bek_personoplysninger_politisamarbejde_eu_schengen
+    min_justits -->|ressortansvar| bek_personoplysninger_politisamarbejde_eu_schengen
     lov_databeskyttelsesloven -.->|hjemmel_for| bek_personoplysninger_politisamarbejde_eu_schengen
-    min_justits -.->|ressortansvar| bek_pengeinstitutters_kreditoplysninger
+    min_justits -->|ressortansvar| bek_pengeinstitutters_kreditoplysninger
     lov_databeskyttelsesloven -.->|hjemmel_for| bek_pengeinstitutters_kreditoplysninger
-    min_justits -.->|ressortansvar| vejl_personoplysninger_rocker_bandeindsats
+    min_justits -->|ressortansvar| vejl_personoplysninger_rocker_bandeindsats
     vejl_personoplysninger_rocker_bandeindsats -->|henviser_til| lov_retshaandhaevelsesloven
     lov_retslaegeraadet -->|hjemmel_for| bek_retslaegeraadets_forretningsorden
     bek_retslaegeraadets_forretningsorden -->|hjemmel_for| raad_retslaegeraadet
@@ -523,7 +523,7 @@ flowchart LR
     lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_retshaandhaevelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
-    vejl_administrative_forskrifter -.->|henviser_til| cirk_retsinformation_pligtaflevering
+    vejl_administrative_forskrifter -->|henviser_til| cirk_retsinformation_pligtaflevering
     min_justits -.->|ressortansvar| bek_tvangsbehandling_herstedvester
     lov_straffuldbyrdelsesloven -.->|hjemmel_for| bek_tvangsbehandling_herstedvester
     min_justits -->|klageinstans| sty_danmarks_faengsler

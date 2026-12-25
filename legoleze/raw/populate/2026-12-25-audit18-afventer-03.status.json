@@ -1,0 +1,77 @@
+[
+ {
+  "id": "a18-0028",
+  "hvor": "bek-husdyrgodkendelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0079",
+  "hvor": "eu-dir-2023-1791.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Kun artikel 13-20 og visse bilag anvendes fra 12/10/2025 (artikel 39), ikke hovedparten. ELI-adressens ?locale=fr er taget ud."
+ },
+ {
+  "id": "a18-1004",
+  "hvor": "naevn-bygningssagkyndige.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans."
+ },
+ {
+  "id": "a18-1149",
+  "hvor": "org-sund-og-baelt-holding.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. CVR og EAN står på selskabets kontaktside."
+ },
+ {
+  "id": "a18-0421",
+  "hvor": "raad-arbejdsmarkedsraadet.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien: egne vilkår for genbrug af indhold på bm.dk",
+  "soegt": [
+   "https://bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg/arbejdsmarkedsraadet",
+   "WebSearch på bm.dk: ophavsret, vilkår for genbrug af indhold"
+  ],
+  "begrundelse": "Rådets side har ingen ophavsretstekst, og søgningen gav ingen vilkårsside."
+ },
+ {
+  "id": "a18-0471",
+  "hvor": "sty-arbejdstilsynet.tidligere_navne[Direktoratet for Arbejdstilsynet]",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://digidata.rigsarkivet.dk/s%C3%B8g?admdata=true&forskerdata=true&skaber=Arbejdstilsynet",
+    "citat": "Aflevering 10118 Arbejdstilsynets Retsliste (1994-2003) Skabt af: Direktoratet for Arbejdstilsynet."
+   },
+   {
+    "url": "https://digidata.rigsarkivet.dk/s%C3%B8g?admdata=true&forskerdata=true&skaber=Arbejdstilsynet",
+    "citat": "Aflevering 12759 Arbejdstilsynets Retsliste (2003-2006) Skabt af: Arbejdstilsynet."
+   }
+  ],
+  "mangler": "Et udsagn om, at Direktoratet for Arbejdstilsynet er et tidligere navn for Arbejdstilsynet (navneskift eller sammenlægning), og perioden for navnet.",
+  "soegt": [
+   "https://at.dk/",
+   "https://digidata.rigsarkivet.dk/s%C3%B8g?admdata=true&forskerdata=true&skaber=Arbejdstilsynet",
+   "https://digidata.rigsarkivet.dk/aflevering/10118",
+   "https://at.dk/nyheder/2023/05/fra-boernearbejde-til-social-dumping/"
+  ],
+  "begrundelse": "Rigsarkivet viser navnet brugt om registerets skaber, men intet navneskift. Artiklen på at.dk kunne ikke hentes."
+ },
+ {
+  "id": "a18-0472",
+  "hvor": "sty-arbejdstilsynet.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: ikke-relevant."
+ },
+ {
+  "id": "a18-0501",
+  "hvor": "sty-energistyrelsen.adgang",
+  "udfald": "holder",
+  "begrundelse": "PDF-belægget er ansøgningsskemaet på ens.dk/media/7831/download, som er en PDF-fil."
+ },
+ {
+  "id": "a18-0658",
+  "hvor": "sty-skatteankestyrelsen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: licens-ikke-relevant-instans."
+ }
+]
