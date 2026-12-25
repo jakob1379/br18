@@ -11809,8 +11809,8 @@
    "slags": "tekst",
    "element": "hul: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse",
    "felt": "beskrivelse",
-   "nu": "Ifølge registerets dokumentfortegnelse (status 12/11/2026 og 23/11/2026; pr. 24/12/2026): en afløser, der er i kraft, er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027. bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som gældende version, og det er en anden lov. bek-trykbaerende-udstyr: Retsinformation fører BEK 190/2015 som gældende (pr. 20/12/2026), og en afløser er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.",
-   "ret_til": "Efter skiftet 1/1/2027 er der tre tilbage. bek-maskiner gælder, til den ophæves 20/1/2027 ved BEK 961/2026. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter. bek-trykbaerende-udstyr hører ikke til listen: Retsinformation fører BEK 190/2015 som gældende (pr. 20/12/2026).",
+   "nu": "Ifølge registerets dokumentfortegnelse (status 25/12/2026) står to retsakter som aktive i registeret, men som historiske dér: lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter, så registeret peger fortsat på ændringslovene. Retsakter, som Retsinformation allerede viser som historiske, men som først ophæves senere, står som gældende i dokumentfortegnelsen, til ophævelsen virker, når dagen kan læses.",
+   "ret_til": "Ifølge registerets dokumentfortegnelse (status 25/12/2026) står to retsakter som aktive i registeret, men som historiske dér: lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter, så registeret peger fortsat på ændringslovene. Retsakter, som Retsinformation allerede viser som historiske, men som først ophæves senere, står som gældende i dokumentfortegnelsen, til ophævelsen virker, når dagen kan læses.",
    "belaeg": [
     {
      "kilde": "BEK nr. 961 af 04/11/2026, § 1",
@@ -11829,8 +11829,8 @@
     "holder: Status Valid uden historisk-dato i metadata; indledningen efter BEK 493 er produktloven, så ophævelsen af lov 155/2013 rammer ikke hjemlen.",
     "holder: Ingen afløser eller ophævelse af 190 fundet i Retsinformations henvisninger eller dokumentfortegnelsen."
    ],
-   "bemaerkning": "Forudsætter, at skiftet 1/1/2027 er udført, og at dokumentfortegnelsen er hentet på ny. Teksten er først rigtig, når de andre poster for 1/1/2027 er ført ind og dokumentoversigten er hentet igen. Listen har ingen post for feltet med hullets elementer.",
-   "flettet": "flettet med den nuværende tekst"
+   "bemaerkning": "Registerets tekst nævner kun de to ændringslove og gælder både før og efter skiftet. Den forudsætter, at dokumentfortegnelsen er dannet på ny efter skiftet.",
+   "flettet": "registerets værdi i dag dækker allerede skiftet"
   },
   {
    "dato": "2027-01-01",
@@ -11838,18 +11838,6 @@
    "element": "hul: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse",
    "felt": "kilder",
    "nu": [
-    "https://www.retsinformation.dk/eli/lta/2025/1328",
-    "https://www.retsinformation.dk/eli/lta/2026/1002",
-    "https://www.retsinformation.dk/eli/lta/2013/117",
-    "https://www.retsinformation.dk/eli/lta/2026/1003",
-    "https://www.retsinformation.dk/eli/lta/2021/1094",
-    "https://www.retsinformation.dk/eli/lta/2026/961",
-    "https://www.retsinformation.dk/eli/lta/2024/1170",
-    "https://www.retsinformation.dk/eli/lta/2026/962",
-    "https://www.retsinformation.dk/eli/lta/2013/155/pdf",
-    "https://www.retsinformation.dk/eli/lta/2026/22",
-    "https://www.retsinformation.dk/eli/lta/2026/959",
-    "https://www.retsinformation.dk/eli/lta/2015/190",
     "https://www.retsinformation.dk/eli/lta/2025/340",
     "https://www.retsinformation.dk/eli/lta/2026/302",
     "https://www.retsinformation.dk/eli/lta/2025/1108",
@@ -11857,16 +11845,6 @@
     "https://www.retsinformation.dk/eli/lta/2026/681"
    ],
    "ret_til": [
-    "https://www.retsinformation.dk/eli/lta/2026/1002",
-    "https://www.retsinformation.dk/eli/lta/2026/1003",
-    "https://www.retsinformation.dk/eli/lta/2021/1094",
-    "https://www.retsinformation.dk/eli/lta/2026/961",
-    "https://www.retsinformation.dk/eli/lta/2024/1170",
-    "https://www.retsinformation.dk/eli/lta/2026/962",
-    "https://www.retsinformation.dk/eli/lta/2013/155/pdf",
-    "https://www.retsinformation.dk/eli/lta/2026/22",
-    "https://www.retsinformation.dk/eli/lta/2026/959",
-    "https://www.retsinformation.dk/eli/lta/2015/190",
     "https://www.retsinformation.dk/eli/lta/2025/340",
     "https://www.retsinformation.dk/eli/lta/2026/302",
     "https://www.retsinformation.dk/eli/lta/2025/1108",
@@ -11899,7 +11877,8 @@
    "reviewer": [
     "holder: Hjemmel, j.nr., dato og § 6 (autorisation, undtagelse i stk. 2) stemmer med siden; undersøgelsen har intet citat for § 6-udsagnet, men det står der. Mangler: tidligere_navne får ingen post for BEK 1328/2025, selv om noden fører afløste bekendtgørelser dér (744/2024); krydsref_moenstre og note er heller ikke med i skiftet.",
     "holder: Hjemmel, j.nr., dato og direktiv stemmer. Mangler: ingen tidligere_navne-post for BEK 117/2013, selv om noden har en for BEK 1416/2008."
-   ]
+   ],
+   "flettet": "registerets værdi i dag dækker allerede skiftet"
   },
   {
    "dato": "2027-01-01",
@@ -23177,16 +23156,26 @@
    "afsnit": "aabne",
    "index": 45,
    "grund": "Spørgsmålet er afgjort ved en søgning i registeret."
+  },
+  {
+   "afsnit": "skift",
+   "index": 299,
+   "grund": "Registerets tekst er rettet efter dokumentfortegnelsen den 25/12/2026 og nævner kun de to ændringslove. nu og ret_til er registerets nye værdi, for skiftet ændrer den ikke."
+  },
+  {
+   "afsnit": "skift",
+   "index": 300,
+   "grund": "Registerets tekst er rettet efter dokumentfortegnelsen den 25/12/2026 og nævner kun de to ændringslove. nu og ret_til er registerets nye værdi, for skiftet ændrer den ikke."
   }
  ],
  "flettet_med_registeret": {
   "dato": "2026-12-25",
-  "poster": 134,
+  "poster": 135,
   "fordeling": {
    "ret_til": 85,
-   "flettet": 46,
-   "uaendret": 3
+   "flettet": 45,
+   "uaendret": 5
   },
-  "note": "På disse poster var registerets værdi en anden end listens nu. nu er sat til registerets værdi den 25/12/2026, og ret_til er bygget på den. De tidligere værdier og læsernes bemærkninger står i 2026-12-25-ikraft2027-skifteliste.flet.json."
+  "note": "På disse poster var registerets værdi en anden end listens nu. nu er sat til registerets værdi den 25/12/2026, og ret_til er bygget på den. De tidligere værdier og læsernes bemærkninger står i 2026-12-25-ikraft2027-skifteliste.flet.json. Værdierne på post 299 og 300 fra før rettelsen den 25/12/2026 står i 2026-12-25-ajour-lbk-anvendt.json."
  }
 }

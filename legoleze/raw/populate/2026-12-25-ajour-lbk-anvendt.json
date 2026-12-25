@@ -1,0 +1,332 @@
+{
+ "kilde": "Retsinformation, siderne for LBK nr. 1330, 1319, 1410 og 442 af 2026 (pr. 20/12/2026), LBK nr. 681 af 2026 og BEK nr. 959 af 2026 (pr. 22/12/2026), LBK nr. 1492 af 2026, LBK nr. 1108 af 2025 og LOV nr. 799 af 2020 (pr. 23/12/2026) og LOV nr. 764 af 2026 (pr. 25/12/2026), og registerets dokumentfortegnelse pr. 25/12/2026",
+ "dato": "2026-12-25",
+ "oplysning": "Ét punkt pr. felt. Felterne foer og efter er registerets værdi før og efter.",
+ "punkter": [
+  {
+   "element": "lov-retsplejeloven",
+   "felt": "katalog_id",
+   "udfald": "anvendt",
+   "foer": "lta-2025-1298",
+   "efter": "lta-2026-1330",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ],
+   "grund": "Lovbekendtgørelsen er den gældende. Den gengiver også bestemmelser, der først træder i kraft senere, og siger det i sin indledning eller sine noter."
+  },
+  {
+   "element": "lov-retsplejeloven",
+   "felt": "note",
+   "udfald": "anvendt",
+   "foer": "Instansfølgen er byret → landsret → Højesteret (domstol.dk). Den gældende LBK er nr. 1330 af 15/12/2026, som afløste LBK nr. 1298 af 07/11/2025. Registerets dokumentfortegnelse er ældre end LBK nr. 1330 og viser derfor stadig LBK nr. 1298 som den gældende.",
+   "efter": "Instansfølgen er byret → landsret → Højesteret (domstol.dk). Den gældende LBK er nr. 1330 af 15/12/2026, som afløste LBK nr. 1298 af 07/11/2025.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ],
+   "grund": "Dokumentfortegnelsen viser nu LBK nr. 1330 som den gældende."
+  },
+  {
+   "element": "lov-straffeloven",
+   "felt": "katalog_id",
+   "udfald": "anvendt",
+   "foer": "lta-2025-1294",
+   "efter": "lta-2026-1319",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1319",
+     "citat": "Herved bekendtgøres straffeloven, jf. lovbekendtgørelse nr. 1294 af 7. november 2025"
+    }
+   ],
+   "grund": "Lovbekendtgørelsen er den gældende. Den gengiver også bestemmelser, der først træder i kraft senere, og siger det i sin indledning eller sine noter."
+  },
+  {
+   "element": "lov-straffeloven",
+   "felt": "hjemmel.kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2025/1294"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2026/1319"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1319",
+     "citat": "Herved bekendtgøres straffeloven, jf. lovbekendtgørelse nr. 1294 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "element": "lov-straffeloven",
+   "felt": "dokumenttyper.kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2025/1294"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2026/1319"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1319",
+     "citat": "Herved bekendtgøres straffeloven, jf. lovbekendtgørelse nr. 1294 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "element": "lov-lov-om-betalinger",
+   "felt": "katalog_id",
+   "udfald": "anvendt",
+   "foer": "lta-2026-463",
+   "efter": "lta-2026-1410",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Herved bekendtgøres lov om betalinger, jf. lovbekendtgørelse nr. 463 af 26. april 2026"
+    }
+   ]
+  },
+  {
+   "element": "lov-lov-om-betalinger",
+   "felt": "hjemmel.kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2026/463"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2026/1410"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Herved bekendtgøres lov om betalinger, jf. lovbekendtgørelse nr. 463 af 26. april 2026"
+    }
+   ]
+  },
+  {
+   "element": "lov-lov-om-betalinger",
+   "felt": "note",
+   "udfald": "anvendt",
+   "foer": "Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet i denne lov (ikke 'betalingsloven', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026: loven er ændret ved lov nr. 764 af 8/9/2026 udstedt af Skatte- og Vækstministeriet, men metadata for LBK nr. 463 af 26/4/2026 siger Erhvervsministeriet.",
+   "efter": "Tilsyn: § 130 (Finanstilsynet). Offentliggørelse: § 138. Klage: § 143 (4 uger til Erhvervsankenævnet). Betalingstjenesteområdet er samlet i denne lov (ikke 'betalingsloven', som i registeret er spildevandsbetalingsloven). Ministeransvar efter 3/6/2026: Skatte- og Vækstministeriet står som ministerium på LBK nr. 1410 af 2/10/2026, og lov nr. 764 af 8/9/2026, der ændrer loven, er udstedt af samme ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Skatte- og Vækstministeriet Finanstilsynet Bekendtgørelse af lov om betalinger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/764",
+     "citat": "Skatte- og Vækstministeriet Finanstilsynet Lov om ændring af hvidvaskloven, lov om finansiel virksomhed, lov om betalinger"
+    }
+   ]
+  },
+  {
+   "element": "lov-ungdomskriminalitetsloven",
+   "felt": "katalog_id",
+   "udfald": "anvendt",
+   "foer": "lta-2018-1705",
+   "efter": "lta-2026-1492",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1492",
+     "citat": "Herved bekendtgøres lov nr. 1705 af 27. december 2018 om bekæmpelse af ungdomskriminalitet"
+    }
+   ],
+   "grund": "Lovbekendtgørelsen er den gældende. Den gengiver også bestemmelser, der først træder i kraft senere, og siger det i sin indledning eller sine noter."
+  },
+  {
+   "element": "hul: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse",
+   "felt": "beskrivelse",
+   "udfald": "anvendt",
+   "foer": "Ifølge registerets dokumentfortegnelse (status 12/11/2026 og 23/11/2026; pr. 24/12/2026): en afløser, der er i kraft, er ikke fundet for otte retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter. bek-asbest og bek-bygherrens-pligter: BEK 1002/2026 og BEK 1003/2026 står som gældende i dokumentfortegnelsen, men træder først i kraft 1/1/2027. bek-maskiner (ophæves 20/1/2027 ved BEK 961/2026), bek-raad-el-og-gasteknisk-sikkerhed (ophæves 1/1/2027 ved BEK 962/2026) og lov-visse-produkter (ophæves 1/1/2027, jf. BEK 959/2026): retsakten gælder endnu; for LOV 155/2013 angiver dokumentfortegnelsen produktloven (LBK 22/2026) som gældende version, og det er en anden lov. bek-trykbaerende-udstyr: Retsinformation fører BEK 190/2015 som gældende (pr. 20/12/2026), og en afløser er ikke fundet. lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel: ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter.",
+   "efter": "Ifølge registerets dokumentfortegnelse (status 25/12/2026) står to retsakter som aktive i registeret, men som historiske dér: lov-340-2025-arbejdsmiljoe-boeder og lov-302-2026-arbejdsmiljoe-faengsel. Ændringslovene er indarbejdet i lovbekendtgørelser, som ikke er de samme dokumenter, så registeret peger fortsat på ændringslovene. Retsakter, som Retsinformation allerede viser som historiske, men som først ophæves senere, står som gældende i dokumentfortegnelsen, til ophævelsen virker, når dagen kan læses.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, med de ændringer, der følger af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "lov nr. 340 af 3. april 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/681",
+     "citat": "Herved bekendtgøres lov om udstationering af lønmodtagere m.v., jf. lovbekendtgørelse nr. 38 af 2. januar 2024, med de ændringer, der følger af § 13 i lov nr. 1445 af 10. december 2024, § 1 i lov nr. 1458 af 10. december 2024 og § 2 i lov nr. 302 af 24. februar 2026"
+    }
+   ],
+   "grund": "bek-asbest, bek-bygherrens-pligter, bek-maskiner, bek-raad-el-og-gasteknisk-sikkerhed og lov-visse-produkter står nu som gældende i dokumentfortegnelsen, til deres ophævelse virker. bek-trykbaerende-udstyr står som gældende."
+  },
+  {
+   "element": "hul: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse",
+   "felt": "noder",
+   "udfald": "anvendt",
+   "foer": [
+    "bek-asbest",
+    "bek-bygherrens-pligter",
+    "bek-maskiner",
+    "bek-raad-el-og-gasteknisk-sikkerhed",
+    "bek-trykbaerende-udstyr",
+    "lov-visse-produkter",
+    "lov-340-2025-arbejdsmiljoe-boeder",
+    "lov-302-2026-arbejdsmiljoe-faengsel"
+   ],
+   "efter": [
+    "lov-340-2025-arbejdsmiljoe-boeder",
+    "lov-302-2026-arbejdsmiljoe-faengsel"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, med de ændringer, der følger af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "lov nr. 340 af 3. april 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/681",
+     "citat": "Herved bekendtgøres lov om udstationering af lønmodtagere m.v., jf. lovbekendtgørelse nr. 38 af 2. januar 2024, med de ændringer, der følger af § 13 i lov nr. 1445 af 10. december 2024, § 1 i lov nr. 1458 af 10. december 2024 og § 2 i lov nr. 302 af 24. februar 2026"
+    }
+   ]
+  },
+  {
+   "element": "hul: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse",
+   "felt": "kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2025/1328",
+    "https://www.retsinformation.dk/eli/lta/2026/1002",
+    "https://www.retsinformation.dk/eli/lta/2013/117",
+    "https://www.retsinformation.dk/eli/lta/2026/1003",
+    "https://www.retsinformation.dk/eli/lta/2021/1094",
+    "https://www.retsinformation.dk/eli/lta/2026/961",
+    "https://www.retsinformation.dk/eli/lta/2024/1170",
+    "https://www.retsinformation.dk/eli/lta/2026/962",
+    "https://www.retsinformation.dk/eli/lta/2013/155/pdf",
+    "https://www.retsinformation.dk/eli/lta/2026/22",
+    "https://www.retsinformation.dk/eli/lta/2026/959",
+    "https://www.retsinformation.dk/eli/lta/2015/190",
+    "https://www.retsinformation.dk/eli/lta/2025/340",
+    "https://www.retsinformation.dk/eli/lta/2026/302",
+    "https://www.retsinformation.dk/eli/lta/2025/1108",
+    "https://www.retsinformation.dk/eli/lta/2026/442",
+    "https://www.retsinformation.dk/eli/lta/2026/681"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2025/340",
+    "https://www.retsinformation.dk/eli/lta/2026/302",
+    "https://www.retsinformation.dk/eli/lta/2025/1108",
+    "https://www.retsinformation.dk/eli/lta/2026/442",
+    "https://www.retsinformation.dk/eli/lta/2026/681"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, med de ændringer, der følger af"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1108",
+     "citat": "lov nr. 340 af 3. april 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+     "citat": "Herved bekendtgøres lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1108 af 15. september 2025, med de ændringer, der følger af lov nr. 1624 af 16. december 2025 og § 1 i lov nr. 302 af 24. februar 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/681",
+     "citat": "Herved bekendtgøres lov om udstationering af lønmodtagere m.v., jf. lovbekendtgørelse nr. 38 af 2. januar 2024, med de ændringer, der følger af § 13 i lov nr. 1445 af 10. december 2024, § 1 i lov nr. 1458 af 10. december 2024 og § 2 i lov nr. 302 af 24. februar 2026"
+    }
+   ]
+  },
+  {
+   "element": "hul: Lovfamilier følger Retsinformations tidslinje for gældende love; en ophævet lov kobles kun til sin afløser, når afløserens tekst er hentet",
+   "felt": "beskrivelse",
+   "udfald": "anvendt",
+   "foer": "Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til den gældende version (byggeloven hed 'byggelov' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.). Nu er Retsinformations tidslinje hentet for alle love med en gældende version (1.408 kald), og 4.435 love og lovbekendtgørelser er samlet efter den; 3.837 historiske versioner peger på en gældende lov mod 3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke har nogen gældende version, er ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren: 918 historiske love og lovbekendtgørelser uden gældende version har mulige afløsere i Retsinformations lister over senere ændringer. 126 peger nu på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (45 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 344 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter ophæves først 1/1/2027 af lov om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026), men dokumentfortegnelsen lader den allerede nu følge LBK nr. 22 af 2026; bekendtgørelsen om personlige værnemidler (BEK nr. 210 af 2018), som Retsinformation fører under den nye lov, og hvis præambel citerer den gamle, tæller nu rigtigt i evalueringens tredje runde (54 rigtige hjemler og 1 forkert mod 53 og 2). En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så ingen ny afløser er bekræftet, og ingen nye par skulle læses for oprydning; 126 bekræftede, 10 oprydning og 46 afvist er uændrede. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.",
+   "efter": "Indtil 15/11/2026 samlede registerets dokumentfortegnelse en lovs versioner på titlen, så en omdøbt lov stod uden kobling til den gældende version (byggeloven hed 'byggelov' til 2010; lov om sommerhuse og campering m.v. hedder i dag lov om udlejning af fast ejendom til ferie- og fritidsformål m.v. og campering m.v.). Nu er Retsinformations tidslinje hentet for alle love med en gældende version (1.408 kald), og 4.435 love og lovbekendtgørelser er samlet efter den; 3.837 historiske versioner peger på en gældende lov mod 3.338 før. I et evalueringssæt faldt antallet af forkerte hjemler fra 2 til 1 i første runde og fra 3 til 1 i anden runde; de tilbageværende er fejl i Retsinformations hjemmelsfelt. De 3.125 historiske love og lovbekendtgørelser, hvis lov ikke har nogen gældende version, er ikke hentet og er stadig samlet på titlen. En lov, der er afløst af en ny hovedlov, har sin egen tidslinje; fra 21/11/2026 kobles den til afløseren. Pr. 25/12/2026 har 916 historiske love og lovbekendtgørelser uden gældende version mulige afløsere i Retsinformations lister over senere ændringer. 124 peger på en afløser, hvis egen ophævelsesbestemmelse nævner dem med nummer og dato (43 af dem med en bestemmelse om, at reglerne efter den gamle lov forbliver i kraft), og 340 dokumenter i dokumentfortegnelsen følger afløserens gældende version. Eksempel: lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter ophæves først 1/1/2027 af lov om produkter og markedsovervågning (lov nr. 799 af 2020, § 40, sat i kraft ved BEK nr. 959 af 2026). Til da står den som gældende i dokumentfortegnelsen; først derefter følger den LBK nr. 22 af 2026. En stikprøve på 40 af de første 137 bekræftede par blev læst af uafhængige bedømmere: 36 var rigtige og 4 delvist rigtige (90 %); 4 var oprydning, hvor afløseren kun rydder en forældet lov op. De 4 delvise er overgangsregler for gamle aftaler og sager, ikke delvise ophævelser, og tæller ved gennemsynet som rigtige; som afløser for lovfamilien var 36 af 40 rigtige (90 %). En ren ophævelseslov afvises som afløser, og lovfamilien fortsætter ikke til oprydningerne (10 par, læst på titel og bestemmelse). Hentningen af de mulige afløsere blev gjort færdig 23/11/2026: alle 171 XML-filer har kun grundoplysninger, så ingen ny afløser er bekræftet, og ingen nye par skulle læses for oprydning; 126 bekræftede, 10 oprydning og 46 afvist er uændrede. De to love, der ventede på teksten til lta-2002-405, får ingen afløser af den. Efter titlen ophæver LOV 405/2002 lov om oprettelse af et transportråd (lta-1992-396) uden at sætte en ny lov i stedet, og en ren ophævelseslov afvises efter reglen. Lov om jernbanevirksomhed (lta-2001-967) ændres kun af den og er afløst af LBK 310/2003, som står blandt dens senere ændringer i eksporten. Teksten til lta-2002-405 kunne heller ikke hentes 2026-12-23, men er ikke længere nødvendig. lta-1989-583 og lta-1992-251 har allerede en gældende version gennem et nyere familiemedlem. Ikke løst: 732 love har kun kandidater, hvis hentede XML er uden tekst (mest love fra før 2005); dem kan metoden ikke bekræfte. Teksterne til de hentede mulige afløsere gav nye oplysninger om klageveje, tilsyn, EU-retsakter og henvisninger og ventedes derfor at flytte evalueringens tal. Det holdt ikke: Ingen runde er trukket blandt de nye tekster, og ingen af de nye oplysninger udgår fra eller peger på et dokument, som evalueringen kender det rigtige svar for, så alle runder gav de samme tal før og efter. Fra 2026-11-23 bliver en nyere gældende version med samme titel, som ikke står i nogen tidslinje, tidslinjens gældende version, men kun når ingen af tidslinjens egne versioner er gældende (straffuldbyrdelsesloven: LBK nr. 201 af 2023 → LBK nr. 982 af 2026). 126 gældende love er uden tidslinje, de fleste fordi dokumentfortegnelsen ikke har Retsinformations dokument-id for dem.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter ophæves"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "§ 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027"
+    }
+   ],
+   "grund": "Dokumentfortegnelsen læser nu bekendtgørelsen, der sætter § 40 i kraft, og fører loven som gældende til 1/1/2027. Sætningen om evalueringens tal byggede på den gamle kobling og er taget ud. Tallene for afløsere er talt igen i dokumentfortegnelsen den 25/12/2026."
+  },
+  {
+   "element": "kilde-finanstilsynet-lovsamling",
+   "felt": "note",
+   "udfald": "anvendt",
+   "foer": "Bruges til at finde gældende LBK'er: FIL LBK 432 af 16/4/2026, hvidvaskloven LBK 433 af 17/4/2026, lov om betalinger LBK 463 af 24/4/2026, forsikringsvirksomhed LBK 461 af 26/4/2026, kapitalmarkedsloven LBK 464 af 1/5/2026. Finanstilsynet skriver, at vejledninger ikke indfører nye regler eller pålægger virksomhederne nye pligter, og at en virksomhed kan vælge en anden praksis, hvis den kan dokumentere, at den holder sig inden for loven.",
+   "efter": "Bruges til at finde gældende LBK'er: FIL LBK 432 af 16/4/2026, hvidvaskloven LBK 433 af 17/4/2026, lov om betalinger LBK 1410 af 2/10/2026, forsikringsvirksomhed LBK 461 af 26/4/2026, kapitalmarkedsloven LBK 464 af 1/5/2026. Finanstilsynet skriver, at vejledninger ikke indfører nye regler eller pålægger virksomhederne nye pligter, og at en virksomhed kan vælge en anden praksis, hvis den kan dokumentere, at den holder sig inden for loven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Herved bekendtgøres lov om betalinger, jf. lovbekendtgørelse nr. 463 af 26. april 2026"
+    }
+   ],
+   "grund": "LBK nr. 463 er afløst af LBK nr. 1410, og den gamle dato var forkert: LBK nr. 463 er af 26/4/2026."
+  },
+  {
+   "element": "ombud-forbrugerombudsmanden",
+   "felt": "hjemmel.kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2024/1420",
+    "https://www.retsinformation.dk/eli/lta/2025/1184",
+    "https://www.retsinformation.dk/eli/lta/2026/463"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2024/1420",
+    "https://www.retsinformation.dk/eli/lta/2025/1184",
+    "https://www.retsinformation.dk/eli/lta/2026/1410"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Forbrugerombudsmanden fører tilsyn med kapitel 5 og §§ 117-119, 124 og 125, og at virksomhederne over for forbrugere overholder kapitel 6 og § 42, stk. 1"
+    }
+   ],
+   "grund": "§ 144 har samme ordlyd i LBK nr. 463 og LBK nr. 1410 af 2026."
+  },
+  {
+   "element": "lov-lov-om-betalinger|hjemmel_for|ombud-forbrugerombudsmanden",
+   "felt": "kilder",
+   "udfald": "anvendt",
+   "foer": [
+    "https://www.retsinformation.dk/eli/lta/2026/463"
+   ],
+   "efter": [
+    "https://www.retsinformation.dk/eli/lta/2026/1410"
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "Forbrugerombudsmanden fører tilsyn med kapitel 5 og §§ 117-119, 124 og 125, og at virksomhederne over for forbrugere overholder kapitel 6 og § 42, stk. 1"
+    }
+   ],
+   "grund": "§ 144 har samme ordlyd i LBK nr. 463 og LBK nr. 1410 af 2026."
+  }
+ ]
+}
