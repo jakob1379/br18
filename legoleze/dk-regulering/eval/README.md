@@ -20,7 +20,7 @@ Runde 4 har samme grupper som runde 3 og er trukket, efter at læseren var rette
 | miljø | 15 | 10 | 9 | 9 |
 | plan | 15 | 10 | 9 | 8 |
 
-Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet i kontrollen: 8 led eller paragraffer. Rettet efter gennemsyn: 7 dokumenter.
+Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet i kontrollen: 8 led eller paragraffer. Rettet efter gennemsyn: 7 dokumenter. Rettet, fordi opgaven først viste en klippet tekst: 15 dokumenter.
 
 ## Måling
 
@@ -33,12 +33,12 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
-| klageinstans pr. forskrift | 19 | 0 | 1 | 100 % | 95 % |
-| afgørende myndighed på klagekanten | 7 | 0 | 7 | 100 % | 50 % |
+| klageinstans pr. forskrift | 19 | 0 | 2 | 100 % | 90 % |
+| afgørende myndighed på klagekanten | 7 | 0 | 8 | 100 % | 47 % |
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
 | tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
-| klageinstans er en node | 24 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 13 | 0 | 4 | 100 % | 76 % |
+| klageinstans er en node | 26 | 0 | 0 | 100 % | 100 % |
+| klagekant mellem de to noder | 14 | 0 | 5 | 100 % | 74 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, nuværende stand)
@@ -78,15 +78,15 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 |---|---:|---:|---:|---:|---:|
 | hjemmel_for | 46 | 1 | 1 | 98 % | 98 % |
 | hjemmel_for, kun Retsinformations felt | 45 | 1 | 9 | 98 % | 83 % |
-| implementerer_EU | 49 | 3 | 0 | 94 % | 100 % |
-| EU-retsakter i XML-metadata (ikke brugt til kanter) | 55 | 4 | 8 | 93 % | 87 % |
-| klageinstans pr. forskrift | 20 | 0 | 1 | 100 % | 95 % |
-| afgørende myndighed på klagekanten | 13 | 1 | 4 | 93 % | 76 % |
+| implementerer_EU | 52 | 0 | 0 | 100 % | 100 % |
+| EU-retsakter i XML-metadata (ikke brugt til kanter) | 58 | 1 | 8 | 98 % | 88 % |
+| klageinstans pr. forskrift | 20 | 0 | 2 | 100 % | 91 % |
+| afgørende myndighed på klagekanten | 14 | 0 | 5 | 100 % | 74 % |
 | tilsynsmyndighed pr. forskrift | 24 | 2 | 4 | 92 % | 86 % |
 | bestemmelser (paragrafnummer) | 129 | 0 | 3 | 100 % | 98 % |
-| tilsynsmyndighed er en node | 52 | 0 | 6 | 100 % | 90 % |
-| klageinstans er en node | 33 | 0 | 1 | 100 % | 97 % |
-| klagekant mellem de to noder | 14 | 0 | 5 | 100 % | 74 % |
+| tilsynsmyndighed er en node | 54 | 0 | 6 | 100 % | 90 % |
+| klageinstans er en node | 36 | 0 | 1 | 100 % | 97 % |
+| klagekant mellem de to noder | 15 | 0 | 6 | 100 % | 71 % |
 
 ### Runde 3 (kontrol, første måling før rettelser efter runden)
 
@@ -110,15 +110,15 @@ Led i facit: hjemmel 371, eu 181, klage 103, tilsyn 154, henviser 118. Frafaldet
 |---|---:|---:|---:|---:|---:|
 | hjemmel_for | 65 | 1 | 0 | 98 % | 100 % |
 | hjemmel_for, kun Retsinformations felt | 59 | 1 | 8 | 98 % | 88 % |
-| implementerer_EU | 51 | 15 | 2 | 77 % | 96 % |
-| EU-retsakter i XML-metadata (ikke brugt til kanter) | 52 | 21 | 1 | 71 % | 98 % |
-| klageinstans pr. forskrift | 18 | 3 | 2 | 86 % | 90 % |
-| afgørende myndighed på klagekanten | 13 | 1 | 7 | 93 % | 65 % |
+| implementerer_EU | 66 | 0 | 2 | 100 % | 97 % |
+| EU-retsakter i XML-metadata (ikke brugt til kanter) | 67 | 6 | 1 | 92 % | 99 % |
+| klageinstans pr. forskrift | 19 | 2 | 2 | 90 % | 90 % |
+| afgørende myndighed på klagekanten | 14 | 0 | 7 | 100 % | 67 % |
 | tilsynsmyndighed pr. forskrift | 20 | 2 | 6 | 91 % | 77 % |
-| tilsynsmyndighed er en node | 45 | 0 | 6 | 100 % | 88 % |
-| klageinstans er en node | 26 | 0 | 2 | 100 % | 93 % |
+| tilsynsmyndighed er en node | 42 | 0 | 5 | 100 % | 89 % |
+| klageinstans er en node | 34 | 0 | 3 | 100 % | 92 % |
 | bestemmelser (paragrafnummer) | 149 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 18 | 0 | 4 | 100 % | 82 % |
+| klagekant mellem de to noder | 24 | 0 | 4 | 100 % | 86 % |
 
 ### Runde 4 (kontrol, første måling før rettelser efter runden)
 
@@ -188,7 +188,7 @@ Efter rettelserne i læseren er de kanter, der er nye eller har fået andet indh
 
 ## Genfinding
 
-Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28 (`genfinding.jsonl`, målt 2026-12-09): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel) mod de ordrette tekster, og et gennemsyn har afgjort de led, hvor de var uenige. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger. "Fundet" er det, kataloget eller registry'et har rigtigt, "mangler" det, teksterne giver, og som ikke er der, og "udenfor" det, der ikke tæller på nogen af siderne.
+Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28 (`genfinding.jsonl`): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig mod de ordrette tekster, og et gennemsyn har afgjort de led, hvor de var uenige. Medmindre målets note siger andet, er det målt 2026-12-09, og dommerne var en Haiku-agent og en agent på sessionens hovedmodel. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger. "Fundet" er det, kataloget eller registry'et har rigtigt, "mangler" det, teksterne giver, og som ikke er der, og "udenfor" det, der ikke tæller på nogen af siderne.
 
 ### Instansnavne, læseren ikke kender (JGA-201)
 
@@ -322,9 +322,74 @@ Forbehold: leddene er netop de læsninger, rettelserne tilføjede, ikke et tilf�
 
 Præcision: 71 af 75 (95 %).
 
+### Klage- og tilsynskanter på gældende dokumenter, næsten alle uden en tidligere dom (præcision, ikke genfinding)
+
+Tallet her er præcision, ikke genfinding: "fundet" er de rigtige kanter, og "mangler" er de forkerte, der står i kataloget.
+
+Leddene er 581 klageinstans- og tilsyn-kanter fra gældende dokumenters egne bestemmelser (251 og 330), ikke et udtag: alle dem, der hverken er med i stikprøven, i målene `nye-kanter-2026-12-17` og `kant-efter-aendring` eller i dommene over læserens rettelser. 560 af dem har ingen tidligere dom. De 21 andre (17 og 4) er dømt igen: 16 har også en dom i målet `bemyndigelse-persontilsyn` og 5 i `aendringer-domme.jsonl`. 20 af de 21 fik samme dom som før, også Nævnenes Hus i LOV nr. 524 af 2015, som var dømt forkert i forvejen. Den sidste fik den modsatte dom: Arbejdsmiljøklagenævnet i BEK nr. 25 af 2026, § 1, er dømt rigtig af begge dommere i `bemyndigelse-persontilsyn` og forkert af begge dommere og gennemsynet her, fordi nævnets forretningsorden henviser til anden lovgivning for klageadgangen. Tallet nedenfor følger den nye dom; efter den gamle er klageinstans 234 af 251 i stedet for 233. To sprogmodeller har dømt hvert led for sig, blinde for hinanden, kun mod teksten på leddet (`dom_a`, `dom_b`; hvilke modeller er ikke noteret). Et gennemsyn har den endelige dom (`gennemsyn`): det har læst alle led, hvor de ikke begge sagde rigtig, og omkring fem af de øvrige i hvert bundt på 25-30 led. På resten er den endelige dom de to dommeres fælles. Intet menneske har set dommene efter. De to dommere var uenige om 11 led. Den afgørende myndighed er dømt for sig på de 120 klageinstans-kanter, der har en (`afgoerelse`): 120 rigtige, 0 forkerte.
+
+En kant er rigtig, når mindst én af dens bestemmelser bærer den: at en myndigheds afgørelser kan påklages til instansen, eller at instansen fører tilsyn med, at reglerne overholdes. En bemyndigelse til at fastsætte regler, domstolsprøvelse, en ren frist-, gebyr- eller kompetenceregel og en tvist mellem private er ikke en klagevej. De forkerte kanter står i `raw/populate/2026-12-25-eval-forkerte-kanter.json` med sætningen og et forslag til læseren pr. klasse; læseren er ikke rettet.
+
+Forbehold: 222 andre gældende klage- og tilsynskanter (125 og 97) er ikke dømt her, fordi de står i målet `kant-efter-aendring`; det siger, om en senere ændring har flyttet rollen, og ikke, om læseren har læst sætningen rigtigt. Kun 30 af dem har også en dom over læsningen (18 i `bemyndigelse-persontilsyn` og 12 i `aendringer-domme.jsonl`). Grænsen er ikke trukket ens overalt: gebyrreglen for Jernbanenævnet (LBK nr. 1091 af 2023) er dømt rigtig i stikprøven, mens den tilsvarende regel for Energiklagenævnet (BEK nr. 568 af 2026) er dømt forkert her.
+
+| Klasse | Kanter | Tæller som |
+|---|---:|---|
+| rigtig | 553 | fundet |
+| klage over en virksomheds forhold eller en tvist mellem private læst som klage over en myndigheds afgørelse | 13 | mangler |
+| omtale af et tilsyn, dokumentet ikke selv giver (en relativ- eller bisætning, et gebyr, et anvendelsesområde) | 8 | mangler |
+| klageorganets egen forretningsorden siger, hvilke klager det behandler, og henviser til anden lovgivning for klageadgangen | 2 | mangler |
+| fremgangsmåde eller gebyr for en klage, som bestemmelsen forudsætter, men ikke giver | 2 | mangler |
+| et andet organ med samme korte navn | 1 | mangler |
+| oplysninger, der er nødvendige for et tilsyn efter andre regler | 1 | mangler |
+| kontrol som led i behandlingen af én ansøgning | 1 | mangler |
+
+| Lag | Kanter i kataloget | Dømt | Rigtige | Forkerte | Præcision | 95 %-interval |
+|---|---:|---:|---:|---:|---:|---:|
+| klageinstans | 251 | 251 | 233 | 18 | 92,8 % | 89,0-95,4 % |
+| tilsyn | 330 | 330 | 320 | 10 | 97,0 % | 94,5-98,3 % |
+
+Vægtet efter populationen er præcisionen 95,2 % (95 %-interval 93,0-96,5 %). Vægtene: klageinstans 43,2 %, tilsyn 56,8 %.
+
+### Henvisninger fra gældende dokumenter, pr. læsemetode (præcision, ikke genfinding)
+
+Tallet her er præcision, ikke genfinding: "fundet" er de rigtige kanter, og "mangler" er de forkerte, der står i kataloget. Det er første gang, præcisionen af `henviser_til` er målt.
+
+Populationen er de 17492 `henviser_til`-kanter, der går fra gældende dokumenter med hentet tekst, og som er læst af teksten eller titlen. Kanterne fra Retsinformations egne felter (metode `retsinformation-eksport`) er ikke med. Udtaget er stratificeret: op til 40 pr. læsemetode (frø 20261225), så også de sjældne metoder kan måles. Et samlet tal skal derfor vægtes med metodens andel af populationen; det rå forhold mellem rigtige og forkerte i udtaget siger ikke noget om kataloget.
+
+To sprogmodeller har dømt hvert led for sig, blinde for hinanden, kun mod teksten på leddet (`dom_a`, `dom_b`; hvilke modeller er ikke noteret). Et gennemsyn har den endelige dom (`gennemsyn`): det har læst alle led, hvor de ikke begge sagde rigtig, og omkring fem af de øvrige i hvert bundt på 25-30 led. På resten er den endelige dom de to dommeres fælles. Intet menneske har set dommene efter. De to dommere var uenige om 2 led. En henvisning er rigtig, når teksten nævner netop det dokument med nummer og dato, eller når den nævner loven kun ved navn, og kanten går til den version, der gjaldt ved udstedelsen.
+
+Metoderne: `nr` og `nr+dato` er nummer og dato i teksten, `kort` lovens korte navn ("retsplejeloven"), `lovom` "lov om …", `titel-navnematch` navnet i en ændrings- eller ikrafttrædelsesforskrifts titel, `tekst-regex` EU-retsakter og `xml-tekst` nummer og dato i den hentede tekst; et plus betyder, at flere metoder fandt samme kant.
+
+Forbehold: Hvor loven kun er nævnt ved navn, fik dommerne listen over lovens versioner fra kataloget. Er loven afløst af en ny hovedlov, som kataloget ikke kobler til den gamle, kan de ikke se fejlen, så præcisionen for `kort` og `lovom` er til den pæne side. Det er sket mindst én gang: henvisningen fra LOV nr. 2616 af 2021 til LBK nr. 60 af 1986 (bogføringsloven) er dømt rigtig, men kataloget har den senere LBK nr. 648 af 2006 af bogføringsloven. Dommen er ikke ændret.
+
+| Klasse | Henvisninger | Tæller som |
+|---|---:|---|
+| rigtig | 385 | fundet |
+| loven er rigtig, men kanten går til en ældre version end den, der gjaldt ved udstedelsen | 13 | mangler |
+| teksten nævner en anden version af loven med nummer og dato | 2 | mangler |
+| et andet dokument med samme eller næsten samme navn | 2 | mangler |
+| nummer og dato passer, men teksten nævner en anden dokumenttype | 1 | mangler |
+
+| Lag | Henvisninger i kataloget | Dømt | Rigtige | Forkerte | Præcision | 95 %-interval |
+|---|---:|---:|---:|---:|---:|---:|
+| xml-tekst | 8835 | 40 | 39 | 1 | 97,5 % | 87,1-99,6 % |
+| titel-navnematch | 2503 | 40 | 36 | 4 | 90,0 % | 76,9-96,0 % |
+| lovom | 2392 | 40 | 35 | 5 | 87,5 % | 73,9-94,5 % |
+| nr+dato | 1579 | 40 | 40 | 0 | 100,0 % | 91,2-100,0 % |
+| tekst-regex | 910 | 40 | 40 | 0 | 100,0 % | 91,2-100,0 % |
+| kort | 658 | 40 | 32 | 8 | 80,0 % | 65,2-89,5 % |
+| nr | 314 | 40 | 40 | 0 | 100,0 % | 91,2-100,0 % |
+| lovom+nr | 217 | 40 | 40 | 0 | 100,0 % | 91,2-100,0 % |
+| kort+nr | 41 | 40 | 40 | 0 | 100,0 % | 91,2-100,0 % |
+| kort+lovom | 34 | 34 | 34 | 0 | 100,0 % | 89,8-100,0 % |
+| kort+lovom+nr | 9 | 9 | 9 | 0 | 100,0 % | 70,1-100,0 % |
+
+Vægtet efter populationen er præcisionen 94,8 % (95 %-interval 88,9-96,5 %). Vægtene: xml-tekst 50,5 %, titel-navnematch 14,3 %, lovom 13,7 %, nr+dato 9,0 %, tekst-regex 5,2 %, kort 3,8 %, nr 1,8 %, lovom+nr 1,2 %, kort+nr 0,2 %, kort+lovom 0,2 %, kort+lovom+nr 0,1 %.
+
 ## Forbehold
 
-- Annotatoren er en sprogmodel (Haiku), ikke en jurist. Hvert led er kontrolleret mekanisk: citatet står ordret i dokumentet, nummer og år står i citatet, og paragrafferne står i indledningen. At citatet betyder det, leddet siger, er kun set efter for de afvigelser, der står som rettet.
+- Annotatoren er en sprogmodel (Haiku), ikke en jurist. Hvert led er kontrolleret mekanisk: citatet står ordret i dokumentet, nummer og år står i citatet, og paragrafferne står i indledningen. At citatet betyder det, leddet siger, er kun set efter for de afvigelser, der står som rettet efter gennemsyn.
+- Annotatoren fik i runde 1-4 først fodnoter klippet ved 3000 tegn og paragraffer klippet ved 1500 tegn. 2026-12-25 fik de 72 klippede opgaver deres fulde tekst, og én annotator læste felterne i de 56 af dem, hvor det kunne betyde noget, igen; de ændrede svar står i `rettelser.json` med feltet `genlaest`. En EU-retsakt, en klageinstans eller en tilsynsmyndighed, der kun er nævnt efter klippet, talte før som en forkert kant. De første målinger af runde 3 og 4 (`kontrol-3.json`, `kontrol-4.json`) er frosset mod det klippede facit, så deres præcision, især 77 % for implementerer_EU i runde 4, er for lav; tallene under "nuværende stand" er mod hele teksten.
 - Annotatoren ser indledning og fodnoter og, for forskrifter, de paragraffer, der indeholder et af ordene i `SOEG`; for vejledninger de første 10000 tegn. En klagebestemmelse med andre ord, eller en henvisning længere nede i en vejledning, er ikke i facit.
 - Klage og tilsyn pr. forskrift måler katalogets kanter fra dokumentets egne bestemmelser (metode `bestemmelse`). En kant tæller kun med, når mindst én af dens paragraffer blev vist for annotatoren; kanter fra paragraffer uden et af ordene i `SOEG` (fx "fører kontrol med") kan facit ikke indeholde. Facit-led, hvis myndighed ikke er en node, tælles under "er en node" og ikke her.
 - Læseren af klage- og tilsynsbestemmelser er rettet til efter afvigelserne i runde 1-3 og, 2026-11-21 og 2026-11-27, efter runde 4 og stikprøven uden for de otte domæner. Den første måling af runde 4 (`kontrol-4.json`) og stikprøvens domme er målt før de rettelser og var de uafhængige kontroller; fra nu af er begge data, læseren er rettet efter, og en ny uafhængig måling kræver en ny runde eller stikprøve.
