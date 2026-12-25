@@ -13,7 +13,7 @@ from etiketter import etiket
 PAASTANDE = ("url", "hjemmel", "dokumenttyper", "adgang", "identifikatorer", "licens", "opdatering")
 NOTEFELTER = ("note", "katalog_note", "kilde_note")
 ARBEJDSFELTER = {"kilder", "sikkerhed", "regel"}
-INTET_SVAR = re.compile(r"(?:ukendt|ikke (?:angivet|fundet|relevant|undersøgt))(?: \([\w -]+\))?")
+INTET_SVAR = re.compile(r"(?:ukendt|ikke (?:angivet|fundet|relevant|undersøgt))(?: \([\w -]+\))?\.?")
 STATUSBOKS = {"aktiv": "success", "ukendt": "info"}
 UDEN_ETIKET = {"vaerdi", "tekst", "liste", "vaerdier"}
 MAKS_NAVNELINJE = 120
@@ -50,10 +50,16 @@ def arbejdsnoter(data: Data, noder: list[dict], id: str, fra: str) -> str:
     return "\n".join([f'??? note "{" og ".join(titler)}"', "", *(f"    {linje}" if linje else "" for linje in indhold.splitlines())])
 
 
-def statusboks(node: dict) -> str:
-    adresse = node["url"].get("vaerdi") or ""
-    link = f" · Officiel adresse: {md.kilde(adresse)}" if adresse.startswith(("http://", "https://")) else ""
-    return f'!!! {STATUSBOKS.get(node["status"], "warning")} "Status: {etiket("nodestatus", node["status"])} ifølge registeret{link}"'
+def statusboks(node: dict, fra: str) -> str:
+    url = node["url"]
+    dele = [f"Status: {etiket('nodestatus', node['status'])} ifølge registeret"]
+    if har_adresse(url):
+        dele += [f"Officiel adresse: {md.kilde(url['vaerdi'])}", md.sikkerhed(url["sikkerhed"], fra), md.kildeliste(url.get("kilder") or [])]
+    return f'!!! {STATUSBOKS.get(node["status"], "warning")} "{" · ".join(dele)}"'
+
+
+def har_adresse(url: dict) -> bool:
+    return (url.get("vaerdi") or "").startswith(("http://", "https://"))
 
 
 def ikke_gaeldende(data: Data, node: dict, fra: str) -> str:
@@ -73,7 +79,8 @@ def ikke_gaeldende(data: Data, node: dict, fra: str) -> str:
 
 
 def paastande(data: Data, node: dict, fra: str) -> str:
-    korte, dele = [], []
+    korte, dele = defaultdict(list), []
+    i_statusboks = har_adresse(node["url"]) and not fra.startswith("dok/")
     for felt in PAASTANDE:
         indhold = node[felt]
         vaerdier = [
@@ -81,26 +88,36 @@ def paastande(data: Data, node: dict, fra: str) -> str:
             for noegle, v in indhold.items()
             if noegle not in ARBEJDSFELTER and noegle not in NOTEFELTER and v not in (None, "", [])
         ]
-        if kort := kort_svar(felt, indhold, vaerdier):
-            korte.append(f"- {etiket('påstand', felt)}: {kort} · {md.sikkerhed(indhold['sikkerhed'], fra)} · {md.kildeliste(indhold.get('kilder') or [])}")
+        if kort := kort_svar(felt, indhold, vaerdier, fra):
+            if felt != "url" or not i_statusboks:
+                svar, omfang = kort
+                korte[svar].append(etiket("påstand", felt) + omfang)
         else:
             dele.append(paastand(felt, vaerdier, belaeg(indhold, fra)))
         if felt == "url" and (navne := node.get("tidligere_navne")):
             dele.append(tidligere_navne(data, navne, fra))
-    return "\n\n".join(["\n".join(korte), *dele] if korte else dele)
+    linjer = [f"- {', '.join(felter)}: {svar}" for svar, felter in korte.items()]
+    return "\n\n".join(["\n".join(linjer), *dele] if linjer else dele)
 
 
-def kort_svar(felt: str, indhold: dict, vaerdier: list[tuple[str, str]]) -> str:
-    """Svaret på en påstand, der kan stå på én linje: en adresse eller intet svar."""
-    if felt == "url" and (indhold.get("vaerdi") or "").startswith(("http://", "https://")):
-        return md.kilde(indhold["vaerdi"])
-    if not vaerdier:
-        return "ikke angivet"
-    svar = vaerdier[0][1]
+def kort_svar(felt: str, indhold: dict, vaerdier: list[tuple[str, str]], fra: str) -> tuple[str, str] | None:
+    """Svaret på en påstand, der kan stå på én linje, og de dele af påstanden, det gælder: en adresse eller intet svar."""
+    maerke = md.sikkerhed(indhold["sikkerhed"], fra)
+    kilder = indhold.get("kilder") or []
+    if felt == "url" and har_adresse(indhold):
+        return f"{md.kilde(indhold['vaerdi'])} · {maerke} · {md.kildeliste(kilder)}", ""
+    ukendt = indhold["sikkerhed"] == "ukendt"
+    svar = vaerdier[0][1].removesuffix(".") if vaerdier else "ukendt" if ukendt else "ikke angivet"
     if len({v.casefold() for _, v in vaerdier}) > 1 or not INTET_SVAR.fullmatch(svar.casefold()):
-        return ""
+        return None
     dele = [etiket("påstandsdel", noegle) for noegle, _ in vaerdier if noegle not in UDEN_ETIKET]
-    return f"{svar} ({', '.join(dele)})" if dele else svar
+    if ukendt and svar.casefold().startswith("ukendt"):
+        svar = maerke + svar[len("ukendt") :]
+    else:
+        svar += f" · {maerke}"
+    if kilder or not ukendt:
+        svar += f" · {md.kildeliste(kilder)}"
+    return svar, f" ({', '.join(dele)})" if dele else ""
 
 
 def navnelinje(data: Data, node: dict, fra: str) -> str:
@@ -205,7 +222,7 @@ def side(data: Data, node: dict, titel: str, fra: str) -> str:
         md.broedkrumme(f"[{titel}](index.md)", etiket("nodetype", node["type"])),
         md.h1(navn),
         ikke_gaeldende(data, node, fra),
-        statusboks(node),
+        statusboks(node, fra),
         navnelinje(data, node, fra),
         "" if node["type"] == "ministerium" else f"Ministerium: {ministerium}",
         relationer.sektioner(data, id, fra),

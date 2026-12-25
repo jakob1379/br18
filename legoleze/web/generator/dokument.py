@@ -101,8 +101,11 @@ def ressort(data: Data, dok: dict, fra: str) -> str:
         return paastand(navn, ministerium["sikkerhed"], etiket("metode", ministerium["metode"]), fra)
     kant = next(k for k in data.kanter(dok["id"])["ressortansvar", "ind"] if k["from"] == ministerium["vaerdi"])
     vist = paastand(data.link(ministerium["vaerdi"], fra), kant["sikkerhed"], relationer.metoder(kant), fra)
-    return " · ".join([vist, *relationer.gyldig_fra(kant), md.kildeliste(kant["kilder"])]) + relationer.begrundelse(data, kant, fra)
+    kilder = [] if relationer.udledt(kant) else [md.kildeliste(kant["kilder"])]
+    return " · ".join([vist, *relationer.gyldig_fra(kant), *kilder]) + relationer.begrundelse(data, kant, fra)
 
 
 def paastand(vaerdi: str, sikkerhed: str, metode: str, fra: str) -> str:
+    if (vaerdi, sikkerhed) == ("Ukendt", "ukendt"):
+        return vaerdi if metode == etiket("metode", "ingen") else f"{vaerdi} · {metode}"
     return f"{vaerdi} · {md.sikkerhed(sikkerhed, fra)} {metode}"

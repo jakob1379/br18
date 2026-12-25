@@ -144,8 +144,8 @@ class VisueltTest(unittest.TestCase):
                 proevet += 1
                 html_ = artikel(bygget(), sti)
                 self.assertNotIn((3, "Licens"), overskrifter(html_))
-                linje = re.search(r"(?s)<li>Licens: ukendt.*?</li>", html_)[0]
-                self.assertIn(node["licens"]["sikkerhed"], tekst(linje))
+                [linje] = [t for p in re.findall(r"(?s)<li>(.*?)</li>", html_) if "Licens" in (t := tekst(p)).partition(":")[0]]
+                self.assertTrue(linje.endswith(f": {node['licens']['sikkerhed']}"), linje)
         self.assertTrue(proevet)
 
     def test_ministerium_uden_ministerium_naevnes_ikke(self) -> None:

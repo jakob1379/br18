@@ -24,6 +24,7 @@ RAEKKEFOELGE = [
         ("ud", "ind"),
     ),
 ]
+UDLEDTE_METODER = {etiket("metode", "haiku"), etiket("metode", "arvet")}
 REGELNODER = {"lov", "bekendtgørelse", "regulativ", "teknisk-forskrift", *EU_TYPER}
 ANKER = re.compile(r'(?:\{ ?#|\bid=")(p\d[\w-]*)')
 PARAGRAF = re.compile(r"§§?\s*(\d+(?:\s?[a-zæøå](?![a-zæøå]))?)", re.IGNORECASE)
@@ -113,8 +114,10 @@ def forklaring(data: Data, kanter: Collection[dict]) -> str:
     dele = []
     if any(k["sikkerhed"] == "verificeret" for k in kanter):
         dele.append("En sammenhæng uden markering er verificeret.")
+    if metoder_uden_kilde := sorted({metoder(k) for k in kanter if udledt(k)}):
+        dele.append(f"En række, der er {' eller '.join(metoder_uden_kilde)}, har ingen kilde.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
-        dele.append("En række uden kilde bygger på dokumentets egen side på Retsinformation.")
+        dele.append(f"En række uden kilde bygger {'ellers ' if metoder_uden_kilde else ''}på dokumentets egen side på Retsinformation.")
     return " ".join(dele)
 
 
@@ -180,9 +183,14 @@ def metoder(kant: dict) -> str:
     return ", også ".join(dict.fromkeys(etiket("metode", metode) for metode in kant["metoder"]))
 
 
+def udledt(kant: dict) -> bool:
+    """Metoden siger selv, hvor oplysningen kommer fra, så den manglende kilde nævnes ikke på hver række."""
+    return not kant["kilder"] and metoder(kant) in UDLEDTE_METODER
+
+
 def vis_kilder(data: Data, kant: dict) -> str:
     vist = kilder(data, kant)
-    return md.kildeliste(vist) if vist or not kant["kilder"] else ""
+    return "" if udledt(kant) or (kant["kilder"] and not vist) else md.kildeliste(vist)
 
 
 def kilder(data: Data, kant: dict) -> list[str]:

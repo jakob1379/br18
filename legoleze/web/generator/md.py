@@ -107,12 +107,12 @@ def sidenavn(url: str) -> str:
 
 
 def kilder(urler: Iterable[str]) -> str:
-    return ", ".join(kildelinks(urler)) or "kilde ikke angivet"
+    return ", ".join(kildelinks(urler)) or "ikke angivet"
 
 
 def kildeliste(urler: Iterable[str]) -> str:
     links = kildelinks(urler)
-    return f"{'kilde' if len(links) == 1 else 'kilder'}: {', '.join(links)}" if links else kilder([])
+    return f"{'kilde' if len(links) == 1 else 'kilder'}: {', '.join(links)}" if links else "kilde ikke angivet"
 
 
 def foldet(titel: str, indhold: str) -> str:

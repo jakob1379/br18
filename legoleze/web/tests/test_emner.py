@@ -171,6 +171,8 @@ class EmnerTest(unittest.TestCase):
                 synlig = tekst(artikel(ud, sti))
                 self.assertIn(navn, synlig)
                 self.assertNotIn("udlaendinge", synlig)
+        krumme = re.search(r'(?s)<p class="broedkrumme".*?</p>', artikel(ud, f"{hub}/regler/2000"))[0]
+        self.assertEqual(tekst(krumme), f"Emner › {navn} › Regler › 2000")
 
     def test_ukendt_emne_stopper_bygget(self) -> None:
         resultat, _ = byg_aendret(lambda data: ret_dokument(data, LEJELOVEN, retsomraade="findes-ikke"))
