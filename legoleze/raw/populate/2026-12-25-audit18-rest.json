@@ -2980,5 +2980,264 @@
   "hvor": "eu-reg-2008-765.hjemmel",
   "handling": "sidefund",
   "grund": "Den danske ordlyd er oversat fra den engelske og den tyske præambel, fordi EUR-Lex ikke kunne læses."
+ },
+ {
+  "id": "a18-0956",
+  "batch": "sandsynlig-19",
+  "hvor": "kilde-arbejdsretten-afgoerelser.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "Tjenestemandsretternes domme er sat til bindende, men § 34 nævner kun Arbejdsrettens domme. Protokollat er ikke vist som type på arbejdsretten.dk. Ingen side siger bindende; det sluttes af, at afgørelserne kan fuldbyrdes. Et menneske bør afgøre, om \"kan fuldbyrdes efter reglerne om fuldbyrdelse af domme\" er nok til at skrive bindende. Selv da mangler ord om tjenestemandsretternes domme og om protokollat på arbejdsretten.dk."
+ },
+ {
+  "id": "a18-0317",
+  "batch": "sandsynlig-19",
+  "hvor": "org-bl.tidligere_navne[Boligselskabernes Landsforening (B.L.)]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Intet citat siger, at foreningen skiftede navn, eller hvornår. Siden viser kun de to navne i brug på forskellige tidspunkter. Periodens start, stiftelsen i 1919, er taget ud, uden at siden modsiger den. bl.dk bruger stadig det gamle navn den 19. april 2011 (\"BL får nyt logo\"), så december 2010 er ikke den seneste brug."
+ },
+ {
+  "id": "a18-0943",
+  "batch": "sandsynlig-19",
+  "hvor": "org-faglige-voldgiftsretter.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "Ingen side siger, at kendelsen er bindende. Siderne siger kun, at afgørelserne er endelige og kan fuldbyrdes efter reglerne om domme; bindende er læserens egen slutning. Kan hæves, hvis et menneske afgør, at \"kan fuldbyrdes efter reglerne om fuldbyrdelse af domme\" er nok til at skrive bindende."
+ },
+ {
+  "id": "a18-0741",
+  "batch": "sandsynlig-19",
+  "hvor": "org-finansiel-stabilitet.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "§ 46 siger kun bindende om nedskrivning, konvertering og bail-in. For øvrige afviklingsforanstaltninger, fx virksomhedssalg og broinstitut, står kun, at overdragelse kan ske uden samtykke; bindende for hele typen er en slutning. En snævrere værdi er belagt af § 46: bindende for nedskrivning, konvertering og bail-in, ukendt for de øvrige foranstaltninger."
+ },
+ {
+  "id": "a18-0350",
+  "batch": "sandsynlig-19",
+  "hvor": "org-kl.tidligere_navne[Kommunernes Landsforening (registreret navn i CVR: 'Kommunernes Landsforening S/Lp')]",
+  "handling": "afvist-dommer",
+  "grund": "Kun uofficielle sider (danskcvrapi.dk, Bloomberg LEI); ingen officiel kilde eller KL's egen side viser det tidligere navn eller navneændringen i 2002."
+ },
+ {
+  "id": "a18-0075",
+  "batch": "soegt-02",
+  "hvor": "eu-dir-2009-147.licens",
+  "handling": "afvist-anden-laeser",
+  "grund": "Vilkåret er kun vist på en anden EU-sides spørgsmål/svar, ikke i EUR-Lex' egne vilkår. At genbrug er gratis, en kernedel af det gamle udsagn, er taget ud, uden at nogen side modsiger det."
+ },
+ {
+  "id": "a18-0088",
+  "batch": "soegt-02",
+  "hvor": "eu-publikationskontoret.licens",
+  "handling": "afvist-dommer",
+  "grund": "Intet citat knytter genbrug af EUR-Lex-dokumenter til afgørelse 2011/833/EU eller CC BY-afgørelsen; Kommissionens juridiske meddelelse gælder dens eget websted."
+ },
+ {
+  "id": "a18-0134",
+  "batch": "soegt-02",
+  "hvor": "kilde-eu-tidende.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Frekvensordet »Løbende« står på ingen af siderne; de siger kun, at hver retsakt udgives enkeltvis. Sætningen om den trykte udgave udelader også, at retsvirkningen kun gælder, indtil den elektroniske udgave er tilgængelig."
+ },
+ {
+  "id": "a18-0135",
+  "batch": "soegt-02",
+  "hvor": "kilde-eurlex.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "At konsolideringen ajourføres straks, bygger på en side, der beskriver forholdene i foråret 2009 (»currently under way (spring 2009)«), ikke i dag. Den udtagne oplysning om endnu ikke indarbejdede ændringer pegede den anden vej."
+ },
+ {
+  "id": "a18-0641",
+  "batch": "soegt-02",
+  "hvor": "kilde-jurabibliotek.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "LSV er et led i nummerformen og er taget ud, uden at siden modsiger det; dens egne links bruger »LSV 184«. Ændringslov nr. 722 har desuden dato og nummer i adressen, ikke titel eller populærnavn. Rettelsen hviler desuden kun på sider fra jurabibliotek.dk og jurabibliotek.ai, som ikke må bruges som belæg."
+ },
+ {
+  "id": "a18-0193",
+  "batch": "soegt-02",
+  "hvor": "kommune-alle.dokumenttyper",
+  "handling": "afvist-dommer",
+  "grund": "Spildevands-, affalds-, støjhandlings-, risikostyrings-, dimensioneringsplan m.fl. vises ikke; heller ikke byggetilladelse, zonetilladelse eller affaldsgebyr."
+ },
+ {
+  "id": "a18-0391",
+  "batch": "soegt-02",
+  "hvor": "plan-indsatsplan-grundvand.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Aarhus' plan hedder »Indsatsplan StorAarhus«, ikke »Indsatsplan for Storaarhus«, og august 2023 står kun i filnavnet. At planen ingen national identifikator har, feltets kerne, er taget ud uden modsigelse."
+ },
+ {
+  "id": "a18-0476",
+  "batch": "soegt-02",
+  "hvor": "sty-bolig-og-planstyrelsen.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "»Styrelsens vejledninger« i flertal hviler på én vejledning om vindmøller. Årsrapporternes placering, notens konkrete indhold om PDF, er taget ud, fordi siden ikke kunne hentes, ikke fordi den modsiges."
+ },
+ {
+  "id": "a18-0490",
+  "batch": "soegt-02",
+  "hvor": "sty-civilstyrelsen.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Oprettelsen som ny styrelse under Justitsministeriet i 2004 er kernen i styrelsens hjemmel og er taget ud, uden at nogen side modsiger den. Tilbage står mest en liste over opgaver."
+ },
+ {
+  "id": "a18-1192",
+  "batch": "sandsynlig-19",
+  "hvor": "kilde-indsamlingsnaevnets-afgoerelser.opdatering",
+  "handling": "loeft",
+  "grund": "Taget ud før indsættelsen: en tidligere læser har afvist påstanden, fordi datoerne på to enkelte afgørelser ikke er oplysninger om opdatering. Værdi og mærke er uændrede."
+ },
+ {
+  "id": "a18-1094",
+  "batch": "sandsynlig-19",
+  "hvor": "naevn-indsamlingsnaevnet.opdatering",
+  "handling": "loeft",
+  "grund": "Taget ud før indsættelsen: en tidligere læser har afvist påstanden, fordi datoerne på to enkelte afgørelser ikke er oplysninger om opdatering. Værdi og mærke er uændrede."
+ },
+ {
+  "id": "a18-1169",
+  "batch": "sandsynlig-19",
+  "hvor": "naevn-ve-taksationsmyndigheden.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på gopublic.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er rettet (bemærkningen om, at den nuværende form ikke er set, er fjernet), og mærket er fortsat sandsynlig. Filen ligger hos Energistyrelsens webudbyder."
+ },
+ {
+  "id": "a18-0945",
+  "batch": "sandsynlig-19",
+  "hvor": "org-afskedigelsesnaevnet.hjemmel",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på fho.dk, der ikke regnes som en officiel kilde for denne påstand. Værdien er uændret, og mærket er fortsat sandsynlig. Fagbevægelsens Hovedorganisation er en af de to parter bag nævnet."
+ },
+ {
+  "id": "a18-1131",
+  "batch": "sandsynlig-19",
+  "hvor": "naevn-biblioteksafgiftsnaevnet.hjemmel",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: BEK nr. 1262 af 02/12/2026 afløser BEK nr. 1448/2017, og klagereglen flyttes fra § 24 til § 26. Værdien siger det selv, men listen over ændringer pr. 1. januar 2027 har ingen post om feltet."
+ },
+ {
+  "id": "a18-2415",
+  "batch": "sandsynlig-19",
+  "hvor": "hul Autorisationsregimet: autorisationsloven, søsterbekendtgørelser og asbestautorisation",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: hjemlen for kontrolinstanserne (BEK nr. 724/2024 § 1). Ressorten for bek-kls er belagt i forvejen."
+ },
+ {
+  "id": "a18-1408",
+  "batch": "sandsynlig-19",
+  "hvor": "org-forsvarsakademiet.hjemmel",
+  "handling": "sidefund",
+  "grund": "Hjemlen er ikke hævet, fordi den første læser ikke fandt ordene, men den anden læser mener, at de to citater bærer begge sætninger. Kræver en læsning mere, og om LBK nr. 582/2017 stadig gælder, er ikke undersøgt."
+ },
+ {
+  "id": "a18-1126",
+  "batch": "sandsynlig-19",
+  "hvor": "bek-pressenaevn-forretningsorden.hjemmel",
+  "handling": "sidefund",
+  "grund": "Undersøgt for lidt: hjemlen kan formentlig læses i LBK nr. 914/2014 § 52, som kan hentes."
+ },
+ {
+  "id": "a18-0806",
+  "batch": "sandsynlig-19",
+  "hvor": "org-a-kasser.url",
+  "handling": "sidefund",
+  "grund": "Undersøgt for lidt: kun den angivne side er åbnet."
+ },
+ {
+  "id": "a18-0328",
+  "batch": "sandsynlig-19",
+  "hvor": "org-danmarks-miljoeportal.baseline",
+  "handling": "sidefund",
+  "grund": "Undersøgt for lidt: miljoeportal.dk er ikke læst, og der er ikke søgt på et ministeriums side."
+ },
+ {
+  "id": "a18-0068",
+  "batch": "soegt-02",
+  "hvor": "eu-dec-2000-367.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Svagt undersøgt: kun en uofficiel PDF og gemte sider er set."
+ },
+ {
+  "id": "a18-0398",
+  "batch": "soegt-02",
+  "hvor": "plan-kyst-sommerhusomraader-2025.adgang",
+  "handling": "sidefund",
+  "grund": "Ikke kontrolleret med henvisning til en fælles regel for adgang, men reglen er ikke navngivet."
+ },
+ {
+  "id": "a18-0708",
+  "batch": "sandsynlig-19",
+  "hvor": "naevn-sundhedsvaesenets-disciplinaernaevn.opdatering",
+  "handling": "sidefund",
+  "grund": "Feltet frekvens gengiver kun datoer på de seneste afgørelser på en fælles side. Samme slags datoer er afvist for Indsamlingsnævnet; et menneske bør afgøre dem ens. Versionshistorikken er belagt."
+ },
+ {
+  "id": "a18-1224",
+  "batch": "sandsynlig-19",
+  "hvor": "org-arbejdsgivernes-uddannelsesbidrag.url",
+  "handling": "sidefund",
+  "grund": "AUB's side ligger på den fælles portal virk.dk, ikke på et eget domæne; undervisningsministeriets side om AUB er ikke længere adressen."
+ },
+ {
+  "id": "a18-1972",
+  "batch": "sandsynlig-19",
+  "hvor": "org-dansk-producentansvar.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Svag: \"vejledning\" som dokumenttype bygger på ordene \"herunder vejledning og afgørelser\" og \"Søg vejledning på hjemmesiden\"."
+ },
+ {
+  "id": "a18-0332",
+  "batch": "sandsynlig-19",
+  "hvor": "org-danske-regioner.tidligere_navne[Amtsrådsforeningen (i Danmark)]",
+  "handling": "sidefund",
+  "grund": "Startåret 1913 er taget ud, fordi ingen side viser det."
+ },
+ {
+  "id": "a18-2575",
+  "batch": "sandsynlig-19",
+  "hvor": "org-klagenaevnet-for-ejendomsformidling.opdatering",
+  "handling": "sidefund",
+  "grund": "Siden med listen navngiver selv nævnet: \"som ikke har efterlevet afgørelser fra Klagenævnet for Ejendomsformidling\". Den afviste påstand a18-2577 manglede netop det og kan formentlig hæves med dette citat."
+ },
+ {
+  "id": "a18-0083",
+  "batch": "soegt-02",
+  "hvor": "eu-dom-c-588-21-p.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Officielle sider skriver \"EU:C:2024:201\" uden \"ECLI:\" foran; den fulde form er kun set på ilplab.nl."
+ },
+ {
+  "id": "a18-0282",
+  "batch": "soegt-02",
+  "hvor": "min-miljoe|ressortansvar|naevn-natur-og-miljoeklagenaevnet",
+  "handling": "sidefund",
+  "grund": "Opslagets ministerium er nu Erhvervsministeriet, men det eneste ressortforhold er det historiske fra Miljøministeriet, som selv beskriver overførslen i 2016. Om der skal være et forhold fra Erhvervsministeriet, bør afgøres."
+ },
+ {
+  "id": "a18-0360",
+  "batch": "soegt-02",
+  "hvor": "org-molio.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Startdato, binavne og produktionsenheden i Middelfart er gået ud, fordi ingen læst side viser dem. Molios egen fuldstændige CVR-udskrift (https://molio.dk/media/bvcikrml/63035017-fuld-visning.pdf) er kilde til andre felter på opslaget og kan måske belægge dem."
+ },
+ {
+  "id": "a18-0152",
+  "batch": "soegt-02",
+  "hvor": "kilde-fredningsregister.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Tallet ca. 5.000 fredninger er gået ud, fordi ingen læst side viser det."
+ },
+ {
+  "id": "a18-2885",
+  "batch": "soegt-02",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "handling": "sidefund",
+  "grund": "Oplysningen om, at ministerierne selv opretter de enkelte regler, er taget ud her; at ministerierne lægger oplysningerne på Virk, står belagt i feltet hjemmel på kilden."
+ },
+ {
+  "id": "a18-2885",
+  "batch": "soegt-02",
+  "hvor": "kilde-virk-nye-regler.opdatering",
+  "handling": "sidefund",
+  "grund": "virk.dk er uenig med sig selv: oversigten siger, at den viser regler fra de seneste 12 måneder, og hjælpesiden siger de sidste seks måneder. Feltet følger oversigten."
  }
 ]

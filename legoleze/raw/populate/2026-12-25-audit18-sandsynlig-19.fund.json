@@ -1,0 +1,801 @@
+{
+ "omraade": "audit18-sandsynlig-19",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-revisorloven",
+   "type": "hjemmel_for",
+   "to": "naevn-eksamensudvalget-revisorer",
+   "beskrivelse": "§ 33, stk. 3, som indsat ved lov nr. 729 af 01/09/2026: Erhvervsstyrelsen nedsætter eksamensudvalget.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "I medfør af § 33, stk. 3, i revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, som ændret ved lov nr. 729 af 1. september 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "3. I § 33 indsættes efter stk. 2 som nyt stykke: Stk. 3. Erhvervsstyrelsen nedsætter et eksamensudvalg, som bistår styrelsen vedrørende eksamenerne, jf. stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "naevn-national-videnskabsetisk-komite",
+   "type": "klageinstans",
+   "to": "naevn-regionale-videnskabsetiske-komiteer",
+   "beskrivelse": "En regional komités afgørelse kan inden 30 dage indbringes for National Videnskabsetisk Komité (komitélovens § 26, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1268",
+     "citat": "kan i forening senest 30 dage efter modtagelse af afgørelsen indbringe en regional komités eller en medicinsk komités afgørelse om tilladelse til at gennemføre et anmeldt forskningsprojekt for den nationale komité til fornyet behandling og afgørelse."
+    },
+    {
+     "url": "https://komite.regionsyddanmark.dk/faq/klagevejledning",
+     "citat": "det muligt at klage over afgørelsen til National Videnskabsetisk Komité (NVK), jf. komitelovens § 26, stk. 1."
+    }
+   ]
+  },
+  {
+   "from": "lov-forbrugerklageloven",
+   "type": "hjemmel_for",
+   "to": "org-byggeriets-ankenaevn",
+   "beskrivelse": "§ 6: godkendelse af privat tvistløsningsorgan.",
+   "belaeg": [
+    {
+     "url": "https://www.byggerietsankenaevn.dk/love-og-regler/",
+     "citat": "Byggeriets Ankenævn er et privat godkendt ankenævn. Det betyder at vedtægterne er godkendt af Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.byggerietsankenaevn.dk/globalassets/kampagnesites/byggeriets-ankenavn/filer/vedtagter/12.-april-2025---11.-april-2028.pdf?v=261222",
+     "citat": "Ankenævnet afviser klager, der efter bestemmelserne i forbrugerklageloven skal afvises"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "§ 6. Erhvervs- og vækstministeren kan godkende oprettelsen af og vedtægterne for private tvistløsningsorganer, som omfatter bestemte brancher eller andre afgrænsede områder."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-paabud-psykisk-arbejdsmiljoe",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Bekendtgørelse om påbud om undersøgelse af det psykiske arbejdsmiljø I medfør af § 21, stk. 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø"
+    }
+   ]
+  },
+  {
+   "id": "kilde-arbejdsretten-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom",
+     "bindende": "bindende",
+     "note": "Arbejdsretten og tjenestemandsretterne. Arbejdsrettens domme kan fuldbyrdes som andre domme (arbejdsretslovens § 34, stk. 1)."
+    },
+    {
+     "type": "kendelse",
+     "bindende": "bindende",
+     "note": "Faglige voldgiftsretter og Afskedigelsesnævnet. Kendelserne kan fuldbyrdes som domme (arbejdsretslovens § 34, stk. 1)."
+    },
+    {
+     "type": "protokollat med tilkendegivelse og forlig",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "§ 34. Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger samt afgørelser truffet ved mæglings-, organisations- og fællesmøder samt af faglige voldgiftsretter, herunder afskedigelsesnævn, kan fuldbyrdes efter retsplejelovens regler om fuldbyrdelse af domme."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Afgørelse efter stk. 1 træffes ved kendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Opmanden udarbejder i givet fald et protokollat indeholdende en sådan skriftlig tilkendegivelse og det indgåede forlig."
+    },
+    {
+     "url": "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+     "citat": "Alle domme fra Arbejdsretten og tjenestemandsretterne, udvalgte retsformandsafgørelser og afgørelser fra faglige voldgiftsretter og afskedigelsesnævn offentliggøres løbende på Arbejdsrettens hjemmeside, www.arbejdsretten.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-indsamlingsnaevnets-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "siden viser bl.a. afgørelser truffet 18. november 2026 og 14. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet har den 18. november 2026 truffet afgørelse om at tilbagekalde Dansk Sejlunions indsamlingstilladelse."
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "Offentliggøres i fuld længde; endelig administrativ afgørelse."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/383",
+     "citat": "§ 1. Teleklagenævnet træffer endelig administrativ afgørelse i sager, som ved lov eller regler udstedt i medfør heraf er henlagt til nævnet."
+    }
+   ]
+  },
+  {
+   "id": "naevn-biblioteksafgiftsnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Biblioteksafgiftslovens § 7 (lovbekendtgørelse nr. 1175 af 17/12/2002): nævnet har den endelige administrative afgørelse, jf. § 7, stk. 1, over Slots- og Kulturstyrelsens afgørelser efter § 23 i bekendtgørelse nr. 1448 af 30/11/2017, jf. dens § 24. Bekendtgørelsen ophæves 1/1/2027 af bekendtgørelse nr. 1262/2026, hvis § 26 giver samme adgang til at klage.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1448",
+     "citat": "§ 24. Afgørelser truffet af Slots- og Kulturstyrelsen efter § 23 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/1448",
+     "citat": "i lov om biblioteksafgift, jf. lovbekendtgørelse nr. 1175 af 17. december 2002 som ændret ved lov nr. 676 af 8. juni 2017"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1448 af 30. november 2017 om biblioteksafgift ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1262",
+     "citat": "§ 26. Afgørelser truffet af Slots- og Kulturstyrelsen efter § 25 kan indbringes for Biblioteksafgiftsnævnet, der har den endelige administrative afgørelse, jf. § 7, stk. 1, i biblioteksafgiftsloven."
+    }
+   ]
+  },
+  {
+   "id": "naevn-det-psykiatriske-ankenaevn",
+   "felt": "url",
+   "vaerdi": "https://www.stpk.dk/om-os/naevn/det-psykiatriske-ankenaevn/",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/om-os/naevn/det-psykiatriske-ankenaevn/",
+     "citat": "Du kan klage over en afgørelse fra Det Psykiatriske Patientklagenævn til Det Psykiatriske Ankenævn"
+    }
+   ]
+  },
+  {
+   "id": "naevn-eksamensudvalget-revisorer",
+   "felt": "hjemmel",
+   "tekst": "Revisorlovens § 33, stk. 3 (indsat ved lov nr. 729 af 01/09/2026), og BEK nr. 756 af 02/09/2026: nedsættes af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "I medfør af § 33, stk. 3, i revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, som ændret ved lov nr. 729 af 1. september 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/756",
+     "citat": "§ 1. Erhvervsstyrelsen nedsætter et eksamensudvalg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/729",
+     "citat": "3. I § 33 indsættes efter stk. 2 som nyt stykke: Stk. 3. Erhvervsstyrelsen nedsætter et eksamensudvalg, som bistår styrelsen vedrørende eksamenerne, jf. stk. 1."
+    }
+   ]
+  },
+  {
+   "id": "naevn-indsamlingsnaevnet",
+   "felt": "opdatering",
+   "frekvens": "siden viser bl.a. afgørelser truffet 18. november 2026 og 14. december 2026",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet udtalte den 14. december 2026 kritik af Liva Group ApS"
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/indsamlingsnaevnet/indsamlingsnaevnets-afgoerelser",
+     "citat": "Indsamlingsnævnet har den 18. november 2026 truffet afgørelse om at tilbagekalde Dansk Sejlunions indsamlingstilladelse."
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-specialundervisning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "K-meddelelse",
+     "bindende": "ukendt",
+     "note": "beskriver principielle afgørelser og vejleder om centrale problemstillinger"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "årlig rapport om nævnets virksomhed, inden 1. marts (BEK 998/2014 § 16)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.ast.dk/naevn/klagenaevnet-for-specialundervisning/for-fagpersoner",
+     "citat": "Jeres afgørelse gælder ikke længere, og I skal kontakte borgeren, så I sammen kan finde et nyt undervisningstilbud, som stemmer overens med vores afgørelse."
+    },
+    {
+     "url": "https://ast.dk/naevn/klagenaevnet-for-specialundervisning",
+     "citat": "Klagenævnet udgiver løbende meddelelser om praksis (K-meddelelser). De beskriver i kort form nævnets mere principielle afgørelser og vejleder om centrale problemstillinger."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/998",
+     "citat": "§ 16. Klagenævnet udarbejder hvert år inden den 1. marts en rapport over sin virksomhed i det foregående år."
+    }
+   ]
+  },
+  {
+   "id": "naevn-maeglings-og-klageinstitutionen",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 546 af 18/06/2012 §§ 1-4: uafhængigt organ i den offentlige forvaltning, sekretariatsbetjent af Erhvervsstyrelsen; behandler klager over overtrædelser af OECD's retningslinjer for multinationale virksomheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "Stk. 2. Mæglings- og klageinstitutionen er et uafhængigt organ inden for den offentlige forvaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "§ 2. Erhvervsstyrelsen sekretariatsbetjener mæglings- og klageinstitutionen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/546",
+     "citat": "§ 3. På baggrund af en klage eller af egen drift behandler mæglings- og klageinstitutionen sager vedrørende overtrædelser af OECD’s retningslinjer for multinationale virksomheder"
+    }
+   ]
+  },
+  {
+   "id": "naevn-mudp-bestyrelsen",
+   "felt": "url",
+   "vaerdi": "https://mudp.dk/om-mudp/bestyrelsen",
+   "belaeg": [
+    {
+     "url": "https://mudp.dk/om-mudp/bestyrelsen",
+     "citat": "Miljøteknologisk Udviklings- og Demonstrationsprogram (MUDP) ledes af en professionel bestyrelse der er udpeget af Miljøministeren."
+    },
+    {
+     "url": "https://mudp.dk/om-mudp/bestyrelsen",
+     "citat": "Bestyrelsen træffer beslutning om den nærmere gennemførelse af aktiviteter under MUDP."
+    }
+   ]
+  },
+  {
+   "id": "naevn-pressenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse om god presseskik og genmæle (kan pålægge offentliggørelse)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Pressenævnet træffer afgørelse i sager om"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Nævnets afgørelse træffes efter stemmeflerhed ved begrundet kendelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+     "citat": "Nævnet kan pålægge redaktøren for det indklagede massemedie snarest muligt at offentliggøre en kendelse i et af nævnet nærmere fastlagt omfang."
+    }
+   ]
+  },
+  {
+   "id": "naevn-radio-og-tv-naevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bl.a. klager over skjult reklame og over Slots- og Kulturstyrelsens kulturbidragsafgørelser)",
+     "bindende": "ukendt",
+     "note": "Kan som hovedregel ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "type": "udtalelse om public servicemediernes overholdelse af kontrakter og tilladelser",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier/afgoerelser-og-udtalelser",
+     "citat": "Radio- og tv-nævnet træffer blandt andet afgørelser i klager over skjult reklame, afgiver udtalelser om public servicemediernes overholdelse af deres kontrakter og tilladelser mm."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Medier/Radio-_og_tv-naevnet/AArsberetninger/Radio-_og_tv-naevnets_aarsberetning_2024.pdf",
+     "citat": "Radio- og tv-nævnet agerer klageinstans over for afgørelser truffet af Slots- og Kulturstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1028",
+     "citat": "§ 9. Radio- og tv-nævnets afgørelser kan ikke indbringes for anden administrativ myndighed, jf. dog stk. 2 og 3."
+    }
+   ]
+  },
+  {
+   "id": "naevn-sundhedsvaesenets-disciplinaernaevn",
+   "felt": "opdatering",
+   "frekvens": "den fælles side over afgørelser på stpk.dk viser under \"Seneste afgørelser\" bl.a. afgørelser fra 16., 17. og 21. december 2026; listen er ikke opdelt på nævn",
+   "versionshistorik": "en afgørelse offentliggjort 16. december 2000, truffet af Patientklagenævnet, ligger under nævnets afgørelser; afgørelser med navn på sundhedspersonen ligger på hjemmesiden og på sundhed.dk i to år; årsberetninger for 2017 og 2020-2025",
+   "belaeg": [
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/",
+     "citat": "Seneste afgørelser mandag den 21. december 2026 Manglende kontrol af morfindosis til spædbarn"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/",
+     "citat": "torsdag den 17. december 2026 Mangelfuld afklaring af hjerteforhold før operation"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/",
+     "citat": "onsdag den 16. december 2026"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+     "citat": "Sagsnummer: 9500505 Offentliggørelsesdato: lørdag den 16. december 2000"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+     "citat": "Forside Afgørelser Sundhedsvæsenets Disciplinærnævn Klage over brud på tavshedspligt og over smertebehandling"
+    },
+    {
+     "url": "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+     "citat": "Patientklagenævnet finder, at reservelæge ikke har overtrådt lægeloven"
+    },
+    {
+     "url": "https://stpk.dk/media/cv5bzhhj/saadan-behandler-vi-din-sag_dn_januar2025.pdf",
+     "citat": "Afgørelsen bliver offentliggjort med navn på sundhedspersonen og vil være på vores hjemmeside og på sundhed.dk i to år."
+    },
+    {
+     "url": "https://www.stpk.dk/viden/publikationer/",
+     "citat": "Årsberetning fra Sundhedsvæsenets Disciplinærnævn 2025 Årsberetning fra Sundhedsvæsenets Disciplinærnævn 2024"
+    }
+   ]
+  },
+  {
+   "id": "naevn-teleklagenaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Afgørelserne kan læses på tele.naevneneshus.dk; årsberetninger for 2019-2025 står på nævnets årsberetningsside, og beretningen for 2025 er en PDF.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/fx1ff2hg/teleklagenaevnets-aarsberetning-for-2025.pdf",
+     "citat": "Teleklagenævnets afgørelser kan læses i deres fulde længde på https://tele.naevneneshus.dk/"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/teleklagenaevnet/aarsberetning/",
+     "citat": "Teleklagenævnets årsberetning 2025 Teleklagenævnets årsberetning 2024 Teleklagenævnets årsberetning 2023 Teleklagenævnets årsberetning 2022 Teleklagenævnets årsberetning 2021 Teleklagenævnets årsberetning 2020 Teleklagenævnets årsberetning 2019"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ve-taksationsmyndigheden",
+   "felt": "identifikatorer",
+   "andet": "En afgørelse om værditab truffet 21. august 2012 har sagsnr. 11/2377.",
+   "belaeg": [
+    {
+     "url": "https://cdn2.gopublic.dk/energistyrelsen/Media/638616656300194282/Afg%C3%B8relse%20om%20v%C3%A6rditab%20-%20Ollingvej%2020,%206933%20Kib%C3%A6k.pdf",
+     "citat": "lokalplan nr. 99.T21.1 for Herning Kommune – sagsnr. 11/2377"
+    },
+    {
+     "url": "https://cdn2.gopublic.dk/energistyrelsen/Media/638616656300194282/Afg%C3%B8relse%20om%20v%C3%A6rditab%20-%20Ollingvej%2020,%206933%20Kib%C3%A6k.pdf",
+     "citat": "Taksationsmyndigheden har den 21. august 2012 truffet afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "org-afskedigelsesnaevnet",
+   "felt": "hjemmel",
+   "tekst": "Forretningsordenen (med ændringer pr. 1. maj 2010): Afskedigelsesnævnet er det permanente nævn, der er nedsat i henhold til § 4, stk. 3, i Hovedaftalen af 1973 med senere ændringer.",
+   "belaeg": [
+    {
+     "url": "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+     "citat": "Forretningsorden med ændringer pr. 1. maj 2010 for det i henhold til § 4, stk. 3, i Hovedaftalen af 1973 med senere ændringer nedsatte permanente nævn, Afskedigelsesnævnet."
+    }
+   ]
+  },
+  {
+   "id": "org-almene-boligorganisationer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vedtægter",
+     "bindende": "ukendt",
+     "note": "Skal opfylde lovens regler (§ 12); normalvedtægterne gælder, medmindre andet er fastsat i vedtægterne"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "§ 12. En almen boligorganisations vedtægter skal indeholde bestemmelser om: 1) Boligorganisationens navn og hjemsted."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+     "citat": "Bestemmelserne i normalvedtægterne finder anvendelse, medmindre andet er fastsat i boligorganisationens vedtægter. Stk. 4. Vedtægterne må ikke fravige lovens regler om almene boligorganisationer"
+    }
+   ]
+  },
+  {
+   "id": "org-ankenaevnet-for-hotel-restaurant-og-turisme",
+   "felt": "identifikatorer",
+   "andet": "Afgørelser har et journalnummer, fx 2025-0121.",
+   "belaeg": [
+    {
+     "url": "https://hrt-ankenaevn.dk/wp-content/uploads/2025/11/2025-0121-Fejl-og-mangler.pdf",
+     "citat": "Ankenævnets Journal nr. 2025-0121 – Mangler ved arrangement - betaling"
+    },
+    {
+     "url": "https://hrt-ankenaevn.dk/wp-content/uploads/2025/11/2025-0405-Fejl-og-mangler.pdf",
+     "citat": "Ankenævnets Journal nr.: 2025-0405 – Mangler ved brunchservering til guldbryllup"
+    }
+   ]
+  },
+  {
+   "id": "org-arbejdsgivernes-uddannelsesbidrag",
+   "felt": "url",
+   "vaerdi": "https://virk.dk/vejledning/aub/",
+   "belaeg": [
+    {
+     "url": "https://virk.dk/vejledning/aub/",
+     "citat": "Arbejdsgivernes Uddannelsesbidrag (AUB) udbetaler en række tilskud til offentlige og private arbejdsgivere, der betaler løn til deres elever og lærlinge under skoleophold og uddannelse."
+    },
+    {
+     "url": "https://virk.dk/vejledning/aub/",
+     "citat": "Kontakt Arbejdsgivernes Uddannelsesbidrag (AUB) Kongens Vænge 8 3400 Hillerød"
+    },
+    {
+     "url": "https://virk.dk/vejledning/aub/",
+     "citat": "Skriv til AUB Send Digital Post til AUB"
+    }
+   ]
+  },
+  {
+   "id": "org-arbejdsmarkedets-erhvervssikring",
+   "felt": "tidligere_navne",
+   "navn": "Arbejdsskadestyrelsen",
+   "periode": "indtil 1/7/2016",
+   "belaeg": [
+    {
+     "url": "https://aes.dk/om-arbejdsmarkedets-erhvervssikring",
+     "citat": "Arbejdsmarkedets Erhvervssikring (AES) blev etableret 1. juli 2016 og er en sammenlægning af den tidligere Arbejdsskadestyrelsen og dele af det tidligere Arbejdsmarkedets Erhvervssygdomssikring."
+    }
+   ]
+  },
+  {
+   "id": "org-autoriserede-arbejdsmiljoeraadgivere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "redegørelse for, hvordan et påbud om undersøgelse af det psykiske arbejdsmiljø er efterkommet",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "§ 2. Ved en rådgivningsvirksomhed forstås i denne bekendtgørelse en rådgivningsvirksomhed, der er autoriseret til at yde arbejdsmiljørådgivning på det psykosociale område efter bekendtgørelse om autorisation af rådgivningsvirksomheder på arbejdsmiljøområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1842",
+     "citat": "Stk. 2. Det skal indgå i aftalen, at rådgivningsvirksomheden foretager undersøgelsen og udarbejder en redegørelse med beskrivelse af, hvordan påbuddet om undersøgelse af det psykiske arbejdsmiljø er efterkommet."
+    }
+   ]
+  },
+  {
+   "id": "org-bl",
+   "felt": "tidligere_navne",
+   "navn": "Boligselskabernes Landsforening (B.L.)",
+   "periode": "Før navneskiftet til \"BL – Danmarks Almene Boliger\"; navnet var i brug endnu i december 2010.",
+   "belaeg": [
+    {
+     "url": "https://bl.dk/viden-kartotek/bl-informerer/",
+     "citat": "BL Informerer nr. 6410 fredag den 10. december 2010 Almene Boligdage 2011 – Lidt mere af det hele Boligselskabernes Landsforening holder Almene Boligdage i 2011."
+    },
+    {
+     "url": "https://bl.dk/viden-kartotek/bl-informerer/",
+     "citat": "Aftale om overenskomst mellem BL - Danmarks Almene Boliger og AC for 2014-17"
+    }
+   ]
+  },
+  {
+   "id": "org-certificerende-organer-energimaerkning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "certificering af energimærkningsfirmaer",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Certificerende organ: En virksomhed, som er akkrediteret til at foretage certificering af energimærkningsfirmaer efter § 28 eller § 29."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "§ 21. Virksomheder, der er certificeret som energimærkningsfirma af et certificerende organ, jf. § 28, kan udføre energimærkning af bygninger efter denne bekendtgørelse."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-eksport-og-investeringsfond",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 871 af 21. juni 2022 om Danmarks Eksport- og Investeringsfond, § 11: fonden etableres som en selvstændig offentlig virksomhed; § 1 fastlægger formålet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+     "citat": "§ 1. Danmarks Eksport- og Investeringsfond har til formål at skabe størst muligt samfundsmæssigt afkast"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/871",
+     "citat": "§ 11. Erhvervsministeren træffer beslutning om at etablere Danmarks Eksport- og Investeringsfond som en selvstændig offentlig virksomhed."
+    }
+   ]
+  },
+  {
+   "id": "org-dansk-producentansvar",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "bindende",
+     "note": "om en virksomhed og dens produkter er omfattet af udvidet producentansvar"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://producentansvar.dk/produkter-og-ansvar/registrering/afgoerelse/",
+     "citat": "En afgørelse fastslår, om jeres virksomhed og produkter er omfattet af det udvidede producentansvar"
+    },
+    {
+     "url": "https://producentansvar.dk/produkter-og-ansvar/registrering/afgoerelse/",
+     "citat": "Afgørelsen er bindende og vil altid omfatte:"
+    },
+    {
+     "url": "https://producentansvar.dk/om-os/",
+     "citat": "DPA er en selvejende, non-profit organisation med delegerede opgaver fra Klima-, Energi- og Forsyningsministeriet, herunder vejledning og afgørelser om producentansvar."
+    }
+   ]
+  },
+  {
+   "id": "org-danske-regioner",
+   "felt": "tidligere_navne",
+   "navn": "Amtsrådsforeningen (i Danmark)",
+   "periode": "indtil 2007 (Danske Regioners vedtægter blev vedtaget på Amtsrådsforeningens generalforsamling 23/3/2006 og trådte i kraft 1/1/2007)",
+   "belaeg": [
+    {
+     "url": "https://www.regioner.dk/media/3140/vedtaegter.pdf",
+     "citat": "Nærværende vedtægter, der er vedtaget på Amtsrådsforeningens generalforsamling den 23. marts 2006, og godkendt af forberedelsesudvalgene for regionerne samme dag, træder i kraft den 1. januar 2007. De afløser de hidtil gældende vedtægter for Amtsrådsforeningen af 22. marts 2002."
+    },
+    {
+     "url": "https://www.regioner.dk/media/3140/vedtaegter.pdf",
+     "citat": "Fra 1. januar 2007 overtager Danske Regioner tillige alle Amtsrådsforeningens aktiver og passiver"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "licens",
+   "tekst": "Sidefoden har ophavsretsmærket \"© 2026 | DANVA Dansk Vand- og Spildevandsforening\".",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/",
+     "citat": "© 2026 | DANVA Dansk Vand- og Spildevandsforening"
+    }
+   ]
+  },
+  {
+   "id": "org-faglige-voldgiftsretter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "bindende",
+     "note": "Endelig; kan fuldbyrdes efter retsplejelovens regler. Offentliggøres efter anonymisering (arbejdsretslovens § 28, stk. 7)."
+    },
+    {
+     "type": "protokollat med tilkendegivelse og forlig",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "§ 34. Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger samt afgørelser truffet ved mæglings-, organisations- og fællesmøder samt af faglige voldgiftsretter, herunder afskedigelsesnævn, kan fuldbyrdes efter retsplejelovens regler om fuldbyrdelse af domme."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Afgørelse efter stk. 1 træffes ved kendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Opmanden udarbejder i givet fald et protokollat indeholdende en sådan skriftlig tilkendegivelse og det indgåede forlig."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+     "citat": "Kendelser kan efter anonymisering i henhold til gældende regler offentliggøres."
+    },
+    {
+     "url": "https://arbejdsretten.dk/arbejdsretten/sagsbehandling",
+     "citat": "Arbejdsrettens afgørelser, afgørelser truffet ved mæglings-, organisations- og fællesmøder samt afgørelser truffet af faglige voldgiftsretter er endelige."
+    }
+   ]
+  },
+  {
+   "id": "org-finansiel-stabilitet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om afviklingsforanstaltning",
+     "bindende": "bindende",
+     "note": "restruktureringslovens § 12; overdragelse kan ske uden samtykke"
+    },
+    {
+     "type": "afgørelse på vegne af Garantiformuen",
+     "bindende": "ukendt",
+     "note": "kan indbringes for Erhvervsankenævnet inden 4 uger, garantilovens § 23 b"
+    },
+    {
+     "type": "delårsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "§ 46. Når Finansiel Stabilitet nedskriver eller konverterer relevante kapitalinstrumenter, jf. § 17, eller anvender bail-in, jf. § 24, træder nedskrivningen eller konverteringen i kraft og er bindende med øjeblikkelig virkning for virksomheden eller enheden under afvikling samt de berørte ejere af ejerskabsinstrumenter og kreditorer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "§ 12. Når betingelserne for afvikling er opfyldt, jf. § 4, vælger Finansiel Stabilitet den eller de afviklingsforanstaltninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/24",
+     "citat": "Stk. 3. En overdragelse efter stk. 1 kan ske uden samtykke fra kapitalejerne i virksomheden eller enheden under afvikling eller fra anden tredjemand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/39",
+     "citat": "§ 23 b. Afgørelser truffet af Finansiel Stabilitet på vegne af Garantiformuen i henhold til loven eller regler udstedt i medfør af loven kan af den, som afgørelsen retter sig imod, indbringes for Erhvervsankenævnet, senest 4 uger efter at afgørelsen er meddelt den pågældende."
+    },
+    {
+     "url": "https://fs.dk/nyheder/meddelelser",
+     "citat": "Delårsrapport for 1. halvår 2026 for Finansiel Stabilitet"
+    }
+   ]
+  },
+  {
+   "id": "org-folkekirkens-uddannelses-og-videnscenter",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 13 af 10/01/2018 § 1: uddanner præster og provster og formidler viden.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/13",
+     "citat": "§ 1. Folkekirkens Uddannelses- og Videnscenter skal: 1) På videnskabeligt grundlag give teologiske kandidater en praktisk teologisk uddannelse som forberedelse til arbejdet som præst i folkekirken"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/13",
+     "citat": "3) Uddanne provster med henblik på varetagelse af provstestillingens ledelsesmæssige, vejledende og administrative funktioner. 4) Indsamle, bearbejde, udvikle, og formidle data og viden"
+    }
+   ]
+  },
+  {
+   "id": "org-fordelingssekretariatet",
+   "felt": "hjemmel",
+   "tekst": "Friskolelovens § 11, stk. 3 (LBK nr. 700 af 13/08/2026): ministeren kan bestemme, at en række statstilskud fordeles mellem skolerne af den selvejende institution Fordelingssekretariatet; forvaltningsloven og offentlighedsloven gælder for dets virksomhed. Efter § 40 kan dets afgørelser efter bemyndigelse i loven ikke indbringes for ministeren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "Stk. 3. Undervisningsministeren kan bestemme, at tilskuddene efter stk. 1, nr. 2, 3 og 5, og § 17, stk. 1-4, fordeles mellem skolerne af den selvejende institution Fordelingssekretariatet for friskoler og private grundskoler"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "Forvaltningsloven og offentlighedsloven gælder for fordelingssekretariatets virksomhed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/700",
+     "citat": "§ 40. Afgørelser, som efter bemyndigelse i denne lov er truffet af skolerne, Deutscher Schul- und Sprachverein für Nordschleswig samt det fordelingssekretariat, der er nævnt i § 11, stk. 3, kan ikke indbringes for undervisningsministeren."
+    }
+   ]
+  },
+  {
+   "id": "org-geus",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "rådgivning, rapporter og geologiske data",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.geus.dk/om-geus",
+     "citat": "GEUS er geologisk datacenter og udfører undersøgelser, forskning, rådgivning og kortlægning i primært Danmark og Grønland."
+    },
+    {
+     "url": "https://www.geus.dk/om-geus",
+     "citat": "Gennem vores rapporter, strategier og feltaktiviteter kan du læse om vores resultater"
+    },
+    {
+     "url": "https://www.geus.dk/produkter-ydelser-og-faciliteter/publikationer",
+     "citat": "I GEUS' publikationsportal kan du få ov erblik over GEUS' videnskabelige artikler og rapporter."
+    }
+   ]
+  },
+  {
+   "id": "org-kl",
+   "felt": "tidligere_navne",
+   "navn": "Kommunernes Landsforening (registreret navn i CVR: 'Kommunernes Landsforening S/Lp')",
+   "periode": "indtil 2002 (navneændring til 'KL' registreret i CVR 3/12/2002)",
+   "belaeg": [
+    {
+     "url": "https://danskcvrapi.dk/en/virksomhed/kl-62547413",
+     "citat": "KL is the new registered company name from 3 December 2002. Previous name: Kommunernes Landsforening S/Lp. CVR: 62547413."
+    },
+    {
+     "url": "https://lei.bloomberg.com/leis/view/549300JPSS751SZPFP41",
+     "citat": "Other Entity Name 1 Name Kommunernes Landsforening S/Lp Type PREVIOUS_LEGAL_NAME"
+    }
+   ]
+  },
+  {
+   "id": "org-klagenaevnet-for-ejendomsformidling",
+   "felt": "identifikatorer",
+   "andet": "Mindst én sag har journalnummer: 2025-0061.",
+   "belaeg": [
+    {
+     "url": "https://www.ejendomsmaeglernaevnet.dk/erhvervsdrivende-som-ikke-har-efterlevet-naevnets-kendelser",
+     "citat": "Cvr.nr.: 40981330 (j. nr. 2025-0061 , tilføjet 14. januar 2026)"
+    }
+   ]
+  },
+  {
+   "id": "org-kls-kontrolinstanser",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 724 af 12/06/2024 § 1: en kontrolinstans kan efter ansøgning godkendes til at godkende og efterprøve kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs-, kloak- og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet. Kontrolinstanserne er i dag godkendt af Erhvervsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/724",
+     "citat": "§ 1. Sikkerhedsstyrelsen kan efter ansøgning godkende en kontrolinstans til at godkende og efterprøve kvalitetsledelsessystemer for autoriserede virksomheder på el-, vvs- og kloakinstallationsområdet og asbestområdet og for virksomheder med virksomhedsgodkendelse på gasområdet."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+     "citat": "Alle er godkendt af Erhvervsstyrelsen. Opdateret 15. december 2026"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

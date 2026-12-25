@@ -2140,5 +2140,187 @@
    "https://media.feriehusudlejerne.dk/media/egfby0xd/2025_ankenaevn_aarsberetning.pdf",
    "https://www.feriehusklage.dk/om-ankenaevnet/aarsberetninger-for-ankenaevnet/"
   ]
+ },
+ {
+  "id": "a18-0815",
+  "batch": "sandsynlig-19",
+  "element": "org-arbejdsmarkedets-erhvervssikring",
+  "felt": "tidligere_navne[Arbejdsskadestyrelsen]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://aes.dk/om-arbejdsmarkedets-erhvervssikring"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://aes.dk/om-arbejdsmarkedets-erhvervssikring"
+   ]
+  },
+  "belaeg": [
+   "https://aes.dk/om-arbejdsmarkedets-erhvervssikring"
+  ]
+ },
+ {
+  "id": "a18-0332",
+  "batch": "sandsynlig-19",
+  "element": "org-danske-regioner",
+  "felt": "tidligere_navne[Amtsrådsforeningen (i Danmark)].periode",
+  "aendring": "Rettet periode",
+  "fra": "1913–2006 (nye vedtægter og nyt navn i 2006 forud for strukturreformen 1/1/2007)",
+  "til": "indtil 2007 (Danske Regioners vedtægter blev vedtaget på Amtsrådsforeningens generalforsamling 23/3/2006 og trådte i kraft 1/1/2007)",
+  "belaeg": [
+   "https://www.regioner.dk/media/3140/vedtaegter.pdf"
+  ]
+ },
+ {
+  "id": "a18-0332",
+  "batch": "sandsynlig-19",
+  "element": "org-danske-regioner",
+  "felt": "tidligere_navne[Amtsrådsforeningen (i Danmark)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://lex.dk/Danske_Regioner",
+    "https://en.wikipedia.org/wiki/Regions_of_Denmark",
+    "https://www.regioner.dk/media/3140/vedtaegter.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.regioner.dk/media/3140/vedtaegter.pdf"
+   ]
+  },
+  "belaeg": [
+   "https://www.regioner.dk/media/3140/vedtaegter.pdf"
+  ]
+ },
+ {
+  "id": "a18-0282",
+  "batch": "soegt-02",
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "ministerium",
+  "aendring": "Ministeriet ved nedlæggelsen var Erhvervsministeriet",
+  "fra": "min-miljoe",
+  "til": "min-erhverv",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/420",
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://naevneneshus.dk/media/yjbbb5rp/aarsrapport-2017-naevnenes-hus.pdf",
+   "https://www.retsinformation.dk/eli/lta/2010/483"
+  ]
+ },
+ {
+  "id": "a18-0282",
+  "batch": "soegt-02",
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.lovguiden.dk/loven/lov-nr-1715-af-27-12-2016/24",
+    "https://naevneneshus.dk/media/5mcpnia3/aarsberetning-planklagenaevnet-2022.pdf",
+    "https://www.eu.dk/samling/20161/lovforslag/L44/bilag/1/1680149.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2021/420",
+    "https://www.retsinformation.dk/eli/lta/2016/1777",
+    "https://naevneneshus.dk/media/yjbbb5rp/aarsrapport-2017-naevnenes-hus.pdf",
+    "https://www.retsinformation.dk/eli/lta/2010/483"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/420",
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://naevneneshus.dk/media/yjbbb5rp/aarsrapport-2017-naevnenes-hus.pdf",
+   "https://www.retsinformation.dk/eli/lta/2010/483"
+  ]
+ },
+ {
+  "id": "a18-0510",
+  "batch": "soegt-02",
+  "element": "sty-klimadatastyrelsen",
+  "felt": "tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://lex.dk/Klimadatastyrelsen",
+    "https://lovguiden.dk/det-offentlige/klimadatastyrelsen/2024-08-13-vi-bliver-til-klimadatastyrelsen"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+    "https://www.retsinformation.dk/eli/lta/2023/856"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10249",
+   "https://www.retsinformation.dk/eli/lta/2023/856"
+  ]
+ },
+ {
+  "id": "a18-2885",
+  "batch": "soegt-02",
+  "element": "kilde-virk-nye-regler",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Drives formentlig af Erhvervsstyrelsen (styrelsen er dataansvarlig for Virk). Bruges her som kilde til ikrafttræden og ansvarlig myndighed for Arbejdstilsynets bekendtgørelser 1/7/2026.",
+  "til": "Erhvervsstyrelsen står for den daglige drift og udvikling af Virk og er dataansvarlig for Virk. Bruges her som kilde til ikrafttræden og ansvarlig myndighed for Arbejdstilsynets bekendtgørelser 1/7/2026.",
+  "belaeg": [
+   "https://virk.dk/vejledning/virk-om-virk/",
+   "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/"
+  ]
+ },
+ {
+  "id": "a18-0077",
+  "batch": "soegt-02",
+  "element": "eu-dir-2012-18",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Plandelen gennemføres ved BEK 371/2016 om planlægning omkring risikovirksomheder (bek-planlaegning-risikovirksomheder), udstedt efter planlovens § 3, stk. 1; planlovens egen EU-fodnote nævner ikke direktivet. Frist 31/5/2015. Dansk gennemførelse – opdelt efter ressort: arbejdsmiljødelen i Arbejdstilsynets 'bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer' (ny version i kraft 1/7/2026; bek-kontrol-risiko-stoerre-uheld); miljødelen i risikobekendtgørelsen BEK 372/2016 (bek-risiko; hjemmel miljøbeskyttelsesloven med henvisning til arbejdsmiljøloven og beredskabsloven, verificeret); plandelen i BEK 371/2016 (bek-planlaegning-risikovirksomheder, verificeret). Myndigheder: kommuner, Miljøstyrelsen, Beredskabsstyrelsen, Arbejdstilsynet, politiet. Pr. 28/10/2026: CELEX og EUT-reference bygger på sekundære kilder; EUR-Lex-siden selv er ikke læst (adressen er derfor sandsynlig).",
+  "til": "Plandelen gennemføres ved BEK 371/2016 om planlægning omkring risikovirksomheder (bek-planlaegning-risikovirksomheder), udstedt efter planlovens § 3, stk. 1; planlovens egen EU-fodnote nævner ikke direktivet. Frist 31/5/2015. Dansk gennemførelse – opdelt efter ressort: arbejdsmiljødelen i Arbejdstilsynets 'bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer' (ny version i kraft 1/7/2026; bek-kontrol-risiko-stoerre-uheld); miljødelen i risikobekendtgørelsen BEK 372/2016 (bek-risiko; hjemmel miljøbeskyttelsesloven med henvisning til arbejdsmiljøloven og beredskabsloven, verificeret); plandelen i BEK 371/2016 (bek-planlaegning-risikovirksomheder, verificeret). Myndigheder: kommuner, Miljøstyrelsen, Beredskabsstyrelsen, Arbejdstilsynet, politiet.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/dir/2025/2360/oj",
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1219195"
+  ]
+ },
+ {
+  "id": "a18-1224",
+  "batch": "sandsynlig-19",
+  "element": "org-arbejdsgivernes-uddannelsesbidrag",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Administreres af ATP. Adressen er Undervisningsministeriets side om AUB.",
+  "til": "Administreres af ATP. Adressen er AUB's side på virk.dk.",
+  "belaeg": [
+   "https://virk.dk/vejledning/aub/"
+  ]
+ },
+ {
+  "id": "a18-0282",
+  "batch": "soegt-02",
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Nedlagt 1/2/2017. Efterfølgere: naevn-planklagenaevnet (plansager) og naevn-miljoe-og-foedevareklagenaevnet (miljø- og natursager). Nævnet var klageinstans for fredningsnævnenes afgørelser i fredningssager 2011-2017. Dannet i 2011 ved sammenlægning af Naturklagenævnet og Miljøklagenævnet (sandsynlig). Ressort: nævnet hørte under Miljøministeriet, men ifølge et udvalgsbilag fra 2016 overtog Erhvervsministeriet ressortet for Natur- og Miljøklagenævnet (og Energiklagenævnet), da Nævnenes Hus blev etableret som styrelse. At min-miljoe er ministeriet, er derfor kun sandsynligt for nævnets sidste periode.",
+  "til": "Nedlagt 1/2/2017. Efterfølgere: naevn-planklagenaevnet (plansager) og naevn-miljoe-og-foedevareklagenaevnet (miljø- og natursager). Nævnet var klageinstans for fredningsnævnenes afgørelser i fredningssager 2011-2017. Dannet i 2011 ved sammenlægning af Naturklagenævnet og Miljøklagenævnet (sandsynlig). Ressort: nævnet hørte først under Miljøministeriet. Ressortansvaret blev overført fra Miljø- og Fødevareministeriet til Erhvervs- og Vækstministeriet, i dag Erhvervsministeriet, ved kongelig resolution af 8. juni 2016.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/420",
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://naevneneshus.dk/media/yjbbb5rp/aarsrapport-2017-naevnenes-hus.pdf",
+   "https://www.retsinformation.dk/eli/lta/2010/483"
+  ]
  }
 ]
