@@ -1,0 +1,76 @@
+[
+ {
+  "note": "p320",
+  "element": "kilde-vidensbasen",
+  "aendring": "topfelt",
+  "felt": "krydsref_moenstre",
+  "fra": "[]",
+  "til": [
+   "AM\\d{4}\\.\\s?\\d{2}\\.\\d{2}[ØVHB]\\d*"
+  ],
+  "belaeg": [
+   {
+    "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+    "citat": "Afgørelserne i Vidensbasen har et AM.nr., f.eks. AM2016.01.20Ø."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9741",
+    "citat": "Højesterets dom af 5. oktober 2016, U 2017.261 H (AM2016. 10.05H2)"
+   }
+  ],
+  "begrundelse": "Værktøjet har ingen vej til krydsref_moenstre; mønstret tillader valgfrit mellemrum efter året."
+ },
+ {
+  "note": "p322",
+  "element": "sty-danmarks-faengsler",
+  "aendring": "topfelt",
+  "felt": "tidligere_navne",
+  "fra": "–efteråret 2025",
+  "til": "–31/10/2025",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "»Kriminalforsorgen« har den 1. november 2025 ændret navn til »Danmarks Fængsler«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«"
+   }
+  ],
+  "begrundelse": "Ret periode, sæt kilder til LBK 982/2026 og sikkerhed efter kontrol. Navneskiftet skete 1. november 2025."
+ },
+ {
+  "note": "p322",
+  "element": "sty-danmarks-faengsler",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Kriminalforsorgen skiftede navn til Danmarks Fængsler i efteråret 2025 (lex.dk: 1. november 2025).",
+  "til": "Kriminalforsorgen skiftede navn til Danmarks Fængsler den 1. november 2025.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "»Kriminalforsorgen« har den 1. november 2025 ændret navn til »Danmarks Fængsler«"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«"
+   }
+  ],
+  "begrundelse": "Officiel dato i lovbekendtgørelsens fodnoter."
+ },
+ {
+  "note": "p319",
+  "element": "Straffuldbyrdelsesloven § 45, stk. 3: klage til Patientombuddet over tvangsbehandling i Anstalten ved Herstedvester",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "(tvangsbehandlingsbekendtgørelsen, gældende, ikke i registry)",
+  "til": "(tvangsbehandlingsbekendtgørelsen, gældende, bek-tvangsbehandling-herstedvester)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+    "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+   }
+  ],
+  "begrundelse": "Noden oprettes i denne runde; anvendes kun, hvis den flettes."
+ }
+]

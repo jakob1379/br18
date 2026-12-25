@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 206 · kanter: 459
+Noder: 207 · kanter: 460
 
 ```mermaid
 flowchart LR
@@ -159,6 +159,7 @@ flowchart LR
     bek_gas_intern_overvaagning["Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning"]:::retsakt
     bek_tilslutning_varme["Bekendtgørelse om pålagt tilslutning til kollektive varmeforsyningsanlæg og forbud mod visse opvarmningssystemer (tilslutningsbekendtgørelsen)"]:::retsakt
     bek_spildevand["Bekendtgørelse om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 (spildevandsbekendtgørelsen)"]:::retsakt
+    bek_stoej_vindmoeller["Bekendtgørelse om støj fra vindmøller"]:::retsakt
     bek_gasforordningen_supplerende["Bekendtgørelse om supplerende regler til gasforordningen"]:::retsakt
     bek_systemansvar["Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v. (systemansvarsbekendtgørelsen)"]:::retsakt
     bek_campingreglement["Bekendtgørelse om tilladelse til udlejning af arealer til campering og om indretning og benyttelse af campingpladser (campingreglementet) (BEK nr. 319 af 28/03/2019)"]:::retsakt
@@ -382,7 +383,7 @@ flowchart LR
     min_klima_energi_og_forsyning -->|ressortansvar| lov_inspire_loven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_klimaloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_kontinentalsokkelloven
-    min_klima_energi_og_forsyning -.->|ressortansvar| lov_landinspektoerloven
+    min_klima_energi_og_forsyning -->|ressortansvar| lov_landinspektoerloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_miljoebeskyttelsesloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_udstykningsloven
     min_klima_energi_og_forsyning -->|ressortansvar| lov_undergrundsloven
@@ -653,6 +654,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gasforordningen_supplerende
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_bbr_finansiering_kombit
+    lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

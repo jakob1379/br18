@@ -1,0 +1,100 @@
+[
+ {
+  "note": "p157",
+  "element": "Provstiudvalget som klageinstans for menighedsrådets afgørelser om kirkegårde",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Kanten tilsyn-provstiudvalgene|klageinstans|raad-menighedsraadene findes ikke, og bekendtgørelsen er ikke koblet på.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1813",
+    "citat": "Menighedsrådenes afgørelser efter § 14, 17, stk. 2 og 18, stk. 1, i lov om folkekirkens kirkebygninger og kirkegårde samt §§ 20, 23, stk. 4, 24, stk. 1, og 25, stk. 2, i denne bekendtgørelse kan påklages til provstiudvalget."
+   }
+  ],
+  "begrundelse": "Kanten og bekendtgørelsens node leveres i fundet; hele hullet kan lukkes efter apply."
+ },
+ {
+  "note": "p466",
+  "element": "bek-fredningsnaevn-forretningsorden",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+    "citat": "2016-06-29 2026-06-23 Valid 842 Lovtidende A 2016-06-29"
+   }
+  ],
+  "begrundelse": "Retsinformation markerer bekendtgørelsen Valid uden historisk mærke (set 2026-12-24)."
+ },
+ {
+  "note": "p466",
+  "element": "bek-fredningsnaevn-forretningsorden",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "2016-udgave; om den stadig er gældende er ikke bekræftet.",
+  "til": "2016-udgave; Retsinformation markerer den som gældende (set 2026-12-24).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+    "citat": "2016-06-29 2026-06-23 Valid 842 Lovtidende A 2016-06-29"
+   }
+  ],
+  "begrundelse": "Forbeholdet er overhalet."
+ },
+ {
+  "note": "p281",
+  "element": "tilsyn-datatilsynet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Ministerium: Justitsministeriet pr. 2024-årsrapport, retsinformation (LBK 289/2024, Ministry = Justitsministeriet) og justitsministeriet.dk's menu over justitsvæsenet; ingen side fra efter 3. juni 2026 siger andet.",
+  "til": "Ministerium: Justitsministeriet; ministeriets egen side (læst 2026-12-24) opfører Datatilsynet blandt myndighederne på Justitsministeriets område.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "citat": "Herunder kan du finde oplysninger om de forskellige myndigheder på Justitsministeriets område."
+   },
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/",
+    "citat": "Datatilsynet Datatilsynet er en uafhængig myndighed, der fører tilsyn med, at reglerne om databeskyttelse bliver overholdt."
+   }
+  ],
+  "begrundelse": "Ministeriets side bærer ressorten i dag."
+ },
+ {
+  "note": "p294",
+  "element": "naevn-socialfaglige-naevn-magtanvendelse",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Afgørelser efter § 131 b kan indbringes for Ankestyrelsen inden 4 uger (servicelovens § 134, stk. 1); endeligheden er ikke belagt, se huller.",
+  "til": "Afgørelser efter § 131 b kan indbringes for Ankestyrelsen inden 4 uger (servicelovens § 134, stk. 1); Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed (retssikkerhedslovens § 50, stk. 4).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/641",
+    "citat": "afgørelser truffet af Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap efter § 131 b kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+   }
+  ],
+  "begrundelse": "Endeligheden står i retssikkerhedslovens § 50, stk. 4."
+ },
+ {
+  "note": "p294",
+  "element": "Klageadgang over Det Socialfaglige Nævns afgørelser",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Åbent er kun, at endeligheden ikke er belagt som påstand på nævnet (2026-12-23).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+    "citat": "Ankestyrelsens afgørelser kan ikke indbringes for anden administrativ myndighed."
+   }
+  ],
+  "begrundelse": "Med noterettelsen er der intet åbent; hullet kan lukkes."
+ }
+]

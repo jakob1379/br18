@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 144 · kanter: 270
+Noder: 142 · kanter: 268
 
 ```mermaid
 flowchart LR
@@ -74,8 +74,6 @@ flowchart LR
     naevn_taksationskommissionen["Taksationskommissionen (naturbeskyttelsesloven)"]:::klage
     min_miljoe["Miljøministeriet"]:::ministerium
     sty_landbrugsstyrelsen["Landbrugsstyrelsen (nedlagt)"]:::nedlagt
-    naevn_natur_og_miljoeklagenaevnet["Natur- og Miljøklagenævnet (nedlagt)"]:::nedlagt
-    naevn_naturklagenaevnet["Naturklagenævnet (nedlagt)"]:::nedlagt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
     bek_landbrugsstyrelsens_opgaver_og_befoejelser["Bekendtgørelse om Landbrugsstyrelsens opgaver og beføjelser"]:::retsakt
     bek_affaldstilsyn["Bekendtgørelse om affaldstilsyn (affaldstilsynsbekendtgørelsen)"]:::retsakt
@@ -227,8 +225,6 @@ flowchart LR
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| naevn_fredningsnaevn
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_groen_arealomlaegning_og_vandmiljoe
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| sty_miljoestyrelsen
-    naevn_natur_og_miljoeklagenaevnet -->|klageinstans| naevn_fredningsnaevn
-    naevn_naturklagenaevnet -->|klageinstans| naevn_fredningsnaevn
     naevn_taksationskommissionen -->|klageinstans| naevn_miljoe_og_foedevareklagenaevnet
     min_natur_og_dyrevelfaerd -->|ressortansvar| bek_miljoemaal
     min_natur_og_dyrevelfaerd -->|ressortansvar| lov_husdyrbrugloven

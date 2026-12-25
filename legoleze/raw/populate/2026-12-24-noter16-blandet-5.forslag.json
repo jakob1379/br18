@@ -1,0 +1,67 @@
+[
+ {
+  "note": "p193",
+  "element": "kilde-familieretshuset-lovsamling",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Kun henvisningsside til love, der alligevel ligger på Retsinformation; ingen afgørelser set.",
+  "til": "Kun henvisningsside til love, bekendtgørelser, cirkulæreskrivelser, konventioner og vejledninger, der alligevel ligger på Retsinformation; ingen afgørelser set.",
+  "belaeg": [
+   {
+    "url": "https://familieretshuset.dk/lovsamling/",
+    "citat": "På denne side kan du finde en samling af alle love, bekendtgørelser, cirkulæreskrivelser og konventioner for Familieretshusets forskellige fagområder."
+   },
+   {
+    "url": "https://familieretshuset.dk/lovsamling/adoption/",
+    "citat": "Vejledning om adoption , VEJ nr. 10084 af 11/12/2023"
+   }
+  ],
+  "begrundelse": "Undersiderne lister også vejledninger."
+ },
+ {
+  "note": "p139",
+  "element": "org-godkendte-private-ankenaevn",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Den officielle liste på naevneneshus.dk har pr. 12/11/2026 14 godkendte private nævn under punkt 2 (ikke 18): Ankenævn for biler, Ankenævnet for Bus, Tog og Metro (org-ankenaevnet-for-bus-tog-og-metro), Ankenævnet for Feriehusudlejning, Ankenævnet for Fondsmæglerselskaber (org-ankenaevnet-for-fondsmaeglerselskaber), Ankenævnet for Forsikring (org-ankenaevnet-for-forsikring), Ankenævnet for hotel, restaurant og turisme, Ankenævnet for Tekniske Installationer, Ankenævnet på Energiområdet (naevn-ankenaevnet-paa-energiomraadet), Byggeriets Ankenævn (org-byggeriets-ankenaevn), Klagenævnet for Ejendomsformidling, Pakkerejse-Ankenævnet, Parkeringsklagenævnet, Det finansielle ankenævn (org-det-finansielle-ankenaevn) og Teleankenævnet.",
+  "til": "Den officielle liste på naevneneshus.dk har pr. 12/11/2026 14 godkendte private nævn under punkt 2 (ikke 18): Ankenævn for biler (org-ankenaevn-for-biler), Ankenævnet for Bus, Tog og Metro (org-ankenaevnet-for-bus-tog-og-metro), Ankenævnet for Feriehusudlejning (org-ankenaevnet-for-feriehusudlejning), Ankenævnet for Fondsmæglerselskaber (org-ankenaevnet-for-fondsmaeglerselskaber), Ankenævnet for Forsikring (org-ankenaevnet-for-forsikring), Ankenævnet for hotel, restaurant og turisme (org-ankenaevnet-for-hotel-restaurant-og-turisme), Ankenævnet for Tekniske Installationer (org-ankenaevnet-for-tekniske-installationer), Ankenævnet på Energiområdet (naevn-ankenaevnet-paa-energiomraadet), Byggeriets Ankenævn (org-byggeriets-ankenaevn), Klagenævnet for Ejendomsformidling (org-klagenaevnet-for-ejendomsformidling), Pakkerejse-Ankenævnet (org-pakkerejse-ankenaevnet), Parkeringsklagenævnet (org-parkeringsklagenaevnet), Det finansielle ankenævn (org-det-finansielle-ankenaevn) og Teleankenævnet (naevn-teleankenaevnet).",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "2. Tvistløsningsorganer, som er godkendt af erhvervsministeren Ankenævn for biler"
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "www.ejendomsmaeglernaevnet.dk Pakkerejse-Ankenævnet Pakkerejse-Ankenævnet behandler klager"
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "Parkeringsklagenævnet behandler klager over kontrolafgifter pålagt af private"
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "Teleankenævnet behandler klager mellem slutbrugere og teleudbydere"
+   }
+  ],
+  "begrundelse": "Alle 14 nævn har nu en node; 8 id'er manglede i noten."
+ },
+ {
+  "note": "p429",
+  "element": "dom-den-saerlige-klageret",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "En klageinstans-kant til domstolene er udeladt: § 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem.",
+  "til": "Sager om advarsler efter § 48, stk. 1, behandles af rettens præsident (§ 48, stk. 2; for byretternes, landsretternes, Sø- og Handelsrettens og Tinglysningsrettens præsidenter dog af præsidenten for den nærmeste overordnede ret), og dommeren kan påklage en advarsel til klageretten (§ 48 a, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Sager efter stk. 1 behandles af rettens præsident. For så vidt angår præsidenterne for byretterne, landsretterne, Sø- og Handelsretten og Tinglysningsretten, behandles sager efter stk. 1 dog af præsidenten for den nærmeste overordnede ret."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "En advarsel meddelt efter § 48, stk. 1, kan påklages til Den Særlige Klageret af den dommer, som advarslen er rettet mod."
+   }
+  ],
+  "begrundelse": "Loven viser, hvem der behandler advarselssagerne; klageinstans-kanten findes."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "hvor": "kant lov-almenboligloven|henviser_til|eu-dec-2025-2630",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant lov-almenboligloven|henviser_til|eu-dec-2012-21",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/235727",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/235727",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret",
+  "efter_review": "Fjernet: forholdet gjaldt kun, indtil afgørelsen blev ophævet, og relationen til afgørelse (EU) 2025/2630 findes. Kendsgerningen står i lovens note."
+ },
+ {
+  "hvor": "kant kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven",
+  "sikkerhed": "sandsynlig",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Emneordet er rettet fra bolig til kommunalt."
+ },
+ {
+  "hvor": "rettelse lov-boligstoetteloven.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1628",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "De forældede forbehold er taget ud i hånden; sikkerheden er uændret, og datoen for lov nr. 1628 står på ændringens egen side."
+ },
+ {
+  "hvor": "rettelse kilde-ast-principmeddelelser.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/241255",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Delen om tilsynsudtalelser er taget ud i hånden, fordi de har deres egen kilde; sikkerheden er uændret."
+ },
+ {
+  "hvor": "rettelse kilde-ast-principmeddelelser.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "efter_review": "Sat tilbage til sandsynlig: citatet viser kun den almindelige regel i § 9; at principmeddelelser er omfattet, er en slutning."
+ }
+]

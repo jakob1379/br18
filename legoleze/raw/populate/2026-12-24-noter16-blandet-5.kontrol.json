@@ -1,0 +1,204 @@
+[
+ {
+  "hvor": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "175840",
+   "DocumentTitle": "Bekendtgørelse om henlæggelse af visse beføjelser til Erhvervsstyrelsen efter lov om andelsboligforeninger og andre boligfællesskaber, lov om ejerlejligheder samt lov om leje af erhvervslokaler m.v.",
+   "Year": "2016",
+   "DiesSigni": "2016-07-11",
+   "Status": "Valid",
+   "Number": "1084",
+   "Ministry": "Social- og Boligministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "BEK H#LOKDOK04",
+   "UniqueDocumentId": "175840",
+   "DocumentTitle": "Bekendtgørelse om henlæggelse af visse beføjelser til Erhvervsstyrelsen efter lov om andelsboligforeninger og andre boligfællesskaber, lov om ejerlejligheder samt lov om leje af erhvervslokaler m.v.",
+   "Year": "2016",
+   "DiesSigni": "2016-07-11",
+   "Status": "Valid",
+   "Number": "1084",
+   "Ministry": "Social- og Boligministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/lta/2016/1084",
+   "lovtidende": "BEK nr. 1084 af 11/07/2016"
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant lov-andelsboligloven|hjemmel_for|bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber|henviser_til|lov-erhvervslejeloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber|henviser_til|lov-ejerlejlighedsloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1084",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant org-dsb|klageinstans|sty-banedanmark",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/913",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/913",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/913",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/913",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "kant naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/983",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/118",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "afvist": "ny sikkerhed verificeret er ikke højere end den eksisterende verificeret",
+  "efter_review": "Lagt ind i hånden som verificeret efter gennemgangen: den gamle tekst nævnte kun folkeskoleloven."
+ },
+ {
+  "hvor": "rettelse bek-husdyrgodkendelse.identifikatorer",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1472",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-retskrivningsordbogen.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://ro.dsn.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

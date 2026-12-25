@@ -1,0 +1,226 @@
+{
+ "omraade": "blandet",
+ "noder": [
+  {
+   "id": "lov-center-for-cybersikkerhed",
+   "navn": "Lov om Center for Cybersikkerhed",
+   "type": "lov",
+   "ministerium": "min-forsvar",
+   "status": "aktiv",
+   "hjemmel": {
+    "tekst": "ikke relevant",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+      "citat": "Herved bekendtgøres lov nr. 713 af 25. juni 2014 om Center for Cybersikkerhed med de ændringer"
+     }
+    ]
+   },
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/lta/2019/836",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+      "citat": "Bekendtgørelse af lov om Center for Cybersikkerhed"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2019/836",
+    "lovtidende": "LBK nr. 836 af 07/08/2019",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+      "citat": "Herved bekendtgøres lov nr. 713 af 25. juni 2014 om Center for Cybersikkerhed med de ændringer"
+     }
+    ]
+   },
+   "note": "Delt ressort siden 2024: sager om cybersikkerhed, herunder Center for Cybersikkerhed, gik til Ministeriet for Samfundssikkerhed og Beredskab, men ikke Netsikkerhedstjenesten og centrets operative defensive dele."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "min-forsvar",
+   "type": "ressortansvar",
+   "to": "lov-center-for-cybersikkerhed",
+   "beskrivelse": "Netsikkerhedstjenesten og centrets øvrige operative defensive dele blev ikke overført til Ministeriet for Samfundssikkerhed og Beredskab (BEK nr. 1005/2024, § 1). Centret er en del af Forsvarets Efterretningstjeneste (lovens § 1, stk. 2), som ligger under Forsvarsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "herunder Center for Cybersikkerhed bortset fra Netsikkerhedstjenesten og de øvrige dele af Center for Cybersikkerhed, som varetager den operative defensive cyberindsats"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+     "citat": "Center for Cybersikkerhed er en del af Forsvarets Efterretningstjeneste."
+    },
+    {
+     "url": "https://www.fe-ddis.dk/da/om-os/",
+     "citat": "Her kan du se en oversigt over de styrelser og myndigheder, der ligger under Forsvarsministeriet. Forsvarsministeriet Forsvaret Etablissement- og Terrænkommandoen Personelkommandoen Forsvarsakademiet Veterancentret HR-portalen Hjemmeværnet Forsvarets Efterretningstjeneste"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-finanstilsynet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "kan påklages til Erhvervsankenævnet inden 4 uger, jf. lov om finansiel virksomhed § 372, stk. 1"
+    },
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "pålægger virksomheden at bringe forholdet i orden"
+    },
+    {
+     "type": "påtale",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "risikooplysning",
+     "bindende": "vejledende",
+     "note": "ikke en lovovertrædelse; virksomheden bør ændre adfærd"
+    },
+    {
+     "type": "administrativt bødeforelæg",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "inspektionsredegørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "regler udstedt efter delegation",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "forpligter Finanstilsynet og vejleder virksomhederne; indfører ikke nye regler eller pligter"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "kan af den, som afgørelsen retter sig til, indbringes for Erhvervsankenævnet senest 4 uger efter, at afgørelsen er meddelt den pågældende"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Påbuddet pålægger virksomheden at ophøre med den ulovlige adfærd eller at foretage handlinger, som vil bringe forholdet i overensstemmelse med loven."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Finanstilsynet kan påtale et forhold, hvis en virksomhed har begået en væsentlig lovovertrædelse, som nu er ophørt."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "men uden at der er tale om en egentlig lovovertrædelse. Virksomheden bør ændre adfærd"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Finanstilsynet kan give administrativt bødeforelæg for visse overtrædelser"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+     "citat": "Her finder du et samlet arkiv med Finanstilsynets inspektionsredegørelser og tilsynsreaktioner."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/432",
+     "citat": "Finanstilsynet fastsætter nærmere regler om tilladelsesproceduren, jf. stk. 1"
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+     "citat": "Vejledninger og spørgsmål & svar forpligter Finanstilsynet og vejleder virksomhederne."
+    },
+    {
+     "url": "https://www.finanstilsynet.dk/vores-organisation/formater-for-kommunikation-om-regler-og-praksis",
+     "citat": "Vejledning indfører ikke nye regler og pålægger ikke virksomhederne nye pligter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://fkn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Her kan du finde Forbrugerklagenævnets afgørelsesportal."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Afgørelsesportalen finder du her: https://fkn.naevneneshus.dk/"
+    }
+   ]
+  },
+  {
+   "id": "kilde-fkn-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "blandet",
+     "note": "Før 1. januar 2027 er som udgangspunkt alene principielle afgørelser offentliggjort. Den erhvervsdrivende kan inden 30 dage fra forkyndelsen skriftligt meddele ikke at ville være bundet (forbrugerklagelovens § 32)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/",
+     "citat": "Før 1. januar 2027 er det som udgangspunkt alene principielle afgørelser der er offentliggjort."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/524",
+     "citat": "Ønsker den erhvervsdrivende ikke at være bundet af den afgørelse, som Forbrugerklagenævnet eller et godkendt privat tvistløsningsorgan har truffet, skal den erhvervsdrivende skriftligt meddele dette til nævnet eller tvistløsningsorganet inden 30 dage fra forkyndelsen af afgørelsen."
+    }
+   ]
+  },
+  {
+   "id": "kilde-parallelsamfundslister",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret. At listerne er et sådant aktstykke, er en faglig slutning.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "vejl-indsatsprogrammer",
+   "felt": "licens",
+   "tekst": "Formentlig ikke omfattet af ophavsret efter ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker); at vejledningen er et sådant aktstykke, er en faglig slutning. Selvstændige bidrag er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "vejl-indsatsprogrammer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "skal være en støtte til bl.a. kommunerne, når de administrerer sektorlovgivningen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Vejledningen skal således være en støtte til bl.a. kommunerne, når de i deres administration af sektorlovgivningen skal sikre gennemførelsen af de foranstaltninger"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Se statusfilen: api/sitesettings skal fjernes fra kilde-fkn-afgoerelser.url.kilder ved fletning. Fjernet før fletning: lov-center-for-cybersikkerhed|hjemmel_for|sty-forsvarets-efterretningstjeneste: dommen er delvist, fordi organet er forkert: loven hjemler Center for Cybersikkerhed som en del af Forsvarets Efterretningstjeneste, ikke tjenesten selv."
+}

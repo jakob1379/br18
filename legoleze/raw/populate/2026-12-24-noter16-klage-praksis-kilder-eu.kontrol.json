@@ -1,0 +1,71 @@
+[
+ {
+  "hvor": "cirk-retsinformation-pligtaflevering.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/mt/1996/27",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/224555",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "cirk-retsinformation-pligtaflevering.url",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Cirkulære (1 sp)",
+   "UniqueDocumentId": "80652",
+   "DocumentTitle": "Cirkulære om ministeriernes pligtaflevering til Retsinformation ",
+   "Year": "1996",
+   "DiesSigni": "1996-02-28",
+   "Status": "Valid",
+   "Number": "27",
+   "PopularTitle": "Pligtafleveringscirkulæret",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": null,
+  "belaeg": []
+ },
+ {
+  "hvor": "cirk-retsinformation-pligtaflevering.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": null,
+  "metadata": {
+   "DocumentType": "Cirkulære (1 sp)",
+   "UniqueDocumentId": "80652",
+   "DocumentTitle": "Cirkulære om ministeriernes pligtaflevering til Retsinformation ",
+   "Year": "1996",
+   "DiesSigni": "1996-02-28",
+   "Status": "Valid",
+   "Number": "27",
+   "PopularTitle": "Pligtafleveringscirkulæret",
+   "Ministry": "Justitsministeriet"
+  },
+  "agent": {
+   "eli": "https://www.retsinformation.dk/eli/mt/1996/27",
+   "lovtidende": "CIR nr. 27 af 28/02/1996",
+   "andet": "Ændret ved cirkulære af 13/01/1998 om ændring af cirkulæret."
+  },
+  "belaeg": []
+ },
+ {
+  "hvor": "kant vejl-administrative-forskrifter|henviser_til|cirk-retsinformation-pligtaflevering",
+  "sikkerhed": "sandsynlig",
+  "dom": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/224555",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

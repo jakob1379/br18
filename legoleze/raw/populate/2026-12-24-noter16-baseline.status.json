@@ -1,0 +1,64 @@
+[
+ {
+  "id": "p312",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet"
+  ],
+  "forslag": [],
+  "begrundelse": "Nævnets og styrelsens egne sider viser i dag sekretariatet og styrelsens ministerium."
+ },
+ {
+  "id": "p328",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1144/2026 bærer ressorten. BLM udsteder også forskrifter efter enkelte bestemmelser (BEK 1451 og 1348/2026), men loven som helhed står under UIM; kanten er ikke delt."
+ },
+ {
+  "id": "p352",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "ism.dk svarer 400 (Akamai 'Invalid URL') på alle stier; værktøjet kan ikke fjerne kilder. Integrator: fjern kilden https://www.ism.dk/indenrigs-ressortomlagt fra kanter, noder og meta; øvrige kilder står."
+ },
+ {
+  "id": "p407",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse min-oekonomi-og-indenrigs.dokumenttyper",
+   "rettelse min-skat-og-vaekst.dokumenttyper"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 514/2026 § 14 flyttede udgivelsen; oim.dk-teksten er forældet. Den gamle BBR-note på Skatte- og Vækstministeriets bekendtgørelser er udeladt, da BBR flyttede 1/11/2026."
+ },
+ {
+  "id": "p408",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   0
+  ],
+  "begrundelse": "BEK 514/2026 § 22 bekræftet; kildekonflikten med oim.dk skrives i note."
+ },
+ {
+  "id": "p417",
+  "udfald": "rettet",
+  "paastande": [
+   "kant min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1005/2024 § 5 nævner masteloven; BEK 514/2026 §§ 4-5 fører området til FUDM. Stærkere end ministeriefeltet på den ældre LBK 420/2021."
+ },
+ {
+  "id": "p418",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   1
+  ],
+  "begrundelse": "Kanten falder under fjernelsesreglen fra runde 7: loven gælder og har sin gældende kant fra MSSB."
+ }
+]

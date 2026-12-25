@@ -1,0 +1,84 @@
+{
+ "omraade": "klage-praksis-kilder-eu",
+ "noder": [
+  {
+   "id": "cirk-retsinformation-pligtaflevering",
+   "navn": "Cirkulære om ministeriernes pligtaflevering til Retsinformation",
+   "type": "cirkulære",
+   "ministerium": "min-justits",
+   "status": "aktiv",
+   "url": {
+    "vaerdi": "https://www.retsinformation.dk/eli/mt/1996/27",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/mt/1996/27",
+      "citat": "Cirkulære om ministeriernes pligtaflevering til Retsinformation"
+     }
+    ]
+   },
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/mt/1996/27",
+    "lovtidende": "CIR nr. 27 af 28/02/1996",
+    "andet": "Ændret ved cirkulære af 13/01/1998 om ændring af cirkulæret.",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/api/pdf/224555",
+      "citat": "Cirkulærer og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28. februar 1996 om ministeriernes pligtaflevering til Retsinformation."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/mt/1996/27",
+      "citat": "1998-01-13 Cirkulære om ændring af cirkulære om ministeriernes pligtaflevering til Retsinformation"
+     }
+    ]
+   },
+   "dokumenttyper": {
+    "liste": [
+     {
+      "type": "cirkulære",
+      "bindende": "bindende"
+     }
+    ],
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/mt/1996/27",
+      "citat": "Cirkulære om ministeriernes pligtaflevering til Retsinformation"
+     },
+     {
+      "url": "https://www.retsinformation.dk/api/pdf/224555",
+      "citat": "Et cirkulære bliver bindende, når myndigheden får det meddelt."
+     }
+    ]
+   },
+   "note": "Grundlaget for, at administrative forskrifter, herunder cirkulærer og vejledninger, indlægges i Retsinformation. Retsinformations XML viser kun metadata, ikke cirkulærets tekst."
+  }
+ ],
+ "kanter": [
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "cirk-retsinformation-pligtaflevering",
+   "beskrivelse": "Vejledningens pkt. 8.2: cirkulærer og vejledninger skal som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28/02/1996.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Cirkulærer og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28. februar 1996 om ministeriernes pligtaflevering til Retsinformation."
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [
+  {
+   "emne": "Teksten til cirkulære nr. 27/1996 om pligtaflevering",
+   "type": "ikke-fundet",
+   "beskrivelse": "Retsinformations XML for eli/mt/1996/27 har kun metadata; cirkulærets bestemmelser, herunder undtagelserne i §§ 3 og 4, er ikke læst.",
+   "noder": [
+    "cirk-retsinformation-pligtaflevering"
+   ],
+   "kilder": [
+    "https://www.retsinformation.dk/eli/mt/1996/27"
+   ]
+  }
+ ],
+ "noter": "domstol.dk/procesbevillingsnaevnet svarede 403 på WebFetch; ikke omgået."
+}

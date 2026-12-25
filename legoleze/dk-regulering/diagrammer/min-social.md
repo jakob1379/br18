@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 127 · kanter: 215
+Noder: 130 · kanter: 220
 
 ```mermaid
 flowchart LR
@@ -52,7 +52,7 @@ flowchart LR
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     org_almene_boligorganisationer["Almene boligorganisationer og afdelinger"]:::kilde
     kilde_ast_amkn["Ankestyrelsen – Arbejdsmiljøklagenævnets publikationer (ast.dk)"]:::kilde
-    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser og tilsynsudtalelser"]:::kilde
+    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser"]:::kilde
     kilde_ast_tilsynsudtalelser["Ankestyrelsens udtalelsesdatabase (kommunaltilsynet)"]:::kilde
     org_dukh["Den Uvildige Konsulentordning på Handicapområdet (DUKH)"]:::kilde
     std_eurocodes["Eurocodes (DS/EN 1990-1999) med danske nationale annekser"]:::kilde
@@ -85,9 +85,12 @@ flowchart LR
     bek_sbst_opgaver["Bekendtgørelse om Social- og Boligstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet (BEK nr. 519/2023)"]:::retsakt
     bek_tilbudsportalen["Bekendtgørelse om Tilbudsportalen"]:::retsakt
     bek_adoption["Bekendtgørelse om adoption (BEK nr. 1755 af 30/12/2024)"]:::retsakt
+    bek_klageafskaering_sbst_tilskud["Bekendtgørelse om afskæring af klageadgang på Social- og Boligstyrelsens tilskudsområde (BEK nr. 163 af 27/01/2026)"]:::retsakt
     bek_br18["Bekendtgørelse om bygningsreglement 2018 (BR18)"]:::retsakt
     bek_midlertidige_arrangementer["Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"]:::retsakt
     bek_certificering["Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet (statikere og brandrådgivere)"]:::retsakt
+    bek_tilbudsportalen_delegation["Bekendtgørelse om delegation af socialministerens forpligtelser og beføjelser vedrørende Tilbudsportalen (BEK nr. 520 af 09/06/2026)"]:::retsakt
+    bek_viso["Bekendtgørelse om den nationale videns- og specialrådgivningsorganisation (VISO) i Social- og Boligstyrelsen (BEK nr. 421 af 29/04/2025)"]:::retsakt
     bek_almen_drift["Bekendtgørelse om drift af almene boliger m.v. (driftsbekendtgørelsen)"]:::retsakt
     bek_forretningsorden_ankestyrelsens_beskaeftigelsesudvalg["Bekendtgørelse om forretningsorden for Ankestyrelsens Beskæftigelsesudvalg"]:::retsakt
     bek_forretningsorden_socialfaglige_naevn["Bekendtgørelse om forretningsorden for Det Socialfaglige Nævn vedrørende Magtanvendelse over for Borgere med Handicap (BEK nr. 1413 af 05/12/2024)"]:::retsakt
@@ -143,7 +146,6 @@ flowchart LR
     lov_vaergemaalsloven["Værgemålsloven"]:::retsakt
     min_boern_aeldre_og_bolig -->|delegation| sty_social_og_boligstyrelsen
     kilde_ast_principmeddelelser -->|henviser_til| lov_boligstoetteloven
-    kilde_ast_principmeddelelser -->|henviser_til| lov_kommunestyrelsesloven
     bek_sbst_opgaver -->|hjemmel_for| sty_social_og_boligstyrelsen
     lov_kommunestyrelsesloven -->|hjemmel_for| sty_ankestyrelsen
     lov_regionsloven -->|hjemmel_for| sty_ankestyrelsen
@@ -337,6 +339,12 @@ flowchart LR
     lov_adoptionsloven -->|hjemmel_for| vejl_frigivelse_til_national_adoption
     lov_boerns_forsoergelse -->|hjemmel_for| vejl_boerne_og_aegtefaellebidrag
     lov_navneloven -->|hjemmel_for| vejl_navne
+    min_social -->|ressortansvar| bek_tilbudsportalen_delegation
+    bek_tilbudsportalen_delegation -->|henviser_til| lov_serviceloven
+    min_social -->|ressortansvar| bek_viso
+    lov_serviceloven -->|hjemmel_for| bek_viso
+    lov_barnets_lov -->|hjemmel_for| bek_viso
+    min_social -->|ressortansvar| bek_klageafskaering_sbst_tilskud
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen

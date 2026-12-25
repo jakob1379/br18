@@ -1,0 +1,77 @@
+[
+ {
+  "id": "p104",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
+  "paastande": [],
+  "forslag": [
+   0,
+   1
+  ],
+  "begrundelse": "CELEX set (sekundær kilde; EUR-Lex svarer med botkontrol, EFTA 403 til værktøjet). Domænet eu foreslået tilføjet."
+ },
+ {
+  "id": "p207",
+  "udfald": "staar",
+  "udfald_ved_levering": "rettet",
+  "paastande": [],
+  "forslag": [
+   2
+  ],
+  "begrundelse": "Fødevarestyrelsens kontaktside viser begge overdragelser til SGAV."
+ },
+ {
+  "id": "p216",
+  "udfald": "rettet",
+  "paastande": [
+   "rettelse bek-selektiv-nedrivning.url",
+   "rettelse bek-drikkevand.url",
+   "rettelse bek-drikkevand.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "URL sat til ELI. Fjern nøglen note på bek-drikkevand.adgang: sætningen om uset ELI er forkert."
+ },
+ {
+  "id": "p225",
+  "udfald": "rettet",
+  "paastande": [
+   "bek-stoej-vindmoeller.hjemmel",
+   "bek-stoej-vindmoeller.url",
+   "bek-stoej-vindmoeller.identifikatorer",
+   "kant min-miljoe|ressortansvar|bek-stoej-vindmoeller",
+   "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-stoej-vindmoeller",
+   "kant lov-havmiljoeloven|hjemmel_for|bek-stoej-vindmoeller",
+   "kant vejl-stoej-vindmoeller|henviser_til|bek-stoej-vindmoeller"
+  ],
+  "forslag": [
+   4
+  ],
+  "begrundelse": "BEK 995/2024 er gældende efter Retsinformation; node og kanter leveret."
+ },
+ {
+  "id": "p270",
+  "udfald": "staar",
+  "udfald_ved_levering": "rettet",
+  "paastande": [
+   "rettelse lov-miljoevurderingsloven.identifikatorer"
+  ],
+  "forslag": [],
+  "begrundelse": "BEK 1171/2026 træder i kraft 01/01/2027; BEK 1375/2025 gælder stadig og bliver derfor i senere_aendringer."
+ },
+ {
+  "id": "p275",
+  "udfald": "rettet",
+  "paastande": [],
+  "forslag": [
+   3
+  ],
+  "begrundelse": "BEK 514/2026 § 16 og Retsinformations ministeriefelt afgør ressortet."
+ },
+ {
+  "id": "p456",
+  "udfald": "staar",
+  "paastande": [],
+  "forslag": [],
+  "begrundelse": "Konvention: MST meldte 4/9/2026, at hele organisationen optræder som Miljøstyrelsen, men mst.dk's dispensationsside bruger stadig Kystdirektoratet. Hvornår status skifter, er et valg."
+ }
+]

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 131 · kanter: 235
+Noder: 131 · kanter: 236
 
 ```mermaid
 flowchart LR
@@ -145,7 +145,6 @@ flowchart LR
     vejl_stoej_jernbaner["Vejledning om støj og vibrationer fra jernbaner (1997)"]:::retsakt
     vejl_bygherrevejledning_2019["Vejledning til offentlige bygherrer om byggeri (Bygherrevejledning 2019)"]:::retsakt
     vejl_planloven_vejledninger["Vejledninger til planloven (samling)"]:::retsakt
-    min_by_land_og_kirke -->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_faerdselsstyrelsen
     min_by_land_og_transport -->|delegation| sty_plan_og_landdistriktsstyrelsen
     min_by_land_og_transport -->|delegation| sty_vejdirektoratet
@@ -375,6 +374,8 @@ flowchart LR
     lov_landdistriktsfonden -->|hjemmel_for| bek_landbrugsstyrelsens_opgaver_og_befoejelser
     lov_planloven -->|hjemmel_for| vejl_stoej_jernbaner
     lov_metroselskabet -->|hjemmel_for| bek_trafikstyrelsen_opgaver
+    dom_domstolene -->|domstolsproevelse| naevn_ekspropriationskommissionerne
+    org_dsb -->|klageinstans| sty_banedanmark
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

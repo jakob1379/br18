@@ -1,0 +1,52 @@
+{
+ "omraade": "digitalisering-tele",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "min-forskning-uddannelse-og-digitalisering",
+   "type": "ressortansvar",
+   "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "Digitaliseringsstyrelsen hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/om-os/organisation/",
+     "citat": "Digitaliseringsstyrelsen blev etableret i 2011 og hører under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "sty-digitaliseringsstyrelsen",
+   "felt": "url",
+   "vaerdi": "https://digst.dk/om-os/vores-ansvarsomraader/",
+   "belaeg": [
+    {
+     "url": "https://digst.dk/om-os/vores-ansvarsomraader/",
+     "citat": "Digitaliseringsstyrelsen arbejder for, at borgere, virksomheder og myndigheder møder en sikker, sammenhængende og fremtidssikret digital offentlig sektor."
+    }
+   ]
+  },
+  {
+   "id": "kilde-teleklagenaevn-afgoerelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Portalens tilgængelighedserklæring oplyser afgørelser og bilag som PDF-filer og afgørelser som html-sider. Et dokumenteret API er ikke set.",
+   "belaeg": [
+    {
+     "url": "https://www.was.digst.dk/tele-naevneneshus-dk",
+     "citat": "Afgørelsesportalen indeholder en række PDF-filer i form af afgørelser og bilag, som ikke lever op til standarden."
+    },
+    {
+     "url": "https://www.was.digst.dk/tele-naevneneshus-dk",
+     "citat": "Nævnenes Hus har oprettet de pågældende afgørelser som html-sider, således at afgørelserne kan læses med skærmlæser"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p098: kantens kilde (ressortansvar min-forskning...|sty-digitaliseringsstyrelsen) skal skiftes til https://digst.dk/om-os/organisation/. Kanten er allerede verificeret, så apply afviser genleveringen og beholder den gamle kilde; skift den i hånden."
+}

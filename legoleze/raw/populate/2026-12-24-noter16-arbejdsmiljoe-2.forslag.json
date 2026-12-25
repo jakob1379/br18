@@ -1,0 +1,124 @@
+[
+ {
+  "note": "p081",
+  "element": "bek-maskinforordning-supplerende",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Hjemmelsloven er ikke set (formentlig produktloven som BEK 1094/2021).",
+  "til": "Paragrafnumrene i dokumenttyper er BEK 727/2024's, som gælder indtil 20/1/2027; i BEK 956/2026, der træder i kraft den dag, er straffen § 15 og ikrafttræden § 16. Hjemmel er produkt- og markedsovervågningsloven.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3 og 4, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "citat": "Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/956",
+    "citat": "Straf § 15. Medmindre strengere straf er forskyldt"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/727",
+    "citat": "Straf § 14. Medmindre strengere straf er forskyldt"
+   }
+  ],
+  "begrundelse": "727 gælder indtil 956 træder i kraft, så de registrerede numre er de gældende. Hjemmelssætningen er forældet."
+ },
+ {
+  "note": "p110",
+  "element": "bek-elevatorer",
+  "aendring": "topfelt",
+  "felt": "status",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/1540",
+    "citat": "2015-12-10 2015-12-15 2026-11-20 Valid 1540 Lovtidende A"
+   }
+  ],
+  "begrundelse": "Retsinformations metadata viser Valid."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "Civilstyrelsen er sekretariat for Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet.",
+  "til": "Civilstyrelsen er sekretariat for Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet. Styrelsen behandler sager om fri proces og arvesager efter arvelovens §§ 52, 92 og 95.",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Vores kerneopgaver er navnlig juridisk sagsbehandling af f.eks. sager om fonde, fri proces, advokatbeskikkelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "c) Afgørelse af sager om afståelse af arv, der tilfalder staten, jf. arvelovens § 95."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "blev overført til Civilstyrelsen fra den 1. januar 2019."
+   }
+  ],
+  "begrundelse": "Arv og fri proces manglede i noten."
+ },
+ {
+  "note": "p366",
+  "element": "sty-arbejdstilsynet|tilsyn|org-autoriserede-arbejdsmiljoeraadgivere",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "og autorisationsafgørelser påklages til Arbejdsmiljøklagenævnet.",
+  "til": "og autorisationsafgørelser påklages efter arbejdsmiljølovens § 81 til Arbejdsmiljøklagenævnet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1867",
+    "citat": "Arbejdstilsynets afgørelser efter bekendtgørelsen kan påklages efter § 81 i lov om arbejdsmiljø."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "citat": "kan indbringes for Arbejdsmiljøklagenævnet, inden 4 uger efter at afgørelsen er meddelt den pågældende."
+   }
+  ],
+  "begrundelse": "Fjern den døde nyhedsbrevskilde (ast.dk/publikationer, nr. 3/2013) fra kanten; brug belæggets adresser."
+ },
+ {
+  "note": "p366",
+  "element": "naevn-arbejdsmiljoeklagenaevnet|klageinstans|sty-arbejdstilsynet",
+  "aendring": "omskriv-kant",
+  "felt": "beskrivelse",
+  "fra": "Arbejdsmiljølovens §§ 81 og 81 a.",
+  "til": "Arbejdsmiljølovens §§ 81 og 81 a (LBK nr. 442 af 24/04/2026).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "citat": "kan indbringes for Arbejdsmiljøklagenævnet, inden 4 uger efter at afgørelsen er meddelt den pågældende."
+   }
+  ],
+  "begrundelse": "Fjern den døde kilde ast.dk/publikationer/arsberetning-2024 fra kanten; brug belæggets adresse."
+ },
+ {
+  "note": "p463",
+  "element": "raad-arbejdsmarkedsraadet",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "betydningen er ikke undersøgt.",
+  "til": "betydningen er ikke undersøgt. Fra 1/1/2027 ophæves lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. (LBK nr. 254 af 01/03/2024) ved § 219, stk. 3, i lov nr. 1272 af 15/12/2026; rådet nedsættes derefter efter den lovs § 156.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Loven træder i kraft den 1. januar 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "Lov om organisering og understøttelse af beskæftigelsesindsatsen m.v., jf. lovbekendtgørelse nr. 254 af 1. marts 2024, ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1272",
+    "citat": "§ 156. Beskæftigelsesministeren nedsætter Arbejdsmarkedsrådet"
+   }
+  ],
+  "begrundelse": "Kommende hjemmelsskifte noteret; gældende hjemmel uændret."
+ }
+]

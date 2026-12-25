@@ -1,0 +1,103 @@
+{
+ "omraade": "bolig",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-almenboligloven",
+   "type": "henviser_til",
+   "to": "eu-dec-2025-2630",
+   "beskrivelse": "Bemærkningerne til L 18 (almenboligloven, 2026) og L 86 (2026-27) siger, at Kommissionens afgørelse (EU) 2025/2630 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI og kan modtage støtte til at opfylde sociale mål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+     "citat": "Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI og kan modtage støtte til at opfylde sociale mål"
+    }
+   ]
+  },
+  {
+   "from": "lov-almenboligloven",
+   "type": "henviser_til",
+   "to": "eu-dec-2012-21",
+   "beskrivelse": "Historisk henvisning: bemærkningerne til L 108, fremsat i 2023, anså almene boligorganisationer for omfattet af SGEI-afgørelsen af 20. december 2011 (2012/21/EU). Afgørelsen er siden ophævet ved afgørelse (EU) 2025/2630.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/235727",
+     "citat": "Almene boligorganisationer anses for at være omfattet af Kommissionens afgørelse af 20. december 2011 om anvendelse af bestemmelserne i artikel 106, stk. 2"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/235727",
+     "citat": "Fremsat den 12. april 2023 af social- og boligministeren"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+     "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+    }
+   ]
+  },
+  {
+   "from": "kilde-ast-tilsynsudtalelser",
+   "type": "henviser_til",
+   "to": "lov-kommunestyrelsesloven",
+   "beskrivelse": "Tilsynsudtalelser om kommuners overholdelse af kommunestyrelsesloven, fx om Esbjerg Kommune (J.nr. 25-48776).",
+   "belaeg": [
+    {
+     "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+     "citat": "Tilsynsudtalelse om Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+    },
+    {
+     "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+     "citat": "28. maj 2025 J.nr. 25-48776"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "lov-boligstoetteloven",
+   "felt": "identifikatorer",
+   "andet": "Ændret ved LOV nr. 1628 af 16/12/2025 § 4. LBK nr. 995 af 01/07/2025 bekendtgør loven på ny efter lovbekendtgørelse nr. 229 af 12/02/2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+     "citat": "Herved bekendtgøres lov om individuel boligstøtte, jf. lovbekendtgørelse nr. 229 af 12. februar 2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1628",
+     "citat": "I lov om individuel boligstøtte, jf. lovbekendtgørelse nr. 995 af 1. juli 2025"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "identifikatorer",
+   "andet": "Principmeddelelser har numre som 34-23. 34-23 står på Retsinformation som KEN nr. 10072 af 19/12/2023 (j.nr. 23-4643), markeret gældende.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241255",
+     "citat": "KEN nr 10072 af 19/12/2023 (Gældende)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241255",
+     "citat": "Journalnummer: 23­4643 Ankestyrelsens principmeddelelse 34-23 om boligstøtte"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "licens",
+   "tekst": "Efter ophavsretslovens § 9, stk. 1, er retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret. At principmeddelelser er omfattet, er en faglig slutning. Ingen licens er set.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "naevn-huslejenaevn: note og et hul bruger stadig sm.dk-aftalens PDF, der svarer 404 (24/12). kilde-ast-principmeddelelser: fri-felterne krydsref_moenstre og ingest nævner stadig tilsynsudtalelser. Fjernet før fletning: kilde-ast-principmeddelelser.hjemmel: leveret af to batches; bolig-3 beholdt, da citaterne har paragrafnumrene med. Fjernet før fletning: kilde-ast-principmeddelelser.dokumenttyper: leveret af to batches; bolig-3 beholdt: citatet siger, hvem afgørelserne binder. Fjernet før fletning: kilde-ast-principmeddelelser.adgang: leveret af to batches; bolig-3 beholdt (dom: baerer)."
+}

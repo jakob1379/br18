@@ -1,0 +1,45 @@
+{
+ "omraade": "klage-tilsyn-praksis",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-grundloven",
+   "type": "hjemmel_for",
+   "to": "ombud-folketingets-ombudsmand",
+   "beskrivelse": "Grundlovens § 55: Folketinget vælger en eller to personer, der ikke er medlemmer af Folketinget, til at have indseende med statens civile og militære forvaltning. Ordningen blev indført ved grundlovsændringen i 1953.",
+   "belaeg": [
+    {
+     "url": "https://www.ombudsmanden.dk/Media/639093536655501899/Artikel%20-%20Ombudsmandsinstitutionen%20i%20en%20forandringernes%20tid.pdf",
+     "citat": "Ombudsmandsordningen blev indført i Danmark ved ændringen af grundloven i 1953 med bestemmelsen i § 55, hvorefter ≫folketinget vælger en eller to personer, der ikke er medlemmer af folketinget, til at have indseende med statens civile og militære forvaltning≪."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-mfkn-loven",
+   "beskrivelse": "Lov om Miljø- og Fødevareklagenævnet hører under Erhvervsministeriet: BEK nr. 567 af 24/06/2026, udstedt i medfør af bl.a. lovens § 11, stk. 3, står under Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/567",
+     "citat": "Erhvervsministeriet Bekendtgørelse om begrænsning af prøvelsen i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet I medfør af § 11, stk. 3, i lov nr. 1715 af 27. december 2016"
+    }
+   ]
+  },
+  {
+   "from": "min-natur-og-dyrevelfaerd",
+   "type": "ressortansvar",
+   "to": "lov-vandloebsloven",
+   "beskrivelse": "Vandløbsloven hører under Ministeriet for Natur og Dyrevelfærd: BEK nr. 713 af 25/08/2026, udstedt i medfør af lovens § 37, stk. 5, og § 78, stk. 3, står under det ministerium.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om nationalt tilskud til kommunale projekter vedrørende vandløbsrestaurering I medfør af § 37, stk. 5, og § 78, stk. 3, i lov om vandløb"
+    }
+   ]
+  }
+ ],
+ "rettelser": [],
+ "huller": [],
+ "noter": "p430: http://www.hoejesteret.dk/ viderestiller (302) til https://domstol.dk/hoejesteret, som svarer 403; url ikke ændret. p125 er en katalogrettelse, som ingen af de tre filer kan bære. Efter apply skal hullerne 'Gældende LBK for jordforurenings-, kemikalie- og råstofloven' og 'Vandløbsloven: ressort og gældende LBK' opdateres: ressorten for MFKN-loven og vandløbsloven er belagt. Fjernet før fletning: dom-byretterne|udsteder|kilde-domsdatabasen: dommen er baerer-ikke: siden siger, at domsdatabasen indeholder rettens afgørelser, ikke at retten udsteder databasen. Fjernet før fletning: dom-landsretterne|udsteder|kilde-domsdatabasen: dommen er baerer-ikke: siden siger, at domsdatabasen indeholder rettens afgørelser, ikke at retten udsteder databasen. Fjernet før fletning: dom-hoejesteret|udsteder|kilde-domsdatabasen: dommen er baerer-ikke: siden siger, at domsdatabasen indeholder rettens afgørelser, ikke at retten udsteder databasen."
+}

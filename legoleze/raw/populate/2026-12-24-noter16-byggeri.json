@@ -1,0 +1,42 @@
+{
+ "omraade": "byggeri",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-certificering",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1693",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Bekendtgørelse om certificeringsordninger for dokumentation af tekniske forhold i bygningsreglementet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-mrf",
+   "felt": "url",
+   "vaerdi": "https://jura.ku.dk/miljoeretlig-forskningsportal/",
+   "belaeg": [
+    {
+     "url": "https://jura.ku.dk/miljoeretlig-forskningsportal/",
+     "citat": "Velkommen til Miljøretlig Forskningsportal (MRF)! MRF er en database for systematisk offentliggørelse af udvalgte afgørelser og domme af miljøretlig relevans"
+    }
+   ]
+  },
+  {
+   "id": "min-boern-aeldre-og-bolig",
+   "felt": "url",
+   "vaerdi": "https://baebm.dk/",
+   "belaeg": [
+    {
+     "url": "https://baebm.dk/",
+     "citat": "Whistleblowerordningen for Børne-, Ældre- og Boligministeriets departement Arbejdsområder Ældreområdet Almene boliger Byggeri og Boliglovgivning Dagtilbud"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p050/p052: forslagene til ressortomlaegninger skal indarbejdes i hånden (værktøjet har ingen vej til listen)."
+}

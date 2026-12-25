@@ -1,0 +1,361 @@
+{
+ "omraade": "kommunalt",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-naturbeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen kan gøre undtagelse fra § 16, stk. 1, § 17, stk. 1, og § 19 (§ 65, stk. 1) og i særlige tilfælde fra bl.a. § 3, stk. 1-3 (§ 65, stk. 2). Kommunalbestyrelsens afgørelser kan påklages til Miljø- og Fødevareklagenævnet (§ 78).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsen kan gøre undtagelse fra bestemmelserne i § 16, stk. 1, § 17, stk. 1, og § 19."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsen kan i særlige tilfælde gøre undtagelse fra bestemmelserne i § 3, stk. 1-3"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Kommunalbestyrelsens afgørelser efter loven eller de regler, der udstedes efter loven, kan påklages til Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "from": "kilde-bke-afgoerelser",
+   "type": "henviser_til",
+   "to": "bek-br18",
+   "beskrivelse": "Byggeklageenhedens afgørelser henviser til BR18, fx en afgørelse om en nabos klage, hvor BR18 § 394, stk. 2, er påberåbt.",
+   "belaeg": [
+    {
+     "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+     "citat": "Desuden har klageren anført, at der ikke er sket tinglysning af de fælles friarealer på ejendommen i overensstemmelse med BR18, § 394, stk. 2. 2. Byggeklageenhedens bemærkninger og afgørelse"
+    }
+   ]
+  },
+  {
+   "from": "bek-projektbekendtgoerelsen",
+   "type": "hjemmel_for",
+   "to": "plan-varmeplanlaegning",
+   "beskrivelse": "§ 1: bekendtgørelsen omhandler kommunalbestyrelsens planlægning for varmeforsyningen og forudsætningerne for godkendelse af projekter for kollektive varmeforsyningsanlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1091",
+     "citat": "Bekendtgørelsen omhandler kommunalbestyrelsens planlægning for varmeforsyningen, forudsætninger for kommunalbestyrelsens godkendelse af projekter for kollektive varmeforsyningsanlæg"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-landinspektoerloven",
+   "beskrivelse": "Beskikkelse som landinspektør gives af Geodatastyrelsen på vegne af klima-, energi- og forsyningsministeren.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet",
+     "citat": "Beskikkelse som landinspektør gives - efter ansøgning herom - af Geodatastyrelsen, på vegne af Klima-, Energi- og Forsyningsministeren."
+    }
+   ]
+  },
+  {
+   "from": "tilsyn-forsyningstilsynet",
+   "type": "udsteder",
+   "to": "kilde-forsyningstilsynet-afgoerelser",
+   "beskrivelse": "Forsyningstilsynet offentliggør sine afgørelser efter elforsyningsloven på tilsynets hjemmeside (§ 78 b) og har en afgørelsesdatabase med afgørelser og tilkendegivelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Forsyningstilsynet offentliggør sine afgørelser truffet i henhold til regler i denne lov eller regler udstedt i henhold til loven på tilsynets hjemmeside."
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "plan-spildevandsplan",
+   "felt": "adgang",
+   "note": "Kommunen offentliggør den vedtagne plan, evt. udelukkende på sin hjemmeside (BEK 1446/2025 § 11). Eksisterende og planlagte kloakoplande og områder, hvor tilslutningsretten og -pligten ophæves, indberettes digitalt til Plandata.dk (§ 12).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Offentliggørelse kan ske udelukkende på kommunens hjemmeside."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1446",
+     "citat": "Kommunalbestyrelsen indberetter digitalt til registret Plandata.dk oplysninger om følgende: 1) Eksisterende og planlagte kloakoplande"
+    }
+   ]
+  },
+  {
+   "id": "plan-lokalplan",
+   "felt": "hjemmel",
+   "tekst": "Planloven (LBK nr. 572 af 29/05/2024 med senere ændringer), kap. 5 'Lokalplanlægning'. Lokalplaner tilvejebringes efter reglerne i kap. 6 og må ikke stride mod bl.a. kommuneplanen (§ 13). Et offentliggjort forslag har foreløbige retsvirkninger (§ 17), højst et år. Indsigelsesfristen for forslag er mindst 4 uger, for lokalplaner af mindre betydning mindst 2 uger (§ 24). Efter offentlig bekendtgørelse må der ikke etableres forhold i strid med planen uden dispensation (§ 18); dispensation gives efter bl.a. § 19. Klagefristen er 4 uger (§ 60). Ældre byplanvedtægter bortfalder, i det omfang de er uforenelige med en lokalplan, og kan ophæves ved lokalplan (§ 68, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Kapitel 5 Lokalplanlægning § 13. Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6. En lokalplan må ikke stride mod 1) kommuneplanen, 2) regler eller beslutninger efter §§ 3 og 5 j"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 17. Når et forslag til lokalplan er offentliggjort efter § 24, må ejendomme, der er omfattet af forslaget, ikke bebygges eller i øvrigt udnyttes på en måde, der skaber risiko for en foregribelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "højst i et år efter forslagets offentliggørelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 18. Når der er foretaget offentlig bekendtgørelse af en lokalplan efter § 30, må der ikke retligt eller faktisk etableres forhold i strid med planens bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "§ 19. Kommunalbestyrelsen kan dispensere fra bestemmelser i en lokalplan"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "For forslag til lokalplaner kan kommunalbestyrelsen fastsætte en frist på mindst 4 uger for fremsættelse af indsigelser m.v. mod planforslaget"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "For forslag til lokalplaner af mindre betydning kan kommunalbestyrelsen fastsætte en frist på mindst 2 uger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Klage over afgørelser, der er nævnt i § 58, stk. 1, og § 58 a, skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+     "citat": "Følgende planer m.v. i henhold til den hidtidige bygge- og byplanlovgivning bortfalder i den udstrækning, de er uforenelige med en lokalplan, og kan i øvrigt ophæves ved bestemmelser herom i en lokalplan: Byplanvedtægter"
+    }
+   ]
+  },
+  {
+   "id": "lov-naturbeskyttelsesloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2024/927",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Herved bekendtgøres lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1392 af 4. oktober 2022"
+    }
+   ]
+  },
+  {
+   "id": "lov-naturbeskyttelsesloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "LBK nr. 927 af 28/06/2024"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Herved bekendtgøres lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1392 af 4. oktober 2022"
+    }
+   ]
+  },
+  {
+   "id": "bek-affaldsaktoer",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "BEK nr. 1743 af 30/12/2024"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1743",
+     "citat": "Bekendtgørelse om affaldsregulativer, -gebyrer og -aktører m.v."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ministerialtidende",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1: administrative forskrifter er ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "lov-domstolsstyrelsesloven",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love er ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "lov-lovtidendeloven",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love er ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "lov-ombudsmandsloven",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love er ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "lov-videreanvendelsesloven",
+   "felt": "licens",
+   "tekst": "Ophavsretslovens § 9, stk. 1 (LBK nr. 1093 af 20/08/2023): love er ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    }
+   ]
+  },
+  {
+   "id": "lov-andelsboligloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1281",
+     "citat": "Herved bekendtgøres lov om andelsboligforeninger og andre boligfællesskaber"
+    }
+   ]
+  },
+  {
+   "id": "lov-museumsloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Herved bekendtgøres museumsloven, jf. lovbekendtgørelse nr. 358 af 8. april 2014"
+    }
+   ]
+  },
+  {
+   "id": "lov-museumsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "LBK nr. 1017 af 07/07/2025"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "Herved bekendtgøres museumsloven, jf. lovbekendtgørelse nr. 358 af 8. april 2014"
+    }
+   ]
+  },
+  {
+   "id": "lov-lejeloven-1979",
+   "felt": "opdatering",
+   "frekvens": "ophævet",
+   "versionshistorik": "Ophævet 1/7/2022 ved lejeloven (LOV nr. 341 af 22/03/2022 § 207)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+     "citat": "Loven træder i kraft den 1. juli 2022. Stk. 2. Lov om leje, jf. lovbekendtgørelse nr. 927 af 4. september 2019, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/341",
+     "citat": "Stk. 3. Lov om midlertidig regulering af boligforholdene, jf. lovbekendtgørelse nr. 929 af 4. september 2019, ophæves."
+    }
+   ]
+  },
+  {
+   "id": "min-natur-og-dyrevelfaerd",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx BEK nr. 580 af 24/06/2026 (konditionalitet 2026)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende",
+     "note": "fx naturbeskyttelsesloven (LBK nr. 927 af 28/06/2024)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/580",
+     "citat": "Bekendtgørelse om konditionalitet og social konditionalitet for 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+     "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+     "citat": "Herved bekendtgøres lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1392 af 4. oktober 2022"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+   "felt": "opdatering",
+   "frekvens": "Ophørt pr. 1. februar 2017",
+   "versionshistorik": "Verserende klagesager blev overført til Miljø- og Fødevareklagenævnet (LOV nr. 1715 af 27/12/2016).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Loven træder i kraft den 1. februar 2017."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+     "citat": "Verserende klagesager i Natur- og Miljøklagenævnet eller Klagecenter for Fødevarer, Landbrug og Fiskeri, der ikke er færdigbehandlet ved denne lovs ikrafttræden, færdigbehandles og afgøres af Miljø- og Fødevareklagenævnet"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-tilsynsudtalelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "udtalelse (tilsynsudtalelse)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://ast.dk/tilsyn",
+     "citat": "Tilsynet behandler mange forskellige sager og udtaler sig vejledende i nogle af dem. Du finder udtalelserne her."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Kanter, der allerede er verificeret, hæves ikke af apply: erstat deres lovguiden-/github-kilder med de her citerede (se status). Fjernet før fletning: vejl-indsatsprogrammer.licens: leveret af to batches; blandet-1 beholdt, da den også citerer § 9, stk. 2. Fjernet før fletning: kilde-ministerialtidende.dokumenttyper: leveret af to batches; datakilder-standarder-1 beholdt: den nævner alle tre dokumenttyper, som Civilstyrelsens side nævner, mens denne udelader vejledninger og skrivelser. Fjernet før fletning: bek-personlige-vaernemidler-indretning|implementerer_EU|eu-reg-2016-425: leveret af to batches; blandet-4 beholdt, da citatet har paragrafnummeret med."
+}

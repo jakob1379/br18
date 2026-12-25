@@ -1,0 +1,31 @@
+{
+ "omraade": "plan",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-planlov-habitat",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/1383",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+     "citat": "Bekendtgørelse om administration af planloven i forbindelse med internationale naturbeskyttelsesområder samt beskyttelse af visse arter"
+    }
+   ]
+  },
+  {
+   "id": "vejl-planloven-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://www.plst.dk/publikationer-og-vejledninger",
+   "belaeg": [
+    {
+     "url": "https://www.plst.dk/publikationer-og-vejledninger",
+     "citat": "Her kan du søge i publikationer og vejledninger om planlov, planlægning og Plandata.dk."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "p394 kræver ændring af RULE_TEXT i pipeline/populate.py; se statusfilen. Fjernet før fletning: naevn-taksationsmyndighederne.adgang: dommen er baerer-ikke: værdien 'ukendt' modsiges af citatet om fri adgang på Praksisportalen."
+}

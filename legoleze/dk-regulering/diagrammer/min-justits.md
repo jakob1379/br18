@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 202 · kanter: 317
+Noder: 204 · kanter: 320
 
 ```mermaid
 flowchart LR
@@ -156,6 +156,7 @@ flowchart LR
     bek_tinglysningssystemet_tekniske_krav["Bekendtgørelse om tekniske krav og forskrifter for tinglysningssystemet"]:::retsakt
     bek_tilbagemelding_helbredsmaessige_fund_forskning["Bekendtgørelse om tilbagemelding om væsentlige helbredsmæssige fund fra anmeldelsespligtige sundhedsvidenskabelige og sundhedsdatavidenskabelige forskningsprojekter, kliniske afprøvninger af medicinsk udstyr, undersøgelse af ydeevne af medicinsk udstyr til in vitro-diagnostik samt visse registerforskningsprojekter (BEK nr. 736 af 24/05/2022)"]:::retsakt
     bek_lag["Bekendtgørelse om tilskud til lokale aktionsgrupper – lokalt styret udvikling (LEADER) (BEK nr. 948 af 2025)"]:::retsakt
+    bek_tvangsbehandling_herstedvester["Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"]:::retsakt
     bek_ungekriminalforsorgens_reaktioner["Bekendtgørelse om ungekriminalforsorgens reaktioner ved overtrædelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
     bek_ungekriminalforsorgens_tilsyn["Bekendtgørelse om ungekriminalforsorgens tilsyn med barnets eller den unges efterlevelse af Ungdomskriminalitetsnævnets afgørelse"]:::retsakt
     bek_vagtvirksomhed["Bekendtgørelse om vagtvirksomhed (BEK nr. 1408 af 2017)"]:::retsakt
@@ -163,6 +164,7 @@ flowchart LR
     bek_vaaben_og_ammunition["Bekendtgørelse om våben og ammunition mv. (BEK nr. 2531 af 2021)"]:::retsakt
     lov_beredskabsloven["Beredskabsloven"]:::retsakt
     cirk_retsinformation_afgoerelser["Cirkulære om indlæggelse af afgørelser i Retsinformation"]:::retsakt
+    cirk_retsinformation_pligtaflevering["Cirkulære om ministeriernes pligtaflevering til Retsinformation"]:::retsakt
     lov_databeskyttelsesloven["Databeskyttelsesloven"]:::retsakt
     lov_fe_loven["FE-loven (bekendtgørelse af lov om Forsvarets Efterretningstjeneste)"]:::retsakt
     vejl_fob_myndighedsguiden["Folketingets Ombudsmands Myndighedsguide"]:::retsakt
@@ -230,7 +232,6 @@ flowchart LR
     lov_miljoeoplysningsloven -->|henviser_til| lov_forvaltningsloven
     lov_miljoeoplysningsloven -->|henviser_til| lov_offentlighedsloven
     naevn_procesbevillingsnaevnet -->|henviser_til| dom_hoejesteret
-    naevn_procesbevillingsnaevnet -->|henviser_til| dom_landsretterne
     vejl_administrative_forskrifter -->|henviser_til| kilde_lovtidende
     vejl_administrative_forskrifter -->|henviser_til| kilde_retsinformation
     vejl_administrative_forskrifter -->|henviser_til| lov_lovtidendeloven
@@ -522,6 +523,10 @@ flowchart LR
     lov_databeskyttelsesloven -.->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_retshaandhaevelsesloven -->|hjemmel_for| vejl_personoplysninger_rocker_bandeindsats
     lov_forbrugerbeskyttelse_fast_ejendom -->|hjemmel_for| bek_sikkerhedsstyrelsen_henlaeggelse
+    vejl_administrative_forskrifter -.->|henviser_til| cirk_retsinformation_pligtaflevering
+    min_justits -.->|ressortansvar| bek_tvangsbehandling_herstedvester
+    lov_straffuldbyrdelsesloven -.->|hjemmel_for| bek_tvangsbehandling_herstedvester
+    min_justits -->|klageinstans| sty_danmarks_faengsler
     bek_energimaerkning -->|implementerer_EU| eu_dir_2010_31
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_energimaerkning -->|implementerer_EU| eu_dir_2005_36

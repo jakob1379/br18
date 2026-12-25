@@ -1,0 +1,286 @@
+[
+ {
+  "note": "p102",
+  "element": "bek-planlov-habitat",
+  "aendring": "topfelt",
+  "felt": "note",
+  "fra": "NY NODE. Ifølge søgeopsummering af Retsinformation-teksten fastlægger den, hvordan planmyndighederne administrerer i og ved internationale naturbeskyttelsesområder; hjemmel planlovens § 3, stk. 1 og 3. Udstedt 2016 under Erhvervsministeriet (planloven 2015–2021) – slutning.",
+  "til": "Bekendtgørelsen fastsætter regler for administrationen af planlægningen i forhold til internationale naturbeskyttelsesområder og for beskyttelsen af visse arter; hjemmel planlovens § 3, stk. 1 og 3. Udstedt 26/11/2016 af Erhvervs- og Vækstministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "Erhvervs- og Vækstministeriet Erhvervs- og Vækstmin.,"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
+    "citat": "I medfør af § 3, stk. 1 og 3, i lov om planlægning, jf. lovbekendtgørelse nr. 1529 af 23. november 2015"
+   }
+  ],
+  "begrundelse": "Ordren nævner selv Erhvervs- og Vækstministeriet; søgeopsummering og slutning udgår."
+ },
+ {
+  "note": "p239",
+  "element": "naevn-taksationsmyndighederne",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Afgørelser publiceres ikke samlet (ingen samlet kanal er belagt).",
+  "til": "Ingen fuldstændig samlet offentliggørelse er belagt. Taksationssekretariatet oplyser, at der er fri adgang til eksempler på kommissionernes kendelser på Praksisportalen (kilde-praksisportalen).",
+  "belaeg": [
+   {
+    "url": "https://www.taksationssekretariatet.dk/",
+    "citat": "Er du nysgerrig efter at se eksempler på kendelser, der er behandlet af kommissionerne, har du fri adgang til dem på ”Praksisportalen”"
+   }
+  ],
+  "begrundelse": "Sekretariatet anviser en kanal med kendelser; siden lover kun eksempler."
+ },
+ {
+  "note": "p244",
+  "element": "sty-slots-og-kulturstyrelsen",
+  "aendring": "topfelt",
+  "felt": "ingest.begrundelse",
+  "fra": "Spredte PDF'er uden indeks/API. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.",
+  "til": "Nyere fredningsafgørelser står på en samlet oversigt med kommuneoverskrifter og links til PDF (kilde-slks-fredningsafgoerelser); intet API er set. Vilkårene på slks.dk begrænser indhentning: genbrug af hele tekster kræver forfatterens tilladelse, og det er uklart, om forbuddet mod digital kopiering og kommerciel brug kun gælder fotos og videoer.",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/fredede-bygninger/fredningssager-og-hoeringer/nye-fredninger-aendringer-og-ophaevelser/",
+    "citat": "Se beslutningsbrev af 15. juni 2026 (pdf). Rudersdal Kommune Slots- og Kulturstyrelsen har truffet afgørelse om at frede huset med mur samt omgivende have på Geelsvej 10"
+   }
+  ],
+  "begrundelse": "Oversigtssiden viser afgørelser efter kommune, så 'uden indeks' passer ikke."
+ },
+ {
+  "note": "p337",
+  "element": "Registry-noder hvis retsakt er markeret historisk hos Retsinformation",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Eksempeldokumenterne på samlenoderne (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende i kataloget (status 2026-11-12), men fire samlenoder røres ikke af ajour, fordi navnet ikke svarer til det dokument, adressen peger på (vejl-at-vejledninger, vejl-boligstoette-satser, vejl-habitatvejledning, vejl-planloven-vejledninger).",
+  "til": "Eksempeldokumenterne på samlenoderne (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende i kataloget (status 2026-11-12). Samlenoden vejl-at-vejledninger peger på Arbejdstilsynets oversigt over AT-vejledninger, vejl-boligstoette-satser og vejl-habitatvejledning er navngivet efter det dokument, de peger på, og vejl-planloven-vejledninger peger på Plan- og Landdistriktsstyrelsens oversigt over publikationer og vejledninger.",
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+    "citat": "Overblik over nye og ophævede AT-vejledninger – find gældende regler"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+    "citat": "Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/218512",
+    "citat": "Habitatvejledningen. Vejledning til bekendtgørelse nr. 1595 af 6. december 2018"
+   },
+   {
+    "url": "https://www.plst.dk/publikationer-og-vejledninger",
+    "citat": "Her kan du søge i publikationer og vejledninger om planlov, planlægning og Plandata.dk."
+   }
+  ],
+  "begrundelse": "Navn og adresse svarer nu til hinanden for alle fire samlenoder."
+ },
+ {
+  "note": "p120",
+  "element": "min-by-land-og-kirke|delegation|sty-plan-og-landdistriktsstyrelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk (gyldig til 2026-06-03): BEK nr. 470/2023 om henlæggelse af visse opgaver og beføjelser til PLST, i kraft 11/5/2023 [HISTORISK – gælder ikke pr. 2026-10-28: Forældet, fordi ministeriet blev nedlagt i juni 2026. Den gældende delegation går fra min-by-land-og-transport, og den kant findes allerede.]",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+   }
+  ],
+  "begrundelse": "Runde 7-reglen: målet findes og har gældende kant fra min-by-land-og-transport."
+ },
+ {
+  "note": "p120",
+  "element": "min-by-land-og-kirke|ressortansvar|sty-plan-og-landdistriktsstyrelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk ressort 15/12/2022 – 3/6/2026 (gyldig til 2026-06-03; ministeriet hed ved start Kirkeministeriet); afløst af min-by-land-og-transport [HISTORISK – gælder ikke pr. 2026-10-28: Forældet ressort. By-, Land- og Kirkeministeriet blev nedlagt i juni 2026 (BEK nr. 514 af 08/06/2026), og opgaverne gik til Transportministeriet, nu By-, Land- og Transportministeriet, som har PLST under sig. Kanten bør markeres som historisk med slu]",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+   }
+  ],
+  "begrundelse": "Runde 7-reglen: gældende ressortkant fra min-by-land-og-transport findes."
+ },
+ {
+  "note": "p120",
+  "element": "min-miljoe-og-ligestilling|ressortansvar|sty-miljoestyrelsen",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk (2024-2026): Miljøstyrelsens årsrapport 2025 er afgivet under Miljø- og Ligestillingsministeriet",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 19. Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+   }
+  ],
+  "begrundelse": "Runde 7-reglen: gældende kant fra min-miljoe findes."
+ },
+ {
+  "note": "p120",
+  "element": "min-miljoe-og-ligestilling|ressortansvar|sty-kystdirektoratet",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk (29/8/2024-3/6/2026): Efter kgl. res. af 29/8/2024 flyttede Kystdirektoratet fra Naturstyrelsen til Miljøstyrelsen under Miljø- og Ligestillingsministeriet, ifølge MST's årsrapporter 2024 og 2025.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 19. Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+   }
+  ],
+  "begrundelse": "Runde 7-reglen: gældende kant fra min-miljoe findes."
+ },
+ {
+  "note": "p120",
+  "element": "naevn-natur-og-miljoeklagenaevnet|klageinstans|kommune-alle",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "HISTORISK: klageinstans efter MBL m.fl. fra 1/1/2011 til 31/1/2017 (gyldig til 2017-01-31); afløst af MFKN og Planklagenævnet 1/2/2017",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Stk. 4. Lov om Natur- og Miljøklagenævnet, jf. lovbekendtgørelse nr. 1205 af 28. september 2016, ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Kommunalbestyrelsens afgørelser efter loven eller de regler, der udstedes efter loven, kan påklages til Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "begrundelse": "Nævnets lov er ophævet; gældende klagekanter findes."
+ },
+ {
+  "note": "p120",
+  "element": "naevn-natur-og-miljoeklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk klageinstans for fredningssager 2011-2017 (naturbeskyttelsesloven)",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Stk. 4. Lov om Natur- og Miljøklagenævnet, jf. lovbekendtgørelse nr. 1205 af 28. september 2016, ophæves."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Fredningsnævnets afgørelse efter § 37, stk. 4, § 37 a, stk. 3, og § 40 kan påklages til Miljø- og Fødevareklagenævnet."
+   }
+  ],
+  "begrundelse": "Nævnets lov er ophævet; gældende kant fra MFKN findes."
+ },
+ {
+  "note": "p120",
+  "element": "naevn-naturklagenaevnet|klageinstans|naevn-fredningsnaevn",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk klageinstans for fredningsnævnenes afgørelser (fredningssager, erstatning og dispensationer efter naturbeskyttelsesloven) fra 1/7/1992 til 31/12/2010. Derefter Natur- og Miljøklagenævnet og senere Miljø- og Fødevareklagenævnet (naturbeskyttelseslovens § 43).",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Fredningsnævnets afgørelse efter § 37, stk. 4, § 37 a, stk. 3, og § 40 kan påklages til Miljø- og Fødevareklagenævnet."
+   }
+  ],
+  "begrundelse": "Klagen går i dag til MFKN, hvis kant findes; noden står derefter uden kanter."
+ },
+ {
+  "note": "p120",
+  "element": "sty-sikkerhedsstyrelsen|tilsyn|eu-reg-2017-1369",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk (fra ressortomlægningen til Erhvervsministeriet i 2018 til 31/12/2025): Sikkerhedsstyrelsen var markedsovervågningsmyndighed for energimærkning efter produktenergimærkningsloven, som supplerer forordning 2017/1369. Tilsynet fulgte først BEK nr. 808 af 5/8/2019 om tilsyn af energimærkning og siden BEK nr. 1322 af 9/6/2021 om kontrol. Styrelsen fik adgang til EPREL 2/12/2019. Energistyrelsen har politikken og EPREL. Fra 1/1/2026 varetages markedsovervågningen af Erhvervsstyrelsen.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+    "citat": "Fra januar 2026 er Sikkerhedsstyrelsen en del af Erhvervsstyrelsen."
+   },
+   {
+    "url": "https://erhvervsstyrelsen.dk/vejledning-kontrol-med-ecodesign-og-energimaerkning",
+    "citat": "Erhvervsstyrelsen har ansvaret for markedsovervågning af produkterne på det danske marked."
+   }
+  ],
+  "begrundelse": "Gældende tilsynskant fra sty-erhvervsstyrelsen findes."
+ },
+ {
+  "note": "p120",
+  "element": "lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmiljoeraadet",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk § 66; bestemmelserne ophævet ved LOV 1656/2024 [HISTORISK – gælder ikke pr. 2026-10-28: AML kap. 12 omskrevet ved LOV 1656/2024; hjemlen for Arbejdsmiljørådet er ophævet (historisk kant).]",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/442",
+    "citat": "Kapitel 12 Arbejdsmarkedsrådet § 66. Arbejdsmarkedsrådet rådgiver om og drøfter forhold og aktuelle udfordringer på arbejdsmarkedet"
+   }
+  ],
+  "begrundelse": "Lovens kapitel 12 handler nu om Arbejdsmarkedsrådet; rådet er nedlagt."
+ },
+ {
+  "note": "p120",
+  "element": "lov-beredskabsloven|hjemmel_for|bek-driftsmaessige-forskrifter",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "HISTORISK og indirekte. BEK 212/2008 er udstedt af Beredskabsstyrelsen i medfør af § 3, stk. 1, i Forsvarsministeriets BEK nr. 174 af 25/02/2008 om brandværnsforanstaltninger, som selv var udstedt efter beredskabsloven (paragraffen er ikke set). Begge blev ophævet ved BEK 2340/2021 med virkning fra 1/1/2022.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Bekendtgørelse nr. 212 af 27. marts 2008 om driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2022."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsen er ophævet."
+ },
+ {
+  "note": "p120",
+  "element": "sty-beredskabsstyrelsen|udsteder|bek-driftsmaessige-forskrifter",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "HISTORISK: BEK 212/2008 (driftsmæssige forskrifter) er udstedt af Beredskabsstyrelsen efter bemyndigelsen i § 3, stk. 1, i BEK 174/2008. BRS udstedte også ophævelsesbekendtgørelsen BEK 2340/2021.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "Bekendtgørelse nr. 212 af 27. marts 2008 om driftsmæssige forskrifter for hoteller m.v., plejeinstitutioner, forsamlingslokaler, undervisningslokaler, daginstitutioner og butikker."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2340",
+    "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2022."
+   }
+  ],
+  "begrundelse": "Bekendtgørelsen er ophævet og bruges ikke længere."
+ },
+ {
+  "note": "p120",
+  "element": "Historiske kanter fra før reglen i runde 7",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Tilbage er at fjerne kanterne, som ikke kan leveres som en påstand. Naevn-naturklagenaevnet står derefter uden kanter; de andre noder har mindst én kant tilbage.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://blkm.dk/nyheder/2026/by-land-og-kirkeministeriet-bliver-opdelt",
+    "citat": "Ressortansvaret for by- og land, herunder Plan- og Landdistriktsstyrelsen og turismeområdet, er overført til By-, Land- og Transportministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 19. Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Stk. 4. Lov om Natur- og Miljøklagenævnet, jf. lovbekendtgørelse nr. 1205 af 28. september 2016, ophæves."
+   }
+  ],
+  "begrundelse": "Hullet lukkes helt, når de 11 kanter er fjernet."
+ }
+]
