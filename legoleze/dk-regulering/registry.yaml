@@ -930,6 +930,13 @@ meta:
     nævn og råd, hvis dokumenter ligger på en andens websted, driften af fredningsnaevn.dk og hjemlen for bekendtgørelsen fra 2000 om pengeinstitutters
     kreditoplysninger. Registry''et gik fra 3.837 til 3.812 kanter (3.720 til 3.710 verificeret og 117 til 102 sandsynlig) og fra 368 til 365
     huller.'
+  - 'Bemærkninger om andre opslag (2026-12-25): under efterprøvningen af påstande med et svagt mærke noterede læserne også fejl i oplysninger,
+    som de ikke selv skulle læse. 196 af de bemærkninger er undersøgt med ordrette citater fra kilderne, og en anden læser har forsøgt at afvise
+    hver rettelse; begge læsere er sprogmodeller. 30 bemærkninger har ført til rettelser i 23 opslag, 3 kanter, 6 huller og ressorten på 3 dokumenter
+    i kataloget. 26 var allerede rettet, og 101 viste sig ikke at holde. 39 står åbne: 18 kunne ikke afklares, 15 venter på ejeren, 4 rettelser
+    er afvist af den anden læser, og 2 er ikke ført ind, den ene fordi teksten var ændret i mellemtiden, og den anden fordi citatet kun står i
+    et indscannet dokument. Registry''et gik fra 3.812 til 3.811 kanter (3.710 til 3.711 verificeret og 102 til 100 sandsynlig); antallet af noder
+    (1.665) og huller (365) er det samme.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -1660,19 +1667,13 @@ nodes:
   - kommunalt
   - miljoe
   tidligere_navne:
-  - navn: Tidligere affaldsbekendtgørelse udstedt af Miljø(- og Ligestillings)ministeriet
-    periode: – ophævet 2026-11-08
-    efterfoelger: bek-affald
-    kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/1749
-    - https://www.retsinformation.dk/eli/lta/2026/810
-    sikkerhed: verificeret
   - navn: BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)
-    periode: 2025-01-01 – ophævet ved BEK nr. 810 af 22/09/2026 § 74
+    periode: 2025-01-01 – ophævet ved BEK nr. 810 af 22/09/2026 § 74 fra 2026-11-08
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/1749
     - https://www.retsinformation.dk/eli/lta/2026/810
     sikkerhed: verificeret
+    efterfoelger: bek-affald
   hjemmel:
     tekst: § 44, stk. 1 og 8, § 45, stk. 2, § 45 b, § 46 a, stk. 2, § 47, stk. 2 og 3, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 b,
       § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. LBK nr. 1742 af 22/12/2025
@@ -2933,19 +2934,20 @@ nodes:
   - arbejdsmiljoe
   - brand
   tidligere_navne:
-  - navn: ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016
-    periode: 2016 – 1. juli 2022
+  - navn: Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289
+      af 17/03/2016)
+    periode: 2016-04-20 – ophævet ved BEK nr. 811 af 03/06/2022 § 42 fra 2022-07-01
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2016/289
+    - https://www.retsinformation.dk/eli/lta/2022/811
+    sikkerhed: verificeret
+    efterfoelger: bek-atex-produkter
+  - navn: Bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 811 af 03/06/2022)
+    periode: 2022-07-01 – ophævet ved BEK nr. 484 af 28/05/2026 § 53 fra 2026-05-30
     efterfoelger: bek-atex-produkter
     kilder:
     - https://www.retsinformation.dk/eli/lta/2022/811
     - https://www.retsinformation.dk/eli/lta/2026/484
-    sikkerhed: verificeret
-  - navn: Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289
-      af 17/03/2016)
-    periode: 2016 – 01/07/2022 (ophævet fra 1. juli 2022 ved BEK nr. 811 af 03/06/2022)
-    kilder:
-    - https://www.retsinformation.dk/eli/lta/2016/289
-    - https://www.retsinformation.dk/eli/lta/2022/811
     sikkerhed: verificeret
   hjemmel:
     tekst: § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning (LBK nr. 22 af 08/01/2026) – ikke arbejdsmiljøloven
@@ -8791,9 +8793,24 @@ nodes:
   domaener: &id078
   - miljoe
   tidligere_navne:
-  - navn: BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)
+  - navn: BEK nr. 486 af 25/05/2012, BEK nr. 1454 af 20/12/2012, BEK nr. 669 af 18/06/2014, BEK nr. 1447 af 02/12/2015, BEK nr. 514 af 27/05/2016,
+      BEK nr. 1517 af 07/12/2016, BEK nr. 725 af 06/06/2017, BEK nr. 1458 af 12/12/2017, BEK nr. 1317 af 20/11/2018, BEK nr. 1534 af 09/12/2019,
+      BEK nr. 2255 af 29/12/2020, BEK nr. 1394 af 21/06/2021, BEK nr. 2080 af 15/11/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)
     periode: 2012 – 2024
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2012/1454
+    - https://www.retsinformation.dk/eli/lta/2014/669
+    - https://www.retsinformation.dk/eli/lta/2015/1447
+    - https://www.retsinformation.dk/eli/lta/2016/514
+    - https://www.retsinformation.dk/eli/lta/2016/1517
+    - https://www.retsinformation.dk/eli/lta/2017/725
+    - https://www.retsinformation.dk/eli/lta/2017/1458
+    - https://www.retsinformation.dk/eli/lta/2018/1317
+    - https://www.retsinformation.dk/eli/lta/2019/1534
+    - https://www.retsinformation.dk/eli/lta/2020/2255
+    - https://www.retsinformation.dk/eli/lta/2021/1394
+    - https://www.retsinformation.dk/eli/lta/2021/2080
+    - https://www.retsinformation.dk/eli/lta/2023/1083
     - https://www.retsinformation.dk/eli/lta/2024/1027
     - https://www.retsinformation.dk/api/pdf/190149
     - https://www.retsinformation.dk/api/pdf/223906
@@ -10497,7 +10514,7 @@ nodes:
     sikkerhed: verificeret
   - navn: BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen),
       ændret ved BEK nr. 363 af 18/04/2016, BEK nr. 255 af 19/03/2019 og BEK nr. 1478 af 13/12/2019
-    periode: 2015 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)
+    periode: 2016 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)
     kilder:
     - https://www.retsinformation.dk/eli/lta/2015/1795
     - https://www.retsinformation.dk/eli/lta/2023/822
@@ -12389,13 +12406,6 @@ nodes:
   - kommunalt
   - plan
   tidligere_navne:
-  - navn: BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024
-    periode: 2018 – ca. 2025
-    efterfoelger: bek-plandata
-    kilder:
-    - https://www.retsinformation.dk/eli/lta/2018/1191
-    - https://www.retsinformation.dk/eli/lta/2025/508
-    sikkerhed: verificeret
   - navn: Bekendtgørelse nr. 1191 af 24. september 2018 om det digitale planregister Plandata.dk
     periode: 2018-10-01 – 2025-06-18 (ophævet ved BEK 508/2025 med virkning fra 19/6/2025)
     kilder:
@@ -14208,6 +14218,20 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2025/1446
     - https://www.retsinformation.dk/eli/lta/2025/866/pdf
     - https://sektorplaner.horsens.dk/media/25090/tillaeg-86.pdf
+    sikkerhed: verificeret
+  - navn: BEK nr. 2292 af 30/12/2020 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4
+    periode: 2021-01-01 – 2021-06-29 (afløst af BEK nr. 1393 af 2021, i kraft 30/6/2021)
+    efterfoelger: bek-spildevand
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/2292
+    - https://www.retsinformation.dk/eli/lta/2021/1393
+    sikkerhed: verificeret
+  - navn: BEK nr. 532 af 27/05/2024 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4
+    periode: 2024-07-01 – 2025-06-30 (afløst af BEK nr. 866 af 2025, i kraft 1/7/2025)
+    efterfoelger: bek-spildevand
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/532
+    - https://www.retsinformation.dk/eli/lta/2025/866
     sikkerhed: verificeret
   hjemmel:
     tekst: Miljøbeskyttelsesloven § 7, stk. 1, nr. 1-3, 5 og 8-9, § 7 a, stk. 1, § 16, § 18, stk. 1, § 19, stk. 4 og 5, § 27, stk. 3, § 29, §
@@ -23570,10 +23594,9 @@ nodes:
     - https://www.lovguiden.dk/afgorelse/hor-70211-høring-om-ny-bekendtgørelse-for-energieffektivisering-i-den-offentlige-sektor
     sikkerhed: verificeret
   url:
-    vaerdi: https://eur-lex.europa.eu/eli/dir/2023/1791/oj?locale=fr
+    vaerdi: https://eur-lex.europa.eu/eli/dir/2023/1791/oj
     kilder:
-    - https://eur-lex.europa.eu/eli/dir/2023/1791/oj?locale=fr
-    - https://eur-lex.europa.eu/eli/dir/2023/1791/oj/fra
+    - https://op.europa.eu/en/publication-detail/-/publication/0e432499-5752-11ee-9220-01aa75ed71a1/language-en
     sikkerhed: verificeret
   adgang:
     vaerdier:
@@ -28005,14 +28028,15 @@ nodes:
     vaerdi: 3
     besvaer: 3
     begrundelse: Regulativerne udfylder støttekæden og findes som HTML/PDF uden API
-  note: Hjemlen i almenboligloven kapitel 6, § 76, er verificeret via Lovguiden (LBK 207/2026) og danskelove. Ressorten ligger hos Børne-, Ældre-
-    og Boligministeriet, som fik almene boliger overført fra Social- og Boligministeriet (BEK 514/2026 § 11). Der er ikke fundet en særskilt bestemmelse
-    om generelt ministertilsyn med fonden; ministerens kontrol sker gennem godkendelse af vedtægter og lån samt § 78, stk. 8. Klageadgangen over
-    fondens afgørelser er ikke undersøgt.
+  note: Hjemlen står i almenboligloven kapitel 6, § 76 (LBK 207/2026). Ressorten ligger hos Børne-, Ældre- og Boligministeriet, som fik almene
+    boliger overført fra Social- og Boligministeriet (BEK 514/2026 § 11). Der er ikke fundet en særskilt bestemmelse om generelt ministertilsyn
+    med fonden; ministerens kontrol sker gennem godkendelse af vedtægter og lån samt § 78, stk. 8. Klageadgangen over fondens afgørelser er ikke
+    undersøgt.
   baseline:
     kilder:
     - https://www.retsinformation.dk/eli/lta/2026/207
     - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
+    - https://baebm.dk/arbejdsomraader/almene-boliger
     sikkerhed: verificeret
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -46983,6 +47007,13 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2015/68
     - https://www.retsinformation.dk/eli/retsinfo/2016/9371
     sikkerhed: verificeret
+  - navn: Fødevare- og Veterinærklager
+    periode: fra 1. februar 2011 til 7. april 2011
+    efterfoelger: naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2011/48
+    - https://www.retsinformation.dk/eli/lta/2011/282
+    sikkerhed: verificeret
   hjemmel:
     tekst: Centret udsprang af Sekretariatet for Fødevare- og Veterinærklager (BEK nr. 58 af 6/2 2008), som fra 1/2 2011 hed Fødevare- og Veterinærklager
       (BEK nr. 48 af 19/1 2011) og fra april 2011 Fødevareministeriets Klagecenter. Opgaver og beføjelser blev fastsat i en række bekendtgørelser
@@ -56240,9 +56271,10 @@ nodes:
     - https://lex.dk/NaturErhvervstyrelsen
     sikkerhed: verificeret
   - navn: Plantedirektoratet
-    periode: – senest januar 2012 (afløst af NaturErhvervstyrelsen)
+    periode: –2011-09-30 (afløst af NaturErhvervstyrelsen)
     efterfoelger: sty-landbrugsstyrelsen
     kilder:
+    - https://www.retsinformation.dk/eli/lta/2011/952
     - https://www.retsinformation.dk/eli/lta/2012/73
     - https://www.retsinformation.dk/eli/lta/2017/946
     - https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf
@@ -58204,12 +58236,6 @@ nodes:
   domaener:
   - brand
   tidligere_navne:
-  - navn: F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere
-    periode: 1944/1985 – 2010
-    efterfoelger: tf-gasser
-    kilder:
-    - https://www.retsinformation.dk/eli/lta/2010/1444
-    sikkerhed: verificeret
   - navn: Bekendtgørelse nr. 160 af 26. april 1985 om F-gas (Flaskegas) med tekniske forskrifter af 15. juni 1985 for F-gas
     periode: 1985 – 22/12/2010
     kilder:
@@ -70413,8 +70439,9 @@ nodes:
     - https://dch.dk/om-raadet/aarsberetninger-aarsrapporter
     - https://dch.dk/files/media/document/F%C3%A6llessekretariatet%20for%20Det%20Centrale%20Handicapr%C3%A5d%20og%20Frivilligr%C3%A5det%20%C3%85rsrapport%202024%20-%20FD.pdf
     - https://dch.dk/om-raadet
+    - https://dch.dk/files/media/document/%C3%85rsberetning%20Det%20Centrale%20Handicapr%C3%A5d%202022.pdf
     sikkerhed: verificeret
-    note: Nyheder står som tekst på dch.dk; årsrapporter hentes som PDF fra siden med årsberetninger og årsrapporter.
+    note: Nyheder står som tekst på dch.dk; årsberetninger og årsrapporter hentes som PDF fra siden med årsberetninger og årsrapporter.
   identifikatorer:
     kilder:
     - https://www.dch.dk/
@@ -72516,8 +72543,10 @@ nodes:
   - transport
   tidligere_navne: []
   hjemmel:
-    tekst: 'Jernbaneloven § 16, stk. 1: Banedanmark forvalter statens jernbaneinfrastruktur, jf. dog lovens kapitel 7 a om S-banen. Opgaver og
-      beføjelser i BEK 855/2023 (hjemlet i jernbaneloven §§ 102, 112 og 113).'
+    tekst: 'Jernbaneloven § 16, stk. 1: Banedanmark forvalter statens jernbaneinfrastruktur, jf. dog lovens kapitel 7 a om S-banen. Efter § 3,
+      stk. 2, i LOV nr. 1785 af 29/12/2025 er Banedanmark dog fortsat infrastrukturforvalter på S-banen, indtil Trafikstyrelsen har udstedt sikkerhedsgodkendelse
+      til DSB, Banedanmarks egen godkendelse på S-banen er ophørt, og Banedanmark har fået certifikat efter jernbanelovens § 39 d, stk. 4. Opgaver
+      og beføjelser i BEK 855/2023 (hjemlet i jernbaneloven §§ 102, 112 og 113).'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2023/1091
     - https://www.retsinformation.dk/eli/lta/2025/1785
@@ -79756,9 +79785,11 @@ nodes:
   adgang:
     vaerdier:
     - HTML
-    note: Udgivelsesside med link til hver årgang.
+    - PDF
+    note: Udgivelsesside med link til hver årgang; årsrapporterne og de tidligere årsberetninger hentes som PDF.
     kilder:
     - https://politiklagemyndigheden.dk/aarsberetning-og-statistik/
+    - https://politiklagemyndigheden.dk/wp-content/uploads/2026/05/Aarsrapport-2025-for-Politiklagemyndigheden-og-Bevismiddeltilsynet.pdf
     sikkerhed: verificeret
   identifikatorer:
     andet: Pr. årgang (årsberetninger 2012-2025).
@@ -100323,11 +100354,13 @@ nodes:
   tidligere_navne: []
   hjemmel:
     tekst: 'Patentlovens § 69, stk. 1 (LBK nr. 90 af 29/01/2019): erhvervsministeren fastsætter regler om Patenttidendes udgivelse og indhold.
-      Designlovens § 49 (LBK nr. 89 af 29/01/2019) giver tilsvarende hjemmel for Dansk Designtidende.'
+      Brugsmodellovens § 64, stk. 1 (LBK nr. 91 af 29/01/2019), og designlovens § 49 (LBK nr. 89 af 29/01/2019) giver tilsvarende hjemmel for
+      Brugsmodeltidende og Dansk Designtidende.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2019/90
     - https://www.retsinformation.dk/eli/lta/2019/89
     - https://tidender.dkpto.dk/
+    - https://www.retsinformation.dk/eli/lta/2019/91
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -100340,10 +100373,10 @@ nodes:
     - https://www.dkpto.dk/lovstof/tidender
     sikkerhed: verificeret
   url:
-    vaerdi: https://www.dkpto.dk/lovstof/tidender
+    vaerdi: https://tidender.dkpto.dk/
     kilder:
-    - https://www.dkpto.dk/lovstof/tidender
-    sikkerhed: sandsynlig
+    - https://tidender.dkpto.dk/
+    sikkerhed: verificeret
   adgang:
     vaerdier:
     - PDF
@@ -105618,10 +105651,12 @@ nodes:
   - forsvar
   tidligere_navne: []
   hjemmel:
-    tekst: 'Bekendtgørelse om Forsvarets masteruddannelse i militære studier § 23, stk. 4 (BEK nr. 1231 af 21/11/2014): gældende studieordning
-      skal være offentligt tilgængelig på Forsvarsakademiets hjemmeside. Reglen gælder masteruddannelsen.'
+    tekst: 'Bekendtgørelse om Forsvarets masteruddannelse i militære studier § 23, stk. 4 (BEK nr. 1231 af 21/11/2014), og bekendtgørelse om Forsvarets
+      militære diplomuddannelse § 20, stk. 4 (BEK nr. 927 af 29/07/2015): gældende studieordning skal være offentligt tilgængelig på Forsvarsakademiets
+      hjemmeside. Reglerne gælder masteruddannelsen og diplomuddannelsen.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2014/1231
+    - https://www.retsinformation.dk/eli/lta/2015/927
     sikkerhed: verificeret
   dokumenttyper:
     liste:
@@ -120410,9 +120445,10 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Siden viser referater fra møder afholdt 2024-2026.
+    kilder:
+    - https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/muslingeudvalget
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Rådgivende udvalg; afgiver rådgivning, ikke afgørelser. Fiskeriet hører siden juni 2026 under Miljøministeriet, selv om lovteksten nævner
     fødevareministeren.
@@ -120444,10 +120480,12 @@ nodes:
   adgang:
     vaerdier:
     - HTML
+    - PDF
     kilder:
     - https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/7-udvalget
+    - https://mst.dk/media/qvsnnnwe/referat-af-7-udvalgsmoede-d-10-december-2025-002.pdf
     sikkerhed: verificeret
-    note: Referater, forretningsorden og medlemsliste står på en liste på Miljøstyrelsens side om udvalget.
+    note: Referater, forretningsorden og medlemsliste står på en liste på Miljøstyrelsens side om udvalget og hentes som PDF.
   identifikatorer:
     kilder:
     - https://mst.dk/media/qvsnnnwe/referat-af-7-udvalgsmoede-d-10-december-2025-002.pdf
@@ -126476,8 +126514,9 @@ nodes:
   identifikatorer:
     kilder:
     - https://www.kb.dk/om-os
+    - https://www.kb.dk/om-os/kontakt/fakturering
     sikkerhed: verificeret
-    andet: EAN 5798000795297
+    andet: CVR-nr. 28988842, EAN 5798000795297
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -126641,10 +126680,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Bestyrelsen aflægger årligt regnskab og beretning (lov om eliteidræt § 3).
     versionshistorik: Udgivelsesoversigten kan filtreres på årene 2013-2026.
     kilder:
     - https://www.teamdanmark.dk/presse/udgivelser
+    - https://www.retsinformation.dk/eli/lta/2013/1155
     sikkerhed: verificeret
   krydsref_moenstre: []
   note: ''
@@ -136118,7 +136158,7 @@ nodes:
   navn: Jordkøbsnævnene
   type: nævn
   ministerium: min-natur-og-dyrevelfaerd
-  status: ukendt
+  status: aktiv
   domaener:
   - foedevarer
   tidligere_navne: []
@@ -136160,10 +136200,10 @@ nodes:
     sikkerhed: ukendt
   krydsref_moenstre:
   - Jordkøbsnævnet i [kommune] Kommune
-  note: 'Dækker de kommunalt oprettede nævn under ét. BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg Kommuner; kommunernes sider om råd
-    og nævn viser ingen jordkøbsnævn 23/12/2026, så det er ikke afklaret, om noget nævn er i funktion. Klagevejen er ikke afklaret: BEK 1220/2007
-    § 25 peger på det nedlagte Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, på ministeren og § 27 a på Miljø- og Fødevareklagenævnet,
-    hvis ikke andet er fastsat.'
+  note: 'Dækker de kommunalt oprettede nævn under ét. BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg Kommuner. Sønderborg Kommunes side
+    om råd, nævn og udvalg viser et jordkøbsnævn med medlemmer udpeget af byrådet; det er ikke afklaret, om nævnet i Tønder er i funktion. Klagevejen
+    er ikke afklaret: BEK 1220/2007 § 25 peger på det nedlagte Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, på ministeren
+    og § 27 a på Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat.'
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -136410,9 +136450,10 @@ nodes:
     - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
     sikkerhed: verificeret
   url:
-    vaerdi: ikke fundet
-    kilder: []
-    sikkerhed: ukendt
+    vaerdi: https://www.feriehusklage.dk/
+    kilder:
+    - https://www.feriehusklage.dk/
+    sikkerhed: verificeret
   adgang:
     vaerdier:
     - HTML
@@ -136445,8 +136486,8 @@ nodes:
     vaerdi: 2
     besvaer: 3
     begrundelse: Tvister om leje af feriebolig grænser op til lejeret, men få sager.
-  note: Nævnenes Hus' liste angiver www.ankenaevnferiehus.dk, som ikke svarede den 23/12/2026. Udvalgte afgørelser og årsberetninger ligger på
-    www.feriehusklage.dk. Vedtægterne er ikke efterprøvet (se huller).
+  note: Nævnets websted er www.feriehusklage.dk, som også har udvalgte afgørelser og årsberetninger. Nævnenes Hus' liste angiver i stedet www.ankenaevnferiehus.dk,
+    som ikke svarede den 23/12/2026. Vedtægterne er ikke efterprøvet (se huller).
 - id: org-ankenaevnet-for-hotel-restaurant-og-turisme
   navn: Ankenævnet for Hotel, Restaurant og Turisme
   type: privat-organisation
@@ -136622,9 +136663,11 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: statistik over afsagte kendelser for 1990-2025 og årsrapporter for 2015-2025
+    kilder:
+    - https://www.ejendomsmaeglernaevnet.dk/om-naevnet/statistik-og-arsrapporter
+    - https://www.ejendomsmaeglernaevnet.dk/erhvervsdrivende-som-ikke-har-efterlevet-naevnets-kendelser
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Klagenævnet for Ejendomsformidling
   ingest:
@@ -143441,17 +143484,6 @@ edges:
   - https://www.retsinformation.dk/eli/lta/2026/514
   - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
   sikkerhed: verificeret
-  domaener:
-  - kritik:byggeri-bolig
-- type: henviser_til
-  from: bek-ressortoverfoersel-bolig-2026
-  to: lov-lejeloven
-  beskrivelse: BEK 514/2026 § 11 overfører sagsområdet 'privat udlejning' til Børne-, Ældre- og Boligministeriet; lejeloven er ikke nævnt ved
-    navn.
-  kilder:
-  - https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11
-  - https://www.retsinformation.dk/eli/lta/2026/514
-  sikkerhed: sandsynlig
   domaener:
   - kritik:byggeri-bolig
 - type: henviser_til
@@ -150599,21 +150631,6 @@ edges:
   - natur-vand-kyst
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
-    felter:
-    - beskrivelse
-- type: implementerer_EU
-  from: lov-miljoebeskyttelsesloven
-  to: eu-dir-2002-49
-  beskrivelse: Via støjbekendtgørelsen BEK 2092 af 18/11/2021 (hjemmel MBL § 14 a; bek-stoejkortlaegning); om den stadig er gældende, er ikke
-    bekræftet.
-  kilder:
-  - https://www.retsinformation.dk/eli/lta/2021/2092/pdf
-  - https://www.retsinformation.dk/eli/lta/2026/842
-  sikkerhed: sandsynlig
-  domaener:
-  - eu
-  proveniens:
-  - fil: raw/populate/2026-12-24-jga-614.json
     felter:
     - beskrivelse
 - type: implementerer_EU
@@ -184370,6 +184387,16 @@ edges:
   domaener:
   - kommunalt
   - plan
+- type: klageinstans
+  from: sty-uddannelses-og-forskningsstyrelsen
+  to: raad-akkrediteringsraadet
+  beskrivelse: 'BEK nr. 1043 af 19/08/2025 § 11: for uddannelsesinstitutioner under Kulturministeriet kan parterne inden 14 dage klage over retlige
+    spørgsmål ved Akkrediteringsrådets afgørelser til Uddannelses- og Forskningsstyrelsen.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/1043
+  sikkerhed: verificeret
+  domaener:
+  - forskning-videregaaende
 huller:
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
@@ -188467,13 +188494,14 @@ huller:
     - beskrivelse
 - emne: Jordkøbsnævnene
   type: ikke-fundet
-  beskrivelse: 'Nævnene er med i registeret (naevn-jordkoebsnaevn) med kommunalt tilsyn. Ressorten (Ministeriet for Natur og Dyrevelfærd efter
+  beskrivelse: Nævnene er med i registeret (naevn-jordkoebsnaevn) med kommunalt tilsyn. Ressorten (Ministeriet for Natur og Dyrevelfærd efter
     BEK 514/2026) er kun sandsynlig. Ikke afklaret er også klageinstansen i dag. BEK 1220/2007 § 25 siger stadig Direktoratet for FødevareErhverv,
     jordfordelingslovens § 27, stk. 1, siger ministeren, og § 27 a (fra 1/2/2017) siger Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat
     i loven eller regler. For nævnet taler, at BEK 513/2015 (historisk) lod Fødevareministeriets Klagecenter behandle klager over afgørelser efter
-    jordfordelingslovens § 27, stk. 1. BEK 1273/2017 (Landbrugsstyrelsens opgaver) nævner ikke jordkøbsnævn i klagereglerne (§§ 16-19). Heller
-    ikke afklaret: om noget nævn er i funktion; BEK 987/2008 bemyndiger Tønder og Sønderborg, men kommunernes sider om råd og nævn viser intet.
-    Kun en ændret BEK 1220, en klagevejledning eller et svar fra Styrelsen for Grøn Arealomlægning og Vandmiljø kan afgøre det.'
+    jordfordelingslovens § 27, stk. 1. BEK 1273/2017 (Landbrugsstyrelsens opgaver) nævner ikke jordkøbsnævn i klagereglerne (§§ 16-19). BEK 987/2008
+    bemyndiger nævnene i Tønder og Sønderborg. Sønderborg Kommunes side om råd, nævn og udvalg viser et jordkøbsnævn med medlemmer udpeget af
+    byrådet; det er ikke afklaret, om nævnet i Tønder er i funktion. Kun en ændret BEK 1220, en klagevejledning eller et svar fra Styrelsen for
+    Grøn Arealomlægning og Vandmiljø kan afgøre det.
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/lta/2007/1220
@@ -190722,14 +190750,15 @@ huller:
     - beskrivelse
 - emne: 'Tidender og PVSonline: vilkår, nummersystem og websted'
   type: uklart
-  beskrivelse: Vilkår og nummerering for PVSonline er angivet. Der er ikke fundet vilkår for genbrug af Tidender, en beskrivelse af nummersystemet
-    i Tidender eller en sikker adresse på arkivet med de ældre tidender. Nyere publiceringer ligger på tidender2.dkpto.dk.
+  beskrivelse: Vilkår og nummerering for PVSonline er angivet. Arkivet med de ældre tidender ligger på tidender.dkpto.dk, og nyere publiceringer
+    ligger på tidender2.dkpto.dk. Der er ikke fundet vilkår for genbrug af Tidender eller en beskrivelse af nummersystemet i Tidender.
   noder:
   - kilde-dkpto-tidender
   - kilde-dkpto-pvsonline
   kilder:
   - https://www.dkpto.dk/lovstof/tidender
   - https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline
+  - https://tidender.dkpto.dk/
   domaener:
   - erhvervsret
   oprindelige_emner:
@@ -190895,8 +190924,9 @@ huller:
 - emne: 'Hvem afgør klager over Akkrediteringsrådet: departementet eller Uddannelses- og Forskningsstyrelsen'
   type: uklart
   beskrivelse: BEK nr. 341 af 25/02/2026 § 10 delegerer ministerens beføjelser efter akkrediteringsloven til styrelsen, og klagekompetencen efter
-    lovens § 28 er ikke set blandt undtagelserne i stk. 2. Akkrediteringsrådets klagevejledning fra 2026 sender klagen til ministeriet. Klageinstansen
-    følger klagevejledningen og er derfor sandsynlig.
+    lovens § 28 er ikke set blandt undtagelserne i stk. 2. Akkrediteringsrådets klagevejledning fra 2026 sender klagen til ministeriet. For uddannelsesinstitutioner
+    under Kulturministeriet sender BEK nr. 1043 af 19/08/2025 § 11 klagen til styrelsen, mens klagevejledningen også dér nævner ministeriet. Ministeriet
+    som klageinstans følger klagevejledningen og er derfor sandsynligt.
   noder:
   - raad-akkrediteringsraadet
   - min-forskning-uddannelse-og-digitalisering
@@ -190904,6 +190934,7 @@ huller:
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/341
   - https://akkrediteringsraadet.dk/wp-content/filer/Klagevejledning2026.pdf
+  - https://www.retsinformation.dk/eli/lta/2025/1043
   domaener:
   - forskning-videregaaende
   oprindelige_emner:
@@ -191409,12 +191440,13 @@ huller:
     - beskrivelse
 - emne: Boligkommissioner i praksis
   type: ikke-fundet
-  beskrivelse: Der er ikke fundet nogen side fra en kommune, som i dag har nedsat en boligkommission efter byfornyelseslovens § 81. Der er ikke
-    angivet en adresse.
+  beskrivelse: Sønderborg Kommunes side om råd, nævn og udvalg viser en boligkommission med 9 medlemmer valgt af byrådet. Der er ikke fundet nogen
+    samlet oversigt over, hvilke andre kommuner der har nedsat en boligkommission.
   noder:
   - naevn-boligkommissioner
   kilder:
   - https://www.retsinformation.dk/eli/lta/2021/794
+  - https://sonderborgkommune.dk/raad-naevn-udvalg
   domaener:
   - bolig
   - kommunalt
@@ -192496,8 +192528,9 @@ huller:
     felter:
     - beskrivelse
 - emne: Identifikatorer for de autoriserede stednavne
-  type: uklart
-  beskrivelse: Excel-filen er ikke åbnet, så det er ikke afklaret, om navnene har en fast identifikator.
+  type: ikke-fundet
+  beskrivelse: Udvalgets Excel-fil med versionen fra 30.05.2023 har kolonnerne Autoriseret form, Lokalitetstype, Beliggenhed sogn, Sognekode,
+    Beliggenhed kommune, Kommunekode, Beliggenhed region og Regionskode. Der er ingen kolonne med en fast identifikator for det enkelte stednavn.
   noder:
   - kilde-autoriserede-stednavne
   kilder:
@@ -192881,12 +192914,13 @@ huller:
   - Genbrugsvilkår for Det Veterinære Sundhedsråds sagsarkiv
 - emne: 'Ankenævnet for Feriehusudlejning: hjemmeside, vedtægter og afgørelser'
   type: uklart
-  beskrivelse: Nævnenes Hus' liste angiver www.ankenaevnferiehus.dk, men siden svarede ikke 23/12/2026. Udvalgte afgørelser og årsberetninger
-    ligger på www.feriehusklage.dk. Nævnets egen adresse, vedtægterne og et nummersystem er ikke efterprøvet; prøv adressen igen.
+  beskrivelse: Nævnets websted er www.feriehusklage.dk, som også har udvalgte afgørelser og årsberetninger. Nævnenes Hus' liste angiver i stedet
+    www.ankenaevnferiehus.dk, som ikke svarede 23/12/2026. Vedtægterne og et nummersystem er ikke efterprøvet.
   noder:
   - org-ankenaevnet-for-feriehusudlejning
   kilder:
   - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
+  - https://www.feriehusklage.dk/
   domaener:
   - forbruger-konkurrence
   oprindelige_emner:

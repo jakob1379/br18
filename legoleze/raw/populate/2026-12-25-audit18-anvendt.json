@@ -5692,5 +5692,485 @@
   "fra": null,
   "til": "Hvem der er udsteder (2026-12-25): en forskrift har den myndighed som udsteder, den er underskrevet i, og en dokumentkilde den, der driver eller udgiver den; reglen står i beskrivelsen af kanttypen udsteder. De 14 påstande, som en officiel side modsagde, og de andre udstederkanter, der stred mod reglen, er lagt frem med ordrette citater og læst af en anden læser; begge læsere er sprogmodeller. 25 kanter er fjernet, efter at det, de fortalte, er skrevet ind dér, hvor det hører til, og 4 er flyttet til underskriftsstedet. 2 kanter er hævet til verificeret. 4 forslag er afvist af den anden læser og ikke ført ind, så de kanter står som før og skal ses efter igen: Geodatastyrelsen til Datafordeleren, regionerne til DK-Jord, kommunerne til Digital Miljøadministration og Epidemikommissionen til sine indstillinger. 3 spørgsmål venter på ejeren: nævn og råd, hvis dokumenter ligger på en andens websted, driften af fredningsnaevn.dk og hjemlen for bekendtgørelsen fra 2000 om pengeinstitutters kreditoplysninger. Registry'et gik fra 3.837 til 3.812 kanter (3.720 til 3.710 verificeret og 117 til 102 sandsynlig) og fra 368 til 365 huller.",
   "belaeg": []
+ },
+ {
+  "id": "a18-0538",
+  "batch": "sidefund",
+  "element": "sty-landbrugsstyrelsen",
+  "felt": "tidligere_navne[Plantedirektoratet]",
+  "aendring": "Slutdatoen er rettet til dagen før, NaturErhvervstyrelsens opgavebekendtgørelse trådte i kraft",
+  "fra": {
+   "navn": "Plantedirektoratet",
+   "periode": "– senest januar 2012 (afløst af NaturErhvervstyrelsen)",
+   "efterfoelger": "sty-landbrugsstyrelsen",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2012/73",
+    "https://www.retsinformation.dk/eli/lta/2017/946",
+    "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "navn": "Plantedirektoratet",
+   "periode": "–2011-09-30 (afløst af NaturErhvervstyrelsen)",
+   "efterfoelger": "sty-landbrugsstyrelsen",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2011/952",
+    "https://www.retsinformation.dk/eli/lta/2012/73",
+    "https://www.retsinformation.dk/eli/lta/2017/946",
+    "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2011/952"
+  ]
+ },
+ {
+  "id": "a18-2842",
+  "batch": "sidefund",
+  "element": "lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2002-49",
+  "felt": "kant",
+  "aendring": "Kanten er fjernet: loven nævner ikke direktivet; støjkortlægningsbekendtgørelsen gennemfører det og har sin egen kant",
+  "fra": {
+   "type": "implementerer_EU",
+   "from": "lov-miljoebeskyttelsesloven",
+   "to": "eu-dir-2002-49",
+   "beskrivelse": "Via støjbekendtgørelsen BEK 2092 af 18/11/2021 (hjemmel MBL § 14 a; bek-stoejkortlaegning); om den stadig er gældende, er ikke bekræftet.",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2021/2092/pdf",
+    "https://www.retsinformation.dk/eli/lta/2026/842"
+   ],
+   "sikkerhed": "sandsynlig",
+   "domaener": [
+    "eu"
+   ],
+   "proveniens": [
+    {
+     "fil": "raw/populate/2026-12-24-jga-614.json",
+     "felter": [
+      "beskrivelse"
+     ]
+    }
+   ]
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/842",
+   "https://www.retsinformation.dk/eli/lta/2021/2092"
+  ]
+ },
+ {
+  "id": "a18-2811",
+  "batch": "sidefund",
+  "element": "bek-ressortoverfoersel-bolig-2026|henviser_til|lov-lejeloven",
+  "felt": "kant",
+  "aendring": "Kanten er fjernet: bekendtgørelsen nævner ikke lejeloven",
+  "fra": {
+   "type": "henviser_til",
+   "from": "bek-ressortoverfoersel-bolig-2026",
+   "to": "lov-lejeloven",
+   "beskrivelse": "BEK 514/2026 § 11 overfører sagsområdet 'privat udlejning' til Børne-, Ældre- og Boligministeriet; lejeloven er ikke nævnt ved navn.",
+   "kilder": [
+    "https://www.lovguiden.dk/loven/sager-vedrørende-gevinstgivende-spilleautomater/11",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ],
+   "sikkerhed": "sandsynlig",
+   "domaener": [
+    "kritik:byggeri-bolig"
+   ]
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ]
+ },
+ {
+  "id": "a18-0001",
+  "batch": "sidefund",
+  "element": "bek-affald",
+  "felt": "tidligere_navne[Tidligere affaldsbekendtgørelse udstedt af Miljø(- og Ligestillings)ministeriet]",
+  "aendring": "Dubletten er fjernet; samme bekendtgørelse står i posten med nummer og dato",
+  "fra": {
+   "navn": "Tidligere affaldsbekendtgørelse udstedt af Miljø(- og Ligestillings)ministeriet",
+   "periode": "– ophævet 2026-11-08",
+   "efterfoelger": "bek-affald",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1749",
+    "https://www.retsinformation.dk/eli/lta/2026/810"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2024/1749"
+  ]
+ },
+ {
+  "id": "a18-0001",
+  "batch": "sidefund",
+  "element": "bek-affald",
+  "felt": "tidligere_navne[BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)]",
+  "aendring": "Dagen for ophævelsen er sat ind fra den fjernede post",
+  "fra": {
+   "navn": "BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)",
+   "periode": "2025-01-01 – ophævet ved BEK nr. 810 af 22/09/2026 § 74",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1749",
+    "https://www.retsinformation.dk/eli/lta/2026/810"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "navn": "BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)",
+   "periode": "2025-01-01 – ophævet ved BEK nr. 810 af 22/09/2026 § 74 fra 2026-11-08",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1749",
+    "https://www.retsinformation.dk/eli/lta/2026/810"
+   ],
+   "sikkerhed": "verificeret",
+   "efterfoelger": "bek-affald"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2024/1749"
+  ]
+ },
+ {
+  "id": "a18-0006",
+  "batch": "sidefund",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016]",
+  "aendring": "Dubletten er fjernet; samme bekendtgørelse står i posten med fuld titel",
+  "fra": {
+   "navn": "ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016",
+   "periode": "2016 – 1. juli 2022",
+   "efterfoelger": "bek-atex-produkter",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2022/811",
+    "https://www.retsinformation.dk/eli/lta/2026/484"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/289",
+   "https://www.retsinformation.dk/eli/lta/2022/811",
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ]
+ },
+ {
+  "id": "a18-0006",
+  "batch": "sidefund",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)]",
+  "aendring": "Perioden har dagene for ikrafttræden og ophævelse",
+  "fra": {
+   "navn": "Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)",
+   "periode": "2016 – 01/07/2022 (ophævet fra 1. juli 2022 ved BEK nr. 811 af 03/06/2022)",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2016/289",
+    "https://www.retsinformation.dk/eli/lta/2022/811"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "navn": "Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)",
+   "periode": "2016-04-20 – ophævet ved BEK nr. 811 af 03/06/2022 § 42 fra 2022-07-01",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2016/289",
+    "https://www.retsinformation.dk/eli/lta/2022/811"
+   ],
+   "sikkerhed": "verificeret",
+   "efterfoelger": "bek-atex-produkter"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/289",
+   "https://www.retsinformation.dk/eli/lta/2022/811",
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ]
+ },
+ {
+  "id": "a18-0024",
+  "batch": "sidefund",
+  "element": "bek-godkendelse",
+  "felt": "tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)]",
+  "aendring": "Navnet har nu alle 14 hovedbekendtgørelser fra perioden",
+  "fra": {
+   "navn": "BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)",
+   "periode": "2012 – 2024",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1027",
+    "https://www.retsinformation.dk/api/pdf/190149",
+    "https://www.retsinformation.dk/api/pdf/223906"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "navn": "BEK nr. 486 af 25/05/2012, BEK nr. 1454 af 20/12/2012, BEK nr. 669 af 18/06/2014, BEK nr. 1447 af 02/12/2015, BEK nr. 514 af 27/05/2016, BEK nr. 1517 af 07/12/2016, BEK nr. 725 af 06/06/2017, BEK nr. 1458 af 12/12/2017, BEK nr. 1317 af 20/11/2018, BEK nr. 1534 af 09/12/2019, BEK nr. 2255 af 29/12/2020, BEK nr. 1394 af 21/06/2021, BEK nr. 2080 af 15/11/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)",
+   "periode": "2012 – 2024",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2012/1454",
+    "https://www.retsinformation.dk/eli/lta/2014/669",
+    "https://www.retsinformation.dk/eli/lta/2015/1447",
+    "https://www.retsinformation.dk/eli/lta/2016/514",
+    "https://www.retsinformation.dk/eli/lta/2016/1517",
+    "https://www.retsinformation.dk/eli/lta/2017/725",
+    "https://www.retsinformation.dk/eli/lta/2017/1458",
+    "https://www.retsinformation.dk/eli/lta/2018/1317",
+    "https://www.retsinformation.dk/eli/lta/2019/1534",
+    "https://www.retsinformation.dk/eli/lta/2020/2255",
+    "https://www.retsinformation.dk/eli/lta/2021/1394",
+    "https://www.retsinformation.dk/eli/lta/2021/2080",
+    "https://www.retsinformation.dk/eli/lta/2023/1083",
+    "https://www.retsinformation.dk/eli/lta/2024/1027",
+    "https://www.retsinformation.dk/api/pdf/190149",
+    "https://www.retsinformation.dk/api/pdf/223906"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2012/1454",
+   "https://www.retsinformation.dk/eli/lta/2014/669",
+   "https://www.retsinformation.dk/eli/lta/2015/1447",
+   "https://www.retsinformation.dk/eli/lta/2016/514",
+   "https://www.retsinformation.dk/eli/lta/2016/1517",
+   "https://www.retsinformation.dk/eli/lta/2017/725",
+   "https://www.retsinformation.dk/eli/lta/2017/1458",
+   "https://www.retsinformation.dk/eli/lta/2018/1317",
+   "https://www.retsinformation.dk/eli/lta/2019/1534",
+   "https://www.retsinformation.dk/eli/lta/2020/2255",
+   "https://www.retsinformation.dk/eli/lta/2021/1394",
+   "https://www.retsinformation.dk/eli/lta/2021/2080",
+   "https://www.retsinformation.dk/eli/lta/2023/1083",
+   "https://www.retsinformation.dk/eli/lta/2024/1027"
+  ]
+ },
+ {
+  "id": "a18-0597",
+  "batch": "sidefund",
+  "element": "tf-gasser",
+  "felt": "tidligere_navne[F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere]",
+  "aendring": "Samleposten er fjernet; de to bekendtgørelser står hver for sig",
+  "fra": {
+   "navn": "F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere",
+   "periode": "1944/1985 – 2010",
+   "efterfoelger": "tf-gasser",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2010/1444"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2010/1444"
+  ]
+ },
+ {
+  "id": "a18-0038",
+  "batch": "sidefund",
+  "element": "bek-plandata",
+  "felt": "tidligere_navne[BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024]",
+  "aendring": "Dubletten er fjernet; samme bekendtgørelse står i posten med fuld titel. Ændringen i 2024 står i noten",
+  "fra": {
+   "navn": "BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024",
+   "periode": "2018 – ca. 2025",
+   "efterfoelger": "bek-plandata",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2018/1191",
+    "https://www.retsinformation.dk/eli/lta/2025/508"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2018/1191",
+   "https://www.retsinformation.dk/eli/lta/2025/508"
+  ]
+ },
+ {
+  "id": "a18-0033",
+  "batch": "sidefund",
+  "element": "bek-kraeftrisiko",
+  "felt": "tidligere_navne[BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen), ændret ved BEK nr. 363 af 18/04/2016, BEK nr. 255 af 19/03/2019 og BEK nr. 1478 af 13/12/2019]",
+  "aendring": "Bekendtgørelsen trådte i kraft 1. januar 2016",
+  "fra": {
+   "navn": "BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen), ændret ved BEK nr. 363 af 18/04/2016, BEK nr. 255 af 19/03/2019 og BEK nr. 1478 af 13/12/2019",
+   "periode": "2015 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1795",
+    "https://www.retsinformation.dk/eli/lta/2023/822",
+    "https://www.ft.dk/samling/20191/almdel/BEU/bilag/43/2101332.pdf",
+    "https://www.retsinformation.dk/eli/retsinfo/2019/9511/pdf",
+    "https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-om-arbejdsmiljo/2024/5/reproduktionsskadelige-stoffer-nu-omfattet-af-kraftbekendtgorelse/"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "navn": "BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen), ændret ved BEK nr. 363 af 18/04/2016, BEK nr. 255 af 19/03/2019 og BEK nr. 1478 af 13/12/2019",
+   "periode": "2016 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1795",
+    "https://www.retsinformation.dk/eli/lta/2023/822",
+    "https://www.ft.dk/samling/20191/almdel/BEU/bilag/43/2101332.pdf",
+    "https://www.retsinformation.dk/eli/retsinfo/2019/9511/pdf",
+    "https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-om-arbejdsmiljo/2024/5/reproduktionsskadelige-stoffer-nu-omfattet-af-kraftbekendtgorelse/"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1795",
+   "https://www.retsinformation.dk/eli/lta/2023/822"
+  ]
+ },
+ {
+  "id": "a18-0104",
+  "batch": "sidefund",
+  "element": "fond-landsbyggefonden",
+  "felt": "note",
+  "aendring": "Noten henviser til loven i stedet for til uofficielle kilder",
+  "fra": "Hjemlen i almenboligloven kapitel 6, § 76, er verificeret via Lovguiden (LBK 207/2026) og danskelove. Ressorten ligger hos Børne-, Ældre- og Boligministeriet, som fik almene boliger overført fra Social- og Boligministeriet (BEK 514/2026 § 11). Der er ikke fundet en særskilt bestemmelse om generelt ministertilsyn med fonden; ministerens kontrol sker gennem godkendelse af vedtægter og lån samt § 78, stk. 8. Klageadgangen over fondens afgørelser er ikke undersøgt.",
+  "til": "Hjemlen står i almenboligloven kapitel 6, § 76 (LBK 207/2026). Ressorten ligger hos Børne-, Ældre- og Boligministeriet, som fik almene boliger overført fra Social- og Boligministeriet (BEK 514/2026 § 11). Der er ikke fundet en særskilt bestemmelse om generelt ministertilsyn med fonden; ministerens kontrol sker gennem godkendelse af vedtægter og lån samt § 78, stk. 8. Klageadgangen over fondens afgørelser er ikke undersøgt.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://baebm.dk/arbejdsomraader/almene-boliger"
+  ]
+ },
+ {
+  "id": "a18-0104",
+  "batch": "sidefund",
+  "element": "fond-landsbyggefonden",
+  "felt": "baseline",
+  "aendring": "Ministeriets egen side er tilføjet som kilde",
+  "fra": {
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/207",
+    "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/207",
+    "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "https://baebm.dk/arbejdsomraader/almene-boliger"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://baebm.dk/arbejdsomraader/almene-boliger"
+  ]
+ },
+ {
+  "id": "a18-2550",
+  "batch": "sidefund",
+  "element": "naevn-jordkoebsnaevn",
+  "felt": "status",
+  "aendring": "Sønderborg Kommunes side viser et jordkøbsnævn",
+  "fra": "ukendt",
+  "til": "aktiv",
+  "belaeg": [
+   "https://sonderborgkommune.dk/raad-naevn-udvalg"
+  ]
+ },
+ {
+  "id": "a18-2550",
+  "batch": "sidefund",
+  "element": "naevn-jordkoebsnaevn",
+  "felt": "note",
+  "aendring": "Noten følger det, Sønderborg Kommunes side viser",
+  "fra": "Dækker de kommunalt oprettede nævn under ét. BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg Kommuner; kommunernes sider om råd og nævn viser ingen jordkøbsnævn 23/12/2026, så det er ikke afklaret, om noget nævn er i funktion. Klagevejen er ikke afklaret: BEK 1220/2007 § 25 peger på det nedlagte Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, på ministeren og § 27 a på Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat.",
+  "til": "Dækker de kommunalt oprettede nævn under ét. BEK 987/2008 bemyndiger nævnene i Tønder og Sønderborg Kommuner. Sønderborg Kommunes side om råd, nævn og udvalg viser et jordkøbsnævn med medlemmer udpeget af byrådet; det er ikke afklaret, om nævnet i Tønder er i funktion. Klagevejen er ikke afklaret: BEK 1220/2007 § 25 peger på det nedlagte Direktoratet for FødevareErhverv, jordfordelingslovens § 27, stk. 1, på ministeren og § 27 a på Miljø- og Fødevareklagenævnet, hvis ikke andet er fastsat.",
+  "belaeg": [
+   "https://sonderborgkommune.dk/raad-naevn-udvalg"
+  ]
+ },
+ {
+  "id": "a18-2565",
+  "batch": "sidefund",
+  "element": "org-ankenaevnet-for-feriehusudlejning",
+  "felt": "note",
+  "aendring": "Noten følger det websted, der er fundet",
+  "fra": "Nævnenes Hus' liste angiver www.ankenaevnferiehus.dk, som ikke svarede den 23/12/2026. Udvalgte afgørelser og årsberetninger ligger på www.feriehusklage.dk. Vedtægterne er ikke efterprøvet (se huller).",
+  "til": "Nævnets websted er www.feriehusklage.dk, som også har udvalgte afgørelser og årsberetninger. Nævnenes Hus' liste angiver i stedet www.ankenaevnferiehus.dk, som ikke svarede den 23/12/2026. Vedtægterne er ikke efterprøvet (se huller).",
+  "belaeg": [
+   "https://www.feriehusklage.dk/"
+  ]
+ },
+ {
+  "id": "a18-3035",
+  "batch": "sidefund",
+  "element": "katalog lta-1986-641",
+  "felt": "ministerium",
+  "aendring": "Dokumentet er knyttet til et opslag i registry'et med et ressort, og det går forud for den maskinelle klassifikation; ressortkanten i kataloget er rettet på samme måde",
+  "fra": {
+   "vaerdi": "min-statsministeriet",
+   "sikkerhed": "sandsynlig",
+   "metode": "haiku"
+  },
+  "til": {
+   "vaerdi": "min-justits",
+   "sikkerhed": "sandsynlig",
+   "metode": "registry",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/1986/641"
+   ],
+   "registry_kant": "min-justits|ressortansvar|lov-rigsretsloven"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/1986/641"
+  ]
+ },
+ {
+  "id": "a18-3035",
+  "batch": "sidefund",
+  "element": "katalog lta-2000-531",
+  "felt": "ministerium",
+  "aendring": "Dokumentet er knyttet til et opslag i registry'et med et ressort, og det går forud for den maskinelle klassifikation; ressortkanten i kataloget er rettet på samme måde",
+  "fra": {
+   "vaerdi": "min-skat-og-vaekst",
+   "sikkerhed": "sandsynlig",
+   "metode": "haiku"
+  },
+  "til": {
+   "vaerdi": "min-justits",
+   "sikkerhed": "verificeret",
+   "metode": "registry",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2000/531",
+    "https://www.justitsministeriet.dk/ministeriet/departementet/lovafdelingen/"
+   ],
+   "registry_kant": "min-justits|ressortansvar|bek-pengeinstitutters-kreditoplysninger"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2000/531"
+  ]
+ },
+ {
+  "id": "a18-3035",
+  "batch": "sidefund",
+  "element": "katalog lta-2015-1123",
+  "felt": "ministerium",
+  "aendring": "Dokumentet er knyttet til et opslag i registry'et med et ressort, og det går forud for den maskinelle klassifikation; ressortkanten i kataloget er rettet på samme måde",
+  "fra": {
+   "vaerdi": "min-erhverv",
+   "sikkerhed": "sandsynlig",
+   "metode": "haiku"
+  },
+  "til": {
+   "vaerdi": "min-justits",
+   "sikkerhed": "verificeret",
+   "metode": "registry",
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/departementet/civil-og-internationalafdeling/",
+    "https://www.retsinformation.dk/eli/lta/2015/1123"
+   ],
+   "registry_kant": "min-justits|ressortansvar|lov-forbrugerbeskyttelse-fast-ejendom"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1123"
+  ]
  }
 ]
