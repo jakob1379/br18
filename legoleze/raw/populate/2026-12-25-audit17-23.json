@@ -19,6 +19,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/1040",
      "citat": "finder fortsat anvendelse for jordflytninger, der er anmeldt før den 1. januar 2027."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1452",
+     "citat": "Miljø- og Fødevareministeriet Miljø- og Fødevaremin."
     }
    ]
   },
@@ -46,7 +50,7 @@
    "from": "kilde-retsinformation",
    "type": "henviser_til",
    "to": "kilde-folketingstidende",
-   "beskrivelse": "Retsinformation viser Folketingets dokumenter med eget ELI under eli/ft, bl.a. lovforslag (<samling><ciffer>L<nr>) og skriftlige fremsættelser (<samling>XX<løbenr.>), med XML-, HTML- og PDF-varianter. Også betænkninger og beretninger har eget ELI (fx 20252BB00012 og 20252SS00001).",
+   "beskrivelse": "Retsinformation viser Folketingets dokumenter med eget ELI under eli/ft, bl.a. lovforslag (<samling><ciffer>L<nr>) og skriftlige fremsættelser (<samling>XX<løbenr.>). Også betænkninger og beretninger har eget ELI (fx 20252BB00012 og 20252SS00001).",
    "belaeg": [
     {
      "url": "https://n-lex.europa.eu/n-lex/info/info-dk/index?lang=da",
@@ -142,7 +146,7 @@
    "from": "min-miljoe",
    "type": "ressortansvar",
    "to": "lov-jordforureningsloven",
-   "beskrivelse": "Miljøministeriet har ressorten for jordforureningsloven.",
+   "beskrivelse": "Miljøministeriet har ressorten. Miljøminister Maria Reumert Gjerding genfremsatte i okt. 2026 (pressemeddelelse 8/10/2026) lovforslaget om skærpede straffe efter miljøbeskyttelsesloven og jordforureningsloven med planlagt ikrafttræden 1/1/2027. Forgængeren (L 137, 2025-26) bortfaldt ved udskrivelsen af valget.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/964",
@@ -151,6 +155,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/964",
      "citat": "Bekendtgørelse af lov om forurenet jord 2026 2026-10-19 2026-11-05 2026-11-25 Valid 964 Jordforureningsloven"
+    },
+    {
+     "url": "https://mim.dk/nyheder/pressemeddelelser/2026/oktober/regeringen-vil-straffe-miljoekriminalitet-haardere",
+     "citat": "I forlængelse heraf fremsatte den tidligere regering et lovforslag om at skærpe strafniveauet for overtrædelser af miljøbeskyttelsesloven og jordforureningsloven, men lovforslaget bortfaldt pga. valgudskrivelsen. Det er det lovforslag, som regeringen nu genfremsætter."
     }
    ]
   },
@@ -238,7 +246,7 @@
    "from": "min-oekonomi-og-indenrigs",
    "type": "tilsyn",
    "to": "region-alle",
-   "beskrivelse": "Overordnet tilsynsmyndighed for tilsynet med regionerne fra 3/6/2026: Ankestyrelsen fører tilsynet (regionsloven § 30), og reglerne om indenrigsministerens tilsyn i kommunestyrelseslovens kapitel VII gælder tilsvarende (regionsloven § 31).",
+   "beskrivelse": "Ressortansvar for tilsynet med regionerne fra 3/6/2026 (indenrigsområdet). Ankestyrelsen fører tilsynet (regionsloven § 30), og reglerne i kommunestyrelseslovens kapitel VI og VII gælder tilsvarende (regionsloven § 31). Indenrigsministeren kan af egen drift tage Ankestyrelsens afgørelser op til behandling.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/514",
@@ -354,7 +362,7 @@
    "from": "min-justits",
    "type": "ressortansvar",
    "to": "sty-civilstyrelsen",
-   "beskrivelse": "Civilstyrelsen er en del af Justitsministeriet. Styrelsen blev oprettet 15/10/2004, og mål- og resultatplanen for 2024 er udgivet på justitsministeriet.dk.",
+   "beskrivelse": "Civilstyrelsen er en del af Justitsministeriet. Mål- og resultatplanen for 2024 er udgivet på justitsministeriet.dk.",
    "belaeg": [
     {
      "url": "https://www.civilstyrelsen.dk/om-os",
@@ -827,7 +835,7 @@
    "felt": "identifikatorer",
    "eli": "https://www.retsinformation.dk/eli/lta/2025/1153/pdf",
    "lovtidende": "BEK nr. 1153 af 29/09/2025",
-   "andet": "Tredje landsplandirektiv for udviklingsområder i kystnærhedszonen efter 2019 og 2021. Forslaget var i høring 15/5–10/7/2025.",
+   "andet": "Tredje landsplandirektiv for udviklingsområder i kystnærhedszonen efter 2019 og 2021.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1153",
@@ -970,7 +978,7 @@
     "HTML",
     "PDF"
    ],
-   "note": "civilstyrelsen.dk har HTML-sider for sagsområder og nyheder samt PDF-dokumenter (mål- og resultatplaner, årsrapporter) under /Media/. Mediefiler serveres også fra admin.civilstyrelsen.dk. Retsinformation og Lovtidende er særskilte kilder.",
+   "note": "civilstyrelsen.dk har HTML-sider for sagsområder og nyheder samt PDF-dokumenter (mål- og resultatplaner, årsrapporter) under /Media/. Retsinformation og Lovtidende er særskilte kilder.",
    "belaeg": [
     {
      "url": "https://www.civilstyrelsen.dk/om-os",
@@ -989,7 +997,7 @@
   {
    "id": "sty-civilstyrelsen",
    "felt": "identifikatorer",
-   "andet": "Domæne civilstyrelsen.dk (www.civilstyrelsen.dk; mediefiler også på admin.civilstyrelsen.dk). CVR-nr. 11570119.",
+   "andet": "Domæne civilstyrelsen.dk (www.civilstyrelsen.dk). CVR-nr. 11570119.",
    "belaeg": [
     {
      "url": "https://www.civilstyrelsen.dk/om-os",
@@ -1044,36 +1052,9 @@
   },
   {
    "id": "vejl-fob-myndighedsguiden",
-   "felt": "identifikatorer",
-   "andet": "Ingen formel identifikator (intet VEJ-nr. i Retsinformation). Indholdet er nummererede overblik (#1, #2 …) i to sektioner: 'Generel forvaltningsret' (fx #9 Partshøring, #10 Begrundelse) og 'Specifikke sagsområder' (fx #14 Partshøring af naboer i byggesager, #23 aktindsigtsanmodninger).",
-   "belaeg": [
-    {
-     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden",
-     "citat": "Overblik om generel forvaltningsret Overblik om specifikke sagsområder"
-    },
-    {
-     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/9-partshoering",
-     "citat": "Generel forvaltningsret #9 Partshøring"
-    },
-    {
-     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/generel-forvaltningsret/10-begrundelse",
-     "citat": "Generel forvaltningsret #10 Begrundelse"
-    },
-    {
-     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/14-partshoering-af-naboer-i-byggesager",
-     "citat": "Specifikke sagsområder #14 Partshøring af naboer i byggesager"
-    },
-    {
-     "url": "https://www.ombudsmanden.dk/find-viden/myndighedsguiden/specifikke-sagsomraader/23-afgraensning-og-indledende-sagsbehandling-af-en-aktindsigtsanmodning",
-     "citat": "#23 Afgrænsning og indledende sagsbehandling af en aktindsigtsanmodning"
-    }
-   ]
-  },
-  {
-   "id": "vejl-fob-myndighedsguiden",
    "felt": "opdatering",
    "frekvens": "Løbende, normalt to gange om året",
-   "versionshistorik": "Lanceret efteråret 2017 (præsenteret 30/10/2017) med 14 overblik og siden udvidet med flere, nu opdelt i 'Generel forvaltningsret' og 'Specifikke sagsområder'.",
+   "versionshistorik": "Lanceret i efteråret 2017 og siden udvidet med flere overblik, nu opdelt i 'Generel forvaltningsret' og 'Specifikke sagsområder'.",
    "belaeg": [
     {
      "url": "https://www.ombudsmanden.dk/find-viden/beretninger-og-andre-publikationer/artikler-offentliggjort-i-ombudsmandens-beretning/artikler-i-fob-2024/myndighedsguiden-hurtig-hjaelp-til-forvaltningsretlige-spoergsmaal",
@@ -1092,8 +1073,59 @@
      "citat": "Overblik om generel forvaltningsret Overblik om specifikke sagsområder"
     }
    ]
+  },
+  {
+   "id": "kilde-dk-jord",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Ifølge Danmarks Miljøportal er DKjord forbundet med andre systemer via webservices, så brugere kan integrere DKjord-data i egne systemer. Offentligt opslag sker via Miljøportalen/Danmarks Arealinformation, og kortlægninger vises først efter afgørelse. Jordforureningsattester (PDF) udstedes pr. matrikel. Kommunale ArcGIS REST-tjenester videreformidler V1/V2-lag (fx Vejen), og mindst ét tredjeparts-API henter data fra DKjord hver nat.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "Webservices giver adgang til Miljøportalens databaser, som fx DKjord, PULS, Rottereden og Arealeditering."
+    },
+    {
+     "url": "https://help.danskadresseapi.dk/h/danskadresseapi/api-kode/api-kode-jordforurening?lang=en",
+     "citat": "Data comes from Danmarks Miljøportal (DKjord) and is refreshed nightly."
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Danmarks Miljøportal Din indgang til data om miljøet i Danmark"
+    },
+    {
+     "url": "https://grundsalg.toender.dk/media/1xcfyncj/jordforureningsattest_5213558.pdf",
+     "citat": "Disse lokaliteter kan først findes på Danmarks Miljøportal når der er truffet afgørelse om"
+    },
+    {
+     "url": "https://gisservice.vejen.dk/arcgis/rest/services/Zpub/zpub_sql7_basis_jordforurening/MapServer/layers",
+     "citat": "DK-Jord indeholder oplysninger om hvilke arealer"
+    }
+   ]
+  },
+  {
+   "id": "min-by-land-og-kirke",
+   "felt": "tidligere_navne",
+   "navn": "Kirkeministeriet",
+   "periode": "2014–2023. Betegnelsen Kirkeministeriet er brugt siden en kgl. res. i 2014 (før: Ministeriet for Ligestilling og Kirke). Ministeriet overtog plan og landdistrikter ved kgl. res. 15/12/2022. Navneskiftet til By-, Land- og Kirkeministeriet skete ved ministerrokaden 23/11/2023, hvor Morten Dahlin blev minister for byer og landdistrikter og kirkeminister.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/554",
+     "citat": "§ 1. Betegnelsen for Ministeriet for Ligestilling og Kirke ændres til Kirkeministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+     "citat": "samt lov om planlægning (planloven), samt sager vedrørende landdistrikter, herunder LAG-ordningen (lokale aktionsgrupper), regional- og landdistriktspolitisk redegørelse samt det koordinerende ansvar for landdistriktspolitikken, overføres til Kirkeministeriet."
+    },
+    {
+     "url": "https://via.ritzau.dk/nyhedsrum/13561618/by--land-og-kirkeministeriet",
+     "citat": "Morten Dahlin (V) har siden den 23. november 2023 været minister for byer og landdistrikter, kirkeminister og minister for nordisk samarbejde."
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Sætningen om filformater er udeladt af kanten til Folketingstidende, fordi HTML og PDF ikke er vist. Ministeriets rolle i tilsynet med regionerne er beskrevet efter lovteksten; ordene overordnet tilsynsmyndighed er udeladt. Civilstyrelsens oprettelsesdato er udeladt, fordi den ikke er vist på en officiel side. Adressen admin.civilstyrelsen.dk er udeladt af Civilstyrelsens felter, fordi den ikke er vist. Datoen 30/10/2017 og antallet af overblik er udeladt af Myndighedsguidens historik, fordi de ikke er vist hos ombudsmanden. Høringsperioden for landsplandirektivet om udviklingsområder er udeladt, fordi den ikke er vist. Belæg for udstederen af BEK 1452/2015 er tilføjet. Feltet om adgang til DKjord er sat ind igen med belæg for webservices og den natlige hentning; Vejle-eksemplet og søgebemærkningen er udeladt. Kirkeministeriet er sat ind igen som tidligere navn med belæg for navneskiftet i 2014; datoen 1/12/2023 og søgebemærkningen er udeladt. Den oprindelige tekst om jordforureningsloven er sat tilbage med ministeriets egen pressemeddelelse som belæg. Myndighedsguidens identifikatorer er taget ud, fordi mærket sættes ned i hånden."
 }

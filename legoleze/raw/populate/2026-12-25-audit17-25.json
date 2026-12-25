@@ -331,7 +331,7 @@
     "PDF",
     "betalingsmur"
    ],
-   "note": "RC 017 (udarbejdet for styrelsen) ligger frit som PDF på bygningsreglementet.dk og hos Teknologisk Institut, hvor også RC 027, RC 036 og en række andre anvisninger kan hentes gratis. Ikke alle kan hentes gratis; nogle, fx 005 og 006, fås kun i papirudgave mod betaling. Rørcentrets anvisninger og rapporter kan også tilkøbes til Molios Teknikdata-abonnement.",
+   "note": "RC 017 (udarbejdet for styrelsen) ligger frit som PDF på bygningsreglementet.dk og hos Teknologisk Institut, hvor også RC 027, RC 036 og en række andre anvisninger kan hentes gratis. Ikke alle kan hentes gratis; fx 005 og 006 sælges i papirudgave. Rørcentrets anvisninger og rapporter kan også tilkøbes til Molios Teknikdata-abonnement.",
    "belaeg": [
     {
      "url": "https://www.bygningsreglementet.dk/media/4erbhjv3/rrcenteranvisning-017-legionella-a.pdf",
@@ -362,7 +362,7 @@
   {
    "id": "bv-roercenter-anvisninger",
    "felt": "identifikatorer",
-   "andet": "Løbenumre i serien Rørcenter-anvisning nr. NNN, fx 017 Legionella (2012-udgave revideret maj 2019), 027 Vandinstallationer (december 2018) og 036 Legionellamåling (maj 2026). Andre numre, fx 005, 006, 021 og 026, sælges via Molio.",
+   "andet": "Løbenumre i serien Rørcenter-anvisning nr. NNN, fx 017 Legionella (2. udgave, maj 2019), 027 Vandinstallationer (december 2018) og 036 Legionellamåling (maj 2026). Andre numre, fx 005, 006, 021 og 026, sælges via Molio.",
    "belaeg": [
     {
      "url": "https://www.teknologisk.dk/ydelser/roercenter-anvisninger-og-rapporter-fra-roercentret/486",
@@ -485,7 +485,7 @@
   {
    "id": "bv-sbi-anvisninger",
    "felt": "identifikatorer",
-   "andet": "SBi-anvisning <nr>, <udgave>, eventuelt med tillæg. Fx SBi-anvisning 271, 3. udgave, Tillæg 1 (2025, BUILD/AAU); SBi-anvisning 281 'Skimmelsvampe i bygninger – Renovering og forebyggelse' (1. udgave 2024, Akademisk Forlag); SBi-anvisning 282 om altaner i eksisterende byggeri.",
+   "andet": "SBi-anvisning <nr>, <udgave>, eventuelt med tillæg. Fx SBi-anvisning 271, 3. udgave, Tillæg 1 (2025, BUILD/AAU); SBi-anvisning 281 'Skimmelsvampe i bygninger – Renovering og forebyggelse' (august 2024, BUILD/AAU); SBi-anvisning 282 om altaner i eksisterende byggeri.",
    "belaeg": [
     {
      "url": "https://www.akademisk.dk/sites/akademisk.dk/public/downloads/SBi_anvisning_271_till%C3%A6g_2025_0.pdf",
@@ -521,6 +521,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2019/766",
      "citat": "indbringe sagen for byretten, der benævnes familieretten"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Byrettens præsident er ansvarlig for varetagelsen af de bevillingsmæssige og administrative forhold, der er henlagt til embedet."
     }
    ]
   },
@@ -570,7 +574,7 @@
     "PDF",
     "API"
    ],
-   "note": "Domsdatabasen har offentliggjort afgørelser siden januar 2022, fortrinsvis nyere afgørelser fra de overordnede retter og et mindre udvalg fra byretterne; indholdet opbygges gradvist og er pseudonymiseret (navne på dommere ved de overordnede retter og på partsrepræsenterende advokater bevares). Domstolsstyrelsen kan efter ansøgning give API-adgang for 5 år ad gangen (BEK nr. 2708 af 02/12/2021 § 5). UfR ligger bag betalingsmur.",
+   "note": "Et mindre udvalg af byretternes afgørelser ligger i Domsdatabasen, som har afgørelser fra 2020 og frem samt en række ældre. Den udrulles gradvist og er pseudonymiseret (navne på dommere ved de overordnede retter og på partsrepræsenterende advokater bevares). Domstolsstyrelsen kan efter ansøgning give API-adgang for 5 år ad gangen (BEK nr. 2708 af 02/12/2021 § 5).",
    "belaeg": [
     {
      "url": "https://domsdatabasen.dk",
@@ -636,8 +640,7 @@
   {
    "id": "dom-byretterne",
    "felt": "opdatering",
-   "frekvens": "løbende: domme offentliggøres i Domsdatabasen snarest muligt efter afsigelsen (BEK 2708/2021); offentliggørelsen begyndte i januar 2022, og indholdet udvides gradvist",
-   "versionshistorik": "statiske afgørelser",
+   "frekvens": "løbende: domme offentliggøres i Domsdatabasen snarest muligt efter afsigelsen (BEK 2708/2021); databasen har afgørelser fra 2020 og frem samt en række ældre og udvides gradvist",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
@@ -722,7 +725,7 @@
     "PDF",
     "API"
    ],
-   "note": "Højesterets domme ligger i Domsdatabasen (pseudonymiseret; offentliggjort siden januar 2022), hvor API-adgang gives efter ansøgning til Domstolsstyrelsen (BEK 2708/2021 § 5). Afgørelser og vejledninger findes desuden på hoejesteret.dk. UfR ligger bag betalingsmur.",
+   "note": "Højesterets domme ligger i Domsdatabasen (pseudonymiseret, afgørelser fra 2020 og frem samt en række ældre), hvor API-adgang gives efter ansøgning til Domstolsstyrelsen (BEK 2708/2021 § 5).",
    "belaeg": [
     {
      "url": "https://domsdatabasen.dk",
@@ -776,8 +779,7 @@
   {
    "id": "dom-hoejesteret",
    "felt": "opdatering",
-   "frekvens": "løbende: domme offentliggøres i Domsdatabasen hurtigst muligt efter afsigelsen (BEK 2708/2021)",
-   "versionshistorik": "statiske afgørelser",
+   "frekvens": "løbende: domme offentliggøres i Domsdatabasen snarest muligt efter afsigelsen (BEK 2708/2021)",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
@@ -848,7 +850,7 @@
     "HTML",
     "PDF"
    ],
-   "note": "Domsdatabasen drives af Domstolsstyrelsen (lov om domstolsstyrelsen § 9 a og BEK nr. 2708 af 02/12/2021). Den har siden lanceringen 6/1/2022 offentliggjort pseudonymiserede domme med prioritet til Højesteret, landsretterne og Sø- og Handelsretten. Ankede eller kærede landsretsafgørelser offentliggøres sammen med de underliggende afgørelser. Enkelte anonymiserede landsretskendelser ligger som PDF på domstol.dk. UfR er betalingsbelagt.",
+   "note": "Domsdatabasen drives af Domstolsstyrelsen (lov om domstolsstyrelsen § 9 a og BEK nr. 2708 af 02/12/2021). Den offentliggør pseudonymiserede domme fra 2020 og frem samt en række ældre med prioritet til Højesteret, landsretterne og Sø- og Handelsretten. Ankede eller kærede landsretsafgørelser offentliggøres sammen med de underliggende afgørelser. Enkelte anonymiserede landsretskendelser ligger som PDF på domstol.dk.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2017/390",
@@ -907,7 +909,7 @@
    "id": "dom-landsretterne",
    "felt": "opdatering",
    "frekvens": "Løbende. Ifølge bekendtgørelsen om Domsdatabasen publiceres domme snarest muligt efter afsigelsen.",
-   "versionshistorik": "Afgørelserne er statiske. Ankede eller kærede afgørelser publiceres sammen med de underliggende afgørelser, og domme kan tilbageholdes, hvis pseudonymisering ikke er tilstrækkelig.",
+   "versionshistorik": "Ankede eller kærede afgørelser publiceres sammen med de underliggende afgørelser, og domme kan tilbageholdes, hvis pseudonymisering ikke er tilstrækkelig.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2021/2708",
@@ -1128,38 +1130,6 @@
   },
   {
    "id": "org-build-aau",
-   "felt": "dokumenttyper",
-   "liste": [
-    {
-     "type": "branchevejledning (SBi-/BUILD-anvisninger)",
-     "bindende": "vejledende"
-    },
-    {
-     "type": "forskningsrapport",
-     "bindende": "vejledende"
-    }
-   ],
-   "belaeg": [
-    {
-     "url": "https://molio.dk/produkter/digitale-vaerktojer/sbi-anvisninger/",
-     "citat": "De er ikke lovgivning, og det er derfor frivilligt at følge dem."
-    },
-    {
-     "url": "https://molio.dk/produkter/digitale-vaerktojer/sbi-anvisninger/",
-     "citat": "Anvisningerne udarbejdes af BUILD ved Aalborg Universitet"
-    },
-    {
-     "url": "https://www.build.aau.dk/",
-     "citat": "Det gør vi med anvisninger, rapporter, software og kurser."
-    },
-    {
-     "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
-     "citat": "yde aktuel, relevant og anvendelig rådgivning til understøttelse af den offentlige administration og det politiske system inden for byggeri, by og miljø."
-    }
-   ]
-  },
-  {
-   "id": "org-build-aau",
    "felt": "url",
    "vaerdi": "https://www.build.aau.dk/",
    "belaeg": [
@@ -1189,7 +1159,7 @@
    "felt": "dokumenttyper",
    "liste": [
     {
-     "type": "Molio Prisdata (prisbøger for nybyggeri, anlæg m.m., CCS-klassificerede og med generiske GWP-data fra BR18)",
+     "type": "Molio Prisdata (prisbøger for nybyggeri, anlæg m.m. med GWP-data)",
      "bindende": "vejledende"
     },
     {
@@ -1250,7 +1220,7 @@
    "vaerdier": [
     "betalingsmur"
    ],
-   "note": "Molio Byggedata (lovstof, standarder, SBi-anvisninger og DBI-vejledninger; mere end 3.000 dokumenter, fuldtekstindekseret og markeret som gældende eller udgået) kræver betalt abonnement og login med Microsoft-login eller e-mail og engangskode; 7 dages gratis prøve. Molio driver anvisninger.dk og distribuerer SBi-anvisninger.",
+   "note": "Molio Byggedata (gældende og historisk lovstof, standarder, SBi-anvisninger og DBI-vejledninger; mere end 3.000 dokumenter) kræver betalt abonnement og login med Microsoft-login eller e-mail og engangskode; 7 dages gratis prøve. Molio driver anvisninger.dk og distribuerer SBi-anvisninger.",
    "belaeg": [
     {
      "url": "https://molio.dk/support/vaerktojer/byggedata/",
@@ -1271,6 +1241,10 @@
     {
      "url": "https://molio.dk/viden/nyheder/seneste-nyt/build-og-molio-indgar-et-strategisk-partnerskab-om-sbi-anvisningerne/",
      "citat": "1. juli 2025 overtager Molio driften af anvisninger.dk og distributionen af digitale SBi-anvisninger."
+    },
+    {
+     "url": "https://molio.dk/produkter/digitale-vaerktojer/byggedata/",
+     "citat": "Gældende og historisk lovgivning, vejledninger og væsentlige dokumenter i byggeriet"
     }
    ]
   },
@@ -1403,5 +1377,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Felterne om Domsdatabasen følger registrets nuværende tekst med finderens rettelser; sætningerne om UfR og hoejesteret.dk og ordene statiske afgørelser er udeladt, fordi de ikke er vist. Det er ikke længere sagt, at Rørcenter-anvisning 005 og 006 kun fås på papir. Udgaven af Rørcenter-anvisning 017 er skrevet, som siden angiver den. Udgiveren af SBi-anvisning 281 er rettet til BUILD, som siden viser. Belæg for byretspræsidenten er tilføjet. Oplysninger om indeksering, klassifikation og kilden til GWP-data hos Molio er udeladt, fordi de ikke er vist. Dokumenttyperne for BUILD er taget ud, fordi mærket sættes ned i hånden."
 }

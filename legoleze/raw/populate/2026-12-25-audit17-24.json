@@ -127,6 +127,14 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/207",
      "citat": "Bekendtgørelse af lov om almene boliger m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Fremsat den 25. juni 2026 af børne-, ældre- og boligministeren"
     }
    ]
   },
@@ -151,6 +159,14 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/724",
      "citat": "§ 2 I lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, som ændret bl.a. ved § 2 i lov nr. 888 af 21. juni 2022 og senest ved § 11 i lov nr. 263 af 11. februar 2026, foretages følgende ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252XX00039",
+     "citat": "Skriftlig fremsættelse (25. juni 2026) - L 18"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202522L00018",
+     "citat": "Fremsat den 25. juni 2026 af børne-, ældre- og boligministeren"
     }
    ]
   },
@@ -322,7 +338,7 @@
    "from": "min-erhverv",
    "type": "udsteder",
    "to": "vejl-fingerplan-2019",
-   "beskrivelse": "Fingerplan 2019 og vejledningen blev udgivet, mens planloven hørte under Erhvervsministeriet (2015-2020)",
+   "beskrivelse": "Fingerplan 2019 og vejledningen blev udgivet, mens planloven hørte under Erhvervsministeriet",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9281",
@@ -540,7 +556,7 @@
     {
      "type": "lovbekendtgørelse",
      "bindende": "bindende",
-     "note": "LBK 928/2019 (gældende) med senere ændringer, bl.a. ved lejelovsreformen 2022 (LOV 344/2022) og senest ved LOV 263/2026 § 11 og LOV 724/2026 § 2"
+     "note": "LBK 928/2019 (gældende) med senere ændringer, bl.a. ved lejelovsreformen 2022 (LOV 344/2022) og senest ved LOV 724/2026 § 2 (i kraft 4/9/2026). LOV 263/2026 § 11 træder først i kraft 1/1/2027."
     }
    ],
    "belaeg": [
@@ -559,6 +575,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/724",
      "citat": "§ 3 Stk. 1. Loven træder i kraft den 4. september 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/263",
+     "citat": "og §§ 7-13 træder i kraft den 1. januar 2027."
     }
    ]
   },
@@ -886,5 +906,5 @@
   }
  ],
  "huller": [],
- "noter": "BEK 1703/2025 om rørledninger til gas afløses 1. januar 2027 af BEK 1252/2026 og gælder indtil da."
+ "noter": "BEK 1703/2025 om rørledninger til gas afløses 1. januar 2027 af BEK 1252/2026 og gælder indtil da. Ændringen af almenlejeloven ved LOV 263/2026 er beskrevet som endnu ikke i kraft. Belæg for fremsættelsen af L 18 er tilføjet på de to kanter om almene boliger. Årstallene for planlovens ressort er udeladt af kanten om Fingerplan 2019, fordi de ikke er vist."
 }

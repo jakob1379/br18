@@ -272,9 +272,10 @@
  },
  {
   "hvor": "kilde-dk-jord.adgang",
-  "dom": "delvist",
-  "grund": "DKjords eget HTML-opslag, webservices, Vejles tjeneste og tredjeparts daglige API-hentning vises ikke.",
-  "undersoegt": "ja"
+  "dom": "baerer",
+  "grund": "Tredje læsning: webservices, attest og opslag er vist; de dele, der ikke var vist, er skåret væk.",
+  "undersoegt": "ja",
+  "dom1": "delvist"
  },
  {
   "hvor": "kilde-folketingstidende.url",
@@ -308,9 +309,10 @@
  },
  {
   "hvor": "min-by-land-og-kirke.tidligere_navne[Kirkeministeriet]",
-  "dom": "delvist",
-  "grund": "Periodens startår 2014, det tidligere navn Ministeriet for Ligestilling og Kirke og datoen 1/12/2023 vises ikke.",
-  "undersoegt": "ja"
+  "dom": "baerer",
+  "grund": "Tredje læsning: startår og tidligere navn er vist i BEK 554/2015; datoen 1/12/2023 er skåret væk.",
+  "undersoegt": "ja",
+  "dom1": "delvist"
  },
  {
   "hvor": "min-by-land-og-kirke.baseline",

@@ -286,5 +286,158 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Styrelsens placering, BEK 1442/2010 og fusionen i 2012 er vist, men oprettelsen i forbindelse med museumsloven, Statens Museumsnævns nedlæggelse og navnet 'Museumsstyrelsen' er ikke vist."
+ },
+ {
+  "id": "a17-2262",
+  "batch": "21",
+  "element": "sty-vejdirektoratet",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men HTML-siderne giver kun titel og sti, så HTML er ikke vist."
+ },
+ {
+  "id": "a17-2586",
+  "batch": "22",
+  "element": "kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Resolutionen overfører miljøregulering af husdyrbrug, men nævner ikke husdyrbrugloven."
+ },
+ {
+  "id": "a17-2144",
+  "batch": "22",
+  "element": "sty-by-og-landskabsstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Datoerne 1/10/2007 og 1/1/2011 er vist, men oprettelsesgrundlaget og beslutningen fra juni 2010 er det ikke."
+ },
+ {
+  "id": "a17-2396",
+  "batch": "22",
+  "element": "vejl-lokalplanlaegning",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Redaktionens afslutning og de erstattede vejledninger er vist, men ikke, at vejledningen er uændret siden 2009."
+ },
+ {
+  "id": "a17-3145",
+  "batch": "22",
+  "element": "min-miljoe|ressortansvar|sty-planstyrelsen",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Planstyrelsens virke under Miljøministeriet frem til 1992 er vist, men ikke oprettelsen, nedlæggelsen og Landsplanafdelingens placering."
+ },
+ {
+  "id": "a17-1648",
+  "batch": "22",
+  "element": "min-groen-trepart",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Adressen er et leksikonopslag og ikke ministeriets egen side."
+ },
+ {
+  "id": "a17-1650",
+  "batch": "22",
+  "element": "min-groen-trepart",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-2217",
+  "batch": "22",
+  "element": "sty-naturstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Overførslen i 2024 og omdøbningen i 2026 er vist, men ikke, at styrelsen er oprettet administrativt."
+ },
+ {
+  "id": "a17-1131",
+  "batch": "23",
+  "element": "kilde-folketingstidende",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "ELI-mønstret og nummereringen er vist, men ikke adressemønstrene på ft.dk og folketingstidende.dk eller rådet om ikke at henvise med webadresser."
+ },
+ {
+  "id": "a17-1132",
+  "batch": "23",
+  "element": "kilde-folketingstidende",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Udgaverne som fremsat og som vedtaget er vist, men ikke udgaven efter 2. behandling og ordet 'løbende'."
+ },
+ {
+  "id": "a17-2360",
+  "batch": "23",
+  "element": "vejl-fob-myndighedsguiden",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Overblikkene og deres numre er vist, men ikke, at guiden mangler et nummer på Retsinformation."
+ },
+ {
+  "id": "a17-1653",
+  "batch": "24",
+  "element": "min-indenrigs-og-bolig",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Nedlæggelsen i 2022 er vist, men ikke, at ministeriet blev oprettet ved resolutionen 21/1/2021."
+ },
+ {
+  "id": "a17-1655",
+  "batch": "24",
+  "element": "min-indenrigs-og-bolig",
+  "felt": "url",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Adressen findes ikke længere, og ingen læst side viser den som ministeriets egen."
+ },
+ {
+  "id": "a17-1851",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet og overgangen til BUILD 1/1/2020 er vist, men ikke perioden 1947-2006, fusionen 1/1/2007 og flytningen i 2012."
+ },
+ {
+  "id": "a17-1852",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Instituttet ved Aalborg Universitet er vist, men ikke stiftelsen i 1947, ministeriet før 2007 og fusionen 1/1/2007."
+ },
+ {
+  "id": "a17-1853",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "At anvisningerne er vejledende, er vist, men ikke, at forskningsrapporterne er det."
+ },
+ {
+  "id": "a17-1905",
+  "batch": "25",
+  "element": "org-molio",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, CVR-nummer og adresse er vist, men ikke startdato, binavne og produktionsenhed."
  }
 ]

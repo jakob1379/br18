@@ -907,7 +907,7 @@
   {
    "id": "min-forskning-uddannelse-og-digitalisering",
    "felt": "identifikatorer",
-   "andet": "Dannet 3/6/2026 ved sammenlægning af Uddannelses- og Forskningsministeriet og Digitaliseringsministeriet. Minister: Christina Egelund (M), udnævnt 3/6/2026. Webdomæner: ufm.dk og (fra okt. 2026) fudm.dk. Finansloven for 2026, vedtaget før omlægningen, bruger det gamle navn under § 19.",
+   "andet": "Dannet 3/6/2026 ved sammenlægning af Uddannelses- og Forskningsministeriet og Digitaliseringsministeriet. Minister: Christina Egelund, udnævnt 3/6/2026. Webdomæner: ufm.dk og fudm.dk.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2026/514",
@@ -945,7 +945,7 @@
   {
    "id": "min-forskning-uddannelse-og-digitalisering",
    "felt": "opdatering",
-   "frekvens": "pressemeddelelser bl.a. 10., 13. og 17. december 2026",
+   "frekvens": "løbende (pressemeddelelser bl.a. 10., 13. og 17. december 2026)",
    "versionshistorik": "Pressemeddelelserne er dateret og samlet i arkiv pr. år.",
    "belaeg": [
     {
@@ -963,6 +963,10 @@
     {
      "url": "https://fudm.dk/aktuelt/pressemeddelelser/2026/",
      "citat": "Publiceret 10. december 2026"
+    },
+    {
+     "url": "https://fudm.dk/ministeriet/kommunikation/om-fudmdk/",
+     "citat": "De nævnte oplysninger vil løbende blive ajourført"
     }
    ]
   },
@@ -1096,5 +1100,5 @@
   }
  ],
  "huller": [],
- "noter": "Bekendtgørelse om sagsbehandlingstider (BEK 1555/2025) har titlen 'Bekendtgørelse om mål for sagsbehandlingstider i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet'; nodenavnet bør rettes. BEK 1328/2025 står som historisk på Retsinformation, men gælder til 1/1/2027."
+ "noter": "Bekendtgørelse om sagsbehandlingstider (BEK 1555/2025) har titlen 'Bekendtgørelse om mål for sagsbehandlingstider i Miljø- og Fødevareklagenævnet, Planklagenævnet og Energiklagenævnet'; nodenavnet bør rettes. BEK 1328/2025 står som historisk på Retsinformation, men gælder til 1/1/2027. Partibogstav, startmåned for fudm.dk og finanslovens paragraf er udeladt af ministeriets identifikatorer, fordi de ikke er vist. Hyppigheden er beskrevet som løbende med belæg fra ministeriets side."
 }

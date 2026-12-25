@@ -852,5 +852,488 @@
   "hvor": "bek-certificering.note",
   "handling": "ret",
   "grund": "Noden siger stadig i sin note, at ordlyden i BEK 1693/2023 ikke er set, og at datoen for BEK 519/2023 er sandsynlig. Bekendtgørelsen er nu læst. Noten er ikke ændret her."
+ },
+ {
+  "id": "a17-2168",
+  "batch": "21",
+  "hvor": "sty-faerdselsstyrelsen.adgang",
+  "handling": "bekraeft",
+  "grund": "Adresserne på virk.dk og admin.fstyr.dk er kun set som kildeadresser og nævnes ikke på en læst side. Teksten er uændret."
+ },
+ {
+  "id": "a17-1610",
+  "batch": "21",
+  "hvor": "min-by-land-og-transport.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: ministerens partibogstav. Teksten er uændret."
+ },
+ {
+  "id": "a17-2987",
+  "batch": "21",
+  "hvor": "kant lov-afi-loven|implementerer_EU|eu-reg-2023-1804",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: lovforslagets nummer L 105. Teksten er uændret."
+ },
+ {
+  "id": "a17-2503",
+  "batch": "21",
+  "hvor": "kant min-by-land-og-transport|delegation|sty-vejdirektoratet",
+  "handling": "ret",
+  "grund": "BEK 845/2025 afløses 1/1/2027 af BEK 1181/2026. Teksten skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-3082",
+  "batch": "21",
+  "hvor": "kant min-by-land-og-transport|ressortansvar|lov-vejloven",
+  "handling": "ret",
+  "grund": "BEK 845/2025 afløses 1/1/2027 af BEK 1181/2026. Teksten skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-2986",
+  "batch": "21",
+  "hvor": "kant lov-afi-loven|implementerer_EU|eu-dir-2014-94",
+  "handling": "ret",
+  "grund": "Kanten er historisk, fordi direktivet er ophævet; teksten siger det nu. Det bør afgøres, om den skal blive stående."
+ },
+ {
+  "id": "a17-2435",
+  "batch": "21",
+  "hvor": "vejl-satsvejledning-leje-almen.navn",
+  "handling": "ret",
+  "grund": "Noden beskriver 2026-udgaven af vejledningen, men 2027-udgaven (VEJ nr. 9959 af 08/09/2026) er udgivet. Den bør have sit eget opslag eller afløse 2026-udgaven 1/1/2027."
+ },
+ {
+  "id": "a17-1950",
+  "batch": "21",
+  "hvor": "plan-kyst-sommerhusomraader-2025.identifikatorer",
+  "handling": "ret",
+  "grund": "Høringsperioden 15/5-10/7/2025 er taget ud, fordi den ikke er vist på en læst side. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-1149",
+  "batch": "22",
+  "hvor": "kilde-kgl-res-2024-08-29.adgang",
+  "handling": "uaendret",
+  "grund": "Bemærkningen '(set som pdf-variant)' i noten er en arbejdsnote, der stadig står. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1649",
+  "batch": "22",
+  "hvor": "min-groen-trepart.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2146",
+  "batch": "22",
+  "hvor": "sty-by-og-landskabsstyrelsen.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2219",
+  "batch": "22",
+  "hvor": "sty-naturstyrelsen.adgang",
+  "handling": "ret",
+  "grund": "Sætningen om Høringsportalen er taget ud, fordi den ikke er vist. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2389",
+  "batch": "22",
+  "hvor": "vejl-landzoneadministration.opdatering",
+  "handling": "bekraeft",
+  "grund": "Status 'ophævet 2018-07-17' er ikke indført: hverken Retsinformations egen oplysning eller en ophævelsesbestemmelse viser den. At vejledningen er afløst, er vist."
+ },
+ {
+  "id": "a17-2200",
+  "batch": "22",
+  "hvor": "sty-landbrugsstyrelsen.tidligere_navne[NaturErhvervstyrelsen]",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Datoen for navneskiftet i begyndelsen af 2017 står kun på lex.dk og er taget ud af perioden. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2201",
+  "batch": "22",
+  "hvor": "sty-landbrugsstyrelsen.tidligere_navne[Landbrugs- og Fiskeristyrelsen (2017-udgaven, LFST)]",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Datoen for navneskiftet i begyndelsen af 2017 står kun på lex.dk og er taget ud af perioden. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2215",
+  "batch": "22",
+  "hvor": "sty-naturstyrelsen.tidligere_navne[Skov- og Naturstyrelsen]",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Startåret 1987 er taget ud. BEK nr. 844 af 11/12/1986 nævner allerede styrelsen; oprettelsesdatoen er ikke vist."
+ },
+ {
+  "id": "a17-1131",
+  "batch": "23",
+  "hvor": "kilde-folketingstidende.identifikatorer",
+  "handling": "saenk",
+  "grund": "Feltet eli nævner kun skriftlige fremsættelser (XX). Lovforslag har formen <samling><ciffer>L<nr>, fx eli/ft/202522L00018; det står på kanten fra Retsinformation til Folketingstidende."
+ },
+ {
+  "id": "a17-3136",
+  "batch": "23",
+  "hvor": "kant min-miljoe|ressortansvar|lov-jordforureningsloven",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Nummeret L 137 på det bortfaldne lovforslag er ikke vist, og det er ikke undersøgt, om det genfremsatte lovforslag er vedtaget. Teksten er uændret."
+ },
+ {
+  "id": "a17-1075",
+  "batch": "23",
+  "hvor": "kilde-dk-jord.adgang",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er skåret væk, og resten er vist. Adgangen er vist med Miljøportalens side om webservices og en jordforureningsattest."
+ },
+ {
+  "id": "a17-1599",
+  "batch": "23",
+  "hvor": "min-by-land-og-kirke.tidligere_navne[Kirkeministeriet]",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er skåret væk, og resten er vist. Datoen 1/12/2023 er taget ud, men ikke modbevist."
+ },
+ {
+  "id": "a17-3173",
+  "batch": "23",
+  "hvor": "min-oekonomi-og-indenrigs.note",
+  "handling": "ret",
+  "grund": "Ordene 'overordnet tilsynsmyndighed' er taget ud af kanten, men står stadig i ministeriets note, som ikke var med i efterprøvningen."
+ },
+ {
+  "id": "a17-3106",
+  "batch": "23",
+  "hvor": "kant min-justits|ressortansvar|sty-civilstyrelsen",
+  "handling": "ret",
+  "grund": "Oprettelsesdatoen 15/10/2004 er taget ud, fordi den kun er set på en side, der ikke er officiel. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2361",
+  "batch": "23",
+  "hvor": "vejl-fob-myndighedsguiden.opdatering",
+  "handling": "ret",
+  "grund": "Datoen 30/10/2017 er taget ud her, men står stadig i nodens note og på kanten fra ombudsmanden. Den er kun set i et debatindlæg i Altinget, der nævner 30. oktober."
+ },
+ {
+  "id": "a17-2604",
+  "batch": "23",
+  "hvor": "kant kilde-retsinformation|henviser_til|kilde-folketingstidende",
+  "handling": "ret",
+  "grund": "At dokumenterne findes i XML, HTML og PDF, er taget ud, fordi kun XML er læst."
+ },
+ {
+  "id": "a17-2044",
+  "batch": "23",
+  "hvor": "region-alle.opdatering",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplerne. Teksten er uændret."
+ },
+ {
+  "id": "a17-1967",
+  "batch": "23",
+  "hvor": "plan-raastofplan.adgang",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplet fra Region Syddanmark. Teksten er uændret."
+ },
+ {
+  "id": "a17-2658",
+  "batch": "23",
+  "hvor": "kant vejl-fob-myndighedsguiden|henviser_til|lov-forvaltningsloven",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at guiden vejleder om vejledningspligten. Teksten er uændret."
+ },
+ {
+  "id": "a17-1954",
+  "batch": "23",
+  "hvor": "plan-kyst-udviklingsomraader-2025.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Høringsperioden 15/5-10/7/2025 er taget ud, fordi den ikke er vist på en læst side. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-1967",
+  "batch": "23",
+  "hvor": "plan-raastofplan.adgang",
+  "handling": "bekraeft",
+  "grund": "Citaterne ligger på en enkelt regions side, der ikke regnes som en myndigheds eget sted for alle regioner, så de er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1074",
+  "batch": "23",
+  "hvor": "kilde-dk-jord.url",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1129",
+  "batch": "23",
+  "hvor": "kilde-folketingstidende.url",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1130",
+  "batch": "23",
+  "hvor": "kilde-folketingstidende.adgang",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1209",
+  "batch": "23",
+  "hvor": "kilde-retsinformation.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret. Oplysningerne om vejledningens version 1.3 og om lukningen af SOAP i 2022 er ikke vist, og bemærkningerne '(oplysning fra 2022)' og '(læst 2026-11-12)' i noten er arbejdsnoter, der stadig står."
+ },
+ {
+  "id": "a17-1655",
+  "batch": "24",
+  "hvor": "min-indenrigs-og-bolig.url",
+  "handling": "saenk",
+  "grund": "Adressen er bevaret, fordi feltet ellers ville stå tomt. Det bør afgøres, om et nedlagt ministerium skal have en adresse."
+ },
+ {
+  "id": "a17-1932",
+  "batch": "24",
+  "hvor": "plan-detailhandel-hovedstadsomraadet.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1938",
+  "batch": "24",
+  "hvor": "plan-fingerplan-2019.adgang",
+  "handling": "uaendret",
+  "grund": "Adgangsformerne følger registrets regel for Retsinformation og er ikke vist på en side. Værdi og mærke er uændret. Bemærkningen i noten om, at kun PDF er set, er en arbejdsnote, der stadig står."
+ },
+ {
+  "id": "a17-3066",
+  "batch": "24",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-landsbyggefonden",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026. Teksten er uændret."
+ },
+ {
+  "id": "a17-3250",
+  "batch": "24",
+  "hvor": "kant min-erhverv|udsteder|plan-detailhandel-hovedstadsomraadet",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: at planloven lå i Erhvervsministeriet indtil 21/1/2021. Teksten er uændret."
+ },
+ {
+  "id": "a17-1386",
+  "batch": "24",
+  "hvor": "lov-gassikkerhedsloven.navn",
+  "handling": "ret",
+  "grund": "Titlen i nodens navn siger 'sikkerhed ved', men loven hedder 'sikkerhed for'. Navne var ikke med i efterprøvningen. Teksten er uændret."
+ },
+ {
+  "id": "a17-1386",
+  "batch": "24",
+  "hvor": "lov-gassikkerhedsloven.tidligere_navne[Lov om sikkerhed ved gasanlæg, gasinstallationer og gasmateriel (LOV 61/2018)]",
+  "handling": "ret",
+  "grund": "Navnet mellem 2020 og 2025, 'Lov om sikkerhed for gasanlæg og gasinstallationer', mangler på noden og er ikke efterprøvet."
+ },
+ {
+  "id": null,
+  "batch": "24",
+  "hvor": "lov-gassikkerhedsloven",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 1702 og 1703 af 2025 afløses 1/1/2027 af BEK nr. 1251 og 1252 af 2026. Kanterne fra gassikkerhedsloven skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-0490",
+  "batch": "25",
+  "hvor": "dom-byretterne.adgang",
+  "handling": "ret",
+  "grund": "Finderens tekst byggede på en ældre udgave. Registrets nuværende tekst er beholdt med rettelserne. Sætningen om UfR's betalingsmur er taget ud, fordi den ikke er vist; den er ikke modbevist."
+ },
+ {
+  "id": "a17-0500",
+  "batch": "25",
+  "hvor": "dom-hoejesteret.adgang",
+  "handling": "ret",
+  "grund": "Finderens tekst byggede på en ældre udgave. Registrets nuværende tekst er beholdt med rettelserne. Sætningen om UfR's betalingsmur er taget ud, fordi den ikke er vist; den er ikke modbevist."
+ },
+ {
+  "id": "a17-0506",
+  "batch": "25",
+  "hvor": "dom-landsretterne.adgang",
+  "handling": "ret",
+  "grund": "Finderens tekst byggede på en ældre udgave. Registrets nuværende tekst er beholdt med rettelserne. Sætningen om UfR's betalingsmur er taget ud, fordi den ikke er vist; den er ikke modbevist."
+ },
+ {
+  "id": "a17-0493",
+  "batch": "25",
+  "hvor": "dom-byretterne.opdatering",
+  "handling": "ret",
+  "grund": "Finderens tekst byggede på en ældre udgave. Registrets nuværende tekst er beholdt, og kun 'snarest muligt' er rettet efter bekendtgørelsen."
+ },
+ {
+  "id": "a17-0500",
+  "batch": "25",
+  "hvor": "dom-hoejesteret.adgang",
+  "handling": "ret",
+  "grund": "Henvisningen til afgørelser og vejledninger på hoejesteret.dk er taget ud, fordi siden ikke er læst."
+ },
+ {
+  "id": "a17-0506",
+  "batch": "25",
+  "hvor": "dom-landsretterne.adgang",
+  "handling": "ret",
+  "grund": "At enkelte anonymiserede landsretskendelser ligger som PDF på domstol.dk, er ikke vist med citat. Sætningen er beholdt."
+ },
+ {
+  "id": "a17-0497",
+  "batch": "25",
+  "hvor": "dom-hoejesteret.hjemmel",
+  "handling": "bekraeft",
+  "grund": "At en sag ikke kan anlægges direkte ved Højesteret, er sluttet ud fra retsplejelovens § 224, hvor byretten er første instans. Teksten er uændret."
+ },
+ {
+  "id": "a17-0492",
+  "batch": "25",
+  "hvor": "dom-byretterne.licens",
+  "handling": "ret",
+  "grund": "Sætningen om persondata er ikke vist direkte med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-0489",
+  "batch": "25",
+  "hvor": "dom-byretterne.url",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0499",
+  "batch": "25",
+  "hvor": "dom-hoejesteret.url",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0505",
+  "batch": "25",
+  "hvor": "dom-landsretterne.url",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1900",
+  "batch": "25",
+  "hvor": "org-molio.tidligere_navne[Byggecentrum (Byggecentrum Erhvervsdrivende Fond)]",
+  "handling": "uaendret",
+  "grund": "Sammenlægningen af Byggecentrum og bips er ikke vist: de anførte kilder svarer HTTP 403 og 404. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1901",
+  "batch": "25",
+  "hvor": "org-molio.tidligere_navne[bips (Foreningen bips / Bips Erhvervsdrivende Fond)]",
+  "handling": "uaendret",
+  "grund": "Sammenlægningen af Byggecentrum og bips er ikke vist: de anførte kilder svarer HTTP 403 og 404. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1634",
+  "batch": "26",
+  "hvor": "min-forskning-uddannelse-og-digitalisering.identifikatorer",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er skåret væk, og resten er vist. Partibogstav, startmåned for fudm.dk og finanslovens paragraf er taget ud."
+ },
+ {
+  "id": "a17-2957",
+  "batch": "26",
+  "hvor": "kant bek-asbest|implementerer_EU|eu-dir-2023-2668",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: gennemførelsesfristen 21/12/2025. Teksten er uændret."
+ },
+ {
+  "id": "a17-2594",
+  "batch": "26",
+  "hvor": "kant kilde-lovtidende|henviser_til|kilde-retsinformation",
+  "handling": "bekraeft",
+  "grund": "Henvisningen til Retsinformation står i bekendtgørelsen om Lovtidende og ikke i Lovtidendes egne filer. Teksten er uændret."
+ },
+ {
+  "id": "a17-2736",
+  "batch": "26",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-asbest",
+  "handling": "ret",
+  "grund": "BEK nr. 1328/2025 ophæves 1/1/2027 af BEK nr. 1002/2026. Kanten skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-1986",
+  "batch": "26",
+  "hvor": "plan-vandforsyningsplan.adgang",
+  "handling": "bekraeft",
+  "grund": "Citaterne ligger på en enkelt kommunes side, der ikke regnes som en myndigheds eget sted for alle kommuner, så de er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2452",
+  "batch": "27",
+  "hvor": "kilde-danskelove.adgang",
+  "handling": "ret",
+  "grund": "Danske Love er en privat side, så værktøjet gav citaterne et lavere mærke og skrev ikke rettelsen. Søgebemærkningen er fjernet i hånden, og mærket er uændret."
+ },
+ {
+  "id": "a17-2451",
+  "batch": "27",
+  "hvor": "kilde-danskelove.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Danske Love er en privat side, så citaterne gav et lavere mærke og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1442",
+  "batch": "27",
+  "hvor": "lov-lejeloven.dokumenttyper",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Teksten siger nu, at ændringerne ved LOV 615/2026 og LOV 1285/2026 først virker fra 1/1/2027. Den skal ses efter fra den dato."
+ },
+ {
+  "id": "a17-1440",
+  "batch": "27",
+  "hvor": "lov-lejeloven.tidligere_navne[Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; eget opslag i registeret: lov-lejeloven-1979)]",
+  "handling": "ret",
+  "grund": "Årstallet 1979 for den tidligere lejelov er ikke vist med citat. Navnet er rettet, og årstallet er beholdt."
+ },
+ {
+  "id": "a17-0485",
+  "batch": "27",
+  "hvor": "dom-boligretten.adgang",
+  "handling": "uaendret",
+  "grund": "Siden svarer HTTP 403, og ingen anden læst side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1746",
+  "batch": "27",
+  "hvor": "naevn-ankenaevn-koebenhavn.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At afgørelserne er bindende, er sluttet ud fra reglen om virkningen af ikke at følge dem; ordet står ikke i loven. Teksten er uændret."
+ },
+ {
+  "id": "a17-0486",
+  "batch": "27",
+  "hvor": "dom-boligretten.licens",
+  "handling": "bekraeft",
+  "grund": "Sætningen om hensyn til persondata er en vurdering og ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-0089",
+  "batch": "27",
+  "hvor": "bek-brugerbetaling-miljoe.opdatering",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: eksemplet fra Gladsaxe Kommune. Teksten er uændret."
+ },
+ {
+  "id": "a17-1755",
+  "batch": "27",
+  "hvor": "naevn-beboerklagenaevn.dokumenttyper",
+  "handling": "ret",
+  "grund": "Senere ændringer af loven er ikke læst."
+ },
+ {
+  "id": "a17-1294",
+  "batch": "27",
+  "hvor": "lov-boligreguleringsloven.identifikatorer",
+  "handling": "ret",
+  "grund": "Rækkefølgen af de sidste ændringslove er ikke vist, så teksten siger 'bl.a.'. Registrets egen ændringsliste for loven nævner de to love som de sidste i 2020."
  }
 ]
