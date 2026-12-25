@@ -1,0 +1,592 @@
+[
+ {
+  "hvor": "rettelse vejl-ens-energivejledninger.identifikatorer",
+  "paastand": "vejl-ens-energivejledninger: identifikatorer = {\"andet\": \"Vejledninger, som Energistyrelsen har udstedt på Retsinformation, har et nummer og en ELI-adresse, fx nr. 10056 af 18/09/2026 om godkendelse af projekter for fjernkølingsanlæg (eli/retsinfo/2026/10056) og nr. 10139 af 01/10/2026 om energieffektivisering i det offentlige (eli/retsinfo/2026/10139).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20261005660 DB001387 257645 Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-18364 Klima-, Energi- og Forsyningsministeri"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10056",
+    "citat": "Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen",
+    "genfundet": true,
+    "kontekst": "#LOKDOK15 C C20261005660 DB001387 257645 Vejledning om godkendelse af projekter for fjernkølingsanlæg 2026 2026-09-18 2026-09-19 2026-09-19 Valid 10056 Kølevejledningen Retsinformation 2026-09-19 32023L1791 B20250109005 2025-09-08 Bekendtgørelse om godkendelse af projekter for fjernkølingsanlæg Nej Peter Christian Baggesgaard Hansen Jesper Færch Christensen Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-18364 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning om godkendelse af projekter for fjernkølingsanlæg Indholdsfortegnelse 1. Indledning 2. Fjernkølingsanlæg 3. Kommunal køleplanlægning 4. Krav til godkendelse af f"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10139",
+    "citat": "Vejledning til bekendtgørelse nr. 1193 af 2. oktober 2025 om energieffektivisering i det offentlige 2026 2026-10-01 2026-10-02 2026-10-02 Valid 10139 Retsinformation",
+    "genfundet": true,
+    "kontekst": "VEJ#LOKDOK15 C C20261013960 DB001394 258042 Vejledning til bekendtgørelse nr. 1193 af 2. oktober 2025 om energieffektivisering i det offentlige 2026 2026-10-01 2026-10-02 2026-10-02 Valid 10139 Retsinformation 2026-10-02 32023L1791 B20250119305 2025-10-02 Bekendtgørelse om energieffektivisering i det offentlige Nej Stig Uffe Pedersen David Herrmann Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-14602 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning til "
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10139",
+    "citat": "Stig Uffe Pedersen David Herrmann Energistyrelsen",
+    "genfundet": true,
+    "kontekst": "0261013960 DB001394 258042 Vejledning til bekendtgørelse nr. 1193 af 2. oktober 2025 om energieffektivisering i det offentlige 2026 2026-10-01 2026-10-02 2026-10-02 Valid 10139 Retsinformation 2026-10-02 32023L1791 B20250119305 2025-10-02 Bekendtgørelse om energieffektivisering i det offentlige Nej Stig Uffe Pedersen David Herrmann Energistyrelsen Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2025-14602 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Vejledning til bekendtgørelse nr. 1193 af 2. oktober 2025 om energieffektivisering i det offentlige 1. Indledning 2. Anvendelsesområder og definitioner 2.1. Omfattede enhed"
+   }
+  ],
+  "id": "a18-0611",
+  "udfald": "rettet",
+  "foer": {
+   "id": "vejl-ens-energivejledninger",
+   "felt": "identifikatorer"
+  },
+  "begrundelse": "Værdi fundet for de vejledninger, der ligger på Retsinformation. For vejledninger, der kun ligger på ens.dk, er der ikke fundet noget nummersystem."
+ },
+ {
+  "hvor": "rettelse kilde-curia.opdatering",
+  "paastand": "kilde-curia: opdatering = {\"frekvens\": \"dagligt\", \"versionshistorik\": \"Oplysningerne om en ny sag kan findes i databasen dagen efter registreringen, og der tilføjes flere oplysninger, efterhånden som sagen skrider frem.\"}",
+  "belaeg": [
+   {
+    "url": "https://curia.europa.eu/site/jcms/d2_5106/da/flg-en-retssag-offentligt-tilgaengelige-oplysninger",
+    "citat": "giver justitskontoret den et sagsnummer og indfører den i registret. Oplysningerne om sagen kan dagen efter findes i databasen over retspraksis på Domstolens websted",
+    "genfundet": true,
+    "kontekst": "en ved Domstolen skrider frem. Sagen indgives Sagerne indgives til et af de to justitskontorer. Domstolen og Retten har hver deres justitskontor. Disse afdelinger er kontaktpunkt for sagernes parter og de nationale domstole og er ansvarlige for at administrere sagsbehandlingen. Når en sag indgives, giver justitskontoret den et sagsnummer og indfører den i registret. Oplysningerne om sagen kan dagen efter findes i databasen over retspraksis på Domstolens websted . Følgende oplysninger er tilgængelige: parternes navne datoen for indlevering af stævningen processproget. Der tilføjes flere oplysninger, efterhånden som sagen skrider frem. Databasen opdateres dagligt. Den skriftlige forhandling Anmodninger om præjudiciel afgørelse Når en national domstol anmode"
+   },
+   {
+    "url": "https://curia.europa.eu/site/jcms/d2_5106/da/flg-en-retssag-offentligt-tilgaengelige-oplysninger",
+    "citat": "Der tilføjes flere oplysninger, efterhånden som sagen skrider frem. Databasen opdateres dagligt.",
+    "genfundet": true,
+    "kontekst": "gen. Når en sag indgives, giver justitskontoret den et sagsnummer og indfører den i registret. Oplysningerne om sagen kan dagen efter findes i databasen over retspraksis på Domstolens websted . Følgende oplysninger er tilgængelige: parternes navne datoen for indlevering af stævningen processproget. Der tilføjes flere oplysninger, efterhånden som sagen skrider frem. Databasen opdateres dagligt. Den skriftlige forhandling Anmodninger om præjudiciel afgørelse Når en national domstol anmoder om en præjudiciel afgørelse , kontrolleres anmodningen for at sikre, at alle følsomme personoplysninger er fjernet. Den bliver derefter oversat og offentliggjort i databasen over praksis på Domstolens w"
+   },
+   {
+    "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+    "citat": "Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis.",
+    "genfundet": true,
+    "kontekst": "Freelanceoversættere Freelancetolke EPSO Back Mediecenter Mediecenter Nyheder Pressemeddelelser Audiovisuelle medier Audiovisuelle medier Curia Web TV Billedrettigheder Begivenheder Pressebetjening Sociale medier Forside Mediecenter Nyheder Det nye InfoCuria, database og søgeværktøj for retspraksis Den Europæiske Unions Domstol har lanceret det opdaterede InfoCuria, dens database og søgemaskine for retspraksis. Den nye platform er tydelig, intuitiv og brugervenlig og giver direkte adgang til en lang række dokumenter og data vedrørende Domstolens arbejde. Brugerne kan ved hjælp af den opdaterede søgemaskine finde alt fra domme, forslag til afgørelse og kendelser til processkrifter, sagsresuméer og pressem"
+   }
+  ],
+  "id": "a18-0121",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-curia",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "ukendt"
+  },
+  "begrundelse": "Værdi fundet på Domstolens side om at følge en sag. Hvilken periode databasen dækker, er ikke fundet."
+ },
+ {
+  "hvor": "rettelse kilde-det-veterinaere-sundhedsraads-sagsarkiv.licens",
+  "paastand": "kilde-det-veterinaere-sundhedsraads-sagsarkiv: licens = {\"tekst\": \"Årsberetningerne angiver ophavsretten i kolofonen, fx »Copyright: Fødevarestyrelsen« (2002 og 2003), »Copyright: Det Veterinære Sundhedsråd« (2004) og »© Miljø- og Fødevareministeriet« (2013).\"}",
+  "belaeg": [
+   {
+    "url": "https://www.detvetsund.dk/Media/638457634501534694/aarsberetning-2002.pdf",
+    "citat": "Det Veterinære Sundhedsråds årsberetning for 2002 1. udgave, 1. oplag december 2004 Copyright: Fødevarestyrelsen",
+    "genfundet": true,
+    "kontekst": "agt skulderknogle/knoglenydannelse. Ovennævnte billeder er en del af baggrundsmaterialet, som lå til grund for Rådets udtalelse af 18. november 2003 vedrørende skuldersår hos søer. Foto venligst udlånt af Professor Henrik Elvang Jensen, KVL. Ansvarshavende for redaktionen: Lissi Vestergaard Karlsen Det Veterinære Sundhedsråds årsberetning for 2002 1. udgave, 1. oplag december 2004 Copyright: Fødevarestyrelsen Id-nummer 2004092 Denne publikation findes kun elektronisk Rapporten findes i elektronisk form på adressen: www.fvst.dk Fødevarestyrelsen Mørkhøj Bygade 19, DK-2860 Søborg Tlf. +45 33 95 60 00, fax +45 33 95 60 01 Fødevarestyrelsen er en del af Ministeriet for Familie- og Forbrugeranliggender. Styr"
+   },
+   {
+    "url": "https://www.detvetsund.dk/Media/638457633764538009/aarsberetning-2003.pdf",
+    "citat": "Årsberetning fra Det Veterinære Sundhedsråd for året 2003 1. udgave, 1. oplag, december 2005 Copyright: Fødevarestyrelsen",
+    "genfundet": true,
+    "kontekst": "Det Veterinære Sundhedsråds årsberetning for 2003 Ansvarshavende for redaktionen: Lissi Vestergaard Karlsen Årsberetning fra Det Veterinære Sundhedsråd for året 2003 1. udgave, 1. oplag, december 2005 Copyright: Fødevarestyrelsen Elektronisk ISBN: 87-91569-99-0 Denne årsberetning findes kun i elektronisk form. Fødevarestyrelsen Mørkhøj Bygade 19, DK-2860 Søborg Tlf. + 45 33 95 60 00, fax + 45 33 95 60 01 Hjemmeside: www.foedevarestyrelsen.dk Fødevarestyrelsen er en del af Ministeriet for Familie- og Forbrugeranliggender. St"
+   },
+   {
+    "url": "https://www.detvetsund.dk/Media/638457633028768378/aarsberetning-2004.pdf",
+    "citat": "Årsberetning fra Det Veterinære Sundhedsråd for året 2004 1. udgave, 1. oplag, december 2006 Copyright: Det Veterinære Sundhedsråd",
+    "genfundet": true,
+    "kontekst": "Det Veterinære Sundhedsråds årsberetning for 2004 Ansvarshavende for redaktionen: Gitte Madsen og Lissi V. Karlsen Årsberetning fra Det Veterinære Sundhedsråd for året 2004 1. udgave, 1. oplag, december 2006 Copyright: Det Veterinære Sundhedsråd Udgiver: Fødevarestyrelsen på vegne af Det Veterinære Sundhedsråd Elektronisk ISBN-13: 978-87-91716-79-9 Elektronisk ISBN-10: 87-91716-79-9 Denne årsberetning findes kun i elektronisk form. Fødevarestyrelsen Mørkhøj Bygade 19, DK-2860 Søborg Tlf. + 45 33 95 60 00, fax + 45 33 95 60 01 Hjemmeside: w"
+   },
+   {
+    "url": "https://www.detvetsund.dk/Media/638457630776432744/det-veterinaere-sundhedsraads-aarsberetning-2013.pdf",
+    "citat": "Denne årsberetning er udarbejdet af Det Veterinære Sundhedsråd. Ansvarshavende for redaktionen: Lissi V. Karlsen og Mette Hvid Monin Forsidefoto: Foto venligst udlånt af Jørgen Nyberg Larsen, Sektorchef for Danske Æg. © Miljø- og Fødevareministeriet",
+    "genfundet": true,
+    "kontekst": "herunder økologisk æglægningsproduktion, hvorfra billedet stammer. Miljø- og Fødevareministeriet Det Veterinære Sundhedsråd ____________________________________________________________________________ DET VETERINÆRE SUNDHEDSRÅDS ÅRSBERETNING 2013 Kolofon Det Veterinære Sundhedsråd Årsberetning 2013 Denne årsberetning er udarbejdet af Det Veterinære Sundhedsråd. Ansvarshavende for redaktionen: Lissi V. Karlsen og Mette Hvid Monin Forsidefoto: Foto venligst udlånt af Jørgen Nyberg Larsen, Sektorchef for Danske Æg. © Miljø- og Fødevareministeriet Tlf.: 7227 6900 Websted: www.detvetsund.dk Publikationsnummer: 2015092 ____________________________________________________________________________ ________________________________________________________________________________ DET VETERINÆRE SUNDHEDSRÅDS ÅRSBERETNING 2013 Det Veterinære Sundhedsr"
+   }
+  ],
+  "id": "a18-2545",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-det-veterinaere-sundhedsraads-sagsarkiv",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet for årsberetningerne: kun angivelsen af ophavsret, ikke vilkår for genbrug. For sagsarkivets enkelte sager er der ingen tekst om ophavsret."
+ },
+ {
+  "hvor": "rettelse kilde-fln-aarsrapporter.licens",
+  "paastand": "kilde-fln-aarsrapporter: licens = {\"tekst\": \"Årsrapporterne for 2021-2024 er Hjemrejsestyrelsens: alle rettigheder tilhører Hjemrejsestyrelsen, og dens udgivelser kan frit citeres med tydelig kildegengivelse. Rapporterne for 2019 og 2020 er Udlændinge- og Integrationsministeriets finansielle regnskaber: alle rettigheder tilhører ministeriet, og dets udgivelser kan frit citeres med tydelig kildegengivelse.\"}",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "citat": "Pr. 1. august 2020, blev Flygtningenævnet organisatorisk placeret under Hjemrejsestyrelsen",
+    "genfundet": true,
+    "kontekst": "Notater Notater - Flere links Oversigt over resultatplaner m.v. Oversigt over resultatplaner m.v. - Flere links Flygtningenævnets årsrapporter Flygtningenævnet udgiver årligt en rapport over regnskabsmæssige nøgletal for nævnets virksomhed i henhold til nævnets bevilling på Finansloven § 14.41.02 . Pr. 1. august 2020, blev Flygtningenævnet organisatorisk placeret under Hjemrejsestyrelsen, dog stadig under Udlændinge- og Integrationsministeriets ressortområde. Oplysninger om perioden 1. august 2020 og frem, kan findes på Hjemrejsestyrelsens oversigt over publikationer her . Pr. 28. juni 2015, blev Flygtningenævnets sekretariat overført til Udlændinge- og Integrationsministeriets res"
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/",
+    "citat": "(NB. årsrapporterne hedder i denne periode Finansielt regnskab for xxxx)",
+    "genfundet": true,
+    "kontekst": " 28. juni 2015, blev Flygtningenævnets sekretariat overført til Udlændinge- og Integrationsministeriets ressortområde og placeret under departementet. Oplysninger om perioden 28. juni 2015 - juli 2020, kan findes på Udlændinge- og Integrationsministeriets oversigt over publikationer kan findes her (NB. årsrapporterne hedder i denne periode Finansielt regnskab for xxxx). Pr. 3. oktober 2011, blev Flygtningenævnets sekretariat overført til Justitsministeriet ressortområde og placeret under Civilstyrelsen. Oplysninger om perioden 3. oktober 2011 - juni 2015 kan findes på Civilstyrelsens publikationerr her . Senest opdateret: 21-06-2018 Udgiver: Flygtningenævnet Ade"
+   },
+   {
+    "url": "https://fln.dk/publikationer-og-notater/publikationer/aarsrapporter/aarsrapport-2024/",
+    "citat": "Flygtningenævnets årsrapport for 2024 indeholder nævnets beretning om opgaver, aktiviteter og målsætninger i 2024.",
+    "genfundet": true,
+    "kontekst": "apport 2005 Årsrapport for Flygtningenævnet 2004 Årsrapport for Flygtningenævnet 2003 Årsrapport for Flygtningenævnet 2002 Notater Notater - Flere links Oversigt over resultatplaner m.v. Oversigt over resultatplaner m.v. - Flere links Årsrapport 2024 01.06.2025 Udgivelsesår og -måned 2024/05 Resumé Flygtningenævnets årsrapport for 2024 indeholder nævnets beretning om opgaver, aktiviteter og målsætninger i 2024. Årsrapporten indeholder endvidere en målrapportering vedrørende nævnets aktiviteter og målsætninger fordelt på sagstyper med driftsregnskab for de enkelte sagskategorier, beregnede enhedspriser og sagsbehandlingstider. Desuden indeholder årsrapporten bevillingsafregning og driftsregnskab for nævne"
+   },
+   {
+    "url": "https://fln.dk/media/4pop12fn/aarsrapport-2024-hjemst.pdf",
+    "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "Årsrapport 2024 Hjemrejsestyrelsen Årsrapport 2024 1.0 Påtegning af det samlede regnskab Hjemrejsestyrelsen © 2025 Hjemrejsestyrelsen Hjemrejsestyrelsen Birkerød Kongevej 2-4 3460 Birkerød Tlf.: +45 30 65 78 00 E-mail: hjemst@hjemst.dk www.uim.dk Marts 2025 Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse. Side | 3 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 5 1.1 Påtegning ..................................................................................................................... 5 2.0 Beretning 6 2.1 Præsentation af virksomheden ........"
+   },
+   {
+    "url": "https://fln.dk/media/3agflote/hjemst-aarsrapport-2023.pdf",
+    "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "Årsrapport 2023 Hjemrejsestyrelsen Årsrapport 2023 1.0 Påtegning af det samlede regnskab Hjemrejsestyrelsen © 2024 Hjemrejsestyrelsen Hjemrejsestyrelsen Birkerød Kongevej 2-4 3460 Birkerød Tlf.: +45 30 65 78 00 E-mail: hjemst@hjemst.dk www.uim.dk Marts 2024 Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse. Side | 3 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 5 1.1 Påtegning ..................................................................................................................... 5 2.0 Beretning 6 2.1 Præsentation af virksomheden ........"
+   },
+   {
+    "url": "https://fln.dk/media/ndwljyoi/aarsrapport-hjemrejsestyrelsen-2022.pdf",
+    "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "Årsrapport 2022 Hjemrejsestyrelsen Årsrapport 2022 1.0 Påtegning af det samlede regnskab Hjemrejsestyrelsen © 2023 Hjemrejsestyrelsen Hjemrejsestyrelsen Birkerød Kongevej 2-4 3460 Birkerød Tlf.: +45 30 65 78 00 E-mail: hjemst@hjemst.dk www.uim.dk Marts 2023 Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.uim.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse. Side | 3 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 5 1.1 Påtegning ..................................................................................................................... 5 2.0 Beretning 6 2.1 Præsentation af virksomheden ........"
+   },
+   {
+    "url": "https://fln.dk/media/yzdblubf/aarsrapport-hjemrejsestyrelsen-2021.pdf",
+    "citat": "Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.hjemst.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "Årsrapport 2021 Hjemrejsestyrelsen 4.0. Bilag. Årsrapport 2021 1.0 Påtegning af det samlede regnskab Hjemrejsestyrelsen © 2022 Hjemrejsestyrelsen Hjemrejsestyrelsen Birkerød Kongevej 2 3460 Birkerød Tlf.: 30 65 78 00 E-mail: hjemst@hjemst.dk www.hjemst.dk Marts 2022 Alle rettigheder tilhører Hjemrejsestyrelsen. Udgivelsen kan frit hentes på www.hjemst.dk Hjemrejsestyrelsens udgivelser kan frit citeres med tydelig kildegengivelse. Side | 3 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 6 1.1 Påtegning ..................................................................................................................... 6 2.0 Beretning 7 2.1 Præsentation af virksomheden ........"
+   },
+   {
+    "url": "https://fln.dk/media/g0uhoisq/finansielt-regnskab-2020-for-departementet.pdf",
+    "citat": "Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "ent Finansielt regnskab for 2020 1.0 Påtegning af det samlede regnskab Udlændinge- og Integrationsministeriets departement © 2021 Udlændinge- og Integrationsministeriet Udlændinge- og Integrationsministeriet Slotsholmsgade 10 1216 København K Tlf.: 6198 4000 E-mail: uim@uim.dk www.uim.dk Marts 2021 Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse. Side | 3 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 5 1.1 Påtegning ..................................................................................................................... 5 2.0 Beretning 5 2.1 Præsentation af virksomheden ........"
+   },
+   {
+    "url": "https://fln.dk/media/3etimsqm/finansielt-regnskab-2019-for-departementet.pdf",
+    "citat": "Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse.",
+    "genfundet": true,
+    "kontekst": "ent Finansielt regnskab for 2019 1.0 Påtegning af det samlede regnskab Udlændinge- og Integrationsministeriets departement © 2020 Udlændinge- og Integrationsministeriet Udlændinge- og Integrationsministeriet Slotsholmsgade 10 1216 København K Tlf.: 6198 4000 E-mail: uim@uim.dk www.uim.dk Marts 2020 Alle rettigheder tilhører Udlændinge- og Integrationsministeriet. Udgivelsen kan frit hentes på www.uim.dk Udlændinge- og Integrationsministeriets udgivelser kan frit citeres med tydelig kildegengivelse. Side | 2 Indholdsfortegnelse 1.0 Påtegning af det samlede regnskab 1.0 Påtegning af det samlede regnskab 4 1.1 Påtegning...........................................................................................................................4 2.0 Beretning 5 2.1 Præsentation af virksomheden ...."
+   }
+  ],
+  "id": "a18-1213",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-fln-aarsrapporter",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet. Vilkårene står i de rapporter, som fln.dk selv viser som Flygtningenævnets årsrapporter. Regnskabet for 2016 har kun et ophavsretsmærke; rapporterne for 2003, 2004 og 2011 har ingen vilkår. Øvrige år er ikke læst."
+ },
+ {
+  "hvor": "rettelse kilde-fln-beretninger.licens",
+  "paastand": "kilde-fln-beretninger: licens = {\"tekst\": \"Kolofonen i beretningerne for 1998, 1999, 2000 og 2001 angiver ophavsretten sådan: »Copyright: Flygtningenævnet.«\"}",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/p1hnwz0m/7_beretning_1998.pdf",
+    "citat": "7. beretning 1998 Udgiver: Dansk Flygtningehjælp Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet.",
+    "genfundet": true,
+    "kontekst": "Flygtningenævnet Formandskabet 7. beretning 1998 Kolofon Titel: Flygtningenævnet - Formandsabet - 7. beretning 1998 Udgiver: Dansk Flygtningehjælp Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet. Emneord: praktik, flygtninge, indvandrere, kompetencer, sprog, aktivering, uddannelsesvurdering, Helsingør, Aalborg, integration, kommuner, arbejdsmarked Resumé: Flygtningenævnet behandler klager over de afgørelser vedrørende asyl, der i første instans er truffet af Udlændingestyrelsen. Nævnsmøder"
+   },
+   {
+    "url": "https://fln.dk/media/ewndalzm/8_beretning_1999.pdf",
+    "citat": "8. beretning 1999 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet.",
+    "genfundet": true,
+    "kontekst": "Flygtningenævnet Formandskabet 8. beretning 1999 Kolofon Titel: Flygtningenævnet - Formandskabet - 8. beretning 1999 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet. Copyright: Flygtningenævnet. Emneord: Flygtningenævnets beretning, Flygtningenævnet, Flygtninge, Asyl, Asylansøgere, Udlændinge, Udlændingeloven, Flygtningekonventionen, Menneskerettighedskonventionen, Forfølgelse, Opholdstilladelse, Konventionsstatus, De facto-status, Udsendelse Resumé: Flygtningenævnet behandler klager over"
+   },
+   {
+    "url": "https://fln.dk/media/tfgjffvj/beretning2000.pdf",
+    "citat": "9. beretning 2000 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet.",
+    "genfundet": true,
+    "kontekst": "Flygtningenævnet - Formandskabet - 9. beretning 2000 - Samlet html Side 1 af 160 Forside - Top/Bund Flygtningenævnet - Formandskabet - 9. beretning 2000 Kolofon Titel: Flygtningenævnet - Formandskabet - 9. beretning 2000 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet. Anden bidragyder: Stougaard Jensen/Scantryk A/S (Tryk) Anden bidragyder: Kvorning design og kommunikation (Omslag og design) Anden bidragyder: Schultz Grafisk (Web) Emneord: Flygtningenævnets beretning, Flygtningenævnet, Flygtninge, Asyl, Asylansøgere, Udlændinge, Udlændingeloven, Flygtningekonven"
+   },
+   {
+    "url": "https://fln.dk/media/tfuppp5q/beretning2001353.pdf",
+    "citat": "10. beretning 2001 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet.",
+    "genfundet": true,
+    "kontekst": "Flygtningenævnet - Formandskabet - 10. beretning 2001 - Samlet html Side 1 af 166 Forside - Top/Bund Flygtningenævnet - Formandskabet - 10. beretning 2001 Kolofon Titel: Flygtningenævnet - Formandskabet - 10. beretning 2001 Udgiver: Flygtningenævnet Ansvarlig institution: Flygtningenævnet Copyright: Flygtningenævnet. Emneord: Flygtningenævnet, beretning 2001, flygtninge, asyl, asylansøger, asylpraksis, udlændinge, flygtningekonvention, udlændingeloven, udelukkelsesgrunde, menneskerettighedskonventionen, torturkonventionen, forfølgelse, opholdstilladelse, konventionsstatus, de facto status, udsendelse Resumé: F"
+   }
+  ],
+  "id": "a18-1211",
+  "udfald": "rettet",
+  "foer": {
+   "id": "kilde-fln-beretninger",
+   "felt": "licens",
+   "tekst": "ikke undersøgt"
+  },
+  "begrundelse": "Værdi fundet, men kun angivelsen af ophavsret i fire ældre beretninger. Vilkår for genbrug er ikke fundet; beretningerne for 2005 og 2025 har ingen angivelse. Øvrige år er ikke læst."
+ },
+ {
+  "hvor": "raad-klimaraadet.licens",
+  "paastand": "Klimarådet: {\"id\": \"raad-klimaraadet\", \"felt\": \"licens\", \"tekst\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0430",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://klimaraadet.dk/da",
+   "https://klimaraadet.dk/en/about-danish-council-climate-change",
+   "https://klimaraadet.dk/en/contact-danish-council-climate-change",
+   "https://klimaraadet.dk/sites/default/files/node/field_file/Klimaraadets%20statusrapport%202026.pdf",
+   "https://klimaraadet.dk/sites/default/files/node/field_file/statusrapport_2022_webpdf_final.pdf",
+   "https://klimaraadet.dk/sites/default/files/node/field_files/Klimaholdninger%20i%20Danmark_maj2026_0.pdf"
+  ],
+  "begrundelse": "Heller ikke rådets rapporter fra 2018, 2020, 2022 og 2026 har en kolofon med vilkår for citat, genbrug eller ophavsret."
+ },
+ {
+  "hvor": "raad-laegemiddelnaevnet.identifikatorer",
+  "paastand": "Lægemiddelnævnet: {\"id\": \"raad-laegemiddelnaevnet\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/",
+    "citat": "Kontakt Lægemiddelstyrelsen 44 88 95 95 (kl. 9 - 15) Følg os CVR-nr. 37 05 24 85",
+    "genfundet": true,
+    "kontekst": "dan det er at arbejde i Lægemiddelstyrelsen, møde nogle medarbejdere og oprette en jobagent m.m. Ledige stillinger Se ledige stillinger i vores karriereunivers Lægemiddelstyrelsen Axel Heides Gade 1 2300 København S Email: dkma@dkma.dk Lægemiddelstyrelsen er en del af Sundheds- og Kirkeministeriet. Kontakt Lægemiddelstyrelsen 44 88 95 95 (kl. 9 - 15) Følg os CVR-nr. 37 05 24 85 EAN 5798 000 36 33 66 Privatlivspolitik Cookie politik Tilgængelighedserklæring"
+   }
+  ],
+  "id": "a18-0723",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (nævnets eget nummer)",
+  "soegt": [
+   "https://laegemiddelstyrelsen.dk/da/om/"
+  ],
+  "begrundelse": "CVR- og EAN-nummeret på siderne er Lægemiddelstyrelsens. Et nummer for nævnet selv er ikke fundet."
+ },
+ {
+  "hvor": "reg-lbf-regulativer.licens",
+  "paastand": "Landsbyggefondens regulativer (samling): {\"id\": \"reg-lbf-regulativer\", \"felt\": \"licens\", \"tekst\": \"ukendt\"}",
+  "belaeg": [],
+  "id": "a18-0436",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://lbf.dk/om-landsbyggefonden/formaal",
+   "https://lbf.dk/om-landsbyggefonden/om-vores-arbejdsplads",
+   "https://lbf.dk/footer/english",
+   "https://lbf.dk/viden/statistikker/temastatistikker/almene-bygningers-co2-emission-2024",
+   "https://lbf.dk/viden/publikationer/bedre-indeklima-gennem-energirenovering",
+   "https://lbf.dk/media/vmbfsmix/datagrundlag-almengis-100626.pdf"
+  ],
+  "begrundelse": "Heller ikke fondens sider om formål og arbejdsplads, den engelske side, en temastatistik, en publikation eller notatet om datagrundlag har vilkår."
+ },
+ {
+  "hvor": "reg-lbf-renoveringsstoette.licens",
+  "paastand": "Landsbyggefondens regulativ om støtte til opretning m.v. (renoveringsregulativet, i kraft 1/12/2023): {\"id\": \"reg-lbf-renoveringsstoette\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-2382",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://lbf.dk/om-landsbyggefonden/formaal",
+   "https://lbf.dk/om-landsbyggefonden/om-vores-arbejdsplads",
+   "https://lbf.dk/footer/english",
+   "https://lbf.dk/viden/statistikker/temastatistikker/almene-bygningers-co2-emission-2024",
+   "https://lbf.dk/viden/publikationer/bedre-indeklima-gennem-energirenovering",
+   "https://lbf.dk/media/vmbfsmix/datagrundlag-almengis-100626.pdf"
+  ],
+  "begrundelse": "Heller ikke fondens øvrige sider og publikationer har vilkår for genbrug eller ophavsret, der kunne gælde regulativet."
+ },
+ {
+  "hvor": "sty-faerdselsstyrelsen.licens",
+  "paastand": "Færdselsstyrelsen: {\"id\": \"sty-faerdselsstyrelsen\", \"felt\": \"licens\", \"tekst\": \"ukendt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/om-styrelsen",
+    "citat": "Regler og love Publikationer Nyheder © Færdselsstyrelsen 2026",
+    "genfundet": true,
+    "kontekst": "k på adressen uden forudgående aftale) Du kan ringe til os på Tlf.: 7221 8899 Gå til kontakt Se adresser for takografkontorer Se åbningstider Økonomi og fakturering Privatlivspolitik Tilgængelighedserklæring Whistleblowerordning Tilmeld nyhedsmail Kontakt Færdselsstyrelsen Blanketter og ansøgninger Regler og love Publikationer Nyheder © Færdselsstyrelsen 2026 Søg Søg"
+   }
+  ],
+  "id": "a18-0506",
+  "udfald": "ikke-fundet",
+  "mangler": "vilkår for genbrug",
+  "soegt": [
+   "https://www.fstyr.dk/om-styrelsen",
+   "https://www.fstyr.dk/kontakt",
+   "https://www.fstyr.dk/publikationer",
+   "https://www.danishroadtrafficauthority.dk/"
+  ],
+  "begrundelse": "Fire sider mere har kun ophavsretsmærket i sidefoden. Det er samme fund som før og siger ikke, hvad materialet må bruges til."
+ },
+ {
+  "hvor": "sty-forligsinstitutionen.identifikatorer",
+  "paastand": "Forligsinstitutionen: {\"id\": \"sty-forligsinstitutionen\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0949",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (institutionens eget CVR- eller EAN-nummer)",
+  "soegt": [
+   "https://forligsinstitutionen.dk/om-forligsinstitutionen",
+   "https://forligsinstitutionen.dk/organisation",
+   "https://forligsinstitutionen.dk/tidligere-forhandlinger-mm"
+  ],
+  "begrundelse": "Heller ikke siderne om institutionen, organisationen og tidligere forhandlinger angiver et CVR- eller EAN-nummer."
+ },
+ {
+  "hvor": "sty-politikredsene.identifikatorer",
+  "paastand": "Politikredsene (politidirektørerne): {\"id\": \"sty-politikredsene\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0916",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.politi.dk/"
+  ],
+  "begrundelse": "Gruppe af politikredse; politiets fælles forside viser intet nummer for dem."
+ },
+ {
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.licens",
+  "paastand": "Styrelsen for Samfundssikkerhed: {\"id\": \"sty-styrelsen-for-samfundssikkerhed\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0580",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://samsik.dk/om-os/",
+   "https://samsik.dk/kontakt/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/wp-content/uploads/2026/12/61218_Kritiske-enheders-risikovurdering_WCAG21.pdf",
+   "https://samsik.dk/wp-content/uploads/2026/12/61210_CTV2026_TilWeb_WCAG21.pdf",
+   "https://samsik.dk/wp-content/uploads/2026/03/Styrelsen-for-Samfundssikkerhed-Aarsrapport.pdf"
+  ],
+  "begrundelse": "Heller ikke styrelsens vejledning om risikovurdering, trusselsvurderingen for 2026, årsrapporten for 2025 eller pjecen om totalberedskab har vilkår i kolofonen."
+ },
+ {
+  "hvor": "tilsyn-socialtilsynene.identifikatorer",
+  "paastand": "De fem socialtilsyn: {\"id\": \"tilsyn-socialtilsynene\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0792",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.socialtilsyn.dk/"
+  ],
+  "begrundelse": "Gruppe af fem socialtilsyn; den fælles side viser intet nummer."
+ },
+ {
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.licens",
+  "paastand": "Vejledning om Notifikationer under EU’s Informationsprocedure for varer og digitale tjenester: {\"id\": \"vejl-erhvervsstyrelsen-notifikation-informationsprocedure\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1162",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/publikationer",
+   "https://erhvervsstyrelsen.dk/om-erhvervsstyrelsen",
+   "https://erhvervsstyrelsen.dk/privatlivspolitik",
+   "https://erhvervsstyrelsen.dk/kontakt"
+  ],
+  "begrundelse": "Heller ikke siderne om publikationer, om styrelsen, privatliv og kontakt har vilkår for genbrug eller ophavsret."
+ },
+ {
+  "hvor": "vejl-sik-vejledninger.identifikatorer",
+  "paastand": "Sikkerhedsstyrelsens/Erhvervsstyrelsens vejledninger og fortolkninger (el, gas, VVS, kloak, asbest, autorisation): {\"id\": \"vejl-sik-vejledninger\", \"felt\": \"identifikatorer\"}",
+  "belaeg": [],
+  "id": "a18-0632",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (et nummersystem for vejledninger om el, gas, VVS, kloak, asbest og autorisation)",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledninger?startIndex=11",
+   "https://erhvervsstyrelsen.dk/vejledning-godkendelse-som-gasdistributionsselskab",
+   "https://erhvervsstyrelsen.dk/publikationer"
+  ],
+  "begrundelse": "Vejledningerne på erhvervsstyrelsen.dk har titel, men intet nummer. Sikkerhedsstyrelsens gældende vejledninger på Retsinformation (nr. 9464 og 9466-9469 fra 2018) handler om måleinstrumenter og ligger uden for nodens område."
+ },
+ {
+  "hvor": "kilde-christiania-aftaler.hjemmel",
+  "paastand": "Aftalerne mellem staten og Christiania (Fonden Fristaden Christiania): {\"id\": \"kilde-christiania-aftaler\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+    "citat": "Staten og Christiania indgik den 22. juni 2011 en aftale om udmøntning af christianialoven.",
+    "genfundet": true,
+    "kontekst": "stiania. Christianialoven har som formål, at der skal ske en afvikling af den gældende christianiaordning, hvor der gælder en særlov for området. Derfor er det lov om anvendelse af Christianiaområdet med alle senere ændringer, der skal ophæves, således at der fremover ikke er en særlov for området. Staten og Christiania indgik den 22. juni 2011 en aftale om udmøntning af christianialoven. Aftalen indebærer, at der stiftes en fond, Fonden Fristaden Christiania, der skal være ejer og lejer af Christianiaområdet og varetage genopretning, drift og vedligehold af området. Aftalen af 22. juni 2011 indebærer således, at christianialovens formål om udvikling af Christianiaområdet kan imple"
+   }
+  ],
+  "id": "a18-2375",
+  "udfald": "ikke-fundet",
+  "mangler": "En bestemmelse, som aftalerne mellem staten og Christiania er indgået efter; christianialovens og bekendtgørelse nr. 522/2004's paragraffer mangler på Retsinformation, som kun viser metadata.",
+  "soegt": [
+   "https://www.sbst.dk/bolig/christiania/lovgivning",
+   "https://www.sbst.dk/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+   "https://www.sbst.dk/Media/638206973635359369/Tillægsaftale 300822.pdf",
+   "https://www.retsinformation.dk/eli/lta/1989/399",
+   "https://www.retsinformation.dk/eli/lta/2004/431",
+   "https://www.retsinformation.dk/eli/lta/2004/522"
+  ],
+  "begrundelse": "Et lovforslag kalder 2011-aftalen en udmøntning af christianialoven, men nævner ingen hjemmel. Loven er ophævet, og tillægsaftalen fra 2022 nævner ingen lov. Aftale 1, 3 og 5 kan ikke læses som tekst."
+ },
+ {
+  "hvor": "kilde-datatilsynet-afgoerelser.licens",
+  "paastand": "Datatilsynets afgørelser (datatilsynet.dk/afgoerelser): {\"id\": \"kilde-datatilsynet-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0908",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (vilkår for genbrug af afgørelserne)",
+  "soegt": [
+   "https://www.datatilsynet.dk/afgoerelser/afgoerelser",
+   "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+   "https://www.datatilsynet.dk/afgoerelser/generelt-om-tilsyn",
+   "https://www.datatilsynet.dk/regler-og-vejledning/retsinformationssystemer",
+   "https://www.datatilsynet.dk/presse-og-nyheder"
+  ],
+  "begrundelse": "Heller ikke undersiderne om afgørelser, tilsyn, retsinformationssystemer og presse har tekst om ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-dff-bevillinger.hjemmel",
+  "paastand": "Danmarks Frie Forskningsfonds oversigt over støttet forskning (dff.dk): {\"id\": \"kilde-dff-bevillinger\", \"felt\": \"hjemmel\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "eventuelle nøgletal for bevillingen og bevillingens størrelse blive offentliggjort til brug for et samlet overblik over danske forskningsresultater og fremgå af DFF’s projektgalleri.",
+    "genfundet": true,
+    "kontekst": "plysningerne er pseudonymiserede, således at oplysningerne ikke umiddelbart kan henføres til personer i undersøgelserne. Hvis din ansøgning imødekommes helt eller delvist, vil oplysning om dit og eventuelle øvrige projektdeltageres navne, sted for projektets udførelse, projektets titel og varighed, eventuelle nøgletal for bevillingen og bevillingens størrelse blive offentliggjort til brug for et samlet overblik over danske forskningsresultater og fremgå af DFF’s projektgalleri. Den populærvidenskabelige beskrivelse af projektet vil typisk blive offentliggjort de samme steder. 1.8 Overførsel til modtagere i tredjelande (lande uden for EU) Dine personoplysninger vil blive sendt til individuelle eksterne bedømmere og panelmedlemmer i tredjelande uden for EU, jf. artikel 45 "
+   },
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "Retsgrundlag for behandling af dine personoplysninger i henhold til national ret er de bestemmelser, som fremgår af lov nr. 384 af 26. april 2017",
+    "genfundet": true,
+    "kontekst": "lig hvis: ”Artikel 49 […] e) overførslen er nødvendig for, at retskrav kan fastlægges, gøres gældende eller forsvares. Dette overførselsgrundlag kan anvendes, når/hvis der er tale om enkeltstående og ikke-systematiske overførsler af personoplysninger i forhold til den konkrete og særlige situation. Retsgrundlag for behandling af dine personoplysninger i henhold til national ret er de bestemmelser, som fremgår af lov nr. 384 af 26. april 2017 om Danmarks Forsknings- og Innovationspolitiske Råd og Danmarks Frie Forskningsfond (loven). Danmarks Frie Forskningsfond har i henhold til loven som hovedformål at styrke kvaliteten af dansk forskning ved at give tilskud inden for sin almindelige bevilling til konkrete forskningsaktiviteter basere"
+   }
+  ],
+  "id": "a18-1344",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at Danmarks Frie Forskningsfond offentliggør oversigten over støttet forskning.",
+  "soegt": [
+   "https://dff.dk/footer/behandling-af-persondata/",
+   "https://dff.dk/hvad-har-vi-stoettet/api-adgang/",
+   "https://dff.dk/har-du-en-bevilling/naar-du-har-modtaget-en-bevilling/retningslinjer-og-vilkaar-for-bevillinger/",
+   "https://ufsn.dk/media/ir4oatn3/vilkar-for-bevillinger-februar-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/152"
+  ],
+  "begrundelse": "Fonden siger, at bevillinger offentliggøres i projektgalleriet, men uden at nævne en regel. Siden nævner kun loven som grundlag for behandling af personoplysninger i almindelighed. Vilkårene for bevillinger omtaler ikke offentliggørelsen."
+ },
+ {
+  "hvor": "kilde-dkbb-afgoerelser.licens",
+  "paastand": "Disciplinær- og klagenævnet for beskikkede bygningssagkyndiges afgørelsesportal (dkbb.naevneneshus.dk): {\"id\": \"kilde-dkbb-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1173",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ],
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts."
+ },
+ {
+  "hvor": "kilde-dnfe-kendelser.licens",
+  "paastand": "Disciplinærnævnet for Ejendomsmæglere – kendelser (dnfe.naevneneshus.dk): {\"id\": \"kilde-dnfe-kendelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-1025",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ],
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts."
+ },
+ {
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.licens",
+  "paastand": "Finanstilsynets inspektionsredegørelser og tilsynsreaktioner: {\"id\": \"kilde-finanstilsynet-tilsynsreaktioner\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0748",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://www.finanstilsynet.dk/tilsyn/offentliggoerelse-af-tilsynsreaktioner",
+   "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+   "https://www.finanstilsynet.dk/tilsyn/inspektionsprocessen",
+   "https://www.finanstilsynet.dk/tilsyn/rapporter",
+   "https://www.finanstilsynet.dk/vores-organisation",
+   "https://www.finanstilsynet.dk/tal-og-fakta/risikobillede"
+  ],
+  "begrundelse": "Heller ikke tilsynets sider om offentliggørelse og typer af tilsynsreaktioner, inspektioner, rapporter og organisation har tekst om ophavsret eller genbrug."
+ },
+ {
+  "hvor": "kilde-fkn-afgoerelser.licens",
+  "paastand": "Forbrugerklagenævnets afgørelser (fkn.naevneneshus.dk): {\"id\": \"kilde-fkn-afgoerelser\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0988",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ],
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts."
+ },
+ {
+  "hvor": "kilde-fln-baggrundsmateriale.licens",
+  "paastand": "Flygtningenævnets baggrundsmateriale: {\"id\": \"kilde-fln-baggrundsmateriale\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Hovedparten af Flygtningenævnets baggrundsmateriale er tilgængeligt via nævnets hjemmeside, og materialet er i løbet af året løbende blevet opdateret.",
+    "genfundet": true,
+    "kontekst": " ovenfor ikke eller kun delvist blive offentliggjort. På Flygtningenævnets hjemmeside offentliggøres endvidere referater af møderne i Flygtningenævnets koordinationsudvalg samt statistik over antallet af afgjorte og verserende sager i Flygtningenævnet og statistik over nævnets sagsbehandlingstider. Hovedparten af Flygtningenævnets baggrundsmateriale er tilgængeligt via nævnets hjemmeside, og materialet er i løbet af året løbende blevet opdateret. Baggrundsmaterialet omfatter aktuelt og relevant materiale for det enkelte land. Der er for hvert land en bilagsliste med en kort gengivelse af indholdet i de enkelte dokumenter og et link til dokumentet. Det er muligt at søge direkte i indholdet af dokumenterne efter specifikke > Side 28 Flygtnin"
+   }
+  ],
+  "id": "a18-0781",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://fln.dk/omcookies/",
+   "https://fln.dk/om_os/",
+   "https://fln.dk/information-til/presse/",
+   "https://fln.dk/sitemap/",
+   "https://fln.dk/media/x4unnlej/beretning-2025.pdf"
+  ],
+  "begrundelse": "Beretningen for 2025 beskriver adgangen til baggrundsmaterialet, men ikke ophavsret eller vilkår for genbrug; det gør nævnets øvrige sider heller ikke."
+ },
+ {
+  "hvor": "kilde-fln-praksis.licens",
+  "paastand": "Flygtningenævnets praksis (resuméer): {\"id\": \"kilde-fln-praksis\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Præmisserne i alle nævnets afgørelser offentliggøres i anonymiseret form på Flygtningenævnets hjemmeside",
+    "genfundet": true,
+    "kontekst": "ttere tilgængelig. Et helt centralt element ved hjemmesiden er således at sikre let adgang til nævnets omfattende baggrundsmateriale og praksis samt til de notater om internationale organers menneskerettighedspraksis, som Flygtningenævnet har udarbejdet i samarbejde med andre udlændingemyndigheder. Præmisserne i alle nævnets afgørelser offentliggøres i anonymiseret form på Flygtningenævnets hjemmeside, dog således at afgørelser, der på grund af deres helt særlige karakter ikke vil kunne anonymiseres meningsfuldt, ikke eller kun delvist offentliggøres. Hver afgørelse forsynes på hjemmesiden med en sagskode, der består af en landeforkortelse, afgørelsesåret og et løbenummer, f.eks. Afgh/2025/43. H"
+   }
+  ],
+  "id": "a18-0780",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://fln.dk/omcookies/",
+   "https://fln.dk/om_os/",
+   "https://fln.dk/information-til/presse/",
+   "https://fln.dk/sitemap/",
+   "https://fln.dk/media/x4unnlej/beretning-2025.pdf"
+  ],
+  "begrundelse": "Beretningen for 2025 siger, at præmisserne i afgørelserne offentliggøres anonymiseret, men intet om ophavsret eller genbrug; det gør nævnets øvrige sider heller ikke."
+ },
+ {
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.licens",
+  "paastand": "Forbrugerombudsmandens retningslinjer og vejledninger (forbrugerombudsmanden.dk): {\"id\": \"kilde-forbrugerombudsmanden-retningslinjer\", \"felt\": \"licens\", \"tekst\": \"ikke undersøgt\"}",
+  "belaeg": [],
+  "id": "a18-0984",
+  "udfald": "ikke-fundet",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://forbrugerombudsmanden.dk/consumer-ombudsman",
+   "https://forbrugerombudsmanden.dk/publikationer/rapporter",
+   "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+   "https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf",
+   "https://www.forbrugerombudsmanden.dk/media/49009/vejledning-om-miljoemaessige-paastande-engelsk-udgave-2.pdf",
+   "https://www.forbrugerombudsmanden.dk/media/14560/guidance-on-children-young-people-and-marketing.pdf"
+  ],
+  "begrundelse": "Heller ikke to vejledninger på engelsk, årsberetningerne for 2014 og 2024 eller Forbrugerjura 2008 har vilkår. To andre vejledninger kunne ikke læses, fordi filerne blev hentet ufuldstændigt."
+ }
+]

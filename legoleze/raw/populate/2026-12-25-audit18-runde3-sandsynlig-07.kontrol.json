@@ -1,0 +1,169 @@
+[
+ {
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9632",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.sbst.dk/Media/638249207973185102/Betænkning%20nr%201570%20af%2021%20juni%202018.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kfst.dk/media/53423/vejledende-udtalelse-om-ab-281118.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9518",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-miljoe|udsteder|bek-miljoetilsyn",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/1536",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1946",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1946",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse kilde-edpb-oss-register.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.edpb.europa.eu/system/files/2022-11/SPS_ARt.%2060%20FD%20Public%20Register_final.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.edpb.europa.eu/system/files/2022-11/SPS_ARt.%2060%20FD%20Public%20Register_final.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse std-ds-418.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/143",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-build-aau.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse org-forsvarsakademiet.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/1231",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fak.dk/da/om-os/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

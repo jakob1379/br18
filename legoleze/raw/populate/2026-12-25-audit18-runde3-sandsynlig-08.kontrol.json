@@ -1,0 +1,145 @@
+[
+ {
+  "hvor": "kant sty-arbejdstilsynet|udsteder|kilde-regler-at-dk",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://regler.at.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/domme/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://bbr.dk/bbr-rollefordeling",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://bbr.dk/om-bbr",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://boligejer.dk/bbr-bygnings-og-boligregistret",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/958",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|lov-fiskeriloven",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/205",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/422",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/direktion-og-kontorchefer",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "rettelse fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://virk.dk/vejledning/afu/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://virk.dk/vejledning/afu/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-aes-love-og-praksis.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.aes.dk/presse-og-nyheder/rss-feed",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

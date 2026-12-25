@@ -1,0 +1,62 @@
+{
+ "omraade": "audit18-runde3-ukendt-vaerdi-01",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "opdatering",
+   "frekvens": "Portalen opdateres i nummererede udgivelser; i 2026 bl.a. version 5.9 (29. april), 5.10 (23. juni) og 5.11 (10. november).",
+   "versionshistorik": "Portalens driftside har en liste over udgivelser med dato, fra version 3.1.2 (21. februar 2018) til 5.11.1 (25. november 2026).",
+   "belaeg": [
+    {
+     "url": "https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4",
+     "citat": "29-apr 2026 Release 5.9 Onsdag den 29. April 2026 mellem kl. 06:00-07:30 vil Byg og Miljø blive opdateret til 5.9."
+    },
+    {
+     "url": "https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4",
+     "citat": "23-jun 2026 Release 5.10 Tirsdag d. 23. juni 2026 mellem 9.30-10.30 vil Byg og Miljø blive opdateret til verison 5.10."
+    },
+    {
+     "url": "https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4",
+     "citat": "10-nov 2026 Release 5.11 Tirsdag d. 10. november 2026 mellem 6.00-8.00 vil Byg og Miljø blive opdateret til verison 5.11."
+    },
+    {
+     "url": "https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4",
+     "citat": "25-nov 2026 Hotfix 5.11.1 Onsdag den 25. november 2026 mellem kl. 10:00-11:00 vil Byg og Miljø blive opdateret til 5.11.1."
+    },
+    {
+     "url": "https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4",
+     "citat": "21-feb 2018 Byg og Miljø v. 3.1.2 Mindre koderettelser relateret til kommunikation imellem Byg og Miljø og kortserver."
+    },
+    {
+     "url": "https://kombit.dk/loesninger/byg-og-miljoe",
+     "citat": "Ud over at aktuelle driftsmeddelelser udstilles på hjemmesiden, kan interesserede løbende følge aktuel driftsstatus, release-planer samt kendte fejl."
+    }
+   ]
+  },
+  {
+   "id": "sty-statens-brandinspektion",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "teknisk forskrift",
+     "bindende": "ukendt",
+     "note": "Fx tekniske forskrifter af 1. februar 1990 for bl.a. træbearbejdning og visse brandfarlige virksomheder. Inspektionen blev lagt sammen med Civilforsvarsstyrelsen til Beredskabsstyrelsen i 1993."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/587",
+     "citat": "I tekniske forskrifter for træbearbejdning og træoplag, plastforarbejdning og plastoplag, korn- og foderstofvirksomheder, fremstilling og oplagring af mel, visse brandfarlige virksomheder og oplag af 1. februar 1990, udstedt af Statens Brandinspektion (nu Beredskabsstyrelsen)"
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/historie/",
+     "citat": "Civilforsvarsloven og brandloven blev afløst af beredskabsloven i 1993, og Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

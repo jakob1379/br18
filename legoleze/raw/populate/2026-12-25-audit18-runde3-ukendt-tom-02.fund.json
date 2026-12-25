@@ -1,0 +1,177 @@
+{
+ "omraade": "audit18-runde3-ukendt-tom-02",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-dns-topdomaeneudbydere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "politikker og procedurer for domænenavnsregistreringsdata",
+     "bindende": "ukendt",
+     "note": "Gælder kun topdomænenavneadministratorerne, ikke DNS-tjenesteudbyderne. Politikkerne og procedurerne skal gøres offentligt tilgængelige (NIS 2-loven § 11, stk. 3)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "Topdomænenavneadministratorerne og enheder, der leverer domænenavnsregistreringstjenester, skal indføre politikker og procedurer, herunder verifikationsprocedurer, for at sikre, at databaserne indeholder nøjagtige og fuldstændige oplysninger. Politikkerne og procedurerne skal gøres offentligt tilgængelige."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+     "citat": "skal føre en særskilt database, der indeholder nøjagtige og fuldstændige domænenavnsregistreringsdata."
+    }
+   ]
+  },
+  {
+   "id": "org-teleudbydere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vilkår og priser for de udbudte tjenester",
+     "bindende": "ukendt",
+     "note": "Udbydere af elektroniske kommunikationstjenester skal offentliggøre dem efter bekendtgørelse om oplysningskrav m.v. ved udbud af elektroniske kommunikationsnet og -tjenester § 2 (BEK nr. 523 af 28/04/2022)."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+     "citat": "Udbydere af elektroniske kommunikationstjenester og nummeruafhængige interpersonelle kommunikationstjenester skal offentliggøre vilkår og priser for de udbudte tjenester i overensstemmelse med bilag 1."
+    }
+   ]
+  },
+  {
+   "id": "sty-civilforsvarsstyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Journalnumre skrevet med kontor foran, fx 4.kt.j.nr.708-8-1/76 (cirkulære af 07/04/1976) og 5. kt. j.nr. 86-2150-d.3 (håndbog af 11/11/1988).",
+   "andet": "Cirkulærerne om sygehusberedskabet var nummereret, fx Sygehusberedskabscirkulære nr. 1 (1976) og nr. 2 (1977).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9325",
+     "citat": "Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 1) 1976 1976-04-07"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9325",
+     "citat": "Civilforsvarsstyrelsen 4.kt.j.nr.708-8-1/76"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1977/9452",
+     "citat": "Civilforsvarsstyrelsens cirkulære om sygehusberedskabet (Sygehusberedskabscirkulære nr. 2) 1977 1977-07-14"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1988/9475",
+     "citat": "Håndbogen om det civile beredskab for kommuner og amtskommuner 1988 1988-11-11"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1988/9475",
+     "citat": "Civilforsvarsstyrelsen 5. kt. j.nr. 86-2150-d.3 Ministeriet for Samfundssikkerhed og Beredskab Civilforsvarsstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "sty-planstyrelsen",
+   "felt": "identifikatorer",
+   "journalnr": "Et eksempel er Planstyrelsen j.nr. P 301-1 (cirkulæreskrivelse af 11/10/1984).",
+   "andet": "Vejledninger blev nummereret inden for serier: Vejledning i kommuneplanlægning (fx nr. 2 og nr. 3 fra 1976), Vejledning i regionplanlægning (fx nr. 1 fra 1974 og nr. 3 fra 1978) og kommuneplanorientering (fx nr. 1 fra 1979 og nr. 3 fra 1981).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9006",
+     "citat": "Vejledning i kommuneplanlægning nr. 2 - lokalplaners indhold Resume 1976"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9006",
+     "citat": "By-, Land- og Transportministeriet Planstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1976/9007",
+     "citat": "Lokalplaners tilvejebringelse Vejledning i kommuneplanlægning nr. 3 Resume 1976"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1974/14003",
+     "citat": "Vejledning i regionplanlægning nr. 1 - tilvejebringelse af kommunernes oplæg til regionplanen Resume 1974"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1978/26273",
+     "citat": "Vejledning i regionplanlægning nr. 3. udarbejdelse af regionplanforslag Resume 1978"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1979/14006",
+     "citat": "Bevaringsplanlægning (kommuneplanorientering nr. 1) Resume 1979"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1981/14011",
+     "citat": "Planlægning af eksisterende byområder (kommuneplanorientering nr. 3) Resume 1981"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1984/60294",
+     "citat": "1984 1984-10-11 1997-09-25 2026-11-10 Valid 60294"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/1984/60294",
+     "citat": "Planstyrelsen j.nr. P 301-1 By-, Land- og Transportministeriet Planstyrelsen"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-paragraf-71-tilsynet",
+   "felt": "opdatering",
+   "frekvens": "Årsberetning om tilsynets virksomhed i et folketingsår: for 2023-24 afgivet 18/09/2024, for 2024-25 afgivet 16/09/2025 og for 2025-26 afgivet 16/09/2026.",
+   "versionshistorik": "Årsberetningerne for 2023-24, 2024-25 og 2025-26 ligger hver for sig på Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "Beretning afgivet af § 71-tilsynet den 16. september 2026 Beretning om tilsynets virksomhed i folketingsåret 2025-26"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20252SS00001",
+     "citat": "indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2024-25, efter at årsberetningen for dette folketingsår var afgivet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20241SS00008",
+     "citat": "Beretning afgivet af § 71-tilsynet den 16. september 2025 Beretning om tilsynets virksomhed i folketingsåret 2024-25"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20241SS00008",
+     "citat": "indtil årsberetningens afgivelse og spørgsmål stillet i folketingsåret 2023-24, efter årsberetningen for dette folketingsår var afgivet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20231SS00008",
+     "citat": "Beretning afgivet af § 71-tilsynet den 18. september 2024 Beretning om tilsynets virksomhed i folketingsåret 2023-24"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "felt": "identifikatorer",
+   "andet": "Udvalgets beretning af 26/11/2010 har nummeret 20101SS00002 på Retsinformation (eli/ft/20101SS00002).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+     "citat": "20101SS00002 AX012676 134697 Beretning om udvalgets virksomhed 2010 2010-11-26 2010-12-08 2010-12-08 Valid 2 1 Folketinget Nej Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "felt": "opdatering",
+   "frekvens": "Udvalget kan afgive beretning til Folketinget om sin virksomhed (§ 3, stk. 2). I beretningen af 26/11/2010 oplyste udvalget, at det siden 1988 havde afgivet syv beretninger, den seneste den 13/09/2006.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed, herunder om, hvilke emner der har været under behandling i udvalget. Beretningen kan offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+     "citat": "Udvalget har siden etableringen i 1988 afgivet i alt syv beretninger. Den seneste beretning om udvalgets virksomhed blev afgivet den 13. september 2006."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/20101SS00002",
+     "citat": "Beretning afgivet af Udvalget vedrørende Efterretningstjenesterne den 26. november 2010"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

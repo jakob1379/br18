@@ -1,0 +1,511 @@
+[
+ {
+  "id": "a18-3223",
+  "hvor": "kant lov-straffuldbyrdelsesloven|hjemmel_for|bek-tvangsbehandling-herstedvester",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopien af BEK 852/2002 har ingen indledning. Metadata nævner kun straffuldbyrdelsesloven som lovgivning, forskriften vedrører. Lovens § 45, stk. 2, giver bemyndigelsen i dag.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+    "citat": "Justitsministeren kan efter forhandling med sundhedsministeren fastsætte regler om tvangsbehandling i Anstalten ved Herstedvester"
+   }
+  ],
+  "grunde": [
+   "Intet belæg for hjemlen i bekendtgørelsen; lovens § 45, stk. 2, viser kun bemyndigelsen, ikke at bekendtgørelsen er udstedt efter den."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2313",
+  "hvor": "org-folkekirkens-enhed-for-middelalderkirker.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser og rådgivning som opgave er vist; intet viser vejledninger som dokumenter, eller at de er vejledende.",
+  "mangler": "Vejledning som dokument udgivet af enheden, og at den er vejledende",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "Afgørelser truffet af Folkekirkens Enhed for Middelalderkirker efter denne bekendtgørelse kan ikke indbringes for anden administrativ myndighed."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+    "citat": "Generel rådgivning og vejledning om drift og vedligeholdelse af folkekirkens middelalderkirker"
+   }
+  ],
+  "grunde": [
+   "Vejledning er kun vist som opgave, ikke som dokument, og intet viser, at den er vejledende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0512",
+  "hvor": "sty-klimadatastyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Styrelsen er nedlagt og nu en del af DMI, Kort og Grunddata; værdien er prøvet som historik.",
+  "tredje_citat": "Om os Klimadatastyrelsen Sankt Kjelds Plads 11 2100 København Ø",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1116",
+  "hvor": "tilsyn-provstiudvalgene.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er ministeriets egen omtale af provstiudvalg, ikke udvalgenes side.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet citat; intet viser, at siden er provstiudvalgenes egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0628",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er én vejledning (VEJ 10226/2019 om § 3-naturtyper); noden dækker flere vejledninger.",
+  "mangler": "Noden er en gruppe uden eget websted; en fælles side for vejledningerne om § 3-natur, byggelinjer og fredning ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/212358",
+    "citat": "Vejledning om naturbeskyttelseslovens § 3-beskyttede naturtyper"
+   }
+  ],
+  "grunde": [
+   "Adressen er én vejledning om § 3-naturtyper; noden dækker også byggelinjer, fredning m.v."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1699",
+  "hvor": "raad-dataetisk-raad.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Justitsministeriets side nævner kun sparring og rådgivning. Rådets eget websted afviste hentningen, og nyhedsrummet hos Ritzau er ikke et officielt websted.",
+  "mangler": "Rapport med anbefalinger og høringssvar som rådets dokumenter på et officielt websted",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/dataetisk-raad/",
+    "citat": "Rådet skal give sparring og rådgivning til regeringen, Folketinget og offentlige myndigheder om dataetiske spørgsmål"
+   }
+  ],
+  "grunde": [
+   "Hverken rapporter med anbefalinger eller høringssvar er vist; siden nævner kun sparring og rådgivning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0896",
+  "hvor": "raad-dataraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Datoerne står på enkelte afgørelser; Datarådets side siger intet om opdatering eller periode.",
+  "mangler": "Ord om, hvor ofte eller for hvilken periode Datarådets afgørelser offentliggøres, og at de to datoer er de seneste",
+  "belaeg": [
+   {
+    "url": "https://www.datatilsynet.dk/om-datatilsynet/dataraadet",
+    "citat": "Her kan du se afgørelser i nogle af de sager, der er behandlet af Datarådet."
+   }
+  ],
+  "grunde": [
+   "Ingen af datoerne 27/11/2026 og 19/08/2026 vises i belægget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2177",
+  "hvor": "raad-efteruddannelsesudvalg.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er ministeriets oversigt over aktører i AMU, ikke de 11 udvalgs egen side.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/ansvar-og-aktoerer/centrale-aktoerer-og-deres-ansvar/",
+    "citat": "De 11 efteruddannelsesudvalg er nedsat af arbejdsmarkedets parter"
+   }
+  ],
+  "grunde": [
+   "Siden er ministeriets oversigt over aktører, ikke udvalgenes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0438",
+  "hvor": "reg-vandloebsregulativer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretsloven; regulativerne har ingen fælles vilkår.",
+  "mangler": "Noden er en gruppe uden eget websted; egne vilkår for genbrug ses ikke",
+  "grunde": [
+   "Intet belæg for licensen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0474",
+  "hvor": "sty-bolig-og-planstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Bemærkningen om en kommunal kilde er taget ud og erstattet af de to bekendtgørelser. At årsrapporten er vejledende, siges ingen steder; rettet til ukendt.",
+  "grunde": [
+   "Noten kalder vejledningen og BR18-ændringen »Historisk«, men Retsinformation har VEJ 9317/2022 og BEK 2312/2021 som »Valid«. Styrelsen er nedlagt, dokumenterne er ikke. Typer og bindende er vist."
+  ],
+  "tredje_citat": "2022 2022-01-26 2022-03-25 2026-11-10 Valid 9317 Retsinformation",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1194",
+  "hvor": "sty-skibsregistrator.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om skibsregistrene nævner Skibsregistret, men ikke Skibsregistrator. BEK 35/2023 viser kun, at Søfartsstyrelsen er sekretariat.",
+  "mangler": "At siden er Skibsregistrators egen; navnet står ikke på siden",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "citat": "Skibsregistrator forestår førelsen af Det Digitale Skibsregister. Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."
+   }
+  ],
+  "grunde": [
+   "Citatet er fra BEK 35/2023; intet viser, at den angivne side er Skibsregistrators egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1029",
+  "hvor": "sty-stil.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser ansvar og opgaver; et fravær af lovhjemmel siges ikke.",
+  "mangler": "En tekst, der siger, at styrelsen ikke har selvstændig lovhjemmel",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+    "citat": "Vi har ligeledes ansvaret for indsamling, kvalitetssikring og formidling af data på uddannelsesområdet."
+   }
+  ],
+  "grunde": [
+   "Fraværet af selvstændig lovhjemmel siges ingen steder."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1030",
+  "hvor": "sty-stil.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"Data og it-løsninger\" er opgaver, ikke dokumenter. Siden viser data og nøgletal, mål- og resultatplaner og årsrapporter; it-løsningerne står nu i noten.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0581",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen viser kun udgivelsesdatoer på enkelte publikationer, fra november 2018 til december 2026.",
+  "mangler": "Ord om, hvor ofte listen opdateres, eller hvilken periode den dækker",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/publikationer/",
+    "citat": "CER-vejledning om risikovurdering december 2026"
+   },
+   {
+    "url": "https://samsik.dk/publikationer/page/5/",
+    "citat": "Råd om sikkerhed på mobile enheder november 2018"
+   }
+  ],
+  "grunde": [
+   "Citaterne \"CER-vejledning om risikovurdering december 2026\" og \"Råd om sikkerhed på mobile enheder november 2018\" (sidste listeside) viser hele værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0630",
+  "hvor": "vejl-save.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Metoden og brugen i kommuneplan og lokalplan er vist. Fraværet af lovhjemmel og de nævnte paragraffer og afgørelsen MRF 2024.101 er ikke vist på en officiel side.",
+  "mangler": "At vejledningen ikke har selvstændig lovhjemmel, og at en SAVE-registrering ikke er en afgørelse efter planloven",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/bevaringsvaerdige-bygninger-metode/save/",
+    "citat": "SAVE-metoden kan danne udgangspunkt for udpegning af bevaringsværdige bygninger og kulturmiljøer"
+   },
+   {
+    "url": "https://www.kulturarv.dk/fbb/bevaringsvaerdier.htm",
+    "citat": "Registreringen af bevaringsværdi er et redskab for kommunerne, så de kan udpege bevaringsværdige bygninger i kommuneplanen eller i en lokalplan. Først da er en bygning nemlig bevaringsværdig i lovens forstand."
+   }
+  ],
+  "grunde": [
+   "Fraværet af lovhjemmel, planlovens § 15, stk. 2, fire ugers annoncering og MRF 2024.101 er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2822",
+  "hvor": "kant vejl-save|henviser_til|lov-bygningsfredningsloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen omtaler nedrivningsforbud, men nævner hverken bygningsfredningsloven eller en anden lov.",
+  "mangler": "Et sted i SAVE-vejledningen, der nævner bygningsfredningsloven",
+  "belaeg": [
+   {
+    "url": "https://www.kulturarv.dk/fbb/bevaringsvaerdier.htm",
+    "citat": "Først da er en bygning nemlig bevaringsværdig i lovens forstand."
+   }
+  ],
+  "grunde": [
+   "Citatet er fra en anden side og nævner ingen lov; en henvisning i SAVE-vejledningen til bygningsfredningsloven er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0153",
+  "hvor": "kilde-fredningsregister.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretsloven; nævnenes side har ingen vilkår om genbrug.",
+  "mangler": "Registerets egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for licensen eller registerets vilkår."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3027",
+  "hvor": "kant naevn-abortankenaevnet|udsteder|kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen kræver offentliggørelse på styrelsens hjemmeside, men siger ikke, hvem der udgiver resuméerne.",
+  "mangler": "At nævnet selv, og ikke Styrelsen for Patientklager, udgiver resuméerne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "citat": "Afgørelser, der er af principiel betydning og egnede som vejledning om Abortankenævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside."
+   }
+  ],
+  "grunde": [
+   "Resuméerne offentliggøres på Styrelsen for Patientklagers hjemmeside; intet siger, at nævnet selv udgiver dem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2818",
+  "hvor": "kant kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dækningen er vist på et bibliotekswebsted. En henvisning fra UfR til Domsdatabasen er ikke vist, og påstanden siger selv, at ingen er set.",
+  "mangler": "Et sted i Ugeskrift for Retsvæsen, der henviser til Domsdatabasen",
+  "belaeg": [
+   {
+    "url": "https://www.cbs.dk/en/library/search-library/online-resources/domsdatabasen",
+    "citat": "Ugeskrift for Retsvæsen publishes only a small percentage of judgments"
+   }
+  ],
+  "grunde": [
+   "Kun UfRs begrænsede dækning er vist; ingen henvisning fra UfR til Domsdatabasen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1459",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden handler om fælles erhvervsfremstød og nævner kun udvalgets mødeplan.",
+  "mangler": "En side, der er udvalgets egen eller præsenterer Eksportfremmebevillingsudvalget",
+  "belaeg": [
+   {
+    "url": "https://um.dk/trade-council/services/eksport/kom-med-paa-et-erhvervsfremstoed/koordinator/",
+    "citat": "For ansøgninger, der forelægges Bevillingsudvalget, afhænger sagsbehandlingstiden af udvalgets mødeplan."
+   }
+  ],
+  "grunde": [
+   "Siden om fælles erhvervsfremstød nævner kun udvalgets mødeplan; den er ikke vist at være udvalgets egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0353",
+  "hvor": "org-kombit.tidligere_navne[Kommunernes Landsforenings IT Selskab A/S]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "KOMBITs side nævner kun Kommune Holding. Navnet står ikke på proff.dk, og companydata.dk afviste hentningen.",
+  "mangler": "Navnet Kommunernes Landsforenings IT Selskab A/S på en officiel side eller i CVR",
+  "belaeg": [
+   {
+    "url": "https://kombit.dk/om-os",
+    "citat": "KOMBIT blev etableret den 20. maj 2009 og overtog i den forbindelse aktiviteter og medarbejdere fra det daværende Kommune Holding."
+   }
+  ],
+  "grunde": [
+   "Navnet Kommunernes Landsforenings IT Selskab A/S vises ikke; citatet nævner kun Kommune Holding."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0082",
+  "hvor": "eu-dom-c-588-21-p.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"Ikke relevant\" passer ikke: dommen angiver selv sit grundlag, statuttens artikel 56 og artikel 61, stk. 1.",
+  "tredje_citat": "2. Annuls Commission Decision C(2019) 639 final of 22 January 2019",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2812",
+  "hvor": "kant eu-dom-c-588-21-p|henviser_til|eu-reg-2012-1025",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Beskrivelsen gjaldt harmoniserede standarder i almindelighed; dommen afgør det for de fire standarder i sagen. Præmisnumre er tilføjet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0097",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Afgørelser om dækning er vist, og eftersyn og årsregnskaber er omtalt. Eftersynsrapporter og årsberetninger som fondens dokumenter er ikke vist; byggeskadefondens websted kan kun læses delvist.",
+  "mangler": "Eftersynsrapport og årsberetning som dokumenter fra Byggeskadefonden vedrørende Bygningsfornyelse",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2011/741",
+    "citat": "BvB afgør på baggrund af anmeldelsen, om den anmeldte byggeskade dækkes helt eller delvist af fonden. Ejeren underrettes om afgørelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202012L00006",
+    "citat": "Fonden udfører 1-års og 5-års eftersyn af byfornyede bygninger og dækker skader, der anmeldes inden for 20 år efter arbejdernes levering"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202012L00006",
+    "citat": "Bygningsfornyelse udgjorde ifølge fondens årsregnskaber 5,2 mio. kr. i 2017 og 6,7 mio. kr. i 2018."
+   }
+  ],
+  "grunde": [
+   "Eftersynsrapport og årsberetning er ikke vist som fondens dokumenter; kun eftersyn, årsregnskaber og afgørelser."
+  ],
+  "handling": "uaendret"
+ }
+]

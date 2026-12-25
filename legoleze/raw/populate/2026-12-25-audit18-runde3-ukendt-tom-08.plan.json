@@ -1,0 +1,464 @@
+[
+ {
+  "id": "a18-1999",
+  "hvor": "raad-erhvervsfiskeriudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Alle fire referater fra 2024 har nummeret (22. februar, 22. august, 24. oktober, 12. december). Referaterne fra 1. maj og 20. november 2025 har intet; to andre fra 2025 kunne ikke læses. Nummeret er ministeriets sag om udvalget.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1805",
+  "hvor": "raad-erhvervssygdomsudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Resuméerne er kun talt op inden for hvert emne og år; det er en listeplads, ikke et sagsnummer. Orienteringerne og den gældende forretningsorden (BEK 1376/2025) nævner intet nummer. CVR-nummeret er AES'.",
+  "mangler": "Et nummer for udvalget eller en nummerering af dets sager og udtalelser.",
+  "belaeg": [
+   {
+    "url": "https://www.aes.dk/om-arbejdsmarkedets-erhvervssikring/erhvervssygdomsudvalget/resumeer-af-konkrete-sager-i",
+    "citat": "Du finder resuméerne af de konkrete sager herunder. Sagerne er fordelt i årstal og emner."
+   }
+  ],
+  "grunde": [
+   "Kun resuméer ordnet efter år og emne vises; ingen tekst siger, at udvalget eller dets sager er uden numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1596",
+  "hvor": "raad-kommunale-handicapraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe uden eget websted; der er ét råd pr. kommune, og Det Centrale Handicapråds side viser ikke deres dokumenter.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for adgangsværdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1597",
+  "hvor": "raad-kommunale-handicapraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe uden eget websted. Numrene på siden er Det Centrale Handicapråds.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om rådenes identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1599",
+  "hvor": "raad-kommunale-handicapraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe uden eget websted. Siderne siger intet om, hvor tit rådene offentliggør.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1669",
+  "hvor": "raad-konkursraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets side viser kun datoer på enkelte udtalelser. Grundkommissoriet fra 2000 kræver ingen årsberetning og nævner ingen offentliggørelse.",
+  "mangler": "Hvor tit Konkursrådets side eller udgivelser opdateres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/konkursraadet/",
+    "citat": "Konkursrådet blev nedsat den 12. januar 2001 som stående udvalg og afgiver efter Justitsministeriets anmodning indstilling om ændringer i konkursloven"
+   }
+  ],
+  "grunde": [
+   "Citatet handler om rådets nedsættelse og opgaver, ikke om hyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1678",
+  "hvor": "raad-kriminalpraeventive-raad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet: dækket periode og dato for seneste opdatering. Intet frekvensord på siderne.",
+  "grunde": [
+   "Datoen 17-12-2026 er kildetekstens UTC-dato. Sidens eget datofelt angiver 2026-12-17T23:00:00Z, altså 18. december dansk tid, og feltet er sat til at blive vist i lokal tid. Perioden 1996-2026 er vist, men datoen er ikke sikker."
+  ],
+  "tredje_citat": "data-date=\"2026-12-17T23:00:00Z\" data-format=\"dd-MM-yyyy\"",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1947",
+  "hvor": "raad-loenningsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationen beskriver rådets sager og generelle udtalelser uden numre. Cirkulæret om styrelsen nævner kun sekretariatet. Numrene på siden er styrelsens.",
+  "mangler": "Et nummer for Lønningsrådet eller en nummerering af dets udtalelser.",
+  "grunde": [
+   "Intet belæg om Lønningsrådets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1949",
+  "hvor": "raad-loenningsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationen siger, at rådets sager er interne dokumenter; den er selv kun dateret maj 2023. Ingen ord om opdatering.",
+  "mangler": "Hvor tit Lønningsrådet udgiver eller opdaterer materiale.",
+  "belaeg": [
+   {
+    "url": "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+    "citat": "Rådets sager er – også efter udsendelsen til rådets medlemmer – interne dokumenter"
+   }
+  ],
+  "grunde": [
+   "Citatet om interne dokumenter handler om aktindsigt, ikke om hyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2213",
+  "hvor": "raad-medieraadet-boern-unge.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Vurderingsnummerets form er ikke vist, og rådet har intet eget CVR-nummer på sine sider; begge dele er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2215",
+  "hvor": "raad-medieraadet-boern-unge.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Hvor tit filmdatabasen opdateres, står ikke på siderne og er udeladt.",
+  "grunde": [
+   "Frekvensen er ikke vist: citatet siger, at kriterierne udvikles løbende, ikke at de udgivne kriterier opdateres. Sidens eneste kriteriedokument har filnavnet \"vers_jan2019\". Årstallene 2023-2026 for høringssvar er vist."
+  ],
+  "tredje_citat": "Her kan du finde Medierådets vurderingskriterier",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1096",
+  "hvor": "raad-menighedsraadene.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe uden eget websted. Den fælles side på folkekirken.dk viser ikke rådenes dagsordener eller protokoller.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for adgangsværdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1097",
+  "hvor": "raad-menighedsraadene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden er en gruppe uden eget websted. Den fælles side på folkekirken.dk angiver ingen numre.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg om rådenes identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2003",
+  "hvor": "raad-muslingeudvalget.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Referatet fra 31. august 2026 har intet nummer. Linket til mødet 25. august 2025 på udvalgets side åbner referatet fra 24. juni 2024.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2005",
+  "hvor": "raad-muslingeudvalget.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser kun datoer på fire enkelte referater. Forretningsordenen kræver referat, men nævner ingen offentliggørelse; mindst to møder om året er ikke en opdatering.",
+  "mangler": "Hvor tit referaterne offentliggøres, eller hvilken periode oversigten dækker.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/t3flwdtb/forretningsorden_muslingeudvalget_12-06-2018.pdf",
+    "citat": "Gruppens sekretariat udarbejder referat af møderne."
+   },
+   {
+    "url": "https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/raad-og-udvalg/muslingeudvalget",
+    "citat": "Referater fra møde i Muslingeudvalget Referat af møde i Muslingeudvalget den 31. august 2026"
+   }
+  ],
+  "grunde": [
+   "Hyppighed vises ikke, og intet siger 'ukendt'; siden viser dog referater fra 2024 til 2026, som kunne udfylde versionshistorikken."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1641",
+  "hvor": "raad-offerfonden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. De fleste projekter på siden står uden nummer, derfor \"enkelte\". CVR- og EAN-numrene på siden er Civilstyrelsens og er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1812",
+  "hvor": "raad-offshoresikkerhedsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Referaterne fra december 2024, december 2025 og juni 2026 har intet nummer, derfor \"flere af\". Ældre referater har Energistyrelsens j.nr. i en anden form (2007 og 2012).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1814",
+  "hvor": "raad-offshoresikkerhedsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: den periode, sidens egen inddeling i årstal dækker. Hvor tit referaterne lægges ud, står ikke; forretningsordenen (BEK 542/2026) nævner kun mindst fire møder om året og udsendelse til medlemmerne.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2788",
+  "hvor": "org-raadet-for-sikker-trafik.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Hvor tit faktaark og øvrige analyser opdateres, står ikke og er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2203",
+  "hvor": "org-rigsarkivet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Gælder Arkivalieronline; hvor tit vejledningerne opdateres, står ikke og er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1552",
+  "hvor": "org-vive.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for årsberetningen. Hvor tit udgivelsesoversigten opdateres, står ikke; siden siger kun, at et nyhedsbrev om de seneste udgivelser sendes hver uge. Det er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1632",
+  "hvor": "raad-aldersvenligt-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Videnspapirerne har kun enhed og dato, kommissoriet intet nummer. CVR- og EAN-numrene på siden er ministeriets.",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets papirer.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/wp-content/uploads/Videnspapir-om-mobilitet.pdf",
+    "citat": "Enhed Rådet for et aldersvenligt Danmark Dato 06-01-2026 Mobilitet blandt personer over folkepensionsalderen"
+   }
+  ],
+  "grunde": [
+   "Kun enhed og dato vises på et videnspapir; ingen tekst siger, at rådet er uden numre."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1634",
+  "hvor": "raad-aldersvenligt-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kommissoriet giver kun en frist for visionen og en foreløbig funktionstid. Papirerne har hver sin dato. Pausen under folketingsvalget er ikke en opdateringspraksis.",
+  "mangler": "En hyppighed eller en dækket periode for rådets side og papirer.",
+  "belaeg": [
+   {
+    "url": "https://aldersvenligt.dk/raadet/",
+    "citat": "OBS: Aldersvenligt.dk opdateres ikke under folketingsvalget."
+   },
+   {
+    "url": "https://cdn.baebm.dk/aeldreministeriet/Media/639039060011362130/Kommissorium_for_Raadet_for_et_aldersvenligt_Danmark_UA.pdf",
+    "citat": "Rådet nedsættes foreløbigt frem til medio 2026."
+   }
+  ],
+  "grunde": [
+   "Pause under folketingsvalget og foreløbig funktionstid viser hverken hyppighed eller dækket periode."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0424",
+  "hvor": "raad-arbejdsmiljoeraadet.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden, kontakt- og cookiesiden, kampagnesiderne og årsberetningerne for 2023 og 2024 siger intet om genbrug eller ophavsret. Forsiden oplyser, at rådet er nedlagt, og at hjemmesiden er historisk.",
+  "mangler": "Rådets egne vilkår for genbrug eller ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.amr.dk/",
+    "citat": "Hjemmesiden opdateres ikke og er derfor historisk."
+   }
+  ],
+  "grunde": [
+   "Citatet om historisk hjemmeside siger intet om licens, genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2088",
+  "hvor": "raad-cybersikkerhedsraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rådets sider og nyheder viser ingen numre. CVR og EAN er Styrelsen for Samfundssikkerheds.",
+  "mangler": "Et nummer for rådet selv eller en nummerering af dets dokumenter.",
+  "grunde": [
+   "Intet belæg om rådets identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2090",
+  "hvor": "raad-cybersikkerhedsraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden med nyt fra rådet har enkelte daterede nyheder, men ingen ord om hyppighed eller periode. Mødenyheden nævner kun næste møde.",
+  "mangler": "Ord om, hvor ofte rådet offentliggør eller opdaterer, eller hvilken periode materialet dækker.",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/nyt-fra-csr/moede-2-september-2025/",
+    "citat": "Næste ordinære rådsmøde finder sted den 1. december 2025."
+   }
+  ],
+  "grunde": [
+   "Datoen for næste rådsmøde siger intet om offentliggørelseshyppighed eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ }
+]

@@ -1,0 +1,356 @@
+[
+ {
+  "id": "a18-0324",
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere, herunder oplysninger om navn, certifikatnummer, certificeringsordning"
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummer for certificeringsorganerne",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Bekendtgørelsen nævner et certifikatnummer på det enkelte certifikat, men hverken numrenes form eller et nummer for organerne."
+ },
+ {
+  "id": "a18-0325",
+  "hvor": "org-certificeringsorganer.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; fælles vilkår for genbrug",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Gruppen har ingen fælles side med vilkår, og bekendtgørelsen siger intet om genbrug."
+ },
+ {
+  "id": "a18-0326",
+  "hvor": "org-certificeringsorganer.opdatering",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+    "citat": "skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen."
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte organerne udgiver noget",
+  "soegt": [
+   "https://danak.dk/find-en-akkrediteret-virksomhed",
+   "https://danak.dk/akkrediteringsomrader/personcertificering",
+   "https://www.retsinformation.dk/eli/lta/2023/1693"
+  ],
+  "begrundelse": "Opdateringspligten gælder oplysninger i en database, som Social- og Boligstyrelsen kan oprette, ikke organernes egne udgivelser."
+ },
+ {
+  "id": "a18-1163",
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. NIS 2-loven pålægger topdomænenavneadministratorerne at offentliggøre politikker og procedurer. For DNS-tjenesteudbyderne er ingen dokumenttype fundet; noten siger det. Nodens note 'Har ingen adresse eller dokumenttyper' passer ikke længere."
+ },
+ {
+  "id": "a18-1164",
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Loven og bekendtgørelserne omtaler en kategori af virksomheder uden fælles side."
+ },
+ {
+  "id": "a18-1165",
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/434",
+    "citat": "Politikkerne og procedurerne skal gøres offentligt tilgængelige."
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; formen, dokumenterne er tilgængelige i",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Loven kræver politikkerne offentligt tilgængelige, men nævner ingen form."
+ },
+ {
+  "id": "a18-1166",
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Enhederne skal registrere sig hos myndigheden, men loven nævner intet nummer."
+ },
+ {
+  "id": "a18-1168",
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; hvor ofte udbyderne opdaterer",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/434",
+   "https://www.retsinformation.dk/eli/lta/2025/620",
+   "https://www.retsinformation.dk/eli/lta/2025/653"
+  ],
+  "begrundelse": "Ingen ord om, hvor ofte politikker og procedurer ajourføres."
+ },
+ {
+  "id": "a18-1053",
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. BEK 523/2022 § 2 pålægger udbyderne at offentliggøre vilkår og priser. Bindende virkning er ikke belagt. Nodens note om, at der ikke er fundet fælles dokumenttyper, passer ikke længere."
+ },
+ {
+  "id": "a18-1054",
+  "hvor": "org-teleudbydere.url",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Bekendtgørelserne omtaler en kategori af virksomheder uden fælles side."
+ },
+ {
+  "id": "a18-1055",
+  "hvor": "org-teleudbydere.adgang",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "skal offentliggøres på en klar, forståelig og maskinlæsbar måde og i et format, der er tilgængeligt for slutbrugere med handicap."
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; formen, vilkår og priser offentliggøres i",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Bekendtgørelsen kræver maskinlæsbar offentliggørelse, men nævner ingen af registrets adgangsformer."
+ },
+ {
+  "id": "a18-1056",
+  "hvor": "org-teleudbydere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Ingen af bekendtgørelserne nævner numre på udbydere eller deres dokumenter."
+ },
+ {
+  "id": "a18-1058",
+  "hvor": "org-teleudbydere.opdatering",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/523",
+    "citat": "Oplysningerne skal ajourføres regelmæssigt."
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/523",
+   "https://www.retsinformation.dk/eli/lta/2023/566"
+  ],
+  "begrundelse": "Holdt som ikke fundet efter reglen for gruppenoder. Bekendtgørelsen har dog en ajourføringspligt for vilkår og priser, som kan bruges, hvis reglen lempes."
+ },
+ {
+  "id": "a18-0487",
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. To journalnumre og to nummererede cirkulærer fra Retsinformations stamoplysninger. Andre af styrelsens dokumenter har ikke noget journalnummer der."
+ },
+ {
+  "id": "a18-0560",
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Tre nummererede serier med to eksempler hver. Journalnummeret er kun vist med ét eksempel, og teksten siger det."
+ },
+ {
+  "id": "a18-0572",
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2012/1218",
+    "citat": "visse brandfarlige virksomheder og oplag af 1. februar 1990, udstedt af Statens Brandinspektion (nu Beredskabsstyrelsen)"
+   }
+  ],
+  "mangler": "Et nummersystem eller journalnummer for inspektionens egne dokumenter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+   "https://www.retsinformation.dk/eli/retsinfo/1981/11179",
+   "https://www.retsinformation.dk/eli/retsinfo/1980/11075",
+   "https://www.retsinformation.dk/eli/retsinfo/1986/11305",
+   "https://www.retsinformation.dk/eli/retsinfo/1987/11317",
+   "https://www.retsinformation.dk/eli/retsinfo/1983/60209",
+   "https://www.retsinformation.dk/eli/lta/1970/481",
+   "https://www.retsinformation.dk/eli/lta/1972/571",
+   "https://www.retsinformation.dk/eli/lta/2012/1218"
+  ],
+  "begrundelse": "Inspektionens tekniske forskrifter omtales med dato, ikke nummer; stamoplysningerne har 'Ingen' som journalnummer. Journalnumrene på bekendtgørelserne om inspektionen er Justitsministeriets."
+ },
+ {
+  "id": "a18-1573",
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; en fælles side for borgerrådgiverne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Hver kommune kan oprette sin egen funktion; Københavns side gælder kun København."
+ },
+ {
+  "id": "a18-1574",
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; adgangsformen for gruppen",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Kun Københavns side er læst, og den gælder én kommune."
+ },
+ {
+  "id": "a18-1575",
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/13",
+    "citat": "Kommunalbestyrelsen kan i styrelsesvedtægten træffe bestemmelse om oprettelse af en borgerrådgiverfunktion"
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; et fælles nummersystem",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Loven nævner intet nummer; Københavns beretninger har kun årstal."
+ },
+ {
+  "id": "a18-1577",
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+    "citat": "Borgerrådgiveren afgiver årligt en beretning og status til Borgerrepræsentationen med forslag til, hvordan kommunen kan yde en bedre sagsbehandling og service."
+   }
+  ],
+  "mangler": "Noden er en gruppe uden eget websted; ord om, hvor ofte borgerrådgiverne som gruppe udgiver noget",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/13",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser",
+   "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger"
+  ],
+  "begrundelse": "Loven kræver ingen beretning. Den årlige beretning er kun vist for København."
+ },
+ {
+  "id": "a18-1744",
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Tre årsberetninger med folketingsår og dato. Ingen regel om, at tilsynet skal afgive beretning hvert år, er fundet, og teksten siger det derfor ikke."
+ },
+ {
+  "id": "a18-1748",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Kun ét eksempel, og teksten beskriver derfor kun den ene beretning, ikke et system. Beretningen fra 2006 (20051SS00007) har kun stamoplysninger uden udvalgets navn."
+ },
+ {
+  "id": "a18-1750",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen fast frekvens; teksten gengiver loven og udvalgets egen opgørelse fra 2010. Om der er afgivet beretninger efter 2010, er ikke afklaret. Versionshistorik er ikke fundet og står fortsat som ukendt."
+ },
+ {
+  "id": "a18-2328",
+  "hvor": "kilde-epidemikommissionens-indstillinger.adgang",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Her vises alle indstillinger fra Epidemikommissionen. Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først."
+   }
+  ],
+  "mangler": "Adgangsformatet: selve listen over indstillinger eller en indstilling på skim.dk ses hverken som tekst eller fil",
+  "soegt": [
+   "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/indstillinger/2021",
+   "https://www.skim.dk/indstillinger/2021/december",
+   "https://www.skim.dk/indstillinger/2022/januar",
+   "https://www.skim.dk/indstillinger/2022/marts",
+   "https://www.skim.dk/temaer/epidemikommissionen",
+   "https://www.retsinformation.dk/eli/lta/2022/1295"
+  ],
+  "begrundelse": "Siden siger, at alle indstillinger vises, men kopien viser ingen; listen indlæses med script. Forretningsordenen kræver kun skriftlig indstilling."
+ },
+ {
+  "id": "a18-2329",
+  "hvor": "kilde-epidemikommissionens-indstillinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/indstillinger",
+    "citat": "Oversigten vises i datoorden for møderne/indstillingerne - de seneste vises først."
+   }
+  ],
+  "mangler": "Et nummersystem for indstillingerne",
+  "soegt": [
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/temaer/epidemikommissionen",
+   "https://www.retsinformation.dk/eli/lta/2022/1295"
+  ],
+  "begrundelse": "Siden ordner indstillingerne efter dato, og forretningsordenen nævner intet nummer."
+ },
+ {
+  "id": "a18-2330",
+  "hvor": "kilde-epidemikommissionens-indstillinger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug eller ophavsret på skim.dk",
+  "soegt": [
+   "https://www.skim.dk/ministeriet/om-hjemmesiden",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden/retningslinjer-for-aktiv-information",
+   "https://www.skim.dk/pligtinfo/cookies",
+   "https://www.skim.dk/publikationer"
+  ],
+  "begrundelse": "Ingen af siderne har ord om ophavsret, genbrug eller kildeangivelse."
+ }
+]

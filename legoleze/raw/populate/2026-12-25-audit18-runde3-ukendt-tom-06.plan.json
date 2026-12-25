@@ -1,0 +1,477 @@
+[
+ {
+  "id": "a18-2062",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Tre referater, fem udtalelser og rapporter samt forretningsordenen har hverken journal- eller mødenummer. CVR-nr. 62534516 på siden om persondata er Fødevarestyrelsens; intet knytter det til udvalget.",
+  "mangler": "CVR-, EAN- eller journalnummer eller andet nummersystem for udvalget",
+  "grunde": [
+   "Ingen belæg for et nummer eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0920",
+  "hvor": "sty-statsadvokaterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i årsrapporten for 2025: et fælles CVR-nummer. Udeladt: EAN-nummeret på webstedet, der står ved Rigsadvokaten, og journalnumre, som ikke er fundet.",
+  "tredje_citat": "11.23.04. Den Centrale Anklagemyndighed",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1626",
+  "hvor": "tilsyn-aeldretilsynet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: PDF. De citerede filer er tilsynets egne dokumenter, vist på en kommunes websted. Formatet på plejeoversigten (plejeoverblikket.dk) er ikke set, fordi søgningen dér kræver script; HTML og API er derfor udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1627",
+  "hvor": "tilsyn-aeldretilsynet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for Ældretilsyn Øst; fem tilbagemeldinger set med samme form. Nummerformen hos Ældretilsyn Nord og Syd er ikke set, og CVR- eller EAN-nummer er ikke fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1629",
+  "hvor": "tilsyn-aeldretilsynet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Ingen fast frist fundet. BEK 831/2025 er mærket historisk, men gælder til 31/12/2026: BEK 1183/2026 § 16 ophæver den først 1. januar 2027 og gentager reglen i § 13.",
+  "tredje_citat": "§ 16. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 831 af 17. juni 2025 om plejeoversigten ophæves.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1117",
+  "hvor": "tilsyn-provstiudvalgene.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Noden er en gruppe, men har et fælles websted: BEK 435/2023 § 1, stk. 7, kræver konstitueringen offentliggjort på provsti.dk. Reglen om grupper uden eget websted er derfor ikke brugt; dommeren bør tage stilling.",
+  "tredje_citat": "Konstitueringen af provstiudvalget skal offentliggøres på provsti.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1118",
+  "hvor": "tilsyn-provstiudvalgene.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet med to eksempler; et tredje (Tryggevælde, 21263508) er set på provsti.dk. Noden er en gruppe, men har det fælles websted provsti.dk, så reglen om grupper uden eget websted er ikke brugt.",
+  "tredje_citat": "Budget 2026 (PDF, åbner i nyt vindue) CVR-nr. 21263508",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1120",
+  "hvor": "tilsyn-provstiudvalgene.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet med eksempler; en fælles frist for referater er ikke fundet. Noden er en gruppe, men har det fælles websted provsti.dk, så reglen om grupper uden eget websted er ikke brugt.",
+  "tredje_citat": "2026 Budget 2026 (PDF, åbner i nyt vindue) CVR-nr. 21268771 Regnskab: Endnu ikke aflagt Provstirevisors erklæring: Endnu ikke revideret 2025 Budget 2025 (PDF, åbner i nyt vindue)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2701",
+  "hvor": "vejl-fredningsbestemmelser-2004.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hele teksten er læst for ord om hjemmel, bemyndigelse og vejledningens status. Den nævner kun den lov, den forklarer.",
+  "mangler": "Bestemmelsen, vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+    "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004"
+   }
+  ],
+  "grunde": [
+   "Citatet nævner den lov, vejledningen forklarer, men ingen bestemmelse, den er udstedt efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2702",
+  "hvor": "vejl-fredningsbestemmelser-2004.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen tekst om ophavsret, gengivelse eller genbrug i vejledningen, på styrelsens to websteder eller på ministeriets forside.",
+  "mangler": "Vilkår for genbrug af vejledningen",
+  "grunde": [
+   "Ingen belæg for vilkår om genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2141",
+  "hvor": "vejl-klager-over-mobning.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets sider \"Om hjemmesiden\" og \"Aktiv information\" beskriver indhold og formål, men siger intet om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indhold på uvm.dk",
+  "grunde": [
+   "Ingen belæg for vilkår om genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2479",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen.",
+  "mangler": "Bestemmelsen, som Guidelines for brugsmodeller udgives efter",
+  "belaeg": [
+   {
+    "url": "https://bmguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Citatet viser, hvad dokumentet gennemgår eller handler om, men ingen bestemmelse, det er udstedt eller udgivet efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2480",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem.",
+  "mangler": "Et nummersystem for artiklerne",
+  "grunde": [
+   "Ingen belæg for et nummer eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2481",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines.",
+  "mangler": "Vilkår for genbrug af Guidelines for brugsmodeller",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder databasen PVSonline, ikke guidelines; ingen genbrugsvilkår for dokumentet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2486",
+  "hvor": "vejl-pvs-guidelines-design.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen.",
+  "mangler": "Bestemmelsen, som Guidelines for design udgives efter",
+  "belaeg": [
+   {
+    "url": "https://deguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Citatet viser, hvad dokumentet gennemgår eller handler om, men ingen bestemmelse, det er udstedt eller udgivet efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2488",
+  "hvor": "vejl-pvs-guidelines-design.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem.",
+  "mangler": "Et nummersystem for artiklerne",
+  "grunde": [
+   "Ingen belæg for et nummer eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2489",
+  "hvor": "vejl-pvs-guidelines-design.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines.",
+  "mangler": "Vilkår for genbrug af Guidelines for design",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder databasen PVSonline, ikke guidelines; ingen genbrugsvilkår for dokumentet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2476",
+  "hvor": "vejl-pvs-guidelines-patenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen.",
+  "mangler": "Bestemmelsen, som Guidelines for patenter udgives efter",
+  "belaeg": [
+   {
+    "url": "https://paguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Citatet viser, hvad dokumentet gennemgår eller handler om, men ingen bestemmelse, det er udstedt eller udgivet efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2477",
+  "hvor": "vejl-pvs-guidelines-patenter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem.",
+  "mangler": "Et nummersystem for artiklerne",
+  "grunde": [
+   "Ingen belæg for et nummer eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2478",
+  "hvor": "vejl-pvs-guidelines-patenter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines.",
+  "mangler": "Vilkår for genbrug af Guidelines for patenter",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder databasen PVSonline, ikke guidelines; ingen genbrugsvilkår for dokumentet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2482",
+  "hvor": "vejl-pvs-guidelines-varemaerker.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen.",
+  "mangler": "Bestemmelsen, som Guidelines for varemærker udgives efter",
+  "belaeg": [
+   {
+    "url": "https://vmguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "grunde": [
+   "Citatet viser, hvad dokumentet gennemgår eller handler om, men ingen bestemmelse, det er udstedt eller udgivet efter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2484",
+  "hvor": "vejl-pvs-guidelines-varemaerker.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem.",
+  "mangler": "Et nummersystem for artiklerne",
+  "grunde": [
+   "Ingen belæg for et nummer eller nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2485",
+  "hvor": "vejl-pvs-guidelines-varemaerker.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines.",
+  "mangler": "Vilkår for genbrug af Guidelines for varemærker",
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder databasen PVSonline, ikke guidelines; ingen genbrugsvilkår for dokumentet er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1728",
+  "hvor": "kilde-lovregister-for-faeroeerne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Rigsombuddet kalder registeret en af sine hovedopgaver, men nævner ingen regel. Aftalen om kundgørelse på Færøerne gælder Kundgørelsesbladet, ikke lovregisteret.",
+  "mangler": "En regel om, at lovregisteret skal udgives, eller under hvilken det udgives",
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.fo/rigsombuddet/rigsombudsmanden-paa-faeroeerne/",
+    "citat": "Årsberetning for Færøerne, der indeholder en ajourført beskrivelse af de færøske samfundsforhold, samt Lovregister for Færøerne."
+   }
+  ],
+  "grunde": [
+   "Rigsombuddet udarbejder registeret, men ingen regel om udgivelsen er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1730",
+  "hvor": "kilde-lovregister-for-faeroeerne.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken webstedets sider eller registerets forord har en tekst om eftertryk, gengivelse, kildeangivelse eller ophavsret.",
+  "mangler": "Vilkår for genbrug eller ophavsret til lovregisteret",
+  "grunde": [
+   "Ingen belæg for vilkår om genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2167",
+  "hvor": "raad-voksen-og-efteruddannelse.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i rådets egne breve og referater. Et EAN-nummer for rådet er ikke fundet.",
+  "handling": "loeft"
+ }
+]

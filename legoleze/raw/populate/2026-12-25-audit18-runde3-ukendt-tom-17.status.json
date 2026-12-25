@@ -1,0 +1,318 @@
+[
+ {
+  "id": "a18-1385",
+  "hvor": "kilde-generalauditoermeddelelser.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet, men kun for én af de fem meddelelser på listen: nr. 3/2025 angiver sin hjemmel. I de fire andre er der ikke fundet nogen hjemmel for selve meddelelsen, og heller ingen fælles regel."
+ },
+ {
+  "id": "a18-1386",
+  "hvor": "kilde-generalauditoermeddelelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken meddelelserne selv, årsberetningerne, lovsamlingen for 2026 eller publikationssiderne har vilkår om gengivelse eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/publikationer/-militare-straffesager---love-og-bestemmelser-2026-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2025-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/arsberetninger/-arsberetning-2016-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/general-meddelelser/-gm-2-2016-.pdf",
+   "https://www.fauk.dk/globalassets/fauk/dokumenter/general-meddelelser/-gm-2-2025-.pdf",
+   "https://www.fauk.dk/da/om-os/"
+  ]
+ },
+ {
+  "id": "a18-1726",
+  "hvor": "kilde-groenlandsk-lovregister.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rigsombuddets opgaveliste og registrets forord nævner ingen regel om registret. Statsministeriets side siger kun, hvem der udgiver det.",
+  "mangler": "En regel, der siger, at Rigsombudsmanden eller Statsministeriet skal føre eller udgive Grønlandsk Lovregister",
+  "soegt": [
+   "https://rigsombudsmanden.gl/rigsombuddet/rigsombudsmanden-i-groenland/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+   "https://rigsombudsmanden.gl/media/isekcldn/aarsrapport-2023-rigsombudsmanden-i-groenland.pdf",
+   "https://stm.dk/statsministeriet/rigsfaellesskabet/",
+   "https://stm.dk/statsministeriet/publikationer/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://stm.dk/statsministeriet/rigsfaellesskabet/",
+    "citat": "Statsministeriet udgiver Grønlandsk Lovregister"
+   }
+  ]
+ },
+ {
+  "id": "a18-1727",
+  "hvor": "kilde-groenlandsk-lovregister.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forord og kolofon i registret, de øvrige lovgivningssider og Statsministeriets publikationsside har ingen vilkår om genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://rigsombudsmanden.gl/databeskyttelse/",
+   "https://rigsombudsmanden.gl/lovgivning/",
+   "https://rigsombudsmanden.gl/lovgivning/retsforskrifter/",
+   "https://rigsombudsmanden.gl/media/2p4ivkjr/lovregister-2-kvartal-2026.pdf",
+   "https://stm.dk/statsministeriet/publikationer/"
+  ]
+ },
+ {
+  "id": "a18-0677",
+  "hvor": "kilde-juridisk-vejledning.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Indledningens afsnit og kolofonen nævner cirkulærestatus og opgavefordelingen, men ingen regel om udgivelsen. Bekendtgørelsen om opgavefordelingen nævner ikke vejledningen.",
+  "mangler": "En regel, der siger, at Skatteforvaltningen skal udgive Den juridiske vejledning",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=80433",
+   "https://info.skat.dk/data.aspx?oid=80436",
+   "https://info.skat.dk/data.aspx?oid=80437",
+   "https://info.skat.dk/details.aspx?oid=80437&vid=221020",
+   "https://www.retsinformation.dk/eli/lta/2018/804",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9419"
+  ],
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=80433",
+    "citat": "Den juridiske vejledning giver udtryk for Skatteforvaltningens opfattelse af gældende praksis og har cirkulærestatus."
+   }
+  ]
+ },
+ {
+  "id": "a18-0678",
+  "hvor": "kilde-juridisk-vejledning.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningens kolofon og skat.dk's sider om forvaltningen, sikkerhed, dataudveksling og presse har ingen vilkår om genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://info.skat.dk/details.aspx?oid=80437&vid=221020",
+   "https://info.skat.dk/data.aspx?oid=80433",
+   "https://skat.dk/om-os/om-skatteforvaltningen",
+   "https://skat.dk/sikkerhed",
+   "https://skat.dk/sikkerhed/dataudveksling",
+   "https://skat.dk/om-os/presse"
+  ]
+ },
+ {
+  "id": "a18-1858",
+  "hvor": "kilde-kommissarius-jylland-protokoller.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun datoer for de enkelte forretninger; ingen side eller protokol siger, hvornår eller hvor længe protokollerne ligger på siden.",
+  "mangler": "Ord om, hvornår protokollerne lægges ud, eller hvilken periode arkivet dækker",
+  "soegt": [
+   "https://kommissarius.dk/indkaldelser/",
+   "https://kommissarius.dk/projekter/",
+   "https://kommissarius.dk/marselistunnel-besigtigelsesforretningen-den-30-09-2026-og-01-10-2026-1-haefte/",
+   "https://kommissarius.dk/150-kv-dybvad-st-besigtigelses-og-ekspropriationsforretningen-den-01-12-2026-1-haefte/",
+   "https://kommissarius.dk/wp-content/uploads/2020/05/Vejledning-vedr.-databeskyttelsesforordningen-maj-2020.pdf"
+  ]
+ },
+ {
+  "id": "a18-2634",
+  "hvor": "kilde-kulturarvskortet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet, men kun delvis: journalnummeret på begivenheder i Fund og Fortidsminder. Et nummer for selve lokaliteten og for fredede bygninger er ikke fundet; kortet selv kan ikke læses uden scripts."
+ },
+ {
+  "id": "a18-1321",
+  "hvor": "kilde-kvalifikationsnaevnet-beretninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Beretningernes kolofon (2025, 2021, 2019, 2015) har udgiver og ISSN, men ingen vilkår om gengivelse. Publikationssiden har heller ingen.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://ufsn.dk/media/ctzlzqz2/beretning-for-2025-om-vurdering-og-anerkendelse-af-udenlandske-uddannelseskvalifikationer-mv.pdf",
+   "https://ufsn.dk/media/15fhwfgz/beretning-for-2021-om-vurdering-og-anerkendelse-af-udenlandske-uddannelseskvalifikationer-mv.pdf",
+   "https://ufsn.dk/media/iltb4uft/beretning_2015_om_vurdering_og_anerkendelse_af_udenlandske_uddannelseskvalifikationer_mv.pdf",
+   "https://ufsn.dk/publikationer/",
+   "https://ufsn.dk/lovstof/"
+  ]
+ },
+ {
+  "id": "a18-1933",
+  "hvor": "kilde-medst-cirkulaerer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Cirkulæreoversigten, kontaktsiderne og siden om styrelsen har ingen vilkår om genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/cirkulaerer/",
+   "https://cirkulaere.medst.dk/love-regler-og-aftaler/kontakt/",
+   "https://medst.dk/kontakt/",
+   "https://medst.dk/om-styrelsen/",
+   "https://pav.medst.dk/pav/"
+  ]
+ },
+ {
+  "id": "a18-1934",
+  "hvor": "kilde-medst-domme-og-kendelser.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Opgavebeskrivelsen, mål- og resultatplanen for 2026 og årsrapporten for 2025 nævner ikke offentliggørelsen af domme og kendelser.",
+  "mangler": "En regel, der siger, at styrelsen offentliggør domme og kendelser",
+  "soegt": [
+   "https://medst.dk/om-styrelsen/vores-opgaver/",
+   "https://medst.dk/viden-og-vaerktoejer/regler-og-rammer/",
+   "https://medst.dk/media/ad5fsb32/medsts-maal-og-resultatplan-2026.pdf",
+   "https://medst.dk/media/jblfv1ix/aarsrapport-2025-medarbejder-og-kompetencestyrelsen.pdf"
+  ]
+ },
+ {
+  "id": "a18-1936",
+  "hvor": "kilde-medst-domme-og-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Publikationssiderne, kontaktsiden og siden om styrelsen har ingen vilkår om genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://medst.dk/publikationer/",
+   "https://medst.dk/kontakt/",
+   "https://medst.dk/om-styrelsen/",
+   "https://medst.dk/publikationer/2026/december/statens-arbejdsmarked-i-tal-2025/"
+  ]
+ },
+ {
+  "id": "a18-0057",
+  "hvor": "bv-tekniq-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningerne er almindelige websider uden nummer eller udgave; siderne viser kun numre på de love, de omtaler.",
+  "mangler": "Et nummer eller anden fast betegnelse for TEKNIQ's branchevejledninger",
+  "soegt": [
+   "https://www.tekniq.dk/din-virksomhed/fagomraaderne/el-sikkerhed/ecm-elektronisk-sameksistens/",
+   "https://tekniq.dk/brancheviden/fagomraaderne/autorisation-kls-og-iso/overtraedelse-af-autorisationsloven",
+   "https://www.tekniq.dk/om-tekniq/"
+  ]
+ },
+ {
+  "id": "a18-0058",
+  "hvor": "bv-tekniq-vejledninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "TEKNIQ har kun regler for brug af logoer; de siger intet om vejledningerne.",
+  "mangler": "Vilkår for genbrug af TEKNIQ's vejledninger",
+  "soegt": [
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/logoer/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/pressebilleder/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/pressekontakt/",
+   "https://www.tekniq.dk/om-tekniq/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/logoer/",
+    "citat": "TEKNIQs logo må bruges af alle medlemmer og af pressen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0715",
+  "hvor": "naevn-tvangsbehandlingsnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnets årsberetning for 2018-2025 viser ingen sagsnumre, og nævnet står ikke på styrelsens liste over offentliggjorte afgørelser. Numrene i sidefoden er styrelsens.",
+  "mangler": "Nævnets eget CVR- eller EAN-nummer eller nummersystem for dets sager",
+  "soegt": [
+   "https://stpk.dk/media/x5ngjktz/tvangsbehandlingsnaevnets-aarsberetning-2018-2025.pdf",
+   "https://stpk.dk/viden/praksissammenfatninger/",
+   "https://stpk.dk/kontakt/",
+   "https://www.stpk.dk/viden/publikationer/"
+  ]
+ },
+ {
+  "id": "a18-2563",
+  "hvor": "org-ankenaevn-for-biler.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i vedtægterne pr. 1. februar 2026, §§ 30 og 31. De siger ikke, hvor ofte nye udvalgte afgørelser offentliggøres; det står i værdien."
+ },
+ {
+  "id": "a18-0312",
+  "hvor": "org-autoriserede-arbejdsmiljoeraadgivere.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af private rådgivere; ikke søgt videre. Siden er åbnet i første runde, ikke igen nu.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://at.dk/kend-din-rolle/arbejdsmiljoeorganisationen/loes-et-arbejdsmiljoeproblem/find-en-arbejdsmiljoeraadgiver/"
+  ]
+ },
+ {
+  "id": "a18-0333",
+  "hvor": "org-danske-regioner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden, publikationslisten og fem publikationssider har ingen vilkår. Selve udgivelserne blev ikke fundet som fil fra siderne.",
+  "mangler": "Vilkår for genbrug af Danske Regioners tekster og udgivelser",
+  "soegt": [
+   "https://www.regioner.dk/om-os/presse/",
+   "https://www.regioner.dk/om-os/om-danske-regioner/",
+   "https://www.regioner.dk/services/publikationer/",
+   "https://www.regioner.dk/services/publikationer/sundhed/haandbog-om-sundhedsraad/",
+   "https://www.regioner.dk/services/publikationer/andet/nyttig-viden-for-regionsraadsmedlemmer/"
+  ]
+ },
+ {
+  "id": "a18-2417",
+  "hvor": "org-kls-kontrolinstanser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af private kontrolinstanser; ikke søgt videre. Siden er åbnet i første runde, ikke igen nu.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser"
+  ]
+ },
+ {
+  "id": "a18-0354",
+  "hvor": "org-kombit.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "De generelle samarbejdsvilkår (begge udgaver) nævner hverken ophavsret, kopiering eller genbrug. Presse- og dokumentsiderne har heller ingen vilkår.",
+  "mangler": "Vilkår for genbrug af KOMBIT's tekster og dokumenter",
+  "soegt": [
+   "https://kombit.dk/om-os",
+   "https://kombit.dk/presse",
+   "https://dok.kombit.dk/generelle-vilkaar",
+   "https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilkår%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf",
+   "https://dok.kombit.dk/Media/638315815646298937/Generelle_vilkår.pdf"
+  ]
+ },
+ {
+  "id": "a18-2580",
+  "hvor": "org-pakkerejse-ankenaevnet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i de gældende vedtægter, §§ 31 og 32. Hvor ofte nye udvalgte afgørelser offentliggøres, er ikke angivet; det står i værdien."
+ },
+ {
+  "id": "a18-0362",
+  "hvor": "org-praktiserende-landinspektoerer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af beskikkede personer; ikke søgt videre. Siden er åbnet i første runde, ikke igen nu.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://gst.dk/ansvarsomraader/matrikel-og-ejendomsregistrering/landinspektoererhvervet/landinspektoerer-med-beskikkelse"
+  ]
+ },
+ {
+  "id": "a18-0812",
+  "hvor": "org-seniorpensionsenheden.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i enhedens egen årsrapport for 2025. CVR-nummeret på hjemmesidens sidefod er ATP's og er ikke brugt."
+ },
+ {
+  "id": "a18-0381",
+  "hvor": "org-tekniq.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun regler for brug af logoer er fundet; de dækker ikke tekster og udgivelser.",
+  "mangler": "Vilkår for genbrug af TEKNIQ's tekster og udgivelser",
+  "soegt": [
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/logoer/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/pressebilleder/",
+   "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/pressekontakt/",
+   "https://www.tekniq.dk/om-tekniq/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/nyheder-og-presse/presse-og-media/logoer/",
+    "citat": "TEKNIQs logo må bruges af alle medlemmer og af pressen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0382",
+  "hvor": "org-teknologisk-institut.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i de almindelige vilkår (PDF fra vilkårssiden). Vilkårene gælder kundeopgaver; særskilte vilkår for hjemmesidens tekster og Rørcenter-anvisningerne er ikke fundet."
+ },
+ {
+  "id": "a18-0894",
+  "hvor": "raad-dataraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for de sager, rådet behandler. Numrene er Datatilsynets, og det står i værdien. Et eget CVR- eller EAN-nummer for rådet er ikke fundet."
+ }
+]

@@ -1,0 +1,96 @@
+{
+ "omraade": "audit18-runde3-ukendt-tom-14",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-ramboll-certificering",
+   "felt": "opdatering",
+   "frekvens": "Oplysninger om de certificerede, som certificeringsorganet har indberettet til Social- og Boligstyrelsens database, skal opdateres uden ugrundet ophold ved ændrede forhold (BEK nr. 1693 af 12/12/2023 § 10, stk. 2).",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1693",
+     "citat": "Ved ændrede forhold, der vedrører en statikers eller brandrådgivers certificering, skal certificeringsorganet uden ugrundet ophold opdatere de oplysninger, der er indberettet til databasen."
+    },
+    {
+     "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+     "citat": "Der foretages indberetning til Social- og Boligstyrelsen om, hvilken brandklasse du er blevet certificeret til."
+    },
+    {
+     "url": "https://www.ramboll.com/da-dk/certificerings-ordning-for-brandradgivere",
+     "citat": "Rambøll til stadighed lever op til kravene som akkrediteret certificeringsorgan"
+    }
+   ]
+  },
+  {
+   "id": "sty-administrations-og-servicestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://adst.dk/om-styrelsen/arsrapporter",
+     "citat": "Se Administrations- og Servicestyrelsens årsrapporter herunder."
+    },
+    {
+     "url": "https://adst.dk/om-styrelsen/arsrapporter",
+     "citat": "Administrations- og Servicestyrelsen Årsrapport 2024 Årsrapport 2023 Årsrapport 2022"
+    }
+   ]
+  },
+  {
+   "id": "sty-dataforsyning-og-infrastruktur",
+   "felt": "opdatering",
+   "frekvens": "ukendt",
+   "versionshistorik": "Styrelsens årsrapporter fra 2016 (som Styrelsen for Dataforsyning og Effektivisering) til 2023 (som Styrelsen for Dataforsyning og Infrastruktur) ligger på dmikg.dk.",
+   "belaeg": [
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/aarsrapporter-og-maal-og-resultatplaner",
+     "citat": "Årsrapporter Årsrapport 2025 Årsrapport 2024 Årsrapport 2023 Årsrapport 2022 Årsrapport 2021 Årsrapport 2020 Årsrapport 2019 Årsrapport 2018 Årsrapport 2017 Årsrapport 2016"
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/klimadatastyrelsen/Media/638466964065416163/%C3%85rsrapport%202023.pdf",
+     "citat": "Årsrapport 2023 Styrelsen for Dataforsyning og Infrastruktur"
+    },
+    {
+     "url": "https://cdn1.gopublic.dk/klimadatastyrelsen/media/6968/aarsrapport-2016.pdf",
+     "citat": "Årsrapport 2016 Styrelsen for Dataforsyning og Effektivisering"
+    }
+   ]
+  },
+  {
+   "id": "kilde-skm-databasen",
+   "felt": "hjemmel",
+   "tekst": "For Skatterådets afgørelser: forretningsorden for Skatterådet § 15 (BEK nr. 1035 af 25/10/2005), hvorefter told- og skatteforvaltningen træffer bestemmelse om offentliggørelse af afgørelser af almen interesse. Efter skrivelse nr. 9120 af 26/03/2008 skal alle afgørelser om bindende svar som udgangspunkt offentliggøres.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+     "citat": "Skatterådets forretningsorden, jf. bekendtgørelse nr. 1035 af 25. oktober 2005, § 15, har følgende ordlyd: Stk. 1. Told- og skatteforvaltningen træffer bestemmelse om offentliggørelse af afgørelser, som skønnes at have almen interesse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2008/9120",
+     "citat": "Udgangspunktet er derfor, at alle afgørelser om bindende svar skal offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2005/1035",
+     "citat": "Bekendtgørelse af forretningsorden for Skatterådet 2005 2005-10-25 2005-10-28 2026-06-24 Valid 1035"
+    },
+    {
+     "url": "https://skatteforvaltningen.dk/skatteraadet",
+     "citat": "Skatterådets afgørelser Gå til de offentliggjorte afgørelser"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=16010",
+     "citat": "Afgørelser og bindende svar fra Skatterådet"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

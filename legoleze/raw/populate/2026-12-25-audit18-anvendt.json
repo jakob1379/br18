@@ -4112,5 +4112,346 @@
    "https://www.retsinformation.dk/eli/lta/2026/514",
    "https://www.skim.dk/"
   ]
+ },
+ {
+  "id": "a18-0836",
+  "batch": "runde3-afventer-01",
+  "element": "sty-trafikstyrelsen",
+  "felt": "tidligere_navne[Trafik- og Byggestyrelsen]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på; perioden rettet",
+  "fra": {
+   "periode": "juli 2015–ca. dec. 2016",
+   "kilder": [
+    "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "periode": "juli 2015–december 2016",
+   "kilder": [
+    "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+    "https://www.retsinformation.dk/eli/lta/2015/861",
+    "https://www.retsinformation.dk/eli/lta/2016/1492",
+    "https://www.retsinformation.dk/eli/lta/2016/1595",
+    "https://www.retsinformation.dk/eli/lta/2016/1635",
+    "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn",
+   "https://www.retsinformation.dk/eli/lta/2015/861",
+   "https://www.retsinformation.dk/eli/lta/2016/1492",
+   "https://www.retsinformation.dk/eli/lta/2016/1595",
+   "https://www.retsinformation.dk/eli/lta/2016/1635",
+   "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14"
+  ]
+ },
+ {
+  "id": "a18-0515",
+  "batch": "runde3-sandsynlig-04",
+  "element": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "tidligere_navne[Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "kilder": [
+    "https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen",
+    "https://www.kfst.dk/media/14133/20061101-kendelse-konkurrencestyrelsens-afvisning-af-at-genforhandle-elsams-fusionsvilkaar-kan-ikke.pdf"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "kilder": [
+    "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf"
+  ]
+ },
+ {
+  "id": "a18-0516",
+  "batch": "runde3-sandsynlig-05",
+  "element": "sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "tidligere_navne[Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "kilder": [
+    "https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "kilder": [
+    "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf",
+    "https://www.kfst.dk/media/u3ghj3cp/effektivt-offentligt-indkoeb-01092010-analyse.pdf"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf",
+   "https://www.kfst.dk/media/u3ghj3cp/effektivt-offentligt-indkoeb-01092010-analyse.pdf"
+  ]
+ },
+ {
+  "id": "a18-0625",
+  "batch": "runde3-soegt-01",
+  "element": "vejl-nationale-interesser",
+  "felt": "tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2009/937/pdf",
+    "https://kommuneplan.alleroed.dk/media/1428/oversigt_over_statslige_interesser_i_kommuneplanlaegningen_2017.pdf",
+    "https://www.retsinformation.dk/eli/lta/2018/287/pdf",
+    "https://ft.dk/samling/20241/almdel/ULØ/bilag/76/2995712.pdf"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "kilder": [
+    "https://www.retsinformation.dk/eli/retsinfo/2017/9320",
+    "https://www.retsinformation.dk/eli/lta/2015/1529",
+    "https://www.retsinformation.dk/eli/lta/2017/668",
+    "https://www.retsinformation.dk/eli/lta/2018/287",
+    "https://www.retsinformation.dk/eli/retsinfo/2022/9317"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/retsinfo/2017/9320",
+   "https://www.retsinformation.dk/eli/lta/2015/1529",
+   "https://www.retsinformation.dk/eli/lta/2017/668",
+   "https://www.retsinformation.dk/eli/lta/2018/287",
+   "https://www.retsinformation.dk/eli/retsinfo/2022/9317"
+  ]
+ },
+ {
+  "id": "a18-0599",
+  "batch": "runde3-ukendt-tom-13",
+  "element": "tilsyn-energitilsynet",
+  "felt": "identifikatorer",
+  "aendring": "Mærket hævet efter en beslutning den 25. december 2026: filen ligger på Forsyningstilsynets egen filserver, og forsyningstilsynet.dk linker til den, så den regnes som myndighedens side",
+  "fra": {
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194884349256284/resultater-og-udfordringer-2014.pdf",
+   "https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194879065699845/resultater-udfordringer-2016_web.pdf"
+  ]
+ },
+ {
+  "id": "a18-1118",
+  "batch": "runde3-ukendt-tom-06",
+  "element": "tilsyn-provstiudvalgene",
+  "felt": "identifikatorer",
+  "aendring": "Mærket hævet efter en beslutning den 25. december 2026: en regel (BEK nr. 435 af 2023, § 1, stk. 7) udpeger provsti.dk som fælles side for provstiudvalgene",
+  "fra": {
+   "sikkerhed": "sandsynlig"
+  },
+  "til": {
+   "sikkerhed": "verificeret"
+  },
+  "belaeg": [
+   "https://provsti.dk/uploads/Sogneregnskaber/2026/B26-4464-21269107-POB.PDF",
+   "https://provsti.dk/uploads/Sogneregnskaber/2025/R25-4503-21268771-POR.PDF"
+  ]
+ },
+ {
+  "id": "a18-2860",
+  "batch": "runde3-soegt-01",
+  "element": "sty-planstyrelsen",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Historisk. Etableret under Miljøministeriet ved planreformen 1975–77. Nedlæggelsesdatoen er ukendt. Planopgaverne lå siden i bl.a. Landsplanafdelingen, By- og Landskabsstyrelsen (fra 1/10/2007), sty-erhvervsstyrelsen (2015–2021), sty-bolig-og-planstyrelsen (2021–2022) og sty-plan-og-landdistriktsstyrelsen (fra 2022), som er den nuværende efterfølger.",
+  "til": "Historisk. Etableret under Miljøministeriet ved planreformen 1975–77. Miljøministeriets jubilæumsmagasin angiver Planstyrelsen til 1975-92; den præcise dato for nedlæggelsen er ikke fundet. Planopgaverne lå siden i bl.a. Landsplanafdelingen, By- og Landskabsstyrelsen (fra 1/10/2007), sty-erhvervsstyrelsen (2015–2021), sty-bolig-og-planstyrelsen (2021–2022) og sty-plan-og-landdistriktsstyrelsen (fra 2022), som er den nuværende efterfølger.",
+  "belaeg": [
+   "https://mim.dk/media/furjo2ky/126176_jubil_umsmagasin_netpdf.pdf"
+  ]
+ },
+ {
+  "id": "a18-0625",
+  "batch": "runde3-soegt-01",
+  "element": "vejl-nationale-interesser",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Navneskiftet fra 'statslige' til 'nationale' interesser er en slutning ud fra titlerne. Oversigten er udgangspunktet for at opgøre, hvilke fagministerier der efter L 116 selv varetager § 29-indsigelse.",
+  "til": "Navneskiftet fra 'statslige' til 'nationale' interesser følger planlovens § 2 a, hvor ordet blev ændret ved lov nr. 668 af 08/06/2017. Oversigten er udgangspunktet for at opgøre, hvilke fagministerier der efter L 116 selv varetager § 29-indsigelse.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/668"
+  ]
+ },
+ {
+  "id": "a18-1791",
+  "batch": "runde3-sandsynlig-08",
+  "element": "fond-arbejdsmarkedets-fond-for-udstationerede",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Fonden administreres af Arbejdsmarkedets Tillægspension (§ 7). Virks side er fondens selvbetjeningsside; en egen hjemmeside er ikke fundet.",
+  "til": "Fonden administreres af Arbejdsmarkedets Tillægspension (§ 7). Adressen er fondens vejledning på Virk; en egen hjemmeside er ikke fundet.",
+  "belaeg": [
+   "https://virk.dk/vejledning/afu/"
+  ]
+ },
+ {
+  "id": "a18-1053",
+  "batch": "runde3-ukendt-tom-02",
+  "element": "org-teleudbydere",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Samlebetegnelse for en gruppe, ikke en organisation. Der er ikke fundet en fælles adresse eller fælles dokumenttyper.",
+  "til": "Samlebetegnelse for en gruppe, ikke en organisation. Der er ikke fundet en fælles adresse. Dokumenttypen er de vilkår og priser, som hver udbyder skal offentliggøre.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/523"
+  ]
+ },
+ {
+  "id": "a18-0073",
+  "batch": "runde3-soegt-01",
+  "element": "eu-dir-2000-60",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Gennemført ved lov om vandplanlægning og vandområdeplanerne (slutning). Gennemført; vandområdeplaner 2021-2027. Dansk gennemførelse: lov om vandplanlægning og vandområdeplaner (SGAV, Ministeriet for Natur og Dyrevelfærd). Vandmiljøet (undt. spildevand, akvakultur, farlige stoffer) blev overført til Ministeriet for Grøn Trepart 29/8/2024 (BEK 1005/2024), og ministeriet beholdt området ved omdøbningen 3/6/2026 (BEK 514/2026). Pr. 28/10/2026 har EUR-Lex en ELI-side og en konsolideret udgave af 10/05/2026; hvilken retsakt der gav 2026-konsolideringen, er ikke fundet.",
+  "til": "Gennemført ved lov om vandplanlægning og vandområdeplanerne (slutning). Gennemført; vandområdeplaner 2021-2027. Dansk gennemførelse: lov om vandplanlægning og vandområdeplaner (SGAV, Ministeriet for Natur og Dyrevelfærd). Vandmiljøet (undt. spildevand, akvakultur, farlige stoffer) blev overført til Ministeriet for Grøn Trepart 29/8/2024 (BEK 1005/2024), og ministeriet beholdt området ved omdøbningen 3/6/2026 (BEK 514/2026). Pr. 28/10/2026 har EUR-Lex en ELI-side og en konsolideret udgave af 10/05/2026; den seneste ændring i den er direktiv (EU) 2026/805 af 30. marts 2026.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02000L0060-20260510"
+  ]
+ },
+ {
+  "id": "a18-2812",
+  "batch": "runde3-sandsynlig-06",
+  "element": "eu-dom-c-588-21-p",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Domstolen fandt en overordnet offentlig interesse efter art. 4, stk. 2, sidste led, i forordning 1049/2001, der begrundede udlevering af de fire harmoniserede standarder (bl.a. legetøjssikkerhed). At 'harmoniserede standarder er en del af EU-retten' og skal være gratis tilgængelige, fremgår kun af appellanternes læsning (MoFo); Domstolens præcise ordlyd er ikke efterprøvet. Kommissionen henviser til dommen i en gennemførelsesafgørelse fra 2024 (EUT L 2024/2625). Appellanterne har anlagt nye sager (T-53/25, T-581/24), der verserer (ILPLab dec. 2025). I Danmark lægger Dansk Standard harmoniserede standarder i en digital læsesal (DI jan. 2026; Dansk Erhverv maj 2024). Dommen er registreret som eu-afgørelse, fordi registeret ikke har en type for domme.",
+  "til": "Domstolen fandt en overordnet offentlig interesse efter art. 4, stk. 2, sidste led, i forordning 1049/2001, der begrundede udlevering af de fire harmoniserede standarder (bl.a. legetøjssikkerhed). Domstolen fastslår, at de fire standarder i sagen er en del af EU-retten (præmis 80). At harmoniserede standarder i almindelighed skal være gratis tilgængelige, fremgår kun af appellanternes læsning (MoFo). Kommissionen henviser til dommen i en gennemførelsesafgørelse fra 2024 (EUT L 2024/2625). Appellanterne har anlagt nye sager (T-53/25, T-581/24), der verserer (ILPLab dec. 2025). I Danmark lægger Dansk Standard harmoniserede standarder i en digital læsesal (DI jan. 2026; Dansk Erhverv maj 2024). Dommen er registreret som eu-afgørelse, fordi registeret ikke har en type for domme.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588"
+  ]
+ },
+ {
+  "id": "a18-0076",
+  "batch": "runde3-soegt-02",
+  "element": "eu-dir-2010-31",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Direktivet er gennemført i dansk ret ved BR18 (energirammer), lov om fremme af energibesparelser i bygninger med energimærkningsbekendtgørelsen og ladestanderbekendtgørelsen BEK nr. 181 af 05/03/2020 (art. 8 som ændret ved 2018/844). Den oprindelige gennemførelsesfrist var 9. juli 2012, og fristen for ændringsdirektivet 2018/844 var 10. marts 2020. Status 'ophævet' bygger på art. 36 i (EU) 2024/1275, læst i en tredjeparts gengivelse (sandsynlig): direktivet er ophævet med virkning fra 30/5/2026. Danske retsakter (BR18, ladestanderbekendtgørelsen) og deres fodnoter henviser fortsat typisk til 2010/31/EU, indtil reglerne er ajourført, og henvisningerne læses som henvisninger til 2024/1275 efter sammenligningstabellen. Direktivet er derfor fortsat relevant for krydsreferencer.",
+  "til": "Direktivet er gennemført i dansk ret ved BR18 (energirammer), lov om fremme af energibesparelser i bygninger med energimærkningsbekendtgørelsen og ladestanderbekendtgørelsen BEK nr. 181 af 05/03/2020 (art. 8 som ændret ved 2018/844). Den oprindelige gennemførelsesfrist var 9. juli 2012, og fristen for ændringsdirektivet 2018/844 var 10. marts 2020. Status 'ophævet' bygger på EUR-Lex: direktivet er ophævet ved (EU) 2024/1275 og gjaldt til og med 29/5/2026. Danske retsakter (BR18, ladestanderbekendtgørelsen) og deres fodnoter henviser fortsat typisk til 2010/31/EU, indtil reglerne er ajourført, og henvisningerne læses som henvisninger til 2024/1275 efter sammenligningstabellen. Direktivet er derfor fortsat relevant for krydsreferencer.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/dir/2010/31/oj"
+  ]
+ },
+ {
+  "id": "a18-0125",
+  "batch": "runde3-sandsynlig-02",
+  "element": "kilde-dma",
+  "felt": "note",
+  "aendring": "Noten var gjort forkert af den hævede oplysning",
+  "fra": "Domænet dma.mst.dk peger på Miljøstyrelsen (hører under min-miljoe, verificeret) som driver; selve driften er kun udledt af domænet (sandsynlig). Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.",
+  "til": "Miljøstyrelsen er systemadministrator ifølge forsiden. Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.",
+  "belaeg": [
+   "https://dma.mst.dk/"
+  ]
+ },
+ {
+  "id": "a18-3041",
+  "batch": "runde3-sandsynlig-01",
+  "element": "Kvalifikationsnævnet (BEK 447/2007)",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Nævnet, loven og BEK 447/2007 er med i registeret. Bekendtgørelsens tekst findes ikke på Retsinformation, så dens hjemmel og dokumenttyper er kun sandsynlige; opgaven er læst i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk. Ikke afklaret: bekendtgørelsens egen ordlyd og en nutidig kilde til nævnets ressort (2026-12-23).",
+  "til": "Nævnet, loven og BEK 447/2007 er med i registeret. Bekendtgørelsens tekst findes ikke på Retsinformation, så dens hjemmel og dokumenttyper er kun sandsynlige; opgaven er læst i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk. Ressorten er afklaret: ministeren nedsætter nævnet (BEK 341/2026 § 17, stk. 2, nr. 5). Ikke afklaret: bekendtgørelsens egen ordlyd (2026-12-23).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/341"
+  ]
+ },
+ {
+  "id": "a18-3205",
+  "batch": "runde3-sandsynlig-08",
+  "element": "Kombit-bemyndigelsens nuværende varighed og BBR-driftsansvar",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Bemyndigelsen til Kombit A/S udløber 30/6/2027: BEK 836/2017 § 2, stk. 1, siger 30/6/2021, og årstallet er ændret til 2023 (BEK 925/2021), 2024 (BEK 878/2023), 2025 (BEK 751/2024) og 2027 (BEK 673/2025). Ikke afklaret: at DMI, Kort og Grunddata er BBR-myndighed efter ressortflytningen 1/11/2026 (BEK 958/2026), er kun sandsynligt. Driften er samlet hos KOMBIT A/S (noten på org-kombit). Ressorten for bek-bbr-finansiering-kombit er Klima-, Energi- og Forsyningsministeriet; for bek-bbr-ajourfoering følger den loven og er kun sandsynlig. Bekendtgørelsens tekst nævner fortsat Skatteforvaltningen (§§ 4 og 11); en delegationsbekendtgørelse fra klima-, energi- og forsyningsministeren om BBR er ikke fundet (BEK 1459/2026 nævner ikke BBR).",
+  "til": "Bemyndigelsen til Kombit A/S udløber 30/6/2027: BEK 836/2017 § 2, stk. 1, siger 30/6/2021, og årstallet er ændret til 2023 (BEK 925/2021), 2024 (BEK 878/2023), 2025 (BEK 751/2024) og 2027 (BEK 673/2025). DMI, Kort og Grunddata er BBR-myndighed efter ressortflytningen 1/11/2026 (BEK 958/2026 og bbr.dk). Driften er samlet hos KOMBIT A/S (noten på org-kombit). Ressorten for bek-bbr-finansiering-kombit er Klima-, Energi- og Forsyningsministeriet; for bek-bbr-ajourfoering følger den loven og er kun sandsynlig. Bekendtgørelsens tekst nævner fortsat Skatteforvaltningen (§§ 4 og 11); en delegationsbekendtgørelse fra klima-, energi- og forsyningsministeren om BBR er ikke fundet (BEK 1459/2026 nævner ikke BBR).",
+  "belaeg": [
+   "https://bbr.dk/bbr-rollefordeling",
+   "https://www.retsinformation.dk/eli/lta/2026/958"
+  ]
+ },
+ {
+  "id": "a18-3213",
+  "batch": "runde3-sandsynlig-04",
+  "element": "Klagefrist og -procedure til Danmarks Fængsler (Direktoratet)",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Klagereglerne i bekendtgørelserne under LBK 982/2026 er gennemgået (uden Færøerne og Grønland): fristen er to måneder, og reglerne står i hjemmel og note på sty-danmarks-faengsler. Ikke afklaret er kun, at Danmarks Fængsler som klageinstans over politikredsene er sandsynlig (2026-12-23).",
+  "til": "Klagereglerne i bekendtgørelserne under LBK 982/2026 er gennemgået (uden Færøerne og Grønland): fristen er to måneder, og reglerne står i hjemmel og note på sty-danmarks-faengsler. Danmarks Fængsler er klageinstans over politikredsene for afgørelser om forvandlingsstraf (BEK 275/2026 § 15).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/275"
+  ]
+ },
+ {
+  "id": "a18-1053",
+  "batch": "runde3-ukendt-tom-02",
+  "element": "Teleudbydere: adresse og dokumenttyper",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Teleudbydere er en gruppe virksomheder, så der er ingen fælles side og ingen egne dokumenttyper; der er intet at finde. Ikke afklaret er kun, hvad der skal stå som adresse: her står 'ikke fundet', mens andre grupper (org-ladepunktsoperatoerer, org-energiforsyningsvirksomheder, org-energimaerkningsfirmaer) har 'ikke relevant'.",
+  "til": "Teleudbydere er en gruppe virksomheder, så der er ingen fælles side. Dokumenttypen er de vilkår og priser, som hver udbyder skal offentliggøre (BEK 523/2022 § 2). Ikke afklaret er kun, hvad der skal stå som adresse: her står 'ikke fundet', mens andre grupper (org-ladepunktsoperatoerer, org-energiforsyningsvirksomheder, org-energimaerkningsfirmaer) har 'ikke relevant'.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/523"
+  ]
+ },
+ {
+  "id": "a18-1315",
+  "batch": "runde3-ukendt-tom-11",
+  "element": "Vilkår for genbrug af afgørelser på ufsn.dk, akkrediteringsraadet.dk, cpr.dk og pkf.ufm.dk",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Ingen tekst om ophavsret eller genbrug er fundet på de sider, der er åbnet. Vilkårene skal afklares med myndighederne før en samlet hentning.",
+  "til": "Databasen på akkrediteringsraadet.dk har kun et ophavsretsmærke i sidefoden; ellers er ingen tekst om ophavsret eller genbrug fundet på de sider, der er åbnet. Vilkårene skal afklares med myndighederne før en samlet hentning.",
+  "belaeg": [
+   "https://akkrediteringsraadet.dk/database/"
+  ]
+ },
+ {
+  "id": "a18-2069",
+  "batch": "runde3-ukendt-tom-05",
+  "element": "Vilkår for genbrug og nummersystem for de tre rådssamlinger",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Hverken vildtforvaltningsraadet.dk, skovraadet.dk eller natud.dk viser genbrugsvilkår på de undersøgte sider. Nogle af Vildtforvaltningsrådets referater har et journalnummer; for Skovrådet og Udvalget for Forsøgsdyr er der ikke fundet et nummersystem.",
+  "til": "Hverken vildtforvaltningsraadet.dk, skovraadet.dk eller natud.dk viser genbrugsvilkår på de undersøgte sider. Nogle af Vildtforvaltningsrådets og Skovrådets referater har et journalnummer; for Udvalget for Forsøgsdyr er der ikke fundet et nummersystem.",
+  "belaeg": [
+   "https://skovraadet.dk/media/3amlvm1e/endeligt-referat-fra-skovraadsmoede-d-15-juni-2025.pdf"
+  ]
+ },
+ {
+  "id": "a18-2671",
+  "batch": "runde3-ukendt-tom-13",
+  "element": "Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Licensen mangler derfor for fire af de nye dokumentkilder, og opdateringstakten er kun dokumenteret for BREF-listen (2026-12-23).",
+  "til": "Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Nogle af støjvejledningerne siger selv, at de må citeres med kildeangivelse. Licensen mangler derfor for tre af de nye dokumentkilder, og opdateringstakten er kun dokumenteret for BREF-listen (2026-12-23).",
+  "belaeg": [
+   "https://www2.mst.dk/Udgiv/publikationer/2024/01/978-87-7038-577-0.pdf"
+  ]
+ },
+ {
+  "id": "a18-1864",
+  "batch": "runde3-ukendt-tom-05",
+  "element": "Praksisportalens adgangsform, vilkår og nummersystem",
+  "felt": "hul",
+  "aendring": "Teksten svarer nu til den hævede oplysning",
+  "fra": "Portalen kræver JavaScript og har ingen robots.txt eller sitemap; kun Trafikstyrelsens nyhed om den er læst. Taksationssekretariatet henviser til portalen for kendelser.",
+  "til": "Portalen kræver JavaScript og har ingen robots.txt eller sitemap; kun Trafikstyrelsens nyhed og Minksekretariatets side om den er læst. Taksationssekretariatet henviser til portalen for kendelser.",
+  "belaeg": [
+   "https://www.minksekretariatet.dk/2-instans/praksisportalen"
+  ]
  }
 ]

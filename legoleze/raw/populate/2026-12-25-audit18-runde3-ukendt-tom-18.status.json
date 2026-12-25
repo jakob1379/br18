@@ -1,0 +1,358 @@
+[
+ {
+  "id": "a18-0430",
+  "hvor": "raad-klimaraadet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke rådets rapporter fra 2018, 2020, 2022 og 2026 har en kolofon med vilkår for citat, genbrug eller ophavsret.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://klimaraadet.dk/da",
+   "https://klimaraadet.dk/en/about-danish-council-climate-change",
+   "https://klimaraadet.dk/en/contact-danish-council-climate-change",
+   "https://klimaraadet.dk/sites/default/files/node/field_file/Klimaraadets%20statusrapport%202026.pdf",
+   "https://klimaraadet.dk/sites/default/files/node/field_file/statusrapport_2022_webpdf_final.pdf",
+   "https://klimaraadet.dk/sites/default/files/node/field_files/Klimaholdninger%20i%20Danmark_maj2026_0.pdf"
+  ]
+ },
+ {
+  "id": "a18-0723",
+  "hvor": "raad-laegemiddelnaevnet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "CVR- og EAN-nummeret på siderne er Lægemiddelstyrelsens. Et nummer for nævnet selv er ikke fundet.",
+  "mangler": "værdien (nævnets eget nummer)",
+  "soegt": [
+   "https://laegemiddelstyrelsen.dk/da/om/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://laegemiddelstyrelsen.dk/da/om/",
+    "citat": "Kontakt Lægemiddelstyrelsen 44 88 95 95 (kl. 9 - 15) Følg os CVR-nr. 37 05 24 85"
+   }
+  ]
+ },
+ {
+  "id": "a18-0436",
+  "hvor": "reg-lbf-regulativer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke fondens sider om formål og arbejdsplads, den engelske side, en temastatistik, en publikation eller notatet om datagrundlag har vilkår.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://lbf.dk/om-landsbyggefonden/formaal",
+   "https://lbf.dk/om-landsbyggefonden/om-vores-arbejdsplads",
+   "https://lbf.dk/footer/english",
+   "https://lbf.dk/viden/statistikker/temastatistikker/almene-bygningers-co2-emission-2024",
+   "https://lbf.dk/viden/publikationer/bedre-indeklima-gennem-energirenovering",
+   "https://lbf.dk/media/vmbfsmix/datagrundlag-almengis-100626.pdf"
+  ]
+ },
+ {
+  "id": "a18-2382",
+  "hvor": "reg-lbf-renoveringsstoette.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke fondens øvrige sider og publikationer har vilkår for genbrug eller ophavsret, der kunne gælde regulativet.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://lbf.dk/om-landsbyggefonden/formaal",
+   "https://lbf.dk/om-landsbyggefonden/om-vores-arbejdsplads",
+   "https://lbf.dk/footer/english",
+   "https://lbf.dk/viden/statistikker/temastatistikker/almene-bygningers-co2-emission-2024",
+   "https://lbf.dk/viden/publikationer/bedre-indeklima-gennem-energirenovering",
+   "https://lbf.dk/media/vmbfsmix/datagrundlag-almengis-100626.pdf"
+  ]
+ },
+ {
+  "id": "a18-0506",
+  "hvor": "sty-faerdselsstyrelsen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Fire sider mere har kun ophavsretsmærket i sidefoden. Det er samme fund som før og siger ikke, hvad materialet må bruges til.",
+  "mangler": "vilkår for genbrug",
+  "soegt": [
+   "https://www.fstyr.dk/om-styrelsen",
+   "https://www.fstyr.dk/kontakt",
+   "https://www.fstyr.dk/publikationer",
+   "https://www.danishroadtrafficauthority.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.fstyr.dk/om-styrelsen",
+    "citat": "Regler og love Publikationer Nyheder © Færdselsstyrelsen 2026"
+   }
+  ]
+ },
+ {
+  "id": "a18-0949",
+  "hvor": "sty-forligsinstitutionen.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke siderne om institutionen, organisationen og tidligere forhandlinger angiver et CVR- eller EAN-nummer.",
+  "mangler": "værdien (institutionens eget CVR- eller EAN-nummer)",
+  "soegt": [
+   "https://forligsinstitutionen.dk/om-forligsinstitutionen",
+   "https://forligsinstitutionen.dk/organisation",
+   "https://forligsinstitutionen.dk/tidligere-forhandlinger-mm"
+  ]
+ },
+ {
+  "id": "a18-0916",
+  "hvor": "sty-politikredsene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af politikredse; politiets fælles forside viser intet nummer for dem.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.politi.dk/"
+  ]
+ },
+ {
+  "id": "a18-0580",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke styrelsens vejledning om risikovurdering, trusselsvurderingen for 2026, årsrapporten for 2025 eller pjecen om totalberedskab har vilkår i kolofonen.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://samsik.dk/om-os/",
+   "https://samsik.dk/kontakt/",
+   "https://samsik.dk/publikationer/",
+   "https://samsik.dk/wp-content/uploads/2026/12/61218_Kritiske-enheders-risikovurdering_WCAG21.pdf",
+   "https://samsik.dk/wp-content/uploads/2026/12/61210_CTV2026_TilWeb_WCAG21.pdf",
+   "https://samsik.dk/wp-content/uploads/2026/03/Styrelsen-for-Samfundssikkerhed-Aarsrapport.pdf"
+  ]
+ },
+ {
+  "id": "a18-0792",
+  "hvor": "tilsyn-socialtilsynene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Gruppe af fem socialtilsyn; den fælles side viser intet nummer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://www.socialtilsyn.dk/"
+  ]
+ },
+ {
+  "id": "a18-0611",
+  "hvor": "vejl-ens-energivejledninger.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for de vejledninger, der ligger på Retsinformation. For vejledninger, der kun ligger på ens.dk, er der ikke fundet noget nummersystem."
+ },
+ {
+  "id": "a18-1162",
+  "hvor": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke siderne om publikationer, om styrelsen, privatliv og kontakt har vilkår for genbrug eller ophavsret.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/publikationer",
+   "https://erhvervsstyrelsen.dk/om-erhvervsstyrelsen",
+   "https://erhvervsstyrelsen.dk/privatlivspolitik",
+   "https://erhvervsstyrelsen.dk/kontakt"
+  ]
+ },
+ {
+  "id": "a18-0632",
+  "hvor": "vejl-sik-vejledninger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningerne på erhvervsstyrelsen.dk har titel, men intet nummer. Sikkerhedsstyrelsens gældende vejledninger på Retsinformation (nr. 9464 og 9466-9469 fra 2018) handler om måleinstrumenter og ligger uden for nodens område.",
+  "mangler": "værdien (et nummersystem for vejledninger om el, gas, VVS, kloak, asbest og autorisation)",
+  "soegt": [
+   "https://erhvervsstyrelsen.dk/vejledninger?startIndex=11",
+   "https://erhvervsstyrelsen.dk/vejledning-godkendelse-som-gasdistributionsselskab",
+   "https://erhvervsstyrelsen.dk/publikationer"
+  ]
+ },
+ {
+  "id": "a18-2375",
+  "hvor": "kilde-christiania-aftaler.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Et lovforslag kalder 2011-aftalen en udmøntning af christianialoven, men nævner ingen hjemmel. Loven er ophævet, og tillægsaftalen fra 2022 nævner ingen lov. Aftale 1, 3 og 5 kan ikke læses som tekst.",
+  "mangler": "En bestemmelse, som aftalerne mellem staten og Christiania er indgået efter; christianialovens og bekendtgørelse nr. 522/2004's paragraffer mangler på Retsinformation, som kun viser metadata.",
+  "soegt": [
+   "https://www.sbst.dk/bolig/christiania/lovgivning",
+   "https://www.sbst.dk/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+   "https://www.sbst.dk/Media/638206973635359369/Tillægsaftale 300822.pdf",
+   "https://www.retsinformation.dk/eli/lta/1989/399",
+   "https://www.retsinformation.dk/eli/lta/2004/431",
+   "https://www.retsinformation.dk/eli/lta/2004/522"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.sbst.dk/Media/638206975775000465/20121_L179_som_fremsat.pdf",
+    "citat": "Staten og Christiania indgik den 22. juni 2011 en aftale om udmøntning af christianialoven."
+   }
+  ]
+ },
+ {
+  "id": "a18-0121",
+  "hvor": "kilde-curia.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet på Domstolens side om at følge en sag. Hvilken periode databasen dækker, er ikke fundet."
+ },
+ {
+  "id": "a18-0908",
+  "hvor": "kilde-datatilsynet-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke undersiderne om afgørelser, tilsyn, retsinformationssystemer og presse har tekst om ophavsret eller genbrug.",
+  "mangler": "værdien (vilkår for genbrug af afgørelserne)",
+  "soegt": [
+   "https://www.datatilsynet.dk/afgoerelser/afgoerelser",
+   "https://www.datatilsynet.dk/afgoerelser/historiske-afgoerelser",
+   "https://www.datatilsynet.dk/afgoerelser/generelt-om-tilsyn",
+   "https://www.datatilsynet.dk/regler-og-vejledning/retsinformationssystemer",
+   "https://www.datatilsynet.dk/presse-og-nyheder"
+  ]
+ },
+ {
+  "id": "a18-2545",
+  "hvor": "kilde-det-veterinaere-sundhedsraads-sagsarkiv.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for årsberetningerne: kun angivelsen af ophavsret, ikke vilkår for genbrug. For sagsarkivets enkelte sager er der ingen tekst om ophavsret."
+ },
+ {
+  "id": "a18-1344",
+  "hvor": "kilde-dff-bevillinger.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Fonden siger, at bevillinger offentliggøres i projektgalleriet, men uden at nævne en regel. Siden nævner kun loven som grundlag for behandling af personoplysninger i almindelighed. Vilkårene for bevillinger omtaler ikke offentliggørelsen.",
+  "mangler": "En regel om, at Danmarks Frie Forskningsfond offentliggør oversigten over støttet forskning.",
+  "soegt": [
+   "https://dff.dk/footer/behandling-af-persondata/",
+   "https://dff.dk/hvad-har-vi-stoettet/api-adgang/",
+   "https://dff.dk/har-du-en-bevilling/naar-du-har-modtaget-en-bevilling/retningslinjer-og-vilkaar-for-bevillinger/",
+   "https://ufsn.dk/media/ir4oatn3/vilkar-for-bevillinger-februar-2025.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/152"
+  ],
+  "belaeg": [
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "eventuelle nøgletal for bevillingen og bevillingens størrelse blive offentliggjort til brug for et samlet overblik over danske forskningsresultater og fremgå af DFF’s projektgalleri."
+   },
+   {
+    "url": "https://dff.dk/footer/behandling-af-persondata/",
+    "citat": "Retsgrundlag for behandling af dine personoplysninger i henhold til national ret er de bestemmelser, som fremgår af lov nr. 384 af 26. april 2017"
+   }
+  ]
+ },
+ {
+  "id": "a18-1173",
+  "hvor": "kilde-dkbb-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ]
+ },
+ {
+  "id": "a18-1025",
+  "hvor": "kilde-dnfe-kendelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ]
+ },
+ {
+  "id": "a18-0748",
+  "hvor": "kilde-finanstilsynet-tilsynsreaktioner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke tilsynets sider om offentliggørelse og typer af tilsynsreaktioner, inspektioner, rapporter og organisation har tekst om ophavsret eller genbrug.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://www.finanstilsynet.dk/tilsyn/offentliggoerelse-af-tilsynsreaktioner",
+   "https://www.finanstilsynet.dk/tilsyn/typer-af-tilsynsreaktioner",
+   "https://www.finanstilsynet.dk/tilsyn/inspektionsprocessen",
+   "https://www.finanstilsynet.dk/tilsyn/rapporter",
+   "https://www.finanstilsynet.dk/vores-organisation",
+   "https://www.finanstilsynet.dk/tal-og-fakta/risikobillede"
+  ]
+ },
+ {
+  "id": "a18-0988",
+  "hvor": "kilde-fkn-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nævnenes Hus, som driver portalen, har ingen tekst om ophavsret eller genbrug på siderne om portalerne, om huset, privatliv og cookies. Selve portalen viser ingen tekst uden scripts.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://naevneneshus.dk/afgoerelsesportaler/",
+   "https://naevneneshus.dk/om-naevnenes-hus/",
+   "https://naevneneshus.dk/information-fra-naevnenes-hus/",
+   "https://naevneneshus.dk/til-klager-og-indklagede/",
+   "https://naevneneshus.dk/om-os/privatlivspolitik/",
+   "https://naevneneshus.dk/cookies/"
+  ]
+ },
+ {
+  "id": "a18-1213",
+  "hvor": "kilde-fln-aarsrapporter.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Vilkårene står i de rapporter, som fln.dk selv viser som Flygtningenævnets årsrapporter. Regnskabet for 2016 har kun et ophavsretsmærke; rapporterne for 2003, 2004 og 2011 har ingen vilkår. Øvrige år er ikke læst."
+ },
+ {
+  "id": "a18-0781",
+  "hvor": "kilde-fln-baggrundsmateriale.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Beretningen for 2025 beskriver adgangen til baggrundsmaterialet, men ikke ophavsret eller vilkår for genbrug; det gør nævnets øvrige sider heller ikke.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://fln.dk/omcookies/",
+   "https://fln.dk/om_os/",
+   "https://fln.dk/information-til/presse/",
+   "https://fln.dk/sitemap/",
+   "https://fln.dk/media/x4unnlej/beretning-2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Hovedparten af Flygtningenævnets baggrundsmateriale er tilgængeligt via nævnets hjemmeside, og materialet er i løbet af året løbende blevet opdateret."
+   }
+  ]
+ },
+ {
+  "id": "a18-1211",
+  "hvor": "kilde-fln-beretninger.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet, men kun angivelsen af ophavsret i fire ældre beretninger. Vilkår for genbrug er ikke fundet; beretningerne for 2005 og 2025 har ingen angivelse. Øvrige år er ikke læst."
+ },
+ {
+  "id": "a18-0780",
+  "hvor": "kilde-fln-praksis.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Beretningen for 2025 siger, at præmisserne i afgørelserne offentliggøres anonymiseret, men intet om ophavsret eller genbrug; det gør nævnets øvrige sider heller ikke.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://fln.dk/omcookies/",
+   "https://fln.dk/om_os/",
+   "https://fln.dk/information-til/presse/",
+   "https://fln.dk/sitemap/",
+   "https://fln.dk/media/x4unnlej/beretning-2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://fln.dk/media/x4unnlej/beretning-2025.pdf",
+    "citat": "Præmisserne i alle nævnets afgørelser offentliggøres i anonymiseret form på Flygtningenævnets hjemmeside"
+   }
+  ]
+ },
+ {
+  "id": "a18-0984",
+  "hvor": "kilde-forbrugerombudsmanden-retningslinjer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Heller ikke to vejledninger på engelsk, årsberetningerne for 2014 og 2024 eller Forbrugerjura 2008 har vilkår. To andre vejledninger kunne ikke læses, fordi filerne blev hentet ufuldstændigt.",
+  "mangler": "værdien (webstedets egne vilkår for genbrug eller ophavsret)",
+  "soegt": [
+   "https://forbrugerombudsmanden.dk/consumer-ombudsman",
+   "https://forbrugerombudsmanden.dk/publikationer/rapporter",
+   "https://forbrugerombudsmanden.dk/publikationer/aarsberetninger",
+   "https://forbrugerombudsmanden.dk/media/bltmetpg/forbrugerombudsmandens-aarsberetning-2024-wa.pdf",
+   "https://www.forbrugerombudsmanden.dk/media/49009/vejledning-om-miljoemaessige-paastande-engelsk-udgave-2.pdf",
+   "https://www.forbrugerombudsmanden.dk/media/14560/guidance-on-children-young-people-and-marketing.pdf"
+  ]
+ }
+]

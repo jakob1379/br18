@@ -908,18 +908,19 @@ meta:
     ændres den 1. januar 2027, og 4 ressortomlægninger. En læser har ledt efter ordene på en officiel side, en strengere kontrollant har dømt,
     om citatet bærer påstanden, og en anden læser har forsøgt at afvise hver hævning, kontrollanten godkendte. Mærket er kun hævet, når citatet
     blev genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 145 af de
-    påstande, der ikke blev fundet eller ikke kunne kontrolleres, er søgt igen med en søgemaskine: 9 er hævet, og 1 er afvist. I alt er 1.232
-    påstande hævet til verificeret: 725 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 506 felter, som var ukendt og nu har
-    en værdi, og 1 tidligere navn. 10 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der
-    ikke regnes som officiel. 1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er afløst af en ny, hvor udstederen
-    er vist, 2 godkendte hævninger er ikke ført ind, og 1 er sat tilbage, fordi datoerne på enkelte afgørelser ikke siger, hvor ofte en kilde
-    opdateres. 144 hævninger er afvist, 14 påstande modsiges af en officiel side og venter på en afgørelse, 896 er ikke fundet, og 282 kunne ikke
-    kontrolleres; de beholder alle værdi og mærke. Intet andet mærke er sænket. 619 påstande er ikke læst: 587, som følger en fælles regel eller
-    siger, at noget ikke er relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi, som skal rettes i hånden. Registry''et
-    har fået 1 ny kant og mistet 1 (3.837 som før) og mistet 21 huller, som nu er besvaret (389 til 368); 43 andre huller er skrevet om, så de
-    kun spørger om det, der mangler. Kanternes mærker gik fra 3.415 til 3.706 verificeret og fra 422 til 131 sandsynlig; felternes fra 8.943 til
-    9.824 verificeret, fra 1.154 til 789 sandsynlig og fra 1.558 til 1.042 ukendt; de tidligere navnes fra 131 til 173 verificeret og fra 67 til
-    26 sandsynlig; grundoplysningernes fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
+    påstande, der ikke blev fundet eller ikke kunne kontrolleres, er søgt igen med en søgemaskine: 9 er hævet, og 1 er afvist. 768 påstande, som
+    stadig ikke var fundet, er derefter læst grundigere en gang til: 142 er hævet, og 40 hævninger er afvist. I alt er 1.374 påstande hævet til
+    verificeret: 771 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 602 felter, som var ukendt og nu har en værdi, og 1 tidligere
+    navn. 14 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der ikke regnes som officiel.
+    1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er afløst af en ny, hvor udstederen er vist, 2 godkendte
+    hævninger er ikke ført ind, og 1 er sat tilbage, fordi datoerne på enkelte afgørelser ikke siger, hvor ofte en kilde opdateres. 184 hævninger
+    er afvist, 14 påstande modsiges af en officiel side og venter på en afgørelse, 703 er ikke fundet, og 289 kunne ikke kontrolleres; de beholder
+    alle værdi og mærke. Intet andet mærke er sænket. 619 påstande er ikke læst: 587, som følger en fælles regel eller siger, at noget ikke er
+    relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi, som skal rettes i hånden. Registry''et har fået 1 ny
+    kant og mistet 1 (3.837 som før) og mistet 21 huller, som nu er besvaret (389 til 368); 49 andre huller er skrevet om, så de kun spørger om
+    det, der mangler. Kanternes mærker gik fra 3.415 til 3.720 verificeret og fra 422 til 117 sandsynlig; felternes fra 8.943 til 9.948 verificeret,
+    fra 1.154 til 765 sandsynlig og fra 1.558 til 942 ukendt; de tidligere navnes fra 131 til 177 verificeret og fra 67 til 22 sandsynlig; grundoplysningernes
+    fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -17584,14 +17585,15 @@ nodes:
     sikkerhed: verificeret
   identifikatorer:
     celex: 32000D0367
-    eli: ELI-sti /eli/dec/2000/367/… (den konsoliderede udgave af 30/08/2003)
+    eli: http://data.europa.eu/eli/dec/2000/367/oj
     andet: EFT L 133 af 6.6.2000. Konsolideret CELEX 02000D0367-20110412. Ændret 2003 (EUT L 218 af 30.8.2003) og 2011 (EUT L 97 af 12.4.2011).
       Berigtigelse 32000D0367R(01).
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32000D0367
-    - https://eur-lex.europa.eu/eli/dec/2000/367/2003-08-30/eng
+    - https://op.europa.eu/en/publication-detail/-/publication/7a0aa21a-6a8f-49b2-b42b-d6c052af3aec
     - https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:02000D0367-20110412
-    sikkerhed: sandsynlig
+    - https://op.europa.eu/en/publication-detail/-/publication/a90ae3a6-9036-42ca-b743-89e13f740709/language-en
+    sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -18538,10 +18540,14 @@ nodes:
     andet: EFT L 245 af 26.8.1992, s. 6-22; 8. særdirektiv efter 89/391/EØF; ændret ved direktiv 2007/30/EF og forordning (EU) 2019/1243; konsolideret
       udgave 26/7/2019
     kilder:
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31992L0057
+    - https://op.europa.eu/en/publication-detail/-/publication/90334d6e-364c-4f0e-a46e-51b8256d0e23/language-es
+    - https://www.retsinformation.dk/eli/lta/2017/1084
+    - https://www.legislation.gov.uk/eudr/1992/57
     - https://eur-lex.europa.eu/eli/dir/1992/57/oj
     - https://lawplayer.com/eu/act/31992L0057
     - https://www.retsinformation.dk/eli/lta/2026/442
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -18663,15 +18669,15 @@ nodes:
     regel: eurlex-adgang
   identifikatorer:
     celex: 31994L0033
-    eli: https://eur-lex.europa.eu/eli/dir/1994/33/oj/eng
-    andet: Rådets direktiv af 22.6.1994; EFT L 216 af 20.8.1994, s. 12. Ændret ved direktiv 2007/30/EF og 2014/27/EU; seneste konsoliderede version
-      26.7.2019 (01994L0033-20190726).
+    eli: http://data.europa.eu/eli/dir/1994/33/oj
+    andet: Rådets direktiv af 22.6.1994; EFT L 216 af 20.8.1994, s. 12-20. Ændret ved direktiv 2007/30/EF og 2014/27/EU; seneste konsoliderede
+      version 26.7.2019.
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:31994L0033
-    - https://eur-lex.europa.eu/eli/dir/1994/33
-    - https://eur-lex.europa.eu/eli/dir/1994/33/oj/eng
-    - https://www.legislation.gov.uk/eudr/1994/33/introduction/data.html
-    sikkerhed: sandsynlig
+    - https://op.europa.eu/de/publication-detail/-/publication/1e50faed-7880-4f63-a910-33ea65375484/language-de
+    - https://www.retsinformation.dk/eli/lta/2025/1713
+    - https://www.retsinformation.dk/eli/lta/2026/612
+    sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -19079,11 +19085,13 @@ nodes:
     eli: http://data.europa.eu/eli/dir/2000/60/oj
     andet: EFT L 327 af 22.12.2000, s. 1-73; seneste konsoliderede udgave 10/05/2026 (version 008.001, ELI http://data.europa.eu/eli/dir/2000/60/2026-05-10).
     kilder:
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX%3A32000L0060
+    - https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02000L0060-20260510
     - https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv
     - https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en
     - https://eur-lex.europa.eu/eli/dir/2000/60
     - https://eur-lex.europa.eu/eli/dir/2000/60/ojv
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
@@ -19096,9 +19104,11 @@ nodes:
     frekvens: ændringsretsakter
     versionshistorik: Konsoliderede udgaver bl.a. 20/11/2014 og 10/05/2026 på EUR-Lex.
     kilder:
+    - https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX%3A32000L0060
+    - https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02000L0060-20260510
     - https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en
     - https://eur-lex.europa.eu/eli/dir/2000/60/2014-11-20
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   krydsref_moenstre:
   - direktiv 2000/60/EF
   - vandrammedirektivets artikel 4
@@ -19112,8 +19122,8 @@ nodes:
   note: 'Gennemført ved lov om vandplanlægning og vandområdeplanerne (slutning). Gennemført; vandområdeplaner 2021-2027. Dansk gennemførelse:
     lov om vandplanlægning og vandområdeplaner (SGAV, Ministeriet for Natur og Dyrevelfærd). Vandmiljøet (undt. spildevand, akvakultur, farlige
     stoffer) blev overført til Ministeriet for Grøn Trepart 29/8/2024 (BEK 1005/2024), og ministeriet beholdt området ved omdøbningen 3/6/2026
-    (BEK 514/2026). Pr. 28/10/2026 har EUR-Lex en ELI-side og en konsolideret udgave af 10/05/2026; hvilken retsakt der gav 2026-konsolideringen,
-    er ikke fundet.'
+    (BEK 514/2026). Pr. 28/10/2026 har EUR-Lex en ELI-side og en konsolideret udgave af 10/05/2026; den seneste ændring i den er direktiv (EU)
+    2026/805 af 30. marts 2026.'
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -21384,15 +21394,11 @@ nodes:
     celex: 32010L0031
     eli: http://data.europa.eu/eli/dir/2010/31/oj
     andet: Direktiv af 19/5/2010, EUT L 153 af 18/6/2010, s. 13-35. I kraft 8/7/2010, gennemførelsesfrist 9/7/2012. Omarbejdning af 2002/91/EF,
-      ændret bl.a. ved (EU) 2018/844. Ophævet ved art. 36 i (EU) 2024/1275 med virkning fra 30/5/2026.
+      ændret bl.a. ved (EU) 2018/844. Ophævet ved (EU) 2024/1275; gyldigt til og med 29/5/2026.
     kilder:
     - https://eur-lex.europa.eu/eli/dir/2010/31/oj
     - https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=celex%3A32010L0031
-    - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj3ecgdjllzz
-    - https://lawplayer.com/eu/act/32010L0031
-    - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202401275
-    - https://www.retsinformation.dk/eli/lta/2023/549
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -21440,10 +21446,10 @@ nodes:
     begrundelse: Åben EU-kilde (EUR-Lex); URL ikke efterprøvet.
   note: 'Direktivet er gennemført i dansk ret ved BR18 (energirammer), lov om fremme af energibesparelser i bygninger med energimærkningsbekendtgørelsen
     og ladestanderbekendtgørelsen BEK nr. 181 af 05/03/2020 (art. 8 som ændret ved 2018/844). Den oprindelige gennemførelsesfrist var 9. juli
-    2012, og fristen for ændringsdirektivet 2018/844 var 10. marts 2020. Status ''ophævet'' bygger på art. 36 i (EU) 2024/1275, læst i en tredjeparts
-    gengivelse (sandsynlig): direktivet er ophævet med virkning fra 30/5/2026. Danske retsakter (BR18, ladestanderbekendtgørelsen) og deres fodnoter
-    henviser fortsat typisk til 2010/31/EU, indtil reglerne er ajourført, og henvisningerne læses som henvisninger til 2024/1275 efter sammenligningstabellen.
-    Direktivet er derfor fortsat relevant for krydsreferencer.'
+    2012, og fristen for ændringsdirektivet 2018/844 var 10. marts 2020. Status ''ophævet'' bygger på EUR-Lex: direktivet er ophævet ved (EU)
+    2024/1275 og gjaldt til og med 29/5/2026. Danske retsakter (BR18, ladestanderbekendtgørelsen) og deres fodnoter henviser fortsat typisk til
+    2010/31/EU, indtil reglerne er ajourført, og henvisningerne læses som henvisninger til 2024/1275 efter sammenligningstabellen. Direktivet
+    er derfor fortsat relevant for krydsreferencer.'
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
     felter:
@@ -21805,10 +21811,12 @@ nodes:
       12/06/2019, 01/01/2020, 26/10/2020 og 01/01/2021. Ophævet ved direktiv (EU) 2023/1791.
     kilder:
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:32012L0027
+    - http://publications.europa.eu/resource/cellar/0e432499-5752-11ee-9220-01aa75ed71a1.0006.03/DOC_1
+    - https://op.europa.eu/en/publication-detail/-/publication/0e432499-5752-11ee-9220-01aa75ed71a1/language-en
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2012.315.01.0001.01.ENG
     - https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AL%3A2012%3A315%3A0001%3A0056%3Aen%3APDF
     - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02012L0027-20190612
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: EUR-Lex-data kan genbruges gratis med forbehold for ophavsretlige betingelser (EUR-Lex' genbrugsvilkår); kun EUT-teksten er autentisk.
     kilder:
@@ -24312,9 +24320,11 @@ nodes:
     andet: Europa-Parlamentets og Rådets direktiv (EU) 2024/3019 af 27. november 2024 (omarbejdning); i kraft 1/1/2025; gennemførelsesfrist 31/7/2027
       (art. 33, stk. 1); art. 32 om ophævelse og overgangsbestemmelser.
     kilder:
+    - https://op.europa.eu/en/publication-detail/-/publication/f7f912ae-b829-11ef-91ed-01aa75ed71a1/language-en
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202403019
     - https://www.lexaris.de/de/library/tableofcontents/7088535
     - https://www.eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vmjpsg06o1yj
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   licens:
     tekst: 'Genbrug til kommercielle og ikke-kommercielle formål er tilladt, medmindre andet er angivet for det enkelte dokument. Det følger af
       EUR-Lex'' juridiske meddelelse og af EU''s genbrugspolitik efter Kommissionens afgørelse 2011/833/EU af 12.12.2011 om genbrug af Kommissionens
@@ -24458,9 +24468,11 @@ nodes:
   - datakilder-standarder
   tidligere_navne: []
   hjemmel:
-    tekst: ikke relevant
-    kilder: []
-    sikkerhed: sandsynlig
+    tekst: Appel efter artikel 56 i statutten for Den Europæiske Unions Domstol. Domstolen traf selv endelig afgørelse efter statuttens artikel
+      61, stk. 1 (dommens præmis 88).
+    kilder:
+    - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: dom (Store Afdeling, appel)
@@ -24550,11 +24562,11 @@ nodes:
   - T-53/25
   - T-581/24
   note: Domstolen fandt en overordnet offentlig interesse efter art. 4, stk. 2, sidste led, i forordning 1049/2001, der begrundede udlevering
-    af de fire harmoniserede standarder (bl.a. legetøjssikkerhed). At 'harmoniserede standarder er en del af EU-retten' og skal være gratis tilgængelige,
-    fremgår kun af appellanternes læsning (MoFo); Domstolens præcise ordlyd er ikke efterprøvet. Kommissionen henviser til dommen i en gennemførelsesafgørelse
-    fra 2024 (EUT L 2024/2625). Appellanterne har anlagt nye sager (T-53/25, T-581/24), der verserer (ILPLab dec. 2025). I Danmark lægger Dansk
-    Standard harmoniserede standarder i en digital læsesal (DI jan. 2026; Dansk Erhverv maj 2024). Dommen er registreret som eu-afgørelse, fordi
-    registeret ikke har en type for domme.
+    af de fire harmoniserede standarder (bl.a. legetøjssikkerhed). Domstolen fastslår, at de fire standarder i sagen er en del af EU-retten (præmis
+    80). At harmoniserede standarder i almindelighed skal være gratis tilgængelige, fremgår kun af appellanternes læsning (MoFo). Kommissionen
+    henviser til dommen i en gennemførelsesafgørelse fra 2024 (EUT L 2024/2625). Appellanterne har anlagt nye sager (T-53/25, T-581/24), der verserer
+    (ILPLab dec. 2025). I Danmark lægger Dansk Standard harmoniserede standarder i en digital læsesal (DI jan. 2026; Dansk Erhverv maj 2024).
+    Dommen er registreret som eu-afgørelse, fordi registeret ikke har en type for domme.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -28121,11 +28133,15 @@ nodes:
     - https://www.retsinformation.dk/api/pdf/232191
     sikkerhed: verificeret
   licens:
-    tekst: Efter ophavsretslovens § 9, stk. 1, er retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret. At principmeddelelser
-      er omfattet, er en faglig slutning. Ingen licens er set.
+    tekst: 'Principmeddelelserne ligger også på Retsinformation, fx principmeddelelse 39-26 (KEN nr. 10451 af 21/12/2026). Civilstyrelsen giver
+      gratis, ikke-eksklusiv og ubegrænset brugsret til åbne data fra Retsinformation: data må kopieres, distribueres og offentliggøres, ændres
+      og sammensættes med andet materiale og bruges kommercielt og ikke-kommercielt. Data må ikke bruges, så det kan fremstå, som om Civilstyrelsen
+      støtter, anbefaler eller markedsfører brugeren.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/1093
-    sikkerhed: sandsynlig
+    - https://www.retsinformation.dk/static/api.html
+    - https://www.retsinformation.dk/eli/retsinfo/2026/10451
+    - https://www.retsinformation.dk/eli/retsinfo/2026/10384
+    sikkerhed: verificeret
   opdatering:
     frekvens: 'Nye principmeddelelser hvert år: principdatabasens årsfilter viser 42 for 2026, 20 for 2025, 32 for 2024 og 40 for 2023.'
     versionshistorik: Markeret gældende eller historisk på Retsinformation
@@ -28622,10 +28638,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: løbende
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Portalen opdateres i nummererede udgivelser; i 2026 bl.a. version 5.9 (29. april), 5.10 (23. juni) og 5.11 (10. november).
+    versionshistorik: Portalens driftside har en liste over udgivelser med dato, fra version 3.1.2 (21. februar 2018) til 5.11.1 (25. november
+      2026).
+    kilder:
+    - https://driftsstatus.bygogmiljoe.dk/Home/GetMessage?MessagesTypesId=4
+    - https://kombit.dk/loesninger/byg-og-miljoe
+    sikkerhed: verificeret
   krydsref_moenstre:
   - BOM-sagsnr.
   ingest:
@@ -28869,10 +28888,13 @@ nodes:
     - https://curia.europa.eu/jcms/jcms/Jo2_7717/en
     sikkerhed: verificeret
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: dagligt
+    versionshistorik: Oplysningerne om en ny sag kan findes i databasen dagen efter registreringen, og der tilføjes flere oplysninger, efterhånden
+      som sagen skrider frem.
+    kilder:
+    - https://curia.europa.eu/site/jcms/d2_5106/da/flg-en-retssag-offentligt-tilgaengelige-oplysninger
+    - https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Søgeværktøjet findes på de 24 officielle EU-sprog og søger i fuldtekst og metadata (citerede retsakter, nøgleord). Nødvendig for EU-praksis,
     fx C-588/21 P og præjudicielle afgørelser.
@@ -29077,13 +29099,14 @@ nodes:
     - https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c
     sikkerhed: verificeret
   licens:
-    tekst: Afgørelser og tilsynsrapporter er formentlig offentlige aktstykker uden ophavsret efter ophavsretslovens § 9, stk. 1 (LBK nr. 1093
-      af 20/8/2023 som ændret). Bilag kan være selvstændige bidrag eller tredjepartsmateriale, hvor ophavsretten bevares (§ 9, stk. 2). Dette
-      er en faglig slutning.
+    tekst: 'Vilkår på forsiden af DMA: »Data stilles til rådighed, som de er, og Miljøstyrelsen har - som systemadministrator - intet ansvar for
+      hverken indhold, oprindelse, fejl og mangler eller nogen form for skade, der måtte følge af brug af data.« Efter ophavsretslovens § 9, stk.
+      1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for
+      værker, der fremtræder som selvstændige bidrag i dem (stk. 2).'
     kilder:
-    - https://www.lovguiden.dk/loven/ophavsretsloven/6-9
-    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
-    sikkerhed: sandsynlig
+    - https://dma.mst.dk/
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    sikkerhed: verificeret
   opdatering:
     frekvens: løbende (tilsynsrapport offentliggøres senest 4 måneder efter tilsynsbesøget)
     versionshistorik: DMA har stillet data til rådighed siden 1. maj 2016. Historiske dokumenter findes kun, hvis myndigheden manuelt har overført
@@ -29103,8 +29126,8 @@ nodes:
     besvaer: 4
     begrundelse: Stor mængde konkrete afgørelser (miljøgodkendelser) som PDF; nyttigt for praksis om vilkår / Praksis i første instans for miljøregulering.
       Dokumenterne er enkelt-PDF'er uden API; en WFS-tjeneste giver kun registerdata om virksomheder og husdyrbrug.
-  note: Domænet dma.mst.dk peger på Miljøstyrelsen (hører under min-miljoe, verificeret) som driver; selve driften er kun udledt af domænet (sandsynlig).
-    Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug, de fører tilsyn med.
+  note: Miljøstyrelsen er systemadministrator ifølge forsiden. Kommunerne offentliggør her tilsynsrapporter for de virksomheder og husdyrbrug,
+    de fører tilsyn med.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -30669,7 +30692,9 @@ nodes:
       der behandles i nævnene.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2022/342
-    sikkerhed: sandsynlig
+    - https://www.retsinformation.dk/eli/ft/202112L00048
+    - https://www.retsinformation.dk/eli/lta/2023/519
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: afgørelse (anonymiseret afgørelse fra husleje- eller beboerklagenævn i Afgørelsesregistret)
@@ -45899,13 +45924,15 @@ nodes:
     - https://uvm.dk/media/s24ayh1z/260622-skoleafslutningsbrev-2026-til-frie-grundskoler.pdf
     sikkerhed: verificeret
   licens:
-    tekst: Offentlige aktstykker, som ministeriet udsteder, er ikke genstand for ophavsret (ophavsretslovens § 9, stk. 1; LBK nr. 1093/2023 fundet,
-      men en nyere LBK er ikke efterprøvet). Selvstændige bidrag kan være beskyttet (§ 9, stk. 2). Vilkår for øvrigt indhold på uvm.dk er ikke
-      fundet.
+    tekst: 'Skriftlige prøvesæt (forberedende voksenundervisning) er ifølge ministeriet underlagt ophavsret: Når prøveperioden er afsluttet, kan
+      de anvendes til undervisningsbrug på uddannelser m.v. omfattet af den lovgivning, som Styrelsen for Undervisning og Kvalitet administrerer,
+      men deling online eller fysisk krænker ministeriets ophavsret, medmindre styrelsen har givet en konkret tilladelse. Efter ophavsretslovens
+      § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder
+      ikke for værker, der fremtræder som selvstændige bidrag i dem (stk. 2).'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
-    - https://www.lovguiden.dk/loven/ophavsretsloven/kapitel-1
-    sikkerhed: sandsynlig
+    - https://uvm.dk/uddannelse-til-voksne/forberedende-voksenundervisning-fvu/proever-og-eksamen/generel-information-om-proeveafvikling-paa-fvu/skriftlige-opgavesaet-og-vejledende-loesningsforslag/
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    sikkerhed: verificeret
   opdatering:
     frekvens: seneste publikationer 08.12.2026 og 25.11.2026
     versionshistorik: publikationsarkiv med årsvalg 2006 og 2015-2026
@@ -48522,9 +48549,12 @@ nodes:
     - https://www.akademisk.dk/sites/akademisk.dk/public/downloads/SBi_anvisning_271_till%C3%A6g_2025_0.pdf
     sikkerhed: verificeret
   licens:
-    tekst: Ophavsretligt beskyttet
-    kilder: []
-    sikkerhed: sandsynlig
+    tekst: 'Ophavsretligt beskyttet: Forfatterne eller andre rettighedshavere har ophavsretten til de publikationer, der ligger i Aalborg Universitets
+      forskningsportal, herunder BUILD''s. Man må hente og udskrive ét eksemplar til privat brug eller forskning, men ikke sprede materialet videre
+      eller bruge det kommercielt.'
+    kilder:
+    - https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf
+    sikkerhed: verificeret
   opdatering:
     frekvens: kataloget over SBi-anvisninger opdateres ifølge anvisninger.dk hele tiden
     versionshistorik: anvisningerne udkommer i udgaver (fx 1. udgave 2024); SBi-anvisninger har eksisteret i 75 år
@@ -48733,9 +48763,10 @@ nodes:
     sikkerhed: verificeret
     andet: CVR-nr. 55831017; EAN-nr. 5790002825002
   licens:
-    tekst: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Fjernvarmeordbogen ligger frit tilgængelig og kan bruges af alle; foreningen påtager sig ikke ansvar for ordforklaringerne.
+    kilder:
+    - https://danskfjernvarme.dk/viden-vaerktoejer/fjernvarmeordbog
+    sikkerhed: verificeret
   opdatering:
     frekvens: Installationsvejledningen blev udgivet i februar 2023 og fik i juni 2025 et serviceeftersyn og navnet Bestemmelser for Installationer.
       Leveringsbestemmelserne var i juni 2025 under revision i afventning af direktiv (EU) 2023/1791.
@@ -49195,10 +49226,15 @@ nodes:
     - https://energidataservice.dk/terms-and-conditions
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Den langsigtede udviklingsplan udarbejdes hvert andet år (BEK nr. 895 af 09/10/2026 § 13, stk. 5). For datasæt på Energi Data Service
+      står opdateringsfrekvensen på det enkelte datasæts side.
+    versionshistorik: Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås på energinet.dk (BEK nr. 895 af 09/10/2026 § 62, stk.
+      3).
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/895
+    - https://energidataservice.dk/guides/api-guides
+    - https://energidataservice.dk/about
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Energinet
   - Energinet Elsystemansvar
@@ -53220,14 +53256,14 @@ nodes:
     - https://www.ds.dk/da/kundeservice/ai-vilkaar
     sikkerhed: verificeret
   opdatering:
-    frekvens: uregelmæssig
-    versionshistorik: 5. udgave 1986 + 4 tillæg (13.8.1997–1.9.2000) sammenskrevet; 6. udgave DS 418:2011; DS 418:2026 (udgivet 14/4/2026) + Ret.1:2026
-      ifølge standardens verificerede identifikatorer
+    frekvens: revideret i 2026 for første gang i 15 år
+    versionshistorik: Dansk norm fra 1953, dansk standard fra 1986; DS 418:2011 med tillæg Till. 1:2020; DS 418:2026 (udkommet i april 2026) med
+      rettelsesblad Ret.1:2026
     kilder:
-    - https://standards.globalspec.com/std/36546/ds-418
-    - https://www.ucviden.dk/da/publications/examples-of-heat-loss-calculation-based-on-ds-418-6th-edition/
-    - https://www.rockwool.com/syssiteassets/o2-rockwool/dokumentation-og-certifikater/dokumentation/mk-godkendelser/eksempel-ds-418-2011.pdf
-    sikkerhed: sandsynlig
+    - https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version
+    - https://www.retsinformation.dk/eli/lta/2025/143
+    - https://www.ds.dk/da/ydelser/pakker-og-haandboeger/byggeripakken
+    sikkerhed: verificeret
   krydsref_moenstre:
   - DS 418
   - beregnet efter DS 418
@@ -54861,8 +54897,14 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/1976/9325
+    - https://www.retsinformation.dk/eli/retsinfo/1977/9452
+    - https://www.retsinformation.dk/eli/retsinfo/1988/9475
+    sikkerhed: verificeret
+    journalnr: Journalnumre skrevet med kontor foran, fx 4.kt.j.nr.708-8-1/76 (cirkulære af 07/04/1976) og 5. kt. j.nr. 86-2150-d.3 (håndbog af
+      11/11/1988).
+    andet: Cirkulærerne om sygehusberedskabet var nummereret, fx Sygehusberedskabscirkulære nr. 1 (1976) og nr. 2 (1977).
   licens:
     tekst: Ikke undersøgt.
     kilder: []
@@ -55594,12 +55636,15 @@ nodes:
     - https://sgav.dk/
     sikkerhed: verificeret
   licens:
-    tekst: Afgørelser er ikke genstand for ophavsret efter ophavsretslovens § 9, stk. 1 (LBK nr. 1093/2023). Selvstændige bidrag som kort og bilag
-      er undtaget efter stk. 2. At reglen gælder for SGAV's afgørelser, er en slutning. Der er ikke fundet vilkår for øvrigt webindhold på sgav.dk
-      eller sgavmst.dk.
+    tekst: Publikationer fra styrelsen har mærket »Copyright ©«, fx Vandområdeplanerne 2021-2027 efter genbesøget (december 2025, revideret april
+      2026) og arbejdsprogrammet for vandområdeplanerne for 2027-2033 (december 2025). Efter ophavsretslovens § 9, stk. 1, er love, administrative
+      forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som
+      selvstændige bidrag i dem (stk. 2).
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
-    sikkerhed: sandsynlig
+    - https://sgavmst.dk/media/etsko0yf/vandomraadeplanerne-2021-2027-efter-genbesoeget-justeret.pdf
+    - https://sgavmst.dk/media/xucb2dgh/arbejdsprogram-for-vp4.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    sikkerhed: verificeret
   opdatering:
     frekvens: 178 annonceringer i 2026 og 74 i 2025
     versionshistorik: Annonceringer fra 2025 og frem; forgængernes nyheder fra før juni 2025 ligger på sgavmst.dk og lbst.dk.
@@ -55689,8 +55734,12 @@ nodes:
     - HTML
     - API
     note: Datafordelerens API er beskrevet under kilde-datafordeleren.
-    kilder: []
-    sikkerhed: sandsynlig
+    kilder:
+    - https://dataforsyningen.dk/
+    - https://cdn1.gopublic.dk/klimadatastyrelsen/Media/639102095339772588/%C3%85rsrapport%202025.pdf
+    - https://dmikg.dk/om-dmi-kort-og-grunddata/lovstof
+    - https://dmikg.dk/
+    sikkerhed: verificeret
   identifikatorer:
     andet: CVR 37284114
     kilder:
@@ -55738,14 +55787,14 @@ nodes:
   - navn: Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)
     periode: –2010
     kilder:
-    - https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen
-    - https://www.kfst.dk/media/14133/20061101-kendelse-konkurrencestyrelsens-afvisning-af-at-genforhandle-elsams-fusionsvilkaar-kan-ikke.pdf
-    sikkerhed: sandsynlig
+    - https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf
+    sikkerhed: verificeret
   - navn: Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)
     periode: –2010
     kilder:
-    - https://lex.dk/Konkurrence-_og_Forbrugerstyrelsen
-    sikkerhed: sandsynlig
+    - https://kfst.dk/media/1867/opgavebeskrivelse-visuel-identitet-180311.pdf
+    - https://www.kfst.dk/media/u3ghj3cp/effektivt-offentligt-indkoeb-01092010-analyse.pdf
+    sikkerhed: verificeret
   hjemmel:
     tekst: 'Konkurrenceloven (LBK nr. 1150/2024) § 15, stk. 1: Konkurrence- og Forbrugerstyrelsen træffer afgørelser efter loven og regler udstedt
       i medfør heraf, bortset fra regler udstedt i medfør af § 11 c. § 15, stk. 3 og 4: Konkurrencerådet har det overordnede ansvar for styrelsens
@@ -56099,12 +56148,15 @@ nodes:
     - https://mst.dk/media/hyxngrsv/2025-15784-afgoerelse-maalestationer.pdf
     sikkerhed: verificeret
   licens:
-    tekst: Afgørelser er ikke genstand for ophavsret efter ophavsretslovens § 9, stk. 1 (LBK nr. 1093/2023). Selvstændige bidrag som kort og opmålingsdata
-      er undtaget efter stk. 2. At reglen gælder for Kystdirektoratets afgørelser, er en slutning. Der er ikke fundet vilkår for øvrigt webindhold
-      og data på kyst.dk.
+    tekst: 'Vilkår for de data om kysterosion og oversvømmelse, som Kystdirektoratet har udarbejdet til Kystplanlægger: »Data må anvendes og udstilles
+      med henvisning til Kystdirektoratet og Kystplanlægger.dk«. Det er brugerens ansvar at vurdere, om data er tilstrækkelige til den ønskede
+      anvendelse, og direktoratet fraskriver sig ansvar for forkert eller uhensigtsmæssig anvendelse. Efter ophavsretslovens § 9, stk. 1, er love,
+      administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der
+      fremtræder som selvstændige bidrag i dem (stk. 2).'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
-    sikkerhed: sandsynlig
+    - https://kystplanlaegger.dk/webgis-og-data/hent-data
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    sikkerhed: verificeret
   opdatering:
     frekvens: Seneste strandbeskyttelsesafgørelser fra Kystdirektoratet på mst.dk er dateret 21. december 2026.
     versionshistorik: Kystdirektoratets afgørelser på mst.dk går mindst tilbage til januar 2024.
@@ -56244,9 +56296,12 @@ nodes:
     sikkerhed: sandsynlig
     andet: 'Landbrugsstyrelsens CVR-nr. i årsrapporten for 2024: 20814616'
   licens:
-    tekst: 'Afgørelser: ophavsretslovens § 9 (slutning); vilkår for øvrigt webindhold ikke fundet'
-    kilder: []
-    sikkerhed: sandsynlig
+    tekst: Landbrugsstyrelsens vejledning om konditionalitet 2024 for miljøområdet (august 2024) og vejledning om sanktionssystemet for konditionalitet
+      (april 2024) er mærket "© Landbrugsstyrelsen".
+    kilder:
+    - https://www.lbst.dk/Media/638585342622010612/Vejledning_om_konditionalitet_2024_-_Miljoe_AUGUST_web.pdf
+    - https://www.lbst.dk/Media/638499831703864314/4_Ny_-_Vejledning_om_sanktionssystemet_for_konditionalitet.pdf
+    sikkerhed: verificeret
   opdatering:
     frekvens: Ingen (styrelsen omdøbt/opdelt i 2024); nyt indhold udgives af efterfølgerne på sgav.dk og lfst.dk
     versionshistorik: ikke relevant
@@ -56456,10 +56511,13 @@ nodes:
     - https://naevneneshus.dk/
     sikkerhed: verificeret
   licens:
-    tekst: Ingen licens set. Afgørelser er efter faglig vurdering ikke ophavsretligt beskyttede (ophavsretslovens § 9); begrænsningen er persondata
-      og anonymisering
-    kilder: []
-    sikkerhed: sandsynlig
+    tekst: 'Årsrapporten for 2025 (udgivet april 2026): »Teksten kan citeres frit.« Efter ophavsretslovens § 9, stk. 1, er love, administrative
+      forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret; det gælder ikke for værker, der fremtræder som
+      selvstændige bidrag i dem (stk. 2).'
+    kilder:
+    - https://naevneneshus.dk/media/51mbn2ch/aarsrapport-for-2025.pdf
+    - https://www.retsinformation.dk/eli/lta/2023/1093
+    sikkerhed: verificeret
   opdatering:
     frekvens: løbende; årsrapport årligt
     versionshistorik: ingen
@@ -56818,9 +56876,10 @@ nodes:
     sikkerhed: sandsynlig
   krydsref_moenstre:
   - Planstyrelsen
-  note: Historisk. Etableret under Miljøministeriet ved planreformen 1975–77. Nedlæggelsesdatoen er ukendt. Planopgaverne lå siden i bl.a. Landsplanafdelingen,
-    By- og Landskabsstyrelsen (fra 1/10/2007), sty-erhvervsstyrelsen (2015–2021), sty-bolig-og-planstyrelsen (2021–2022) og sty-plan-og-landdistriktsstyrelsen
-    (fra 2022), som er den nuværende efterfølger.
+  note: Historisk. Etableret under Miljøministeriet ved planreformen 1975–77. Miljøministeriets jubilæumsmagasin angiver Planstyrelsen til 1975-92;
+    den præcise dato for nedlæggelsen er ikke fundet. Planopgaverne lå siden i bl.a. Landsplanafdelingen, By- og Landskabsstyrelsen (fra 1/10/2007),
+    sty-erhvervsstyrelsen (2015–2021), sty-bolig-og-planstyrelsen (2021–2022) og sty-plan-og-landdistriktsstyrelsen (fra 2022), som er den nuværende
+    efterfølger.
   baseline:
     kilder:
     - https://www.byplanlab.dk/plan09/www.plan09.dk/NR/rdonlyres/931AFE97-F2D1-4D7A-84BC-138BB8E1F489/0/Niels_aaben_land_konference.pdf
@@ -58274,8 +58333,12 @@ nodes:
     - https://ekn.naevneneshus.dk/media/documents/2008_21-573_energitilsynets_afgc3b8relse_stadfc3a6.pdf
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194884349256284/resultater-og-udfordringer-2014.pdf
+    - https://cdn1.gopublic.dk/forsyningstilsynet/Media/638194879065699845/resultater-udfordringer-2016_web.pdf
+    sikkerhed: verificeret
+    andet: Energitilsynets årspublikation "Resultater og udfordringer" havde ISBN, fx 978-87-996181-6-3 (2014, dansk udgave) og 978-87-999813-0-4
+      (2016).
   licens:
     tekst: Der er ikke fundet nogen åben licens. Afgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret efter ophavsretslovens
       § 9, stk. 1 (LBK nr. 1093 af 2023, den seneste fundne). Selvstændige bidrag (stk. 2) og øvrige publikationer, fx årspublikationerne, er
@@ -58879,7 +58942,7 @@ nodes:
     vaerdi: https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/
     kilder:
     - https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   adgang:
     vaerdier:
     - ELI
@@ -59280,12 +59343,12 @@ nodes:
     - https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/
     sikkerhed: verificeret
   licens:
-    tekst: Ophavsretslovens § 9, stk. 1, undtager love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker. Vejledninger
-      nævnes ikke udtrykkeligt, og selvstændige bidrag er efter stk. 2 ikke omfattet. Formentlig fri, men ikke afklaret.
+    tekst: Vejledningen om beredskab for pandemisk influenza (2008) tillader citat og eftertryk ved angivelse af kilde. Hæftet "Samarbejde på
+      indsatssteder – sporbevaring" (2. udgave, 2004) tillader eftertryk og citat med kildeangivelse.
     kilder:
-    - https://www.lovguiden.dk/loven/ophavsretsloven
-    - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
-    sikkerhed: sandsynlig
+    - https://www.brs.dk/link/d24153f452fd4adea786b921c0a8c6c3.aspx
+    - https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2004/-2004-vejledning-om-sporbevaring-.pdf
+    sikkerhed: verificeret
   opdatering:
     frekvens: jævnligt
     versionshistorik: 'Beredskabsstyrelsens oversigt viser brandsynsvejledningens udgaver med dato: 26/5/2026 uden mærke, og 9/10/2025, 19/1/2024,
@@ -59353,8 +59416,12 @@ nodes:
     - https://ens.dk/media/432/download
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/2026/10056
+    - https://www.retsinformation.dk/eli/retsinfo/2026/10139
+    sikkerhed: verificeret
+    andet: Vejledninger, som Energistyrelsen har udstedt på Retsinformation, har et nummer og en ELI-adresse, fx nr. 10056 af 18/09/2026 om godkendelse
+      af projekter for fjernkølingsanlæg (eli/retsinfo/2026/10056) og nr. 10139 af 01/10/2026 om energieffektivisering i det offentlige (eli/retsinfo/2026/10139).
   licens:
     tekst: 'Vilkår på ens.dk: Ophavsretten til indholdet tilhører Energistyrelsen. Materiale, undtagen billeder, må kopieres vederlagsfrit med
       Energistyrelsen som kilde, men ikke ændres eller forvanskes. Billeder, figurer, illustrationer og logo kræver tilladelse.'
@@ -60499,11 +60566,12 @@ nodes:
     periode: til og med 2017-udgaven (planloven brugte 'statslige interesser' før moderniseringen i 2017; derefter 'nationale interesser')
     efterfoelger: vejl-nationale-interesser
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2009/937/pdf
-    - https://kommuneplan.alleroed.dk/media/1428/oversigt_over_statslige_interesser_i_kommuneplanlaegningen_2017.pdf
-    - https://www.retsinformation.dk/eli/lta/2018/287/pdf
-    - https://ft.dk/samling/20241/almdel/ULØ/bilag/76/2995712.pdf
-    sikkerhed: sandsynlig
+    - https://www.retsinformation.dk/eli/retsinfo/2017/9320
+    - https://www.retsinformation.dk/eli/lta/2015/1529
+    - https://www.retsinformation.dk/eli/lta/2017/668
+    - https://www.retsinformation.dk/eli/lta/2018/287
+    - https://www.retsinformation.dk/eli/retsinfo/2022/9317
+    sikkerhed: verificeret
   hjemmel:
     tekst: 'Planlovens § 2 a: ministeren (i loven betegnet ministeren for byer og landdistrikter) offentliggør hvert fjerde år en oversigt over
       nationale interesser i kommuneplanlægningen, herunder interesser fastsat efter planloven og anden lovgivning. Offentliggørelsen kan ske
@@ -60563,8 +60631,8 @@ nodes:
   krydsref_moenstre:
   - oversigt over nationale interesser i kommuneplanlægning
   - statslige interesser
-  note: Navneskiftet fra 'statslige' til 'nationale' interesser er en slutning ud fra titlerne. Oversigten er udgangspunktet for at opgøre, hvilke
-    fagministerier der efter L 116 selv varetager § 29-indsigelse.
+  note: Navneskiftet fra 'statslige' til 'nationale' interesser følger planlovens § 2 a, hvor ordet blev ændret ved lov nr. 668 af 08/06/2017.
+    Oversigten er udgangspunktet for at opgøre, hvilke fagministerier der efter L 116 selv varetager § 29-indsigelse.
 - id: vejl-naturbeskyttelse-vejledninger
   navn: Vejledninger efter naturbeskyttelsesloven (§ 3-natur, byggelinjer, fredning m.v.)
   type: vejledning
@@ -61921,9 +61989,12 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2018/804
     sikkerhed: verificeret
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: årsrapport
+      bindende: ukendt
+    kilder:
+    - https://adst.dk/om-styrelsen/arsrapporter
+    sikkerhed: verificeret
   url:
     vaerdi: https://adst.dk/
     kilder:
@@ -63713,9 +63784,15 @@ nodes:
   - skat
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'For Skatterådets afgørelser: forretningsorden for Skatterådet § 15 (BEK nr. 1035 af 25/10/2005), hvorefter told- og skatteforvaltningen
+      træffer bestemmelse om offentliggørelse af afgørelser af almen interesse. Efter skrivelse nr. 9120 af 26/03/2008 skal alle afgørelser om
+      bindende svar som udgangspunkt offentliggøres.'
+    kilder:
+    - https://www.retsinformation.dk/eli/retsinfo/2008/9120
+    - https://www.retsinformation.dk/eli/lta/2005/1035
+    - https://skatteforvaltningen.dk/skatteraadet
+    - https://info.skat.dk/data.aspx?oid=16010
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: dom
@@ -64405,8 +64482,12 @@ nodes:
     sikkerhed: verificeret
     note: Nævnets årsberetninger er PDF-filer på stpk.dk.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.stpk.dk/media/04dhdvb0/aarsberetning-for-afp-2023.pdf
+    - https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf
+    sikkerhed: verificeret
+    andet: Nævnets årsberetninger angiver sagerne med et sagsnummer, der begynder med årstallet, fx 2022-13074 (nævnets afgørelse af 3. marts
+      2023) og 2025-2767.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -64587,8 +64668,13 @@ nodes:
     sikkerhed: verificeret
     note: Nævnets årsberetninger er PDF-filer på stpk.dk; dem før 1/12/2023 er udarbejdet af Nævnenes Hus.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.stpk.dk/media/mlkjduws/det-psykiatriske-patientklagenaevns-aarsberetning-for-2024.pdf
+    - https://www.stpk.dk/media/drygj104/aarsberetning-2022.pdf
+    - https://www.stpk.dk/media/fpcdeauo/ppkn-aarsberetning-2025.pdf
+    sikkerhed: verificeret
+    andet: Nævnets sager har et sagsnummer efter forkortelsen PPKN, fx PPKN 21/04497 (årsberetningen for 2022) samt PPKN 2025-4542 og PPKN 2025-5918
+      (årsberetningen for 2025). Numre med DPA er sagsnumre i Det Psykiatriske Ankenævn.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -69277,9 +69363,13 @@ nodes:
   - udlaendinge
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Dele af portalens indhold følger af regler: udlændingebekendtgørelsens § 22, stk. 3 og 8 (BEK nr. 1354 af 17/11/2025), om at satser
+      for forsørgelse og månedstal for bruttoledighed bekendtgøres på www.nyidanmark.dk, og BEK nr. 1267 af 31/10/2025 om ansøgning til Styrelsen
+      for International Rekruttering og Integration gennem den digitale løsning på portalen.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1354
+    - https://www.retsinformation.dk/eli/lta/2025/1267
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: information om reglerne for indrejse og ophold
@@ -69303,8 +69393,11 @@ nodes:
     - https://www.nyidanmark.dk/da/Om-nyidanmark/Om-internetportalen
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://nyidanmark.dk/-/media/Files/US/Application-forms/Indberetning/ib3_da.pdf
+    - https://www.retsinformation.dk/eli/retsinfo/2025/10190
+    sikkerhed: verificeret
+    andet: Skemaer har en kode af bogstaver og tal, fx IB3 (videregivelse af oplysninger i sager om genopdragelsesrejser) og BF2.
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -70195,10 +70288,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Nævnet skal offentliggøre en beretning om sin virksomhed én gang årligt (forretningsordenen, bekendtgørelse nr. 1413 af 05/12/2024,
+      § 15).
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2024/1413
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: 'BEK 1413/2024 findes og er en forretningsorden (ikr. 1/1/2025), ikke nævnets hjemmel. Sekretariat: Familieretshuset, ikke Ankestyrelsen.
     Nævnets afgørelse træffes ved flertal (§ 130 a, stk. 6). Afgørelser efter § 131 b kan indbringes for Ankestyrelsen inden 4 uger (servicelovens
@@ -70558,8 +70653,10 @@ nodes:
     sikkerhed: sandsynlig
     note: ATP's side om Seniorpension er HTML; årsrapporter fra 2021-2025 ligger som PDF på atp.dk.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.atp.dk/dokument/aarsrapport-seniorpension-2025
+    sikkerhed: verificeret
+    andet: CVR-nr. 41433698 (S/I Seniorpensionsenheden)
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -72181,9 +72278,13 @@ nodes:
   - arbejdsmarked
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Offentlighedslovens § 17 om information på myndighedens hjemmeside; efter Styrelsen for Arbejdsmarked og Rekrutterings egne retningslinjer
+      vil hjemmesiden give overblik over regler og praksis på de vigtigste områder og henvise til de relevante love og administrative forskrifter.
+    kilder:
+    - https://star.dk/om-styrelsen/om-stardk/informationspligt
+    - https://star.dk/om-styrelsen/love-og-regler
+    - https://www.retsinformation.dk/eli/lta/2020/145
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: lov
@@ -72258,12 +72359,11 @@ nodes:
     vaerdier:
     - HTML
     - PDF
-    - RSS
-    note: Vejledningslisten står som HTML-side og linker dokumenter mærket (pdf); aes.dk tilbyder RSS-feed til nyheder.
+    note: Vejledningslisten står som HTML-side og linker dokumenter mærket (pdf). RSS-feedet på aes.dk dækker nyheder, ikke denne samling.
     kilder:
     - https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser
     - https://www.aes.dk/presse-og-nyheder/rss-feed
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   identifikatorer:
     kilder:
     - https://www.aes.dk/love-og-praksis/lovstof-om-arbejdsskader/vejledninger-og-praksisbeskrivelser
@@ -72303,11 +72403,16 @@ nodes:
     - https://lex.dk/Trafikstyrelsen
     sikkerhed: sandsynlig
   - navn: Trafik- og Byggestyrelsen
-    periode: juli 2015–ca. dec. 2016
+    periode: juli 2015–december 2016
     efterfoelger: sty-trafikstyrelsen
     kilder:
     - https://fdm.dk/arkiv/2015-07-trafikstyrelsen-faar-nyt-navn
-    sikkerhed: sandsynlig
+    - https://www.retsinformation.dk/eli/lta/2015/861
+    - https://www.retsinformation.dk/eli/lta/2016/1492
+    - https://www.retsinformation.dk/eli/lta/2016/1595
+    - https://www.retsinformation.dk/eli/lta/2016/1635
+    - https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14
+    sikkerhed: verificeret
   - navn: Trafik-, Bygge- og Boligstyrelsen
     periode: dec. 2016–ca. 2021
     efterfoelger: sty-trafikstyrelsen
@@ -77202,8 +77307,11 @@ nodes:
     sikkerhed: verificeret
     note: Afgørelser i sager behandlet af Datarådet står som tekst på datatilsynet.dk.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/aug/datatilsynet-afslutter-sag-om-rejsekort-appen
+    - https://www.datatilsynet.dk/afgoerelser/afgoerelser/2026/nov/to-influencere-skal-fjerne-indhold-med-deres-boern-influencer-2
+    sikkerhed: verificeret
+    journalnr: Offentliggjorte sager, der er behandlet i Datarådet, bærer Datatilsynets journalnummer, fx 2024-431-0037 og 2025-31-2882.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -77963,12 +78071,12 @@ nodes:
   - persondata
   tidligere_navne: []
   hjemmel:
-    tekst: 'Databeskyttelsesforordningens art. 70, stk. 1, litra y: Databeskyttelsesrådet fører et offentligt tilgængeligt elektronisk register
-      over afgørelser truffet af tilsynsmyndigheder og domstole om spørgsmål behandlet i sammenhængsmekanismen. At one-stop-shop-registret føres
-      efter denne bestemmelse, er ikke vist.'
+    tekst: Offentliggørelsen i registret bygger på artikel 15, stk. 1 og 3, i traktaten om Den Europæiske Unions funktionsmåde og artikel 12 i
+      forordning (EF) nr. 1049/2001 om aktindsigt. Registret indeholder endelige afgørelser, som de nationale tilsynsmyndigheder har meddelt efter
+      databeskyttelsesforordningens artikel 60, stk. 7.
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2024/289
-    sikkerhed: sandsynlig
+    - https://www.edpb.europa.eu/system/files/2022-11/SPS_ARt.%2060%20FD%20Public%20Register_final.pdf
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: endelig afgørelse fra national tilsynsmyndighed (art. 60)
@@ -78248,8 +78356,10 @@ nodes:
     sikkerhed: verificeret
     note: Statsadvokaternes opsamlinger på tematiske tilsyn ligger på anklagemyndigheden.dk med en side pr. tema og en PDF-fil.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://anklagemyndigheden.dk/am_publications/aarsrapport-2025/
+    sikkerhed: verificeret
+    andet: CVR-nr. 17143611, som er fælles for politiet og anklagemyndigheden, herunder statsadvokaterne.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -82295,12 +82405,13 @@ nodes:
   adgang:
     vaerdier:
     - HTML
-    note: Afgørelsesportalen fkn.naevneneshus.dk vises først, når siden åbnes i en browser; sitemappet har adresser til de enkelte afgørelser.
-      Før 1. januar 2027 er som udgangspunkt alene principielle afgørelser offentliggjort.
+    note: Afgørelsesportalen fkn.naevneneshus.dk viser de nyeste afgørelser på forsiden, og hver afgørelse har sin egen side under /afgoerelse/
+      (opført i sitemap.xml). Før 1. januar 2027 er som udgangspunkt alene principielle afgørelser offentliggjort.
     kilder:
-    - https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/
+    - https://naevneneshus.dk/information-fra-naevnenes-hus/2024/april/nyheder-paa-afgoerelsesportalerne/
     - https://fkn.naevneneshus.dk/sitemap.xml
-    sikkerhed: sandsynlig
+    - https://naevneneshus.dk/naevnsoversigt/maeglingsteamet-for-forbrugerklager-og-forbrugerklagenaevnet/tidligere-afgoerelser/
+    sikkerhed: verificeret
   identifikatorer:
     kilder:
     - https://fkn.naevneneshus.dk/media/documents/Afgørelse_af_31._maj_2023_23_01132.pdf
@@ -82375,10 +82486,13 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: ukendt
+    frekvens: Et privat ankenævn registreres på den officielle liste, når det godkendes; en godkendelse gives for 3 år (bekendtgørelse nr. 1151
+      af 30/09/2015 § 3).
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2015/1151
+    - https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   ingest:
     vaerdi: 2
@@ -84271,11 +84385,16 @@ nodes:
     sikkerhed: sandsynlig
   dokumenttyper:
     liste:
-    - type: data og it-løsninger
+    - type: data og nøgletal om uddannelse
+      bindende: ukendt
+      note: Tilgængelige via ministeriets datavarehus. Styrelsen driver desuden it- og dataløsninger, bl.a. Unilogin, Optagelse.dk og Uddannelsesstatistik.dk.
+    - type: mål- og resultatplan
+      bindende: ukendt
+    - type: årsrapport
       bindende: ukendt
     kilder:
     - https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   url:
     vaerdi: https://stil.dk/
     kilder:
@@ -86672,9 +86791,14 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2025/681
     sikkerhed: verificeret
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: vilkår og priser for de udbudte tjenester
+      bindende: ukendt
+      note: Udbydere af elektroniske kommunikationstjenester skal offentliggøre dem efter bekendtgørelse om oplysningskrav m.v. ved udbud af elektroniske
+        kommunikationsnet og -tjenester § 2 (BEK nr. 523 af 28/04/2022).
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2022/523
+    sikkerhed: verificeret
   url:
     vaerdi: ikke fundet
     kilder: []
@@ -86697,7 +86821,8 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   krydsref_moenstre: []
-  note: Samlebetegnelse for en gruppe, ikke en organisation. Der er ikke fundet en fælles adresse eller fælles dokumenttyper.
+  note: Samlebetegnelse for en gruppe, ikke en organisation. Der er ikke fundet en fælles adresse. Dokumenttypen er de vilkår og priser, som hver
+    udbyder skal offentliggøre.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -88676,21 +88801,34 @@ nodes:
     sikkerhed: sandsynlig
   adgang:
     vaerdier:
-    - ukendt
-    kilder: []
-    sikkerhed: ukendt
+    - HTML
+    - PDF
+    kilder:
+    - https://provsti.dk/thisted
+    - https://provsti.dk/thisted/oekonomi
+    - https://provsti.dk/
+    - https://www.tryggevaeldeprovsti.dk/provstiet/provstiudvalgsmoeder
+    sikkerhed: verificeret
+    note: Provsti.dk har sider om hvert provsti. På siderne om fx Thisted Provsti står provstiudvalgets medlemmer, og budgetter og regnskaber
+      ligger som PDF-filer. Referater kan ligge på provstiets eget websted, fx Tryggevælde Provstis.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://provsti.dk/uploads/Sogneregnskaber/2026/B26-4464-21269107-POB.PDF
+    - https://provsti.dk/uploads/Sogneregnskaber/2025/R25-4503-21268771-POR.PDF
+    sikkerhed: verificeret
+    andet: Provstiudvalg har eget CVR-nummer, fx Thisted Provstiudvalg 21269107 og Tønder Provstiudvalg 21268771.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: På provsti.dk ligger fx Thisted Provstis budgetter og regnskaber for hvert år. Tryggevælde Provsti offentliggør provstiudvalgets
+      referater løbende og tilstræber, at det sker senest en uge efter mødet.
+    versionshistorik: Provsti.dk viser tidligere års budgetter og regnskaber, fx for Thisted Provsti fra 2020 og frem.
+    kilder:
+    - https://provsti.dk/thisted/oekonomi
+    - https://www.tryggevaeldeprovsti.dk/provstiet/provstiudvalgsmoeder
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Dækker provstiudvalgene under ét. Typen tilsyn er den nærmeste, fordi udvalget fører økonomisk tilsyn med menighedsråd, men udvalget træffer
     også budget- og bevillingsafgørelser og er ikke en ren tilsynsmyndighed. Provstiudvalgets afgørelser om rammer, bevillinger og reserve er
@@ -95187,9 +95325,14 @@ nodes:
   - foedevarer
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Bekendtgørelse om Fødevarestyrelsens opgaver og beføjelser (BEK nr. 1721 af 30/11/2020) § 4, stk. 1, og § 5, stk. 2: styrelsen fastsætter
+      administrative retsforskrifter og udarbejder vejledninger på sine områder og udøver vejlednings- og informationsvirksomhed over for myndigheder,
+      organisationer og private.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/1721
+    - https://www.foedevarestyrelsen.dk/lovstof/vejledninger
+    - https://www.foedevarestyrelsen.dk/lovstof
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: vejledning
@@ -98242,9 +98385,13 @@ nodes:
     - https://fln.dk/publikationer-og-notater/publikationer/beretninger/33_beretning_2024/
     sikkerhed: verificeret
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Kolofonen i beretningerne for 1998, 1999, 2000 og 2001 angiver ophavsretten sådan: »Copyright: Flygtningenævnet.«'
+    kilder:
+    - https://fln.dk/media/p1hnwz0m/7_beretning_1998.pdf
+    - https://fln.dk/media/ewndalzm/8_beretning_1999.pdf
+    - https://fln.dk/media/tfgjffvj/beretning2000.pdf
+    - https://fln.dk/media/tfuppp5q/beretning2001353.pdf
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: 34. beretning 2025 er den seneste; listen går tilbage til 1. beretning 1983-1987
@@ -99117,10 +99264,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Årsregnskab og årsberetning for hvert regnskabsår (§ 24) og en årlig afrapportering om fordeling og anvendelse af tilskud, som offentliggøres
+      på hjemmesiden (§ 12 e, stk. 10), efter LBK nr. 1046 af 18/08/2025
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/1046
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Administreres af ATP. Adressen er AUB's side på virk.dk.
   proveniens:
@@ -100063,9 +100212,13 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2025/1758
     sikkerhed: verificeret
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: skabelon til fortegnelse over aktiver, passiver, rettigheder, pligter og ansatte, der overføres til Digital Sundhed Danmark
+      bindende: ukendt
+      note: BEK nr. 591 af 25/06/2026 § 7, stk. 2, og § 8, stk. 2
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/591
+    sikkerhed: verificeret
   url:
     vaerdi: ikke fundet
     kilder: []
@@ -101640,8 +101793,12 @@ nodes:
     - https://rigsretten.dk/aktuelt/2023/9/rigsretstidende-digital/
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://rigsretten.dk/media/w2xcpcsz/rigsretssag-nr-6.pdf
+    - https://rigsretten.dk/alle-emner/rigsrettens-afgoerelser/
+    sikkerhed: verificeret
+    andet: 'Rigsretssagerne har numre: Sagen mod Inger Støjberg er rigsretssag nr. 6, og sagen mod Erik Ninn-Hansen er rigsretssag nr. 5. De enkelte
+      afgørelser på siden er angivet med type og dato, fx »Dom af 13. december 2021«.'
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -102268,9 +102425,10 @@ nodes:
     sikkerhed: verificeret
     andet: Afgørelsesbrevene bærer et referencenummer (Ref.-nr.), fx 1151438 og 1238006.
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Sidefoden på databasens side har ophavsretsmærket "© 2026 Akkrediteringsrådet".
+    kilder:
+    - https://akkrediteringsraadet.dk/database/
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: Oversigten over institutionsakkrediteringer opdateres, når rådet træffer nye afgørelser, og viser seneste afgørelse pr.
@@ -103471,10 +103629,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Årlig beretning og ny strategi hvert fjerde år; begge offentliggøres på fondens hjemmeside (§ 20 i LBK nr. 152 af 13/02/2025 som
+      ændret ved LOV nr. 1646 af 16/12/2025)
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/152
+    - https://www.retsinformation.dk/eli/lta/2025/1646
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Danmarks Frie Forskningsfond
   - DFF
@@ -103734,10 +103895,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Årsrapport efter hvert regnskabsår og ny strategi hvert tredje år; begge offentliggøres på fondens hjemmeside (§§ 11 og 26 b i LBK
+      nr. 156 af 13/02/2025)
+    versionshistorik: Årsrapporter fra 2014 til 2025 ligger på fondens hjemmeside
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2025/156
+    - https://danmarksinnovationsfond.dk/da/om-danmarks-innovationsfond/publikationer/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Danmarks Innovationsfond
   - Innovationsfonden
@@ -104091,8 +104255,14 @@ nodes:
     sikkerhed: verificeret
     note: Ansøgninger, udvalgets vurderinger og ministerens afgørelser er offentligt tilgængelige; årsrapporterne kan hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://ufsn.dk/media/wmxphebz/nr-1-afgoerelsesbrev-a1-professionsbachelor-diplomingenioer-i-mechanical-engineering-esbjerg.pdf
+    - https://ufsn.dk/media/yxziumjl/nr-7-afgoerelsesbrev-c1-professionsbachelor-i-tandpleje-odense.pdf
+    - https://ufsn.dk/publikationer/2023/april/ruvus-aarsrapport-2022/
+    - https://ufsn.dk/publikationer/2024/maj/ruvus-aarsrapport-2023/
+    sikkerhed: verificeret
+    andet: 'Vurderingerne har et nummer efter ansøgningens type, fx A1 (ny uddannelse) og C1 (nyt udbud) i efteråret 2026. Årsrapporterne har
+      ISBN: 978-87-94128-69-8 (2022, ISSN 2445-7329) og 978-87-94128-93-3 (2023).'
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -104926,9 +105096,10 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Siden om Auditørkorpsets organisering, som beskriver Auditørkontoret, er sidst opdateret 24. august 2020.
+    kilder:
+    - https://www.fauk.dk/da/arbejdsomrade-a/arbejdsomrade-c/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Auditørens afgørelse af [dato]
   note: 'Første instans i den militære anklagemyndighed: efterforsker og møder i byretterne og landsretterne.'
@@ -104941,9 +105112,12 @@ nodes:
   - forsvar
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Generalauditørmeddelelse nr. 3/2025 om auditørens adgang til at frafalde tiltale er fastsat i henhold til retsplejelovens § 722, stk.
+      1, nr. 7, jf. militær retsplejelov §§ 1 og 7. Angivelsen gælder kun denne ene meddelelse.
+    kilder:
+    - https://www.fauk.dk/globalassets/fauk/dokumenter/general-meddelelser/-gm-3-2025-.pdf
+    - https://www.fauk.dk/da/om-os/organisation/
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: generalauditørmeddelelse
@@ -105362,12 +105536,12 @@ nodes:
   - forsvar
   tidligere_navne: []
   hjemmel:
-    tekst: Forsvarslovens § 8 c regulerer klager over afgørelser truffet af Forsvarets uddannelsesinstitutioner. Forsvarsakademiet er en uddannelsesinstitution
-      under Forsvarskommandoen.
+    tekst: 'Bekendtgørelse nr. 1231 af 21. november 2014 om Forsvarets masteruddannelse i militære studier, § 5: Forsvarsakademiet udbyder uddannelsen.
+      Bekendtgørelsen er udstedt efter forsvarslovens § 8 a. Forsvarsakademiet er en uddannelsesinstitution under Forsvarskommandoen.'
     kilder:
-    - https://www.retsinformation.dk/eli/lta/2017/582
+    - https://www.retsinformation.dk/eli/lta/2014/1231
     - https://www.fak.dk/da/om-os/
-    sikkerhed: sandsynlig
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: studieordning
@@ -105404,10 +105578,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: to gange årligt (tallene for aktive studerende på siden Tal og fakta)
+    versionshistorik: Siden Tal og fakta angiver under hver opgørelse, hvornår tallene er opdateret.
+    kilder:
+    - https://www.fak.dk/da/om-os/tal-og-fakta/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Forsvarsakademiet
   - FAK
@@ -105592,10 +105767,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Veterancentret udgiver hvert år videnskabelige artikler, forskningsnyheder og undersøgelser. Registeret bag tallene over veteraner
+      opdateres en gang årligt.
+    versionshistorik: Tallene over veteraner er opgjort pr. april 2026.
+    kilder:
+    - https://www.veterancentret.dk/da/viden/
+    - https://www.veterancentret.dk/da/viden/fakta-om-veteraner/registrerede-veteraner-pr.-kommune
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Veterancentret
   - VETC
@@ -105851,10 +106029,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Regnskabsstyrelsen udgiver som de øvrige myndigheder under Forsvarsministeriet en mål- og resultatplan hvert år.
+    versionshistorik: Planen for 2026 ligger på styrelsens side.
+    kilder:
+    - https://www.fmi.dk/da/om-os/organisation/
+    - https://www.regnskabsstyrelsen.dk/da/om-os/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Regnskabsstyrelsen
   - FRS
@@ -107643,9 +107823,11 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Konsoliderede regnskaber for 2021-22, 2023, 2024 og 2025 og strategier for perioderne 2011-2013 til 2026-2030 er opført
+      på instituttets side.
+    kilder:
+    - https://dipd.dk/om-dipd/hvem-vi-er
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Dansk Institut for Partier og Demokrati
   - DIPD
@@ -107754,10 +107936,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Partnerskabet holder som udgangspunkt to møder om året, i foråret og i efteråret, og referater fra møderne skal være offentligt
+      tilgængelige.
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://um.dk/media/otqdd5kl/forretningsorden-for-pgu.pdf
+    - https://um.dk/danida/inddragelse-af-danske-eksterne-aktoerer-i-udviklingssamarbejdet/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Partnerskab for Global Udvikling
   - PGU
@@ -107856,9 +108041,12 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - ukendt
-    kilder: []
-    sikkerhed: ukendt
+    - PDF
+    kilder:
+    - https://dfcentre.com/wp-content/uploads/2025/12/Rules-of-Procedure-FFU-011225.pdf
+    - https://dfcentre.com/research/the-consultative-research-committee/
+    sikkerhed: verificeret
+    note: Udvalgets forretningsorden (på engelsk, 2025) ligger som PDF hos Danida Fellowship Centre.
   identifikatorer:
     kilder: []
     sikkerhed: ukendt
@@ -108151,8 +108339,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.valg.im.dk/media/18873/afgoerelse-af-30-marts-2020.pdf
+    - https://www.valg.im.dk/Media/637841473685595312/Udsendelse%20af%20Valgnævnets%20beretning%202024-2020%20til%20alle%20kommuner.pdf
+    sikkerhed: verificeret
+    andet: Nævnets afgørelser og breve er mærket med sagsnummer og dokumentnummer, fx Sagsnr. 2019 - 9301, Doknr. 196368, og Sagsnr. 2020 - 4342,
+      Doknr. 484359.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -109282,10 +109474,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Centeret udarbejder en årsberetning over aktiviteterne i det seneste år. Den offentliggøres, når ministeren har godkendt den (LBK
+      nr. 948 af 06/07/2017 § 7, stk. 2, og § 9, stk. 2).
+    versionshistorik: Årsrapporter for 2017 til 2025 ligger på centerets hjemmeside.
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2017/948
+    - https://www.vive.dk/da/om-vive/strategi-vision-og-vaerdier/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - VIVE-rapport
   note: Uafhængig statslig institution; leverer analyser.
@@ -109933,8 +110128,10 @@ nodes:
     - https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger
+    sikkerhed: verificeret
+    andet: Årstal i titlen, fx »Borgerrådgiverens Beretning 2025« og »Borgerrådgiverens Beretning 2024«.
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -110741,21 +110938,35 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - ukendt
-    kilder: []
-    sikkerhed: ukendt
+    - PDF
+    kilder:
+    - https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/
+    - https://www.odsherred.dk/da/se-mere-om-kommunen/tilsynsrapporter/
+    - https://www.odsherred.dk/media/1inl5n5s/aeldretilsyn-oest-afgoerelse-om-paabud-hjemme-og-sygeplejen-hoejby-lyngen.pdf
+    - https://www.odsherred.dk/media/tlyospfe/aeldretilsyn-praestevaenget-2026.pdf
+    sikkerhed: verificeret
+    note: 'Ældretilsynet lægger sine tilbagemeldinger på plejeoversigten. Kommuner kan også vise dem: Odsherred Kommune har tilbagemeldinger og
+      en påbudsafgørelse fra Ældretilsyn Øst som PDF-filer på siden med tilsynsrapporter.'
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.odsherred.dk/media/tlcp23sd/aeldretilsyn-hoejby-lyngen-endeligplusskriftligplustilbagemelding.pdf
+    - https://www.odsherred.dk/media/tlyospfe/aeldretilsyn-praestevaenget-2026.pdf
+    - https://www.odsherred.dk/da/se-mere-om-kommunen/tilsynsrapporter/
+    sikkerhed: sandsynlig
+    journalnr: Tilbagemeldinger fra Ældretilsyn Øst bærer et sagsnummer, fx SAG-25/3066 (Hjemmeplejen Højby/Lyngen) og SAG-25/3061 (Plejecenter
+      Præstevænget).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Tilbagemeldingen lægges på plejeoversigten efter tilsynsbesøget, når partshøringen er slut.
+    versionshistorik: Ældretilsynet skal registrere tilbagemeldingen på det senest gennemførte tilsyn i plejeoversigten (§ 13 i BEK nr. 831 af
+      17/06/2025).
+    kilder:
+    - https://aeldretilsyn.dk/til-plejeenheder-og-leverandoerer/tilsyn/
+    - https://www.retsinformation.dk/eli/lta/2025/831
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: 'Ældretilsynet erstatter det tidligere kommunale og statslige tilsyn fra 1. juli 2025. Ingen egen afgørelsessamling: tilbagemeldingerne
     ligger på plejeoversigten (ældrelovens § 27).'
@@ -111300,8 +111511,10 @@ nodes:
     sikkerhed: verificeret
     note: Årsberetningerne står på Civilstyrelsens hjemmeside og hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.civilstyrelsen.dk/sagsomraader/raadet-for-offerfonden/uddelte-midler
+    sikkerhed: verificeret
+    journalnr: På siden om uddelte midler er enkelte støttede projekter nævnt med journalnummer, fx 19-611-00073 (projektet U-turn) og 18-610-00009.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -111460,9 +111673,12 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Advokatsamfundets side om udvalget er offentliggjort 1. marts 2021 og opdateret 24. september 2026; Advokatsamfundet er
+      udvalgets sekretariat.
+    kilder:
+    - https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/justitsministeriets-kursusudvalg/
+    - https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/kursusudvalget-vedr-advokatuddannelsen/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Klageinstans ved eksamen og retssagsprøve; førsteinstansen er eksaminator, censor eller dommere. Sekretariat i Advokatsamfundet.
   proveniens:
@@ -113609,10 +113825,14 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: 'Årsberetning om tilsynets virksomhed i et folketingsår: for 2023-24 afgivet 18/09/2024, for 2024-25 afgivet 16/09/2025 og for 2025-26
+      afgivet 16/09/2026.'
+    versionshistorik: Årsberetningerne for 2023-24, 2024-25 og 2025-26 ligger hver for sig på Retsinformation.
+    kilder:
+    - https://www.retsinformation.dk/eli/ft/20252SS00001
+    - https://www.retsinformation.dk/eli/ft/20241SS00008
+    - https://www.retsinformation.dk/eli/ft/20231SS00008
+    sikkerhed: verificeret
   krydsref_moenstre:
   - § 71-tilsynet
   - Tilsynet i henhold til grundlovens § 71
@@ -113659,17 +113879,22 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/ft/20101SS00002
+    sikkerhed: verificeret
+    andet: Udvalgets beretning af 26/11/2010 har nummeret 20101SS00002 på Retsinformation (eli/ft/20101SS00002).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Udvalget kan afgive beretning til Folketinget om sin virksomhed (§ 3, stk. 2, i LBK nr. 937 af 26/08/2014). I beretningen af 26/11/2010
+      oplyste udvalget, at det siden 1988 havde afgivet syv beretninger, den seneste den 13/09/2006.
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2014/937
+    - https://www.retsinformation.dk/eli/ft/20101SS00002
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Udvalget vedrørende Efterretningstjenesterne
   note: Folketingsudvalg oprettet ved lov. Forskelligt fra Tilsynet med Efterretningstjenesterne, hvis medlemmer justitsministeren udpeger. Medlemmerne
@@ -115065,15 +115290,17 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2024/916
     sikkerhed: verificeret
   url:
-    vaerdi: https://virk.dk/myndigheder/stat/AFU
+    vaerdi: https://virk.dk/vejledning/afu/
     kilder:
-    - https://virk.dk/myndigheder/stat/AFU
-    sikkerhed: sandsynlig
+    - https://virk.dk/vejledning/afu/
+    sikkerhed: verificeret
   adgang:
     vaerdier:
-    - ukendt
-    kilder: []
-    sikkerhed: ukendt
+    - HTML
+    kilder:
+    - https://virk.dk/vejledning/afu/afu-udenlandsk-arbejdsgiver/
+    sikkerhed: verificeret
+    note: Fondens vejledning til arbejdsgivere står som tekst på Virk.
   identifikatorer:
     kilder: []
     sikkerhed: ukendt
@@ -115088,7 +115315,7 @@ nodes:
     - https://virk.dk/vejledning/afu/afu-dansk-virksomhed/
     sikkerhed: verificeret
   krydsref_moenstre: []
-  note: Fonden administreres af Arbejdsmarkedets Tillægspension (§ 7). Virks side er fondens selvbetjeningsside; en egen hjemmeside er ikke fundet.
+  note: Fonden administreres af Arbejdsmarkedets Tillægspension (§ 7). Adressen er fondens vejledning på Virk; en egen hjemmeside er ikke fundet.
 - id: fond-ld-fonde
   navn: Lønmodtagernes Dyrtidsfond (LD Fonde)
   type: fond
@@ -115192,10 +115419,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Årsregnskab og beretning efter hvert regnskabsår (vedtægternes §§ 14 og 16, BEK nr. 673 af 23/06/2014)
+    versionshistorik: Årsrapporter fra 2004 til 2025 ligger på fondens hjemmeside
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2014/673
+    - https://aff.dk/om-fonden/aarsrapporter/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: ''
 - id: raad-erhvervssygdomsudvalget
@@ -115333,17 +115562,23 @@ nodes:
     sikkerhed: verificeret
     note: Referaterne fra rådets møder er listet på hjemmesiden og hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://offshore.at.dk/media/13964/referat-offshoresikkerhedsraadet-26-april-2018.pdf
+    - https://offshore.at.dk/media/18846/referat-offshoresikkerhedsraadet-27-maj-2021.pdf
+    - https://offshore.at.dk/media/2ebjpl3e/referat-af-moede-i-offshoresikkerhedsraadet-den-26-marts-2025.pdf
+    sikkerhed: verificeret
+    journalnr: Flere af referaterne har et sagsnummer, fx Sag 20185001251 (møderne 26. april 2018 og 27. maj 2021) og Sag 2024-58197 (mødet 26.
+      marts 2025).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Referaterne af rådets møder ligger på siden under årstal fra 2006 til 2026.
+    kilder:
+    - https://offshore.at.dk/arbejdstilsynets-arbejdsomraader/offshoresikkerhedsraadet/moedereferater
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: ''
 - id: raad-regionale-beskaeftigelsesraad
@@ -116319,10 +116554,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Efter to indkaldelser fra december 2026 lægges materialet på hjemmesiden senest en angivet dato, fx senest den 20. december 2026
+      til forretningen den 26. og 27. januar 2027.
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://kommissarius.dk/cykelsti-ved-auning-vest-ekspropriationsforretning-den-26-og-27-januar-2027/
+    - https://kommissarius.dk/3700-2/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Formand for ekspropriationskommissionen og dens sekretariat; kommissionen har sit eget opslag i registeret (naevn-ekspropriationskommissionerne).
   proveniens:
@@ -116525,8 +116763,12 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.minksekretariatet.dk/lister/blanketter-og-dokumenter/principielle-klagetemaer-i-minksekretariatet-2-instans
+    - https://www.minksekretariatet.dk/2-instans/praksisportalen
+    sikkerhed: verificeret
+    journalnr: Overerstatnings- og taksationskommissionens afgørelser om minkerstatning, som offentliggøres på portalen, omtales med sagsnummer,
+      fx 2023-140904 og 2024-170682.
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -116936,8 +117178,12 @@ nodes:
     sikkerhed: verificeret
     note: Dagsordener, referater og bilag fra møderne er listet pr. år på hjemmesiden og kan bl.a. hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2026
+    - https://erhvervsfremmebestyrelsen.dk/bestyrelsesmoeder-i-2025
+    sikkerhed: verificeret
+    andet: Bestyrelsens møder er fortløbende nummereret i dagsordenerne, fx 36. bestyrelsesmøde den 6. november 2025 og 37. bestyrelsesmøde den
+      5. februar 2026.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -117782,9 +118028,14 @@ nodes:
   - offentlig-oekonomi
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'For regnskabsreglerne og kontoplanen: regnskabsbekendtgørelsen (BEK nr. 830 af 25/09/2026) § 6, stk. 4: Økonomistyrelsen fastsætter
+      de konkrete regnskabsregler, herunder statens kontoplan og retningslinjer for ministeriernes regnskabsaflæggelse. ØAV samler Finansministeriets
+      bevillings- og regnskabsregler og statens kontoplan.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/830
+    - https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/
+    - https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/kontoplan/
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: vejledning på regnskabsområdet
@@ -117812,8 +118063,13 @@ nodes:
     - https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://oes.dk/media/cazdagsp/vejledning_om_udarbejdelse_af_ministerieinstrukser_-2026.pdf
+    - https://oes.dk/media/isbmoxrd/vejledning-om-konsekvensanalyser-maj-2005-afsnit-3-2-7-1-og-7-2-revideret-i-2018.pdf
+    - https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/
+    sikkerhed: verificeret
+    andet: Elektroniske publikationer i ØAV kan have et ISBN, fx 978-87-7659-105-2 (vejledning om udarbejdelse af ministerieinstrukser, november
+      2026) og 87-7856-706-8 (vejledning om konsekvensanalyser, maj 2005).
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -118778,8 +119034,13 @@ nodes:
     sikkerhed: verificeret
     note: Rådets statusrapporter ligger som PDF på en liste på Økonomistyrelsens side.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://oes.dk/media/fk0pvmz3/statusrapport-2023-2-halvaar_-2.pdf
+    - https://oes.dk/media/fznm3wlt/statusrapport-2024-webtilgaengelig.pdf
+    - https://oes.dk/media/inml2wyv/statusrapportering-for-statslige-it-projekter-1-halvaar-2025.pdf
+    sikkerhed: verificeret
+    andet: Statusrapporterne har ISBN, fx 87-7956-824-6 (2023), 87-7956-956-0 (2024) og 87-7956-995-1 (1. halvår 2025). Rapporten for 2024 har
+      også ISSN 2794-9249.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -119966,10 +120227,14 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Årsrapporten udgives hvert år.
+    versionshistorik: Flere dokumenter viser måneden for den seneste opdatering på forsiden, fx proceduren for tildelingsordningen (marts 2024,
+      opdateret april 2026) og proceduren for emballage (november 2024, opdateret september 2026).
+    kilder:
+    - https://producentansvar.dk/dokumenter/
+    - https://producentansvar.dk/wp-content/uploads/2022/04/procedure-for-tildelingsordning-beregningsmetode-og-tildelingskriterier.pdf
+    - https://producentansvar.dk/wp-content/uploads/2025/01/procedure-for-tildelingsordning-beregningsmetode-og-tildelingskriterier.pdf
+    sikkerhed: verificeret
   krydsref_moenstre: []
   ingest:
     vaerdi: 2
@@ -120059,8 +120324,11 @@ nodes:
     sikkerhed: verificeret
     note: Udvalgets side lister referaterne, som er PDF-filer.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://mst.dk/media/ocid2aop/beslutningsreferat_fra_moede_i_refu_den_22_februar_2024__002__-_vers_af_26_april.pdf
+    - https://mst.dk/media/pwflgyh4/beslutningsreferat-fra-moede-i-refu-den-12-december-2024.pdf
+    sikkerhed: verificeret
+    journalnr: Referaterne af møderne 22. februar og 12. december 2024 har samme journalnummer, J.nr. 2021-862.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -120111,8 +120379,11 @@ nodes:
     sikkerhed: verificeret
     note: Udvalgets side lister referaterne, som er PDF-filer.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://mst.dk/media/tsshd2fr/referat-af-moede-i-muslingeudvalget-den-24-juni-2024docx.pdf
+    - https://mst.dk/media/rwedjc03/referat-af-moede-i-muslingeudvalget-den-12-september-2024docx.pdf
+    sikkerhed: verificeret
+    journalnr: 'Referaterne af møderne 24. juni og 12. september 2024 har hver sit journalnummer: J.nr. 2024-3999 og J.nr. 2024-4509.'
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -120422,9 +120693,11 @@ nodes:
   - miljoe
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Nedsat af miljøministeren i 2014 som et af initiativerne i Kemikalieindsatsen 2014-2017 og videreført efter 2017.
+    kilder:
+    - https://mim.dk/miljoe/drikkevand-og-kemi/kemikalier
+    - https://mim.dk/om-ministeriet/raad-og-udvalg
+    sikkerhed: verificeret
   dokumenttyper:
     liste: []
     kilder: []
@@ -121179,8 +121452,14 @@ nodes:
     - https://skovraadet.dk/media/y2egymy5/referat-fra-skovraadsekskursion-27-august-2026.pdf
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://skovraadet.dk/media/3amlvm1e/endeligt-referat-fra-skovraadsmoede-d-15-juni-2025.pdf
+    - https://skovraadet.dk/media/mrpltuuq/skovraadet_-_udkast_referat_skovraadsmoede_juni_2020.pdf
+    - https://skovraadet.dk/media/wkkpfv5k/referat_fra_skovraadsmoede_2_okt_2019.pdf
+    - https://skovraadet.dk/media/t1cl1012/endeligt_referat_for_19_ordinaere_skovraadsmoede_13nov2019docx.pdf
+    sikkerhed: verificeret
+    journalnr: Referater kan bære journalnummer, fx J.nr. 2026 - 15345 (mødet den 15. juni 2026) og J.nr. 2020-8464 (mødet den 24. juni 2020).
+    andet: Ældre referater er nummereret efter det ordinære skovrådsmøde, fx det 18. (2. oktober 2019) og det 19. (13. november 2019).
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -121712,10 +121991,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: En årsrapport for hvert regnskabsår.
+    versionshistorik: Årsrapporter for regnskabsårene 2008-2025 ligger på fondens side.
+    kilder:
+    - https://www.skadesgarantifonden.dk/om-os/aarsrapporter
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Oprettet ved lov som selvejende institution. Vedtægter og forretningsorden godkendes af Finanstilsynet (§ 11).
   proveniens:
@@ -123810,8 +124090,16 @@ nodes:
     sikkerhed: verificeret
     note: Oversigten over udtalelser og høringssvar står på ministeriets side; dokumenterne er PDF-filer.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://uvm.dk/media/ljfllxmu/240812-3-2-veu-raadets-indstilling-af-d-14-juni-2024-vedr-fvu-og-obu.pdf
+    - https://uvm.dk/media/s5klsc25/240930indstilling-af-d-20-september-vedr-ansoegning-om-fkb-paa-bai-s-omraade.pdf
+    - https://uvm.dk/ministeriet/om-ministeriet/kontakt-ministeriet/e-fakturering/
+    - https://uvm.dk/media/pctjzf2b/220628-referat-af-veu-raadsmoedet-nr-69-den-27-april-2022-web.pdf
+    - https://uvm.dk/media/nw4hxmlf/240812-1-1-referat-af-veu-raadsmoedet-nr-75.pdf
+    sikkerhed: verificeret
+    journalnr: Rådets indstillinger bærer et sagsnummer, fx 24/05696-3 (11. juni 2024) og 24/21440-3 (20. september 2024).
+    andet: Rådets breve angiver CVR-nr. 20453044, som er Undervisningsministeriets. Rådets møder er nummereret, fx møde nr. 69 (27. april 2022)
+      og nr. 75 (28. februar 2024).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -124300,10 +124588,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: årligt (årsprogram og årsrapport)
+    versionshistorik: Astras side om strategien har årsprogrammet for 2026, årsrapporten for 2025 og et arkiv med tidligere år.
+    kilder:
+    - https://astra.dk/om-astra/astras-strategi/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Astra
   - det nationale naturfagscenter
@@ -124355,9 +124644,10 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Nyhederne på webstedet har dato, og arkivet kan afgrænses på årene 2020-2026.
+    kilder:
+    - https://www.unesco.dk/vores-arbejde/det-sker-i-unesco-danmark/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Rådgivende organ uden afgørelseskompetence. Undervisningsministeriet yder sekretariatsbistand (§ 9).
 - id: bek-unesco-nationalkommissionen
@@ -124607,10 +124897,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Der kommer nye digitaliseringer på Arkivalieronline sidst i hver måned.
+    versionshistorik: Siden viser de nye digitaliseringer måned for måned for 2025 og 2026.
+    kilder:
+    - https://www.rigsarkivet.dk/vejledning/nye-digitaliseringer-paa-arkivalieronline/
+    - https://www.rigsarkivet.dk/arkivalieronline/
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: 'Klagevejen er delt: Rigsarkivarens afgørelse om tilgængelighed efter arkivlovens § 31 påklages til vedkommende ressortmyndighed (§ 43),
     mens afgørelser om indsigt i egne personoplysninger efter § 39 b påklages til Kulturministeriet (§ 43 a).'
@@ -124935,8 +125227,10 @@ nodes:
     sikkerhed: verificeret
     note: Filmvurderinger søges i en database på hjemmesiden; høringssvar hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2020/978
+    sikkerhed: verificeret
+    andet: Rådets afgørelse om en films aldersmærkning skal angive filmens vurderingsnummer (BEK nr. 978 af 18/06/2020 § 10).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -124992,9 +125286,10 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Filmvurderinger fra 1997 og frem
+    kilder:
+    - https://cdn.medieraadet.dk/medieraadet/Media/638379659599520996/2013Kriterier%20for%20filmvurdering_vers_jan2019.pdf
+    sikkerhed: verificeret
   krydsref_moenstre: []
   ingest:
     vaerdi: 2
@@ -125239,8 +125534,11 @@ nodes:
     sikkerhed: verificeret
     note: Erhvervelserne er opført på udvalgets sider; årsberetningerne hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://kulturvaerdier.kb.dk/wp-content/uploads/KVU-aarsberetning2013.pdf
+    - https://kulturvaerdier.kb.dk/wp-content/uploads/KVU-aarsberetning2012.pdf
+    sikkerhed: verificeret
+    journalnr: Udvalgets årsberetninger for 2012 og 2013 bærer begge j.nr. 2011-7.60.00-0006.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -125739,10 +126037,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: årligt (forskningsberetningerne)
+    versionshistorik: Museets side har links til udvalgte forskningsberetninger, blandt andet for hvert af årene 2010 til 2025.
+    kilder:
+    - https://natmus.dk/historisk-viden/forskning/forskningsberetninger/
+    sikkerhed: sandsynlig
   krydsref_moenstre: []
   note: Nationalmuseet administrerer danefæreglerne. Museet har et nyt publikumssite på www.nationalmuseet.dk; danefæsiderne ligger på natmus.dk.
 - id: raad-dansk-tegnsprogsraad
@@ -125840,9 +126139,10 @@ nodes:
     - https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d
     sikkerhed: verificeret
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Sidefoden på siden med nævnets kendelser på kum.dk har ophavsretsmærket "© KULTURMINISTERIET".
+    kilder:
+    - https://kum.dk/ministeriet/organisation-og-institutioner/bestyrelser-raad-naevn-og-udvalg/default-7a06d3f81d
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: Siden lister kendelser under årene 2016–2025.
@@ -126163,10 +126463,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: årligt (bibliotekets forskningsberetning)
+    versionshistorik: Forskningsberetningen for 2023 kan hentes på bibliotekets side; tidligere beretninger sendes efter henvendelse.
+    kilder:
+    - https://www.kb.dk/om-os/forskning
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Modtager af pligtafleveret materiale. Kulturværdiudvalgets sekretariat er placeret på biblioteket.
 - id: lov-eliteidraetsloven
@@ -126466,8 +126767,10 @@ nodes:
     sikkerhed: verificeret
     note: Fordelingen af tilskud og resultataftalerne ligger på Kulturministeriets side; resultataftalerne er PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://kum.dk/fileadmin/_kum/2_Kulturomraader/Internationalt/sydslesvig/Sydslesvigudvalgets_forretningsorden_2026.pdf
+    sikkerhed: verificeret
+    andet: Udvalgets forretningsorden bærer dokumentnummeret Dok. nr. 17/00277-156.
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -127356,8 +127659,13 @@ nodes:
     kilder: []
     sikkerhed: ukendt
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://cdn2.gopublic.dk/indenrigssundhedsmin/Media/638118753424929375/Risikovurdering%20for%20uge%206.pdf
+    - https://cdn2.gopublic.dk/indenrigssundhedsmin/Media/638131925789043381/Risikovurdering%20for%20uge%208.pdf
+    - https://www.skim.dk/temaer/epidemikommissionen
+    sikkerhed: verificeret
+    journalnr: De nationale risikovurderinger med kommissionens brevhoved har sagsnummer og dokumentnummer, fx sagsnr. 2301789, dok. nr. 2566500
+      (uge 6, 2023) og sagsnr. 2302351, dok. nr. 2585663 (uge 8, 2023).
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -127517,10 +127825,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: årligt (spørgeskemaundersøgelsen Folket og folkekirken)
+    versionshistorik: Undersøgelsen blev udført første gang i 2021. Årsrapporter fra 2015 til 2025 ligger på centrets websted.
+    kilder:
+    - https://www.fkuv.dk/viden-og-udvikling/folkekirken-i-tal/folket-og-folkekirken
+    - https://www.fkuv.dk/om-fuv/strategi-aarsrapporter-og-resultataftaler
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: ''
 - id: org-folkekirkens-enhed-for-middelalderkirker
@@ -127626,9 +127936,11 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Årsrapporter for 2023, 2024 og 2025 fra alle tre skoler ligger på skolernes fælles side; for Sjællands Kirkemusikskole ligger
+      også årsrapporten for 2022.
+    kilder:
+    - https://www.kirkemusikskole.dk/skolerne-i-tal/kms-aarsrapporter
+    sikkerhed: verificeret
   krydsref_moenstre: []
   note: Sjællands, Løgumkloster og Vestervig Kirkemusikskole. Hjemlen i BEK nr. 1132 af 13/12/1996 er ikke citeret.
 - id: kilde-medicintilskudsnaevnet-referater
@@ -128280,9 +128592,13 @@ nodes:
   - arbejdsmarked
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Offentlighedslovens § 17 om information på myndighedens hjemmeside; efter Styrelsen for Arbejdsmarked og Rekrutterings egne retningslinjer
+      vil hjemmesiden blandt andet indeholde relevante publikationer, herunder rapporter, statistik og årsrapporter.
+    kilder:
+    - https://star.dk/om-styrelsen/om-stardk/informationspligt
+    - https://star.dk/media/mmmkzspy/aarsstatistik-fra-center-for-klager-akasser-2025-1.pdf
+    - https://www.retsinformation.dk/eli/lta/2020/145
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: årsstatistik
@@ -130039,9 +130355,19 @@ nodes:
     - https://www.civilstyrelsen.dk/Media/F/1/Fonden_Fristaden_Christiania_IN_01595_anmeldelse.pdf
     sikkerhed: verificeret
   dokumenttyper:
-    liste: []
-    kilder: []
-    sikkerhed: ukendt
+    liste:
+    - type: klagevejledning
+      bindende: ukendt
+      note: Om klager til fonden over tildeling af boliger på Christiania
+    - type: regnskab
+      bindende: ukendt
+      note: Årlige revisorgodkendte regnskaber for indsamlingen Christiania Folkeaktie
+    kilder:
+    - https://www.christiania.org/wp-content/uploads/2021/05/Klagevejledning-for-boligsoegning.pdf
+    - https://www.christiania.org/info/klagevejledning-for-boligansoegning/
+    - https://www.christianiafolkeaktie.dk/wp-content/uploads/2023/03/Folkeaktieregnskab-2020-2021.pdf
+    - https://www.christianiafolkeaktie.dk/fonden/
+    sikkerhed: verificeret
   url:
     vaerdi: https://www.christiania.org/fonden/
     kilder:
@@ -130049,9 +130375,14 @@ nodes:
     sikkerhed: verificeret
   adgang:
     vaerdier:
-    - ukendt
-    kilder: []
-    sikkerhed: ukendt
+    - PDF
+    kilder:
+    - https://www.christiania.org/wp-content/uploads/2021/05/Klagevejledning-for-boligsoegning.pdf
+    - https://www.christiania.org/info/klagevejledning-for-boligansoegning/
+    - https://www.christianiafolkeaktie.dk/wp-content/uploads/2023/03/Folkeaktieregnskab-2020-2021.pdf
+    sikkerhed: verificeret
+    note: Klagevejledningen for boligsøgning ligger som PDF på christiania.org, og regnskaber for indsamlingen Christiania Folkeaktie ligger som
+      PDF på christianiafolkeaktie.dk.
   identifikatorer:
     kilder: []
     sikkerhed: ukendt
@@ -130061,9 +130392,12 @@ nodes:
     sikkerhed: sandsynlig
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Revisorgodkendte regnskaber for Christiania Folkeaktie, indsamlingen til fordel for fonden, dækker hvert regnskabsår fra
+      2011-2012 til 2020-2021.
+    kilder:
+    - https://www.christianiafolkeaktie.dk/fonden/
+    - https://www.christianiafolkeaktie.dk/wp-content/uploads/2023/03/Folkeaktieregnskab-2020-2021.pdf
+    sikkerhed: sandsynlig
   krydsref_moenstre:
   - Fonden Fristaden Christiania
   note: Privat fond og statens aftalepart på Christianiaområdet; aftalen fra 2011 indebar, at Christiania stiftede fonden som ejer og lejer af
@@ -130495,10 +130829,11 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
+    frekvens: Nyhedsbreve udsendes til medlemmer hver uge
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://danskeberedskaber.dk/bliv-medlem/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Danske Beredskaber
   - Danske Beredskabers høringssvar
@@ -130597,9 +130932,10 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1693
     sikkerhed: verificeret
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Sidefoden har ophavsretsmærket "© 2024 - Find Certificerede Brandrådgivere og Statikere".
+    kilder:
+    - https://certificering.sbst.dk/
+    sikkerhed: verificeret
   opdatering:
     frekvens: 'ved ændringer: certificeringsorganet skal opdatere databasen uden ugrundet ophold'
     versionshistorik: ukendt
@@ -130752,9 +131088,12 @@ nodes:
     sikkerhed: verificeret
     andet: ISBN (elektronisk) 978-87-93013-25-4
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Bygningsstyrelsen tillader, at rapporter, publikationer og lignende dokumenter fra bygst.dk downloades og deles med kildeangivelse.
+      De må ikke redigeres eller bruges kommercielt. Licens: Creative Commons CC BY-NC-ND.'
+    kilder:
+    - https://bygst.dk/presse/om-bygstdk/adgang-til-gengivelse-og-anvendelse-af-indhold-fra-rapporter-og-lign/
+    - https://bygst.dk/lovstof/bygherrevejledningen/
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: Udgivet april 2019; erstatter Bygherrevejledning 2008.
@@ -130892,9 +131231,15 @@ nodes:
   - digitalisering-tele
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Tilladelsesbekendtgørelsen (BEK nr. 500 af 29/05/2026) § 5, stk. 2, udstedt efter bl.a. frekvenslovens § 21, stk. 3 (LBK nr. 119 af
+      21/01/2026): Digitaliseringsstyrelsen offentliggør oplysninger om tilladelsesindehaveres planer om at udleje eller overdrage tilladelser.
+      Oplysninger om planlagt overdragelse vises i Frekvensregistret. Bestemmelsen gælder disse oplysninger, ikke registrets øvrige indhold.'
+    kilder:
+    - https://www.retsinformation.dk/eli/lta/2026/500
+    - https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/
+    - https://frekvensregistret.dk/Search/Search.aspx
+    - https://www.retsinformation.dk/eli/lta/2026/1036
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: registeroplysninger om frekvenstilladelser
@@ -135669,9 +136014,14 @@ nodes:
     - https://www.detvetsund.dk/sager/2010/so-forsoegt-bedoevet-med-boltpistol-og-efterfoelgende-stukket-mens-den-var-ved-fuld-bevidsthed
     sikkerhed: verificeret
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Flere af årsberetningerne angiver ophavsretten i kolofonen, fx »Copyright: Fødevarestyrelsen« (2002 og 2003), »Copyright: Det Veterinære
+      Sundhedsråd« (2004) og »© Miljø- og Fødevareministeriet« (2013).'
+    kilder:
+    - https://www.detvetsund.dk/Media/638457634501534694/aarsberetning-2002.pdf
+    - https://www.detvetsund.dk/Media/638457633764538009/aarsberetning-2003.pdf
+    - https://www.detvetsund.dk/Media/638457633028768378/aarsberetning-2004.pdf
+    - https://www.detvetsund.dk/Media/638457630776432744/det-veterinaere-sundhedsraads-aarsberetning-2013.pdf
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: Sagsarkivet kan filtreres på journalårene 2010-2026; årsberetninger ligger fra 1999-2000 til 2013.
@@ -135999,10 +136349,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Årsberetning hvert år; hjemmesiden, der også skal have udvalgte afgørelser, ajourføres løbende. Hvor ofte der kommer nye afgørelser
+      til, er ikke angivet.
+    versionshistorik: Årsberetninger for 2020-2025 ligger på hjemmesiden; ældre kan rekvireres.
+    kilder:
+    - https://www.bilklage.dk/CMS/Upload/1/Documents/Om%20Ankenævn%20for%20biler/Vedtægter/2026.02.01%20Vedtægter%20-%20Godkendt%20af%20erhvervsministeren%20(til%2031.01.2028).pdf
+    - https://www.bilklage.dk/Årsberetninger
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Ankenævn for biler
   ingest:
@@ -136051,8 +136404,10 @@ nodes:
     sikkerhed: verificeret
     note: Udvalgte afgørelser offentliggøres anonymiseret på feriehusklage.dk, og årsberetninger kan hentes som PDF.
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.feriehusklage.dk/persondatapolitik/
+    sikkerhed: sandsynlig
+    andet: CVR-nr. 91877651
   licens:
     tekst: ikke relevant (instans)
     kilder: []
@@ -136312,10 +136667,13 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Årsrapport om det forløbne år; hjemmesiden, der også skal have udvalgte afgørelser, ajourføres. Hvor ofte det sker, er ikke angivet.
+    versionshistorik: Årsberetninger for 2019-2025 ligger på hjemmesiden; den for 2025 blev offentliggjort den 27. maj 2026.
+    kilder:
+    - https://pakkerejseankenaevnet.dk/wp-content/uploads/sites/4/2025/04/Vedtaegter_for_Pakkerejse-Ankenaevnet_01042025.pdf
+    - https://pakkerejseankenaevnet.dk/om-os/aarsberetning/
+    - https://pakkerejseankenaevnet.dk/2026/05/27/pakkerejse-ankenaevnets-aarsberetning-for-2025-er-offentliggjort/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Pakkerejse-Ankenævnet
   ingest:
@@ -137080,8 +137438,12 @@ nodes:
     - https://slks.dk/omraader/kulturarv/databaserne/til-udviklere/webservices/
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://slks.dk/fileadmin/user_upload/SLKS/Omraader/Kulturarv/Bygningsfredning/Fredninger/Dokumenter/Vejledning_til_oprettelse_af_lokalitet.pdf
+    - https://slks.dk/omraader/kulturarv/kulturarvsdatabaser/
+    sikkerhed: verificeret
+    andet: I registret Fund og Fortidsminder, som er en del af Kulturarvskortet, registreres hver begivenhed på en lokalitet med museets journalnummer
+      inkl. museets akronym.
   licens:
     tekst: Al dokumentation, herunder fotos, er udgivet under Creative Commons Kreditering - IkkeKommerciel - IngenBearbejdelse 4.0 International.
       Tjenesten er gratis og kan anvendes uden Slots- og Kulturstyrelsens godkendelse.
@@ -137564,9 +137926,15 @@ nodes:
   - miljoe
   tidligere_navne: []
   hjemmel:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: Delegationsbekendtgørelsen (BEK nr. 1514 af 25/06/2021) er udstedt i medfør af bl.a. miljøbeskyttelseslovens § 80, stk. 1 og 2, vandforsyningslovens
+      § 5, stk. 1 og 2, og naturbeskyttelseslovens § 70, stk. 1 og 2. Flere af delegationsbrevene nævner selv den bestemmelse, de bygger på, fx
+      vandforsyningslovens § 5, stk. 1, og naturbeskyttelseslovens § 70, stk. 1.
+    kilder:
+    - https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen
+    - https://www.retsinformation.dk/eli/lta/2021/1514
+    - https://mst.dk/media/1kxfauxy/brev-fra-miljoeminister-magnus-heunicke-delegationsbrev-vandforsyning.pdf
+    - https://mst.dk/media/zkfjqkgm/brev-fra-miljoeminister-lea-wermelin-til-miljoestyrelsen.pdf
+    sikkerhed: verificeret
   dokumenttyper:
     liste:
     - type: delegationsbrev
@@ -137588,8 +137956,14 @@ nodes:
     - https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen
     sikkerhed: verificeret
   identifikatorer:
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://mst.dk/media/qh4dpuzm/delegationsbrev-til-miljoestyrelsen-vedr-opgave-og-befoejelse-efter-lov-om-planlaegning-vedr-indsigelsespligt-over-for-kommuneplanlaegningen.pdf
+    - https://mst.dk/media/h0bfm5x5/brev-fra-miljoeministeren-vedroerende-delegation-af-kompetence-til-miljoevurdering-af-soekabler.pdf
+    - https://www.retsinformation.dk/eli/lta/2021/1514
+    - https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen
+    sikkerhed: verificeret
+    journalnr: Delegationsbreve kan bære journalnummer, fx J.nr. 2025-1516 (brev af 3. marts 2025) og J.nr. 2022-5818 (brev af 17. maj 2022).
+    andet: Delegationsbekendtgørelsen er BEK nr. 1514 af 25/06/2021.
   licens:
     tekst: ikke undersøgt
     kilder: []
@@ -137644,9 +138018,13 @@ nodes:
     - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej
     sikkerhed: verificeret
   licens:
-    tekst: ikke undersøgt
-    kilder: []
-    sikkerhed: ukendt
+    tekst: 'Bl.a. to af oversigtens vejledninger angiver "Må citeres med kildeangivelse": vejledningen om ekstern støj ved midlertidige opholdssteder
+      til flygtninge (2016) og tillægget om støj fra flyvepladser (vejledning nr. 67, januar 2024).'
+    kilder:
+    - https://mst.dk/media/5cufhhw4/ekstern_stoej_ved_etablering_af_midlertidige_opholdssteder_til_flygtninge_2016.pdf
+    - https://www2.mst.dk/Udgiv/publikationer/2024/01/978-87-7038-577-0.pdf
+    - https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/regler-love-og-direktiver-om-stoej
+    sikkerhed: verificeret
   opdatering:
     frekvens: ukendt
     versionshistorik: ukendt
@@ -138230,9 +138608,10 @@ nodes:
     sikkerhed: ukendt
   opdatering:
     frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    versionshistorik: Udgivet i december 2017 som vejledning nr. 25.
+    kilder:
+    - http://www2.mst.dk/Udgiv/publikationer/2017/12/978-87-7175-604-3.pdf
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Grødeskæringsvejledningen
   ingest:
@@ -140530,10 +140909,13 @@ nodes:
     - https://www.parkeringsklagenaevnet.dk/da/afgoerelser/
     sikkerhed: verificeret
   opdatering:
-    frekvens: ukendt
+    frekvens: Nævnet udbyggede registeret med flere afgørelser i 2023 og i 2024 (nævnets årsrapporter for 2023 og 2024).
     versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    kilder:
+    - https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2023.pdf
+    - https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2024.pdf
+    - https://www.parkeringsklagenaevnet.dk/files/3/aarsrapport_2025.pdf
+    sikkerhed: verificeret
   krydsref_moenstre: []
   ingest:
     vaerdi: 3
@@ -140790,10 +141172,12 @@ nodes:
     kilder: []
     sikkerhed: sandsynlig
   opdatering:
-    frekvens: ukendt
-    versionshistorik: ukendt
-    kilder: []
-    sikkerhed: ukendt
+    frekvens: Tællinger af brugen af sikkerhedssele hvert andet år.
+    versionshistorik: På siden ligger selerapporter for hvert andet år fra 2016 til 2024 og cykelhjelmsrapporter for hvert år fra 2016 til 2025.
+    kilder:
+    - https://sikkertrafik.dk/media/efilmv0s/selerapport-2024.pdf
+    - https://www.sikkertrafik.dk/om-os/det-gor-vi/analyser-og-undersogelser/
+    sikkerhed: verificeret
   krydsref_moenstre:
   - Rådet for Sikker Trafik
   note: Oplysningsorganisation; ikke myndighed og ikke klageinstans. Transportministeriet udpeger formand og næstformand (vedtægternes § 3, stk.
@@ -143364,9 +143748,12 @@ edges:
 - type: henviser_til
   from: eu-dom-c-588-21-p
   to: eu-reg-2012-1025
-  beskrivelse: Harmoniserede standarder vedtaget efter 1025/2012 er en del af EU-retten
-  kilder: []
-  sikkerhed: sandsynlig
+  beskrivelse: Dommen gengiver forordning (EU) nr. 1025/2012 (fra præmis 10) og henviser til den som grundlag for proceduren for harmoniserede
+    standarder (præmis 72). De fire standarder i sagen, som CEN har vedtaget i overensstemmelse med forordningen (præmis 18), er en del af EU-retten
+    (præmis 80).
+  kilder:
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0588
+  sikkerhed: verificeret
   domaener:
   - datakilder-standarder
 - type: henviser_til
@@ -153695,13 +154082,14 @@ edges:
 - type: ressortansvar
   from: min-miljoe
   to: sty-planstyrelsen
-  beskrivelse: 'Historisk ressortansvar (ca. 1975/77–1992): Planstyrelsen blev oprettet under Miljøministeriet ved planreformen og nedlagt i 1992,
-    hvorefter Landsplanafdelingen blev placeret i Miljøministeriets departement.'
+  beskrivelse: 'Historisk ressortansvar (1975–1992): Planstyrelsen var en styrelse under Miljøministeriet.'
   kilder:
+  - https://mim.dk/media/furjo2ky/126176_jubil_umsmagasin_netpdf.pdf
+  - https://www.retsinformation.dk/eli/lta/1991/905
   - https://www.byplanlab.dk/plan09/www.plan09.dk/NR/rdonlyres/931AFE97-F2D1-4D7A-84BC-138BB8E1F489/0/Niels_aaben_land_konference.pdf
   - https://elov.dk/media/betaenkninger/Planlaegningen_paa_miljoeministeriets_omraade.pdf
   - https://lex.dk/By-_og_Landskabsstyrelsen
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - baseline
   - plan
@@ -154758,9 +155146,13 @@ edges:
 - type: tilsyn
   from: ombud-folketingets-ombudsmand
   to: tilsyn-forsyningstilsynet
-  beskrivelse: Ombudsmandens tilsyn (ombudsmandsloven; faglig slutning)
-  kilder: []
-  sikkerhed: sandsynlig
+  beskrivelse: 'Ombudsmandslovens § 7, stk. 1: Ombudsmandens virksomhed omfatter alle dele af den offentlige forvaltning. Forsyningstilsynet er
+    en offentlig myndighed, der er omfattet af offentlighedslovens regler for den offentlige forvaltning.'
+  kilder:
+  - https://www.retsinformation.dk/eli/lta/2013/349
+  - https://forsyningstilsynet.dk/informationspligt
+  - https://www.retsinformation.dk/eli/lta/2020/145
+  sikkerhed: verificeret
   domaener:
   - energi
 - type: tilsyn
@@ -155972,10 +156364,12 @@ edges:
 - type: udsteder
   from: min-miljoe
   to: bek-miljoetilsyn
-  beskrivelse: Udstedt af miljøministeren
+  beskrivelse: Udstedt af Miljø- og Fødevareministeriet, som ved kongelig resolution af 19. november 2020 fik navnet Miljøministeriet.
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2019/1536
+  - https://www.retsinformation.dk/eli/lta/2020/1946
   - https://www.retsinformation.dk/api/pdf/209905
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - miljoe
 - type: udsteder
@@ -156908,10 +157302,13 @@ edges:
 - type: udsteder
   from: sty-arbejdstilsynet
   to: kilde-regler-at-dk
-  beskrivelse: Driver regler.at.dk (udledt af domænet)
+  beskrivelse: 'Arbejdstilsynet står bag domssamlingen på regler.at.dk: Siden bærer Arbejdstilsynets navn og kontaktoplysninger, og samme samling
+    omtales på Arbejdstilsynets hjemmeside at.dk.'
   kilder:
   - https://regler.at.dk/
-  sikkerhed: sandsynlig
+  - https://at.dk/domme/
+  - https://at.dk/om-os/kommunikation/om-hjemmesiden/
+  sikkerhed: verificeret
   domaener:
   - arbejdsmiljoe
 - type: udsteder
@@ -161027,10 +161424,16 @@ edges:
 - type: ressortansvar
   from: min-natur-og-dyrevelfaerd
   to: raad-det-dyreetiske-raad
-  beskrivelse: Dyrevelfærdsopgaver overført til Ministeriet for Natur og Dyrevelfærd.
+  beskrivelse: Rådet nedsættes af ministeren efter dyrevelfærdsloven § 38 (LBK 994/2025), som endnu nævner ministeren for fødevarer, landbrug
+    og fiskeri. Det ministerium blev nedlagt i juni 2026, og dyrevelfærdsområdet, bortset fra kontrollen, gik til Ministeriet for Natur og Dyrevelfærd
+    (BEK 514/2026 §§ 2-3), hvor rådet har sin adresse.
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2025/994
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.fvm.dk/ministeriet/om-foedevareministeriet/ministeriet-for-foedevarer-landbrug-og-fiskeri-er-blevet-nedlagt
+  - https://www.detdyreetiskeraad.dk/kontakt
   - https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - foedevarer
 - type: ressortansvar
@@ -167314,10 +167717,11 @@ edges:
 - type: udsteder
   from: sty-social-og-boligstyrelsen
   to: vejl-almen-udlejning
-  beskrivelse: Vejledningen er journaliseret hos Social- og Boligstyrelsen.
+  beskrivelse: Vejledningen er skrevet og udgivet af Social- og Boligstyrelsen i juli 2024.
   kilder:
+  - https://www.sbst.dk/Media/638555203708832230/Vejledning%20om%20udlejning%20af%20almene%20boliger%20T.pdf
   - https://www.retsinformation.dk/eli/retsinfo/2024/9518
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - bolig
 - type: ressortansvar
@@ -167578,10 +167982,13 @@ edges:
 - type: udsteder
   from: sty-trafik-bygge-og-boligstyrelsen
   to: vejl-ab18
-  beskrivelse: Retsinformation fører Trafik-, Bygge- og Boligstyrelsen som udgiver af dokumentet.
+  beskrivelse: AB 18 er udarbejdet af et udvalg nedsat af klima-, energi- og bygningsministeren. Trafik-, Bygge- og Boligstyrelsen offentliggjorde
+    i 2018 udvalgets betænkning nr. 1570 med AB 18, og styrelsen står i Retsinformation som den myndighed, dokumentet er udstedt fra.
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2018/9632
-  sikkerhed: sandsynlig
+  - https://www.sbst.dk/Media/638249207973185102/Betænkning%20nr%201570%20af%2021%20juni%202018.pdf
+  - https://kfst.dk/media/53423/vejledende-udtalelse-om-ab-281118.pdf
+  sikkerhed: verificeret
   domaener:
   - byggeri
 - type: ressortansvar
@@ -171157,13 +171564,16 @@ edges:
 - type: ressortansvar
   from: min-forskning-uddannelse-og-digitalisering
   to: naevn-videnskabelig-uredelighed
-  beskrivelse: Nævnet er på listen over råd og nævn hos Uddannelses- og Forskningsstyrelsen, som hører under ministeriet, og sekretariatet varetages
-    af ministeriet eller en myndighed under det (§ 23).
+  beskrivelse: Ministeren udpeger nævnets formand, godkender dets forretningsorden og fører tilsyn med, at lov om videnskabelig uredelighed m.v.
+    overholdes for så vidt angår nævnet (BEK 341/2026 § 15, stk. 2, udstedt i ministeriets tidligere navn, Uddannelses- og Forskningsministeriet).
+    Sekretariatet ligger i ministeriet eller en statslig myndighed under det (lovens § 23).
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/341
+  - https://www.retsinformation.dk/eli/lta/2026/514
   - https://www.retsinformation.dk/eli/lta/2017/383
   - https://ufsn.dk/om-os/
   - https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - forskning-videregaaende
 - type: tilsyn
@@ -171263,11 +171673,16 @@ edges:
 - type: ressortansvar
   from: min-forskning-uddannelse-og-digitalisering
   to: naevn-kvalifikationsnaevnet
-  beskrivelse: Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet.
+  beskrivelse: Ministeren nedsætter Kvalifikationsnævnet og fastsætter regler om dets sammensætning og virksomhed (BEK 341/2026 § 17, stk. 2,
+    nr. 5 og 6, udstedt i ministeriets tidligere navn, Uddannelses- og Forskningsministeriet). Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen,
+    en styrelse under ministeriet.
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2026/341
+  - https://www.retsinformation.dk/eli/lta/2026/514
+  - https://www.retsinformation.dk/eli/lta/2007/447
   - https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/
   - https://ufsn.dk/om-os
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - forskning-videregaaende
 - type: udsteder
@@ -176117,11 +176532,13 @@ edges:
 - type: ressortansvar
   from: min-samfundssikkerhed-og-beredskab
   to: raad-cybersikkerhedsraadet
-  beskrivelse: Rådet sekretariatsbetjenes af Styrelsen for Samfundssikkerhed, som er en styrelse under ministeriet.
+  beskrivelse: Cybersikkerhedsrådet blev overført til ministeriet, da det blev oprettet ved kongelig resolution af 29. august 2024 (BEK 1005/2024
+    § 1, nr. 6). Rådet sekretariatsbetjenes af Styrelsen for Samfundssikkerhed, som er en styrelse under ministeriet.
   kilder:
+  - https://www.retsinformation.dk/eli/lta/2024/1005
   - https://samsik.dk/cybersikkerhed/cybersikkerhedsraadet/
   - https://mssb.dk/ministeriet/
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - digitalisering-tele
 - type: ressortansvar
@@ -182274,10 +182691,12 @@ edges:
     som har en kontorchef i Fiskerikontrol. Fiskerilovens § 117, stk. 1, lægger kontrollen med loven hos ministeren.
   kilder:
   - https://www.retsinformation.dk/eli/lta/2023/205
-  - https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol
+  - https://www.retsinformation.dk/eli/lta/2022/422
   - https://mst.dk/
+  - https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet
+  - https://mst.dk/erhverv/fiskeri/erhvervsfiskeri/fiskerikontrol/soekontrol
   - https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/direktion-og-kontorchefer
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - natur-vand-kyst
 - type: ressortansvar
@@ -182556,9 +182975,11 @@ edges:
   beskrivelse: DMI, Kort og Grunddata (tidligere Klimadatastyrelsen) er BBR-myndighed, efter at ressortansvaret for BBR-loven gik til Klima-,
     Energi- og Forsyningsministeriet 1/11/2026.
   kilder:
+  - https://bbr.dk/bbr-rollefordeling
+  - https://bbr.dk/om-bbr
   - https://boligejer.dk/bbr-bygnings-og-boligregistret
   - https://www.retsinformation.dk/eli/lta/2026/958
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - plan
 - type: udsteder
@@ -182846,8 +183267,10 @@ edges:
     Danmarks Fængsler inden to måneder efter, at afgørelsen er meddelt den dømte.'
   kilder:
   - https://www.retsinformation.dk/eli/lta/2026/275
+  - https://www.retsinformation.dk/eli/lta/2022/1015
+  - https://www.retsinformation.dk/eli/lta/2026/1330
   - https://politi.dk/kontakt-politiet/politiets-administrative-center/boeder
-  sikkerhed: sandsynlig
+  sikkerhed: verificeret
   domaener:
   - strafferet-politi
 - type: klageinstans
@@ -188635,8 +189058,8 @@ huller:
 - emne: Klagefrist og -procedure til Danmarks Fængsler (Direktoratet)
   type: uklart
   beskrivelse: 'Klagereglerne i bekendtgørelserne under LBK 982/2026 er gennemgået (uden Færøerne og Grønland): fristen er to måneder, og reglerne
-    står i hjemmel og note på sty-danmarks-faengsler. Ikke afklaret er kun, at Danmarks Fængsler som klageinstans over politikredsene er sandsynlig
-    (2026-12-23).'
+    står i hjemmel og note på sty-danmarks-faengsler. Danmarks Fængsler er klageinstans over politikredsene for afgørelser om forvandlingsstraf
+    (BEK 275/2026 § 15).'
   noder:
   - sty-danmarks-faengsler
   kilder:
@@ -189176,8 +189599,8 @@ huller:
 - emne: Kvalifikationsnævnet (BEK 447/2007)
   type: andet
   beskrivelse: 'Nævnet, loven og BEK 447/2007 er med i registeret. Bekendtgørelsens tekst findes ikke på Retsinformation, så dens hjemmel og dokumenttyper
-    er kun sandsynlige; opgaven er læst i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk. Ikke afklaret: bekendtgørelsens egen ordlyd
-    og en nutidig kilde til nævnets ressort (2026-12-23).'
+    er kun sandsynlige; opgaven er læst i lovens § 5 a (LBK 579/2014) og på nævnets sider på ufsn.dk. Ressorten er afklaret: ministeren nedsætter
+    nævnet (BEK 341/2026 § 17, stk. 2, nr. 5). Ikke afklaret: bekendtgørelsens egen ordlyd (2026-12-23).'
   noder:
   - naevn-kvalifikationsnaevnet
   - lov-vurdering-af-udenlandske-uddannelseskvalifikationer
@@ -189448,9 +189871,9 @@ huller:
     - beskrivelse
 - emne: 'Teleudbydere: adresse og dokumenttyper'
   type: ikke-fundet
-  beskrivelse: 'Teleudbydere er en gruppe virksomheder, så der er ingen fælles side og ingen egne dokumenttyper; der er intet at finde. Ikke afklaret
-    er kun, hvad der skal stå som adresse: her står ''ikke fundet'', mens andre grupper (org-ladepunktsoperatoerer, org-energiforsyningsvirksomheder,
-    org-energimaerkningsfirmaer) har ''ikke relevant''.'
+  beskrivelse: 'Teleudbydere er en gruppe virksomheder, så der er ingen fælles side. Dokumenttypen er de vilkår og priser, som hver udbyder skal
+    offentliggøre (BEK 523/2022 § 2). Ikke afklaret er kun, hvad der skal stå som adresse: her står ''ikke fundet'', mens andre grupper (org-ladepunktsoperatoerer,
+    org-energiforsyningsvirksomheder, org-energimaerkningsfirmaer) har ''ikke relevant''.'
   noder:
   - org-teleudbydere
   kilder:
@@ -190274,11 +190697,10 @@ huller:
 - emne: Kombit-bemyndigelsens nuværende varighed og BBR-driftsansvar
   type: uklart
   beskrivelse: 'Bemyndigelsen til Kombit A/S udløber 30/6/2027: BEK 836/2017 § 2, stk. 1, siger 30/6/2021, og årstallet er ændret til 2023 (BEK
-    925/2021), 2024 (BEK 878/2023), 2025 (BEK 751/2024) og 2027 (BEK 673/2025). Ikke afklaret: at DMI, Kort og Grunddata er BBR-myndighed efter
-    ressortflytningen 1/11/2026 (BEK 958/2026), er kun sandsynligt. Driften er samlet hos KOMBIT A/S (noten på org-kombit). Ressorten for bek-bbr-finansiering-kombit
-    er Klima-, Energi- og Forsyningsministeriet; for bek-bbr-ajourfoering følger den loven og er kun sandsynlig. Bekendtgørelsens tekst nævner
-    fortsat Skatteforvaltningen (§§ 4 og 11); en delegationsbekendtgørelse fra klima-, energi- og forsyningsministeren om BBR er ikke fundet (BEK
-    1459/2026 nævner ikke BBR).'
+    925/2021), 2024 (BEK 878/2023), 2025 (BEK 751/2024) og 2027 (BEK 673/2025). DMI, Kort og Grunddata er BBR-myndighed efter ressortflytningen
+    1/11/2026 (BEK 958/2026 og bbr.dk). Driften er samlet hos KOMBIT A/S (noten på org-kombit). Ressorten for bek-bbr-finansiering-kombit er Klima-,
+    Energi- og Forsyningsministeriet; for bek-bbr-ajourfoering følger den loven og er kun sandsynlig. Bekendtgørelsens tekst nævner fortsat Skatteforvaltningen
+    (§§ 4 og 11); en delegationsbekendtgørelse fra klima-, energi- og forsyningsministeren om BBR er ikke fundet (BEK 1459/2026 nævner ikke BBR).'
   noder:
   - bek-bbr-finansiering-kombit
   - org-kombit
@@ -190793,8 +191215,8 @@ huller:
     - beskrivelse
 - emne: Vilkår for genbrug af afgørelser på ufsn.dk, akkrediteringsraadet.dk, cpr.dk og pkf.ufm.dk
   type: uklart
-  beskrivelse: Ingen tekst om ophavsret eller genbrug er fundet på de sider, der er åbnet. Vilkårene skal afklares med myndighederne før en samlet
-    hentning.
+  beskrivelse: Databasen på akkrediteringsraadet.dk har kun et ophavsretsmærke i sidefoden; ellers er ingen tekst om ophavsret eller genbrug fundet
+    på de sider, der er åbnet. Vilkårene skal afklares med myndighederne før en samlet hentning.
   noder:
   - kilde-nvu-afgoerelser
   - kilde-akkrediteringsraadet-afgoerelser
@@ -191777,8 +192199,8 @@ huller:
   - Havneklagenævnets afgørelser
 - emne: Praksisportalens adgangsform, vilkår og nummersystem
   type: uklart
-  beskrivelse: Portalen kræver JavaScript og har ingen robots.txt eller sitemap; kun Trafikstyrelsens nyhed om den er læst. Taksationssekretariatet
-    henviser til portalen for kendelser.
+  beskrivelse: Portalen kræver JavaScript og har ingen robots.txt eller sitemap; kun Trafikstyrelsens nyhed og Minksekretariatets side om den
+    er læst. Taksationssekretariatet henviser til portalen for kendelser.
   noder:
   - kilde-praksisportalen
   - naevn-ekspropriationskommissionerne
@@ -192051,7 +192473,7 @@ huller:
 - emne: Vilkår for genbrug og nummersystem for de tre rådssamlinger
   type: uklart
   beskrivelse: Hverken vildtforvaltningsraadet.dk, skovraadet.dk eller natud.dk viser genbrugsvilkår på de undersøgte sider. Nogle af Vildtforvaltningsrådets
-    referater har et journalnummer; for Skovrådet og Udvalget for Forsøgsdyr er der ikke fundet et nummersystem.
+    og Skovrådets referater har et journalnummer; for Udvalget for Forsøgsdyr er der ikke fundet et nummersystem.
   noder:
   - kilde-vildtforvaltningsraadet-referater
   - kilde-skovraadet-udtalelser
@@ -192855,8 +193277,8 @@ huller:
 - emne: Genbrugsvilkår for DANVA, Dansk Fjernvarme og Miljøstyrelsens oversigtssider
   type: ikke-fundet
   beskrivelse: Der er ikke fundet vilkår for genbrug af DANVAs publikationer (kun ophavsretsmærke i sidefoden), Dansk Fjernvarmes vejledninger
-    (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Licensen mangler derfor for fire af de nye dokumentkilder, og
-    opdateringstakten er kun dokumenteret for BREF-listen (2026-12-23).
+    (medlemslogin) eller Miljøstyrelsens sider om BREF, støj og delegationsbreve. Nogle af støjvejledningerne siger selv, at de må citeres med
+    kildeangivelse. Licensen mangler derfor for tre af de nye dokumentkilder, og opdateringstakten er kun dokumenteret for BREF-listen (2026-12-23).
   noder:
   - kilde-danva-publikationer
   - kilde-dansk-fjernvarme-vejledninger

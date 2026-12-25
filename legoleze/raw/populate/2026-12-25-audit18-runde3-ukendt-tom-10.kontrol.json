@@ -1,0 +1,63 @@
+[
+ {
+  "hvor": "rettelse naevn-kulturvaerdiudvalget.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://kulturvaerdier.kb.dk/wp-content/uploads/KVU-aarsberetning2013.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://kulturvaerdier.kb.dk/wp-content/uploads/KVU-aarsberetning2012.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-oeav.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/830",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/regnskabsregler/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/kontoplan/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-oeav.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://oes.dk/media/cazdagsp/vejledning_om_udarbejdelse_af_ministerieinstrukser_-2026.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oes.dk/media/isbmoxrd/vejledning-om-konsekvensanalyser-maj-2005-afsnit-3-2-7-1-og-7-2-revideret-i-2018.pdf",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://oes.dk/statsregnskab/oekonomisk-administrativ-vejledning-oeav/vejledninger-i-oeav/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

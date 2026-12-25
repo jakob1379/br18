@@ -1,0 +1,58 @@
+{
+ "omraade": "audit18-runde3-afventer-01",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "org-det-forberedende-digital-sundhed-danmark",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "skabelon til fortegnelse over aktiver, passiver, rettigheder, pligter og ansatte, der overføres til Digital Sundhed Danmark",
+     "bindende": "ukendt",
+     "note": "BEK nr. 591 af 25/06/2026 § 7, stk. 2, og § 8, stk. 2"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+     "citat": "Det Forberedende Digital Sundhed Danmark sender den 1. september 2026 en skabelon til den fortegnelse, der er nævnt i stk. 3."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/591",
+     "citat": "Sundhedsdatastyrelsen, sundhed.dk og MedCom skal senest den 15. oktober 2026 udfærdige og sende til Det Forberedende Digital Sundhed Danmark en fortegnelse over institutionens aktiver, passiver, rettigheder, pligter og ansatte"
+    }
+   ]
+  },
+  {
+   "id": "org-energinet",
+   "felt": "opdatering",
+   "frekvens": "Den langsigtede udviklingsplan udarbejdes hvert andet år (BEK nr. 895 af 09/10/2026 § 13, stk. 5). For datasæt på Energi Data Service står opdateringsfrekvensen på det enkelte datasæts side.",
+   "versionshistorik": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås på energinet.dk (BEK nr. 895 af 09/10/2026 § 62, stk. 3).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Den langsigtede udviklingsplan skal udarbejdes hvert andet år og første gang i 2022."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Energinet skal udarbejde en langsigtet udviklingsplan, som skal give et samlet overblik over den planlagte netudbygning på kort sigt"
+    },
+    {
+     "url": "https://energidataservice.dk/guides/api-guides",
+     "citat": "Update frequency details are listed on the dataset pages."
+    },
+    {
+     "url": "https://energidataservice.dk/about",
+     "citat": "Energi Data Service is developed and run by Energinet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

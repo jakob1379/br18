@@ -1,0 +1,155 @@
+[
+ {
+  "hvor": "rettelse kilde-frekvensregistret.hjemmel",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-koebenhavn-borgerraadgiver-beretninger.identifikatorer",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "rettelse kilde-medieraadets-filmvurderinger.adgang",
+  "dom": "baerer",
+  "grund": ""
+ },
+ {
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun versionsnummer på ét dokument; intet nummersystem for arbejdsdokumenterne er vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.licens",
+  "dom": "baerer-ikke",
+  "grund": "Citatet gælder data fra ressourcedatabasen, ikke arbejdsdokumenterne; vilkår for genbrug af dokumenterne er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.hjemmel",
+  "dom": "delvist",
+  "grund": "Kommissoriet pålægger rådet at orientere offentligheden, men nævner ikke pressemeddelelser.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Kun titel, dato og klokkeslæt; intet nummersystem er vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-dataetisk-raad-pressemeddelelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Citatet gælder offentlige data i almindelighed, ikke denne side; vilkår er ikke vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-digst-frekvenstilladelser.opdatering",
+  "dom": "delvist",
+  "grund": "Kun ét dokuments opdateringsdato; hverken frekvens eller versionshistorik for siden er vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.hjemmel",
+  "dom": "delvist",
+  "grund": "Offentliggørelsen er beskrevet, men ingen regel for resuméerne; lovens § 9, stk. 5, gælder indstillinger.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.identifikatorer",
+  "dom": "baerer-ikke",
+  "grund": "Sortering efter årstal og emner er ikke et nummersystem.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-erhvervssygdomsudvalget-resumeer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-familieretshuset-lovsamling.hjemmel",
+  "dom": "baerer-ikke",
+  "grund": "Siden beskriver kun indholdet; ingen regel om, at lovsamlingen føres.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-familieretshuset-lovsamling.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-frekvensregistret.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-frekvensregistret.opdatering",
+  "dom": "delvist",
+  "grund": "Planlagt overdragelse fremgår af registret, men ingen opdateringsfrekvens eller versionshistorik er vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.hjemmel",
+  "dom": "delvist",
+  "grund": "Retningslinjerne henviser til offentlighedslovens § 17 om information om virksomheden, men nævner ikke afgørelser.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.url",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for nogen adresse.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-kirkeministeriets-afgoerelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-koebenhavn-borgerraadgiver-beretninger.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.hjemmel",
+  "dom": "delvist",
+  "grund": "Udtalelserne nævnes, men ingen regel om, at nævnet afgiver dem.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-kommunernes-loenningsnaevn-udtalelser.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.hjemmel",
+  "dom": "delvist",
+  "grund": "Opgaven bygger på politiske handlingsplaner; ingen regel om, at MÆRK udgiver materialerne.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.identifikatorer",
+  "dom": "delvist",
+  "grund": "Kun måned og år på ét faktaark; intet nummersystem er vist.",
+  "undersoegt": "ja"
+ },
+ {
+  "hvor": "kilde-maerk-publikationer.licens",
+  "dom": "baerer-ikke",
+  "grund": "Intet belæg for vilkår for genbrug.",
+  "undersoegt": "ja"
+ }
+]

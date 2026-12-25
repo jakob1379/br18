@@ -1,0 +1,360 @@
+[
+ {
+  "id": "a18-1158",
+  "hvor": "org-ramboll-certificering.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Pligten til at opdatere databasen følger af bekendtgørelsen for certificeringsorganer; Rambølls egne sider siger intet om, hvor ofte de selv ajourføres. BEK 1255/2026 (i kraft 1. januar 2027) ændrer ikke § 10. Versionshistorik er ikke fundet."
+ },
+ {
+  "id": "a18-0394",
+  "hvor": "plan-jordforurening-indsatsplaner.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+   "Ingen anden kilde åbnet: gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-0395",
+  "hvor": "plan-jordforurening-indsatsplaner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "soegt": [
+   "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+   "Ingen anden kilde åbnet: gruppe uden eget websted"
+  ]
+ },
+ {
+  "id": "a18-0655",
+  "hvor": "sty-administrations-og-servicestyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Styrelsens egen side viser kun årsrapporter som dokumenttype; andre typer er ikke vist, og bindende virkning er ikke angivet."
+ },
+ {
+  "id": "a18-0497",
+  "hvor": "sty-dataforsyning-og-infrastruktur.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for den dækkede periode: styrelsens årsrapporter 2016-2023 på efterfølgerens side. Ingen side siger, hvor ofte noget blev ajourført, så frekvens er fortsat ukendt."
+ },
+ {
+  "id": "a18-0591",
+  "hvor": "sty-vurderingsstyrelsen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken styrelsens sider om aktiv information og presse eller Vurderingsportalens sider har vilkår for genbrug.",
+  "mangler": "styrelsens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://vurdst.dk/",
+   "https://vurdst.dk/retningslinjer-om-aktiv-information",
+   "https://vurdst.dk/presse",
+   "https://www.vurderingsportalen.dk/kontakt/",
+   "https://www.vurderingsportalen.dk/offentliggoerelse-af-ejendomsvurderinger/",
+   "https://www.vurderingsportalen.dk/information-og-sikkerhed/"
+  ]
+ },
+ {
+  "id": "a18-1187",
+  "hvor": "vejl-bygge-anlaegsaffald-2019.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen beskriver sig selv som opslagsværk og angiver ingen bestemmelse; affaldsbekendtgørelsen og miljøbeskyttelsesloven nævner den ikke.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+   "https://www.retsinformation.dk/eli/lta/2026/810",
+   "https://www.retsinformation.dk/eli/lta/2026/842"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "citat": "Vejledningen er udarbejdet som et opslagsværk"
+   }
+  ]
+ },
+ {
+  "id": "a18-2754",
+  "hvor": "vejl-gratis-vaccination.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen gengiver BEK 1139/2025; bekendtgørelsen har ingen bestemmelse om en vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+   "https://www.retsinformation.dk/eli/lta/2025/1139"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+    "citat": "Ifølge bekendtgørelse nr. 1139 af 17. september 2025 om gratis vaccination mod visse smitsomme sygdomme m.v., tilbydes gratis vaccination mod nedenstående sygdomme:"
+   }
+  ]
+ },
+ {
+  "id": "a18-2721",
+  "hvor": "vejl-kystbeskyttelse-fravigelse.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen angiver kun sit formål; hverken kysthabitatbekendtgørelsen eller kystbeskyttelsesloven har en bestemmelse om en vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+   "https://www.retsinformation.dk/eli/lta/2020/654",
+   "https://www.retsinformation.dk/eli/lta/2025/245"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "citat": "Formålet med denne vejledning er at beskrive processen i forbindelse med habitatvurderinger og i særlige tilfælde fravigelse i relation til kystbeskyttelsesprojekter"
+   }
+  ]
+ },
+ {
+  "id": "a18-2759",
+  "hvor": "vejl-registrering-af-behandlingssteder.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvilke regler den præciserer, men ikke, hvad den er udstedt efter; den nyere bekendtgørelse 1057/2026 nævner ingen vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+   "https://www.retsinformation.dk/eli/lta/2026/1057"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+    "citat": "Denne vejledning præciserer reglerne i bekendtgørelse nr. 519 af 19. maj 2025 om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v."
+   }
+  ]
+ },
+ {
+  "id": "a18-1721",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hjemmestyreloven er grundlag for ordningen og angives ikke som hjemmel for vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+   "Retsinformations egne oplysninger om VEJ 9000/2023 (ingen hjemmel angivet)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+    "citat": "Hjemmestyreordningen blev etableret ved lov nr. 137 af 23. marts 1948 om Færøernes Hjemmestyre (hjemmestyreloven), som stadig er gældende."
+   }
+  ]
+ },
+ {
+  "id": "a18-2708",
+  "hvor": "vejl-spildevand.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen beskriver spildevandsbekendtgørelsen uden at angive en hjemmel; den gældende bekendtgørelse nævner ikke vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+   "https://www.retsinformation.dk/eli/lta/2025/1446",
+   "https://www.retsinformation.dk/eli/lta/2026/842"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "citat": "Vejledningen er alene retningsgivende for fortolkningen af lovgivningen"
+   }
+  ]
+ },
+ {
+  "id": "a18-2685",
+  "hvor": "vejl-stoej-vindmoeller.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Miljøbeskyttelseslovens § 14, stk. 1, lader ministeren angive støjniveau til vejledning, men vejledningen nævner ikke § 14, så koblingen ville være en egen slutning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/9144",
+   "https://www.retsinformation.dk/eli/lta/2024/995",
+   "https://www.retsinformation.dk/eli/lta/2026/842"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Miljøministeren kan til vejledning for myndighederne angive kvalitetskrav til luft, vand og jord samt tilladeligt støjniveau."
+   }
+  ]
+ },
+ {
+  "id": "a18-2665",
+  "hvor": "kilde-mst-bref.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Listen og styrelsens sider om styrelsen, publikationer, data og presse har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/batbref/liste-over-alle-bref-dokumenter",
+   "https://mst.dk/om-miljoestyrelsen",
+   "https://mst.dk/publikationer",
+   "https://mst.dk/om-miljoestyrelsen/data-og-databaser",
+   "https://mst.dk/om-miljoestyrelsen/kontakt-miljoestyrelsen/pressekontakt"
+  ]
+ },
+ {
+  "id": "a18-1308",
+  "hvor": "kilde-nvu-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken afgørelsessiden eller styrelsens pressesider har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://ufsn.dk/om-os/om-styrelsen/raad-naevn-udvalg-og-fonde/naevnet-for-videnskabelig-uredelighed/afgoerelser/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/pressekontakt/"
+  ]
+ },
+ {
+  "id": "a18-1209",
+  "hvor": "kilde-patienterstatningen-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken arkivet eller siden om presse og nyheder har vilkår for genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://patienterstatningen.dk/eksempler-paa-afgoerelser/arkiv-over-tidligere-afgoerelser",
+   "https://patienterstatningen.dk/presse-og-nyheder"
+  ]
+ },
+ {
+  "id": "a18-0181",
+  "hvor": "kilde-regler-at-dk.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden og Arbejdstilsynets side om domme viser ingen domsnumre.",
+  "mangler": "et nummersystem for dommene med to eksempler eller en beskrivelse",
+  "soegt": [
+   "https://regler.at.dk/",
+   "https://at.dk/domme/"
+  ]
+ },
+ {
+  "id": "a18-0182",
+  "hvor": "kilde-regler-at-dk.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om hjemmesiden siger, hvem der står bag indholdet, men intet om genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://regler.at.dk/",
+   "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+   "https://at.dk/domme/",
+   "https://at.dk/om-os/presse/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+    "citat": "Indholdet på at.dk er produceret af Arbejdstilsynet, her finder du også links til andre organisationers materialer."
+   }
+  ]
+ },
+ {
+  "id": "a18-1530",
+  "hvor": "kilde-resumedatabasen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ministeriets sider beskriver databasen uden at nævne en bestemmelse; kommunestyrelsesloven har ingen om offentliggørelse af ministeriets udtalelser.",
+  "mangler": "en regel om, at ministeriets afgørelser og udtalelser offentliggøres, knyttet til databasen",
+  "soegt": [
+   "https://www.resumedatabase.im.dk/",
+   "https://www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse/resumedatabasen",
+   "https://www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse/tilsyn",
+   "https://www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse/kommuner-og-regioners-styrelse",
+   "https://www.retsinformation.dk/eli/lta/2026/13"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.resumedatabase.im.dk/",
+    "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+   }
+  ]
+ },
+ {
+  "id": "a18-1531",
+  "hvor": "kilde-resumedatabasen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken databasens forside eller ministeriets sider om den har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.resumedatabase.im.dk/",
+   "https://www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse/resumedatabasen",
+   "https://www.oim.dk/arbejdsomraader/kommuner-og-regioners-styrelse/kommuner-og-regioners-styrelse"
+  ]
+ },
+ {
+  "id": "a18-2161",
+  "hvor": "kilde-reu-udtalelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken udtalelsessiden eller siden om ministeriets hjemmesider og cookies har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://uvm.dk/uddannelse-til-unge/erhvervsuddannelser/ansvar-og-aktoerer/raad-og-udvalg/reu/udtalelser-og-hoeringssvar-fra-reu/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/cookies/"
+  ]
+ },
+ {
+  "id": "a18-0679",
+  "hvor": "kilde-skm-databasen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet, kun for Skatterådets afgørelser. For domme, styresignaler, SKM-meddelelser og Landsskatterettens afgørelser er der ikke fundet en regel knyttet til denne kilde. Teksten i § 15 er citeret fra skrivelsen, da kopien af BEK 1035/2005 kun har metadata."
+ },
+ {
+  "id": "a18-0680",
+  "hvor": "kilde-skm-databasen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken kildens sider på info.skat.dk eller Skatteforvaltningens sider om sig selv og presse har vilkår for genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=16010",
+   "https://info.skat.dk/data.aspx?oid=2925",
+   "https://skat.dk/om-os/om-skatteforvaltningen",
+   "https://skat.dk/om-os/presse",
+   "https://skatteforvaltningen.dk/om-skatteforvaltningen"
+  ]
+ },
+ {
+  "id": "a18-0686",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Tre enkelte afgørelser viser dato og titel, men intet nummer.",
+  "mangler": "et nummersystem for afgørelser og domme",
+  "soegt": [
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+   "https://spillemyndigheden.dk/afgoerelser-og-domme/boede-til-festjyden-for-overtraedelse-af-spilleloven",
+   "https://spillemyndigheden.dk/afgoerelser-og-domme/boede-til-fast-automater-for-overtraedelse-af-spillelovgivningen",
+   "https://spillemyndigheden.dk/afgoerelser-og-domme/paatale-til-mr-green-for-overtraedelse-af-hvidvaskloven"
+  ],
+  "belaeg": [
+   {
+    "url": "https://spillemyndigheden.dk/afgoerelser-og-domme/boede-til-festjyden-for-overtraedelse-af-spilleloven",
+    "citat": "18-12-2026 Bøde til Festjyden for overtrædelse af spilleloven"
+   }
+  ]
+ },
+ {
+  "id": "a18-0687",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken afgørelsessiden eller siderne om publikationer, pressepolitik og opgaveskrivning har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "soegt": [
+   "https://www.spillemyndigheden.dk/afgoerelser-og-domme",
+   "https://www.spillemyndigheden.dk/publikationer",
+   "https://spillemyndigheden.dk/kontakt/pressepolitik",
+   "https://spillemyndigheden.dk/kontakt/skal-du-skrive-en-opgave"
+  ]
+ },
+ {
+  "id": "a18-2745",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningens sider fortæller, hvor den kommer fra, men nævner ingen bestemmelse; spilleloven har ingen om at udgive den.",
+  "mangler": "en regel om, at vejledningen om spil udgives",
+  "soegt": [
+   "https://info.skat.dk/data.aspx?oid=71002",
+   "https://info.skat.dk/data.aspx?oid=2111779",
+   "https://spillemyndigheden.dk/vejledninger/spillemyndighedens-juridiske-vejledning",
+   "https://www.retsinformation.dk/eli/lta/2025/1182"
+  ],
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2111779",
+    "citat": "teksten i afsnit J.A Spil i Den juridiske vejledning blev flyttet til en selvstændig juridisk vejledning om spil på oversigten over de juridiske vejledninger"
+   }
+  ]
+ }
+]

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "a18-2604",
+  "hvor": "kilde-pandektesbyg.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken vilkårene for PandektesByg eller Voldgiftsnævnets egen side om kendelserne nævner opdatering. »Updated daily« gælder Pandektes' database som helhed, og PandektesByg er et særskilt produkt.",
+  "belaeg": [
+   {
+    "url": "https://voldgift.dk/kendelser/",
+    "citat": "Pandektes offentliggør kendelserne på deres digitale platform for juridisk informationssøgning."
+   }
+  ],
+  "mangler": "Hvor ofte Voldgiftsnævnets kendelser lægges ind i PandektesByg.",
+  "soegt": [
+   "https://pandektes.com/terms-of-service-pandektesbyg",
+   "https://pandektes.com/da/product/legal-database",
+   "https://pandektes.com/changelog",
+   "https://pandektes.com/da/blog",
+   "https://voldgift.dk/kendelser/",
+   "https://voldgift.dk/nyheder/",
+   "https://voldgift.dk/statistik/"
+  ]
+ },
+ {
+  "id": "a18-2774",
+  "hvor": "kilde-parkeringsklagenaevnet-afgoerelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i årsrapporterne for 2023 og 2024. Ingen fast frekvens og ingen versionshistorik er oplyst; årsrapporten for 2025 nævner ingen udbygning. Nøglen versionshistorik er derfor ikke leveret."
+ },
+ {
+  "id": "a18-1528",
+  "hvor": "kilde-partinavneregistret.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Den webtilgængelige oversigt angiver navn, gyldig fra og gyldig til, men intet nummer.",
+  "belaeg": [
+   {
+    "url": "https://www.valg.im.dk/partier-og-kandidater/partinavne/kronologisk-oversigt-webtilgaengelig",
+    "citat": "Oversigt (i kronologisk rækkefølge efter godkendelses- og udløbsdato) over partinavne"
+   }
+  ],
+  "mangler": "Et nummersystem for partinavnene i fortegnelsen.",
+  "soegt": [
+   "https://www.valg.im.dk/partier-og-kandidater/partinavne",
+   "https://www.valg.im.dk/partier-og-kandidater/partinavne/kronologisk-oversigt-webtilgaengelig",
+   "https://www.valg.im.dk/"
+  ]
+ },
+ {
+  "id": "a18-1529",
+  "hvor": "kilde-partinavneregistret.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forside, kontaktside og pressekontakt har ingen tekst om ophavsret eller genbrug; sidefoden har intet ophavsretsmærke.",
+  "mangler": "Vilkår for genbrug af indholdet på valg.im.dk.",
+  "soegt": [
+   "https://www.valg.im.dk/",
+   "https://www.valg.im.dk/kontakt",
+   "https://www.valg.im.dk/pressekontakt"
+  ]
+ },
+ {
+  "id": "a18-1929",
+  "hvor": "kilde-pav.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kapitel 1 beskriver Finansministeriets kompetence i lønsager, men ingen side knytter vejledningen selv til en bestemmelse.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV giver en samlet oversigt over reglerne om løn- og ansættelsesvilkår for tjenestemænd og overenskomstansatte mfl. i staten mv."
+   }
+  ],
+  "mangler": "En bestemmelse, der er grundlag for vejledningen PAV.",
+  "soegt": [
+   "https://pav.medst.dk/pav/om-pav/",
+   "https://pav.medst.dk/pav/nyt-om-pav/",
+   "https://pav.medst.dk/pav/kontakt/",
+   "https://pav.medst.dk/pav/kapitel-1-finansministeriets-kompetence-i-sager-om-loen-og-andre-ansaettelsesvilkaar/"
+  ]
+ },
+ {
+  "id": "a18-1931",
+  "hvor": "kilde-pav.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken PAV eller Medarbejder- og Kompetencestyrelsens egne sider har en tekst om ophavsret eller genbrug. Fri adgang er ikke vilkår for genbrug.",
+  "belaeg": [
+   {
+    "url": "https://pav.medst.dk/pav/om-pav/",
+    "citat": "PAV er frit tilgængelig på internettet, og det er således ikke nødvendigt at tegne abonnement."
+   }
+  ],
+  "mangler": "Vilkår for genbrug af PAV; siden oplyser kun, at adgangen er fri.",
+  "soegt": [
+   "https://pav.medst.dk/pav/om-pav/",
+   "https://pav.medst.dk/pav/kontakt/",
+   "https://pav.medst.dk/pav/kontakt/om-cookies/",
+   "https://medst.dk/",
+   "https://medst.dk/privatlivspolitik/"
+  ]
+ },
+ {
+  "id": "a18-1367",
+  "hvor": "kilde-praekvalifikation-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om hjemmesiden, retningslinjerne for aktiv information, designsiden og ansøgningsportalen har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af afgørelserne på ufsn.dk og pkf.ufm.dk.",
+  "soegt": [
+   "https://ufsn.dk/om-os/presse-og-kommunikation/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/hjemmesiden/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/hjemmesiden/retningslinjer-for-aktiv-information/",
+   "https://ufsn.dk/om-os/presse-og-kommunikation/design-og-logo/",
+   "https://pkf.ufm.dk/",
+   "https://pkf.ufm.dk/search/prequalification"
+  ]
+ },
+ {
+  "id": "a18-1734",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden og kontaktsiden har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsombudsmanden.gl.",
+  "soegt": [
+   "https://rigsombudsmanden.gl/",
+   "https://rigsombudsmanden.gl/rigsombuddet/kontakt/"
+  ]
+ },
+ {
+  "id": "a18-2164",
+  "hvor": "kilde-reu-moeder.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siderne om hjemmesiden, aktiv information og kontakt har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på uvm.dk.",
+  "soegt": [
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/aktiv-information/",
+   "https://uvm.dk/ministeriet/om-ministeriet/kontakt-ministeriet/hjaelp-og-kontakt/"
+  ]
+ },
+ {
+  "id": "a18-2205",
+  "hvor": "kilde-rigsarkivet-bevaringsbestemmelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Oversigten over Rigsarkivets politikker og siderne om kontakt, presse og brug af arkivalier har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "Vilkår for genbrug af indholdet på rigsarkivet.dk.",
+  "soegt": [
+   "https://www.rigsarkivet.dk/",
+   "https://www.rigsarkivet.dk/om-os/",
+   "https://www.rigsarkivet.dk/kontakt-os/",
+   "https://www.rigsarkivet.dk/presse/",
+   "https://www.rigsarkivet.dk/kontakt-os/skriv-til-rigsarkivet/",
+   "https://www.rigsarkivet.dk/aabenhed-persondata-og-politikker/",
+   "https://www.rigsarkivet.dk/aabenhed-persondata-og-politikker/digital-kommunikation-med-rigsarkivet/",
+   "https://www.rigsarkivet.dk/vejledning/faq-ofte-stillede-spoergsmaal-til-brug-af-arkivalier"
+  ]
+ },
+ {
+  "id": "a18-1298",
+  "hvor": "kilde-rigsretten-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: Sagsnumrene står i den digitale Rigsretstidende på rigsretten.dk, ikke på de enkelte afgørelser."
+ },
+ {
+  "id": "a18-1299",
+  "hvor": "kilde-rigsretten-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om Rigsretten, kontaktsiden og den digitale Rigsretstidende har ingen tekst om ophavsret til eller genbrug af afgørelserne.",
+  "mangler": "Vilkår for genbrug af afgørelserne på rigsretten.dk.",
+  "soegt": [
+   "https://rigsretten.dk/alle-emner/om-rigsretten/",
+   "https://rigsretten.dk/alle-emner/kontaktoplysninger-herunder-pressekontakt/",
+   "https://rigsretten.dk/media/w2xcpcsz/rigsretssag-nr-6.pdf"
+  ]
+ },
+ {
+  "id": "a18-1958",
+  "hvor": "kilde-statens-it-raad-statusrapporter.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Rapporternes kolofon har udgiver, ISBN og ISSN, men ingen tekst om ophavsret eller genbrug. Designsiden handler kun om logoet.",
+  "belaeg": [
+   {
+    "url": "https://oes.dk/media/fznm3wlt/statusrapport-2024-webtilgaengelig.pdf",
+    "citat": "STATENS IT-RÅD STATUSRAPPORT 2024 Juni 2025 Udgivet af Økonomistyrelsen ISBN ISSN 87-7956-956-0 (web) 2794-9249"
+   }
+  ],
+  "mangler": "Vilkår for genbrug af rapporterne.",
+  "soegt": [
+   "https://oes.dk/",
+   "https://oes.dk/kontakt/",
+   "https://oes.dk/om-os/presse/",
+   "https://oes.dk/om-os/design-og-logo/",
+   "https://oes.dk/media/fznm3wlt/statusrapport-2024-webtilgaengelig.pdf",
+   "https://oes.dk/media/fk0pvmz3/statusrapport-2023-2-halvaar_-2.pdf",
+   "https://oes.dk/media/ofshdf1j/statusrapport-2021.pdf",
+   "https://oes.dk/media/inml2wyv/statusrapportering-for-statslige-it-projekter-1-halvaar-2025.pdf"
+  ]
+ },
+ {
+  "id": "a18-2239",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Listen viser modtager, projekt, pulje med måned og beløb, men intet nummer.",
+  "belaeg": [
+   {
+    "url": "https://www.kunst.dk/for-ansoegere/tildelinger",
+    "citat": "Aarhus Kommune Aarhus Kommunes Billedkunstråd Kommunale billedkunstråd - Dec 2026 Tildelt af Statens Kunstfond, . 50.000 kr."
+   }
+  ],
+  "mangler": "Et nummersystem for tildelingerne.",
+  "soegt": [
+   "https://www.kunst.dk/for-ansoegere/tildelinger",
+   "https://www.kunst.dk/om-os/forskning-og-publikationer",
+   "https://www.kunst.dk/om-os/forskning-og-publikationer/aarsberetninger"
+  ]
+ },
+ {
+  "id": "a18-2240",
+  "hvor": "kilde-statens-kunstfonds-tildelinger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden om kreditering gælder kun fondens logo og stempel. Ingen side har vilkår for genbrug af listen.",
+  "belaeg": [
+   {
+    "url": "https://www.kunst.dk/kunststoette/kreditering",
+    "citat": "Du kan anvende vores primære logo, når du fortæller om det projekt eller initiativ, som du har modtaget støtte til."
+   }
+  ],
+  "mangler": "Vilkår for genbrug af indholdet på kunst.dk.",
+  "soegt": [
+   "https://www.kunst.dk/",
+   "https://www.kunst.dk/presse",
+   "https://www.kunst.dk/kontakt",
+   "https://www.kunst.dk/kunststoette/kreditering",
+   "https://www.kunst.dk/om-os/forskning-og-publikationer"
+  ]
+ },
+ {
+  "id": "a18-1240",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af resuméerne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "soegt": [
+   "https://www.stpk.dk/kontakt/presse/",
+   "https://www.stpk.dk/kontakt/",
+   "https://www.stpk.dk/om-os/",
+   "https://www.stpk.dk/",
+   "https://www.stpk.dk/om-os/organisationen/"
+  ]
+ },
+ {
+  "id": "a18-2771",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af resuméerne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "soegt": [
+   "https://www.stpk.dk/kontakt/presse/",
+   "https://www.stpk.dk/kontakt/",
+   "https://www.stpk.dk/om-os/",
+   "https://www.stpk.dk/",
+   "https://www.stpk.dk/om-os/organisationen/"
+  ]
+ },
+ {
+  "id": "a18-0725",
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "soegt": [
+   "https://www.stpk.dk/kontakt/presse/",
+   "https://www.stpk.dk/kontakt/",
+   "https://www.stpk.dk/om-os/",
+   "https://www.stpk.dk/",
+   "https://www.stpk.dk/om-os/organisationen/"
+  ]
+ },
+ {
+  "id": "a18-0734",
+  "hvor": "kilde-stpk-klageafgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden på stpk.dk omtaler ophavsret til billeder og logoer. Ingen side siger noget om genbrug af afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "mangler": "Styrelsens egne vilkår for genbrug af teksterne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "soegt": [
+   "https://www.stpk.dk/kontakt/presse/",
+   "https://www.stpk.dk/kontakt/",
+   "https://www.stpk.dk/om-os/",
+   "https://www.stpk.dk/",
+   "https://www.stpk.dk/om-os/organisationen/"
+  ]
+ },
+ {
+  "id": "a18-0737",
+  "hvor": "kilde-stpk-publikationer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Nyere årsberetninger har en kolofon med titel, udgivelsesår og version, men intet ISBN, ISSN eller løbenummer.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Udgivelsesår: 2026 Version: 1.0 Versionsdato: Juni 2026"
+   }
+  ],
+  "mangler": "Et nummersystem (ISBN, ISSN eller løbenummer) for publikationerne.",
+  "soegt": [
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/media/jcmpzlc5/aarsberetning-for-afp-2024.pdf",
+   "https://www.stpk.dk/media/04dhdvb0/aarsberetning-for-afp-2023.pdf",
+   "https://www.stpk.dk/media/fpcdeauo/ppkn-aarsberetning-2025.pdf",
+   "https://www.stpk.dk/media/mlkjduws/det-psykiatriske-patientklagenaevns-aarsberetning-for-2024.pdf",
+   "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+   "https://www.stpk.dk/media/va0jw2pu/aarsrapport-2024-styrelsen-for-patientklager.pdf",
+   "https://www.stpk.dk/media/j2tkg3a0/praksissammenfatning-om-information-og-samtykke_2015.pdf",
+   "https://www.stpk.dk/media/0hnn5enh/video-i-laegevagten-et-indblik-i-styrelsens-praksis.pdf"
+  ]
+ },
+ {
+  "id": "a18-0738",
+  "hvor": "kilde-stpk-publikationer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Pressesiden omtaler ophavsret til billeder og logoer. Hverken den eller de åbnede publikationer har vilkår for genbrug af publikationerne.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/kontakt/presse/",
+    "citat": "Billeder og logoer er beskyttet af ophavsret og /eller andre immaterielle rettigheder og /eller gældende dansk lov."
+   }
+  ],
+  "mangler": "Styrelsens egne vilkår for genbrug af publikationerne på stpk.dk; pressesiden omtaler kun billeder og logoer.",
+  "soegt": [
+   "https://www.stpk.dk/kontakt/presse/",
+   "https://www.stpk.dk/kontakt/",
+   "https://www.stpk.dk/om-os/",
+   "https://www.stpk.dk/",
+   "https://www.stpk.dk/om-os/organisationen/",
+   "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+   "https://www.stpk.dk/media/yu1bsrdl/aarsrapport-2025.pdf",
+   "https://www.stpk.dk/media/j2tkg3a0/praksissammenfatning-om-information-og-samtykke_2015.pdf"
+  ]
+ },
+ {
+  "id": "a18-0710",
+  "hvor": "naevn-ankenaevnet-for-patienterstatningen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i nævnets årsberetninger for 2023 og 2025. Siden oplyser ikke selv, hvordan nummeret er bygget op. I sager, der er endt ved domstolene, står nummeret også."
+ },
+ {
+  "id": "a18-0717",
+  "hvor": "naevn-det-psykiatriske-patientklagenaevn.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i nævnets årsberetninger for 2022, 2024 og 2025. Skrivemåden skifter mellem skråstreg og bindestreg og mellem to- og firecifret årstal."
+ },
+ {
+  "id": "a18-1315",
+  "hvor": "kilde-akkrediteringsraadet-afgoerelser.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: kun ophavsretsmærket i sidefoden. Egentlige vilkår for genbrug er ikke fundet på siderne om databasen, rådet, publikationer, cookies og persondata."
+ },
+ {
+  "id": "a18-2261",
+  "hvor": "kilde-biblioteksafgiftsnaevnets-kendelser.licens",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: kun ophavsretsmærket i sidefoden. Egentlige vilkår for genbrug er ikke fundet på nævnets side, presse-, cookie- eller ophavsretssiden på kum.dk."
+ },
+ {
+  "id": "a18-2388",
+  "hvor": "kilde-danske-beredskaber-arbejdsdokumenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "To dokumenter nævner regler, de bygger på (BR18 og dronereglerne), men ingen bestemmelse siger, at foreningen skal eller kan udstede dem. Datamodellen nævner ingen regel.",
+  "belaeg": [
+   {
+    "url": "https://danskeberedskaber.dk/wp-content/uploads/2024/09/Faelles-nationale-tilslutningsbetingelser-for-ABA-endelig-version-december-2021.pdf",
+    "citat": "Grundlaget for dette generelle dokument er, at det ved sin udarbejdelse relaterer sig til BR 18 og de bestemmelser, der er gældende her."
+   },
+   {
+    "url": "https://danskeberedskaber.dk/wp-content/uploads/2026/11/Beredskabernes-operationsmanual-ifm-statsflyvning-Version-1.1.pdf",
+    "citat": "Beredskabsloven og dronebekendtgørelsen giver redningsberedskaber mulighed for at flyve under reglerne for statsflyvning."
+   }
+  ],
+  "mangler": "En regel, som arbejdsdokumenterne samlet udgives efter.",
+  "soegt": [
+   "https://danskeberedskaber.dk/arbejdsdokumenter/",
+   "https://danskeberedskaber.dk/wp-content/uploads/2024/09/Faelles-nationale-tilslutningsbetingelser-for-ABA-endelig-version-december-2021.pdf",
+   "https://danskeberedskaber.dk/wp-content/uploads/2026/11/Beredskabernes-operationsmanual-ifm-statsflyvning-Version-1.1.pdf",
+   "https://danskeberedskaber.dk/wp-content/uploads/2024/05/Dansk-Beredskabs-Grunddatamodel-1.1.pdf"
+  ]
+ }
+]

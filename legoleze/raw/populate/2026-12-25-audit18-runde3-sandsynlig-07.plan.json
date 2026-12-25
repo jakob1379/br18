@@ -1,0 +1,472 @@
+[
+ {
+  "id": "a18-0911",
+  "hvor": "kilde-edpb-oss-register.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Art. 70, stk. 1, litra y, gælder afgørelser i sammenhængsmekanismen og bemærkningen om manglende bevis er taget ud. Rådets egen erklæring om registret nævner TEUF art. 15 og forordning 1049/2001 art. 12 som grundlag.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1106",
+  "hvor": "tilsyn-biskopperne.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er ministeriets side om biskoppen. Folkekirkens side beskriver én biskop i hvert stift og viser ingen fælles hjemmeside for biskopperne.",
+  "mangler": "En side, der er biskoppernes egen.",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/folkekirken/folkekirkens-organisation/stift/biskop",
+    "citat": "Biskoppen er den øverste gejstlige myndighed i stiftet."
+   },
+   {
+    "url": "https://www.folkekirken.dk/om-folkekirken/folkekirken-som-organisation/hvem-arbejder-i-kirken/biskoppen",
+    "citat": "Der er en biskop i hvert stift, og dermed 10 biskopper i Danmark og en i Grønland."
+   }
+  ],
+  "grunde": [
+   "Siden er ministeriets (skim.dk) om biskoppen; intet viser, at den er biskoppernes egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2985",
+  "hvor": "kant sty-trafik-bygge-og-boligstyrelsen|udsteder|vejl-ab18",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Retsinformation kalder ikke styrelsen udgiver; den står som udstedende myndighed. Et udvalg skrev AB 18, og styrelsen offentliggjorde betænkningen. Mindre sikker: ingen side siger ordret, at styrelsen har udstedt AB 18.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2979",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-almen-udlejning",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Journalnummeret viser ikke udgiveren. Styrelsens egen udgave siger, at styrelsen har skrevet og udgivet vejledningen.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0612",
+  "hvor": "vejl-fob-myndighedsguiden.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Påstanden siger, at der ingen hjemmel er. Hverken guidens side eller siden om ombudsmandens lovgrundlag siger noget om guidens grundlag.",
+  "mangler": "Et udsagn om, hvilken bestemmelse guiden bygger på, eller at den ingen har.",
+  "grunde": [
+   "Intet belæg; ingen tekst viser, at guiden er uden hjemmel, eller beskriver dens formål og indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0616",
+  "hvor": "vejl-henvisning-standarder.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen af styrelsens sider angiver vilkår for genbrug eller ophavsret.",
+  "mangler": "Sitets egne vilkår for genbrug eller ophavsret.",
+  "grunde": [
+   "Intet belæg; hverken vejledningens karakter eller den uafklarede stilling efter ophavsretslovens § 9 er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3122",
+  "hvor": "kant min-undervisning|udsteder|vejl-klager-over-mobning",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen ligger på uvm.dk uden angivet udgiver. Uvm.dk rummer også styrelsernes indhold, og kontakten på siden er Styrelsen for Undervisning og Kvalitet. Søgebudgettet var brugt op, så andre udgaver er ikke søgt.",
+  "mangler": "Et udsagn om, at Undervisningsministeriet har udstedt eller udgivet vejledningen.",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+    "citat": "Uvm.dk rummer også indhold fra ministeriets styrelser, Styrelsen for It og Læring og Styrelsen for Undervisning og Kvalitet."
+   }
+  ],
+  "grunde": [
+   "Intet citat viser, at Undervisningsministeriet har udstedt eller udgivet vejledningen; uvm.dk rummer også styrelsernes indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0629",
+  "hvor": "vejl-planloven-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Påstanden siger, at der ingen hjemmel er, og at ingen kræves. Det står ikke på nogen af siderne.",
+  "mangler": "Et udsagn om, at vejledningerne til planloven udstedes uden lovhjemmel.",
+  "grunde": [
+   "Intet belæg; ingen tekst siger, at vejledningerne er uden lovhjemmel eller henviser til planloven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2775",
+  "hvor": "org-trafikselskaber.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven viser opgaver, ikke dokumenttyper. Trafikselskabernes fælles side viser heller ingen dokumenter af de to typer.",
+  "mangler": "At trafikselskaberne udsteder dokumenter om takster og billetteringssystemer og om kontrolafgift og ekspeditionsgebyr.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+    "citat": "2) fastsættelse af takster og billetteringssystemer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/955",
+    "citat": "takster og billetteringssystemer for den trafik, der varetages af selskabet, herunder kontrolafgift"
+   }
+  ],
+  "grunde": [
+   "Teksterne viser opgaver og bestyrelsesbeslutninger, ikke udstedte dokumenttyper; ekspeditionsgebyr nævnes slet ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1615",
+  "hvor": "raad-folkeoplysningsudvalg.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven siger, at virksomheden inddrages ved udvalget før politik, budget og tilskudsregler, men nævner ingen udtalelse. Søgebudgettet var brugt op, så kommunale sider er ikke søgt.",
+  "mangler": "En udtalelse eller anden dokumenttype fra folkeoplysningsudvalget til kommunalbestyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1115",
+    "citat": "Kommunalbestyrelsen skal sikre, at den folkeoplysende virksomhed i kommunen inddrages ved det i stk. 2 nævnte udvalg i alle sammenhænge af generel betydning for denne virksomhed"
+   }
+  ],
+  "grunde": [
+   "Loven viser, at virksomheden inddrages ved udvalget, men ikke at udvalget afgiver en udtalelse til kommunalbestyrelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0445",
+  "hvor": "std-ds-418.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Uden belæg og taget ud: \"uregelmæssig\", 5. udgave med fire tillæg 1997-2000, betegnelsen 6. udgave, datoen 14/4 og bemærkningen om identifikatorer. Tilføjet: norm 1953, dansk standard 1986 og Till. 1:2020. Mindre sikker, fordi de ældre udgaver falder ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0456",
+  "hvor": "std-ds-en-1717.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Uden belæg og taget ud: \"uregelmæssig (følger CEN-revisioner)\", udgaven fra 2001 og oplysningen om 2. udgave og EN 1717:2000. Mindre sikker, fordi udgaven fra 2001 falder ud.",
+  "grunde": [
+   "Udgaven DS/EN 1717:2001 og koblingen til CEN-revisioner er skåret væk, uden at en side modsiger dem; finderen fandt dem blot ikke. Rækken begynder nu med 2002-udgaven og ligner en fuld historik. Det er en beskæring, ikke en rettelse."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-1260",
+  "hvor": "naevn-bibeskaeftigelsesnaevnet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er ministeriets side om nævnet. Den henviser til en side på domstol.dk, som afviser hentning og ikke er åbnet.",
+  "mangler": "En læst side, der viser nævnets egen hjemmeside.",
+  "belaeg": [
+   {
+    "url": "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/bibeskaeftigelsesnaevnet/",
+    "citat": "Nævnets sekretariatsopgaver varetages af Højesteret. https://www.domstol.dk/bibeskaeftigelsesnaevnet"
+   }
+  ],
+  "grunde": [
+   "Siden er Justitsministeriets om nævnet og henviser til domstol.dk; intet viser, at den er nævnets egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0251",
+  "hvor": "naevn-fredningsnaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretsloven. Ingen af nævnenes sider angiver vilkår.",
+  "mangler": "Nævnenes egne vilkår for genbrug, eller en kilde for at indholdet er uden ophavsret.",
+  "grunde": [
+   "Intet belæg; ingen tekst viser, at fredningsnævnenes indhold er ophavsretsfrit efter § 9."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0264",
+  "hvor": "naevn-klagenaevnet-for-udbud.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets side er en tom skal uden tekst, og Nævnenes Hus' sider angiver ingen vilkår for genbrug.",
+  "mangler": "Kilde for licens eller for, at afgørelserne er uden ophavsret.",
+  "grunde": [
+   "Intet belæg; hverken fravær af licens eller ophavsretlig status er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0321",
+  "hvor": "org-build-aau.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdien havde ingen kilde og sagde ikke, hvad der er beskyttet. Vilkårene i universitetets forskningsportal er sat ind; de gælder portalens publikationer, ikke hele build.aau.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0328",
+  "hvor": "org-danmarks-miljoeportal.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er et fællesoffentligt partnerskab og en selvstændig juridisk enhed. Årsrapporten fra 2019 nævner det daværende ministerium; ingen læst side viser ministeriet efter 3. juni 2026.",
+  "mangler": "Hvilket ministerium portalen hører under i dag, og at den er en offentlig virksomhed.",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab mellem kommunerne, regionerne og staten (repræsenteret ved Miljø- og Fødevareministeriet)."
+   },
+   {
+    "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+    "citat": "Danmarks Miljøportal er en selvstændig juridisk enhed."
+   }
+  ],
+  "grunde": [
+   "Årsrapporten fra 2019 viser hverken dagens ministerium, typen offentlig virksomhed eller aktuel status."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1408",
+  "hvor": "org-forsvarsakademiet.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "§ 8 c handler om klager og giver ikke akademiet en opgave. Den bestemmelse, der nævner akademiet og giver det en opgave, er § 5 i bekendtgørelse nr. 1231/2014. Den dækker kun masteruddannelsen.",
+  "tredje_citat": "2014-11-21 2014-11-26 2017-09-07 Valid 1231 Lovtidende A",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3135",
+  "hvor": "kant bek-forretningsorden-epidemikommissionen|hjemmel_for|raad-epidemikommissionen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen regulerer møder, indstillinger og sekretariat. Kommissionen er oprettet ved epidemiloven, ikke ved forretningsordenen.",
+  "mangler": "En bestemmelse i forretningsordenen, der opretter Epidemikommissionen eller giver den dens opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1295",
+    "citat": "I medfør af § 7, stk. 5, i epidemiloven, lov nr. 285 af 27. februar 2021, fastsættes: Formandens opgaver § 1. Formanden leder Epidemikommissionens møder."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/1295",
+    "citat": "§ 6. Epidemikommissionen yder så vidt muligt rådgivning og afgiver indstilling i enighed."
+   },
+   {
+    "url": "https://www.skim.dk/temaer/epidemikommissionen",
+    "citat": "Epidemikommissionens opgaver er fastsat i epidemiloven."
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen regulerer kun kommissionens arbejdsform; kommissionen er nedsat og har opgaver efter epidemiloven, ikke efter bekendtgørelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2936",
+  "hvor": "kant bek-gebyrer-godkendte-private-ankenaevn|hjemmel_for|org-godkendte-private-ankenaevn",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen fastsætter kun størrelsen af gebyrer, som nævnenes vedtægter allerede indeholder.",
+  "mangler": "En bestemmelse i BEK 928/2025, der opretter eller godkender de private ankenævn eller giver dem deres opgave.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/928",
+    "citat": "§ 1. De i medfør af vedtægterne for Ankenævnet for hotel, restaurant og turisme i § 25 fastsatte gebyrer udgør 3.000 kr."
+   },
+   {
+    "url": "https://naevneneshus.dk/om-os/oversigt-over-godkendte-private-ankenaevn/",
+    "citat": "Erhvervsministeren har i medfør af kapitel 3 i forbrugerklageloven godkendt en række private tvistløsningsorganer"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen fastsætter kun gebyrer; intet viser, at den opretter eller godkender nævnene eller giver dem opgaver."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3217",
+  "hvor": "kant bek-klage-over-a-kassernes-afgoerelser|hjemmel_for|vejl-klage-over-a-kassernes-afgoerelser",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen beskriver bekendtgørelsens regler, men kalder den ikke sin hjemmel. Teksten kunne bære typen henviser_til fra vejledningen til bekendtgørelsen; det er en beslutning for en person.",
+  "mangler": "Ord i vejledningen eller bekendtgørelsen, der gør BEK 471/2016 til hjemmel for VEJ 10078/2018.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2018/10078",
+    "citat": "I denne vejledning beskrives bekendtgørelsens regler."
+   }
+  ],
+  "grunde": [
+   "Vejledningen beskriver bekendtgørelsens regler, men ingen tekst nævner bekendtgørelsen som vejledningens hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-3218",
+  "hvor": "kant lov-plantesundhedsloven|hjemmel_for|bek-landbrugsstyrelsens-opgaver-og-befoejelser",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Indledningen nævner ikke loven. Retsinformation viser den kun på listen over lovgivning, forskriften vedrører. De fleste andre kanter med samme tekst i registeret er verificeret på den liste.",
+  "mangler": "En indledning eller bestemmelse, der gør plantesundhedsloven til hjemmel for BEK 1273/2017.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/1273",
+    "citat": "A20230105029 2023-07-10 Bekendtgørelse af lov om planter og plantesundhed m.v."
+   }
+  ],
+  "grunde": [
+   "Kun Retsinformations liste over vedrørende lovgivning; ingen indledning eller bestemmelse nævner loven som hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2877",
+  "hvor": "kant min-miljoe|udsteder|bek-miljoetilsyn",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bekendtgørelsen er underskrevet i Miljø- og Fødevareministeriet, ikke af en miljøminister. Navneændringen til Miljøministeriet er sat ind.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3225",
+  "hvor": "kant lov-almenboligloven|henviser_til|eu-dec-2025-2630",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sætningen står kun i bemærkningerne til lovforslag. Lovbekendtgørelse nr. 207/2026 nævner ikke afgørelsen.",
+  "mangler": "Et sted i almenboligloven, ikke i forarbejder, der nævner afgørelse (EU) 2025/2630.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/ft/202612L00086",
+    "citat": "Kommissionens afgørelse (EU) 2025/2630 af 16. december 2025 anerkender, at almene boligorganisationer ofte falder ind under definitionen af SGEI"
+   }
+  ],
+  "grunde": [
+   "Citatet står i bemærkningerne til et lovforslag; intet viser, at selve almenboligloven henviser til afgørelsen."
+  ],
+  "handling": "uaendret"
+ }
+]

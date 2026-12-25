@@ -1,0 +1,367 @@
+[
+ {
+  "id": "a18-2062",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "CVR-, EAN- eller journalnummer eller andet nummersystem for udvalget",
+  "soegt": [
+   "https://www.natud.dk/om-udvalget/sekretariatet",
+   "https://www.natud.dk/Media/638427350045634902/Bekendtgoerelse_om_forretningsorden_for_Udvalget_for_Forsoegsdyr_og_Alternativer.pdf",
+   "https://www.natud.dk/Media/638766804622970146/Referat af bestyrelsesmøde 4 februar 2025.pdf",
+   "https://www.natud.dk/Media/639131354151557947/Referat af bestyrelsesmøde 7 oktober 2025_FINAL.pdf",
+   "https://www.natud.dk/Media/638611223026395292/Udtalelse om dyrefri core-faciliteter.pdf",
+   "https://www.natud.dk/Media/638435063428093805/Anbefaling_vedr_antistoffer__2_.pdf",
+   "https://www.foedevarestyrelsen.dk/om-os/data-design-og-web/persondatabeskyttelse"
+  ],
+  "begrundelse": "Tre referater, fem udtalelser og rapporter samt forretningsordenen har hverken journal- eller mødenummer. CVR-nr. 62534516 på siden om persondata er Fødevarestyrelsens; intet knytter det til udvalget."
+ },
+ {
+  "id": "a18-0920",
+  "hvor": "sty-statsadvokaterne.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i årsrapporten for 2025: et fælles CVR-nummer. Udeladt: EAN-nummeret på webstedet, der står ved Rigsadvokaten, og journalnumre, som ikke er fundet."
+ },
+ {
+  "id": "a18-1626",
+  "hvor": "tilsyn-aeldretilsynet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet: PDF. De citerede filer er tilsynets egne dokumenter, vist på en kommunes websted. Formatet på plejeoversigten (plejeoverblikket.dk) er ikke set, fordi søgningen dér kræver script; HTML og API er derfor udeladt."
+ },
+ {
+  "id": "a18-1627",
+  "hvor": "tilsyn-aeldretilsynet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for Ældretilsyn Øst; fem tilbagemeldinger set med samme form. Nummerformen hos Ældretilsyn Nord og Syd er ikke set, og CVR- eller EAN-nummer er ikke fundet."
+ },
+ {
+  "id": "a18-1629",
+  "hvor": "tilsyn-aeldretilsynet.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Ingen fast frist fundet. BEK 831/2025 er mærket historisk, men gælder til 31/12/2026: BEK 1183/2026 § 16 ophæver den først 1. januar 2027 og gentager reglen i § 13."
+ },
+ {
+  "id": "a18-1117",
+  "hvor": "tilsyn-provstiudvalgene.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Noden er en gruppe, men har et fælles websted: BEK 435/2023 § 1, stk. 7, kræver konstitueringen offentliggjort på provsti.dk. Reglen om grupper uden eget websted er derfor ikke brugt; dommeren bør tage stilling."
+ },
+ {
+  "id": "a18-1118",
+  "hvor": "tilsyn-provstiudvalgene.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet med to eksempler; et tredje (Tryggevælde, 21263508) er set på provsti.dk. Noden er en gruppe, men har det fælles websted provsti.dk, så reglen om grupper uden eget websted er ikke brugt."
+ },
+ {
+  "id": "a18-1120",
+  "hvor": "tilsyn-provstiudvalgene.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet med eksempler; en fælles frist for referater er ikke fundet. Noden er en gruppe, men har det fælles websted provsti.dk, så reglen om grupper uden eget websted er ikke brugt."
+ },
+ {
+  "id": "a18-2701",
+  "hvor": "vejl-fredningsbestemmelser-2004.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, vejledningen er udstedt efter",
+  "soegt": [
+   "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+   "https://sgavmst.dk/publikationer"
+  ],
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+    "citat": "Vejledning om de nye fredningsbestemmelser i naturbeskyttelsesloven (lovbekendtgørelse nr. 884 af 18. august 2004) Udarbejdet af Miljøministeriet, Skov- og Naturstyrelsen 2004"
+   }
+  ],
+  "begrundelse": "Hele teksten er læst for ord om hjemmel, bemyndigelse og vejledningens status. Den nævner kun den lov, den forklarer."
+ },
+ {
+  "id": "a18-2702",
+  "hvor": "vejl-fredningsbestemmelser-2004.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af vejledningen",
+  "soegt": [
+   "https://sgavmst.dk/media/nmqhmxke/vejledning-om-de-nye-fredningsbestemmelser-i-nbl.pdf",
+   "https://sgavmst.dk/om-os",
+   "https://sgavmst.dk/publikationer",
+   "https://sgavmst.dk/kontakt",
+   "https://www.sgav.dk/cookies",
+   "https://www.sgav.dk/persondatabeskyttelse",
+   "https://mgtp.dk/"
+  ],
+  "begrundelse": "Ingen tekst om ophavsret, gengivelse eller genbrug i vejledningen, på styrelsens to websteder eller på ministeriets forside."
+ },
+ {
+  "id": "a18-2141",
+  "hvor": "vejl-klager-over-mobning.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af indhold på uvm.dk",
+  "soegt": [
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/om-uvm/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/aktiv-information/",
+   "https://uvm.dk/ministeriet/om-ministeriet/ministeriets-hjemmesider/",
+   "https://uvm.dk/ministeriet/om-ministeriet/behandling-af-personoplysninger/",
+   "https://uvm.dk/ministeriet/om-ministeriet/kontakt-ministeriet/"
+  ],
+  "begrundelse": "Ministeriets sider \"Om hjemmesiden\" og \"Aktiv information\" beskriver indhold og formål, men siger intet om ophavsret eller genbrug."
+ },
+ {
+  "id": "a18-2479",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som Guidelines for brugsmodeller udgives efter",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://bmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/lovstof",
+   "https://www.dkpto.dk/til-raadgivere",
+   "https://www.dkpto.dk/Media/639324029802959586/maal-og-resultatplan-2027_pvs.pdf",
+   "https://www.dkpto.dk/Media/639099572690559448/Årsrapport 2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://bmguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis brugsmodelloven og brugsmodelbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen."
+ },
+ {
+  "id": "a18-2480",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for artiklerne",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://bmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://bmguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx"
+  ],
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem."
+ },
+ {
+  "id": "a18-2481",
+  "hvor": "vejl-pvs-guidelines-brugsmodeller.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af Guidelines for brugsmodeller",
+  "soegt": [
+   "https://bmguidelines.dkpto.dk/",
+   "https://bmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/om-os",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.dkpto.dk/om-os/privatlivspolitik/cookie-politik"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines."
+ },
+ {
+  "id": "a18-2486",
+  "hvor": "vejl-pvs-guidelines-design.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som Guidelines for design udgives efter",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://deguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/lovstof",
+   "https://www.dkpto.dk/til-raadgivere",
+   "https://www.dkpto.dk/Media/639324029802959586/maal-og-resultatplan-2027_pvs.pdf",
+   "https://www.dkpto.dk/Media/639099572690559448/Årsrapport 2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://deguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis designloven og designbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen."
+ },
+ {
+  "id": "a18-2488",
+  "hvor": "vejl-pvs-guidelines-design.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for artiklerne",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://deguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://deguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx"
+  ],
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem."
+ },
+ {
+  "id": "a18-2489",
+  "hvor": "vejl-pvs-guidelines-design.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af Guidelines for design",
+  "soegt": [
+   "https://deguidelines.dkpto.dk/",
+   "https://deguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/om-os",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.dkpto.dk/om-os/privatlivspolitik/cookie-politik"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines."
+ },
+ {
+  "id": "a18-2476",
+  "hvor": "vejl-pvs-guidelines-patenter.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som Guidelines for patenter udgives efter",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://paguidelines.dkpto.dk/aendringer-i-guidelines.aspx",
+   "https://paguidelines.dkpto.dk/love-og-regler.aspx",
+   "https://paguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/lovstof",
+   "https://www.dkpto.dk/til-raadgivere",
+   "https://www.dkpto.dk/Media/639324029802959586/maal-og-resultatplan-2027_pvs.pdf",
+   "https://www.dkpto.dk/Media/639099572690559448/Årsrapport 2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://paguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i henholdsvis patentloven og patentbekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen."
+ },
+ {
+  "id": "a18-2477",
+  "hvor": "vejl-pvs-guidelines-patenter.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for artiklerne",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://paguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://paguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx"
+  ],
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem."
+ },
+ {
+  "id": "a18-2478",
+  "hvor": "vejl-pvs-guidelines-patenter.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af Guidelines for patenter",
+  "soegt": [
+   "https://paguidelines.dkpto.dk/",
+   "https://paguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/om-os",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.dkpto.dk/om-os/privatlivspolitik/cookie-politik"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines."
+ },
+ {
+  "id": "a18-2482",
+  "hvor": "vejl-pvs-guidelines-varemaerker.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, som Guidelines for varemærker udgives efter",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://vmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/lovstof",
+   "https://www.dkpto.dk/til-raadgivere",
+   "https://www.dkpto.dk/Media/639324029802959586/maal-og-resultatplan-2027_pvs.pdf",
+   "https://www.dkpto.dk/Media/639099572690559448/Årsrapport 2025.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://vmguidelines.dkpto.dk/",
+    "citat": "et levende værktøj, der indeholder en gennemgang af, hvordan reglerne i varemærkeloven og varemærkebekendtgørelsen fortolkes og udmøntes i Patent- og Varemærkestyrelsens praksis"
+   }
+  ],
+  "begrundelse": "Forsiden siger, hvilke regler artiklerne gennemgår, ikke en regel om at udgive dem. Styrelsens lovstof, mål- og resultatplan og årsrapport nævner heller ingen."
+ },
+ {
+  "id": "a18-2484",
+  "hvor": "vejl-pvs-guidelines-varemaerker.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for artiklerne",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://vmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://vmguidelines.dkpto.dk/alfabetisk-oversigt-over-artikler.aspx"
+  ],
+  "begrundelse": "Artiklerne vises kun med titel. Tallet i udskriftsadressen er ikke beskrevet som et nummersystem."
+ },
+ {
+  "id": "a18-2485",
+  "hvor": "vejl-pvs-guidelines-varemaerker.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug af Guidelines for varemærker",
+  "soegt": [
+   "https://vmguidelines.dkpto.dk/",
+   "https://vmguidelines.dkpto.dk/udskriv.aspx?mode=1&id=1053",
+   "https://www.dkpto.dk/om-os",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser",
+   "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+   "https://www.dkpto.dk/om-os/privatlivspolitik/cookie-politik"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.dkpto.dk/om-os/forretningsbetingelser/pvsonline",
+    "citat": "Kommerciel udnyttelse af PVSonline og anden benyttelse, der ligger ud over sædvanlig brug, må ikke ske uden forudgående tilladelse fra Patent- og Varemærkestyrelsen."
+   }
+  ],
+  "begrundelse": "Styrelsens egne vilkår gælder betaling, kurser og databasen PVSonline. Ingen af dem omfatter guidelines."
+ },
+ {
+  "id": "a18-1728",
+  "hvor": "kilde-lovregister-for-faeroeerne.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "En regel om, at lovregisteret skal udgives, eller under hvilken det udgives",
+  "soegt": [
+   "https://rigsombudsmanden.fo/rigsombuddet/rigsombudsmanden-paa-faeroeerne/",
+   "https://rigsombudsmanden.fo/publikationer/hvad-udgiver-vi/",
+   "https://rigsombudsmanden.fo/rigsombuddet/lovgivning-vedroerende-faeroeerne/",
+   "https://rigsombudsmanden.fo/rigsombuddet/lovgivning-vedroerende-faeroeerne/aftale-om-procedurer-i-forbindelse-med-kundgoerelse-af-retsregler-fra-rigsmyndighederne/",
+   "https://rigsombudsmanden.fo/media/wl0c2lqy/udgivet-lovregister-for-faeroeerne-2-kvt-2026.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://rigsombudsmanden.fo/rigsombuddet/rigsombudsmanden-paa-faeroeerne/",
+    "citat": "Årsberetning for Færøerne, der indeholder en ajourført beskrivelse af de færøske samfundsforhold, samt Lovregister for Færøerne."
+   }
+  ],
+  "begrundelse": "Rigsombuddet kalder registeret en af sine hovedopgaver, men nævner ingen regel. Aftalen om kundgørelse på Færøerne gælder Kundgørelsesbladet, ikke lovregisteret."
+ },
+ {
+  "id": "a18-1730",
+  "hvor": "kilde-lovregister-for-faeroeerne.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug eller ophavsret til lovregisteret",
+  "soegt": [
+   "https://rigsombudsmanden.fo/",
+   "https://rigsombudsmanden.fo/databeskyttelse/",
+   "https://rigsombudsmanden.fo/rigsombuddet/cookies/",
+   "https://rigsombudsmanden.fo/publikationer/",
+   "https://rigsombudsmanden.fo/publikationer/andre-udgivelser/",
+   "https://rigsombudsmanden.fo/publikationer/beretning/",
+   "https://rigsombudsmanden.fo/media/wl0c2lqy/udgivet-lovregister-for-faeroeerne-2-kvt-2026.pdf"
+  ],
+  "begrundelse": "Hverken webstedets sider eller registerets forord har en tekst om eftertryk, gengivelse, kildeangivelse eller ophavsret."
+ },
+ {
+  "id": "a18-2167",
+  "hvor": "raad-voksen-og-efteruddannelse.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i rådets egne breve og referater. Et EAN-nummer for rådet er ikke fundet."
+ }
+]

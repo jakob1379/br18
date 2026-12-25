@@ -1,0 +1,537 @@
+[
+ {
+  "id": "a18-0280",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF-oversigten og henvisningen til portalen er vist. Portalens sider med de enkelte afgørelser, som oversigten linker til, viser kun en tom side uden script.",
+  "mangler": "At nævnets afgørelser eller en liste over dem findes som HTML-tekst.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/planklagenaevnet/naevnets-praksis/",
+    "citat": "På afgørelsesportalen kan du finde både Planklagenævnets principielle afgørelser, som hedder ”PKNO” samt principielle afgørelser fra Natur- og Miljøklagenævnet, som hed ”NoMo”."
+   },
+   {
+    "url": "https://naevneneshus.dk/media/jwxhyxka/nomo-oversigt.pdf",
+    "citat": "Samlet oversigt over Natur- og miljøklagenævnets principielle afgørelser Nr. 1 – 185"
+   }
+  ],
+  "grunde": [
+   "Værdien HTML er ikke vist: portalsiderne med afgørelserne er ikke læst; kun PDF-oversigten og henvisningen til portalen ses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0281",
+  "hvor": "naevn-natur-og-miljoeklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken siden om nævnets praksis eller oversigten over dets afgørelser har vilkår om genbrug.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's generelle ordlyd vises; intet siger, at nævnets afgørelser eller materiale er omfattet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0290",
+  "hvor": "naevn-planklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets sider og årsberetningerne for 2022-2024 har ingen vilkår om ophavsret eller genbrug. Afgørelsesportalen vises ikke uden script.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Fraværet af licens står i ingen tekst; kun § 9's generelle ordlyd er citeret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0509",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Slutningen fra § 9 til styrelsens afgørelser og oplysningen om, at der ikke er fundet vilkår, er taget ud. I stedet står ophavsretsmærket i styrelsens publikationer og lovens egne ord.",
+  "tredje_citat": "Revideret april 2026 Vandområdeplanerne 2021-2027 efter genbesøget December 2025",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3192",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Styrelsen offentliggør afgørelserne på Danmarks Miljøportal, som har samme oplysninger om fredninger som fredningsnævnenes kort. Fredningsnævnene offentliggør også selv nye fredninger på deres hjemmeside.",
+  "grunde": [
+   "Intet siger, at styrelsen udgiver eller driver registeret (kortet på fredningsnaevn.dk). Siderne viser kun, at den offentliggør afgørelser på Danmarks Miljøportal, som har de samme oplysninger; koblingen er en slutning."
+  ],
+  "tredje_citat": "Klik på et af de skraverede fredningsområder på kortet for at få information om den pågældende fredning.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0534",
+  "hvor": "sty-kystdirektoratet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen kyst.dk, som direktoratet selv angiver i sin guide, viser i dag Miljøstyrelsens side »Kyster og klimatilpasning«, men siden nævner ikke direktoratet.",
+  "mangler": "En tekst på mst.dk, der siger, at siden er Kystdirektoratets.",
+  "belaeg": [
+   {
+    "url": "https://kyst.dk/",
+    "citat": "Forside Erhverv Kyster og klimatilpasning Kyster og klimatilpasning Genveje Særligt til kommuner"
+   },
+   {
+    "url": "https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf",
+    "citat": "Kystdirektoratet Højbovej 1 7620 Lemvig www.kyst.dk"
+   }
+  ],
+  "grunde": [
+   "Siden nævner ikke Kystdirektoratet, og uddraget viser ikke, at kyst.dk fører til netop mst.dk-adressen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0535",
+  "hvor": "sty-kystdirektoratet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Der findes vilkår for direktoratets data i Kystplanlægger; værdien sagde, at der ikke var fundet vilkår. Slutningen om direktoratets afgørelser er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0537",
+  "hvor": "sty-kystdirektoratet.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "hæv mærket",
+  "begrundelse": "Gældende bekendtgørelser lægger opgaver hos Kystdirektoratet under Miljøstyrelsen, og det traf afgørelse i eget navn 21/12/2026. Mod status taler Miljøstyrelsens nyhed af 4/9/2026: hele organisationen skal optræde som Miljøstyrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1368",
+    "citat": "Kommunalbestyrelsens afgørelser efter § 3 kan, for så vidt angår retlige spørgsmål, påklages til Kystdirektoratet under Miljøstyrelsen af de personer m.v., der er nævnt i § 7, stk. 1."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1368",
+    "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om bade- og bådebroer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Miljøministeriet Kystdirektoratet Bekendtgørelse om vurdering og risikostyring for oversvømmelser fra havet, fjorde eller andre dele af søterritoriet"
+   },
+   {
+    "url": "https://mst.dk/offentliggoerelser/strandbeskyttelse/2026/december/2026-48405-dispensation-til-minivaadomraade",
+    "citat": "21. december 2026 Kystdirektoratet giver dispensation efter naturbeskyttelseslovens § 65 b, stk. 1, jf. § 15, til det ansøgte."
+   },
+   {
+    "url": "https://mst.dk/nyheder/2026/september/miljoestyrelsen-samles-under-en-identitet",
+    "citat": "Samtidig bliver Kystdirektoratet, som organisatorisk har været en del af Miljøstyrelsen siden 2024, nu også en fuldt integreret del af styrelsens fælles identitet. Fremover vil hele organisationen derfor optræde under navnet Miljøstyrelsen."
+   }
+  ],
+  "grunde": [
+   "Intet efter 3/6-2026 viser Miljøministeriet; status aktiv svækkes af MST's nyhed 4/9-2026, at hele organisationen optræder som Miljøstyrelsen."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2872",
+  "hvor": "kant sty-kystdirektoratet|tilsyn|kommune-alle",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Direktoratet modtager planerne og afgør uenighed mellem kommuner. Intet sted kaldes det tilsyn, og efter kystbeskyttelsesloven § 19 påser kommunalbestyrelsen selv loven. BEK 894/2016 er gældende ifølge Retsinformation.",
+  "mangler": "Et udsagn om, at Kystdirektoratet fører tilsyn med kommunerne eller er kompetent myndighed over for dem.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/wuuknnh0/guide-til-oversvoemmelsesdirektivet-marts-2025_ny.pdf",
+    "citat": "Risikostyringsplanerne skal vedtages og afleveres til Kystdirektoratet med deadline den 22. oktober 2027. De sammenfattes derefter af Kystdirektoratet og indgives til EU Kommissionen den 22. december 2027."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/894",
+    "citat": "Såfremt der efter forhandling mellem de berørte kommunalbestyrelser ikke kan opnås enighed, om hvilke ændringer der skal foretages, forelægges sagen Kystdirektoratet, der træffer afgørelse om nødvendige ændringer."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/245",
+    "citat": "Kommunalbestyrelsen påser overholdelsen af denne lov og af de regler, der er udstedt efter loven, jf. dog stk. 2."
+   }
+  ],
+  "grunde": [
+   "Intet citat viser tilsyn: kun modtagelse og sammenfatning af planer og afgørelse ved uenighed; efter § 19 påser kommunalbestyrelsen selv loven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0548",
+  "hvor": "sty-naevnenes-hus.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Årsrapporten har et vilkår om citat; værdien sagde, at ingen licens var set. Den faglige vurdering af afgørelserne og bemærkningen om persondata er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0125",
+  "hvor": "kilde-dma.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Slutningen fra § 9 til afgørelser og tilsynsrapporter er taget ud. I stedet står DMA's egne vilkår for brug af data; de siger intet om ophavsret.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0142",
+  "hvor": "kilde-fob-database.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne om udtalelser, beretninger og henvisning til sager samt beretningen for 2025 har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Fraværet af licensvilkår står i ingen tekst, og intet citat handler om ombudsmandens materiale."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0166",
+  "hvor": "kilde-kommunale-dagsordener.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Dagsordenerne ligger på de enkelte kommuners og regioners websteder; der er ingen fælles side at åbne. Værdien er en juridisk vurdering.",
+  "mangler": "Noden er en gruppe uden eget websted: fælles vilkår for kommunale og regionale dagsordener, eller en tekst, der siger, at de er uden ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9 vises; intet om dagsordener, at bilag ofte er selvstændige bidrag eller indeholder persondata."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0196",
+  "hvor": "kommune-redningsberedskaber.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hvert redningsberedskab har sin egen side. Den anførte side hører til Beredskabsstyrelsen.",
+  "mangler": "Noden er en gruppe uden eget websted: siden er Beredskabsstyrelsens oversigt, ikke redningsberedskabernes egen.",
+  "grunde": [
+   "Intet belæg; siden er ifølge finderen Beredskabsstyrelsens, ikke redningsberedskabernes egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0197",
+  "hvor": "kommune-redningsberedskaber.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretslovens § 9; gruppen har ingen fælles side med vilkår.",
+  "mangler": "Noden er en gruppe uden eget websted: redningsberedskabernes egne vilkår for genbrug eller ophavsret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's generelle ordlyd vises; intet siger, at vedtægter og vedtagne planer er omfattet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0227",
+  "hvor": "min-samfundssikkerhed-og-beredskab.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets faste sider og regnskabet for 2025 har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Led om at vilkår for øvrigt indhold ikke er fundet er et fravær, som ingen tekst siger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0229",
+  "hvor": "min-statsministeriet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Pressesiden krediterer ophavsmænd til video og billeder, men siger intet om genbrug eller ophavsret til ministeriets tekster.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/presse/",
+    "citat": "Kreditering af multimediemateriale på Statsministeriets hjemmeside: Video fra pressemøderne er produceret af TV2|NEWS"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Led om at vilkår for øvrigt indhold ikke er fundet er et fravær, som ingen tekst siger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0233",
+  "hvor": "min-sundhed-og-kirke.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om hjemmesiden, presse- og publikationssiderne og regnskabet for 2025 har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Led om at vilkår for øvrigt indhold ikke er fundet er et fravær, som ingen tekst siger."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0234",
+  "hvor": "min-udenrigs.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun fotos i mediebiblioteket har et vilkår (redaktionel brug). Mediebibliotekets retningslinjer er ikke åbnet, og intet gælder tekster eller aktstykker.",
+  "mangler": "Ministeriets egne vilkår for andet end pressefotos; værdien om offentlige aktstykker bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://um.dk/om-os/kontakt/presse/",
+    "citat": "I forbindelse med redaktionel omtale kan der i mediebiblioteket downloades fotos til redaktionel brug. Retningslinjer skal altid følges."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "um.dk har vilkår for pressefotos, og fraværet af øvrige vilkår står i ingen tekst; kun § 9 bærer resten."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0235",
+  "hvor": "min-undervisning.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdien sagde, at der ikke var fundet vilkår på uvm.dk. Ministeriet har vilkår for skriftlige prøvesæt. Slutningen om ministeriets egne aktstykker er erstattet af lovens ord.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0267",
+  "hvor": "naevn-landinspektoernaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets sider og kendelse nr. 501 har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's generelle ordlyd vises; intet siger, at nævnets kendelser er omfattet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0303",
+  "hvor": "naevn-taksationsmyndighederne.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Sekretariatets sider har ingen vilkår om genbrug eller ophavsret; praksisportalen med kendelserne kunne ikke læses.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9's generelle ordlyd vises; intet siger, at kommissionernes kendelser er omfattet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0304",
+  "hvor": "ombud-folketingets-ombudsmand.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ombudsmandens faste sider og beretningen for 2025 har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Kildens egne vilkår for genbrug eller ophavsret; værdien bygger på en slutning fra ophavsretslovens § 9.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Intet citat handler om ombudsmandens materiale; anvendelsen af § 9 er kun slutning, og ændringslov 676/2024 vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2868",
+  "hvor": "kant ombud-folketingets-ombudsmand|tilsyn|naevn-beboerklagenaevn",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ombudsmanden har beboerklagenævn som emneord og en sag om valg til nævnet (FOB 2009 4-4), men undtager visse nævn, bl.a. huslejenævn. Beboerklagenævn nævnes ikke.",
+  "mangler": "Et officielt sted, der siger, at beboerklagenævn er omfattet af ombudsmandens virksomhed, eller at de er undtaget.",
+  "belaeg": [
+   {
+    "url": "https://www.ombudsmanden.dk/klage-til-ombudsmanden/foer-du-sender-din-klage",
+    "citat": "Visse nævn, der afgør tvister mellem private, selv om de i øvrigt betragtes som en del af den offentlige forvaltning – det gælder f.eks. hegnssyn, huslejenævn og Forbrugerklagenævnet."
+   },
+   {
+    "url": "https://www.ombudsmanden.dk/find-viden/offentliggjorte-fob-sager-og-sager-paa-offentlighedsportalen/alle-offentliggjorte-fob-sager-fra-1955-",
+    "citat": "2009 4-4 Valg til huslejenævn og beboerklagenævn. Officialprincippet. Notatpligt."
+   }
+  ],
+  "grunde": [
+   "Tilsyn med beboerklagenævn er ikke vist; § 7, stk. 3, og § 17, stk. 1, er ikke citeret, og nævnet nævnes kun i en sagstitel."
+  ],
+  "handling": "uaendret"
+ }
+]

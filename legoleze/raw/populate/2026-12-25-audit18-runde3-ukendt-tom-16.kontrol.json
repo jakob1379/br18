@@ -1,0 +1,41 @@
+[
+ {
+  "hvor": "rettelse kilde-certificerede-brandraadgivere-statikere.licens",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://certificering.sbst.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-foedevarestyrelsen-lovstof.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/1721",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof/vejledninger",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/lovstof",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

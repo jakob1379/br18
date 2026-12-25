@@ -1,0 +1,502 @@
+[
+ {
+  "id": "a18-1158",
+  "hvor": "org-ramboll-certificering.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet. Pligten til at opdatere databasen følger af bekendtgørelsen for certificeringsorganer; Rambølls egne sider siger intet om, hvor ofte de selv ajourføres. BEK 1255/2026 (i kraft 1. januar 2027) ændrer ikke § 10. Versionshistorik er ikke fundet.",
+  "grunde": [
+   "Citatet handler om Social- og Boligstyrelsens database, ikke om Rambølls egne sider eller dokumenter. Det er en pligt for alle certificeringsorganer; intet viser, hvor ofte Rambølls egen kilde opdateres."
+  ],
+  "tredje_citat": "Social- og Boligstyrelsen kan oprette en offentlig tilgængelig database, hvortil certificeringsorganerne skal indberette oplysninger om certificerede brandrådgivere og statikere",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0394",
+  "hvor": "plan-jordforurening-indsatsplaner.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for identifikatorer; kun Region Nordjyllands side er åbnet, ingen anden kilde eller søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0395",
+  "hvor": "plan-jordforurening-indsatsplaner.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Noden dækker alle regioners indsatsplaner; den anførte side er kun Region Nordjyllands.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for licens; kun Region Nordjyllands side er åbnet, ingen anden kilde eller søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0655",
+  "hvor": "sty-administrations-og-servicestyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Styrelsens egen side viser kun årsrapporter som dokumenttype; andre typer er ikke vist, og bindende virkning er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0497",
+  "hvor": "sty-dataforsyning-og-infrastruktur.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet for den dækkede periode: styrelsens årsrapporter 2016-2023 på efterfølgerens side. Ingen side siger, hvor ofte noget blev ajourført, så frekvens er fortsat ukendt.",
+  "grunde": [
+   "dmikg.dk-listen nævner ingen styrelse; de navngivne rapporter hentes fra cdn1.gopublic.dk, og intet viser, at dmikg.dk linker til dem."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0591",
+  "hvor": "sty-vurderingsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken styrelsens sider om aktiv information og presse eller Vurderingsportalens sider har vilkår for genbrug.",
+  "mangler": "styrelsens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1187",
+  "hvor": "vejl-bygge-anlaegsaffald-2019.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen beskriver sig selv som opslagsværk og angiver ingen bestemmelse; affaldsbekendtgørelsen og miljøbeskyttelsesloven nævner den ikke.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9139",
+    "citat": "Vejledningen er udarbejdet som et opslagsværk"
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det siger kun, at vejledningen er et opslagsværk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2754",
+  "hvor": "vejl-gratis-vaccination.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen gengiver BEK 1139/2025; bekendtgørelsen har ingen bestemmelse om en vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9956",
+    "citat": "Ifølge bekendtgørelse nr. 1139 af 17. september 2025 om gratis vaccination mod visse smitsomme sygdomme m.v., tilbydes gratis vaccination mod nedenstående sygdomme:"
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det siger kun, at vaccination tilbydes efter BEK 1139/2025."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2721",
+  "hvor": "vejl-kystbeskyttelse-fravigelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen angiver kun sit formål; hverken kysthabitatbekendtgørelsen eller kystbeskyttelsesloven har en bestemmelse om en vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/10023",
+    "citat": "Formålet med denne vejledning er at beskrive processen i forbindelse med habitatvurderinger og i særlige tilfælde fravigelse i relation til kystbeskyttelsesprojekter"
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det beskriver kun vejledningens formål."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2759",
+  "hvor": "vejl-registrering-af-behandlingssteder.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen siger, hvilke regler den præciserer, men ikke, hvad den er udstedt efter; den nyere bekendtgørelse 1057/2026 nævner ingen vejledning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9566",
+    "citat": "Denne vejledning præciserer reglerne i bekendtgørelse nr. 519 af 19. maj 2025 om registrering af, underretning om og tilsyn med offentlige og private behandlingssteder m.v."
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det siger kun, hvilke regler vejledningen præciserer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1721",
+  "hvor": "vejl-sager-vedroerende-faeroeerne.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hjemmestyreloven er grundlag for ordningen og angives ikke som hjemmel for vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9000",
+    "citat": "Hjemmestyreordningen blev etableret ved lov nr. 137 af 23. marts 1948 om Færøernes Hjemmestyre (hjemmestyreloven), som stadig er gældende."
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det omtaler hjemmestyrelovens ordning. Ingen anden kilde end vejledningens egen post er åbnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2708",
+  "hvor": "vejl-spildevand.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen beskriver spildevandsbekendtgørelsen uden at angive en hjemmel; den gældende bekendtgørelse nævner ikke vejledningen.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9568",
+    "citat": "Vejledningen er alene retningsgivende for fortolkningen af lovgivningen"
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det siger kun, at vejledningen er retningsgivende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2685",
+  "hvor": "vejl-stoej-vindmoeller.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Miljøbeskyttelseslovens § 14, stk. 1, lader ministeren angive støjniveau til vejledning, men vejledningen nævner ikke § 14, så koblingen ville være en egen slutning.",
+  "mangler": "hvilken bestemmelse vejledningen er udstedt efter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+    "citat": "Miljøministeren kan til vejledning for myndighederne angive kvalitetskrav til luft, vand og jord samt tilladeligt støjniveau."
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; § 14 nævner ikke denne vejledning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2665",
+  "hvor": "kilde-mst-bref.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Listen og styrelsens sider om styrelsen, publikationer, data og presse har ingen tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1308",
+  "hvor": "kilde-nvu-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken afgørelsessiden eller styrelsens pressesider har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1209",
+  "hvor": "kilde-patienterstatningen-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken arkivet eller siden om presse og nyheder har vilkår for genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0181",
+  "hvor": "kilde-regler-at-dk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forsiden og Arbejdstilsynets side om domme viser ingen domsnumre.",
+  "mangler": "et nummersystem for dommene med to eksempler eller en beskrivelse",
+  "grunde": [
+   "Intet belæg for et nummersystem for dommene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0182",
+  "hvor": "kilde-regler-at-dk.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden om hjemmesiden siger, hvem der står bag indholdet, men intet om genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/kommunikation/om-hjemmesiden/",
+    "citat": "Indholdet på at.dk er produceret af Arbejdstilsynet, her finder du også links til andre organisationers materialer."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om indholdsansvar på at.dk, ikke om vilkår for genbrug på regler.at.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1530",
+  "hvor": "kilde-resumedatabasen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets sider beskriver databasen uden at nævne en bestemmelse; kommunestyrelsesloven har ingen om offentliggørelse af ministeriets udtalelser.",
+  "mangler": "en regel om, at ministeriets afgørelser og udtalelser offentliggøres, knyttet til databasen",
+  "belaeg": [
+   {
+    "url": "https://www.resumedatabase.im.dk/",
+    "citat": "Databasen indeholder afgørelser, udtalelser og notater m.v. fra ministeriet om kommunale og regionale forhold fra 1961 og frem."
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det beskriver kun databasens indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1531",
+  "hvor": "kilde-resumedatabasen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken databasens forside eller ministeriets sider om den har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2161",
+  "hvor": "kilde-reu-udtalelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken udtalelsessiden eller siden om ministeriets hjemmesider og cookies har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0679",
+  "hvor": "kilde-skm-databasen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet, kun for Skatterådets afgørelser. For domme, styresignaler, SKM-meddelelser og Landsskatterettens afgørelser er der ikke fundet en regel knyttet til denne kilde. Teksten i § 15 er citeret fra skrivelsen, da kopien af BEK 1035/2005 kun har metadata.",
+  "tredje_citat": "info.skat.dk er én af Skatteforvaltningens digitale indgange til juridiske informationer og driftsmeddelelser",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0680",
+  "hvor": "kilde-skm-databasen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken kildens sider på info.skat.dk eller Skatteforvaltningens sider om sig selv og presse har vilkår for genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0686",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Tre enkelte afgørelser viser dato og titel, men intet nummer.",
+  "mangler": "et nummersystem for afgørelser og domme",
+  "belaeg": [
+   {
+    "url": "https://spillemyndigheden.dk/afgoerelser-og-domme/boede-til-festjyden-for-overtraedelse-af-spilleloven",
+    "citat": "18-12-2026 Bøde til Festjyden for overtrædelse af spilleloven"
+   }
+  ],
+  "grunde": [
+   "Citatet viser dato og titel på en afgørelse, intet nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0687",
+  "hvor": "kilde-spillemyndigheden-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken afgørelsessiden eller siderne om publikationer, pressepolitik og opgaveskrivning har tekst om ophavsret eller genbrug.",
+  "mangler": "kildens egne vilkår for genbrug eller ophavsret",
+  "grunde": [
+   "Intet belæg for kildens vilkår for genbrug eller ophavsret."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2745",
+  "hvor": "kilde-spillemyndigheden-juridisk-vejledning.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningens sider fortæller, hvor den kommer fra, men nævner ingen bestemmelse; spilleloven har ingen om at udgive den.",
+  "mangler": "en regel om, at vejledningen om spil udgives",
+  "belaeg": [
+   {
+    "url": "https://info.skat.dk/data.aspx?oid=2111779",
+    "citat": "teksten i afsnit J.A Spil i Den juridiske vejledning blev flyttet til en selvstændig juridisk vejledning om spil på oversigten over de juridiske vejledninger"
+   }
+  ],
+  "grunde": [
+   "Citatet angiver ikke hjemmel eller hjemmelsværdien; det siger kun, at teksten blev flyttet til en selvstændig vejledning."
+  ],
+  "handling": "uaendret"
+ }
+]

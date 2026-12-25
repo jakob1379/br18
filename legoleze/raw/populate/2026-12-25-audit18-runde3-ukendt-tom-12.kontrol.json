@@ -1,0 +1,51 @@
+[
+ {
+  "hvor": "rettelse kilde-frekvensregistret.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/500",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/500",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://digst.dk/tele/frekvenser/frekvenstilladelser/generelt-om-tilladelser/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://frekvensregistret.dk/Search/Search.aspx",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/500",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1036",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-koebenhavn-borgerraadgiver-beretninger.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.kk.dk/om-kommunen/borgerraadgiveren/borgerraadgiverens-udgivelser/aarsberetninger",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

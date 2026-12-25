@@ -1,0 +1,36 @@
+[
+ {
+  "hvor": "rettelse org-dipd.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://dipd.dk/om-dipd/hvem-vi-er",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://dipd.dk/om-dipd/hvem-vi-er",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-garantifonden-for-skadesforsikringsselskaber.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skadesgarantifonden.dk/om-os/aarsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skadesgarantifonden.dk/om-os/aarsrapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]
