@@ -6950,5 +6950,248 @@
   "belaeg": [],
   "batch": "haand",
   "grund": "Nævnets hjemmel og dokumenttyper beskriver andeninstansbevillingen."
+ },
+ {
+  "note": "p422",
+  "element": "kilde-arbejdsretten-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste[0].note",
+  "fra": "Arbejdsretten og tjenestemandsretterne",
+  "til": "Arbejdsretten og tjenestemandsretterne. Arbejdsrettens domme kan fuldbyrdes som andre domme (arbejdsretslovens § 34, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "citat": "Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger samt afgørelser truffet ved mæglings-, organisations- og fællesmøder samt af faglige voldgiftsretter, herunder afskedigelsesnævn, kan fuldbyrdes efter retsplejelovens regler om fuldbyrdelse af domme."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kilderne viste kun, at afgørelserne findes og offentliggøres; at de kan fuldbyrdes som domme, står i arbejdsretslovens § 34, stk. 1, som ikke nævner tjenestemandsretterne. Sikkerheden er uændret sandsynlig."
+ },
+ {
+  "note": "p422",
+  "element": "kilde-arbejdsretten-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste[1].note",
+  "fra": "Faglige voldgiftsretter og Afskedigelsesnævnet",
+  "til": "Faglige voldgiftsretter og Afskedigelsesnævnet. Kendelserne kan fuldbyrdes som domme (arbejdsretslovens § 34, stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "citat": "Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger samt afgørelser truffet ved mæglings-, organisations- og fællesmøder samt af faglige voldgiftsretter, herunder afskedigelsesnævn, kan fuldbyrdes efter retsplejelovens regler om fuldbyrdelse af domme."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kilderne viste kun, at afgørelserne findes og offentliggøres; at de kan fuldbyrdes som domme, står i arbejdsretslovens § 34, stk. 1, som ikke nævner tjenestemandsretterne. Sikkerheden er uændret sandsynlig."
+ },
+ {
+  "note": "p422",
+  "element": "kilde-arbejdsretten-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+   "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf"
+  ],
+  "til": [
+   "https://arbejdsretten.dk/media/q0ldvvn3/aarsberetning-2025.pdf",
+   "https://fho.dk/wp-content/uploads/2021/09/afskedigelsesnaevnets-forretningsorden.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/705"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/705",
+    "citat": "Arbejdsrettens domme, afgørelser efter § 16, stk. 3, og beslutninger om sagsomkostninger samt afgørelser truffet ved mæglings-, organisations- og fællesmøder samt af faglige voldgiftsretter, herunder afskedigelsesnævn, kan fuldbyrdes efter retsplejelovens regler om fuldbyrdelse af domme."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kilderne viste kun, at afgørelserne findes og offentliggøres; at de kan fuldbyrdes som domme, står i arbejdsretslovens § 34, stk. 1, som ikke nævner tjenestemandsretterne. Sikkerheden er uændret sandsynlig."
+ },
+ {
+  "note": "p200",
+  "element": "naevn-pressenaevnet",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Klagevej (medieansvarsloven § 34 stk. 2): klage rettes til mediet selv eller direkte til nævnet inden 12 uger; mediets afgørelse kan indbringes for nævnet. Klager over DR, TV 2/DANMARK A/S og de regionale TV 2-virksomheder skal dog indgives til disse inden 12 uger efter offentliggørelsen; deres afgørelse kan inden 12 uger indbringes for nævnet (§ 34, stk. 3).",
+  "til": "Klagevej (medieansvarslovens § 34, stk. 2 og 3): klage rettes til mediet selv eller direkte til nævnet senest 12 uger efter offentliggørelsen; mediets afgørelse kan indbringes for nævnet senest 12 uger efter, at den er kommet frem til klageren. Klager over DR, TV 2/DANMARK A/S og de regionale TV 2-virksomheder skal dog indgives til disse senest 12 uger efter offentliggørelsen; deres afgørelse kan indbringes for nævnet senest 12 uger efter, at den er kommet frem til klageren (§ 34, stk. 3).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+    "citat": "I begge tilfælde er klagefristen 12 uger efter offentliggørelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+    "citat": "Massemediets afgørelse kan senest 12 uger efter, at den er kommet frem til klageren, indbringes for Pressenævnet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/914",
+    "citat": "De pågældende virksomheders afgørelse kan senest 12 uger efter, at afgørelsen er kommet frem til klageren, indbringes for Pressenævnet."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Den anden frist på 12 uger regnes fra, at afgørelsen er kommet frem til klageren, ikke fra offentliggørelsen."
+ },
+ {
+  "note": "p097",
+  "element": "naevn-teleklagenaevnet|klageinstans|sty-digitaliseringsstyrelsen",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": " Radioudstyrslovens § 45, stk. 1, giver samme klagevej.",
+  "til": "",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Radioudstyrslovens § 45, stk. 1, nævner Styrelsen for Dataforsyning og Infrastruktur og ikke Digitaliseringsstyrelsen, og loven var ikke kilde på den verificerede relation. Klagevejen efter loven står som sandsynlig på lov-radioudstyrsloven|hjemmel_for|sty-digitaliseringsstyrelsen."
+ },
+ {
+  "note": "p162",
+  "element": "kilde-ean-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "opdatering.versionshistorik",
+  "fra": "nævnets side lister årsberetninger for 2019 til 2025; beretningen for 2018 ligger også som PDF",
+  "til": "nævnets side linker til årsberetninger som PDF for 2018 til 2024; en post for 2025 står på siden uden link",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/",
+    "citat": "<a rel=\"noopener\" href=\"\" target=\"_blank\" title=\"Årsberetning 2025\">Årsberetning 2025 (pdf)</a>"
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/",
+    "citat": "<a rel=\"noopener\" href=\"/media/vdddeaw0/aarsberetning-ean-2018.pdf\" target=\"_blank\" title=\".pdf\"><span></span></a>"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Posten for 2025 har et tomt link, og siden linker til beretningen for 2018 med et link uden synlig tekst."
+ },
+ {
+  "note": "p276",
+  "element": "lov-vandloebsloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Ressort: min-natur-og-dyrevelfaerd (BEK nr. 713 af 25/08/2026, udstedt i medfør af loven, står under Ministeriet for Natur og Dyrevelfærd).",
+  "til": "Ressort: Ministeriet for Natur og Dyrevelfærd (sandsynlig). BEK nr. 713 af 25/08/2026, udstedt i medfør af loven, står under ministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/713",
+    "citat": "<Ministry>Ministeriet for Natur og Dyrevelfærd</Ministry>"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Bekendtgørelsen viser ressorten for regler efter loven og ikke for loven selv; relationen fra ministeriet er sandsynlig."
+ },
+ {
+  "note": "p169",
+  "element": "naevn-erhvervsankenaevnet|klageinstans|lta-2011-456",
+  "aendring": "katalog",
+  "felt": "raw/populate/2026-12-17-foraeldede-kanter.tsv",
+  "fra": "",
+  "til": "ny række",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kanten er kun i kataloget og fjernes med listen over forældede kanter. Loven er ophævet i sin helhed."
+ },
+ {
+  "note": "p169",
+  "element": "meta.begraensninger",
+  "aendring": "konsistens",
+  "felt": "Senere ændringer er kun delvist fulgt",
+  "fra": "er taget ud af listen igen 2026-12-20, fordi to blinde dommere ikke begge bekræftede den)",
+  "til": "var ude af listen fra 2026-12-20, fordi to blinde dommere ikke begge bekræftede den, og er sat ind igen 2026-12-25 (JGA-623), efter at det er afklaret, at lovbekendtgørelse nr. 333 af 2013 bekendtgør loven)",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p169",
+  "element": "meta.begraensninger",
+  "aendring": "konsistens",
+  "felt": "Senere ændringer er kun delvist fulgt",
+  "fra": "og rækken er taget ud af listen (9 rækker i 7 dokumenter).",
+  "til": "og rækken er taget ud af listen (9 rækker i 7 dokumenter; 10 i 7 fra 2026-12-25 med Erhvervsankenævnets række).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p169",
+  "element": "meta.begraensninger",
+  "aendring": "konsistens",
+  "felt": "Senere ændringer er kun delvist fulgt",
+  "fra": "er ikke mærket; kun to af dens tre kanter er fjernet.",
+  "til": "er ikke mærket; dens tre kanter er fjernet efter listen.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p169",
+  "element": "meta.metode",
+  "aendring": "konsistens",
+  "felt": "Dommene over de nye kanter",
+  "fra": "kanten står igen, ved siden af to rettede kanter på samme lov (se huller).",
+  "til": "kanten stod igen, ved siden af to rettede kanter på samme lov, til rækken blev sat ind igen 2026-12-25 (JGA-623), efter at det er afklaret, at lovbekendtgørelse nr. 333 af 2013 bekendtgør loven (se huller).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p169",
+  "element": "meta.evaluering",
+  "aendring": "konsistens",
+  "felt": "tekst",
+  "fra": "og leddet står som kan-ikke-afgoeres uden for tallet.",
+  "til": "og leddet står som kan-ikke-afgoeres uden for tallet; rækken er sat ind igen 2026-12-25 (JGA-623), efter at det er afklaret, at lovbekendtgørelse nr. 333 af 2013 bekendtgør loven, og leddet er ikke dømt på ny.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p169",
+  "element": "Lov nr. 456 af 2011 står som gældende i registerets dokumentfortegnelse, selv om den er ophævet",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "At Erhvervsankenævnet er klageinstans (§ 220), er derfor forældet på samme grundlag som tilsynet og domstolsprøvelsen, der er fjernet fra registeret.",
+  "til": "Klageadgangen til Erhvervsankenævnet (§ 220), tilsynet og domstolsprøvelsen er derfor forældede og er alle fjernet fra registeret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/597",
+    "citat": "Den gældende lov om investeringsforeninger m.v., jf. lovbekendtgørelse nr. 333 af 20. marts 2013, ophæves den 22. juli."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
  }
 ]

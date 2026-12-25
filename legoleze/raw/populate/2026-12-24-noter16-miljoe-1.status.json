@@ -1,7 +1,8 @@
 [
  {
   "id": "p104",
-  "udfald": "rettet",
+  "udfald": "delvist",
+  "udfald_ved_levering": "rettet",
   "paastande": [],
   "forslag": [
    0,
@@ -11,7 +12,8 @@
  },
  {
   "id": "p207",
-  "udfald": "rettet",
+  "udfald": "staar",
+  "udfald_ved_levering": "rettet",
   "paastande": [],
   "forslag": [
    2
@@ -48,7 +50,8 @@
  },
  {
   "id": "p270",
-  "udfald": "rettet",
+  "udfald": "staar",
+  "udfald_ved_levering": "rettet",
   "paastande": [
    "rettelse lov-miljoevurderingsloven.identifikatorer"
   ],
