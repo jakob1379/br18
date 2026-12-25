@@ -25,6 +25,7 @@ RAEKKEFOELGE = [
     ),
 ]
 KUN_NAEVNT = "Nævnt sammen med"
+FAST_BEGRUNDELSE = "Retsinformation fører forskriften blandt dem, der implementerer direktivet."
 UDLEDTE_METODER = {etiket("metode", "haiku"), etiket("metode", "arvet")}
 REGELNODER = {"lov", "bekendtgørelse", "regulativ", "teknisk-forskrift", *EU_TYPER}
 ANKER = re.compile(r'(?:\{ ?#|\bid=")(p\d[\w-]*)')
@@ -127,6 +128,9 @@ def forklaring(data: Data, kanter: Collection[dict]) -> str:
         dele.append(f"En række, der kun er {' eller '.join(metoder_uden_kilde)}, har ingen kilde.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
         dele.append(f"En række uden kilde bygger {'ellers ' if metoder_uden_kilde else ''}på dokumentets egen side på Retsinformation.")
+    if any(FAST_BEGRUNDELSE in k["begrundelser"] for k in kanter):
+        alle = all(FAST_BEGRUNDELSE in k["begrundelser"] or egne_begrundelser(k) for k in kanter)
+        dele.append(f"{'Rækker uden begrundelse' if alle else 'Nogle rækker'} bygger på, at Retsinformation fører forskriften blandt dem, der gennemfører direktivet.")
     return " ".join(dele)
 
 
@@ -184,10 +188,14 @@ def gyldig_fra(kant: dict) -> list[str]:
 
 
 def begrundelse(data: Data, kant: dict, fra: str) -> str:
-    tekster = [*kant["begrundelser"], *filter(None, [kant.get("kilde_note")])]
-    if not tekster:
+    if not (tekster := egne_begrundelser(kant)):
         return ""
     return md.foldet("Begrundelse", "".join(f"<p>{data.prosa(tekst, fra)}</p>" for tekst in tekster))
+
+
+def egne_begrundelser(kant: dict) -> list[str]:
+    """Den faste sætning om direktivet står én gang over rækkerne i stedet for under hver af dem."""
+    return [tekst for tekst in [*kant["begrundelser"], kant.get("kilde_note")] if tekst and tekst != FAST_BEGRUNDELSE]
 
 
 def metoder(kant: dict) -> str:

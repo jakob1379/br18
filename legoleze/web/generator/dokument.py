@@ -80,11 +80,12 @@ def advarsel(data: Data, dok: dict, fra: str) -> str:
 
 def oplysninger(data: Data, dok: dict, fra: str) -> str:
     udsteder = dok["udstedt_af"]
+    navn = udstedernavn(udsteder)
     raekker = [
         ("Type", etiket("dokumenttype", dok["type"])),
         ("Udstedt", md.dato(udstedt(dok)) or "Ikke angivet"),
         ("Ressort", ressort(data, dok, fra)),
-        ("Udstedt af", paastand(md.esc({"ukendt": "Ukendt"}.get(udsteder["vaerdi"], udsteder["vaerdi"])), udsteder["sikkerhed"], etiket("metode", udsteder["metode"]), fra)),
+        ("Udstedt af", paastand(md.esc(navn), udsteder["sikkerhed"], etiket("metode", udsteder["metode"]), fra)),
         ("Emne", emne(data, dok, fra)),
     ]
     if dok["territorium"] != "DK":
@@ -92,6 +93,14 @@ def oplysninger(data: Data, dok: dict, fra: str) -> str:
     if ikraft := [d for d, metode in data.aendret_af(dok["id"]) if relationer.saetter_i_kraft(d, metode)]:
         raekker.append(("Sat i kraft ved", "<br>".join(lister.raekke(data, d["id"], fra) for d in ikraft)))
     return "\n".join([f"## Oplysninger {md.SKJUL}", "", "| Felt | Oplysning |", "|---|---|", *(f"| {felt} | {vaerdi} |" for felt, vaerdi in raekker)])
+
+
+def udstedernavn(udsteder: dict) -> str:
+    """Et bogstavpræfiks, som flere ministerier har brugt, fastslår ikke, hvem af dem der udstedte dokumentet."""
+    navne = udsteder["vaerdi"].split(" / ")
+    if udsteder["metode"] == "praefiks-manuel" and len(navne) > 1:
+        return f"Ikke fastslået: {', '.join(navne[:-1])} eller {navne[-1]}"
+    return {"ukendt": "Ukendt"}.get(udsteder["vaerdi"], udsteder["vaerdi"])
 
 
 def emne(data: Data, dok: dict, fra: str) -> str:
