@@ -13,7 +13,8 @@ med og uden registry-node og vejledninger. RUNDER giver frø og antal pr. runde,
 Runde 1 er brugt til at finde og rette fejl i udtrækkene; en senere runde er trukket bagefter, og dens første måling gemmes af maal i
 dk-regulering/eval/kontrol-<runde>.json, før noget rettes efter den. En opgave er dokumentets indledning og fodnoter og, for en
 forskrift, de paragraffer der matcher SOEG (klage og tilsyn), for en vejledning tekstens første BEGYNDELSE tegn. Annotatoren ser hverken
-katalog eller registry.
+katalog eller registry. Fodnoter og paragraffer står hele. I runde 1-4 blev de først vist klippet ved 3000 og 1500 tegn; de klippede opgaver fik deres fulde tekst 2026-12-25,
+og udtaget og de første målinger er uændrede.
 
 saml beholder kun de led, hvis citat står ordret i opgaven, hvis nummer og år står i citatet, og hvis paragraffer står i indledningen;
 resten tælles som frafald. dk-regulering/eval/rettelser.json retter facit efter gennemsyn af en afvigelse: {id: {felt: [led], "fjern":
@@ -75,7 +76,7 @@ UDE = "holdt ude"
 AENDRING = {"omdoebt": ("navneskift, gennemgående eller i nævnte paragraffer", "kanter"), "indledning": ("ny eller ændret indledning", "forskrifter"), "titelfodnote": ("ny, ændret eller ophævet titelfodnote", "forskrifter"),
             "laeser": ("læserens rettelser 2026-11-27 (JGA-201 og JGA-203) og 2026-12-20 (JGA-554)", "kanter"), "kant": ("ny paragraf på en klageinstans-kant fra en nyhentet forskrifts egen tekst (JGA-300 og JGA-563)", "paragraffer")}
 SOEG = re.compile(r"klage|indbring|\banke|tilsyn|\bkontrol|\bpåse", re.IGNORECASE)  # runde 1 og 2 blev trukket med "kontrolmyndighed" i stedet for "kontrol", runde 1-3 uden "påse"
-BEGYNDELSE, LOFT = 10000, 1500
+BEGYNDELSE = 10000
 EU = {"direktiv": "dir", "forordning": "reg", "afgørelse": "dec", "beslutning": "dec"}
 FELTER = ("hjemmel", "eu", "klage", "tilsyn", "henviser")
 STIKPROEVE = (20261121, 100)
@@ -109,11 +110,11 @@ def flad(s: str) -> str:
 def opgave(d: dict, xml: str, vejledning: bool) -> str:
     u = T.udtraek(xml)
     dele = [f"ID: {d['id']}\nTITEL: {d['navn']}\nTYPE: {d['type']}", "== INDLEDNING ==\n" + (u.get("praeambel") or "(ingen)"),
-            "== FODNOTER ==\n" + ("\n".join(n[:LOFT * 2] for n in u.get("noter", [])) or "(ingen)")]
+            "== FODNOTER ==\n" + ("\n".join(u.get("noter", [])) or "(ingen)")]
     if vejledning:
         dele.append(f"== TEKSTENS BEGYNDELSE (første {BEGYNDELSE} tegn) ==\n" + T.tekst(xml)[:BEGYNDELSE])
     else:
-        fund = [f"[{p or 'uden betegnelse'}] {flad(t)[:LOFT]}" for p, t in T.afsnit(xml) if SOEG.search(t)]
+        fund = [f"[{p or 'uden betegnelse'}] {flad(t)}" for p, t in T.afsnit(xml) if SOEG.search(t)]
         dele.append("== BESTEMMELSER OM KLAGE OG TILSYN ==\n" + ("\n".join(fund) or "(ingen)"))
     return "\n\n".join(dele) + "\n"
 
@@ -540,6 +541,10 @@ def selftest() -> None:
     opg = opgave({"id": "lta-2020-9", "navn": "Bekendtgørelse om æbler", "type": "bekendtgørelse"}, xml, False)
     assert "[§ 9] § 9. Æblestyrelsens afgørelser" in opg and "Æbler er frugt" not in opg and "gennemfører direktiv 2010/31/EU" in opg.split("== FODNOTER ==")[1]
     assert "TEKSTENS BEGYNDELSE" in opgave({"id": "retsinfo-1", "navn": "V", "type": "vejledning"}, xml, True)
+    langt = opgave({"id": "lta-2020-9", "navn": "Bekendtgørelse om æbler", "type": "bekendtgørelse"}, xml.replace("gennemfører direktiv", "gennemfører " + "dele af " * 500 + "direktiv")
+                   .replace("Æblestyrelsens afgørelser", "Klagen er skriftlig. " * 200 + "Æblestyrelsens afgørelser"), False)
+    led, frafald = kontrol({"eu": [{"type": "direktiv", "aar": 2010, "nr": 31, "citat": "direktiv 2010/31/EU om æbler"}], "klage": [{"klageinstans": "Frugtklagenævnet", "citat": "kan påklages til Frugtklagenævnet"}]}, langt)
+    assert len(led["eu"]) == len(led["klage"]) == 1 and not frafald
     svar = {"hjemmel": [{"type": "lovbekendtgørelse", "nr": 7, "aar": 2020, "bestemmelser": ["§ 5, stk. 2", "§ 16 C", "§ 44"], "citat": "lovbekendtgørelse nr. 7 af 1. januar 2020"},
                         {"type": "lov", "nr": 8, "aar": 2020, "bestemmelser": [], "citat": "lovbekendtgørelse nr. 7 af 1. januar 2020"},
                         {"type": "lov", "nr": 7, "aar": 2020, "bestemmelser": [], "citat": "lov nr. 7 af 1. januar 2020 om pærer"}],
