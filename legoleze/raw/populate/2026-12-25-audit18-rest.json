@@ -4240,5 +4240,75 @@
   "hvor": "org-kl.identifikatorer",
   "handling": "sidefund",
   "grund": "Kontrollanten mente, at citaterne bærer påstanden, men læseren regnede den ikke for fundet, og ingen anden læser har set på den. Værdi og mærke er uændrede."
+ },
+ {
+  "id": "udsteder-21",
+  "batch": "udsteder",
+  "hvor": "kant sty-geodatastyrelsen|udsteder|kilde-datafordeleren",
+  "handling": "afvist-anden-laeser",
+  "grund": "At fjerne kanten er rigtigt, men kantens sidste sætning går tabt: »Geodatastyrelsen deltager i overgangen til den nye Datafordeler«. Den er ikke med under bevar og står ikke andre steder i registeret. Desuden nævner planens citater ikke Geodatastyrelsen eller Matriklen. Ret: tilføj sætningen til noten med citatet fra styrelsens årsrapport 2025 (»har GST bidraget til overgangen til en moderniseret datafordeler«), og forlæng citatet fra datafordeler.dk, så Geodatastyrelsen er med."
+ },
+ {
+  "id": "udsteder-23",
+  "batch": "udsteder",
+  "hvor": "kant region-alle|udsteder|kilde-dk-jord",
+  "handling": "afvist-anden-laeser",
+  "grund": "At fjerne kanten er rigtigt, men den nye note siger, at regionerne »udsteder jordforureningsattester«. Intet citat viser det, BEK 658/2014 nævner ikke attester, og planen skriver selv, at det ikke er læst igen. Den attest, der ligger i cachen (Tønder, 5213558), er dannet af Danmarks Miljøportal. Ret: skriv kun, at regionerne indberetter afgørelserne om kortlægning til DKjord (§ 3), eller find et citat fra en regions egen attest."
+ },
+ {
+  "id": "udsteder-26",
+  "batch": "udsteder",
+  "hvor": "kant kommune-alle|udsteder|kilde-dma",
+  "handling": "afvist-anden-laeser",
+  "grund": "At fjerne kanten er rigtigt, men kanten siger tilsynsrapporter og godkendelser, mens noten kun nævner tilsynsrapporter. At kommunerne offentliggør godkendelser i DMA, går dermed tabt. Oplysningen er rigtig: et dokument på dma.mst.dk siger »Miljøgodkendelser, revurderinger og miljøtilsyn offentliggøres på Miljøstyrelsens hjemmeside Digital Miljø Administration (DMA)«. Ret: tilføj godkendelser til noten med det citat."
+ },
+ {
+  "id": "udsteder-33",
+  "batch": "udsteder",
+  "hvor": "kant raad-epidemikommissionen|udsteder|kilde-epidemikommissionens-indstillinger",
+  "handling": "afvist-anden-laeser",
+  "grund": "At ministeriet driver siden på skim.dk, er rigtigt, men sætningen »men offentliggør dem ikke selv« står ikke i noget citat. Siden kalder sig tværtimod Epidemikommissionens side: »Efterfølgende offentliggøres indstillingerne her på Epidemikommissionens side«. »Vedkommende minister« er heller ikke altid sundhedsministeren. Ret: stryg sætningen, og begrund kanten med, at Sundheds- og Kirkeministeriet driver skim.dk, hvor arkivet ligger."
+ },
+ {
+  "id": "udsteder-32",
+  "batch": "udsteder",
+  "hvor": "kant naevn-byggeklageenheden|udsteder|kilde-bke-afgoerelser",
+  "handling": "behold",
+  "grund": "Portalen er enhedens egen, og Nævnenes Hus står også som udsteder."
+ },
+ {
+  "id": "udsteder-43",
+  "batch": "udsteder",
+  "hvor": "udsteder-kanter fra nævn og råd, hvis afgørelser eller dokumenter ligger på sekretariatets eller værtens side",
+  "handling": "ejer",
+  "grund": "Reglen siger »driver eller udgiver« og afgør ikke, hvem der er udsteder, når nævnet offentliggør, og en anden driver webstedet. Bemærk: tages tilføjelsen med, skal nr. 1 sige det samme, for den siger »ikke dem, hvis afgørelser den indeholder«."
+ },
+ {
+  "id": "udsteder-44",
+  "batch": "udsteder",
+  "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|kilde-fredningsregister",
+  "handling": "ejer",
+  "grund": "Planen foreslår ingen ændring. Citatet på sgavmst.dk handler om Danmarks Miljøportal, mens kilden er fredningsnaevn.dk, hvis drift ikke er dokumenteret. Om en udokumenteret kant skal stå eller fjernes, afgør reglen ikke."
+ },
+ {
+  "id": "udsteder-45",
+  "batch": "udsteder",
+  "hvor": "kant lov-databeskyttelsesloven|hjemmel_for|bek-pengeinstitutters-kreditoplysninger",
+  "handling": "ejer",
+  "grund": "Sagligt holder forslaget: bekendtgørelsen er fra 15/6/2000, loven trådte i kraft 25/5/2018, og siden har ingen indledning. Den ligger uden for det, ejeren har godkendt."
+ },
+ {
+  "id": "udsteder-side-1",
+  "batch": "udsteder",
+  "hvor": "hullet »Skorstensfejerordningen: udsteder, hjemmel og klagevej«",
+  "handling": "sidefund",
+  "grund": "BEK 541/2017 er underskrevet i Trafik-, Bygge- og Boligstyrelsen (https://www.retsinformation.dk/eli/lta/2017/541), så efter reglen mangler kanten sty-trafik-bygge-og-boligstyrelsen|udsteder|bek-skorstensfejer. Den lå uden for planen og er ikke oprettet."
+ },
+ {
+  "id": "a18-2971",
+  "batch": "udsteder",
+  "hvor": "kant sty-vejdirektoratet|klageinstans|kommune-alle",
+  "handling": "sidefund",
+  "grund": "Forældes 2027-01-01: teksten nævner nu BEK 845/2025 §§ 3 og 5, som BEK 1181/2026 afløser den dag. Skiftelisten har kun en post på kantens kilder (589), ingen på teksten."
  }
 ]
