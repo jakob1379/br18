@@ -2,18 +2,18 @@
 
 > Genereret af `scripts/build.py` fra `katalog/*.jsonl`. Redigér ikke i hånden.
 
-- Lovtidende A: **63997** dokumenter (gældende: 14480, historiske: 49517); tabellerne herunder gælder Lovtidende A, hvor andet ikke står
+- Lovtidende A: **63997** dokumenter (gældende: 14483, historiske: 49514); tabellerne herunder gælder Lovtidende A, hvor andet ikke står
 - Øvrige samlinger: **131622** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)
 - Seneste udstedelsesdato i datasættet: 2026-12-22
 - Status høstet: 2026-12-25 – 2026-12-25
-- I kraft, men historiske hos Retsinformation: **322** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
-- Kanter: 352798 · EU-retsakter refereret: 2023 · koblet til registry-noder: 730
+- I kraft, men historiske hos Retsinformation: **338** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
+- Kanter: 352885 · EU-retsakter refereret: 2023 · koblet til registry-noder: 730
 
 ## Dokumenttyper
 
 | Type | Gældende | Historisk |
 |------|---------:|----------:|
-| bekendtgørelse | 8414 | 26890 |
+| bekendtgørelse | 8417 | 26887 |
 | ændringsbekendtgørelse | 1933 | 9924 |
 | ændringslov | 1323 | 5523 |
 | lovbekendtgørelse | 704 | 4609 |
@@ -30,12 +30,12 @@
 
 | Ministerium | Antal | heraf sandsynlig | heraf ukendt |
 |---|---:|---:|---:|
-| Erhvervsministeriet (`min-erhverv`) | 1752 | 1604 | 148 |
+| Erhvervsministeriet (`min-erhverv`) | 1753 | 1605 | 148 |
 | Skatte- og Vækstministeriet (`min-skat-og-vaekst`) | 1702 | 679 | 1023 |
-| Justitsministeriet (`min-justits`) | 1488 | 1385 | 103 |
+| Justitsministeriet (`min-justits`) | 1489 | 1386 | 103 |
 | Ministeriet for Natur og Dyrevelfærd (`min-natur-og-dyrevelfaerd`) | 1208 | 1023 | 185 |
 | Beskæftigelses- og Ligestillingsministeriet (`min-beskaeftigelse-og-ligestilling`) | 1104 | 82 | 1022 |
-| Sundheds- og Kirkeministeriet (`min-sundhed-og-kirke`) | 1088 | 706 | 382 |
+| Sundheds- og Kirkeministeriet (`min-sundhed-og-kirke`) | 1089 | 707 | 382 |
 | By-, Land- og Transportministeriet (`min-by-land-og-transport`) | 884 | 452 | 432 |
 | Klima-, Energi- og Forsyningsministeriet (`min-klima-energi-og-forsyning`) | 656 | 565 | 91 |
 | Forsknings-, Uddannelses- og Digitaliseringsministeriet (`min-forskning-uddannelse-og-digitalisering`) | 564 | 39 | 525 |
@@ -58,13 +58,13 @@
 
 | Retsområde | Antal |
 |---|---:|
-| erhvervsret | 924 |
-| sundhed | 921 |
+| erhvervsret | 925 |
+| sundhed | 922 |
 | skat | 919 |
 | landbrug-dyr | 841 |
 | transport | 779 |
 | finansiel | 715 |
-| strafferet-politi | 631 |
+| strafferet-politi | 632 |
 | undervisning | 572 |
 | arbejdsmarked | 567 |
 | energi-forsyning | 526 |
@@ -151,11 +151,11 @@
 | Kanttype | verificeret | sandsynlig | ukendt |
 |---|---:|---:|---:|
 | domstolsproevelse | 0 | 125 | 0 |
-| henviser_til | 123141 | 74417 | 0 |
+| henviser_til | 123218 | 74417 | 0 |
 | hjemmel_for | 89507 | 0 | 0 |
 | implementerer_EU | 0 | 1838 | 1118 |
 | klageinstans | 0 | 585 | 0 |
-| ressortansvar | 20448 | 10022 | 245 |
+| ressortansvar | 20455 | 10025 | 245 |
 | tilsyn | 0 | 606 | 0 |
 | udsteder | 30256 | 490 | 0 |
 
@@ -170,7 +170,7 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | Lovtidende B | `retsinformation_ltb.jsonl` | 45 | 7 | 0 | 2 | 1 | 1 |
 | Lovtidende C | `retsinformation_ltc.jsonl` | 4778 | 4416 | 1 | 305 | 1 | 1 |
 | Ministerialtidende | `retsinformation_mt.jsonl` | 6421 | 1024 | 697 | 763 | 545 | 626 |
-| Retsinformation (administrative forskrifter og afgørelser) | `retsinformation_retsinfo.jsonl` | 75431 | 39560 | 30340 | 33757 | 18881 | 26968 |
+| Retsinformation (administrative forskrifter og afgørelser) | `retsinformation_retsinfo.jsonl` | 75431 | 39573 | 30350 | 33767 | 18884 | 26978 |
 | Folketingets Ombudsmand | `retsinformation_fob.jsonl` | 2871 | 2871 | 241 | 241 | 241 | 241 |
 | Folketingstidende (lovforslag, betænkninger, beslutningsforslag) | `retsinformation_ft.jsonl` | 42076 | 42076 | 17991 | 7560 | 6697 | 6763 |
 
@@ -179,10 +179,10 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | Type | Gældende | Historisk | Gældende koblet til lovgivning |
 |------|---------:|----------:|---------:|
 | endelig-adm-afgørelse | 23928 | 6097 | 21099 |
-| cirkulære | 1783 | 9302 | 730 |
+| cirkulære | 1786 | 9299 | 730 |
 | lovforslag-som-fremsat | 9844 | 0 | 5459 |
 | betænkning-over-lovforslag | 8248 | 0 | 5392 |
-| vejledning | 1663 | 6138 | 1310 |
+| vejledning | 1670 | 6131 | 1317 |
 | beslutningsforslag-som-fremsat | 6627 | 0 | 0 |
 | afgørelse | 5718 | 359 | 4775 |
 | lovforslag-som-vedtaget | 5947 | 0 | 5671 |
@@ -190,8 +190,8 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 | skriftlig-fremsættelse-af-lovforslag | 5381 | 0 | 0 |
 | bekendtgørelse-international | 4438 | 370 | 1 |
 | registerforskriftsbekendtgørelse | 0 | 4550 | 0 |
-| cirkulæreskrivelse | 712 | 3095 | 410 |
-| bekendtgørelse | 293 | 2454 | 276 |
+| cirkulæreskrivelse | 713 | 3094 | 411 |
+| bekendtgørelse | 295 | 2452 | 278 |
 | stor-vejledning | 2411 | 0 | 0 |
 | udtalelser | 2397 | 0 | 241 |
 | betænkning-over-beslutningsforslag | 2213 | 0 | 0 |
@@ -217,7 +217,7 @@ Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/t
 |---|---:|---:|---:|---:|---:|---:|
 | Lovtidende A | 5300 | 4244 | 4030 | 127.1 | 1777 | 906 |
 | Ministerialtidende | 120 | 16 | 16 | 0.7 | 2 | 0 |
-| Retsinformation (administrative forskrifter og afgørelser) | 1360 | 802 | 792 | 28.2 | 7 | 17 |
+| Retsinformation (administrative forskrifter og afgørelser) | 1383 | 825 | 814 | 29.2 | 25 | 17 |
 | Folketingets Ombudsmand | 19 | 19 | 19 | 0.9 | 0 | 0 |
 | Folketingstidende (lovforslag, betænkninger, beslutningsforslag) | 198 | 176 | 176 | 42.8 | 0 | 0 |
 
