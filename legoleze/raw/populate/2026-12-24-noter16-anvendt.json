@@ -7193,5 +7193,21 @@
   ],
   "batch": "haand",
   "grund": "Rækken for Erhvervsankenævnet på lov nr. 456 af 2011 er sat ind igen i listen over forældede kanter, så alle tre kanter på loven er fjernet fra kataloget; teksten sagde stadig, at rækken var ude."
+ },
+ {
+  "note": "p097",
+  "element": "sty-digitaliseringsstyrelsen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "og det samme gælder efter radioudstyrslovens § 45, stk. 1.",
+  "til": "Radioudstyrslovens § 45, stk. 1, nævner stadig Styrelsen for Dataforsyning og Infrastruktur; at klagevejen også gælder Digitaliseringsstyrelsens afgørelser efter den lov, er kun sandsynligt, se huller.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+    "citat": "Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Sætningen gav klagevejen efter radioudstyrsloven som afgjort, mens relationen fra loven til styrelsen er sandsynlig, og hullet kalder den kun sandsynlig. Den samme sætning er fjernet fra relationen fra Teleklagenævnet."
  }
 ]
