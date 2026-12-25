@@ -296,9 +296,10 @@
  },
  {
   "hvor": "kilde-statstidende.url",
-  "dom": "baerer-ikke",
-  "grund": "Intet citat fra adressens eget domæne, da siderne kræver JavaScript. BEK 349/2014 § 2 og e-justice nævner dog adressen.",
-  "undersoegt": "ja"
+  "dom": "baerer",
+  "grund": "Tredje læsning: BEK nr. 349/2014 § 2 og e-justice-portalen angiver adressen; statstidende.dk er tom uden JavaScript.",
+  "undersoegt": "ja",
+  "dom1": "baerer-ikke"
  },
  {
   "hvor": "kilde-statstidende.adgang",

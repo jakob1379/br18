@@ -98,7 +98,7 @@
    "from": "lov-beredskabsloven",
    "type": "hjemmel_for",
    "to": "bek-risikobaseret-dimensionering",
-   "beskrivelse": "§ 4, stk. 2, § 11, stk. 2, § 12, stk. 5, § 14, § 15, stk. 2, § 16, § 18, stk. 4, og § 33, stk. 6, nr. 2",
+   "beskrivelse": "§ 14, stk. 2 (samt § 4, stk. 2, og § 11, stk. 2)",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1211",
@@ -737,7 +737,7 @@
   {
    "id": "kilde-statstidende",
    "felt": "hjemmel",
-   "tekst": "Lov nr. 419 af 31/05/2000 om Statstidende, ændret ved lov nr. 621 af 12/06/2013 (obligatorisk digital indsendelse). BEK nr. 349 af 04/04/2014 om forskellige forhold vedrørende Statstidende er udstedt i medfør af lovens § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9. Efter BEK'en sker udgivelsen alene elektronisk, og retsvirkningerne følger af offentliggørelsen på www.statstidende.dk. BEK'en nævner stadig Digitaliseringsstyrelsen, udpeget af finansministeren, som udgiver. I dag udgives Statstidende af Civilstyrelsen under Justitsministeriet.",
+   "tekst": "Lov nr. 419 af 31/05/2000 om Statstidende, ændret ved lov nr. 621 af 12/06/2013 (finansministeren kan fastsætte regler om, at meddelelser skal leveres digitalt). BEK nr. 349 af 04/04/2014 om forskellige forhold vedrørende Statstidende er udstedt i medfør af lovens § 1, stk. 3-4, § 3, stk. 6, § 7, stk. 3, § 8 og § 9. Efter BEK'en sker udgivelsen alene elektronisk, og retsvirkningerne følger af offentliggørelsen på www.statstidende.dk. BEK'en nævner stadig Digitaliseringsstyrelsen, udpeget af finansministeren, som udgiver. I dag udgives Statstidende af Civilstyrelsen under Justitsministeriet.",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2014/349",
@@ -774,7 +774,7 @@
    "felt": "dokumenttyper",
    "liste": [
     {
-     "type": "officielle meddelelser (retsmeddelelser, advokatmeddelelser, offentlige og private meddelelser, fx konkurs, dødsbo, tvangsauktion, gældssanering, ekspropriation)",
+     "type": "officielle meddelelser (retsmeddelelser, advokatmeddelelser, offentlige og private meddelelser, fx konkurs, dødsbo, tvangsauktion, gældssanering)",
      "bindende": "ukendt",
      "note": "Ikke regler. Offentliggørelsen kan have retsvirkning (fx proklama og frister), og retsvirkningen følger af offentliggørelsen på statstidende.dk, jf. BEK 349/2014."
     }
@@ -970,8 +970,23 @@
      "citat": "Beredskabsstyrelsens udtalelse over udkast til plan for Beredskab Øst (risikobaseret dimensionering)"
     }
    ]
+  },
+  {
+   "id": "kilde-statstidende",
+   "felt": "url",
+   "vaerdi": "https://www.statstidende.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/349",
+     "citat": "Hvor der er knyttet retsvirkninger til offentliggørelsen af en meddelelse i Statstidende, følger retsvirkningerne af offentliggørelsen på www.statstidende.dk."
+    },
+    {
+     "url": "https://e-justice.europa.eu/topics/legislation-and-case-law/publication-official-announcements/dk_da",
+     "citat": "Officielle meddelelser indrykkes i Statstidende og offentliggøres på https://statstidende.dk/ ."
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": "Teksten på flere kanter og to perioder på tidligere navne skal rettes i hånden."
+ "noter": "Teksten på flere kanter og to perioder på tidligere navne skal rettes i hånden. Omtalen af lov nr. 621/2013 siger nu kun, at ministeren kan kræve digital levering. Eksemplet ekspropriation er udeladt af Statstidendes meddelelsestyper, fordi ingen læst side viser det. Statstidendes adresse er leveret med citater fra BEK nr. 349/2014 og e-justice-portalen, fordi statstidende.dk er tom uden JavaScript. Den oprindelige tekst på kanten fra beredskabsloven til dimensioneringsbekendtgørelsen er beholdt; den modsiges ikke af indledningen."
 }

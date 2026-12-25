@@ -718,5 +718,77 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Navnet er vist på en officiel side, men fusionen og årstallet 2019 kun i en branchenyhed og et virksomhedsregister."
+ },
+ {
+  "id": "a17-1222",
+  "batch": "43",
+  "element": "kilde-statstidende",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Gratis læsning, søgning og PDF-udgaven er vist, men ikke REST-API'et; siderne på statstidende.dk er tomme uden JavaScript."
+ },
+ {
+  "id": "a17-1970",
+  "batch": "43",
+  "element": "plan-risikobaseret-dimensionering",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet RBD25 er vist. 'RBD 2025' og 'RBD 2021' for Beredskab Øst findes kun i filnavne."
+ },
+ {
+  "id": "a17-0685",
+  "batch": "45",
+  "element": "eu-dir-2009-147",
+  "felt": "licens",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Genbrug på vilkår og EU-Tidendes ægthed er vist, men ikke at genbrug er gratis."
+ },
+ {
+  "id": "a17-0546",
+  "batch": "46",
+  "element": "eu-dir-1989-656",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 393 og ændringerne er vist, men ikke berigtigelsen i EFT L 59 og den konsoliderede udgave. ELI er kun vist på en ikke-officiel side."
+ },
+ {
+  "id": "a17-0561",
+  "batch": "46",
+  "element": "eu-dir-1992-57",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 245 og direktiv 2007/30/EF er vist, men ikke ELI-stien. Forordning (EU) 2019/1243 og den konsoliderede udgave er kun vist på en ikke-officiel side."
+ },
+ {
+  "id": "a17-0565",
+  "batch": "46",
+  "element": "eu-dir-1994-33",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "CELEX, EFT L 216 og ændringerne er vist, men ikke ELI-adressen og den konsoliderede udgave."
+ },
+ {
+  "id": "a17-2190",
+  "batch": "47",
+  "element": "sty-kort-og-matrikelstyrelsen",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Loven og navneskiftet 1/1/2013 er vist, men ikke oprettelsen 1/1/1989 ved sammenlægning af tre institutioner og lovforslagsnummeret L 71."
+ },
+ {
+  "id": "a17-2191",
+  "batch": "47",
+  "element": "sty-kort-og-matrikelstyrelsen",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Lovnummer, dato og ikrafttræden er vist, men ikke lovforslagsnummeret L 71 og folketingsåret."
  }
 ]

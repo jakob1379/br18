@@ -292,9 +292,10 @@
  },
  {
   "hvor": "kilde-forsyningstilsynet-afgoerelser.identifikatorer",
-  "dom": "delvist",
-  "grund": "Journalnummerformen er vist, men dokumentadressens form /h/<portal-uuid>/<dokument-id> og eksempelnumrene 24/00937 og 26/02333 vises ikke.",
-  "undersoegt": "ja"
+  "dom": "baerer",
+  "grund": "Tredje læsning: eksempelnumrene er skiftet ud med viste numre, og dokumentadressens form ses i tre links på tilsynets nyhed.",
+  "undersoegt": "ja",
+  "dom1": "delvist"
  },
  {
   "hvor": "sty-kort-og-matrikelstyrelsen.hjemmel",

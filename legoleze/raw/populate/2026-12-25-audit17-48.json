@@ -405,7 +405,7 @@
    "id": "bv-build-anvisning-213",
    "felt": "tidligere_navne",
    "navn": "SBi-anvisning 213",
-   "periode": "Fortsat det officielle navn pr. 2026 (bruges i BR18 § 251, i BR-vejledninger, i høringsudkastet til BR-ændring pr. 29.5.2026 og i FT BOU spm. 88, 2024-25). SBi indgår nu i BUILD, AAU.",
+   "periode": "Fortsat det officielle navn pr. 2026 (bruges i BR18 og på anvisninger.dk). SBi indgår nu i BUILD, AAU.",
    "belaeg": [
     {
      "url": "https://bygningsreglementet.dk/media/zokamsln/krav.pdf",
@@ -464,7 +464,7 @@
    "felt": "dokumenttyper",
    "liste": [
     {
-     "type": "cirkulæreskrivelse (CIR1H)",
+     "type": "cirkulære (CIR1H)",
      "bindende": "blandet",
      "note": "Bindende for anklagemyndigheden, bl.a. om bødeniveauer i arbejdsmiljøsager"
     }
@@ -1067,7 +1067,7 @@
   {
    "id": "org-udbetaling-danmark",
    "felt": "identifikatorer",
-   "andet": "UDK; hjemsted Hillerød Kommune; adresse Kongens Vænge 8, 3400 Hillerød; oprettelseslov: lov om Udbetaling Danmark, senest bekendtgjort som LBK nr. 975 af 05/11/2026 (https://www.retsinformation.dk/eli/lta/2026/975)",
+   "andet": "UDK; adresse Kongens Vænge 8, 3400 Hillerød; oprettelseslov: lov om Udbetaling Danmark, senest bekendtgjort som LBK nr. 975 af 05/11/2026 (https://www.retsinformation.dk/eli/lta/2026/975)",
    "belaeg": [
     {
      "url": "https://www.atp.dk/dokument/udbetaling-danmark-aarsrapport-2025",
@@ -1086,7 +1086,7 @@
   {
    "id": "org-voldgiftsnaevnet-byggeri",
    "felt": "hjemmel",
-   "tekst": "Privat voldgiftsinstitution. Kompetencen hviler alene på parternes aftale (typisk AB 18/ABR 18/ABT 18), og sagerne behandles efter nævnets egne regler (statut og regelsæt). Lov nr. 553 af 24/06/2005 om voldgift (voldgiftsloven, i kraft 1/7/2005, bygger på UNCITRAL-modelloven) gælder for voldgift i Danmark.",
+   "tekst": "Privat voldgiftsinstitution. Kompetencen hviler alene på parternes aftale (typisk AB 18/ABR 18/ABT 18), og sagerne behandles efter nævnets egne regler (statut og regelsæt). Lov nr. 553 af 24/06/2005 om voldgift (voldgiftsloven) gælder for voldgift i Danmark.",
    "belaeg": [
     {
      "url": "https://voldgift.dk/en/om-voldgiftsnaevnet/",
@@ -1179,8 +1179,19 @@
      "citat": "Vejledning om regler for energimærkning af offentlige bygninger"
     }
    ]
+  },
+  {
+   "id": "eu-echa",
+   "felt": "url",
+   "vaerdi": "https://echa.europa.eu",
+   "belaeg": [
+    {
+     "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-chemicals-agency-echa_en",
+     "citat": "Name European Chemicals Agency Website https://echa.europa.eu/en/home"
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": "BEK 261/2026 om geologisk lagring af CO2 i mindre forsøgsprojekter er mærket historisk på Retsinformation, men gælder til og med 31. december 2026 og afløses 1. januar 2027 af BEK 1263/2026."
+ "noter": "BEK 261/2026 om geologisk lagring af CO2 i mindre forsøgsprojekter er mærket historisk på Retsinformation, men gælder til og med 31. december 2026 og afløses 1. januar 2027 af BEK 1263/2026. Voldgiftslovens ikrafttrædelsesdato og modellov er udeladt, fordi ingen læst side viser dem. ECHA's adresse er leveret med citat fra EU's officielle institutionsoversigt, fordi echa.europa.eu svarer 403. Høringsudkastet og folketingssvaret er udeladt af perioden for navnet SBi-anvisning 213, fordi de ikke er læst. Hjemstedet er udeladt af Udbetaling Danmarks identifikatorer, fordi ingen læst side viser det. Dokumenttypen for Rigsadvokatmeddelelsen er angivet som cirkulære, som anklagemyndigheden selv skriver."
 }

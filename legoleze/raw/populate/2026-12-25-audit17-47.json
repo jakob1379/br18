@@ -22,7 +22,7 @@
    "from": "lov-planloven",
    "type": "hjemmel_for",
    "to": "bek-planlov-habitat",
-   "beskrivelse": "BEK 1383 af 26/11/2016 er udstedt i medfør af § 3, stk. 1 og 3, i lov om planlægning (dagældende LBK nr. 1529 af 23/11/2015). Retsinformation viser den som gældende (23/12/2026).",
+   "beskrivelse": "BEK 1383 af 26/11/2016 er udstedt i medfør af § 3, stk. 1 og 3, i lov om planlægning (dagældende LBK nr. 1529 af 23/11/2015).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2016/1383",
@@ -118,7 +118,7 @@
    "from": "naevn-ankenaevnet-paa-energiomraadet",
    "type": "klageinstans",
    "to": "org-energiforsyningsvirksomheder",
-   "beskrivelse": "Civilretlig tvistløsning af forbrugerklager over levering af el, gas og fjernvarme, ikke administrativ rekurs over myndighedsafgørelser. Afgørelserne er ikke bindende på samme måde som myndighedsafgørelser og efterleves ikke altid af fjernvarmeselskaber (folketingsspørgsmål jan. 2026).",
+   "beskrivelse": "Civilretlig tvistløsning af forbrugerklager over levering af el, gas og fjernvarme, ikke administrativ rekurs over myndighedsafgørelser. Afgørelserne er ikke bindende på samme måde som myndighedsafgørelser og efterleves ikke altid; nævnet viser en liste over energiselskaber, der ikke følger dem.",
    "belaeg": [
     {
      "url": "https://energianke.dk/om-ankenaevnet",
@@ -371,6 +371,10 @@
     {
      "url": "https://forsyningstilsynet.dk/",
      "citat": "Forsyningstilsynets afgørelsesdatabase 1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet. Besøg afgørelsesdatabasen"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/",
+     "citat": "Forsyningstilsynets afgørelsesdatabase 1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase"
     }
    ]
   },
@@ -760,7 +764,7 @@
    "id": "org-dansk-fjernvarme",
    "felt": "opdatering",
    "frekvens": "Installationsvejledningen blev udgivet i februar 2023 og fik i juni 2025 et serviceeftersyn og navnet Bestemmelser for Installationer. Leveringsbestemmelserne var i juni 2025 under revision i afventning af direktiv (EU) 2023/1791.",
-   "versionshistorik": "Tekniske bestemmelser for fjernvarmelevering blev erstattet af Installationsvejledningen, der i 2025 blev omdøbt til Bestemmelser for Installationer. De ældre tekniske bestemmelser er stadig tilgængelige.",
+   "versionshistorik": "Tekniske bestemmelser for fjernvarmelevering blev erstattet af Installationsvejledningen, der i 2025 blev omdøbt til Bestemmelser for Installationer. Vejledning til Leveringsbestemmelser for fjernvarme er en sammenskrivning og opdatering af de tidligere Almindelige og Tekniske Bestemmelser. De ældre tekniske bestemmelser er stadig tilgængelige.",
    "belaeg": [
     {
      "url": "https://danskfjernvarme.dk/aktuelt/nyheder/2025/installationsvejledningen-har-faaet-et-serviceeftersyn-og-nyt-navn",
@@ -811,7 +815,7 @@
   {
    "id": "org-teknologisk-institut",
    "felt": "identifikatorer",
-   "andet": "CVR 56976116 (Teknologisk Institut, selvejende institution), Gregersensvej 1, 2630 Taastrup; registreret 11. august 1964.",
+   "andet": "CVR 56976116 (Teknologisk Institut, selvejende institution), Gregersensvej 1, 2630 Taastrup; stiftet 1906.",
    "belaeg": [
     {
      "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
@@ -1064,8 +1068,28 @@
      "citat": "Vejledning til lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM) Planer og programmer"
     }
    ]
+  },
+  {
+   "id": "kilde-forsyningstilsynet-afgoerelser",
+   "felt": "identifikatorer",
+   "journalnr": "ÅÅ/NNNNN (fx J.nr. 24/02323 og 25/01237)",
+   "andet": "Dokument-URL: afg.forsyningstilsynet.dk/h/<portal-uuid>/<dokument-id>",
+   "belaeg": [
+    {
+     "url": "https://forsyningstilsynet.dk/Media/638660516540345737/Udmeldelse%20af%20prisloft%20for%20overskudsvarme%202025.pdf",
+     "citat": "Udmeldelse af prisloft for overskudsvarme for 2025 J.nr.: 24/02323"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
+     "citat": "Udmelding af prisloft for affaldsvarme 2026 J.nr.: 25/01237"
+    },
+    {
+     "url": "https://forsyningstilsynet.dk/nyheder/2026/dec/forsyningstilsynet-har-truffet-afgoerelser-om-energidrift-as",
+     "citat": "Afgørelse om påbud til Energidrift A/S om overholdelse af reglerne om fakturering og oplysningspligt"
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": "Lov om indretning m.v. af visse produkter (lov nr. 155/2013) ophæves 1. januar 2027; knudens status skal ændres fra den dato."
+ "noter": "Lov om indretning m.v. af visse produkter (lov nr. 155/2013) ophæves 1. januar 2027; knudens status skal ændres fra den dato. Eksemplerne på Forsyningstilsynets journalnumre er skiftet ud med to, der er vist. Dokumentadressens form ses i links på tilsynets nyhed om Energidrift A/S og kan derfor ikke citeres som sidetekst. Opslagsbemærkningen er udeladt af kanten fra planloven til bekendtgørelsen om internationale naturbeskyttelsesområder. Henvisningen til et folketingsspørgsmål er erstattet af nævnets egen liste over selskaber, der ikke følger afgørelserne. Registreringsdatoen for Teknologisk Institut er erstattet af stiftelsesåret, som årsrapporten viser. Sammenskrivningen af Dansk Fjernvarmes tidligere bestemmelser er sat ind igen; den står i leveringsbestemmelsessidens egen beskrivelse, ikke i brødteksten."
 }

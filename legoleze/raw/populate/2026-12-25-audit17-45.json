@@ -1037,7 +1037,7 @@
    "felt": "identifikatorer",
    "eli": "https://eur-lex.europa.eu/eli/dir/2009/125/oj/eng",
    "celex": "32009L0125",
-   "andet": "Direktiv af 21/10/2009; EUT L 285, 2009, s. 10-35; seneste konsolidering 02009L0125-20121204. Ophævet ved forordning (EU) 2024/1781 (ESPR) med virkning fra 18/7/2024 med undtagelser i art. 79: for bestemte produktgrupper kan gennemførelsesforanstaltninger efter direktivet vedtages til 31/12/2026; foranstaltninger kan ændres til 31/12/2030, når det er nødvendigt for at løse tekniske problemer; og en række af direktivets bestemmelser gælder fortsat for produkter, der er reguleret af gennemførelsesforanstaltninger, indtil disse ophæves eller erklæres forældede. Henvisninger til direktivet læses efter sammenligningstabellen i bilag VIII til forordning 2024/1781.",
+   "andet": "Direktiv af 21/10/2009; EUT L 285, 2009, s. 10-35; seneste konsolidering 02009L0125-20121204. Ophævet ved forordning (EU) 2024/1781 (ESPR) med virkning fra 18/7/2024 med undtagelser i art. 79: for bestemte produktgrupper kan gennemførelsesforanstaltninger efter direktivet vedtages til 31/12/2026; foranstaltninger kan ændres til 31/12/2030, når det er nødvendigt for at løse tekniske problemer; og en række af direktivets bestemmelser gælder fortsat for produkter, der er reguleret af gennemførelsesforanstaltninger, indtil disse ophæves eller erklæres forældede. Vedtagne gennemførelsesforanstaltninger forbliver i kraft, til de ophæves ved en delegeret retsakt (betragtning 121). Henvisninger til direktivet læses efter sammenligningstabellen i bilag VIII til forordning 2024/1781.",
    "belaeg": [
     {
      "url": "https://eur-lex.europa.eu/eli/dir/2009/125/oj/eng",
@@ -1074,6 +1074,10 @@
     {
      "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
      "citat": "References to the repealed Directive shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex VIII."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng",
+     "citat": "those measures should remain in force beyond that date, and until repealed by a delegated act adopted pursuant to this Regulation"
     }
    ]
   },
@@ -1153,8 +1157,27 @@
      "citat": "necessary to comply with this Directive by 25 June 2011."
     }
    ]
+  },
+  {
+   "id": "eu-dir-2009-147",
+   "felt": "hjemmel",
+   "tekst": "Ingen dansk hjemmel (EU-retsakt). Traktathjemmel: EF-traktatens art. 175, stk. 1 (præamblen), vedtaget efter proceduren i art. 251 EF. Svarer nu til art. 192, stk. 1, TEUF.",
+   "belaeg": [
+    {
+     "url": "https://legislation.gov.uk/eudr/2009/147/introduction/data.html",
+     "citat": "Having regard to the Treaty establishing the European Community, and in particular Article 175(1) thereof,"
+    },
+    {
+     "url": "https://legislation.gov.uk/eudr/2009/147/introduction/data.html",
+     "citat": "Acting in accordance with the procedure laid down in Article 251 of the Treaty"
+    },
+    {
+     "url": "https://eu.vlex.com/vid/843636352",
+     "citat": "Visto el Tratado constitutivo de la Comunidad Europea y, en particular, su artículo 175, apartado 1,"
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "At vedtagne gennemførelsesforanstaltninger forbliver i kraft, er sat ind igen med belæg fra betragtning 121 i forordning (EU) 2024/1781. Traktatgrundlaget for fuglebeskyttelsesdirektivet er leveret med citater fra to uafhængige gengivelser af præamblen, fordi EUR-Lex gav en tom side."
 }

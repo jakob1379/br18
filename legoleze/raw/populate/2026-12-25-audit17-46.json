@@ -6,7 +6,7 @@
    "from": "bek-affaldsvarmeprisloft",
    "type": "hjemmel_for",
    "to": "tilsyn-forsyningstilsynet",
-   "beskrivelse": "Forsyningstilsynet fastsætter hvert år prisloftet i hele kroner pr. GJ efter § 7 (forskelligt for anlæg med og uden elproduktion). For 2026-2029 indekserer tilsynet 2025-prisloftet for anlæg omfattet af § 15, og for 2026 forhøjes prisloftet med 6 kr./GJ (§ 12). 2026-prisloftet blev udmeldt 31/10/2025 efter den tidligere BEK nr. 1066/2024.",
+   "beskrivelse": "Forsyningstilsynet fastsætter hvert år prisloftet i hele kroner pr. GJ efter § 7 (forskelligt for anlæg med og uden elproduktion). For 2026-2029 indekserer tilsynet 2025-prisloftet for anlæg omfattet af § 15, og for 2026 forhøjes prisloftet med 6 kr./GJ (§ 12). 2026-prisloftet blev udmeldt 31/10/2025 efter den tidligere BEK nr. 1066/2024. BEK nr. 1131/2026 afløser bekendtgørelsen 1/1/2027; prislofter fastsat efter § 8 opretholdes ikke derefter (§ 13, stk. 3).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1479",
@@ -31,6 +31,14 @@
     {
      "url": "https://forsyningstilsynet.dk/Media/638975157630096991/Udmeldelsesnotat..pdf",
      "citat": "Prisloftet udmeldes i medfør af bekendtgørelse nr. 1066 af 27. september 2024 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1131",
+     "citat": "Et prisloft fastsat efter § 8 og udmeldt efter § 10 i bekendtgørelse nr. 1479 af 2. december 2025 om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg opretholdes ikke."
     }
    ]
   },
@@ -494,6 +502,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2020/389",
      "citat": "Europa-Parlamentets og Rådets direktiv 2007/30/EF af 20. juni 2007, EU-Tidende 2007, nr. L 165, side 21, og Europa-Parlamentets og Rådets forordning nr. 1137/2008/EF"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/1989/391/oj",
+     "citat": "Current consolidated version: 11/12/2008 ELI: http://data.europa.eu/eli/dir/1989/391/oj"
     }
    ]
   },
@@ -961,5 +973,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Kanten om prisloftet for affaldsvarme siger nu også, hvad der sker med prislofterne efter § 8, når bekendtgørelsen afløses 1/1/2027. Rammedirektivets identifikatorer har fået et ekstra citat; berigtigelsen i EFT L 275 er fortsat ikke vist."
 }
