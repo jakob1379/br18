@@ -1724,7 +1724,7 @@ def hold_i_kraft(ids: dict, eks: dict, ophaevet: dict, felter: dict, idag: str, 
         if d.get("dokumentrolle") != "ændring" or i in hold:
             continue
         maal = [m for m in henvist(eks.get(i, {}).get("ÆndrerI"), ids) if m != i]
-        if x := next((m for m in maal if m in hold and "foelger" not in hold[m] and (markeret or "") >= min(hold[m]["historisk_markeret"], udstedt(hold[m]["vaerdi"]))), None):
+        if x := next((m for m in maal if m in hold and "foelger" not in hold[m] and markeret and (markeret == hold[m]["historisk_markeret"] or markeret >= udstedt(hold[m]["vaerdi"]))), None):
             if grunde[i].startswith("ophævelsen er trådt i kraft"):
                 continue
             if (dag := egen_dag(i)) and dag > hentedag(eks.get(i), idag):
@@ -3208,6 +3208,8 @@ def selftest() -> None:
     assert h.keys() == {"lta-2020-7", "lta-2021-3"} and g.keys() == {"lta-2022-4"}
     to = {**hids, **{i: hd(i, type_="ændringsbekendtgørelse", rolle="ændring", markeret=m) for i, m in (("lta-2021-3", "2026-12-10"), ("lta-2022-4", "2026-12-09"))}, "lta-2020-7": hd("lta-2020-7", markeret="2026-12-10"), "lta-2026-97": hd("lta-2026-97", "gældende", u="2026-12-10")}
     assert holdt({**y, "lta-2026-97": y["lta-2026-99"]}, to)[0].keys() == {"lta-2020-7", "lta-2021-3"}
+    mellem = {**to, "lta-2022-4": hd("lta-2022-4", type_="ændringsbekendtgørelse", rolle="ændring", markeret="2026-12-12")}
+    assert holdt({**y, "lta-2026-97": y["lta-2026-99"]}, mellem)[0].keys() == {"lta-2020-7", "lta-2021-3"}
     assert holdt({"lta-2026-99": forskrift((8, op), (9, i2027, "§ 8 træder i kraft den 1. juli 2028."))})[0]["lta-2020-7"]["ikrafttraeden"] == ["§ 8 træder i kraft den 1. juli 2028."]
     minister = {"lta-2026-99": forskrift((8, "Loven træder i kraft den 1. juli 2020, jf. dog stk. 2.", "Ministeren fastsætter tidspunktet for ikrafttrædelse af § 9."), (9, op))}
     h = holdt(minister, {**hids, "lta-2026-98": hd("lta-2026-98", "gældende")}, sat={("lta-2026-99", "9"): ("2027-01-01", "lta-2026-98", [i2027])})[0]["lta-2020-7"]

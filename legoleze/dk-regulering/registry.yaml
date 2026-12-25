@@ -35,8 +35,9 @@ meta:
       tekst: katalog/tekst.jsonl (indeks over de dokumenter, hvis XML er hentet fra Retsinformation; XML-filerne ligger i intermediate/corpus/xml/<samling>/)
       oversigt: katalog/README.md (genereret)
     kilde: kilde-danish-law-mcp (https://github.com/Ansvar-Systems/danish-law-mcp, commit da22657b7aa604e0a900d69b2b60a7b0c424b0cb) for dokumenter
-      udstedt til og med 2026-02-12 og for alle tekstudtræk; kilde-retsinformation (søgeeksporten api/documentsearch/csv, hentet 2026-12-25) for
-      status, senere dokumenter, hjemmel og ressortfelt og for alle dokumenter uden for Lovtidende A
+      udstedt til og med 2026-02-12 og for deres tekstudtræk; kilde-retsinformation (søgeeksporten api/documentsearch/csv, hentet 2026-12-25) for
+      status, senere dokumenter, hjemmel og ressortfelt og for alle dokumenter uden for Lovtidende A, og (XML hentet dokument for dokument, se
+      tekst) for det, der læses i de hentede tekster
     id: '<samling>-<år>-<nummer>, samme som ELI-stien /eli/<samling>/<år>/<nummer>; samling er lta (Lovtidende A), ltb, ltc, mt (Ministerialtidende),
       retsinfo (administrative forskrifter og afgørelser) eller fob (Folketingets Ombudsmand). Folketingstidende: ft-<Retsinformations id>, samme
       som ELI-stien /eli/ft/<id>'
