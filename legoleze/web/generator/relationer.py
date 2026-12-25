@@ -24,6 +24,8 @@ RAEKKEFOELGE = [
         ("ud", "ind"),
     ),
 ]
+KUN_NAEVNT = "Nævnt sammen med"
+UDLEDTE_METODER = {etiket("metode", "haiku"), etiket("metode", "arvet")}
 REGELNODER = {"lov", "bekendtgørelse", "regulativ", "teknisk-forskrift", *EU_TYPER}
 ANKER = re.compile(r'(?:\{ ?#|\bid=")(p\d[\w-]*)')
 PARAGRAF = re.compile(r"§§?\s*(\d+(?:\s?[a-zæøå](?![a-zæøå]))?)", re.IGNORECASE)
@@ -73,8 +75,8 @@ def grupper(data: Data, id: str) -> Iterator[tuple[str, dict[str, dict], int]]:
 
 
 def overskrift(data: Data, kant: dict, retning: str) -> str:
-    if kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt":
-        return "Nævnt sammen med"
+    if kun_naevnt(kant):
+        return KUN_NAEVNT
     # Uden for Lovtidende A er hjemmel_for kun "lovgivning, dokumentet vedrører" hos Retsinformation.
     if kant["type"] == "hjemmel_for" and not er_regel(data, kant["to"]):
         if retning == "ud":
@@ -82,6 +84,10 @@ def overskrift(data: Data, kant: dict, retning: str) -> str:
         if kant["to"] in data.dokumenter:
             return "Lovgivning, dokumentet vedrører"
     return etiket(f"kant {retning}", kant["type"])
+
+
+def kun_naevnt(kant: dict) -> bool:
+    return kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt"
 
 
 def er_regel(data: Data, id: str) -> bool:
@@ -94,8 +100,10 @@ def sektion(data: Data, id: str, fra: str, titel: str, kanter: dict[str, dict], 
     if maks_aabne < len(kanter) <= lister.MAKS_RAEKKER:
         indhold = "\n".join([f'??? note "Vis alle {len(kanter)}"', "", *(f"    {linje}" for linje in indhold.splitlines())])
     henvisninger = "henvisning" if udeladt == 1 else "henvisninger"
+    if any(i in data.dokumenter and i not in data.gaeldende for i in kanter):
+        henvisninger = f"{'anden' if udeladt == 1 else 'andre'} {henvisninger}"
     dele = [
-        f"## {titel} ({md.tal(len(kanter))}) {md.SKJUL}",
+        f"## {titel}{f' ({md.tal(len(kanter))})' if kanter else ''} {md.SKJUL}",
         indledning,
         f"{md.tal(udeladt)} {henvisninger} fra dokumenter, der ikke er gældende, er ikke vist." if udeladt else "",
         indhold,
@@ -113,8 +121,12 @@ def forklaring(data: Data, kanter: Collection[dict]) -> str:
     dele = []
     if any(k["sikkerhed"] == "verificeret" for k in kanter):
         dele.append("En sammenhæng uden markering er verificeret.")
+    if any(map(kun_naevnt, kanter)):
+        dele.append(f"Under »{KUN_NAEVNT}« er det ukendt, om det ene gennemfører det andet.")
+    if metoder_uden_kilde := sorted({metoder(k) for k in kanter if udledt(k)}):
+        dele.append(f"En række, der kun er {' eller '.join(metoder_uden_kilde)}, har ingen kilde.")
     if any(k["kilder"] and not kilder(data, k) for k in kanter):
-        dele.append("En række uden kilde bygger på dokumentets egen side på Retsinformation.")
+        dele.append(f"En række uden kilde bygger {'ellers ' if metoder_uden_kilde else ''}på dokumentets egen side på Retsinformation.")
     return " ".join(dele)
 
 
@@ -134,7 +146,9 @@ def raekke(data: Data, id: str, fjern: str, kant: dict, fra: str) -> str:
     tidspunkt = senere(data.dokumenter[kant["to"]], aendret) if aendret else ""
     if 0 < len(aendret) <= MAKS_AABNE_AENDRINGER:
         dele.append(f"dokumentet er {tidspunkt}ændret ved {'; '.join(linje for _, linje in aendret)}")
-    if kant["sikkerhed"] != "verificeret":
+    if kun_naevnt(kant):
+        dele.append(metoder(kant))
+    elif kant["sikkerhed"] != "verificeret":
         dele.append(f"{md.sikkerhed(kant['sikkerhed'], fra)} {metoder(kant)}")
     elif "registry" in kant["metoder"]:
         dele.append(metoder(kant))
@@ -180,9 +194,14 @@ def metoder(kant: dict) -> str:
     return ", også ".join(dict.fromkeys(etiket("metode", metode) for metode in kant["metoder"]))
 
 
+def udledt(kant: dict) -> bool:
+    """Metoden siger selv, hvor oplysningen kommer fra, så den manglende kilde nævnes ikke på hver række."""
+    return not kant["kilder"] and metoder(kant) in UDLEDTE_METODER
+
+
 def vis_kilder(data: Data, kant: dict) -> str:
     vist = kilder(data, kant)
-    return md.kildeliste(vist) if vist or not kant["kilder"] else ""
+    return "" if udledt(kant) or (kant["kilder"] and not vist) else md.kildeliste(vist)
 
 
 def kilder(data: Data, kant: dict) -> list[str]:

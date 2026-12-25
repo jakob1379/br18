@@ -63,7 +63,7 @@ def side(data: Data, id: str, post: dict, fra: str) -> str:
         md.broedkrumme("[EU-retsakter](index.md)", GRUPPER[post["type"]][0]),
         md.esc(" · ".join(filter(None, linje))),
         f"# {md.esc(navn)} {md.SKJUL}",
-        register.statusboks(node) if node else uden_titel(post, fra),
+        register.statusboks(node, fra) if node else uden_titel(post, fra),
         relationer.sektioner(data, id, fra),
         register.fra_registeret(data, [node], id, fra, celex_belaeg(indeks, fra) if celex and not egen else "") if node else "",
     ]

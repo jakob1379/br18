@@ -32,18 +32,19 @@ ORDENSTAL = {ord_: str(n) for n, ord_ in enumerate("første anden tredje fjerde 
 
 def afsnit(data: Data, id: str) -> str:
     post = data.tekst.get(id)
-    tekst = omsaet(data.rod / post["xml"], id) if post else ""
+    kilde = data.dokumenter[id]["kilder"][0]
+    tekst = omsaet(data.rod / post["xml"], id, kilde) if post else ""
     if tekst and len(tekst) <= MAKS_TEGN:
         return f"{OVERSKRIFT}\n\n{tekst}"
     grund = FOR_LANG if tekst else IKKE_HENTET
-    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(data.dokumenter[id]['kilder'][0], 'Retsinformation')}."
+    return f"{OVERSKRIFT}\n\n{grund} Læs den på {md.kilde(kilde, 'Retsinformation')}."
 
 
 def er_vist(afsnit_: str) -> bool:
     return not afsnit_.startswith((f"{OVERSKRIFT}\n\n{IKKE_HENTET}", f"{OVERSKRIFT}\n\n{FOR_LANG}"))
 
 
-def omsaet(fil: Path, id: str) -> str:
+def omsaet(fil: Path, id: str, kilde: str) -> str:
     omsaetter = Omsaetter()
     rod = ElementTree.fromstring(gzip.decompress(fil.read_bytes()))
     blokke = omsaetter.blokke(rod)
@@ -51,7 +52,8 @@ def omsaet(fil: Path, id: str) -> str:
     if omsaetter.ukendte:
         raise SystemExit(f"Ukendt element i lovteksten: {', '.join(sorted(omsaetter.ukendte))} i dokumentet {id}")
     noter = [f"[^n{nummer}]: {note}" for nummer, note in enumerate(omsaetter.noter, 1)]
-    return "\n\n".join([*filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
+    figurer = [f"Figurer er ikke medtaget. Se dem på {md.kilde(kilde, 'Retsinformation')}."] if omsaetter.har_figurer else []
+    return "\n\n".join([*figurer, *filter(None, blokke), *([FODNOTER_HER] if noter else []), *noter])
 
 
 def ren(tekst: str | None) -> str:
@@ -90,6 +92,7 @@ def markeret(maerke: str, blokke: list[str]) -> list[str]:
 
 class Omsaetter:
     def __init__(self) -> None:
+        self.har_figurer = False
         self.noter: list[str] = []
         self.ankre: Counter[str] = Counter()
         self.ukendte: set[str] = set()
@@ -118,7 +121,8 @@ class Omsaetter:
                     tekst = f"<{tag}>{tekst}</{tag}>"
             return tekst
         if e.tag == "Image":
-            return f"<em>{esc(f'[Figur ikke medtaget: {e.get('src', '?')}]')}</em>"
+            self.har_figurer = True
+            return "<em>&#91;Figur ikke medtaget&#93;</em>"
         if e.tag == "Table":
             return self.tabel(e)
         if e.tag == "Nota":

@@ -11,7 +11,7 @@ from itertools import pairwise
 from urllib.parse import urljoin, urlsplit
 
 import yaml
-from byg import FIXTURE, artikel, bygget, dokumenter, element, ny_mappe, side, soegeindeks, tekst, uden_foldede
+from byg import FIXTURE, artikel, byg_aendret, bygget, dokumenter, element, ny_mappe, ret_dokument, side, soegeindeks, tekst, uden_foldede
 from test_register import kendetegn, sted, uden_mellemrum
 
 SITE = "https://site/"
@@ -58,6 +58,16 @@ class VisueltTest(unittest.TestCase):
                 banner = re.search(r'(?s)<div class="admonition success">.*?</div>', artikel(bygget(), sti))[0]
                 self.assertIn(f"Gældende pr. {'-'.join(reversed(dok['status']['pr'].split('-')))}", tekst(banner))
                 self.assertIn(f'href="{dok["kilder"][0].removesuffix("/xml")}"', banner)
+
+    def test_status_siger_naar_dokumentet_foerst_traeder_i_kraft_senere(self) -> None:
+        id = "lta-2014-1249"
+        status = {**dokumenter()[id]["status"], "pr": "2014-11-30"}
+        resultat, ud = byg_aendret(lambda data: ret_dokument(data, id, status=status))
+        saetning = "Ifølge teksten: »Bekendtgørelsen træder i kraft den 1. december 2014.«"
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        self.assertRegex(tekst(artikel(ud, f"dok/{id}")), rf"Gældende pr\. 30-11-2014 [^!]*{saetning}")
+        self.assertNotIn("Ifølge teksten", tekst(artikel(bygget(), f"dok/{id}")))
 
     def test_intet_hentes_fra_andre_vaerter(self) -> None:
         for sti in sider():
@@ -144,8 +154,8 @@ class VisueltTest(unittest.TestCase):
                 proevet += 1
                 html_ = artikel(bygget(), sti)
                 self.assertNotIn((3, "Licens"), overskrifter(html_))
-                linje = re.search(r"(?s)<li>Licens: ukendt.*?</li>", html_)[0]
-                self.assertIn(node["licens"]["sikkerhed"], tekst(linje))
+                [linje] = [t for p in re.findall(r"(?s)<li>(.*?)</li>", html_) if "Licens" in (t := tekst(p)).partition(":")[0]]
+                self.assertTrue(linje.endswith(f": {node['licens']['sikkerhed']}"), linje)
         self.assertTrue(proevet)
 
     def test_ministerium_uden_ministerium_naevnes_ikke(self) -> None:
@@ -188,6 +198,12 @@ class VisueltTest(unittest.TestCase):
                 with self.subTest(sti):
                     tekster = re.findall(r">([^<]*)</a>", liste)
                     self.assertEqual(len(tekster), len(set(tekster)))
+
+    def test_kildelinks_er_ord_og_ikke_koder(self) -> None:
+        navne = {html.unescape(n) for sti in sider() for n in re.findall(r'href="https?://[^"]*">([^<]*)</a>', artikel(bygget(), sti))}
+
+        self.assertIn("Retsinformation (Lovtidende A 2010 nr. 961, PDF)", navne)
+        self.assertFalse([n for n in navne if re.search(r"\((?:\w+/|[\d ]+\))|\.(?:html?|aspx)\)|[0-9a-f]{8} [0-9a-f]{4}", n)])
 
     def test_en_pdf_kilde_navngives_uden_filendelse(self) -> None:
         navne = [n for sti in sider() for n in re.findall(r'href="[^"]*\.pdf">([^<]*)</a>', artikel(bygget(), sti))]

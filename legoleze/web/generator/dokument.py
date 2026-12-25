@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from collections import Counter
 from collections.abc import Iterator
 
@@ -11,6 +12,10 @@ import relationer
 from data import Data, udstedt
 from etiketter import etiket
 
+IKRAFTTRAEDEN = re.compile(
+    r"(?m)^(?!>)(?:<span.*?</span> )?((?:Loven|Bekendtgørelsen|Anordningen|Cirkulæret|Vejledningen) træder i kraft den "
+    rf"(\d{{1,2}})\. ({'|'.join(lister.MAANEDER)}) (\d{{4}})\.)"
+)
 AENDRINGSTYPER = {
     "ændringslov": ("ændringslov", "ændringslove"),
     "ændringsbekendtgørelse": ("ændringsbekendtgørelse", "ændringsbekendtgørelser"),
@@ -40,7 +45,7 @@ def side(data: Data, dok: dict, fra: str) -> str:
         md.esc(" · ".join(filter(None, [data.nummer(dok), etiket("dokumenttype", dok["type"]), ministerium]))),
         f"# {md.esc(titel)} {md.SKJUL}",
         f"Kaldes også {md.esc(kaldenavn)}" if kaldenavn else "",
-        lister.statuslinje(dok, " · [Gå til teksten](#tekst)" if har_tekst else ""),
+        lister.statuslinje(dok, ikrafttraeden(dok, tekst) + " · [Gå til teksten](#tekst)" if har_tekst else ""),
         advarsel(data, dok, fra),
         oplysninger(data, dok, fra),
         "Oplysninger om senere ændringer er ikke fuldstændige.",
@@ -49,6 +54,14 @@ def side(data: Data, dok: dict, fra: str) -> str:
         register.fra_registeret(data, data.noder_for(dok["id"]), dok["id"], fra),
     ]
     return "\n\n".join(filter(None, dele)) + "\n"
+
+
+def ikrafttraeden(dok: dict, tekst: str) -> str:
+    """Retsinformation fører også et dokument som gældende, før det er trådt i kraft."""
+    for saetning, dag, maaned, aar in IKRAFTTRAEDEN.findall(tekst):
+        if f"{aar}-{lister.MAANEDER.index(maaned) + 1:02}-{int(dag):02}" > dok["status"]["pr"]:
+            return f" · **Ifølge teksten: »{saetning}«**"
+    return ""
 
 
 def advarsel(data: Data, dok: dict, fra: str) -> str:
@@ -105,4 +118,6 @@ def ressort(data: Data, dok: dict, fra: str) -> str:
 
 
 def paastand(vaerdi: str, sikkerhed: str, metode: str, fra: str) -> str:
+    if (vaerdi, sikkerhed) == ("Ukendt", "ukendt"):
+        return vaerdi if metode == etiket("metode", "ingen") else f"{vaerdi} · {metode}"
     return f"{vaerdi} · {md.sikkerhed(sikkerhed, fra)} {metode}"

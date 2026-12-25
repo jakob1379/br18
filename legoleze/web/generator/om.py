@@ -129,7 +129,9 @@ def udgaaede(data: Data, fra: str) -> list[str]:
         status = etiket("nodestatus", node["status"])
         if node["status"] == "aktiv":
             status = f"**{status} i registeret, selv om dokumentet ikke gælder**"
-        linjer.append(f"- {md.esc(md.titel(node['navn']))} ({status}): {data.link(node['id'], fra)}")
+        navn, link = md.titel(node["navn"]), data.link(node["id"], fra)
+        samme = data.navn(data.egen_id(node["id"])).casefold().startswith(navn.casefold())
+        linjer.append(f"- {link} · {status}" if samme else f"- {md.esc(navn)} ({status}): {link}")
     return [
         f"## Retskilder med et dokument, der ikke længere gælder {md.SKJUL}",
         (f"{antal(len(noder), 'retskilde', 'retskilder')} i registeret peger på et dokument, som Retsinformation har markeret som historisk. "
@@ -167,7 +169,7 @@ def om_data(data: Data, pr: str) -> str:
             "- Oplysninger om senere ændringer er ikke fuldstændige.",
             f"- Lovteksten kan ikke søges, og teksten er kun hentet til {md.tal(med_tekst)} af {md.tal(med_side)} dokumenter i Regler og Vejledning.",
             (f"- Ministerium mangler på {md.tal(uden_ministerium)} og emne på {md.tal(uden_emne)} af de samme {md.tal(med_side)} dokumenter. "
-             "Hvor de står, er de ofte klassificeret maskinelt."),
+             "Hvor de står, er de ofte klassificeret maskinelt eller overtaget fra den lovgivning, dokumentet hører under. Så er der ingen kilde."),
             "- Knapper og optælling i søgefeltet er på engelsk.",
             "- Se også [de kendte huller](huller.md).",
         ]),

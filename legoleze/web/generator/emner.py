@@ -92,7 +92,7 @@ def henvisninger(data: Data, id: str) -> int:
 
 def liste(data: Data, slug: str, navn: str, lag: str, ids: list[str]) -> Iterator[tuple[str, str]]:
     sti, titel = f"emner/{slug}/{lag}", f"{navn}: {etiket('lag', lag).lower()}"
-    indhold, aarssider = lister.liste(data, ids, sti, titel, over=[("Emner", "emner/index.md"), (navn, f"emner/{slug}/index.md")])
+    indhold, aarssider = lister.liste(data, ids, sti, titel, krummer=[("Emner", "emner/index.md"), (navn, f"emner/{slug}/index.md"), (etiket("lag", lag), f"{sti}/index.md")])
     dele = [
         md.forside(titel, soegbar=False),
         md.broedkrumme("[Emner](../../index.md)", f"[{md.esc(navn)}](../index.md)", etiket("lag", lag)),
