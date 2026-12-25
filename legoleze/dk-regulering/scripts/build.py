@@ -75,13 +75,16 @@ REGLER = (
      {"adgang": "eurlex-adgang", "licens": "eurlex-genbrug-2011-833", "opdatering": "eurlex-opdatering"}),
 )
 REGEL_ADGANG = {"ELI", "HTML", "PDF"}
+# Feltet, den regel det har uden for reglens betingelse (None: reglens værdi uden regel og kilde), og grunden. Alt andet på feltet kontrolleres.
 REGEL_UNDTAGELSER = {
-    "eu-dec-2012-21.adgang": "værdien er reglens, men står uden kilde og som ikke efterprøvet",
-    "vejl-forsyningstilsynet-vejledninger.adgang": "en samling på tilsynets eget websted med reglens værdi",
-    "vejl-landzoneadministration.adgang": "adressen er en PDF på plst.dk; vejledningen er også VEJ nr. 9563 af 16/10/2002 på Retsinformation",
-    "vejl-nationale-interesser.licens": "ligger på cdn.plst.dk; reglens forbehold gælder også der",
-    "vejl-sik-vejledninger.licens": "ligger på erhvervsstyrelsen.dk; reglens forbehold gælder også der",
-    "vejl-udstykningskontrol.licens": "ligger hos Geodatastyrelsen; reglens forbehold gælder også der",
+    "eu-dec-2012-21.adgang": (None, "værdien er reglens, men står uden kilde og som ikke efterprøvet"),
+    "vejl-forsyningstilsynet-vejledninger.adgang": ("retsinformation-adgang-vejledninger",
+        "ikke afklaret: tilsynets eget websted, og feltets kilder viser ikke ELI; nogle vejledninger har det, fx https://www.retsinformation.dk/eli/retsinfo/2025/9890"),
+    "vejl-landzoneadministration.adgang": ("retsinformation-adgang-vejledninger",
+        "adressen er en PDF på plst.dk; Retsinformation har vejledningen som VEJ nr. 9563 af 16/10/2002, der er historisk"),
+    "vejl-nationale-interesser.licens": ("ophavsret-9-vejledninger", "ligger på cdn.plst.dk; feltets tekst gælder myndighedsvejledninger i almindelighed"),
+    "vejl-sik-vejledninger.licens": ("ophavsret-9-vejledninger", "ligger på erhvervsstyrelsen.dk; feltets tekst gælder myndighedsvejledninger i almindelighed"),
+    "vejl-udstykningskontrol.licens": ("ophavsret-9-vejledninger", "ligger hos Geodatastyrelsen; feltets tekst gælder myndighedsvejledninger i almindelighed"),
 }
 # EU-retsakter med felter mærket ukendt, fordi det ikke er afgjort, om reglens værdi skal sættes.
 REGEL_IKKE_SAT = {
@@ -218,7 +221,7 @@ def regel_for(node: dict, felt: str) -> str | None:
 
 
 def regelfejl(nodes: list[dict]) -> list[str]:
-    """Én fejl for hvert felt, en regel giver værdien, og som har en anden værdi uden at være læst på en kilde eller stå som undtagelse."""
+    """Én fejl for hvert felt, en regel giver værdien, og som har en anden værdi uden at være læst på en kilde eller stå som undtagelse, og for hver undtagelse, feltet ikke længere passer til."""
     out, tekster = [], defaultdict(lambda: defaultdict(list))
     for n in nodes:
         for felt in CLAIM_FIELDS:
@@ -228,15 +231,20 @@ def regelfejl(nodes: list[dict]) -> list[str]:
             regel, sat = regel_for(n, felt), c.get("regel")
             if sat:
                 tekster[sat][json.dumps({k: v for k, v in c.items() if k not in ("kilder", "sikkerhed")}, sort_keys=True)].append(hvor)
-            if hvor in REGEL_UNDTAGELSER or n.get("id") in REGEL_IKKE_SAT and c.get("sikkerhed") == "ukendt":
+            if n.get("id") in REGEL_IKKE_SAT and c.get("sikkerhed") == "ukendt":
                 continue
-            adgang = set(c.get("vaerdier") or [])
+            adgang, brud = set(c.get("vaerdier") or []), None
             if sat and sat != regel:
-                out.append(f"{hvor}: reglen {sat!r} gælder ikke for nodens type, felt og adresse")
+                brud = f"reglen {sat!r} gælder ikke for nodens type, felt og adresse"
             elif regel and not sat and not c.get("kilder"):
-                out.append(f"{hvor}: reglen {regel!r} gælder, men feltet har hverken reglen eller en egen kilde")
-            elif regel and felt == "adgang" and not (adgang == REGEL_ADGANG if sat else adgang <= REGEL_ADGANG | {"API"}):
-                out.append(f"{hvor}: værdien {sorted(adgang)} strider mod reglen {regel!r}")
+                brud = f"reglen {regel!r} gælder, men feltet har hverken reglen eller en egen kilde"
+            ventet, grund = REGEL_UNDTAGELSER.get(hvor, (None, None))
+            if grund:
+                brud = None if brud and sat == ventet else f"undtagelsen passer ikke længere på feltet; ret eller slet den ({grund})"
+            if brud:
+                out.append(f"{hvor}: {brud}")
+            elif (sat or regel) and felt == "adgang" and not (adgang == REGEL_ADGANG if sat or grund else adgang <= ACCESS - {"betalingsmur", "ukendt", "ikke-relevant"}):
+                out.append(f"{hvor}: værdien {sorted(adgang)} strider mod reglen {sat or regel!r}")
     for regel, udgaver in tekster.items():
         flest = max(udgaver.values(), key=len)
         out += [f"{hvor}: afviger fra den tekst, reglen {regel!r} giver de øvrige noder" for steder in udgaver.values() if steder is not flest for hvor in steder]
@@ -959,19 +967,27 @@ def selftest() -> None:
         adresse = {RETSINFORMATION: "https://www.retsinformation.dk/eli/lta/2025/1", EU_UDGIVER: "https://eur-lex.europa.eu/eli/dir/2025/1/oj"}[start]
         for felt, regel in regler.items():
             sat = {"vaerdier": ["ELI", "HTML", "PDF"], "note": "x", "kilder": ["https://x.dk"], "sikkerhed": "verificeret", "regel": regel}
-            egen = {"vaerdier": ["PDF"], "kilder": ["https://x.dk"], "sikkerhed": "verificeret"}
+            egen = {"vaerdier": ["PDF", "RSS", "bulk"], "kilder": ["https://x.dk"], "sikkerhed": "verificeret"}
             regeltjek = lambda *c, til=adresse, felt=felt, typer=typer: regelfejl([{"id": f"n-{i}", "type": t, "url": {"vaerdi": til}, felt: x} for t in typer for i, x in enumerate(c)])
             assert regeltjek(sat, sat, egen) == [] == regeltjek(paastand, til="https://x.dk"), regel
             for galt, ord_ in (({**sat, "note": "en anden tekst"}, "afviger"), ({**sat, "regel": "x"}, "gælder ikke"), (paastand, "hverken")):
                 fejl = regeltjek(sat, sat, galt)
                 assert len(fejl) == len(typer) and all(f.startswith("n-2.") and ord_ in f for f in fejl), (regel, galt, fejl)
             assert all("gælder ikke" in f for f in regeltjek(sat, til="https://x.dk")) and len(regeltjek(sat, til="https://x.dk")) == len(typer)
-            for galt in ({**sat, "vaerdier": ["HTML"]}, {**egen, "vaerdier": ["betalingsmur"]}):
+            for galt in ({**sat, "vaerdier": ["HTML"]}, {**egen, "vaerdier": ["betalingsmur"]}, {**egen, "vaerdier": ["ukendt"]}):
                 assert any("strider" in f for f in regeltjek(galt)) == (felt == "adgang"), (regel, galt)
     dom = {"id": "eu-dom-c-1-20", "type": "eu-afgørelse", "url": {"vaerdi": "https://eur-lex.europa.eu/x"}}
     assert regel_for(dom, "adgang") is None and regel_for(dom, "licens") == "eurlex-genbrug-2011-833"
     undtaget = {"id": min(REGEL_IKKE_SAT), "type": "eu-direktiv", "url": dom["url"], "licens": paastand}
     assert regelfejl([undtaget]) == [] and len(regelfejl([{**undtaget, "licens": {**paastand, "sikkerhed": "sandsynlig"}}])) == 1
+    for hvor, (regel, _) in REGEL_UNDTAGELSER.items():
+        nid, felt = hvor.split(".")
+        passer = {"vaerdier": ["ELI", "HTML", "PDF"], "kilder": ["https://x.dk"] if regel else [], "regel": regel}
+        felttjek = lambda c, til="https://x.dk" if regel else dom["url"]["vaerdi"], nid=nid, felt=felt, regel=regel: regelfejl([{"id": nid, "type": "vejledning" if regel else "eu-afgørelse", "url": {"vaerdi": til}, felt: c}])
+        assert felttjek(passer) == [], hvor
+        for fejl in (felttjek({"vaerdier": ["PDF"], "kilder": ["https://x.dk"]}), felttjek({**passer, "regel": "x"}), felttjek(passer, "https://www.retsinformation.dk/eli/retsinfo/2025/1" if regel else "https://x.dk")):
+            assert len(fejl) == 1 and "undtagelsen passer ikke" in fejl[0], (hvor, fejl)
+        assert any("strider" in f for f in felttjek({**passer, "vaerdier": ["betalingsmur"]})) == (felt == "adgang"), hvor
     ret = {"type": "lov", "url": {**paastand, "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1"}}
     assert len(med(ret)) == 3 and all("hverken" in f for f in med(ret))
     print("selftest ok")
