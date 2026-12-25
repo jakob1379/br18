@@ -63,12 +63,23 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
+DAG = r"(?:\d{4}-\d\d-\d\d|\d{1,2}/\d{1,2}/\d{4})"
 ARBEJDSNOTE = re.compile(
     r"(?i:JGA)[- ]\d+|(?:(?<![\w/.-])|(?<=legoleze/)|(?<=\./))(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi|[a-z]+_[a-z_]+)\b|\beksport\.\w|\bregistry\.yaml\b|\.(?:dom|status|kontrol|forslag|review)\.json\b|\b[Rr]unde \d{1,2}\b"
     r"|(?<!KMD )(?<!-)\b(?:Haiku|Opus|Sonnet|Claude|curl)\b(?!-)|(?<![Uu]nion )\bregistry\b(?!\.\w)|\bmeta\.(?!com\b)\w|\bForsøgt lukket \d{4}-|\b[\w-]+\.(?:py|jsonl|tsv)\b|\bLeveret (?:\d{4}-|\d{1,2}/)|\b(?:RETTET|RETTELSE|VERIFIKATION)\b(?=:| \d)|\bRAG-|\bKortlægning [AB]\b"
     r"|(?i:(?<![\w/])(?:\w+-|\w*s|gruppe|samle|dokument|lov)?node(?:n|r|rne|ns|rnes)?\b|\b\w*kanttype\w*|\bkant(?:en|er|erne)\b|\b(?:delegations|klageinstans|klage|tilsyns|hjemmels|ressortansvars|ressort)kant|(?<!union )\bregistry(?:\'?et|-)"
     r"|\b\w+-agent(?:en|er|erne)?\b|\bsubagent|\bkontrolagent|\b(?!(?:emas|ets)-)\w*[a-zæøå]-verifikator|\baf verifikator:|\borkestrator|\bscope\b(?![ -]\d)|\bid-konvention|\bnyt (?:samle-)?id\b(?!-)|\bhullet lukkes\b|\bdenne (?:pakke|kortlægning)\b|\b(?:denne|tidligere|senere) (?:runde|kørsel)\b|\bkørslens\b|\bbaselines?\b|\bfacits?\b|\bsøgebudget|\bmodelviden\b"
-    r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| ")
+    r"|\baudit-?(?:spor|påstand)|\b(?:lov|tekst)-kommando|\bkatalog-?(?:lag|post|dokument))|\A[^©]*? \| "
+    # opslagslog, status på et hul, søgemaskinens og robottens vilkår, belæggets herkomst og registerets eget vedligehold
+    rf"|(?i:(?:\b(?:læst|set|slået op|hentet|kontrolleret|optalt|belagt)|(?:\A|(?<=\()|(?<=[.,:;] ))(?:søgt|prøvet|undersøgt|afklaret|gennemgået))(?: hos \w+)?(?:,| den)?:? {DAG}|\blæst hos Retsinformation \({DAG}|\båbnet \d{{4}}-|\bved hentning\b|(?<!ikke )\bslået (?:op|efter) (?:hos|på)\b|\bset: \d|\A{DAG}: |\b(?:gav|svarede?) (?:HTTP )?(?:404|403|429)\b)"
+    r"|\bÅbent(?::| er\b| kun\b| om\b)|\bDelvist lukket\b|\bAfklaret:|\bFundet(?::| \d)|\bForsøgt afklaret\b|\blicensen er åben\b|\bDesuden åbent\b|\b[Ss]tadig åbent:"
+    r"|(?i:\bbotkontrol|\brobots\.txt afviser (?!robotten)|\bscriptskal|\b(?:JavaScript|script)-skal|\bafvis\w+ automatiske opslag\b|\bsidens (?:rå )?(?:HTML|statiske tekst)\b|\brå (?:side|oversigtsside|html)|\b(?:af|med|via) (?:java)?script\b|\b[Dd]e (?:åbnede|gennemsete|læste) sider\b|\bwebsøgning|\bsøgeuddrag|\b(?:i|ifølge|ud fra|via)(?: et| flere)? søgeresultat)"
+    r"|\b[Kk]un metadata\b|\b[Aa]dressen er (?:derfor )?ikke udfyldt\b|\bHjemmesidens adresse er ikke bekræftet"
+    r"|(?i:\bbelagt(?: af| hos| på| for| i|\.|,|;| med (?:et citat|kilde))|\b(?:ikke|er|kun|entydigt|er nu) belagt\b(?! med)|\bindlært viden\b|\bfaglig viden\b|\bsprogmodels viden\b|\bden tidligere (?:antagelse|angivelse|url)\b|\btidligere registreret version\b|\btidligere fundne kilder\b|\bÆldre forbehold\b)"
+    r"|(?i:\bopdateringen af registeret\b|\bregisteret har bevidst\b|\bregisterets regel\b|\btypelisten\b|\bTypen '|\bMedtaget for at\b|\bsærskilt \w+-domæne\b|\bpladshensyn\b|\bdannes maskinelt\b|\boprettet som (?:kilde|dokumentkilde)\b|\bstrider mod reglen og skal fjernes\b)"
+    r"|\b[Dd]en ene gennemgang\b|\baf gennemgangene\b|\bMetodebegrænsning\b|\bto gennemgange\b"
+    r"|(?i:\bsøg på \w+\.dk\b|\bSe efter dem på\b|\bdataopgave\b|\bslå (?:\w+ )*op igen\b|\bet menneske(?: kan (?:slå|åbne|læse)|, der åbner| læser)\b)"
+    r"|(?i:\bbulk-høst|\bhøste[tr] (?:Retsinformation|Lovtidende|\d{4}-)|\bHentet her\b)")
 IKKE_LAESERTEKST = {"id", "from", "to", "noder", "domaener", "kilder", "belaeg", "katalog_id", "oprindelige_emner",
                     "krydsref_moenstre", "ingest", "proveniens"}
 
@@ -795,14 +806,26 @@ def selftest() -> None:
     node = {"id": "naevn-x", "navn": "X", "type": "nævn", "ministerium": "ingen", "status": "aktiv", **{c: paastand for c in CLAIM_FIELDS}}
     hul = {"emne": "Ukendt", "type": "uklart", "beskrivelse": "Ikke afklaret.", "noder": ["naevn-x"]}
     med = lambda n={}, h={}: validate({"meta": {}, "nodes": [{**node, **n}], "edges": [], "huller": [{**hul, **h}]})
-    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, Scope-3-udledninger, en EMAS-verifikator, registret over verifikatorer, Union Registry-systemet, the Union registry, nyt ID-kort, forkanten af taget, example.dk/pipeline/x, KMD Opus, Jean-Claude Juncker, transparency.meta.com, beregnet i værktøjet Be18; agenten har krav på provision, og kontrollanten skal være uafhængig.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
+    assert med() == [] == med({"navn": "danish-law-mcp (Ansvar Systems)", "note": "Se kilde-danish-law-mcp og sik.dk/node/987; registry.danak.dk; runde 2024-2029; © 2026 | DANVA. Kortlægning af støj, audit af ledelsessystemer, CO2-verifikatorer, kemiske agenser, anoder og Forsvarskommandoen; filerne ligger i data/seed/ og sources.yml. En sprogmodel har klassificeret; Rettelse 32014L0052R(01). Scope 1, 2 og 3, Scope-3-udledninger, en EMAS-verifikator, registret over verifikatorer, Union Registry-systemet, the Union registry, nyt ID-kort, forkanten af taget, example.dk/pipeline/x, KMD Opus, Jean-Claude Juncker, transparency.meta.com, beregnet i værktøjet Be18; agenten har krav på provision, og kontrollanten skal være uafhængig. "
+                                 "Loven er gældende (pr. 12/11/2026), anlægget blev lukket 18/12/2026, og stillingen er slået op. Vejen er belagt med asfalt, og overtrædelse er belagt med bøde. "
+                                 "Der er åbent for ansøgninger; det er ikke afklaret, om fristen gælder. Listen vises først, når siden åbnes i en browser, og politiet må bruge automatiske opslag i registret. "
+                                 "Registeret har kun grundoplysninger; metadata om dokumentet er frie. Adressen skal udfyldes i skemaet. Afgrøden er høstet i august, asbest skal fjernes, og .dk-domæner tildeles af DIFO. "
+                                 "Loven er ikke læst i fuld tekst, og oplysningen er uden kilde. Et menneske kan ikke være et husdyr. Årets gennemgang af reglerne er udgivet.", "proveniens": [{"fil": "raw/populate/2026-12-24-jga-614.json", "felter": ["note"], "tekst": "JGA-1"}]})
     for galt in ("Set i JGA-205.", "Dommene står i raw/populate/x.json.", "Siden har en botmur.", "Læst med WebFetch.", "Hentet fra danish-law-mcp.", "Flyttet til adgang.note.", "Fundet i runde 11.", "Har egen node.", "eu-noderne mangler.", "Mangler i registry.", "Kanttyperne dækker det ikke.", "Første note. | Anden note.",
                  "Tilføjet af miljø-verifikator.", "Rettet i denne kørsel.", "Hovedbehandling hos natur-agenten.", "Haiku har klassificeret.", "Opus har rettet.", "Se meta.metode.", "Regnet af eksport.py.",
                  "Dommene er i aendringer-domme.jsonl.", "Afviger fra baseline.", "AFVIGER FRA BASELINE: nyt ressort.", "Leveret 2026-12-23: kilden.", "Leveret 23/12/2026: kilden.", "Kortlægning A er uenig.",
                  "Orkestratoren valgte typen.", "Ikke i facit.", "Set med lov-kommandoen.", "Auditsporet antog det.", "Ny domstolsnode.", "Gruppenode for skolerne.", "RETTELSE: en anden lov.", "Uden for scope.",
                  "Slået op via katalogposten.", "Fundet af research-agent.", "En subagent har læst den.", "Kontrolagenten afviste citatet.", "Claude har gættet typen.", "Fundet i en tidligere runde.",
                  "Rettet i en senere kørsel.", "Se registry.yaml.", "Dommene er i x.dom.json.", "Set i JGA 205.", "Rettet af verifikator: status er aktiv.", "Kørslens søgninger var brugt.", "Se eksport.ALIAS.", "Se legoleze/raw/populate/x.json.", "Set i jga-205.", "Forsøgt lukket 2026-12-25: 1 af 2.",
-                 "Den eksisterende delegationskant har kun én kilde.", "Står i identifikatorer.senere_aendringer.", "Registry'et mangler den."):
+                 "Den eksisterende delegationskant har kun én kilde.", "Står i identifikatorer.senere_aendringer.", "Registry'et mangler den.",
+                 "Slået op hos Retsinformation 12/11/2026: gældende.", "Vilkår er ikke fundet (søgt 2026-12-23).", "Den gamle adresse gav 404.", "Oversigten var tom ved hentning.",
+                 "Åbent: licensen.", "Delvist lukket: loven er fundet.", "Afklaret: loven er fundet.",
+                 "Portalen afviser automatiske opslag.", "Listen udfyldes af script.", "Kun set i søgeuddrag.", "Siden har botkontrol.",
+                 "Kun metadata.", "Adressen er ikke udfyldt.",
+                 "Klagevejen er ikke belagt.", "Direktivet er faglig viden.", "Den tidligere angivelse var forkert.",
+                 "Medtaget for at vise snitfladen.", "Typen 'fond' er valgt.", "Udeladt af pladshensyn.",
+                 "Den ene gennemgang havde ministeriet.", "Det er en dataopgave.", "Et menneske kan slå den op.",
+                 "Et projekt, der høster Retsinformation.", "Hentet her: udgaven fra juli."):
         for fejl in (med({"note": galt}), med({"adgang": {**paastand, "note": galt}}), med(h={"beskrivelse": galt})):
             assert len(fejl) == 1 and "arbejdsnote" in fejl[0], (galt, fejl)
     assert arbejdsnoter("n", {"licens": {"vaerdi": "Set i JGA-205."}}) and not arbejdsnoter("n", {"url": {"vaerdi": "https://github.com/x/danish-law-mcp"}})
