@@ -105,7 +105,7 @@ flowchart LR
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
     sty_klimadatastyrelsen["Klimadatastyrelsen (nedlagt)"]:::nedlagt
     sty_sikkerhedsstyrelsen["Sikkerhedsstyrelsen (nedlagt)"]:::nedlagt
-    bek_co2_kvoter["Bekendtgørelse om CO2-kvoter m.v. (BEK nr 1386 af 02/12/2024, ændret ved BEK nr 1453 af 01/12/2025)"]:::retsakt
+    bek_co2_kvoter["Bekendtgørelse om CO2-kvoter m.v. (BEK nr 1453 af 01/12/2025)"]:::retsakt
     bek_ens_opgaver["Bekendtgørelse om Energistyrelsens opgaver og beføjelser"]:::retsakt
     bek_fiskeristyrelsens_opgaver_og_befoejelser["Bekendtgørelse om Fiskeristyrelsens opgaver og beføjelser"]:::retsakt
     bek_haandbog_energikonsulenter["Bekendtgørelse om Håndbog for Energikonsulenter (HB2023)"]:::retsakt
