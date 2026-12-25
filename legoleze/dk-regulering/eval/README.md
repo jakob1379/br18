@@ -20,7 +20,7 @@ Runde 4 har samme grupper som runde 3 og er trukket, efter at læseren var rette
 | miljø | 15 | 10 | 9 | 9 |
 | plan | 15 | 10 | 9 | 8 |
 
-Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 153, henviser 118. Frafaldet i kontrollen: 8 led eller paragraffer. Rettet efter gennemsyn: 7 dokumenter. Rettet, fordi opgaven først viste en klippet tekst: 15 dokumenter.
+Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet i kontrollen: 8 led eller paragraffer. Rettet efter gennemsyn: 7 dokumenter. Rettet, fordi opgaven først viste en klippet tekst: 15 dokumenter.
 
 ## Måling
 
@@ -36,7 +36,7 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 153, henviser 118. Frafaldet
 | klageinstans pr. forskrift | 18 | 0 | 2 | 100 % | 90 % |
 | afgørende myndighed på klagekanten | 7 | 0 | 7 | 100 % | 50 % |
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
-| tilsynsmyndighed er en node | 30 | 0 | 4 | 100 % | 88 % |
+| tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
 | klageinstans er en node | 25 | 0 | 1 | 100 % | 96 % |
 | klagekant mellem de to noder | 14 | 0 | 4 | 100 % | 78 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |

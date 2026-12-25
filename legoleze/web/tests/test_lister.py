@@ -98,6 +98,17 @@ class ListerTest(unittest.TestCase):
 
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
 
+    def test_en_titels_punktum_staar_ikke_foer_et_komma_men_en_forkortelses_goer(self) -> None:
+        raekker = [tekst(r) for r in re.findall(r"(?s)<li>(.*?)</li>", artikel(bygget(), "regler/bekendtgoerelse"))]
+
+        for id in ("lta-1938-247", "lta-1974-252"):
+            with self.subTest(id):
+                navn = self.gaeldende[id]["navn"]
+                self.assertTrue(navn.endswith("."))
+                self.assertIn(navn, tekst(artikel(bygget(), f"dok/{id}")))
+                [raekke] = [r for r in raekker if navn.removesuffix(".") in r]
+                self.assertEqual(f"{navn} ," in raekke, navn.endswith("m.v."))
+
     def test_id_i_et_huls_overskrift_bliver_til_navn_og_link(self) -> None:
         maal = {}
 

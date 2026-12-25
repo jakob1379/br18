@@ -39,8 +39,10 @@ SKABELON = "lta-2013-1604"
 IKRAFT = "lta-2023-1699"
 NAEVNT_I_FELTET = "lta-2022-1311"
 KUN_I_SENERE = "lta-2017-472"
+METODER_UDEN_KILDE = ("maskinelt klassificeret", "overtaget fra den lovgivning, dokumentet hører under")
 UDEN_EGNE_REGLER = {25: "lta-2003-89", 26: "lta-2010-1042", 500: "lta-2015-1369", 501: "lta-2020-6"}
 MED_TEKST_UDEN_EGNE_REGLER = {10: "lta-2014-1249", 11: "lta-2025-1641"}
+KUN_NAEVNT = "Nævnt sammen med"
 REGLER = "Regler udstedt med hjemmel i denne"
 OVERSKRIFTER = {
     "delegation": ("Har delegeret til", "Har fået delegeret opgaver fra"),
@@ -63,7 +65,7 @@ def dokument_for(id: str) -> str:
 def overskrifter(kant: dict) -> tuple[str, str]:
     til = kant["to"]
     if kant["type"] == "implementerer_EU" and kant["sikkerhed"] == "ukendt":
-        return "Nævnt sammen med", "Nævnt sammen med"
+        return KUN_NAEVNT, KUN_NAEVNT
     if kant["type"] != "hjemmel_for":
         return OVERSKRIFTER[kant["type"]]
     if til.startswith("lta-") or NODER.get(til, {}).get("type") in ("lov", "bekendtgørelse"):
@@ -81,8 +83,8 @@ def sted(ud: Path, id: str) -> str | None:
 
 
 def sektion(ud: Path, sti: str, titel: str) -> tuple[int, str] | None:
-    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)} \(([\d.]+)\).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
-    return (int(fundet[1].replace(".", "")), fundet[2]) if fundet else None
+    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)}(?: \(([\d.]+)\))?(?=\s*<).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
+    return (int((fundet[1] or "0").replace(".", "")), fundet[2]) if fundet else None
 
 
 def ressortfelt(ud: Path, sti: str) -> str | None:
@@ -137,6 +139,7 @@ def aendret() -> tuple[Path, list[str]]:
             {**skabelon, "from": "lta-2018-1142", "to": "lta-2017-472", "from_bestemmelse": ["§ 2"], "kilder": [], "sikkerhed": "sandsynlig"},
             {**henvisning, "from": "lta-2018-1518", "to": "lta-2023-1558"},
             {**henvisning, "from": "lta-1983-365", "to": "lta-2017-472"},
+            *({**henvisning, "from": fra, "to": "retsinfo-2025-9886"} for fra in ("lta-1983-365", "lta-2024-1170")),
         ]
         with (data / KANTER).open("a", encoding="utf-8") as fh:
             fh.writelines(json.dumps(k, ensure_ascii=False) + "\n" for k in ekstra)
@@ -184,7 +187,10 @@ class RelationerTest(unittest.TestCase):
                     vist += 1
                     maerke = f"om#{ens[0]['sikkerhed']}"
                     i_oplysninger = raekke == ressortfelt(bygget(), sti)
-                    if ens[0]["sikkerhed"] != "verificeret" or i_oplysninger:
+                    if titel == KUN_NAEVNT:
+                        self.assertNotIn("ukendt", tekst(raekke))
+                        self.assertIn(f"Under »{KUN_NAEVNT}« er det ukendt, om det ene gennemfører det andet.", tekst(artikel(bygget(), sti)))
+                    elif ens[0]["sikkerhed"] != "verificeret" or i_oplysninger:
                         self.assertIn(maerke, maal(raekke, sti))
                     else:
                         self.assertFalse([m for m in maal(raekke, sti) if m.startswith("om#")])
@@ -193,9 +199,11 @@ class RelationerTest(unittest.TestCase):
                     for kilde in kilder if fra_register or i_oplysninger else kilder - egne:
                         self.assertIn(kilde, [html.unescape(h) for h in re.findall(r'href="([^"]*)"', raekke)])
                     if not kilder:
-                        self.assertIn("kilde ikke angivet", tekst(raekke))
+                        self.assertTrue(tekst(raekke).endswith("kilde ikke angivet" if i_oplysninger else METODER_UDEN_KILDE), tekst(raekke))
+                        if not i_oplysninger:
+                            self.assertRegex(tekst(artikel(bygget(), sti)), r"En række, der kun er (?:maskinelt|overtaget) [^.]*, har ingen kilde\.")
                     elif not i_oplysninger and not fra_register and kilder <= egne:
-                        self.assertIn("En række uden kilde bygger på dokumentets egen side", tekst(artikel(bygget(), sti)))
+                        self.assertRegex(tekst(artikel(bygget(), sti)), r"En række uden kilde bygger (?:ellers )?på dokumentets egen side")
         self.assertGreater(vist, len(samlet))
 
     def test_ophaevet_hjemmel_vises_med_gaeldende_udgave_naar_den_kendes(self) -> None:
@@ -360,16 +368,34 @@ class RelationerTest(unittest.TestCase):
                         self.assertIn(uden_mellemrum(ventet), uden_mellemrum(tekst(self.raekke(bygget(), sti, titel, anden))))
         self.assertGreater(vist, 2)
 
-    def test_ressort_i_oplysningerne_har_altid_kilde(self) -> None:
-        proevet = 0
+    def test_ministeriets_side_siger_en_gang_hvilke_raekker_der_ingen_kilde_har(self) -> None:
+        synlig = tekst(artikel(bygget(), "myndigheder/min-boern-aeldre-og-bolig"))
+
+        self.assertGreater(len(re.findall("sandsynlig (?:maskinelt|overtaget)", synlig)), 2)
+        self.assertEqual(synlig.count(f"En række, der kun er {' eller '.join(METODER_UDEN_KILDE)}, har ingen kilde."), 1)
+        self.assertNotIn("kilde ikke angivet", synlig)
+        self.assertIn(
+            "En række, der kun er maskinelt klassificeret, har ingen kilde. En række uden kilde bygger ellers på dokumentets egen side på Retsinformation.",
+            tekst(artikel(bygget(), "myndigheder/min-erhverv")),
+        )
+
+    def test_ukendt_udsteder_naevnes_en_gang(self) -> None:
+        felter = re.findall(r"(?s)<tr>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>", artikel(bygget(), "dok/lta-1938-247"))
+
+        self.assertEqual([tekst(vaerdi) for felt, vaerdi in felter if tekst(felt) == "Udstedt af"], ["Ukendt"])
+
+    def test_ressort_i_oplysningerne_siger_altid_kilden_eller_at_den_mangler(self) -> None:
+        proevet = uden_kilde = 0
         for id, dok in DOKUMENTER.items():
             if (felt := ressortfelt(bygget(), f"dok/{id}") if sted(bygget(), id) == f"dok/{id}" else None) and "myndigheder/" in felt:
                 with self.subTest(id):
                     proevet += 1
-                    self.assertRegex(tekst(felt), r"kilder?: \S|kilde ikke angivet")
+                    self.assertRegex(tekst(felt), r"kilder?: \S|kilde ikke angivet$")
+                    uden_kilde += tekst(felt).endswith("kilde ikke angivet") and any(m in tekst(felt) for m in METODER_UDEN_KILDE)
                     if dok["ministerium"]["metode"] == "retsinformation":
                         self.assertIn(f'href="{dok["kilder"][0].removesuffix("/xml")}"', felt)
         self.assertTrue(proevet)
+        self.assertTrue(uden_kilde)
 
     def test_forklaringen_om_markeringer_passer_paa_raekkerne(self) -> None:
         proevet = 0
@@ -414,6 +440,14 @@ class RelationerTest(unittest.TestCase):
 
         antal, indhold = sektion(ud, "dok/lta-2017-472", "Henvist til af")
         self.assertEqual((antal, tekst(indhold)), (0, udeladt))
+        self.assertNotIn("(0)", tekst(artikel(ud, "dok/lta-2017-472")))
+
+    def test_er_nogle_henvisninger_fra_ophaevede_dokumenter_vist_er_de_udeladte_andre(self) -> None:
+        antal, indhold = sektion(aendret()[0], "dok/retsinfo-2025-9886", "Henvist til af")
+
+        self.assertEqual(antal, 1)
+        self.assertIn("(ikke gældende)", tekst(raekker(indhold)[0]))
+        self.assertIn("1 anden henvisning fra dokumenter, der ikke er gældende, er ikke vist.", tekst(indhold))
 
     def test_en_raekkes_markering_efterfoelges_ikke_af_komma(self) -> None:
         markerede = [
