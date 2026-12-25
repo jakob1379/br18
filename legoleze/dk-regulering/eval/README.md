@@ -28,8 +28,8 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet
 
 | Mål | Rigtige | Forkerte | Mangler | Præcision | Genfinding |
 |---|---:|---:|---:|---:|---:|
-| hjemmel_for | 140 | 1 | 0 | 99 % | 100 % |
-| hjemmel_for, kun Retsinformations felt | 120 | 1 | 30 | 99 % | 80 % |
+| hjemmel_for | 140 | 2 | 0 | 99 % | 100 % |
+| hjemmel_for, kun Retsinformations felt | 119 | 2 | 31 | 98 % | 79 % |
 | bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
@@ -76,8 +76,8 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet
 
 | Mål | Rigtige | Forkerte | Mangler | Præcision | Genfinding |
 |---|---:|---:|---:|---:|---:|
-| hjemmel_for | 46 | 1 | 1 | 98 % | 98 % |
-| hjemmel_for, kun Retsinformations felt | 45 | 1 | 9 | 98 % | 83 % |
+| hjemmel_for | 46 | 2 | 1 | 96 % | 98 % |
+| hjemmel_for, kun Retsinformations felt | 44 | 2 | 10 | 96 % | 81 % |
 | implementerer_EU | 52 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 58 | 1 | 8 | 98 % | 88 % |
 | klageinstans pr. forskrift | 20 | 0 | 2 | 100 % | 91 % |
