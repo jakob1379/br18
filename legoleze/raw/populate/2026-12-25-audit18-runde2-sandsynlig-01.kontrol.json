@@ -1,0 +1,43 @@
+[
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-det-etiske-raad",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2004/440",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ },
+ {
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|raad-det-etiske-raad",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.skim.dk/nyheder/2025/april/ny-formand-for-det-etiske-raad",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ],
+  "genbelagt": "sandsynlig → verificeret"
+ }
+]

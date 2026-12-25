@@ -1,0 +1,92 @@
+{
+ "omraade": "audit18-runde2-sandsynlig-02",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "bek-midlertidige-arrangementer",
+   "beskrivelse": "Underskrevet i Social- og Boligstyrelsen; i kraft 1/1/2027.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "Lise Aaen Kobberholm Berit Ipsen Hansen Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "Bekendtgørelse om bygningsreglement for midlertidige arrangementer og midlertidige konstruktioner"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1320",
+     "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "udsteder",
+   "to": "bek-sikkerhedsstyrelsen-henlaeggelse",
+   "beskrivelse": "Erhvervsministeriet udstedte bekendtgørelsen om henlæggelse af beføjelser til Sikkerhedsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "Simon Kollerup Lone Saaby Erhvervsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1310",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser til Sikkerhedsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "sty-sikkerhedsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-tovbaner",
+   "beskrivelse": "Sikkerhedsstyrelsen udstedte BEK nr. 2517 af 14. december 2021 om tovbaneanlæg.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "Lone Saaby Jonas Fanøe Hensel Sikkerhedsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2517",
+     "citat": "Bekendtgørelse om tovbaneanlæg 2021 2021-12-14 2021-12-21"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-reg-2004-883",
+   "felt": "identifikatorer",
+   "celex": "32004R0883",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/21eb3af6-32c2-4bb4-be0f-99f6c51e9278/language-en",
+     "citat": "Regulation (EC) No 883/2004 of the European Parliament and of the Council of 29 April 2004 on the coordination of social security systems"
+    },
+    {
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/21eb3af6-32c2-4bb4-be0f-99f6c51e9278/language-en",
+     "citat": "CELEX : 32004R0883 ELI : reg/2004/883/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2009-987",
+   "felt": "identifikatorer",
+   "celex": "32009R0987",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/225fb4a7-3453-46f4-b1ed-ffe449c7ad43",
+     "citat": "Regulation (EC) No 987/2009 of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation (EC) No 883/2004"
+    },
+    {
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/225fb4a7-3453-46f4-b1ed-ffe449c7ad43",
+     "citat": "CELEX : 32009R0987 ELI : reg/2009/987/oj"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

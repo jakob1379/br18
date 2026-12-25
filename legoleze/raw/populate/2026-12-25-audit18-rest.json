@@ -619,8 +619,8 @@
   "id": "a18-2886",
   "batch": "sandsynlig-06",
   "hvor": "kant sty-groen-arealomlaegning-og-vandmiljoe|udsteder|plan-natura2000-planer",
-  "handling": "fjern-gammel-kant",
-  "grund": "Den gamle relation er ikke fjernet: planens note peger på Styrelsen for Grøn Arealomlægning og Vandmiljø som dagens udsteder, og styrelsens rolle for planerne ville ellers forsvinde fra registeret. Mærket er fortsat sandsynlig. Et menneske bør afgøre, om den skal fjernes, og om noten skal rettes."
+  "handling": "kant-fjernet",
+  "grund": "Fjernet efter en beslutning den 25. december 2026: Miljøstyrelsen er udgiver af planerne og har sin egen kant. Planens og styrelsens noter siger nu, hvad styrelsens egne sider viser om dens opgave i dag."
  },
  {
   "id": "a18-2849",
@@ -1691,7 +1691,7 @@
   "batch": "sandsynlig-20",
   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-midlertidige-arrangementer",
   "handling": "sidefund",
-  "grund": "Udstederen kan ikke afgøres på Retsinformations data alene, fordi underskriftsstedet står uden etiket. Det samme gælder a18-3155 og a18-3150."
+  "grund": "Udstederen kan ikke afgøres på Retsinformations data alene, fordi underskriftsstedet står uden etiket. Det samme gælder a18-3155 og a18-3150. Ved den anden søgning er udstederen læst af feltet for underskriftssted, og de tre kanter er hævet."
  },
  {
   "id": "a18-2877",
@@ -3168,7 +3168,7 @@
   "batch": "sandsynlig-19",
   "hvor": "naevn-sundhedsvaesenets-disciplinaernaevn.opdatering",
   "handling": "sidefund",
-  "grund": "Feltet frekvens gengiver kun datoer på de seneste afgørelser på en fælles side. Samme slags datoer er afvist for Indsamlingsnævnet; et menneske bør afgøre dem ens. Versionshistorikken er belagt."
+  "grund": "Feltet frekvens gengiver kun datoer på de seneste afgørelser på en fælles side. Samme slags datoer er afvist for Indsamlingsnævnet; et menneske bør afgøre dem ens. Versionshistorikken er belagt. Afgjort: feltet er sat tilbage."
  },
  {
   "id": "a18-1224",
@@ -3239,5 +3239,152 @@
   "hvor": "kilde-virk-nye-regler.opdatering",
   "handling": "sidefund",
   "grund": "virk.dk er uenig med sig selv: oversigten siger, at den viser regler fra de seneste 12 måneder, og hjælpesiden siger de sidste seks måneder. Feltet følger oversigten."
+ },
+ {
+  "id": "a18-0708",
+  "batch": "sandsynlig-19",
+  "hvor": "naevn-sundhedsvaesenets-disciplinaernaevn.opdatering",
+  "handling": "loeft",
+  "grund": "Hævet og sat tilbage til den tidligere værdi og mærket sandsynlig: citaterne om hyppigheden er kun datoer på de seneste afgørelser, og siden siger ikke med ord, hvor ofte den opdateres. Samme regel som for de to felter om Indsamlingsnævnet."
+ },
+ {
+  "id": "a18-0837",
+  "batch": "runde2-afventer-01",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Perioden har mistet sin begyndelse: den gamle værdi sagde dec. 2016, den nye kun »indtil 2021«. Årsrapporten siger intet om, hvornår navnet blev taget i brug, og modsiger ikke startdatoen. Navn og ophør i 2021 er vist. En bemærkning om opslaget i registeret er slettet; mærket er uændret."
+ },
+ {
+  "id": "a18-0837",
+  "batch": "runde2-afventer-01",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]",
+  "handling": "sidefund",
+  "grund": "Startdatoen december 2016 hviler kun på en privat side med CVR-oplysninger; CVR-registerets egen navnehistorik kan afgøre den. Et menneske bør vælge én regel for perioder, hvor startdatoen ikke er vist: en næsten ens rettelse af Forsyningssekretariatets periode er godtaget."
+ },
+ {
+  "id": "a18-0588",
+  "batch": "runde2-afventer-01",
+  "hvor": "sty-vejdirektoratet.licens",
+  "handling": "sidefund",
+  "grund": "Kontrollanten mente, at citatet bærer værdien, men den bygger på ophavsretslovens almindelige regel og ikke på direktoratets egne vilkår. Værdi og mærke er uændrede."
+ },
+ {
+  "id": "a18-3031",
+  "batch": "runde2-sandsynlig-01",
+  "hvor": "kant min-justits|ressortansvar|lov-rigsretsloven",
+  "handling": "sidefund",
+  "grund": "Kontrollanten mente, at Retsinformations ministeriefelt bærer teksten, men der er ikke fundet en ministerieside eller et dokument fra 3. juni 2026 eller senere. Et menneske bør afgøre, om feltet alene er nok. Mærket er uændret."
+ },
+ {
+  "id": "a18-3001",
+  "batch": "runde2-sandsynlig-01",
+  "hvor": "kant min-justits|ressortansvar|lov-voldgiftsloven",
+  "handling": "sidefund",
+  "grund": "Kontrollanten mente, at Retsinformations ministeriefelt bærer teksten, men der er ikke fundet en ministerieside eller et dokument fra 3. juni 2026 eller senere. Et menneske bør afgøre, om feltet alene er nok. Mærket er uændret."
+ },
+ {
+  "id": "a18-0887",
+  "batch": "runde2-sandsynlig-01",
+  "hvor": "kilde-meddelelser-fra-soefartsstyrelsen.url",
+  "handling": "sidefund",
+  "grund": "Adressen viser kun Meddelelser B, men kilden dækker A, B, E og F. Adressen ser forkert ud og ikke kun ubelagt."
+ },
+ {
+  "id": "a18-3023",
+  "batch": "runde2-sandsynlig-02",
+  "hvor": "bek-midlertidige-arrangementer.status",
+  "handling": "sidefund",
+  "grund": "Bekendtgørelsen er udstedt, men træder først i kraft 1. januar 2027, og registeret har den som aktiv. Noten nævner datoen. Se efter, at den ikke vises som gældende ret før den dag."
+ },
+ {
+  "id": "a18-3155",
+  "batch": "runde2-sandsynlig-02",
+  "hvor": "sty-sikkerhedsstyrelsen",
+  "handling": "sidefund",
+  "grund": "Bekendtgørelsen giver beføjelser til Sikkerhedsstyrelsen, som er nedlagt, men står stadig som gældende hos Retsinformation. Se efter, om den er afløst."
+ },
+ {
+  "id": "a18-3082",
+  "batch": "runde2-sandsynlig-01",
+  "hvor": "raad-det-etiske-raad",
+  "handling": "sidefund",
+  "grund": "Det nyeste citat om, at rådet er nedsat af sundhedsministeren, er en nyhed fra april 2025. Ministeriets forside viser dagens minister, men nævner ikke rådet."
+ },
+ {
+  "id": "a18-2007",
+  "batch": "runde2-ukendt-tom-03",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Journalnumrene er sekretariatets sagsnumre og ikke en nummerserie for udvalget. Værdien siger kun, at referaterne bærer dem."
+ },
+ {
+  "id": "a18-2009",
+  "batch": "runde2-ukendt-tom-03",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.opdatering",
+  "handling": "sidefund",
+  "grund": "Forretningsordenen er fra før fiskeriet flyttede ministerium i juni 2026 og nævner Landbrugs- og Fiskeristyrelsens hjemmeside; referaterne ligger nu hos Miljøstyrelsen. At praksis fortsætter efter flytningen, er ikke vist."
+ },
+ {
+  "id": "a18-2037",
+  "batch": "runde2-ukendt-tom-01",
+  "hvor": "raad-kosmetikraadet.hjemmel",
+  "handling": "sidefund",
+  "grund": "Hjemlen er formentlig kemikalielovens § 44 om sagkyndige råd, men ingen læst tekst knytter rådet til den. Et menneske bør afgøre det."
+ },
+ {
+  "id": "a18-1967",
+  "batch": "runde2-ukendt-tom-02",
+  "hvor": "org-dream.hjemmel",
+  "handling": "sidefund",
+  "grund": "Finansloven for 2026 § 7 rummer formentlig grundlaget, men filen blev hentet afskåret og kunne ikke læses."
+ },
+ {
+  "id": "a18-2010",
+  "batch": "runde2-ukendt-tom-02",
+  "hvor": "raad-eu-fiskeriudvalget.url",
+  "handling": "sidefund",
+  "grund": "Den eneste fundne side er det tidligere fødevareministeriums oversigt over råd og udvalg. Se efter, at andre oplysninger om udvalget ikke bruger den som belæg for ministeriet i dag."
+ },
+ {
+  "id": "a18-1457",
+  "batch": "runde2-ukendt-tom-02",
+  "hvor": "sty-eksportraadet.opdatering",
+  "handling": "sidefund",
+  "grund": "En ambassadeside fra 2018 siger, at markedsrapporterne opdateres løbende; den er for gammel til at bære værdien i dag."
+ },
+ {
+  "id": "a18-1731",
+  "batch": "runde2-ukendt-tom-04",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "handling": "sidefund",
+  "grund": "Vejledning nr. 9001 af 2023 siger to ting om, hvor de grønlandske oversættelser offentliggøres: nalunaarutit.gl fra 2023 (pkt. 3.1) og rigsombudsmanden.gl (pkt. 6.4). Et menneske bør afgøre, om kilden stadig er rigtigt beskrevet."
+ },
+ {
+  "id": "a18-0131",
+  "batch": "runde2-ukendt-vaerdi-01",
+  "hvor": "kilde-eu-dk.licens",
+  "handling": "sidefund",
+  "grund": "Værdien \"licens ikke efterprøvet (formentlig som ft.dk)\" er en formodning uden kilde. Vilkårene på eu.dk skal læses i en browser."
+ },
+ {
+  "id": "a18-1265",
+  "batch": "runde2-ukendt-vaerdi-01",
+  "hvor": "dom-groenlands-landsret.url",
+  "handling": "sidefund",
+  "grund": "Adressen kan formentlig findes på domstol.dk; siden kunne ikke hentes og skal læses i en browser."
+ },
+ {
+  "id": "a18-1270",
+  "batch": "runde2-ukendt-vaerdi-01",
+  "hvor": "dom-retten-i-groenland.url",
+  "handling": "sidefund",
+  "grund": "Adressen kan formentlig findes på domstol.dk; siden kunne ikke hentes og skal læses i en browser."
+ },
+ {
+  "id": "a18-2643",
+  "batch": "runde2-ukendt-vaerdi-01",
+  "hvor": "org-regionale-tv2-virksomheder.url",
+  "handling": "sidefund",
+  "grund": "Opslaget dækker otte selvstændige virksomheder med hver sin hjemmeside. Et menneske bør afgøre, om en gruppe skal have en adresse."
  }
 ]

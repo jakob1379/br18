@@ -3959,5 +3959,158 @@
    "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
    "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027"
   ]
+ },
+ {
+  "id": "a18-2886",
+  "batch": "sandsynlig-06",
+  "element": "plan-natura2000-planer",
+  "felt": "note",
+  "aendring": "Noten siger nu, hvilken styrelse der har opgaven i dag",
+  "fra": "Et led i hjemmelskæden miljømålsloven → Natura 2000-plan → kommunal handleplan. Planerne ligger nu på SGAV's domæne. SMV-rapporten blev udgivet af Miljøstyrelsen (før 2024). Miljøstyrelsen, som dengang havde ansvaret for området, står som udgiver af planerne fra juni 2023.",
+  "til": "Et led i hjemmelskæden miljømålsloven → Natura 2000-plan → kommunal handleplan. Planerne ligger nu på SGAV's domæne. SMV-rapporten blev udgivet af Miljøstyrelsen (før 2024). Miljøstyrelsen, som dengang havde ansvaret for området, står som udgiver af planerne fra juni 2023. I dag er det ifølge styrelsens egne sider Styrelsen for Grøn Arealomlægning og Vandmiljø, der udarbejder forslag til Natura 2000-planerne, og den er handleplanmyndighed for de skovbevoksede, fredskovspligtige arealer.",
+  "belaeg": [
+   "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/generelt-om-natura-2000-planlaegning",
+   "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027"
+  ]
+ },
+ {
+  "id": "a18-2886",
+  "batch": "sandsynlig-06",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som hvilede på den fjernede kant; opgaven med Natura 2000-planer er vist",
+  "fra": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Sgav.dk er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). At den er myndighed for Natura 2000- og vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.",
+  "til": "Oprettet i 2024 af dele af Miljøstyrelsen og Landbrugsstyrelsen; den præcise dato er ikke fundet. Træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx for skovrejsning) og har vandmiljøet. Egen hjemmeside på sgavmst.dk. Medtaget pga. VVM-screeningsafgørelser og afgørelser efter naturbeskyttelsesloven; vandmiljø/vandplanlægning ikke kortlagt. Sgav.dk er styrelsens forside; styrelsen har også siden sgavmst.dk om bl.a. vandmiljø. Styrelsen overtog natur- og vandmiljødelen fra MST i 2024 med ca. 600 medarbejdere. Den træffer afgørelser efter naturbeskyttelsesloven og VVM-screeningsafgørelser (fx skovrejsning ved Gørløse). Den udarbejder forslag til Natura 2000-planerne og er handleplanmyndighed for de skovbevoksede, fredskovspligtige arealer. At den er myndighed for vandplaner, er en slutning. Styrelsen har overtaget planter og biosikkerhed samt dyrevelfærd, herunder Dyreforsøgstilsynet, fra Fødevarestyrelsen. SGAV træffer afgørelse om dispensation fra forbuddet mod sprøjtning, gødskning og omlægning af § 3-beskyttede arealer (naturbeskyttelseslovens § 4, stk. 3) og om ekspropriationserstatning efter § 59 a. Styrelsen meddeler også tilladelse til naturnationalparker efter § 61 a på delegation fra miljøministeren af 16. september 2025.",
+  "belaeg": [
+   "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/generelt-om-natura-2000-planlaegning",
+   "https://sgavmst.dk/natur-og-jagt/naturindsatser/natura-2000/natura-2000-planlaegning-2022-2027"
+  ]
+ },
+ {
+  "id": "a18-2886",
+  "batch": "sandsynlig-06",
+  "element": "sty-groen-arealomlaegning-og-vandmiljoe|udsteder|plan-natura2000-planer",
+  "felt": "kant",
+  "aendring": "Kanten er fjernet efter en beslutning den 25. december 2026; Miljøstyrelsen er udgiver af planerne og har sin egen kant",
+  "fra": {
+   "type": "udsteder",
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "to": "plan-natura2000-planer",
+   "beskrivelse": "De 257 Natura 2000-planer for 2022-27 blev udarbejdet af Miljøstyrelsen, dateret juni 2023 og offentliggjort 3/7/2023. Efter SGAV blev oprettet i 2024 (under Ministeriet for Grøn Trepart, fra 3/6/2026 MNDV), ligger planmaterialet på sgavmst.dk, og SGAV varetager området. Den oprindelige udsteder var dermed Miljøstyrelsen, og SGAV er nuværende ansvarlig styrelse.",
+   "kilder": [
+    "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+    "https://dagsordener.holbaek.dk/pdf/GetDagsorden/f897f646-e717-42ad-ba27-93018b96e0a4",
+    "https://fm.dk/media/pgkn2g4a/27-ministeriet-for-natur-og-dyrevelfaerd.pdf",
+    "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+    "https://sgavmst.dk/media/tevfre5q/n259-smv-for-natura-2000-plan-2022-27.pdf"
+   ],
+   "sikkerhed": "sandsynlig",
+   "domaener": [
+    "natur-vand-kyst"
+   ]
+  },
+  "til": null,
+  "belaeg": [
+   "https://sgavmst.dk/media/kt5nrymz/n109-natura-2000-plan-2022-27-romsoe.pdf",
+   "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf"
+  ]
+ },
+ {
+  "id": "a18-0708",
+  "batch": "sandsynlig-19",
+  "element": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "felt": "opdatering",
+  "aendring": "Værdi og mærke er sat tilbage: en liste over datoer på enkelte afgørelser siger ikke, hvor ofte kilden opdateres",
+  "fra": {
+   "frekvens": "den fælles side over afgørelser på stpk.dk viser under \"Seneste afgørelser\" bl.a. afgørelser fra 16., 17. og 21. december 2026; listen er ikke opdelt på nævn",
+   "versionshistorik": "en afgørelse offentliggjort 16. december 2000, truffet af Patientklagenævnet, ligger under nævnets afgørelser; afgørelser med navn på sundhedspersonen ligger på hjemmesiden og på sundhed.dk i to år; årsberetninger for 2017 og 2020-2025",
+   "kilder": [
+    "https://www.stpk.dk/afgorelser-og-domme/",
+    "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+    "https://stpk.dk/media/cv5bzhhj/saadan-behandler-vi-din-sag_dn_januar2025.pdf",
+    "https://www.stpk.dk/viden/publikationer/"
+   ],
+   "sikkerhed": "verificeret"
+  },
+  "til": {
+   "frekvens": "seneste afgørelser på stpk.dk's samlede liste 21/12/2026, 17/12/2026 og 16/12/2026 (ikke opdelt på nævn)",
+   "versionshistorik": "ældste sete afgørelse er offentliggjort 16/12/2000 og er truffet af forgængeren Patientklagenævnet; afgørelser med navn ligger på siden i to år; årsberetninger 2017 og 2020-2025",
+   "kilder": [
+    "https://www.stpk.dk/afgorelser-og-domme/",
+    "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+    "https://stpk.dk/media/cv5bzhhj/saadan-behandler-vi-din-sag_dn_januar2025.pdf",
+    "https://www.stpk.dk/viden/publikationer/"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "belaeg": [
+   "https://www.stpk.dk/afgorelser-og-domme/",
+   "https://www.stpk.dk/afgorelser-og-domme/afgorelser-fra-sundhedsvaesenets-disciplinaernaevn/9500505/",
+   "https://stpk.dk/media/cv5bzhhj/saadan-behandler-vi-din-sag_dn_januar2025.pdf",
+   "https://www.stpk.dk/viden/publikationer/"
+  ]
+ },
+ {
+  "id": "a18-0837",
+  "batch": "runde2-afventer-01",
+  "element": "sty-trafikstyrelsen",
+  "felt": "tidligere_navne[Trafik-, Bygge- og Boligstyrelsen].periode",
+  "aendring": "En bemærkning om opslaget i registeret er slettet; perioden og mærket er uændrede",
+  "fra": "dec. 2016–ca. 2021 (nuværende opslag i registeret: sty-trafik-bygge-og-boligstyrelsen)",
+  "til": "dec. 2016–ca. 2021",
+  "belaeg": [
+   "https://danskcvrapi.dk/en/news/27186386-navneskift-2016-12-14"
+  ]
+ },
+ {
+  "id": "a18-3150",
+  "batch": "runde2-sandsynlig-02",
+  "element": "Produktbekendtgørelser (elevatorer, trykbærende udstyr, tovbaner, maskiner): numre, hjemmel og udsteder",
+  "felt": "hul",
+  "aendring": "Teksten spørger ikke længere om det, der nu er belagt",
+  "fra": "Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (bek-tovbaner) har produktloven som hjemmel i deres nuværende affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen. Ikke afklaret: Sikkerhedsstyrelsen som udsteder af bek-tovbaner er kun sandsynlig; ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen har udstedt grundbekendtgørelserne (2026-12-23).",
+  "til": "Produktsiden har siden 1/12/2018 ligget hos Sikkerhedsstyrelsen, nu Erhvervsstyrelsen, mens Arbejdstilsynet har anvendelsen. Elevatorbekendtgørelsen (BEK 1540/2015), BEK 190/2015 om trykbærende udstyr og tovbanebekendtgørelsen (bek-tovbaner) har produktloven som hjemmel i deres nuværende affattelse, og Erhvervsstyrelsen fører markedsovervågning efter elevatordirektivet. Arbejdstilsynet udstedte elevatorbekendtgørelsen, og Sikkerhedsstyrelsen udstedte tovbanebekendtgørelsen. Ikke afklaret: ændringsbekendtgørelserne fra 2026 viser ikke, at Erhvervsstyrelsen har udstedt grundbekendtgørelserne (2026-12-23).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/2517"
+  ]
+ },
+ {
+  "id": "a18-3155",
+  "batch": "runde2-sandsynlig-02",
+  "element": "Delegationsbekendtgørelse for Erhvervsstyrelsen efter fusionen 1/1/2026",
+  "felt": "hul",
+  "aendring": "Teksten spørger ikke længere om det, der nu er belagt",
+  "fra": "BEK nr. 1310 af 14/06/2021 var delegationsgrundlaget den 4. november 2026: Erhvervsstyrelsen udstedte BEK nr. 959 af 4. november 2026 efter dens § 1, nr. 28. Den er med i registeret (bek-sikkerhedsstyrelsen-henlaeggelse) med hjemmel og med Erhvervsstyrelsen som modtager. Det er ikke afklaret, om en ny delegation til Erhvervsstyrelsen er udstedt efter den dato, og at Erhvervsministeriet som udsteder er sandsynligt.",
+  "til": "BEK nr. 1310 af 14/06/2021 var delegationsgrundlaget den 4. november 2026: Erhvervsstyrelsen udstedte BEK nr. 959 af 4. november 2026 efter dens § 1, nr. 28. Den er med i registeret (bek-sikkerhedsstyrelsen-henlaeggelse) med hjemmel og med Erhvervsstyrelsen som modtager. Erhvervsministeriet udstedte den. Det er ikke afklaret, om en ny delegation til Erhvervsstyrelsen er udstedt efter den dato.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/1310"
+  ]
+ },
+ {
+  "id": "a18-2333",
+  "batch": "runde2-sandsynlig-02",
+  "element": "EU-forordning (EF) nr. 883/2004 og nr. 987/2009",
+  "felt": "hul",
+  "aendring": "Teksten spørger ikke længere om det, der nu er belagt",
+  "fra": "Begge forordninger er med i registeret (eu-reg-2004-883 og eu-reg-2009-987) med tekst fra Publikationskontorets Cellar. Udbetaling Danmark-loven og lov om social pension henviser til 883/2004, og sygedagpengeloven til 987/2009. Ikke afklaret: forordningernes identifikatorer er kun sandsynlige, og en henvisning fra sygedagpengeloven til 883/2004 selv er ikke fundet; den står kun i titlen på 987/2009 (2026-12-23).",
+  "til": "Begge forordninger er med i registeret (eu-reg-2004-883 og eu-reg-2009-987) med tekst fra Publikationskontorets Cellar. Udbetaling Danmark-loven og lov om social pension henviser til 883/2004, og sygedagpengeloven til 987/2009. Ikke afklaret: en henvisning fra sygedagpengeloven til 883/2004 selv er ikke fundet; den står kun i titlen på 987/2009 (2026-12-23).",
+  "belaeg": [
+   "https://op.europa.eu/en/publication-detail/-/publication/21eb3af6-32c2-4bb4-be0f-99f6c51e9278/language-en",
+   "https://op.europa.eu/en/publication-detail/-/publication/225fb4a7-3453-46f4-b1ed-ffe449c7ad43"
+  ]
+ },
+ {
+  "id": "a18-3081",
+  "batch": "runde2-sandsynlig-01",
+  "element": "Lovteksten til lov om Det Etiske Råd",
+  "felt": "hul",
+  "aendring": "Teksten spørger ikke længere om det, der nu er belagt",
+  "fra": "Retsinformations XML for lov nr. 440 af 9. juni 2004 rummer kun grundoplysninger. Bestemmelserne om nedsættelse og opgaver kan derfor ikke citeres fra loven selv. Der er heller ikke fundet en side eller et dokument fra 3. juni 2026 eller senere, som viser rådets ministerium.",
+  "til": "Retsinformations XML for lov nr. 440 af 9. juni 2004 rummer kun grundoplysninger. Bestemmelserne om nedsættelse og opgaver kan derfor ikke citeres fra loven selv.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2004/440",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.skim.dk/"
+  ]
  }
 ]

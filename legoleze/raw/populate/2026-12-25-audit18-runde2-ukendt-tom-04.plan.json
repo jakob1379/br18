@@ -1,0 +1,381 @@
+[
+ {
+  "id": "a18-1329",
+  "hvor": "org-erhvervsakademierne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Syv institutioner under ét.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg vist for frekvens eller versionshistorik; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1565",
+  "hvor": "kilde-odense-bevillingsnaevn-sagsoversigter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets side henviser til en forretningsorden om lukkede møder, men siger intet om grundlaget for oversigterne. Forretningsordenen er ikke fundet.",
+  "mangler": "Bestemmelsen, der er grundlag for Odense Bevillingsnævns offentliggørelse af oversigter over behandlede sager.",
+  "belaeg": [
+   {
+    "url": "https://www.odense.dk/politik/odense-byraad/udvalg-og-naevn/saerlige-udvalg-raad-og-naevn/bevillingsnaevnet",
+    "citat": "Der er i henhold til forretningsordenen for bevillingsnævnet ikke offentlig adgang til møderne."
+   }
+  ],
+  "grunde": [
+   "Citatet gælder lukkede møder og siger intet om grundlaget for sagsoversigterne eller værdien af hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1731",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun vejledning 9001/2023 omtaler offentliggørelsen, og den er ikke en lov eller bekendtgørelse. Pkt. 3.1 (nalunaarutit.gl fra 2023) og pkt. 6.4 (rigsombudsmanden.gl) siger forskelligt; en person bør afgøre det.",
+  "mangler": "En bestemmelse, der er grundlag for den grønlandske version af retsforskrifterne på rigsombudsmanden.gl.",
+  "belaeg": [
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Rigsombudsmanden lægger herefter oversættelsen til grønlandsk af de kundgjorte retsforskrifter på Rigsombudsmandens hjemmeside (www.rigsombudsmanden.gl), jf. pkt. 3.1."
+   },
+   {
+    "url": "https://retsinformation.dk/api/pdf/234217",
+    "citat": "Fra 2023 gøres oversættelserne i stedet offentligt tilgængelige på Naalakkersuisuts hjemmeside for lovgivning (www.nalunaarutit.gl)."
+   }
+  ],
+  "grunde": [
+   "Vejledningens omtale af offentliggørelsen viser hverken værdien \"ikke undersøgt\" eller en lov eller bekendtgørelse som hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0164",
+  "hvor": "kilde-kommunale-dagsordener.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Kommuner og regioner udgiver hver for sig.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0194",
+  "hvor": "kommune-alle.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. 98 kommunalbestyrelser.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0337",
+  "hvor": "org-energiforsyningsvirksomheder.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at gruppen ingen identifikatorer har; ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0342",
+  "hvor": "org-energimaerkningsfirmaer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at gruppen ingen identifikatorer har; ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0355",
+  "hvor": "org-ladepunktsoperatoerer.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Søgningen viste pligter om prisvisning, brugeroplysning og indberetning, men ingen dokumenttyper, som operatørerne udsteder.",
+  "mangler": "værdien",
+  "grunde": [
+   "Intet belæg for, at operatørerne ingen dokumenttyper udsteder; kun en websøgning, ingen konkret side åbnet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0386",
+  "hvor": "plan-affaldsplan.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0388",
+  "hvor": "plan-affaldsplan.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Der er ingen fælles vilkår for plantypen.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for licensvurderingen, herunder ophavsretslovens § 9 og konsulentbistand; ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0390",
+  "hvor": "plan-indsatsplan-grundvand.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0406",
+  "hvor": "plan-raastofplan.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver region udgiver sin egen plan.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0414",
+  "hvor": "plan-vandforsyningsplan.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sin egen plan.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0437",
+  "hvor": "reg-vandloebsregulativer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af selvstændige udgivere eller virksomheder; efter reglen om gruppenoder ikke søgt igen. Hver kommune udgiver sine egne regulativer.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Intet belæg for, at der ikke findes en url; gruppenoden er ikke søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1157",
+  "hvor": "org-ramboll-certificering.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Rambølls nummer 9106 gælder inspektion af jernbaneprojekter, ikke certificering af brandrådgivere. DANAKs register kræver script og kunne ikke læses.",
+  "mangler": "akkrediteringsnummer, CVR-nummer eller anden nummerering for certificeringsorganet",
+  "belaeg": [
+   {
+    "url": "https://www.ramboll.com/da-dk/ramboll-accredited",
+    "citat": "Rambøll er akkrediteret af DANAK (nummer 9106) til inspektion i henhold til fælles sikkerhedsmetode (CSM-RA)."
+   }
+  ],
+  "grunde": [
+   "Intet viser, at certificeringsorganet ingen numre har; DANAK 9106 gælder jernbaneinspektion, ikke certificering af brandrådgivere."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1122",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ministeriets sider viser ingen dokumenter fra udvalget. En søgning pegede på udvalgets retningslinjer fra 2011 som PDF på blkm.dk, men adressen giver en død side.",
+  "mangler": "hvor og i hvilket format udvalgets udtalelser eller retningslinjer kan læses",
+  "grunde": [
+   "Intet belæg vist om, hvor eller hvordan udvalgets udtalelser kan tilgås."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1123",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen numre for udvalget eller dets udtalelser set.",
+  "mangler": "nummerering af udvalgets sager eller udtalelser, CVR- eller EAN-nummer",
+  "grunde": [
+   "Intet belæg for, at udvalget ingen numre har."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0832",
+  "hvor": "kilde-aes-love-og-praksis.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden nævner ingen regel om, at AES offentliggør lovstof og praksis. Søgningen viste kun offentliggørelse af tilsynsreaktioner og domme mod AES.",
+  "mangler": "En regel, der siger, at AES skal offentliggøre lovstof, vejledninger og praksis",
+  "grunde": [
+   "Intet belæg vist om hjemmel for AES' offentliggørelse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0749",
+  "hvor": "kilde-finanstilsynet-lovsamling.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Lovsamlingssiden og søgningen viste ingen regel om, at Finanstilsynet fører eller offentliggør samlingen.",
+  "mangler": "En regel, der siger, at Finanstilsynet fører eller offentliggør en lovsamling",
+  "grunde": [
+   "Intet belæg vist om hjemmel for lovsamlingen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1932",
+  "hvor": "kilde-medst-cirkulaerer.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken samlingens forside eller cirkulæret om styrelsen (012-23, resumé) nævner en pligt til at offentliggøre cirkulærer og aftaler her.",
+  "mangler": "En regel, der siger, at styrelsen offentliggør cirkulærer og aftaler i denne samling",
+  "grunde": [
+   "Intet belæg vist om hjemmel for samlingen af cirkulærer og aftaler."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1147",
+  "hvor": "naevn-miljoemaerkenaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidens CVR-nummer står i bundfeltet for Miljømærkning Danmark, ikke for nævnet. Intet sagsnummersystem set.",
+  "mangler": "Et nummersystem eller et CVR-/EAN-nummer for Miljømærkenævnet.",
+  "grunde": [
+   "Intet belæg for, at nævnet ingen numre har."
+  ],
+  "handling": "uaendret"
+ }
+]
