@@ -1,0 +1,1074 @@
+{
+ "dato": "2026-12-25",
+ "sag": "JGA-630",
+ "om": "Kanter, der er dømt forkerte i de to mål kanter-uden-dom-2026-12-25 og henviser-til-2026-12-25 (dk-regulering/eval/genfinding.jsonl). Læseren er ikke rettet, og kanterne står stadig i kataloget. For henviser_til er det kun de forkerte i et udtag på 403.",
+ "optaelling": "\"rammes\" er talt af engangsskripter på kataloget 2026-12-25: for klage og tilsyn de kanter, hvor hver sætning, læseren læser kanten af, passer på den foreslåede regel; for henviser_til alle kanter, reglen ville flytte eller fjerne. \"domme_paa_de_ramte\" siger, hvad de ramte kanter er dømt til her og i den tidligere stikprøve; \"mister_kun_en_saetning\" er kanter, der bliver stående, men støttes af færre sætninger.",
+ "klasser": {
+  "klageinstans: klage-over-privat": {
+   "antal": 13,
+   "fejl": "Klage over en virksomheds forhold eller en tvist mellem private læst som klage over en myndigheds afgørelse.",
+   "aendring": "eksport.laeser (steder): spring en klagesætning over, når den siger \"kan (ligeledes) klage til X over …\" uden ordet afgørelse eller beslutning, når den taler om klage over \"virksomhedens afgørelser\", \"selskaber\", \"afslag på anmodninger om adgang til systemet\", \"efterlevelse af deres oplysningspligt\" eller \"en aftale mellem en forbruger og en erhvervsdrivende\", og når instansen kun afgør tvister mellem private (Tvistighedsnævnet, Ankenævnet på Energiområdet, Ligebehandlingsnævnet). \"Netvirksomheders afgørelser … kan påklages til Forsyningstilsynet\" skal blive stående: de er dømt rigtige.",
+   "rammes": {
+    "kanter_i_kataloget": 14,
+    "heraf_paa_gaeldende_dokumenter": 14,
+    "domme_paa_de_ramte": {
+     "forkert": 13,
+     "ikke dømt": 1
+    },
+    "mister_kun_en_saetning": 1
+   },
+   "bemaerkning": "Den ene ikke dømte kant, reglen rammer, er klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet."
+  },
+  "klageinstans: kompetenceafgraensning": {
+   "antal": 2,
+   "fejl": "Klageorganets egen forretningsorden siger, hvilke klager det behandler, og henviser til anden lovgivning for klageadgangen.",
+   "aendring": "eksport.laeser (BEHANDLER): spring \"X behandler klager over …\" over, når resten af sætningen siger \"ved lov\" eller \"efter lovgivningen\".",
+   "rammes": {
+    "kanter_i_kataloget": 2,
+    "heraf_paa_gaeldende_dokumenter": 2,
+    "domme_paa_de_ramte": {
+     "forkert": 2
+    },
+    "mister_kun_en_saetning": 1
+   },
+   "bemaerkning": "Den ene af de to, klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet, er dømt rigtig i det tidligere mål bemyndigelse-persontilsyn. Afgør først, om et nævns egen forretningsorden er en klagevej; ellers fjerner reglen en kant, en tidligere dom siger er rigtig."
+  },
+  "klageinstans: frist-eller-klageberettigelse": {
+   "antal": 2,
+   "fejl": "Fremgangsmåde eller gebyr for en klage, som bestemmelsen forudsætter, men ikke giver.",
+   "aendring": "eksport.laeser (KLAGE): lad \"Klage til X indgives …\" (uden \"over en afgørelse\") og \"For behandling af klager, der indbringes for X, … gebyr\" støtte en kant, som en anden sætning giver, men ikke give en kant alene.",
+   "rammes": {
+    "kanter_i_kataloget": 5,
+    "heraf_paa_gaeldende_dokumenter": 5,
+    "domme_paa_de_ramte": {
+     "ikke dømt": 1,
+     "rigtig": 2,
+     "forkert": 2
+    },
+    "mister_kun_en_saetning": 57
+   },
+   "bemaerkning": "To af de ramte er dømt rigtige (klageinstans|lta-2023-1091|naevn-jernbanenaevnet, samme slags gebyrregel, og klageinstans|lta-2025-1368|sty-kystdirektoratet). Afgør først, om en gebyrregel er en klagevej; ellers fjerner reglen kanter, en tidligere dom siger er rigtige."
+  },
+  "klageinstans: samme-navn": {
+   "antal": 1,
+   "fejl": "Et andet organ med samme korte navn: \"eksamensudvalget\" i kloakmestereksamen er ikke revisorernes eksamensudvalg.",
+   "aendring": "eksport.myndigheder: navnet uden parentes (\"eksamensudvalget\") er et fællesord og skal ikke slå op på noden for revisorernes eksamensudvalg.",
+   "rammes": {
+    "kanter_i_kataloget": 1,
+    "heraf_paa_gaeldende_dokumenter": 1,
+    "domme_paa_de_ramte": {
+     "forkert": 1
+    },
+    "mister_kun_en_saetning": 0
+   }
+  },
+  "tilsyn: henvisning-til-andet-tilsyn": {
+   "antal": 8,
+   "fejl": "Omtale af et tilsyn, dokumentet ikke selv giver.",
+   "aendring": "eksport.laeser (steder): spring et tilsynsled over i en relativsætning (\"som X fører tilsyn med\"), i en bisætning (\"hvor X er tilsynsmyndighed\"), efter \"finder anvendelse på X's tilsyn med\" og i \"Gebyr til … for X's tilsyn med\".",
+   "rammes": {
+    "kanter_i_kataloget": 13,
+    "heraf_paa_gaeldende_dokumenter": 13,
+    "domme_paa_de_ramte": {
+     "forkert": 9,
+     "ikke dømt": 3,
+     "rigtig": 1
+    },
+    "mister_kun_en_saetning": 22
+   },
+   "bemaerkning": "Én af de ramte er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen, \"Hvor Miljøstyrelsen er tilsynsmyndighed\"), så bisætningsleddet er det mindst sikre. De tre ikke dømte er betalingsregler for Forsyningstilsynet med samme relativsætning."
+  },
+  "tilsyn: til-brug-for-tilsyn": {
+   "antal": 1,
+   "fejl": "Oplysninger, der er nødvendige for et tilsyn efter andre regler.",
+   "aendring": "eksport.TIL_BRUG: udvid \"til brug for\" med \"nødvendig(e) for\" og \"relevant(e) for\" foran \"X's tilsyn\".",
+   "rammes": {
+    "kanter_i_kataloget": 2,
+    "heraf_paa_gaeldende_dokumenter": 2,
+    "domme_paa_de_ramte": {
+     "forkert": 2
+    },
+    "mister_kun_en_saetning": 1
+   }
+  },
+  "tilsyn: godkendelse-eller-udbetaling": {
+   "antal": 1,
+   "fejl": "Kontrol som led i behandlingen af én ansøgning.",
+   "aendring": "Ingen smal regel foreslås: \"søger om … påser X\" rammer kun denne ene kant. Tag stilling til kanten i hånden, eller lad den stå.",
+   "rammes": {
+    "kanter_i_kataloget": 1,
+    "heraf_paa_gaeldende_dokumenter": 1,
+    "domme_paa_de_ramte": {
+     "forkert": 1
+    },
+    "mister_kun_en_saetning": 0
+   }
+  },
+  "henviser_til: version-navn": {
+   "antal": 13,
+   "fejl": "Loven er nævnt ved navn, og kanten går til en ældre version end den, der gjaldt ved udstedelsen. Navnet slås op på de versioner, hvis titel har netop det navn (fx \"(Retsplejeloven)\" i en gammel lovbekendtgørelse), og nyere versioner med en anden titel ses ikke.",
+   "aendring": "Kanterne er lavet af resolve.py (version_at) i den første høst, og eksport.katalog bærer dem uændret videre. I eksport.katalog, hvor de gamle henviser_til-kanter læses ind: for metoderne kort, lovom, kort+lovom og titel-navnematch til en lov sættes \"to\" til den seneste version i lovens familie (gaeldende_version), der er udstedt senest på det citerende dokuments dato; findes den kant i forvejen, slås de sammen.",
+   "rammes": {
+    "kanter_i_kataloget": 4845,
+    "heraf_paa_gaeldende_dokumenter": 1138,
+    "domme_paa_de_ramte": {
+     "forkert": 13
+    },
+    "pr_metode": {
+     "kort": 2077,
+     "kort+lovom": 10,
+     "lovom": 1710,
+     "titel-navnematch": 1048
+    },
+    "den_rigtige_kant_findes_i_forvejen": 779
+   },
+   "bemaerkning": "Reglen rammer alle 13 forkerte og ingen af de 118 navnekanter til love, der er dømt rigtige i udtaget. Den kræver, at lovfamilierne er rigtige; de er ikke efterprøvet."
+  },
+  "henviser_til: version-nummer": {
+   "antal": 2,
+   "fejl": "Teksten nævner en anden version af loven med nummer og dato, og navnet gav derudover en kant til den seneste.",
+   "aendring": "Samme sted i eksport.katalog: har det citerende dokument en kant med nummer til en anden version i samme lovfamilie, fjernes kanten, der kun er læst af navnet.",
+   "rammes": {
+    "kanter_i_kataloget": 721,
+    "heraf_paa_gaeldende_dokumenter": 156,
+    "domme_paa_de_ramte": {
+     "forkert": 2
+    }
+   },
+   "bemaerkning": "Tallet er kanter, reglen for version-navn ikke allerede flytter. En tekst kan nævne én version med nummer og loven ved navn et andet sted; efter dommerinstruksen er navnekanten da rigtig, så gennemgå et udtag først."
+  },
+  "henviser_til: samme-navn": {
+   "antal": 2,
+   "fejl": "Et andet dokument med samme eller næsten samme navn.",
+   "aendring": "To årsager. (1) En lov, der hedder \"Postlov\" eller \"Bogføringslov\" uden \"-en\", får intet kort navn i resolve.keys_for (mønstret \"loven?\" kræver \"love\"), så \"postloven\" slås op på den gamle lov: tilføj det korte navn, eller flyt kanterne i eksport.katalog. (2) eksport.titelkant: udelad en titelkant til en forskrift, der ikke er i ændringsforskriftens felt aendrer.",
+   "rammes": {
+    "aarsag_1": {
+     "kanter_i_kataloget": 333,
+     "heraf_paa_gaeldende_dokumenter": 76,
+     "domme_paa_de_ramte": {
+      "forkert": 1,
+      "rigtig": 1
+     },
+     "flest": {
+      "bogføringsloven": 133,
+      "ferieloven": 122,
+      "postloven": 34,
+      "lodsloven": 21,
+      "landbrugsloven": 21
+     }
+    },
+    "aarsag_2": {
+     "kanter_i_kataloget": 271,
+     "heraf_paa_gaeldende_dokumenter": 38,
+     "domme_paa_de_ramte": {
+      "forkert": 1
+     }
+    }
+   },
+   "bemaerkning": "Den ene rigtige dom under årsag 1 er bogføringsloven i LOV nr. 2616 af 2021, som efter kataloget selv er forkert (LBK nr. 648 af 2006 er senere)."
+  },
+  "henviser_til: forkert-type": {
+   "antal": 1,
+   "fejl": "Nummer og dato passer på et dokument, men teksten nævner en anden type. Årstallet i kilden er sandsynligvis en skrivefejl: næste sætning skriver 28. august 2025.",
+   "aendring": "tekst.py (feltet naevner) bør tage ordet foran nummeret med, og eksport.katalog udelade en xml-tekst-kant, når teksten siger lov eller lovbekendtgørelse, og dokumentet er en anden type.",
+   "rammes": {
+    "kanter_i_kataloget": 5,
+    "heraf_paa_gaeldende_dokumenter": 2,
+    "domme_paa_de_ramte": {
+     "forkert": 1
+    }
+   },
+   "bemaerkning": "Talt i de hentede tekster; for 157 af 8.957 kanter blev ordet foran nummeret ikke fundet."
+  }
+ },
+ "kanter": [
+  {
+   "kant": "henviser_til|lta-2024-1077|lta-2026-808",
+   "type": "henviser_til",
+   "klasse": "henviser_til: forkert-type",
+   "dokument": {
+    "id": "lta-2026-808",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om arbejdsløshedsforsikring m.v.",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/808/xml"
+   },
+   "citeret": "lta-2024-1077",
+   "citeret_titel": "Bekendtgørelse om særlige stabilitetskrav til ro-ro passagerskibe",
+   "metode": "xml-tekst",
+   "saetning": "i lov om arbejdsløshedsforsikring m.v., jf. lovbekendtgørelse nr. 1077 af 28. august 2024, anvendelse.",
+   "grund": "andet dokument: teksten giver nr. 1077 af 28. august 2024 til lovbekendtgørelsen om arbejdsløshedsforsikring, ikke til bekendtgørelsen om stabilitetskrav til ro-ro passagerskibe. Klasse andet: henvisning opløst på nummer og dato alene, selv om dokumenttype og navn i teksten ikke passer; næste sætning skriver 28. august 2025 for samme lovbekendtgørelse, så årstallet 2024 er sandsynligvis en skrivefejl i kilden.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1989-356|lta-2026-169",
+   "type": "henviser_til",
+   "klasse": "henviser_til: samme-navn",
+   "dokument": {
+    "id": "lta-2026-169",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/169/xml"
+   },
+   "citeret": "lta-1989-356",
+   "citeret_titel": "Bekendtgørelse af Postloven",
+   "metode": "kort",
+   "saetning": "§ 27 i postloven, jf. lovbekendtgørelse nr. 151 af 8. februar 2024",
+   "grund": "andet dokument: indledningen binder navnet postloven til lovbekendtgørelse nr. 151 af 2024, som ikke står blandt udgaverne af 1989-loven; det er en anden lov med samme korte navn, og de øvrige steder ('efter postloven') henviser til den. dommerinstruksens regel om nummer på 'en anden udgave' dækker derfor ikke. Klasse (ingen i klasselisten passer): navnesammenfald mellem to forskellige love.",
+   "dom_a": "rigtig",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1994-731|lta-2019-1088",
+   "type": "henviser_til",
+   "klasse": "henviser_til: samme-navn",
+   "dokument": {
+    "id": "lta-2019-1088",
+    "type": "ændringsbekendtgørelse",
+    "titel": "Bekendtgørelse om ændring af bekendtgørelse om personel i redningsberedskabet m.v.",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2019/1088/xml"
+   },
+   "citeret": "lta-1994-731",
+   "citeret_titel": "Bekendtgørelse om personel i redningsberedskabet m.v.",
+   "metode": "titel-navnematch",
+   "saetning": "I bekendtgørelse nr. 41 af 21. januar 1998 om personel i redningsberedskabet m.v., som senest ændret ved bekendtgørelse nr. 1131 af 29. august 2016, foretages følgende ændringer:",
+   "grund": "andet dokument: det eneste sted ændrer bekendtgørelse nr. 41 af 1998, en anden bekendtgørelse med samme titel; nr. 731 af 1994 nævnes ikke. Klasse 'andet': klasselisten har ingen klasse for henvisninger; her er det en tidligere bekendtgørelse med samme titel valgt i stedet for den nævnte (dommer B kalder det 'anden version').",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1976-54|lta-2024-1727",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2024-1727",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om elhandelsvirksomheders, aggregatorvirksomheders og kollektive elforsyningsvirksomheders opgaver og forpligtelser i forbindelse med aggregering af aktive kunders elektricitetsforbrug og -produktion",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/1727/xml"
+   },
+   "citeret": "lta-1976-54",
+   "citeret_titel": "Lov om elforsyning (Elforsyningsloven)",
+   "metode": "kort",
+   "saetning": "I medfør af § 6 a, stk. 1, 2 og 3, § 9 og § 28, stk. 2, i lov om elforsyning, jf. lovbekendtgørelse nr. 1248 af 24. oktober 2023, som ændret ved lov nr. 1677 af 30. december 2024, fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 910 af 26. juni 2024 om Energistyrelsens opgaver og beføjelser:",
+   "grund": "Klasse andet: henvisning sat til en forkert udgave af loven (ingen klasse i klasselisten dækker henvisninger). anden version: teksten nævner lovbekendtgørelse nr. 1248 af 24. oktober 2023, og de øvrige viste steder nævner kun elforsyningsloven ved navn; lov nr. 54 af 1976 var ikke den seneste udgave den 30. december 2024. Gennemlæst; enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1983-330|lta-2024-1731",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2024-1731",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om kommuners deltagelse i anden virksomhed, som har nær tilknytning til virksomhed efter varmeforsyningsloven",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/1731/xml"
+   },
+   "citeret": "lta-1983-330",
+   "citeret_titel": "Bekendtgørelse af Lov om varmeforsyning (Varmeforsyningsloven)",
+   "metode": "kort",
+   "saetning": "I medfør af § 2 g, stk. 1, i lov om varmeforsyning, jf. lovbekendtgørelse nr. 124 af 2. februar 2024, fastsættes efter bemyndigelse i henhold til § 4, stk. 1, i bekendtgørelse nr. 1705 af 30. december 2024 om Energistyrelsens opgaver og beføjelser:",
+   "grund": "Klasse andet: henvisning sat til en forkert udgave af loven (ingen klasse i klasselisten dækker henvisninger). anden version: teksten nævner lovbekendtgørelse nr. 124 af 2. februar 2024, og det viste sted (ét af 11) nævner ikke nr. 330 af 29. juni 1983, som ikke var den seneste udgave i december 2024. Gennemlæst; enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1985-337|lta-2024-435",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2024-435",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om offentlige veje m.v.",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/435/xml"
+   },
+   "citeret": "lta-1985-337",
+   "citeret_titel": "Bekendtgørelse af Lov om vandforsyning m.v. (Vandforsyningsloven)",
+   "metode": "kort",
+   "saetning": "afgørelse truffet af en kommunalbestyrelse efter vandforsyningslovens §§ 37 og 38, jf. § 40.",
+   "grund": "anden version: begge steder nævner kun vandforsyningsloven ved navn; seneste version pr. 24. april 2024 var lovbekendtgørelse nr. 602 af 10. maj 2022, ikke nr. 337 af 1985. Klasse 'andet': forkert version ved henvisning med navn alene.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1992-905|lta-2016-640",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2016-640",
+    "type": "ændringslov",
+    "titel": "Lov om ændring af lov om ændring af straffeloven, retsplejeloven, lov om konkurrence- og forbrugerforhold på telemarkedet, våbenloven, udleveringsloven samt lov om udlevering af lovovertrædere til Finland, Island, Norge og Sverige (Ændring af revisionsbestemmelse)",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2016/640/xml"
+   },
+   "citeret": "lta-1992-905",
+   "citeret_titel": "Bekendtgørelse af LOV OM RETTENS PLEJE (Retsplejeloven)",
+   "metode": "titel-navnematch",
+   "saetning": "Lov om ændring af lov om ændring af straffeloven, retsplejeloven, lov om konkurrence- og forbrugerforhold på telemarkedet",
+   "grund": "anden version: retsplejeloven nævnes kun ved navn; seneste version pr. 8. juni 2016 var lovbekendtgørelse nr. 1255 af 16. november 2015, ikke nr. 905 af 1992. Klasse 'andet': forkert version ved henvisning med navn alene.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1992-905|lta-2017-980",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2017-980",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2017/980/xml"
+   },
+   "citeret": "lta-1992-905",
+   "citeret_titel": "Bekendtgørelse af LOV OM RETTENS PLEJE (Retsplejeloven)",
+   "metode": "kort",
+   "saetning": "Retsplejelovens § 41 b, stk. 2 og 3, og § 41 e finder i øvrigt tilsvarende anvendelse.",
+   "grund": "anden version: retsplejeloven nævnes ved navn (og ved lovbekendtgørelse nr. 1008 af 2012), aldrig ved nr. 905; seneste udgave pr. 16. august 2017 var nr. 1257 af 13. oktober 2016, ikke udgaven fra 1992. Klasse andet: henvisning læst til forkert version af loven (klasselisten har ingen klasse for henvisninger).",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-1994-428|lta-2018-1159",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2018-1159",
+    "type": "ændringsbekendtgørelse",
+    "titel": "Bekendtgørelse om ændring af bekendtgørelse om god skik for finansielle virksomheder",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2018/1159/xml"
+   },
+   "citeret": "lta-1994-428",
+   "citeret_titel": "Lov om markedsføring (Markedsføringsloven)",
+   "metode": "kort",
+   "saetning": "Efter § 2, nr. 1, 4, 9 og 10, i markedsføringsloven forstås ved:",
+   "grund": "anden version: markedsføringsloven nævnes kun ved navn; seneste version pr. 18. september 2018 var lov nr. 426 af 3. maj 2017, ikke lov nr. 428 af 1994. Klasse 'andet': forkert version ved henvisning med navn alene.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2005-338|lta-2025-13",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2025-13",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om tilskud til vand- og klimaprojekter 2024 og 2025",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/13/xml"
+   },
+   "citeret": "lta-2005-338",
+   "citeret_titel": "Lov om indhentning af tilbud i bygge- og anlægssektoren",
+   "metode": "lovom",
+   "saetning": "Holde dokumentation for, at lov om indhentning af tilbud i bygge- og anlægssektoren og udbudsloven er overholdt",
+   "grund": "anden version: loven nævnes kun ved navn, og den seneste udgave den 13. januar 2025 var lovbekendtgørelse nr. 1410 af 7. december 2007, ikke lov nr. 338 af 2005. Klasse (ingen i klasselisten passer): forkert udgave ved henvisning med navn alene.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2005-742|lta-2017-1002",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2017-1002",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om retsforholdet mellem arbejdsgivere og funktionærer",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2017/1002/xml"
+   },
+   "citeret": "lta-2005-742",
+   "citeret_titel": "Bekendtgørelse af Sømandsloven",
+   "metode": "kort",
+   "saetning": "Bestemmelserne i §§ 10-14 gælder dog for de af sømandsloven omfattede funktionærer.",
+   "grund": "anden version: sømandsloven nævnes ved navn (og ét sted som loven af 7. juni 1952); den seneste udgave på udstedelsesdagen 24. august 2017 er lovbekendtgørelse nr. 73 af 17. januar 2014, ikke nr. 742 af 2005.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2007-217|lta-2026-118",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2026-118",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af færdselsloven",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/118/xml"
+   },
+   "citeret": "lta-2007-217",
+   "citeret_titel": "Bekendtgørelse af lov om afgift efter brændstofforbrug for visse personbiler",
+   "metode": "lovom",
+   "saetning": "i krav på tilbagebetaling af afgift af bilens brændstofforbrug, jf. § 4, stk. 5, i lov om afgift efter brændstofforbrug for visse personbiler.",
+   "grund": "anden version: loven nævnes kun ved navn; den seneste udgave i lovens_versioner på udstedelsesdagen 12. januar 2026 er lovbekendtgørelse nr. 1050 af 12. august 2025, ikke nr. 217 af 2007.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2007-780|lta-2018-716",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2018-716",
+    "type": "ændringslov",
+    "titel": "Lov om ændring af lov om ændring af straffeloven, retsplejeloven, lov om konkurrence- og forbrugerforhold på telemarkedet, våbenloven, udleveringsloven samt lov om udlevering af lovovertrædere til Finland, Island, Norge og Sverige (Ændring af revisionsbestemmelse)",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2018/716/xml"
+   },
+   "citeret": "lta-2007-780",
+   "citeret_titel": "Bekendtgørelse af lov om konkurrence- og forbrugerforhold på telemarkedet",
+   "metode": "titel-navnematch",
+   "saetning": "lov om konkurrence- og forbrugerforhold på telemarkedet, våbenloven, udleveringsloven samt lov om udlevering af lovovertrædere til Finland, Island, Norge og Sverige",
+   "grund": "anden version: teleloven nævnes kun ved navn, som led i titlen på lov nr. 378 af 6. juni 2002 (titler tæller); den seneste udgave den 8. juni 2018 var lovbekendtgørelse nr. 128 af 7. februar 2014, ikke nr. 780 af 2007. Nummer 378 tilhører ændringsloven og gør ikke navnet til et andet dokument.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2015-1533|lta-2018-83",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2018-83",
+    "type": "ikrafttrædelsesbekendtgørelse",
+    "titel": "Bekendtgørelse om ikrafttræden af § 9, nr. 2, i lov om ændring af lov om miljøgodkendelse m.v. af husdyrbrug, lov om planlægning, lov om anvendelse af Danmarks undergrund, lov om fremme af vedvarende energi og forskellige andre love (Konsekvensændringer m.v. som følge af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM))",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2018/83/xml"
+   },
+   "citeret": "lta-2015-1533",
+   "citeret_titel": "Bekendtgørelse af lov om miljøvurdering af planer og programmer",
+   "metode": "titel-navnematch",
+   "saetning": "(Konsekvensændringer m.v. som følge af lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM))",
+   "grund": "anden version: loven nævnes kun ved navn (titlen på lov nr. 427 af 18. maj 2016), og pr. 31. januar 2018 var den seneste version lovbekendtgørelse nr. 448 af 10. maj 2017, ikke nr. 1533 af 10. december 2015. Klasse andet: navnehenvisning uden nummer koblet til en forældet version; ingen klasse i klasselisten dækker henvisninger.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2015-1533|lta-2021-2379",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2021-2379",
+    "type": "lov",
+    "titel": "Lov om projektering og anlæg af en energiø i Nordsøen",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2021/2379/xml"
+   },
+   "citeret": "lta-2015-1533",
+   "citeret_titel": "Bekendtgørelse af lov om miljøvurdering af planer og programmer",
+   "metode": "lovom",
+   "saetning": "Klima-, energi- og forsyningsministeren er myndighed for sagsbehandlingen af energiøen efter lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM).",
+   "grund": "anden version (klasse andet: navnehenvisning knyttet til en ældre lovbekendtgørelse). Teksten nævner kun loven ved navn, med titlen inkl. 'og af konkrete projekter (VVM)', som den citerede udgaves titel ikke har; seneste version før 14. december 2021 var lovbekendtgørelse nr. 1976 af 27. oktober 2021, ikke nr. 1533 af 2015.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2015-1533|lta-2025-601",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-navn",
+   "dokument": {
+    "id": "lta-2025-601",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om udstykningskontrollen",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/601/xml"
+   },
+   "citeret": "lta-2015-1533",
+   "citeret_titel": "Bekendtgørelse af lov om miljøvurdering af planer og programmer",
+   "metode": "lovom",
+   "saetning": "8) lov om miljøvurdering af planer og programmer og af konkrete projekter (VVM)",
+   "grund": "anden version: loven nævnes kun ved navn (her og i den anden opregning som nr. 9), uden nummer; den seneste udgave i lovens_versioner på 28. maj 2025 er lovbekendtgørelse nr. 4 af 3. januar 2023, ikke nr. 1533 af 2015. Navnet i teksten har desuden tilføjelsen 'og af konkrete projekter (VVM)', som den citerede udgaves titel ikke har.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2017-36|lta-2017-34",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-nummer",
+   "dokument": {
+    "id": "lta-2017-34",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om visse landdistriktsrelaterede tilskudsordninger m.v.",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2017/34/xml"
+   },
+   "citeret": "lta-2017-36",
+   "citeret_titel": "Bekendtgørelse af lov om støtte til jordbrugets strukturudvikling og til økologisk produktion inden for jordbrug og fiskeri m.v.",
+   "metode": "lovom",
+   "saetning": "Lov om støtte til jordbrugets strukturudvikling og til økologisk produktion inden for jordbrug og fiskeri m.v., jf. lovbekendtgørelse nr. 192 af 26. marts 1999, med undtagelse af § 4 og kapitel 7-10, for så vidt bestemmelserne angår § 4",
+   "grund": "anden version: det eneste sted ophæver strukturstøtteloven med udtrykkelig henvisning til lovbekendtgørelse nr. 192 af 26. marts 1999, ikke til den citerede nr. 36 af 4. januar 2017. Klasse andet: henvisning med nummer og dato til en ældre version knyttet til en nyere lovbekendtgørelse af samme lov; klasselisten har ingen klasse for henvisninger.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "henviser_til|lta-2026-57|lta-2026-257",
+   "type": "henviser_til",
+   "klasse": "henviser_til: version-nummer",
+   "dokument": {
+    "id": "lta-2026-257",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om sikkerhed for gasanlæg, gasinstallationer og rørledninger til gas (gassikkerhedsloven)",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/257/xml"
+   },
+   "citeret": "lta-2026-57",
+   "citeret_titel": "Bekendtgørelse af lov om sikkerhed for elektriske anlæg og elektriske installationer (elsikkerhedsloven)",
+   "metode": "kort",
+   "saetning": "elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019",
+   "grund": "anden version: det eneste sted giver nr. 26 af 2019, ikke den citerede nr. 57 af 19. januar 2026. Klasse (ingen i klasselisten passer): henvisning med nummer til en anden udgave.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2025-468|naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: frist-eller-klageberettigelse",
+   "dokument": {
+    "id": "lta-2025-468",
+    "type": "lov",
+    "titel": "Lov om Energiklagenævnet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/468/xml"
+   },
+   "myndighed": "naevn-energiklagenaevnet",
+   "myndighed_navn": "Energiklagenævnet",
+   "bestemmelser": [
+    "§ 17"
+   ],
+   "saetning": "En klage til Energiklagenævnet indgives skriftligt til den myndighed, der har truffet afgørelsen.",
+   "grund": "Gennemset, grænsetilfælde: § 17 i nævnets egen lov er kun en regel om, hvordan en klage indgives og videresendes. Den forudsætter en klageadgang, men ingen vist bestemmelse siger, hvilke afgørelser der kan påklages; efter dommerinstruksen er en ren procedureregel uden klagevej wrong.",
+   "dom_a": "rigtig",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-568|naevn-energiklagenaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: frist-eller-klageberettigelse",
+   "dokument": {
+    "id": "lta-2026-568",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om gebyr ved indbringelse af en klage for Energiklagenævnet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/568/xml"
+   },
+   "myndighed": "naevn-energiklagenaevnet",
+   "myndighed_navn": "Energiklagenævnet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "For behandling af klager, der indbringes for Energiklagenævnet, over afgørelser vedrørende CO 2 -lagring på land truffet efter lov om anvendelse af Danmarks undergrund, og over afgørelser vedrørende rørledningsanlæg på land truffet efter lov om rørført transport af CO 2 , herunder anmodninger om genoptagelse af sådanne afgørelser, betaler klager et gebyr på 900 kr. for privatpersoner og 1.800 kr. for virksomheder, organisationer og offentlige myndigheder (2016-niveau).",
+   "grund": "Enig med begge dommere. § 1 er kun en gebyrregel: den forudsætter, at klager indbringes for Energiklagenævnet, men ingen vist bestemmelse giver selve klagevejen.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2015-1755|sty-miljoestyrelsen",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2015-1755",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om udbringning af bekæmpelsesmidler fra luftfartøjer",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2015/1755/xml"
+   },
+   "myndighed": "sty-miljoestyrelsen",
+   "myndighed_navn": "Miljøstyrelsen",
+   "bestemmelser": [
+    "§ 7"
+   ],
+   "saetning": "Virksomheden skal oplyse deres kunder om: 1) at klage over virksomhedens afgørelser kan indbringes for Miljøstyrelsen og dennes adresse, herunder e-mail adresse, og 2) brancheorganisationer eller lignende, som vedkommende er medlem af.",
+   "grund": "§ 7 pålægger en privat virksomhed (udbringning af bekæmpelsesmidler fra luftfartøjer) at oplyse sine kunder om, at klage over virksomhedens afgørelser kan indbringes for Miljøstyrelsen. Det er en klage over en privats afgørelse, og intet i teksten viser, at virksomheden handler for staten; A's tvivl afgøres af dommerinstruksens regel om klager over private virksomheder.",
+   "dom_a": "kan_ikke_afgoeres",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2015-524|sty-naevnenes-hus",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2015-524",
+    "type": "lov",
+    "titel": "Lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven)",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2015/524/xml"
+   },
+   "myndighed": "sty-naevnenes-hus",
+   "myndighed_navn": "Nævnenes Hus",
+   "bestemmelser": [
+    "§ 9"
+   ],
+   "saetning": "Forbrugere kan indbringe klager, der udspringer af en aftale mellem en forbruger og en erhvervsdrivende om køb af en vare eller en tjenesteydelse, for Konkurrence- og Forbrugerstyrelsen, jf. dog § 13, stk. 2, 1. pkt., og § 16.",
+   "grund": "§ 9 giver forbrugere adgang til at indbringe klager, der udspringer af en aftale med en erhvervsdrivende: en tvist mellem private i første instans, ikke klage over en myndigheds afgørelse. Enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2019-1410|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2019-1410",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om adgang til opstrømsrørledningsnet og til opstrømsanlæg",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2019/1410/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 7"
+   ],
+   "saetning": "Ansøger om adgang kan klage til Forsyningstilsynet over 1) at forhandlinger om adgang ikke sker i henhold til § 3, 2) at der ikke gives adgang til et opstrømsrørledningsnet eller opstrømsanlæg i henhold til § 3 eller 3) priser og betingelser for en ansøgt adgang til et opstrømsrørledningsnet eller et opstrømsanlæg.",
+   "grund": "§ 7, stk. 3, giver klage over, at ejer eller operatør ikke forhandler eller giver adgang, og over priser og betingelser; stk. 1 kalder det tvister, og stk. 4 retter påbud mod ejer eller operatør. Det er en tvist mellem private i første instans, ikke klage over en myndigheds afgørelse. Enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2022-1047|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2022-1047",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om Energinets interne overvågning",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2022/1047/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 4"
+   ],
+   "saetning": "Den overvågningsansvarlige kan klage til Forsyningstilsynet over manglende adgang til nødvendige oplysninger, jf. stk. 3.",
+   "grund": "Klagen gælder, at selskaber i Energinets koncern ikke giver adgang til oplysninger; ingen myndigheds afgørelse påklages. Klassen passer på fejlen, men ikke ordret: Energinet er statsejet, ikke privat. Enig i dommen med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2023-1615|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2023-1615",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om netvirksomheders interne overvågning",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2023/1615/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 8"
+   ],
+   "saetning": "Den overvågningsansvarlige kan klage til Forsyningstilsynet over manglende adgang til at udtale sig direkte til bestyrelsen, jf. stk. 2.",
+   "grund": "Klagen angår netvirksomhedens adfærd over for dens egen overvågningsansvarlige, ikke en myndigheds afgørelse; det er en klage over en virksomhed i første instans.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2024-1169|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2024-1169",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om rørledningsanlæg til transport af CO2",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/1169/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 11"
+   ],
+   "saetning": "Ansøger eller bruger kan klage til Forsyningstilsynet over 1) afslag på anmodning om adgang, jf. § 9, stk. 3, 2. pkt., 2) at forhandlinger ikke sker i henhold til § 9 eller 3) priser og betingelser for adgang til rørledningsanlæg, jf. § 8, stk. 1.",
+   "grund": "§ 11, stk. 1, giver klage over afslag på adgang, manglende forhandlinger og priser/betingelser, som alle kommer fra rettighedshaver eller operatør (stk. 3). Det er en tvist mellem private i første instans, ikke klage over en myndigheds afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2024-1779|naevn-ligebehandlingsnaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2024-1779",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om Ligebehandlingsnævnet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/1779/xml"
+   },
+   "myndighed": "naevn-ligebehandlingsnaevnet",
+   "myndighed_navn": "Ligebehandlingsnævnet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Ligebehandlingsnævnet behandler klager over forskelsbehandling på grund af køn, race, hudfarve, religion eller tro, politisk anskuelse, seksuel orientering, kønsidentitet, kønsudtryk og kønskarakteristika, alder, handicap eller national, social eller etnisk oprindelse, jf. stk. 2-7.",
+   "grund": "§ 1 lader nævnet behandle klager over forskelsbehandling (stk. 2-7 efter de ansættelses- og ligebehandlingslove, der nævnes), ikke klager over en myndigheds afgørelser; det er en tvist i første instans, og ingen bestemmelse på linjen giver en klagevej over afgørelser.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2025-1286|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2025-1286",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om gasforsyning",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1286/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 18",
+    "§ 45 a",
+    "§ 46"
+   ],
+   "saetning": "Forsyningstilsynet behandler klager over afslag på anmodninger om adgang til systemet, jf. stk. 3.",
+   "grund": "Klagerne i §§ 18, 45 a og 46 retter sig mod transmissions-, distributions-, lager- og LNG-selskabers afslag og forhold. Teksten viser ikke, at selskaberne handler for staten, så det er førsteinstansklage over virksomheder, ikke over en myndigheds afgørelse.",
+   "dom_a": "kan_ikke_afgoeres",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2025-1810|naevn-ankenaevnet-paa-energiomraadet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2025-1810",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om elhandelsvirksomhedernes opgaver og forpligtelser i forbindelse med levering af elektricitet til elkunder",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1810/xml"
+   },
+   "myndighed": "naevn-ankenaevnet-paa-energiomraadet",
+   "myndighed_navn": "Ankenævnet på Energiområdet",
+   "bestemmelser": [
+    "§ 36",
+    "§ 37"
+   ],
+   "saetning": "Husholdningsforbrugere kan påklage en elhandelsvirksomheds afgørelse af en civilretlig klage efter § 36 til Ankenævnet på Energiområdet.",
+   "grund": "§ 37 giver husholdningsforbrugeren adgang til i første instans at klage over en privat elhandelsvirksomheds afgørelse af en civilretlig klage (stk. 2: afvisning af leveringspligt); § 36, stk. 5, kræver kun oplysning om den adgang. Ingen myndighedsafgørelse påklages.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-381|naevn-tvistighedsnaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2026-381",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om erhvervsuddannelser",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/381/xml"
+   },
+   "myndighed": "naevn-tvistighedsnaevnet",
+   "myndighed_navn": "Tvistighedsnævnet",
+   "bestemmelser": [
+    "§ 63"
+   ],
+   "saetning": "Hvis der ikke kan opnås forlig efter stk. 1, kan tvistigheden indbringes for Tvistighedsnævnet, jf. § 64.",
+   "grund": "Gennemsyn: enig med begge. Tvisten er mellem elev eller lærling og oplæringsvirksomheden (stk. 1), altså mellem private; det faglige udvalg søger kun forlig, og ingen myndighedsafgørelse påklages.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-633|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2026-633",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om program for intern overvågning af gasdistributions- og brintdistributionsselskaber samt lagerselskaber og Energinet i henhold til lov om gasforsyning",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/633/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 4"
+   ],
+   "saetning": "Den overvågningsansvarlige kan klage til Forsyningstilsynet over manglende adgang til alle nødvendige oplysninger hos selskabet og eventuelle tilknyttede og associerede selskaber samt selskaber, der kontrolleres af samme selskabsdeltagere, jf. § 11 a, stk. 4, i lov om gasforsyning.",
+   "grund": "Enig med begge dommere. Klagen går over et selskabs manglende udlevering af oplysninger til dets overvågningsansvarlige, ikke over en myndigheds afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-893|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2026-893",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om tilladelseskriterier, vilkår og ansøgningsproces for etablering af direkte linjer på land- og søterritoriet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/893/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 22"
+   ],
+   "saetning": "De kollektive elforsyningsvirksomheders efterlevelse af deres oplysningspligt efter § 12, stk. 5 og 6 kan påklages til Forsyningstilsynet efter elforsyningslovens § 84, stk. 10.",
+   "grund": "Det, der kan påklages, er elforsyningsvirksomhedernes efterlevelse af en oplysningspligt, ikke en afgørelse truffet af en myndighed eller af en privat på statens vegne. Det er en klage over en virksomheds adfærd i første instans (dommerinstruksen: \"A complaint about a private business\").",
+   "dom_a": "kan_ikke_afgoeres",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-953|naevn-tvistighedsnaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2026-953",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af udlændingeloven",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/953/xml"
+   },
+   "myndighed": "naevn-tvistighedsnaevnet",
+   "myndighed_navn": "Tvistighedsnævnet",
+   "bestemmelser": [
+    "§ 46 j"
+   ],
+   "saetning": "Hvis der ikke kan opnås forlig efter stk. 1, kan tvistigheden indbringes for Tvistighedsnævnet, jf. § 64 i lov om erhvervsuddannelser.",
+   "grund": "Tvisten står mellem praktikanten og praktikstedet (private parter); ingen myndigheds afgørelse indbringes. Forligsforsøget i det faglige udvalg gør ikke Tvistighedsnævnet til klageinstans over en myndighed. Enig i wrong.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2021-2373|naevn-landsskatteretten",
+   "type": "klageinstans",
+   "klasse": "klageinstans: kompetenceafgraensning",
+   "dokument": {
+    "id": "lta-2021-2373",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om forretningsorden for Landsskatteretten",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2021/2373/xml"
+   },
+   "myndighed": "naevn-landsskatteretten",
+   "myndighed_navn": "Landsskatteretten",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Landsskatteretten behandler klager over administrative afgørelser, der efter lovgivningen afgøres af Landsskatteretten, jf. skatteforvaltningslovens § 11, og som visiteres til Landsskatteretten efter skatteforvaltningslovens § 35 b, stk. 4, eller som henvises til Landsskatteretten efter skatteforvaltningslovens § 4 a, stk. 3, eller § 6 a, stk. 1 eller 2.",
+   "grund": "Forretningsordenen siger kun, hvilke sager Landsskatteretten behandler, og henviser til anden lovgivning for klageadgangen. Enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: kompetenceafgraensning",
+   "dokument": {
+    "id": "lta-2026-25",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om forretningsorden for Arbejdsmiljøklagenævnet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/25/xml"
+   },
+   "myndighed": "naevn-arbejdsmiljoeklagenaevnet",
+   "myndighed_navn": "Arbejdsmiljøklagenævnet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Arbejdsmiljøklagenævnet behandler klager over afgørelser truffet af Arbejdstilsynet, hvor der ved lov eller i henhold til lov er fastsat bestemmelser om klageadgang til nævnet.",
+   "grund": "Gennemsyn: enig med begge. Forretningsordenens § 1 siger kun, hvilke sager nævnet behandler, og henviser til anden lovgivning for klageadgangen; stk. 2 gælder nævnets egne afgørelser. Arbejdstilsynet er dog rigtigt angivet som den, hvis afgørelser påklages.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2017-1230|naevn-eksamensudvalget-revisorer",
+   "type": "klageinstans",
+   "klasse": "klageinstans: samme-navn",
+   "dokument": {
+    "id": "lta-2017-1230",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om den kompetencegivende kloakmestereksamen",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2017/1230/xml"
+   },
+   "myndighed": "naevn-eksamensudvalget-revisorer",
+   "myndighed_navn": "Eksamensudvalget (revisoreksamen og prøver i bæredygtighedsrapportering)",
+   "bestemmelser": [
+    "§ 9"
+   ],
+   "saetning": "Uddannelsesstedets afgørelse af, om der foreligger acceptabelt forfald, jf. stk. 2, kan indbringes for eksamensudvalget.",
+   "grund": "Forkert organ (navnesammenfald): bekendtgørelsen handler om kloakmestereksamen, så 'eksamensudvalget' er den eksamens udvalg, ikke Eksamensudvalget (revisoreksamen og prøver i bæredygtighedsrapportering). Klagevejen findes, men er koblet til et andet udvalg med samme kortnavn; reglen om at godtage andre_navne læses her som gældende navne på samme organ, ikke et fællesnavn.",
+   "dom_a": "rigtig",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2026-104|tilsyn-vandsektortilsynet",
+   "type": "tilsyn",
+   "klasse": "tilsyn: godkendelse-eller-udbetaling",
+   "dokument": {
+    "id": "lta-2026-104",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om økonomiske rammer for vandselskaber",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/104/xml"
+   },
+   "myndighed": "tilsyn-vandsektortilsynet",
+   "myndighed_navn": "Vandsektortilsynet",
+   "bestemmelser": [
+    "§ 8"
+   ],
+   "saetning": "påser Vandsektortilsynet, at den samfundsøkonomiske beregning for det konkrete projekt overholder de krav",
+   "grund": "Gennemsyn: enig med begge. Påsynet i § 8, stk. 4 (og stk. 3) udløses kun, når et vandselskab søger om tillæg, og er et led i behandlingen af den ene ansøgning.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2011-1189|kommune-alle",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2011-1189",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om underretningspligt ved eksport af visse brugte produktionsanlæg",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2011/1189/xml"
+   },
+   "myndighed": "kommune-alle",
+   "myndighed_navn": "Kommunerne (98 kommunalbestyrelser)",
+   "bestemmelser": [
+    "§ 4",
+    "§ 5"
+   ],
+   "saetning": "Underretning skal ske til den tilsynsmyndighed, der i henhold til miljøbeskyttelseslovens kapitel 9 havde tilsynet med det pågældende anlæg, da dette var i drift.",
+   "grund": "Gennemlæst: tilsynet er det, kommunen havde efter miljøbeskyttelseslovens kapitel 9, og bruges kun til at udpege modtageren. § 4, stk. 3, og § 5 lader kommunen afgøre omfattelsen og videresende underretningen, men giver den ikke tilsyn med, at bekendtgørelsens regler overholdes.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2017-798|sty-arbejdstilsynet",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2017-798",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om refusion af udgifter ved Arbejdstilsynets tilsyn og sagsbehandling m.v. i forbindelse med råstof- og vandkraftaktiviteter",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2017/798/xml"
+   },
+   "myndighed": "sty-arbejdstilsynet",
+   "myndighed_navn": "Arbejdstilsynet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Bekendtgørelsen finder anvendelse på Arbejdstilsynets tilsyn med alt arbejde på landområder, der er omfattet af tilladelse efter inatsisartutlov om mineralske råstoffer og aktiviteter af betydning herfor (råstofloven) eller inatsisartutlov om udnyttelse af vandkraftressourcer til produktion af energi (vandkraftloven).",
+   "grund": "Enig med begge: sætningen afgrænser refusionsbekendtgørelsens anvendelsesområde og omtaler et tilsyn efter råstof- og vandkraftlovene; intet vist giver tilsyn med dokumentets egne regler.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2021-1514|kommune-alle",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2021-1514",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om delegation af opgaver og beføjelser til Miljøstyrelsen",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2021/1514/xml"
+   },
+   "myndighed": "kommune-alle",
+   "myndighed_navn": "Kommunerne (98 kommunalbestyrelser)",
+   "bestemmelser": [
+    "§ 22"
+   ],
+   "saetning": "Modtagelse af afgørelse i sager, hvor kommunalbestyrelsen er tilsynsmyndighed, om at der foreligger en miljøskade eller en overhængende fare for en miljøskade og det materiale, der er indgået i vurderingen af sagen, jf. lovens § 77 g, stk. 1.",
+   "grund": "Kommunalbestyrelsens tilsyn nævnes kun i en bisætning, der afgrænser, hvilke afgørelser Miljøstyrelsen modtager; bekendtgørelsen lægger ikke tilsynet hos kommunerne, og tilsynet følger af loven. Enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2025-1403|tilsyn-forsyningstilsynet",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2025-1403",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om betaling for myndighedsbehandling efter lov om Forsyningstilsynet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1403/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 6"
+   ],
+   "saetning": "Forsyningstilsynets omkostninger efter bekendtgørelsens § 1 skal dækkes af de selskaber, 1) der ejer anlæg til produktion af varme, 2) hvis hovedbeskæftigelse er energiproduktion eller affaldsforbrænding, 3) hvis samlede levering af varme ab værk i det foregående kalenderår mindst har udgjort 100 TJ, korrigeret for graddage, og 4) som Forsyningstilsynet fører tilsyn med.",
+   "grund": "Tilsynet nævnes kun i en relativsætning, der afgrænser de gebyrpligtige selskaber. Teksten giver ikke tilsynet og knytter det ikke til bekendtgørelsens regler.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2025-1405|tilsyn-forsyningstilsynet",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2025-1405",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om betaling for myndighedsbehandling i Forsyningstilsynet efter lov om varmeforsyning",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1405/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Forsyningstilsynets omkostninger forbundet med Forsyningstilsynets drift og opgavevaretagelse efter lov om varmeforsyning og regler udstedt i henhold til loven skal dækkes af de selskaber, 1) der ejer anlæg til produktion af varme, 2) hvis hovedbeskæftigelse er energiproduktion eller affaldsforbrænding, 3) hvis samlede levering af varme ab værk i det foregående kalenderår mindst har udgjort 100 TJ korrigeret for graddage, og 4) som Forsyningstilsynet fører tilsyn med.",
+   "grund": "Gebyrregel: tilsynet er et kriterium for betalingspligten og forudsættes givet andetsteds. Sætningen giver ikke Forsyningstilsynet tilsyn med, at reglerne overholdes.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2025-1407|tilsyn-forsyningstilsynet",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2025-1407",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om betaling for myndighedsbehandling i Forsyningstilsynet efter lov om CO2-fangstaktiviteter i forsyningssektoren",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1407/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "som Forsyningstilsynet fører tilsyn med efter § 17 i lov om CO 2 -fangstaktiviteter i forsyningssektoren",
+   "grund": "Teksten henviser til et tilsyn, som § 17 i loven giver, for at afgrænse de gebyrpligtige; bekendtgørelsen lægger ikke selv tilsynet. Grænsetilfælde: loven er den, bekendtgørelsen er knyttet til, men den viste tekst indeholder kun henvisningen.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2025-428|sty-soefartsstyrelsen",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2025-428",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om udledning af nitrogenoxid (NOx) fra marine dieselmotorer installeret på skibe og NOx-emissionskontrolområder",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/428/xml"
+   },
+   "myndighed": "sty-soefartsstyrelsen",
+   "myndighed_navn": "Søfartsstyrelsen",
+   "bestemmelser": [
+    "§ 15"
+   ],
+   "saetning": "Tilsynet sker blandt andet som led i certificering af maskintekniske anlæg om bord på skibet, som Søfartsstyrelsen fører kontrol med, jf. den til enhver tid gældende bekendtgørelse om forebyggelse mod forurening fra skibe.",
+   "grund": "Gennemset: § 15, 1. pkt. lægger tilsynet med bekendtgørelsen hos Miljøstyrelsen. Søfartsstyrelsens kontrol vedrører de maskintekniske anlæg efter bekendtgørelsen om forebyggelse mod forurening fra skibe; at tilsynet efter denne bekendtgørelse blandt andet sker som led i den certificering, gør ikke Søfartsstyrelsen til tilsynsmyndighed her.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2026-104|sty-miljoestyrelsen",
+   "type": "tilsyn",
+   "klasse": "tilsyn: henvisning-til-andet-tilsyn",
+   "dokument": {
+    "id": "lta-2026-104",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om økonomiske rammer for vandselskaber",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2026/104/xml"
+   },
+   "myndighed": "sty-miljoestyrelsen",
+   "myndighed_navn": "Miljøstyrelsen",
+   "bestemmelser": [
+    "§ 10"
+   ],
+   "saetning": "Gebyr til Miljøstyrelsen i henhold til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 for Miljøstyrelsens tilsyn med spildevandsforsyningsselskaber.",
+   "grund": "Gennemsyn: enig med begge. Miljøstyrelsens tilsyn efter miljøbeskyttelsesloven nævnes kun som det, et gebyr efter en anden bekendtgørelse betaler for; § 10 giver ikke styrelsen tilsyn med dette dokuments regler.",
+   "dom_a": "forkert",
+   "dom_b": "forkert"
+  },
+  {
+   "kant": "tilsyn|lta-2023-1363|sty-erhvervsstyrelsen",
+   "type": "tilsyn",
+   "klasse": "tilsyn: til-brug-for-tilsyn",
+   "dokument": {
+    "id": "lta-2023-1363",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om en indefrysningsordning for høje energiregninger for husstande og virksomheder",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2023/1363/xml"
+   },
+   "myndighed": "sty-erhvervsstyrelsen",
+   "myndighed_navn": "Erhvervsstyrelsen",
+   "bestemmelser": [
+    "§ 18"
+   ],
+   "saetning": "Energistyrelsen kan videregive oplysninger modtaget efter anmodning, jf. stk. 1, til Erhvervsstyrelsen, hvis oplysningerne er nødvendige for Erhvervsstyrelsens tilsyn med regler i bekendtgørelse om likviditetslån m.v. til energivirksomheder.",
+   "grund": "Oplysninger videregives til brug for Erhvervsstyrelsens tilsyn efter en anden bekendtgørelse. Stk. 1 nævner 'Energistyrelsen eller Erhvervsstyrelsen ... tilsyn efter denne bekendtgørelse eller bekendtgørelse om likviditetslån' parvist i en indhentningsregel og giver ikke selv Erhvervsstyrelsen tilsyn med dette dokuments regler; stk. 2 viser, at styrelsens tilsyn gælder den anden bekendtgørelse.",
+   "dom_a": "kan_ikke_afgoeres",
+   "dom_b": "forkert"
+  }
+ ]
+}
