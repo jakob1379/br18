@@ -269,7 +269,9 @@ class Data:
     def _uden_gentaget_navn(self, tekst: str) -> str:
         """Står id'et i parentes lige efter sit eget navn, tager det navnets plads, så navnet står én gang og med link."""
         for id in dict.fromkeys(ID_EFTER_PARENTES.findall(tekst)):
-            navn = self.navn(self.egen_id(id))
+            if (egen := self.egen_id(id)) in self.dokumenter and egen not in self.gaeldende:
+                continue
+            navn = self.navn(egen)
             navne = "|".join(map(re.escape, (navn, re.split(r" – | \(", navn)[0])))
             tekst = re.sub(rf"(?i)(?<!\w)(?:{navne}) \({id}(\)|[,;] )", lambda m, id=id: id if m[1] == ")" else f"{id} (", tekst)
         return tekst

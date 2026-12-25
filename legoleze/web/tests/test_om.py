@@ -229,6 +229,7 @@ class OmTest(unittest.TestCase):
             f"{brs}/udtalelser/2025/2025-2": "brs.dk (2025 2)",
             f"{brs}/rapporter/2010": "brs.dk (rapporter 2010)",
             f"{brs}/boede-til-festjyden-for-overtraedelse-af-fyrvaerkeriloven": "brs.dk (boede til festjyden for overtraedelse af…)",
+            f"{brs}/Liste-over-parallelsamfund-pr.-1.-december-2025-og-senere": "brs.dk (Liste over parallelsamfund pr. 1…)",
         }
         resultat, ud = byg_aendret(lambda data: ret_register(data, lambda r: r["huller"][0].update(kilder=list(navne))))
         self.assertEqual(resultat.returncode, 0, resultat.stderr)

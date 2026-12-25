@@ -19,7 +19,7 @@ STOR_ENTITET = re.compile(r"&([A-Z])([A-Z]+;)")
 USYNLIG = re.compile(r"[\u00ad\u200b]")
 MARKUP = re.compile(r"([\\`*_{}\[\]#|])")
 LISTESTART = re.compile(r"^(\d*)([-+.)])")
-FORKORTELSE = re.compile(r"(?i)(?:\.\w*|\b(?:[a-zæøå]|mv|mm|mfl|fl|osv|etc|kr|lign|nr|stk|pkt|art|bil|tab|inc|ltd))\.$")
+FORKORTELSE = re.compile(r"(?i)(?:\.\w*|\b(?:[a-zæøå]|mv|mm|mfl|fl|osv|etc|kr|lign|nr|stk|pkt|art|bil|tab|inc|ltd|pct|adm|vet|sj|ff|vurd|omkost|anmod|efterbeskat|koncernomstrukt))\.$")
 MAKS_KILDENAVN = 40
 UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
 FILENDELSE = re.compile(r"(?i)\.(?:pdf|html?|as[hp]x|php|do|xml|txt)$")
@@ -137,7 +137,7 @@ def sidenavn(url: str) -> str:
         return ""
     if len(navn) <= MAKS_KILDENAVN:
         return navn
-    return f"{navn[: MAKS_KILDENAVN + 1].rpartition(' ')[0] or navn[:MAKS_KILDENAVN]}…"
+    return f"{(navn[: MAKS_KILDENAVN + 1].rpartition(' ')[0] or navn[:MAKS_KILDENAVN]).rstrip(' .,-')}…"
 
 
 def led_som_ord(led: str) -> str:
