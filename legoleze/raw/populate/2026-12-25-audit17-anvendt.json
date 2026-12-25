@@ -4759,11 +4759,9 @@
   "felt": "note",
   "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i org-build-aau.tidligere_navne",
   "fra": "Navnehistorikken er hverken efterprøvet eller underbygget med en kilde.",
-  "til": "Fusionen med Institut for Byggeri og Anlæg 1/1/2020 er bekræftet; resten af navnehistorikken er ikke efterprøvet.",
+  "til": "SBi fusionerede 1/1/2020 med Institut for Byggeri og Anlæg; resten af navnehistorikken er ikke efterprøvet.",
   "belaeg": [
-   "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
-   "https://lex.dk/Statens_Byggeforskningsinstitut",
-   "https://ing.dk/holdning/3-gange-byggeforskere"
+   "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf"
   ]
  },
  {
@@ -4932,5 +4930,122 @@
    "https://www.lovguiden.dk/dokument/hoeringsportalen/24-10-2025-revision-af-regler-for-kontrol-med-byggevarer-ny-bekendtgoerelse-tilpasser-danak-s-opgaver-til-ny-eu-forordning",
    "https://www.retsinformation.dk/eli/lta/2025/1744"
   ]
+ },
+ {
+  "id": "a17-1385",
+  "batch": "26",
+  "element": "lov-gasforsyningsloven",
+  "felt": "identifikatorer.andet",
+  "aendring": "Rettet efter gennemgangen af fletningen: LBK nr. 1286 af 03/11/2025 er gældende og står i samme felt",
+  "fra": "Ingen LBK fra 2025/2026 fundet.",
+  "til": "",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1286"
+  ]
+ },
+ {
+  "id": "a17-1385",
+  "batch": "26",
+  "element": "lov-gasforsyningsloven",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: LBK nr. 1286 af 03/11/2025 er gældende og står i samme bemærkning",
+  "fra": "Der er ikke fundet nogen LBK fra 2025 eller 2026; L 121 bygger",
+  "til": "L 121 bygger",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1286"
+  ]
+ },
+ {
+  "id": "a17-0269",
+  "batch": "43",
+  "element": "bek-kraeftrisiko",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: den gældende bekendtgørelse er BEK nr. 582 af 25/06/2026",
+  "fra": "Dato, ikrafttræden og om den er berørt af sammenskrivningerne 1/7/2026, er ikke set. Status efter 2025 ikke set (sandsynlig aktiv).",
+  "til": "",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/582"
+  ]
+ },
+ {
+  "id": "a17-0269",
+  "batch": "43",
+  "element": "bek-kraeftrisiko",
+  "felt": "identifikatorer.lovtidende_tidligere",
+  "aendring": "Rettet efter gennemgangen af fletningen: datoen står i nodens andre felter",
+  "fra": "BEK nr. 1347 af 2025 (dato ikke set)",
+  "til": "BEK nr. 1347 af 24/11/2025",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1347/pdf"
+  ]
+ },
+ {
+  "id": null,
+  "batch": "17",
+  "element": "eu-kommissionen",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: intern betegnelse og arbejdsnote er ude",
+  "fra": "eu-dec-2012-21 og driver TRIS (domænet ec.europa.eu set).",
+  "til": "afgørelse 2012/21/EU og driver TRIS.",
+  "belaeg": []
+ },
+ {
+  "id": null,
+  "batch": "11",
+  "element": "bek-almen-drift",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: kun ordlyden",
+  "fra": "Om bekendtgørelsen er tilpasset, er ikke set.",
+  "til": "Det er ikke efterprøvet, om bekendtgørelsen er tilpasset.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-2009",
+  "batch": "33",
+  "element": "raad-el-og-gasteknisk-sikkerhed",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: arbejdsnoten er ude; hjemlen står i feltet hjemmel",
+  "fra": "Hjemlen er identificeret (lov 637/2024 § 3, sekundærkilde).",
+  "til": "",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/57",
+   "https://www.retsinformation.dk/eli/lta/2024/637"
+  ]
+ },
+ {
+  "id": null,
+  "batch": "08",
+  "element": "std-ds-en-iso-iec-17024",
+  "felt": "opdatering.versionshistorik",
+  "aendring": "Rettet efter gennemgangen af fletningen: kun ordlyden",
+  "fra": "og EN ISO/IEC 17024:2012 er trukket tilbage. ISO/IEC 17024:2012 er trukket tilbage 31.3.2026.",
+  "til": "og EN ISO/IEC 17024:2012 er trukket tilbage; ISO-udgaven fra 2012 blev trukket tilbage 31.3.2026.",
+  "belaeg": [
+   "https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf",
+   "https://committee.iso.org/standard/52993.html",
+   "https://genorma.com/en/standards/en-iso-iec-17024-2026"
+  ]
+ },
+ {
+  "id": null,
+  "batch": "09",
+  "element": "min-erhverv",
+  "felt": "opdatering.frekvens",
+  "aendring": "Rettet efter gennemgangen af fletningen: kun ordlyden",
+  "fra": "løbende (nyhedsarkivet viser 144 nyheder for 2025)",
+  "til": "løbende (144 nyheder i 2025)",
+  "belaeg": [
+   "https://www.em.dk/aktuelt/nyheder"
+  ]
+ },
+ {
+  "id": null,
+  "batch": "44",
+  "element": "eu-dir-2018-844",
+  "felt": "note",
+  "aendring": "Rettet efter gennemgangen af fletningen: forbeholdet stod to gange; det begrundede er beholdt",
+  "fra": "Status 'ophævet' er ikke underbygget med en kilde.",
+  "til": "",
+  "belaeg": []
  }
 ]

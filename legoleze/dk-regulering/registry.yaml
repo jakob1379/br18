@@ -2151,8 +2151,8 @@ nodes:
   note: 'Udstedt 7/12/2023 af Social- og Boligstyrelsen efter bemyndigelse; styrelsen hørte da under Social-, Bolig- og Ældreministeriet. Ressorten
     ligger hos Børne-, Ældre- og Boligministeriet fra 3/6/2026. Indholdet af BEK 734/2026 er afklaret: den handler om fortætningsbidrag og er
     en selvstændig bekendtgørelse. SGEI-afgørelsen 2012/21/EU, som driftsbekendtgørelsen henviser til, er ophævet ved (EU) 2025/2630 af 16/12/2025.
-    Om bekendtgørelsen er tilpasset, er ikke set. Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets afgørelser
-    efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed.'
+    Det er ikke efterprøvet, om bekendtgørelsen er tilpasset. Driftsbekendtgørelsen (BEK 1642/2023) § 131: kommunalbestyrelsens eller regionrådets
+    afgørelser efter bekendtgørelsen kan ikke indbringes for anden administrativ myndighed.'
   katalog_id: lta-2023-1642
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
@@ -10502,7 +10502,7 @@ nodes:
     lovtidende: BEK nr. 582 af 25/06/2026
     katalog_note: Den tidligere udgave, BEK nr. 1347 af 24/11/2025, er historisk (25/6/2026); den gældende udgave fremgår af Retsinformation (pr.
       12/11/2026).
-    lovtidende_tidligere: BEK nr. 1347 af 2025 (dato ikke set)
+    lovtidende_tidligere: BEK nr. 1347 af 24/11/2025
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-23'
     kilder:
@@ -10550,7 +10550,6 @@ nodes:
     besvaer: 1
     begrundelse: Bindeled mellem CMR-direktivet og arbejdsmiljøloven; ELI-PDF på Retsinformation.
   note: CMR-reglerne er ikke indarbejdet i BEK 581/2026 om kemiske agenser, men ligger i denne særskilte bekendtgørelse (uddrag fra Retsinformation).
-    Dato, ikrafttræden og om den er berørt af sammenskrivningerne 1/7/2026, er ikke set. Status efter 2025 ikke set (sandsynlig aktiv).
   katalog_id: lta-2026-582
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -16984,7 +16983,7 @@ nodes:
       kan behandle, indbringes for byretten, der i disse sager kaldes boligretten. Parterne kan aftale at gå direkte til boligretten. Lov om boligforhold
       §§ 88-97 regulerer indbringelse af nævnsafgørelser (§ 88, frist 4 uger), byrettens behandling af sager for boligretten (§ 91) og lægdommere
       fra grundejer- og lejerlister, der medvirker, når en part begærer det eller retten bestemmer det (§ 93). For beboerklagenævnenes afgørelser
-      gælder almenlejelovens § 106. Retsplejeloven gælder for processen i øvrigt (uden kilde).'
+      gælder almenlejelovens § 106. Retsplejeloven gælder for processen i øvrigt.'
     kilder:
     - https://www.retsinformation.dk/eli/lta/2022/341
     - https://www.retsinformation.dk/eli/lta/2022/342
@@ -23168,11 +23167,11 @@ nodes:
     besvaer: 1
     begrundelse: EUR-Lex. Er relevant, fordi ladestander- og bygningsautomatikbemyndigelsen i byggeloven og BEK 181/2020 stammer herfra.
   note: 'Indførte bl.a. krav om ladeinfrastruktur og bygningsautomatik i EPBD. Gennemført i Danmark ved byggelovsændringen L 13 (2019-20), som
-    gav bemyndigelse om ladestandere og bygningsautomatik, og ladestanderbekendtgørelsen BEK 181/2020 (ifølge betænkningen til L 13). Status ''ophævet''
-    er ikke underbygget med en kilde. Pr. 28/10/2026: Dato og EUT-reference fremgår af EUR-Lex'' konsoliderede 2010/31. L 13 (2019-20) byggede
-    ifølge Folketingstidende på ''den tidligere revision af direktivet'' med krav fra 10/3/2020. Kommissionen sendte i feb. 2022 en åbningsskrivelse
-    til bl.a. Danmark om ufuldstændig gennemførelse. Status ''ophævet'' er en slutning: 2024/1275 art. 36 ophæver 2010/31 som ændret; om EUR-Lex
-    markerer selve ændringsdirektivet som ophævet, er ikke efterprøvet.'
+    gav bemyndigelse om ladestandere og bygningsautomatik, og ladestanderbekendtgørelsen BEK 181/2020 (ifølge betænkningen til L 13). Pr. 28/10/2026:
+    Dato og EUT-reference fremgår af EUR-Lex'' konsoliderede 2010/31. L 13 (2019-20) byggede ifølge Folketingstidende på ''den tidligere revision
+    af direktivet'' med krav fra 10/3/2020. Kommissionen sendte i feb. 2022 en åbningsskrivelse til bl.a. Danmark om ufuldstændig gennemførelse.
+    Status ''ophævet'' er en slutning: 2024/1275 art. 36 ophæver 2010/31 som ændret; om EUR-Lex markerer selve ændringsdirektivet som ophævet,
+    er ikke efterprøvet.'
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -24816,7 +24815,7 @@ nodes:
   note: Kommissionen fører tilsyn med gennemførelse via traktatbrudsproceduren (TEUF art. 258). 15/7/2026 sendte den åbningsskrivelser til alle
     27 medlemsstater inkl. Danmark for manglende fuld gennemførelse af EPBD 2024/1275 (sekundærkilder; EUBAC, ESG Today); det danske nummer er
     INFR(2026)0331. Proceduren er rettet mod medlemsstaten Danmark og er i registeret vist som tilsyn med begge ressortministerier (KEFM og BÆBM).
-    Kommissionen har udstedt eu-dec-2012-21 og driver TRIS (domænet ec.europa.eu set).
+    Kommissionen har udstedt afgørelse 2012/21/EU og driver TRIS.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -36584,9 +36583,9 @@ nodes:
     regel: retsinformation-adgang
   identifikatorer:
     lovtidende: LBK nr. 1286 af 03/11/2025
-    andet: Ingen LBK fra 2025/2026 fundet. Titlen blev ændret fra 'lov om naturgasforsyning' til 'lov om gasforsyning' ved LOV nr. 923 af 18/05/2021
-      (L 171, 2020-21). Lovforslag om gennemførelse af EU's brint- og gasmarkedspakke (dir. 2024/1788) fremsat 25/2/2026 af klima-, energi- og
-      forsyningsministeren, udvalgsbehandling 25/3/2026, foreslået ikrafttræden 5/8/2026 (Lovguiden); vedtagelse og lovnummer ikke fundet.
+    andet: Titlen blev ændret fra 'lov om naturgasforsyning' til 'lov om gasforsyning' ved LOV nr. 923 af 18/05/2021 (L 171, 2020-21). Lovforslag
+      om gennemførelse af EU's brint- og gasmarkedspakke (dir. 2024/1788) fremsat 25/2/2026 af klima-, energi- og forsyningsministeren, udvalgsbehandling
+      25/3/2026, foreslået ikrafttræden 5/8/2026 (Lovguiden); vedtagelse og lovnummer ikke fundet.
     gaeldende_i_katalog: lta-2025-1286
     katalog_note: 'Ifølge et udtræk af Retsinformation pr. 12/6/2026 (kilde-danish-law-mcp) er LBK nr. 1100 af 16/08/2023 historisk (markeret
       11/11/2025). Gældende version i udtrækket: LBK nr. 1286 af 03/11/2025 (lta-2025-1286).'
@@ -36651,11 +36650,10 @@ nodes:
   note: LOV 341/2025 (L 121 A, 2024/25) indførte ensartede tilslutningsregler for metan og brint, præciserede rollerne i gasforsyningssikkerheden
     og indførte certificering af gaslagre. Energistyrelsen offentliggjorde 17/11/2025 et lovforslag om ændring af gasforsyningsloven til gennemførelse
     af gasdirektivet (EU) 2024/1788. Forslaget omfatter selvstændig regulering af brintinfrastruktur, en ramme for nedlukning af dele af metandistributionen
-    og styrket forbrugerbeskyttelse, med forventet ikrafttræden 5/8/2026 (Lovguiden). Der er ikke fundet nogen LBK fra 2025 eller 2026; L 121
-    bygger på LBK 1100/2023. Loven hed tidligere naturgasforsyningsloven; den første LBK under navnet gasforsyningsloven var LBK 423/2023 (Lovguiden).
-    LBK nr. 1286 af 03/11/2025 er gældende ifølge Retsinformation (pr. 13/11/2026). Fra 1/1/2027 ændrer LOV nr. 1300 af 15/12/2026 § 1, nr. 131,
-    lovens § 41 a, stk. 2, så den henviser til EU's forordning om de indre markeder for vedvarende gas, naturgas og brint (forordning (EU) 2024/1789)
-    i stedet for forordningen om adgang til naturgastransmissionsnet.
+    og styrket forbrugerbeskyttelse, med forventet ikrafttræden 5/8/2026 (Lovguiden). L 121 bygger på LBK 1100/2023. Loven hed tidligere naturgasforsyningsloven;
+    den første LBK under navnet gasforsyningsloven var LBK 423/2023 (Lovguiden). LBK nr. 1286 af 03/11/2025 er gældende ifølge Retsinformation
+    (pr. 13/11/2026). Fra 1/1/2027 ændrer LOV nr. 1300 af 15/12/2026 § 1, nr. 131, lovens § 41 a, stk. 2, så den henviser til EU's forordning
+    om de indre markeder for vedvarende gas, naturgas og brint (forordning (EU) 2024/1789) i stedet for forordningen om adgang til naturgastransmissionsnet.
   katalog_id: lta-2025-1286
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
@@ -43966,7 +43964,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyhedsarkivet viser 144 nyheder for 2025)
+    frekvens: løbende (144 nyheder i 2025)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.em.dk/aktuelt/nyheder
@@ -48456,7 +48454,7 @@ nodes:
   krydsref_moenstre:
   - SBi-anvisning <nr>
   - BUILD-anvisning <nr>
-  note: Typen offentlig-virksomhed er det nærmeste match for et universitetsinstitut. Fusionen med Institut for Byggeri og Anlæg 1/1/2020 er bekræftet;
+  note: Typen offentlig-virksomhed er det nærmeste match for et universitetsinstitut. SBi fusionerede 1/1/2020 med Institut for Byggeri og Anlæg;
     resten af navnehistorikken er ikke efterprøvet.
   proveniens:
   - fil: raw/populate/2026-12-25-jga-634.json
@@ -52114,10 +52112,9 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - Rådet for El- og Gasteknisk Sikkerhed
-  note: Hjemlen er identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen oplyser, at ophævelsen
-    vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar 2027 ved BEK nr. 962
-    af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, pr. 12/11/2026); elsikkerhedslovens § 25 er en kan-bestemmelse, og ophævelsesbekendtgørelsen
-    siger ikke, om rådet nedlægges.
+  note: Høringen over udkastet til ophævelsesbekendtgørelsen oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen
+    om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar 2027 ved BEK nr. 962 af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962,
+    pr. 12/11/2026); elsikkerhedslovens § 25 er en kan-bestemmelse, og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.
   proveniens:
   - fil: raw/populate/2026-12-24-jga-614.json
     felter:
@@ -53521,8 +53518,8 @@ nodes:
     versionshistorik: ISO/IEC 17024:2012 (2. udgave) er afløst af ISO/IEC 17024:2026, udgivet i marts 2026. Nyt er bl.a. krav ved brug af kunstig
       intelligens, et nyt punkt om risici og muligheder (punktet om forebyggende handlinger er udgået) og udbyggede krav til eksaminationstilsyn.
       Akkreditering efter 2012-udgaven skal ifølge DANAK ophøre senest 31.3.2029. EN ISO/IEC 17024:2026 har status 'standard published' fra 22.4.2026
-      (publiceret 18.5.2026), og EN ISO/IEC 17024:2012 er trukket tilbage. ISO/IEC 17024:2012 er trukket tilbage 31.3.2026. DIN EN ISO/IEC 17024:2026-07
-      erstatter 2012-udgaven.
+      (publiceret 18.5.2026), og EN ISO/IEC 17024:2012 er trukket tilbage; ISO-udgaven fra 2012 blev trukket tilbage 31.3.2026. DIN EN ISO/IEC
+      17024:2026-07 erstatter 2012-udgaven.
     kilder:
     - https://www2.danak.dk/akkreditering/AMC/AMC_48.pdf
     - https://committee.iso.org/standard/52993.html
