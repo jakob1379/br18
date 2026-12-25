@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 54 · kanter: 58
+Noder: 53 · kanter: 57
 
 ```mermaid
 flowchart LR
@@ -63,7 +63,6 @@ flowchart LR
     lov_folketingsvalg_groenland["Lov om folketingsvalg i Grønland"]:::retsakt
     lov_folketingsvalg_faeroeerne["Lov om folketingsvalg på Færøerne"]:::retsakt
     lov_husdyrbrugloven["Lov om husdyrbrug og anvendelse af gødning m.v. (husdyrbrugloven; tidl. lov om miljøgodkendelse m.v. af husdyrbrug)"]:::retsakt
-    lov_lejeloven["Lov om leje (lejeloven)"]:::retsakt
     lov_retsplejeloven_for_faeroeerne["Retsplejelov for Færøerne"]:::retsakt
     lov_retsplejeloven_for_groenland["Retsplejelov for Grønland"]:::retsakt
     vejl_sager_vedroerende_faeroeerne["Vejledning om ministeriers behandling af sager vedrørende Færøerne (Statsministeriet)"]:::retsakt
@@ -72,7 +71,6 @@ flowchart LR
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_almenboligloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_byfornyelsesloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
-    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
     kilde_kgl_res_2024_08_29 -.->|henviser_til| lov_husdyrbrugloven
     kilde_kgl_res_2024_08_29 -->|henviser_til| min_groen_trepart
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_groen_trepart

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 66 · kanter: 122
+Noder: 66 · kanter: 123
 
 ```mermaid
 flowchart LR
@@ -202,6 +202,7 @@ flowchart LR
     lov_masteloven -->|implementerer_EU| eu_dir_2018_1972
     lov_teleloven -->|implementerer_EU| eu_dir_2018_1972
     lov_radiofrekvenser -->|implementerer_EU| eu_dir_2018_1972
+    sty_uddannelses_og_forskningsstyrelsen -->|klageinstans| raad_akkrediteringsraadet
 ```
 
 [← Overblik](oversigt.md)

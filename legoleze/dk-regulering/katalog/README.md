@@ -7,7 +7,7 @@
 - Seneste udstedelsesdato i datasættet: 2026-12-22
 - Status høstet: 2026-12-25 – 2026-12-25
 - I kraft, men historiske hos Retsinformation: **365** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende forskrift og dens ordlyd); de tæller som gældende her
-- Kanter: 354082 · EU-retsakter refereret: 2033 · koblet til registry-noder: 730
+- Kanter: 354095 · EU-retsakter refereret: 2033 · koblet til registry-noder: 730
 
 ## Dokumenttyper
 
@@ -30,9 +30,9 @@
 
 | Ministerium | Antal | heraf sandsynlig | heraf ukendt |
 |---|---:|---:|---:|
-| Erhvervsministeriet (`min-erhverv`) | 1760 | 1611 | 149 |
-| Skatte- og Vækstministeriet (`min-skat-og-vaekst`) | 1703 | 680 | 1023 |
-| Justitsministeriet (`min-justits`) | 1489 | 1386 | 103 |
+| Erhvervsministeriet (`min-erhverv`) | 1759 | 1610 | 149 |
+| Skatte- og Vækstministeriet (`min-skat-og-vaekst`) | 1702 | 679 | 1023 |
+| Justitsministeriet (`min-justits`) | 1492 | 1387 | 105 |
 | Ministeriet for Natur og Dyrevelfærd (`min-natur-og-dyrevelfaerd`) | 1208 | 1023 | 185 |
 | Beskæftigelses- og Ligestillingsministeriet (`min-beskaeftigelse-og-ligestilling`) | 1109 | 87 | 1022 |
 | Sundheds- og Kirkeministeriet (`min-sundhed-og-kirke`) | 1090 | 707 | 383 |
@@ -46,7 +46,7 @@
 | Socialministeriet (`min-social`) | 379 | 343 | 36 |
 | Udenrigsministeriet (`min-udenrigs`) | 369 | 366 | 3 |
 | Børne-, Ældre- og Boligministeriet (`min-boern-aeldre-og-bolig`) | 353 | 279 | 74 |
-| Statsministeriet (`min-statsministeriet`) | 304 | 299 | 5 |
+| Statsministeriet (`min-statsministeriet`) | 303 | 298 | 5 |
 | Økonomi- og Indenrigsministeriet (`min-oekonomi-og-indenrigs`) | 303 | 202 | 101 |
 | Finansministeriet (`min-finans`) | 195 | 144 | 51 |
 | Forsvarsministeriet (`min-forsvar`) | 154 | 135 | 19 |
@@ -154,12 +154,12 @@
 | henviser_til | 124219 | 74417 | 0 |
 | hjemmel_for | 89551 | 0 | 0 |
 | implementerer_EU | 0 | 1917 | 1117 |
-| klageinstans | 0 | 621 | 0 |
-| ressortansvar | 20465 | 10026 | 245 |
+| klageinstans | 0 | 622 | 0 |
+| ressortansvar | 20467 | 10024 | 245 |
 | tilsyn | 0 | 625 | 0 |
-| udsteder | 30256 | 490 | 0 |
+| udsteder | 30256 | 502 | 0 |
 
-Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 551 af 1379. 17 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 810 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 103 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 10 kanter fra dokumentets egne bestemmelser i 7 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
+Klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser, hvor dokumentet siden er ændret (`senere_aendret_ved`): 552 af 1380. 17 af dem følger et gennemgående navneskift i en senere ændringsforskrift, der er trådt i kraft (`omdoebt_ved`: kanten går fra den nye instans; beskrivelsen er stadig den oprindelige sætning). 810 `hjemmel_for`- og `implementerer_EU`-kanter står på en forskrift, hvis indledning eller titelfodnote en senere ændringsforskrift har affattet på ny eller ændret en del af (`affattet_ved`: bestemmelser og EU-retsakter er læst af den nye tekst); 103 dokumenter, hvis titelfodnote en ændringsforskrift har affattet på ny, ændret en del af eller ophævet, har ændringsforskriften i feltet `titelfodnote_affattet_ved`, også når der ikke er nogen kant. 10 kanter fra dokumentets egne bestemmelser i 7 dokumenter er fjernet efter listen over forældede kanter (`raw/populate/2026-12-17-foraeldede-kanter.tsv`, ført i hånden): en senere ændringsforskrift har ophævet bestemmelsen eller lagt rollen hos en anden instans. Dokumentet har dem i feltet `foraeldede_kanter` (`from`, `type`, `aendret_ved` og `ny_instans`, når rollen ligger hos en anden instans). 1 af de nye instanser har fået kanten med ændringsforskriftens sætning som beskrivelse og ændringsforskriften som kilde (`affattet_ved` på en kant med metode `bestemmelse`); de øvrige havde kanten i forvejen eller mangler den, fordi ændringsforskriften ikke er i tekstlaget.
 
 ## Øvrige samlinger
 
@@ -211,7 +211,7 @@ Dokumenter uden for Lovtidende A, direkte fra Retsinformations søgeeksport (kun
 
 ## Tekst
 
-Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 148 af de 1379 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
+Retsinformations XML er hentet for et udsnit af kataloget med `pipeline/corpus/tekst.py`: de dokumenter, registry'ets noder peger på, gældende dokumenter i de otte domæner og, fra 2026-11-21, afløserkandidaternes lovtekster (de hovedlove, der kan have afløst en historisk lov), de fleste ophævede. `tekst.jsonl` har én linje pr. hentet dokument med stien til XML-filen (`intermediate/corpus/xml/`), hentedato, omfang, præambel, fodnoter, underskriftssted og de EU-retsakter, Retsinformation fører på dokumentet. For en del ældre dokumenter har XML-filen kun metadata og ingen tekst (`n_tegn` er 0). Alle andre dokumenter har kun metadata. 149 af de 1380 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser (metode `bestemmelse`) står på dokumenter, der ikke er gældende, og er mærket med dokumentets status (`dokumentstatus`): de gengiver loven, som den var.
 
 | Samling | XML hentet | heraf med tekst | heraf gældende med tekst | Tegn (mio.) | med præambel | med EU-retsakt |
 |---|---:|---:|---:|---:|---:|---:|

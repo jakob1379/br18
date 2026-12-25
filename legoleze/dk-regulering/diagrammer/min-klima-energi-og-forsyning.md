@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 207 · kanter: 457
+Noder: 207 · kanter: 456
 
 ```mermaid
 flowchart LR
@@ -354,7 +354,6 @@ flowchart LR
     lov_gasforsyningsloven -->|implementerer_EU| eu_dir_2024_1788
     lov_inspire_loven -->|implementerer_EU| eu_dir_2007_2
     lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_1991_271
-    lov_miljoebeskyttelsesloven -.->|implementerer_EU| eu_dir_2002_49
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2008_98
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2010_75
     lov_miljoebeskyttelsesloven -->|implementerer_EU| eu_dir_2012_18
