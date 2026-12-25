@@ -78,7 +78,7 @@ RULE_TEXT = {
         "vaerdier": ["ELI", "HTML", "PDF"],
         "note": "Vejledninger kan være optaget på retsinformation.dk som dokumenttypen VEJ (fx VEJ nr. 9594 af 09/07/2021) og er da tilgængelige gratis med ELI-URI "
                 "i HTML, PDF og XML. Pligten til at aflevere til Retsinformation omfatter dog kun retligt bindende forskrifter, så en vejledning kan også alene være "
-                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen skal derfor angives for hvert dokument.",
+                "offentliggjort på den udstedende myndigheds eget website. Adgangsvejen kan derfor være forskellig fra vejledning til vejledning.",
         "kilder": ["https://www.lovguiden.dk/loven/vejledning-om-administrative-forskrifter/8",
                    "https://www.lovguiden.dk/loven/cirkulære-om-indlæggelse-af-forskrifter-og-administrative-afgørelser-i-retsinformation/kapitel-1",
                    "https://www.retsinformation.dk/eli/retsinfo/2024/9300/pdf", "https://eur-lex.europa.eu/eli-register/denmark.html?locale=pt"],

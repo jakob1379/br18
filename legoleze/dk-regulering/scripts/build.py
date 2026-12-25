@@ -63,6 +63,34 @@ ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 URL_RE = re.compile(r"^https?://\S+$")
 NOT_FOUND = "ikke fundet"
 NO_URL = {NOT_FOUND, "ikke relevant"}
+RETSINFORMATION = r"https?://(?:www\.)?(?:retsinformation|lovtidende)\.dk/"
+EU_UDGIVER = r"https?://(?:eur-lex|data|publications|op)\.europa\.eu/"
+# Nodetyper, adressens begyndelse og reglen pr. felt. Reglernes ordlyd og belæg står i meta.felter.regler.
+REGLER = (
+    ({"lov", "bekendtgørelse", "cirkulære"}, RETSINFORMATION,
+     {"adgang": "retsinformation-adgang", "licens": "ophavsret-9-forskrifter", "opdatering": "retsinformation-opdatering"}),
+    ({"vejledning"}, RETSINFORMATION,
+     {"adgang": "retsinformation-adgang-vejledninger", "licens": "ophavsret-9-vejledninger", "opdatering": "retsinformation-opdatering-vejledninger"}),
+    ({"eu-direktiv", "eu-forordning", "eu-afgørelse"}, EU_UDGIVER,
+     {"adgang": "eurlex-adgang", "licens": "eurlex-genbrug-2011-833", "opdatering": "eurlex-opdatering"}),
+)
+REGEL_ADGANG = {"ELI", "HTML", "PDF"}
+REGEL_UNDTAGELSER = {
+    "eu-dec-2012-21.adgang": "værdien er reglens, men står uden kilde og som ikke efterprøvet",
+    "vejl-forsyningstilsynet-vejledninger.adgang": "en samling på tilsynets eget websted med reglens værdi",
+    "vejl-landzoneadministration.adgang": "adressen er en PDF på plst.dk; vejledningen er også VEJ nr. 9563 af 16/10/2002 på Retsinformation",
+    "vejl-nationale-interesser.licens": "ligger på cdn.plst.dk; reglens forbehold gælder også der",
+    "vejl-sik-vejledninger.licens": "ligger på erhvervsstyrelsen.dk; reglens forbehold gælder også der",
+    "vejl-udstykningskontrol.licens": "ligger hos Geodatastyrelsen; reglens forbehold gælder også der",
+}
+# EU-retsakter med felter mærket ukendt, fordi det ikke er afgjort, om reglens værdi skal sættes.
+REGEL_IKKE_SAT = {
+    "eu-dec-2012-32", "eu-dec-2024-365", "eu-dec-2024-367", "eu-dec-2024-368", "eu-dir-1989-665", "eu-dir-1992-13", "eu-dir-1992-58", "eu-dir-2006-118",
+    "eu-dir-2008-105", "eu-dir-2009-138", "eu-dir-2013-36", "eu-dir-2014-24", "eu-dir-2014-25", "eu-dir-2014-29", "eu-dir-2014-65", "eu-dir-2014-89", "eu-dir-2015-849",
+    "eu-dir-2016-680", "eu-dir-2018-1972", "eu-dir-2022-2555", "eu-dir-2024-1711", "eu-dom-c-323-17", "eu-dom-c-473-19", "eu-reg-2002-178", "eu-reg-2004-883",
+    "eu-reg-2008-765", "eu-reg-2009-987", "eu-reg-2013-575", "eu-reg-2016-1388", "eu-reg-2016-1447", "eu-reg-2016-631", "eu-reg-2016-679", "eu-reg-2024-1747",
+    "eu-reg-2024-1789", "eu-reg-2024-369", "eu-reg-2024-370", "eu-reg-2026-667",
+}
 DAG = r"(?:\d{4}-\d\d-\d\d|\d{1,2}/\d{1,2}/\d{4})"
 ARBEJDSNOTE = re.compile(
     r"(?i:JGA)[- ]\d+|(?:(?<![\w/.-])|(?<=legoleze/)|(?<=\./))(?:raw|intermediate|pipeline|dk-regulering)/|\bWeb(?:Fetch|Search)\b|\b[Bb]otmur|(?<!-)\bdanish-law-mcp\b(?! \(Ansvar)|\b[a-z]+\.(?:note|vaerdi|[a-z]+_[a-z_]+)\b|\beksport\.\w|\bregistry\.yaml\b|\.(?:dom|status|kontrol|forslag|review)\.json\b|\b[Rr]unde \d{1,2}\b"
@@ -151,6 +179,8 @@ def validate(reg: dict) -> list[str]:
                 if not isinstance(ing.get(f), int) or not 1 <= ing[f] <= 5:
                     err(f"{nid}.ingest.{f}: skal være heltal 1-5")
 
+    errors.extend(regelfejl(reg["nodes"]))
+
     seen_edges = set()
     for e in reg["edges"]:
         key = (e.get("from"), e.get("type"), e.get("to"))
@@ -177,6 +207,40 @@ def validate(reg: dict) -> list[str]:
     for hvor, post in [*poster, *((k, reg.get(k, [])) for k in ("regering", "ressortomlaegninger", "uafklarede_konflikter"))]:
         errors.extend(arbejdsnoter(hvor, post))
     return errors
+
+
+def regel_for(node: dict, felt: str) -> str | None:
+    """Reglen, der giver nodens felt sin værdi. En EU-dom har ECLI og ikke ELI, så adgangsreglen gælder den ikke."""
+    if felt == "adgang" and str(node.get("id")).startswith("eu-dom-"):
+        return None
+    adresse = str((node.get("url") or {}).get("vaerdi"))
+    return next((regler.get(felt) for typer, start, regler in REGLER if node.get("type") in typer and re.match(start, adresse)), None)
+
+
+def regelfejl(nodes: list[dict]) -> list[str]:
+    """Én fejl for hvert felt, en regel giver værdien, og som har en anden værdi uden at være læst på en kilde eller stå som undtagelse."""
+    out, tekster = [], defaultdict(lambda: defaultdict(list))
+    for n in nodes:
+        for felt in CLAIM_FIELDS:
+            c, hvor = n.get(felt), f"{n.get('id')}.{felt}"
+            if not isinstance(c, dict):
+                continue
+            regel, sat = regel_for(n, felt), c.get("regel")
+            if sat:
+                tekster[sat][json.dumps({k: v for k, v in c.items() if k not in ("kilder", "sikkerhed")}, sort_keys=True)].append(hvor)
+            if hvor in REGEL_UNDTAGELSER or n.get("id") in REGEL_IKKE_SAT and c.get("sikkerhed") == "ukendt":
+                continue
+            adgang = set(c.get("vaerdier") or [])
+            if sat and sat != regel:
+                out.append(f"{hvor}: reglen {sat!r} gælder ikke for nodens type, felt og adresse")
+            elif regel and not sat and not c.get("kilder"):
+                out.append(f"{hvor}: reglen {regel!r} gælder, men feltet har hverken reglen eller en egen kilde")
+            elif regel and felt == "adgang" and not (adgang == REGEL_ADGANG if sat else adgang <= REGEL_ADGANG | {"API"}):
+                out.append(f"{hvor}: værdien {sorted(adgang)} strider mod reglen {regel!r}")
+    for regel, udgaver in tekster.items():
+        flest = max(udgaver.values(), key=len)
+        out += [f"{hvor}: afviger fra den tekst, reglen {regel!r} giver de øvrige noder" for steder in udgaver.values() if steder is not flest for hvor in steder]
+    return out
 
 
 def arbejdsnoter(where: str, post) -> list[str]:
@@ -891,6 +955,25 @@ def selftest() -> None:
     for galt in ("tekst", [{"tekst": "uden fil"}], [{"fil": "/tmp/x.json"}], [{"fil": "raw/../x.json"}], [{"fil": "raw/populate/2026-12-24-jga-614.json", "run": 1}]):
         assert len(med({"proveniens": galt})) == 1 == len(med(h={"proveniens": galt})), galt
     assert "afløserkandidaternes lovtekster" in tekst and "2 af de 3 klageinstans-, tilsyns- og domstolsprøvelseskanter fra dokumentets egne bestemmelser" in tekst and "(`dokumentstatus`)" in tekst
+    for typer, start, regler in REGLER:
+        adresse = {RETSINFORMATION: "https://www.retsinformation.dk/eli/lta/2025/1", EU_UDGIVER: "https://eur-lex.europa.eu/eli/dir/2025/1/oj"}[start]
+        for felt, regel in regler.items():
+            sat = {"vaerdier": ["ELI", "HTML", "PDF"], "note": "x", "kilder": ["https://x.dk"], "sikkerhed": "verificeret", "regel": regel}
+            egen = {"vaerdier": ["PDF"], "kilder": ["https://x.dk"], "sikkerhed": "verificeret"}
+            regeltjek = lambda *c, til=adresse, felt=felt, typer=typer: regelfejl([{"id": f"n-{i}", "type": t, "url": {"vaerdi": til}, felt: x} for t in typer for i, x in enumerate(c)])
+            assert regeltjek(sat, sat, egen) == [] == regeltjek(paastand, til="https://x.dk"), regel
+            for galt, ord_ in (({**sat, "note": "en anden tekst"}, "afviger"), ({**sat, "regel": "x"}, "gælder ikke"), (paastand, "hverken")):
+                fejl = regeltjek(sat, sat, galt)
+                assert len(fejl) == len(typer) and all(f.startswith("n-2.") and ord_ in f for f in fejl), (regel, galt, fejl)
+            assert all("gælder ikke" in f for f in regeltjek(sat, til="https://x.dk")) and len(regeltjek(sat, til="https://x.dk")) == len(typer)
+            for galt in ({**sat, "vaerdier": ["HTML"]}, {**egen, "vaerdier": ["betalingsmur"]}):
+                assert any("strider" in f for f in regeltjek(galt)) == (felt == "adgang"), (regel, galt)
+    dom = {"id": "eu-dom-c-1-20", "type": "eu-afgørelse", "url": {"vaerdi": "https://eur-lex.europa.eu/x"}}
+    assert regel_for(dom, "adgang") is None and regel_for(dom, "licens") == "eurlex-genbrug-2011-833"
+    undtaget = {"id": min(REGEL_IKKE_SAT), "type": "eu-direktiv", "url": dom["url"], "licens": paastand}
+    assert regelfejl([undtaget]) == [] and len(regelfejl([{**undtaget, "licens": {**paastand, "sikkerhed": "sandsynlig"}}])) == 1
+    ret = {"type": "lov", "url": {**paastand, "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/1"}}
+    assert len(med(ret)) == 3 and all("hverken" in f for f in med(ret))
     print("selftest ok")
 
 
