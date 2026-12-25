@@ -1039,10 +1039,11 @@ def lovversioner(tl: list[dict]) -> list[str]:
     return [nid(e["href"]) for e in tl if (e.get("documentTypeId") == 30 or e.get("isMainLaw")) and "/eli/" in (e.get("href") or "")]
 
 
-def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict) -> list[str]:
+def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: dict, ophaever: str | None = None) -> list[str]:
     """Katalog-id'er for de love, der har ændret dokumentet og er underskrevet efter udstedt. Med tidslinje: ændringslovene (documentTypeId 20)
     og de andre hovedlove, der har ændret loven (10 uden isMainLaw); ikrafttrædelsesbekendtgørelser (90) og lovens egne versioner tæller ikke.
-    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler."""
+    Uden tidslinje (bekendtgørelser): eksportens felt SenereAendringer. Ingen, når udstedt mangler. ophaever er den forskrift, der ophæver et
+    dokument, som holdes i kraft (status.ophaeves): den står begge steder, men ændrer det ikke."""
     if not udstedt:
         return []
     if tl is not None:
@@ -1050,7 +1051,7 @@ def senere_aendret(udstedt: str, tl: list[dict] | None, felt: str | None, ids: d
                 if (e.get("documentTypeId") == 20 or (e.get("documentTypeId") == 10 and not e.get("isMainLaw"))) and "/eli/" in (e.get("href") or "")]
     else:
         kand = [(i, ids[i]["datoer"].get("udstedt", "")) for i in henvist(felt, ids)]
-    return list(dict.fromkeys(i for i, u in kand if i in ids and u > udstedt))
+    return list(dict.fromkeys(i for i, u in kand if i in ids and i != ophaever and u > udstedt))
 
 
 NAVNEPAR = r"»([^«»]*)«(?: ændres)? til: »([^«»]*)«"
@@ -1871,6 +1872,7 @@ def katalog() -> dict:
     tekstfil = KAT / "tekst.jsonl"
     hentet = [t for t in map(json.loads, tekstfil.open(encoding="utf-8")) if t["id"] in ids] if tekstfil.exists() else []
     udstedt = lambda i: ids[i]["datoer"].get("udstedt", "")
+    ophaever = lambda i: ids[i]["status"].get("ophaeves", {}).get("vaerdi")
     satte = lambda: {b.split("|")[0]: dag for t in hentet if ids[t["id"]].get("dokumentrolle") == "ikrafttræden" and ids[t["id"]]["status"]["vaerdi"] == "gældende" and laes(t["id"])
            for b, dag in sat_i_kraft(laes(t["id"]), bekendtgjort(t["id"])).items() if b.split("|")[0] in ids and udstedt(b.split("|")[0]) == b.split("|")[1]}
     numre, sat = nummerindeks(ids), satte()
@@ -1968,7 +1970,7 @@ def katalog() -> dict:
     tidslinje_for = {i: tl for tl in tls for i in lovversioner(tl)}
     udstedt_tekst = {t["id"]: {"praeambel": t.get("praeambel", ""), "noter": t.get("noter", [])[:t.get("n_titelnoter", 0)]} for t in hentet if t["id"].startswith("lta-") and ids[t["id"]]["status"]["vaerdi"] == "gældende"}
     for b in sorted(udstedt_tekst.keys() | ny["praeambel"].keys() | ny["noter"].keys()):
-        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
+        laest, fejl = delvis(b, ids, senere_aendret(udstedt(b), tidslinje_for.get(b), eks.get(b, {}).get("SenereAendringer"), ids, ophaever(b)), ny, udstedt_tekst.get(b, {}), laes, idag, bekendtgjort, sat.get)
         delfejl |= fejl
         for felt, (a, ved, tekst) in laest.items():
             dele[felt][b], ny[felt][b] = ved, (a or ved[0], tekst)
@@ -2030,7 +2032,7 @@ def katalog() -> dict:
     navne, navneskift, uden_node, venter, undtaget = instansnavne(reg), {}, set(), set(), set()
     for t in hentet:
         hoved = t["id"].startswith("lta-") and ids[t["id"]].get("dokumentrolle") == "hoved"
-        senere = senere_aendret(ids[t["id"]]["datoer"].get("udstedt", ""), tidslinje_for.get(t["id"]), eks.get(t["id"], {}).get("SenereAendringer"), ids) if hoved else []
+        senere = senere_aendret(ids[t["id"]]["datoer"].get("udstedt", ""), tidslinje_for.get(t["id"]), eks.get(t["id"], {}).get("SenereAendringer"), ids, ophaever(t["id"])) if hoved else []
         basis = {t["id"], *lovversioner(tidslinje_for.get(t["id"], []))}
         ordnet = sorted(senere, key=udstedt) if t.get("klage_tilsyn") or t.get("domstol") else []
         for a in ordnet:
@@ -2637,6 +2639,7 @@ def selftest() -> None:
     assert senere_aendret("2016-09-25", byg, None, kendt) == ["lta-2018-734", "lta-2019-9"]
     assert senere_aendret("2025-01-01", byg, "LOV nr 3 af 01/03/2024", kendt) == []
     assert senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024,BEK nr 2 af 01/01/2010", kendt) == ["lta-2024-3"] and senere_aendret("2020-01-01", None, None, kendt) == []
+    assert senere_aendret("2016-09-25", byg, None, kendt, "lta-2019-9") == ["lta-2018-734"] and senere_aendret("2020-01-01", None, "BEK nr 3 af 01/03/2024", kendt, "lta-2024-3") == []
     assert senere_aendret("", byg, None, kendt) == [] == senere_aendret("", None, "BEK nr 3 af 01/03/2024", kendt)
     omdoebt = [lov("s", "Bekendtgørelse af lov om sommerhuse", 2013, "historisk", afloeser_mangler=True), lov("u", "Bekendtgørelse af lov om udlejning", 2024, "gældende"),
                lov("g", "Bekendtgørelse af gammel lov", 1990, "historisk", gaeldende_version="u"), lov("h", "Bekendtgørelse af den gamle lov", 1995, "historisk")]
