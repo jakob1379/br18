@@ -1,0 +1,862 @@
+[
+ {
+  "id": "a18-0850",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. BEK 169 står som Historic på Retsinformation, men ophæves først 1/1/2027 (BEK 1182 § 30).",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 30. januar 2026.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0852",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0853",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: arbejdsbemærkningen om, at listens poster først vises i en browser; det siger ingen side.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0854",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Rettet: BJ nummereres ikke som BL; eksemplerne BL 6-08 og BL 7-1 er erstattet af viste eksempler. BL 6-08 og BL 7-1 er ikke efterprøvet.",
+  "tredje_citat": "BJ nr. 5-4-2015 om kørsel på jernbaneinfrastruktur med togkontrol ophæves.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0855",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på de åbnede sider. En søgning viste kun vilkår for enkeltdokumentet RID, ikke for kilden.",
+  "mangler": "Trafikstyrelsens egne vilkår for genbrug af love og regler (BL, BJ)",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1129",
+  "hvor": "naevn-ophavsretslicensnaevnet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'blandet' var en slutning: ingen kilde siger, at afgørelserne er bindende; sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1130",
+  "hvor": "naevn-ophavsretslicensnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Frekvensfeltet indeholdt datoer på enkeltsager; erstattet af bekendtgørelsens ord om løbende offentliggørelse.",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. juli 2025.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1585",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1586",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1587",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1588",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1589",
+  "hvor": "naevn-regionale-videnskabsetiske-komiteer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1152",
+  "hvor": "naevn-tilstandsrapporter.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "Nævnets eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1153",
+  "hvor": "naevn-tilstandsrapporter.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1154",
+  "hvor": "naevn-tilstandsrapporter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1155",
+  "hvor": "naevn-tilstandsrapporter.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1156",
+  "hvor": "naevn-tilstandsrapporter.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnet er endnu ikke i funktion; kun en varsling hos Erhvervsstyrelsen, intet eget websted.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2262",
+  "hvor": "org-anti-doping-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2263",
+  "hvor": "org-anti-doping-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2264",
+  "hvor": "org-anti-doping-danmark.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2265",
+  "hvor": "org-anti-doping-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for frekvens; versionshistorik ikke oplyst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1242",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1243",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "Et websted, der viser sig som Det Forberedende Digital Sundhed Danmarks",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1244",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1245",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1246",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1247",
+  "hvor": "org-det-forberedende-digital-sundhed-danmark.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "digitalsundheddanmark.dk nævner kun Digital Sundhed Danmark (oprettes 1/1/2027), ikke den forberedende organisation.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0345",
+  "hvor": "org-energinet.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 19. oktober 2026.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0346",
+  "hvor": "org-energinet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "energinet.dk udelukker værktøjet (robots); HTML- og PDF-delen kan kun vises dér. BEK 895 § 62 viser kun, at forskrifter kundgøres på energinet.dk, ikke formatet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Energinets forskrifter efter §§ 8 og 9 kundgøres ikke i Lovtidende men på www.energinet.dk."
+   }
+  ],
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0347",
+  "hvor": "org-energinet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: vedtægter af 24/11/2023 (dok. 13/90360-227); de står kun på energinet.dk, som ikke må hentes. CVR vist i Miljøstyrelsens register (DMA).",
+  "grunde": [
+   "Beskåret for at blive hævet: vedtægterne af 24/11/2023 (dok. 13/90360-227) er taget ud, fordi de ikke kunne læses, ikke fordi en side modsiger dem. Kun CVR-nummeret er vist."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0348",
+  "hvor": "org-energinet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "haand": "Overvej opdatering.versionshistorik efter BEK 895 § 62, stk. 3; frekvens er fortsat ubelagt.",
+  "begrundelse": "Ingen frekvens oplyst. BEK 895 § 62, stk. 3, bærer en versionshistorik (tidligere ændringer af forskrifterne tilgås på energinet.dk), men ikke 'løbende'.",
+  "mangler": "Frekvensen 'løbende' for Energinets dokumenter",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+    "citat": "Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk. Det skal tydeligt fremgå, at der er tale om en tidligere udgave af Energinets forskrifter eller en tidligere ændring af Energinets forskrifter."
+   }
+  ],
+  "grunde": [
+   "Frekvensordet 'løbende' vises ikke; § 62, stk. 3 viser kun adgang til tidligere udgaver."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0427",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "Rådets eget websted efter lukningen af sik.dk",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0428",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0429",
+  "hvor": "raad-el-og-gasteknisk-sikkerhed.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side om rådet fundet hos Erhvervsstyrelsen; sik.dk oplyses lukket.",
+  "mangler": "værdien",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1817",
+  "hvor": "raad-regionale-beskaeftigelsesraad.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1818",
+  "hvor": "raad-regionale-beskaeftigelsesraad.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1819",
+  "hvor": "raad-regionale-beskaeftigelsesraad.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1820",
+  "hvor": "raad-regionale-beskaeftigelsesraad.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af fem råd. STAR har en fælles side om rådene, men det er ikke rådenes eget websted.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0440",
+  "hvor": "region-alle.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppe af instanser; værdien er ikke søgt.",
+  "mangler": "Noden er en gruppe uden eget websted",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0803",
+  "hvor": "sty-star.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0804",
+  "hvor": "sty-star.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'bindende' for afgørelser var en slutning; ingen kilde siger det. Sat til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0805",
+  "hvor": "sty-star.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0703",
+  "hvor": "sty-sundhedsdatastyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Listen er ikke udtømmende (fx standardkatalog og bekendtgørelser ikke undersøgt). Siden opdateres ikke længere og lukker 1/1/2027.",
+  "tredje_citat": "Udgivelser om standardisering og referencearkitektur",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0704",
+  "hvor": "sty-sundhedsdatastyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0705",
+  "hvor": "sty-sundhedsdatastyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0835",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafikstyrelsen (første navn, også kaldet Trafikstyrelsen for jernbaner og færger)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "ny_hvor": [
+   "sty-trafikstyrelsen.tidligere_navne[Trafikstyrelsen (første navn: Trafikstyrelsen for Jernbane og Færger)]"
+  ],
+  "haand": "hæv mærket; fjern det gamle navn Trafikstyrelsen (første navn, også kaldet Trafikstyrelsen for jernbaner og færger)",
+  "begrundelse": "Startåret var forkert: styrelsen blev oprettet i 2003 (BEK 603 af 26/06/2003), ikke 2004. Navnet hedder officielt 'Jernbane og Færger'.",
+  "grunde": [
+   "Intet viser, at Trafikstyrelsen for Jernbane og Færger fra 2003 er samme styrelse, som til juli 2015 hed Trafikstyrelsen."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0836",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik- og Byggestyrelsen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Skiftet til Trafik- og Byggestyrelsen i juli 2015 er vist; slutningen 'ca. dec. 2016' siger ingen åbnet kilde.",
+  "mangler": "Tidspunktet for skiftet fra Trafik- og Byggestyrelsen til Trafik-, Bygge- og Boligstyrelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/861",
+    "citat": "Overalt i bekendtgørelsen ændres »Trafikstyrelsen« til: »Trafik- og Byggestyrelsen«"
+   }
+  ],
+  "grunde": [
+   "Skiftet i juli 2015 vises, men periodens slutning (ca. dec. 2016) vises ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0837",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafik-, Bygge- og Boligstyrelsen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ophøret i 2021 er vist; startdatoen dec. 2016 er ikke. BEK 1595 af 15/12/2016 viser kun, at navnet da var i brug.",
+  "mangler": "Startdatoen dec. 2016 for navnet Trafik-, Bygge- og Boligstyrelsen",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021",
+    "citat": "Den resterende del af Trafik-, Bygge- og Boligstyrelsen fortsatte under navnet Trafikstyrelsen, som en styrelse under By,- land- og transportministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1595",
+    "citat": "Trafik-, Bygge- og Boligstyrelsen Transport-, Bygnings- og Boligmin."
+   }
+  ],
+  "grunde": [
+   "Startdatoen dec. 2016 vises ikke; BEK 1595 viser kun, at navnet da var i brug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0840",
+  "hvor": "sty-trafikstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Regel: licens-ikke-relevant-instans",
+  "grunde": [
+   "Ingen belæg for værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0586",
+  "hvor": "sty-vejdirektoratet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "PDF er vist, men de åbnede HTML-sider giver kun titel og brødkrumme som læsbar tekst.",
+  "mangler": "HTML: dokumenttekst eller dokumentliste som læsbar tekst på Vejdirektoratets sider",
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "Årsrapport 2023 Titel Årsrapport 2023 Dato Marts 2024"
+   }
+  ],
+  "grunde": [
+   "PDF vises, men intet viser adgang i HTML."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0587",
+  "hvor": "sty-vejdirektoratet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0588",
+  "hvor": "sty-vejdirektoratet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien bygger på en slutning fra ophavsretslovens § 9; ingen vilkårsside fundet. Årsrapport 2023 er kun mærket 'Copyright Vejdirektoratet'.",
+  "mangler": "Direktoratets egne vilkår for genbrug",
+  "belaeg": [
+   {
+    "url": "https://www.vejdirektoratet.dk/sites/default/files/2024-04/%C3%A5rsrapport2023_wcag.pdf",
+    "citat": "ISBN (NET) 978-87-7595-096-6 Copyright Vejdirektoratet"
+   }
+  ],
+  "grunde": [
+   "Intet citat viser ophavsretslovens § 9 om afgørelser; kun 'Copyright Vejdirektoratet' er vist."
+  ],
+  "handling": "uaendret"
+ }
+]

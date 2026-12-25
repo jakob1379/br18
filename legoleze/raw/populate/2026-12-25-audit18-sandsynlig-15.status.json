@@ -1,0 +1,349 @@
+[
+ {
+  "id": "a18-0047",
+  "hvor": "bv-bfa-branchevejledninger.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0104",
+  "hvor": "fond-landsbyggefonden.baseline",
+  "udfald": "holder",
+  "begrundelse": "Fonden findes (almenboligloven § 76); almene boliger ligger siden 3/6/2026 i Børne-, Ældre- og Boligministeriet.",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/207",
+    "citat": "§ 76. Landsbyggefonden er en selvejende institution, der har til formål at fremme det almene byggeris selvfinansiering."
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "at bestemme at betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger,"
+   }
+  ]
+ },
+ {
+  "id": "a18-0139",
+  "hvor": "kilde-fbb.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkninger om citat i folketingsdokumenter og ikke fundet paragraf er fjernet."
+ },
+ {
+  "id": "a18-0140",
+  "hvor": "kilde-fbb.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Kun SAVE-skalaen er belagt på Kulturarvsstyrelsens FBB-side; øvrigt udeladt."
+ },
+ {
+  "id": "a18-0151",
+  "hvor": "kilde-fredningsregister.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0153",
+  "hvor": "kilde-fredningsregister.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken kortsiden eller cookiesiden på fredningsnaevn.dk har vilkår om genbrug; værdien er en slutning af ophavsretsloven.",
+  "mangler": "egne vilkår for genbrug af kort og kendelser",
+  "soegt": [
+   "https://fredningsnaevn.dk/fredninger/kort-over-fredninger",
+   "https://fredningsnaevn.dk/cookies"
+  ]
+ },
+ {
+  "id": "a18-0640",
+  "hvor": "kilde-jurabibliotek.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkning om ikke åbnet side og ubelagt omtale af API/MCP er fjernet."
+ },
+ {
+  "id": "a18-0642",
+  "hvor": "kilde-jurabibliotek.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkning om set dato og ubelagte noter om ikke-ikraftsatte ændringer er fjernet."
+ },
+ {
+  "id": "a18-0162",
+  "hvor": "kilde-kgl-res-2024-08-29.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0163",
+  "hvor": "kilde-kgl-res-2026-06-03.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Bindende virkning er ikke udtalt i noget citat; sat til ukendt."
+ },
+ {
+  "id": "a18-2632",
+  "hvor": "kilde-kulturarvskortet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2633",
+  "hvor": "kilde-kulturarvskortet.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3187",
+  "hvor": "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-beregning-virksomheder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3188",
+  "hvor": "kant kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-virksomheder-1984",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1206",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Ét referat pr. side og ingen API er iagttagelser uden belæg; udeladt."
+ },
+ {
+  "id": "a18-1207",
+  "hvor": "kilde-politiklagemyndigheden-afgoerelser.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Formen 336-NNNN-ÅÅ modsiges: listen viser også 337- og 313-numre."
+ },
+ {
+  "id": "a18-1732",
+  "hvor": "kilde-retsforskrifter-paa-groenlandsk.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Siderne har også en Word-fil, så 'filer' præciseret til PDF, enkelte Word."
+ },
+ {
+  "id": "a18-3088",
+  "hvor": "kant sty-rigsombudsmanden-i-groenland|udsteder|kilde-retsforskrifter-paa-groenlandsk",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0884",
+  "hvor": "kilde-soefartsstyrelsen-regler.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Kun listen og linket til Retsinformation er belagt."
+ },
+ {
+  "id": "a18-0885",
+  "hvor": "kilde-soefartsstyrelsen-regler.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger 'løbende'; erstattet af datoen på listen."
+ },
+ {
+  "id": "a18-1241",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "'Seneste' og 'tilbage til' kan ikke belægges; kun de set datoer nævnes."
+ },
+ {
+  "id": "a18-3027",
+  "hvor": "kant naevn-abortankenaevnet|udsteder|kilde-stpk-abortankenaevnet-resumeer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "BEK 553 § 18 er passivt formuleret; ingen side siger, at nævnet selv udgiver resuméerne.",
+  "mangler": "at Abortankenævnet selv udgiver samlingen",
+  "soegt": [
+   "https://www.stpk.dk/afgorelser-og-domme/resumeer-af-afgorelser-fra-abortankenaevnet/",
+   "https://www.retsinformation.dk/eli/lta/2025/553"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/553",
+    "citat": "Stk. 2. Afgørelser, der er af principiel betydning og egnede som vejledning om Abortankenævnets praksis, offentliggøres i anonymiseret og resumeret form på Styrelsen for Patientklagers hjemmeside."
+   }
+  ]
+ },
+ {
+  "id": "a18-2769",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2770",
+  "hvor": "kilde-stpk-abortnaevnet-resumeer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0963",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0964",
+  "hvor": "kilde-tvistighedsnaevnet-kendelser.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Påstanden om visning kun i browser er ikke belagt; udeladt."
+ },
+ {
+  "id": "a18-0191",
+  "hvor": "kilde-ugeskrift-for-retsvaesen.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2818",
+  "hvor": "kant kilde-ugeskrift-for-retsvaesen|henviser_til|kilde-domsdatabasen",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Hverken Karnovs UfR-side eller CBS' side om Domsdatabasen forbinder de to kilder.",
+  "mangler": "at UfR henviser til Domsdatabasen",
+  "soegt": [
+   "https://www.karnovgroup.dk/tjenester/ugeskrift-for-retsvaesen-ufr",
+   "https://www.cbs.dk/en/library/search-library/online-resources/domsdatabasen"
+  ]
+ },
+ {
+  "id": "a18-0222",
+  "hvor": "min-miljoe-og-ligestilling.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0223",
+  "hvor": "min-miljoe-og-ligestilling.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Fraværspåstanden om nye udgivelser er en arbejdsbemærkning; erstattet af de viste datoer."
+ },
+ {
+  "id": "a18-1458",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1459",
+  "hvor": "naevn-eksportfremmebevillingsudvalget.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Siden er Trade Councils side om ordningen og nævner kun udvalget i en tidsplan; ingen egen side for udvalget set.",
+  "mangler": "at siden er udvalgets egen",
+  "soegt": [
+   "https://um.dk/trade-council/services/eksport/kom-med-paa-et-erhvervsfremstoed/koordinator/",
+   "https://um.dk/media/cgpcus2r/retningslinjer-og-betingelser-april-2026.pdf",
+   "https://www.retsinformation.dk/eli/lta/2001/53"
+  ],
+  "belaeg": [
+   {
+    "url": "https://um.dk/trade-council/services/eksport/kom-med-paa-et-erhvervsfremstoed/koordinator/",
+    "citat": "For ansøgninger, der forelægges Bevillingsudvalget, afhænger sagsbehandlingstiden af udvalgets mødeplan."
+   }
+  ]
+ },
+ {
+  "id": "a18-1235",
+  "hvor": "naevn-museumsnaevnet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1236",
+  "hvor": "naevn-museumsnaevnet.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2190",
+  "hvor": "org-astra.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3123",
+  "hvor": "kant min-undervisning|tilsyn|org-astra",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0820",
+  "hvor": "org-atp.adgang",
+  "udfald": "rettet",
+  "begrundelse": "PDF-filerne ligger ikke under /resultater-og-rapporter, men hentes fra adresser under /dokument/."
+ },
+ {
+  "id": "a18-0315",
+  "hvor": "org-bfa-bygge-og-anlaeg.tidligere_navne[BAR Bygge & Anlæg (Branchearbejdsmiljørådet for bygge og anlæg)]",
+  "udfald": "rettet",
+  "begrundelse": "Perioden ca. 2019/2020 er forkert: rådene blev afløst i 2017.",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0316",
+  "hvor": "org-bfa-bygge-og-anlaeg.tidligere_navne[BAR Bygge & Anlæg (Branchearbejdsmiljørådet for Bygge & Anlæg)]",
+  "udfald": "rettet",
+  "begrundelse": "Startåret 1999 og datoen 1/6/2017 er ikke belagt; loven viser skiftet i 2017.",
+  "haand": "hæv mærket; posten er en dublet af den anden BAR-post og bør slås sammen med den"
+ },
+ {
+  "id": "a18-0352",
+  "hvor": "org-kombit.tidligere_navne[Kommune Holding A/S]",
+  "udfald": "rettet",
+  "begrundelse": "KOMBITs egen side kalder selskabet Kommune Holding, dannet 2003; binavn i CVR er ikke belagt.",
+  "haand": "hæv mærket; fjern det gamle navn Kommune Holding A/S",
+  "ny_hvor": [
+   "org-kombit.tidligere_navne[Kommune Holding]"
+  ]
+ },
+ {
+  "id": "a18-0353",
+  "hvor": "org-kombit.tidligere_navne[Kommunernes Landsforenings IT Selskab A/S]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "KOMBITs egne sider nævner kun Kommune Holding som tidligere navn; de anførte CVR-gengivelser er private tjenester.",
+  "mangler": "navnet Kommunernes Landsforenings IT Selskab A/S",
+  "soegt": [
+   "https://kombit.dk/om-os",
+   "https://kombit.dk/om-os/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-0370",
+  "hvor": "org-statsanerkendte-museer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0376",
+  "hvor": "org-statsforvaltningen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Fem statsforvaltninger pr. 1/1/2007 er ikke vist; nedlæggelsen er belagt med årsrapport."
+ },
+ {
+  "id": "a18-0377",
+  "hvor": "org-statsforvaltningen.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Regel: nedlagt myndighed uden egen side, og værdien er en slutning af ophavsretslovens § 9, ikke egne vilkår."
+ },
+ {
+  "id": "a18-0383",
+  "hvor": "org-udbetaling-danmark.adgang",
+  "udfald": "holder",
+  "begrundelse": "Årsrapportadresserne under atp.dk/dokument/ leverer PDF-filer."
+ },
+ {
+  "id": "a18-0385",
+  "hvor": "org-udbetaling-danmark.baseline",
+  "udfald": "holder",
+  "begrundelse": "Myndigheden består; loven er bekendtgjort igen 5/11/2026.",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/udbetaling-danmark",
+    "citat": "Udbetaling Danmark er en offentlig myndighed, der hører under ATP Koncernen, og har ansvar for en række offentlige ydelser – fx folkepension og boligstøtte."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/975",
+    "citat": "Bekendtgørelse af lov om Udbetaling Danmark 2026 2026-11-05"
+   }
+  ]
+ },
+ {
+  "id": "a18-1453",
+  "hvor": "sty-eksportraadet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0923",
+  "hvor": "sty-politiklagemyndigheden.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3087",
+  "hvor": "kant min-social|klageinstans|sty-rigsombudsmanden-i-groenland",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0873",
+  "hvor": "sty-soefartsstyrelsen.adgang",
+  "udfald": "holder"
+ }
+]

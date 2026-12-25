@@ -984,5 +984,1015 @@
   "belaeg": [
    "https://www.retsinformation.dk/eli/lta/2026/735"
   ]
+ },
+ {
+  "id": "a18-0104",
+  "batch": "sandsynlig-15",
+  "element": "fond-landsbyggefonden",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://lbf.dk/media/i1mg3xqi/anvendelse-af-almene-boliger-til-kommunal-anvisning-2026.pdf",
+    "https://www.lovguiden.dk/loven/almenboligloven/119a",
+    "https://www.altinget.dk/by/artikel/kab-en-ny-boligaftale-er-et-skridt-frem-men-boligpolitikken-kraever-mere",
+    "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/207",
+    "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf"
+  ]
+ },
+ {
+  "id": "a18-0352",
+  "batch": "sandsynlig-15",
+  "element": "org-kombit",
+  "felt": "tidligere_navne[Kommune Holding A/S].navn",
+  "aendring": "Det gamle navn er erstattet af det nye",
+  "fra": "Kommune Holding A/S",
+  "til": "Kommune Holding",
+  "belaeg": [
+   "https://kombit.dk/om-os"
+  ]
+ },
+ {
+  "id": "a18-0352",
+  "batch": "sandsynlig-15",
+  "element": "org-kombit",
+  "felt": "tidligere_navne[Kommune Holding A/S].periode",
+  "aendring": "Rettet periode",
+  "fra": "indtil 2009 (står i dag som binavn i CVR 19435075)",
+  "til": "2003–2009; selskabet skiftede navn til KOMBIT",
+  "belaeg": [
+   "https://kombit.dk/om-os"
+  ]
+ },
+ {
+  "id": "a18-0352",
+  "batch": "sandsynlig-15",
+  "element": "org-kombit",
+  "felt": "tidligere_navne[Kommune Holding A/S]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.proff.dk/firma/kombit-as/-/-/19435075",
+    "https://companydata.dk/en/virksomhed/19435075",
+    "https://www.ft.dk/samling/20181/almdel/sou/spm/58/svar/1535323/1978225.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://kombit.dk/om-os"
+   ]
+  },
+  "belaeg": [
+   "https://kombit.dk/om-os"
+  ]
+ },
+ {
+  "id": "a18-0022",
+  "batch": "sandsynlig-16",
+  "element": "bek-faste-arbejdssteder",
+  "felt": "tidligere_navne[BEK nr. 835 af 16/06/2023 om faste arbejdssteders indretning]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.lovtidende.dk/api/pdf/238094",
+    "https://www.lovguiden.dk/loven/bekendtgørelse-om-faste-arbejdssteders-indretning"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2023/835",
+    "https://www.retsinformation.dk/eli/lta/2026/607"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/835",
+   "https://www.retsinformation.dk/eli/lta/2026/607"
+  ]
+ },
+ {
+  "id": "a18-0033",
+  "batch": "sandsynlig-16",
+  "element": "bek-kraeftrisiko",
+  "felt": "tidligere_navne[BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen)].periode",
+  "aendring": "Rettet periode",
+  "fra": "2015 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+  "til": "2016 – 30/6/2023 (afløst af BEK nr. 822 af 16/06/2023, i kraft 1/7/2023)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1795",
+   "https://www.retsinformation.dk/eli/lta/2023/822"
+  ]
+ },
+ {
+  "id": "a18-0033",
+  "batch": "sandsynlig-16",
+  "element": "bek-kraeftrisiko",
+  "felt": "tidligere_navne[BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1795",
+    "https://www.retsinformation.dk/eli/lta/2023/822",
+    "https://www.retsinformation.dk/eli/lta/2025/1347/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1795",
+    "https://www.retsinformation.dk/eli/lta/2023/822"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1795",
+   "https://www.retsinformation.dk/eli/lta/2023/822"
+  ]
+ },
+ {
+  "id": "a18-0034",
+  "batch": "sandsynlig-16",
+  "element": "bek-kraeftrisiko",
+  "felt": "tidligere_navne[BEK nr. 1347 af 24/11/2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer].periode",
+  "aendring": "Rettet periode",
+  "fra": "2025-11 – 2026 (formentlig afløst af BEK 582/2026)",
+  "til": "2026-01-01 – 2026-06-26 (afløst af BEK nr. 582 af 2026, i kraft 27/6/2026)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1347",
+   "https://www.retsinformation.dk/eli/lta/2026/582"
+  ]
+ },
+ {
+  "id": "a18-0034",
+  "batch": "sandsynlig-16",
+  "element": "bek-kraeftrisiko",
+  "felt": "tidligere_navne[BEK nr. 1347 af 24/11/2025 om foranstaltninger til forebyggelse af risikoen ved arbejde med kræftfremkaldende, mutagene eller reproduktionstoksiske stoffer og materialer]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1347/pdf",
+    "https://at.dk/en/regulations/executive-orders/executive-order-on-measures-to-protect-workers-from-the-risks-related-to-exposure-to-carcinogenic-substances-and-materials-at-work/"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1347",
+    "https://www.retsinformation.dk/eli/lta/2026/582"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1347",
+   "https://www.retsinformation.dk/eli/lta/2026/582"
+  ]
+ },
+ {
+  "id": "a18-0035",
+  "batch": "sandsynlig-16",
+  "element": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "tidligere_navne[BEK nr. 877 af 28/06/2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø (ændret ved BEK nr. 1304 af 2025)].periode",
+  "aendring": "Rettet periode",
+  "fra": "2024-07-01 – formentlig 2026-06-30",
+  "til": "2024-07-01 – 2026-06-30",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/877",
+   "https://www.retsinformation.dk/eli/lta/2025/1304",
+   "https://www.retsinformation.dk/eli/lta/2026/611"
+  ]
+ },
+ {
+  "id": "a18-0035",
+  "batch": "sandsynlig-16",
+  "element": "bek-offentliggoerelse-arbejdsmiljoe",
+  "felt": "tidligere_navne[BEK nr. 877 af 28/06/2024 om offentliggørelse af oplysninger om virksomheders arbejdsmiljø (ændret ved BEK nr. 1304 af 2025)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.lovtidende.dk/api/pdf/244430",
+    "https://www.retsinformation.dk/eli/lta/2025/1304/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/877",
+    "https://www.retsinformation.dk/eli/lta/2025/1304",
+    "https://www.retsinformation.dk/eli/lta/2026/611"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/877",
+   "https://www.retsinformation.dk/eli/lta/2025/1304",
+   "https://www.retsinformation.dk/eli/lta/2026/611"
+  ]
+ },
+ {
+  "id": "a18-0041",
+  "batch": "sandsynlig-16",
+  "element": "bek-spildevand",
+  "felt": "tidligere_navne[BEK nr. 1393 af 21/06/2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4].periode",
+  "aendring": "Rettet periode",
+  "fra": "2021-06 – 2025-06 (afløst af BEK 866/2025)",
+  "til": "2021-06-30 – 2024-06-30 (afløst af BEK nr. 532 af 2024, i kraft 1/7/2024)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/1393",
+   "https://www.retsinformation.dk/eli/lta/2024/532"
+  ]
+ },
+ {
+  "id": "a18-0041",
+  "batch": "sandsynlig-16",
+  "element": "bek-spildevand",
+  "felt": "tidligere_navne[BEK nr. 1393 af 21/06/2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://sektorplaner.horsens.dk/media/25090/tillaeg-86.pdf",
+    "https://www.retsinformation.dk/eli/lta/2025/866/pdf",
+    "https://mst.dk/media/fhyfp2lx/spoergsmaal-og-svar-om-udledning-af-visse-forurenende-stoffer-april-2025.pdf",
+    "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2021/1393",
+    "https://www.retsinformation.dk/eli/lta/2024/532"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2021/1393",
+   "https://www.retsinformation.dk/eli/lta/2024/532"
+  ]
+ },
+ {
+  "id": "a18-0042",
+  "batch": "sandsynlig-16",
+  "element": "bek-spildevand",
+  "felt": "tidligere_navne[BEK nr. 1317 af 04/12/2019 (spildevandsbekendtgørelsen, tidligere version)].periode",
+  "aendring": "Rettet periode",
+  "fra": "2019 – 2021",
+  "til": "2019-12-15 – 2020-12-31 (afløst af BEK nr. 2292 af 2020, i kraft 1/1/2021)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2019/1317",
+   "https://www.retsinformation.dk/eli/lta/2020/2292"
+  ]
+ },
+ {
+  "id": "a18-0042",
+  "batch": "sandsynlig-16",
+  "element": "bek-spildevand",
+  "felt": "tidligere_navne[BEK nr. 1317 af 04/12/2019 (spildevandsbekendtgørelsen, tidligere version)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://mst.dk/media/zoqdhnxr/udkast-til-afgraensningsnotat-spildevandsbekendtgoerelsen.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2019/1317",
+    "https://www.retsinformation.dk/eli/lta/2020/2292"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2019/1317",
+   "https://www.retsinformation.dk/eli/lta/2020/2292"
+  ]
+ },
+ {
+  "id": "a18-0096",
+  "batch": "sandsynlig-16",
+  "element": "fond-byggeskadefonden",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.folketingstidende.dk/samling/20201/lovforslag/L6/20201_L6_efter_2behandling.pdf",
+    "https://ft.dk/samling/20201/lovforslag/L6/bilag/1/2258500.pdf",
+    "https://www.retsinformation.dk/eli/lta/2020/2079/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/207",
+    "https://www.retsinformation.dk/eli/lta/2026/514"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ]
+ },
+ {
+  "id": "a18-0500",
+  "batch": "sandsynlig-16",
+  "element": "sty-domstolsstyrelsen",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2021/2708/pdf",
+    "https://www.lovguiden.dk/betaenkninger/nr-1144-fra-1988-retsinformationsraadets-betaenkning-om-databaser-med-konkrete-afgoerelser",
+    "https://www.cbs.dk/bibliotek/soeg-i-biblioteket/online-ressourcer/domsdatabasen",
+    "https://e-justice.europa.eu/topics/legislation-and-case-law/national-case-law/dk_en?member=1"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/"
+   ]
+  },
+  "belaeg": [
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/"
+  ]
+ },
+ {
+  "id": "a18-0006",
+  "batch": "sandsynlig-17",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016].periode",
+  "aendring": "Rettet periode",
+  "fra": "2016 – ca. 2022",
+  "til": "2016 – 1. juli 2022",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/811",
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ]
+ },
+ {
+  "id": "a18-0006",
+  "batch": "sandsynlig-17",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://sik.dk/sites/default/files/2018-10/EL%20Sammenligningstabel%20for%20ATEX.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2022/811",
+    "https://www.retsinformation.dk/eli/lta/2026/484"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/811",
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ]
+ },
+ {
+  "id": "a18-0015",
+  "batch": "sandsynlig-17",
+  "element": "bek-byggevarer-cpr2011",
+  "felt": "tidligere_navne[BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)].periode",
+  "aendring": "Rettet periode",
+  "fra": "28/06/2021 – januar 2026 (BEK nr. 1465 af 28/06/2021 om markedsføring, salg og markedskontrol af byggevarer; ophævet af 305/2011-bekendtgørelsen BEK 1832/2025 ifølge TRIS-udkastet 2025/0520/DK)",
+  "til": "01/07/2021 – 08/01/2026 (BEK nr. 1465 af 28/06/2021 om markedsføring, salg og markedskontrol af byggevarer; ophævet ved BEK nr. 1832 af 22/12/2025)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2026/10",
+   "https://www.retsinformation.dk/eli/lta/2021/1465"
+  ]
+ },
+ {
+  "id": "a18-0015",
+  "batch": "sandsynlig-17",
+  "element": "bek-byggevarer-cpr2011",
+  "felt": "tidligere_navne[BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://technical-regulation-information-system.ec.europa.eu/da/notification/27262/print",
+    "https://www.retsinformation.dk/eli/lta/2021/1465/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/1832",
+    "https://www.retsinformation.dk/eli/lta/2026/10",
+    "https://www.retsinformation.dk/eli/lta/2021/1465"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1832",
+   "https://www.retsinformation.dk/eli/lta/2026/10",
+   "https://www.retsinformation.dk/eli/lta/2021/1465"
+  ]
+ },
+ {
+  "id": "a18-0567",
+  "batch": "sandsynlig-17",
+  "element": "sty-social-og-boligstyrelsen",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.sm.dk/ministeriet/organisation",
+    "https://www.sbst.dk/om-os/organisation",
+    "https://www.retsinformation.dk/eli/lta/2026/734",
+    "https://byensejendom.dk/article/signe-munk-jakob-mark-og-morten-bodskov-er-de-3-ministre-for-byggeriets-udvikling-og-bygningsreglementet-44016",
+    "https://virk.dk/myndigheder/stat/SOC/om/"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.sm.dk/ministeriet/organisation",
+    "https://www.sbst.dk/om-os/organisation"
+   ]
+  },
+  "belaeg": [
+   "https://www.sm.dk/ministeriet/organisation",
+   "https://www.sbst.dk/om-os/organisation"
+  ]
+ },
+ {
+  "id": "a18-0585",
+  "batch": "sandsynlig-17",
+  "element": "sty-trafik-bygge-og-boligstyrelsen",
+  "felt": "baseline",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://en.wikipedia.org/wiki/Danish_Civil_Aviation_and_Railway_Authority",
+    "https://www.ft.dk/samling/20201/almdel/bou/spm/192/svar/1779491/2388822.pdf",
+    "https://www.retsinformation.dk/eli/lta/2022/945/pdf",
+    "https://bygningsreglementet.dk/media/vv1ciip3/certificering_statikere_brandradgivere.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021"
+   ]
+  },
+  "belaeg": [
+   "https://www.trafikstyrelsen.dk/publikationsliste/generelt-publikationer/2022/trafikstyrelsen-aarsraport-2021"
+  ]
+ },
+ {
+  "id": "a18-0597",
+  "batch": "sandsynlig-17",
+  "element": "tf-gasser",
+  "felt": "tidligere_navne[F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2010/1444/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2010/1444"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2010/1444"
+  ]
+ },
+ {
+  "id": "a18-0024",
+  "batch": "sandsynlig-20",
+  "element": "bek-godkendelse",
+  "felt": "tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)].navn",
+  "aendring": "Det gamle navn er erstattet af det nye",
+  "fra": "BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)",
+  "til": "BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017, BEK nr. 1394 af 21/06/2021 og BEK nr. 1083 af 09/08/2023 (historiske versioner)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1027",
+   "https://www.retsinformation.dk/api/pdf/190149",
+   "https://www.retsinformation.dk/api/pdf/223906"
+  ]
+ },
+ {
+  "id": "a18-0024",
+  "batch": "sandsynlig-20",
+  "element": "bek-godkendelse",
+  "felt": "tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/api/pdf/190149",
+    "https://www.retsinformation.dk/api/pdf/223906",
+    "https://www.retsinformation.dk/api/pdf/243410"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2024/1027",
+    "https://www.retsinformation.dk/api/pdf/190149",
+    "https://www.retsinformation.dk/api/pdf/223906"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/1027",
+   "https://www.retsinformation.dk/api/pdf/190149",
+   "https://www.retsinformation.dk/api/pdf/223906"
+  ]
+ },
+ {
+  "id": "a18-0038",
+  "batch": "sandsynlig-20",
+  "element": "bek-plandata",
+  "felt": "tidligere_navne[BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2025/508/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2018/1191",
+    "https://www.retsinformation.dk/eli/lta/2025/508"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2018/1191",
+   "https://www.retsinformation.dk/eli/lta/2025/508"
+  ]
+ },
+ {
+  "id": "a18-0043",
+  "batch": "sandsynlig-20",
+  "element": "bek-stoejkortlaegning",
+  "felt": "tidligere_navne[BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)].navn",
+  "aendring": "Det gamle navn er erstattet af det nye",
+  "fra": "BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)",
+  "til": "BEK nr. 1596 af 13/12/2018, BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf",
+   "https://www.retsinformation.dk/eli/lta/2017/1065",
+   "https://www.retsinformation.dk/eli/lta/2018/1596",
+   "https://www.retsinformation.dk/eli/lta/2021/2092"
+  ]
+ },
+ {
+  "id": "a18-0043",
+  "batch": "sandsynlig-20",
+  "element": "bek-stoejkortlaegning",
+  "felt": "tidligere_navne[BEK nr. 1065 af 12/09/2017 og BEK nr. 1309/2011 (tidligere versioner)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf",
+    "https://www.retsinformation.dk/eli/lta/2017/1065",
+    "https://www.retsinformation.dk/eli/lta/2018/1596",
+    "https://www.retsinformation.dk/eli/lta/2021/2092"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2011/1309/dan/pdf",
+   "https://www.retsinformation.dk/eli/lta/2017/1065",
+   "https://www.retsinformation.dk/eli/lta/2018/1596",
+   "https://www.retsinformation.dk/eli/lta/2021/2092"
+  ]
+ },
+ {
+  "id": "a18-0202",
+  "batch": "sandsynlig-21",
+  "element": "lov-kontinentalsokkelloven",
+  "felt": "tidligere_navne[Lov om kontinentalsoklen]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://leap.unep.org/en/countries/dk/national-legislation/act-continental-shelf-and-certain-activities-territorial-sea-no",
+    "https://www.eu.dk/ripdf/samling/20171/lovforslag/l43/20171_l43_som_vedtaget.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2017/1401"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/1401"
+  ]
+ },
+ {
+  "id": "a18-2384",
+  "batch": "sandsynlig-22",
+  "element": "bek-brand-telte-campingomraader",
+  "felt": "tidligere_navne[Bekendtgørelse om brandværnsforanstaltninger for forsamlingstelte, selskabshuse, salgsområder og campingområder, der ikke er omfattet af campingreglementet (BEK nr. 553 af 21/06/2001)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2014/1382"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2014/1382"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2014/1382"
+  ]
+ },
+ {
+  "id": "a18-0010",
+  "batch": "sandsynlig-22",
+  "element": "bek-brs-henlaeggelse",
+  "felt": "tidligere_navne[Tilsvarende henlæggelsesbekendtgørelse fra 2009]",
+  "aendring": "Det gamle navn var en omskrivning og er fjernet; bekendtgørelsen står allerede med titel, nummer og samme periode",
+  "fra": {
+   "navn": "Tilsvarende henlæggelsesbekendtgørelse fra 2009",
+   "periode": "2009 – 14/01/2016",
+   "efterfoelger": "bek-brs-henlaeggelse",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1913/pdf"
+   ],
+   "sikkerhed": "sandsynlig"
+  },
+  "til": "Bekendtgørelse om henlæggelse af beføjelsen til at fastsætte regler til Beredskabsstyrelsen og om klageadgang, BEK nr. 1557 af 11/12/2009",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1913"
+  ]
+ },
+ {
+  "id": "a18-0012",
+  "batch": "sandsynlig-22",
+  "element": "bek-bygge-og-anlaeg",
+  "felt": "tidligere_navne[BEK nr. 1516 af 16/12/2010 om bygge- og anlægsarbejde]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://ft.dk/samling/20181/almdel/BEU/bilag/334/2054416.pdf",
+    "https://www.retsinformation.dk/eli/lta/2021/2107/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2020/1989",
+    "https://www.retsinformation.dk/eli/lta/2021/2107"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2020/1989",
+   "https://www.retsinformation.dk/eli/lta/2021/2107"
+  ]
+ },
+ {
+  "id": "a18-0018",
+  "batch": "sandsynlig-22",
+  "element": "bek-drikkevand-byggevarer",
+  "felt": "tidligere_navne[Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)].navn",
+  "aendring": "Det gamle navn er erstattet af det nye",
+  "fra": "Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)",
+  "til": "Bekendtgørelse om udstedelse af godkendelser for byggevarer i kontakt med drikkevand (BEK nr. 31 af 21/01/2013 og nr. 666 af 20/05/2015)",
+  "belaeg": [
+   "https://retsinformation.dk/api/pdf/145108",
+   "https://www.retsinformation.dk/eli/lta/2015/666",
+   "https://www.retsinformation.dk/eli/lta/2016/1007"
+  ]
+ },
+ {
+  "id": "a18-0018",
+  "batch": "sandsynlig-22",
+  "element": "bek-drikkevand-byggevarer",
+  "felt": "tidligere_navne[Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)].periode",
+  "aendring": "Rettet periode",
+  "fra": "2013 – 2016",
+  "til": "2013 – 30/06/2016",
+  "belaeg": [
+   "https://retsinformation.dk/api/pdf/145108",
+   "https://www.retsinformation.dk/eli/lta/2015/666",
+   "https://www.retsinformation.dk/eli/lta/2016/1007"
+  ]
+ },
+ {
+  "id": "a18-0018",
+  "batch": "sandsynlig-22",
+  "element": "bek-drikkevand-byggevarer",
+  "felt": "tidligere_navne[Ældre bekendtgørelse om GDV-godkendelser (2013, 'Historisk' på Retsinformation)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://retsinformation.dk/api/pdf/145108"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://retsinformation.dk/api/pdf/145108",
+    "https://www.retsinformation.dk/eli/lta/2015/666",
+    "https://www.retsinformation.dk/eli/lta/2016/1007"
+   ]
+  },
+  "belaeg": [
+   "https://retsinformation.dk/api/pdf/145108",
+   "https://www.retsinformation.dk/eli/lta/2015/666",
+   "https://www.retsinformation.dk/eli/lta/2016/1007"
+  ]
+ },
+ {
+  "id": "a18-0040",
+  "batch": "sandsynlig-22",
+  "element": "bek-restprodukter",
+  "felt": "tidligere_navne[BEK nr. 1662 af 2010 om anvendelse af restprodukter og jord til bygge- og anlægsarbejder (tidligere version)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://brk.dk/Erhverv/virksomheder/Flytning%20og%20deponering%20af%20jord/Documents/Bekendtgørelse%20om%20anvendelse%20af%20restprodukter%20og%20jord%20til%20bygge-%20og%20anlægsarbejder.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2015/1414",
+    "https://www.retsinformation.dk/eli/lta/2016/1672"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2015/1414",
+   "https://www.retsinformation.dk/eli/lta/2016/1672"
+  ]
+ },
+ {
+  "id": "a18-0044",
+  "batch": "sandsynlig-22",
+  "element": "bek-tilslutning-varme",
+  "felt": "tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)].navn",
+  "aendring": "Det gamle navn er erstattet af det nye",
+  "fra": "Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)",
+  "til": "Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (BEK nr. 904 af 24/06/2016)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/705",
+   "https://www.retsinformation.dk/eli/lta/2025/1179"
+  ]
+ },
+ {
+  "id": "a18-0044",
+  "batch": "sandsynlig-22",
+  "element": "bek-tilslutning-varme",
+  "felt": "tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)].periode",
+  "aendring": "Rettet periode",
+  "fra": "–2025-10 (afløst af BEK 1179/2025 med ny titel)",
+  "til": "2016 – 30/06/2022 (afløst af BEK nr. 705 af 23/05/2022, som fik den nuværende titel)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/705",
+   "https://www.retsinformation.dk/eli/lta/2025/1179"
+  ]
+ },
+ {
+  "id": "a18-0044",
+  "batch": "sandsynlig-22",
+  "element": "bek-tilslutning-varme",
+  "felt": "tidligere_navne[Bekendtgørelse om tilslutning m.v. til kollektive varmeforsyningsanlæg (bl.a. BEK nr. 904 af 24/06/2016 og 2021-udgaven)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://ft.dk/samling/20151/almdel/EFK/bilag/348/1651003.pdf",
+    "https://www.lovtidende.dk/api/pdf/231243",
+    "https://www.lovguiden.dk/loven/tilslutningsbekendtgørelsen",
+    "https://www.retsinformation.dk/eli/lta/2025/1179/pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2022/705",
+    "https://www.retsinformation.dk/eli/lta/2025/1179"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2022/705",
+   "https://www.retsinformation.dk/eli/lta/2025/1179"
+  ]
+ },
+ {
+  "id": "a18-0007",
+  "batch": "ukendt-vaerdi-01",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)].periode",
+  "aendring": "Rettet periode",
+  "fra": "2016 – ? (om BEK 811/2022 har afløst den, er ikke bekræftet)",
+  "til": "2016 – 01/07/2022 (ophævet fra 1. juli 2022 ved BEK nr. 811 af 03/06/2022)",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/289",
+   "https://www.retsinformation.dk/eli/lta/2022/811"
+  ]
+ },
+ {
+  "id": "a18-0007",
+  "batch": "ukendt-vaerdi-01",
+  "element": "bek-atex-produkter",
+  "felt": "tidligere_navne[Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)]",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "ukendt",
+   "kilder": [
+    "https://www.sik.dk/en/business/legislation/electrical-safety/executive-order-atex"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2016/289",
+    "https://www.retsinformation.dk/eli/lta/2022/811"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/289",
+   "https://www.retsinformation.dk/eli/lta/2022/811"
+  ]
+ },
+ {
+  "id": "a18-3229",
+  "batch": "ressortomlaegning-01",
+  "element": "ressortomlaegninger[2017-04-01|org-statsforvaltningen|sty-ankestyrelsen]",
+  "felt": "omraade",
+  "aendring": "Rettet til det, retsakten viser",
+  "fra": "Det kommunale tilsyn (myndighedsflytning inden for indenrigsressorten)",
+  "til": "Det kommunale og regionale tilsyn",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/176"
+  ]
+ },
+ {
+  "id": "a18-3229",
+  "batch": "ressortomlaegning-01",
+  "element": "ressortomlaegninger[2017-04-01|org-statsforvaltningen|sty-ankestyrelsen]",
+  "felt": "retsakt",
+  "aendring": "Rettet til det, retsakten viser",
+  "fra": "Lovændring om tilsynets placering (retsakt ikke efterprøvet)",
+  "til": "Lov nr. 176 af 21. februar 2017 om ændring af lov om kommunernes styrelse og regionsloven, i kraft 1. april 2017",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/176"
+  ]
+ },
+ {
+  "id": "a18-3229",
+  "batch": "ressortomlaegning-01",
+  "element": "ressortomlaegninger[2017-04-01|org-statsforvaltningen|sty-ankestyrelsen]",
+  "felt": "sikkerhed",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.ft.dk/samling/20161/almdel/sou/spm/308/svar/1393811/1737916.pdf"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2017/176"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/176"
+  ]
+ },
+ {
+  "id": "a18-3231",
+  "batch": "ressortomlaegning-01",
+  "element": "ressortomlaegninger[2026-01-09|sty-sikkerhedsstyrelsen|sty-erhvervsstyrelsen]",
+  "felt": "retsakt",
+  "aendring": "Rettet til det, retsakten viser",
+  "fra": "Ændringsbekendtgørelse udstedt af Social- og Boligstyrelsen med ikrafttræden 9/1/2026 (nummeret er ikke bekræftet; muligvis BEK nr. 10/2026)",
+  "til": "BEK nr. 10 af 6. januar 2026 om ændring af BEK nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer, udstedt af Social- og Boligstyrelsen, i kraft 9. januar 2026",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/10"
+  ]
+ },
+ {
+  "id": "a18-3231",
+  "batch": "ressortomlaegning-01",
+  "element": "ressortomlaegninger[2026-01-09|sty-sikkerhedsstyrelsen|sty-erhvervsstyrelsen]",
+  "felt": "sikkerhed",
+  "aendring": "Mærket hævet; kilderne er de sider, citaterne er genfundet på",
+  "fra": {
+   "sikkerhed": "sandsynlig",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/10/pdf",
+    "https://www.retsinformation.dk/eli/lta/2025/1831/pdf",
+    "https://www.lovguiden.dk/loven/bekendtgørelse-om-markedsføring-og-markedsovervågning-af-byggevarer/1"
+   ]
+  },
+  "til": {
+   "sikkerhed": "verificeret",
+   "kilder": [
+    "https://www.retsinformation.dk/eli/lta/2026/10"
+   ]
+  },
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/10"
+  ]
+ },
+ {
+  "id": "a18-0200",
+  "batch": "sandsynlig-20",
+  "element": "lov-energimaerkningsloven",
+  "felt": "hjemmel.kilde_note",
+  "aendring": "Fjernet; feltet er nu belagt",
+  "fra": "Der er ikke fundet en kilde til påstanden, og den er ikke efterprøvet.",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1253"
+  ]
+ },
+ {
+  "id": "a18-2557",
+  "batch": "ukendt-vaerdi-01",
+  "element": "eu-reg-2002-178",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Generelle principper og krav i fødevarelovgivningen; opretter Den Europæiske Fødevaresikkerhedsautoritet (EFSA). Kommissionens side om forordningen linker til https://eur-lex.europa.eu/eli/reg/2002/178/oj, men EUR-Lex svarede med en tom side 23/12/2026, så adressen er ikke dokumenteret.",
+  "til": "Generelle principper og krav i fødevarelovgivningen; opretter Den Europæiske Fødevaresikkerhedsautoritet (EFSA).",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/reg/2002/178/oj"
+  ]
+ },
+ {
+  "id": "a18-0096",
+  "batch": "sandsynlig-16",
+  "element": "fond-byggeskadefonden",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Overtog fond-byggeskadefonden-bygningsfornyelse 1/1/2021 som afdeling C. Ressorten er udledt af almen- og byfornyelsesområdet (sandsynlig). Hjemlen i kapitel 11 er bekræftet af to kilder; paragrafnummeret § 154 bygger kun på én. Eftersynsordningen er ikke myndighedstilsyn. Klageadgangen over fondens afgørelser er ikke undersøgt.",
+  "til": "Overtog fond-byggeskadefonden-bygningsfornyelse 1/1/2021 som afdeling C. Ressorten ligger hos Børne-, Ældre- og Boligministeriet, som fik almene boliger og byfornyelse overført fra Social- og Boligministeriet (BEK 514/2026 § 11). Hjemlen i kapitel 11 er bekræftet af to kilder; paragrafnummeret § 154 bygger kun på én. Eftersynsordningen er ikke myndighedstilsyn. Klageadgangen over fondens afgørelser er ikke undersøgt.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ]
+ },
+ {
+  "id": "a18-0500",
+  "batch": "sandsynlig-16",
+  "element": "sty-domstolsstyrelsen",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Selvstændig institution under Justitsministeriets ressortområde (budgetmæssigt), uafhængig af ministeren (e-justice, lex.dk, lovforslag L 275). En kilde (lectio.dk) placerer den under Danmarks Domstole. Ressort efter 3/6/2026 er ikke set i en ny kilde (sandsynlig). Bestyrelsens sammensætning blev ændret ved lov nr. 697/2022.",
+  "til": "Selvstændig institution under Justitsministeriets ressortområde (budgetmæssigt), uafhængig af ministeren (e-justice, lex.dk, lovforslag L 275). En kilde (lectio.dk) placerer den under Danmarks Domstole. Bestyrelsens sammensætning blev ændret ved lov nr. 697/2022.",
+  "belaeg": [
+   "https://www.justitsministeriet.dk/ministeriet/justitsvaesenet/domstolsstyrelsen/"
+  ]
+ },
+ {
+  "id": "a18-0526",
+  "batch": "soegt-01",
+  "element": "sty-kulturarvsstyrelsen",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Efterfølger: Kulturstyrelsen (2012) og derefter Slots- og Kulturstyrelsen (2016). Styrelsen gennemførte den landsdækkende gennemgang af fredede bygninger, som blev afsluttet af SLKS i 2016. Det præcise nedlæggelsesår (2012) er ikke bekræftet af en primærkilde.",
+  "til": "Efterfølger: Kulturstyrelsen (2012) og derefter Slots- og Kulturstyrelsen (2016). Styrelsen gennemførte den landsdækkende gennemgang af fredede bygninger, som blev afsluttet af SLKS i 2016.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2010/1442",
+   "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/AArsrapport_2014._Kulturstyrelsen.pdf"
+  ]
  }
 ]

@@ -1,0 +1,532 @@
+[
+ {
+  "id": "a18-0007",
+  "hvor": "bek-atex-produkter.tidligere_navne[Bekendtgørelse om elektrisk materiel og elektriske sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære (BEK nr. 289 af 17/03/2016)]",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen er fjernet: BEK 811/2022 ophævede BEK 289/2016 fra 1. juli 2022.",
+  "haand": "hæv mærket på det tidligere navn og ret perioden"
+ },
+ {
+  "id": "a18-2490",
+  "hvor": "bek-brugsmodelansoegninger.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-2491",
+  "hvor": "bek-laegemiddelpatent-udvidelse.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-2725",
+  "hvor": "bek-pengeinstitutters-kreditoplysninger.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-1265",
+  "hvor": "dom-groenlands-landsret.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Domstol.dk, hvor retten har sin side, afviser værktøjet; ingen anden adresse står i data, og websøgning var ikke mulig (kvoten opbrugt)."
+ },
+ {
+  "id": "a18-1270",
+  "hvor": "dom-retten-i-groenland.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Domstol.dk, hvor retten har sin side, afviser værktøjet; ingen anden adresse står i data, og websøgning var ikke mulig (kvoten opbrugt)."
+ },
+ {
+  "id": "a18-2557",
+  "hvor": "eu-reg-2002-178.url",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. EUR-Lex svarede denne gang med forordningens side."
+ },
+ {
+  "id": "a18-0092",
+  "hvor": "fond-blandede-byer.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun puljesider hos Landsbyggefonden, som nævner fonden; ingen af dem viser sig som fondens egen side.",
+  "mangler": "En side, der er fondens egen.",
+  "soegt": [
+   "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+   "https://lbf.dk/nyheder/lbf-orienterer/lbf-orienterer-919-grundkoebslaan-til-etablering-af-almene-boliger"
+  ],
+  "belaeg": [
+   {
+    "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+    "citat": "I forbindelse med etableringen af Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+   }
+  ]
+ },
+ {
+  "id": "a18-0116",
+  "hvor": "kilde-byg-og-miljoe.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden er en tom skal. KOMBITs side nævner releases, men siger ikke, at portalen opdateres løbende; 'løbende' står kun om oprydning i dokumenter.",
+  "mangler": "At portalens indhold opdateres løbende, og hvad der gælder for versionshistorik.",
+  "soegt": [
+   "https://www.bygogmiljoe.dk/",
+   "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+   "https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/hjaelp-til-din-byggeansoegning/byg-og-miljoe-bom-ofte-stillede-spoergsmaal"
+  ],
+  "belaeg": [
+   {
+    "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+    "citat": "er vi løbende i gang med at foretage en hovedrengøring i vores filer og dokumenter vedrørende Byg og Miljø."
+   }
+  ]
+ },
+ {
+  "id": "a18-0119",
+  "hvor": "kilde-curia.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0130",
+  "hvor": "kilde-eu-dk.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "https://www.eu.dk/ kunne ikke hentes (ukendt: 0 træf); adressen skal efterprøves på sitet selv, så intet andet sted kan bære den."
+ },
+ {
+  "id": "a18-0131",
+  "hvor": "kilde-eu-dk.licens",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "eu.dk kunne ikke hentes (ukendt: 0 træf), så sitets egne vilkår er ikke læst. Websøgning var ikke mulig (kvoten opbrugt)."
+ },
+ {
+  "id": "a18-0252",
+  "hvor": "naevn-huslejenaevn.identifikatorer",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af siderne nævner journalnumre eller sagsnumre.",
+  "mangler": "Et nummersystem for kommunale huslejenævnssager, vist med to eksempler eller en beskrivelse.",
+  "soegt": [
+   "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn",
+   "https://huslejenaevn.dk/",
+   "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+   "https://www.kk.dk/artikel/generelt-om-naevn-og-sagsbehandling",
+   "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnet"
+  ]
+ },
+ {
+  "id": "a18-0297",
+  "hvor": "naevn-taksationskommissionen.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Kun styrelsens og borger.dks omtale af kommissionen; intet eget websted.",
+  "mangler": "Kommissionens eget websted.",
+  "soegt": [
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+   "https://mgtp.dk/arbejdsomraader/natur-og-biodiversitet/naturbeskyttelse",
+   "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning"
+  ],
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Taksationskommissionen har følgende adresse: Taksationskommissionen Sekretariatet Lerchesgade 35 5000 Odense C E-mail: taksationskommissionen@mgtp.dk"
+   }
+  ]
+ },
+ {
+  "id": "a18-0300",
+  "hvor": "naevn-taksationskommissionen.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side siger noget om opdatering af kommissionens kendelser.",
+  "mangler": "At afgørelserne er statiske, eller hvor ofte der udgives.",
+  "soegt": [
+   "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+   "https://mgtp.dk/arbejdsomraader/natur-og-biodiversitet/naturbeskyttelse",
+   "https://www.borger.dk/miljoe-og-energi/Fredning-og-naturbeskyttelse/Naturfredning"
+  ],
+  "belaeg": [
+   {
+    "url": "https://sgavmst.dk/natur-og-jagt/natur-og-biodiversitet/fredninger/myndighedernes-opgaver-og-roller-paa-fredningsomraadet",
+    "citat": "Erstatningsspørgsmål i fredninger kan påklages til Taksationskommissionen."
+   }
+  ]
+ },
+ {
+  "id": "a18-0301",
+  "hvor": "naevn-taksationsmyndighederne.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Forsiden viser fri adgang til eksempler på kendelser på Praksisportalen, men portalen kunne ikke hentes, så ingen format er set.",
+  "mangler": "I hvilket format kendelserne er tilgængelige.",
+  "soegt": [
+   "https://www.taksationssekretariatet.dk/",
+   "https://www.taksationssekretariatet.dk/praksisportalen",
+   "https://praksisportalen.trafikstyrelsen.dk/",
+   "https://www.taksationssekretariatet.dk/sagsprocesser/faq",
+   "https://www.taksationssekretariatet.dk/om-os/taksations-og-overtaksationskommissionerne-2-instans"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.taksationssekretariatet.dk/",
+    "citat": "Er du nysgerrig efter at se eksempler på kendelser, der er behandlet af kommissionerne, har du fri adgang til dem på ”Praksisportalen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0946",
+  "hvor": "org-afskedigelsesnaevnet.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen af siderne omtaler nævnet i teksten; arbejdsretten.dk har kun nævnet som filter i søgningen.",
+  "mangler": "Nævnets eget websted eller en side, der viser sig som nævnets.",
+  "soegt": [
+   "https://arbejdsretten.dk/",
+   "https://arbejdsretten.dk/arbejdsretten/regler",
+   "https://bm.dk/arbejdsomraader/arbejdsvilkaar/arbejdsretslige-institutioner"
+  ]
+ },
+ {
+  "id": "a18-2564",
+  "hvor": "org-ankenaevnet-for-feriehusudlejning.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "https://www.ankenaevnferiehus.dk kunne ikke hentes (ukendt: 0 træf); ingen anden egen adresse kendes."
+ },
+ {
+  "id": "a18-2643",
+  "hvor": "org-regionale-tv2-virksomheder.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Der er otte selvstændige virksomheder; kun Kulturministeriets omtale er set, og websøgning var ikke mulig (kvoten opbrugt).",
+  "mangler": "En fælles side, der er virksomhedernes egen.",
+  "soegt": [
+   "https://kum.dk/kulturomraader/film-og-medier/public-service"
+  ],
+  "belaeg": [
+   {
+    "url": "https://kum.dk/kulturomraader/film-og-medier/public-service",
+    "citat": "Der findes otte TV 2-regioner: TV 2 Kosmopol, TV 2 Bornholm, TV 2 ØST, TV 2 Fyn, tvSyd, TV MIDTVEST, TV 2 Østjylland og TV 2 NORD."
+   }
+  ]
+ },
+ {
+  "id": "a18-0371",
+  "hvor": "org-statsanerkendte-museer.adgang",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Et museums udtalelse ligger som PDF hos en kommune, men PDFen siger ikke, at museet er statsanerkendt, og ét eksempel viser ikke gruppens adgang.",
+  "mangler": "Hvordan de statsanerkendte museer som gruppe giver adgang til deres udtalelser.",
+  "soegt": [
+   "https://slks.dk/omraader/kulturinstitutioner/museer/om-statsanerkendte-og-statslige-museer/",
+   "https://www.roskilde.dk/api/citi/hearings/14930/files/68e165dd-3f49-4447-85ad-361e365efc21/a03beaa1-8a90-405d-b8bd-1a87c81585aa/_25_udtalelse_ark_forunders_gelse.pdf",
+   "https://naturstyrelsen.dk/media/xtuivmi0/bilag_20_museumsforespoergsel-og-udtalelse.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.roskilde.dk/api/citi/hearings/14930/files/68e165dd-3f49-4447-85ad-361e365efc21/a03beaa1-8a90-405d-b8bd-1a87c81585aa/_25_udtalelse_ark_forunders_gelse.pdf",
+    "citat": "Museet har efter aftale gennemført den arkæologiske forundersøgelse på ovennævnte ejendom forud for opførelse af boliger."
+   }
+  ]
+ },
+ {
+  "id": "a18-0475",
+  "hvor": "sty-bolig-og-planstyrelsen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Styrelsen er nedlagt, og https://www.bpst.dk viderestiller til Social- og Boligstyrelsens forside; styrelsens eget websted er væk."
+ },
+ {
+  "id": "a18-0484",
+  "hvor": "sty-civilforsvarsstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsbemærkningen 'ikke efterprøvet' og ordet forskrifter er taget ud af noten; en konkret vejledning er sat ind."
+ },
+ {
+  "id": "a18-0557",
+  "hvor": "sty-planstyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0569",
+  "hvor": "sty-statens-brandinspektion.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Retsinformation viser tekniske forskrifter fra inspektionen, men der er ikke fundet nogen vejledning.",
+  "mangler": "En vejledning udstedt af Statens Brandinspektion.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/1987/929",
+   "https://www.retsinformation.dk/eli/retsinfo/1990/60227",
+   "https://brs.dk/link/bfa3a1359fe04b5781788e64a8030c29.aspx",
+   "søgning i katalogets Retsinformations-dokumenter og tekster efter vejledninger fra Statens Brandinspektion"
+  ]
+ },
+ {
+  "id": "a18-2749",
+  "hvor": "vejl-abort-og-fosterreduktion.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Indledningen viser kun emnet. Sundhedsloven § 100, stk. 3, giver ministeren adgang til regler om vejledning af gravide, ikke til denne vejledning.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+   "https://www.retsinformation.dk/eli/lta/2026/896"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9738",
+    "citat": "Denne vejledning beskriver lovgivningen vedr. abort og fosterreduktion, jf. sundhedsloven."
+   }
+  ]
+ },
+ {
+  "id": "a18-2520",
+  "hvor": "vejl-adoption.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/10084",
+   "https://www.retsinformation.dk/eli/lta/2026/669"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10084",
+    "citat": "Denne vejledning vedrører behandlingen af sager om adoption."
+   }
+  ]
+ },
+ {
+  "id": "a18-2500",
+  "hvor": "vejl-aegteskabssager.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2022/10410",
+   "https://www.retsinformation.dk/eli/lta/2026/663"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/10410",
+    "citat": "Reglerne om indgåelse af ægteskab findes i lov om ægteskabs indgåelse og opløsning (herefter ægteskabsloven), jf. lovbekendtgørelse nr. 87 af 29. januar 2019"
+   }
+  ]
+ },
+ {
+  "id": "a18-2508",
+  "hvor": "vejl-boerne-og-aegtefaellebidrag.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "De nævnte bestemmelser giver ministeren adgang til regler, som er udstedt som bekendtgørelse; de nævnes ikke som hjemmel for vejledningen.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9424",
+   "https://www.retsinformation.dk/eli/lta/2019/773",
+   "https://www.retsinformation.dk/eli/lta/2026/663"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9424",
+    "citat": "Efter § 21, stk. 2, i børnebidragsloven, § 58 a, stk. 4, i ægteskabsloven og § 61, stk. 3, nr. 3, i ægtefælleloven kan social- og indenrigsministeren fastsætte regler om behandlingen af sager om børnebidrag og ægtefællebidrag, herunder om ansøgningsfrister og begyndelses- og ændringstidspunkter."
+   }
+  ]
+ },
+ {
+  "id": "a18-2512",
+  "hvor": "vejl-faderskab-og-medmoderskab.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9610",
+   "https://www.retsinformation.dk/eli/lta/2019/772"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9610",
+    "citat": "I denne vejledning beskrives Familieretshusets behandling af sager om faderskab og medmoderskab efter børneloven."
+   }
+  ]
+ },
+ {
+  "id": "a18-2536",
+  "hvor": "vejl-familieretshuset.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9404",
+   "https://www.retsinformation.dk/eli/lta/2019/766"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9404",
+    "citat": "I denne vejledning beskrives Familieretshuset, Familieretshusets tilbud til børn og familier og behandlingen af sager i Familieretshuset efter lov om Familieretshuset, jf. lovbekendtgørelse nr. 766 af 7. august 2019 med senere ændringer (Familieretshusloven)."
+   }
+  ]
+ },
+ {
+  "id": "a18-2496",
+  "hvor": "vejl-foraeldremyndighed-bopael-samvaer.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10262",
+   "https://www.retsinformation.dk/eli/lta/2019/766",
+   "https://www.retsinformation.dk/eli/lta/2026/662"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10262",
+    "citat": "I denne vejledning uddybes bestemmelserne i forældreansvarsloven, og Familieretshusets behandling af sager efter forældreansvarsloven beskrives."
+   }
+  ]
+ },
+ {
+  "id": "a18-2524",
+  "hvor": "vejl-frigivelse-til-national-adoption.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2023/10083",
+   "https://www.retsinformation.dk/eli/lta/2026/669"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10083",
+    "citat": "Denne vejledning indeholder retningslinjer for behandlingen af sager om frigivelse af børn til bortadoption i Danmark, herunder ved afgørelse om adoption uden samtykke."
+   }
+  ]
+ },
+ {
+  "id": "a18-2635",
+  "hvor": "vejl-koelebekendtgoerelsen.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Vejledningen nævner ingen lovbestemmelse om selve vejledningen; værdien gengiver dens egne ord om grundlaget."
+ },
+ {
+  "id": "a18-2532",
+  "hvor": "vejl-navne.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2022/10409",
+   "https://www.retsinformation.dk/eli/lta/2023/1074"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2022/10409",
+    "citat": "Navnesager behandles endvidere efter reglerne i lov om Familieretshuset (Familieretshusloven), jf. lovbekendtgørelse nr. 766 af 7. august 2019, og den dertil hørende vejledning om Familieretshuset."
+   }
+  ]
+ },
+ {
+  "id": "a18-2726",
+  "hvor": "vejl-personoplysninger-rocker-bandeindsats.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+   "https://www.retsinformation.dk/eli/lta/2024/289",
+   "https://www.retsinformation.dk/eli/lta/2017/410"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2017/9607",
+    "citat": "Vejledningen vedrører offentlige myndigheders udveksling af personoplysninger som led i den koordinerede myndighedsindsats over for organiseret og alvorlig kriminalitet, herunder særligt rocker- og bandekriminalitet."
+   }
+  ]
+ },
+ {
+  "id": "a18-2516",
+  "hvor": "vejl-registrering-af-faderskab.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2024/9608",
+   "https://www.retsinformation.dk/eli/lta/2019/772"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2024/9608",
+    "citat": "Vejledningen beskriver personregisterførernes behandling af sager om registrering af faderskab og medmoderskab i forbindelse med registreringen af barnets fødsel."
+   }
+  ]
+ },
+ {
+  "id": "a18-2540",
+  "hvor": "vejl-samarbejde-familieretshuset-kommuner.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9254",
+   "https://www.retsinformation.dk/eli/lta/2019/766",
+   "https://www.retsinformation.dk/eli/lta/2026/662"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9254",
+    "citat": "I denne vejledning om samarbejdet mellem Familieretshuset og kommunerne i familieretlige sager uddybes reglerne i lov nr. 1702 af 27. december 2018 om Familieretshuset om samarbejdet mellem Familieretshuset som familieretlig myndighed og de kommunale sociale myndigheder i sager efter forældreansvarsloven"
+   }
+  ]
+ },
+ {
+  "id": "a18-2504",
+  "hvor": "vejl-separation-og-skilsmisse.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9397",
+   "https://www.retsinformation.dk/eli/lta/2026/663"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9397",
+    "citat": "I denne vejledning beskrives Familieretshusets behandling af sager om separation og skilsmisse."
+   }
+  ]
+ },
+ {
+  "id": "a18-2673",
+  "hvor": "vejl-stoej-beregning-virksomheder.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-2677",
+  "hvor": "vejl-stoej-jernbaner.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-2681",
+  "hvor": "vejl-stoej-virksomheder-1984.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Kun metadata: kopien fra Retsinformation har titel og stamoplysninger, men ingen brødtekst eller indledning."
+ },
+ {
+  "id": "a18-2764",
+  "hvor": "vejl-tavshedspligt-over-for-paaroerende.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+   "https://www.retsinformation.dk/eli/lta/2026/896"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10248",
+    "citat": "Denne vejledning har til formål at udbrede viden om og understøtte sundhedspersoners muligheder for at indgå i dialog og samarbejde med patienters pårørende uden at bryde tavshedspligten"
+   }
+  ]
+ },
+ {
+  "id": "a18-2528",
+  "hvor": "vejl-voksenadoption.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Vejledningen siger, hvad den handler om, men nævner ingen bestemmelse, den er udstedt efter.",
+  "mangler": "En bestemmelse, som vejledningen er udstedt efter, eller en tekst, der siger, at den er uden selvstændig hjemmel.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/retsinfo/2025/9395",
+   "https://www.retsinformation.dk/eli/lta/2026/669"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2025/9395",
+    "citat": "Denne vejledning vedrører behandlingen af sager om voksenadoption."
+   }
+  ]
+ }
+]

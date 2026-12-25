@@ -1,0 +1,716 @@
+{
+ "omraade": "audit18-sandsynlig-17",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-erhvervsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-atex-produkter",
+   "beskrivelse": "BEK nr. 484 af 28/05/2026 har Erhvervsstyrelsen som myndighed på Retsinformation (Erhvervsministeriet, j.nr. 00-02-000028).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "katrine Winding Heidi Pedersen Erhvervsstyrelsen Erhvervsmin."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22. af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2011",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Bekendtgørelsens § 2, nr. 6, definerer markedsovervågningsforordningen (forordning (EU) 2019/1020); efter § 4, som ændret ved BEK nr. 10 af 06/01/2026, fører Erhvervsstyrelsen tilsyn efter bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "6) Markedsovervågningsforordningen: Europa-Parlamentets og Rådets forordning (EU) 2019/1020 af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og (EU) nr. 305/2011, med senere ændringer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 305/2011-forordningen, § 3 i denne bekendtgørelse, og §§ 3-4 i bekendtgørelse nr. 1007 af 29. juni 2016 om markedsføring og salg af byggevarer i kontakt med drikkevand, overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "hjemmel_for",
+   "to": "sty-erhvervsstyrelsen",
+   "beskrivelse": "BEK 11/2026 erstatter overalt i BEK 1831/2025 'Sikkerhedsstyrelsen' med 'Erhvervsstyrelsen' med virkning fra 9/1/2026; Erhvervsstyrelsen er dermed den myndighed, der fører tilsyn efter bekendtgørelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "§ 4. Sikkerhedsstyrelsen fører tilsyn med, at reglerne i 2024/3110-forordningen og § 3 i denne bekendtgørelse overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/11",
+     "citat": "I bekendtgørelse nr. 1831 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer ifølge den reviderede byggevareforordning foretages følgende ændring: 1. Overalt i bekendtgørelsen ændres »Sikkerhedsstyrelsen« til: »Erhvervsstyrelsen«. § 2 Bekendtgørelsen træder i kraft den 9. januar 2026."
+    }
+   ]
+  },
+  {
+   "from": "bek-byggevarer-cpr2024",
+   "type": "implementerer_EU",
+   "to": "eu-reg-2019-1020",
+   "beskrivelse": "Markedsovervågning",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "6) Markedsovervågningsforordningen: Europa-Parlamentets og Rådets forordning (EU) 2019/1020 af 20. juni 2019 om markedsovervågning og produktoverensstemmelse og om ændring af direktiv 2004/42/EF og forordning (EF) nr. 765/2008 og (EU) nr. 305/2011, med senere ændringer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1831",
+     "citat": "7) Udbyder af distributionstjenester: Som defineret i markedsovervågningsforordningens artikel 3, nr. 11."
+    }
+   ]
+  },
+  {
+   "from": "vejl-udstykningskontrol",
+   "type": "henviser_til",
+   "to": "bek-udstykningskontrol",
+   "beskrivelse": "Den gældende webudgave på gst.dk knytter sig til BEK nr. 601 af 28/5/2025. PDF'en pr. 17/6/2021 knyttede sig til 2018-udgaven (BEK 1447), som BEK 601/2025 § 4 har ophævet.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Vejledningen knytter sig til reglerne i bekendtgørelse nr. 601 af 28. maj 2025 om udstykningskontrollen"
+    },
+    {
+     "url": "https://gst.dk/vejledning/vejledning-inden-for-matrikelomraadet/vejledning-om-udstykningskontrollen",
+     "citat": "Versionshistorik Vejledning om udstykningskontrollen pr. 07.07.2025.pdf Vejledning om udstykningskontrollen pr. 17.06.2021.pdf"
+    },
+    {
+     "url": "https://admin.gst.dk/Media/637595258069401536/Vejledning%20om%20udstykningskontrollen%20pr.%2017.6.2021.pdf",
+     "citat": "Denne vejledning knytter sig til reglerne i bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/601",
+     "citat": "§ 4. Bekendtgørelsen træder i kraft den 1. juli 2025. Stk. 2. Bekendtgørelse nr. 1447 af 29. november 2018 om udstykningskontrollen ophæves."
+    }
+   ]
+  },
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "cirk-retsinformation-pligtaflevering",
+   "beskrivelse": "Vejledningens pkt. 8.2: cirkulærer og vejledninger skal som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28/02/1996.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "8.2. Cirkulærer og vejledninger - indlæggelse i Retsinformation Mens love, kongelige anordninger og bekendtgørelser skal kundgøres"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Cirkulærer og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation, jf. cirkulære nr. 27 af 28. februar 1996 om ministeriernes pligtaflevering til Retsinformation."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-atex-produkter",
+   "felt": "tidligere_navne",
+   "navn": "ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016",
+   "periode": "2016 – 1. juli 2022",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/811",
+     "citat": "Bekendtgørelsen træder i kraft den 1. juli 2022. Stk. 2. Bekendtgørelse nr. 1305 af 23. november 2015 om indretning m.v. af materiel og sikringssystemer til anvendelse i en potentielt eksplosiv atmosfære og bekendtgørelse nr. 289 af 17. marts 2016 om elektrisk materiel og elektriske sikringssystemer til anvendelse i eksplosionsfarlig atmosfære ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+     "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026. Stk. 2. Bekendtgørelse nr. 811 af 3. juni 2022 om produkter til anvendelse i en potentielt eksplosiv atmosfære ophæves."
+    }
+   ]
+  },
+  {
+   "id": "bek-autoriserede-arbejdsmiljoeraadgivere",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/259",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/259",
+     "citat": "Bekendtgørelse om brug af autoriserede arbejdsmiljørådgivere (Rådgivningspåbud) 2007 2007-03-20 2007-03-29 2026-06-23 Historic 259 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "bek-byggevarer-cpr2011",
+   "felt": "tidligere_navne",
+   "navn": "BEK nr. 1465 af 2021 (tidligere byggevarebekendtgørelse)",
+   "periode": "01/07/2021 – 08/01/2026 (BEK nr. 1465 af 28/06/2021 om markedsføring, salg og markedskontrol af byggevarer; ophævet ved BEK nr. 1832 af 22/12/2025)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1832",
+     "citat": "Bekendtgørelsen træder i kraft den 8. januar 2026. Stk. 2. Bekendtgørelse nr. 1465 af 28. juni 2021 om markedsføring, salg og markedskontrol af byggevarer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/10",
+     "citat": "I bekendtgørelse nr. 1832 af 22. december 2025 om markedsføring og markedsovervågning af byggevarer foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/1465",
+     "citat": "Kapitel 5 Ikrafttræden og overgangsbestemmelser § 16. Bekendtgørelsen træder i kraft den 1. juli 2021."
+    }
+   ]
+  },
+  {
+   "id": "naevn-flygtningenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i klagesag",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "baggrundsmateriale",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årlig beretning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://fln.dk/om_os/opgaver_og_kompetencer/",
+     "citat": "Flygtningenævnet behandler klager vedrørende asylrelaterede afgørelser truffet af Udlændingestyrelsen i 1. instans, jf. udlændingelovens § 53 a ."
+    },
+    {
+     "url": "https://fln.dk/om_os/opgaver_og_kompetencer/",
+     "citat": "Flygtningenævnets afgørelser er endelige, jf. udlændingelovens § 56, stk. 8."
+    },
+    {
+     "url": "https://fln.dk/",
+     "citat": "Flygtningnævnet udarbejder løbende resumé af et repræsentativt udvalg af nævnets afgørelser med henblik på offentliggørelse."
+    },
+    {
+     "url": "https://fln.dk/",
+     "citat": "Nedenfor har du direkte adgang til nævnets baggrundsmateriale for et konkret land"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/557",
+     "citat": "§ 16. Formandskabet afgiver en årlig beretning om Flygtningenævnets virksomhed. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "naevn-udlaendingenaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse i klagesag",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "resumé af afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "oversigt over praksis",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årlig beretning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "beslutningsreferat fra koordinationsudvalget",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://udln.dk/om_os/",
+     "citat": "Udlændingenævnet behandler klager over afgørelser truffet af Udlændingestyrelsen i 1. instans"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "§ 30. Sekretariatet opdaterer løbende Udlændingenævnets hjemmeside www.udln.dk med blandt andet udvalgte resuméer af nævnets afgørelser, oversigter over praksis og andre oplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "§ 21. Formandskabet afgiver en årlig beretning om Udlændingenævnets virksomhed. Beretningen offentliggøres."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/248",
+     "citat": "§ 23. Møder i koordinationsudvalget afholdes med passende mellemrum på formandens initiativ eller efter anmodning fra et andet medlem af koordinationsudvalget. Sekretariatet indkalder til møderne efter formandens bemyndigelse. Sekretariatet deltager i møderne. Sekretariatet udarbejder et beslutningsreferat fra møderne, der efter deltagernes godkendelse sendes til Udlændingenævnets medlemmer og offentliggøres på Udlændingenævnets hjemmeside."
+    }
+   ]
+  },
+  {
+   "id": "sty-nationalt-id-center",
+   "felt": "hjemmel",
+   "tekst": "Udlændingeloven (LBK nr. 953 af 04/10/2026) § 40 i: centeret afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder om fastlæggelse og kontrol af udlændinges identitet (stk. 1), udøver sine funktioner i fuld uafhængighed (stk. 4) og afgiver en årlig beretning, som offentliggøres (stk. 6).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Bekendtgørelse af udlændingeloven 2026 2026-10-04 2026-11-03 2026-12-19 Valid 953"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 40 i. Nationalt ID-center afgiver udtalelser og yder rådgivning og bistand til offentlige myndigheder i forhold til spørgsmål om fastlæggelse og kontrol af identiteten på udlændinge"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 4. Nationalt ID-center udøver sine funktioner i fuld uafhængighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Stk. 6. Nationalt ID-center afgiver en årlig beretning om sin virksomhed til udlændinge- og integrationsministeren. Beretningen offentliggøres."
+    }
+   ]
+  },
+  {
+   "id": "sty-siri",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning om integrations- og beskæftigelsesindsatsen",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "mål- og resultatplan",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistik, analyse og evaluering",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "§ 21 a. Styrelsen for International Rekruttering og Integration træffer afgørelse om, at der i en periode på 2 år fra afgørelsen herom ikke kan meddeles opholdstilladelse efter § 9 j"
+    },
+    {
+     "url": "https://siri.dk/",
+     "citat": "Find lovgivning, tal og statistik om fordrevne fra Ukraine samt vejledning og inspiration til integrations- og beskæftigelsesindsatsen."
+    },
+    {
+     "url": "https://siri.dk/publikationer/",
+     "citat": "Her kan du finde vores årsrapport, mål- og resultatplan, kontrolresultater og lignende statistikker, analyser og evalueringer."
+    }
+   ]
+  },
+  {
+   "id": "sty-statens-serum-institut",
+   "felt": "opdatering",
+   "frekvens": "EPI-NYT: seneste numre 16. og 15. december 2026; CEI-NYT udsendes flere gange årligt",
+   "versionshistorik": "EPI-NYT-oversigten har årgange til valg tilbage til 2000",
+   "belaeg": [
+    {
+     "url": "https://www.ssi.dk/aktuelt/nyhedsbreve/epi-nyt",
+     "citat": "Søg i Nyhedsbreve 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000"
+    },
+    {
+     "url": "https://www.ssi.dk/aktuelt/nyhedsbreve/epi-nyt",
+     "citat": "Uge 51b - 2026 16. december 2026"
+    },
+    {
+     "url": "https://www.ssi.dk/aktuelt/nyhedsbreve/epi-nyt",
+     "citat": "Uge 51a - 2026 15. december 2026"
+    },
+    {
+     "url": "https://www.ssi.dk/aktuelt/nyhedsbreve",
+     "citat": "CEI-NYT udsendes flere gange årligt til sundhedspersonale"
+    }
+   ]
+  },
+  {
+   "id": "sty-statsadvokaterne",
+   "felt": "url",
+   "vaerdi": "https://anklagemyndigheden.dk/om-os/",
+   "belaeg": [
+    {
+     "url": "https://anklagemyndigheden.dk/om-os/",
+     "citat": "Anklagemyndigheden er en selvstændig myndighed under Justitsministeriet. Rigsadvokaten er den øverste del af anklagemyndigheden. Statsadvokaten i Viborg dækker politikredsene i Vestdanmark, mens Statsadvokaten i København dækker politikredsene i Østdanmark samt politiet i Grønland og på Færøerne. Statsadvokaten for Særlig Kriminalitet har fokus på sager fra National enhed for Særlig Kriminalitet (NSK)."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/kontakt/",
+     "citat": "Anklagemyndigheden består af Rigsadvokaten, tre statsadvokaturer og de lokale anklagemyndigheder ved landets politikredse samt Færøerne og Grønland."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientklager",
+   "felt": "tidligere_navne",
+   "navn": "Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)",
+   "periode": "–2016 (navnet); klagesagerne i Styrelsen for Patientklager fra 2018-07-01",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/656",
+     "citat": "1. Overalt i loven bortset fra § 12, stk. 3, og § 18, stk. 1, 1. pkt., ændres »Patientombuddet« til: »Styrelsen for Patientsikkerhed«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/656",
+     "citat": "§ 8 Stk. 1. Loven træder i kraft den 1. juli 2016, jf. dog stk. 2."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/730",
+     "citat": "3. Overalt i loven bortset fra i § 2 a, § 12, stk. 5, § 29, stk. 4 og 5, og § 30, stk. 2, 2. pkt., ændres »Styrelsen for Patientsikkerhed« til: »Styrelsen for Patientklager«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/730",
+     "citat": "§ 3 Stk. 1. Loven træder i kraft den 1. juli 2018."
+    }
+   ]
+  },
+  {
+   "id": "sty-styrelsen-for-patientsikkerhed",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Udgivelser har egne sider med PDF. Udgivelsesoversigten går til '2016 og ældre'; ophævede påbud fjernes fra påbudsoversigten.",
+   "belaeg": [
+    {
+     "url": "https://stps.dk/udgivelser/2026/okt/tilsyn-med-kosmetiske-behandlingssteder-2024-2025",
+     "citat": "I 2024 og 2025 gennemførte Styrelsen for Patientsikkerhed i alt 104 sundhedsfaglige organisatoriske tilsyn på kosmetiske behandlingssteder."
+    },
+    {
+     "url": "https://stps.dk/Media/639286880857517776/stps_a4_erfaringsopsamling_kos-2024-2025_final.pdf",
+     "citat": "Erfaringsopsamling: Sundhedsfaglige tilsyn med kosmetiske behandlingssteder 2024-2025"
+    },
+    {
+     "url": "https://stps.dk/udgivelser-fra-styrelsen-for-patientsikkerhed",
+     "citat": "Vælg år 2026 (7) 2025 (19) 2024 (18) 2023 (24) 2022 (23) 2021 (20) 2020 (23) 2019 (25) 2018 (46) 2017 (14) 2016 og ældre (38)"
+    },
+    {
+     "url": "https://stps.dk/sundhedsfaglig/tilsyn/paabud-til-behandlingssteder",
+     "citat": "Oversigten viser aktuelle påbud givet til behandlingssteder. Når et påbud ikke længere findes i oversigten, er det blevet ophævet."
+    }
+   ]
+  },
+  {
+   "id": "sty-udlaendingestyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "tematisk landerapport",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistikpublikation (Tal og fakta)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/953",
+     "citat": "Afgørelser om tidsubegrænset opholdstilladelse, jf. § 11, til udlændinge med opholdstilladelse efter § 9 b træffes af Udlændingestyrelsen"
+    },
+    {
+     "url": "https://us.dk/publikationer/",
+     "citat": "Se alle publikationer udgivet af Udlændingestyrelsen."
+    },
+    {
+     "url": "https://us.dk/publikationer/",
+     "citat": "India – Verification of Educational Documents Publiceret 30.11.2026 The thematic report examines the procedures for issuing and verifying educational documents"
+    },
+    {
+     "url": "https://us.dk/tal-og-statistik/",
+     "citat": "Publikationen \"Tal og fakta på udlændingeområdet\" udkommer en gang årligt."
+    }
+   ]
+  },
+  {
+   "id": "sty-vurderingsstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledning og status for udsendelser som tekst på vurdst.dk; bl.a. mål- og resultatplan som PDF.",
+   "belaeg": [
+    {
+     "url": "https://vurdst.dk/",
+     "citat": "Status på udsendelser af deklarationer og vurderinger Der sendes løbende deklarationer og vurderinger ud for både ejerboliger og erhvervsejendomme. Følg udsendelserne her"
+    },
+    {
+     "url": "https://vurdst.dk/find-vejledning-til-at-indberette-oplysninger-til-brug-for-vurderingsarbejdet",
+     "citat": "Vejledning til dig, der er ansat i en offentlig myndighed, fx i kommune, region eller statslig styrelse."
+    },
+    {
+     "url": "https://vurdst.dk/om-styrelsen/vores-strategi",
+     "citat": "Rapporter om Vurderingsstyrelsen Mål- og resultatplan 2026 (pdf) Skatteforvaltningens årsrapport 2025 (pdf)"
+    }
+   ]
+  },
+  {
+   "id": "tf-gasser",
+   "felt": "tidligere_navne",
+   "navn": "F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere",
+   "periode": "1944/1985 – 2010",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1444",
+     "citat": "§ 4. Bekendtgørelsen træder i kraft den 23. december 2010. Stk. 2. Bekendtgørelse nr. 160 af 26. april 1985 om F-gas (Flaskegas) og bekendtgørelse nr. 305 af 30. september 1944 om opbevaring af transportable beholdere med sammentrykkede, fordråbede eller under tryk opløste luftarter ophæves."
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-bevismiddeltilsynet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF",
+    "RSS"
+   ],
+   "note": "Nyheder og sider er HTML, tilsynsrapporter og årsberetninger er PDF, og nyheder findes i et RSS-feed på /feed/.",
+   "belaeg": [
+    {
+     "url": "https://bevismiddeltilsynet.dk/orienteringssager/konkrete-sager/",
+     "citat": "På denne side kan du finde statistik om verserende orienteringssager. Statistikken opdateres hvert kvartal."
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/09/Tilsynsrapport-for-tematisk-tilsyn-med-DNA-beviset.pdf",
+     "citat": "Bevismiddeltilsynet afgiver tilsynsrapporten til Rigspolitiet og Rigsadvokaten i henhold til § 118 a, stk. 2, i retsplejeloven"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/wp-content/uploads/2026/03/Bevismiddeltilsynets-aarsberetning-2025.pdf",
+     "citat": "Læs mere herom på side 7-9 i årsberetningen. På side 11-12 kan du læse mere om orienteringssagerne"
+    },
+    {
+     "url": "https://bevismiddeltilsynet.dk/feed/",
+     "citat": "Tilsynsrapport om politiets og anklagemyndighedens behandling af DNA-beviset https://bevismiddeltilsynet.dk/2026/10/01/tilsynsrapport-om-politiets-og-anklagemyndighedens-behandling-af-dna-beviset/"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-udvalget-vedroerende-efterretningstjenesterne",
+   "felt": "hjemmel",
+   "tekst": "Lov om Udvalget vedrørende Efterretningstjenesterne § 1: udvalget er oprettet for at have indseende med forsvarets og politiets efterretningstjenester; det nedsættes ved begyndelsen af hver folketingssamling (§ 1, stk. 1, som ændret ved lov nr. 666 af 11/06/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+     "citat": "§ 1. Med det formål at have indseende med forsvarets og politiets efterretningstjenester etableres et udvalg."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+     "citat": "§ 2 I lov om etablering af et udvalg om forsvarets og politiets efterretningstjenester, jf. lovbekendtgørelse nr. 937 af 26. august 2014, foretages følgende ændringer: 1. Lovens titel affattes således: Lov om Udvalget vedrørende Efterretningstjenesterne 2. I § 1, stk. 1, ændres »etableres« til: »nedsættes ved begyndelsen af hver folketingssamling«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/666",
+     "citat": "og lov om beskyttelse af whistleblowere (Styrkelse af tilsynet med efterretningstjenesterne) 2024 2024-06-11 2024-06-11 2026-09-23 Historic 666 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "vejl-abr18",
+   "felt": "opdatering",
+   "frekvens": "VEJ 9021 er dateret 09/01/2019",
+   "versionshistorik": "ABR 18 offentliggjort 10/08/2018; VEJ 9021 af 09/01/2019 er en udgave, hvor redaktionelle fejl er rettet. Udgaven fra 10/08/2018 (VEJ 9633) står i Retsinformation som historisk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "1) ABR 18 blev offentliggjort i Retsinformation den 10. august 2018. I december 2018 blev der konstateret redaktionelle fejl i ABR 18. Trafik- Bygge- og Boligstyrelsen har med AB-udvalgets tiltrædelse rettet fejlene i denne version af ABR 18."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9021",
+     "citat": "(ABR 18) 2019 2019-01-09 2019-01-10 2023-04-29 Valid 9021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9633",
+     "citat": "(ABR 18) 2018 2018-08-10 2018-08-11 2023-04-29 Historic 9633 ABR 18"
+    }
+   ]
+  },
+  {
+   "id": "vejl-abt18",
+   "felt": "opdatering",
+   "frekvens": "VEJ 9022 er dateret 09/01/2019",
+   "versionshistorik": "ABT 18 offentliggjort 10/08/2018; VEJ 9022 af 09/01/2019 er en udgave, hvor redaktionelle fejl er rettet. Udgaven fra 10/08/2018 (VEJ 9634) står i Retsinformation som historisk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "1) ABT 18 blev offentliggjort i Retsinformation den 10. august 2018. I december 2018 blev der konstateret redaktionelle fejl i ABT 18. Trafik- Bygge- og Boligstyrelsen har med AB-udvalgets tiltrædelse rettet fejlene i denne version af ABT 18."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2019/9022",
+     "citat": "(ABT 18) 2019 2019-01-09 2019-01-10 2023-04-29 Valid 9022"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9634",
+     "citat": "(ABT 18) 2018 2018-08-10 2018-08-11 2023-04-29 Historic 9634 ABT 18"
+    }
+   ]
+  },
+  {
+   "id": "vejl-boligstoette-satser",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+   "lovtidende": "VEJ nr. 9336 af 24/03/2026 (Gældende)",
+   "andet": "Afløser VEJ nr. 9032 af 05/01/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+     "citat": "Vejledning om regulering pr. 1. januar 2026 af satser på Beskæftigelsesministeriets område 2026 2026-03-24 2026-03-25 2026-11-10 Valid 9336"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9336",
+     "citat": "Vejledningen afløser vejledning nr. 9032 om regulering af 5. januar 2026 af satser på Beskæftigelsesministeriets område."
+    }
+   ]
+  },
+  {
+   "id": "vejl-erhvervsstyrelsen-notifikation-informationsprocedure",
+   "felt": "hjemmel",
+   "tekst": "Vedrører notifikationspligten efter Informationsproceduredirektivet (EU) 2015/1535, gennemført ved BEK nr. 1087/2016.",
+   "belaeg": [
+    {
+     "url": "https://erhvervsstyrelsen.dk/vejledning-notifikationer-under-eus-informationsprocedure-varer-digitale-tjenester",
+     "citat": "Denne vejledning omhandler primært notifikationspligten for nye krav til varer og informationssamfundstjenester, som følger af Informationsproceduredirektivet (EU) 2015/1535."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1087",
+     "citat": "Bekendtgørelsen gennemfører Europa-Parlamentets og Rådets direktiv 2015/1535/EU af 9. september 2015 om en informationsprocedure"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1087",
+     "citat": "2016 2016-07-08 2016-07-22 2024-03-09 Valid 1087"
+    }
+   ]
+  },
+  {
+   "id": "vejl-individuel-maaling",
+   "felt": "opdatering",
+   "frekvens": "Udgaven er VEJ nr. 9880 af 03/12/2020.",
+   "versionshistorik": "VEJ nr. 9880 af 03/12/2020 gælder fra 1. januar 2021 og erstatter vejledning nr. 11032 af 18/11/2015.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/217942",
+     "citat": "VEJ nr 9880 af 03/12/2020 (Gældende)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/217942",
+     "citat": "Vejledningen er gældende fra den 1. januar 2021 og erstatter Vejledning nr. 11032 af 18/11/2015."
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoeoplysningsloven",
+   "felt": "opdatering",
+   "frekvens": "Udgaven er dateret 14/06/2006.",
+   "versionshistorik": "Vejledningen af 14/06/2006 (nr. 10564) står som gældende (Valid) i Retsinformations dokumentdata.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger 2006 2006-06-14 2008-07-23 2026-11-24 Valid 10564"
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoevurdering-planer",
+   "felt": "opdatering",
+   "frekvens": "Gældende udgave er VEJ nr. 9094 af 21/02/2024.",
+   "versionshistorik": "VEJ nr. 9094 af 21/02/2024 afløser som gældende udgave vejledning nr. 9664 af 18. juni 2006, der bortfalder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241446",
+     "citat": "VEJ nr 9094 af 21/02/2024 (Gældende)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/241446",
+     "citat": "Med denne vejledning bortfalder Miljøministeriets gældende vejledning nr. 9664 af 18. juni 2006 om miljøvurdering af planer og programmer."
+    }
+   ]
+  },
+  {
+   "id": "vejl-pvs-guidelines-design",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Indholdet er delt op i artikler, der henviser til hinanden med links.",
+   "belaeg": [
+    {
+     "url": "https://deguidelines.dkpto.dk/",
+     "citat": "Guidelines er opbygget som en samling af fritstående artikler, der er relateret til hinanden via links."
+    },
+    {
+     "url": "https://deguidelines.dkpto.dk/",
+     "citat": "endelig findes der en alfabetisk oversigt over artikler."
+    }
+   ]
+  },
+  {
+   "id": "vejl-pvs-guidelines-varemaerker",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Indholdet er delt op i artikler, der henviser til hinanden med links.",
+   "belaeg": [
+    {
+     "url": "https://vmguidelines.dkpto.dk/",
+     "citat": "Guidelines er opbygget som en samling af artikler, der er relateret til hinanden via links."
+    },
+    {
+     "url": "https://vmguidelines.dkpto.dk/",
+     "citat": "endelig findes der en alfabetisk oversigt over artikler."
+    }
+   ]
+  },
+  {
+   "id": "vejl-udstykningskontrol",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://cdn1.gopublic.dk/geodatastyrelsen/Media/638878133609782154/Vejledning%20om%20udstykningskontrollen%20pr.%2007-07-2025.pdf",
+     "citat": "Version 7. juli 2025 Vejledning om udstykningskontrollen Vejledningen knytter sig til reglerne i bekendtgørelse nr. 601 af 28. maj 2025 om udstykningskontrollen"
+    }
+   ]
+  },
+  {
+   "id": "vejl-vindmoeller",
+   "felt": "opdatering",
+   "frekvens": "Vejledning dateret 26. januar 2022 (VEJ nr. 9317).",
+   "versionshistorik": "Opdaterer Naturstyrelsens vejledning om planlægning for og tilladelse til opstilling af vindmøller fra 2015.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "Vejledning om planlægning for og tilladelse til opstilling af vindmøller 2022 2022-01-26 2022-03-25 2026-11-10 Valid 9317"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "Vejledningen er en opdatering af Naturstyrelsens ’Vejledning om planlægning for og tilladelse til opstilling af vindmøller’ fra 2015"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

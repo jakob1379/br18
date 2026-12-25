@@ -1,0 +1,828 @@
+[
+ {
+  "id": "a18-2809",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 514/2026 nævner sagsområdet almene boliger, ikke loven. Resolutionen af 3. juni 2026 gør det heller ikke.",
+  "mangler": "Bekendtgørelsens henvisning til lov om almene boliger ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse,"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen nævner kun sagsområdet; ingen henvisning til selve loven er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2810",
+  "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 514/2026 nævner sagsområdet byfornyelse, ikke loven. Resolutionen af 3. juni 2026 gør det heller ikke.",
+  "mangler": "Bekendtgørelsens henvisning til byfornyelsesloven ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse,"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen nævner kun sagsområdet; ingen henvisning til selve loven er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0051",
+  "hvor": "bv-dbi-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Molio-produktkoderne dbvr<nr> ses ikke på Molios produktsider eller hos DBI; taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0052",
+  "hvor": "bv-dbi-vejledninger.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Løbende' nye udgaver står ingen steder; erstattet af de viste datoer. Oplysningerne fra 2009 og 2011 er ikke vist og taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0056",
+  "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken TEKNIQs sider om autorisation, el-sikkerhed og organisationen eller vedtægterne kalder noget branchevejledning eller siger, om det er bindende.",
+  "mangler": "Typen branchevejledning og at den er vejledende ses ikke for TEKNIQ",
+  "grunde": [
+   "Intet belæg vist for påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0073",
+  "hvor": "eu-dir-2000-60.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "EUR-Lex-siderne gav tom side, og ingen anden hentet side nævner udgaven af 10/05/2026.",
+  "mangler": "Den konsoliderede udgave af 10/05/2026 (version 008.001) ses ikke",
+  "grunde": [
+   "Intet belæg. Kun samme OJ-side forsøgt to gange; den konsoliderede udgaves egen ELI er ikke åbnet, og ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0074",
+  "hvor": "eu-dir-2000-60.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "EUR-Lex-siderne gav tom side, og ingen anden hentet side viser de konsoliderede udgaver.",
+  "mangler": "Konsoliderede udgaver af 20/11/2014 og 10/05/2026 ses ikke",
+  "grunde": [
+   "Intet belæg. Ingen konsolideret udgaves egen adresse åbnet og ingen søgning efter anden kilde."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0144",
+  "hvor": "kilde-folketingstidende.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "ELI-mønsteret med XX gælder den skriftlige fremsættelse, ikke lovforslaget. Mønsteret på folketingstidende.dk og frarådningen er ikke vist og taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0146",
+  "hvor": "kilde-folketingstidende.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Løbende' er ikke vist; erstattet af de trin, hvor der kommer en tekst.",
+  "tredje_citat": "Lovforslaget og den skriftlige fremsættelsestale skal være klar til offentliggørelse på folketingstidende.dk, når formanden anmelder forslaget. || sørger Folketingets Lovsekretariat for, at det vedtagne lovforslag offentliggøres umiddelbart efter, at 3. behandlingen er foretaget. (https://www.retsinformation.dk/eli/retsinfo/2023/9964)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2816",
+  "hvor": "kant kilde-kgl-res-2024-08-29|henviser_til|lov-husdyrbrugloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Resolutionen af 29. august 2024 nævner miljøregulering af husdyrbrug, ikke husdyrbrugloven.",
+  "mangler": "Resolutionens henvisning til husdyrbrugloven ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "sager vedrørende implementering af vandrammedirektivet samt sager vedrørende miljøregulering af husdyrbrug"
+   }
+  ],
+  "grunde": [
+   "Kun 'miljøregulering af husdyrbrug' er vist; ingen henvisning til husdyrbrugloven."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2888",
+  "hvor": "kant sty-naevnenes-hus|udsteder|kilde-pkn-afgoerelser",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "At sekretariatet står for offentliggørelsen er ikke vist: forretningsordenen lægger den hos nævnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0183",
+  "hvor": "kilde-sik-dk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Et fravær: hverken Erhvervsstyrelsens sider eller de nævnte bekendtgørelser siger noget om sitets hjemmel.",
+  "mangler": "At sik.dk ikke havde nogen selvstændig hjemmel står ingen steder",
+  "grunde": [
+   "Intet belæg vist for påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0184",
+  "hvor": "kilde-sik-dk.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sik.dk er lukket, og adressen /node/987 viser nu en side hos Erhvervsstyrelsen uden disse oplysninger.",
+  "mangler": "Underdomænet pp.sik.dk, /node/<id>-adresser og filstien ses ikke",
+  "grunde": [
+   "Intet belæg vist for påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0213",
+  "hvor": "min-groen-trepart.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "Ministeriet hedder siden 3/6/2026 Ministeriet for Natur og Dyrevelfærd; forsiden på mgtp.dk viser det nye navn.",
+  "begrundelse": "Adressen pegede på lex.dk, et opslagsværk. Ministeriets eget domæne er mgtp.dk.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0214",
+  "hvor": "min-groen-trepart.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Feltet var tomt.",
+  "tredje_citat": "Ministeriet for Natur og Dyrevelfærd blev oprettet 3. juni 2026 || CVR-nr: 45 06 70 09 (https://mgtp.dk/ministeriet/organisationen)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0215",
+  "hvor": "min-indenrigs-og-bolig.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BEK 15/2023 viser kun, at ministeriet blev nedlagt; ingen åbnet side daterer oprettelsen.",
+  "mangler": "Ministeriets oprettelse ved kongelig resolution 21/1/2021 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/15",
+    "citat": "§ 3. Det hidtidige Indenrigs- og Boligministerium nedlægges, og de til dette ministerium hørende forretninger overføres til Sundhedsministeriet"
+   }
+  ],
+  "grunde": [
+   "Kun nedlæggelsen er vist; oprettelsen ved kgl. res. 21/1/2021 mangler, og ingen anden kilde er søgt."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0216",
+  "hvor": "min-indenrigs-og-bolig.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen på im.dk viderestiller til oim.dk og findes ikke længere. Ministeriet blev nedlagt i 2022.",
+  "grunde": [
+   "Adressen viderestiller og findes ikke længere."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0288",
+  "hvor": "naevn-planklagenaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "https://pkn.naevneneshus.dk/nyhed/35ec8b50-eb7c-409e-bfc9-4fac958f6875 || https://pkn.naevneneshus.dk/afgoerelse/d61825d3-becf-4cd6-9a21-2a0bd0200bb9 (https://pkn.naevneneshus.dk/sitemap.xml)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0289",
+  "hvor": "naevn-planklagenaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Eksemplerne er skiftet til numre, siderne viser. Det trecifrede NMK-format manglede. 'Nr. 53 af 22/6/2026' er ikke vist og taget ud.",
+  "grunde": [
+   "At 'Planklagenævnet orienterer' nummereres fortløbende vises ikke; kun en oversigt og PKNO-numre, uden at PKNO knyttes til serien."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-0292",
+  "hvor": "naevn-procesbevillingsnaevnet.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "domstol.dk afviser hentning, og adressen kan derfor ikke ses.",
+  "grunde": [
+   "domstol.dk afviser hentning; intet belæg at bedømme."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0294",
+  "hvor": "naevn-procesbevillingsnaevnet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nævnets egne sider på domstol.dk afviser hentning; ingen identifikator er set andre steder.",
+  "grunde": [
+   "domstol.dk afviser hentning; intet belæg at bedømme."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0296",
+  "hvor": "naevn-procesbevillingsnaevnet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sagstallet og årsberetningerne 2007-2024 står kun på domstol.dk, som afviser hentning.",
+  "grunde": [
+   "domstol.dk afviser hentning; intet belæg at bedømme."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0318",
+  "hvor": "org-build-aau.tidligere_navne[Statens Byggeforskningsinstitut (SBi)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BUILD's sider og publikationen fra 2019 viser navnet SBi, men ingen af de nævnte år.",
+  "mangler": "Instituttets start i 1947, fusionen 2007 og flytningen 2012 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Statens Byggeforskningsinstitut (SBi) har i mange år leveret forskningsbaseret myndighedsbetjening"
+   }
+  ],
+  "grunde": [
+   "Navnet SBi er vist, men hverken 1947, fusionen 2007 eller flytningen 2012."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0319",
+  "hvor": "org-build-aau.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "BUILD's sider og publikationen fra 2019 viser navnet SBi, men ingen af de nævnte år.",
+  "mangler": "Grundlæggelsen i 1947 og fusionen med AAU 1/1/2007 ses ikke",
+  "belaeg": [
+   {
+    "url": "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+    "citat": "Statens Byggeforskningsinstitut (SBi) har i mange år leveret forskningsbaseret myndighedsbetjening"
+   }
+  ],
+  "grunde": [
+   "Grundlæggelsen 1947, status som sektorforskningsinstitut og fusionen med AAU 1/1/2007 er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0320",
+  "hvor": "org-build-aau.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Intet viser, at forskningsrapporter er vejledende; bindende sat til ukendt.",
+  "tredje_citat": "Rapport: SBi 2018:07 Private solcelleanlæg i Danmark: Hvem har købt? Og under hvilke forhold? (2018) (https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0379",
+  "hvor": "org-tekniq.tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vedtægterne viser kun, at navnet i dag er et binavn; fusionen og året står ikke der.",
+  "mangler": "At navnet blev brugt til 2019, hvor fusionen skete, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.tekniq.dk/media/tvfpo453/tekniq-arbejdsgivernes-vedtaegter.pdf",
+    "citat": "Foreningens binavne er Arbejdsgiverne, Dansk Smedemesterforening, DS Håndværk & Industri, TEKNIQ Installatørernes Organisation,"
+   }
+  ],
+  "grunde": [
+   "Navnet er vist som binavn; brug indtil 2019 og fusionen er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0380",
+  "hvor": "org-tekniq.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken TEKNIQs sider om autorisation, el-sikkerhed og organisationen eller vedtægterne kalder noget branchevejledning eller siger, om det er bindende.",
+  "mangler": "Typen branchevejledning og at den er vejledende ses ikke for TEKNIQ",
+  "grunde": [
+   "Intet belæg vist for påstanden."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0443",
+  "hvor": "std-ds-418.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens side har ingen synlig tekst ved hentning, så adressens indhold kan ikke ses.",
+  "grunde": [
+   "Siden kunne ikke læses; intet viser adressens indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0444",
+  "hvor": "std-ds-418.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens sider har ingen synlig tekst, og DS' øvrige side viser ikke oplysningerne samlet.",
+  "mangler": "Varenummer, udgivelsesdato, status og udvalg for standarden ses ikke",
+  "grunde": [
+   "Intet belæg for varenummer, udgivelse, status eller udvalg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0447",
+  "hvor": "std-ds-432.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens side har ingen synlig tekst ved hentning, så adressens indhold kan ikke ses.",
+  "grunde": [
+   "Siden kunne ikke læses; intet viser adressens indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0448",
+  "hvor": "std-ds-432.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens sider har ingen synlig tekst, og DS' øvrige side viser ikke oplysningerne samlet.",
+  "mangler": "Varenummer, udgivelsesdato, status og udvalg for standarden ses ikke",
+  "grunde": [
+   "Intet belæg for varenummer, udgivelse, status eller udvalg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0450",
+  "hvor": "std-ds-439.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens side har ingen synlig tekst ved hentning, så adressens indhold kan ikke ses.",
+  "grunde": [
+   "Siden kunne ikke læses; intet viser adressens indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0451",
+  "hvor": "std-ds-439.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens sider har ingen synlig tekst, og DS' øvrige side viser ikke oplysningerne samlet.",
+  "mangler": "Varenummer, udgivelsesdato, status og udvalg for standarden ses ikke",
+  "grunde": [
+   "Intet belæg for varenummer, udgivelse, status eller udvalg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0453",
+  "hvor": "std-ds-469.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens side har ingen synlig tekst ved hentning, så adressens indhold kan ikke ses.",
+  "grunde": [
+   "Siden kunne ikke læses; intet viser adressens indhold."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0454",
+  "hvor": "std-ds-469.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Webshoppens sider har ingen synlig tekst, og DS' øvrige side viser ikke oplysningerne samlet.",
+  "mangler": "Varenummer, udgivelsesdato, status og udvalg for standarden ses ikke",
+  "grunde": [
+   "Intet belæg for varenummer, udgivelse, status eller udvalg."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0479",
+  "hvor": "sty-by-og-landskabsstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Amterne og beslutningen i juni 2010 er ikke vist og taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0508",
+  "hvor": "sty-groen-arealomlaegning-og-vandmiljoe.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0517",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Løbende' er ikke vist. Fusionen i 2010 og datoen 24/9/2025 er ikke vist og taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0519",
+  "hvor": "sty-kort-og-matrikelstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Sammenlægningen 1/1/1989 er ikke vist og taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0523",
+  "hvor": "sty-kort-og-matrikelstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0526",
+  "hvor": "sty-kulturarvsstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Oprettelsesåret og museumsnævnet var en slutning og er taget ud.",
+  "tredje_citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen 2010 2010-12-12 2010-12-17 2024-12-31 Historic 1442 || Per Stig Møller Katrine Tarp Kulturministeriet",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0546",
+  "hvor": "sty-miljoestyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Kystdirektoratets tidligere CVR-nummer er ikke vist og taget ud; bemærkningen om filnavne er fjernet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0550",
+  "hvor": "sty-naturstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Oprettelsen 1/1/2011 og opgavebekendtgørelsen manglede; 'administrativt oprettet' er ikke vist.",
+  "tredje_citat": "BEK H#LOKDOK04 B B20200026905 CK002080 209708 Bekendtgørelse om henlæggelse af opgaver og beføjelser til Naturstyrelsen, herunder Kystdirektoratet 2020 2020-03-06 2020-03-26 2026-06-23 Valid 269",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2860",
+  "hvor": "kant min-miljoe|ressortansvar|sty-planstyrelsen",
+  "felt": "kant:ressortansvar",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun at Planstyrelsen udsendte afgørelser fra 1986 til oktober 1992 er vist.",
+  "mangler": "Planstyrelsens oprettelse, nedlæggelsen i 1992 og Landsplanafdelingens flytning ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/Media/637905387496454349/vejledning_kommuneplan08.pdf",
+    "citat": "afgørelser og vejledende udtalelser fra Planstyrelsen (udsendt fra 1986 til oktober 1992)"
+   }
+  ],
+  "grunde": [
+   "Kun at Planstyrelsen udsendte afgørelser 1986-1992; intet om Miljøministeriets ressortansvar."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0601",
+  "hvor": "tilsyn-forsyningstilsynet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Adressen afg.forsyningstilsynet.dk er taget ud: den står på forsiden kun som link, ikke i sidens tekst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0602",
+  "hvor": "tilsyn-forsyningstilsynet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "'Løbende' er ikke vist; taget ud. Siderne siger tilkendegivelser, ikke udtalelser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0607",
+  "hvor": "vejl-brs-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Et fravær: siderne siger, at vejledningerne uddyber bekendtgørelser, men intet om egen hjemmel.",
+  "mangler": "At vejledningerne ingen selvstændig hjemmel har, står ingen steder",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2020/vejledning-om-brandfarlige-og-brandbare-vasker/",
+    "citat": "Beredskabsstyrelsen har udgivet denne vejledning til forståelse og uddybelse af visse bestemmelser i bekendtgørelse 1639 af 6. december 2016"
+   }
+  ],
+  "grunde": [
+   "Vejledningerne uddyber bekendtgørelser, men ingen tekst siger, at de mangler selvstændig hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0613",
+  "hvor": "vejl-fob-myndighedsguiden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Bemærkningen om manglende VEJ-nummer er et fravær og taget ud.",
+  "tredje_citat": "Overblik findes i to hovedformer: Generelle forvaltningsretlige emner Juridiske problemstillinger på specifikke sagsområder (https://www.ombudsmanden.dk/find-viden/myndighedsguiden)",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0620",
+  "hvor": "vejl-lokalplanlaegning.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "'Ikke opdateret siden 2009' er et fravær; erstattet af udsendelsesdatoen.",
+  "grunde": [
+   "\"Udsendt 28/9/2009\" står ikke på siden: 28/9/2009 er dokumentets dato, og Retsinformation viser 26/11/2009 som offentliggørelse. Teksten siger kun, at redaktionen er afsluttet 18/6/2009, og at vejledningen udsendes elektronisk."
+  ],
+  "tredje_citat": "Vejledning om lokalplanlægning 2009 2009-09-28 2009-11-26 2017-08-22 Valid 9922 Retsinformation 2009-11-26",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0625",
+  "hvor": "vejl-nationale-interesser.tidligere_navne[Oversigt over statslige interesser i kommuneplanlægningen]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Planloven fra 2009 viser navnet, men intet viser, hvilke udgaver der brugte det, eller skiftet i 2017.",
+  "mangler": "At 2017-udgaven bar det gamle navn, ses ikke",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2009/937",
+    "citat": "Miljøministeren offentliggør hvert fjerde år en oversigt over statslige interesser i kommuneplanlægningen"
+   }
+  ],
+  "grunde": [
+   "Navnet ses i planloven 2009, men ikke at 2017-udgaven bar det."
+  ],
+  "handling": "uaendret"
+ }
+]

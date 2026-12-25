@@ -1,0 +1,237 @@
+{
+ "omraade": "audit18-sandsynlig-22",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-ladestandere",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2010-31",
+   "beskrivelse": "Ladestanderbekendtgørelsen (BEK nr. 181 af 05/03/2020) gennemfører dele af direktiv 2018/844/EU, som ændrer direktiv 2010/31/EU om bygningers energimæssige ydeevne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelse om forberedelse til og etablering af ladestandere i forbindelse med bygninger (ladestanderbekendtgørelsen)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/181",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2018/844/EU af 30. maj 2018 om ændring af direktiv 2010/31/EU om bygningers energimæssige ydeevne og direktiv 2012/27/EU om energieffektivitet"
+    }
+   ]
+  },
+  {
+   "from": "sty-social-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-christiania-aftaler",
+   "beskrivelse": "Social- og Boligstyrelsen offentliggør aftalerne på sbst.dk og administrerer aftalen mellem fonden og staten.",
+   "belaeg": [
+    {
+     "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+     "citat": "Aftalerne mellem staten og Christiania | Social- og Boligstyrelsen"
+    },
+    {
+     "url": "https://www.sbst.dk/bolig/christiania/aftalerne-mellem-staten-og-christiania",
+     "citat": "Her kan du læse mere om de aftaler, der er indgået mellem staten og Christiania."
+    },
+    {
+     "url": "https://www.sbst.dk/bolig/christiania/statens-opgaver",
+     "citat": "Social- og Boligstyrelsen er grundejer og udlejer og administrerer aftalen mellem Fonden og staten."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-andelsbolig-oplysningspligt",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 336 af 20/03/2025 er udstedt i medfør af § 6, stk. 2 og 4, 1. pkt., og § 6 c, stk. 4, i lov om andelsboligforeninger og andre boligfællesskaber, jf. LBK nr. 1281 af 28/08/2020, og § 3 a i lov om Danmarks Statistik, jf. LBK nr. 610 af 30/05/2018.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+     "citat": "Bekendtgørelse om oplysningspligt ved salg af andelsboliger mv. samt om bestyrelsens pligt til at fremlægge skema over centrale nøgleoplysninger 2025 2025-03-20 2025-04-02 2025-04-03 Valid 336"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/336",
+     "citat": "I medfør af § 6, stk. 2 og 4, 1. pkt., og § 6 c, stk. 4, i lov om andelsboligforeninger og andre boligfællesskaber, jf. lovbekendtgørelse nr. 1281 af 28. august 2020, og § 3 a i lov om Danmarks Statistik, jf. lovbekendtgørelse nr. 610 af 30. maj 2018"
+    }
+   ]
+  },
+  {
+   "id": "bek-anmeldelse-ulykker-arbejdsskade",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/564",
+     "citat": "Bekendtgørelse om anmeldelse af ulykker efter arbejdsskadesikringsloven I medfør af § 35, stk. 2-4, i lov om arbejdsskadesikring"
+    }
+   ]
+  },
+  {
+   "id": "bek-co2-kvoter",
+   "felt": "hjemmel",
+   "tekst": "Lov nr. 1767 af 28. december 2023 om CO2-kvoter § 21, stk. 1, nr. 1-4, og stk. 3, og § 26, stk. 4, efter bemyndigelse i § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser (BEK nr. 1453 af 01/12/2025).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "Bekendtgørelse om CO2-kvoter m.v. 2025 2025-12-01 2025-12-02 2025-12-03 Valid 1453"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1453",
+     "citat": "I medfør af § 21, stk. 1, nr. 1-4, og stk. 3, og § 26, stk. 4, i lov nr. 1767 af 28. december 2023 om CO 2 -kvoter fastsættes efter bemyndigelse i henhold til § 4, stk. 1, nr. 9, i bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser"
+    }
+   ]
+  },
+  {
+   "id": "bv-build-anvisning-213",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "anvisning/beregningsmetode",
+     "bindende": "bindende",
+     "note": "BR18 § 251, stk. 1: eftervisning af energirammen skal ske på grundlag af SBi-anvisning 213."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/tekniske-bestemmelser/11/krav/251_256/",
+     "citat": "§ 251 Bygninger skal projekteres, udføres, ombygges og vedligeholdes, så energibehovet ved beregning ikke overstiger energirammen, der omfatter bygningens samlede behov for tilført energi til opvarmning, ventilation, køling, varmt brugsvand og belysning. Tilført energi fra forskellige energiforsyningsformer sammenvejes ved brug af energifaktorerne i §§ 252 og 253. Eftervisning skal ske på grundlag af SBi-anvisning 213 Bygningers energibehov."
+    },
+    {
+     "url": "https://www.anvisninger.dk/sbi/213",
+     "citat": "SBi-anvisning 213, Bygningers energibehov, beskriver den beregningsmetode, som energibestemmelserne i Bygningsreglement 2018 henviser til."
+    }
+   ]
+  },
+  {
+   "id": "bv-videncentret-selektiv-nedrivning",
+   "felt": "opdatering",
+   "frekvens": "Vejledningen er udgivet i 2026.",
+   "versionshistorik": "Udgave fra 2026 (Værdibyg Vejledning 56).",
+   "belaeg": [
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Værdibyg Vejledning 56 Selektiv nedrivning Denne vejledning er udarbejdet og udgivet af brancheinitiativet Værdibyg"
+    },
+    {
+     "url": "https://gi.dk/media/yrocfpdp/verdibyg_selektivnedrivning.pdf",
+     "citat": "Tak til Martine Dreyer Broen fra Miljøstyrelsen. København, 2026"
+    }
+   ]
+  },
+  {
+   "id": "eu-acer",
+   "felt": "licens",
+   "tekst": "ACER's monitoreringsrapport om brint 2026 og ACER's REMIT-vejledning (6.1. udgave, 2024) er mærket 'Reproduction is authorised provided the source is acknowledged' (gengivelse er tilladt med kildeangivelse); brintrapporten anfører desuden, at den er ophavsretligt beskyttet.",
+   "belaeg": [
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-European-hydrogen-markets.pdf",
+     "citat": "This publication of the European Union Agency for the Cooperation of Energy Regulators is protected by copyright."
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications/ACER-2026-Monitoring-Report-European-hydrogen-markets.pdf",
+     "citat": "© European Union Agency for the Cooperation of Energy Regulators Reproduction is authorised provided the source is acknowledged."
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+     "citat": "on the application of Regulation (EU) No 1227/2011 of the European Parliament and of the Council of 25 October 2011 on wholesale energy market integrity and transparency 6.1st Edition 18 December 2024"
+    },
+    {
+     "url": "https://www.acer.europa.eu/sites/default/files/documents/Other%20Documents/6.1st_Edition_ACER_Guidance.pdf",
+     "citat": "© European Union Agency for the Cooperation of Energy Regulators Reproduction is authorised provided the source is acknowledged."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2024-1711",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende",
+     "note": "rettet til medlemsstaterne"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+     "citat": "Directive (EU) 2024/1711 of the European Parliament and of the Council of 13 June 2024 amending Directives (EU) 2018/2001 and (EU) 2019/944"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2024/1711/oj",
+     "citat": "This Directive is addressed to the Member States."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:12016E288",
+     "citat": "Et direktiv er med hensyn til det tilsigtede mål bindende for enhver medlemsstat, som det rettes til, men overlader det til de nationale myndigheder at bestemme form og midler for gennemførelsen."
+    }
+   ]
+  },
+  {
+   "id": "fond-blandede-byer",
+   "felt": "opdatering",
+   "frekvens": "Landsbyggefondens årsberetninger, der omtaler puljerne under fonden, findes for 2022, 2023, 2024 og 2025.",
+   "versionshistorik": "Årsberetninger 2022-2025; tilsagn om grundkøbslån kan gives i årene 2022-2031.",
+   "belaeg": [
+    {
+     "url": "https://lbf.dk/om-landsbyggefonden/aarsberetninger",
+     "citat": "Her finder du en oversigt over Landsbyggefondens årsberetninger Årsberetninger 2025 Årsberetning 2025 2024 Årsberetning 2024 2023 Årsberetning 2023 2022 Årsberetning 2022"
+    },
+    {
+     "url": "https://lbf.dk/media/h2odlekc/lbf_aarsberetning-2025.pdf",
+     "citat": "Gennem puljerne under Grøn Boligaftale 2020 og Fonden for blandede byer 2022 er der ydet støtte til udvikling, afprøvning og implementering af nye miljø- og klimavenlige løsninger."
+    },
+    {
+     "url": "https://lbf.dk/media/nrsn0nwi/lbf_aarsberetning24.pdf",
+     "citat": "Landsbyggefonden administrerer en række puljer under ’Fonden for blandede byer’."
+    },
+    {
+     "url": "https://lbf.dk/media/5pierpam/lbf_aarsberetning23.pdf",
+     "citat": "Landsbyggefonden administrerer en række puljer under ’Fonden for blandede byer’."
+    },
+    {
+     "url": "https://lbf.dk/media/zihlketk/lbf-arsberetning-2022.pdf",
+     "citat": "Ændring af Almenboligloven i 2022 indebærer overførsel af midler fra Nybyggerifonden til ny lovbestemt konto, Fonden for blandede byer. Midlerne indgår i Finansloven og kan anvendes i flere forskellige puljer."
+    },
+    {
+     "url": "https://lbf.dk/puljer/tilsagn-om-grundkoebslaan-til-etablering-almene-boliger",
+     "citat": "I forbindelse med etableringen af Fonden for blandede byer, har Landsbyggefonden fået mulighed for at give tilsagn om grundkøbslån i årene 2022-2031."
+    }
+   ]
+  },
+  {
+   "id": "kilde-curia",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "dom/kendelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "forslag til afgørelse (generaladvokat)",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+     "citat": "Brugerne kan ved hjælp af den opdaterede søgemaskine finde alt fra domme, forslag til afgørelse og kendelser til processkrifter, sagsresuméer og pressemeddelelser."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-08/rdp-cour-da.pdf",
+     "citat": "Artikel 91 Dommes og kendelsers retskraft 1. En dom har retskraft fra den dag, den er afsagt. 2. En kendelse har retskraft fra den dag, den er forkyndt."
+    },
+    {
+     "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260129da.pdf",
+     "citat": "Generaladvokatens forslag til afgørelse er ikke bindende for Domstolen."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Navnet på noden bek-co2-kvoter nævner BEK 1386/2024 som gældende med ændring; BEK 1453/2025 § 40, stk. 3, ophæver BEK 1386."
+}

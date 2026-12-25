@@ -1,0 +1,60 @@
+{
+ "omraade": "audit18-afventer-03",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "bek-husdyrgodkendelse",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/245449",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/245449",
+     "citat": "BEK nr 1089 af 16/10/2024 (Gældende) Bekendtgørelse om godkendelse og tilladelse m.v. af husdyrbrug Ministerium: Ministeriet for Natur og Dyrevelfærd"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2023-1791",
+   "felt": "identifikatorer",
+   "eli": "https://eur-lex.europa.eu/eli/dir/2023/1791/oj",
+   "celex": "32023L1791",
+   "andet": "Vedtaget 13/9/2023 og offentliggjort i EUT 20/9/2023. Gennemførelsesfristen for hovedparten af bestemmelserne var 11/10/2025. Artikel 13-20 og bilag II, VIII, IX, XII, XIII og XIV anvendes fra 12/10/2025. Direktivet ophæver 2012/27/EU med virkning fra 12/10/2025.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/en/publication-detail/-/publication/0e432499-5752-11ee-9220-01aa75ed71a1/language-en",
+     "citat": "CELEX : 32023L1791 ELI : dir/2023/1791/oj OJ : JOL_2023_231_R_0001"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/0e432499-5752-11ee-9220-01aa75ed71a1.0006.03/DOC_1",
+     "citat": "20.9.2023 EN Official Journal of the European Union L 231/1 DIRECTIVE (EU) 2023/1791 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 September 2023 on energy efficiency"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/0e432499-5752-11ee-9220-01aa75ed71a1.0006.03/DOC_1",
+     "citat": "Article 36 Transposition 1. Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Articles 1, 2 and 3, Article 4(1) to (4), Article 4(5), first, second, fourth, fifth and sixth subparagraphs, Article 4(6) and (7), Articles 5 to 11, Article 12(2) to (5), Articles 21 to 25, Article 26(1), (2) and (4) to (14), Article 27, Article 28(1) to (5), Articles 29 to 32 and Annexes I, III to VII, X, XI and XV by 11 October 2025."
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/0e432499-5752-11ee-9220-01aa75ed71a1.0006.03/DOC_1",
+     "citat": "Directive 2012/27/EU, as amended by the acts listed in Part A of Annex XVI is repealed with effect from 12 October 2025"
+    },
+    {
+     "url": "http://publications.europa.eu/resource/cellar/0e432499-5752-11ee-9220-01aa75ed71a1.0006.03/DOC_1",
+     "citat": "Articles 13, 14, 15, 16, 17, 18, 19 and 20 and Annexes II, VIII, IX, XII, XIII and XIV shall apply from 12 October 2025."
+    }
+   ]
+  },
+  {
+   "id": "org-sund-og-baelt-holding",
+   "felt": "identifikatorer",
+   "andet": "CVR-nummer 15694688 og EAN-nummer 5790002111037.",
+   "belaeg": [
+    {
+     "url": "https://sundogbaelt.dk/kontakt-os/",
+     "citat": "Sund & Bælt Holding A/S Vester Søgade 10 1601 København V E-mail: info@sbf.dk CVR 15694688 EAN 5790002111037"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "eu-dir-2023-1791 har også ?locale=fr i nodens egen adresse. Ansøgningsskemaet fra Energistyrelsen viser et API, men værdien API står ikke i adgangsfeltet."
+}

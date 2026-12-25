@@ -1,0 +1,392 @@
+[
+ {
+  "id": "a18-3045",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|udsteder|kilde-cpr-orienteringsbreve",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1251",
+  "hvor": "kilde-dkpto-tidender.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0127",
+  "hvor": "kilde-ds-webshop.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'Ikke angivet' og 'hvor langt tilbage det går, er ukendt' (arbejdsbemærkninger om fravær, som ingen side udsiger)."
+ },
+ {
+  "id": "a18-2250",
+  "hvor": "org-nationalmuseet.url",
+  "udfald": "rettet",
+  "begrundelse": "natmus.dk henviser til det nye websted www.nationalmuseet.dk."
+ },
+ {
+  "id": "a18-2578",
+  "hvor": "org-pakkerejse-ankenaevnet.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0712",
+  "hvor": "org-patienterstatningen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: '(listen vises først, når siden åbnes i en browser)', en arbejdsbemærkning uden belæg."
+ },
+ {
+  "id": "a18-3124",
+  "hvor": "kant min-kultur|klageinstans|org-rigsarkivet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2182",
+  "hvor": "org-soroe-akademis-skole.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2270",
+  "hvor": "org-team-danmark.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2775",
+  "hvor": "org-trafikselskaber.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "At trafikselskaberne udsteder dokumenter af typerne takster/billetteringssystemer og kontrolafgift/ekspeditionsgebyr (kilderne viser opgaver og beføjelser, ikke dokumenttyper).",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/537",
+   "https://www.retsinformation.dk/eli/lta/2026/955"
+  ],
+  "begrundelse": "Lov og standardvedtægt viser, at selskaberne fastsætter og beslutter takster og kontrolafgift, men nævner ingen dokumenttype.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/537",
+    "citat": "§ 29. Et trafikselskab kan fastsætte kontrolafgift og ekspeditionsgebyr for passagerer, der ikke foreviser gyldig rejsehjemmel (billet eller kort)."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/955",
+    "citat": "4. takster og billetteringssystemer for den trafik, der varetages af selskabet, herunder kontrolafgift"
+   }
+  ]
+ },
+ {
+  "id": "a18-0387",
+  "hvor": "plan-affaldsplan.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0393",
+  "hvor": "plan-jordforurening-indsatsplaner.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er de regionale indsatsplaners egen; den registrerede er kun Region Nordjyllands oversigt.",
+  "soegt": [
+   "https://rn.dk/da/Miljoe-Mobilitet-Uddannelse/Jord-og-Vand/Strategier-og-planer",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/drikkevand-og-grundvand/grundvandsbeskyttelse/indsatsplanlaegning",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Siden viser kun Region Nordjyllands planer. Ingen fælles side for regionerne fundet."
+ },
+ {
+  "id": "a18-0407",
+  "hvor": "plan-raastofplan.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1600",
+  "hvor": "raad-aeldreraad.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er ældrerådenes egen.",
+  "soegt": [
+   "https://www.borger.dk/aeldre/raad-og-tilsyn-paa-aeldreomraadet",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Borger.dk er en generel borgerside, ikke ældrerådenes egen. Ældrerådene er kommunale; ingen fælles egen side fundet."
+ },
+ {
+  "id": "a18-1630",
+  "hvor": "raad-aldersvenligt-danmark.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'ikke ved lov', et fravær som ingen side udsiger."
+ },
+ {
+  "id": "a18-2086",
+  "hvor": "raad-cybersikkerhedsraadet.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: '(ikke ved lov)', et fravær som siden ikke udsiger."
+ },
+ {
+  "id": "a18-1897",
+  "hvor": "raad-danmarks-erhvervsfremmebestyrelse.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0800",
+  "hvor": "raad-det-centrale-handicapraad.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: at årsberetningerne hentes som PDF; kun en årsrapport er åbnet som PDF."
+ },
+ {
+  "id": "a18-2122",
+  "hvor": "raad-det-nationale-integrationsraad.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0868",
+  "hvor": "raad-det-veterinaere-sundhedsraad.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1615",
+  "hvor": "raad-folkeoplysningsudvalg.dokumenttyper",
+  "udfald": "ikke-fundet",
+  "mangler": "En udtalelse (eller anden dokumenttype) fra folkeoplysningsudvalget til kommunalbestyrelsen.",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2018/1115",
+   "https://www.retsinformation.dk/eli/lta/2026/776"
+  ],
+  "begrundelse": "Loven siger, at virksomheden inddrages ved udvalget før politik, budget og tilskudsregler; hverken udtalelse eller et andet dokument nævnes.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/1115",
+    "citat": "§ 35. Kommunalbestyrelsen skal sikre, at den folkeoplysende virksomhed i kommunen inddrages ved det i stk. 2 nævnte udvalg i alle sammenhænge af generel betydning for denne virksomhed"
+   }
+  ]
+ },
+ {
+  "id": "a18-2020",
+  "hvor": "raad-havnaturfondens-raadgivende-udvalg.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er det rådgivende udvalgs egen.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mst.dk/erhverv/kyster-og-klimatilpasning/kystzonen/klitfredning",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Ministeriets fælles oversigt over råd og udvalg; ingen egen udvalgsside fundet."
+ },
+ {
+  "id": "a18-2027",
+  "hvor": "raad-kemikalieforum.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er Kemikalieforums egen.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mim.dk/miljoe/drikkevand-og-kemi/kemikalier",
+   "https://mim.dk/media/5tulcckf/forretningsorden-kemikalieforum-sept-2023.docx",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Kun ministeriets oversigts- og emnesider omtaler forummet."
+ },
+ {
+  "id": "a18-1100",
+  "hvor": "raad-kirkegaardsbestyrelser.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1595",
+  "hvor": "raad-kommunale-handicapraad.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er de kommunale handicapråds egen.",
+  "soegt": [
+   "https://dch.dk/kommunale-handicapraad",
+   "https://www.borger.dk/handicap/Rettigheder-raad-og-organisationer-for-personer-med-handicap",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Begge sider omtaler rådene; ingen er deres egen."
+ },
+ {
+  "id": "a18-2038",
+  "hvor": "raad-kosmetikraadet.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er Kosmetikrådets egen.",
+  "soegt": [
+   "https://mst.dk/erhverv/sikker-kemi/kemikalier/forskning-og-kortlaegning/videncentre-og-raad-paa-kemikalieomraadet",
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Fælles side om videncentre og råd; ingen egen side fundet."
+ },
+ {
+  "id": "a18-1945",
+  "hvor": "raad-loenningsraadet.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er Lønningsrådets egen.",
+  "soegt": [
+   "https://medst.dk/publikationer/2023/juli/loenningsraadet-2023/",
+   "https://medst.dk/media/qxudqghz/publikation-om-loenningsraadet-maj-2023.pdf",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Siden er en publikationsside om rådet, ikke rådets egen side."
+ },
+ {
+  "id": "a18-2032",
+  "hvor": "raad-miljoeskadeudvalget.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er Miljøskadeudvalgets egen.",
+  "soegt": [
+   "https://mim.dk/om-ministeriet/raad-og-udvalg",
+   "https://mst.dk/om-miljoestyrelsen/lovstof/miljoeskader",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Ministeriets fælles oversigt over råd og udvalg; ingen egen udvalgsside fundet."
+ },
+ {
+  "id": "a18-1121",
+  "hvor": "raad-raadgivende-udvalg-trossamfund.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er udvalgets egen.",
+  "soegt": [
+   "https://blkm.dk/arbejdsomraader/andre-trossamfund/anerkendelse-som-trossamfund-og-menigheder",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Ministeriets vejledningsside om anerkendelse; ingen henvisning til en egen udvalgsside."
+ },
+ {
+  "id": "a18-1605",
+  "hvor": "raad-skolebestyrelser.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En side, der er skolebestyrelsernes egen.",
+  "soegt": [
+   "https://uvm.dk/grundskole/folkeskolen/organisering-og-ledelse/skolens-ledelse/skolebestyrelsen/",
+   "WebSearch ikke til rådighed (turens budget var brugt op)"
+  ],
+  "begrundelse": "Ministeriets emneside; skolebestyrelserne er lokale organer uden en fælles egen side."
+ },
+ {
+  "id": "a18-1821",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2060",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2195",
+  "hvor": "raad-unesco-nationalkommissionen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1830",
+  "hvor": "raad-videnskabelige-arbejdsmiljoeforskningsudvalg.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0435",
+  "hvor": "reg-lbf-regulativer.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'uden numre', som siden ikke siger."
+ },
+ {
+  "id": "a18-0441",
+  "hvor": "std-dansk-standard.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'Ikke angivet' og 'hvor langt tilbage det går, er ukendt' (arbejdsbemærkninger om fravær, som ingen side udsiger)."
+ },
+ {
+  "id": "a18-0445",
+  "hvor": "std-ds-418.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Udgavehistorikken før 2011 (5. udgave 1986 og fire tillæg), udgivelsesdatoen, Ret.1:2026 og et ord for hyppighed.",
+  "soegt": [
+   "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+   "https://www.ds.dk/da/nyhedsarkiv/2026/06/det-betyder-den-nye-ds-418-2026-for-beregning-af-bygningers-varmetab",
+   "https://webshop.ds.dk/standard/M379300/ds-418-2026 (tom side i kopien, ikke hentet igen)"
+  ],
+  "begrundelse": "Dansk Standards nyheder viser kun revisionen i 2026, den første siden 2011.",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/nyhedsarkiv/2026/04/central-dansk-standard-for-beregning-af-varmetab-er-nu-udkommet-i-revideret-version",
+    "citat": "Den danske standard DS 418, Beregning af bygningers varmetab, er netop udkommet i en opdateret version for første gang siden 2011."
+   }
+  ]
+ },
+ {
+  "id": "a18-0456",
+  "hvor": "std-ds-en-1717.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Udgaverne fra 2001 og 2002 (2. udgave, IDT EN 1717:2000) og at hyppigheden følger CEN-revisioner.",
+  "soegt": [
+   "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+   "https://www.ds.dk/da/standarder-fns-verdensmaal/sikring-af-drikkevand"
+  ],
+  "begrundelse": "Dansk Standard viser 2025-udgaven (tilbagetrukket) og 2025+A1:2026. De øvrige kilder er private forhandlere og tæller ikke.",
+  "belaeg": [
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS/EN 1717:2025+A1:2026"
+   },
+   {
+    "url": "https://www.ds.dk/da/ydelser/pakker-og-haandboeger/vvs-pakken",
+    "citat": "DS/EN 1717:2025 (Tilbagetrukket)"
+   }
+  ]
+ },
+ {
+  "id": "a18-0462",
+  "hvor": "std-ds-en-iso-iec-17024.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden blokeret: iso.org afviste værktøjet (ukendt) på begge adresser; der er ingen kopi, og citatet skal stå på iso.org selv."
+ },
+ {
+  "id": "a18-0464",
+  "hvor": "std-ds-standarder-br18.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden blokeret: webshop.ds.dk gav ukendt (tom side eller robotkontrol), og citatet skal stå på dette domæne."
+ },
+ {
+  "id": "a18-3046",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|tilsyn|sty-danmarks-statistik",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0494",
+  "hvor": "sty-dataforsyning-og-infrastruktur.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Siden mangler: begge sider på klimadatastyrelsen.dk fra registret findes ikke længere (død). Styrelsen er omdøbt, og intet andet officielt sted viser dens egen side."
+ },
+ {
+  "id": "a18-2961",
+  "hvor": "kant sty-digitaliseringsstyrelsen|tilsyn|org-teleudbydere",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1042",
+  "hvor": "sty-familieretshuset.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0948",
+  "hvor": "sty-forligsinstitutionen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Siden siger intet om bindende virkning ('vejledende' ændret til ukendt). Taget ud: bemærkningen om 'Meddelelser (ikke gennemgået)'."
+ },
+ {
+  "id": "a18-0771",
+  "hvor": "sty-hjemrejsestyrelsen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0652",
+  "hvor": "sty-motorstyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: 'Seneste sete', en arbejdsbemærkning; ingen side viser, at nyheden er den seneste."
+ },
+ {
+  "id": "a18-0993",
+  "hvor": "sty-patent-og-varemaerkestyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: at de to nyheder er de seneste; det viser ingen side."
+ },
+ {
+  "id": "a18-3086",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|klageinstans|sty-rigsombudsmanden-paa-faeroeerne",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0645",
+  "hvor": "sty-skattestyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Taget ud: bemærkningerne om browser og sitemap.xml, arbejdsnoter uden belæg."
+ }
+]

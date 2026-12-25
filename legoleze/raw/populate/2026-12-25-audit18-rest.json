@@ -1069,5 +1069,677 @@
   "hvor": "plan-natura2000-planer.note",
   "handling": "sidefund",
   "grund": "Noten siger \"Udsteder pr. 2026 er formentlig MNDV/SGAV\"; Miljøstyrelsen er nu ført som udgiver af planerne for 2022-27."
+ },
+ {
+  "id": "a18-0885",
+  "batch": "sandsynlig-15",
+  "hvor": "kilde-soefartsstyrelsen-regler.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Datoen 28/10/2026 er udstedelsesdatoen på enkelte bekendtgørelser på listen, ikke en oplysning om, hvornår eller hvor ofte siden opdateres. Feltets kerne, frekvensen, er ikke vist; det gamle »løbende« er blot taget ud. Forslag: find en side, der siger, hvor ofte reglerne opdateres; ellers er frekvensen ukendt."
+ },
+ {
+  "id": "a18-0222",
+  "batch": "sandsynlig-15",
+  "hvor": "min-miljoe-og-ligestilling.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "Vejledningen er udstedt af Miljøstyrelsen, ikke af ministeriet, som kun står ved journalnummeret. At ministeriet selv har udstedt vejledninger, er ikke vist; kun bekendtgørelsen er. Bekendtgørelser kan formentlig hæves alene, hvis vejledninger tages ud af listen efter en beslutning."
+ },
+ {
+  "id": "a18-0223",
+  "batch": "sandsynlig-15",
+  "hvor": "min-miljoe-og-ligestilling.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Kernen, at der ikke er kommet udgivelser under navnet efter 3/6/2026, er skåret væk, uden at en side modsiger den. Tilbage står én rapports dato og navneskiftet, som ikke er oplysninger om opdatering."
+ },
+ {
+  "id": "a18-0820",
+  "batch": "sandsynlig-15",
+  "hvor": "org-atp.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Hverken citat eller kontekst viser, at rapporterne under atp.dk/dokument/ er PDF-filer. Kan hæves, når en side viser, at rapporterne er PDF."
+ },
+ {
+  "id": "a18-0315",
+  "batch": "sandsynlig-15",
+  "hvor": "org-bfa-bygge-og-anlaeg.tidligere_navne[BAR Bygge & Anlæg (Branchearbejdsmiljørådet for bygge og anlæg)]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Ingen tekst siger, at BAR Bygge & Anlæg blev til BFA Bygge & Anlæg. Loven taler kun om rådene generelt og om videreførelse af aktiviteter. Rådets fulde navn ses heller ikke. Efterfølgeren er læserens egen slutning. Dublet af a18-0316 (kun store og små bogstaver er forskellige); de to bør slås sammen. Den gamle periode \"ca. 2019/2020\" ser forkert ud: loven, der erstattede rådene, trådte i kraft 1/1/2017."
+ },
+ {
+  "id": "a18-0316",
+  "batch": "sandsynlig-15",
+  "hvor": "org-bfa-bygge-og-anlaeg.tidligere_navne[BAR Bygge & Anlæg (Branchearbejdsmiljørådet for Bygge & Anlæg)]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Ingen tekst siger, at BAR Bygge & Anlæg blev til BFA Bygge & Anlæg. Loven taler kun om rådene generelt og om videreførelse af aktiviteter. Rådets fulde navn ses heller ikke. Efterfølgeren er læserens egen slutning. Dublet af a18-0315; de to bør slås sammen."
+ },
+ {
+  "id": "a18-0383",
+  "batch": "sandsynlig-15",
+  "hvor": "org-udbetaling-danmark.adgang",
+  "handling": "afvist-dommer",
+  "grund": "PDF-formatet vises ikke: adresserne og teksten nævner ikke PDF, og årsrapporterne 2015-2023 ses kun som linktekster. Kan hæves, når en side viser, at rapporterne er PDF."
+ },
+ {
+  "id": "a18-0385",
+  "batch": "sandsynlig-15",
+  "hvor": "org-udbetaling-danmark.baseline",
+  "handling": "afvist-dommer",
+  "grund": "Dagens ministerium (Beskæftigelses- og Ligestillingsministeriet) for Udbetaling Danmark vises ikke."
+ },
+ {
+  "id": "a18-0023",
+  "batch": "sandsynlig-16",
+  "hvor": "bek-faste-arbejdssteder.tidligere_navne[BEK nr. 96 af 13/02/2001 om faste arbejdssteders indretning]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Startåret er ikke vist: kopien af BEK 96/2001 har kun metadata og ingen ikrafttrædelse. Den gamle startdag 15/2 2001 er taget ud, uden at en side modsiger den. Slutdatoen 30/6/2023 er bevist (BEK 835/2023 § 69); kun startdagen mangler en kilde. Kilden, registeret har i dag (api/pdf/138215), er KEN 9423/2011 og ikke bekendtgørelsen, og adressen på at.dk er død."
+ },
+ {
+  "id": "a18-0030",
+  "batch": "sandsynlig-16",
+  "hvor": "bek-hvileperiode.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "Vejledende er skåret bort, uden at en side modsiger det. Arbejdstilsynets egen side, som posten henviser til, siger, at vejledninger ikke er bindende, og ligestiller At-meddelelser; Retsinformation fører dem som VEJ. \"Vejledende\" kan formentlig hæves med Arbejdstilsynets engelske side \"What is WEA Guidelines?\" som belæg."
+ },
+ {
+  "id": "a18-0064",
+  "batch": "sandsynlig-16",
+  "hvor": "dom-boligretten.baseline",
+  "handling": "afvist-dommer",
+  "grund": "Ingen tekst siger, at boligretten ikke hører under et ministerium (ministerium = ingen); resten er vist."
+ },
+ {
+  "id": "a18-2660",
+  "batch": "sandsynlig-16",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Siderne viser medlemslogin til låste sider, men intet om betaling; værdien betalingsmur er ikke vist."
+ },
+ {
+  "id": "a18-2828",
+  "batch": "sandsynlig-16",
+  "hvor": "kant lov-byfornyelsesloven|hjemmel_for|fond-byggeskadefonden",
+  "handling": "afvist-anden-laeser",
+  "grund": "Kapitel 10 hører til den ældre lov om byfornyelse (LBK 260/2003), ikke byfornyelsesloven. Fondens grundlag for Afdeling C er almenboliglovens § 151 e; byfornyelseslovens kapitel 7 er ophævet, og § 51 handlede om en anden fond. Registerets tekst er forkert, fordi kapitel 10 tilskrives den forkerte lov. Den bør rettes, og en relation fra almenboligloven (§§ 150 og 151 e) til Byggeskadefonden bør overvejes i stedet."
+ },
+ {
+  "id": "a18-2832",
+  "batch": "sandsynlig-17",
+  "hvor": "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2019-1020",
+  "handling": "afvist-dommer",
+  "grund": "Kun definitionshenvisning til 2019/1020 og tilsyn efter 305/2011; intet viser, at bekendtgørelsen gennemfører eller supplerer markedsovervågningsforordningen. Relationen ligner henviser_til med forkert type; ret typen frem for at lede efter flere citater."
+ },
+ {
+  "id": "a18-2833",
+  "batch": "sandsynlig-17",
+  "hvor": "kant bek-byggevarer-cpr2024|implementerer_EU|eu-reg-2019-1020",
+  "handling": "afvist-dommer",
+  "grund": "Kun definitioner, der henviser til 2019/1020; intet viser, at bekendtgørelsen gennemfører eller supplerer markedsovervågningsforordningen. Relationen ligner henviser_til med forkert type; ret typen frem for at lede efter flere citater."
+ },
+ {
+  "id": "a18-0696",
+  "batch": "sandsynlig-17",
+  "hvor": "sty-styrelsen-for-patientklager.tidligere_navne[Patientombuddet (klagesagerne; hed Styrelsen for Patientsikkerhed 2016–2018)]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Årstallet 2016 for navneskiftet modsiges: Styrelsen for Patientklagers egen side (stpk.dk, praksissammenfatning om journalføring) siger 8. oktober 2015. Lov 656/2016 ændrede kun navnet i lovteksten. De rigtige datoer er 8/10/2015 (sammenlægningen) og 1/7/2018 (klagesagerne flyttes). Både navnet og perioden skal rettes i hånden."
+ },
+ {
+  "id": "a18-1251",
+  "batch": "sandsynlig-18",
+  "hvor": "kilde-dkpto-tidender.url",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden viser særtidender og årsregistre til 2017, men siger ikke, at den er det digitale arkiv Tidender. Styrelsens nyhed 22-10-2026 beskriver Tidender som et selvstændigt system med meddelelser om rettigheder; dets adresse er ikke vist. Find adressen på det digitale arkiv Tidender, eller omdøb opslaget, så det beskriver siden /lovstof/tidender; de verificerede felter adgang og dokumenttyper bygger på samme side."
+ },
+ {
+  "id": "a18-0979",
+  "batch": "sandsynlig-20",
+  "hvor": "bek-forbrugerombudsmandens-virksomhed.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "BEK 6/2020 har affattet indledningen på ny: hjemlen er nu § 25, stk. 5, i lov nr. 426/2017. Værdien angiver stadig § 22, stk. 5, og bygger på § 40, stk. 3; det er forældet, og BEK 6/2020 mangler. Forslag til tekst: udstedt i 2014 efter § 22, stk. 5 (LBK 1216/2013); indledningen affattet på ny ved BEK 6/2020 til § 25, stk. 5, i lov nr. 426/2017; bestemmelsen er siden 1/1/2025 § 25, stk. 6 (LOV 1669/2024 § 7)."
+ },
+ {
+  "id": "a18-2326",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-medicintilskudsnaevnet-referater.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Ingen citat eller kontekst viser, at referaterne eller filen fra møde nr. 575 er PDF; adressen ender på .ashx. Kan hæves, når en side viser, at filerne er PDF."
+ },
+ {
+  "id": "a18-2892",
+  "batch": "sandsynlig-21",
+  "hvor": "kant kilde-skm-databasen|henviser_til|kilde-juridisk-vejledning",
+  "handling": "afvist-dommer",
+  "grund": "Unødig rettelse: retningen mod vejledningen er ikke sikker; næste sætning ('derfor') viser, at linkene står i vejledningen og peger på afgørelserne, som den gamle tekst sagde. Se efter, om relationens retning er rigtig, og ikke kun teksten."
+ },
+ {
+  "id": "a18-1554",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-vive-udgivelser.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Intet viser, at udgivelserne hentes som PDF; hverken siden, downloadlinkene eller filadressen nævner formatet. Kan hæves, når en side viser, at filerne er PDF."
+ },
+ {
+  "id": "a18-0212",
+  "batch": "sandsynlig-21",
+  "hvor": "min-by-land-og-kirke.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden siger opdelt, ikke nedlagt, og intet siger, at versionshistorik er 'ikke relevant'. Tværtimod viser den et nyhedsarkiv med årene 2002-2026, og hjemmesiden består i en overgangsperiode. Samme mønster som a18-0220: \"ingen (nedlagt)\" og \"ikke relevant\" på et nedlagt ministerium. Alle sådanne felter bør afgøres ens."
+ },
+ {
+  "id": "a18-0220",
+  "batch": "sandsynlig-21",
+  "hvor": "min-indenrigs-og-bolig.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Citatet viser kun nedlæggelsen den 15. december 2022. At der ingen opdatering er, og at versionshistorik er 'ikke relevant', er læserens egen slutning; ingen tekst siger det. Samme mønster som a18-0212: \"ingen (nedlagt)\" og \"ikke relevant\" på et nedlagt ministerium. Alle sådanne felter bør afgøres ens."
+ },
+ {
+  "id": "a18-0089",
+  "batch": "sandsynlig-22",
+  "hvor": "eu-reg-2011-305.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Traktathjemlen TEUF art. 114, feltets eneste oplysning om et retsgrundlag, er skåret væk, fordi den læste udgave mangler præambel. Siden modsiger den ikke; det er et snit for at få et løft, ikke en rettelse. Forordningens oprindelige præambel skal læses, før TEUF art. 114 kan bekræftes eller rettes."
+ },
+ {
+  "id": "a18-0289",
+  "batch": "soegt-01",
+  "hvor": "naevn-planklagenaevnet.identifikatorer",
+  "handling": "afvist-dommer",
+  "grund": "At 'Planklagenævnet orienterer' nummereres fortløbende vises ikke; kun en oversigt og PKNO-numre, uden at PKNO knyttes til serien."
+ },
+ {
+  "id": "a18-0620",
+  "batch": "soegt-01",
+  "hvor": "vejl-lokalplanlaegning.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "\"Udsendt 28/9/2009\" står ikke på siden: 28/9/2009 er dokumentets dato, og Retsinformation viser 26/11/2009 som offentliggørelse. Teksten siger kun, at redaktionen er afsluttet 18/6/2009, og at vejledningen udsendes elektronisk. Forslag til tekst, som siden kan bære: \"Dateret 28/9/2009, offentliggjort på Retsinformation 26/11/2009, redaktionen afsluttet 18/6/2009\"."
+ },
+ {
+  "id": "a18-0119",
+  "batch": "ukendt-vaerdi-01",
+  "hvor": "kilde-curia.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Citaterne gælder andre sider: PDF kun for månedsbulletinerne, som InfoCuria først vil indeksere i senere versioner; HTML kun for Samling af Afgørelser på EUR-Lex. Intet viser, hvilke formater InfoCuria giver."
+ },
+ {
+  "id": "a18-0484",
+  "batch": "ukendt-vaerdi-01",
+  "hvor": "sty-civilforsvarsstyrelsen.dokumenttyper",
+  "handling": "afvist-dommer",
+  "grund": "Udstederen er ikke vist: vejledningen er underskrevet i Indenrigsministeriet (2.a.kt.); Civilforsvarsstyrelsen står kun i Retsinformations nuværende ressortfelt."
+ },
+ {
+  "id": "a18-0557",
+  "batch": "ukendt-vaerdi-01",
+  "hvor": "sty-planstyrelsen.dokumenttyper",
+  "handling": "afvist-dommer",
+  "grund": "Udstederen er ikke vist: cirkulæret er underskrevet i Miljøministeriets departement, vejledningen har ingen underskriver; Planstyrelsen står kun i nuværende ressortfelt."
+ },
+ {
+  "id": "a18-3228",
+  "batch": "ressortomlaegning-01",
+  "hvor": "ressortomlaegninger[2015-06-28|Miljøministeriet / Miljø- og Fødevareministeriet (nu min-miljoe)|Energi-, Forsynings- og Klimaministeriet (nu min-klima-energi-og-forsyning)]",
+  "handling": "afvist-anden-laeser",
+  "grund": "Kernedel skåret væk: regulativer, anvisningsret og benyttelsespligt udgår af området, men § 3, nr. 1, modsiger dem ikke. Den tier om dem, og listen er indledt med »herunder«. Et menneske bør afgøre, om området skal følge resolutionens egne ord. Forslag: \"Sager vedrørende affalds- og vandforsyning, herunder lov om vandsektorens organisering og økonomiske forhold, lovene om kommuners afståelse af vandforsyninger og spildevandsforsyninger og om betalingsregler for spildevandsforsyningsselskaber, takster for bidrag til vandforsyningsanlæg og dele af affaldsområdet (bl.a. krav til affaldsindsamlere og affaldsregistre, godkendelse af anlæg til genanvendeligt erhvervsaffald, kommunale affaldsgebyrer og anlæg til deponering og forbrænding af affald)\"."
+ },
+ {
+  "id": "a18-0347",
+  "batch": "afventer-02",
+  "hvor": "org-energinet.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Beskåret for at blive hævet: vedtægterne af 24/11/2023 (dok. 13/90360-227) er taget ud, fordi de ikke kunne læses, ikke fordi en side modsiger dem. Kun CVR-nummeret er vist. CVR-nr. 28980671 kan hæves alene, hvis henvisningen til vedtægterne tages ud efter en beslutning."
+ },
+ {
+  "id": "a18-0835",
+  "batch": "afventer-02",
+  "hvor": "sty-trafikstyrelsen.tidligere_navne[Trafikstyrelsen (første navn, også kaldet Trafikstyrelsen for jernbaner og færger)]",
+  "handling": "afvist-dommer",
+  "grund": "Intet viser, at Trafikstyrelsen for Jernbane og Færger fra 2003 er samme styrelse, som til juli 2015 hed Trafikstyrelsen. Mangler: et led mellem styrelsen fra 2003 og den, der skiftede navn i juli 2015."
+ },
+ {
+  "id": "a18-0501",
+  "batch": "afventer-03",
+  "hvor": "sty-energistyrelsen.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Værdien PDF vises ikke: hverken citat eller kontekst angiver filformatet på ansøgningsskemaet eller andet materiale. Det er nok at vise filtypen på ansøgningsskemaet."
+ },
+ {
+  "id": "a18-0872",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-findsmiley.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citaterne er genfundet, men kun på fvst.dk, der ikke regnes som en officiel kilde for denne påstand; mærket er sandsynlig. Værdien er uændret."
+ },
+ {
+  "id": "a18-0703",
+  "batch": "afventer-02",
+  "hvor": "sty-sundhedsdatastyrelsen.dokumenttyper",
+  "handling": "loeft",
+  "grund": "Citaterne er genfundet, men kun på sundhedsdatastyrelsen.dk, der ikke regnes som en officiel kilde for denne påstand; mærket er sandsynlig. Værdien er rettet til det, siden viser."
+ },
+ {
+  "id": "a18-0704",
+  "batch": "afventer-02",
+  "hvor": "sty-sundhedsdatastyrelsen.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citaterne er genfundet, men kun på sundhedsdatastyrelsen.dk, der ikke regnes som en officiel kilde for denne påstand; mærket er sandsynlig. Værdien er rettet til det, siden viser."
+ },
+ {
+  "id": "a18-0850",
+  "batch": "afventer-02",
+  "hvor": "kilde-trafikstyrelsen-bl-bj.hjemmel",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: BEK 1182/2026 § 30 ophæver BEK 169/2026; efter den nye bekendtgørelse er det § 18 (RID), § 19 (BJ) og § 20 (BL). De nye paragrafnumre står i registerets eget hul og er ikke efterlæst."
+ },
+ {
+  "id": "a18-0703",
+  "batch": "afventer-02",
+  "hvor": "sty-sundhedsdatastyrelsen.dokumenttyper",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: sundhedsdatastyrelsen.dk opdateres ikke længere og lukker; styrelsens opgaver går til Digital Sundhed Danmark. Citaterne kan ikke efterprøves dér bagefter."
+ },
+ {
+  "id": "a18-0704",
+  "batch": "afventer-02",
+  "hvor": "sty-sundhedsdatastyrelsen.identifikatorer",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: sundhedsdatastyrelsen.dk opdateres ikke længere og lukker; styrelsens opgaver går til Digital Sundhed Danmark. Citaterne kan ikke efterprøves dér bagefter."
+ },
+ {
+  "id": "a18-1129",
+  "batch": "afventer-02",
+  "hvor": "naevn-ophavsretslicensnaevnet.dokumenttyper",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: LOV 1302/2026 indsætter nye stykker i ophavsretslovens § 47. Ikrafttrædelsen er ikke efterprøvet; dokumenttyperne berøres ikke, men andre paragrafhenvisninger på opslaget skal måske rettes."
+ },
+ {
+  "id": "a18-2262",
+  "batch": "afventer-02",
+  "hvor": "org-anti-doping-danmark.adgang",
+  "handling": "loeft",
+  "grund": "Forældes 2027-01-01: en ændring af lov om fremme af integritet i idrætten indfører nye afgørelsesinstanser i dopingsager; opslaget skal ses efter samlet."
+ },
+ {
+  "id": "a18-3139",
+  "batch": "sandsynlig-22",
+  "hvor": "hul Christiania-ordningen efter ophævelsen af Christianialoven",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: sty-social-og-boligstyrelsen|udsteder|kilde-christiania-aftaler."
+ },
+ {
+  "id": "a18-3187",
+  "batch": "sandsynlig-15",
+  "hvor": "hul Støjvejledninger og miljøaktivitetsbekendtgørelsens status",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-beregning-virksomheder."
+ },
+ {
+  "id": "a18-3188",
+  "batch": "sandsynlig-15",
+  "hvor": "hul Støjvejledninger og miljøaktivitetsbekendtgørelsens status",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: kilde-mst-stoejvejledninger|henviser_til|vejl-stoej-virksomheder-1984."
+ },
+ {
+  "id": "a18-3212",
+  "batch": "sandsynlig-21",
+  "hvor": "hul Ressort for lodsloven og lodstilsyn",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: lov-lodsloven|hjemmel_for|sty-beredskabsstyrelsen."
+ },
+ {
+  "id": "a18-3164",
+  "batch": "sandsynlig-21",
+  "hvor": "hul Civilstyrelsens rolle ud over værgemålsloven § 22 a",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: lov-fondsloven|hjemmel_for|sty-civilstyrelsen."
+ },
+ {
+  "id": "a18-2544",
+  "batch": "sandsynlig-21",
+  "hvor": "hul Det Veterinære Sundhedsråds udtalelser og årsberetninger",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: kilde-det-veterinaere-sundhedsraads-sagsarkiv.adgang."
+ },
+ {
+  "id": "a18-0006",
+  "batch": "sandsynlig-17",
+  "hvor": "bek-atex-produkter.tidligere_navne[ATEX-bekendtgørelsen BEK nr. 289 af 17/03/2016]",
+  "handling": "sidefund",
+  "grund": "BEK nr. 289 af 17/03/2016 står to gange som tidligere navn på bek-atex-produkter (a18-0006 og a18-0007); begge er nu hævet og bør slås sammen. BEK nr. 811 af 03/06/2022, den umiddelbare forgænger (ophævet ved BEK 484/2026 fra 30/5/2026), mangler som tidligere navn. BEK 289/2016 trådte i kraft 20/4/2016."
+ },
+ {
+  "id": "a18-0010",
+  "batch": "sandsynlig-22",
+  "hvor": "bek-brs-henlaeggelse.tidligere_navne[Tilsvarende henlæggelsesbekendtgørelse fra 2009]",
+  "handling": "sidefund",
+  "grund": "Det vage tidligere navn \"Tilsvarende henlæggelsesbekendtgørelse fra 2009\" er fjernet og ikke erstattet, fordi BEK nr. 1557 af 11/12/2009 allerede stod som verificeret med samme periode."
+ },
+ {
+  "id": "a18-0041",
+  "batch": "sandsynlig-16",
+  "hvor": "bek-spildevand.tidligere_navne[BEK nr. 1393 af 21/06/2021 om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4]",
+  "handling": "sidefund",
+  "grund": "BEK 2292/2020 og BEK 532/2024 mangler blandt de tidligere navne på bek-spildevand."
+ },
+ {
+  "id": "a18-0024",
+  "batch": "sandsynlig-20",
+  "hvor": "bek-godkendelse.tidligere_navne[BEK nr. 1454/2012, BEK nr. 725 af 06/06/2017 og BEK nr. 1394 af 21/06/2021 (historiske versioner)]",
+  "handling": "sidefund",
+  "grund": "Listen over tidligere udgaver er stadig ikke fuldstændig for 2012-2024: BEK 669/2014, BEK 1517 (ophævet ved BEK 725/2017) og BEK 1534 (ophævet ved BEK 1394/2021) nævnes på de læste sider."
+ },
+ {
+  "id": "a18-0597",
+  "batch": "sandsynlig-17",
+  "hvor": "tf-gasser.tidligere_navne[F-gasbekendtgørelsen nr. 160 af 1985 og bekendtgørelse nr. 305 af 1944 om transportable beholdere]",
+  "handling": "sidefund",
+  "grund": "De to bekendtgørelser står også hver for sig som verificerede tidligere navne på tf-gasser; den samlede post er en dublet."
+ },
+ {
+  "id": "a18-0038",
+  "batch": "sandsynlig-20",
+  "hvor": "bek-plandata.tidligere_navne[BEK nr. 1191 af 24/09/2018 (Erhvervsstyrelsen), ændret 2024]",
+  "handling": "sidefund",
+  "grund": "BEK 1191/2018 står også som verificeret tidligere navn på bek-plandata med de præcise datoer (1/10/2018 – 18/6/2025); den løsere post er en dublet."
+ },
+ {
+  "id": "a18-0033",
+  "batch": "sandsynlig-16",
+  "hvor": "bek-kraeftrisiko.tidligere_navne[BEK nr. 1795 af 18/12/2015 om foranstaltninger til forebyggelse af kræftrisikoen ved arbejde med stoffer og materialer (kræftbekendtgørelsen)]",
+  "handling": "sidefund",
+  "grund": "BEK 1795/2015 står også som et andet, verificeret tidligere navn på bek-kraeftrisiko; dér begynder perioden stadig i 2015, men bekendtgørelsen trådte i kraft 1/1/2016."
+ },
+ {
+  "id": "a18-0012",
+  "batch": "sandsynlig-22",
+  "hvor": "bek-bygge-og-anlaeg.tidligere_navne[BEK nr. 1516 af 16/12/2010 om bygge- og anlægsarbejde]",
+  "handling": "sidefund",
+  "grund": "Perioderne på a18-0012 (2010–2021) og a18-0040 (2010–2016) er løse: ophævelserne virkede fra 1. januar i slutåret, så sidste dag var 31. december året før."
+ },
+ {
+  "id": "a18-0941",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-politiklagemyndigheden-udgivelser.adgang",
+  "handling": "sidefund",
+  "grund": "Værdien er kun HTML; links på siden går til PDF-filer for alle år undtagen årsberetningen for 2025. PDF bør føjes til."
+ },
+ {
+  "id": "a18-0800",
+  "batch": "sandsynlig-18",
+  "hvor": "raad-det-centrale-handicapraad.adgang",
+  "handling": "sidefund",
+  "grund": "Oplysningen om, at årsberetningerne er PDF, blev taget ud, fordi ingen havde åbnet en; siden linker til dem som .pdf-filer (2019-2025), så den gamle ordlyd kan genindsættes."
+ },
+ {
+  "id": "a18-0376",
+  "batch": "sandsynlig-15",
+  "hvor": "org-statsforvaltningen.identifikatorer",
+  "handling": "sidefund",
+  "grund": "\"Fem statsforvaltninger pr. 1/1/2007\" blev taget ud, men står på UNEP-siden, der er brugt som belæg; oplysningen kan genindsættes."
+ },
+ {
+  "id": "a18-0104",
+  "batch": "sandsynlig-15",
+  "hvor": "fond-landsbyggefonden.baseline",
+  "handling": "sidefund",
+  "grund": "Ingen kilde nævner fonden og det nye ministerium sammen. Ministeriets egen side \"Almene boliger\" siger, at lovgivningen omfatter Landsbyggefonden, og er en bedre kilde. Noten henviser stadig til Lovguiden som kilde til hjemlen."
+ },
+ {
+  "id": "a18-2632",
+  "batch": "sandsynlig-15",
+  "hvor": "kilde-kulturarvskortet.url",
+  "handling": "sidefund",
+  "grund": "Adressen er kun vist på styrelsens ældre side kulturarv.dk, ikke på adressens eget domæne."
+ },
+ {
+  "id": "a18-1241",
+  "batch": "sandsynlig-15",
+  "hvor": "kilde-stpk-abortankenaevnet-resumeer.opdatering",
+  "handling": "sidefund",
+  "grund": "Bygger på tre eksempler på offentliggørelsesdatoer og viser ingen frekvens."
+ },
+ {
+  "id": "a18-0909",
+  "batch": "sandsynlig-16",
+  "hvor": "kilde-datatilsynet-vejledninger.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Vejledninger er gået fra vejledende til ukendt, fordi ingen læst side siger det ene eller det andet; det samme gælder a18-0891. Et menneske bør afgøre, om det tab er i orden."
+ },
+ {
+  "id": "a18-0918",
+  "batch": "sandsynlig-17",
+  "hvor": "sty-statsadvokaterne.url",
+  "handling": "sidefund",
+  "grund": "Svag: adressen er anklagemyndighedens fælles side \"Om os\". Kontaktsidens afsnit om statsadvokaturerne (/kontakt#statsadvokaturer) er mere præcist."
+ },
+ {
+  "id": "a18-0585",
+  "batch": "sandsynlig-17",
+  "hvor": "sty-trafik-bygge-og-boligstyrelsen.baseline",
+  "handling": "sidefund",
+  "grund": "Ministeriet er kun vist ved årsrapporten for 2021, ikke ved en kilde fra efter 3/6/2026; styrelsen er omdøbt."
+ },
+ {
+  "id": "a18-2122",
+  "batch": "sandsynlig-18",
+  "hvor": "raad-det-nationale-integrationsraad.hjemmel",
+  "handling": "sidefund",
+  "grund": "Integrationsrådets egen side siger, at regeringen foreslår rådet nedlagt; status står som ukendt. Se efter, om rådet stadig findes."
+ },
+ {
+  "id": "a18-1630",
+  "batch": "sandsynlig-18",
+  "hvor": "raad-aldersvenligt-danmark.hjemmel",
+  "handling": "sidefund",
+  "grund": "Rådets vision var varslet til 2. kvartal 2026, og status står som ukendt. Se efter, om rådet stadig er aktivt."
+ },
+ {
+  "id": "a18-0127",
+  "batch": "sandsynlig-18",
+  "hvor": "kilde-ds-webshop.opdatering",
+  "handling": "sidefund",
+  "grund": "Feltet frekvens rummer nu databasens størrelse og en beskedtjeneste, ikke en frekvens; det samme gælder a18-0441."
+ },
+ {
+  "id": "a18-1072",
+  "batch": "sandsynlig-20",
+  "hvor": "naevn-advokatnaevnet.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Bindende er ændret til ukendt, fordi ingen kilde siger det; siden modsiger ikke den gamle værdi."
+ },
+ {
+  "id": "a18-1212",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-fln-aarsrapporter.hjemmel",
+  "handling": "sidefund",
+  "grund": "Siden er sidst opdateret 21/6/2018; ingen kilde viser, at finanslovens § 14.41.02 stadig er den rigtige konto."
+ },
+ {
+  "id": "a18-0726",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-stpk-disciplinaernaevn-afgoerelser.opdatering",
+  "handling": "sidefund",
+  "grund": "\"Løbende\" blev taget ud; årsberetningen for 2025 siger, at nævnet har løbende fokus på at offentliggøre afgørelser, og det er måske nok til at sætte ordet ind igen."
+ },
+ {
+  "id": "a18-2835",
+  "batch": "sandsynlig-22",
+  "hvor": "kant bek-ladestandere|implementerer_EU|eu-dir-2010-31",
+  "handling": "sidefund",
+  "grund": "Den gamle bemærkning om, at direktiv 2010/31 er ophævet fra 30/5/2026, er gledet ud af teksten; den bør ind igen med en kilde."
+ },
+ {
+  "id": "a18-0118",
+  "batch": "sandsynlig-22",
+  "hvor": "kilde-curia.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Tættest på grænsen: \"bindende\" for en kendelse hviler på ordet \"retskraft\" i procesreglementets artikel 91."
+ },
+ {
+  "id": "a18-0067",
+  "batch": "sandsynlig-22",
+  "hvor": "eu-acer.licens",
+  "handling": "sidefund",
+  "grund": "Dækker nu kun to navngivne publikationer, ikke ACERs publikationer i almindelighed."
+ },
+ {
+  "id": "a18-3046",
+  "batch": "sandsynlig-18",
+  "hvor": "kant min-forskning-uddannelse-og-digitalisering|tilsyn|sty-danmarks-statistik",
+  "handling": "sidefund",
+  "grund": "Loven nævner Økonomi- og Indenrigsministeriet, og et ministerium med det navn findes igen siden juni 2026; BEK 15/2023 og BEK 514/2026 er føjet til som belæg for dagens ministerium."
+ },
+ {
+  "id": "a18-3227",
+  "batch": "sandsynlig-17",
+  "hvor": "kant sty-erhvervsstyrelsen|udsteder|bek-atex-produkter",
+  "handling": "sidefund",
+  "grund": "Udstederen er kun vist ved Retsinformations grundoplysninger."
+ },
+ {
+  "id": "a18-2635",
+  "batch": "ukendt-vaerdi-01",
+  "hvor": "vejl-koelebekendtgoerelsen.hjemmel",
+  "handling": "sidefund",
+  "grund": "Svageste af vejledningerne: værdien gengiver vejledningens egne ord om styrelsens rolle og nævner ingen bestemmelse. Der bør lægges én linje for, hvad feltet hjemmel skal rumme for vejledninger."
+ },
+ {
+  "id": "a18-0144",
+  "batch": "soegt-01",
+  "hvor": "kilde-folketingstidende.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Adressemønsteret på folketingstidende.dk blev taget ud, fordi siden ikke kunne åbnes; andre læste sider linker til adresser af den form, så det kan genindsættes."
+ },
+ {
+  "id": "a18-0601",
+  "batch": "soegt-01",
+  "hvor": "tilsyn-forsyningstilsynet.adgang",
+  "handling": "sidefund",
+  "grund": "Adressen afg.forsyningstilsynet.dk blev taget ud, men forsiden på forsyningstilsynet.dk linker til den; den kan genindsættes."
+ },
+ {
+  "id": "a18-2265",
+  "batch": "afventer-02",
+  "hvor": "org-anti-doping-danmark.opdatering",
+  "handling": "sidefund",
+  "grund": "Tyndest: \"løbende\" står i vilkårene for appen og medicinsøgningen, ikke i en tekst om rapporter eller afgørelser."
+ },
+ {
+  "id": "a18-0079",
+  "batch": "afventer-03",
+  "hvor": "eu-dir-2023-1791.url",
+  "handling": "sidefund",
+  "grund": "Adressen ender på ?locale=fr og viser den franske udgave."
+ },
+ {
+  "id": "a18-3230",
+  "batch": "ressortomlaegning-01",
+  "hvor": "ressortomlaegninger[2024-08-29|sty-naturstyrelsen (min-miljoe)|sty-miljoestyrelsen (min-miljoe, dengang Miljø- og Ligestillingsministeriet)]",
+  "handling": "sidefund",
+  "grund": "Ikke hævet: flytningen er vist, men datoen er åben. Miljøstyrelsens årsrapport knytter den til resolutionen af 29/8/2024, Naturstyrelsens side siger 25/9/2024."
+ },
+ {
+  "id": "a18-1791",
+  "batch": "sandsynlig-22",
+  "hvor": "fond-arbejdsmarkedets-fond-for-udstationerede.url",
+  "handling": "sidefund",
+  "grund": "Ikke hævet, men én læsning fandt påstanden belagt; en anden læser bør se den. ATPs side linker til en anden adresse under virk.dk (indberet.virk.dk)."
+ },
+ {
+  "id": "a18-1862",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-praksisportalen.url",
+  "handling": "sidefund",
+  "grund": "Ikke hævet, men én læsning fandt påstanden belagt; en anden læser bør se den. Adressen er kun trykt på minksekretariatet.dk."
+ },
+ {
+  "id": "a18-0830",
+  "batch": "sandsynlig-21",
+  "hvor": "kilde-star-love-og-regler.adgang",
+  "handling": "sidefund",
+  "grund": "Ikke hævet, men én læsning fandt påstanden belagt; en anden læser bør se den."
+ },
+ {
+  "id": "a18-3205",
+  "batch": "sandsynlig-21",
+  "hvor": "kant lov-bbr-loven|hjemmel_for|sty-dmi-kort-og-grunddata",
+  "handling": "sidefund",
+  "grund": "Ikke hævet, men én læsning fandt påstanden belagt; en anden læser bør se den. Den hviler på boligejer.dks beskrivelse, ikke på en bestemmelse."
+ },
+ {
+  "id": "a18-3052",
+  "batch": "sandsynlig-21",
+  "hvor": "kant lov-hjemmevaernsloven|hjemmel_for|sty-hjemmevaernskommandoen",
+  "handling": "sidefund",
+  "grund": "Ikke hævet: citatet fra Forsvarsministeriets side siger det, relationen påstår, så udfaldet ser forkert ud; påstanden bør læses igen."
+ },
+ {
+  "id": "a18-0833",
+  "batch": "sandsynlig-22",
+  "hvor": "kilde-aes-love-og-praksis.adgang",
+  "handling": "sidefund",
+  "grund": "Værdien RSS ser forkert ud: feedet gælder nyheder."
+ },
+ {
+  "id": "a18-0494",
+  "batch": "sandsynlig-18",
+  "hvor": "sty-dataforsyning-og-infrastruktur.url",
+  "handling": "sidefund",
+  "grund": "Adressen på den gamle styrelses side hos klimadatastyrelsen.dk er død."
+ },
+ {
+  "id": "a18-3023",
+  "batch": "sandsynlig-20",
+  "hvor": "kant sty-social-og-boligstyrelsen|udsteder|bek-midlertidige-arrangementer",
+  "handling": "sidefund",
+  "grund": "Udstederen kan ikke afgøres på Retsinformations data alene, fordi underskriftsstedet står uden etiket. Det samme gælder a18-3155 og a18-3150."
+ },
+ {
+  "id": "a18-2877",
+  "batch": "sandsynlig-20",
+  "hvor": "kant min-miljoe|udsteder|bek-miljoetilsyn",
+  "handling": "sidefund",
+  "grund": "Der bør tages stilling til, om Miljøministeriet kan stå som udsteder af bekendtgørelser underskrevet i det daværende Miljø- og Fødevareministerium; gælder også a18-2876."
+ },
+ {
+  "id": "a18-3135",
+  "batch": "sandsynlig-20",
+  "hvor": "kant bek-forretningsorden-epidemikommissionen|hjemmel_for|raad-epidemikommissionen",
+  "handling": "sidefund",
+  "grund": "Ikke hævet, men én læsning fandt påstanden belagt; en anden læser bør se den. Det samme gælder a18-3217, a18-3023, a18-2877, a18-3155 og a18-3150."
+ },
+ {
+  "id": "a18-2635",
+  "batch": "ukendt-vaerdi-01",
+  "hvor": "relationer af typen hjemmel_for fra lov til vejledning",
+  "handling": "sidefund",
+  "grund": "Mange af relationerne er verificeret på Retsinformations felt om, hvilken lovgivning dokumentet vedrører, ikke på en indledning, der nævner hjemlen. De bør gennemgås samlet."
+ },
+ {
+  "id": "a18-0979",
+  "batch": "sandsynlig-20",
+  "hvor": "påstande om markedsføringslovens § 25, stk. 5",
+  "handling": "sidefund",
+  "grund": "LOV 1669/2024 § 7 gjorde stk. 5 til stk. 6 fra 1/1/2025, selv om LBK 1420/2024 stadig viser stk. 5; andre påstande, der henviser til stk. 5, bør ses efter."
+ },
+ {
+  "id": "a18-3018",
+  "batch": "sandsynlig-22",
+  "hvor": "bek-co2-kvoter.navn",
+  "handling": "sidefund",
+  "grund": "Navnet henviser stadig til BEK 1386/2024, som BEK 1453/2025 § 40, stk. 3, ophæver fra 1/1/2026."
+ },
+ {
+  "id": "a18-0550",
+  "batch": "soegt-01",
+  "hvor": "sty-naturstyrelsen.note",
+  "handling": "sidefund",
+  "grund": "Noten siger, at startdatoen 1/10/2007 for By- og Landskabsstyrelsen kun stammer fra registerets egen oversigt; den er nu belagt på sty-by-og-landskabsstyrelsen."
+ },
+ {
+  "id": "a18-2887",
+  "batch": "sandsynlig-16",
+  "hvor": "hul Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "handling": "sidefund",
+  "grund": "Hullet nævner Miljøstyrelsen og Sikkerhedsstyrelsen som udstedere i strid med reglen om underskriftsstedet; teksten skal rettes, hvis de to relationer fjernes."
  }
 ]
