@@ -1923,5 +1923,509 @@
   "hvor": "kilde-ugeskrift-for-retsvaesen.adgang",
   "handling": "bekraeft",
   "grund": "Betalingsmuren er sluttet ud fra udgiverens årsrapport og bibliotekets adgangsregler. Teksten er uændret."
+ },
+ {
+  "id": "a17-1858",
+  "batch": "35",
+  "hvor": "org-danmarks-miljoeportal.adgang",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist. Taget ud: CC0-licensen, dkjord-7 som download, den ændrede adresse på Arealeditering og kravet fra 1/5/2027."
+ },
+ {
+  "id": "a17-1171",
+  "batch": "35",
+  "hvor": "kilde-miljoeportal.url",
+  "handling": "uaendret",
+  "grund": "miljoeportal.dk svarer HTTP 403, og ingen anden læst side viser adressen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1173",
+  "batch": "35",
+  "hvor": "kilde-miljoeportal.identifikatorer",
+  "handling": "uaendret",
+  "grund": "Datakatalogets sider er tomme uden scripts, og ingen læst side viser formen på navnene. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0461",
+  "batch": "35",
+  "hvor": "bv-dbi-vejledninger.dokumenttyper",
+  "handling": "ret",
+  "grund": "Bemærkningen om praktisk bindende virkning er taget ud, fordi ingen læst side viser den. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-1172",
+  "batch": "35",
+  "hvor": "kilde-miljoeportal.adgang",
+  "handling": "ret",
+  "grund": "QGIS-udvidelsen er taget ud, fordi den kun er vist på en side, der ikke er officiel. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-1879",
+  "batch": "35",
+  "hvor": "org-dbi.opdatering",
+  "handling": "bekraeft",
+  "grund": "Ordet 'løbende' er kun svagt vist. Teksten er uændret."
+ },
+ {
+  "id": "a17-3064",
+  "batch": "35",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-byggeskadefonden-bygningsfornyelse",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer relationen, men ikke bisætningen: datoen 28/10/2026, som ingen side viser. Samme skabelontekst står på omkring 25 kanter for ressortansvar og bør afgøres samlet. Teksten er uændret."
+ },
+ {
+  "id": "a17-1874",
+  "batch": "35",
+  "hvor": "org-dbi.note",
+  "handling": "ret",
+  "grund": "Noten på noden siger stadig, at godkendelsen som teknologisk serviceinstitut bygger på en tekst fra 2013, og at hjemmesidens adresse ikke er bekræftet. Begge dele er nu vist."
+ },
+ {
+  "id": null,
+  "batch": "35",
+  "hvor": "sty-beredskabsstyrelsen.dokumenttyper",
+  "handling": "ret",
+  "grund": "Styrelsens statistik over redningsberedskabet hedder nu IDUN og afløser Redningsberedskabets Statistikbank, men styrelsens dokumenttyper nævner stadig det gamle navn. Feltet var ikke med her."
+ },
+ {
+  "id": "a17-0867",
+  "batch": "36",
+  "hvor": "eu-dom-c-588-21-p.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side for dommen. Et arbejdsdokument fra Kommissionen på single-market-economy.ec.europa.eu henviser til dommen med en næsten ens adresse, så adressen er sandsynligvis rigtig. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-1070",
+  "batch": "36",
+  "hvor": "kilde-curia.identifikatorer",
+  "handling": "saenk",
+  "grund": "Feltet er beholdt med mærket ukendt. Det bør afgøres, om tomme felter skal fjernes."
+ },
+ {
+  "id": "a17-0874",
+  "batch": "36",
+  "hvor": "eu-domstolen.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Citatet bærer værdien, men ikke bisætningen: søgning efter sagsnummer eller navn. Teksten er uændret."
+ },
+ {
+  "id": "a17-0875",
+  "batch": "36",
+  "hvor": "eu-domstolen.licens",
+  "handling": "bekraeft",
+  "grund": "En ældre side på curia.europa.eu nævner også, at tekster skal gengives gratis og ikke er autentiske. Det står ikke i teksten. Teksten er uændret."
+ },
+ {
+  "id": "a17-1016",
+  "batch": "36",
+  "hvor": "fond-byggeskadefonden.adgang",
+  "handling": "ret",
+  "grund": "Sætningen om indberetning i en portal er taget ud, fordi fondens side er tom uden scripts. Den er ikke modbevist."
+ },
+ {
+  "id": null,
+  "batch": "36",
+  "hvor": "kilde-ens-dk.url",
+  "handling": "bekraeft",
+  "grund": "Feltet har en arbejdsnote om, at forsiden er set i en søgning og kontrolleret manuelt. Den bør fjernes."
+ },
+ {
+  "id": null,
+  "batch": "36",
+  "hvor": "lov om forurenet jord som hjemmel for bekendtgørelsen om godkendelse af listevirksomhed",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 1027 af 02/09/2024 har også hjemmel i lov om forurenet jord §§ 38 k, 38 l og 38 m. Det er ikke undersøgt, om kanten findes."
+ },
+ {
+  "id": "a17-3152",
+  "batch": "37",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-skovloven",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Lovforslagets nummer L 160 er kun vist i en henvisningsliste hos Retsinformation. Teksten er uændret."
+ },
+ {
+  "id": "a17-1331",
+  "batch": "37",
+  "hvor": "lov-effektiv-energianvendelse.opdatering",
+  "handling": "ret",
+  "grund": "Hyppigheden er angivet som datoerne for de hidtidige udgaver. Datoerne er vist, men de siger ikke, hvor ofte der kommer nye."
+ },
+ {
+  "id": "a17-1490",
+  "batch": "37",
+  "hvor": "lov-offentlighedsloven.opdatering",
+  "handling": "ret",
+  "grund": "Hyppigheden er angivet som datoerne for de hidtidige udgaver. Datoerne er vist, men de siger ikke, hvor ofte der kommer nye."
+ },
+ {
+  "id": "a17-2530",
+  "batch": "37",
+  "hvor": "kant bek-miljoetilsyn|henviser_til|kilde-dma",
+  "handling": "ret",
+  "grund": "Bekendtgørelsen nævner ikke Digital MiljøAdministration ved navn. Koblingen bygger på Miljøstyrelsens egne sider."
+ },
+ {
+  "id": "a17-0105",
+  "batch": "37",
+  "hvor": "bek-bygherrens-pligter",
+  "handling": "ret",
+  "grund": "BEK nr. 117/2013 gælder til og med 31/12/2026 og afløses 1/1/2027 af BEK nr. 1003/2026. Noden og dens kanter skal ses efter fra den dato."
+ },
+ {
+  "id": null,
+  "batch": "37",
+  "hvor": "bek-energisyn",
+  "handling": "bekraeft",
+  "grund": "BEK nr. 1138/2025 gælder til og med 31/12/2026 og afløses 1/1/2027 af BEK nr. 1092/2026. Noden og dens kanter skal ses efter fra den dato."
+ },
+ {
+  "id": null,
+  "batch": "37",
+  "hvor": "url på bek-restprodukter, bekendtgørelsen om udstykningskontrol, miljøskadeloven og skovloven",
+  "handling": "bekraeft",
+  "grund": "Adresserne på PDF-udgaverne af fire love og bekendtgørelser er sluttet ud fra ELI-siden; PDF-adresserne er ikke selv åbnet."
+ },
+ {
+  "id": "a17-2458",
+  "batch": "38",
+  "hvor": "kilde-jurabibliotek.licens",
+  "handling": "ret",
+  "grund": "Udgiverens eget sted blev ikke regnet som officielt, så værktøjet skrev ikke rettelsen. Den er indført i hånden, og mærket er uændret."
+ },
+ {
+  "id": "a17-2454",
+  "batch": "38",
+  "hvor": "kilde-jurabibliotek.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Udgiverens eget sted blev ikke regnet som officielt, så citaterne gav et lavere mærke og er ikke indført. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-3158",
+  "batch": "38",
+  "hvor": "kant min-oekonomi-og-indenrigs|ressortansvar|org-statsforvaltningen",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: kanten var forkert og er fjernet. Den nye kant til Socialministeriet har mærket sandsynlig, fordi efterfølgeren er sluttet ud fra de skiftende ministerier."
+ },
+ {
+  "id": "a17-1916",
+  "batch": "38",
+  "hvor": "org-statsforvaltningen.dokumenttyper",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: VEJ nr. 10464/2016 siger, at Statsforvaltningen kunne afgive vejledende udtalelser, og citatet er tilføjet. Bindende virkning af byggeklageafgørelser er sat til ukendt."
+ },
+ {
+  "id": "a17-1138",
+  "batch": "38",
+  "hvor": "kilde-ft-oda.dokumenttyper",
+  "handling": "uaendret",
+  "grund": "ft.dk svarer HTTP 403, og ingen anden læst side viser dokumenttyperne og deres virkning. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2457",
+  "batch": "38",
+  "hvor": "kilde-jurabibliotek.identifikatorer",
+  "handling": "behold-oprindelig-med-tredjes-citat",
+  "grund": "Eksemplet på forkortelsen LSV står kun i en links titel på siden og ikke i den synlige tekst."
+ },
+ {
+  "id": "a17-1866",
+  "batch": "38",
+  "hvor": "org-danske-regioner.adgang",
+  "handling": "ret",
+  "grund": "Ordet 'publikationer' er taget ud, fordi det ikke er vist. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-1896",
+  "batch": "38",
+  "hvor": "org-kombit.hjemmel",
+  "handling": "ret",
+  "grund": "Sætningen om, at foreningen ikke er en del af den offentlige forvaltning, er taget ud, fordi den ikke er vist. Den er ikke modbevist. At den ingen myndighedskompetence har, er heller ikke vist med citat, men er beholdt."
+ },
+ {
+  "id": "a17-1897",
+  "batch": "38",
+  "hvor": "org-kombit.dokumenttyper",
+  "handling": "bekraeft",
+  "grund": "At vejledningerne er vejledende, bygger på deres titel. Teksten er uændret."
+ },
+ {
+  "id": "a17-1915",
+  "batch": "38",
+  "hvor": "org-statsforvaltningen.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Startdatoen 1/1/2007 og hovedkontoret i Aabenraa er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-1863",
+  "batch": "38",
+  "hvor": "org-danske-regioner.hjemmel",
+  "handling": "bekraeft",
+  "grund": "At organisationen ingen myndighedskompetence har, er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-1139",
+  "batch": "38",
+  "hvor": "kilde-ft-oda.url",
+  "handling": "bekraeft",
+  "grund": "Adressen www.ft.dk er kun vist gennem oda.ft.dk og Folketingets e-mailadresse, fordi ft.dk svarer HTTP 403. Teksten er uændret."
+ },
+ {
+  "id": "a17-2410",
+  "batch": "38",
+  "hvor": "vejl-mst-vejledninger.adgang",
+  "handling": "bekraeft",
+  "grund": "ELI som adgangsform bygger på, at en vejledning kan åbnes på sin ELI-adresse hos Retsinformation. Teksten er uændret."
+ },
+ {
+  "id": "a17-2917",
+  "batch": "38",
+  "hvor": "lov-regionsloven.note",
+  "handling": "ret",
+  "grund": "Noten på regionsloven siger stadig, at det gældende lovbekendtgørelsesnummer ikke er fundet, og at tilsynsreglerne ikke er efterprøvet. Begge dele er nu vist (LBK nr. 1031/2025 og § 31)."
+ },
+ {
+  "id": "a17-0763",
+  "batch": "39",
+  "hvor": "eu-dir-2014-52.identifikatorer",
+  "handling": "saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist. Taget ud: berigtigelsen af 13/6/2014."
+ },
+ {
+  "id": "a17-0900",
+  "batch": "39",
+  "hvor": "eu-reg-2006-1907.identifikatorer",
+  "handling": "ret-og-saenk",
+  "grund": "Mærket er ikke sænket: den del, der manglede belæg, er taget ud, og resten er vist. Berigtigelsens nummer er skiftet ud med den henvisning til EU-Tidende, siden viser."
+ },
+ {
+  "id": "a17-0761",
+  "batch": "39",
+  "hvor": "eu-dir-2014-52.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0833",
+  "batch": "39",
+  "hvor": "eu-dir-2023-959.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0835",
+  "batch": "39",
+  "hvor": "eu-dir-2023-959.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0837",
+  "batch": "39",
+  "hvor": "eu-dir-2023-959.identifikatorer",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret. Teksten har desuden en arbejdsbemærkning, der bør fjernes, når oplysningen er kontrolleret."
+ },
+ {
+  "id": "a17-0892",
+  "batch": "39",
+  "hvor": "eu-reg-2001-1049.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0894",
+  "batch": "39",
+  "hvor": "eu-reg-2001-1049.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0895",
+  "batch": "39",
+  "hvor": "eu-reg-2001-1049.identifikatorer",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret. Teksten har desuden en arbejdsbemærkning, der bør fjernes, når oplysningen er kontrolleret."
+ },
+ {
+  "id": "a17-0896",
+  "batch": "39",
+  "hvor": "eu-reg-2001-1049.opdatering",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0899",
+  "batch": "39",
+  "hvor": "eu-reg-2006-1907.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0938",
+  "batch": "39",
+  "hvor": "eu-reg-2016-426.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0940",
+  "batch": "39",
+  "hvor": "eu-reg-2016-426.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0942",
+  "batch": "39",
+  "hvor": "eu-reg-2016-426.identifikatorer",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret. Teksten har desuden en arbejdsbemærkning, der bør fjernes, når oplysningen er kontrolleret."
+ },
+ {
+  "id": "a17-0949",
+  "batch": "39",
+  "hvor": "eu-reg-2019-1020.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0951",
+  "batch": "39",
+  "hvor": "eu-reg-2019-1020.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0978",
+  "batch": "39",
+  "hvor": "eu-reg-2024-1106.hjemmel",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0980",
+  "batch": "39",
+  "hvor": "eu-reg-2024-1106.url",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0981",
+  "batch": "39",
+  "hvor": "eu-reg-2024-1106.identifikatorer",
+  "handling": "uaendret",
+  "grund": "EUR-Lex svarede med en tom side (robotværn), og ingen anden læst officiel side viser oplysningen. Den er ikke modbevist. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-0953",
+  "batch": "39",
+  "hvor": "eu-reg-2019-1020.identifikatorer",
+  "handling": "ret",
+  "grund": "Anvendelsesdatoerne er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-0943",
+  "batch": "39",
+  "hvor": "eu-reg-2016-426.opdatering",
+  "handling": "ret",
+  "grund": "Anvendelsesdatoen 29/5/2026 er taget ud, fordi den ikke er vist. Den står stadig i identifikatorerne, som ikke kunne kontrolleres."
+ },
+ {
+  "id": null,
+  "batch": "39",
+  "hvor": "eu-dir-2011-92.identifikatorer",
+  "handling": "bekraeft",
+  "grund": "Adressen på den danske gennemførelsesliste er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": null,
+  "batch": "39",
+  "hvor": "bek-gasmateriel.url",
+  "handling": "bekraeft",
+  "grund": "Adressen på PDF-udgaven er sluttet ud fra ELI-siden; PDF-adressen er ikke selv åbnet. Teksten er uændret."
+ },
+ {
+  "id": "a17-0513",
+  "batch": "40",
+  "hvor": "eu-acer.identifikatorer",
+  "handling": "saenk",
+  "grund": "Feltet er beholdt med mærket ukendt. Det bør afgøres, om tomme felter skal fjernes."
+ },
+ {
+  "id": "a17-0159",
+  "batch": "40",
+  "hvor": "bek-eksplosionsfarlige-omraader.dokumenttyper",
+  "handling": "bekraeft-med-tredjes-citat",
+  "grund": "Sætningen om undtagelser for fremstilling af sprængstoffer og udvinding af mineraler er taget ud, fordi ingen læst side viser den. Den er ikke modbevist."
+ },
+ {
+  "id": "a17-2521",
+  "batch": "40",
+  "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "handling": "saenk",
+  "grund": "Teksten i BEK nr. 590/2003 findes kun som PDF hos Retsinformation og er ikke læst."
+ },
+ {
+  "id": "a17-0634",
+  "batch": "40",
+  "hvor": "eu-dir-2006-42.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Henvisningen til den nuværende artikel i traktaten er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-0665",
+  "batch": "40",
+  "hvor": "eu-dir-2008-98.hjemmel",
+  "handling": "bekraeft",
+  "grund": "Henvisningen til den nuværende artikel i traktaten er ikke vist med citat. Teksten er uændret."
+ },
+ {
+  "id": "a17-0475",
+  "batch": "41",
+  "hvor": "bv-tekniq-vejledninger.dokumenttyper",
+  "handling": "saenk",
+  "grund": "Ingen læst side viser, at TEKNIQ udgiver egne branchevejledninger. Det bør afgøres, om noden bv-tekniq-vejledninger skal beholdes."
+ },
+ {
+  "id": "a17-1491",
+  "batch": "41",
+  "hvor": "lov-offshoresikkerhedsloven.hjemmel",
+  "handling": "ret",
+  "grund": "Sætningen om, at ressortet blev flyttet ved kongelig resolution 1/1/2015, er taget ud af hjemlen, fordi ingen læst side viser den. Den er ikke modbevist og står stadig på ministeriets kant til loven."
+ },
+ {
+  "id": "a17-1491",
+  "batch": "41",
+  "hvor": "lov-offshoresikkerhedsloven.navn",
+  "handling": "ret",
+  "grund": "Nodens navn er lovens lange titel fra før 2015; LOV nr. 1499/2014 ændrede den. Noten er forældet: den siger både, at det gældende nummer ikke er fundet, og hvad det er."
+ },
+ {
+  "id": "a17-0155",
+  "batch": "41",
+  "hvor": "bek-ekn-forretningsorden.opdatering",
+  "handling": "ret",
+  "grund": "Henvisningen til elforsyningslovens § 89, stk. 5, er taget ud, fordi den ikke er vist. Den er ikke modbevist og står stadig i nodens note."
+ },
+ {
+  "id": null,
+  "batch": "41",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-autorisation",
+  "handling": "bekraeft",
+  "grund": "Datoen 15/6/2024 for Lovtidende er ikke vist; Retsinformation har 14/6/2024. Teksten er uændret."
+ },
+ {
+  "id": "a17-1022",
+  "batch": "35",
+  "hvor": "fond-byggeskadefonden-bygningsfornyelse.baseline",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen, men det var ikke med i filen med fund og er derfor ikke skrevet ind i registerets citatfil. Værdi og mærke er uændret."
+ },
+ {
+  "id": "a17-2526",
+  "batch": "36",
+  "hvor": "kant bek-fredningsnaevn-forretningsorden|henviser_til|naevn-fredningsnaevn",
+  "handling": "bekraeft",
+  "grund": "Citatet er godkendt af efterprøvningen, men det var ikke med i filen med fund og er derfor ikke skrevet ind i registerets citatfil. Teksten er uændret."
  }
 ]

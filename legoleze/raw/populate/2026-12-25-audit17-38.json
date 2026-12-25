@@ -592,7 +592,7 @@
   {
    "id": "kilde-jurabibliotek",
    "felt": "identifikatorer",
-   "andet": "Adressen bruger lovens populærnavn eller titel (æ→ae, ø→oe, å→aa); Lovtidende-nr. og dato i headeren; lovforslag som <samling> LSF <nr> af <dato>.",
+   "andet": "Adressen bruger lovens populærnavn eller titel (æ→ae, ø→oe, å→aa); Lovtidende-nr. og dato i headeren; lovforslag som <samling> LSF/LSV <nr> af <dato>.",
    "belaeg": [
     {
      "url": "https://jurabibliotek.ai/strafberegningsbekendtgoerelsen",
@@ -784,7 +784,7 @@
   {
    "id": "org-kombit",
    "felt": "hjemmel",
-   "tekst": "KOMBIT A/S er et kommunalt ejet aktieselskab: KL2019 A/S ejer 100 % af KOMBIT, og KL ejer 100 % af KL2019 A/S. Bestyrelsen består af politisk valgte og medarbejdervalgte medlemmer. KOMBIT blev etableret den 20/5/2009 og overtog aktiviteter og medarbejdere fra Kommune Holding. Ingen myndighedskompetence.",
+   "tekst": "KOMBIT A/S er et kommunalt ejet non-profit aktieselskab: KL2019 A/S ejer 100 % af KOMBIT, og KL ejer 100 % af KL2019 A/S. KL udpeger bestyrelsen, som er KOMBITs øverste myndighed og består af politisk valgte og medarbejdervalgte medlemmer. KOMBIT blev etableret den 20/5/2009 og overtog aktiviteter og medarbejdere fra Kommune Holding. Ingen myndighedskompetence.",
    "belaeg": [
     {
      "url": "https://kombit.dk/Media/638968100924824887/kombit_as_-_aarsrapport-2024.pdf",
@@ -801,6 +801,14 @@
     {
      "url": "https://kombit.dk/om-os",
      "citat": "KOMBIT blev etableret den 20. maj 2009 og overtog i den forbindelse aktiviteter og medarbejdere fra det daværende Kommune Holding."
+    },
+    {
+     "url": "https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilk%C3%A5r%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf",
+     "citat": "KOMBIT er en non-profit virksomhed, der skal hvile i sig selv."
+    },
+    {
+     "url": "https://dok.kombit.dk/Media/638399634163689202/Generelle%20vilk%C3%A5r%20for%20samarbejde%20mellem%20KOMBIT%20og%20kommuner.pdf",
+     "citat": "KOMBITs bestyrelse udpeges af KL og er KOMBITs øverste myndighed."
     }
    ]
   },
@@ -926,6 +934,10 @@
     {
      "url": "https://naevneneshus.dk/media/ouihtugx/aarsrapport-2019-naevnenes-hus.pdf",
      "citat": "Nævnenes Hus overtog den 1. januar 2019 Byggeklageenheden fra Statsforvaltningen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2016/10464",
+     "citat": "Statsforvaltningen kan således: 1) afgive vejledende udtalelser"
     }
    ]
   },
@@ -1059,7 +1071,7 @@
   {
    "id": "vejl-mst-vejledninger",
    "felt": "identifikatorer",
-   "andet": "Miljøstyrelsens ældre vejledninger er nummereret nr. N/ÅÅÅÅ, fx nr. 5/1984 'Ekstern støj fra virksomheder' (med tillæg fra juli 2007) og nr. 6/1984. Nyere vejledninger har fortløbende numre, fx Vejledning nr. 56 (februar 2022) og nr. 83 (januar 2026), og ISBN. På Retsinformation registreres de som VEJ nr., fx VEJ nr. 10010 af 03/10/2025 'Vejledning om støj fra virksomheder i transformationsområder – Tillæg til vejledning nr. 5/1984'.",
+   "andet": "Miljøstyrelsens ældre vejledninger er nummereret nr. N/ÅÅÅÅ, fx nr. 5/1984 'Ekstern støj fra virksomheder' (med tillæg fra juli 2007), nr. 6/1984 og nr. 4/2007 'Støj fra veje'. Nyere vejledninger har fortløbende numre, fx Vejledning nr. 56 (februar 2022) og nr. 83 (januar 2026), og ISBN. På Retsinformation registreres de som VEJ nr., fx VEJ nr. 10010 af 03/10/2025 'Vejledning om støj fra virksomheder i transformationsområder – Tillæg til vejledning nr. 5/1984'.",
    "belaeg": [
     {
      "url": "https://albertslund.dk/media/zr5hpizq/mst_2007a_ekstern-stoej-fra-virksomheder-miljoestyrelsens-tillaeg-fra-2007-til-vejledning-nr-5-fra-1984.pdf",
@@ -1088,6 +1100,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10010",
      "citat": "Vejledning om støj fra virksomheder i transformationsområder - Tillæg til vejledning nr. 5/1984: Ekstern støj fra virksomheder 2025 2025-10-03 2025-10-21 2026-11-24 Valid 10010"
+    },
+    {
+     "url": "https://albertslund.dk/media/qhhduqfw/stoejhandlingsplan-for-albertslund-kommune-2024-2029.pdf",
+     "citat": "Miljøstyrelsens Vejledning nr. 4/2007, Støj fra veje."
     }
    ]
   },
@@ -1121,5 +1137,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Jurabiblioteks identifikatorer beholder LSF/LSV: LSV står som titel på et link på den citerede side om ændringslov nr. 722 og kan derfor ikke citeres som sidetekst. Non-profit og KL's udpegning af KOMBITs bestyrelse er sat ind igen med belæg fra KOMBITs vilkår fra 2019. Belæg for, at Statsforvaltningens tilsynsudtalelser var vejledende, er tilføjet fra vejledning nr. 10464 af 07/04/2016. Eksemplet nr. 4/2007 'Støj fra veje' er sat ind igen med belæg."
 }

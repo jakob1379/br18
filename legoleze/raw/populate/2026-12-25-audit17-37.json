@@ -270,7 +270,7 @@
    "from": "lov-museumsloven",
    "type": "hjemmel_for",
    "to": "naevn-miljoe-og-foedevareklagenaevnet",
-   "beskrivelse": "Klagebestemmelsen er museumslovens § 29 t (gældende LBK nr. 1017 af 07/07/2025). Kommunalbestyrelsens afgørelser efter kapitlet om bl.a. beskyttede sten- og jorddiger, herunder digedispensationer (§ 29 j, stk. 2), kan påklages til Miljø- og Fødevareklagenævnet. Kulturministerens dispensationer efter § 29 j, stk. 1, om fortidsminder kan også påklages dertil, dog ikke tilladelser til arkæologiske undersøgelser (§ 29 t, stk. 2). Klagen indgives digitalt til den myndighed, der traf afgørelsen, som videresender den, hvis den fastholder afgørelsen (§ 29 v). Søgsmålsfristen er 6 måneder (§ 29 x).",
+   "beskrivelse": "Klagebestemmelsen er museumslovens § 29 t (gældende LBK nr. 1017 af 07/07/2025). Kommunalbestyrelsens afgørelser efter kapitlet om bl.a. beskyttede sten- og jorddiger, herunder digedispensationer (§ 29 j, stk. 2), kan påklages til Miljø- og Fødevareklagenævnet. Dispensationer efter § 29 j, stk. 1, kan også påklages dertil, når de gælder § 29 e, stk. 1, 1. pkt., eller § 29 g, stk. 1 og 2, dog ikke tilladelser til arkæologiske undersøgelser (§ 29 t, stk. 2). Klagen indgives digitalt til den myndighed, der traf afgørelsen, som videresender den, hvis den fastholder afgørelsen (§ 29 v). Søgsmålsfristen er 6 måneder (§ 29 x).",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
@@ -299,6 +299,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
      "citat": "Bekendtgørelse af museumsloven 2025 2025-07-07 2025-07-14 2026-12-02 Valid 1017 Museumsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1017",
+     "citat": "bortset fra tilladelser til arkæologiske undersøgelser af fortidsminder og historiske skibsvrag."
     }
    ]
   },
@@ -326,7 +330,7 @@
    "from": "lov-skovloven",
    "type": "hjemmel_for",
    "to": "plan-natura2000-planer",
-   "beskrivelse": "Natura 2000-planlægningen i skov sker efter skovloven, ifølge SGAV's Natura 2000-planer 2022-27.",
+   "beskrivelse": "Natura 2000-planlægningen i skov sker efter skovloven, ifølge Miljøstyrelsens Natura 2000-planer 2022-27.",
    "belaeg": [
     {
      "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
@@ -335,6 +339,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2023/690",
      "citat": "§ 14. Miljøministeren skal udarbejde en Natura 2000-skovplan for de skovbevoksede, fredskovspligtige arealer i de internationale naturbeskyttelsesområder."
+    },
+    {
+     "url": "https://sgavmst.dk/media/pn4jueqo/n203-natura-2000-plan-2022-27-knudegrund.pdf",
+     "citat": "Udgiver: Miljøstyrelsen"
     }
    ]
   },
@@ -342,15 +350,27 @@
    "from": "min-natur-og-dyrevelfaerd",
    "type": "ressortansvar",
    "to": "lov-skovloven",
-   "beskrivelse": "Styrelsen for Grøn Arealomlægning og Vandmiljø, som hører under Ministeriet for Natur og Dyrevelfærd (oprettet 3. juni 2026), administrerer skovloven.",
+   "beskrivelse": "'Skov' blev flyttet til Ministeriet for Grøn Trepart 29/8/2024. Ministeriet fremsatte L 160 (2024-25) om ændring af skovloven (LOV 695/2025) og blev omdøbt til MNDV 3/6/2026.",
    "belaeg": [
     {
-     "url": "https://sgavmst.dk/skovbrug-og-landbrug/skovbrug",
-     "citat": "Styrelsen for Grøn Arealomlægning og Vandmiljø administrerer skovloven"
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "§ 3. Betegnelsen for Ministeriet for Grøn Trepart ændres til Ministeriet for Natur og Dyrevelfærd."
     },
     {
-     "url": "https://www.mndv.dk/ministeriet/organisationen",
-     "citat": "Ministeriet for Natur og Dyrevelfærd blev oprettet 3. juni 2026 og har Styrelsen for Grøn Arealomlægning og Vandmiljø og Naturstyrelsen som underliggende myndigheder."
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "§ 2. Der oprettes et Ministerium for Grøn Trepart, således at der til dette ministerium overføres følgende sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+     "citat": "sager vedrørende skove"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/695",
+     "citat": "Ministeriet for Grøn Trepart, j.nr. 2024-134"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/695",
+     "citat": "Lov om ændring af lov om naturbeskyttelse, miljømålsloven, lov om skove og forskellige andre love"
     }
    ]
   },
@@ -1060,5 +1080,5 @@
   }
  ],
  "huller": [],
- "noter": "BEK 117/2013 om bygherrens pligter og BEK 1138/2025 om energisyn gælder til og med 31/12/2026; de afløses 1/1/2027 af BEK 1003/2026 og BEK 1092/2026."
+ "noter": "BEK 117/2013 om bygherrens pligter og BEK 1138/2025 om energisyn gælder til og med 31/12/2026; de afløses 1/1/2027 af BEK 1003/2026 og BEK 1092/2026. Klageadgangen efter museumslovens § 29 t, stk. 2, er indsnævret til de bestemmelser, den omfatter. Den oprindelige tekst om skovlovens ressort er beholdt med den tredje læsers citater, for ministeriet blev omdøbt og ikke oprettet 3/6/2026. Kanten fra skovloven til Natura 2000-planerne følger den nyere tekst med Miljøstyrelsen som udgiver."
 }

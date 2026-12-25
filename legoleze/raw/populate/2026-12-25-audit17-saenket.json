@@ -601,5 +601,122 @@
   "fra": "verificeret",
   "til": "sandsynlig",
   "grund": "Citationsformen og sidetallene er vist, men ikke ISSN 0108-2353 og forkortelsen 'Uges Retsv'."
+ },
+ {
+  "id": "a17-0464",
+  "batch": "35",
+  "element": "bv-dbi-vejledninger",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Retningslinjenumre og udgaver er vist, men ikke Molios produktkoder."
+ },
+ {
+  "id": "a17-0465",
+  "batch": "35",
+  "element": "bv-dbi-vejledninger",
+  "felt": "opdatering",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Den løbende revision og udgaverne fra 2021 er vist, men ikke udgaverne fra 2009 og klausulen, der blev fjernet i 2011."
+ },
+ {
+  "id": "a17-1791",
+  "batch": "35",
+  "element": "naevn-klagenaevnet-for-udbud",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men HTML er ikke: forsiden er tom uden scripts."
+ },
+ {
+  "id": "a17-0869",
+  "batch": "36",
+  "element": "eu-dom-c-588-21-p",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Sagen, datoen, meddelelsen i EU-Tidende og pressemeddelelsen er vist, men ikke dommens CELEX-nummer og kun på en uofficiel side ECLI-nummeret."
+ },
+ {
+  "id": "a17-1070",
+  "batch": "36",
+  "element": "kilde-curia",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-1140",
+  "batch": "38",
+  "element": "kilde-ft-oda",
+  "felt": "adgang",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "PDF er vist, men ingen læst side viser dokumenterne som HTML. ft.dk svarer HTTP 403."
+ },
+ {
+  "id": "a17-1918",
+  "batch": "38",
+  "element": "org-statsforvaltningen",
+  "felt": "baseline",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navn, nedlæggelse og ministerium er vist, men ikke typen styrelse."
+ },
+ {
+  "id": "a17-2521",
+  "batch": "40",
+  "element": "bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+  "felt": null,
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Andre kilder knytter de to bekendtgørelser sammen, men ingen læst side viser, at BEK nr. 590/2003 selv henviser til BEK nr. 478/2003."
+ },
+ {
+  "id": "a17-0513",
+  "batch": "40",
+  "element": "eu-acer",
+  "felt": "identifikatorer",
+  "fra": "verificeret",
+  "til": "ukendt",
+  "grund": "Feltet har ingen værdi, som et citat kan bære."
+ },
+ {
+  "id": "a17-0081",
+  "batch": "41",
+  "element": "bek-brs-ophaevelse-2021",
+  "felt": "hjemmel",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Ophævelsesbekendtgørelsen angiver ingen hjemmel. Kun en af de ophævede bekendtgørelser er vist udstedt efter beredskabsloven."
+ },
+ {
+  "id": "a17-0475",
+  "batch": "41",
+  "element": "bv-tekniq-vejledninger",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "TEKNIQs fagsider viser hverken typen branchevejledning eller en vejledende karakter."
+ },
+ {
+  "id": "a17-1921",
+  "batch": "41",
+  "element": "org-tekniq",
+  "felt": "dokumenttyper",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "TEKNIQs fagsider viser hverken typen branchevejledning eller en vejledende karakter."
+ },
+ {
+  "id": "a17-1919",
+  "batch": "41",
+  "element": "org-tekniq",
+  "felt": "tidligere_navne[TEKNIQ Installatørernes Organisation]",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "grund": "Navnet er vist på en officiel side, men fusionen og årstallet 2019 kun i en branchenyhed og et virksomhedsregister."
  }
 ]

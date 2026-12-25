@@ -225,7 +225,7 @@
     {
      "type": "branchevejledning",
      "bindende": "ukendt",
-     "note": "DBI-retningslinjer, fx 001 (virksomhedsgodkendelse, 5. udg. maj 2021), 002 (personcertificering, 6. udg. maj 2021), 004 (integreret test, 7. udg. okt. 2024), 005 (drift og vedligehold, 4. udg. jan. 2022), 006 (sammenkobling, 4. udg. mar. 2024), 010-1/-2/-3 (el-termografering), 024 (alarm/varsling, 5. udg. aug. 2025), 027 (brandventilation, 3. udg. jun. 2021), 231 (automatisk dørlukning, 2. udg. jun. 2024), 232 (automatiske brandalarmanlæg/ABA, 5. udg. aug. 2026), 234 (flugtvejs- og nødbelysning, dec. 2022), 251/4001 (sprinkler, 3. udg. dec. 2021), 253/4008 (automatiske slukningsanlæg, 1. udg. jan. 2023), 254-1/254-2 (vandtåge, 2013). Kan få praktisk bindende virkning, når myndigheder eller forsikring henviser til dem"
+     "note": "DBI-retningslinjer, fx 001 (virksomhedsgodkendelse, 5. udg. maj 2021), 002 (personcertificering, 6. udg. maj 2021), 004 (integreret test, 7. udg. okt. 2024), 005 (drift og vedligehold, 4. udg. jan. 2022), 006 (sammenkobling, 4. udg. mar. 2024), 010-1/-2/-3 (el-termografering), 024 (alarm/varsling, 5. udg. aug. 2025), 027 (brandventilation, 3. udg. jun. 2021), 231 (automatisk dørlukning, 2. udg. jun. 2024), 232 (automatiske brandalarmanlæg/ABA, 5. udg. aug. 2026), 234 (flugtvejs- og nødbelysning, dec. 2022), 251/4001 (sprinkler, 3. udg. dec. 2021), 253/4008 (automatiske slukningsanlæg, 1. udg. jan. 2023), 254-1/254-2 (vandtåge, 2013)"
     },
     {
      "type": "rettelser og tolkninger",
@@ -387,6 +387,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
      "citat": "For disse tilsagn finder de hidtil gældende regler anvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Denne del af fonden benævnes Afdeling C."
     }
    ]
   },
@@ -584,7 +588,7 @@
     "HTML",
     "API"
    ],
-   "note": "Offentligt datakatalog med kortlag fra de offentlige natur- og miljødatabaser, bl.a. som WMS og WFS, og et QGIS-plugin til datakataloget. DKjord har egne API'er. Grundvandsdata (Jupiter) hentes via særskilte GEUS-webservices.",
+   "note": "Offentligt datakatalog med kortlag fra de offentlige natur- og miljødatabaser, bl.a. som WMS og WFS. DKjord har egne API'er. Grundvandsdata (Jupiter) hentes via særskilte GEUS-webservices.",
    "belaeg": [
     {
      "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
@@ -665,7 +669,7 @@
    "id": "lov-tilbudsloven",
    "felt": "tidligere_navne",
    "navn": "Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter",
-   "periode": "til 31/12/2015 (titlen ændret ved lov nr. 1564 af 15/12/2015, § 198, fra 1/1/2016 til 'Lov om indhentning af tilbud i bygge- og anlægssektoren')",
+   "periode": "til 31/12/2015 (titlen ændret ved lov nr. 1564 af 15/12/2015, § 198, fra 1/1/2016 til 'Lov om indhentning af tilbud i bygge- og anlægssektoren', som loven også hed, da den blev vedtaget i 2005)",
    "belaeg": [
     {
      "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
@@ -682,6 +686,10 @@
     {
      "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
      "citat": "§ 196. Loven træder i kraft den 1. januar 2016."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Herved bekendtgøres lov nr. 338 af 18. maj 2005 om indhentning af tilbud i bygge- og anlægssektoren med de ændringer, der følger af lov nr. 572 af 6. juni 2007."
     }
    ]
   },
@@ -797,7 +805,7 @@
   {
    "id": "naevn-klagenaevnet-for-udbud",
    "felt": "opdatering",
-   "frekvens": "løbende (kendelser); årsberetning årligt",
+   "frekvens": "løbende (kendelser); årsberetninger for 2024 og 2025",
    "versionshistorik": "statiske afgørelser",
    "belaeg": [
     {
@@ -861,7 +869,7 @@
     "HTML",
     "API"
    ],
-   "note": "Officielle REST-webservices er dokumenteret på support.miljoeportal.dk med test-, demo- og produktionsmiljøer. Datakataloget Arealdata (arealdata.miljoeportal.dk) har datasætsider og filendpoints, bl.a. 'Jordforurening, Lokaliteter' (DK-Jord, dkjord-7) som officiel downloadkilde. Desuden: Naturdatabasen REST API (Swagger på nature-api.miljoeportal.dk, licens CC0 1.0), VanDa hydrometri/grundvand-API i CSV/JSON, Arealeditering-API (URL ændret til arealeditering.miljoeportal.dk/api) og EA-Tools API (kræver portalbruger med rolle). Fra 1/5/2027 skal kald til Datakatalog-API'et angive organisation, applikationsnavn og applikations-URL.",
+   "note": "Webservices er dokumenteret på support.miljoeportal.dk: WMS og WFS for geodata og SOAP og REST for de øvrige områder, bl.a. en REST-service til DKjord. En særskilt service henter metadata for datasæt i datakataloget.",
    "belaeg": [
     {
      "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
@@ -878,10 +886,6 @@
     {
      "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
      "citat": "Service kan anvendes til at hente metadata for datasæt og datasamlinger der ligger i Miljøportalens Datakatalog"
-    },
-    {
-     "url": "https://support.miljoeportal.dk/hc/da/related/click?data=BAh7CjobZGVzdGluYXRpb25fYXJ0aWNsZV9pZGwrCOkdrNJTADoYcmVmZXJyZXJfYXJ0aWNsZV9pZGwrCM64v9FTADoLbG9jYWxlSSIHZGEGOgZFVDoIdXJsSSI%2BL2hjL2RhL2FydGljbGVzLzM2MDAxNjc4MDc3Ny1BcmVhbGRhdGEtVWRzdGlsbGluZy1hZi1kYXRhBjsIVDoJcmFua2kI--013b74e64fe050d4b5eb816e9ba07c286027432b",
-     "citat": "Du henter data ved at klikke på"
     }
    ]
   },
@@ -1171,5 +1175,5 @@
   }
  ],
  "huller": [],
- "noter": ""
+ "noter": "Bemærkningen om praktisk bindende virkning er udeladt af DBI-vejledningernes dokumenttyper, fordi ingen side viser den. Belæg for Afdeling C er tilføjet. QGIS-pluginet er udeladt af Miljøportalens adgangsnote, fordi det kun ses på en ikke-officiel side. Det tidligere navn på tilbudsloven siger nu også, at loven ved vedtagelsen i 2005 havde sit nuværende navn. Ordet årligt om Klagenævnet for Udbuds årsberetning er erstattet af de viste årgange. Miljøportalens adgangsnote er skåret ned til det, hjælpesiderne viser; licens, downloadkilde, ændret adresse og kravet fra 1/5/2027 er udeladt."
 }

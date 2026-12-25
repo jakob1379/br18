@@ -1121,8 +1121,37 @@
      "citat": "►M1 REGULATION (EU) 2022/869 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 30 May 2022 L 152 45 3.6.2022 ►M2 REGULATION (EU) 2024/1747"
     }
    ]
+  },
+  {
+   "id": "bek-eksplosionsfarlige-omraader",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Zoneklassifikation (zone 0/1/2 og 20/21/22) efter hyppighed og varighed af eksplosiv atmosfære. Gælder virksomheder med eksplosionsfarlige områder, der er omfattet af Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære. Klassifikationen skal kun godkendes af det kommunale redningsberedskab, når virksomheden også er omfattet af reglerne om brandfarlig virksomhed."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt for disse virksomheder til at foretage identifikation og afmærkning af eksplosionsfarlige områder."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "De eksplosionsfarlige områder skal klassificeres i zoner på grundlag af hyppigheden og varigheden af forekomsten af eksplosiv atmosfære."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "Bekendtgørelsen indeholder definitionen af de 6 zoner, som eksplosionsfarlige områder inddeles i."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+     "citat": "der derfor alene er krav om kommunalbestyrelsens (redningsberedskabets) godkendelse af klassifikationsplaner såfremt den aktuelle aktivitet/lokalitet i øvrigt er omfattet af lovgivningen om brandfarlige virksomheder"
+    }
+   ]
   }
  ],
  "huller": [],
- "noter": "Flere EU-retsakter har fået nye konsoliderede udgaver i løbet af 2026; versionsnumre i registret skal kontrolleres løbende."
+ "noter": "Flere EU-retsakter har fået nye konsoliderede udgaver i løbet af 2026; versionsnumre i registret skal kontrolleres løbende. Dokumenttypen for bekendtgørelsen om eksplosionsfarlige områder er leveret med belæg; undtagelsen for eksplosivstoffer og mineraler er udeladt, fordi ingen læst side viser den."
 }

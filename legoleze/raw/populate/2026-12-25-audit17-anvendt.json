@@ -3785,5 +3785,397 @@
   "fra": "Domme citeres som 'U' eller 'UfR' + årstal.sidetal + instans, fx U2004.1234H (H = Højesteret; Ø/V for landsretterne er faglig viden). Artikler i afdeling B citeres fx U.2015B.430. Sidetallene svarer til den trykte udgave. ISSN 0108-2353. Forkortelser: UfR og 'Uges Retsv'.",
   "til": "Domme citeres som 'U' eller 'UfR' + årstal.sidetal + instans, fx U2004.1234H (H = Højesteret). Artikler i afdeling B citeres fx U.2015B.430. Sidetallene svarer til den trykte udgave. ISSN 0108-2353. Forkortelser: UfR og 'Uges Retsv'.",
   "belaeg": []
+ },
+ {
+  "id": "a17-1542",
+  "batch": "35",
+  "element": "lov-tilbudsloven",
+  "felt": "tidligere_navne",
+  "aendring": "Navnet er fjernet som tidligere navn; det er lovens nuværende navn. At loven også hed sådan i 2005, står på det rigtige tidligere navn",
+  "fra": "Lov om indhentning af tilbud i bygge- og anlægssektoren: 2005-31/12/2015 (titel ændret ved lov nr. 1564 af 15/12/2015 fra 1/1/2016 til 'lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter')",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2007/1410",
+   "https://www.retsinformation.dk/eli/lta/2015/1564"
+  ]
+ },
+ {
+  "id": "a17-1791",
+  "batch": "35",
+  "element": "naevn-klagenaevnet-for-udbud",
+  "felt": "adgang.note",
+  "aendring": "Søgenoter og oplysninger, der ikke er vist, er fjernet",
+  "fra": "Forsiden https://klfu.naevneneshus.dk/ viser de seneste kendelser (nyeste set 22/9/2026), og kendelserne ligger som PDF under /media/documents/. Årsberetningerne (2023-2025) ligger på naevneneshus.dk. API er ikke set.",
+  "til": "Kendelserne ligger som PDF under /media/documents/ på klfu.naevneneshus.dk. Årsberetningerne (2024 og 2025) ligger på naevneneshus.dk.",
+  "belaeg": [
+   "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+   "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf"
+  ]
+ },
+ {
+  "id": "a17-1012",
+  "batch": "36",
+  "element": "fond-byggeskadefonden",
+  "felt": "tidligere_navne",
+  "aendring": "Navnet med en intern henvisning er fjernet; det rettede navn står",
+  "fra": "Byggeskadefonden vedrørende Bygningsfornyelse (fusioneret ind som afdeling C; fond-byggeskadefonden-bygningsfornyelse)",
+  "til": "Byggeskadefonden vedrørende Bygningsfornyelse",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2020/2079",
+   "https://www.retsinformation.dk/eli/lta/2026/207",
+   "https://www.retsinformation.dk/eli/lta/2020/2079/pdf",
+   "https://www.folketingstidende.dk/samling/20201/lovforslag/L6/20201_L6_efter_2behandling.pdf"
+  ]
+ },
+ {
+  "id": "a17-2527",
+  "batch": "36",
+  "element": "bek-haandbog-energikonsulenter|henviser_til|bv-build-anvisning-213",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Beregningsmetode for energibehov (faglig viden; kun metadata)",
+  "til": "Bekendtgørelsens § 2 henviser til SBi-anvisning 213 (Bygningers energibehov), og håndbogen skal ses i sammenhæng med den: anvisningen anvendes, hvor håndbogen ikke beskriver forholdet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2023/548",
+   "https://www.anvisninger.dk/sbi/213"
+  ]
+ },
+ {
+  "id": "a17-0873",
+  "batch": "36",
+  "element": "kilde-curia",
+  "felt": "note",
+  "aendring": "Sprogene gælder søgeværktøjet og ikke alle dokumenter",
+  "fra": "Søger i fuldtekst og metadata (citerede retsakter, nøgleord) på alle 24 sprog. Nødvendig for EU-praksis, fx C-588/21 P og præjudicielle afgørelser.",
+  "til": "Søgeværktøjet findes på de 24 officielle EU-sprog og søger i fuldtekst og metadata (citerede retsakter, nøgleord). Nødvendig for EU-praksis, fx C-588/21 P og præjudicielle afgørelser.",
+  "belaeg": [
+   "https://curia.europa.eu/site/jcms/p1_1000063986/en/new-infocuria-case-law-database-and-search-tool",
+   "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf"
+  ]
+ },
+ {
+  "id": "a17-0105",
+  "batch": "37",
+  "element": "bek-bygherrens-pligter",
+  "felt": "tidligere_navne[BEK nr. 1416 af 27/12/2008 om bygherrens pligter (historisk)].periode",
+  "aendring": "Perioden begynder ved ikrafttrædelsen",
+  "fra": "2008 – 2013-02-15",
+  "til": "2009-01-01 – 2013-02-15",
+  "belaeg": [
+   "https://www.retsinformation.dk/api/pdf/122592",
+   "https://www.retsinformation.dk/eli/lta/2013/117"
+  ]
+ },
+ {
+  "id": "a17-3318",
+  "batch": "37",
+  "element": "sty-arbejdstilsynet|udsteder|bek-bygherrens-pligter",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Arbejdstilsynet er myndighed; formelt udstedt af beskæftigelsesministeren",
+  "til": "Bekendtgørelsen er underskrevet i Arbejdstilsynet.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2013/117"
+  ]
+ },
+ {
+  "id": "a17-2530",
+  "batch": "37",
+  "element": "bek-miljoetilsyn|henviser_til|kilde-dma",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "§ 11: pligt til offentliggørelse af tilsynsrapporter i Digital MiljøAdministration; § 12: indberetning af håndhævelse (DMA er et it-system og oprettes ikke ved bekendtgørelsen)",
+  "til": "§ 12, stk. 6: tilsynsmyndighedens offentliggørelse af oplysninger fra tilsynsrapporter sker i den digitale løsning, som Miljøstyrelsen stiller til rådighed (DMA); § 14, stk. 2, og § 19: oplysninger om påbud, forbud, indskærpelser og henstillinger indberettes til Miljøstyrelsen på samme måde.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2019/1536",
+   "https://dma.mst.dk/vis-sag/download/a7c988cc-bc87-4d45-b93c-4526e9c16b7c",
+   "https://mst.dk/erhverv/groen-produktion-og-affald/industri/dma-digital-miljoeadministration"
+  ]
+ },
+ {
+  "id": "a17-2866",
+  "batch": "37",
+  "element": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-restprodukter",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Hjemmel bl.a. i § 92 og § 110, stk. 3, i lov om miljøbeskyttelse (dagældende LBK nr. 1189 af 27/09/2016) samt flere forudgående bestemmelser, som ikke er set fuldt.",
+  "til": "Hjemmel i § 7, stk. 1, nr. 3 og 8, § 7 a, stk. 1, § 16, § 19, stk. 5, § 27, stk. 3, § 44, stk. 1, § 46 a, stk. 2, § 67, § 80, stk. 1 og 2, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse (dagældende LBK nr. 1189 af 27/09/2016).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1672"
+  ]
+ },
+ {
+  "id": "a17-3103",
+  "batch": "37",
+  "element": "min-justits|ressortansvar|lov-forvaltningsloven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "faglig viden",
+  "til": "Justitsministeriet har ansvaret for forvaltningsloven.",
+  "belaeg": [
+   "https://www.justitsministeriet.dk/ministeriet/departementet/lovafdelingen/"
+  ]
+ },
+ {
+  "id": "a17-2882",
+  "batch": "37",
+  "element": "lov-museumsloven|hjemmel_for|naevn-miljoe-og-foedevareklagenaevnet",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Klagebestemmelsen er museumslovens § 29 t (gældende LBK nr. 1017 af 07/07/2025). Kommunalbestyrelsens afgørelser efter kapitlet om bl.a. beskyttede sten- og jorddiger, herunder digedispensationer (§ 29 j), kan påklages til MFKN, og kulturministeren kan bestemme, at visse afgørelser efter § 29 j kan påklages. Klagen indgives digitalt til den myndighed, der traf afgørelsen, som videresender den (§ 29 v). Søgsmålsfristen er 6 måneder (§ 29 x).",
+  "til": "Klagebestemmelsen er museumslovens § 29 t (gældende LBK nr. 1017 af 07/07/2025). Kommunalbestyrelsens afgørelser efter kapitlet om bl.a. beskyttede sten- og jorddiger, herunder digedispensationer (§ 29 j, stk. 2), kan påklages til Miljø- og Fødevareklagenævnet. Dispensationer efter § 29 j, stk. 1, kan også påklages dertil, når de gælder § 29 e, stk. 1, 1. pkt., eller § 29 g, stk. 1 og 2, dog ikke tilladelser til arkæologiske undersøgelser (§ 29 t, stk. 2). Klagen indgives digitalt til den myndighed, der traf afgørelsen, som videresender den, hvis den fastholder afgørelsen (§ 29 v). Søgsmålsfristen er 6 måneder (§ 29 x).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1017"
+  ]
+ },
+ {
+  "id": "a17-3104",
+  "batch": "37",
+  "element": "min-justits|ressortansvar|lov-offentlighedsloven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Retsinformations udskrift af LBK 145/2020 (20/6/2026) angiver Justitsministeriet (j.nr. 2019-7610-0010).",
+  "til": "Justitsministeriet har ansvaret for offentlighedsloven.",
+  "belaeg": [
+   "https://www.justitsministeriet.dk/ministeriet/departementet/lovafdelingen/",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10369"
+  ]
+ },
+ {
+  "id": "a17-2927",
+  "batch": "37",
+  "element": "lov-udstykningsloven|hjemmel_for|kommune-alle",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 601/2025 om udstykningskontrollen er udstedt i medfør af udstykningslovens §§ 29 og 47 a (LBK 53/2024). Før udstykning, matrikulær omlægning, arealoverførsel eller sammenlægning skal kommunalbestyrelsens erklæring foreligge for Geodatastyrelsen. Landinspektøren indhenter erklæringen digitalt via udstykningskontrolskemaet på Ejendomsregistreringsportalen, og kommunen tager stilling til forhold efter bl.a. planloven, naturbeskyttelsesloven, museumsloven, skovloven og vejloven.",
+  "til": "BEK 601/2025 om udstykningskontrollen er udstedt i medfør af udstykningslovens §§ 29 og 47 a (LBK 53/2024). Før udstykning, matrikulering, arealoverførsel eller sammenlægning skal der for Geodatastyrelsen foreligge en erklæring fra kommunalbestyrelsen. Landinspektøren hører kommunen digitalt via udstykningskontrolskemaet på Ejendomsregistreringsportalen, og kommunen erklærer sig om forholdet til bl.a. planloven, naturbeskyttelsesloven, museumsloven, byggeloven og vejloven.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/601",
+   "https://www.retsinformation.dk/eli/lta/2024/53"
+  ]
+ },
+ {
+  "id": "a17-2928",
+  "batch": "37",
+  "element": "lov-udstykningsloven|hjemmel_for|sty-geodatastyrelsen",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Geodatastyrelsen er matrikelmyndighed; afgørelser kan ikke påklages administrativt",
+  "til": "Geodatastyrelsen er matrikelmyndighed (§ 10). Styrelsens afgørelser efter loven kan ikke påklages til anden administrativ myndighed (§ 12); dog kan dens beslutning om, at staten betaler omkostninger ved en skelforretning, påklages til ministeren (§ 40, stk. 2).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2024/53"
+  ]
+ },
+ {
+  "id": "a17-0293",
+  "batch": "38",
+  "element": "bek-miljoeaktiviteter",
+  "felt": "tidligere_navne[BEK nr. 467 af 2016 om miljøregulering af visse aktiviteter (tidligere version)].periode",
+  "aendring": "Perioden begynder ved ikrafttrædelsen",
+  "fra": "23/05/2016 – 31/07/2017",
+  "til": "01/07/2016 – 31/07/2017",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/467",
+   "https://www.retsinformation.dk/eli/lta/2017/844"
+  ]
+ },
+ {
+  "id": "a17-2567",
+  "batch": "38",
+  "element": "eu-reg-2024-1781|henviser_til|eu-dir-2009-125",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "ESPR (art. 79) ophæver ecodesigndirektivet 2009/125/EF med virkning fra 18/7/2024 (ikrafttrædelsen). En overgangsordning holder visse af direktivets bestemmelser i kraft for produkter omfattet af eksisterende gennemførelsesforanstaltninger, indtil disse erstattes. For visse produkter med foranstaltninger efter direktivets art. 15 er fristen 31/12/2030 (kun set i sekundær gengivelse).",
+  "til": "ESPR (art. 79) ophæver ecodesigndirektivet 2009/125/EF med virkning fra 18/7/2024 (ikrafttrædelsen). En overgangsordning holder visse af direktivets bestemmelser i anvendelse: indtil 31/12/2026 for en række produktgrupper, bl.a. solcellepaneler, rum- og vandvarmere og ventilationsaggregater, og indtil 31/12/2030 for produkter reguleret af gennemførelsesforanstaltninger efter direktivets art. 15, dog kun når ændringer er nødvendige for at løse tekniske problemer. For de sidstnævnte produkter gælder visse bestemmelser, indtil foranstaltningerne ophæves eller erklæres forældede.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-2917",
+  "batch": "38",
+  "element": "lov-regionsloven|hjemmel_for|region-alle",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Grundlaget for regionerne og regionsrådenes kompetence (faglig viden; paragraffer ikke efterprøvet).",
+  "til": "Regionsloven (LBK nr. 1031 af 10/07/2025) § 3, stk. 1, og § 5: regionernes anliggender styres af regionsråd, og regionsrådet kan ikke varetage andre opgaver end dem, der følger af lovgivningen.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1031"
+  ]
+ },
+ {
+  "id": "a17-2918",
+  "batch": "38",
+  "element": "lov-regionsloven|hjemmel_for|sty-ankestyrelsen",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Regionsloven (LBK nr. 1031 af 10/07/2025) § 30: Ankestyrelsen fører tilsyn med regionerne. § 31: kommunestyrelseslovens kap. VI og VII gælder tilsvarende for tilsynet. Statsforvaltningen blev erstattet af Ankestyrelsen ved lov nr. 176/2017. Ifølge Lovguiden lader overgangsloven §§ 30-31 gælde for de fem nuværende regioner til 31/12/2026.",
+  "til": "Regionsloven (LBK nr. 1031 af 10/07/2025) § 30: Ankestyrelsen fører tilsyn med regionerne. § 31: kommunestyrelseslovens kap. VI og VII gælder tilsvarende for tilsynet. Statsforvaltningen blev erstattet af Ankestyrelsen ved lov nr. 176/2017. Overgangslovens § 176 (LBK nr. 56 af 15/01/2026) lader regionslovens §§ 30 og 31 gælde for de fem regioner fra 1/7/2025 til 31/12/2026.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1031",
+   "https://www.retsinformation.dk/eli/lta/2017/176",
+   "https://www.retsinformation.dk/eli/lta/2026/56"
+  ]
+ },
+ {
+  "id": "a17-2665",
+  "batch": "38",
+  "element": "vejl-lokalplaner-og-kulturarv|henviser_til|lov-planloven",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Bevarende lokalplaner som redskab for kulturarv – udledt af guidens emne",
+  "til": "Guiden beskriver, at planloven pålægger kommunerne at tage vare på kulturarven, og omtaler bevarende lokalplaner som redskab.",
+  "belaeg": [
+   "https://slks.dk/omraader/kulturarv/bevaringsvaerdige-bygninger-og-miljoeer/lokalplaner-og-kulturarv-en-guide/1-kulturarv-i-planlaegningen"
+  ]
+ },
+ {
+  "id": "a17-2458",
+  "batch": "38",
+  "element": "kilde-jurabibliotek",
+  "felt": "licens.tekst",
+  "aendring": "Teksten følger betingelsernes ordlyd: enhver maskinel tilgang er forbudt",
+  "fra": "Lukket og kommerciel. De generelle betingelser forbyder brug af indhold til tekst- og datamining, træning af sprogmodeller, embeddings og anden AI-brug samt maskinel tilgang uden aftale.",
+  "til": "Lukket og kommerciel. De generelle betingelser forbyder brug af indhold til tekst- og datamining, træning af sprogmodeller, embeddings og anden AI-brug samt enhver maskinel tilgang til indholdet.",
+  "belaeg": [
+   "https://jurabibliotek.dk/betingelser"
+  ]
+ },
+ {
+  "id": "a17-1140",
+  "batch": "38",
+  "element": "kilde-ft-oda",
+  "felt": "adgang.note",
+  "aendring": "Arbejdsordene er skrevet om",
+  "fra": "URL-mønstre set: /samling/<samling>/lovforslag/<L-nr>/... (fx https://www.ft.dk/samling/20241/lovforslag/l125/beh1/forhandling.htm) og /samling/<samling>/almdel/<udvalg>/bilag/<nr>/<id>.pdf.",
+  "til": "Adresserne har formen /samling/<samling>/lovforslag/<L-nr>/... (fx https://www.ft.dk/samling/20241/lovforslag/l125/beh1/forhandling.htm) og /samling/<samling>/almdel/<udvalg>/bilag/<nr>/<id>.pdf.",
+  "belaeg": []
+ },
+ {
+  "id": "a17-1918",
+  "batch": "38",
+  "element": "org-statsforvaltningen",
+  "felt": "ministerium",
+  "aendring": "Statsforvaltningen blev i 2016 holdt uden for Økonomi- og Indenrigsministeriet og hørte under Børne- og Socialministeriet, nu Socialministeriet",
+  "fra": "min-oekonomi-og-indenrigs",
+  "til": "min-social",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://www.retsinformation.dk/eli/lta/2019/203"
+  ]
+ },
+ {
+  "id": "a17-1918",
+  "batch": "38",
+  "element": "org-statsforvaltningen",
+  "felt": "note",
+  "aendring": "Ministeriet er rettet",
+  "fra": "Nedlagt 1/4/2019; de fleste opgaver gik til Familieretshuset. Efterfølgere er sty-ankestyrelsen, som fik kommunaltilsynet allerede 1/4/2017, og naevn-byggeklageenheden, som i januar 2019 gik til sty-naevnenes-hus med byggeklagerne (sandsynlig). Det angivne ministerium er den nuværende ressortefterfølger for indenrigsområdet. Dengang hørte Statsforvaltningen under bl.a. Social- og Indenrigsministeriet.",
+  "til": "Nedlagt 1/4/2019; de fleste opgaver gik til Familieretshuset. Efterfølgere er sty-ankestyrelsen, som fik kommunaltilsynet allerede 1/4/2017, og naevn-byggeklageenheden, som i januar 2019 gik til sty-naevnenes-hus med byggeklagerne (sandsynlig). Statsforvaltningen hørte under Social- og Indenrigsministeriet og fulgte ikke med, da indenrigsområdet i 2016 gik til Økonomi- og Indenrigsministeriet (BEK nr. 1777/2016 § 4). Den hørte derefter under Børne- og Socialministeriet. Det angivne ministerium er dettes nuværende efterfølger, Socialministeriet (sandsynlig).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://www.retsinformation.dk/eli/lta/2019/203"
+  ]
+ },
+ {
+  "id": "a17-3158",
+  "batch": "38",
+  "element": "min-social|ressortansvar|org-statsforvaltningen",
+  "felt": "kant",
+  "aendring": "Ny kant til det ministerium, Statsforvaltningen hørte under",
+  "fra": null,
+  "til": "Historisk: Statsforvaltningen blev ved ressortændringen i 2016 holdt uden for Økonomi- og Indenrigsministeriet (BEK nr. 1777/2016 § 4) og hørte under Børne- og Socialministeriet, nu Socialministeriet, til den blev nedlagt 1/4/2019.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1777",
+   "https://www.retsinformation.dk/eli/lta/2019/203"
+  ]
+ },
+ {
+  "id": "a17-3158",
+  "batch": "38",
+  "element": "min-oekonomi-og-indenrigs|ressortansvar|org-statsforvaltningen",
+  "felt": "kant",
+  "aendring": "Kanten er fjernet; Statsforvaltningen hørte ikke under ministeriet, og den rigtige kant findes",
+  "fra": "Organisatorisk ressortansvar pr. 28/10/2026 – instansen er nedlagt",
+  "til": null,
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2016/1777"
+  ]
+ },
+ {
+  "id": "a17-3374",
+  "batch": "39",
+  "element": "sty-sikkerhedsstyrelsen|udsteder|bek-gasmateriel",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK nr 239 af 23/03/2018 om sikkerhed for gasmateriel (ændret ved BEK 236/2019) administreret af Sikkerhedsstyrelsen.",
+  "til": "BEK nr. 239 af 23/03/2018 om sikkerhed for gasmateriel, udstedt af Sikkerhedsstyrelsen. Ændret ved BEK 236/2019 og BEK 485/2026; efter den seneste ændring står der Erhvervsstyrelsen i bekendtgørelsen, hvor der før stod Sikkerhedsstyrelsen.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2018/239",
+   "https://www.retsinformation.dk/eli/lta/2026/485"
+  ]
+ },
+ {
+  "id": "a17-2965",
+  "batch": "40",
+  "element": "bek-eksplosiv-atmosfaere|implementerer_EU|eu-dir-1999-92",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK 478/2003; en afløser er ikke fundet) gennemfører ATEX-brugerdirektivet sammen med BEK 590/2003 (TEKNIQ).",
+  "til": "Arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære (BEK nr. 478 af 10. juni 2003) gennemfører ATEX-brugerdirektivet sammen med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder.",
+  "belaeg": [
+   "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2003/-vejledning_atex_brs-.pdf",
+   "https://www.retsinformation.dk/eli/lta/2003/478"
+  ]
+ },
+ {
+  "id": "a17-2889",
+  "batch": "41",
+  "element": "lov-offshoresikkerhedsloven|hjemmel_for|bek-at-offshore-opgaver",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "BEK 1354/2019 udstedt med hjemmel i offshoresikkerhedslovens § 61.",
+  "til": "BEK 1354/2019 udstedt med hjemmel i offshoresikkerhedslovens § 4 a, § 52, stk. 2, og § 61, stk. 3 og 8.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2019/1354"
+  ]
+ },
+ {
+  "id": "a17-3246",
+  "batch": "41",
+  "element": "min-erhverv|udsteder|bek-ekn-forretningsorden",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Forretningsordenen er udstedt af Erhvervsministeriet efter forhandling med klima-, energi- og forsyningsministeren (Lovguiden og Retsinformation-resultat).",
+  "til": "Forretningsordenen er udstedt af Erhvervsministeriet efter forhandling med klima-, energi- og forsyningsministeren.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/824"
+  ]
+ },
+ {
+  "id": "a17-2537",
+  "batch": "41",
+  "element": "bv-bfa-branchevejledninger|henviser_til|bek-bygge-og-anlaeg",
+  "felt": "beskrivelse",
+  "aendring": "Rettet beskrivelse",
+  "fra": "Vejledningen om vinterforanstaltninger (okt. 2026) omsætter Arbejdstilsynets regler i bekendtgørelse om bygge- og anlægsarbejde (1/10-31/3, beskyttelse af de ansatte) sammen med vinterbekendtgørelsen (1/11-31/3). Vejledningerne revideres i takt med gældende arbejdsmiljøregler.",
+  "til": "Vejledningen om vinterforanstaltninger (udgivet januar 2026) omsætter Arbejdstilsynets regler i bekendtgørelse om bygge- og anlægsarbejde (1/10-31/3, beskyttelse af de ansatte) sammen med vinterbekendtgørelsen (1/11-31/3). Vejledningerne revideres i takt med gældende arbejdsmiljøregler.",
+  "belaeg": [
+   "https://bfa-ba.dk/wp-content/uploads/2018/05/Vinterforanstaltninger-print.pdf",
+   "https://bfa-ba.dk/branchevejledning-om-vinterforanstaltninger/",
+   "https://www.retsinformation.dk/eli/lta/2025/209"
+  ]
+ },
+ {
+  "id": "a17-1919",
+  "batch": "41",
+  "element": "org-tekniq",
+  "felt": "tidligere_navne[TEKNIQ Installatørernes Organisation].periode",
+  "aendring": "Bisætningen er fjernet; TEKNIQs egen nyhed siger, at erhvervsorganisationen TEKNIQ først kom til i sommeren 2024",
+  "fra": "til 2019 (fusion med Arbejdsgiverne til TEKNIQ Arbejdsgiverne – Industri & Installation; erhvervsorganisationen brandes siden som TEKNIQ)",
+  "til": "til 2019 (fusion med Arbejdsgiverne til TEKNIQ Arbejdsgiverne – Industri & Installation)",
+  "belaeg": [
+   "https://www.tekniq.dk/nyheder/tekniq-klar-til-at-udfordre/"
+  ]
  }
 ]
