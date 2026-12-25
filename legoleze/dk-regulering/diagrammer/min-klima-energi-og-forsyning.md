@@ -449,7 +449,6 @@ flowchart LR
     bek_systemansvar -->|implementerer_EU| eu_dir_2023_1791
     lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_30
     lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_53
-    lov_effektiv_energianvendelse -->|implementerer_EU| eu_dir_2012_27
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_1992_43
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2023_1791
     lov_energimaerkningsloven -->|implementerer_EU| eu_dir_2005_36
@@ -654,6 +653,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_bbr_finansiering_kombit
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
+    sty_energistyrelsen -->|udsteder| bek_affaldsvarmeprisloft
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

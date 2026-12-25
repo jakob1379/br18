@@ -885,21 +885,21 @@ meta:
     af alle 468 noter (2026-12-24-noter16-triage.json) er arbejdslisten, det, der stadig er åbent, står i 2026-12-24-noter16-rest.json, og det,
     agenterne så af fejl uden for deres noter, i 2026-12-24-noter16-run-noter.json (ikke kontrolleret).'
   - 'Efterprøvning af verificerede påstande (2026-12-25): 3.403 påstande stod som verificeret, uden at nogen havde noteret, hvilke ord på siden
-    der viser dem. 3.082 af dem er nu holdt op mod kilden: 862 kanter, 2.060 felter, 113 tidligere navne og grundoplysningerne om 47 organer.
+    der viser dem. 3.123 af dem er nu holdt op mod kilden: 889 kanter, 2.074 felter, 113 tidligere navne og grundoplysningerne om 47 organer.
     For hver påstand er der ledt efter et ordret citat på en officiel side, en strengere kontrollant har dømt, om citatet bærer påstanden, og
     en tredje læser har gennemgået hver rettelse og hver sænkning igen. Til sidst har tre læsere set det samlede resultat efter; for 19 påstande
     er den del, der ikke var vist, taget ud eller rettet, og resten beholdt mærket, for de fleste uden en ny dom. De tre er sprogmodeller; intet
-    menneske har læst dommene. 2.054 påstande holdt og er uændrede. 819 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
-    udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 98 er sat ned, 92 til sandsynlig og 6 til ukendt, fordi
+    menneske har læst dommene. 2.089 påstande holdt og er uændrede. 823 er ændret: et forkert paragrafnummer, en afløst bekendtgørelse, en forkert
+    udsteder eller en bemærkning uden belæg er rettet, og resten af påstanden er vist. 100 er sat ned, 94 til sandsynlig og 6 til ukendt, fordi
     kilden ikke viser det hele; det betyder ikke, at de er forkerte. 106 er uændrede uden et nyt citat og har stadig mærket verificeret: 91 kunne
     ikke kontrolleres, de fleste fordi siden afviser automatiske opslag (især EUR-Lex), og for 15 er citatet ikke godtaget som belæg, fx fordi
-    det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. De sidste 321 af de 3.403
-    er ikke gennemgået: 221 om adgang følger en fælles regel for dokumenter på Retsinformation og EUR-Lex, og 100 var netop behandlet i runde
-    16. 11 kanter er fjernet og 8 kommet til, de fleste fordi udstederen eller ministeriet var forkert. Registry''et har 1.664 noder og 389 huller
-    som før og gik fra 3.837 til 3.834 kanter (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027
-    til 8.944 verificeret, fra 1.075 til 1.152 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og
-    fra 61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat
-    bag sig.'
+    det kun står på en side, der ikke er officiel. 5 var allerede ændret eller fjernet, da resultatet skulle føres ind. Af de sidste 280 følger
+    221 om adgang en fælles regel for dokumenter på Retsinformation og EUR-Lex og er ikke gennemgået. 59 krævede ikke en ny gennemgang efter runde
+    16: 41 havde allerede et kontrolleret citat, 10 kanter var fjernet, og 8 var ikke længere verificeret. 11 kanter er fjernet og 8 kommet til,
+    de fleste fordi udstederen eller ministeriet var forkert. Registry''et har 1.664 noder og 389 huller som før og gik fra 3.837 til 3.834 kanter
+    (verificeret 3.425 til 3.412, sandsynlig 412 til 422). Felternes sikkerhedsmærker gik fra 9.027 til 8.942 verificeret, fra 1.075 til 1.154
+    sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra 61 til 65 sandsynlig (1 ukendt som før).
+    Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag sig.'
   - 'Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én research-agent pr. retsområde leverer noder og kanter med kilde-URL og ordret
     citat for hver påstand (pipeline/populate-brief.md). pipeline/populate.py henter selv hver kilde og leder efter citatet, læser nummer, dato,
     titel og status for love og bekendtgørelser direkte i Retsinformations metadata, og en uafhængig kontrollant bedømmer, om citatet bærer påstanden.
@@ -919,7 +919,7 @@ meta:
   begraensninger:
   - WebFetch var blokeret af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk, eur-lex.europa.eu og ministeriernes
     sider. Al evidens stammer derfor fra WebSearch-resultater (titel, URL, uddrag). En URL markeret verificeret er set i et søgeresultat, men
-    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.082 af de 3.403 påstande, der
+    siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.123 af de 3.403 påstande, der
     stod som verificeret uden et noteret citat, holdt op mod kilden (se metode). Ældre påstande med mærket sandsynlig eller ukendt indgik ikke
     i den efterprøvning.
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.

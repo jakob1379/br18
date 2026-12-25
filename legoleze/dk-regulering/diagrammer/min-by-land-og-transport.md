@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 131 · kanter: 236
+Noder: 131 · kanter: 237
 
 ```mermaid
 flowchart LR
@@ -376,6 +376,7 @@ flowchart LR
     dom_domstolene -->|domstolsproevelse| naevn_ekspropriationskommissionerne
     org_dsb -->|klageinstans| sty_banedanmark
     vejl_fingerplan_2019 -->|henviser_til| plan_detailhandel_hovedstadsomraadet
+    min_by_land_og_transport -->|klageinstans| sty_trafikstyrelsen
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275

@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 341 · kanter: 613
+Noder: 342 · kanter: 615
 
 ```mermaid
 flowchart LR
@@ -47,6 +47,7 @@ flowchart LR
     eu_reg_2023_1230["Forordning (EU) 2023/1230 om maskiner (maskinforordningen)"]:::eu
     eu_reg_2024_1781["Forordning (EU) 2024/1781 om rammer for krav til miljøvenligt design af bæredygtige produkter (ESPR)"]:::eu
     eu_reg_2016_426["Gasapparatforordningen (EU) 2016/426 (GAR)"]:::eu
+    eu_dec_2012_32["Kommissionens afgørelse 2012/32/EU om forbud mod skæreudstyr af slagletypen til bærbare håndholdte buskryddere"]:::eu
     eu_dir_2014_35["Lavspændingsdirektivet 2014/35/EU"]:::eu
     eu_reg_2019_1020["Markedsovervågningsforordningen (EU) 2019/1020"]:::eu
     eu_dir_2014_53["Radioudstyrsdirektivet 2014/53/EU (RED)"]:::eu
@@ -954,6 +955,8 @@ flowchart LR
     bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber -->|henviser_til| lov_erhvervslejeloven
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| fond_danak
     sty_erhvervsstyrelsen -.->|udsteder| bek_atex_produkter
+    bek_maskiner -->|implementerer_EU| eu_dec_2012_32
+    min_erhverv -->|ressortansvar| bek_trykbaerende_udstyr
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport
