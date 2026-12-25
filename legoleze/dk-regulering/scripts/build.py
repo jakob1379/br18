@@ -238,6 +238,27 @@ def load_katalog() -> dict | None:
     return {"docs": docs, "edges": rd(KATALOG_DIR / "kanter.jsonl"), "eu": rd(KATALOG_DIR / "eu_index.jsonl"), "tekst": rd(KATALOG_DIR / "tekst.jsonl")}
 
 
+def ophaevesfejl(d: dict, docs: dict) -> str | None:
+    """Hvad der er galt med status.ophaeves på et dokument, Retsinformation har markeret som historisk, men som er i kraft, til en forskrifts ophævelse virker; None, når intet er."""
+    o, status = d["status"]["ophaeves"], d["status"]
+    if not isinstance(o, dict):
+        return "skal være et objekt"
+    gaelder = lambda i: isinstance(i, str) and (docs.get(i, {}).get("status") or {}).get("vaerdi") == "gældende"
+    dag = lambda x: isinstance(x, str) and re.fullmatch(r"\d{4}-\d\d-\d\d", x)
+    foelger = docs[o["foelger"]]["status"].get("ophaeves") or {} if gaelder(o.get("foelger")) else {}
+    proever = (
+        (status.get("vaerdi") == "gældende", "står på et dokument, der ikke er gældende"),
+        (dag(o.get("dag")) and o["dag"] > (status.get("pr") or "9"), "skal have en dag efter statusdatoen"),
+        (o.get("vaerdi") != d["id"] and gaelder(o.get("vaerdi")), "skal pege på et gældende dokument"),
+        (dag(o.get("historisk_markeret")) and o["historisk_markeret"] == (d.get("datoer") or {}).get("historisk_markeret"), "skal have samme historisk_markeret som datoer"),
+        (isinstance(o.get("kilder"), list) and o["kilder"] and all(URL_RE.match(str(k)) for k in o["kilder"]), "skal have kilder"),
+        ({"ophaevelsesbestemmelse": o.get("sikkerhed") in ("verificeret", "sandsynlig") and bool(o.get("ophaevelse")) and "foelger" not in o,
+          "aendret-forskrift": o.get("sikkerhed") == "sandsynlig" and all(foelger.get(k) == o.get(k) for k in ("vaerdi", "dag"))}.get(o.get("metode")),
+         "skal have ophævelsens ordlyd eller være sandsynlig og følge den forskrift, dokumentet ændrer"),
+    )
+    return next((tekst for ok, tekst in proever if not ok), None)
+
+
 def validate_katalog(reg: dict, kat: dict) -> list[str]:
     errors: list[str] = []
     err = errors.append
@@ -260,6 +281,8 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
             kilder = []
         if (d.get("status") or {}).get("vaerdi") not in ("gældende", "historisk"):
             err(f"katalog {i}: ukendt status")
+        if "ophaeves" in (d.get("status") or {}) and (fejl := ophaevesfejl(d, docs)):
+            err(f"katalog {i}: status.ophaeves {fejl}")
         for f in ("status", "identifikatorer", "udstedt_af", "ministerium"):
             c = d.get(f)
             if c is None:
@@ -364,6 +387,8 @@ def gen_katalog(reg: dict, kat: dict) -> str:
         f"- Øvrige samlinger: **{len(andre)}** dokumenter (cirkulærer, vejledninger, afgørelser m.m., se nederst)",
         f"- Seneste udstedelsesdato i datasættet: {max(d['datoer'].get('udstedt') or '' for d in docs)}",
         f"- Status høstet: {min(d['status']['pr'] or '9' for d in docs)} – {max(d['status']['pr'] or '' for d in docs)}",
+        (f"- I kraft, men historiske hos Retsinformation: **{sum('ophaeves' in d['status'] for d in kat['docs'])}** dokumenter, som en gældende forskrift ophæver fra en dag efter statusdatoen (`status.ophaeves`: dagen, den ophævende "
+        "forskrift og dens ordlyd); de tæller som gældende her"),
         f"- Kanter: {len(kat['edges'])} · EU-retsakter refereret: {len(kat['eu'])} · koblet til registry-noder: {sum(len(d.get('registry_ids') or []) for d in kat['docs'])}",
         "",
         "## Dokumenttyper",
@@ -794,6 +819,18 @@ def selftest() -> None:
         fejl = validate_katalog(reg, med(afloeser=galt))
         assert len(fejl) == 1 and "afloeser" in fejl[0], (galt, fejl)
     assert len(validate_katalog(reg, med(afloeser_fra="lta-2099-1"))) == 1
+    felt = {"vaerdi": "lta-2018-734", "dag": "2027-01-01", "paragraf": "§ 9", "ophaevelse": "Bekendtgørelse nr. 1178 af 25. september 2016 ophæves.", "ikrafttraeden": [], "historisk_markeret": "2026-12-17",
+            "kilder": ["https://x.dk"], "sikkerhed": "verificeret", "metode": "ophaevelsesbestemmelse"}
+    foelger = {**{k: felt[k] for k in ("vaerdi", "dag", "historisk_markeret", "kilder")}, "foelger": "lta-2016-1178", "sikkerhed": "sandsynlig", "metode": "aendret-forskrift"}
+    holdt = lambda i, status="gældende", **o: {**doc(i), "status": {"vaerdi": status, "pr": "2026-12-25", "sikkerhed": "sandsynlig", "ophaeves": o}, "datoer": {"historisk_markeret": "2026-12-17"}}
+    hkat = lambda *docs: {**kat(), "docs": [*docs, doc("lta-2018-734")]}
+    assert validate_katalog(reg, hkat(holdt("lta-2016-1178", **felt), holdt("lta-2017-1", **foelger))) == []
+    for galt, ord_ in ((holdt("lta-2016-1178", "historisk", **felt), "ikke er gældende"), (holdt("lta-2016-1178", **{**felt, "dag": "2026-12-25"}), "dag efter"), (holdt("lta-2016-1178", **{**felt, "dag": None}), "dag efter"),
+                       (holdt("lta-2016-1178", **{**felt, "vaerdi": "lta-2099-1"}), "gældende dokument"), (holdt("lta-2016-1178", **{**felt, "historisk_markeret": "2026-12-16"}), "historisk_markeret"),
+                       (holdt("lta-2016-1178", **{**felt, "kilder": []}), "kilder"), (holdt("lta-2016-1178", **{**felt, "ophaevelse": ""}), "ordlyd"), (holdt("lta-2016-1178", **{**felt, "sikkerhed": "ukendt"}), "ordlyd"),
+                       (holdt("lta-2016-1178", **{**foelger, "foelger": "lta-2018-734"}), "følge den forskrift")):
+        fejl = validate_katalog(reg, hkat(galt))
+        assert any("ophaeves" in f and ord_ in f for f in fejl), (galt, fejl)
     d2 = lambda i, s: {**doc(i), "status": {"vaerdi": s, "pr": "2026-11-23", "sikkerhed": "sandsynlig"}, "datoer": {"udstedt": "2016-09-25"}, "udstedt_af": {"vaerdi": "X", "sikkerhed": "sandsynlig"}}
     laest = [{**kant, "metode": "bestemmelse", "dokumentstatus": "historisk"}, {**kant, "type": "tilsyn", "metode": "bestemmelse", "to": "lta-2018-734"},
              {**kant, "type": "tilsyn", "metode": "bestemmelse", "dokumentstatus": "historisk"}, {**kant, "to": "lta-2018-734"}]

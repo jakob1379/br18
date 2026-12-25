@@ -45,6 +45,13 @@ Each script lists its commands in its docstring and has a `selftest` command. Ne
 - `populate.py apply` writes the findings file's `omraade` as the edge's domain tag; replace it with real domain tags afterwards.
 - A data gap that stays open goes in the registry's `huller` list. A gap is settled through a status file and `populate.py huller`, and is removed only when every claim it rests on is `verificeret`.
 
+## Status of a catalog document
+
+- `status.vaerdi` follows the flag in Retsinformation's export (`Historisk`), with one exception. Retsinformation sets the flag when the repealing order is issued, not when the repeal takes effect, so `eksport.py katalog` keeps a flagged document `gældende` ("hold") while the repeal lies after the day the export was fetched. The document then has `status.ophaeves`: `dag` (the day the repeal takes effect), `vaerdi` (the repealing document), `paragraf`, `ophaevelse` and `ikrafttraeden` (the wording read), `historisk_markeret` (the day of the flag), `kilder`, `sikkerhed` and `metode`. Whatever reads `status.vaerdi` follows without more.
+- A hold needs a fetched text of a valid document that repeals the whole document by number and date, and one readable day. The day is never guessed: without it the document follows the flag. A law with a newer valid consolidation is not held. An amending order that is flagged on the same day as the held order it amends is held with it (`foelger`, `sandsynlig`), so the held order keeps its amended preamble, footnotes and names.
+- The hold ends by itself in the first catalog run on an export fetched on or after `dag`. The catalog run's numbers list the held documents, and every document that turned historic in that run with the reason it was not held. To give such a document its hold, fetch the text of the repealing document with `tekst.py hent ID`, then run `tekst.py indeks` and `eksport.py katalog`.
+- Compare with the catalog as it was before the export was refreshed: a run writes over its own input, and edges to a document that turns historic are lost.
+
 ## Catalog edges read from a document's text
 
 - An edge describes the text as issued. `senere_aendret_ved` lists later amending acts, and `dokumentstatus` marks an edge on a document that is no longer in force.
