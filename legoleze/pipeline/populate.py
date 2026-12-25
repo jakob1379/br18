@@ -131,8 +131,9 @@ FASE7 = ("Fase 7 (fra 2026-11-11): Instanslag uden for de otte domæner. Én res
 RI = "https://www.retsinformation.dk"
 KAT = REG.parent / "katalog"
 SITEMAP = ROOT / "intermediate" / "corpus" / "retsinformation_sitemap.jsonl"
-UDEN_FOR = ("Retsinformation fører den første som lovgivning, den anden vedrører. Loven er ikke genfundet blandt de dokumenter, forskriftens præambel citerer "
-            "som hjemmel (den kan være citeret i en version, registerets dokumentfortegnelse ikke kobler til den gældende).")
+RELATION = "Forbindelsen bygger på Retsinformations oplysning om, hvilken lovgivning forskriften vedrører."
+UDEN_FOR = (RELATION + " Loven er ikke genfundet blandt de dokumenter, forskriftens indledning nævner som hjemmel "
+            "(den kan være nævnt i en udgave, der ikke er koblet til den gældende).")
 UDEN_PRAEAMBEL = "Ingen præambel, der nævner en hjemmel, er læst."
 SENERE, LOVGIVNING, IMPLEMENTERER = "Senere ændringer til forskriften", "Lovgivning forskriften vedrører", "Forskrifter, som implementerer EU direktiv "
 UA = "Mozilla/5.0 (compatible; registry-citatkontrol)"
@@ -606,11 +607,11 @@ def merge(f: dict, reg: dict, pages: dict, primary: set, dom: dict | None = None
                 given = {k: v for k, v in n.get(c, {}).items() if k != "belaeg"}
                 ids.update({k: v for k, v in given.items() if k not in ids})
                 if hist:
-                    ids["katalog_note"] = (f"Den tidligere version {betegnelse(hist)} er historisk ({hist.get('DateOfHistoricMark', 'dato ukendt')}); "
-                                           f"gældende version er læst hos Retsinformation ({datetime.date.today()}).")
+                    ids["katalog_note"] = (f"Den tidligere udgave, {betegnelse(hist)}, er historisk ({hist.get('DateOfHistoricMark', 'dato ukendt')}); "
+                                           f"den gældende udgave fremgår af Retsinformation (pr. {datetime.date.today():%d/%m/%Y}).")
                 elif meta.get("Status") == "Historic":
                     ids["katalog_note"] = (f"Retsinformation markerer denne version som historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
-                                           f"den gældende afløser er ikke identificeret (kontrolleret {datetime.date.today()}).")
+                                           f"den gældende afløser er ikke identificeret (pr. {datetime.date.today():%d/%m/%Y}).")
                 out[c] = from_meta(nid, c, ids, meta, given)
                 if hist:
                     journal[-1]["flyttet_fra"] = f"{betegnelse(hist)} → {betegnelse(meta)} {meta.get('DocumentTitle')}"
@@ -765,13 +766,13 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
         aendring = "Æ" in meta.get("DocumentType", "").split("#")[0].split()[1:]
         if ny:
             j["flyttet_til"] = f"{betegnelse(ny)} {ny.get('DocumentTitle')}"
-            nyt["katalog_note"] = (f"Tidligere registreret version {betegnelse(meta)} er historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
-                                   f"gældende version er læst hos Retsinformation ({datetime.date.today()}).")
+            nyt["katalog_note"] = (f"Den tidligere udgave, {betegnelse(meta)}, er historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
+                                   f"den gældende udgave fremgår af Retsinformation (pr. {datetime.date.today():%d/%m/%Y}).")
             if re.sub(r"/(pdf|xml|html)$", "", url.rstrip("/")) == eli:
                 n["url"] = {**n["url"], "vaerdi": ny["eli"], "kilder": list(dict.fromkeys([ny["eli"], *n["url"].get("kilder", [])])), "sikkerhed": "verificeret"}
         elif meta.get("Status") == "Historic" and "katalog_note" not in ids and not aendring:
             nyt["katalog_note"] = (f"Retsinformation markerer denne version som historisk ({meta.get('DateOfHistoricMark', 'dato ukendt')}); "
-                                   f"den gældende afløser er ikke identificeret (kontrolleret {datetime.date.today()}).")
+                                   f"den gældende afløser er ikke identificeret (pr. {datetime.date.today():%d/%m/%Y}).")
         n["identifikatorer"] = {**{k: v for k, v in ids.items() if k not in ("kilder", "sikkerhed")}, **nyt,
                                 "kilder": list(dict.fromkeys([nu_eli, *ids.get("kilder", [])])),
                                 "sikkerhed": ids.get("sikkerhed", "ukendt") if behold else "verificeret"}
@@ -794,7 +795,7 @@ def ajour(reg: dict, kataloget: dict | frozenset = frozenset()) -> list:
     node_af.update({n["identifikatorer"]["celex"]: n["id"] for n in reg["nodes"] if n["type"] == "eu-direktiv" and n["identifikatorer"].get("celex")})
     kanter = {(e["from"], e["type"], e["to"]): e for e in reg.get("edges", [])}
     domaener = {n["id"]: n.get("domaener", []) for n in reg["nodes"]}
-    tekst = {"hjemmel_for": "Retsinformation fører den første som lovgivning, den anden vedrører.",
+    tekst = {"hjemmel_for": RELATION,
              "implementerer_EU": "Retsinformation fører forskriften blandt dem, der implementerer direktivet."}
 
     def skriv(fra: str, typ: str, til: str, kilde: str, beskrivelse: str, **ekstra) -> None:
@@ -1169,8 +1170,7 @@ def selftest() -> None:
     put(RI + "/api/document/12/references/1", "{}")
     put(RI + "/api/document/12/timeline", json.dumps([{"href": "/eli/lta/2020/44"}, {"href": "/eli/lta/2026/12"}]))
     lovr = {**copy.deepcopy(kun_katalog), "id": "lov-r", "katalog_id": "lta-2026-12", "identifikatorer": {"kilder": [], "sikkerhed": "sandsynlig"}}
-    relation = "Retsinformation fører den første som lovgivning, den anden vedrører."
-    hjemler = [{"type": "hjemmel_for", "from": "lov-q", "to": "bek-p", "beskrivelse": relation, "kilder": [], "sikkerhed": "verificeret"},
+    hjemler = [{"type": "hjemmel_for", "from": "lov-q", "to": "bek-p", "beskrivelse": RELATION, "kilder": [], "sikkerhed": "verificeret"},
                {"type": "hjemmel_for", "from": "lov-r", "to": "bek-p", "beskrivelse": UDEN_FOR, "kilder": [], "sikkerhed": "sandsynlig"}]
     log = ajour({"nodes": [kun_katalog, lovq, lovr, bekp], "edges": hjemler},
                 {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-8": "lta-2026-8", "lta-2026-11": "lta-2026-11", "lta-2026-12": "lta-2026-12"})
@@ -1179,7 +1179,7 @@ def selftest() -> None:
     skrevet = [{k: v for k, v in x.items() if k != "navn"} for x in (*reg0["nodes"], *reg0["edges"], gl, bek, kun_katalog, lovr, bekp, *kant, *hjemler)]
     assert "historisk" in str(skrevet) and B.arbejdsnoter("skrevet af merge og ajour", skrevet) == [] == B.arbejdsnoter("RULE_TEXT", RULE_TEXT)
     assert log[-2] == {"hvor": "kant lov-r|hjemmel_for|bek-p", "opgraderet_fra": "sandsynlig", "praeambel": ["§ 3"]}
-    assert (hjemler[1]["sikkerhed"], hjemler[1]["beskrivelse"], hjemler[1]["kilder"]) == ("verificeret", relation, [RI + "/eli/lta/2026/11"])
+    assert (hjemler[1]["sikkerhed"], hjemler[1]["beskrivelse"], hjemler[1]["kilder"]) == ("verificeret", RELATION, [RI + "/eli/lta/2026/11"])
     assert log[-1] == {"hvor": "kant lov-c|hjemmel_for|bek-p", "ny": True, "praeambel": ["§ 5, stk. 2"]} and hjemler[2]["kilder"] == [RI + "/eli/lta/2026/11"]
     assert hjemler[2]["beskrivelse"] == "Forskriftens præambel nævner § 5, stk. 2 som hjemmel." and len(hjemler) == 3
     put(RI + "/eli/lta/2026/14/xml", meta.format(2026, 14, "Valid").replace("LBK H#X", "BEK H#X") + indl)
@@ -1195,7 +1195,7 @@ def selftest() -> None:
     put(RI + "/api/document/13/timeline", "[]")
     nye = []
     ajour({"nodes": [lovs, lovu, bekv], "edges": nye}, {"lta-2025-7": "lta-2026-9", "lta-2026-9": "lta-2026-9", "lta-2026-14": "lta-2026-14"})
-    assert {e["from"]: (e["sikkerhed"], e["beskrivelse"]) for e in nye} == {"lov-s": ("sandsynlig", UDEN_FOR), "lov-u": ("verificeret", relation)}
+    assert {e["from"]: (e["sikkerhed"], e["beskrivelse"]) for e in nye} == {"lov-s": ("sandsynlig", UDEN_FOR), "lov-u": ("verificeret", RELATION)}
     assert (raekke[0]["sikkerhed"], raekke[0]["kilder"]) == ("sandsynlig", []) and (raekke[1]["sikkerhed"], raekke[1]["kilder"]) == ("verificeret", [RI + "/eli/lta/2026/14"])
     put(RI + "/eli/retsinfo/2026/6/xml", meta.format(2026, 6, "Valid").replace("LBK H#X", "BEK H#X") + "</Dokument>")
     put(RI + "/api/document/6/references/1", json.dumps({"referenceGroups": [{"header": LOVGIVNING, "references": [{"eliPath": "/eli/lta/2026/9"}]}]}))
