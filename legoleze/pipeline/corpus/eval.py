@@ -63,7 +63,9 @@ import math
 import random
 import re
 import sys
+import tempfile
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eksport as E
@@ -457,10 +459,10 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
     "udenfor"), fundet (katalogets eller registry'ets egne fundne, når de ikke står som led) og, når leddene er et udtag, population og froe. De andre linjer er led: maal, id og klasse.
     Genfinding er fundne af fundne plus manglende. For et udtag ganges de manglende, og de led i udtaget, der er fundne, op til populationen; intervallet er 95 %-intervallet (wilson) på andelen af manglende.
     Klasser uden led vises ikke, og et mål uden led får ingen tal. Hovedets felt tal giver tallet et andet navn end "Genfinding" (et mål for præcision: "fundet" er de rigtige, "mangler" de forkerte, der står).
-    Med hovedets felt lag ({lag: population}; hvert led har sit lag) er tallet pr. lag med wilson-intervallet, og det samlede er vægtet efter populationen (vaegtet)."""
+    Med hovedets felt lag ({lag: population}; hvert led har sit lag) er tallet pr. lag med wilson-intervallet, og det samlede er vægtet efter populationen (vaegtet); et lag uden afgjorte led er ikke med i det."""
     r = ["", "## Genfinding", "", ("Målene ovenfor siger, om det, kataloget har læst, er rigtigt. Her er målt, hvad læseren og registry'et går glip af i gældende ret efter rettelserne 2026-11-27 og 2026-11-28"
-         " (`genfinding.jsonl`, målt 2026-12-09): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig (en Haiku-agent og en agent på sessionens hovedmodel) mod de ordrette tekster, og et gennemsyn har afgjort"
-         " de led, hvor de var uenige. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger."
+         " (`genfinding.jsonl`): de led, der har en dom (`dom_a`, `dom_b`), er dømt af to sprogmodeller hver for sig mod de ordrette tekster, og et gennemsyn har afgjort"
+         " de led, hvor de var uenige. Medmindre målets note siger andet, er det målt 2026-12-09, og dommerne var en Haiku-agent og en agent på sessionens hovedmodel. De øvrige led er sorteret fra af et filter eller af katalogets egen læser og kontrolleret på et udtag, som målets note siger."
          " \"Fundet\" er det, kataloget eller registry'et har rigtigt, \"mangler\" det, teksterne giver, og som ikke er der, og \"udenfor\" det, der ikke tæller på nogen af siderne.")]
     for h in (x for x in linjer if "id" not in x):
         led = collections.Counter(x["klasse"] for x in linjer if "id" in x and x["maal"] == h["maal"])
@@ -480,9 +482,10 @@ def genfindingsafsnit(linjer: list[dict]) -> list[str]:
             pr_lag = {lag: collections.Counter(h["klasser"][x["klasse"]][0] for x in linjer if "id" in x and x["maal"] == h["maal"] and x["lag"] == lag) for lag in h["lag"]}
             tal = [(op, a["fundet"], a["fundet"] + a["mangler"]) for lag, a in pr_lag.items() for op in [h["lag"][lag]]]
             r += ["", f"| Lag | {h['enhed'][0].upper() + h['enhed'][1:]} i kataloget | Dømt | Rigtige | Forkerte | Præcision | 95 %-interval |", "|---|---:|---:|---:|---:|---:|---:|"]
-            r += [f"| {lag} | {op} | {m} | {k} | {m - k} | {pct(k / m)} % | {'-'.join(map(pct, wilson(k, m)))} % |" for lag, (op, k, m) in zip(pr_lag, tal)]
-            p, lo, hi = vaegtet(tal)
-            r += ["", f"Vægtet efter populationen er præcisionen {pct(p)} % (95 %-interval {pct(lo)}-{pct(hi)} %). Vægtene: " + ", ".join(f"{lag} {pct(op / sum(h['lag'].values()))} %" for lag, op in h["lag"].items()) + "."]
+            r += [f"| {lag} | {op} | {m} | {k} | {m - k} | " + (f"{pct(k / m)} % | {'-'.join(map(pct, wilson(k, m)))} % |" if m else "– | – |") for lag, (op, k, m) in zip(pr_lag, tal)]
+            if afgjort := [x for x in tal if x[2]]:
+                p, lo, hi = vaegtet(afgjort)
+                r += ["", f"Vægtet efter populationen er præcisionen {pct(p)} % (95 %-interval {pct(lo)}-{pct(hi)} %). Vægtene: " + ", ".join(f"{lag} {pct(op / sum(x[0] for x in afgjort))} %" for lag, (op, _, m) in zip(pr_lag, tal) if m) + "."]
         elif "population" in h:
             (lo, hi), op = wilson(mangler, n), h["population"]
             skoen, nedre, oevre = (round(x * op) for x in (mangler / n, lo, hi))
@@ -563,6 +566,16 @@ def selftest() -> None:
                    .replace("Æblestyrelsens afgørelser", "Klagen er skriftlig. " * 200 + "Æblestyrelsens afgørelser"), False)
     led, frafald = kontrol({"eu": [{"type": "direktiv", "aar": 2010, "nr": 31, "citat": "direktiv 2010/31/EU om æbler"}], "klage": [{"klageinstans": "Frugtklagenævnet", "citat": "kan påklages til Frugtklagenævnet"}]}, langt)
     assert len(led["eu"]) == len(led["klage"]) == 1 and not frafald
+    with tempfile.TemporaryDirectory() as m, mock.patch.dict(globals(), EVAL=Path(m), UD=Path(m), SVAR=Path(m)):
+        (Path(m) / "opgaver").mkdir()
+        ids = ["lta-2020-8", "lta-2020-9"]
+        for i in ids:
+            (Path(m) / "opgaver" / f"{i}.txt").write_text(opg, encoding="utf-8")
+        for navn, x in (("udtag", [{"udtag": {"byggeri/forskrift": ids}}]), ("svar-1", [{"id": i} for i in ids]),
+                        ("rettelser", {ids[0]: {"begrundelse": "gennemset"}, ids[1]: {"begrundelse": "læst igen", "genlaest": "2026-12-25"}})):
+            (Path(m) / f"{navn}.json").write_text(json.dumps(x), encoding="utf-8")
+        assert saml()["rettet"] == 2
+        assert [(x["rettet"], x.get("genlaest")) for x in map(json.loads, (Path(m) / "facit.jsonl").open(encoding="utf-8"))] == [("gennemset", None), ("læst igen", "2026-12-25")]
     svar = {"hjemmel": [{"type": "lovbekendtgørelse", "nr": 7, "aar": 2020, "bestemmelser": ["§ 5, stk. 2", "§ 16 C", "§ 44"], "citat": "lovbekendtgørelse nr. 7 af 1. januar 2020"},
                         {"type": "lov", "nr": 8, "aar": 2020, "bestemmelser": [], "citat": "lovbekendtgørelse nr. 7 af 1. januar 2020"},
                         {"type": "lov", "nr": 7, "aar": 2020, "bestemmelser": [], "citat": "lov nr. 7 af 1. januar 2020 om pærer"}],
@@ -687,6 +700,9 @@ def selftest() -> None:
     g_lag = "\n".join(genfindingsafsnit([{**g_hoved, "tal": "Præcision", "lag": {"x": 900, "y": 100}}, *({"maal": "m", "id": f"{lag}{n}", "klasse": k, "lag": lag} for lag, ks in (("x", "aaab"), ("y", "aac")) for n, k in enumerate(ks))]))
     assert "| x | 900 | 4 | 3 | 1 | 75,0 % | 30,1-95,4 % |\n| y | 100 | 2 | 2 | 0 | 100,0 % | 34,2-100,0 % |" in g_lag
     assert g_lag.endswith("Vægtet efter populationen er præcisionen 77,5 % (95 %-interval 36,5-95,9 %). Vægtene: x 90,0 %, y 10,0 %.")
+    g_tomt = [{**g_hoved, "lag": {"x": 900, "y": 100}}, {"maal": "m", "id": "1", "klasse": "c", "lag": "y"}]
+    g_uafgjort = "\n".join(genfindingsafsnit([*g_tomt, {"maal": "m", "id": "2", "klasse": "a", "lag": "x"}]))
+    assert "| y | 100 | 0 | 0 | 0 | – | – |" in g_uafgjort and g_uafgjort.endswith("Vægtene: x 100,0 %.") and "Vægtet" not in "\n".join(genfindingsafsnit(g_tomt))
     for tomt in (g_hoved, {**g_hoved, "fundet": 5}, {**g_hoved, "population": 300, "froe": 7, "fundet": 90}):
         assert genfindingsafsnit([tomt])[-1] == "Ingen led er dømt."
     assert wilson(0, 10)[0] == 0.0 and wilson(10, 10)[1] == 1.0 and "## Genfinding" not in readme({1: tal}, facit)
