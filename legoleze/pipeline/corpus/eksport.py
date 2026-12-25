@@ -1506,7 +1506,10 @@ LOVNR = re.compile(r"\b(lov|lovbekendtgørelse)\s+nr\.\s*(\d+)\s+af\s+(\d{1,2})\
 LISTE = re.compile(r"\bophæves\b[^.]*:\s*$")
 DELVIS = re.compile(r"§|\bkapitel\b|\bafsnit\b|\bstk\.", re.IGNORECASE)
 UNDTAGEN = re.compile(r"\bbortset fra\b|\bmed undtagelse af\b", re.IGNORECASE)
-GENNEM = re.compile(r"\b(?:affattet|ændret)\s+ved\s*$", re.IGNORECASE)
+DELVIS_EFTER = re.compile(r"\bophæves\s+(?:§|kapitel\b|afsnit\b|stk\.|(?:følgende\s+)?bestemmelser)", re.IGNORECASE)
+FORSKRIFT = r"(?:§[^;:]*?\bi\s+)?(?:\w*(?:lov|bekendtgørelse|anordning|cirkulære|vejledning|skrivelse)\s*)?"
+GENNEM = re.compile(rf"\b(?:affattet|ændret)(?:\s+senest)?\s+ved\s+{FORSKRIFT}$", re.IGNORECASE)
+GENNEM_OGSAA = re.compile(rf"(?:,|\s+og)\s+{FORSKRIFT}", re.IGNORECASE)
 BEVAR = re.compile(r"\b(?:fastsat|udstedt)\s+(?:i henhold til|i medfør af|efter|med hjemmel i)\b.*\bforbliver i kraft\b", re.IGNORECASE)
 
 
@@ -1528,17 +1531,22 @@ def punktsaetninger(afsnit: list[tuple[str | None, str]]):
 
 def ophaevede(afsnit: list[tuple[str | None, str]], nummer: re.Pattern, verbum: str = r"ophæve[sr]") -> list[tuple]:
     """(henvisning, sætning, paragraf, paragraffens tekst, linjen før opregningen eller "") for hver henvisning (nummer: et mønster for nummer og dato) i en forskrifts ophævelsesbestemmelser:
-    "... nr. X af <dato> ... ophæves", "Bekendtgørelsen ophæver ... nr. X af <dato>" eller et punkt under "... ophæves ...:". Ikke en ophævelse: en bemyndigelse ("kan" før henvisningen), en delvis ophævelse (bortset fra, med undtagelse af, enkelte paragraffer), et nummer
-    fra "som affattet ved" eller "som ændret ved", regler, der "forbliver i kraft, indtil de ophæves", og linjen "I lov nr. … foretages følgende ændringer". verbum: de ord, der tæller som ophævelse."""
+    "... nr. X af <dato> ... ophæves", "Bekendtgørelsen ophæver ... nr. X af <dato>" eller et punkt under "... ophæves ...:". Ikke en ophævelse: en bemyndigelse ("kan" før henvisningen), en delvis ophævelse (bortset fra, med undtagelse af, enkelte paragraffer, også efter henvisningen: "I lov nr. X ... ophæves § 5"), et nummer
+    fra "som affattet ved" eller "som ændret ved" (også de næste i rækken: "som ændret ved bekendtgørelse nr. X af <dato> og bekendtgørelse nr. Y af <dato>"), regler, der "forbliver i kraft, indtil de ophæves", og linjen "I lov nr. … foretages følgende ændringer". verbum: de ord, der tæller som ophævelse."""
     ud, ophaeve = [], re.compile(rf"\b(?:{verbum})\b")
     skel = re.compile(nummer.pattern + rf"|{ophaeve.pattern}|\bsamt\b|:|;", re.IGNORECASE)
     for s, linje_, intro, par, tekst in punktsaetninger(afsnit):
         liste = "ophæves" not in s and LISTE.search(intro) and re.match(r"\d+\)", linje_)
         if not (ophaeve.search(s) or liste) or UNDTAGEN.search(s) or "forbliver i kraft" in ophaeve.split(intro if liste else s)[0] or INDLEDT.search(s) or re.search(r"\bkan ophæves\b", s):
             continue
+        egne, slut, gennem = [], 0, False
         for m in nummer.finditer(s):
-            pre = s[:m.start()]
-            if not re.search(r"\bkan\b", pre + (intro if liste else "")) and not GENNEM.search(pre) and not DELVIS.search(skel.split(pre)[-1]):
+            mellem, slut = s[slut:m.start()], m.end()
+            gennem = bool(GENNEM.search(mellem) or gennem and GENNEM_OGSAA.fullmatch(mellem))
+            egne += [] if gennem else [m]
+        for m, naeste in zip(egne, [*egne[1:], None]):
+            pre, efter = s[:m.start()], s[m.end():naeste.start() if naeste else None]
+            if not re.search(r"\bkan\b", pre + (intro if liste else "")) and not DELVIS.search(skel.split(pre)[-1]) and not DELVIS_EFTER.search(efter):
                 ud.append((m, s, par, tekst, intro if liste else ""))
     return ud
 
@@ -2747,6 +2755,7 @@ def selftest() -> None:
              ("Lov om pærer, jf. lovbekendtgørelse nr. 2 af 4. marts 2009, som ændret ved § 3 i lov nr. 1 af 1. maj 2009, og lov om æbler og pærer, jf. lovbekendtgørelse nr. 9 af 4. marts 2010, ophæves.", "§ 9", None)),
             ([("§ 9", "§ 9. Lov om visse produkter, som affattet ved lov nr. 155 af 20. februar 2013, ophæves.")], gammel, ny, "afvist"),
             ([("§ 9", "§ 9. Lov om visse produkter, som ændret ved lov nr. 155 af 20. februar 2013, ophæves.")], gammel, ny, "afvist"),
+            ([("§ 9", "§ 9. Lov nr. 9 af 4. marts 2010 om pærer, som ændret ved lov nr. 1 af 1. maj 2009 og lov nr. 155 af 20. februar 2013, ophæves.")], gammel, ny, "afvist"),
             ([("§ 9", "§ 9. Lov nr. 155 af 20. februar 2013 om visse produkter ophæves.")], gammel, gl["lta-2024-1"], "afvist"),
             ([("§ 1", "§ 1. Lov nr. 155 af 20. februar 2013 om visse produkter ophæves.")], gammel, ny | {"navn": "Lov om ophævelse af lov om visse produkter"}, "afvist"),
             ([("§ 9", "§ 9. Lov nr. 155 af 20. februar 2012 om visse produkter ophæves.")], gammel, ny, "afvist"),
@@ -3173,10 +3182,13 @@ def selftest() -> None:
         assert ophaevelsesdag(x_, f"{intro} {s_}", par, "2026-12-17") == ventet, linjer
     assert [m[1] for m, *_ in ophaevede([("§ 9", "§ 9.\nFølgende bekendtgørelser ophæves:\n1)\nBekendtgørelse nr. 7 af 1. februar 2020 om æbler.\n2)\nBekendtgørelse nr. 8 af 1. februar 2020 om pærer.")], NUMMER)] == ["7", "8"]
     for ogsaa in ("Bekendtgørelsen ophæver bekendtgørelse nr. 7 af 1. februar 2020 om æbler.", "Bekendtgørelse nr. 7 af den 1 februar 2020 om æbler, der kan spises, ophæves.", "Bekendtgørelse nr.\n7 af 1. februar 2020 om æbler ophæves.",
-                  "Bekendtgørelse nr. 7 af 1. februar 2020 om æbler ophæves, idet dog § 3 forbliver i kraft."):
+                  "Bekendtgørelse nr. 7 af 1. februar 2020 om æbler ophæves, idet dog § 3 forbliver i kraft.", "Bekendtgørelse nr. 7 af 1. februar 2020 om æbler, som ændret ved bekendtgørelse nr. 40 af 1. maj 2020, ophæves.",
+                  "Bekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved § 3 i bekendtgørelse nr. 40 af 1. maj 2020, bekendtgørelse nr. 41 af 1. maj 2021 og § 2 i bekendtgørelse nr. 42 af 1. maj 2022, ophæves."):
         assert [m[1] for m, *_ in ophaevede([("§ 9", ogsaa)], NUMMER)] == ["7"], ogsaa
+    assert [m[1] for m, *_ in ophaevede([("§ 9", "Bekendtgørelse nr. 7 af 1. februar 2020, som ændret ved bekendtgørelse nr. 40 af 1. maj 2020, og bekendtgørelse nr. 8 af 1. februar 2020 ophæves.")], NUMMER)] == ["7", "8"]
     for ikke in ("Bekendtgørelse nr. 7 af 1. februar 2020 kan ophæves af ministeren.", "Bekendtgørelse nr. 7 af 1. februar 2020 ophæves, bortset fra § 3.", "§ 3 i bekendtgørelse nr. 7 af 1. februar 2020 ophæves.", "Ministeren kan bestemme, at bekendtgørelse nr. 7 af 1. februar 2020 ophæves.",
-                 "Regler udstedt efter bekendtgørelse nr. 7 af 1. februar 2020 forbliver i kraft, indtil de ophæves.", "I lov nr. 7 af 1. februar 2020 om æbler foretages følgende ændringer: § 5 ophæves."):
+                 "Regler udstedt efter bekendtgørelse nr. 7 af 1. februar 2020 forbliver i kraft, indtil de ophæves.", "I lov nr. 7 af 1. februar 2020 om æbler foretages følgende ændringer: § 5 ophæves.",
+                 "I lov om æbler, jf. lovbekendtgørelse nr. 7 af 1. februar 2020, som senest ændret ved lov nr. 40 af 1. maj 2020, ophæves § 108.", "I bekendtgørelse nr. 7 af 1. februar 2020 om æbler udgår eller ophæves følgende bestemmelser:"):
         assert ophaevede([("§ 9", ikke)], NUMMER) == [], ikke
     hd = lambda i, status="historisk", markeret="2026-12-17", type_="bekendtgørelse", u=None, rolle="hoved", navn="Bekendtgørelse om æbler": {"id": i, "navn": navn, "type": type_, "dokumentrolle": rolle, "kilder": [f"https://x.dk/{i}"],
         "status": {"vaerdi": status}, "datoer": {"udstedt": u or f"{i.split('-')[1]}-02-01", **({"historisk_markeret": markeret} if status == "historisk" else {})}}

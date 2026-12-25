@@ -249,7 +249,7 @@ def ophaevesfejl(d: dict, docs: dict) -> str | None:
     proever = (
         (status.get("vaerdi") == "gældende", "står på et dokument, der ikke er gældende"),
         (dag(o.get("dag")) and o["dag"] > (status.get("pr") or "9"), "skal have en dag efter statusdatoen"),
-        (o.get("vaerdi") != d["id"] and gaelder(o.get("vaerdi")), "skal pege på et gældende dokument"),
+        (o.get("vaerdi") != d.get("id") and gaelder(o.get("vaerdi")), "skal pege på et gældende dokument"),
         ("sat_i_kraft_ved" not in o or gaelder(o["sat_i_kraft_ved"]), "skal være sat i kraft ved et gældende dokument"),
         (dag(o.get("historisk_markeret")) and o["historisk_markeret"] == (d.get("datoer") or {}).get("historisk_markeret"), "skal have samme historisk_markeret som datoer"),
         (isinstance(o.get("kilder"), list) and o["kilder"] and all(URL_RE.match(str(k)) for k in o["kilder"]), "skal have kilder"),
@@ -359,7 +359,7 @@ def validate_katalog(reg: dict, kat: dict) -> list[str]:
                 e["affattet_ved"] in (e.get("senere_aendret_ved") or []) if e.get("metode") == "bestemmelse"
                 else e.get("type") in ("hjemmel_for", "implementerer_EU") and e["affattet_ved"] != e.get("to" if e["type"] == "hjemmel_for" else "from"))):
             err(f"katalog-kant {label}: affattet_ved skal være et andet dokument i kataloget på en hjemmel_for- eller implementerer_EU-kant, eller på en bestemmelse-kant et dokument i senere_aendret_ved")
-        if "gyldig_fra" in e and not (e.get("type") == "hjemmel_for" and re.fullmatch(r"\d{4}-\d\d-\d\d", str(e["gyldig_fra"])) and e["gyldig_fra"] > ((docs.get(e["from"], {}).get("status") or {}).get("pr") or "")):
+        if "gyldig_fra" in e and not (e.get("type") == "hjemmel_for" and re.fullmatch(r"\d{4}-\d\d-\d\d", str(e["gyldig_fra"])) and (pr := (docs.get(e.get("from"), {}).get("status") or {}).get("pr")) and e["gyldig_fra"] > pr):
             err(f"katalog-kant {label}: gyldig_fra skal være en dag efter statusdatoen på en hjemmel_for-kant")
         if "dokumentstatus" in e and e["dokumentstatus"] != "historisk":
             err(f"katalog-kant {label}: dokumentstatus skal være 'historisk', fik {e['dokumentstatus']!r}")
@@ -777,9 +777,10 @@ def selftest() -> None:
     assert "verificeret" in "".join(validate_katalog(reg, kat(**oplyst))) and validate_katalog(reg, kat(**oplyst, sikkerhed="verificeret", kilder=["https://x.dk"])) == [] == validate_katalog(reg, kat(**{**oplyst, "metode": "arvet"}))
     eu = {"id": "eu-dir-1992-43", "identifikatorer": {"celex": "31992L0043", "kilde_note": "Læst 2026-12-25."}}
     assert "arbejdsnote" in "".join(validate_katalog(reg, {**kat(), "eu": [eu]}))
-    assert validate_katalog(reg, kat(type="hjemmel_for", gyldig_fra="2099-01-01")) == []
-    for galt in ({"type": "hjemmel_for", "gyldig_fra": "2099"}, {"gyldig_fra": "2099-01-01"}):
-        assert "gyldig_fra" in "".join(validate_katalog(reg, kat(**galt))), galt
+    fra = lambda **e: {**kat(**{"from": "lta-2018-734", "type": "hjemmel_for", "gyldig_fra": "2099-01-01", **e}), "docs": [doc("lta-2016-1178"), {**doc("lta-2018-734"), "status": {**doc("")["status"], "pr": "2026-12-25"}}]}
+    assert validate_katalog(reg, fra()) == []
+    for galt in (fra(gyldig_fra="2099"), fra(type="klageinstans"), fra(gyldig_fra="2026-12-25"), fra(**{"from": "naevn-x"}), fra(**{"from": None}), {**fra(), "docs": kat()["docs"]}):
+        assert "gyldig_fra" in "".join(validate_katalog(reg, galt)), galt["edges"]
     for galt in ("lta-2018-734", [], ["lta-2099-1"], [["lta-2018-734"]]):
         fejl = validate_katalog(reg, kat(senere_aendret_ved=galt))
         assert len(fejl) == 1 and "senere_aendret_ved" in fejl[0], (galt, fejl)
@@ -837,6 +838,7 @@ def selftest() -> None:
                        (holdt("lta-2016-1178", **{**foelger, "foelger": "lta-2018-734"}), "følge den forskrift")):
         fejl = validate_katalog(reg, hkat(galt))
         assert any("ophaeves" in f and ord_ in f for f in fejl), (galt, fejl)
+    assert any("ugyldigt id" in f for f in validate_katalog(reg, hkat({k: v for k, v in holdt("lta-2016-1178", **felt).items() if k != "id"})))
     d2 = lambda i, s: {**doc(i), "status": {"vaerdi": s, "pr": "2026-11-23", "sikkerhed": "sandsynlig"}, "datoer": {"udstedt": "2016-09-25"}, "udstedt_af": {"vaerdi": "X", "sikkerhed": "sandsynlig"}}
     laest = [{**kant, "metode": "bestemmelse", "dokumentstatus": "historisk"}, {**kant, "type": "tilsyn", "metode": "bestemmelse", "to": "lta-2018-734"},
              {**kant, "type": "tilsyn", "metode": "bestemmelse", "dokumentstatus": "historisk"}, {**kant, "to": "lta-2018-734"}]
