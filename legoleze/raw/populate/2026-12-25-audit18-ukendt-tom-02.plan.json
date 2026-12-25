@@ -1,0 +1,894 @@
+[
+ {
+  "id": "a18-2376",
+  "hvor": "fond-fristaden-christiania.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens side har formål og sekretariat, men ingen liste over dokumenter.",
+  "mangler": "Ingen dokumenttyper, fonden udsteder, er nævnt på en officiel side.",
+  "grunde": [
+   "Ingen belæg for, hvilke dokumenttyper fonden udsteder; den tomme liste er ikke underbygget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2377",
+  "hvor": "fond-fristaden-christiania.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Siden ligger på Christianias fælles websted christiania.org under menupunktet Fonden; et særskilt websted for fonden er ikke åbnet.",
+  "tredje_citat": "Sekretariatet rådgiver Christianias beboere om generelle og juridiske vurderinger og spørgsmål indenfor aftalen mellem Fonden og Den Danske Stat. Kontakt Sekretariatet: Sekretariatets åbningstider",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2378",
+  "hvor": "fond-fristaden-christiania.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Fondens side viser ingen dokumenter eller dokumentliste.",
+  "mangler": "Adgangsformen til fondens dokumenter.",
+  "grunde": [
+   "Ingen belæg om adgangsformen til fondens dokumenter."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2379",
+  "hvor": "fond-fristaden-christiania.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "CVR 34 20 30 83 sås kun i søgeuddrag af årsrapporter på ft.dk, som afviser værktøjet.",
+  "mangler": "Fondens CVR-nummer på en side, der kan hentes.",
+  "grunde": [
+   "Ingen belæg for fondens identifikatorer; CVR-nummer er ikke vist på en hentet side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2381",
+  "hvor": "fond-fristaden-christiania.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen ord om opdatering eller dækket periode.",
+  "mangler": "Hvor ofte fonden udgiver eller opdaterer noget.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0727",
+  "hvor": "kilde-stpk-erstatningsdomme.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsberetningen siger, at domme offentliggøres, men nævner ingen regel.",
+  "mangler": "En regel om, at dommene skal offentliggøres eller føres hos Styrelsen for Patientklager.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Vi offentliggør de domme, der bliver afsagt i vores sager."
+   }
+  ],
+  "grunde": [
+   "Citatet siger, at domme offentliggøres, men nævner ingen regel eller hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0728",
+  "hvor": "kilde-stpk-erstatningsdomme.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Bindende virkning er ikke angivet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0729",
+  "hvor": "kilde-stpk-erstatningsdomme.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsberetningen siger, at dommene ligger på styrelsens hjemmeside, uden adresse; oversigten over afgørelser og domme har ingen indgang til dem.",
+  "mangler": "Adressen på en samlet side med dommene.",
+  "belaeg": [
+   {
+    "url": "https://www.stpk.dk/media/r3ijpkbu/aarsberetning-ankenaevnet-for-patienterstatningen-2025.pdf",
+    "citat": "Dommene bliver offentliggjort på Styrelsen for Patientklagers hjemmeside både i form af et kort referat og i fuld, anonymiseret omfang."
+   }
+  ],
+  "grunde": [
+   "Citatet henviser til styrelsens hjemmeside uden adresse på en samlet side med dommene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0731",
+  "hvor": "kilde-stpk-erstatningsdomme.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Samlingen har intet eget nummer, der er set; det er rettens sagsnummer.",
+  "tredje_citat": "DOM afsagt den 6. januar 2025 Sag BS-34298/2023-HBK A (advokat Carin Juul Genfer) mod Ankenævnet for Patienterstatningen",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0732",
+  "hvor": "kilde-stpk-erstatningsdomme.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Sidens bundlinje har kun tilgængelighed, privatliv og cookies; årsberetningen har ingen vilkår.",
+  "mangler": "Stpk.dk's egne vilkår for genbrug af dommene.",
+  "grunde": [
+   "Ingen belæg om vilkår for genbrug af dommene."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0322",
+  "hvor": "org-certificeringsorganer.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi.",
+  "mangler": "En fælles side for gruppen af certificeringsorganer.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0323",
+  "hvor": "org-certificeringsorganer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi.",
+  "mangler": "Adgangsformen til organernes dokumenter.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0324",
+  "hvor": "org-certificeringsorganer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi.",
+  "mangler": "Et fælles nummersystem eller registernummer for gruppen.",
+  "grunde": [
+   "Ingen belæg for et nummersystem eller registernummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0325",
+  "hvor": "org-certificeringsorganer.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi.",
+  "mangler": "Fælles vilkår for genbrug.",
+  "grunde": [
+   "Ingen belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0326",
+  "hvor": "org-certificeringsorganer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Gruppen er flere virksomheder; DANAKs register og Rambølls sider er ikke gruppens egne og giver ingen fælles værdi.",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1163",
+  "hvor": "org-dns-topdomaeneudbydere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed.",
+  "mangler": "Dokumenttyper, udbyderne som gruppe udsteder.",
+  "grunde": [
+   "Ingen belæg om dokumenttyper; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1164",
+  "hvor": "org-dns-topdomaeneudbydere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed.",
+  "mangler": "En fælles side for udbyderne.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1165",
+  "hvor": "org-dns-topdomaeneudbydere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed.",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "grunde": [
+   "Ingen belæg om adgangsformen; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1166",
+  "hvor": "org-dns-topdomaeneudbydere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed.",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "grunde": [
+   "Ingen belæg for et nummersystem eller registernummer; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1168",
+  "hvor": "org-dns-topdomaeneudbydere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen omtaler kun gruppen som enheder med en kompetent myndighed.",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1053",
+  "hvor": "org-teleudbydere.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation.",
+  "mangler": "Dokumenttyper, teleudbyderne som gruppe udsteder.",
+  "grunde": [
+   "Ingen belæg om dokumenttyper; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1054",
+  "hvor": "org-teleudbydere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation.",
+  "mangler": "En fælles side for teleudbyderne.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1055",
+  "hvor": "org-teleudbydere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation.",
+  "mangler": "Adgangsformen til udbydernes dokumenter.",
+  "grunde": [
+   "Ingen belæg om adgangsformen; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1056",
+  "hvor": "org-teleudbydere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation.",
+  "mangler": "Et fælles nummersystem eller registernummer.",
+  "grunde": [
+   "Ingen belæg for et nummersystem eller registernummer; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1058",
+  "hvor": "org-teleudbydere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven omtaler udbyderne som en kategori, ikke en organisation.",
+  "mangler": "Hvor ofte gruppen udgiver eller opdaterer noget.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik; kun én kilde åbnet, ingen søgning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0485",
+  "hvor": "sty-civilforsvarsstyrelsen.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0486",
+  "hvor": "sty-civilforsvarsstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0487",
+  "hvor": "sty-civilforsvarsstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Beredskabsstyrelsens historie nævner sammenlægningen, men ingen numre.",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om sammenlægningen i 1993, ikke om numre eller identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0488",
+  "hvor": "sty-civilforsvarsstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår.",
+  "grunde": [
+   "Ingen belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0558",
+  "hvor": "sty-planstyrelsen.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i begyndelsen af 1990'erne; en søgning viste ingen officiel side for styrelsen.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0559",
+  "hvor": "sty-planstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt; ingen egen side eller dokumentliste er fundet.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0560",
+  "hvor": "sty-planstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Søgningen viste ingen officiel side om styrelsens numre.",
+  "mangler": "Et nummersystem eller registernummer for styrelsen.",
+  "grunde": [
+   "Ingen belæg for identifikatorer; kun en søgning er angivet, ingen åbnet side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0561",
+  "hvor": "sty-planstyrelsen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt; der er intet eget websted med vilkår.",
+  "grunde": [
+   "Ingen belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0570",
+  "hvor": "sty-statens-brandinspektion.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993 ved sammenlægningen til Beredskabsstyrelsen; ingen egen side er fundet.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0571",
+  "hvor": "sty-statens-brandinspektion.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993; ingen egen side eller dokumentliste er fundet.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0572",
+  "hvor": "sty-statens-brandinspektion.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Historiesiden og bekendtgørelsens stamoplysninger giver intet nummersystem for inspektionen.",
+  "mangler": "Et nummersystem eller registernummer for inspektionen.",
+  "belaeg": [
+   {
+    "url": "https://www.brs.dk/da/om-os/historie/",
+    "citat": "Civilforsvarsstyrelsen blev lagt sammen med Statens Brandinspektion i Beredskabsstyrelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet handler om sammenlægningen i 1993, ikke om numre eller identifikatorer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0573",
+  "hvor": "sty-statens-brandinspektion.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Nedlagt i 1993; der er intet eget websted med vilkår.",
+  "grunde": [
+   "Ingen belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1573",
+  "hvor": "tilsyn-borgerraadgivere.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune.",
+  "mangler": "En fælles side for de kommunale borgerrådgivere.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1574",
+  "hvor": "tilsyn-borgerraadgivere.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune.",
+  "mangler": "Adgangsformen for borgerrådgiverne som gruppe.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1575",
+  "hvor": "tilsyn-borgerraadgivere.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune.",
+  "mangler": "Et fælles nummersystem.",
+  "grunde": [
+   "Ingen belæg for et nummersystem eller registernummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1577",
+  "hvor": "tilsyn-borgerraadgivere.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Styrelsesloven § 65 e lader hver kommune oprette funktionen og fastsætter intet fælles; Københavns sider gælder kun én kommune.",
+  "mangler": "Hvor ofte borgerrådgiverne som gruppe udgiver noget.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1740",
+  "hvor": "tilsyn-paragraf-71-tilsynet.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; årsberetningen henviser til Folketingets hjemmeside, og en søgning viste kun ft.dk.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1741",
+  "hvor": "tilsyn-paragraf-71-tilsynet.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; de endelige tilsynsrapporter ligger dér.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1742",
+  "hvor": "tilsyn-paragraf-71-tilsynet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet i årsberetningen: nummerering af bilag og spørgsmål.",
+  "tredje_citat": "Der henvises til § 71-tilsynet alm. del - svar på spørgsmål 14, folketingsåret 2024-25.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1744",
+  "hvor": "tilsyn-paragraf-71-tilsynet.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsberetningen gælder ét folketingsår, men siger ikke, hvor ofte der udgives.",
+  "mangler": "Ord om, hvor ofte tilsynet udgiver eller opdaterer.",
+  "grunde": [
+   "Ingen belæg om opdateringsfrekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1735",
+  "hvor": "tilsyn-statsrevisorerne.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; statsrevisorerne.dk og Rigsrevisionens link fører til ft.dk.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1736",
+  "hvor": "tilsyn-statsrevisorerne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet; dokumenterne vises af Rigsrevisionen. Statsrevisorernes egen side på ft.dk er ikke læst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1737",
+  "hvor": "tilsyn-statsrevisorerne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet: nummereringen af de beretninger, bemærkningerne knytter sig til. CVR-nummer er ikke set.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1739",
+  "hvor": "tilsyn-statsrevisorerne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Statsrevisorernes egen side på ft.dk er ikke læst.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1746",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.url",
+  "felt": "url",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; en søgning viste ingen anden side for udvalget.",
+  "grunde": [
+   "Ingen belæg om en egen side eller adresse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1747",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden ligger på ft.dk, som afviser værktøjet; udvalgets egne dokumentlister ligger dér.",
+  "grunde": [
+   "Ingen belæg om adgangsformen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1748",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Den ene læste beretning viser intet eget nummer i teksten.",
+  "mangler": "Et nummersystem for udvalgets beretninger med to eksempler.",
+  "grunde": [
+   "Ingen belæg for et nummersystem eller registernummer."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1750",
+  "hvor": "tilsyn-udvalget-vedroerende-efterretningstjenesterne.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Loven siger, at udvalget kan afgive beretning, uden frekvens.",
+  "mangler": "Ord om, hvor ofte udvalget udgiver eller opdaterer.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2014/937",
+    "citat": "Udvalget kan afgive beretning til Folketinget om sin virksomhed"
+   }
+  ],
+  "grunde": [
+   "Citatet siger, at udvalget kan afgive beretning, men intet om frekvens eller versionshistorik."
+  ],
+  "handling": "uaendret"
+ }
+]

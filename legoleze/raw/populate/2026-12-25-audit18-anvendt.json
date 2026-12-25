@@ -1994,5 +1994,53 @@
    "https://www.retsinformation.dk/eli/lta/2010/1442",
    "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/AArsrapport_2014._Kulturstyrelsen.pdf"
   ]
+ },
+ {
+  "id": "a18-1903",
+  "batch": "ukendt-tom-07",
+  "element": "naevn-maeglings-og-klageinstitutionen",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Dansk klageorgan efter OECD's retningslinjer. Klager kan indbringes af enhver (§ 4). Egen hjemmeside kunne ikke hentes 23/12/2026 (udløbet TLS-certifikat).",
+  "til": "Dansk klageorgan efter OECD's retningslinjer. Klager kan indbringes af enhver (§ 4).",
+  "belaeg": [
+   "https://ncp-danmark.dk/privatlivspolitik"
+  ]
+ },
+ {
+  "id": "a18-2595",
+  "batch": "ukendt-tom-08",
+  "element": "kilde-kfe",
+  "felt": "note",
+  "aendring": "Slettet en sætning, som kilden har gjort forkert",
+  "fra": "Bruges til at opløse citationer af voldgiftskendelser. Forlagets produktside er ikke læst.",
+  "til": "Bruges til at opløse citationer af voldgiftskendelser.",
+  "belaeg": [
+   "https://djoefforlag.dk/products/kfe"
+  ]
+ },
+ {
+  "id": "a18-2588",
+  "batch": "ukendt-tom-08",
+  "element": "kilde-tbb",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Bruges til at opløse citationer af voldgiftskendelser. Karnovs produktside er ikke læst, fordi Karnov forbeholder sig tekst- og datamining (se org-karnov-group).",
+  "til": "Bruges til at opløse citationer af voldgiftskendelser. Karnov forbeholder sig tekst- og datamining (se org-karnov-group).",
+  "belaeg": [
+   "https://www.karnovgroup.dk/loesninger/tbb"
+  ]
+ },
+ {
+  "id": "a18-2183",
+  "batch": "ukendt-tom-06",
+  "element": "org-soroe-akademis-skole",
+  "felt": "note",
+  "aendring": "Rettet en sætning, som kilden har gjort forkert",
+  "fra": "Ministeriets eneste statsinstitution i dag (andre sider på uvm.dk skriver endnu 'tre statsinstitutioner'). Rektor ansættes af ministeren. Skolen er en uddannelsesinstitution; dokumenttyper er ikke fundet.",
+  "til": "Ministeriets eneste statsinstitution i dag (andre sider på uvm.dk skriver endnu 'tre statsinstitutioner'). Rektor ansættes af ministeren. Skolen er en uddannelsesinstitution.",
+  "belaeg": [
+   "https://soroeakademi.dk/gymnasium/studie-og-ordensregler"
+  ]
  }
 ]

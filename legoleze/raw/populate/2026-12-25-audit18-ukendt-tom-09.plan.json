@@ -1,0 +1,867 @@
+[
+ {
+  "id": "a18-1892",
+  "hvor": "fond-nordsoefonden.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Kun de to udgivelser, siden siger fonden udsender; vedtægter og forretningsorden er udeladt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1893",
+  "hvor": "fond-nordsoefonden.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-en af årsrapporten 2025 er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1894",
+  "hvor": "fond-nordsoefonden.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1896",
+  "hvor": "fond-nordsoefonden.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2393",
+  "hvor": "kilde-danak-register.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "DANAK skriver, at navn og akkrediterede aktiviteter offentliggøres, men nævner ingen regel; bek. 913/2009 og 1230/2009 viser ingen registerpligt.",
+  "mangler": "En regel, der siger, at DANAK skal føre eller offentliggøre registeret over akkrediterede virksomheder.",
+  "belaeg": [
+   {
+    "url": "https://danak.dk/om-akkreditering/sadan-bliver-man-akkrediteret-1",
+    "citat": "Samtidig bliver virksomhedens navn, kontaktoplysninger og en fortegnelse over de aktiviteter, som virksomheden er akkrediteret til, offentliggjort på DANAKs hjemmeside."
+   }
+  ],
+  "grunde": [
+   "DANAK oplyser, at akkrediterede offentliggøres, men ingen regel eller hjemmel er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2394",
+  "hvor": "kilde-danak-register.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Siden modsiger, at hver virksomhed har ét registernummer: numrene følger akkrediteringen. Kiwa Inspecta A/S står på samme liste med bl.a. 9048, 5012 og 3010."
+  ],
+  "tredje_citat": "2023-06-08 DS/EN ISO/IEC 17021-1:2015 5012 Kiwa Inspecta A/S Certificering af kvalitetsledelsessystemer 2023-04-30 DS/EN ISO/IEC 17025:2017 607 Bruun Inspektion A/S Prøvning 2023-04-30 DS/EN ISO/IEC 17024:2012 3010 Kiwa Inspecta A/S Personcertificering: Svejsere",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2395",
+  "hvor": "kilde-danak-register.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på registersiden eller DANAKs sider om fonden.",
+  "mangler": "Vilkår for genbrug af oplysningerne i DANAKs register.",
+  "grunde": [
+   "Intet belæg om licens eller vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2396",
+  "hvor": "kilde-danak-register.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Værdi fundet.",
+  "grunde": [
+   "Frekvensen \"løbende\" er ikke vist: citatet siger kun, at DANAK løbende kan tilrette tekster redaktionelt. Siden oplyser, at linjer ændret eller oprettet efter 29/3 ikke kan fremsøges."
+  ],
+  "tredje_citat": "Datalinjer på registersiden er opdaterede, men det er pt ikke muligt via detailsøgesiderne, https://danak.dk/find-en-akkrediteret-virksomhed , at fremsøge linjer ændret eller oprettet efter 29/3",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-2658",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser kun login til medlemssider; privat forening, ingen regel eller vedtægt nævnt.",
+  "mangler": "En regel, der pålægger Dansk Fjernvarme at udgive eller opbevare vejledningerne.",
+  "grunde": [
+   "Intet belæg om hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2661",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningerne ligger bag login; ingen numre vist.",
+  "mangler": "Et nummersystem for Dansk Fjernvarmes vejledninger.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2662",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Cookie- og persondatapolitikken siger intet om genbrug.",
+  "mangler": "Vilkår for genbrug af vejledningerne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2663",
+  "hvor": "kilde-dansk-fjernvarme-vejledninger.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Datoen 'Sidst opdateret' gælder selve oversigtssiden, ikke vejledningerne.",
+  "mangler": "Hvor ofte vejledningerne opdateres, eller hvilken periode de dækker.",
+  "belaeg": [
+   {
+    "url": "https://danskfjernvarme.dk/viden-vaerktoejer/vejledninger/om-dansk-fjernvarmes-vejledninger",
+    "citat": "Sidst opdateret 30. nov. 2026, 10.34"
+   }
+  ],
+  "grunde": [
+   "'Sidst opdateret' gælder oversigtssiden; hverken frekvens eller dækket periode for vejledningerne er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2224",
+  "hvor": "kilde-dfi-stoettetildelinger.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Hverken filmloven eller instituttets vedtægt viser en offentliggørelsespligt.",
+  "mangler": "En regel om, at Filminstituttet skal offentliggøre sine støttetildelinger.",
+  "grunde": [
+   "Intet belæg om hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2225",
+  "hvor": "kilde-dfi-stoettetildelinger.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet for oversigten. Formatet af selve tildelingslisterne kunne ikke ses; en underside viser kun indledning.",
+  "grunde": [
+   "Kun oversigtssidens HTML er set; formatet af selve tildelingslisterne er ikke vist."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-2226",
+  "hvor": "kilde-dfi-stoettetildelinger.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Oversigten og en underside viser ingen numre.",
+  "mangler": "Et nummersystem for støttetildelingerne.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2227",
+  "hvor": "kilde-dfi-stoettetildelinger.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Privatlivssiden linker til 'Om websitet', men den side findes ikke længere (heller ikke på adressen fra en søgning).",
+  "mangler": "Vilkår for genbrug af støttetildelingerne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1250",
+  "hvor": "kilde-dkpto-tidender.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for patent og design. Hjemmel for varemærke- og brugsmodeltidende er ikke medtaget.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1252",
+  "hvor": "kilde-dkpto-tidender.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdi fundet i styrelsens tidendearkiv.",
+  "grunde": [
+   "Nummerforløbet er kun vist for Brugsmodeltidende (2000-2001), men påstås for alle tidender i dag."
+  ],
+  "handling": "afvist-dommer"
+ },
+ {
+  "id": "a18-1253",
+  "hvor": "kilde-dkpto-tidender.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsbetingelserne handler om betaling; ingen vilkår for genbrug.",
+  "mangler": "Vilkår for genbrug af tidenderne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1254",
+  "hvor": "kilde-dkpto-tidender.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for dækningen; ingen udgivelsesfrekvens er nævnt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1990",
+  "hvor": "kilde-dpa-dokumenter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun DPA's eget retsgrundlag er nævnt; bekendtgørelser pålægger offentliggørelse af enkelte oplysninger, ikke af samlingen.",
+  "mangler": "En regel om, at dokumentsamlingen skal føres eller offentliggøres.",
+  "belaeg": [
+   {
+    "url": "https://producentansvar.dk/dokumenter/",
+    "citat": "DPA er en selvejende non-profit organisation, oprettet i medfør af Miljøbeskyttelsesloven til at administrere det nationale register og den danske lovgivning om producentansvar."
+   }
+  ],
+  "grunde": [
+   "Citatet viser DPA's eget retsgrundlag, ikke en regel om dokumentsamlingen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1991",
+  "hvor": "kilde-dpa-dokumenter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Dokumenterne vises med titel, type, udgiver og år, uden numre.",
+  "mangler": "Et nummersystem for dokumenterne.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1992",
+  "hvor": "kilde-dpa-dokumenter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår i privatlivs- eller cookiepolitikken.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1993",
+  "hvor": "kilde-dpa-dokumenter.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser kun årstal på de enkelte dokumenter.",
+  "mangler": "Hvor ofte samlingen opdateres, eller hvilken periode den dækker.",
+  "grunde": [
+   "Intet belæg om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1400",
+  "hvor": "kilde-fe-produkter.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "FE-loven viser kun en offentliggjort redegørelse fra Tilsynet med Efterretningstjenesterne, ikke fra FE.",
+  "mangler": "En regel om, at FE skal udgive vurderingerne eller beretningen.",
+  "grunde": [
+   "Intet belæg om hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1401",
+  "hvor": "kilde-fe-produkter.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. Den grønlandske PDF af trusselsbilledet 2026 er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1402",
+  "hvor": "kilde-fe-produkter.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationerne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for FE's vurderinger og beretninger.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1403",
+  "hvor": "kilde-fe-produkter.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på produktsiden eller om-siden.",
+  "mangler": "Vilkår for genbrug af FE's publikationer.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2666",
+  "hvor": "kilde-mst-delegationsbreve.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsens hjemmel dækker ikke brevene, og ingen regel om offentliggørelse eller udstedelse af brevene er fundet.",
+  "mangler": "En regel, der dækker både delegationsbrevene og delegationsbekendtgørelsen som samling.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "citat": "På denne side finder du link til Miljøstyrelsens delegationsbekendtgørelse, samt delegationsbreve, som er udarbejdet efter seneste opdatering af delegationsbekendtgørelsen."
+   }
+  ],
+  "grunde": [
+   "Citatet viser kun sidens indhold, ikke en hjemmel for brevene og bekendtgørelsen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2667",
+  "hvor": "kilde-mst-delegationsbreve.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Brevene har emne som titel og ingen numre.",
+  "mangler": "Et nummersystem for delegationsbrevene.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2668",
+  "hvor": "kilde-mst-delegationsbreve.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på oversigtssiden eller cookiesiden.",
+  "mangler": "Vilkår for genbrug af dokumenterne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2669",
+  "hvor": "kilde-mst-delegationsbreve.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1861",
+  "hvor": "kilde-praksisportalen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden JavaScript; Trafikstyrelsens nyhed nævner ingen regel, og ingen hentet bekendtgørelsestekst nævner portalen.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres på Praksisportalen.",
+  "grunde": [
+   "Intet belæg om hjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1863",
+  "hvor": "kilde-praksisportalen.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner intet format.",
+  "mangler": "Formatet (HTML eller PDF) for afgørelserne.",
+  "belaeg": [
+   {
+    "url": "https://www.trafikstyrelsen.dk/nyheder/2024/apr/ny-hjemmeside-giver-mere-aabenhed-i-sager-om-ekspropriation-og-minkerstatninger",
+    "citat": "Trafikstyrelsen har nemlig lanceret en ny onlineportal, hvor hundredvis af kendelser og afgørelser er frit tilgængelige."
+   }
+  ],
+  "grunde": [
+   "Nyheden siger, at afgørelserne er frit tilgængelige, men intet format er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1864",
+  "hvor": "kilde-praksisportalen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Portalen er tom uden JavaScript; nyheden nævner ingen numre.",
+  "mangler": "Et nummersystem for afgørelserne.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1865",
+  "hvor": "kilde-praksisportalen.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår for genbrug set.",
+  "mangler": "Vilkår for genbrug af afgørelserne.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2068",
+  "hvor": "kilde-skovraadet-udtalelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for udtalelserne; hjemmel for referaterne er ikke medtaget.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2069",
+  "hvor": "kilde-skovraadet-udtalelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for udtalelser og referater.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2070",
+  "hvor": "kilde-skovraadet-udtalelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af udtalelser og referater.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2071",
+  "hvor": "kilde-skovraadet-udtalelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet for dækningen; ingen frekvens er nævnt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2343",
+  "hvor": "kilde-star-arvid.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "STAR's årsstatistik nævner opgaven, men ingen regel; ingen hentet gældende tekst nævner ARVID.",
+  "mangler": "En regel om, at afgørelserne skal offentliggøres i ARVID.",
+  "belaeg": [
+   {
+    "url": "https://star.dk/media/zgafgoih/aarsstatistik-for-cka-2024.pdf",
+    "citat": "Offentliggøre vejledende udtalelser og konkrete afgørelser af vejledende eller principiel værdi i den offentligt tilgængelige database ARVID."
+   }
+  ],
+  "grunde": [
+   "Årsstatistikken nævner opgaven at offentliggøre i ARVID, men ingen regel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2345",
+  "hvor": "kilde-star-arvid.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "ARVID kræver JavaScript; STAR's sider viser ingen numre.",
+  "mangler": "Et nummersystem for afgørelserne i ARVID.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2346",
+  "hvor": "kilde-star-arvid.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af ARVID.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2347",
+  "hvor": "kilde-star-arvid.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun omtale af nye sager i ARVID-Nyt uden frekvens; 'Sidst opdateret' gælder STAR's side.",
+  "mangler": "Hvor ofte ARVID opdateres, eller hvilken periode databasen dækker.",
+  "belaeg": [
+   {
+    "url": "https://www.star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/klager-om-arbejdsloeshedsforsikring-og-efterloen/arvid-afgoerelser-m-m",
+    "citat": "I ARVID-Nyt får du et kort resume og link til nye sager og vejledende udtalelser i ARVID."
+   }
+  ],
+  "grunde": [
+   "ARVID-Nyt omtales, men hverken opdateringsfrekvens eller dækket periode er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2072",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Forretningsordenen giver udvalget en rådgivningsopgave, men nævner hverken udtalelser, rapporter eller offentliggørelse.",
+  "mangler": "En regel om udvalgets udtalelser og rapporter eller deres offentliggørelse.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2013/556",
+    "citat": "Udvalget skal rådgive de kompetente myndigheder og dyrevelfærdsorganer i anliggender vedrørende erhvervelse, opdræt, opstaldning, pasning og anvendelse af dyr til forsøg og sikre udveksling af bedste praksis."
+   }
+  ],
+  "grunde": [
+   "Forretningsordenen viser rådgivningsopgaven, ikke hjemmel for udtalelser, rapporter eller offentliggørelse."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2073",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Dokumenterne har titel og dato, ingen numre.",
+  "mangler": "Et nummersystem for udtalelser og rapporter.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2074",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.licens",
+  "felt": "licens",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen vilkår på siderne.",
+  "mangler": "Vilkår for genbrug af udtalelser og rapporter.",
+  "grunde": [
+   "Intet belæg om vilkår for genbrug."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2075",
+  "hvor": "kilde-udvalget-forsoegsdyr-udtalelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser kun datoer på de enkelte dokumenter.",
+  "mangler": "Hvor ofte udtalelser og rapporter udgives, eller hvilken periode siden dækker.",
+  "grunde": [
+   "Intet belæg om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2061",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.adgang",
+  "felt": "adgang",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet. PDF-en med udtalelsen fra 2024 er åbnet.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2062",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "ukendt",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen numre på udvalgets sider.",
+  "mangler": "CVR-, EAN- eller journalnummer eller andet nummersystem for udvalget.",
+  "grunde": [
+   "Intet belæg om nummersystem."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2064",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.opdatering",
+  "felt": "opdatering",
+  "maerke": "ukendt",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Værdi fundet.",
+  "handling": "loeft"
+ }
+]

@@ -1741,5 +1741,635 @@
   "hvor": "hul Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
   "handling": "sidefund",
   "grund": "Hullet nævner Miljøstyrelsen og Sikkerhedsstyrelsen som udstedere i strid med reglen om underskriftsstedet; teksten skal rettes, hvis de to relationer fjernes."
+ },
+ {
+  "id": "a18-1779",
+  "batch": "ukendt-tom-01",
+  "hvor": "raad-epidemiudvalget.dokumenttyper",
+  "handling": "afvist-anden-laeser",
+  "grund": "Epidemiloven § 9 siger kun, at udvalget kan udtale sig imod regler. Intet viser, at det udsender en udtalelse som dokument, og kun en udtalelse imod binder; \"bindende\" for hele typen er læserens egen slutning. Epidemilovens § 9 og Folketingets forretningsorden § 7, stk. 2 (retsinfo/2026/9299), kan måske bære en tekst i feltet hjemmel i stedet."
+ },
+ {
+  "id": "a18-2319",
+  "batch": "ukendt-tom-03",
+  "hvor": "org-folkekirkens-kirkemusikskoler.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Retsinformations kopi af BEK 1132/1996 har kun metadata. Hjemlen (§ 11, stk. 1) og § 2 står kun i skolens gengivelse, som hverken nævner nummer eller dato; at det er samme bekendtgørelse, er læserens egen slutning. Hentes den oprindelige tekst af BEK 1132/1996 fra Lovtidende og sammenlignes med skolens gengivelse, kan den formentlig hæves; titlerne er ens."
+ },
+ {
+  "id": "a18-2297",
+  "batch": "ukendt-tom-03",
+  "hvor": "raad-stiftsraadene.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten \"Der er ikke fundet én fælles side\" omtaler søgningen og påstår et fravær, som ingen side siger. HTML og PDF er vist for Aalborg og Roskilde. Kan formentlig hæves med en note, der kun siger: \"Referater ligger på de enkelte stifters hjemmesider, fx Aalborg og Roskilde.\""
+ },
+ {
+  "id": "a18-1503",
+  "batch": "ukendt-tom-04",
+  "hvor": "raad-forskningsfagligt-udvalg-udviklingsforskning.hjemmel",
+  "handling": "afvist-anden-laeser",
+  "grund": "Ingen af bestemmelserne opretter udvalget eller giver det dets opgave: § 7 giver ministeren adgang til tilskud, og § 5 omtaler fondens godkendelse af uddelingsproceduren, ikke udvalget. Forretningsordenen henviser blot til dem. Forslag til tekst: udvalget arbejder efter Udenrigsministeriets forretningsorden af 1. december 2025, og ingen lov eller bekendtgørelse nævner det."
+ },
+ {
+  "id": "a18-1881",
+  "batch": "ukendt-tom-05",
+  "hvor": "org-visitdenmark.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten siger, at VisitDenmarks analyser og rapporter kan hentes som PDF. Siden viser kun to eksempler på destinationsrapporter som PDF; intet ord siger, at analyserne kan hentes som PDF. Kan formentlig hæves med noten: \"Eksempler på destinationsrapporter kan hentes som PDF på VisitDenmarks hjemmeside.\""
+ },
+ {
+  "id": "a18-1879",
+  "batch": "ukendt-tom-06",
+  "hvor": "org-naviair.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Frekvensen \"løbende\" står ikke på siden; \"ændres konstant\" handler om selve luftfartsinformationen, og AIRAC-skemaets interval nævnes ikke. Ingen ord siger, at ændringer udgives som AMDT, SUP og AIC; siden opregner dem kun som udgivelser ved siden af AIP/VFG. Værdien skal bygge på et interval eller et frekvensord, der står på Naviairs side."
+ },
+ {
+  "id": "a18-2184",
+  "batch": "ukendt-tom-06",
+  "hvor": "org-soroe-akademis-skole.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Noten siger, at bilagene er PDF-filer. Siden modsiger det: bilag 8 (Examcookie) er en Word-fil (.docx); kun bilag 1-7 er PDF-filer. Kan formentlig hæves, når noten siger, at bilag 1-7 er PDF-filer og bilag 8 en Word-fil; HTML og PDF er vist."
+ },
+ {
+  "id": "a18-1843",
+  "batch": "ukendt-tom-07",
+  "hvor": "naevn-mink-erstatningskommissioner.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "\"Løbende\" hviler på en nyhed fra april 2024 om, hvad portalen \"vil\" blive. Minksekretariatets side siger kun løbende offentliggørelse om Overerstatnings- og taksationskommissionen. Intet viser frekvensen for første instans i dag. Kræver en side, der viser frekvensen for første instans i dag; Praksisportalen kunne ikke læses."
+ },
+ {
+  "id": "a18-2394",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-danak-register.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden modsiger, at hver virksomhed har ét registernummer: numrene følger akkrediteringen. Kiwa Inspecta A/S står på samme liste med bl.a. 9048, 5012 og 3010. Forslag til værdi: \"Hver akkreditering har et registernummer; en virksomhed kan have flere\", fx 5012 og 3010 for Kiwa Inspecta A/S."
+ },
+ {
+  "id": "a18-2396",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-danak-register.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Frekvensen \"løbende\" er ikke vist: citatet siger kun, at DANAK løbende kan tilrette tekster redaktionelt. Siden oplyser, at linjer ændret eller oprettet efter 29/3 ikke kan fremsøges. Versionshistorikken er vist på siderne (ophørte akkrediteringer siden 2019, suspenderede for sig) og kan formentlig hæves alene, med ukendt frekvens."
+ },
+ {
+  "id": "a18-2225",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-dfi-stoettetildelinger.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Kun oversigtssidens HTML er set; formatet af selve tildelingslisterne er ikke vist. Kan hæves, når formatet af en tildelingsliste er set."
+ },
+ {
+  "id": "a18-1252",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-dkpto-tidender.identifikatorer",
+  "handling": "afvist-dommer",
+  "grund": "Nummerforløbet er kun vist for Brugsmodeltidende (2000-2001), men påstås for alle tidender i dag. Kan hæves for Brugsmodeltidende alene, eller når numre fra de andre tidender er vist."
+ },
+ {
+  "id": "a18-0922",
+  "batch": "ukendt-tom-10",
+  "hvor": "sty-statsadvokaterne.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Tilsynsplanen siger, at statsadvokaterne \"som udgangspunkt\" udarbejder en særskilt opsamling. Værdien siger \"på hvert\" tilsyn uden forbeholdet og lover dermed mere, end siden gør. Kan formentlig hæves, når \"som udgangspunkt\" sættes ind i teksten."
+ },
+ {
+  "id": "a18-1394",
+  "batch": "ukendt-tom-10",
+  "hvor": "tilsyn-efterretningstjenesterne.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "CVR-nr. 11883729 står på Virk som Datatilsynets nummer; TET betjenes af en sekretariatsenhed dér. Værdien angiver det som TET’s eget uden at sige det. EAN-nummeret er vist. EAN-nr. 5798000066014 kan formentlig hæves alene, eller teksten kan sige, at CVR-nummeret er Datatilsynets. Nummeret står i tilsynets egen kontaktboks på tet.dk."
+ },
+ {
+  "id": "a18-2169",
+  "batch": "ukendt-tom-11",
+  "hvor": "raad-voksen-og-efteruddannelse.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Værdien \"fra de seneste år\" passer ikke i dag: sidens egne lister stopper i 2024 (udtalelser kun 2024, møder 2022-2024). Intet fra 2025 eller 2026; perioden skulle være angivet med årstal. Forslag til tekst: \"Siden viser udtalelser og høringssvar fra 2024 og dagsordener og referater fra 2022-2024.\""
+ },
+ {
+  "id": "a18-2118",
+  "batch": "ukendt-tom-11",
+  "hvor": "sty-nationalt-id-center.adgang",
+  "handling": "afvist-dommer",
+  "grund": "Værdien betalingsmur vises ikke: siderne kræver login, men intet sted nævner betaling. Et menneske bør afgøre, om værdien betalingsmur også dækker et krav om login uden betaling; andre opslag med login bør så ses efter."
+ },
+ {
+  "id": "a18-2104",
+  "batch": "ukendt-tom-12",
+  "hvor": "raad-terrorforsikringsraadet.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Siden modsiger datoen: den nævner Skatte- og Vækstministeriet, et navn fra 3/6/2026, og er altså ændret efter 06-03-2024. Mærket kan ikke bære, at siden senest er opdateret da. Datoen kan ikke bruges; feltet mangler en anden kilde."
+ },
+ {
+  "id": "a18-2126",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-det-nationale-integrationsraad.opdatering",
+  "handling": "afvist-dommer",
+  "grund": "Citatet siger kun 'Rådet'; intet vist navngiver Det Nationale Integrationsråd eller viser, at bekendtgørelse 2679/2021 er rådets forretningsorden. Kræver et citat af titlen på BEK 2679/2021 eller dens § 1."
+ },
+ {
+  "id": "a18-2178",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-efteruddannelsesudvalg.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe på 11 udvalg uden fælles websted. Citaterne viser samlinger på ministeriets side; udvalgenes egne sider er ikke undersøgt, så PDF som eneste adgang er ikke vist. Grupper uden fælles websted bør afgøres ens."
+ },
+ {
+  "id": "a18-2181",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-efteruddannelsesudvalg.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe på 11 udvalg uden fælles websted. Citaterne viser, hvad styrelsen offentliggør i forbindelse med en tilskudspulje, ikke hvornår udvalgenes egne kilder opdateres. Grupper uden fælles websted bør afgøres ens."
+ },
+ {
+  "id": "a18-2292",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-epidemikommissionen.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "HTML er ikke vist: hverken siden eller det samlede arkiv viser en eneste indstilling eller en liste over dem; arkivets årstal står alle med 0. Indstillingernes format fremgår ikke. Arkivet på https://www.skim.dk/indstillinger indlæses med script; åbn det i en browser og se, om indstillingerne er HTML eller PDF."
+ },
+ {
+  "id": "a18-1804",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-erhvervssygdomsudvalget.adgang",
+  "handling": "afvist-dommer",
+  "grund": "PDF-formatet er ikke vist: orienteringens adresse og tekst viser intet om filtype; kun finderens egen påstand. Kan hæves, når filtypen på orienteringen er vist."
+ },
+ {
+  "id": "a18-1099",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-menighedsraadene.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er gruppen af alle menighedsråd uden eget websted. Lovens § 22, stk. 4, giver en pligt til offentliggørelse så vidt muligt, men siger intet om hyppighed, opdatering eller dækket periode. Bestemmelsen om offentliggørelse kan måske bruges i feltet hjemmel eller adgang."
+ },
+ {
+  "id": "a18-2644",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-regionale-tv2-virksomheder.adgang",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe af otte virksomheder uden fælles websted. Citaterne viser adgangen på Slots- og Kulturstyrelsens side, ikke virksomhedernes egen; for grupper kan feltet ikke hæves. De otte virksomheder er en lukket gruppe, og styrelsens side viser redegørelserne for 2021-2025 som PDF; et menneske bør afgøre, om reglen om grupper også gælder her."
+ },
+ {
+  "id": "a18-2647",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-regionale-tv2-virksomheder.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe uden fælles websted. Citaterne viser en årlig indberetningspligt og styrelsens arkiv, ikke hvornår virksomhedernes egne kilder opdateres; for grupper kan feltet ikke hæves. De otte virksomheder er en lukket gruppe, og styrelsens side viser den årlige redegørelse; et menneske bør afgøre, om reglen om grupper også gælder her."
+ },
+ {
+  "id": "a18-0372",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-statsanerkendte-museer.identifikatorer",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe uden eget websted. Citatet kræver, at beretninger angiver administrative numre, men viser hverken et nummer, en nummerserie eller eksempler for museerne."
+ },
+ {
+  "id": "a18-0373",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-statsanerkendte-museer.licens",
+  "handling": "afvist-anden-laeser",
+  "grund": "Vilkårene gælder Slots- og Kulturstyrelsens kulturarvskort, ikke museerne som gruppe. Samme side siger, at data i Museernes Samlinger kræver kontrol af copyright; det forbehold mangler i værdien."
+ },
+ {
+  "id": "a18-0374",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-statsanerkendte-museer.opdatering",
+  "handling": "afvist-anden-laeser",
+  "grund": "Opslaget er en gruppe uden eget websted. Citaterne viser museernes pligt til at aflevere beretninger og opdatere styrelsens database, ikke hvornår museernes egne kilder opdateres."
+ },
+ {
+  "id": "a18-1549",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-vive.adgang",
+  "handling": "afvist-dommer",
+  "grund": "PDF er ikke vist: siden nævner intet format, og den hentede publikations adresse og tekst siger ikke, at den er en PDF. Kan hæves, når filtypen på en publikation er vist."
+ },
+ {
+  "id": "a18-1882",
+  "batch": "ukendt-tom-05",
+  "hvor": "org-visitdenmark.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på visitdenmark.com, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før."
+ },
+ {
+  "id": "a18-2078",
+  "batch": "ukendt-tom-06",
+  "hvor": "org-danpilot.identifikatorer",
+  "handling": "loeft",
+  "grund": "Citatet er genfundet, men kun på website-files.com, der ikke regnes som en officiel kilde for denne påstand. Værdien er sat ind og mærket sandsynlig; feltet var ukendt før."
+ },
+ {
+  "id": "a18-1670",
+  "batch": "ukendt-tom-03",
+  "hvor": "hul Hjemmel for Tilsynsrådet vedrørende beskæftigelse af indsatte",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: rådets forretningsorden, cirkulære nr. 9848 af 19/11/2020."
+ },
+ {
+  "id": "a18-2105",
+  "batch": "ukendt-tom-08",
+  "hvor": "hul Garantifonden for skadesforsikringsselskabers site",
+  "handling": "hul-kan-lukkes",
+  "grund": "Det, hullet spørger om, er nu belagt; hullet er ikke lukket. Belagt: https://www.skadesgarantifonden.dk/."
+ },
+ {
+  "id": "a18-1903",
+  "batch": "ukendt-tom-07",
+  "hvor": "hul Mæglings- og klageinstitutionens hjemmeside og udtalelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: adressen https://ncp-danmark.dk, som kan hentes i dag. Åbent: et opslag for udtalelserne som dokumentkilde."
+ },
+ {
+  "id": "a18-1844",
+  "batch": "ukendt-tom-07",
+  "hvor": "hul Minkkommissionernes egen side",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: kommissionernes sider hos Minksekretariatet. Åbent: om alle kommissioner stadig er nedsat."
+ },
+ {
+  "id": "a18-1910",
+  "batch": "ukendt-tom-07",
+  "hvor": "hul Eksamensudvalgets egen side og afgørelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: udvalgets retningslinjer og publikationer ligger hos Erhvervsstyrelsen, som er sekretariat. Åbent: en samling af udvalgets afgørelser."
+ },
+ {
+  "id": "a18-1254",
+  "batch": "ukendt-tom-09",
+  "hvor": "hul Tidender og PVSonline: vilkår, nummersystem og websted",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: arkivet ligger på https://tidender.dkpto.dk/ og nyere publiceringer på https://tidender2.dkpto.dk. Åbent: vilkår og nummersystem."
+ },
+ {
+  "id": "a18-1421",
+  "batch": "ukendt-tom-01",
+  "hvor": "hul Lovgrundlaget for ministeriets styrelser",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: lov nr. 1714 af 27/12/2016 nævner Veterancentret og giver det en opgave. Åbent: de tre andre og en bestemmelse, der opretter centret."
+ },
+ {
+  "id": "a18-1368",
+  "batch": "ukendt-tom-03",
+  "hvor": "hul Hvilke dokumenttyper kommandoerne udsteder i dag",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: dokumenttyper for alle fem. Åbent: en samlet liste over gældende bestemmelser."
+ },
+ {
+  "id": "a18-1497",
+  "batch": "ukendt-tom-03",
+  "hvor": "hul Retsgrundlag for Danida Fellowship Centre og FFU",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: centrets vedtægter. Sætningen om, at begge er vist uden hjemmel, passer ikke længere på centret. Åbent: en lov eller bekendtgørelse og hele spørgsmålet for udvalget."
+ },
+ {
+  "id": "a18-1886",
+  "batch": "ukendt-tom-06",
+  "hvor": "hul Dokumenttyper fra EIFO og Nordsøfonden",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: rapporter, vilkår og andre typer fra begge fonde. Åbent: om de udsteder afgørelser, regler eller praksis."
+ },
+ {
+  "id": "a18-2076",
+  "batch": "ukendt-tom-06",
+  "hvor": "hul Dokumenttyper fra DanPilot og Dansk Dekommissionering",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: rapporter og andre typer fra begge. Sætningen om, at dokumenttyper ikke er udfyldt, passer ikke længere. Åbent: om de udsteder afgørelser, regler eller vejledninger."
+ },
+ {
+  "id": "a18-1875",
+  "batch": "ukendt-tom-06",
+  "hvor": "hul Naviairs og VisitDenmarks dokumenttyper og vilkår",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: dokumenttyper for begge. Åbent: vilkår for genbrug og en samling af regler, afgørelser eller vejledninger."
+ },
+ {
+  "id": "a18-2377",
+  "batch": "ukendt-tom-02",
+  "hvor": "hul Fonden Fristaden Christiania: egen side, CVR-nummer og fondsmyndighed",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: fondens side på Christianias fælles websted. Åbent: CVR-nummer og fondsmyndighed."
+ },
+ {
+  "id": "a18-2599",
+  "batch": "ukendt-tom-08",
+  "hvor": "hul Fagtidsskrifter og private ankenævn",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: adresse, vilkår, udgivelsesfrekvens og dækket periode for både T:BB og KfE. Sætningerne om, at forlagenes sider ikke er læst, passer ikke længere."
+ },
+ {
+  "id": "a18-2066",
+  "batch": "ukendt-tom-12",
+  "hvor": "hul Vilkår for genbrug og nummersystem for de tre rådssamlinger",
+  "handling": "hul-kan-lukkes",
+  "grund": "En del af det, hullet spørger om, er nu belagt; resten står åbent, og hullets tekst skal rettes. Belagt: nogle referater fra Vildtforvaltningsrådet har et journalnummer. Åbent: vilkår for alle tre og numre for de to andre."
+ },
+ {
+  "id": "a18-1424",
+  "batch": "ukendt-tom-01",
+  "hvor": "org-veterancentret.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Samme CVR-nummer, 16287180, står på siderne for Veterancentret, Regnskabsstyrelsen, Forsvarskommandoen, Materiel- og Indkøbsstyrelsen, Hjemmeværnskommandoen, Etablissement- og Terrænkommandoen og Personelkommandoen; nummeret udpeger altså ingen af dem alene. Veterancentret og Forsvarskommandoen har også samme EAN-nummer (5798000201507)."
+ },
+ {
+  "id": "a18-1422",
+  "batch": "ukendt-tom-01",
+  "hvor": "org-veterancentret.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Svag: typen \"publikation\" hviler på overskriften \"Publikationer fra Videncentret\"; den læste side viste ingen publikation under den."
+ },
+ {
+  "id": "a18-1421",
+  "batch": "ukendt-tom-01",
+  "hvor": "org-veterancentret.type",
+  "handling": "sidefund",
+  "grund": "Centrets egen side siger, at det hører under Personelkommandoen; registeret har det som offentlig virksomhed direkte under Forsvarsministeriet. Type og overordnet myndighed bør ses efter."
+ },
+ {
+  "id": "a18-1404",
+  "batch": "ukendt-tom-11",
+  "hvor": "sty-personelkommandoen.type",
+  "handling": "sidefund",
+  "grund": "Kommandoens egen side \"Om os\" siger, at den 1. marts 2025 blev flyttet ind under Forsvarskommandoen; registeret har den som styrelse under Forsvarsministeriet. Bør ses efter."
+ },
+ {
+  "id": "a18-1420",
+  "batch": "ukendt-tom-01",
+  "hvor": "sty-etablissement-og-terraenkommandoen.opdatering",
+  "handling": "sidefund",
+  "grund": "Siden siger, at klimaregnskaberne laves årligt, men det nyeste på listen er for 2024, og siden er sidst opdateret 27. juni 2025."
+ },
+ {
+  "id": "a18-2707",
+  "batch": "ukendt-tom-01",
+  "hvor": "vejl-groedeskaering.opdatering",
+  "handling": "sidefund",
+  "grund": "Udgivelsesdatoen 7. december 2017 er vist på en læst side og kan formentlig bruges som versionshistorik, som det er gjort for Bygherrevejledning 2019."
+ },
+ {
+  "id": "a18-2377",
+  "batch": "ukendt-tom-02",
+  "hvor": "fond-fristaden-christiania.url",
+  "handling": "sidefund",
+  "grund": "Adressen er en side på Christianias fælles websted. Fondens mailadresser bruger domænet christianiafonden.dk, som ingen har åbnet; se efter, om fonden har sit eget websted dér."
+ },
+ {
+  "id": "a18-1736",
+  "batch": "ukendt-tom-02",
+  "hvor": "tilsyn-statsrevisorerne.adgang",
+  "handling": "sidefund",
+  "grund": "Statsrevisorernes adgang, numre og opdatering er vist på Rigsrevisionens sider; deres egne sider på ft.dk er ikke læst."
+ },
+ {
+  "id": "a18-0731",
+  "batch": "ukendt-tom-02",
+  "hvor": "kilde-stpk-erstatningsdomme.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Dommene er belagt med sagsnumre fra to eksempler; de korte referater kendes kun fra årsberetningen, og samlingens adresse mangler stadig."
+ },
+ {
+  "id": "a18-1670",
+  "batch": "ukendt-tom-03",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.note",
+  "handling": "sidefund",
+  "grund": "Noten siger, at rådet udtaler sig om klager fra det private erhverv, som ministeriets side gør; forretningsordenen fra 2020 (§ 1) nævner drøftelse af konkurrenceforvridning og forslag til nye initiativer, ikke klager. Bør ses efter sammen med dokumenttypen udtalelse."
+ },
+ {
+  "id": "a18-1427",
+  "batch": "ukendt-tom-03",
+  "hvor": "sty-hjemmevaernskommandoen.dokumenttyper",
+  "handling": "sidefund",
+  "grund": "Oplysningerne om Hjemmeværnet bygger på en side, hvis nyeste plan er fra 2024, og et årsprogram fra december 2023."
+ },
+ {
+  "id": "a18-1510",
+  "batch": "ukendt-tom-04",
+  "hvor": "kilde-danida-transparency.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Hviler på to dokumenter med to forskellige nummerformer (25-1246 og 25/25712)."
+ },
+ {
+  "id": "a18-1472",
+  "batch": "ukendt-tom-05",
+  "hvor": "org-institut-for-menneskerettigheder.opdatering",
+  "handling": "sidefund",
+  "grund": "Et lovforslag om ændring af lov nr. 553/2012 var i høring; instituttets høringssvar er fra 1. december 2025. Om det er vedtaget, er ikke undersøgt; det læste nævner en ændring af § 2, stk. 2, nr. 3, ikke stk. 3."
+ },
+ {
+  "id": "a18-1969",
+  "batch": "ukendt-tom-06",
+  "hvor": "org-dream.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Institutionens kontaktside viser også et særskilt nummer (1022827444), så CVR-nummeret kan være delt med en overordnet myndighed. Ikke efterprøvet."
+ },
+ {
+  "id": "a18-2078",
+  "batch": "ukendt-tom-06",
+  "hvor": "org-danpilot.identifikatorer",
+  "handling": "sidefund",
+  "grund": "CVR-nummeret er kun trykt i årsrapporten 2025, som ligger på webudbyderens filserver; en side på danpilot.dk eller i CVR-registeret kan løfte det."
+ },
+ {
+  "id": "a18-1882",
+  "batch": "ukendt-tom-05",
+  "hvor": "org-visitdenmark.identifikatorer",
+  "handling": "sidefund",
+  "grund": "CVR-nummeret er vist på visitdenmark.com; registerets adresse er visitdenmark.dk. Et opslag på det danske websted kan løfte det."
+ },
+ {
+  "id": "a18-1910",
+  "batch": "ukendt-tom-07",
+  "hvor": "naevn-eksamensudvalget-revisorer.adgang",
+  "handling": "sidefund",
+  "grund": "Retningslinjerne fra maj 2026 er fastsat af det tidligere udvalg under Revisorrådet og gælder videre efter BEK 756/2026 § 10, stk. 4, til det nye udvalg beslutter andet. Styrelsens vejledning nævner stadig den ældre BEK 1591 af 16/12/2024."
+ },
+ {
+  "id": "a18-1839",
+  "batch": "ukendt-tom-07",
+  "hvor": "naevn-mink-erstatningskommissioner.url",
+  "handling": "sidefund",
+  "grund": "Siden om første instans siger, at den er sidst opdateret 24. maj 2024; dens tal på seks kommissioner viser ikke antallet i dag."
+ },
+ {
+  "id": "a18-2550",
+  "batch": "ukendt-tom-07",
+  "hvor": "naevn-jordkoebsnaevn.status",
+  "handling": "sidefund",
+  "grund": "En søgning tyder på, at jordkøbsnævnet i Sønderborg holdt møder i 2026; siden er ikke åbnet, og status står som ukendt."
+ },
+ {
+  "id": "a18-2588",
+  "batch": "ukendt-tom-08",
+  "hvor": "kilde-tbb.url",
+  "handling": "sidefund",
+  "grund": "Siden angiver selv en anden adresse som den rigtige: https://www.karnovgroup.dk/pakkerogpriser/produktogindholdskatalog/tbb-tidsskrift-for-bolig-og-byggeret. Den er ikke åbnet."
+ },
+ {
+  "id": "a18-2598",
+  "batch": "ukendt-tom-08",
+  "hvor": "kilde-kfe.licens",
+  "handling": "sidefund",
+  "grund": "Vilkårene er forlagets generelle og nævner ikke KfE ved navn."
+ },
+ {
+  "id": "a18-2105",
+  "batch": "ukendt-tom-08",
+  "hvor": "fond-garantifonden-for-skadesforsikringsselskaber.ministerium",
+  "handling": "sidefund",
+  "grund": "Registeret har fonden under Skatte- og Vækstministeriet, men fondens egen side siger, at bestyrelsen udpeges af den siddende erhvervsminister. Siden kan være ældre end omlægningen i juni 2026."
+ },
+ {
+  "id": "a18-2105",
+  "batch": "ukendt-tom-08",
+  "hvor": "hul Boligkommissioner i praksis",
+  "handling": "sidefund",
+  "grund": "En søgning tyder på, at Københavns Kommune har en boligkommission med en rapport for 2022-2025; siden er ikke åbnet. Det strider mod hullets tekst."
+ },
+ {
+  "id": "a18-2064",
+  "batch": "ukendt-tom-09",
+  "hvor": "raad-udvalget-for-forsoegsdyr-og-alternativer.opdatering",
+  "handling": "sidefund",
+  "grund": "Siden lover referater inden for en måned, men praksis kan være langsommere, og ingen møder i 2026 er vist."
+ },
+ {
+  "id": "a18-1254",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-dkpto-tidender.url",
+  "handling": "sidefund",
+  "grund": "Registerets adresse www.dkpto.dk/lovstof/tidender viser særtidender og årsregistre, mens arkivet ligger på https://tidender.dkpto.dk/ og nyere publiceringer på https://tidender2.dkpto.dk. Adressen bør formentlig skiftes; det løser også a18-1251."
+ },
+ {
+  "id": "a18-1250",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-dkpto-tidender.hjemmel",
+  "handling": "sidefund",
+  "grund": "Dækker kun patenter og designs; hjemlen for varemærke- og brugsmodeltidende mangler."
+ },
+ {
+  "id": "a18-2068",
+  "batch": "ukendt-tom-09",
+  "hvor": "kilde-skovraadet-udtalelser.hjemmel",
+  "handling": "sidefund",
+  "grund": "Dækker kun udtalelserne, ikke de referater, opslaget også omfatter."
+ },
+ {
+  "id": "a18-1465",
+  "batch": "ukendt-tom-10",
+  "hvor": "fond-impact-fund-denmark.adgang",
+  "handling": "sidefund",
+  "grund": "\"Findes kun som ZMAG-udgave\" er set på første side af publikationslisten; anden side er ikke læst."
+ },
+ {
+  "id": "a18-0919",
+  "batch": "ukendt-tom-10",
+  "hvor": "sty-statsadvokaterne.adgang",
+  "handling": "sidefund",
+  "grund": "Hviler på opsamlingerne på tematiske tilsyn; statsadvokaternes egne afgørelser er ikke set offentliggjort, og kun to temasider er åbnet."
+ },
+ {
+  "id": "a18-1689",
+  "batch": "ukendt-tom-11",
+  "hvor": "sty-politiets-efterretningstjeneste.adgang",
+  "handling": "sidefund",
+  "grund": "Vurderingerne fra PET er formentlig også PDF-filer; det er taget ud af noten, fordi kun den årlige redegørelse er set som PDF."
+ },
+ {
+  "id": "a18-1380",
+  "batch": "ukendt-tom-11",
+  "hvor": "sty-generalauditoeren.opdatering",
+  "handling": "sidefund",
+  "grund": "Værdien er kun sidens opdateringsdato og bliver hurtigt forældet."
+ },
+ {
+  "id": "a18-1382",
+  "batch": "ukendt-tom-11",
+  "hvor": "sty-auditoeren.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Auditøren, Generalauditøren og Auditørkorpset har samme CVR- og EAN-nummer; kontaktsiden trykker dem for begge kontorer."
+ },
+ {
+  "id": "a18-1825",
+  "batch": "ukendt-tom-12",
+  "hvor": "raad-strategiske-arbejdsmiljoeforskningsudvalg.opdatering",
+  "handling": "sidefund",
+  "grund": "Reglen om den årlige redegørelse står i BEK 2266/2020 § 30, men modtageren, Arbejdsmiljørådet, er nedlagt ved lov nr. 1656/2024, og den nyeste redegørelse dækker 2023."
+ },
+ {
+  "id": "a18-1953",
+  "batch": "ukendt-tom-12",
+  "hvor": "raad-statens-it-raad.opdatering",
+  "handling": "sidefund",
+  "grund": "Siden siger halvårligt, men den nyeste rapport på listen er for 1. halvår 2025."
+ },
+ {
+  "id": "a18-2065",
+  "batch": "ukendt-tom-12",
+  "hvor": "kilde-vildtforvaltningsraadet-referater.hjemmel",
+  "handling": "sidefund",
+  "grund": "Forretningsordenen regulerer, hvordan referaterne bliver til, ikke at de offentliggøres på webstedet."
+ },
+ {
+  "id": "a18-2006",
+  "batch": "ukendt-tom-12",
+  "hvor": "raad-paragraf-7-udvalget-fiskeri.adgang",
+  "handling": "sidefund",
+  "grund": "Kun HTML er vist; sidens links går til PDF-filer, så PDF kan formentlig føjes til. En søgning viser også en side om udvalget på lfst.dk; den er ikke åbnet."
+ },
+ {
+  "id": "a18-2104",
+  "batch": "ukendt-tom-12",
+  "hvor": "raad-terrorforsikringsraadet.ministerium",
+  "handling": "sidefund",
+  "grund": "Finanstilsynets side nævner både Erhvervsministeriet og Skatte- og Vækstministeriet som ansvarlige; registeret har allerede et hul om det."
+ },
+ {
+  "id": "a18-1643",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-offerfonden.opdatering",
+  "handling": "sidefund",
+  "grund": "Reglen om en årlig beretning står i BEK 1588/2013 § 24, men rådets side viser 2022 som den nyeste."
+ },
+ {
+  "id": "a18-2001",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-erhvervsfiskeriudvalget.opdatering",
+  "handling": "sidefund",
+  "grund": "Forretningsordenen nævner Fiskeristyrelsens hjemmeside; referaterne ligger i dag på mst.dk."
+ },
+ {
+  "id": "a18-1667",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-konkursraadet.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Værdien er nummeret på én betænkning, ikke en nummerserie; det bør afgøres, om det hører til i feltet."
+ },
+ {
+  "id": "a18-2005",
+  "batch": "ukendt-tom-13",
+  "hvor": "raad-muslingeudvalget.opdatering",
+  "handling": "sidefund",
+  "grund": "Dækket periode (referater 2024-2026) er synlig på den læste side og kan formentlig bruges som versionshistorik; det samme gælder raad-offshoresikkerhedsraadet (2024-2026) og måske raad-konkursraadet (2020-2025)."
+ },
+ {
+  "id": "a18-1310",
+  "batch": "ukendt-tom-14",
+  "hvor": "raad-akkrediteringsraadet.identifikatorer",
+  "handling": "sidefund",
+  "grund": "Numrene er Uddannelses- og Forskningsstyrelsens, og det står i værdien; det bør afgøres, om en anden myndigheds numre hører til i feltet."
+ },
+ {
+  "id": "a18-2274",
+  "batch": "ukendt-tom-14",
+  "hvor": "org-team-danmark.opdatering",
+  "handling": "sidefund",
+  "grund": "Værdien siger kun, hvilke år listen kan filtreres på; frekvensen er ukendt. Det samme gælder a18-2642."
+ },
+ {
+  "id": "a18-2258",
+  "batch": "ukendt-tom-14",
+  "hvor": "raad-dansk-tegnsprogsraad.opdatering",
+  "handling": "sidefund",
+  "grund": "Offentliggjorte referater er ikke set på rådets side; værdien bygger på forretningsordenen."
  }
 ]

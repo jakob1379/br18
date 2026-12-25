@@ -1,0 +1,211 @@
+[
+ {
+  "hvor": "rettelse fond-nordsoefonden.dokumenttyper",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nordsoefonden.dk/Media/639137329155766882/Nords%C3%B8fonden%20Nords%C3%B8enheden%20%C3%A5rsrapport%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.identifikatorer",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/Media/639137329155766882/Nords%C3%B8fonden%20Nords%C3%B8enheden%20%C3%A5rsrapport%202025.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse fond-nordsoefonden.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://nordsoefonden.dk/om/rapporter",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-tidender.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/89",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-dkpto-tidender.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://tidender.dkpto.dk/",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-fe-produkter.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.fe-ddis.dk/da/produkter/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fe-ddis.dk/da/produkter/Risikovurdering/risikovurdering/trusselsbillede2026/",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.fe-ddis.dk/globalassets/fe/dokumenter/2026/-fe-trusselsbilledet-26_grl-.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-mst-delegationsbreve.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/lovstof/delegationsbreve-og-delegationsbekendtgoerelsen",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-skovraadet-udtalelser.hjemmel",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/690",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://skovraadet.dk/om-skovraadet",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse kilde-skovraadet-udtalelser.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://skovraadet.dk/referater-og-moedemateriale",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://skovraadet.dk/referater-og-moedemateriale",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-udvalget-for-forsoegsdyr-og-alternativer.adgang",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.natud.dk/om-udvalget/udtalelser-og-rapporter",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.natud.dk/Media/638611223026395292/Udtalelse%20om%20dyrefri%20core-faciliteter.pdf",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ },
+ {
+  "hvor": "rettelse raad-udvalget-for-forsoegsdyr-og-alternativer.opdatering",
+  "sikkerhed": "verificeret",
+  "dom": "baerer",
+  "belaeg": [
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "status": "ok",
+    "andel": 1.0
+   },
+   {
+    "url": "https://www.natud.dk/om-udvalget/referater-af-udvalgsmoeder",
+    "status": "ok",
+    "andel": 1.0
+   }
+  ]
+ }
+]

@@ -1,0 +1,440 @@
+[
+ {
+  "id": "a18-2327",
+  "hvor": "kilde-epidemikommissionens-indstillinger.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2328",
+  "hvor": "kilde-epidemikommissionens-indstillinger.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Adgangsformatet: selve listen over indstillinger eller en indstilling på skim.dk kan ikke ses som tekst eller fil.",
+  "soegt": [
+   "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/indstillinger/2022",
+   "https://www.skim.dk/indstillinger/2022/februar",
+   "https://www.skim.dk/temaer/epidemikommissionen"
+  ],
+  "begrundelse": "Arkivlisten indlæses med script; kopien viser ingen indstillinger. Siden siger kun, at arkivet vises her. PDF-filerne på temasiden er risikovurderinger og rådgivende vurderinger. Link til en enkelt indstilling går til sum.dk, som ikke kunne hentes.",
+  "belaeg": [
+   {
+    "url": "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+    "citat": "Her vises et samlet arkiv over alle indstillinger fra Epidemikommissionen."
+   }
+  ]
+ },
+ {
+  "id": "a18-2329",
+  "hvor": "kilde-epidemikommissionens-indstillinger.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for indstillingerne.",
+  "soegt": [
+   "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+   "https://www.skim.dk/indstillinger",
+   "https://www.skim.dk/temaer/epidemikommissionen"
+  ],
+  "begrundelse": "Ingen numre vises; arkivet er opdelt på år og måneder."
+ },
+ {
+  "id": "a18-2330",
+  "hvor": "kilde-epidemikommissionens-indstillinger.licens",
+  "udfald": "ikke-fundet",
+  "mangler": "Vilkår for genbrug eller ophavsret på skim.dk.",
+  "soegt": [
+   "https://www.skim.dk/temaer/epidemikommissionen/indstillinger",
+   "https://www.skim.dk/ministeriet/om-hjemmesiden"
+  ],
+  "begrundelse": "Siden Om hjemmesiden har formål, strategi og privatlivspolitik, men intet om genbrug."
+ },
+ {
+  "id": "a18-2331",
+  "hvor": "kilde-epidemikommissionens-indstillinger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Versionshistorik ikke fundet. Arkivet har kun årene 2021 og 2022 i menuen."
+ },
+ {
+  "id": "a18-1497",
+  "hvor": "org-danida-fellowship-centre.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet i centrets vedtægter. Vedtægterne nævner ingen lov, der opretter centret."
+ },
+ {
+  "id": "a18-1498",
+  "hvor": "org-danida-fellowship-centre.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1499",
+  "hvor": "org-danida-fellowship-centre.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1500",
+  "hvor": "org-danida-fellowship-centre.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1502",
+  "hvor": "org-danida-fellowship-centre.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for årsberetningen. Hvor ofte hjemmesiden opdateres, står der ikke."
+ },
+ {
+  "id": "a18-2319",
+  "hvor": "org-folkekirkens-kirkemusikskoler.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Retsinformation har kun metadata for BEK 1132/1996; ordlyden er læst i skolens egen gengivelse, som ikke nævner nummeret."
+ },
+ {
+  "id": "a18-2320",
+  "hvor": "org-folkekirkens-kirkemusikskoler.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2321",
+  "hvor": "org-folkekirkens-kirkemusikskoler.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2322",
+  "hvor": "org-folkekirkens-kirkemusikskoler.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-2324",
+  "hvor": "org-folkekirkens-kirkemusikskoler.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte skolernes sider eller dokumenter opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.kirkemusikskole.dk/studieordninger",
+   "https://www.kirkemusikskole.dk/skolerne-i-tal",
+   "https://www.kirkemusikskole.dk/skolerne-i-tal/kms-aarsrapporter"
+  ],
+  "begrundelse": "Kun årstal på enkelte årsrapporter og studieordninger."
+ },
+ {
+  "id": "a18-1635",
+  "hvor": "raad-politiklageraadet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Afgørelser fremstår som truffet af Politiklagemyndigheden (BEK 1011/2025 § 10), og årsberetningen er myndighedens; de er udeladt."
+ },
+ {
+  "id": "a18-1636",
+  "hvor": "raad-politiklageraadet.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor og i hvilket format rådets retningslinjer offentliggøres.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/politiklageraadet/",
+   "http://www.politiklagemyndigheden.dk/om-os/politiklageraadet",
+   "https://www.retsinformation.dk/eli/lta/2025/1011",
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://politiklagemyndigheden.dk/wp-content/uploads/2024/04/Politiklagemyndighedens-aarsberetning-2023.pdf"
+  ],
+  "begrundelse": "Referater offentliggøres ikke (BEK 1011/2025 § 7, stk. 4). Årsberetningerne er myndighedens, ikke rådets. Ministeriets link til rådets side er dødt.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1011",
+    "citat": "Referater af Politiklagerådets møder offentliggøres ikke."
+   }
+  ]
+ },
+ {
+  "id": "a18-1637",
+  "hvor": "raad-politiklageraadet.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for rådets dokumenter.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/politiklageraadet/",
+   "http://www.politiklagemyndigheden.dk/om-os/politiklageraadet",
+   "https://www.retsinformation.dk/eli/lta/2025/1011",
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://politiklagemyndigheden.dk/wp-content/uploads/2024/04/Politiklagemyndighedens-aarsberetning-2023.pdf"
+  ],
+  "begrundelse": "Ingen nummerering af rådets egne dokumenter ses."
+ },
+ {
+  "id": "a18-1639",
+  "hvor": "raad-politiklageraadet.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte rådets dokumenter offentliggøres eller opdateres.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/politiklageraadet/",
+   "http://www.politiklagemyndigheden.dk/om-os/politiklageraadet",
+   "https://www.retsinformation.dk/eli/lta/2025/1011",
+   "https://www.retsinformation.dk/eli/lta/2026/1330",
+   "https://politiklagemyndigheden.dk/wp-content/uploads/2024/04/Politiklagemyndighedens-aarsberetning-2023.pdf"
+  ],
+  "begrundelse": "Kun at forretningsordenen skal gennemgås årligt med henblik på eventuel revision; den årlige beretning er myndighedens.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/1011",
+    "citat": "§ 12. Denne forretningsorden skal gennemgås med henblik på eventuel revision en gang årligt."
+   }
+  ]
+ },
+ {
+  "id": "a18-2296",
+  "hvor": "raad-stiftsraadene.url",
+  "udfald": "ikke-fundet",
+  "mangler": "En fælles officiel side for stiftsrådene.",
+  "soegt": [
+   "https://www.aalborgstift.dk/om/stiftsraadet/moeder-og-referater",
+   "https://www.aarhusstift.dk/aarhus-stift/stiftsraadet/referater",
+   "https://www.retsinformation.dk/eli/lta/2023/424"
+  ],
+  "begrundelse": "WebSearch gav kun de enkelte stifters sider; ingen fælles adresse."
+ },
+ {
+  "id": "a18-2297",
+  "hvor": "raad-stiftsraadene.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet på to stifters sider (Aalborg: liste; Roskilde: PDF). Øvrige stifter er ikke gennemgået."
+ },
+ {
+  "id": "a18-2298",
+  "hvor": "raad-stiftsraadene.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for stiftsrådenes dokumenter.",
+  "soegt": [
+   "https://www.aalborgstift.dk/om/stiftsraadet/moeder-og-referater",
+   "https://www.aarhusstift.dk/aarhus-stift/stiftsraadet/referater",
+   "https://www.roskildestift.dk/_Resources/Persistent/6/2/4/3/624307ab1fecc51b825a727735faf7dc14a2861f/02-referat-2025-11-26-ord.pdf"
+  ],
+  "begrundelse": "Kun mødenumre på et enkelt stifts side."
+ },
+ {
+  "id": "a18-2300",
+  "hvor": "raad-stiftsraadene.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte stiftsrådenes sider opdateres, eller hvilken periode de dækker.",
+  "soegt": [
+   "https://www.aalborgstift.dk/om/stiftsraadet/moeder-og-referater",
+   "https://www.aarhusstift.dk/aarhus-stift/stiftsraadet/referater",
+   "https://www.retsinformation.dk/eli/lta/2023/424"
+  ],
+  "begrundelse": "Ingen fælles regel eller side om opdatering set."
+ },
+ {
+  "id": "a18-0824",
+  "hvor": "raad-tilsynsraadet.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt råd uden egen side. Styrelsens side om rådet (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsynsraadet) findes ikke længere, og ft.dk må ikke hentes."
+ },
+ {
+  "id": "a18-0825",
+  "hvor": "raad-tilsynsraadet.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt råd uden egen side. Styrelsens side om rådet (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsynsraadet) findes ikke længere, og ft.dk må ikke hentes."
+ },
+ {
+  "id": "a18-0826",
+  "hvor": "raad-tilsynsraadet.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt råd uden egen side. Styrelsens side om rådet (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsynsraadet) findes ikke længere, og ft.dk må ikke hentes."
+ },
+ {
+  "id": "a18-0828",
+  "hvor": "raad-tilsynsraadet.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Nedlagt råd uden egen side. Styrelsens side om rådet (star.dk/tilsyn-og-opfoelgning-paa-beskaeftigelsesomraadet/tilsynsraadet) findes ikke længere, og ft.dk må ikke hentes."
+ },
+ {
+  "id": "a18-1670",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Justitsministeriets side beskriver ældre opgaver (klager fra erhvervet), som cirkulærets § 1 ikke nævner."
+ },
+ {
+  "id": "a18-1671",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.adgang",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor og i hvilket format rådet offentliggør dokumenter.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9848"
+  ],
+  "begrundelse": "Ingen udtalelser eller referater fra rådet ses offentliggjort."
+ },
+ {
+  "id": "a18-1672",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.identifikatorer",
+  "udfald": "ikke-fundet",
+  "mangler": "Et nummersystem for rådets dokumenter.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9848"
+  ],
+  "begrundelse": "Ingen nummerering nævnt."
+ },
+ {
+  "id": "a18-1674",
+  "hvor": "raad-tilsynsraadet-indsattes-beskaeftigelse.opdatering",
+  "udfald": "ikke-fundet",
+  "mangler": "Hvor ofte rådets dokumenter offentliggøres eller opdateres.",
+  "soegt": [
+   "https://www.justitsministeriet.dk/ministeriet/raad-naevn-og-udvalg/tilsynsraadet-vedroerende-beskaeftigelse-af-indsatte/",
+   "https://www.retsinformation.dk/eli/retsinfo/2020/9848"
+  ],
+  "begrundelse": "Cirkulæret regulerer møder og godkendelse af referat, ikke offentliggørelse.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9848",
+    "citat": "Referat af møderne godkendes på næstfølgende møde."
+   }
+  ]
+ },
+ {
+  "id": "a18-1751",
+  "hvor": "raad-udvalget-for-forretningsordenen.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser værktøjet og derfor ikke er forsøgt. Ingen anden officiel kilde kan bære værdien."
+ },
+ {
+  "id": "a18-1752",
+  "hvor": "raad-udvalget-for-forretningsordenen.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser værktøjet og derfor ikke er forsøgt. Ingen anden officiel kilde kan bære værdien."
+ },
+ {
+  "id": "a18-1753",
+  "hvor": "raad-udvalget-for-forretningsordenen.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser værktøjet og derfor ikke er forsøgt. Ingen anden officiel kilde kan bære værdien."
+ },
+ {
+  "id": "a18-1755",
+  "hvor": "raad-udvalget-for-forretningsordenen.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Udvalgets egne sider ligger på ft.dk, som afviser værktøjet og derfor ikke er forsøgt. Ingen anden officiel kilde kan bære værdien."
+ },
+ {
+  "id": "a18-1866",
+  "hvor": "sty-bygningsstyrelsen.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen (lov eller bekendtgørelse med paragraf), der opretter styrelsen eller giver den opgaven.",
+  "soegt": [
+   "https://bygst.dk/om-os/",
+   "https://bygst.dk/lovstof/",
+   "https://bygst.dk/om-os/hvad-laver-bygningsstyrelsen/sea-ordningen/",
+   "https://bygst.dk/om-os/organisation-strategi/",
+   "https://portal.oes.dk/api/api/Aarsrapporter/2025/58182516/download"
+  ],
+  "begrundelse": "Siderne nævner dannelsen ved regeringsdannelsen i 2011, ikke en bestemmelse. Årsrapporten 2025 nævner kun hjemmel til en enkelt opgave (Akt. 29).",
+  "belaeg": [
+   {
+    "url": "https://bygst.dk/om-os/organisation-strategi/",
+    "citat": "Bygningsstyrelsen blev dannet med regeringsdannelsen den 3. oktober 2011 ved en sammenlægning"
+   }
+  ]
+ },
+ {
+  "id": "a18-1867",
+  "hvor": "sty-bygningsstyrelsen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1868",
+  "hvor": "sty-bygningsstyrelsen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1870",
+  "hvor": "sty-bygningsstyrelsen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for årsrapporterne. Intet frekvensord."
+ },
+ {
+  "id": "a18-1368",
+  "hvor": "sty-forsvarskommandoen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1369",
+  "hvor": "sty-forsvarskommandoen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for årsberetningen. Listen over udgivelser på forsvaret.dk indlæses med script og viste intet."
+ },
+ {
+  "id": "a18-1370",
+  "hvor": "sty-forsvarskommandoen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1372",
+  "hvor": "sty-forsvarskommandoen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet. Bygger på FMI's sætning om alle ministeriets myndigheder; bestemmelsernes opdatering står der intet om."
+ },
+ {
+  "id": "a18-1432",
+  "hvor": "sty-forsvarsministeriets-materiel-og-indkoebsstyrelse.hjemmel",
+  "udfald": "ikke-fundet",
+  "mangler": "Bestemmelsen, der opretter styrelsen eller giver den opgaven.",
+  "soegt": [
+   "https://www.fmi.dk/da/om-os/",
+   "https://www.fmi.dk/da/om-os/organisation/",
+   "https://www.retsinformation.dk/eli/lta/2017/582"
+  ],
+  "begrundelse": "Forsvarslovens § 10 nævner kun organer til støtte for forsvaret, ikke styrelsen. Ingen delegationsbekendtgørelse fundet ved søgning.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2017/582",
+    "citat": "samt af organer til støtte for forsvaret."
+   }
+  ]
+ },
+ {
+  "id": "a18-1433",
+  "hvor": "sty-forsvarsministeriets-materiel-og-indkoebsstyrelse.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for mål- og resultatplanen; andre adgangsformer er udeladt."
+ },
+ {
+  "id": "a18-1434",
+  "hvor": "sty-forsvarsministeriets-materiel-og-indkoebsstyrelse.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1436",
+  "hvor": "sty-forsvarsministeriets-materiel-og-indkoebsstyrelse.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1427",
+  "hvor": "sty-hjemmevaernskommandoen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1428",
+  "hvor": "sty-hjemmevaernskommandoen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1429",
+  "hvor": "sty-hjemmevaernskommandoen.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet."
+ },
+ {
+  "id": "a18-1431",
+  "hvor": "sty-hjemmevaernskommandoen.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Værdi fundet for mål- og resultatplan og årsprogram; bestemmelsernes opdatering står der intet om."
+ }
+]

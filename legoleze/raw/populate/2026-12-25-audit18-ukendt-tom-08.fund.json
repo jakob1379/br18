@@ -1,0 +1,162 @@
+{
+ "omraade": "audit18-ukendt-tom-08",
+ "noder": [],
+ "kanter": [],
+ "rettelser": [
+  {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "url",
+   "vaerdi": "https://www.skadesgarantifonden.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.skadesgarantifonden.dk/",
+     "citat": "Garantifonden for skadesforsikringsselskaber beskytter forsikringstagere og skadelidte, hvis et forsikringsselskab går konkurs."
+    },
+    {
+     "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+     "citat": "Dette website udbydes af: Skadesgarantifonden"
+    }
+   ]
+  },
+  {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Nyheder og oplysninger står som tekst på fondens sider; vedtægterne kan hentes som PDF.",
+   "belaeg": [
+    {
+     "url": "https://www.skadesgarantifonden.dk/nyheder",
+     "citat": "Meddelelse om bidrag til Garantifonden for 2027 Forsikringsselskaberne skal pr. 1. januar 2027 ikke indbetale bidrag på forbrugerforsikringer."
+    },
+    {
+     "url": "https://www.skadesgarantifonden.dk/sb/f/294488300188410/x/bb6a86b6c8/vedtaegter-for-garantifonden-for-skadesforsikringsselskaber-pr-8-oktober-2024.pdf",
+     "citat": "Vedtægter for Garantifonden for skadesforsikringsselskaber pr. 8. oktober 2024"
+    }
+   ]
+  },
+  {
+   "id": "fond-garantifonden-for-skadesforsikringsselskaber",
+   "felt": "identifikatorer",
+   "andet": "CVR-nr. 33 60 40 84",
+   "belaeg": [
+    {
+     "url": "https://www.skadesgarantifonden.dk/privatlivspolitik",
+     "citat": "Dette website udbydes af: Skadesgarantifonden Philip Heymans Allé 1 2900 Hellerup CVR-nr. 33 60 40 84"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kfe",
+   "felt": "url",
+   "vaerdi": "https://djoefforlag.dk/products/kfe",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Kendelser om fast ejendom – Djøf Forlag"
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Kendelser om fast ejendom henvender sig til dig, der arbejder med fast ejendom og miljøret. Tidsskriftet indeholder kommenterede principielle og relevante afgørelser, kendelser og domme"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kfe",
+   "felt": "licens",
+   "tekst": "Djøf Forlags servicevilkår: Indhold fra abonnementer på Jurabibliotek, fra e-bøger og fra trykte bøger og tidsskrifter må ikke bruges til tekst- og datamining eller til træning af AI-modeller, og enhver maskinel tilgang til indholdet er forbudt.",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/policies/terms-of-service",
+     "citat": "Kunder må ikke benytte indhold, som gøres tilgængeligt via et abonnement på Jurabibliotek eller E-bøger, eller som leveres som Printprodukter, til tekst- eller datamining eller på anden måde til træning af generative sprogmodeller"
+    },
+    {
+     "url": "https://djoefforlag.dk/policies/terms-of-service",
+     "citat": "Enhver maskinel tilgang til Jurabiblioteks, E-bøgers eller Printprodukters indhold er forbudt."
+    },
+    {
+     "url": "https://djoefforlag.dk/policies/terms-of-service",
+     "citat": "Ved ”Printprodukter” forstås bøger eller tidsskrifter, der leveres fysisk i print."
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus"
+    }
+   ]
+  },
+  {
+   "id": "kilde-kfe",
+   "felt": "opdatering",
+   "frekvens": "8 gange årligt",
+   "versionshistorik": "Afgørelser udkommer året efter, at de er afsagt. Kendelser fra 1975-1989 findes som referater, fra 1990 og frem i fuld tekst.",
+   "belaeg": [
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Tidsskriftet udkommer 8 gange årligt ud fra en fast cyklus, hvor afgørelserne og domme, der er afsagt i det forudgående år, udkommer året efter."
+    },
+    {
+     "url": "https://djoefforlag.dk/products/kfe",
+     "citat": "Kendelser fra 1975-1989 findes som referater, og fra 1990 og frem ligger de i fuld tekst."
+    }
+   ]
+  },
+  {
+   "id": "kilde-tbb",
+   "felt": "url",
+   "vaerdi": "https://www.karnovgroup.dk/loesninger/tbb",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/loesninger/tbb",
+     "citat": "TBB - Tidsskrift for Bolig- og Byggeret TBB Online – Få det fulde overblik over bolig- og byggeret"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tbb",
+   "felt": "licens",
+   "tekst": "Karnovs licensvilkår for onlineprodukter: Karnov og de rettighedshavere, Karnov har sine rettigheder fra, har ophavsretten til produkterne. Produkterne må ikke gives videre til tredjepart, og alle rettigheder til indholdet, også til tekst- og datamining, er forbeholdt.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/licensvilkaar/link",
+     "citat": "Læs en PDF af vores licensvilkår for Karnov Group Denmark A/S onlineprodukter."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Det eller de Licenserede Produkter eller dele heraf må ikke videregives eller på anden måde gøres tilgængeligt for tredjepart."
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Licensgiveren eller enhver tredjepart, hvorfra Licensgiveren udleder sine rettigheder, har ophavsret og alle andre rettigheder til det eller de Licenserede Produkter"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/hubfs/denmark/marketing_collateral/Templates/Licensvilk%C3%A5r%20-%20Karnov%20Group%20-%20Version%203.2%20-%2012.10.26.pdf",
+     "citat": "Licensgiver forbeholder sig desuden alle rettigheder til indholdet, herunder retten til at anvende indholdet til tekst- og datamining formål"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/loesninger/tbb",
+     "citat": "TBB Online – Få det fulde overblik over bolig- og byggeret"
+    }
+   ]
+  },
+  {
+   "id": "kilde-tbb",
+   "felt": "opdatering",
+   "frekvens": "seks gange om året",
+   "versionshistorik": "Onlinedatabasen dækker domme og afgørelser tilbage fra 1998.",
+   "belaeg": [
+    {
+     "url": "https://www.karnovgroup.dk/loesninger/tbb",
+     "citat": "TBB opdateres seks gange om året i takt med den trykte udgave, så du altid har adgang til de nyeste domme"
+    },
+    {
+     "url": "https://www.karnovgroup.dk/loesninger/tbb",
+     "citat": "Databasen dækker over domme og afgørelser helt tilbage fra 1998"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}
