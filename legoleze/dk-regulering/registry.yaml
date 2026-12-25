@@ -902,6 +902,22 @@ meta:
     8.942 verificeret, fra 1.075 til 1.154 sandsynlig og fra 1.546 til 1.552 ukendt, og de tidligere navnes fra 138 til 134 verificeret og fra
     61 til 65 sandsynlig (1 ukendt som før). Tallet for verificeret er altså faldet, men flere af de verificerede påstande har nu et citat bag
     sig.'
+  - 'Efterprøvning af påstande med et svagt mærke (2026-12-25): alle 3.231 påstande, der stod som sandsynlig (1.672) eller ukendt (1.559), er
+    trukket ud, og 2.612 af dem er læst: 1.063 med mærket sandsynlig, 96, som efterprøvningen ovenfor havde sænket eller ikke fundet, 43 med mærket
+    ukendt, hvor registry''et havde en værdi eller et sted at lede, 1.345 med mærket ukendt uden en værdi, 61 på elementer, hvor en anden oplysning
+    ændres den 1. januar 2027, og 4 ressortomlægninger. En læser har ledt efter ordene på en officiel side, en strengere kontrollant har dømt, om
+    citatet bærer påstanden, og en anden læser har forsøgt at afvise hver hævning, kontrollanten godkendte. Mærket er kun hævet, når citatet blev
+    genfundet på en officiel side eller på to uafhængige andre sider. De tre er sprogmodeller; intet menneske har læst dommene. 1.224 påstande er
+    hævet til verificeret: 719 fra sandsynlig, hvoraf nogle har fået en rettet værdi eller tekst, 504 felter, som var ukendt og nu har en værdi, og
+    1 tidligere navn. 10 felter gik fra ukendt til sandsynlig, og 29 er fortsat sandsynlig, fordi citatet kun stod på en side, der ikke regnes som
+    officiel. 1 tidligere navn er fjernet, fordi det omskrev et navn, der allerede stod der, 1 kant er suppleret med en ny, hvor udstederen er vist,
+    og 2 godkendte hævninger er ikke ført ind. 143 hævninger er afvist, 14 påstande modsiges af en officiel side og venter på en afgørelse, 910 er
+    ikke fundet, og 278 kunne ikke kontrolleres; de beholder alle værdi og mærke. Intet mærke er sænket. 619 påstande er ikke læst: 587, som følger
+    en fælles regel eller siger, at noget ikke er relevant, 31 på felter og kanter, der ændres den 1. januar 2027, og 1 uden en værdi, som skal
+    rettes i hånden. Registry''et har fået 1 ny kant (3.837 til 3.838) og mistet 21 huller, som nu er besvaret (389 til 368); 40 andre huller er
+    skrevet om, så de kun spørger om det, der mangler. Kanternes mærker gik fra 3.415 til 3.701 verificeret og fra 422 til 137 sandsynlig; felternes
+    fra 8.943 til 9.821 verificeret, fra 1.154 til 790 sandsynlig og fra 1.558 til 1.044 ukendt; de tidligere navnes fra 131 til 172 verificeret og
+    fra 67 til 26 sandsynlig; grundoplysningernes fra 45 til 63 verificeret og fra 25 til 7 sandsynlig.'
   - Katalog ajourført 2026-12-25 fra Retsinformations søgeeksport, hentet samme dag for alle samlinger. Retsinformation markerer et dokument som
     historisk, når den ophævende forskrift er udstedt, også når ophævelsen først virker senere. Kataloget holder derfor et markeret dokument gældende
     (status.ophaeves), når teksten til en gældende forskrift er hentet og ophæver hele dokumentet, og den læste dag ligger efter den dag, eksporten
@@ -928,8 +944,8 @@ meta:
   - WebFetch var blokeret af sessionens netværkspolitik for alle eksterne domæner, herunder retsinformation.dk, eur-lex.europa.eu og ministeriernes
     sider. Al evidens stammer derfor fra WebSearch-resultater (titel, URL, uddrag). En URL markeret verificeret er set i et søgeresultat, men
     siden er ikke åbnet direkte. Det gælder de første runder; siden 2026-11-11 åbnes kilderne, og 2026-12-25 er 3.123 af de 3.403 påstande, der
-    stod som verificeret uden et noteret citat, holdt op mod kilden (se metode). Ældre påstande med mærket sandsynlig eller ukendt indgik ikke
-    i den efterprøvning.
+    stod som verificeret uden et noteret citat, holdt op mod kilden (se metode). Samme dag er 2.612 af de 3.231 påstande med mærket sandsynlig
+    eller ukendt holdt op mod en officiel side.
   - URL'er er aldrig konstrueret. Er en side ikke set i søgeresultater, står der 'ikke fundet', også når et mønster (fx ELI) gør adressen forudsigelig.
   - ELI'erne for 16 love/bekendtgørelser stammer fra jakob1379/br18 xref-laws.toml, tjekket mod retsinformation 2026-10-26.
   - 'Katalog-laget har kun tekstudtræk for Lovtidende A og for tekstlagets udsnit (meta.katalog.tekst). Dokumentliste, status og hjemmel_for-kanter
