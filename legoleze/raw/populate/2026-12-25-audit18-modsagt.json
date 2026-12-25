@@ -1,0 +1,49 @@
+[
+ {
+  "id": "a18-2971",
+  "batch": "sandsynlig-13",
+  "hvor": "kant min-by-land-og-transport|klageinstans|kommune-alle",
+  "paastand": "Kommunalbestyrelsens afgørelser efter vejloven og privatvejsloven kan påklages til transportministeren, for så vidt angår retlige spørgsmål; afgørelser om ekspropriation efter privatvejslovens § 29 og § 72, stk. 3, kan påklages fuldt ud. Transportministeren er tidligere navn: ministeriet hedder siden 3/6/2026 By-, Land- og Transportministeriet (jf. min-by-land-og-transport).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 12, stk. 2, § 14, § 17, stk. 2, § 44, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v., udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+    "citat": "Transportministerens beføjelser i medfør af § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  ],
+  "begrundelse": "Transportministerens klagebeføjelser efter begge love udøves af Vejdirektoratet (BEK 845/2025, i kraft til 1/1/2027). Forslag: fjern den gamle kant; den rigtige kant (sty-vejdirektoratet klageinstans kommune-alle) findes allerede. Ministeriet afgør kun klager, hvor Vejdirektoratet er part (egen kant)."
+ },
+ {
+  "id": "a18-2883",
+  "batch": "sandsynlig-14",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald",
+  "paastand": "Energistyrelsen er myndighed efter BEK 810/2026: § 4 klassificering af affald, og styrelsen fører tilsyn med sine egne afgørelser. Bekendtgørelsen er underskrevet i Klima-, Energi- og Forsyningsministeriet, så styrelsen er vist som administrerende myndighed, ikke som udsteder.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Samira Nawa Nina Espegård Hassel Klima-, Energi- og Forsyningsministeriet Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2026-12088"
+   }
+  ],
+  "begrundelse": "Bekendtgørelsen er underskrevet i ministeriet; Energistyrelsen står kun med journalnummer og er ikke udsteder. Ministeriets udsteder-kant til bek-affald findes allerede som verificeret. Forslag: fjern den gamle kant."
+ },
+ {
+  "id": "a18-2880",
+  "batch": "sandsynlig-14",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "paastand": "BEK 618/2026, som ophævede BEK 602/2026: Arbejdstilsynet er ansvarlig myndighed (administrerende myndighed hos Retsinformation, j.nr. 2025-142269); bekendtgørelsen er underskrevet i ministeriet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet Beskæftigelses- og Ligestillingsmin.,\\n Arbejdstilsynet, j.nr. 2025-142269"
+   }
+  ],
+  "begrundelse": "Bekendtgørelsen er underskrevet i ministeriet; Arbejdstilsynet står kun med journalnummer og er ikke udsteder. Ministeriets udsteder-kant til bek-skiftende-arbejdssteder findes allerede som verificeret. Forslag: fjern den gamle kant."
+ }
+]

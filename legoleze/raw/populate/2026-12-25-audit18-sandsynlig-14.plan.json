@@ -1,0 +1,896 @@
+[
+ {
+  "id": "a18-0001",
+  "hvor": "bek-affald.tidligere_navne[Tidligere affaldsbekendtgørelse udstedt af Miljø(- og Ligestillings)ministeriet]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; ret perioden til \"– ophævet 2026-11-08\"",
+  "begrundelse": "Perioden sluttede ved 2026-09; ophævelsen har virkning fra 8. november 2026, jf. BEK 810/2026 § 74.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-affald",
+    "felt": "tidligere_navne",
+    "navn": "Tidligere affaldsbekendtgørelse udstedt af Miljø(- og Ligestillings)ministeriet",
+    "periode": "– ophævet 2026-11-08",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1749",
+      "citat": "Magnus Heunicke Nina Espegård Hassel Miljø- og Ligestillingsministeriet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+      "citat": "§ 74. Bekendtgørelsen træder i kraft den 8. november 2026. Stk. 2. Bekendtgørelse nr. 1749 af 30. december 2024 om affald ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0002",
+  "hvor": "bek-affald.tidligere_navne[BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-affald",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1749 af 30/12/2024 om affald (udstedt af Miljø- og Ligestillingsministeriet; i kraft 1/1/2025; ophævede BEK nr. 573 af 23/05/2024)",
+    "periode": "2025-01-01 – ophævet ved BEK nr. 810 af 22/09/2026 § 74",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1749",
+      "citat": "Magnus Heunicke Nina Espegård Hassel Miljø- og Ligestillingsministeriet"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1749",
+      "citat": "2024-12-30 2026-11-24 Historic 1749"
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2024/1749",
+      "citat": "§ 74. Bekendtgørelsen træder i kraft den 1. januar 2025. Stk. 2. Bekendtgørelse nr. 573 af 23. maj 2024 om affald ophæves."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+      "citat": "§ 74. Bekendtgørelsen træder i kraft den 8. november 2026. Stk. 2. Bekendtgørelse nr. 1749 af 30. december 2024 om affald ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2883",
+  "hvor": "kant sty-energistyrelsen|udsteder|bek-affald",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Bekendtgørelsen er underskrevet i ministeriet; Energistyrelsen står kun med journalnummer og er ikke udsteder. Ministeriets udsteder-kant til bek-affald findes allerede som verificeret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "Samira Nawa Nina Espegård Hassel Klima-, Energi- og Forsyningsministeriet Klima-, Energi- og Forsyningsmin.,\\nEnergistyrelsen, j.nr. 2026-12088"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen er underskrevet i Klima-, Energi- og Forsyningsministeriet; Energistyrelsen står kun ved journalnummer og er ikke udsteder."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-2807",
+  "hvor": "kant bek-almen-stoette|henviser_til|bek-bsf-eftersyn",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "BEK 40/2026 er ophævet og afløst af BEK 735/2026. Sætningen om den tidligere bekendtgørelse er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0019",
+  "hvor": "bek-ekn-gebyr.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0864",
+  "hvor": "bek-faerdselsstyrelsen-opgaver.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Listen var ufuldstændig: indledningen nævner også Grønlands færdselslov, produktloven, drivmiddelinfrastrukturloven, synsloven og den ulovbestemte delegationsadgang.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0037",
+  "hvor": "bek-personlige-vaernemidler.tidligere_navne[BEK nr. 1706 af 15/12/2010 om brug af personlige værnemidler]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "haand": "hæv mærket",
+  "grunde": [
+   "Perioden begynder forkert: BEK 1706/2010 § 17 siger \"træder i kraft den 1. januar 2011\", mens påstanden siger 2010. Slutdatoen passer. Rigtig periode efter siden: 2011-01-01 – 2026-06-30."
+  ],
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. januar 2011.",
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0039",
+  "hvor": "bek-psykisk-arbejdsmiljoe.tidligere_navne[BEK nr. 1406 af 26/09/2020 om psykisk arbejdsmiljø]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "tredje_citat": "Bekendtgørelsen træder i kraft den 1. november 2020.",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "bek-psykisk-arbejdsmiljoe",
+    "felt": "tidligere_navne",
+    "navn": "BEK nr. 1406 af 26/09/2020 om psykisk arbejdsmiljø",
+    "periode": "2020 – 2026-06-30",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/605",
+      "citat": "§ 37. Bekendtgørelsen træder i kraft den 1. juli 2026. Stk. 2. Bekendtgørelse nr. 1406 af 26. september 2020 om psykisk arbejdsmiljø ophæves."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-2880",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-skiftende-arbejdssteder",
+  "felt": "kant:udsteder",
+  "maerke": "sandsynlig",
+  "udfald": "modsagt",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "haand": "fjern den gamle kant",
+  "begrundelse": "Bekendtgørelsen er underskrevet i ministeriet; Arbejdstilsynet står kun med journalnummer og er ikke udsteder. Ministeriets udsteder-kant til bek-skiftende-arbejdssteder findes allerede som verificeret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/618",
+    "citat": "Ane Halsboe-Jørgensen Marianne Sørensen Beskæftigelses- og Ligestillingsministeriet Beskæftigelses- og Ligestillingsmin.,\\n Arbejdstilsynet, j.nr. 2025-142269"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelsen er underskrevet i Beskæftigelses- og Ligestillingsministeriet; Arbejdstilsynet står kun ved journalnummer og er ikke udsteder."
+  ],
+  "handling": "modsagt-til-person"
+ },
+ {
+  "id": "a18-1065",
+  "hvor": "org-advokatsamfundet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: bemærkningen om, at listerne først vises i en browser.",
+  "tredje_citat": "Advokatmødet 2025 Advokatrådets beretning",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0396",
+  "hvor": "plan-klimatilpasning.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "§ 15. En lokalplan skal indeholde oplysninger om planens formål og retsvirkninger.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0397",
+  "hvor": "plan-klimatilpasning.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "§ 12. Kommunalbestyrelsen skal virke for kommuneplanens gennemførelse",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1069",
+  "hvor": "raad-advokatraadet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: bemærkningen om, at listerne først vises i en browser.",
+  "tredje_citat": "Advokatmødet 2025 Advokatrådets beretning",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1070",
+  "hvor": "raad-advokatraadet.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1698",
+  "hvor": "raad-dataetisk-raad.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Om kommissoriet senere er ændret, har ikke kunnet efterprøves: rådets eget websted kunne ikke hentes.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1699",
+  "hvor": "raad-dataetisk-raad.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Kommissoriet nævner anbefalinger, redegørelser og udtalelser, men hverken rapporter eller høringssvar. Rådets eget websted kunne ikke hentes; Ritzaus nyhedsrum er ikke en officiel side.",
+  "mangler": "Typerne rapport med anbefalinger og høringssvar på en officiel side",
+  "belaeg": [
+   {
+    "url": "https://fm.dk/media/aqklcmt5/kommissorium_for_dataetisk_raad_a.pdf",
+    "citat": "følge samfundsudviklingen om brugen af data og ny teknologi og afgive anbefalinger, redegørelser og udtalelser"
+   }
+  ],
+  "grunde": [
+   "Kommissoriet nævner anbefalinger, redegørelser og udtalelser; hverken rapport eller høringssvar er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0893",
+  "hvor": "raad-dataraadet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: bemærkningen om, at listen først vises i en browser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0896",
+  "hvor": "raad-dataraadet.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siderne viser datoer på enkelte afgørelser, ikke ord om, hvor ofte listen opdateres, eller hvilken periode den dækker.",
+  "mangler": "En tekst om, hvor ofte Datarådets afgørelser offentliggøres, eller hvilken periode listen dækker",
+  "belaeg": [
+   {
+    "url": "https://www.datatilsynet.dk/om-datatilsynet/dataraadet",
+    "citat": "Her kan du se afgørelser i nogle af de sager, der er behandlet af Datarådet."
+   }
+  ],
+  "grunde": [
+   "Siden viser kun, at der findes afgørelser; datoerne 27/11/2026 og 19/08/2026 står ikke i belægget."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2176",
+  "hvor": "raad-efteruddannelsesudvalg.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2177",
+  "hvor": "raad-efteruddannelsesudvalg.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er ministeriets oversigt over aktører i AMU, ikke udvalgenes egen side; en fælles side for udvalgene er ikke fundet.",
+  "mangler": "En side, der er efteruddannelsesudvalgenes egen",
+  "belaeg": [
+   {
+    "url": "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/ansvar-og-aktoerer/centrale-aktoerer-og-deres-ansvar/",
+    "citat": "De 11 efteruddannelsesudvalg er nedsat af arbejdsmarkedets parter og godkendt af Rådet for Voksen- og Efteruddannelse."
+   }
+  ],
+  "grunde": [
+   "Siden er ministeriets aktøroversigt; intet viser, at den er udvalgenes egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0722",
+  "hvor": "raad-laegemiddelnaevnet.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Referat og dagsorden er åbnet; begge filer er PDF, selv om adressen ender på .ashx.",
+  "tredje_citat": "Dagsorden til møde 27. juni 2024 i Lægemiddelnævnet",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2165",
+  "hvor": "raad-voksen-og-efteruddannelse.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0438",
+  "hvor": "reg-vandloebsregulativer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien er en slutning fra ophavsretsloven; egne vilkår for genbrug af regulativerne er ikke fundet.",
+  "mangler": "Vilkår for genbrug fra udgiverne af regulativerne",
+  "grunde": [
+   "Intet belæg; hverken ophavsretslovens § 9 eller vilkår for genbrug er vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0439",
+  "hvor": "reg-vandloebsregulativer.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Tillægget gælder amtsvandløbene i hele Nordjyllands Amt, ikke kun Sønderup ådal (det er billedteksten på forsiden).",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0459",
+  "hvor": "std-ds-en-50110.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0460",
+  "hvor": "std-ds-en-50110.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: arbejdsbemærkningen \"tidligere udgaver: ukendt\".",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0474",
+  "hvor": "sty-bolig-og-planstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelse og vejledning er vist, men ingen årsrapport: plst.dk-adressen kunne ikke hentes, det citerede Hedensted-bilag er væk, og panelets PDF nævner den ikke.",
+  "mangler": "Typen årsrapport udgivet af Bolig- og Planstyrelsen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2021/2184",
+    "citat": "Bekendtgørelse om gebyrer på byggeområdet fastsat af Bolig- og Planstyrelsen I medfør af § 25 F, stk. 4"
+   },
+   {
+    "url": "https://www.planinfo.dk/publikationer-og-vejledninger/2022/apr/vejledning-i-klimatilpasning-i-planlaegningen",
+    "citat": "Bolig- og planstyrelsen har i samarbejde med Miljøstyrelsen, Kystdirektoratet, DMI og i dialog med KL udarbejdet en vejledning"
+   }
+  ],
+  "grunde": [
+   "Bekendtgørelse og vejledning er vist, men ingen årsrapport."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0477",
+  "hvor": "sty-bolig-og-planstyrelsen.identifikatorer",
+  "felt": "identifikatorer",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Årsrapporten 2021, som værdien bygger på, kunne ikke hentes fra admin.plst.dk, og der er ikke nået en anden officiel side med forkortelse, domæne, telefon og hjemsted.",
+  "grunde": [
+   "Intet belæg for forkortelse, domæne, telefon eller hjemsted."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0483",
+  "hvor": "sty-civilforsvarsstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Taget ud: placeringen under Indenrigsministeriet, forekomsten i 1947, ordene om det centrale statsorgan samt ambulance- og alarmeringstjenesten; BRS viser dem ikke.",
+  "grunde": [
+   "Kernedele er skåret væk, uden at siden modsiger dem: det centrale statsorgan for civilforsvaret, placeringen under Indenrigsministeriet samt ambulance- og alarmeringstjenesten. De er blot ikke fundet; det er en beskæring, ikke en rettelse."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0489",
+  "hvor": "sty-civilforsvarsstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0491",
+  "hvor": "sty-civilstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0493",
+  "hvor": "sty-civilstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Civilstyrelsen er en del af Justitsministeriet."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "stræber efter at være en moderne offentlig myndighed"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0507",
+  "hvor": "sty-faerdselsstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/787",
+    "citat": "§ 1. Færdselsstyrelsen er en styrelse under Transportministeriet."
+   },
+   {
+    "url": "https://www.bltm.dk/ministeriet",
+    "citat": "By-, Land- og Transportministeriet er en stor og synlig organisation, der dækker et bredt felt af opgaver. Ministeriet består af seks store institutioner samt en række mindre enheder"
+   },
+   {
+    "url": "https://www.bltm.dk/ministeriet",
+    "citat": "Institutioner Banedanmark Bygningsstyrelsen Færdselsstyrelsen"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-2906",
+  "hvor": "kant min-by-land-og-transport|klageinstans|sty-faerdselsstyrelsen",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "§ 13 har ikke noget stk. 1.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0520",
+  "hvor": "sty-kort-og-matrikelstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Registret citerer kun lex.dk og themis.dk, som ikke er belæg; ingen officiel side om styrelsens matrikulære afgørelser er nået.",
+  "grunde": [
+   "Intet belæg for matrikulære afgørelser."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0521",
+  "hvor": "sty-kort-og-matrikelstyrelsen.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er en opslagsside på lex.dk, ikke styrelsens egen. Styrelsen er omdøbt, og der er ikke nået en egen side for den.",
+  "grunde": [
+   "Intet belæg; lex.dk er ikke styrelsens egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0699",
+  "hvor": "sty-laegemiddelstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0700",
+  "hvor": "sty-laegemiddelstyrelsen.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Dagsordenen er åbnet; filen er PDF, selv om adressen ender på .ashx.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1194",
+  "hvor": "sty-skibsregistrator.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden er Søfartsstyrelsens side om skibsregistrene og nævner ikke Skibsregistrator; at den er instansens egen side, er ikke vist.",
+  "mangler": "En side, der er Skibsregistrators egen",
+  "belaeg": [
+   {
+    "url": "https://www.soefartsstyrelsen.dk/syn-and-registrering/skibsregistrering-og-afgift/de-danske-skibsregistre",
+    "citat": "Kontakt Skibsregistret srg@dma.dk"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/35",
+    "citat": "Søfartsstyrelsen fungerer som sekretariat for skibsregistrator i forhold til skibsregistrering."
+   }
+  ],
+  "grunde": [
+   "Siden er Søfartsstyrelsens side om skibsregistrene; intet viser, at den er Skibsregistrators egen."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1195",
+  "hvor": "sty-skibsregistrator.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Taget ud: bemærkningen om, at Skibsbladet først vises i en browser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0568",
+  "hvor": "sty-statens-brandinspektion.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "kunne-ikke-kontrolleres",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Kun metadata: kopierne af BEK 929/1987 og brandloven (LBK 365/1983) har ingen tekst, så bestemmelsen, der giver inspektionen opgaven, kan ikke læses.",
+  "grunde": [
+   "Intet belæg; bekendtgørelsens og brandlovens tekst kunne ikke læses."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0574",
+  "hvor": "sty-statens-brandinspektion.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1029",
+  "hvor": "sty-stil.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "At der ikke er en selvstændig lovhjemmel, er et fravær, som siden ikke udtaler sig om.",
+  "mangler": "En tekst, der siger, at STIL ikke har selvstændig lovhjemmel",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+    "citat": "Styrelsen for It og Læring (STIL) er en del af Undervisningsministeriet."
+   }
+  ],
+  "grunde": [
+   "Siden viser tilhørsforhold og opgaver, men ingen tekst siger, at der mangler selvstændig lovhjemmel."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1030",
+  "hvor": "sty-stil.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Siden viser ansvar for it-løsninger og data, ikke en dokumenttype. Den linker derimod til årsrapporter og mål- og resultatplaner som PDF.",
+  "mangler": "At \"data og it-løsninger\" er en dokumenttype, styrelsen udgiver",
+  "belaeg": [
+   {
+    "url": "https://stil.dk/om-styrelsen/styrelsens-maal-og-opgaver/maal_ansvarsomraader_og_retning/",
+    "citat": "Børn, unge, voksne samt skoler, uddannelsesinstitutioner og kommuner er blandt brugerne af vores it- og dataløsninger"
+   }
+  ],
+  "grunde": [
+   "Citatet om it- og dataløsninger samt konteksten om formidling af data på uddannelsesområdet viser værdien."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0575",
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "\"vejledende\" for mål- og resultatplanen har intet belæg; \"Intern styringsaftale\" er skrevet om efter det, planen viser.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0579",
+  "hvor": "sty-styrelsen-for-forsyningssikkerhed.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ordet \"nedlagt\" står ikke på siderne; de viser, at styrelsen er en tidligere, overført enhed. Henvisningen til en udskrift fra januar 2026 er erstattet af status i dag.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0581",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Publikationslisten viser datoer på enkelte udgivelser, ikke ord om, at den opdateres, eller hvilken periode den dækker.",
+  "mangler": "En tekst om, hvor ofte publikationerne opdateres, eller hvilken periode listen dækker",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/publikationer/",
+    "citat": "Cybertruslen mod Danmark 2026 december 2026"
+   },
+   {
+    "url": "https://samsik.dk/publikationer/page/5/",
+    "citat": "Publikationer Råd om sikkerhed på mobile enheder november 2018"
+   }
+  ],
+  "grunde": [
+   "Citaterne 'Cybertruslen mod Danmark 2026 december 2026' og sidste listeside 'Råd om sikkerhed på mobile enheder november 2018' viser begge dele."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0582",
+  "hvor": "sty-styrelsen-for-samfundssikkerhed.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://samsik.dk/om-os/",
+    "citat": "Styrelsen for Samfundssikkerhed hører under Ministeriet for Samfundssikkerhed og Beredskab"
+   },
+   {
+    "url": "https://mssb.dk/media/5w3cxeew/styrelsen-for-samfundssikkerheds-aarsrapport-2025.pdf",
+    "citat": "Den 29. januar 2025 blev Styrelsen for Samfundssikkerhed (herefter ”styrelsen”) etableret under Ministeriet for Samfundssikkerhed og Beredskab ved at samle en række enheder fra forskellige ministerområder."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0630",
+  "hvor": "vejl-save.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen siger selv, at udpegningen får retsvirkning gennem lokalplan eller kommuneplan, men intet sted, at der ikke er en selvstændig hjemmel.",
+  "mangler": "En tekst, der siger, at SAVE-vejledningen er uden selvstændig lovhjemmel",
+  "belaeg": [
+   {
+    "url": "https://slks.dk/fileadmin/_migrated/content_uploads/Kulturarvstyrelsen_SAVE_print.pdf",
+    "citat": "De SAVE-vurderede bygninger og bymiljøer skal altså være udpeget i en lokalplan eller kommuneplan for at have retsvirkning som bevaringsværdige bygninger eller kulturmiljøer."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/219",
+    "citat": "§ 17. En bygning er bevaringsværdig, jf. § 16, stk. 1, nr. 7, når den er optaget som bevaringsværdig i en kommuneplan eller omfattet af et forbud mod nedrivning i en lokalplan eller byplanvedtægt, jf. planlovens § 15, stk. 2, nr. 14."
+   }
+  ],
+  "grunde": [
+   "Ingen tekst siger, at der mangler selvstændig hjemmel; fireugersfristen og MRF 2024.101 er heller ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2822",
+  "hvor": "kant vejl-save|henviser_til|lov-bygningsfredningsloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Vejledningen (2011) nævner ikke bygningsfredningsloven ved navn i den læste tekst.",
+  "mangler": "Et sted i SAVE-vejledningen, der henviser til lov om bygningsfredning og bevaring af bygninger og bymiljøer",
+  "grunde": [
+   "Intet belæg for, at SAVE-vejledningen henviser til bygningsfredningsloven."
+  ],
+  "handling": "uaendret"
+ }
+]

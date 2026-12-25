@@ -1,0 +1,700 @@
+[
+ {
+  "id": "a18-3145",
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3146",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-risiko",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0102",
+  "hvor": "fond-grundejernes-investeringsfond.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://gi.dk/media/ykshcisj/vedt-gter.pdf",
+    "citat": "Grundejernes Investeringsfond er en selvejende institution med hjemsted i København. Fonden er oprettet ved lov at 14. februar 1967 om midlertidig regulering at boligforholdene."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Maksimum for tilskud fra Grundejernes Investeringsfond (boligforholdslovens § 71, stk. 1)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   },
+   {
+    "url": "https://gi.dk",
+    "citat": "GI lukker i julen og nytåret"
+   }
+  ],
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0111",
+  "hvor": "kilde-bke-afgoerelser.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Portalen har ingen læsbar tekst.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://byg.naevneneshus.dk/",
+   "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0112",
+  "hvor": "kilde-bke-afgoerelser.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side bruger et frekvensord eller siger, at afgørelserne ikke ændres. Portalen har ingen læsbar tekst.",
+  "mangler": "At afgørelserne offentliggøres løbende, og at de er statiske",
+  "soegt": [
+   "https://byg.naevneneshus.dk/",
+   "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "citat": "Afgørelsen vil blive offentliggjort på https://byg.naevneneshus.dk/."
+   }
+  ]
+ },
+ {
+  "id": "a18-2813",
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0117",
+  "hvor": "kilde-bygningsreglementet-dk.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://www.bygningsreglementet.dk/Tekniske-bestemmelser/21/Krav"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0159",
+  "hvor": "kilde-huslejenaevn-dk.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "§ 90 lader ministeren indhente og videregive oplysninger om sager, men nævner ikke databasen.",
+  "mangler": "At Huslejenævn.dk drives med hjemmel i § 90",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/342",
+   "https://huslejenaevn.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "kan fra huslejenævnene indhente og videregive oplysninger om de sager, der bliver behandlet i nævnene, herunder oplysning om antal sager, disses fordeling på forskellige kategorier, tidspunkt for indbringelse og afgørelse, om der er afholdt besigtigelse, hvem der gives medhold og lign."
+   }
+  ]
+ },
+ {
+  "id": "a18-0161",
+  "hvor": "kilde-huslejenaevn-dk.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "eu.dk svarede 'ukendt' og ft.dk afviser værktøjet; kun aftalen i 2024 om et nyt Huslejenævn.dk er set.",
+  "mangler": "Frivillig indberetning i 2015 og at ca. 15 % af afgørelserne 2014-2017 manglede",
+  "soegt": [
+   "https://www.eu.dk/samling/20141/lovforslag/l97/spm/87/svar/1226371/1496188.pdf",
+   "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+   "https://www.kk.dk/sites/default/files/2025-09/2025-09-17%20Svar%20fra%20social-%20og%20boligministeren%20vedr.%20huslejen%C3%A6vn.dk_.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+    "citat": "Social- og Boligstyrelsen har derfor i foråret 2024 indgået en aftale med Knowledge Cube og Kruso om udvikling af et nyt Huslejenævn.dk."
+   }
+  ]
+ },
+ {
+  "id": "a18-0179",
+  "hvor": "kilde-parallelsamfundslister.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Listen har ingen vilkår.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://cdn.baebm.dk/aeldreministeriet/Media/639316524600750162/liste-over-parallelsamfund-2026.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0185",
+  "hvor": "kilde-sik-dk.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://erhvervsstyrelsen.dk/energi-produkter-og-sundhed"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0186",
+  "hvor": "kilde-sik-dk.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2829",
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2837",
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-reg-2019-1020",
+  "udfald": "rettet",
+  "begrundelse": "Anvendelsesdatoen 16/7/2021 og koblingen til netop 2021-ændringen er ikke belagt og er taget ud."
+ },
+ {
+  "id": "a18-0201",
+  "hvor": "lov-fyrvaerkeriloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3016",
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-2839",
+  "hvor": "kant lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "udfald": "rettet",
+  "begrundelse": "LOV 61/2018 fastsætter ikke længere nationale regler om gasmateriel. Lovens henvisning er en bemyndigelse til bødestraf; reglerne står i BEK 239/2018."
+ },
+ {
+  "id": "a18-0236",
+  "hvor": "naevn-ankenaevn-koebenhavn.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Kommunens 'Om hjemmesiden' nævner ikke genbrug.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://www.kk.dk/borger/bolig-og-byggeri/uenighed-mellem-lejer-og-udlejer/ankenaevnet",
+   "https://www.kk.dk/om-hjemmesiden"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0238",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://www.ast.dk/naevn/arbejdsmiljoeklagenaevnet"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0240",
+  "hvor": "naevn-beboerklagenaevn.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0241",
+  "hvor": "naevn-beboerklagenaevn.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Ingen side siger, at beboerklagenævnsafgørelser offentliggøres løbende; ministerbrevet beskriver kun planer for det nye register.",
+  "mangler": "At beboerklagenævnenes afgørelser offentliggøres løbende",
+  "soegt": [
+   "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+   "https://www.frederiksberg.dk/politik/kommunalbestyrelsen-og-udvalg/naevn/huslejenaevnet",
+   "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn"
+  ]
+ },
+ {
+  "id": "a18-0242",
+  "hvor": "naevn-beboerklagenaevn.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn",
+    "citat": "Alle kommuner i landet har pligt til at oprette et huslejenævn og et beboerklagenævn, for enten den enkelte kommune eller i fællesskab med andre kommuner."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Beboerklagenævnsgebyr (almenlejelovens § 102, stk. 1): 177 kr."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0253",
+  "hvor": "naevn-huslejenaevn.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0254",
+  "hvor": "naevn-huslejenaevn.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn",
+    "citat": "Alle kommuner i landet har pligt til at oprette et huslejenævn og et beboerklagenævn, for enten den enkelte kommune eller i fællesskab med andre kommuner."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Gebyr ved indbringelse af sager for huslejenævnet (boligforholdslovens § 82, stk. 1)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0265",
+  "hvor": "naevn-konkurrenceankenaevnet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://naevneneshus.dk/naevnsoversigt/konkurrenceankenaevnet/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0299",
+  "hvor": "naevn-taksationskommissionen.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "Nævnet har ingen adresse i registeret; ingen egen side åbnet (websøgningskvoten var brugt op)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0411",
+  "hvor": "plan-spildevandsplan.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Adressen er Miljøstyrelsens vejledning om spildevandstilladelser med et kapitel om spildevandsplaner, ikke plantypens egen side.",
+  "mangler": "En side, der er spildevandsplanens egen",
+  "soegt": [
+   "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+   "https://www2.mst.dk/Udgiv/publikationer/2025/12/978-87-7564-074-4.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "citat": "Spildevandsvejledningen til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 Vejledning nr. 28 Juni 2018"
+   }
+  ]
+ },
+ {
+  "id": "a18-0412",
+  "hvor": "plan-spildevandsplan.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0413",
+  "hvor": "plan-stoejhandlingsplaner.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://mst.dk/erhverv/rent-miljoe-og-sikker-forsyning/stoej/kortlaegning-af-stoej"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0416",
+  "hvor": "plan-vandforsyningsplan.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "Planen har ingen adresse i registeret; ingen side med vilkår åbnet (websøgningskvoten var brugt op)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0431",
+  "hvor": "reg-affaldsregulativer.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://nstar.ens.dk/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0432",
+  "hvor": "reg-byggesagsgebyr.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://bygningsreglementet.dk/Administrative-bestemmelser/BRV/Gebyr"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0924",
+  "hvor": "sty-danmarks-faengsler.tidligere_navne[Kriminalforsorgen (Direktoratet for Kriminalforsorgen)]",
+  "udfald": "holder",
+  "haand": "hæv mærket"
+ },
+ {
+  "id": "a18-0925",
+  "hvor": "sty-danmarks-faengsler.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-3213",
+  "hvor": "kant sty-danmarks-faengsler|klageinstans|sty-politikredsene",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Bekendtgørelsen siger kun 'politiet'. Klageadgangen til Styrelsen for Danmarks Fængsler er vist.",
+  "mangler": "At det er politikredsene (politidirektørerne), der træffer afgørelsen om forvandlingsstraf",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2026/275",
+   "https://politi.dk/kontakt-politiet/politiets-administrative-center/boeder",
+   "https://www.retsinformation.dk/eli/lta/2026/982"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+    "citat": "Følgende afgørelser, der er truffet af politiet, kan påklages til Styrelsen for Danmarks Fængsler: 1) Afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde, jf. § 9, stk. 1."
+   }
+  ]
+ },
+ {
+  "id": "a18-1216",
+  "hvor": "sty-dmi-kort-og-grunddata.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1217",
+  "hvor": "sty-dmi-kort-og-grunddata.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-1218",
+  "hvor": "sty-dmi-kort-og-grunddata.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ordene 'seneste fundne' var en arbejdsbemærkning, og at 07/12/2026 er den nyeste nyhed, er ikke belagt."
+ },
+ {
+  "id": "a18-0502",
+  "hvor": "sty-erhvervsstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Autorisation og godkendelse var mærket bindende uden belæg; ændret til ukendt."
+ },
+ {
+  "id": "a18-2871",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "udfald": "rettet",
+  "begrundelse": "Navneskiftet i gassikkerhedsloven (LOV 1637/2025) viser ikke tilsyn med forordningen og er taget ud. Tilsynet er belagt med styrelsens vejledning og BEK 485/2026."
+ },
+ {
+  "id": "a18-3151",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+  "udfald": "holder"
+ },
+ {
+  "id": "a18-0515",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "lex.dk er ikke belæg; kendelsen fra 2006 kan ikke vise en senere fusion, og styrelsens 'Om os' har ingen historie.",
+  "mangler": "At Konkurrencestyrelsen gik op i Konkurrence- og Forbrugerstyrelsen i 2010",
+  "soegt": [
+   "https://www.kfst.dk/media/14133/20061101-kendelse-konkurrencestyrelsens-afvisning-af-at-genforhandle-elsams-fusionsvilkaar-kan-ikke.pdf",
+   "https://kfst.dk/om-os"
+  ]
+ },
+ {
+  "id": "a18-0516",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)]",
+  "udfald": "ikke-fundet",
+  "begrundelse": "lex.dk er ikke belæg; kendelsen fra 2006 kan ikke vise en senere fusion, og styrelsens 'Om os' har ingen historie.",
+  "mangler": "At Forbrugerstyrelsen gik op i Konkurrence- og Forbrugerstyrelsen i 2010",
+  "soegt": [
+   "https://www.kfst.dk/media/14133/20061101-kendelse-konkurrencestyrelsens-afvisning-af-at-genforhandle-elsams-fusionsvilkaar-kan-ikke.pdf",
+   "https://kfst.dk/om-os"
+  ]
+ },
+ {
+  "id": "a18-0518",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/om-os",
+    "citat": "Konkurrence- og Forbrugerstyrelsen arbejder for velfungerende markeder, som kan stimulere vækst og innovation til gavn for hele det danske samfund."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1365",
+    "citat": "Erhvervsmin.,\\nKonkurrence- og Forbrugerstyrelsen, j.nr."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1365",
+    "citat": "2026 2026-10-31 2026-12-17 2026-12-18 Valid 1365"
+   }
+  ],
+  "haand": "hæv mærket; noten om, at ministeriet ikke er set i en kilde efter 3/6/2026, kan slettes (BEK 1365/2026)"
+ },
+ {
+  "id": "a18-0556",
+  "hvor": "sty-planstyrelsen.hjemmel",
+  "udfald": "ikke-fundet",
+  "begrundelse": "byplanlab-adressen viser kun forsiden, elov.dk-adressen er død, og ingen anden åbnet kilde fortæller historien.",
+  "mangler": "Oprettelsen ved planreformen, nedlæggelsen i 1992 og placeringen af Landsplanafdelingen",
+  "soegt": [
+   "https://www.byplanlab.dk/plan09/www.plan09.dk/NR/rdonlyres/931AFE97-F2D1-4D7A-84BC-138BB8E1F489/0/Niels_aaben_land_konference.pdf",
+   "https://elov.dk/media/betaenkninger/Planlaegningen_paa_miljoeministeriets_omraade.pdf",
+   "https://www.retsinformation.dk/eli/lta/1986/897",
+   "https://www.retsinformation.dk/eli/lta/2009/937"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0562",
+  "hvor": "sty-planstyrelsen.opdatering",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien forudsætter nedlæggelsen, som ingen åbnet officiel kilde siger.",
+  "mangler": "At Planstyrelsen er nedlagt",
+  "soegt": [
+   "https://www.byplanlab.dk/plan09/www.plan09.dk/NR/rdonlyres/931AFE97-F2D1-4D7A-84BC-138BB8E1F489/0/Niels_aaben_land_konference.pdf",
+   "https://elov.dk/media/betaenkninger/Planlaegningen_paa_miljoeministeriets_omraade.pdf",
+   "https://www.retsinformation.dk/eli/lta/1986/897",
+   "https://www.retsinformation.dk/eli/lta/2009/937"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0563",
+  "hvor": "sty-planstyrelsen.baseline",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Navnet står i BEK 897/1986; ingen åbnet officiel kilde siger, at styrelsen er nedlagt. lex.dk er ikke belæg.",
+  "mangler": "Status nedlagt og placeringen under Miljøministeriet",
+  "soegt": [
+   "https://www.byplanlab.dk/plan09/www.plan09.dk/NR/rdonlyres/931AFE97-F2D1-4D7A-84BC-138BB8E1F489/0/Niels_aaben_land_konference.pdf",
+   "https://elov.dk/media/betaenkninger/Planlaegningen_paa_miljoeministeriets_omraade.pdf",
+   "https://www.retsinformation.dk/eli/lta/1986/897",
+   "https://www.retsinformation.dk/eli/lta/2009/937"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ]
+ },
+ {
+  "id": "a18-0565",
+  "hvor": "sty-sikkerhedsstyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Vejledning var mærket vejledende uden belæg; ændret til ukendt. Produktloven som hjemmel for afgørelserne er ikke belagt og er taget ud af typenavnet."
+ },
+ {
+  "id": "a18-0600",
+  "hvor": "tilsyn-energitilsynet.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "Tilsynet har ingen adresse i registeret; ingen egen side åbnet (websøgningskvoten var brugt op)"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-0604",
+  "hvor": "vejl-at-vejledninger.url",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Adressen er en oversigt over nye og ophævede vejledninger siden december 2025. at.dk/regler/at-vejledninger/ viser kun en tom søgeside.",
+  "mangler": "En side, der er AT-vejledningsseriens egen",
+  "soegt": [
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+   "https://at.dk/regler/at-vejledninger/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+    "citat": "Arbejdstilsynet udkom i december 2025 med nye AT-vejledninger, der skal gøre det tydeligt for virksomheder, hvad de juridiske krav er. Samtidig blev flere AT-vejledninger ophævet."
+   }
+  ]
+ },
+ {
+  "id": "a18-0605",
+  "hvor": "vejl-at-vejledninger.licens",
+  "udfald": "ikke-fundet",
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. at.dk's 'Om hjemmesiden' nævner ikke genbrug.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2023/1093",
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+   "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/"
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ]
+ },
+ {
+  "id": "a18-2823",
+  "hvor": "kant vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen 'Fortolker el-reglerne' sagde ikke, at loven nævnes; vejledningen henviser til og gengiver loven."
+ }
+]

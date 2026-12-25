@@ -1,0 +1,735 @@
+{
+ "omraade": "audit18-sandsynlig-09",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "sty-soefartsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-meddelelser-b",
+   "beskrivelse": "Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "Nej Martin John Steen Møller Nielsen Søfartsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om Meddelelser fra Søfartsstyrelsen B, skibes bygning og udstyr i skibe m.v."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Søfartsstyrelsen har ansvaret for love og bekendtgørelser om søsikkerhed, tekniske forskrifter, maritim arbejds- og socialret (søfartssociale forhold) samt skibsregistrering."
+    }
+   ]
+  },
+  {
+   "from": "sty-soefartsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-meddelelser-e",
+   "beskrivelse": "Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "Nej Per Sønderstrup Søren Enemark Søfartsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om Meddelelser fra Søfartsstyrelsen E, Teknisk forskrift om fiskeskibes bygning og udstyr m.v."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Søfartsstyrelsen har ansvaret for love og bekendtgørelser om søsikkerhed, tekniske forskrifter, maritim arbejds- og socialret (søfartssociale forhold) samt skibsregistrering."
+    }
+   ]
+  },
+  {
+   "from": "sty-soefartsstyrelsen",
+   "type": "udsteder",
+   "to": "bek-meddelelser-f",
+   "beskrivelse": "Søfartsstyrelsen er udsteder (Meddelelser fra Søfartsstyrelsen).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "Nej Per Sønderstrup Søren Enemark Søfartsstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "Erhvervsministeriet Søfartsstyrelsen Bekendtgørelse om Meddelelser fra Søfartsstyrelsen F, teknisk forskrift om mindre erhvervsfartøjers bygning og udstyr m.v."
+    },
+    {
+     "url": "https://www.soefartsstyrelsen.dk/vaekst-and-rammevilkaar/regler-og-cirkulaerer/regler-og-bekendtgoerelser",
+     "citat": "Søfartsstyrelsen har ansvaret for love og bekendtgørelser om søsikkerhed, tekniske forskrifter, maritim arbejds- og socialret (søfartssociale forhold) samt skibsregistrering."
+    }
+   ]
+  },
+  {
+   "from": "kilde-ast-tilsynsudtalelser",
+   "type": "henviser_til",
+   "to": "lov-kommunestyrelsesloven",
+   "beskrivelse": "Tilsynsudtalelser om kommuners overholdelse af kommunestyrelsesloven, fx om Esbjerg Kommune (J.nr. 25-48776).",
+   "belaeg": [
+    {
+     "url": "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+     "citat": "Ankestyrelsens brev til Esbjerg Kommune 28. maj 2025 J.nr. 25-48776 Tilsynsudtalelse om Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2025/maj/esbjerg-kommunes-overholdelse-af-kommunestyrelsesloven",
+     "citat": "Forside Tilsyn Tilsynets udtalelser 2025 maj Esbjerg Kommunes overholdelse af kommunestyrelsesloven"
+    },
+    {
+     "url": "https://www.ast.dk/tilsyn/tilsynets-udtalelser/2025/maj/esbjerg-kommunes-overholdelse-af-kommunestyrelsesloven",
+     "citat": "På baggrund af sagsforløbet i en mulig tilsynssag fandt Ankestyrelsen anledning til at rejse en tilsynssag i forhold til Esbjerg Kommunes overholdelse af kommunestyrelsesloven."
+    }
+   ]
+  },
+  {
+   "from": "lov-retsplejeloven",
+   "type": "hjemmel_for",
+   "to": "sty-civilstyrelsen",
+   "beskrivelse": "Loven lægger meddelelse af fri proces hos justitsministeren; Civilstyrelsen er 1. instans i alle sager om fri proces, der ikke hører under domstolenes kompetence.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Fri proces efter stk. 1-3 meddeles af justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "kan justitsministeren efter ansøgning meddele en part fri proces, når særlige grunde taler for det."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fri-proces/ofte-stillede-spoergsmaal/hvad-er-fri-proces",
+     "citat": "I sager omfattet af retsplejelovens § 327 er det domstolene, der behandler ansøgninger om fri proces."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fri-proces/ofte-stillede-spoergsmaal/hvad-er-fri-proces",
+     "citat": "I andre sager er det Civilstyrelsen, der behandler ansøgninger om fri proces i 1. instans efter retsplejelovens § 328."
+    },
+    {
+     "url": "https://www.civilstyrelsen.dk/sagsomraader/fri-proces/ofte-stillede-spoergsmaal/hvad-er-fri-proces",
+     "citat": "Civilstyrelsen kan efter retsplejelovens § 329, når særlige grunde taler derfor, give fri proces, selvom de almindelige betingelser ikke er opfyldt."
+    }
+   ]
+  },
+  {
+   "from": "sty-ankestyrelsen",
+   "type": "klageinstans",
+   "to": "fond-loenmodtagernes-feriemidler",
+   "beskrivelse": "Lov om forvaltning og administration af tilgodehavende feriemidler § 26, stk. 1: afgørelser kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. dog stk. 3 og 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+     "citat": "Til sikring af lovens formål oprettes Lønmodtagernes Fond for Tilgodehavende Feriemidler (fonden) som en særskilt økonomisk enhed i Lønmodtagernes Dyrtidsfond"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/907",
+     "citat": "§ 26. Afgørelser efter denne lov kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. § 59 b i lov om retssikkerhed og administration på det sociale område, jf. dog stk. 3 og 4."
+    }
+   ]
+  },
+  {
+   "from": "sty-groen-arealomlaegning-og-vandmiljoe",
+   "type": "udsteder",
+   "to": "vejl-indsatsprogrammer",
+   "beskrivelse": "VEJ nr. 10254 af 18/12/2025 er udstedt af Styrelsen for Grøn Arealomlægning og Vandmiljø.",
+   "belaeg": [
+    {
+     "url": "https://sgavmst.dk/media/djjnbstw/vejledning-til-bekendtgoerelse-om-indsatsprogrammer-for-vandomraadedistrikter.pdf",
+     "citat": "December 2025 Styrelsen for Grøn Arealomlægning og Vandmiljø Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter ISBN: 97887-85311-90-0 Publikationen kan downloades på www.sgav.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10254",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Vejledning til bekendtgørelse om indsatsprogrammer for vandområdedistrikter"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-dommerudnaevnelsesraadets-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/1999/589",
+     "citat": "Bekendtgørelse om forretningsorden for Dommerudnævnelsesrådet 1999 1999-06-21 1999-07-22 2026-12-17 Valid 589 Lovtidende A"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ast-principmeddelelser",
+   "felt": "hjemmel",
+   "tekst": "Retssikkerhedslovens § 70 (LBK nr. 680 af 03/08/2026) og § 20 i forretningsordenen for Ankestyrelsen (BEK nr. 1366 af 28/11/2023): afgørelser af principiel eller generel betydning offentliggøres anonymiseret.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Bekendtgørelse af lov om retssikkerhed og administration på det sociale område 2026 2026-08-03 2026-08-04 2026-12-17 Valid 680 Retssikkerhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 70. Ankestyrelsens afgørelser skal være skriftlige og være begrundede. Afgørelserne offentliggøres efter regler, der fastsættes i Ankestyrelsens og Beskæftigelsesudvalgets forretningsordener."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "Bekendtgørelse om forretningsorden for Ankestyrelsen 2023 2023-11-28 2023-11-29 2026-08-05 Valid 1366"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1366",
+     "citat": "§ 20. Ankestyrelsen offentliggør i anonymiseret og eventuel resumeret form afgørelser, der har principiel eller generel betydning, og som er egnet som vejledning om Ankesty‍relsens praksis."
+    },
+    {
+     "url": "https://www.ast.dk/for-myndigheder/principmeddelelser",
+     "citat": "Ankestyrelsen udsender og offentliggør visse afgørelser i anonymiseret form som principmeddelelser."
+    }
+   ]
+  },
+  {
+   "id": "kilde-meddelelser-fra-soefartsstyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Lov om sikkerhed til søs (LBK nr. 221 af 11/02/2022) § 3: ministeren kan fastsætte regler om skibes bygning, udstyr og drift.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/221",
+     "citat": "§ 3. Erhvervsministeren kan fastsætte regler om skibes bygning, udstyr og drift, herunder om,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "I medfør af § 1, stk. 2 og 4, § 3, § 4, stk. 1 og 2, § 5 og § 32, stk. 8, i lov om sikkerhed til søs"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "I medfør af § 1, stk. 2, §§ 3-5, § 17, stk. 2 og 5, § 28 og § 32, stk. 8, i lov om sikkerhed til søs"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "I medfør af § 1, stk. 2, §§ 3-5, § 17, stk. 5, § 28 og § 32, stk. 8, i lov om sikkerhed til søs"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+     "citat": "I medfør af § 1, stk. 2 og 3, §§ 3-5, § 20, stk. 4, § 27, stk. 4, og § 32, i lov om sikkerhed til søs"
+    }
+   ]
+  },
+  {
+   "id": "kilde-meddelelser-fra-soefartsstyrelsen",
+   "felt": "opdatering",
+   "frekvens": "Ændres ved ændringsbekendtgørelser, bl.a. A 24/06/2022, B 05/10/2018, E 30/05/2017 og F 03/07/2013.",
+   "versionshistorik": "Gældende grundforskrifter: A i kraft 17/12/2009, B 1/1/2017, E og F 1/3/2011.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/1028",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen A, teknisk forskrift om arbejdsmiljø i skibe 2022 2022-06-24"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/1206",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen B, skibes bygning og udstyr m.v. 2018 2018-10-05"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/580",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen E, Teknisk forskrift om fiskeskibes bygning og udstyr m.v. 2017 2017-05-30"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/921",
+     "citat": "Bekendtgørelse om ændring af bekendtgørelse om Meddelelser fra Søfartsstyrelsen F, teknisk forskrift om mindre erhvervsfartøjers bygning og udstyr m.v. 2013 2013-07-03"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+     "citat": "§ 7. Forskriften træder i kraft den 17. december 2009"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "§ 6. Forskriften træder i kraft den 1. januar 2017"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "§ 7. Forskriften træder i kraft den 1. marts 2011."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "§ 8. Forskriften træder i kraft den 1. marts 2011."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/1246",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen A, teknisk forskrift om arbejdsmiljø i skibe 2009 2009-12-11 2009-12-16 2025-11-28 Valid 1246"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1512",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen B, skibes bygning og udstyr i skibe m.v. 2016 2016-12-08 2016-12-10 2023-04-01 Valid 1512"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1459",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen E, Teknisk forskrift om fiskeskibes bygning og udstyr m.v. 2010 2010-12-14 2010-12-18 2022-02-15 Valid 1459"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1460",
+     "citat": "Bekendtgørelse om Meddelelser fra Søfartsstyrelsen F, teknisk forskrift om mindre erhvervsfartøjers bygning og udstyr m.v. 2010 2010-12-14 2010-12-18 2022-02-15 Valid 1460"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed. Afgørelser efter ophavsretslovens § 48, stk. 1 og 2, har ikke bindende virkning for radio- og fjernsynsforetagender."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnet træffer endelige administrative afgørelser i sager, der forelægges for nævnet efter regler fastsat i ophavsretsloven."
+    },
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Ophavsretslicensnævnets afgørelser efter 1. pkt. har ikke bindende virkning for radio- og fjernsynsforetagender."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/676",
+     "citat": "22. I § 48 indsættes efter stk. 1 som nyt stykke: Stk. 2. Opstår der spørgsmål om, hvorvidt et radio- og fjernsynsforetagende i samarbejde med en organisation, der er godkendt efter § 50, stk. 4, stiller urimelige vilkår for at indgå aftale om udnyttelse omfattet af § 35, stk. 4 eller 5, kan hver af parterne forelægge spørgsmålet for Ophavsretslicensnævnet, jf. § 47. Nævnet kan fastsætte vilkårene, herunder vederlagets størrelse. Ophavsretslicensnævnets afgørelser har ikke bindende virkning for radio- og fjernsynsforetagender."
+    }
+   ]
+  },
+  {
+   "id": "kilde-ophavsretslicensnaevnets-kendelser",
+   "felt": "licens",
+   "tekst": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Videoer må kun downloades, hvis der er givet mulighed herfor med en download-knap."
+    },
+    {
+     "url": "https://slks.dk/omraader/medier-og-tech/naevn-raad-og-udvalg/ophavsretslicensnaevnet",
+     "citat": "Ophavsretslicensnævnets kendelser fra 1965 til nu"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "url",
+   "vaerdi": "https://vidensbasen.anklagemyndigheden.dk/",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "I Vidensbasen finder du Rigsadvokatmeddelelsen, der er det samlede dokument for Rigsadvokatens retningslinjer til anklagemyndigheden."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "I Vidensbasen finder du blandt andet Rigsadvokatmeddelelsen, der er Rigsadvokatens retningslinjer for sagsbehandlingen i anklagemyndigheden."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rigsadvokatmeddelelsen",
+   "felt": "identifikatorer",
+   "andet": "Rigsadvokatmeddelelsen har status af cirkulære. Afsnit ligger på Retsinformation som CIR1H-cirkulærer, fx CIR1H nr 9478 af 14/04/2026, 'Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste'.",
+   "belaeg": [
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Rigsadvokatmeddelelsen har status af cirkulære"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9478",
+     "citat": "CIR1H#LOKDOK11 C C20260947809 AA015256 256236 Rigsadvokatmeddelelsen, afsnittet: Samfundstjeneste 2026 2026-04-14 2026-05-01 2026-05-01 Valid 9478"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9502",
+     "citat": "CIR1H#LOKDOK11 C C20260950209 AA015277 256336 Rigsadvokatmeddelelsen, afsnittet: Arbejdsmiljø 2026 2026-05-18 2026-05-19 2026-05-19 Valid 9502"
+    }
+   ]
+  },
+  {
+   "id": "kilde-vidensbasen",
+   "felt": "opdatering",
+   "frekvens": "Rigsadvokatmeddelelsen i Vidensbasen opdateres løbende som følge af ny lovgivning, retspraksis mv.",
+   "versionshistorik": "Tidligere versioner af et dokument findes i dokumentets tidslinje; historiske dokumenter kan søges frem, når 'historiske dokumenter' er markeret.",
+   "belaeg": [
+    {
+     "url": "https://vidensbasen.anklagemyndigheden.dk/api/Portals(6e302527-f0b3-4a5e-889a-668aa67e5491)/Print/h/6dfa19d8-18cc-47d6-b4c4-3bd07bc15ec0/VB/239964d2-5b0b-46b7-9685-4919a0d428a0",
+     "citat": "Rigsadvokatmeddelelsen opdateres løbende som følge af ny lovgivning, retspraksis mv."
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Du kan finde tidligere versioner af dokumenter i tidslinjen, som findes i venstre side af dokumentet"
+    },
+    {
+     "url": "https://anklagemyndigheden.dk/forside/vidensbasen/",
+     "citat": "Der skal være ✔ i ” historiske dokumenter”, hvis du vil søge på historiske dokumenter."
+    }
+   ]
+  },
+  {
+   "id": "lov-retsplejeloven",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje 2026 2026-12-15 2026-12-16 2026-12-17 Valid 1330 Retsplejeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "lov-retsplejeloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Bekendtgørelse af lov om rettens pleje 2026 2026-12-15 2026-12-16 2026-12-17 Valid 1330 Retsplejeloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Herved bekendtgøres lov om rettens pleje, jf. lovbekendtgørelse nr. 1298 af 7. november 2025"
+    }
+   ]
+  },
+  {
+   "id": "naevn-boerne-og-ungeudvalg",
+   "felt": "hjemmel",
+   "tekst": "Retssikkerhedslovens § 18: kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen og træffer afgørelse i sager efter barnets lov § 142.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "Bekendtgørelse af lov om retssikkerhed og administration på det sociale område 2026 2026-08-03 2026-08-04 2026-12-17 Valid 680 Retssikkerhedsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 18. Kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen, jf. § 72 i barnets lov, og træffer afgørelse i sager vedrørende børn og unge, jf. § 142 i barnets lov."
+    }
+   ]
+  },
+  {
+   "id": "naevn-boerne-og-ungeudvalg",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "bl.a. anbringelse uden samtykke; kan indbringes for Ankestyrelsen"
+    },
+    {
+     "type": "indstilling om adoption uden samtykke",
+     "bindende": "ukendt",
+     "note": "afgives til Ankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "§ 47. Børne- og ungeudvalget kan uden samtykke fra forældremyndighedsindehaveren og den unge, der er fyldt 15 år, træffe afgørelse om, at barnet eller den unge anbringes uden for hjemmet,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Afgørelser truffet af børne- og ungeudvalget, jf. § 142, kan indbringes for Ankestyrelsen, inden 4 uger efter at klageren har fået meddelelse om afgørelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 18. Kommunalbestyrelsen nedsætter et børne- og ungeudvalg, der afgiver indstillinger om adoption uden samtykke til Ankestyrelsen, jf. § 72 i barnets lov, og træffer afgørelse i sager vedrørende børn og unge, jf. § 142 i barnets lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/642",
+     "citat": "Bekendtgørelse af barnets lov 2026 2026-07-01"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse om seniorpension",
+     "bindende": "ukendt",
+     "note": "Kan indbringes for Ankestyrelsens Beskæftigelsesudvalg (retssikkerhedslovens § 64)."
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt",
+     "note": "Årsrapporter for Seniorpension 2021-2025 ligger på atp.dk."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/680",
+     "citat": "§ 64. Afgørelser, der træffes af Seniorpensionsenheden, kan indbringes for Ankestyrelsens Beskæftigelsesudvalg, jf. § 59 a,"
+    },
+    {
+     "url": "https://www.atp.dk/vores-opgaver/administration-af-velfaerdsydelser/seniorpension",
+     "citat": "Seniorpension er en offentlig myndighed, der hører under ATP-koncernen og har ansvar for at tilkende seniorpension."
+    },
+    {
+     "url": "https://www.atp.dk/dokument/aarsrapport-seniorpension-2025",
+     "citat": "S/I Seniorpensionsenheden - Årsrapport 2025"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/aarsrapport-seniorpension-2025",
+     "citat": "Kort om Seniorpensionsenheden Seniorpensionsenheden"
+    },
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Seniorpension Årsrapport for Seniorpension 2025 Årsrapport for Seniorpension 2024 Årsrapport for Seniorpension 2023 Årsrapport for Seniorpension 2022 Årsrapport for Seniorpension 2021"
+    }
+   ]
+  },
+  {
+   "id": "org-seniorpensionsenheden",
+   "felt": "opdatering",
+   "frekvens": "en årsrapport pr. år",
+   "versionshistorik": "årsrapporter 2021-2025",
+   "belaeg": [
+    {
+     "url": "https://www.atp.dk/resultater-og-rapporter/resultater-og-rapporter-forretningsomraader-og-datterselskaber/resultater-og-rapporter-forretningsomraader",
+     "citat": "Seniorpension Årsrapport for Seniorpension 2025 Årsrapport for Seniorpension 2024 Årsrapport for Seniorpension 2023 Årsrapport for Seniorpension 2022 Årsrapport for Seniorpension 2021"
+    },
+    {
+     "url": "https://www.atp.dk/dokument/aarsrapport-seniorpension-2025",
+     "citat": "S/I Seniorpensionsenheden - Årsrapport 2025"
+    }
+   ]
+  },
+  {
+   "id": "raad-det-saerlige-bygningssyn",
+   "felt": "licens",
+   "tekst": "slks.dk's copyright-tekst: »Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.«",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Videoer må kun downloades, hvis der er givet mulighed herfor med en download-knap."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/raad-naevn-og-udvalg/det-saerlige-bygningssyn",
+     "citat": "Det Særlige Bygningssyn er kulturministerens, og derigennem styrelsens, rådgivende udvalg i spørgsmål om bygningsfredning og -bevaring."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturarvsstyrelsen",
+   "felt": "identifikatorer",
+   "andet": "Kompetencegrundlag: BEK nr. 1442 af 12/12/2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen (ELI lta/2010/1442), ophævet pr. 1/1/2025 ved BEK nr. 1748 af 30/12/2024. Efterfølgende BEK om henlæggelse til Slots- og Kulturstyrelsen vedr. museumslovens kap. 2, 8 og 8 a er i kraft 1/1/2025 (lta/2024/1746).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/1442",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen 2010 2010-12-12"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1748",
+     "citat": "§ 9. Bekendtgørelsen træder i kraft den 1. januar 2025. Stk. 2. Bekendtgørelse nr. 1442 af 12. december 2010 om henlæggelse af opgaver og beføjelser til Kulturarvsstyrelsen ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1746",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Slots- og Kulturstyrelsen vedrørende museumslovens kapitel 2, 8 og 8 a om arkæologiske undersøgelser, bevaring af sten- og jorddiger og fortidsminder m.v. 2024 2024-12-30 2024-12-30 2025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1746",
+     "citat": "§ 9. Bekendtgørelsen træder i kraft den 1. januar 2025."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturarvsstyrelsen",
+   "felt": "licens",
+   "tekst": "slks.dk, hvor publikationer fra Kulturarvsstyrelsen ligger: »Tekster på slks.dk kan frit citeres.« og »Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Om forbuddet også gælder tekster, er uklart. Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_til_vurdering_af_fredningsvaerdier.pdf",
+     "citat": "VEJLEDNING VURDERING AF FREDNINGSVÆRDIER KULTURARVSSTYRELSEN"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_til_vurdering_af_fredningsvaerdier.pdf",
+     "citat": "Kulturarvsstyrelsen har til sin gennemgang af Danmarks fredede bygninger udviklet en metode og et skema til at kortlægge og beskrive frednings- og bevaringsværdier."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (bygningsfredning)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Bygningsfredning/Roede_Moellevej_22__Rebild_Kommune.pdf",
+     "citat": "FREDNING AF REGAN VEST AFGØRELSE Kulturstyrelsen har besluttet at frede"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Bygningsfredning/Roede_Moellevej_22__Rebild_Kommune.pdf",
+     "citat": "Beslutningen er truffet efter § 3 i lov om bygningsfredning og bevaring af byg­ninger."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Bygningsfredning/Stokkebrovej_1_og_9__Varde_Kommune.pdf",
+     "citat": "Kulturstyrelsen har besluttet at udvide den eksisterende byg­nings­fredning"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_fredningsgennemgangen_2012.pdf",
+     "citat": "V E J L E D N I N G VURDERING AF FREDNINGSVÆRDIER KULTURSTYRELSEN"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_fredningsgennemgangen_2012.pdf",
+     "citat": "Vejledningen og stikordslister skal vejlede om hvilke faktorer, der bør kigges efter når en bygning besigtiges og fredningsværdierne vurderes."
+    }
+   ]
+  },
+  {
+   "id": "sty-kulturstyrelsen",
+   "felt": "licens",
+   "tekst": "slks.dk, hvor publikationer fra Kulturstyrelsen ligger: »Tekster på slks.dk kan frit citeres.« og »Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren.« Efter et afsnit om videoer og fotos: »Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug.« Om forbuddet også gælder tekster, er uklart. Efter ophavsretslovens § 9, stk. 1, er love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker ikke genstand for ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Tekster på slks.dk kan frit citeres. Citeret materiale skal have tydelig angivelse af kilde i henhold til almindelig citatret. Ønsker du at genbruge hele tekster, skal du indhente tilladelse hos forfatteren."
+    },
+    {
+     "url": "https://slks.dk/om-styrelsen/om-slksdk/",
+     "citat": "Det er ikke tilladt at kopiere materialet i digital form, og materialet må ikke anvendes kommercielt. Der må dog tages kopi og print til privat brug."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_fredningsgennemgangen_2012.pdf",
+     "citat": "V E J L E D N I N G VURDERING AF FREDNINGSVÆRDIER KULTURSTYRELSEN"
+    },
+    {
+     "url": "https://slks.dk/fileadmin/user_upload/kulturarv/bygninger/dokumenter/Vejledning_fredningsgennemgangen_2012.pdf",
+     "citat": "Kulturstyrelsen har til sin gennemgang af Danmarks fredede bygninger udviklet en metode og et skema, der kan bruges til at kortlægge frednings- og bevaringsværdier."
+    }
+   ]
+  },
+  {
+   "id": "sty-politikredsene",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (forvaltning og påtale i 1. instans)",
+     "bindende": "ukendt",
+     "note": "klage over strafforfølgning til statsadvokaten (§ 101, stk. 2); klage over øvrige afgørelser til rigspolitichefen (§ 109, stk. 2)"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "§ 104. Politidirektørerne og de offentlige anklagere, der er ansat hos disse, samt andre ansatte, der bemyndiges hertil, varetager udførelsen af straffesager ved byretterne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Statsadvokaterne fører tilsyn med politidirektørernes behandling af straffesager og behandler klager over afgørelser truffet af politidirektørerne vedrørende strafforfølgning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Stk. 2. Rigspolitichefens afgørelser i klagesager over afgørelser truffet af politidirektørerne kan ikke påklages til justitsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+     "citat": "Stk. 2. Hver politikreds ledes af en politidirektør, der har ansvar for politiets virksomhed i politikredsen."
+    }
+   ]
+  },
+  {
+   "id": "sty-politikredsene",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "RSS"
+   ],
+   "note": "Politikredsenes nyheder står som HTML-sider på politi.dk; korte operative meddelelser (Politi Update) kan hentes som RSS.",
+   "belaeg": [
+    {
+     "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+     "citat": "Sydøstjyllands Politi Nyhed 22. december 2026"
+    },
+    {
+     "url": "https://politi.dk/sydoestjyllands-politi/nyhedsliste/anholdelse-i-indbrudssag-foerte-til-fund-af-stoerre-maengde-designvarer/2026/12/22",
+     "citat": "Sydøstjyllands Politi anholdt mandag den 21. december en 30-årig mand"
+    },
+    {
+     "url": "https://politi.dk/faa-politi-update-som-mobilapp-og-rss-feed",
+     "citat": "Du kan også abonnere på Politi Update som RSS-feed fra Rigspolitiet, National enhed for Særlig Kriminalitet og de øvrige politikredse."
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "licens",
+   "tekst": "energinet.dk/robots.txt: \"Content-Signal: search=yes,ai-train=no,use=reference\". Om signalerne: \"ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790\". ai-train er \"training or fine-tuning AI models\". Bl.a. ClaudeBot har \"Disallow: /\".",
+   "belaeg": [
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "Content-Signal: search=yes,ai-train=no,use=reference"
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF # RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790"
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "ai-train: training or fine-tuning AI models"
+    },
+    {
+     "url": "https://www.energinet.dk/robots.txt",
+     "citat": "User-agent: ClaudeBot Disallow: /"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

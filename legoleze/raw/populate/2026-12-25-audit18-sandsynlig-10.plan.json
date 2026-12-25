@@ -1,0 +1,1055 @@
+[
+ {
+  "id": "a18-3145",
+  "hvor": "kant sty-arbejdstilsynet|tilsyn|bek-risiko",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Risikomyndighederne fører inden for hvert deres område tilsyn med risikovirksomhedernes overholdelse af reglerne i denne bekendtgørelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3146",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-risiko",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Erhvervsstyrelsen fører kontrol og tilsyn med lovens overholdelse.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0102",
+  "hvor": "fond-grundejernes-investeringsfond.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://gi.dk/media/ykshcisj/vedt-gter.pdf",
+    "citat": "Grundejernes Investeringsfond er en selvejende institution med hjemsted i København. Fonden er oprettet ved lov at 14. februar 1967 om midlertidig regulering at boligforholdene."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Maksimum for tilskud fra Grundejernes Investeringsfond (boligforholdslovens § 71, stk. 1)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   },
+   {
+    "url": "https://gi.dk",
+    "citat": "GI lukker i julen og nytåret"
+   }
+  ],
+  "tredje_citat": "Sådanne aktiviteter skal på forhånd god kendes af den ansvarlige ressortminister, jf. § 70 i lov om boligforhold.",
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0111",
+  "hvor": "kilde-bke-afgoerelser.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Portalen har ingen læsbar tekst.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Kun § 9 er vist; begrænsningen ved persondata og Lovguidens resuméers status står ingen steder."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0112",
+  "hvor": "kilde-bke-afgoerelser.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side bruger et frekvensord eller siger, at afgørelserne ikke ændres. Portalen har ingen læsbar tekst.",
+  "mangler": "At afgørelserne offentliggøres løbende, og at de er statiske",
+  "belaeg": [
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "citat": "Afgørelsen vil blive offentliggjort på https://byg.naevneneshus.dk/."
+   }
+  ],
+  "grunde": [
+   "Offentliggørelse på portalen er vist, men hverken frekvensordet 'løbende' eller at afgørelserne er statiske."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2813",
+  "hvor": "kant kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0117",
+  "hvor": "kilde-bygningsreglementet-dk.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At BR18 er en bekendtgørelse, og at henviste standarder er ophavsretligt beskyttede, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0159",
+  "hvor": "kilde-huslejenaevn-dk.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "§ 90 lader ministeren indhente og videregive oplysninger om sager, men nævner ikke databasen.",
+  "mangler": "At Huslejenævn.dk drives med hjemmel i § 90",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/342",
+    "citat": "kan fra huslejenævnene indhente og videregive oplysninger om de sager, der bliver behandlet i nævnene, herunder oplysning om antal sager, disses fordeling på forskellige kategorier, tidspunkt for indbringelse og afgørelse, om der er afholdt besigtigelse, hvem der gives medhold og lign."
+   }
+  ],
+  "grunde": [
+   "§ 90 er gengivet, men intet siger, at bestemmelsen er hjemmel for Huslejenævn.dk."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0161",
+  "hvor": "kilde-huslejenaevn-dk.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "eu.dk svarede 'ukendt' og ft.dk afviser værktøjet; kun aftalen i 2024 om et nyt Huslejenævn.dk er set.",
+  "mangler": "Frivillig indberetning i 2015 og at ca. 15 % af afgørelserne 2014-2017 manglede",
+  "belaeg": [
+   {
+    "url": "https://kk.dk/sites/default/files/agenda/f44a6c4b-3db6-42b7-9cbc-c800020f954a/63a27cb0-c310-4cf2-9a9a-30c1e0d02118-bilag-2_0.pdf",
+    "citat": "Social- og Boligstyrelsen har derfor i foråret 2024 indgået en aftale med Knowledge Cube og Kruso om udvikling af et nyt Huslejenævn.dk."
+   }
+  ],
+  "grunde": [
+   "Kun 2024-aftalen om nyt Huslejenævn.dk er vist; frivillig indberetning 2015, 15 % mangler og nutidig drift er ikke."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0179",
+  "hvor": "kilde-parallelsamfundslister.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Listen har ingen vilkår.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0185",
+  "hvor": "kilde-sik-dk.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At henviste standarder er beskyttede, og at sitet ingen licens har, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0186",
+  "hvor": "kilde-sik-dk.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2829",
+  "hvor": "kant lov-ecodesignloven|hjemmel_for|sty-erhvervsstyrelsen",
+  "felt": "kant:hjemmel_for",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Lovgrundlag Bekendtgørelse af lov om supplerende bestemmelser til forordning om opstilling af rammer for energimærkning m.v. (produktenergimærkningsloven) på retsinformation.dk Bekendtgørelse om kontrol af energimærkning af energirelaterede produkter på retsinformation.dk Bekendtgørelse af lov om miljøvenligt design af energirelaterede produkter på retsinformation.dk",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2837",
+  "hvor": "kant lov-ecodesignloven|implementerer_EU|eu-reg-2019-1020",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Anvendelsesdatoen 16/7/2021 og koblingen til netop 2021-ændringen er ikke belagt og er taget ud.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0201",
+  "hvor": "lov-fyrvaerkeriloven.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3016",
+  "hvor": "kant dom-domstolene|domstolsproevelse|lov-fyrvaerkeriloven",
+  "felt": "kant:domstolsproevelse",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2839",
+  "hvor": "kant lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "felt": "kant:implementerer_EU",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "LOV 61/2018 fastsætter ikke længere nationale regler om gasmateriel. Lovens henvisning er en bemyndigelse til bødestraf; reglerne står i BEK 239/2018.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0236",
+  "hvor": "naevn-ankenaevn-koebenhavn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Kommunens 'Om hjemmesiden' nævner ikke genbrug.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0238",
+  "hvor": "naevn-arbejdsmiljoeklagenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At der ikke findes vilkår for genbrug på ast.dk, siger ingen vist tekst."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0240",
+  "hvor": "naevn-beboerklagenaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0241",
+  "hvor": "naevn-beboerklagenaevn.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Ingen side siger, at beboerklagenævnsafgørelser offentliggøres løbende; ministerbrevet beskriver kun planer for det nye register.",
+  "mangler": "At beboerklagenævnenes afgørelser offentliggøres løbende",
+  "grunde": [
+   "Intet belæg for, at beboerklagenævnsafgørelser offentliggøres løbende."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0242",
+  "hvor": "naevn-beboerklagenaevn.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn",
+    "citat": "Alle kommuner i landet har pligt til at oprette et huslejenævn og et beboerklagenævn, for enten den enkelte kommune eller i fællesskab med andre kommuner."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Beboerklagenævnsgebyr (almenlejelovens § 102, stk. 1): 177 kr."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0253",
+  "hvor": "naevn-huslejenaevn.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0254",
+  "hvor": "naevn-huslejenaevn.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "belaeg": [
+   {
+    "url": "https://borger.dk/bolig-og-flytning/Lejebolig/beboerklagenaevn-og-huslejenaevn",
+    "citat": "Alle kommuner i landet har pligt til at oprette et huslejenævn og et beboerklagenævn, for enten den enkelte kommune eller i fællesskab med andre kommuner."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Gebyr ved indbringelse af sager for huslejenævnet (boligforholdslovens § 82, stk. 1)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9959",
+    "citat": "Børne-, Ældre- og Boligmin., \\n Social- og Boligstyrelsen, j.nr. 2026-6779 Børne-, Ældre- og Boligministeriet"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "Børne-, Ældre- og Boligministeriet, således at der til dette ministerium overføres følgende sagsområder:"
+   },
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studieog ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber, sager vedrørende lov om ejerlejligheder, sager vedrørende pulje til landsbyfornyelse, sager vedrørende byggeri mv., herunder byggeloven og bygningsreglementet, inklusive de til områderne hørende institutioner mv."
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0265",
+  "hvor": "naevn-konkurrenceankenaevnet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Påstanden gengiver kun ophavsretslovens § 9, stk. 1 og 2; citatet og konteksten siger begge dele."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0299",
+  "hvor": "naevn-taksationskommissionen.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "Påstanden gengiver kun ophavsretslovens § 9, stk. 1 og 2; citatet og konteksten siger begge dele."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0411",
+  "hvor": "plan-spildevandsplan.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er Miljøstyrelsens vejledning om spildevandstilladelser med et kapitel om spildevandsplaner, ikke plantypens egen side.",
+  "mangler": "En side, der er spildevandsplanens egen",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/tvyb2pfb/spildevandsvejledningen.pdf",
+    "citat": "Spildevandsvejledningen til bekendtgørelse om spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4 Vejledning nr. 28 Juni 2018"
+   }
+  ],
+  "grunde": [
+   "Adressen er Miljøstyrelsens vejledning om spildevandstilladelser, ikke plantypens egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0412",
+  "hvor": "plan-spildevandsplan.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0413",
+  "hvor": "plan-stoejhandlingsplaner.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0416",
+  "hvor": "plan-vandforsyningsplan.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0431",
+  "hvor": "reg-affaldsregulativer.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At affaldsregulativer og gebyrblade er generelle, bindende kommunale forskrifter, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0432",
+  "hvor": "reg-byggesagsgebyr.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Siden har ingen vilkår om genbrug eller ophavsret.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At gebyrinstrukser og takstblade er generelle kommunale forskrifter, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0924",
+  "hvor": "sty-danmarks-faengsler.tidligere_navne[Kriminalforsorgen (Direktoratet for Kriminalforsorgen)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket",
+  "handling": "loeft-haand",
+  "poster": [
+   {
+    "id": "sty-danmarks-faengsler",
+    "felt": "tidligere_navne",
+    "navn": "Kriminalforsorgen (Direktoratet for Kriminalforsorgen)",
+    "periode": "–31/10/2025",
+    "belaeg": [
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+      "citat": "»Direktoratet for Kriminalforsorgen« har den 1. november 2025 ændret navn til »Styrelsen for Danmarks Fængsler«."
+     },
+     {
+      "url": "https://www.retsinformation.dk/eli/lta/2026/982",
+      "citat": "»Kriminalforsorgen« har den 1. november 2025 ændret navn til »Danmarks Fængsler«."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a18-0925",
+  "hvor": "sty-danmarks-faengsler.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3213",
+  "hvor": "kant sty-danmarks-faengsler|klageinstans|sty-politikredsene",
+  "felt": "kant:klageinstans",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Bekendtgørelsen siger kun 'politiet'. Klageadgangen til Styrelsen for Danmarks Fængsler er vist.",
+  "mangler": "At det er politikredsene (politidirektørerne), der træffer afgørelsen om forvandlingsstraf",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/275",
+    "citat": "Følgende afgørelser, der er truffet af politiet, kan påklages til Styrelsen for Danmarks Fængsler: 1) Afgørelse om, at en skyldner skal udstå forvandlingsstraf for bøde, jf. § 9, stk. 1."
+   }
+  ],
+  "grunde": [
+   "§ 15 siger kun 'politiet'; at det er politikredsene (politidirektørerne), der træffer afgørelsen, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-1216",
+  "hvor": "sty-dmi-kort-og-grunddata.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "tredje_citat": "Vi leverer autoritativ viden og data om vejr, vand og klima.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1217",
+  "hvor": "sty-dmi-kort-og-grunddata.adgang",
+  "felt": "adgang",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-1218",
+  "hvor": "sty-dmi-kort-og-grunddata.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Ordene 'seneste fundne' var en arbejdsbemærkning, og at 07/12/2026 er den nyeste nyhed, er ikke belagt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0502",
+  "hvor": "sty-erhvervsstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Autorisation og godkendelse var mærket bindende uden belæg; ændret til ukendt.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-2871",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Navneskiftet i gassikkerhedsloven (LOV 1637/2025) viser ikke tilsyn med forordningen og er taget ud. Tilsynet er belagt med styrelsens vejledning og BEK 485/2026.",
+  "tredje_citat": "Erhvervsstyrelsen varetager opgaven som kontrolmyndighed, medmindre andet følger af stk. 2.",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-3151",
+  "hvor": "kant sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+  "felt": "kant:tilsyn",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "handling": "loeft"
+ },
+ {
+  "id": "a18-0515",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Konkurrencestyrelsen (forgænger; fusioneret ind i KFST)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lex.dk er ikke belæg; kendelsen fra 2006 kan ikke vise en senere fusion, og styrelsens 'Om os' har ingen historie.",
+  "mangler": "At Konkurrencestyrelsen gik op i Konkurrence- og Forbrugerstyrelsen i 2010",
+  "grunde": [
+   "Intet belæg for Konkurrencestyrelsens fusion ind i KFST."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0516",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.tidligere_navne[Forbrugerstyrelsen (forgænger; fusioneret ind i KFST)]",
+  "felt": "tidligere_navne",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "lex.dk er ikke belæg; kendelsen fra 2006 kan ikke vise en senere fusion, og styrelsens 'Om os' har ingen historie.",
+  "mangler": "At Forbrugerstyrelsen gik op i Konkurrence- og Forbrugerstyrelsen i 2010",
+  "grunde": [
+   "Intet belæg for Forbrugerstyrelsens fusion ind i KFST."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0518",
+  "hvor": "sty-konkurrence-og-forbrugerstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "holder",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "haand": "hæv mærket; noten om, at ministeriet ikke er set i en kilde efter 3/6/2026, kan slettes (BEK 1365/2026)",
+  "belaeg": [
+   {
+    "url": "https://kfst.dk/om-os",
+    "citat": "Konkurrence- og Forbrugerstyrelsen arbejder for velfungerende markeder, som kan stimulere vækst og innovation til gavn for hele det danske samfund."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1365",
+    "citat": "Erhvervsmin.,\\nKonkurrence- og Forbrugerstyrelsen, j.nr."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1365",
+    "citat": "2026 2026-10-31 2026-12-17 2026-12-18 Valid 1365"
+   }
+  ],
+  "handling": "loeft-haand",
+  "poster": []
+ },
+ {
+  "id": "a18-0556",
+  "hvor": "sty-planstyrelsen.hjemmel",
+  "felt": "hjemmel",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "byplanlab-adressen viser kun forsiden, elov.dk-adressen er død, og ingen anden åbnet kilde fortæller historien.",
+  "mangler": "Oprettelsen ved planreformen, nedlæggelsen i 1992 og placeringen af Landsplanafdelingen",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ],
+  "grunde": [
+   "Kun titlen på en historisk henlæggelsesbekendtgørelse; oprettelse, nedlæggelse 1992 og Landsplanafdelingens placering er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0562",
+  "hvor": "sty-planstyrelsen.opdatering",
+  "felt": "opdatering",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer-ikke"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien forudsætter nedlæggelsen, som ingen åbnet officiel kilde siger.",
+  "mangler": "At Planstyrelsen er nedlagt",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ],
+  "grunde": [
+   "Intet viser, at Planstyrelsen er nedlagt; titlen fra 1986 siger intet om opdatering."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0563",
+  "hvor": "sty-planstyrelsen.baseline",
+  "felt": "baseline",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Navnet står i BEK 897/1986; ingen åbnet officiel kilde siger, at styrelsen er nedlagt. lex.dk er ikke belæg.",
+  "mangler": "Status nedlagt og placeringen under Miljøministeriet",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/1986/897",
+    "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Planstyrelsen"
+   }
+  ],
+  "grunde": [
+   "Navnet er vist, men hverken status nedlagt eller placeringen under Miljøministeriet."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0565",
+  "hvor": "sty-sikkerhedsstyrelsen.dokumenttyper",
+  "felt": "dokumenttyper",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "afvist",
+  "begrundelse": "Vejledning var mærket vejledende uden belæg; ændret til ukendt. Produktloven som hjemmel for afgørelserne er ikke belagt og er taget ud af typenavnet.",
+  "grunde": [
+   "Eksemplet holder ikke i dag: bekendtgørelsen om maskiner (1094/2021) og ændringsbekendtgørelsen 494/2026 er historiske fra 4/11/2026, men står som bindende regler, der løbende ændres. »Efter produktloven« er desuden taget ud, uden at en side modsiger det."
+  ],
+  "handling": "afvist-anden-laeser"
+ },
+ {
+  "id": "a18-0600",
+  "hvor": "tilsyn-energitilsynet.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. Ingen egen side.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "At der ingen åben licens er, og at årspublikationerne har almindelig ophavsret, er ikke vist."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0604",
+  "hvor": "vejl-at-vejledninger.url",
+  "felt": "url",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "delvist"
+  ],
+  "tredje": null,
+  "begrundelse": "Adressen er en oversigt over nye og ophævede vejledninger siden december 2025. at.dk/regler/at-vejledninger/ viser kun en tom søgeside.",
+  "mangler": "En side, der er AT-vejledningsseriens egen",
+  "belaeg": [
+   {
+    "url": "https://at.dk/om-os/viden-og-vejledning/om-hjemmesiden/overblik-over-nye-og-ophaevede-at-vejledninger/",
+    "citat": "Arbejdstilsynet udkom i december 2025 med nye AT-vejledninger, der skal gøre det tydeligt for virksomheder, hvad de juridiske krav er. Samtidig blev flere AT-vejledninger ophævet."
+   }
+  ],
+  "grunde": [
+   "Siden er en oversigt over nye og ophævede vejledninger, ikke vist som seriens egen side."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-0605",
+  "hvor": "vejl-at-vejledninger.licens",
+  "felt": "licens",
+  "maerke": "sandsynlig",
+  "udfald": "ikke-fundet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": null,
+  "begrundelse": "Værdien slutter selv fra ophavsretslovens § 9; ingen vilkår fra ejeren er fundet. at.dk's 'Om hjemmesiden' nævner ikke genbrug.",
+  "mangler": "Ophavsretlige vilkår fra ejeren af siden eller dokumenterne",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+    "citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+   }
+  ],
+  "grunde": [
+   "§ 9-citatet og stk. 2 i konteksten bærer lovteksten; anvendelsen på kilden forbeholder påstanden sig selv som slutning."
+  ],
+  "handling": "uaendret"
+ },
+ {
+  "id": "a18-2823",
+  "hvor": "kant vejl-sik-vejledninger|henviser_til|lov-elsikkerhedsloven",
+  "felt": "kant:henviser_til",
+  "maerke": "sandsynlig",
+  "udfald": "rettet",
+  "dom": [
+   "baerer"
+  ],
+  "tredje": "staar",
+  "begrundelse": "Beskrivelsen 'Fortolker el-reglerne' sagde ikke, at loven nævnes; vejledningen henviser til og gengiver loven.",
+  "tredje_citat": "Read the Electrical Safety Act at Retsinformation.dk (in Danish)",
+  "handling": "loeft"
+ }
+]

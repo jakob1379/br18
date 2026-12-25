@@ -1,0 +1,599 @@
+{
+ "omraade": "audit18-sandsynlig-08",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-dec-2024-365",
+   "beskrivelse": "Kommissionen har udstedt retsakt (EU) 2024/365 af 23. januar 2024.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+     "citat": "Deċiżjoni ta’ Implimentazzjoni tal-Kummissjoni (UE) 2024/365 tat-23 ta’ Jannar 2024 li tistabbilixxi r-regoli għall-applikazzjoni tad-Direttiva (UE) 2020/2184"
+    },
+    {
+     "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+     "citat": "Institutionele auteur(s): Directoraat-generaal Milieu ( Europese Commissie ) , Europese Commissie"
+    }
+   ]
+  },
+  {
+   "from": "eu-kommissionen",
+   "type": "udsteder",
+   "to": "eu-reg-2024-369",
+   "beskrivelse": "Kommissionen har udstedt retsakt (EU) 2024/369 af 23. januar 2024.",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+     "citat": "Kommissionens delegerede forordning (EU) 2024/369 af 23. januar 2024 om supplerende regler til Europa-Parlamentets og Rådets direktiv (EU) 2020/2184"
+    },
+    {
+     "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+     "citat": "Instituce, která je autorem: Evropská komise , Generální ředitelství pro životní prostředí ( Evropská komise )"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "eu-dec-2024-365",
+   "felt": "identifikatorer",
+   "andet": "Kommissionens gennemførelsesafgørelse (EU) 2024/365 af 23. januar 2024",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+     "citat": "Deċiżjoni ta’ Implimentazzjoni tal-Kummissjoni (UE) 2024/365 tat-23 ta’ Jannar 2024 li tistabbilixxi r-regoli għall-applikazzjoni tad-Direttiva (UE) 2020/2184"
+    },
+    {
+     "url": "https://op.europa.eu/nl/publication-detail/-/publication/d3b16140-010b-11ef-a251-01aa75ed71a1/language-mt",
+     "citat": "CELEX : 32024D0365 ELI : dec_impl/2024/365/oj"
+    }
+   ]
+  },
+  {
+   "id": "eu-reg-2024-369",
+   "felt": "identifikatorer",
+   "andet": "Kommissionens delegerede forordning (EU) 2024/369 af 23. januar 2024",
+   "belaeg": [
+    {
+     "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+     "citat": "Kommissionens delegerede forordning (EU) 2024/369 af 23. januar 2024 om supplerende regler til Europa-Parlamentets og Rådets direktiv (EU) 2020/2184"
+    },
+    {
+     "url": "https://op.europa.eu/cs/publication-detail/-/publication/4869c06c-010c-11ef-a251-01aa75ed71a1/language-da",
+     "citat": "CELEX : 32024R0369 ELI : reg_del/2024/369/oj"
+    }
+   ]
+  },
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for højere administrativ myndighed"
+    },
+    {
+     "type": "resumé",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "dom fra Sø- og Handelsretten (vedhæftet)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+     "citat": "Ankenævnet for Patenter og Varemærker KENDELSE afsagt den 7. december 2023 Sag AN 2023 00025"
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+     "citat": "RESUMÉ Afslag vedr. VA 2023 00319 SOLID <w> - AN 2023 00025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Ankenævnets afgørelser kan ikke indbringes for højere administrativ myndighed."
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+     "citat": "SØ- OG HANDELSRETTEN DOM afsagt den 29. august 2019 Sag BS-1448/2016-SHR"
+    }
+   ]
+  },
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "url",
+   "vaerdi": "https://apv.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/api/sitesettings",
+     "citat": "\"site_name\":\"Ankenævnet for Patenter og Varemærker\",\"site_description\":\" Her kan du finde Ankenævnet for Patenter og Varemærkers afgørelser. \""
+    }
+   ]
+  },
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "identifikatorer",
+   "andet": "Kendelser nummereres AN ÅÅÅÅ NNNNN (fx AN 2023 00025 og AN 2016 00008); i varemærkesager har styrelsens sag nummer VA ÅÅÅÅ NNNNN (fx VA 2023 00319 og VA 2013 00101).",
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+     "citat": "Sag AN 2023 00025 Klage over Patent- og Varemærkestyrelsens afgørelse af 26. juni 2023 vedr. afslag på ansøgning om registrering af VA 2023 00319 SOLID <w>."
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+     "citat": "kendelse i sagen AN 2016 00008"
+    },
+    {
+     "url": "https://apv.naevneneshus.dk/media/attachments/SH-dom_af_29._august_2019.pdf",
+     "citat": "dansk varemærkeansøgning VA 2013 00101 CREAM <W> skal føres til endelig registrering"
+    }
+   ]
+  },
+  {
+   "id": "kilde-apv-afgoerelser",
+   "felt": "opdatering",
+   "frekvens": "abonnenter får hver mandag morgen en mail med en liste over det, der er publiceret i den seneste uge",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/api/sitesettings",
+     "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+     "citat": "afsagt sålydende Kendelse"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+     "citat": "Du kan ikke indbringe afgørelser fra Disciplinærnævnet for Ejendomsmæglere for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "url",
+   "vaerdi": "https://dnfe.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+     "citat": "\"site_name\":\"Disciplinærnævnet for Ejendomsmæglere\",\"site_description\":\" Her kan du finde Disciplinærnævnet for Ejendomsmægleres afgørelser."
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer efterfulgt af et nummer på formen ÅÅ/NNNNN (fx sag 489 – 19/03151 og sag 837 – 25/01966).",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_489_-_Kendelse_af_13._december_2019_-_fuld_anonymiseret.pdf",
+     "citat": "Disciplinærnævnet for Ejendomsmæglere i sag 489 – 19/03151"
+    },
+    {
+     "url": "https://dnfe.naevneneshus.dk/media/documents/Sag_837_Kendelse_af_den_10._december_2025_-_Delvis_anonymiseret.pdf",
+     "citat": "Den 10. december 2025 har Disciplinærnævnet for Ejendomsmæglere i sag 837 - 25/01966"
+    }
+   ]
+  },
+  {
+   "id": "kilde-dnfe-kendelser",
+   "felt": "opdatering",
+   "frekvens": "abonnenter får hver mandag en liste over det, der er publiceret i den seneste uge",
+   "versionshistorik": "alle kendelser fra nævnet",
+   "belaeg": [
+    {
+     "url": "https://dnfe.naevneneshus.dk/api/sitesettings",
+     "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+     "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "kilde-ft-oda",
+   "felt": "opdatering",
+   "frekvens": "kontinuerlig (angivet i Datavejvisers post om datasættet)",
+   "versionshistorik": "Datasættet omfatter metadata om sager og dokumenter i Folketingssalen og udvalgene fra oktober 2013 og fremefter.",
+   "belaeg": [
+    {
+     "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+     "citat": "\"dct:accrualPeriodicity\": { \"@id\": \"http://publications.europa.eu/resource/authority/frequency/CONT\" }"
+    },
+    {
+     "url": "https://datavejviser.dk/katalog/folketinget/5577220a-0793-4a64-843d-246039f104ad.jsonld",
+     "citat": "metadata om sager og dokumenter i det parlamentariske arbejde i Folketingssalen samt udvalg fra oktober 2013 og fremefter."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "nævnets afgørelser kan ikke indbringes for anden administrativ myndighed"
+    },
+    {
+     "type": "beslutning",
+     "bindende": "ukendt",
+     "note": "om en sags formalitet; kan offentliggøres efter formandens beslutning"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "Revisornævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "Revisornævnets kendelser i klager, jf. § 1, stk. 1, offentliggøres"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "Nævnets formand kan beslutte at offentliggøre beslutninger eller kendelser vedrørende en sags formalitet truffet under sagens forberedelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "url",
+   "vaerdi": "https://rn.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/api/sitesettings",
+     "citat": "\"site_name\":\"Revisornævnet\",\"site_description\":\" Her kan du finde Revisornævnets kendelser."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Anonymiserede kendelser ligger som PDF på rn.naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf",
+     "citat": "Den 21. april 2020 blev der i sag nr. 017/2019 Erhvervsstyrelsen (tidl. Revisortilsynet) mod forhenværende statsautoriseret revisor A afsagt sålydende kendelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "Offentliggørelse sker i alle tilfælde uden angivelse af tredjemands identitet."
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer NNN/ÅÅÅÅ (fx 017/2019).",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/media/documents/017-2019_Endelig_kendelse_anonymiseret.pdf",
+     "citat": "i sag nr. 017/2019 Erhvervsstyrelsen (tidl. Revisortilsynet)"
+    },
+    {
+     "url": "https://rn.naevneneshus.dk/media/documents/016-2019_endelig_kendelse_fuldt_anonymiseret_xjCEGgh.pdf",
+     "citat": "Den 10. februar 2020 blev der i sag nr. 016/2019 A ApS mod registreret revisor B afsagt sålydende kendelse"
+    }
+   ]
+  },
+  {
+   "id": "kilde-rn-kendelser",
+   "felt": "opdatering",
+   "frekvens": "abonnenter får hver mandag morgen en mail med en liste over det, der er publiceret i den seneste uge",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://rn.naevneneshus.dk/api/sitesettings",
+     "citat": "Dermed vil du hver mandag morgen modtage en mail med liste over de orienteringer og afgørelser, der er blevet publiceret i den seneste uge"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-patenter-varemaerker",
+   "felt": "hjemmel",
+   "tekst": "Patentlovens § 7, stk. 2: nedsættes af erhvervsministeren til behandling af klager over styrelsens afgørelser. Nærmere regler i BEK 892/2009 med hjemmel i patentlovens § 7, stk. 2 og 4, og § 17, stk. 1 og 2, i lov om beskyttelse af halvlederprodukters udformning (topografi).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Ankenævnet for Patenter og Varemærker nedsættes af erhvervsministeren til behandling af klager over styrelsens afgørelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2009/892",
+     "citat": "I medfør af patentlovens § 7, stk. 2 og 4, jf. lovbekendtgørelse nr. 91 af 28. januar 2009 samt § 17, stk. 1 og 2, i lov nr. 778 af 9. december 1987 om beskyttelse af halvlederprodukters udformning (topografi) fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "naevn-ankenaevnet-patenter-varemaerker",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for højere administrativ myndighed"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://apv.naevneneshus.dk/media/documents/AN_2023_00025.pdf",
+     "citat": "Ankenævnet for Patenter og Varemærker KENDELSE afsagt den 7. december 2023 Sag AN 2023 00025"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/90",
+     "citat": "Ankenævnets afgørelser kan ikke indbringes for højere administrativ myndighed."
+    },
+    {
+     "url": "https://naevneneshus.dk/start-din-klage/ankenaevnet-for-patenter-og-varemaerker/",
+     "citat": "Årsberetninger Her finder du nævnets årsberetninger."
+    }
+   ]
+  },
+  {
+   "id": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse (kritik, advarsel, bøde op til 300.000 kr. til ejendomsmægler og 750.000 kr. til virksomhed, begrænsning, betinget frakendelse, frakendelse i 6 måneder til 5 år eller indtil videre)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+     "citat": "Nævnet kan tildele advarsler og pålægge bøder til henholdsvis den enkelte ejendomsmægler og til ejendomsmæglervirksomheden. En ejendomsmægler kan pålægges en personlig bøde på op til 300.000 kr., mens ejendomsmæglervirksomheden kan pålægges en bøde på op til 750.000 kr."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/om-naevnet/",
+     "citat": "nævnet begrænse ejendomsmæglerens adgang til at udøve ejendomsformidling eller frakende ejendomsmægleren sin godkendelse som ejendomsmægler i en periode fra 6 måneder til 5 år eller indtil videre."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+     "citat": "I § 53, stk. 1, 1. pkt., indsættes efter »disciplinærnævnet«: »få udtalt kritik,«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/733",
+     "citat": "kan disciplinærnævnet betinget frakende vedkommende godkendelsen som ejendomsmægler."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+     "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "felt": "adgang",
+   "vaerdier": [
+    "PDF"
+   ],
+   "note": "Årsberetninger 2019-2025 ligger som PDF på naevneneshus.dk. Nævnets side linker til kendelserne på dnfe.naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf) Årsberetning 2024 (pdf) Årsberetning 2023 (pdf) Årsberetning 2022 (pdf) Årsberetning 2021 (pdf) Årsberetning 2020 (pdf) Årsberetning 2019 (pdf)"
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/disciplinaernaevnet-for-ejendomsmaeglere/tidligere-afgoerelser/",
+     "citat": "Her finder du alle kendelser fra Disciplinærnævnet for Ejendomsmæglere. Link til tidligere afgørelser"
+    }
+   ]
+  },
+  {
+   "id": "naevn-revisornaevnet",
+   "felt": "hjemmel",
+   "tekst": "Revisorlovens § 43, stk. 1: Erhvervsstyrelsen nedsætter et revisornævn. Nærmere regler i BEK 1264/2025 med hjemmel i revisorlovens § 47, stk. 1, og § 48, stk. 1, i lov nr. 52 af 28/01/2025 om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "§ 43. Erhvervsstyrelsen nedsætter et revisornævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "I medfør af § 47, stk. 1, i revisorloven, jf. lovbekendtgørelse nr. 206 af 20. februar 2025, og § 48, stk. 1, i lov nr. 52 af 28. januar 2025 om uafhængige erklæringsudbydere vedrørende bæredygtighedsrapportering, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "naevn-revisornaevnet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse (advarsel, bøde, frakendelse, betinget frakendelse, forbud)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "kan af Revisornævnet tildeles en advarsel eller pålægges en bøde på ikke over 300.000 kr."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "kan Revisornævnet betinget frakende vedkommende godkendelsen som revisor."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "kan Revisornævnet nedlægge forbud mod, at vedkommende i op til 3 år"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/206",
+     "citat": "kan Revisornævnet frakende godkendelsen for en periode på 6 måneder og indtil 5 år eller indtil videre."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1264",
+     "citat": "Revisornævnets kendelser i klager"
+    }
+   ]
+  },
+  {
+   "id": "naevn-revisornaevnet",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Vejledningen står som tekst på nævnssiden; årsberetninger 2019-2025 ligger som PDF. Afgørelserne findes på rn.naevneneshus.dk.",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/vejledning/",
+     "citat": "Det koster 500 kr. at klage til Revisornævnet."
+    },
+    {
+     "url": "https://naevneneshus.dk/naevnsoversigt/revisornaevnet/aarsberetninger/",
+     "citat": "Årsberetning 2025 (pdf)"
+    },
+    {
+     "url": "https://rn.naevneneshus.dk/api/sitesettings",
+     "citat": "Her kan du finde Revisornævnets kendelser."
+    }
+   ]
+  },
+  {
+   "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Nyheder og magasinet 'at sea' ligger på rådets websted shw.dk; magasinudgaver tilbage til 2016.",
+   "belaeg": [
+    {
+     "url": "https://shw.dk/nyheder",
+     "citat": "Invitation til temadage med efteruddannelse for § 16-instruktører Troels Leth 21. december 2026"
+    },
+    {
+     "url": "https://shw.dk/magasinet-at-sea",
+     "citat": "'at sea' er magasinet for søfarende, der udkommer TRE gange om året."
+    },
+    {
+     "url": "https://shw.dk/magasinet-at-sea",
+     "citat": "2016 1. udgave 2016 🇩🇰 Download 🇬🇧 Download"
+    }
+   ]
+  },
+  {
+   "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "felt": "licens",
+   "tekst": "Vilkår og betingelser pkt. 11: \"Alt indhold, billeder, design og tekst er Handelsflådens Arbejdsmiljø- og Velfærdsråd’s (SEA HEALTH & WELFARE) intellektuelle ejendom og må ikke anvendes uden udtrykkelig tilladelse. Alle rettigheder er forbeholdt.\"",
+   "belaeg": [
+    {
+     "url": "https://shw.dk/vilkaar-og-betingelser",
+     "citat": "11. Intellektuel ejendomsret Alt indhold, billeder, design og tekst er Handelsflådens Arbejdsmiljø- og Velfærdsråd’s (SEA HEALTH & WELFARE) intellektuelle ejendom og må ikke anvendes uden udtrykkelig tilladelse. Alle rettigheder er forbeholdt."
+    }
+   ]
+  },
+  {
+   "id": "org-handelsflaadens-arbejdsmiljoe-og-velfaerdsraad",
+   "felt": "opdatering",
+   "frekvens": "Magasinet 'at sea' udkommer tre gange om året; nyheder senest 21. december 2026.",
+   "versionshistorik": "Magasinudgaver tilbage til 2016.",
+   "belaeg": [
+    {
+     "url": "https://shw.dk/magasinet-at-sea",
+     "citat": "'at sea' er magasinet for søfarende, der udkommer TRE gange om året."
+    },
+    {
+     "url": "https://shw.dk/magasinet-at-sea",
+     "citat": "2016 1. udgave 2016 🇩🇰 Download 🇬🇧 Download"
+    },
+    {
+     "url": "https://shw.dk/nyheder",
+     "citat": "Invitation til temadage med efteruddannelse for § 16-instruktører Troels Leth 21. december 2026"
+    }
+   ]
+  },
+  {
+   "id": "plan-national-bygningsrenoveringsplan",
+   "felt": "hjemmel",
+   "tekst": "Forpligtelsen følger direkte af EPBD (EU) 2024/1275 art. 3. Udkast skulle foreligge senest 31/12/2025, og den endelige plan skal indsendes til Kommissionen senest 31/12/2026 under hensyn til Kommissionens anbefalinger. Fristen for at gennemføre direktivet i national ret var 29/5/2026.",
+   "belaeg": [
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+     "citat": "Under Article 3 of the revised Energy Performance of Buildings Directive (EPBD), EU countries are required to establish and submit the first draft of their NBRPs by the end of 2025."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+     "citat": "It will then be up to EU countries to update their plans to take into account the Commission assessment and submit the final version by 31 December 2026."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+     "citat": "Revised Energy Performance of Buildings Directive (EU/2024/1275)"
+    },
+    {
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+     "citat": "Member States had to notify their national transposition measures by 29 May 2026"
+    }
+   ]
+  },
+  {
+   "id": "plan-national-bygningsrenoveringsplan",
+   "felt": "url",
+   "vaerdi": "https://ens.dk/media/7859/download",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/media/7859/download",
+     "citat": "The draft National Building Renovation Plan of Denmark 26. February 2026"
+    },
+    {
+     "url": "https://ens.dk/media/7859/download",
+     "citat": "The following is Denmark’s draft National Building Renovation Plan (draft NBRP)"
+    }
+   ]
+  },
+  {
+   "id": "plan-national-bygningsrenoveringsplan",
+   "felt": "opdatering",
+   "frekvens": "den endelige plan skal indsendes senest 31/12/2026",
+   "versionshistorik": "Høringsudkast 8/12/2025 (høringsfrist 13/1/2026). Engelsk udkast dateret 26/2/2026 sendt til Europa-Kommissionen, som har vurderet udkastet (14/7/2026).",
+   "belaeg": [
+    {
+     "url": "https://energy.ec.europa.eu/news/commission-moves-facilitate-preparation-national-building-renovation-plans-2025-06-02_en",
+     "citat": "submit the final version by 31 December 2026"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+     "citat": "senest ved udgangen af den 13. januar 2026"
+    },
+    {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/70832",
+     "citat": "Publiceringsdato 08-12-2025"
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering",
+     "citat": "Den 26. februar 2026 fremsendte Danmark udkastet til Danmarks Nationale bygningsrenoveringsplan samt dertilhørende dataark til Europa-Kommissionen."
+    },
+    {
+     "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/national-building-renovation-plans_en?prefLang=fi",
+     "citat": "Denmark Commission feedback and assessment on the draft National Building Renovation Plan (14 July 2026) Draft National Building Renovation Plan – in English (26 February 2026)"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "CELEX 32024D0365 og 32024R0369 er bekræftet hos Publikationskontoret. Noten på tilsyn-vandsektortilsynet om ikrafttrædelsesdatoen er forældet."
+}

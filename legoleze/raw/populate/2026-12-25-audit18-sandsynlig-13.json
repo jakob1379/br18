@@ -1,0 +1,832 @@
+{
+ "omraade": "audit18-sandsynlig-13",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "bek-br18",
+   "type": "henviser_til",
+   "to": "vejl-br18-brandvejledninger",
+   "beskrivelse": "BR18 § 6 g, stk. 3 (affattet ved BEK 1673/2023): midlertidig overnatning skal ske efter de præ-accepterede løsninger i Bygningsreglementets vejledning til kapitel 5 – Brand. § 6 f, stk. 2, henviser til samme vejledning for midlertidige campingområder uden byggetilladelse.",
+   "belaeg": [
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/6g/",
+     "citat": "Stk. 3. Den midlertidige overnatning skal ske i overensstemmelse med de præ-accepterede løsninger for midlertidige overnatninger, som beskrevet i Bygningsreglementets vejledning til kapitel 5 – Brand."
+    },
+    {
+     "url": "https://www.bygningsreglementet.dk/administrative-bestemmelser/krav/6f/",
+     "citat": "Stk. 2. De i stk. 1 nævnte områder kræver ikke byggetilladelse, hvis det sker i overensstemmelse med de præ-accepterede løsninger for forsamlingstelte, midlertidige campingområder og midlertidige udendørs salgsområder i Bygningsreglementets vejledning til kapitel 5 – Brand"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1673",
+     "citat": "I bekendtgørelse nr. 1399 af 12. december 2019 om bygningsreglement 2018 (BR18), som senest ændret ved bekendtgørelse nr. 1583 af 21. december 2022, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1673",
+     "citat": "10. § 6 g affattes således: § 6 g. Midlertidig overnatning i byggeri eller bygningsafsnit"
+    }
+   ]
+  },
+  {
+   "from": "kommune-alle",
+   "type": "tilsyn",
+   "to": "bek-br18",
+   "beskrivelse": "Byggelovens § 16 C: kommunalbestyrelsen er bygningsmyndighed, påser, at påbud efter loven eller regler fastsat i medfør heraf efterkommes, og skal søge ulovlige forhold lovliggjort. Bygningsreglementet stiller krav til vand- og afløbsinstallationer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "§ 16 C. Kommunalbestyrelsen er bygningsmyndighed. Stk. 2. Kommunalbestyrelsen påser, at påbud efter loven eller regler fastsat i medfør heraf efterkommes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Stk. 3. Bliver kommunalbestyrelsen opmærksom på et ulovligt forhold, skal den søge forholdet lovliggjort, medmindre det er af ganske underordnet betydning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "§ 16 A, § 16 B, stk. 1, § 16 C, stk. 9, § 18, stk. 5, § 21, stk. 1 og 3, § 22, stk. 9, § 28, stk. 3, 4 og 7, § 30, stk. 2, § 30 A og § 30 C i byggeloven, jf. lovbekendtgørelse nr. 1178 af 23. september 2016, som senest ændret ved lov nr. 734 af 8. juni 2018, fastsættes"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "§ 69. Bygninger og udenomsarealer skal have afløb for spildevand, regnvand og vand fra tekniske installationer."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/1399",
+     "citat": "§ 403. Bygninger skal have vandforsyning passende til bygningens og installationens anvendelse. Projektering, udførelse, drift og vedligehold af vandinstallationer skal ske under hensyn til"
+    }
+   ]
+  },
+  {
+   "from": "lov-grundloven",
+   "type": "hjemmel_for",
+   "to": "bek-folketingets-forretningsorden",
+   "beskrivelse": "Grundlovens § 48: Folketinget har fastsat sin forretningsorden i medfør af bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "i den forretningsorden (bekendtgørelse nr. 9578 af 4. juli 2023), som Folketinget har fastsat i medfør af grundlovens § 48."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af 23. november 1954"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "A19530016930 1953-06-05 Danmarks Riges Grundlov (Grundloven)"
+    }
+   ]
+  },
+  {
+   "from": "lov-almenlejeloven",
+   "type": "henviser_til",
+   "to": "lov-boligforholdsloven",
+   "beskrivelse": "Almenlejelovens § 107, stk. 2, henviser til kapitel 10 i lov om boligforhold (indsat ved LOV 344/2022).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/344",
+     "citat": "I lov om leje af almene boliger, jf. lovbekendtgørelse nr. 928 af 4. september 2019, som ændret bl.a. ved § 6 i lov nr. 498 af 1. maj 2019 og senest ved § 2 i lov nr. 2157 af 27. november 2021, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/344",
+     "citat": "7. I § 107, stk. 2, ændres »kapitel XVIII i lov om leje« til: »kapitel 10 i lov om boligforhold«."
+    }
+   ]
+  },
+  {
+   "from": "lov-radioudstyrsloven",
+   "type": "hjemmel_for",
+   "to": "sty-digitaliseringsstyrelsen",
+   "beskrivelse": "LBK nr. 958/2022 § 42: styrelsen kan nedlægge forbud mod anvendelse af apparater, faste anlæg og radioudstyr i strid med reglerne. § 45, stk. 1: styrelsens afgørelser efter loven kan påklages til Teleklagenævnet, jf. dog stk. 2. Loven nævner Styrelsen for Dataforsyning og Infrastruktur; tilsynet med apparater og radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "kan Styrelsen for Dataforsyning og Infrastruktur over for den pågældende nedlægge forbud mod, at apparatet, det faste anlæg eller radioudstyret anvendes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "§ 45. Styrelsen for Dataforsyning og Infrastrukturs afgørelser truffet efter loven eller regler fastsat i medfør heraf og sagsbehandling i forbindelse hermed kan påklages til Teleklagenævnet, jf. dog stk. 2."
+    },
+    {
+     "url": "https://digst.dk/tele/radioudstyr-og-apparater/markedskontrol/",
+     "citat": "Digitaliseringsstyrelsen fører tilsyn med apparater og radioudstyr (og faste anlæg), når de er taget i brug, for at sikre, at produkterne overholder de krav, der stilles til dem."
+    },
+    {
+     "url": "https://digst.dk/tele/radioudstyr-og-apparater/regler-paa-omraadet/",
+     "citat": "Reglerne om apparater, radioudstyr og faste anlæg findes i lov om radioudstyr og elektromagnetiske forhold."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+     "citat": "Lars Bønløkke Lê Thomas Ilum Damsgaard Digitaliseringsstyrelsen"
+    }
+   ]
+  },
+  {
+   "from": "naevn-landsskatteretten",
+   "type": "klageinstans",
+   "to": "sty-toldstyrelsen",
+   "beskrivelse": "Skatteforvaltningslovens § 11, stk. 1, nr. 1: Landsskatteretten afgør klager over told- og skatteforvaltningens afgørelser, når klagen ikke afgøres af skatteankeforvaltningen eller et ankenævn. Toldstyrelsen er en del af Skatteforvaltningen, som varetager told- og skatteforvaltningens opgaver (BEK 804/2018 § 1).",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten afgør klager over: Afgørelser om selskabsskat, moms, told og afgifter, der er truffet af SKAT, Skattestyrelsen og Toldstyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 11. Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over: 1) Told- og skatteforvaltningens afgørelser, hvor klagen ikke afgøres af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn eller et motorankenævn."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2018/804",
+     "citat": "§ 1. De opgaver, der ved skatteforvaltningslovens § 1 er tillagt told- og skatteforvaltningen, varetages af Skatteforvaltningen. Skatteforvaltningen, der er en myndighed, består af Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "naevn-vurderingsankenaevn",
+   "type": "klageinstans",
+   "to": "sty-vurderingsstyrelsen",
+   "beskrivelse": "Skatteforvaltningsloven § 6: klager over ejendomsvurderinger (loven nævner 'told- og skatteforvaltningens afgørelser'; Vurderingsstyrelsen er styrelsen med opgaven). Kan henvise principielle sager til Landsskatteretten (§ 6 a) og registeroplysningssager til Skatteankestyrelsen (§ 6 b). Domstolsprøvelse først efter nævnets behandling for vurderinger fra 2013 (§ 48, stk. 1).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 6. Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter: 1) Lov om vurdering af landets faste ejendomme. 2) Ejendomsavancebeskatningslovens § 8, stk. 1, nr. 3. 3) Ejendomsvurderingsloven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 6 a. Vurderingsankenævnet henviser klager omfattet af § 6 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 6 b. Vurderingsankenævnet kan henvise klager omfattet af § 6 til afgørelse i skatteankeforvaltningen, når klagen i overvejende grad angår en tvist om de registrerede oplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12 først indbringes for domstolene, når de er blevet prøvet eller afvist af den administrative klageinstans."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme"
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/ejendomsvurdering/saadan-klager-du",
+     "citat": "Skatteankestyrelsen er sekretariat for vurderingsankenævnene, der afgør de fleste sager."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/ejendomsvurdering/ejerbolig",
+     "citat": "Du kan klage til Skatteankestyrelsen, hvis du har fået en vurdering eller en anden afgørelse med en klagevejledning fra Vurderingsstyrelsen."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-folketingets-forretningsorden",
+   "felt": "hjemmel",
+   "tekst": "Grundlovens § 48: Folketinget har fastsat forretningsordenen i medfør af bestemmelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "i den forretningsorden (bekendtgørelse nr. 9578 af 4. juli 2023), som Folketinget har fastsat i medfør af grundlovens § 48."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af 23. november 1954"
+    }
+   ]
+  },
+  {
+   "id": "bek-folketingets-forretningsorden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "forretningsorden vedtaget af Folketinget",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Forretningsorden for Folketinget Som vedtaget den 17. december 1953 med ændringer af 23. november 1954"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "i den forretningsorden (bekendtgørelse nr. 9578 af 4. juli 2023), som Folketinget har fastsat i medfør af grundlovens § 48."
+    }
+   ]
+  },
+  {
+   "id": "bek-statsrevisorernes-valg-og-virksomhed",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "folketingsbeslutning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9961",
+     "citat": "Folketingsbeslutning om statsrevisorernes valg og virksomhed (Sammenskrivning af folketingsbeslutning om statsrevisorernes valg og virksomhed som vedtaget den 20. juni 1975"
+    }
+   ]
+  },
+  {
+   "id": "bek-tvangsbehandling-herstedvester",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2002/852",
+     "citat": "Bekendtgørelse om tvangsbehandling af visse indsatte i Anstalten ved Herstedvester (tvangsbehandlingsbekendtgørelsen)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-afgoerelsesdatabasen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (Landsskatterettens afgørelser om ligning, moms, told og afgifter)",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed"
+    },
+    {
+     "type": "afgørelse fra Skatterådet",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten offentliggør desuden afgørelser vedrørende ligning, moms, told og afgifter i en afgørelsesdatabase: Afgørelsesdatabase for Landsskatteretten og Skatterådet"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2927",
+     "citat": "Afgørelsesdatabasen For Landskatteretten og Skatterådet (afgoerelsesdatabasen.dk)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 35 f. Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    }
+   ]
+  },
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "hjemmel",
+   "tekst": "Byggeloven (LBK nr. 1178 af 23/09/2016) § 16, stk. 3: ansøgning om byggetilladelse og dispensation samt anmeldelse af byggearbejde skal indgives til kommunalbestyrelsen via den digitale løsning, kommunen stiller til rådighed (digital selvbetjening).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "Stk. 3. Ansøgning om byggetilladelse og om dispensation fra denne lov og regler fastsat i medfør heraf samt anmeldelse af et byggearbejde skal indgives til kommunalbestyrelsen ved anvendelse af den digitale løsning, som kommunen stiller til rådighed (digital selvbetjening)."
+    },
+    {
+     "url": "https://www.borger.dk/bolig-og-flytning/ejerbolig/byggeri/byggeriets-regler",
+     "citat": "Ansøgning om byggetilladelse skal indsendes digitalt til kommunen via ansøgningsportalen Byg og Miljø."
+    }
+   ]
+  },
+  {
+   "id": "kilde-byg-og-miljoe",
+   "felt": "adgang",
+   "vaerdier": [
+    "API"
+   ],
+   "note": "Systemsnitflade (webservices), som tredjepartsleverandører kan tilslutte kommunernes ESDH- og fagsystemer til. Fagsystemet autentificerer med et OCES-certifikat, som skal være registreret på kommunen/myndigheden i Byg og Miljø.",
+   "belaeg": [
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Her findes information til tredjepartsleverandører om tilslutningen til snitflade i Byg og Miljø."
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Den enkelte kommunes ESDH- eller fag-system tilsluttes til Byg og Miljøs systemsnitflade på én af to måder som beskrevet nedenfor."
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Fagsystemet tilgår systemsnitfladen ved at autentificere med et OCES-certifikat. Dette OCES-certifikat skal være registreret på kommunen/myndigheden i Byg og Miljø."
+    },
+    {
+     "url": "https://dok.kombit.dk/borgernaere-loesninger/byg-og-miljoe",
+     "citat": "Blanket vedr. tilslutning af webservices Servicesnitflade til fagsystemer (November 2026)"
+    }
+   ]
+  },
+  {
+   "id": "kilde-folketingstidende",
+   "felt": "hjemmel",
+   "tekst": "Forretningsorden for Folketinget (nr. 9299 af 04/03/2026): betænkninger og referat af Folketingets forhandlinger offentliggøres på en af Folketingets hjemmesider.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "afgives en betænkning eller – hvis udvalget forud har afgivet betænkning om sagen – tillægsbetænkning (eventuelt tilføjelse til betænkning eller tilføjelse til tillægsbetænkning), der offentliggøres på en af Folketingets hjemmesider."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "§ 39. Der udarbejdes referat af Folketingets forhandlinger, som offentliggøres på en af Folketingets hjemmesider"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "I Folketingstidende offentliggøres de autoritative dokumenter, herunder lovforslag, der behandles i Folketinget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Ved henvisning til lovforslag fremsat fra og med folketingsåret 2009-10, hvor publicering alene foretages i den elektroniske udgave af Folketingstidende ( folketingstidende.dk )"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "som kan findes på Folketingets hjemmeside, ft.dk"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-retningslinjer",
+   "felt": "identifikatorer",
+   "andet": "Udgivelserne står med titel og udgivelsesdato, fx 'Forbrugerombudsmandens retningslinjer for prismarkedsføring, udgivet 28. maj 2022' og 'Vejledning: Spamforbuddet, udgivet 10. december 2018'.",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger/vejledninger-longreads/retningslinjer-for-prismarkedsfoering",
+     "citat": "Forbrugerombudsmandens retningslinjer for prismarkedsføring Udgivet 28. maj 2022"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger/vejledninger-longreads/spamforbuddet",
+     "citat": "Vejledning: Spamforbuddet Udgivet 10. december 2018"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-sager",
+   "felt": "identifikatorer",
+   "andet": "Sagsnummer ÅÅ/NNNNN, fx 24/05524; sagens navn i webadressen (URL-slug) begynder med nummeret uden skråstreg (2405524-...).",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/miljoe-og-etik/2405524-virksomhed-kunne-ikke-dokumentere-miljoemaessige-udsagn-i-markedsfoeringen-af-blomsterbuketter",
+     "citat": "Oprettet 01. oktober 2026 Sagsnummer 24/05524"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/prismarkedsfoering/2508547-virksomhed-vedtog-boede-paa-1-5-millioner-kroner-for-vildledende-rabat",
+     "citat": "Oprettet 19. november 2026 Sagsnummer 25/08547"
+    }
+   ]
+  },
+  {
+   "id": "kilde-forbrugerombudsmanden-sager",
+   "felt": "opdatering",
+   "frekvens": "jævnligt",
+   "versionshistorik": "ukendt",
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager",
+     "citat": "Forbrugerombudsmanden offentliggør jævnligt resuméer af sager, som vi har været involveret i."
+    }
+   ]
+  },
+  {
+   "id": "lov-radioudstyrsloven",
+   "felt": "identifikatorer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2022/958",
+   "lovtidende": "LBK nr 958 af 22/06/2022",
+   "andet": "LBK 958/2022 bekendtgør LOV nr. 260 af 16/03/2016 med ændringerne fra § 3 i lov nr. 1176 af 8/6/2021; loven er senere ændret bl.a. ved § 1 i LOV nr. 1555 af 12/12/2023. BEK nr. 501 af 29/05/2026 om radiogrænseflader (i kraft 1/7/2026) er udstedt i medfør af lovens § 30, jf. LBK 958/2022. Den ophæves 1/1/2027, hvor BEK nr. 1037 af 23/11/2026, udstedt efter samme bestemmelse, træder i kraft.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Herved bekendtgøres lov nr. 260 af 16. marts 2016 om radioudstyr og elektromagnetiske forhold med de ændringer, der følger af § 3 i lov nr. 1176 af 8. juni 2021."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2022/958",
+     "citat": "Bekendtgørelse af lov om radioudstyr og elektromagnetiske forhold 2022 2022-06-22 2022-06-23 2026-11-25 Valid 958"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1555",
+     "citat": "I lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, foretages følgende ændringer:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1555",
+     "citat": "2023 2023-12-12 2023-12-12 2026-12-16 Valid 1555"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/501",
+     "citat": "I medfør af § 30 i lov om radioudstyr og elektromagnetiske forhold, jf. lovbekendtgørelse nr. 958 af 22. juni 2022, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/501",
+     "citat": "§ 3. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+     "citat": "§ 3. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 501 af 29. maj 2026 om radiogrænseflader ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1037",
+     "citat": "2026 2026-11-23 2026-11-24 2026-11-25 Valid 1037"
+    }
+   ]
+  },
+  {
+   "id": "naevn-landsskatteretten",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML"
+   ],
+   "note": "Principielle afgørelser og afgørelser af almen interesse i arkivet på info.skat.dk; desuden afgørelser om ligning, moms, told og afgifter i en afgørelsesdatabase (afgoerelsesdatabasen.dk).",
+   "belaeg": [
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten formidler sin praksis gennem udvælgelse og offentliggørelse af afgørelser af principiel eller almen interesse. Du kan finde afgørelserne her: Arkiv over domme, kendelser mv."
+    },
+    {
+     "url": "https://skatteankestyrelsen.dk/om-os/landsskatteretten",
+     "citat": "Landsskatteretten offentliggør desuden afgørelser vedrørende ligning, moms, told og afgifter i en afgørelsesdatabase: Afgørelsesdatabase for Landsskatteretten og Skatterådet"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2927",
+     "citat": "Afgørelsesdatabasen For Landskatteretten og Skatterådet (afgoerelsesdatabasen.dk)"
+    },
+    {
+     "url": "https://info.skat.dk/data.aspx?oid=2468042&vid=0",
+     "citat": "Myndighed Landsskatteretten Ansvarlig styrelse Skattestyrelsen Sagsnummer 23-0114355 Dokument type Afgørelse"
+    }
+   ]
+  },
+  {
+   "id": "naevn-motorankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed; kun afgørelser af almen interesse offentliggøres, anonymiseret, gennem Skatteankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 35 f. Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "§ 23. Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    }
+   ]
+  },
+  {
+   "id": "naevn-skatteankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "kan ikke indbringes for anden administrativ myndighed; kun afgørelser af almen interesse offentliggøres, anonymiseret, gennem Skatteankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 35 f. Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "§ 23. Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    }
+   ]
+  },
+  {
+   "id": "naevn-vurderingsankenaevn",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt",
+     "note": "kun afgørelser af almen interesse offentliggøres, anonymiseret; offentliggørelsen sker gennem Skatteankestyrelsen"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1228",
+     "citat": "§ 35 f. Afgørelser truffet af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "Stk. 4. Skatteankestyrelsen formidler praksis gennem udvælgelse og offentliggørelse af afgørelser af almen interesse, jf. § 23."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/2372",
+     "citat": "§ 23. Ved offentliggørelsen af afgørelser af almen interesse truffet af Skatteankestyrelsen, skatteankenævn, vurderingsankenævn og motorankenævn, jf. § 1, stk. 4, skal navne på fysiske og juridiske personer, cpr-numre, cvr-numre og andre personhenførbare oplysninger bortset fra journalnummer fjernes eller erstattes af anonyme betegnelser."
+    }
+   ]
+  },
+  {
+   "id": "ombud-forbrugerombudsmanden",
+   "felt": "hjemmel",
+   "tekst": "Markedsføringslovens § 25, stk. 1: Forbrugerombudsmanden fører tilsyn med loven og regler udstedt i medfør af den. § 29, stk. 1: udarbejder og offentliggør retningslinjer for markedsføring efter forhandling med forbruger- og erhvervsorganisationer (stk. 2: ikke retningslinjer, der alene retter sig mod finansielle virksomheder). § 30: forhåndsbesked, som ikke er bindende. § 32, stk. 2: påbud, som den påbuddet retter sig mod kan forlange indbragt for domstolene (stk. 3). § 25, stk. 5: afgørelser kan ikke indbringes for anden administrativ myndighed. Tilsyn efter forbrugeraftalelovens § 33 a og betalingslovens § 144.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "§ 25. Forbrugerombudsmanden fører navnlig ud fra hensynet til forbrugerne tilsyn med, at loven og regler udstedt i medfør af loven overholdes."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "§ 29. Forbrugerombudsmanden søger efter forhandling med repræsentanter for forbrugerne og de relevante erhvervsorganisationer at påvirke de erhvervsdrivendes adfærd gennem udarbejdelse og offentliggørelse af retningslinjer for markedsføring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 2. Forbrugerombudsmanden kan uanset stk. 1 ikke udstede retningslinjer, der alene retter sig mod virksomheder omfattet af lov om finansiel virksomhed,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "En forhåndsbesked indebærer ikke en bindende stillingtagen til lovligheden af vedkommende foranstaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 2. Forbrugerombudsmanden kan meddele påbud, hvis en handling er i strid med loven og ikke kan ændres ved forhandling. Stk. 3. Et påbud kan af den, påbuddet retter sig mod, forlanges indbragt for domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 4. Forbrugerombudsmandens afgørelser efter loven kan ikke indbringes for anden administrativ myndighed."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1669",
+     "citat": "Stk. 3-5 bliver herefter stk. 4-6."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1669",
+     "citat": "Loven træder i kraft den 1. januar 2025, jf. dog stk. 2-5."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1184",
+     "citat": "§ 33 a. Forbrugerombudsmanden fører tilsyn med overholdelsen af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1410",
+     "citat": "§ 144. Forbrugerombudsmanden fører tilsyn med kapitel 5 og §§ 117-119, 124 og 125"
+    }
+   ]
+  },
+  {
+   "id": "ombud-forbrugerombudsmanden",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "retningslinjer",
+     "bindende": "ukendt",
+     "note": "markedsføringslovens § 29; udtryk for god skik, udarbejdet efter forhandling med forbruger- og erhvervsorganisationer (fx Retningslinjer for prismarkedsføring, udgivet 28/5/2022)"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt",
+     "note": "Forbrugerombudsmandens fortolkning af markedsførings- og forbrugerlovgivningen"
+    },
+    {
+     "type": "forhåndsbesked",
+     "bindende": "vejledende",
+     "note": "§ 30: indebærer ikke en bindende stillingtagen til lovligheden"
+    },
+    {
+     "type": "påbud",
+     "bindende": "bindende",
+     "note": "§ 32, stk. 2-3: kan af modtageren forlanges indbragt for domstolene inden 4 uger"
+    },
+    {
+     "type": "sagsresumé",
+     "bindende": "ukendt",
+     "note": "offentliggøres under Find sager"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger",
+     "citat": "Vejledningerne indeholder Forbrugerombudsmandens fortolkning af markedsførings- og forbrugerlovgivningen. Retningslinjerne er udtryk for god skik og udarbejdes løbende i samarbejde med erhvervs- og forbrugerorganisationer"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/publikationer/retningslinjer-og-vejledninger/vejledninger-longreads/retningslinjer-for-prismarkedsfoering",
+     "citat": "Forbrugerombudsmandens retningslinjer for prismarkedsføring Udgivet 28. maj 2022"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "§ 29. Forbrugerombudsmanden søger efter forhandling med repræsentanter for forbrugerne og de relevante erhvervsorganisationer at påvirke de erhvervsdrivendes adfærd gennem udarbejdelse og offentliggørelse af retningslinjer for markedsføring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "En forhåndsbesked indebærer ikke en bindende stillingtagen til lovligheden af vedkommende foranstaltning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "Stk. 2. Forbrugerombudsmanden kan meddele påbud, hvis en handling er i strid med loven og ikke kan ændres ved forhandling. Stk. 3. Et påbud kan af den, påbuddet retter sig mod, forlanges indbragt for domstolene."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "inden 4 uger efter at påbuddet er meddelt den pågældende"
+    },
+    {
+     "url": "https://forbrugerombudsmanden.dk/find-sager",
+     "citat": "Forbrugerombudsmanden offentliggør jævnligt resuméer af sager, som vi har været involveret i."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1420",
+     "citat": "et påbud, som Forbrugerombudsmanden har meddelt i henhold til § 28, stk. 2, § 32, stk. 2, eller § 33, straffes med bøde eller fængsel i op til 4 måneder"
+    }
+   ]
+  },
+  {
+   "id": "org-folkekirkens-enhed-for-middelalderkirker",
+   "felt": "hjemmel",
+   "tekst": "BEK nr. 1814 af 29/12/2025, i kraft 1. januar 2026: rådgiver om og kan overtage middelalderkirker.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+     "citat": "Bekendtgørelse om Folkekirkens Enhed for Middelalderkirker 2025 2025-12-29 2025-12-29 2026-11-10 Valid 1814"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+     "citat": "§ 1. Folkekirkens Enhed for Middelalderkirker har til formål at understøtte menighedsrådenes vedligeholdelse af middelalderkirker samt at overtage ansvar og opgaver vedrørende bestyrelse og vedligeholdelse for et mindre antal middelalderkirker"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1814",
+     "citat": "§ 22. Bekendtgørelsen træder i kraft den 1. januar 2026."
+    }
+   ]
+  },
+  {
+   "id": "raad-finansudvalget",
+   "felt": "hjemmel",
+   "tekst": "Forretningsordenens § 7, stk. 1, nr. 6 (stående udvalg). Bilag 2: udvalget behandler ministrenes ansøgninger om bevillinger (aktstykker) og kontrollerer anvendelsen af midlerne.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "§ 7. Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen. 2) Beskæftigelses- og Ligestillingsudvalget. 3) Børne-, Undervisnings- og Forskningsudvalget. 4) Erhvervs- og Digitaliseringsudvalget. 5) Europaudvalget. 6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Bilag 2 De stående udvalgs sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Udvalget behandler løbende ansøgninger om bevillinger (aktstykker) fra ministre, og udvalget kontrollerer anvendelsen af midlerne."
+    }
+   ]
+  },
+  {
+   "id": "raad-indfoedsretsudvalget",
+   "felt": "hjemmel",
+   "tekst": "Forretningsordenens § 7, stk. 1, nr. 9 (stående udvalg). Bilag 2: udvalget behandler lovforslagene om indfødsrets meddelelse og tager stilling til dispensation fra kravene til dansk statsborgerskab.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "§ 7. Ved begyndelsen af hver folketingssamling (jf. § 2, stk. 2) nedsættes følgende stående udvalg: 1) Udvalget for Forretningsordenen. 2) Beskæftigelses- og Ligestillingsudvalget. 3) Børne-, Undervisnings- og Forskningsudvalget. 4) Erhvervs- og Digitaliseringsudvalget. 5) Europaudvalget. 6) Finansudvalget. 7) Færøudvalget. 8) Grønlandsudvalget. 9) Indfødsretsudvalget."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "Bilag 2 De stående udvalgs sagsområder"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2026/9299",
+     "citat": "9) Indfødsretsudvalget (IFU) Tildeling af dansk statsborgerskab Udvalget beskæftiger sig bredt med reglerne for at kunne opnå dansk statsborgerskab."
+    }
+   ]
+  },
+  {
+   "id": "raad-indfoedsretsudvalget",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "betænkning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202414L01181",
+     "citat": "Betænkning over Forslag til lov om indfødsrets meddelelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202414L01181",
+     "citat": "Betænkning afgivet af Indfødsretsudvalget den 28. maj 2025"
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Administrativt oprettet styrelse under Klima-, Energi- og Forsyningsministeriet. Den blev oprettet 1/1/2016 som Styrelsen for Dataforsyning og Effektivisering, da Geodatastyrelsen blev nedlagt og to nye styrelser overtog dens opgaver (BEK nr. 1623 af 12/12/2015, § 1). Opgaver og beføjelser blev oprindeligt henlagt ved bekendtgørelse nr. 1623 af 12/12/2015 om henlæggelse af opgaver og beføjelser til Styrelsen for Dataforsyning og Effektivisering (bl.a. efter lov om Geodatastyrelsen og BBR-loven), hvorefter styrelsen udøver ministerens administrative beføjelser efter de nævnte love. Den seneste henlæggelse til Klimadatastyrelsen er BEK nr. 485 af 14/05/2025, som ophæves 1/1/2027 af BEK nr. 1459 af 18/12/2026 (§ 9, stk. 2). Styrelsen blev 1/12/2026 lagt sammen med DMI til 'DMI, Kort og Grunddata'.",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Styrelsen blev oprettet den 1. januar 2016 som Styrelsen for Dataforsyning og Effektivisering og skiftede navn til Klimadatastyrelsen i 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1623",
+     "citat": "§ 1. Der etableres to nye styrelser til varetagelse af Geodatastyrelsens opgaver og beføjelser. Samtidig nedlægges Geodatastyrelsen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1623",
+     "citat": "§ 2. Hvor energi-, forsynings- og klimaministeren i den i dette kapitel nævnte lovgivning tillægges administrative beføjelser og opgaver, udøver Styrelsen for Dataforsyning og Effektivisering disse beføjelser og opgaver."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1623",
+     "citat": "Følgende opgaver og beføjelser i lov om Geodatastyrelsen varetages af Styrelsen for Dataforsyning og Effektivisering:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1623",
+     "citat": "Følgende beføjelser i lov om bygnings- og boligregistrering §§ 3 c, 3 f, 3 g og 9 a, udøves af Styrelsen for Dataforsyning og Effektivisering:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1623",
+     "citat": "§ 16. Bekendtgørelsen træder i kraft den 1. januar 2016."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/485",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Klimadatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "§ 9. Bekendtgørelsen træder i kraft 1. januar 2027. Stk. 2. Bekendtgørelse nr. 485 af 14. maj 2025 om henlæggelse af beføjelser og opgaver til Klimadatastyrelsen ophæves."
+    },
+    {
+     "url": "https://dmikg.dk/om-dmi-kort-og-grunddata/om-os",
+     "citat": "Danmarks Meteorologiske Institut (DMI) og Klimadatastyrelsen (KDS) blev den 1. december 2026 fusioneret til én samlet styrelse under navnet DMI, Kort og Grunddata."
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "vejledning",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "årsrapport",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/om-styrelsen/kontakt/saadan-klager-du",
+     "citat": "Hvis du er utilfreds med en afgørelse om told eller med selve sagsbehandlingen"
+    },
+    {
+     "url": "https://toldst.dk/erhverv/toldbevillinger/systemvejledninger",
+     "citat": "Herunder kan du finde vejledning til at søge toldbevillinger via Toldbevillingssystemet."
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+     "citat": "Her kan du se de seneste årsrapporter. Skatteforvaltningens årsrapport 2025 Toldstyrelsens årsrapport 2024"
+    }
+   ]
+  },
+  {
+   "id": "sty-toldstyrelsen",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Sider om toldlovgivning ligger som websider på toldst.dk; årsrapporter som PDF.",
+   "belaeg": [
+    {
+     "url": "https://toldst.dk/toldlovgivning",
+     "citat": "EU er en toldunion, og derfor er størstedelen af toldlovgivningens bestemmelser fastsat i EU."
+    },
+    {
+     "url": "https://toldst.dk/media/sardap23/arsrapport-2024-toldstyrelsen.pdf",
+     "citat": "Årsrapport Marts 2025 Årsrapport 2024 Toldstyrelsen Skatteministeriet"
+    },
+    {
+     "url": "https://toldst.dk/om-styrelsen/arsrapporter",
+     "citat": "Her kan du se de seneste årsrapporter. Skatteforvaltningens årsrapport 2025 Toldstyrelsens årsrapport 2024"
+    }
+   ]
+  },
+  {
+   "id": "tilsyn-provstiudvalgene",
+   "felt": "hjemmel",
+   "tekst": "Menighedsrådsloven § 45: provstiudvalget fører sammen med stiftsøvrigheden tilsyn med menighedsrådenes økonomiske forvaltning. Lov om folkekirkens økonomi § 7, stk. 4: provstiudvalget kan efter ansøgning fra menighedsrådene bevilge anvendelse af reserven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/675",
+     "citat": "§ 45. Tilsynet med menighedsrådenes økonomiske forvaltning varetages af provstiudvalget og stiftsøvrigheden efter de bestemmelser, der er fastsat herom."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/424",
+     "citat": "Stk. 4. Provstiudvalget kan efter ansøgning fra menighedsrådene bevilge anvendelse af reserven til dækning af de i § 2 anførte formål, herunder til uforudsete udgifter."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Teksten om Klimadatastyrelsen siger nu, at Geodatastyrelsen blev nedlagt og erstattet af to styrelser. Belæg er suppleret med citater, som den anden læser fandt."
+}
