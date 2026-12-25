@@ -69,11 +69,11 @@ flowchart LR
     vejl_sager_vedroerende_faeroeerne["Vejledning om ministeriers behandling af sager vedrørende Færøerne (Statsministeriet)"]:::retsakt
     vejl_sager_vedroerende_groenland["Vejledning om ministeriers behandling af sager vedrørende Grønland (Statsministeriet)"]:::retsakt
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| bek_br18
-    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_almenboligloven
-    bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byfornyelsesloven
+    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_almenboligloven
+    bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_byfornyelsesloven
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
-    kilde_kgl_res_2024_08_29 -->|henviser_til| lov_husdyrbrugloven
+    kilde_kgl_res_2024_08_29 -.->|henviser_til| lov_husdyrbrugloven
     kilde_kgl_res_2024_08_29 -->|henviser_til| min_groen_trepart
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_groen_trepart
     kilde_kgl_res_2026_06_03 -->|henviser_til| min_klima_energi_og_forsyning

@@ -1,0 +1,402 @@
+[
+ {
+  "id": "a17-0218",
+  "hvor": "bek-gasmateriel.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0219",
+  "hvor": "bek-gasmateriel.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen ender på /pdf og er kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-3374",
+  "hvor": "kant sty-sikkerhedsstyrelsen|udsteder|bek-gasmateriel",
+  "udfald": "rettet",
+  "begrundelse": "Beskrivelsen siger, at Sikkerhedsstyrelsen administrerer bekendtgørelsen. BEK 485/2026 ændrer overalt til Erhvervsstyrelsen og mangler i beskrivelsen. Udstedelsen i 2018 holder.",
+  "haand": "Ret beskrivelse på kanten (den gamle tekst bliver ellers stående)."
+ },
+ {
+  "id": "a17-0707",
+  "hvor": "eu-dir-2011-92.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0708",
+  "hvor": "eu-dir-2011-92.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0709",
+  "hvor": "eu-dir-2011-92.url",
+  "udfald": "holder",
+  "begrundelse": "Læst på EUR-Lex under dokumentets ELI-adresse, som viser dokument 32011L0092."
+ },
+ {
+  "id": "a17-0711",
+  "hvor": "eu-dir-2011-92.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "NIM-sidens adresse er ikke åbnet; EUR-Lex-siden har et punkt om national gennemførelse."
+ },
+ {
+  "id": "a17-0712",
+  "hvor": "eu-dir-2011-92.opdatering",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0748",
+  "hvor": "eu-dir-2014-34.tidligere_navne[Direktiv 94/9/EF (afløst)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0749",
+  "hvor": "eu-dir-2014-34.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0750",
+  "hvor": "eu-dir-2014-34.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0751",
+  "hvor": "eu-dir-2014-34.url",
+  "udfald": "holder",
+  "begrundelse": "Selve /eng-adressen gav tom side. Kopien via ELI-adressen er EUR-Lex-siden, hvis kanoniske adresse er den påståede."
+ },
+ {
+  "id": "a17-0753",
+  "hvor": "eu-dir-2014-34.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0759",
+  "hvor": "eu-dir-2014-52.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "EUR-Lex ikke læst; to uafhængige kopier af direktivteksten."
+ },
+ {
+  "id": "a17-0760",
+  "hvor": "eu-dir-2014-52.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0761",
+  "hvor": "eu-dir-2014-52.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst, og ingen anden side på europa.eu viser den."
+ },
+ {
+  "id": "a17-0763",
+  "hvor": "eu-dir-2014-52.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Berigtigelsen 32014L0052R(01) af 13/6/2014 er ikke efterset (sidedetalje). Sidetallet 1-18 fremgår af sidehovederne i EU-Tidende-kopien."
+ },
+ {
+  "id": "a17-2547",
+  "hvor": "kant eu-dir-2014-52|henviser_til|eu-dir-2011-92",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0764",
+  "hvor": "eu-dir-2014-53.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0765",
+  "hvor": "eu-dir-2014-53.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0766",
+  "hvor": "eu-dir-2014-53.url",
+  "udfald": "holder",
+  "begrundelse": "Læst på EUR-Lex under dokumentets ELI-adresse."
+ },
+ {
+  "id": "a17-0768",
+  "hvor": "eu-dir-2014-53.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Konsolideret udgave 28/12/2024 er forældet; EUR-Lex viser 30/05/2026 som gældende udgave."
+ },
+ {
+  "id": "a17-0769",
+  "hvor": "eu-dir-2014-53.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Seneste konsolidering er 30/05/2026, ikke 28/12/2024. Ordet sjælden står ingen steder."
+ },
+ {
+  "id": "a17-0828",
+  "hvor": "eu-dir-2023-2668.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0829",
+  "hvor": "eu-dir-2023-2668.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0830",
+  "hvor": "eu-dir-2023-2668.url",
+  "udfald": "holder",
+  "begrundelse": "Læst på EUR-Lex-siden for dokumentet under data.europa.eu; dens kanoniske adresse er ELI-adressen på eur-lex."
+ },
+ {
+  "id": "a17-0832",
+  "hvor": "eu-dir-2023-2668.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Teksten rummer søgebemærkninger (eumonitor, lawplayer-URL). Fristen i 2029 gælder flere led, ikke én bestemmelse."
+ },
+ {
+  "id": "a17-2550",
+  "hvor": "kant eu-dir-2023-2668|henviser_til|eu-dir-2009-148",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0833",
+  "hvor": "eu-dir-2023-959.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side. Kun en privat fonds analyse siger, at ETS-direktivet og dets reformer bygger på art. 192, stk. 1.",
+  "belaeg": [
+   {
+    "url": "https://stiftung-umweltenergierecht.de/wp-content/uploads/2026/07/Stiftung_Umweltenergierecht_Summary_ETS_Evolution_2026-07-13.pdf",
+    "citat": "The EU Emissions Trading Directive – and its reforms – have so far been based on Art. 192 par. 1 TFEU"
+   }
+  ]
+ },
+ {
+  "id": "a17-0834",
+  "hvor": "eu-dir-2023-959.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0835",
+  "hvor": "eu-dir-2023-959.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst."
+ },
+ {
+  "id": "a17-0837",
+  "hvor": "eu-dir-2023-959.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "CELEX, ELI og berigtigelser er ikke set på en læsbar side; EUR-Lex gav tom side, lawplayer 403, eumonitor er lukket. Dato, EUT L 130 s. 134 og de ændrede retsakter står i CO2-kvoteloven.",
+  "haand": "Fjern arbejdsbemærkningen »(iflg. sekundærkilde)« i eu-dir-2023-959.identifikatorer.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2023/1767",
+    "citat": "Europa-Parlamentets og Rådets direktiv (EU) 2023/959 af 10. maj 2023 om ændring af direktiv 2003/87/EF om et system for handel med kvoter for drivhusgasemissioner i Unionen og afgørelse (EU) 2015/1814 om oprettelse og drift af en markedsstabilitetsreserve"
+   },
+   {
+    "url": "https://energy.ec.europa.eu/news/may-infringement-package-key-decisions-energy-2025-05-07_en",
+    "citat": "for not transposing or only partly transposing into national law the Directive 2023/959 on the EU Emission Trading System (EU ETS), which had a transposition deadline of 31 December 2023"
+   }
+  ]
+ },
+ {
+  "id": "a17-2551",
+  "hvor": "kant eu-dir-2023-959|henviser_til|eu-dir-2003-87",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0892",
+  "hvor": "eu-reg-2001-1049.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side, og ingen anden læst side nævner art. 255 for forordningen."
+ },
+ {
+  "id": "a17-0893",
+  "hvor": "eu-reg-2001-1049.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0894",
+  "hvor": "eu-reg-2001-1049.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst."
+ },
+ {
+  "id": "a17-0895",
+  "hvor": "eu-reg-2001-1049.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "CELEX og ELI er ikke set på en læsbar officiel side; EUR-Lex gav tom side. Dato og EFT L 145 s. 43 står i en fodnote hos Publications Office.",
+  "haand": "Fjern arbejdsbemærkningen om aggregator i eu-reg-2001-1049.identifikatorer.",
+  "belaeg": [
+   {
+    "url": "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0003.03/DOC_1",
+    "citat": "Europa-Parlamentets og Rådets forordning (EF) nr. 1049/2001 af 30. maj 2001 om aktindsigt i Europa-Parlamentets, Rådets og Kommissionens dokumenter ( EFT L 145 af 31.5.2001, s. 43 )"
+   }
+  ]
+ },
+ {
+  "id": "a17-0896",
+  "hvor": "eu-reg-2001-1049.opdatering",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Status i kraft bygger på EUR-Lex, som gav tom side. Ældre henvisninger i andre retsakter viser ikke status i dag."
+ },
+ {
+  "id": "a17-0897",
+  "hvor": "eu-reg-2006-1907.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0898",
+  "hvor": "eu-reg-2006-1907.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0899",
+  "hvor": "eu-reg-2006-1907.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); den konsoliderede udgave 20260511 er ikke set nogen steder."
+ },
+ {
+  "id": "a17-0900",
+  "hvor": "eu-reg-2006-1907.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om nyeste sete konsoliderede udgave er en søgenote og er taget ud. Betegnelsen R(01) for berigtigelsen er ikke efterset."
+ },
+ {
+  "id": "a17-2711",
+  "hvor": "kant eu-reg-2006-1907|hjemmel_for|eu-echa",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0938",
+  "hvor": "eu-reg-2016-426.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side, og gasbekendtgørelsen og Sikkerhedsstyrelsens side nævner ikke art. 114."
+ },
+ {
+  "id": "a17-0939",
+  "hvor": "eu-reg-2016-426.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0940",
+  "hvor": "eu-reg-2016-426.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst."
+ },
+ {
+  "id": "a17-0942",
+  "hvor": "eu-reg-2016-426.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "ELI-adressen er ikke set på en læsbar side; EUR-Lex gav tom side. CELEX, dato, ophævelse og ændringen ved 2024/2748 står hos Retsinformation; anvendelsesdatoerne er ikke set for selve forordningen.",
+  "haand": "Fjern arbejdsbemærkningen »(ifølge EUR-Lex-resuméet)« i eu-reg-2016-426.identifikatorer.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "32016R0426 32015L1535"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2018/239",
+    "citat": "Europa-Parlamentets og Rådets forordning (EU) 2016/426 af 9. marts 2016 om apparater, der forbrænder gasformigt brændstof og om ophævelse af direktiv 2009/142/EF"
+   }
+  ]
+ },
+ {
+  "id": "a17-0943",
+  "hvor": "eu-reg-2016-426.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ordet sjælden står ingen steder. Anvendelsesdatoen 29/5/2026 er ikke set (sidedetalje)."
+ },
+ {
+  "id": "a17-0949",
+  "hvor": "eu-reg-2019-1020.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præamblen (art. 33 og 114) står kun på en privat sides kopi af EU-Tidende; EUR-Lex gav tom side, og legislation.gov.uk-adressen var tom.",
+  "belaeg": [
+   {
+    "url": "https://www.sipotra.it/wp-content/uploads/2019/06/Legislazione-–-L-169.pdf",
+    "citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Articles 33 and 114 thereof"
+   }
+  ]
+ },
+ {
+  "id": "a17-0950",
+  "hvor": "eu-reg-2019-1020.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0951",
+  "hvor": "eu-reg-2019-1020.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst."
+ },
+ {
+  "id": "a17-0953",
+  "hvor": "eu-reg-2019-1020.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om seneste sete konsolidering er en søgenote og er taget ud. Anvendelsesdatoerne er kun set i en privat sides kopi af EU-Tidende."
+ },
+ {
+  "id": "a17-2560",
+  "hvor": "kant eu-reg-2019-1020|henviser_til|eu-reg-2011-305",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0969",
+  "hvor": "eu-reg-2023-138.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0970",
+  "hvor": "eu-reg-2023-138.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0971",
+  "hvor": "eu-reg-2023-138.url",
+  "udfald": "holder",
+  "begrundelse": "Læst på EUR-Lex under CELEX-adressen; dens kanoniske adresse er ELI-adressen."
+ },
+ {
+  "id": "a17-0972",
+  "hvor": "eu-reg-2023-138.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2710",
+  "hvor": "kant eu-dir-2019-1024|hjemmel_for|eu-reg-2023-138",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0978",
+  "hvor": "eu-reg-2024-1106.hjemmel",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "Præamblen er ikke læst: EUR-Lex gav tom side. De citerede ACER-sider, ACERs lovgrundlagsside og et rådsdokument nævner ikke art. 194."
+ },
+ {
+  "id": "a17-0979",
+  "hvor": "eu-reg-2024-1106.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0980",
+  "hvor": "eu-reg-2024-1106.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav tom side (botværn); adressen er ikke læst."
+ },
+ {
+  "id": "a17-0981",
+  "hvor": "eu-reg-2024-1106.identifikatorer",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "CELEX 32024R1106 er ikke set på en læsbar side; EUR-Lex gav tom side. ELI, EUT-nummer og dato står i et rådsdokument.",
+  "belaeg": [
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/ST-13402-2026-INIT/da/pdf",
+    "citat": "EUT L, 2024/1106, 17.4.2024, ELI: http://data.europa.eu/eli/reg/2024/1106/oj"
+   },
+   {
+    "url": "https://data.consilium.europa.eu/doc/document/ST-13402-2026-INIT/da/pdf",
+    "citat": "Europa-Parlamentets og Rådets forordning (EU) 2024/1106 af 11. april 2024 om ændring af forordning (EU) nr. 1227/2011 og (EU) 2019/942 for så vidt angår forbedring af Unionens beskyttelse mod markedsmanipulation på engrosenergimarkedet"
+   }
+  ]
+ },
+ {
+  "id": "a17-2565",
+  "hvor": "kant eu-reg-2024-1106|henviser_til|eu-reg-2011-1227",
+  "udfald": "holder"
+ }
+]

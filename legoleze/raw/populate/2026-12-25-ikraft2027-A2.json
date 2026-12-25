@@ -1,0 +1,387 @@
+[
+ {
+  "node": "bek-asbest",
+  "i_dag": {
+   "dokument": "BEK nr. 1328 af 19/11/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/1328",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+    "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 1328 af 19. november 2025 om asbest i arbejdsmiljøet ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1002 af 12/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1002",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+    "citat": "§ 44. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om asbest i arbejdsmiljøet",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1002",
+    "lovtidende": "BEK nr. 1002 af 12/11/2026",
+    "journalnr": "Arbejdstilsynet j.nr. 2026-6917",
+    "andet": "Afløste BEK nr. 1328 af 19/11/2025 den 1/1/2027. Gennemfører direktiv 2009/148/EF som senest ændret ved direktiv (EU) 2023/2668. Nedrivning må kun udføres af virksomheder, der er autoriseret af Erhvervsstyrelsen (§ 6); kortvarigt nedrivningsarbejde af mindre karakter kan dog udføres uden autorisation."
+   },
+   "katalog_id": "lta-2026-1002",
+   "hjemmel": "Arbejdsmiljølovens § 15 a, stk. 7, § 17, stk. 3 og 4, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84, jf. LBK nr. 442 af 24/04/2026."
+  },
+  "kanter": [
+   {
+    "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-asbest",
+    "afgoerelse": "beholdes",
+    "grund": "Afløseren er udstedt efter arbejdsmiljøloven; § 17, stk. 4, er kommet til, og § 41, nr. 1, er udgået.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "citat": "I medfør af § 15 a, stk. 7, § 17, stk. 3 og 4, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    },
+    "ny_beskrivelse": "BEK nr. 1002 af 12/11/2026 er udstedt i medfør af arbejdsmiljølovens § 15 a, stk. 7, § 17, stk. 3 og 4, § 20, stk. 2, § 22, stk. 1, § 35, stk. 1, § 39, § 40, nr. 1, § 43, § 46, § 49, § 49 d, § 49 e, stk. 2, § 57, § 63, stk. 1 og 2, § 81 c, stk. 1 og 2, og § 84."
+   },
+   {
+    "kant": "bek-asbest|implementerer_EU|eu-dir-2009-148",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten gennemfører fortsat direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 2009/148/EF af 30. november 2009 om beskyttelse af arbejdstagere mod farerne ved under arbejde at være udsat for asbest"
+    },
+    "ny_beskrivelse": "BEK nr. 1002 af 12/11/2026 gennemfører direktiv 2009/148/EF."
+   },
+   {
+    "kant": "bek-asbest|implementerer_EU|eu-dir-2023-2668",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten nævner fortsat ændringsdirektivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "citat": "som senest ændret ved Europa-Parlamentets og Rådets direktiv (EU) 2023/2668 af 22. november 2023 om ændring af direktiv 2009/148/EF"
+    },
+    "ny_beskrivelse": "Gennemførelsen omfatter ændringsdirektivet (EU) 2023/2668."
+   },
+   {
+    "kant": "sty-arbejdstilsynet|udsteder|bek-asbest",
+    "afgoerelse": "beholdes",
+    "grund": "Afløseren kommer fra Arbejdstilsynet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1002",
+     "citat": "Arbejdstilsynet, j.nr. 2026-6917 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet"
+    },
+    "ny_beskrivelse": "BEK nr. 1002 af 12/11/2026, Arbejdstilsynets j.nr. 2026-6917."
+   }
+  ],
+  "aabne": [
+   "Klagevejen er uændret: § 42 i både BEK 1328/2025 og BEK 1002/2026 henviser til arbejdsmiljølovens § 81.",
+   "Titelfodnoten i BEK 1002/2026 har ikke den sætning om REACH-forordningen (EF) nr. 1907/2006, som BEK 1328/2025 har. Registeret har ingen relation fra noden til forordningen, så intet skal fjernes.",
+   "Noden bærer arbejdsnoter, som ikke er forkerte om gældende ret, men bør skrives om ved skiftet: hjemmel.tekst og hjemmel-kantens beskrivelse siger, at paragraflisten kun delvist er set, og hjemmel henviser til Lovguiden; note siger, at status efter 22/6/2026 ikke er set; url er en PDF-adresse, mens eli er ELI-adressen.",
+   "i_kraft_til er sidste dag, reglen gælder."
+  ]
+ },
+ {
+  "node": "bek-bygherrens-pligter",
+  "i_dag": {
+   "dokument": "BEK nr. 117 af 05/02/2013, ændret ved BEK nr. 1849 af 19/12/2023",
+   "eli": "https://www.retsinformation.dk/eli/lta/2013/117",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+    "citat": "§ 26. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 117 af 5. februar 2013 om bygherrens pligter ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1003 af 12/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1003",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+    "citat": "§ 26. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om bygherrens pligter",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1003",
+    "lovtidende": "BEK nr. 1003 af 12/11/2026",
+    "journalnr": "Arbejdstilsynet j.nr. 2026-6917",
+    "andet": "Afløste BEK nr. 117 af 05/02/2013 den 1/1/2027. Gennemfører byggepladsdirektivet 92/57/EØF."
+   },
+   "katalog_id": "lta-2026-1003",
+   "hjemmel": "Arbejdsmiljølovens § 37, stk. 2, 3 og 5, § 81 c, stk. 1 og 2, og § 84, jf. LBK nr. 442 af 24/04/2026."
+  },
+  "kanter": [
+   {
+    "kant": "vejl-at-bygherrens-pligter|henviser_til|bek-bygherrens-pligter",
+    "afgoerelse": "beholdes",
+    "grund": "AT-vejledningen (VEJ 10212/2025) henviser til bekendtgørelsen ved titel, ikke ved nummer, og titlen er uændret.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2025/10212",
+     "citat": "Bygherrens pligter er primært reguleret i lov om arbejdsmiljø og bekendtgørelse om bygherrens pligter."
+    }
+   },
+   {
+    "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-bygherrens-pligter",
+    "afgoerelse": "beholdes",
+    "grund": "Hjemlen er fortsat arbejdsmiljøloven, men § 37, stk. 6, og § 73, 1. pkt., er udgået, og § 81 c, stk. 1 og 2, er kommet til.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+     "citat": "I medfør af § 37, stk. 2, 3 og 5, § 81 c, stk. 1 og 2, og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    },
+    "ny_beskrivelse": "BEK nr. 1003 af 12/11/2026 er udstedt i medfør af arbejdsmiljølovens § 37, stk. 2, 3 og 5, § 81 c, stk. 1 og 2, og § 84."
+   },
+   {
+    "kant": "bek-bygherrens-pligter|implementerer_EU|eu-dir-1992-57",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten gennemfører fortsat direktiv 92/57/EØF.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Rådets direktiv 92/57/EØF af 24. juni 1992 om minimumsforskrifter for sikkerhed og sundhed på midlertidige eller mobile byggepladser"
+    },
+    "ny_beskrivelse": "BEK nr. 1003 af 12/11/2026 gennemfører byggepladsdirektivet 92/57/EØF."
+   },
+   {
+    "kant": "sty-arbejdstilsynet|udsteder|bek-bygherrens-pligter",
+    "afgoerelse": "beholdes",
+    "grund": "Afløseren kommer fra Arbejdstilsynet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1003",
+     "citat": "Arbejdstilsynet, j.nr. 2026-6917 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet"
+    },
+    "ny_beskrivelse": "BEK nr. 1003 af 12/11/2026, Arbejdstilsynets j.nr. 2026-6917."
+   }
+  ],
+  "aabne": [
+   "Retsinformations eget direktivnummer på BEK 1003/2026 er 31992L0245, mens titelfodnoten siger direktiv 92/57/EØF (BEK 117/2013 har 31992L0057). Kontrollér, at dokumentfortegnelsen ikke flytter EU-relationen til et andet direktiv, når den læser feltet.",
+   "Ingen ny AT-vejledning til BEK 1003/2026 er fundet: en navnesøgning i dokumentfortegnelsen (udstedt efter 2024) gav kun VEJ 10212/2025. Vejledningens paragrafhenvisninger er ikke sammenholdt med BEK 1003/2026.",
+   "Klagevejen er uændret: § 24 i både BEK 117/2013 og BEK 1003/2026 henviser til arbejdsmiljølovens § 81.",
+   "BEK 1003/2026 § 26, stk. 3: bilag 3, punkt 11, gælder ikke for analyser af asbestprøver rekvireret før 1/1/2027.",
+   "Noten på noden siger, at bekendtgørelsen formentlig gennemfører byggepladsdirektivet, og at kun PDF-formen af ELI-adressen er set; EU-kantens beskrivelse siger \"faglig viden\". Titelfodnoten bekræfter direktivet, så forbeholdene kan fjernes.",
+   "i_kraft_til er sidste dag, reglen gælder."
+  ]
+ },
+ {
+  "node": "bek-graensevaerdier-kemiske-agenser",
+  "i_dag": {
+   "dokument": "BEK nr. 613 af 29/06/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/613",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+    "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 613 af 29. juni 2026 om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1129 af 01/12/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1129",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+    "citat": "§ 5. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1129",
+    "lovtidende": "BEK nr. 1129 af 01/12/2026",
+    "journalnr": "Arbejdstilsynet j.nr. 2026-11269",
+    "andet": "Afløste BEK nr. 613 af 29/06/2026 den 1/1/2027."
+   },
+   "katalog_id": "lta-2026-1129",
+   "hjemmel": "Arbejdsmiljølovens § 39, stk. 1, nr. 1 og 2, § 49 og § 84, jf. LBK nr. 442 af 24/04/2026."
+  },
+  "kanter": [
+   {
+    "kant": "lov-arbejdsmiljoeloven|hjemmel_for|bek-graensevaerdier-kemiske-agenser",
+    "afgoerelse": "beholdes",
+    "grund": "Samme hjemmelsbestemmelser i afløseren.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "I medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 442 af 24. april 2026, fastsættes efter bemyndigelse"
+    },
+    "ny_beskrivelse": "BEK nr. 1129 af 01/12/2026 er udstedt i medfør af § 39, stk. 1, nr. 1 og 2, § 49 og § 84."
+   },
+   {
+    "kant": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-1998-24",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten i afløseren gennemfører fortsat direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Rådets direktiv 98/24/EF af 7. april 1998 om beskyttelse af arbejdstagernes sikkerhed og sundhed under arbejdet mod risici i forbindelse med kemiske agenser"
+    },
+    "ny_beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 98/24/EF."
+   },
+   {
+    "kant": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2004-37",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten i afløseren gennemfører fortsat direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2004/37/EF af 29. april 2004 om beskyttelse af arbejdstagerne mod risici for under arbejdet at være udsat for kræftfremkaldende stoffer eller mutagener"
+    },
+    "ny_beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2004/37/EF."
+   },
+   {
+    "kant": "bek-graensevaerdier-kemiske-agenser|implementerer_EU|eu-dir-2009-148",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten i afløseren gennemfører fortsat direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2009/148/EF af 30. november 2009 om beskyttelse af arbejdstagere mod farerne ved under arbejdet at være udsat for asbest"
+    },
+    "ny_beskrivelse": "BEK nr. 1129 af 01/12/2026 gennemfører bestemmelser fra direktiv 2009/148/EF."
+   },
+   {
+    "kant": "sty-arbejdstilsynet|udsteder|bek-graensevaerdier-kemiske-agenser",
+    "afgoerelse": "beholdes",
+    "grund": "Afløseren kommer fra Arbejdstilsynet. Beskrivelsen og datoen 2026-07-01 knytter sig til BEK 613/2026 og skal skrives om.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1129",
+     "citat": "Arbejdstilsynet, j.nr. 2026-11269 Beskæftigelses- og Ligestillingsministeriet Arbejdstilsynet"
+    },
+    "ny_beskrivelse": "BEK nr. 1129 af 01/12/2026, Arbejdstilsynets j.nr. 2026-11269."
+   },
+   {
+    "kant": "bek-kemiske-agenser|henviser_til|bek-graensevaerdier-kemiske-agenser",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 581/2026 gælder fortsat og henviser til grænseværdibekendtgørelsen ved titel.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/581",
+     "citat": "Stk. 3. Fastsatte grænseværdier skal overholdes, jf. bekendtgørelse om grænseværdier for stoffer og materialer (kemiske agenser) i arbejdsmiljøet."
+    }
+   }
+  ],
+  "aabne": [
+   "Bekendtgørelsen ophæves ikke uden afløser: BEK 1129/2026 med samme titel træder i stedet 1/1/2027.",
+   "Noden har intet katalog_id i dag. Dokumentfortegnelsen har BEK 613/2026 som lta-2026-613.",
+   "Titelfodnoten nævner også direktiverne 91/322/EØF, 2000/39/EF, 2006/15/EF, 2009/161/EU, (EU) 2017/164 og (EU) 2019/1831; noden har ingen relationer til dem, heller ikke for BEK 613/2026. Ejeren afgør, om de skal oprettes.",
+   "Ikke efterprøvet: tidligere_navne lader BEK 291/2024 gælde til 2026-06, men dokumentfortegnelsen har også BEK 1619/2024, 1329/2025 og 1356/2025 med samme titel.",
+   "Værdierne i bilagene til BEK 613/2026 og BEK 1129/2026 er ikke sammenholdt.",
+   "i_kraft_til er sidste dag, reglen gælder."
+  ]
+ },
+ {
+  "node": "bek-maskiner",
+  "i_dag": {
+   "dokument": "BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023) og BEK nr. 494 af 28/05/2026 (i kraft 30/5/2026)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2021/1094",
+   "i_kraft_til": "2027-01-19",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+    "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 04/05/2021 – ikke arbejdsmiljøloven",
+    "boer_staa": "Produktlovens § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. LBK nr. 22 af 08/01/2026 (indledningen som affattet ved BEK nr. 494 af 28/05/2026).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+    }
+   },
+   {
+    "felt": "kant lov-produktloven|hjemmel_for|bek-maskiner: beskrivelse",
+    "staar": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 04/05/2021 (Retsinformation-uddrag af BEK 1094/2021)",
+    "boer_staa": "Bekendtgørelsen har hjemmel i § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. LBK nr. 22 af 08/01/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse"
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023)",
+    "boer_staa": "BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023) og BEK nr. 494 af 28/05/2026 (i kraft 30/5/2026)",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 30. maj 2026."
+    }
+   },
+   {
+    "felt": "identifikatorer.andet",
+    "staar": "Lovguiden har 'BEK nr 494 af 28/05/2026' (i kraft 30/5/2026), der ændrer maskinbekendtgørelsen – ikke bekræftet på Retsinformation.",
+    "boer_staa": "BEK nr. 494 af 28/05/2026 ændrer maskinbekendtgørelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+     "citat": "I bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner, som ændret ved bekendtgørelse nr. 709 af 9. juni 2023, foretages følgende ændringer"
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om maskiner",
+   "url": "https://www.retsinformation.dk/eli/lta/2021/1094",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2021/1094",
+    "lovtidende": "BEK nr. 1094 af 01/06/2021 (i kraft 1/7/2021), ændret ved BEK nr. 709 af 09/06/2023 (i kraft 1/7/2023) og BEK nr. 494 af 28/05/2026 (i kraft 30/5/2026); ophævet 20/1/2027 ved BEK nr. 961 af 04/11/2026",
+    "andet": "Ophævet 20/1/2027. Fra samme dag anvendes forordning (EU) 2023/1230 om maskiner, suppleret af BEK nr. 956 af 03/11/2026."
+   },
+   "katalog_id": "lta-2021-1094",
+   "gyldig_fra": "2027-01-20",
+   "status": "ophævet"
+  },
+  "kanter": [
+   {
+    "kant": "lov-produktloven|hjemmel_for|bek-maskiner",
+    "afgoerelse": "udgaar",
+    "grund": "Fra 20/1/2027, ikke 1/1: bekendtgørelsen ophæves. Indtil da består relationen med hjemlen fra BEK 494/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+    }
+   },
+   {
+    "kant": "bek-maskiner|implementerer_EU|eu-dir-2006-42",
+    "afgoerelse": "udgaar",
+    "grund": "Fra 20/1/2027: den gennemførende bekendtgørelse ophæves. Indtil da gennemfører den fortsat direktivet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|bek-maskiner",
+    "afgoerelse": "udgaar",
+    "grund": "Fra 20/1/2027: der er ikke længere en gældende bekendtgørelse at have ansvaret for.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+    }
+   },
+   {
+    "kant": "sty-sikkerhedsstyrelsen|udsteder|bek-maskiner",
+    "afgoerelse": "beholdes",
+    "grund": "Historisk relation om, hvem der stod for BEK 1094/2021; ophævelsen ændrer ikke det. Citatet er fra ændringsbekendtgørelsen BEK 709/2023.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/709",
+     "citat": "Erhvervsministeriet Sikkerhedsstyrelsen Bekendtgørelse om ændring af bekendtgørelse om maskiner"
+    }
+   },
+   {
+    "kant": "bek-ophaevelse-maskiner|henviser_til|bek-maskiner",
+    "afgoerelse": "beholdes",
+    "grund": "Ophævelsesbekendtgørelsen er belægget for ophævelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/961",
+     "citat": "§ 1. Bekendtgørelse nr. 1094 af 1. juni 2021 om maskiner ophæves. § 2. Bekendtgørelsen træder i kraft den 20. januar 2027."
+    }
+   }
+  ],
+  "aabne": [
+   "Intet skifter 1/1/2027; skiftedagen er 20/1/2027. i_kraft_til er sidste dag, reglen gælder.",
+   "fra_2027 er tom, fordi BEK 961/2026 kun ophæver. Ejeren afgør, om noden beholdes som ophævet eller slettes, om dens relationer så bliver stående som historiske (\"udgaar\" forudsætter, at de fjernes), og om noden skal pege på BEK 956/2026 og forordning (EU) 2023/1230 som det, der gælder i stedet. BEK 956/2026 gentager ikke alt i BEK 1094/2021.",
+   "Uden for disse fire noder: bek-maskinforordning-supplerende står i dag på BEK 956/2026, som først træder i kraft 20/1/2027. BEK 956/2026 § 16 ophæver BEK nr. 727 af 13/06/2024, der altså gælder i dag (citat: \"§ 16. Bekendtgørelsen træder i kraft den 20. januar 2027. Stk. 2. Bekendtgørelse nr. 727 af 13. juni 2024 om supplerende bestemmelser til Europa-Parlamentets og Rådets forordning om maskiner ophæves.\", https://www.retsinformation.dk/eli/lta/2026/956).",
+   "Fra 30/5/2026 giver bekendtgørelsen Erhvervsstyrelsen opgaver (bl.a. § 28 a og § 28 b). Registeret har ingen hjemmel_for-relation fra bek-maskiner til styrelsen; den er ikke foreslået, da bekendtgørelsen ophæves om under en måned.",
+   "Titelfodnoten, som affattet ved BEK 494/2026, nævner også direktiv (EU) 2024/2749 som ændring af maskindirektivet; noden har ingen relation til det."
+  ]
+ }
+]

@@ -1,0 +1,633 @@
+{
+ "batch": "05",
+ "plan": [
+  {
+   "id": "a17-1089",
+   "hvor": "kilde-ekn-afgoerelser.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1090",
+   "hvor": "kilde-ekn-afgoerelser.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siderne viser begge typer, men siger ikke, at de er bindende.",
+   "tredje_grund": "Ingen læst side kalder afgørelser eller formandsafgørelser bindende. Sidernes eneste udsagn er endelighed, som ikke er det samme. 'ukendt' står.",
+   "tredje_citat": "Afgørelsen kan ikke indbringes for anden administrativ myndighed"
+  },
+  {
+   "id": "a17-1091",
+   "hvor": "kilde-ekn-afgoerelser.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Forsiden viser kun portalens navn; adressen dokumenteres af nævnets egne afgørelser på samme domæne."
+  },
+  {
+   "id": "a17-1092",
+   "hvor": "kilde-ekn-afgoerelser.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Sagsnumre trykkes med skråstreg, og ældre numre har ikke formen 'ÅÅÅÅ MMM-NNN'.",
+   "tredje_grund": "Numre trykkes med skråstreg, og ældre numre har intet årstal foran. '(2018-)' og formen 'ÅÅÅÅ MMM-NNN' ses ingen steder.",
+   "tredje_citat": "20. marts 2019 18/07647 ENERGIKLAGENÆVNETS AFGØRELSE | Den 25. juli 2001 J.nr. 97-2311-0029"
+  },
+  {
+   "id": "a17-1093",
+   "hvor": "kilde-ekn-afgoerelser.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet arbejdsbemærkningen 'faglig slutning' og sat den gældende lovbekendtgørelse på.",
+   "tredje_grund": "Kernen i den gamle værdi er sand, men 'faglig slutning' er en arbejdsbemærkning. Rettelsen til § 9, stk. 1, med LBK-nummer står.",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1094",
+   "hvor": "kilde-ekn-afgoerelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Undtagelsen for et repræsentativt udsnit gælder kun formandsafgørelser efter § 5, ikke alle formandsafgørelser.",
+   "tredje_grund": "Undtagelsen gælder formandskompetencen efter § 5. Formanden træffer også afgørelser efter lovens § 6 og formandsbemyndigelser, så 'formandsafgørelser' er for bredt.",
+   "tredje_citat": "Nævnet kan vælge kun at offentliggøre et repræsentativt udsnit af afgørelser afgjort på formandskompetencen, jf. § 5."
+  },
+  {
+   "id": "a17-2580",
+   "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-energimaerkningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2581",
+   "hvor": "kant kilde-ekn-afgoerelser|henviser_til|lov-varmeforsyningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1185",
+   "hvor": "kilde-naevneneshus-afgoerelser.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1186",
+   "hvor": "kilde-naevneneshus-afgoerelser.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siderne viser typerne, men siger ikke, om de er bindende eller vejledende.",
+   "tredje_grund": "Typerne ses, men ingen side siger 'bindende' om kendelser eller 'vejledende' om praksisoversigten. 'ukendt' står.",
+   "tredje_citat": "Kendelse af 22. juni 2021 – j.nr. 20/09890"
+  },
+  {
+   "id": "a17-1187",
+   "hvor": "kilde-naevneneshus-afgoerelser.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Numrene trykkes med skråstreg; arbejdsbemærkningen om Byggeklageenheden er fjernet. Filnavnet 2008_1011-6 svarer til J.nr. 11-563 og er udeladt.",
+   "tredje_grund": "Journalnumre trykkes med skråstreg, ikke bindestreg; filnavnet 2008_1011-6 er ikke journalnummeret; 'ikke efterprøvet' er en arbejdsbemærkning.",
+   "tredje_citat": "J.nr.: 11-563 | 20/13978 ENERGIKLAGENÆVNETS AFGØRELSE"
+  },
+  {
+   "id": "a17-1188",
+   "hvor": "kilde-naevneneshus-afgoerelser.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovteksten er vist. At nævnsafgørelser er offentlige aktstykker, og eksemplerne, følger af anvendelsen af § 9."
+  },
+  {
+   "id": "a17-1189",
+   "hvor": "kilde-naevneneshus-afgoerelser.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet arbejdsbemærkningen om de øvrige nævn.",
+   "tredje_grund": "Kun arbejdsbemærkningen om de øvrige nævn er fjernet; resten bæres.",
+   "tredje_citat": "Energiklagenævnet offentliggør løbende alle nævnets afgørelser i anonymiseret form og udelader eventuelle fortrolige oplysninger. | Nævnet offentliggør løbende nævnets afgørelser på nævnets afgørelsesportal i anonymiseret form"
+  },
+  {
+   "id": "a17-1350",
+   "hvor": "lov-energiklagenaevnsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1351",
+   "hvor": "lov-energiklagenaevnsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1352",
+   "hvor": "lov-energiklagenaevnsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1354",
+   "hvor": "lov-energiklagenaevnsloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at teksten opdateres ved lovændring; frekvensordet er erstattet.",
+   "tredje_grund": "Ingen side siger, at teksten opdateres ved lovændring. Siden viser kun ikrafttrædelsen.",
+   "tredje_citat": "Loven træder i kraft den 1. juli 2025."
+  },
+  {
+   "id": "a17-2609",
+   "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-elforsyningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2611",
+   "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-energinetloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2612",
+   "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-varmeforsyningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2613",
+   "hvor": "kant lov-energiklagenaevnsloven|henviser_til|lov-ve-loven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2812",
+   "hvor": "kant lov-energiklagenaevnsloven|hjemmel_for|naevn-energiklagenaevnet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1769",
+   "hvor": "naevn-energiklagenaevnet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "De enkelte energilove giver stadig nævnet kompetence, ikke kun før 2025. Henvisningen til lovforslag L 125 kunne ikke efterprøves (ft.dk svarer 403) og er udeladt.",
+   "tredje_grund": "Kompetencen følger stadig af de enkelte love, så 'Før 2025 ...' vildleder. L 125 ses ikke i nogen læsbar kilde (ft.dk-siden er ikke i cachen).",
+   "tredje_citat": "Energiklagenævnet er klageinstans for administrative afgørelser, når det er fastsat ved lov eller i henhold til lov."
+  },
+  {
+   "id": "a17-1770",
+   "hvor": "naevn-energiklagenaevnet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at typerne er bindende. Domstolsfristen har et forbehold i § 14.",
+   "tredje_grund": "Ingen kilde kalder nogen af de tre typer bindende. Forbeholdet om domstolsfristen står i § 14, stk. 2.",
+   "tredje_citat": "Energiklagenævnets afgørelser kan ikke indbringes for anden administrativ myndighed, medmindre andet følger af den lovgivning, som afgørelsen er truffet efter."
+  },
+  {
+   "id": "a17-1771",
+   "hvor": "naevn-energiklagenaevnet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1772",
+   "hvor": "naevn-energiklagenaevnet.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Noten bør uden arbejdsbemærkningen 'API og bulk-download er ikke set'.",
+   "mangler": "Værdien HTML (afgørelser eller liste over dem som tekst på en side)",
+   "begrundelse": "PDF er vist. Portalen på ekn.naevneneshus.dk giver kun en tom ramme, så HTML-visning, søgning og antal kan ikke læses.",
+   "dommer_grund": "HTML-visning af afgørelser, søgefunktion, filtre, antallet 2.867 og URL-mønstret /afgoerelse/<UUID> er ikke vist.",
+   "tredje_grund": "Siden henviser kun til portalen, som er en JavaScript-ramme uden tekst. HTML-afgørelser eller -liste, søgning, filtre, antallet 2.867 og /afgoerelse/<UUID> kan ikke læses.",
+   "tredje_citat": "Tidligere afgørelser Her finder du afgørelser fra nævnet."
+  },
+  {
+   "id": "a17-1773",
+   "hvor": "naevn-energiklagenaevnet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Numrene trykkes uden årstal foran; 1011-225 er ikke set, og nyere numre har skråstreg.",
+   "tredje_grund": "Numre trykkes uden årstal foran, nyere med skråstreg; 1011-225 findes ikke i de cachede sider.",
+   "tredje_citat": "5. maj 2008 J.nr.: 21-573 | 21/01148 ENERGIKLAGENÆVNETS AFGØRELSE"
+  },
+  {
+   "id": "a17-1774",
+   "hvor": "naevn-energiklagenaevnet.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet et øjebliksbillede af portalens forside, som ikke kan læses.",
+   "tredje_grund": "'løbende' bæres. Datoerne 16/9 og 28/9/2026 på portalens forside kan ikke læses (tom ramme).",
+   "tredje_citat": "Energiklagenævnet offentliggør løbende alle nævnets afgørelser i anonymiseret form"
+  },
+  {
+   "id": "a17-3029",
+   "hvor": "kant naevn-energiklagenaevnet|klageinstans|sty-energistyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3030",
+   "hvor": "kant naevn-energiklagenaevnet|klageinstans|tilsyn-forsyningstilsynet",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Elforsyningslovens § 89 gælder stadig og er ikke afløst af lov om Energiklagenævnet.",
+   "tredje_grund": "Elforsyningslovens § 89 gælder stadig (LBK 544/2026), så 'Tidligere ... nu lov om Energiklagenævnet' er forkert.",
+   "tredje_citat": "Energiklagenævnet behandler klager over afgørelser truffet af klima-, energi- og forsyningsministeren eller af Forsyningstilsynet efter denne lov eller regler udstedt i henhold til loven."
+  },
+  {
+   "id": "a17-3276",
+   "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-ekn-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3277",
+   "hvor": "kant naevn-energiklagenaevnet|udsteder|kilde-naevneneshus-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2210",
+   "hvor": "sty-naevnenes-hus.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Siderne viser typerne, men siger ikke, om de er bindende eller vejledende.",
+   "tredje_grund": "Ingen side siger 'bindende' eller 'vejledende' om afgørelser, årsrapport eller mål- og resultatplan.",
+   "tredje_citat": "Nævnenes Hus afgørelsesportaler: Forbrugerklagenævnet Planklagenævnet"
+  },
+  {
+   "id": "a17-2211",
+   "hvor": "sty-naevnenes-hus.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2212",
+   "hvor": "sty-naevnenes-hus.adgang",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Fjernet arbejdsbemærkningerne 'forsider set', 'formentlig' og 'API er ikke set'; ean. tilføjet.",
+   "dommer_grund": "Underdomænerne mfkn., klfu. og byg. vises ingen steder; forbeholdet 'formentlig' om byg. er fjernet uden belæg.",
+   "tredje_grund": "Dommerens nedsættelse ophæves, finderens rettede værdi står: alle seks underdomæner er links på portalsiden (i HTML-kilden, ikke i den synlige tekst, så citatværktøjet finder dem ikke). Skriv 'bl.a.': siden linker 14 portaler. Den gamle værdi genindsættes ikke.",
+   "tredje_citat": "href=\"https://pkn.naevneneshus.dk\" target=\"_blank\" | href=\"https://mfkn.naevneneshus.dk\" target=\"_blank\" | href=\"https://ekn.naevneneshus.dk\" target=\"_blank\" | href=\"https://ean.naevneneshus.dk\" target=\"_blank\" | href=\"https://klfu.naevneneshus.dk\" target=\"_blank\" | href=\"https://byg.naevneneshus.dk\" target=\"_blank\" | Information om organisationen, mål- og resultatplan m.m."
+  },
+  {
+   "id": "a17-2213",
+   "hvor": "sty-naevnenes-hus.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Mønsteret '21-04464-8' i filnavne er ikke set; de viste numre har skråstreg.",
+   "tredje_grund": "Sagsnumre har skråstreg; '21-04464-8' ses hverken på siderne eller i de citerede filnavne.",
+   "tredje_citat": "Sagsnr.: 20/10774 Klagenr.: 1010050"
+  },
+  {
+   "id": "a17-2214",
+   "hvor": "sty-naevnenes-hus.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3364",
+   "hvor": "kant sty-naevnenes-hus|udsteder|kilde-ekn-afgoerelser",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Fjernet arbejdsbemærkningen 'forside set'.",
+   "tredje_grund": "Relationen holder; 'forside set' er en arbejdsbemærkning, og forsiden er en tom ramme. Rettelsen står.",
+   "tredje_citat": "Nævnenes Hus varetager Energiklagenævnets sekretariatsopgaver, jf. § 13, stk. 1, i lov om Energiklagenævnet. | href=\"https://ekn.naevneneshus.dk\" target=\"_blank\" title=\"Energiklagenævnet\""
+  },
+  {
+   "id": "a17-3365",
+   "hvor": "kant sty-naevnenes-hus|udsteder|kilde-mfkn-afgoerelser",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Fjernet arbejdsbemærkningen 'forside og søgning set'.",
+   "tredje_grund": "Relationen holder; 'forside og søgning set' er en arbejdsbemærkning. Rettelsen står.",
+   "tredje_citat": "href=\"https://mfkn.naevneneshus.dk\" target=\"_blank\" title=\"Miljø og Fødevareklagenævnet\""
+  },
+  {
+   "id": "a17-3366",
+   "hvor": "kant sty-naevnenes-hus|udsteder|kilde-naevneneshus-afgoerelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Retligt ansvar for offentliggørelsen ligger hos nævnene, som beskrivelsen siger."
+  },
+  {
+   "id": "a17-2294",
+   "hvor": "tilsyn-energitilsynet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Lovforslagsnummeret L 164 er ikke efterprøvet; eu.dk svarer 403."
+  },
+  {
+   "id": "a17-2295",
+   "hvor": "tilsyn-energitilsynet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at afgørelserne er bindende.",
+   "tredje_grund": "Ingen kilde siger, at Energitilsynets afgørelser er bindende.",
+   "tredje_citat": "Energitilsynets afgørelse af 16. maj 2007 stadfæstes."
+  },
+  {
+   "id": "a17-2296",
+   "hvor": "tilsyn-energitilsynet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet søgebemærkninger og henvisningen til en ikke-officiel side.",
+   "tredje_grund": "Gammel note er søgebemærkninger og henviser til lovguiden.dk, som ikke er evidens. Rettelsen står.",
+   "tredje_citat": "Energitilsynet er en myndighed, der er uafhængig af regeringen."
+  },
+  {
+   "id": "a17-2297",
+   "hvor": "tilsyn-energitilsynet.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2298",
+   "hvor": "tilsyn-energitilsynet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3128",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-energitilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ministeriet ses for efterfølgeren Forsyningstilsynet; datoen 28/10/2026 er ikke vist."
+  },
+  {
+   "id": "a17-2299",
+   "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet (med Sekretariatet for Energitilsynet)]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2300",
+   "hvor": "tilsyn-forsyningstilsynet.tidligere_navne[Energitilsynet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2301",
+   "hvor": "tilsyn-forsyningstilsynet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Uafhængigheden står i § 2, ikke § 1, og opremsningen i § 3 var forældet. Arbejdsbemærkningen om LBK er fjernet.",
+   "tredje_grund": "Uafhængigheden står i § 2, stk. 2, ikke § 1, og opremsningen i § 3 er ændret.",
+   "tredje_citat": "Forsyningstilsynet og Forsyningstilsynets direktør og personale er uafhængigt og kan ikke modtage eller søge instruktion fra andre. | på forsyningsområdet for el, gas, varme og affald"
+  },
+  {
+   "id": "a17-2302",
+   "hvor": "tilsyn-forsyningstilsynet.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen kilde siger, at afgørelserne er bindende; arbejdsbemærkning i noten fjernet.",
+   "tredje_grund": "Klageadgangen vises, men ingen kilde siger 'bindende'.",
+   "tredje_citat": "Energiklagenævnet behandler klager over afgørelser truffet af kommunen, klima-, energi- og forsyningsministeren, Forsyningstilsynet eller andre statslige myndigheder efter denne lov"
+  },
+  {
+   "id": "a17-2303",
+   "hvor": "tilsyn-forsyningstilsynet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2304",
+   "hvor": "tilsyn-forsyningstilsynet.adgang",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Fjernet søgebemærkninger om API, RSS og bulk-download. Databasens sider er tomme uden JavaScript, så detaljerne om søgning og adresser er ikke efterprøvet.",
+   "dommer_grund": "Databasens søgning, filtre, sortering, FAQ og URL-format er ikke vist; finderen skriver selv, at de ikke er efterprøvet.",
+   "tredje_grund": "Databasen findes, og URL-formen /h/<guid>/<id> ses i links, men søgning, filtre, sortering, FAQ, metadata og 'search'-parameteren kan ikke læses. Værdierne HTML og PDF kan stå; notens detaljer bør ud.",
+   "tredje_citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+  },
+  {
+   "id": "a17-2305",
+   "hvor": "tilsyn-forsyningstilsynet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplerne er skiftet til numre, der ses på tilsynets sider; henvisningen til en ikke-officiel side er fjernet.",
+   "tredje_grund": "Den gamle værdi har en påstand om lovguiden.dk, som ikke kan være evidens. Rettelsen står. Den udeladte sætning om høringssvar (26/04111) var dog dækket af tilsynets nyhed.",
+   "tredje_citat": "Høringsliste J.nr.: 26/00132"
+  },
+  {
+   "id": "a17-2306",
+   "hvor": "tilsyn-forsyningstilsynet.licens",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "begrundelse": "FAQ'en ligger i afg.forsyningstilsynet.dk, der kun giver en tom side uden JavaScript. Ingen anden officiel side med vilkårene fundet.",
+   "dommer_grund": "Intet belæg: FAQ'en i afgørelsesdatabasen med delingsvilkårene kunne ikke læses.",
+   "tredje_grund": "Ingen læsbar side viser vilkår eller FAQ; afg.forsyningstilsynet.dk er en tom JavaScript-side. Ikke modbevist, men uden belæg.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2307",
+   "hvor": "tilsyn-forsyningstilsynet.opdatering",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Frekvensordet 'løbende' for afgørelser og databasens dækning (versionshistorik)",
+   "begrundelse": "Nyheder og nyhedsbrev er vist. Ingen læsbar side siger, at afgørelser offentliggøres løbende, eller beskriver databasens dækning fra 1/4/2022.",
+   "dommer_grund": "Løbende offentliggørelse af afgørelser og databasens dækning fra 1/4/2022 og 1/7/2018 er ikke vist.",
+   "tredje_grund": "'løbende' for afgørelser, grænsen 1/7/2018 og bilag vises ikke. Forsiden siger 'alle tidligere afgørelser', ikke 'mange fra Energitilsynet'; versionshistorikken bør skrives efter den.",
+   "tredje_citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser fra Forsyningstilsynet og det tidligere Energitilsynet."
+  },
+  {
+   "id": "a17-2308",
+   "hvor": "tilsyn-forsyningstilsynet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3208",
+   "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|eu-reg-2011-1227",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3209",
+   "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energiforsyningsvirksomheder",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3210",
+   "hvor": "kant tilsyn-forsyningstilsynet|tilsyn|org-energinet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3392",
+   "hvor": "kant tilsyn-forsyningstilsynet|udsteder|vejl-forsyningstilsynet-vejledninger",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2362",
+   "hvor": "vejl-forsyningstilsynet-vejledninger.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Knudens navn nævner stadig prisloft for overskudsvarme, som er ophævet.",
+   "begrundelse": "Prisloftet for overskudsvarme er ophævet 1/7/2025; § 3 omfatter nu gas, affald og CO2-fangst. Omtalen af lovforslag L 189 er fjernet.",
+   "tredje_grund": "Prisloftet for overskudsvarme er ophævet, så den gamle tekst er forældet. BEK 1479/2025 gælder stadig i dag, men afløses 1/1/2027 af BEK 1131/2026. Ny tekst udelader lov om rørført transport af CO2 (§ 3, stk. 1).",
+   "tredje_citat": "Lov nr. 738 af 20. juni 2025 (Ophævelse af prisloft på overskudsvarme og ændring af CO 2 -kvotebemyndigelse) | Bekendtgørelsen træder i kraft den 1. januar 2027."
+  },
+  {
+   "id": "a17-2363",
+   "hvor": "vejl-forsyningstilsynet-vejledninger.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2364",
+   "hvor": "vejl-forsyningstilsynet-vejledninger.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2365",
+   "hvor": "vejl-forsyningstilsynet-vejledninger.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2660",
+   "hvor": "kant vejl-forsyningstilsynet-vejledninger|henviser_til|eu-reg-2011-1227",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "No claim waits for Retsinformation. WebSearch calls used: 11. No registry change, no apply, no commit.\n\nTo fix by hand:\n1. The name of node vejl-forsyningstilsynet-vejledninger still mentions prisloft for overskudsvarme, abolished 1/7/2025 (LOV nr. 738/2025).\n2. Corrected texts on already-verified edges need hand edits (haand: beskrivelse): a17-3030, 3364, 3365.\n\nNot verifiable:\n- The ekn.naevneneshus.dk portal and afg.forsyningstilsynet.dk are empty without JavaScript. This gives a17-1772 and 2307 delvist and 2306 kunne-ikke. Other batches with portal claims will hit the same wall.\n- ft.dk and eu.dk PDFs answered 403, so the bill numbers L 125 and L 164 are unchecked. L 125 is removed from a17-1769; L 164 stays in a17-2294, which holds.\n\nLeast sure:\n- a17-2304: 'rettet' only removes search remarks. The database filter and URL details stay in the note unverified.\n- a17-3128: the ministry of the abolished Energitilsynet is inferred from its successor. The date 28/10/2026 in the edge text has no source.\n- a17-1091 and 1771: the portal address is shown only by decision PDFs on the same domain.\n\nTool: the paragraf tag in the review output is often wrong on amending acts and LBK footnotes (e.g. '§ 4 a', '§ 58 a', '§ 15'), so a judge should not read it as a mismatch. No problem found in the batch file or brief.",
+  "judge": "Per udfald: holder 37/37 baerer; rettet 23 baerer, 2 delvist; delvist 2/2 stadfæstet (delvist); kunne-ikke-kontrolleres 1 (baerer-ikke, undersoegt ja, sænker ikke). undersoegt=nej: 0. Ingen sande påstande vurderet forkert sænket.\n\nAlvorligst (begge 'rettet', altså nye værdier uden belæg):\n1) tilsyn-forsyningstilsynet.adgang: noten om afgørelsesdatabasens søgning, filtre, sortering, FAQ og URL-format er beholdt, selv om finderens egen begrundelse siger, at det ikke er efterprøvet.\n2) sty-naevnenes-hus.adgang: forbeholdet 'formentlig' om byg.-underdomænet er fjernet uden belæg; mfkn. og klfu. vises heller ikke.\n\nMindre, ikke sænket: byg.-underdomænet nævnes også uden belæg i kanten sty-naevnenes-hus udsteder kilde-naevneneshus-afgoerelser (sidedetalje); mfkn.-domænet vises ikke i mfkn-kanten; 'lovforslag L 164' i tilsyn-energitilsynet.hjemmel vises ingen steder, mens finderen fjernede L 125 andetsteds af netop den grund; dagens ministerium for det nedlagte Energitilsynet (kant og baseline) hviler på efterfølgeren og kefm.dk/kontakt i en anden post; tidligere_navne for Forsyningstilsynet står to gange (med og uden sekretariatet).",
+  "third": "Counting: baerer/delvist/baerer_ikke are the final verdicts over all 65 claims after this reading. The 28 rows include the finder's 'rettet' changes, so 'lowerings_upheld' also counts corrections that stand.\n\na17-2212 (only restore): 'genoprettet' means the finder's corrected value holds and the judge's lowering is removed. It does not mean the old value returns. The six subdomain links are only in the HTML source (href), so the quote check will not find those citat strings. The page links 14 portals, so the note should say 'bl.a.'.\n\nFixes worth making before apply:\n- a17-2304: keep HTML/PDF, cut the unreadable database details from the note.\n- a17-2307: the Forsyningstilsynet front page says the database opened 1/4/2022 with all earlier decisions, including Energitilsynet's. That differs from the claim's 'mange fra Energitilsynet'.\n- a17-2362: the new text is right to cite BEK 1479/2025 today, but BEK 1131/2026 replaces it on 2027-01-01. It also omits the CO2 transport law from § 3, stk. 1.\n- a17-2305: the finder dropped a supported sentence (høringssvar j.nr. 26/04111).\n\nSources: nothing fetched. I read cached copies beyond those named in the batch file (pages the finder had fetched, and the cached forsyningstilsynet.dk front page). git status in the worktree fails because git-lfs is not on PATH; I ran no git write."
+ }
+}

@@ -1,0 +1,274 @@
+[
+ {
+  "id": "a17-0090",
+  "hvor": "bek-bsf-eftersyn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0127",
+  "hvor": "bek-co2-kvoter-henlaeggelse-erst.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2519",
+  "hvor": "kant bek-domsdatabasen|henviser_til|kilde-domsdatabasen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2477",
+  "hvor": "bek-forretningsorden-ankenaevnet-for-patienterstatningen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2482",
+  "hvor": "bek-forretningsorden-laegemiddelnaevnet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2478",
+  "hvor": "bek-forretningsorden-tvangsbehandlingsnaevnet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0256",
+  "hvor": "bek-klagenaevn-sagsbehandlingslofter.url",
+  "udfald": "holder",
+  "begrundelse": "Nodens navn siger 'sagsbehandlingslofter' og 'præcis titel ikke set'; dokumentets titel er 'mål for sagsbehandlingstider'. Navnet bør rettes i hånden."
+ },
+ {
+  "id": "a17-2839",
+  "hvor": "kant lov-klagenaevn-for-udbud-loven|hjemmel_for|bek-klagenaevnet-for-udbud",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2939",
+  "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|bek-miljoemaal",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0323",
+  "hvor": "bek-pkn-forretningsorden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0333",
+  "hvor": "bek-plandata.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0344",
+  "hvor": "bek-projektbekendtgoerelsen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0352",
+  "hvor": "bek-raad-el-og-gasteknisk-sikkerhed.url",
+  "udfald": "holder",
+  "begrundelse": "Retsinformation mærker BEK 1170/2024 historisk, men ophævelsen (BEK 962/2026) virker først 1/1/2027. Gælder i dag."
+ },
+ {
+  "id": "a17-2470",
+  "hvor": "bek-spillemyndigheden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0491",
+  "hvor": "dom-byretterne.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "'I borgerlige sager' (BS) står ikke på siden; formatet og begge eksempler står der."
+ },
+ {
+  "id": "a17-1095",
+  "hvor": "kilde-energidataservice.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1276",
+  "hvor": "lov-bbr-loven.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Den citerede kilde BEK 925/2021 er en ændringsbekendtgørelse; belægget er taget fra LBK 797/2019."
+ },
+ {
+  "id": "a17-1283",
+  "hvor": "lov-betalingsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2825",
+  "hvor": "kant lov-gasforsyningsloven|hjemmel_for|tilsyn-forsyningstilsynet",
+  "udfald": "rettet",
+  "begrundelse": "Den gamle tekst henviser til § 3 i gasloven; § 3 dér giver ikke Forsyningstilsynet opgaver. Listen over sektorlove står i § 3 i lov om Forsyningstilsynet (lov nr. 690 af 2018), som var den citerede kilde.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1408",
+  "hvor": "lov-kemikalieloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3075",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-lejeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2617",
+  "hvor": "kant lov-miljoeoplysningsloven|henviser_til|lov-offentlighedsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2902",
+  "hvor": "kant lov-planloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1518",
+  "hvor": "lov-produktloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1524",
+  "hvor": "lov-radioudstyrsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1565",
+  "hvor": "lov-varmeforsyningsloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1606",
+  "hvor": "min-by-land-og-transport.tidligere_navne[Transport-, Bygnings- og Boligministeriet]",
+  "udfald": "holder",
+  "begrundelse": "Navn og slutdato står i BEK 794/2019. Selve navneskiftet fra Transport- og Boligministeriet til Transportministeriet er ikke citeret. De citerede blkm.dk- og bltm.dk-sider viser ikke navnet."
+ },
+ {
+  "id": "a17-1710",
+  "hvor": "min-skat-og-vaekst.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1722",
+  "hvor": "min-social.licens",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet to arbejdsnoter: 'set i' og sætningen om sm.dk's øvrige indhold, som var 'ikke undersøgt' og ikke har belæg."
+ },
+ {
+  "id": "a17-1949",
+  "hvor": "plan-kyst-sommerhusomraader-2025.adgang",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/sitemap.xml?page=2",
+    "citat": "https://retsinformation.dk/eli/lta/2025/1152"
+   }
+  ],
+  "mangler": "PDF-udgaven af bekendtgørelse nr. 1152/2025 ses ikke",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2025/1152",
+   "https://www.retsinformation.dk/sitemap.xml?page=2"
+  ],
+  "begrundelse": "ELI-adressen står i Retsinformations sitemap. Kopien af /pdf-adressen er dokumentets XML, og ingen PDF, filnavn eller PDF-link til bekendtgørelsen er set i de gemte sider."
+ },
+ {
+  "id": "a17-2631",
+  "hvor": "kant plan-risikostyringsplaner|henviser_til|eu-dir-2007-60",
+  "udfald": "holder",
+  "begrundelse": "Artikel 7 ses ikke på de åbnede kilder; henvisningen til direktivet og kommunernes planpligt står der."
+ },
+ {
+  "id": "a17-1976",
+  "hvor": "plan-spildevandsplan.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "Planen om fire bekendtgørelser står kun i Miljøstyrelsens udkast til afgrænsningsnotat (juli 2026). Klageadgangen efter miljøvurderingsloven gælder kun retlige spørgsmål."
+ },
+ {
+  "id": "a17-1987",
+  "hvor": "plan-vandforsyningsplan.identifikatorer",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+    "citat": "LANGELAND KOMMUNE Vandforsyningsplan 2025-2037"
+   },
+   {
+    "url": "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+    "citat": "Planen erstatter den tidligere Vandforsyningsplan 2011—2023 for Langeland Kommune samt Tillæg 1 til Vandforsyningsplan 2011 – 2023."
+   },
+   {
+    "url": "https://norddjurs.cowiplan.dk/media/3455/vandforsyningsplan-2024-2034.pdf",
+    "citat": "Vandforsyningsplan 2024 - 2034"
+   },
+   {
+    "url": "https://www.hillerod.dk/media/oxbfjtgn/tillaeg-2-til-vandforsyningsplan-2015-27.pdf",
+    "citat": "Tillæg 2 til Vandforsyningsplan 2015-2027 er den 28.august 2019 vedtaget"
+   }
+  ],
+  "mangler": "Eksemplerne 'Vandforsyningsplan 2024' (Samsø) og udkastet til Herlev Kommunes Vandforsyningsplan 2025-2035",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://langelandkommune.dk/p/Dokumenter/Borger/Bolig_og_byggeri/Vandforsyning/Vandforsyningplan-2025-2037.pdf",
+   "https://norddjurs.cowiplan.dk/media/3455/vandforsyningsplan-2024-2034.pdf",
+   "https://www.hillerod.dk/media/oxbfjtgn/tillaeg-2-til-vandforsyningsplan-2015-27.pdf",
+   "Gemte sider gennemsøgt for Samsø og Herlev sammen med vandforsyningsplan"
+  ],
+  "begrundelse": "Navnemønstret og tre eksempler står på kommunernes sider. Ingen gemt side viser eksemplerne fra Samsø og Herlev."
+ },
+ {
+  "id": "a17-3327",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-vibrationer",
+  "udfald": "holder",
+  "begrundelse": "Underskriftsblokken viser Arbejdstilsynet som sted for underskriften."
+ },
+ {
+  "id": "a17-2141",
+  "hvor": "sty-bolig-og-planstyrelsen.adgang",
+  "udfald": "delvist",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/229524",
+    "citat": "Vejledningen er udgivet af Bolig- og Planstyrelsen med bidrag fra relevante myndigheder."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2022/945",
+    "citat": "Bekendtgørelse om Bolig- og Planstyrelsens opgaver og beføjelser samt klageadgang på bolig- og byggeområdet 2022 2022-06-21 2022-06-22 2026-09-26 Historic 945"
+   }
+  ],
+  "mangler": "At årsrapporterne for 2021 og 2022 ligger som PDF på admin.plst.dk og plst.dk",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://www.retsinformation.dk/eli/lta/2022/945",
+   "https://www.retsinformation.dk/api/pdf/229524",
+   "https://www.plst.dk/om-styrelsen",
+   "Gemte sider gennemsøgt for årsrapporter fra Bolig- og Planstyrelsen"
+  ],
+  "begrundelse": "PDF er set som styrelsens egen udgivne vejledning. Ingen af årsrapporterne ligger i de gemte sider, så noten om dem er ikke set."
+ },
+ {
+  "id": "a17-3340",
+  "hvor": "kant sty-bolig-og-planstyrelsen|udsteder|vejl-vindmoeller",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3203",
+  "hvor": "kant sty-geodatastyrelsen|tilsyn|org-praktiserende-landinspektoerer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2329",
+  "hvor": "vejl-at-bygherrens-pligter.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2408",
+  "hvor": "vejl-mst-vejledninger.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Intet sted i den citerede vejledning siger 'vejledende'; belægget er to andre vejledninger fra Miljøstyrelsen, der kalder sig ikke bindende."
+ },
+ {
+  "id": "a17-2420",
+  "hvor": "vejl-naturbeskyttelse-vejledninger.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Siderne siger ikke 'uregelmæssig (ad hoc)'; frekvensen er erstattet af datoerne. Arbejdsnoten om manglende revision 2025-2026 er fjernet."
+ }
+]

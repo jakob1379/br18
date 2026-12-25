@@ -1,0 +1,395 @@
+[
+ {
+  "id": "a17-0009",
+  "hvor": "bek-affaldstilsyn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0010",
+  "hvor": "bek-affaldstilsyn.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0011",
+  "hvor": "bek-affaldstilsyn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3260",
+  "hvor": "kant min-miljoe|udsteder|bek-affaldstilsyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0388",
+  "hvor": "bek-spildevand.tidligere_navne[BEK nr. 866 af 20/06/2025 om spildevandsplanen og spildevandstilladelser m.v. efter miljøbeskyttelseslovens kapitel 3 og 4]",
+  "udfald": "rettet",
+  "begrundelse": "BEK 866 gjaldt til udgangen af 2025: BEK 1446 ophævede den fra 1/1/2026. Perioden sluttede ikke i 2025-11.",
+  "haand": "tidligere navn: periode skal være '2025-07-01 – 2025-12-31 (afløst af BEK 1446 af 27/11/2025)'"
+ },
+ {
+  "id": "a17-0389",
+  "hvor": "bek-spildevand.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner bestemte paragraffer i miljøbeskyttelsesloven og frikommunelovens § 5, ikke kun kapitel 3 og 4. Bemærkningen '(fremgår af titlen)' er fjernet."
+ },
+ {
+  "id": "a17-0390",
+  "hvor": "bek-spildevand.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0391",
+  "hvor": "bek-spildevand.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Den ventede revision støttes kun af et udkast i høring og er udeladt. Rækken manglede BEK 2292/2020, 532/2024 og 866/2025; 1317/2019 blev ikke afløst direkte af 1393/2021."
+ },
+ {
+  "id": "a17-2705",
+  "hvor": "kant bek-spildevand|hjemmel_for|plan-spildevandsplan",
+  "udfald": "rettet",
+  "begrundelse": "Tilslutningsretten og -pligten står i kapitel 5, ikke i kapitel 3, som handler om spildevandsplanen.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1409",
+  "hvor": "lov-kemikalieloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1410",
+  "hvor": "lov-kemikalieloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2837",
+  "hvor": "kant lov-kemikalieloven|hjemmel_for|bek-bekaempelsesmidler",
+  "udfald": "holder",
+  "haand": "status: ophævet 2026-01-01 ved https://www.retsinformation.dk/eli/lta/2025/1516"
+ },
+ {
+  "id": "a17-2838",
+  "hvor": "kant lov-kemikalieloven|hjemmel_for|sty-miljoestyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdstilsynet fører tilsyn med langt mere end én artikel (artikel 14, stk. 6, afsnit IV og V samt asbest og chrom VI), og Søfartsstyrelsen har også tilsyn.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2998",
+  "hvor": "kant lov-kemikalieloven|implementerer_EU|eu-reg-2006-1907",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om valget af relationstype er en arbejdsnote og er fjernet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3137",
+  "hvor": "kant min-miljoe|ressortansvar|lov-kemikalieloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1460",
+  "hvor": "lov-miljoebeskyttelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1461",
+  "hvor": "lov-miljoebeskyttelsesloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1462",
+  "hvor": "lov-miljoebeskyttelsesloven.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2860",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-affaldstilsyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2862",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-bekaempelsesmidler",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2869",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-spildevand",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2872",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|kommune-alle",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2873",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|plan-affaldsplan",
+  "udfald": "rettet",
+  "begrundelse": "Miljøbeskyttelsesloven gælder nu som LBK nr. 842 af 11/09/2026, ikke LBK nr. 1742 af 22/12/2025.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2874",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|plan-spildevandsplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2875",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|reg-affaldsregulativer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2876",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Loven gælder nu som LBK nr. 842/2026, ikke 1742/2025. At Miljøstyrelsen fører tilsyn med hovedparten af bilag 1-virksomhederne, kunne ikke belægges og er udeladt.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3000",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2008-98",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; lovens fodnote belægger gennemførelsen.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3001",
+  "hvor": "kant lov-miljoebeskyttelsesloven|implementerer_EU|eu-dir-2010-75",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3139",
+  "hvor": "kant min-miljoe|ressortansvar|lov-miljoebeskyttelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1483",
+  "hvor": "lov-naturbeskyttelsesloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2885",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-fredningsnaevn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2886",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|naevn-taksationskommissionen",
+  "udfald": "rettet",
+  "begrundelse": "Forretningsordenen og de 4-årige udpegninger står i § 46, stk. 4 og 5, ikke i stk. 1.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2887",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-kystdirektoratet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2888",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3009",
+  "hvor": "kant lov-naturbeskyttelsesloven|implementerer_EU|eu-dir-1992-43",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; fodnoten og lovens kapitel 5 belægger gennemførelsen.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3151",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|lov-naturbeskyttelsesloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1680",
+  "hvor": "min-miljoe.tidligere_navne[Miljø- og Ligestillingsministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1681",
+  "hvor": "min-miljoe.tidligere_navne[Miljø- og Fødevareministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1682",
+  "hvor": "min-miljoe.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1683",
+  "hvor": "min-miljoe.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1684",
+  "hvor": "min-miljoe.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1685",
+  "hvor": "min-miljoe.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1686",
+  "hvor": "min-miljoe.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1687",
+  "hvor": "min-miljoe.licens",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om, at særskilte vilkår ikke er fundet, er en søgenote og er fjernet."
+ },
+ {
+  "id": "a17-1688",
+  "hvor": "min-miljoe.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "§ 19. Betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet."
+   },
+   {
+    "url": "https://mim.dk/",
+    "citat": "Velkommen til Miljøministeriet Naturbevaring, miljøhensyn og grøn omstilling af samfundet er nogle af Miljøministeriets kerneopgaver"
+   },
+   {
+    "url": "https://mim.dk/om-ministeriet/organisering",
+    "citat": "Miljøministeriet består af et departement og Miljøstyrelsen."
+   }
+  ]
+ },
+ {
+  "id": "a17-1781",
+  "hvor": "naevn-fredningsnaevn.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen 'En nyere lovbekendtgørelse er ikke set' er en søgenote og er fjernet."
+ },
+ {
+  "id": "a17-1782",
+  "hvor": "naevn-fredningsnaevn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet sted står, at fredningsafgørelser er bindende; den værdi er sat til ukendt. For dispensationer står det om vilkårene (§ 50, stk. 1, jf. § 66)."
+ },
+ {
+  "id": "a17-1783",
+  "hvor": "naevn-fredningsnaevn.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Intet sted står 'løbende'; frekvensen er rettet til den valgperiode, siderne viser. 'statiske afgørelser' i versionshistorik har intet citat og fjernes; Lemvig kunne ikke hentes.",
+  "haand": "Fjern nøglen versionshistorik på naevn-fredningsnaevn.opdatering"
+ },
+ {
+  "id": "a17-1831",
+  "hvor": "naevn-taksationskommissionen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1832",
+  "hvor": "naevn-taksationskommissionen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Siderne siger 'endelige afgørelse', men ikke at afgørelsen er bindende; værdien er sat til ukendt."
+ },
+ {
+  "id": "a17-3041",
+  "hvor": "kant naevn-taksationskommissionen|klageinstans|naevn-miljoe-og-foedevareklagenaevnet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3153",
+  "hvor": "kant min-natur-og-dyrevelfaerd|ressortansvar|naevn-taksationskommissionen",
+  "udfald": "rettet",
+  "begrundelse": "Teksten byggede på lovguiden, lex.dk og borger.dk og indeholdt søgenoter. Ingen side nævner nævnet under ministeriet; ressortet følger af loven og overførslen af fredede områder.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1978",
+  "hvor": "plan-spildevandsplan.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1979",
+  "hvor": "plan-spildevandsplan.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Den ventede revision støttes kun af et udkast i høring og er udeladt."
+ },
+ {
+  "id": "a17-2632",
+  "hvor": "kant plan-spildevandsplan|henviser_til|lov-miljoevurderingsloven",
+  "udfald": "holder",
+  "begrundelse": "Klagen efter § 48, stk. 3, gælder afgørelsen om ikke at miljøvurdere, og kun retlige spørgsmål."
+ },
+ {
+  "id": "a17-2206",
+  "hvor": "sty-miljoestyrelsen.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Intet sted står, at DMA's tilsynsdata er vejledende; værdien er sat til ukendt."
+ },
+ {
+  "id": "a17-2208",
+  "hvor": "sty-miljoestyrelsen.identifikatorer",
+  "udfald": "delvist",
+  "mangler": "Kystdirektoratets tidligere CVR-nummer 36876115 (årsrapporterne 2014 og 2017) ses ikke",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://kyst.dk/media/1kwp3rm0/aarsrapport2014kd.pdf",
+   "https://kyst.dk/media/fjtaokvf/aarsrapport_2017.pdf",
+   "https://kyst.dk/media/vdndyht5/aarsrapport-2015.pdf",
+   "https://kyst.dk/media/iw3hg0kq/kdiaarsrapport2016.pdf",
+   "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf"
+  ],
+  "begrundelse": "Alle fire årsrapporter fra kyst.dk gav ikke-fundet. Journalformatet og CVR 25798376 er belagt. 'formentlig ikke længere i brug' er en gætnote, der bør fjernes.",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/media/dlwpx0os/2026-37050-afgoerelse.pdf",
+    "citat": "Kystdirektoratet J.nr. 2026 - 37050"
+   },
+   {
+    "url": "https://mst.dk/media/gphdvccz/2026-40739-afgoerelse.pdf",
+    "citat": "Kystdirektoratet J.nr. 2026 - 40739"
+   },
+   {
+    "url": "https://mst.dk/media/dlwpx0os/2026-37050-afgoerelse.pdf",
+    "citat": "Kystdirektoratet • Højbovej 1 • 7620 Lemvig • Tlf. 99 63 63 63 CVR 25798376"
+   },
+   {
+    "url": "https://mst.dk/media/1qopva3s/miljoestyrelsens-aarsrapport-2025.pdf",
+    "citat": "Som følge af ressortændringer i medfør af den kgl. resolution af 29. august 2024 omfatter Miljøstyrelsens opgaveportefølje også Kystdirektoratets myndighedsopgaver på kyst- og søterritorieområdet."
+   }
+  ]
+ },
+ {
+  "id": "a17-2209",
+  "hvor": "sty-miljoestyrelsen.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://mim.dk/om-ministeriet/organisering",
+    "citat": "Miljøministeriet består af et departement og Miljøstyrelsen."
+   },
+   {
+    "url": "https://mst.dk/om-miljoestyrelsen/saadan-er-vi-organiseret/organisationsdiagram",
+    "citat": "Organisationsdiagram for Miljøstyrelsen gældende pr. 1. december 2026."
+   }
+  ]
+ },
+ {
+  "id": "a17-3144",
+  "hvor": "kant min-miljoe|ressortansvar|sty-miljoestyrelsen",
+  "udfald": "rettet",
+  "begrundelse": "Organisationsdiagrammet gælder nu pr. 1/12/2026, ikke pr. 28/10/2026.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3204",
+  "hvor": "kant sty-miljoestyrelsen|tilsyn|eu-reg-2006-1907",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen 'faglig viden' er en arbejdsnote; tilsynet står i BEK 985/2019 § 2.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3358",
+  "hvor": "kant sty-miljoestyrelsen|udsteder|kilde-dma",
+  "udfald": "holder"
+ }
+]

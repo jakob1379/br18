@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 207 · kanter: 460
+Noder: 207 · kanter: 459
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,7 @@ flowchart LR
     bek_jordflytning["Bekendtgørelse om anmeldelse og dokumentation i forbindelse med flytning af jord (jordflytningsbekendtgørelsen)"]:::retsakt
     bek_restprodukter["Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald (restproduktbekendtgørelsen)"]:::retsakt
     bek_badevand["Bekendtgørelse om badevand og badeområder (badevandsbekendtgørelsen, BEK nr. 917 af 2016)"]:::retsakt
-    bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 952 af 2025)"]:::retsakt
+    bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 1516 af 02/12/2025)"]:::retsakt
     bek_beskikkelse_landinspektoer["Bekendtgørelse om beskikkelse som landinspektør, om anmeldelsespligt ved midlertidig udførelse af tjenesteydelser og om landinspektørers oplysningspligter"]:::retsakt
     bek_betaling_ankenaevnet_energi["Bekendtgørelse om betaling for Ankenævnet på Energiområdet (BEK nr. 278 af 25/02/2021)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
@@ -172,7 +172,7 @@ flowchart LR
     vejl_stoej_virksomheder_1984["Ekstern støj fra virksomheder (Miljøstyrelsens vejledning nr. 5/1984)"]:::retsakt
     tf_energinet_forskrifter["Energinets tekniske forskrifter og markedsforskrifter (el og gas)"]:::retsakt
     vejl_ens_energivejledninger["Energistyrelsens vejledninger og fortolkningsbidrag (energimærkning, varmeforsyning, VE, energieffektivitet)"]:::retsakt
-    vejl_forsyningstilsynet_vejledninger["Forsyningstilsynets vejledninger og udmeldinger (fx REMIT-vejledning om balanceansvarlige aktører april 2026, årlige prisloftudmeldinger for affalds- og overskudsvarme)"]:::retsakt
+    vejl_forsyningstilsynet_vejledninger["Forsyningstilsynets vejledninger og udmeldinger (fx REMIT-vejledning om balanceansvarlige aktører april 2026, årlige prisloftudmeldinger for affaldsvarme)"]:::retsakt
     lov_forvaltningsloven["Forvaltningsloven"]:::retsakt
     bek_habitat["Habitatbekendtgørelsen (bekendtgørelse om udpegning og administration af internationale naturbeskyttelsesområder samt beskyttelse af visse arter)"]:::retsakt
     vejl_habitatvejledning["Habitatvejledningen (VEJ nr. 9925 af 11/11/2020)"]:::retsakt
@@ -425,7 +425,6 @@ flowchart LR
     sty_energistyrelsen -->|udsteder| bek_haandbog_energikonsulenter
     sty_energistyrelsen -->|udsteder| bek_indtaegtsrammer_el
     sty_energistyrelsen -->|udsteder| bek_projektbekendtgoerelsen
-    sty_energistyrelsen -->|udsteder| bek_systemansvar
     sty_energistyrelsen -->|udsteder| kilde_emo
     sty_energistyrelsen -->|udsteder| kilde_ens_dk
     sty_energistyrelsen -.->|udsteder| plan_national_bygningsrenoveringsplan
@@ -450,7 +449,6 @@ flowchart LR
     bek_systemansvar -->|implementerer_EU| eu_dir_2023_1791
     lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_30
     lov_ecodesignloven -->|implementerer_EU| eu_dir_2014_53
-    lov_effektiv_energianvendelse -->|implementerer_EU| eu_dir_2012_27
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_1992_43
     lov_elforsyningsloven -->|implementerer_EU| eu_dir_2023_1791
     lov_energimaerkningsloven -->|implementerer_EU| eu_dir_2005_36
@@ -655,6 +653,7 @@ flowchart LR
     bek_ens_opgaver -->|hjemmel_for| bek_gas_intern_overvaagning
     min_klima_energi_og_forsyning -.->|ressortansvar| bek_bbr_finansiering_kombit
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
+    sty_energistyrelsen -->|udsteder| bek_affaldsvarmeprisloft
     bek_miljoeaktiviteter -->|hjemmel_for| reg_forskrifter_bygge_anlaeg
     bek_miljoetilsyn -->|hjemmel_for| kilde_dma
     bek_spildevand -->|hjemmel_for| plan_spildevandsplan

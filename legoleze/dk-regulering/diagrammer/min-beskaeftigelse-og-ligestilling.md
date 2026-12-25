@@ -190,7 +190,7 @@ flowchart LR
     vejl_boligstoette_satser["Satsvejledning for 2026 med bl.a. boligstøtte (VEJ nr. 9336 af 24/03/2026)"]:::retsakt
     vejl_klage_over_a_kassernes_afgoerelser["Vejledning om klage over a-kassernes afgørelser"]:::retsakt
     min_beskaeftigelse_og_ligestilling -->|delegation| sty_arbejdstilsynet
-    bek_eksplosionsfarlige_omraader -->|henviser_til| bek_eksplosiv_atmosfaere
+    bek_eksplosionsfarlige_omraader -.->|henviser_til| bek_eksplosiv_atmosfaere
     bek_skiftende_arbejdssteder -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| bek_bygge_og_anlaeg
     bv_bfa_branchevejledninger -->|henviser_til| kilde_at_dk

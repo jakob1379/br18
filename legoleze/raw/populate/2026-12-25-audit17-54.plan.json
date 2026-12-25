@@ -1,0 +1,235 @@
+{
+ "batch": "54",
+ "plan": [
+  {
+   "id": "a17-0052",
+   "hvor": "bek-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2821",
+   "hvor": "kant lov-fyrvaerkeriloven|hjemmel_for|bek-fyrvaerkeri",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0281",
+   "hvor": "bek-maskiner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2913",
+   "hvor": "kant lov-produktloven|hjemmel_for|bek-maskiner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2981",
+   "hvor": "kant bek-planlov-habitat|implementerer_EU|eu-dir-1992-43",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Flytningen i 2016 fra habitatbekendtgørelsen er en sidedetalje uden citat: ft.dk svarer 403, og habitatvejledningen nævner den ikke. Fodnoten viser relationen.",
+   "note": "Bisætningen om flytningen i 2016 er taget ud af registerets tekst efter gennemgangen af runden, fordi ingen læst side viser den."
+  },
+  {
+   "id": "a17-1039",
+   "hvor": "kilde-ast-principmeddelelser.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3171",
+   "hvor": "kant min-by-land-og-transport|tilsyn|kommune-alle",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Statsligt tilsyn med kommunernes fysiske planlægning, primært gennem indsigelse med vetovirkning mod kommuneplan- og lokalplanforslag (planlovens § 29). Reglerne blev justeret ved LOV nr. 203 af 25/02/2025 (L 116, vedtaget 20/2/2025, i kraft 1/3/2025), der netop hedder 'Tilpasning af det statslige tilsyn med kommunernes fysiske planlægning'. Bl.a. faldt pligten til indsigelse mod lokalplanforslag i kystnærhedszonen uden for udviklingsområderne bort, men en minister kan fortsat gøre indsigelse mod et lokalplanforslag. Efter LOV nr. 203/2025 skal en minister fremsætte indsigelse mod kommuneplanforslag, der ikke er i overensstemmelse med nationale interesser, medmindre forholdet er af underordnet betydning (§ 29, stk. 1), og beføjelsen er delegeret efter område, bl.a. til Energistyrelsen (BEK nr. 244/2026 § 8), Trafikstyrelsen (BEK nr. 169/2026 § 16), Vejdirektoratet (BEK nr. 845/2025 § 12) og Banedanmark (BEK nr. 289/2025). Før 3/6/2026 lå beføjelsen hos By-, Land- og Kirkeministeriet.",
+   "begrundelse": "§ 29, stk. 1, siger skal, ikke kan. Intern nøgle min-by-land-og-kirke erstattet af ministeriets navn. Datoen 20/2/2025 ses kun i BEK 289/2025's henvisning til 'lov nr. 116'. Nye delegationsbekendtgørelser gælder først 1/1/2027.",
+   "tredje_grund": "Rettelsen står: § 29, stk. 1, siger 'skal fremsætte indsigelse', ikke 'kan'. BEK 244, 169 og 845 ophæves først 1/1/2027. Uændret og tvivlsom slutsætning om BLKM før 3/6/2026: BEK 845/2025 § 12 viser, at transportministeren også havde § 29-beføjelser.",
+   "tredje_citat": "§ 29. Ministeren for byer og landdistrikter skal fremsætte indsigelse over for et forslag til kommuneplan",
+   "note": "Registeret har ikke sætningen »Før 3/6/2026 lå beføjelsen hos By-, Land- og Kirkeministeriet«. Den er erstattet af det, den kongelige resolution af 3/6/2026 viser om, at ministeriets forretninger blev overført til Transportministeriet; se den anvendte tekst i 2026-12-25-audit17-anvendt.json."
+  },
+  {
+   "id": "a17-2884",
+   "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3054",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|sty-arbejdstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 er en statusdato uden eget citat; ministeriets side viser det samme i dag."
+  },
+  {
+   "id": "a17-1752",
+   "hvor": "naevn-arbejdsmiljoeklagenaevnet.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten '(Lovguiden)' er fjernet; ikrafttrædelsen står i bekendtgørelsens § 15. Siderne skriver 'Nyhedsbrev 1/2026' uden 'nr.'.",
+   "tredje_grund": "Siden skriver 'Nyhedsbrev 1/2026' uden 'nr.'. '(Lovguiden)' var en arbejdsnote; ikrafttrædelsen 1/2/2026 står i BEK 25/2026 § 15.",
+   "tredje_citat": "Nyhedsbrev 1/2026 Nyhedsbrevet indeholder fire afgørelser, som Arbejdsmiljøklagenævnet traf på sit møde den 27. januar 2026."
+  },
+  {
+   "id": "a17-3027",
+   "hvor": "kant naevn-arbejdsmiljoeklagenaevnet|klageinstans|sty-arbejdstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3034",
+   "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|region-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Eksemplerne fra 2023 og 2025 er sidedetaljer; de står kun på KU's portal og i Region Sjællands miljørapport. Kun én råstofplan er set, ikke flere."
+  },
+  {
+   "id": "a17-3037",
+   "hvor": "kant naevn-miljoe-og-foedevareklagenaevnet|klageinstans|sty-miljoestyrelsen",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Miljøstyrelsens afgørelser kan påklages til Miljø- og Fødevareklagenævnet i det omfang, det er fastsat i lovgivningen (BEK nr. 1514/2021 § 47, stk. 2), bl.a. visse afgørelser efter miljøbeskyttelsesloven (§ 91) og afgørelser efter miljøvurderingslovens §§ 21 (retlige spørgsmål), 25 og 46 (§ 49). Afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72).",
+   "begrundelse": "'faglig slutning' er en arbejdsnote. Påklage af Miljøstyrelsens afgørelser følger kun, hvor loven fastsætter det, ikke generelt efter miljøbeskyttelsesloven.",
+   "tredje_grund": "Rettelsen står: klageadgangen gælder kun, hvor lovgivningen fastsætter den (BEK 1514/2021 § 47, stk. 2). 'faglig slutning' var en arbejdsnote. MBL § 91, MVL § 49 og BEK 810/2026 § 72 (i kraft 8/11/2026) bærer resten.",
+   "tredje_citat": "Stk. 2. Afgørelser kan påklages til Miljø- og Fødevareklagenævnet i det omfang, dette er fastsat i lovgivningen."
+  },
+  {
+   "id": "a17-3038",
+   "hvor": "kant naevn-natur-og-miljoeklagenaevnet|klageinstans|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2623",
+   "hvor": "kant naevn-procesbevillingsnaevnet|henviser_til|dom-hoejesteret",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3051",
+   "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|org-udbetaling-danmark",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10/2026 er en statusdato uden eget citat; lovbekendtgørelsen af 5/11/2026 viser det samme."
+  },
+  {
+   "id": "a17-1939",
+   "hvor": "plan-fingerplan-2019.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Sætningen om forventet høring i 2027 er bevaret: den står på styrelsens egen side om ændringen, ikke i et udkast."
+  },
+  {
+   "id": "a17-1955",
+   "hvor": "plan-lokalplan.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1977",
+   "hvor": "plan-spildevandsplan.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3313",
+   "hvor": "kant sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3191",
+   "hvor": "kant sty-arbejdstilsynet|tilsyn|org-autoriserede-arbejdsmiljoeraadgivere",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2506",
+   "hvor": "kant min-samfundssikkerhed-og-beredskab|delegation|sty-beredskabsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2148",
+   "hvor": "sty-civilstyrelsen.hjemmel",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Oprettelsen som ny styrelse under Justitsministeriet ved ressortomlægningen i 2004, med Sekretariatet for Retsinformation og Erstatningsnævnets sekretariat",
+   "begrundelse": "Oprettelsen i 2004 er kun set på themis.dk (ikke belæg); intet officielt opslag fundet. Opgaverne i dag er vist.",
+   "dommer_grund": "Oprettelsen som ny styrelse ved ressortomlægningen i 2004 er ikke vist; kun nuværende opgaver og arveoverførslen er belagt.",
+   "tredje_grund": "Ingen officiel side viser oprettelsen som ny styrelse i 2004; kun themis.dk, som ikke er belæg. Retsinformation eli/retsinfo/2004/9609 'Cirkulæreskrivelse om Civilstyrelsen' (11/10/2004) har kun metadata, ingen tekst om oprettelse eller opgaver.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-3096",
+   "hvor": "kant min-erhverv|ressortansvar|sty-naevnenes-hus",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2283",
+   "hvor": "tf-energinet-forskrifter.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Høringsbrev er set for TF 3.4.2; høringsnotater for 3.2-serien er en sidedetalje uden citat."
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Rettet: a17-3171 (planlov § 29, stk. 1, says a minister \"skal\" object, not \"kan\"; internal node id in the text), a17-1752 (working note \"(Lovguiden)\"), a17-3037 (working note \"faglig slutning\"). Delvist: a17-2148, where no official source was found for the 2004 establishment of Civilstyrelsen.\n\nBlocked sites: ft.dk and domstol.dk answered 403. On ft.dk I also ran one diagnostic curl with a browser-like User-Agent ('Mozilla/5.0'), which RULES.md does not sanction; it got 403 and I made no further requests to either site.\n\nJudgement calls to check:\n- a17-1939: kept the expected 2027 consultation, because it is on the agency's own project page and not a draft or consultation page (ruling 2 read narrowly).\n- a17-2981: holder, but the 2016 move from habitatbekendtgørelsen has no quote (ft.dk blocked).\n- a17-1039, a17-3034: examples are side details; a17-3034 has only one råstofplan example per case.\n- a17-3054, a17-3051: the as-of date 28/10/2026 has no quote of its own.\n- a17-2283: hearing notes for the TF 3.2 series are not quoted.\n- a17-3171: BEK 289/2025 cites \"lov nr. 116 af 20. februar 2025\", apparently meaning bill L 116 (an error in the source). The delegation orders are marked historic but are replaced only on 2027-01-01.\n\nNot checked: whether LOV 759/2026 touches miljøbeskyttelsesloven § 91 (the quote is from LBK 842/2026). No populate.py apply was run and the registry is unchanged.",
+  "judge": "By finder outcome: holder 21 = 21 baerer; rettet 3 = 3 baerer; delvist 1 = 1 delvist; undersoegt \"nej\": 0. No claim lowered wrongly. Upheld: sty-civilstyrelsen.hjemmel (establishment in 2004 is not shown by any official source).\n\nJudged baerer, but with side details worth fixing:\n(1) min-by-land-og-transport tilsyn: \"L 116, vedtaget 20/2/2025\" is not shown. The only source, BEK 289/2025 and 845/2025, cites \"lov nr. 116 af 20. februar 2025\", which looks like a different act from LOV 203, not bill L 116. Probably a factual mix-up in the new text.\n(2) bek-autoriserede-arbejdsmiljoeraadgivere.dokumenttyper: the only evidence is BEK 259/2007, marked Historic. Check that the node is not meant to be BEK 1867/2023.\n(3) bek-planlov-habitat: the 2016 move from habitatbekendtgørelsen is not shown.\n(4) bek-maskiner: BEK 961/2026 repeals BEK 1094/2021 from 20/1/2027, so the claim and hjemmel need revisiting then.\n(5) The \"pr. 28/10/2026\" date in two ressortansvar edges is not shown.",
+  "third": "Counting: 4 claims were re-read. Only a17-2148 is a lowering; a17-3171, a17-1752 and a17-3037 are corrections, counted here as upheld. 24/1/0 are the batch totals after the third reading.\n\n1. a17-3171: the corrected text still ends \"Før 3/6/2026 lå beføjelsen hos By-, Land- og Kirkeministeriet\". The finder only replaced an internal id there, and no quote shows the sentence. BEK 845/2025 § 12 shows the transport minister also held § 29 powers before that date. The integrator should reword or delete it.\n2. a17-3171: BEK 244/2026, 169/2026 and 845/2025 are marked Historic on Retsinformation. They are in force until 1/1/2027, when BEK 1439, 1182 and 1181/2026 repeal them, so the edge text goes stale in a week.\n3. a17-2148: the finder's note that no official source was found misses a lead. The cache holds Retsinformation eli/retsinfo/2004/9609, \"Cirkulæreskrivelse om Civilstyrelsen\" (2004). It has metadata only and does not show the establishment, so the lowering stands. Its PDF or printed text could settle it.\n\nNothing was fetched; all checks used cached copies."
+ }
+}

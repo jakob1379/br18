@@ -1,0 +1,563 @@
+{
+ "batch": "16",
+ "plan": [
+  {
+   "id": "a17-0001",
+   "hvor": "bek-administration-private-udlejningsejendomme.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0002",
+   "hvor": "bek-administration-private-udlejningsejendomme.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0003",
+   "hvor": "bek-administration-private-udlejningsejendomme.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2771",
+   "hvor": "kant lov-boligforholdsloven|hjemmel_for|bek-administration-private-udlejningsejendomme",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3055",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-administration-private-udlejningsejendomme",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen indeholdt en intern bemærkning om registrets egen oversigt.",
+   "tredje_grund": "Kun rettelsen står: sætningen om \"registerets egen oversigt\" er en intern arbejdsbemærkning, som ingen officiel side kan bære. Resten af kanten er uændret og står i BEK 514/2026 § 11.",
+   "tredje_citat": "fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+  },
+  {
+   "id": "a17-3253",
+   "hvor": "kant min-indenrigs-og-bolig|udsteder|bek-administration-private-udlejningsejendomme",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Startdatoen 21/1/2021 for ministeriet ses ikke på de åbnede sider; udsteder og nedlæggelsen 15/12/2022 ses."
+  },
+  {
+   "id": "a17-1028",
+   "hvor": "fond-grundejernes-investeringsfond.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lovens § 25 siger, at GI forestår administrationen (pligt), ikke at GI kan overtage den. En intern bemærkning om en uofficiel kilde er fjernet.",
+   "tredje_grund": "Loven § 25, stk. 2, viser en pligt (\"forestår\"), ikke en adgang (\"kan GI overtage\"). Det eneste \"kan\" i stk. 2 er adgangen til at overlade administrationen til en anden. Bemærkningen om Lovguiden er en arbejdsnote.",
+   "tredje_citat": "For ejerens regning forestår Grundejernes Investeringsfond herefter administrationen af de af dommen omfattede ejendomme i den af dommen omfattede periode."
+  },
+  {
+   "id": "a17-1029",
+   "hvor": "fond-grundejernes-investeringsfond.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Intet sted står, at vedtægterne er bindende. Lånevilkår med ministergodkendelse står i § 68, stk. 2 (bevaringsværdige ejendomme), ikke i § 71. § 25 er en pligt til at administrere.",
+   "tredje_grund": "Lånevilkår med ministergodkendelse står i § 68, stk. 2 (bevaringsværdige ejendomme); § 71 handler om tilskud. § 25 er en pligt, ikke \"kan overtage\". Hverken vedtægterne eller § 63 siger, at vedtægterne er bindende (PDF'ens \"juridisk bindende\" gælder Penneo-underskrifterne).",
+   "tredje_citat": "Vilkårene for lån til ejendomme, som er omfattet af stk. 1, fastsættes af fondens bestyrelse og godkendes af indenrigs- og boligministeren."
+  },
+  {
+   "id": "a17-1030",
+   "hvor": "fond-grundejernes-investeringsfond.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1031",
+   "hvor": "fond-grundejernes-investeringsfond.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Årsrapporterne og Bedre Boliger har HTML-sider, men selve udgaverne er PDF-filer. En intern bemærkning om API og RSS er fjernet.",
+   "tredje_grund": "HTML-siden for årsrapporten og for Bedre Boliger har kun en kort omtale og et link til selve udgaven som PDF (/media/5mhfimlt/...aarsrapport...pdf, /media/elofm5gk/gi-nyhedsblad-4-2026-wcagii.pdf). \"Som HTML\" holder ikke for udgaverne; \"API og RSS er ikke set\" er en arbejdsnote.",
+   "tredje_citat": "Læs publikationen GI's årsberetning giver indblik i de vigtigste tal og begivenheder fra GI's verden i året 2024."
+  },
+  {
+   "id": "a17-1032",
+   "hvor": "fond-grundejernes-investeringsfond.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3065",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-grundejernes-investeringsfond",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ingen side nævner GI og ministeriet sammen: ansvaret følger af privat udlejning og lov om boligforhold. Datoen 28/10/2026 i beskrivelsen ses ikke."
+  },
+  {
+   "id": "a17-1265",
+   "hvor": "lov-andelsboligloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1267",
+   "hvor": "lov-andelsboligloven.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at loven genbekendtgøres sjældent. Udskriftsdatoen var en arbejdsbemærkning.",
+   "tredje_grund": "Ingen side siger, at loven \"genbekendtgøres sjældent\". Siden viser LBK 1281 af 28/08/2020 og senere ændringslove 2022, 2024 og 2025. \"Udskrift 12/1/2026\" er en arbejdsnote.",
+   "tredje_citat": "Bekendtgørelse af lov om andelsboligforeninger og andre boligfællesskaber 2020 2020-08-28"
+  },
+  {
+   "id": "a17-3070",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-andelsboligloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Citatet i beskrivelsen var ikke ordret: bekendtgørelsen siger 'sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber' og 'studie- og ungdomsboliger'.",
+   "tredje_grund": "Den gamle tekst sætter \"sager vedrørende andelsboligforeninger\" i citationstegn; bekendtgørelsen siger \"sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber\" og \"studie- og ungdomsboliger\".",
+   "tredje_citat": "studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse, sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+  },
+  {
+   "id": "a17-1531",
+   "hvor": "lov-retssikkerhedsloven-social.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3167",
+   "hvor": "kant min-social|ressortansvar|lov-retssikkerhedsloven-social",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1622",
+   "hvor": "min-finans.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1623",
+   "hvor": "min-finans.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Finanslovforslag og lovforslag var mærket bindende; kun vedtagne love er det. Typerne er delt.",
+   "tredje_grund": "Finanslovforslag og lovforslag var mærket bindende. Ingen side siger det; et forslag fremsættes for Folketinget og er ikke vedtaget lov. Kun lov/finanslov er bindende efter typen.",
+   "tredje_citat": "Samtidig skal forslaget til finanslov for det kommende finansår fremsættes for Folketinget senest fire måneder før finansårets begyndelse."
+  },
+  {
+   "id": "a17-1624",
+   "hvor": "min-finans.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1625",
+   "hvor": "min-finans.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "fm.dk tilbyder også RSS, som manglede.",
+   "tredje_grund": "fm.dk tilbyder RSS (siden linker til /nyheder/nyhedsarkiv/?rss=true); den gamle værdiliste manglede det.",
+   "tredje_citat": "Statens It DREAM Twitter LinkedIn RSS"
+  },
+  {
+   "id": "a17-1626",
+   "hvor": "min-finans.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1627",
+   "hvor": "min-finans.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt arbejdsbemærkninger og en ikke undersøgt påstand om ophavsretten til øvrigt indhold på fm.dk, som er fjernet.",
+   "tredje_grund": "§ 9 bærer kun aktstykkerne. Ingen af de hentede fm.dk-sider har vilkår om ophavsret til øvrigt indhold, og den gamle tekst siger selv \"ikke undersøgt\".",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1628",
+   "hvor": "min-finans.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side angiver en hyppighed; teksten byggede på en arbejdsbemærkning. Erstattet af de datoer, siderne viser.",
+   "tredje_grund": "Ingen side siger \"løbende\" eller \"flere gange om måneden\" om fm.dk (ordet \"løbende\" på lovarbejde-siden gælder betænkningssamlingen), og \"senest set okt. 2026\" er forældet.",
+   "tredje_citat": "Ny analyse af mindreudgifter Publiceret 18.12.2026"
+  },
+  {
+   "id": "a17-1629",
+   "hvor": "min-finans.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1638",
+   "hvor": "min-forsvar.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1639",
+   "hvor": "min-forsvar.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Lovforslag og folketingsmateriale var mærket bindende sammen med love. Typerne er delt.",
+   "tredje_grund": "Lovforslag og folketingsmateriale var mærket bindende sammen med love. Siden nævner dem, men siger ikke, at forslag eller materiale er bindende.",
+   "tredje_citat": "Her kan du se links til Forsvarsministeriets love, bekendtgørelser og lovforslag"
+  },
+  {
+   "id": "a17-1640",
+   "hvor": "min-forsvar.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1641",
+   "hvor": "min-forsvar.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Nyeste organisationsdiagram er pr. august 2026, ikke 01-26, og fmn.dk tilbyder også RSS.",
+   "tredje_grund": "Siden viser et nyere diagram end \"01-26\", og fmn.dk har et RSS-feed (/da/servicemappe/rss-feed/), som manglede.",
+   "tredje_citat": "Organisationsdiagram pr. 20. august 2026"
+  },
+  {
+   "id": "a17-1642",
+   "hvor": "min-forsvar.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Kun én årsrapport (2023) er set med afvigende EAN."
+  },
+  {
+   "id": "a17-1643",
+   "hvor": "min-forsvar.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten indeholdt arbejdsbemærkninger og en ikke undersøgt påstand om ophavsretten til øvrigt indhold på fmn.dk, som er fjernet.",
+   "tredje_grund": "§ 9 bærer kun aktstykkerne. Ingen af de hentede fmn.dk-sider har vilkår om ophavsret til øvrigt indhold, og den gamle tekst siger selv \"ikke undersøgt\".",
+   "tredje_citat": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+  },
+  {
+   "id": "a17-1644",
+   "hvor": "min-forsvar.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side angiver en hyppighed. Erstattet af de datoer, nyhedsfeedet viser.",
+   "tredje_grund": "Ingen side angiver en hyppighed (\"løbende\", \"flere gange om måneden\"); feedet viser kun datoer.",
+   "tredje_citat": "Fri, 18 Dec 2026 11:05:00 +0100"
+  },
+  {
+   "id": "a17-1645",
+   "hvor": "min-forsvar.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1700",
+   "hvor": "min-oekonomi-og-indenrigs.tidligere_navne[Økonomiministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1701",
+   "hvor": "min-oekonomi-og-indenrigs.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1702",
+   "hvor": "min-oekonomi-og-indenrigs.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1714",
+   "hvor": "min-social.tidligere_navne[Social- og Boligministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1715",
+   "hvor": "min-social.tidligere_navne[Social-, Bolig- og Ældreministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1716",
+   "hvor": "min-social.tidligere_navne[Social- og Ældreministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1717",
+   "hvor": "min-social.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1718",
+   "hvor": "min-social.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1719",
+   "hvor": "min-social.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1720",
+   "hvor": "min-social.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "PDF manglede (organisationsdiagrammet), og en engelsk version findes ikke på english.sm.dk (404). Arbejdsbemærkninger er fjernet.",
+   "tredje_grund": "PDF manglede. Ingen hentet sm.dk-side linker til en engelsk version eller english.sm.dk; finderens 404 kan ikke efterprøves fra cachen. Resten af den gamle note er arbejdsbemærkninger.",
+   "tredje_citat": "Organisationsdiagram UA Download organisationsdiagram"
+  },
+  {
+   "id": "a17-1721",
+   "hvor": "min-social.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ministeriets egne sider angiver i dag Vester Voldgade 123, 1552 København V, ikke Holmens Kanal 22.",
+   "tredje_grund": "Alle hentede Socialministeriet-sider med CVR-nummeret viser Vester Voldgade 123. Holmens Kanal 22 findes i cachen på bl.a. Social- og Boligstyrelsens sider (bolig- og byggeriområdet), ikke som ministeriets adresse.",
+   "tredje_citat": "Vester Voldgade 123 1552 København V CVR:33962452"
+  },
+  {
+   "id": "a17-1723",
+   "hvor": "min-social.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side angiver en hyppighed. Erstattet af de datoer, nyhedssiden viser.",
+   "tredje_grund": "Ingen side angiver en hyppighed, og \"senest set sep. 2026\" er forældet: nyhedssiden har datoer til 17.12.2026.",
+   "tredje_citat": "Publiceret 17.12.2026"
+  },
+  {
+   "id": "a17-1724",
+   "hvor": "min-social.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1725",
+   "hvor": "min-statsministeriet.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1726",
+   "hvor": "min-statsministeriet.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1727",
+   "hvor": "min-statsministeriet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1728",
+   "hvor": "min-statsministeriet.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "PDF manglede (den kongelige resolution ligger som PDF på stm.dk). Arbejdsbemærkningen om API og RSS er fjernet.",
+   "tredje_grund": "Resolutionen ligger som PDF på stm.dk, så værdilisten manglede PDF. \"Ingen API eller RSS er set\" er en arbejdsnote.",
+   "tredje_citat": "Statsministeriets forestilling om udnævnelse af et nyt ministerium"
+  },
+  {
+   "id": "a17-1729",
+   "hvor": "min-statsministeriet.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1730",
+   "hvor": "min-statsministeriet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1731",
+   "hvor": "min-sundhed-og-kirke.tidligere_navne[Indenrigs- og Sundhedsministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1732",
+   "hvor": "min-sundhed-og-kirke.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Folkekirken og trossamfund blev overført til Indenrigs- og Sundhedsministeriet, som skiftede navn, og det nedlagte ministerium hed By-, Land- og Kirkeministeriet, ikke By- og Kirkeministeriet.",
+   "tredje_grund": "Overførslen gik til Indenrigs- og Sundhedsministeriet (§ 8: omdøbt til Sundheds- og Kirkeministeriet), ikke \"til sundhedsministeren\", og der er intet afsnit om nedlæggelse af et \"By- og Kirkeministerium\". Den kgl. resolution siger det samme.",
+   "tredje_citat": "By-, Land- og Kirkeministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Transportministeriet, dog således at ressortansvaret for sager vedrørende folkekirken og sager vedrørende trossamfund uden for folkekirken overføres til Indenrigs- og Sundhedsministeriet."
+  },
+  {
+   "id": "a17-1733",
+   "hvor": "min-sundhed-og-kirke.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1739",
+   "hvor": "min-undervisning.tidligere_navne[Børne- og Undervisningsministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1740",
+   "hvor": "min-undervisning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1741",
+   "hvor": "min-undervisning.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "L 7 er siden vedtaget, hvilket manglede. En arbejdsbemærkning om ufuldstændighed er fjernet.",
+   "tredje_grund": "Siden viser, at L 7 er vedtaget, hvilket den gamle note ikke sagde. \"Listen er ikke udtømmende, og bekendtgørelser er ikke efterprøvet\" er en arbejdsbemærkning.",
+   "tredje_citat": "Forslaget er vedtaget. For stemte 95"
+  },
+  {
+   "id": "a17-1742",
+   "hvor": "min-undervisning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1743",
+   "hvor": "min-undervisning.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1744",
+   "hvor": "min-undervisning.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Claims waiting for Retsinformation: 0. WebSearch calls: 5. Nothing was committed and the registry was not touched.\n\nLeast sure:\n- a17-3065 (holder): no page names both GI and the ministry. The link runs through BEK 514 § 11, lov om boligforhold § 63 and the ministry's page. The date 28/10/2026 in the description is not shown anywhere.\n- a17-1726 (holder): that a royal resolution is binding rests on Grundloven § 14 and the preamble of BEK 514, not on an explicit word.\n- a17-1029 (rettet): vedtægter lowered from bindende to ukendt.\n- a17-1721 (rettet): the address is now Vester Voldgade 123, from the current sm.dk footer.\n- a17-1642 (holder): the remark about differing EAN numbers was seen in only one annual report.\n\nFor the orchestrator:\n1. Blocked sites (403): ft.dk (use https://regeringen.dk/grundloven/ for Grundloven), folketingstidende.dk (the Retsinformation LSF covered L 7), admin.sm.dk. The tool counts admin.sm.dk as the same site as sm.dk; I still fetched the public www.sm.dk pages afterwards. Rule on whether that is allowed.\n2. Dead or unreadable cited addresses: several sm.dk news articles, english.sm.dk, the fmn.dk 01-26 org chart and tax.dk (404); ism.dk (400); planinfo.erhvervsstyrelsen.dk (TLS error).\n3. The Retsinformation ELI copy lacks the header and signature lines that the api/pdf copy has, so quotes from a cached api/pdf do not transfer to the ELI address.\n4. Update-frequency quotes from news lists and the fmn.dk RSS feed (fm.dk, sm.dk, fmn.dk) will roll off the pages, so a later re-fetch will report them unfound.\n5. Set one convention for combined types such as \"lovforslag/lov\" marked bindende. I split them into a binding law and a proposal marked ukendt (a17-1623, a17-1639); other batches need the same.\n6. Edges a17-3055 and a17-3070 need \"haand: beskrivelse\" applied by a person.\n7. L 7 (a17-1741) has been adopted. The findings note says so, but I did not check what the adopted law means for Danmarks Evalueringsinstitut elsewhere in the registry.\n8. The findings \"noter\" field records that the finance minister is on parental leave 19/12/2026 to 15/01/2027, taken from the fm.dk news list; no claim depends on it.",
+  "judge": "By finder outcome: holder 41 baerer, rettet 20 baerer. No lowerings, so no undersoegt \"nej\" and nothing to uphold or restore. No unnecessary corrections.\n\nNo serious problems. Weakest points, all passed, for anyone re-checking:\n- GI ressortansvar: no source names GI under Børne-, Ældre- og Boligministeriet. It rests on the transfer of private rental \"with associated institutions\" plus boligforholdsloven. The as-of date 28/10/2026 is shown nowhere.\n- Statsministeriet dokumenttyper: \"kongelig resolution = bindende\" rests on Grundloven § 14 and BEK 514's wording, not on an express statement.\n- versionshistorik \"ikke relevant (ingen versionshistorik)\" (Finans, Forsvar, Social) is an unsupported absence, treated as a side clause.\n- fm.dk RSS is shown only as a footer link; that it carries news is not shown.\n\nThe finder's noter field says the finance minister is on parental leave 19/12/2026 to 15/01/2027. The identifikatorer claim for min-finans does not mention it and is not contradicted.\n\nRead only JUDGE.md, the findings and the review file; nothing fetched.",
+  "third": "No claim in batch 16 was lowered: the finder has 41 holder and 20 rettet, the judge has 61 baerer. The 20 \"upheld\" are all corrections (rettet), not lowered marks. The baerer/delvist/baerer_ikke counts are the judge's verdicts.\n\nJudgement call, a17-1029: \"vedtægter: bindende\" changed to \"ukendt\" stands because no text says the statutes are binding. They do contain \"skal\" rules (for example that all the fund's tasks must comply with §§ 2 and 3), so a more lenient reader could restore it.\n\nNot verifiable, a17-1720: the finder's 404 on english.sm.dk has no cached copy. The change stands only because no cached sm.dk page links to an English version; I fetched nothing.\n\nScope: I checked whether each old value holds. I did not judge every part of the new values again."
+ }
+}

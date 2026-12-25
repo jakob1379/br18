@@ -1,0 +1,387 @@
+[
+ {
+  "id": "a17-0084",
+  "hvor": "bek-brugerbetaling-miljoe.tidligere_navne[BEK nr. 1519 af 2021 om brugerbetaling (tidligere version)]",
+  "udfald": "holder",
+  "begrundelse": "1519/2021 gælder fortsat for arbejde udført før 1/1/2026 (§ 12, stk. 2)."
+ },
+ {
+  "id": "a17-0085",
+  "hvor": "bek-brugerbetaling-miljoe.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten sagde, at præamblen ikke var set, og manglede § 79 c, § 88, § 92 og husdyrbrugslovens paragraffer."
+ },
+ {
+  "id": "a17-0086",
+  "hvor": "bek-brugerbetaling-miljoe.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0087",
+  "hvor": "bek-brugerbetaling-miljoe.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-0089",
+  "hvor": "bek-brugerbetaling-miljoe.opdatering",
+  "udfald": "holder",
+  "begrundelse": "Københavns referat bærer indholdet. Gladsaxes dagsorden svarede HTTP 302 og er ikke læst."
+ },
+ {
+  "id": "a17-2863",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-brugerbetaling-miljoe",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3261",
+  "hvor": "kant min-miljoe|udsteder|bek-brugerbetaling-miljoe",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0447",
+  "hvor": "bek-vedligeholdelsesplaner.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0448",
+  "hvor": "bek-vedligeholdelsesplaner.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0449",
+  "hvor": "bek-vedligeholdelsesplaner.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3254",
+  "hvor": "kant min-indenrigs-og-bolig|udsteder|bek-vedligeholdelsesplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0483",
+  "hvor": "dom-boligretten.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Lægdommere medvirker ikke kun efter begæring: retten kan også bestemme det (§ 93). Bemærkningen '(faglig viden)' fjernet."
+ },
+ {
+  "id": "a17-0484",
+  "hvor": "dom-boligretten.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Domstol.dk svarede 403; båret af retsplejelovens § 478 sammen med boligforholdslovens § 91 og § 96."
+ },
+ {
+  "id": "a17-0485",
+  "hvor": "dom-boligretten.adgang",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "De tre PDF-adresser på domstol.dk svarede HTTP 403; ingen lokal kopi. Intet andet officielt sted fundet (websøgning var ikke mulig: søgekvoten var brugt)."
+ },
+ {
+  "id": "a17-0486",
+  "hvor": "dom-boligretten.licens",
+  "udfald": "holder",
+  "begrundelse": "Sidste sætning om persondatahensyn er en vurdering, der ikke er belagt (sidedetalje)."
+ },
+ {
+  "id": "a17-2451",
+  "hvor": "kilde-danskelove.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2452",
+  "hvor": "kilde-danskelove.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten 'Ingen API, sitemap eller bulk set' fjernet."
+ },
+ {
+  "id": "a17-2453",
+  "hvor": "kilde-danskelove.licens",
+  "udfald": "rettet",
+  "begrundelse": "Gentagne systematiske udtræk kræver kun tilladelse på betingelserne i § 71, stk. 2; betingelsen manglede."
+ },
+ {
+  "id": "a17-1286",
+  "hvor": "lov-boligforholdsloven.tidligere_navne[Lov om midlertidig regulering af boligforholdene (boligreguleringsloven; lov-boligreguleringsloven)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet indeholdt registerets interne id (lov-boligreguleringsloven).",
+  "haand": "Ret det tidligere navn: fjern det gamle navn med det interne id.",
+  "ny_hvor": [
+   "lov-boligforholdsloven.tidligere_navne[Lov om midlertidig regulering af boligforholdene (boligreguleringsloven)]"
+  ]
+ },
+ {
+  "id": "a17-1287",
+  "hvor": "lov-boligforholdsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1288",
+  "hvor": "lov-boligforholdsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1289",
+  "hvor": "lov-boligforholdsloven.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-2773",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|dom-boligretten",
+  "udfald": "rettet",
+  "begrundelse": "Lægdommere medvirker også, når retten bestemmer det, ikke kun efter begæring (§ 93).",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2774",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|fond-grundejernes-investeringsfond",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2776",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|naevn-huslejenaevn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3071",
+  "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-boligforholdsloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1291",
+  "hvor": "lov-boligreguleringsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1292",
+  "hvor": "lov-boligreguleringsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1293",
+  "hvor": "lov-boligreguleringsloven.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-1294",
+  "hvor": "lov-boligreguleringsloven.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Også lov nr. 2077 af 21/12/2020 ændrede loven. Arbejdsnoten om PDF-manifestationen fjernet; ELI er nu værkets."
+ },
+ {
+  "id": "a17-1295",
+  "hvor": "lov-boligreguleringsloven.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Afløst ikke kun af lov om boligforhold: ophævelsen står i lejeloven, og reglerne afløses efter begge love (§ 208)."
+ },
+ {
+  "id": "a17-1440",
+  "hvor": "lov-lejeloven.tidligere_navne[Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019; eget opslag i registeret: lov-lejeloven-1979)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet indeholdt en note om eget opslag i registeret med internt id. Året 1979 er ikke belagt (sidedetalje).",
+  "haand": "Ret det tidligere navn: fjern det gamle navn med noten om eget opslag.",
+  "ny_hvor": [
+   "lov-lejeloven.tidligere_navne[Lov om leje (den tidligere lejelov fra 1979, senest LBK 927/2019)]"
+  ]
+ },
+ {
+  "id": "a17-1441",
+  "hvor": "lov-lejeloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1442",
+  "hvor": "lov-lejeloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Senest ændret var forældet (1641/2025) og noten rummede søgebemærkninger. LOV 263/2026 § 12 og 1285/2026 træder først i kraft 1/1/2027 og er udeladt."
+ },
+ {
+  "id": "a17-2853",
+  "hvor": "kant lov-lejeloven|hjemmel_for|bek-vedligeholdelsesplaner",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2854",
+  "hvor": "kant lov-lejeloven|hjemmel_for|dom-boligretten",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1443",
+  "hvor": "lov-lejeloven-1979.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1444",
+  "hvor": "lov-lejeloven-1979.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1445",
+  "hvor": "lov-lejeloven-1979.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1447",
+  "hvor": "lov-lejeloven-1979.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningen om en Retsinformation-udskrift fjernet."
+ },
+ {
+  "id": "a17-1498",
+  "hvor": "lov-ophavsretsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1499",
+  "hvor": "lov-ophavsretsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1500",
+  "hvor": "lov-ophavsretsloven.url",
+  "udfald": "holder",
+  "begrundelse": "Kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-1502",
+  "hvor": "lov-ophavsretsloven.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1709",
+  "hvor": "min-skat-og-vaekst.tidligere_navne[Skatteministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1712",
+  "hvor": "min-skat-og-vaekst.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1713",
+  "hvor": "min-skat-og-vaekst.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://svmn.dk/ministeriet",
+    "citat": "Skatte- og Vækstministeriet (tidligere Skatteministeriet) blev etableret i 1975 og består af et departement og ti styrelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/256544",
+    "citat": "§ 15. Betegnelsen for Skatteministeriet ændres til Skatte- og Vækstministeriet."
+   },
+   {
+    "url": "https://svmn.dk/ministeriet",
+    "citat": "Skatte- og vækstministeren Jakob Engel-Schmidt har været skatte- og vækstminister siden d. 3. juni 2026."
+   }
+  ]
+ },
+ {
+  "id": "a17-1734",
+  "hvor": "min-udenrigs.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "BEK 514's titel er 'om ændring i forretningernes fordeling'; ordene 'om ændring i' manglede."
+ },
+ {
+  "id": "a17-1735",
+  "hvor": "min-udenrigs.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1736",
+  "hvor": "min-udenrigs.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Udenrigsminister Lars Løkke Rasmussen Erhvervs- og konkurrencekraftsminister Martin Lidegaard"
+   },
+   {
+    "url": "https://um.dk/om-os/organisation/ministeriet-i-koebenhavn/",
+    "citat": "Udenrigsministeriet i København (hjemmetjenesten) er organiseret i syv faglige fællesskaber, som dækker alle aspekter af Udenrigsministeriets virksomhed"
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Statsminister Mette Frederiksen danner i dag Regeringen Mette Frederiksen III."
+   }
+  ]
+ },
+ {
+  "id": "a17-1737",
+  "hvor": "min-udlaendinge-og-integration.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1738",
+  "hvor": "min-udlaendinge-og-integration.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://uim.dk/",
+    "citat": "Ministeriet varetager ministerbetjening og den overordnede planlægning og administration af lovgivningen på udlændinge- og integrationsområdet."
+   },
+   {
+    "url": "https://uim.dk/nyhedsarkiv/2026/juni/morten-boedskov-bliver-ny-udlaendinge-og-integrationsminister/",
+    "citat": "I forbindelse med den nye regerings tiltrædelse, udnævnes Morten Bødskov som ny udlændinge- og integrationsminister."
+   },
+   {
+    "url": "https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/",
+    "citat": "Statsminister Mette Frederiksen danner i dag Regeringen Mette Frederiksen III."
+   }
+  ]
+ },
+ {
+  "id": "a17-1745",
+  "hvor": "naevn-ankenaevn-koebenhavn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1746",
+  "hvor": "naevn-ankenaevn-koebenhavn.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Bindende virkning udledt: § 89, stk. 5, anvender § 86 på ankenævnet, og manglende overholdelse har retsvirkning. Ordet 'bindende' står ikke."
+ },
+ {
+  "id": "a17-1747",
+  "hvor": "naevn-ankenaevn-koebenhavn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2775",
+  "hvor": "kant lov-boligforholdsloven|hjemmel_for|naevn-ankenaevn-koebenhavn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3025",
+  "hvor": "kant naevn-ankenaevn-koebenhavn|klageinstans|naevn-huslejenaevn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1755",
+  "hvor": "naevn-beboerklagenaevn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Forbuddet mod strengere retsfølge gælder kun, når der er krævet en advarsel (§ 83); den fulde prøvelse gælder sager om opsigelse eller ophævelse (§ 106, stk. 3)."
+ },
+ {
+  "id": "a17-1756",
+  "hvor": "naevn-beboerklagenaevn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1784",
+  "hvor": "naevn-huslejenaevn.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1785",
+  "hvor": "naevn-huslejenaevn.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Bindende virkning vist ved følgen af ikke at efterleve endelige afgørelser (§ 21, stk. 2) og § 29."
+ },
+ {
+  "id": "a17-1786",
+  "hvor": "naevn-huslejenaevn.url",
+  "udfald": "holder"
+ }
+]

@@ -1,0 +1,1179 @@
+{
+ "omraade": "audit17-35",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "org-dbi",
+   "type": "udsteder",
+   "to": "bv-dbi-vejledninger",
+   "beskrivelse": "Udgiver DBI-vejledninger/-retningslinjer.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/files/Pdf/Retningslinjer/DBI_Retningslinie_003%202009%20%203udgave.pdf",
+     "citat": "Udgivet af Dansk Brandog sikringsteknisk Institut"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "UDGIVELSER FRA DBI DBI Retningslinjer DBI Vejledninger DBI Håndbøger"
+    }
+   ]
+  },
+  {
+   "from": "min-boern-aeldre-og-bolig",
+   "type": "ressortansvar",
+   "to": "fond-byggeskadefonden-bygningsfornyelse",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026 – instansen er nedlagt",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Betegnelsen for Ældreministeriet ændres til Børne-, Ældre- og Boligministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    }
+   ]
+  },
+  {
+   "from": "sty-beredskabsstyrelsen",
+   "type": "udsteder",
+   "to": "kilde-brs-dk",
+   "beskrivelse": "Driver brs.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+     "citat": "Yderligere beredskabsfaglig statistik kan findes på Beredskabsstyrelsens hjemmeside www.brs.dk og i Redningsberedskabets Statistikbank på http://statistikbank.brs.dk."
+    },
+    {
+     "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+     "citat": "Beredskabsstyrelsen er en styrelse under Ministeriet for Samfundssikkerhed og Beredskab."
+    }
+   ]
+  },
+  {
+   "from": "kilde-miljoeportal",
+   "type": "henviser_til",
+   "to": "lov-naturbeskyttelsesloven",
+   "beskrivelse": "Arealinformation viser den vejledende § 3-registrering (beskyttede naturtyper: eng, hede, mose, overdrev, strandeng og sø) samt fredninger og beskyttelseslinjer. Registreringen er vejledende, og beskyttelsen gælder uanset registrering.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+     "citat": "Det er områder som er beskyttet efter §3 i naturbeskyttelsesloven."
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+     "citat": "De beskyttede naturtyper, som du kan se i Arealinformation er: Eng, Hede, Mose, Overdrev, Strandeng og Sø."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "De beskyttede naturtyper er vejledende registreret i Danmarks Miljøportal."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "alle arealer, der opfylder naturbeskyttelseslovens definitioner af de beskyttede naturtyper samt arealkrav er beskyttede uanset, om de er registrerede."
+    }
+   ]
+  },
+  {
+   "from": "lov-klagenaevn-for-udbud-loven",
+   "type": "henviser_til",
+   "to": "lov-tilbudsloven",
+   "beskrivelse": "Lovens anvendelsesområde omfatter håndhævelse af lov om indhentning af tilbud i bygge- og anlægssektoren.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Stk. 2. Loven finder endvidere anvendelse ved håndhævelsen af 1) udbudsloven og regler udstedt i medfør af denne lov, jf. dog stk. 4, 2) EU-retten vedrørende indgåelse af offentlige kontrakter og kontrakter inden for forsyningsvirksomhed (EU-udbudsreglerne), 3) EU’s økonomiske sanktioner over for tredjelande, som er udstedt i medfør af Traktaten om Den Europæiske Unions Funktionsmåde, og som vedrører indgåelse af offentlige kontrakter, og 4) lov om indhentning af tilbud i bygge- og anlægssektoren."
+    }
+   ]
+  },
+  {
+   "from": "lov-klagenaevn-for-udbud-loven",
+   "type": "hjemmel_for",
+   "to": "naevn-klagenaevnet-for-udbud",
+   "beskrivelse": "Loven regulerer Klagenævnet for Udbud (sammensætning, kompetence, sanktioner).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "§ 9. Klagenævnet for Udbud består af en formand og et antal næstformænd (formandskabet) samt et antal sagkyndige medlemmer."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Nævnets virksomhed er i dag reguleret ved lov om Klagenævnet for Udbud (klagenævnsloven)"
+    }
+   ]
+  },
+  {
+   "from": "lov-klagenaevn-for-udbud-loven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2007-66",
+   "beskrivelse": "Lov nr. 492/2010 gennemførte direktiv 2007/66/EF (standstill, opsættende virkning, uden virkning) og dermed klagedirektiverne 89/665/EØF og 92/13/EØF.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/492",
+     "citat": "gennemfører Europa-Parlamentets og Rådets direktiv 2007/66/EF af 11. december 2007 om ændring af Rådets direktiv 89/665/EØF og 92/13/EØF for så vidt angår forbedring af effektiviteten af klageprocedurerne"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2007/66/EF af 11. december 2007"
+    }
+   ]
+  },
+  {
+   "from": "min-erhverv",
+   "type": "ressortansvar",
+   "to": "lov-klagenaevn-for-udbud-loven",
+   "beskrivelse": "LBK nr. 448 af 08/05/2025 er udstedt af Erhvervsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "j.nr. 26/01506 Erhvervsministeriet Lov om ændring af udbudsloven og lov om Klagenævnet for Udbud"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "j.nr. 25/04089 Erhvervsministeriet Konkurrence- og Forbrugerstyrelsen Bekendtgørelse af lov om Klagenævnet for Udbud"
+    }
+   ]
+  },
+  {
+   "from": "org-danmarks-miljoeportal",
+   "type": "udsteder",
+   "to": "kilde-miljoeportal",
+   "beskrivelse": "Driver miljoeportal.dk og DKjord",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab ejet af staten, kommunerne og regionerne"
+    },
+    {
+     "url": "https://www.kl.dk/klima-og-erhverv/teknik-og-miljoe/areal-og-geodata/danmarks-miljoeportal",
+     "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab ejet af staten, kommunerne og regionerne"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-klagenaevnet-for-udbud",
+   "felt": "hjemmel",
+   "tekst": "Oprindeligt udstedt i medfør af lov om håndhævelse af udbudsreglerne m.v. (2010). Ved BEK nr. 178 af 11/02/2016 blev hjemmelshenvisningen ændret til lov om Klagenævnet for Udbud (klagenævnsloven), nu LBK nr. 448 af 08/05/2025. Bekendtgørelsen fastsætter bl.a. sagsbehandlingsregler og klagegebyr på 10.000 kr. eller 20.000 kr. (§ 5, stk. 3 og 4).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+     "citat": "I medfør af § 6, stk. 1, nr. 3, og § 11, stk. 3, i lov nr. 492 af 12. maj 2010 om håndhævelse af udbudsreglerne m.v. og § 10, stk. 2, i lov nr. 484 af 17. juni 2008"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/178",
+     "citat": "I bekendtgørelsens indledning ændres »lov nr. 492 af 12. maj 2010 om håndhævelse af udbudsreglerne m.v.« til: »lov nr. 492 af 12. maj 2010 om Klagenævnet for Udbud«."
+    },
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Nævnets virksomhed er i dag reguleret ved lov om Klagenævnet for Udbud (klagenævnsloven), jf. lovbekendtgørelse nr. 448 af 8. maj 2025"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Klagenævnsbekendtgørelsen indeholder bl.a. reglerne for indgivelse af klage og klagenævnets sagsbehandling."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2013/550",
+     "citat": "Ved indsendelse af klage indbetales et gebyr på 10.000 kr., jf. dog stk. 4."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/178",
+     "citat": "Ved indsendelse af klage, hvor der klages over en overtrædelse af følgende retsakter, indbetales et gebyr på 20.000 kr.:"
+    }
+   ]
+  },
+  {
+   "id": "bek-klagenaevnet-for-udbud",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+     "citat": "Bekendtgørelse om Klagenævnet for Udbud I medfør af § 6, stk. 1, nr. 3, og § 11, stk. 3, i lov nr. 492 af 12. maj 2010 om håndhævelse af udbudsreglerne m.v."
+    }
+   ]
+  },
+  {
+   "id": "bek-klagenaevnet-for-udbud",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2011/887/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2011/887",
+     "citat": "Bekendtgørelse om Klagenævnet for Udbud I medfør af § 6, stk. 1, nr. 3, og § 11, stk. 3, i lov nr. 492 af 12. maj 2010 om håndhævelse af udbudsreglerne m.v."
+    }
+   ]
+  },
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "branchevejledning",
+     "bindende": "ukendt",
+     "note": "DBI-retningslinjer, fx 001 (virksomhedsgodkendelse, 5. udg. maj 2021), 002 (personcertificering, 6. udg. maj 2021), 004 (integreret test, 7. udg. okt. 2024), 005 (drift og vedligehold, 4. udg. jan. 2022), 006 (sammenkobling, 4. udg. mar. 2024), 010-1/-2/-3 (el-termografering), 024 (alarm/varsling, 5. udg. aug. 2025), 027 (brandventilation, 3. udg. jun. 2021), 231 (automatisk dørlukning, 2. udg. jun. 2024), 232 (automatiske brandalarmanlæg/ABA, 5. udg. aug. 2026), 234 (flugtvejs- og nødbelysning, dec. 2022), 251/4001 (sprinkler, 3. udg. dec. 2021), 253/4008 (automatiske slukningsanlæg, 1. udg. jan. 2023), 254-1/254-2 (vandtåge, 2013)"
+    },
+    {
+     "type": "rettelser og tolkninger",
+     "bindende": "ukendt",
+     "note": "Publiceres pr. retningslinje på brandogsikring.dk"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 002, Certificering af personer 6. udgave. Maj 2021 60 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 004, Brandsikringsanlæg og systemintegrationstest 7. udgave. Oktober 2024 72 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Nedenfor kan du se, hvilke rettelser og tolkninger der findes til diverse DBI-publikationer vedr. brandalarmanlæg m.fl."
+    }
+   ]
+  },
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "url",
+   "vaerdi": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Retningslinjer | Dansk Brand og Sikringsteknisk Institut"
+    }
+   ]
+  },
+  {
+   "id": "bv-dbi-vejledninger",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "PDF"
+   ],
+   "note": "Retningslinjerne sælges, nogle som e-bøger via Molio og andre til medlems- og ikkemedlemspris. Nogle kan DBI-medlemmer hente gratis, og enkelte, fx DBI Forskrift 233, kan hentes gratis. Rettelser og tolkninger er frit tilgængelige på brandogsikring.dk.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Du kan købe retningslinjen som e-bog hos Molio her."
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI-medlemmer kan logge ind på medlemssiden og hente retningslinjen gratis."
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DKK 299,00 (medlem) DKK 334,00 (ikke medlem)"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Download forskriften gratis her."
+    },
+    {
+     "url": "https://brandogsikring.dk/files/Pdf/tekniskeudvalg/sprinkler-%20og%20vandt%C3%A5gesystemer/Rettelser%20til%20RTL251_4001udg3.pdf",
+     "citat": "Rettelser DBI Retningslinje 251/4001 3. udgave December 2021"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Nedenfor kan du se, hvilke rettelser og tolkninger der findes til diverse DBI-publikationer vedr. brandalarmanlæg m.fl."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-66",
+   "felt": "hjemmel",
+   "tekst": "EU-direktiv. Ændrer klagedirektiverne 89/665/EØF og 92/13/EØF.",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "Directive 2007/66/EC of the European Parliament and of the Council of 11 December 2007 amending Council Directives 89/665/EEC and 92/13/EEC with regard to improving the effectiveness of review procedures concerning the award of public contracts"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2010/492",
+     "citat": "gennemfører Europa-Parlamentets og Rådets direktiv 2007/66/EF af 11. december 2007 om ændring af Rådets direktiv 89/665/EØF og 92/13/EØF for så vidt angår forbedring af effektiviteten af klageprocedurerne"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-66",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "direktiv",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with this Directive by 20 December 2009."
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "This Directive is addressed to the Member States."
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-66",
+   "felt": "url",
+   "vaerdi": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "Directive 2007/66/EC of the European Parliament and of the Council of 11 December 2007 amending Council Directives 89/665/EEC and 92/13/EEC with regard to improving the effectiveness of review procedures concerning the award of public contracts"
+    }
+   ]
+  },
+  {
+   "id": "eu-dir-2007-66",
+   "felt": "identifikatorer",
+   "celex": "32007L0066",
+   "belaeg": [
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "Document 32007L0066 Help Print Text Document information"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/dir/2007/66/oj/eng",
+     "citat": "Directive 2007/66/EC of the European Parliament and of the Council of 11 December 2007 amending Council Directives 89/665/EEC and 92/13/EEC with regard to improving the effectiveness of review procedures concerning the award of public contracts"
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden-bygningsfornyelse",
+   "felt": "hjemmel",
+   "tekst": "Byfornyelsesloven (lov om byfornyelse og udvikling af byer) kapitel 7 (LBK nr. 144 af 21/02/2020). Fonden var en selvejende institution med en lovpligtig byggeskadeforsikring for støttet bygningsfornyelse: den ydede støtte til udbedring af byggeskader ved ombygning, renovering m.v. og gennemførte eftersyn af byfornyede bygninger. Ved LOV 2079/2020 (L 6 2020-21) blev fonden nedlagt som selvstændig enhed, og Byggeskadefonden overtog pr. 1/1/2021 dens sager, opgaver, forpligtelser, aktiver og passiver som Afdeling C. Den lovpligtige forsikring af fremtidige bygningsfornyelser ophørte, men eksisterende forsikringssager fortsætter efter byfornyelseslovens regler.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+     "citat": "Kapitel 7 Byggeskadefonden vedrørende bygningsfornyelse"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+     "citat": "Byggeskadefonden er en selvejende institution, der yder støtte til udbedring af skader, der skyldes forhold ved ombygningen m.v. i forbindelse med bygningsfornyelse efter denne lov."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/144",
+     "citat": "Byggeskadefonden skal forestå og afholde udgiften ved gennemførelse af eftersyn af bygningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Sammenlægning af Byggeskadefonden og Byggeskadefonden vedrørende Bygningsfornyelse og ophør af fremtidig skadesdækning ved bygningsfornyelse m.v."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "For disse tilsagn finder de hidtil gældende regler anvendelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Denne del af fonden benævnes Afdeling C."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden-bygningsfornyelse",
+   "felt": "adgang",
+   "vaerdier": [
+    "ikke-relevant"
+   ],
+   "note": "Nedlagt; materialet er overgået til Byggeskadefonden",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden-bygningsfornyelse",
+   "felt": "identifikatorer",
+   "andet": "Forkortelse 'BvB' (Byggeskadefonden vedrørende Bygningsfornyelse)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/1178",
+     "citat": "bygherrer, der opfører bebyggelse, som er dækket af Byggeskadefonden vedrørende bygningsfornyelse (BvB), jf. lov om byfornyelse og udvikling af byer"
+    }
+   ]
+  },
+  {
+   "id": "fond-byggeskadefonden-bygningsfornyelse",
+   "felt": "opdatering",
+   "frekvens": "ikke relevant (nedlagt)",
+   "versionshistorik": "Nedlagt 1/1/2021",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Byggeskadefonden overtager ansvaret for Byggeskadefonden vedrørende Bygningsfornyelses sager, opgaver, forpligtelser, aktiver, medarbejdere og passiver m.v. pr. 1. januar 2021."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/2079",
+     "citat": "Loven træder i kraft den 1. januar 2021."
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "hjemmel",
+   "tekst": "Beredskabsstyrelsens website.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+     "citat": "Beredskabsstyrelsen er en styrelse under Ministeriet for Samfundssikkerhed og Beredskab."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+     "citat": "Yderligere beredskabsfaglig statistik kan findes på Beredskabsstyrelsens hjemmeside www.brs.dk og i Redningsberedskabets Statistikbank på http://statistikbank.brs.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende",
+     "note": "Fx vejledning om brandsyn (gældende udgave 26/5/2026)"
+    },
+    {
+     "type": "udtalelse",
+     "bindende": "ukendt",
+     "note": "Svar og udtalelser til kommuner som PDF under /globalassets/…/dokumenter/kob/<år>/"
+    },
+    {
+     "type": "statistik/rapport",
+     "bindende": "ukendt",
+     "note": "Informativ, fx 'Oversigt over udførte brandsyn 2025' og den årlige 'Redningsberedskabet i tal'"
+    },
+    {
+     "type": "datasæt",
+     "bindende": "ukendt",
+     "note": "IDUN med data primært fra ODIN (afløser Redningsberedskabets Statistikbank); data revideres løbende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/nyheder-og-publikationer/publikationer2/alle-publikationer/2026/brandsynsvejledning2/",
+     "citat": "Beredskabsstyrelsen har som en hjælp til kommunerne udarbejdet en vejledning til brandsynsbekendtgørelsen."
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/kob/2009/-2009-12-10-klageadgang-over-gebyr-for-blind-alarm-.pdf",
+     "citat": "I besvarelse af nedenstående mail skal det oplyses"
+    },
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forebyggelse/2026/-oversigt-over-udforte-brandsyn-2025-.pdf",
+     "citat": "statistik over gennemførte brandsyn"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+     "citat": "Statistikbanken er blevet udfaset og erstattet af IDUN."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+     "citat": "IDUN består primært af data fra ODIN."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/idun/",
+     "citat": "data vedr. det statslige og kommunale redningsberedskab løbende revideres"
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "url",
+   "vaerdi": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/om-os/lov--og-styringsgrundlag/",
+     "citat": "Beredskabsstyrelsens lovgrundlag findes især i:"
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "identifikatorer",
+   "andet": "Domæne brs.dk",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/globalassets/brs---beredskabsstyrelsen/dokumenter/forskning-statistik-og-analyse/2025/-redningsberedskabet-i-tal-2024-.pdf",
+     "citat": "Yderligere beredskabsfaglig statistik kan findes på Beredskabsstyrelsens hjemmeside www.brs.dk og i Redningsberedskabets Statistikbank på http://statistikbank.brs.dk."
+    }
+   ]
+  },
+  {
+   "id": "kilde-brs-dk",
+   "felt": "opdatering",
+   "frekvens": "Løbende, med årlige statistikpublikationer (fx brandsynsoversigter for 2023 og 2025; 'Redningsberedskabet i tal' for 2016-2025). Data i IDUN revideres løbende.",
+   "versionshistorik": "Ældre vejledninger mærkes 'historisk' med henvisning til den nye (fx vejledning om brandsyn, hvor udgaven af 26/5/2026 er den gældende), dvs. delvis versionshistorik.",
+   "belaeg": [
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "Beredskabsstyrelsen udsender jævnligt meddelelser og anden vejledning til de kommunale redningsberedskaber"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/brandtekniske2-regler-og-brandsyn/meddelelser-om-brandtekniske-regler/",
+     "citat": "I de tilfælde hvor en meddelelse er forældet f.eks. på grund af ændret lovgivning, er meddelelsen markeret med ' HISTORISK' ."
+    },
+    {
+     "url": "https://www.brs.dk/link/b7cbbd52a75d4d7cbaad41b9cb3be104.aspx",
+     "citat": "En ny brandsynsvejledning blev udgivet oktober 2022."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+     "citat": "Årsstatistikker Redningsberedskabet i tal 2016-2025"
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/redningsberedskabets-statistikbank/",
+     "citat": "Statistikbanken er blevet udfaset og erstattet af IDUN."
+    },
+    {
+     "url": "https://www.brs.dk/da/redningsberedskab-myndighed/viden2-data-og-dokumentation/idun/",
+     "citat": "data vedr. det statslige og kommunale redningsberedskab løbende revideres"
+    }
+   ]
+  },
+  {
+   "id": "kilde-miljoeportal",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (offentlige natur- og miljødatabaser, bl.a. DKjord om jordforurening; kortlag i Danmarks Arealinformation)",
+     "bindende": "ukendt",
+     "note": "Registreringen af § 3-beskyttede naturtyper er vejledende."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Danmarks Arealinformation: Den del af Danmarks Miljøportal, der formidler fælles offentlige geografiske data på miljøområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "De beskyttede naturtyper er vejledende registreret i Danmarks Miljøportal."
+    }
+   ]
+  },
+  {
+   "id": "kilde-miljoeportal",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Offentligt datakatalog med kortlag fra de offentlige natur- og miljødatabaser, bl.a. som WMS og WFS. DKjord har egne API'er. Grundvandsdata (Jupiter) hentes via særskilte GEUS-webservices.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Service kan anvendes til at hente metadata for datasæt og datasamlinger der ligger i Miljøportalens Datakatalog"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "fx WMS og WFS på geodataområdet, samt SOAP og REST på de resterende områder."
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Jord RESTservice Bruges til regioners læseadgang samt redigering i DKJord"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360012692177-Grundvand-Webservices-og-WMS-WFS-lag",
+     "citat": "GEUS drifter PCJupiterXL datamodellen med tilhørende webservices og webformularer"
+    }
+   ]
+  },
+  {
+   "id": "kilde-miljoeportal",
+   "felt": "licens",
+   "tekst": "De fleste data er offentligt tilgængelige. Brug af webservices forpligter til at overholde betingelserne om aftaler og ophavsret. Hvert datasæts ansvarlige myndighed og ophavsrettigheder fremgår af dataansvarsaftalerne og siden om aftaler og ophavsret.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "De fleste data er offentligt tilgængelige og parterne bag Miljøportalen"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "Inden du anvender Miljøportalens webservices, skal du være opmærksom på, at du forpligter dig til at overholde Aftaler og Ophavsret"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "I dataansvarsaftalerne kan du orientere dig i datasæt og se hvem der ejer dataene (den ansvarlige myndighed)."
+    }
+   ]
+  },
+  {
+   "id": "lov-klagenaevn-for-udbud-loven",
+   "felt": "hjemmel",
+   "tekst": "Regulerer Klagenævnet for Udbud og håndhævelsen af udbudsloven, EU-udbudsreglerne, EU-sanktioner vedr. offentlige kontrakter og tilbudsloven: standstill, opsættende virkning, uden virkning-sanktion og domstolsprøvelse (§ 1-2 m.fl.).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Stk. 2. Loven finder endvidere anvendelse ved håndhævelsen af 1) udbudsloven og regler udstedt i medfør af denne lov, jf. dog stk. 4, 2) EU-retten vedrørende indgåelse af offentlige kontrakter og kontrakter inden for forsyningsvirksomhed (EU-udbudsreglerne), 3) EU’s økonomiske sanktioner over for tredjelande, som er udstedt i medfør af Traktaten om Den Europæiske Unions Funktionsmåde, og som vedrører indgåelse af offentlige kontrakter, og 4) lov om indhentning af tilbud i bygge- og anlægssektoren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Indgives en klage til Klagenævnet for Udbud i standstill-perioden"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "på Klagenævnet for Udbuds vegne efter påstand tillægge en klage opsættende virkning."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "skal erklæres for uden virkning, hvis"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "En afgørelse fra Klagenævnet for Udbud kan indbringes for domstolene, senest 8 uger efter at afgørelsen er meddelt parterne."
+    }
+   ]
+  },
+  {
+   "id": "lov-klagenaevn-for-udbud-loven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2025/448/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Bekendtgørelse af lov om Klagenævnet for Udbud"
+    }
+   ]
+  },
+  {
+   "id": "lov-tilbudsloven",
+   "felt": "tidligere_navne",
+   "navn": "Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter",
+   "periode": "til 31/12/2015 (titlen ændret ved lov nr. 1564 af 15/12/2015, § 198, fra 1/1/2016 til 'Lov om indhentning af tilbud i bygge- og anlægssektoren', som loven også hed, da den blev vedtaget i 2005)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Bekendtgørelse af lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "§ 198. I lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter, jf. lovbekendtgørelse nr. 1410 af 7. december 2007"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "§ 196. Loven træder i kraft den 1. januar 2016."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Herved bekendtgøres lov nr. 338 af 18. maj 2005 om indhentning af tilbud i bygge- og anlægssektoren med de ændringer, der følger af lov nr. 572 af 6. juni 2007."
+    }
+   ]
+  },
+  {
+   "id": "lov-tilbudsloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov; LBK nr. 1410 af 07/12/2007 (lov nr. 338 af 18/05/2005 som ændret ved lov nr. 572 af 06/06/2007), senere ændret bl.a. ved lov nr. 1564 af 15/12/2015 (udbudsloven), der pr. 1/1/2016 ændrede titlen til 'lov om indhentning af tilbud i bygge- og anlægssektoren'. Regulerer tilbudsindhentning på bygge- og anlægsopgaver under EU-tærsklerne; klager behandles af Klagenævnet for Udbud. Loven ophæves 1/7/2027 ved lov nr. 1290 af 15/12/2026, § 3, jf. § 4, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Herved bekendtgøres lov nr. 338 af 18. maj 2005 om indhentning af tilbud i bygge- og anlægssektoren med de ændringer, der følger af lov nr. 572 af 6. juni 2007."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "§ 198. I lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter, jf. lovbekendtgørelse nr. 1410 af 7. december 2007"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "§ 196. Loven træder i kraft den 1. januar 2016."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "kan indbringe spørgsmål om overtrædelse af bestemmelser i nærværende lov og regler udstedt i medfør heraf for Klagenævnet for Udbud."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 3 Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027."
+    }
+   ]
+  },
+  {
+   "id": "lov-tilbudsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+     "citat": "§ 3 Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+    }
+   ]
+  },
+  {
+   "id": "lov-tilbudsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2007/1410/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Bekendtgørelse af lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-for-udbud",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "kendelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "årsberetning",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "3) udstede påbud om lovliggørelse af udbudsproceduren eller beslutninger i forbindelse med udbudsforretningen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "undlader at efterkomme et påbud eller et pålæg, jf. § 13, stk. 1, nr. 3, og stk. 2"
+    },
+    {
+     "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+     "citat": "Klagenævnet for Udbud J.nr.: 97–181.168"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Klagenævnet for Udbud Årsberetning 2025"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-for-udbud",
+   "felt": "url",
+   "vaerdi": "https://klfu.naevneneshus.dk/",
+   "belaeg": [
+    {
+     "url": "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+     "citat": "Klagenævnet for Udbud J.nr.: 97–181.168"
+    }
+   ]
+  },
+  {
+   "id": "naevn-klagenaevnet-for-udbud",
+   "felt": "opdatering",
+   "frekvens": "løbende (kendelser); årsberetninger for 2024 og 2025",
+   "versionshistorik": "statiske afgørelser",
+   "belaeg": [
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Klagenævnets kendelser offentliggøres i øvrigt løbende på klagenævnets hjemmeside"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/i40banao/aarsberetning-2025.pdf",
+     "citat": "Klagenævnet for Udbud Årsberetning 2025"
+    },
+    {
+     "url": "https://naevneneshus.dk/media/xn2gnemv/aarsberetning-2024.pdf",
+     "citat": "Klagenævnet for Udbud Årsberetning 2024"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (DKjord jordforurening, Danmarks Arealinformation)",
+     "bindende": "ukendt",
+     "note": "Registreringen af § 3-beskyttede naturtyper er vejledende."
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "DKjord: Den fælles offentlige database på jordforureningsområdet og det centrale autoritative register for jordforureningsoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/658",
+     "citat": "Danmarks Arealinformation: Den del af Danmarks Miljøportal, der formidler fælles offentlige geografiske data på miljøområdet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2022/9317",
+     "citat": "De beskyttede naturtyper er vejledende registreret i Danmarks Miljøportal."
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "url",
+   "vaerdi": "https://www.miljoeportal.dk/",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Danmarks Miljøportal er et fællesoffentligt partnerskab ejet af staten, kommunerne og regionerne"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+     "citat": "miljoeportal.dk Kontakt Danmarks Miljøportal"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "API"
+   ],
+   "note": "Webservices er dokumenteret på support.miljoeportal.dk: WMS og WFS for geodata og SOAP og REST for de øvrige områder, bl.a. en REST-service til DKjord. En særskilt service henter metadata for datasæt i datakataloget.",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "Danmarks Miljøportal stiller gratis en række webservices til rådighed for alle."
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001038098-Udvikling-Kom-godt-i-gang-med-webservices",
+     "citat": "fx WMS og WFS på geodataområdet, samt SOAP og REST på de resterende områder."
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Jord RESTservice Bruges til regioners læseadgang samt redigering i DKJord"
+    },
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/360001288398-Webservices-for-Danmarks-Milj%C3%B8portal",
+     "citat": "Service kan anvendes til at hente metadata for datasæt og datasamlinger der ligger i Miljøportalens Datakatalog"
+    }
+   ]
+  },
+  {
+   "id": "org-danmarks-miljoeportal",
+   "felt": "identifikatorer",
+   "andet": "CVR 29776938",
+   "belaeg": [
+    {
+     "url": "https://support.miljoeportal.dk/hc/da/articles/13657944382749-Danmarks-Arealinformation-Se-beskyttet-natur-i-Danmark",
+     "citat": "CVR: 29776938 Tlf.: + 45 31 50 15 70"
+    },
+    {
+     "url": "https://mim.dk/media/aulgdcph/aarsrapport-2019-danmarks-miljoeportal.pdf",
+     "citat": "Danmarks Miljøportal CVR nr. 29776938"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "hjemmel",
+   "tekst": "ikke relevant",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/om-danva/forening/",
+     "citat": "Foreningen er en selvstændig nonprofit forening, finansieret af medlemmerne og ved indtægtsdækket virksomhed."
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "branchevejledning og lovstofsider (vandforsyning, spildevand, vandsektorloven m.m.)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "statistik og benchmarking ('Vand i tal', årlig)",
+     "bindende": "ukendt"
+    },
+    {
+     "type": "fagblad (DanskVand/DanskVand online)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/",
+     "citat": "Tv-inspektion - manualer og vejledninger Lovstof Vand Spildevand"
+    },
+    {
+     "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+     "citat": "VAND I TAL 2025 DANMARK STATISTIK & BENCHMARKING"
+    },
+    {
+     "url": "https://danva.dk/publikationer/magasinet-danskvand/danskvand-online/2024/",
+     "citat": "Magasinet DANSKVAND DANSKVAND Online 2024"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "url",
+   "vaerdi": "https://www.danva.dk/",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/om-danva/forening/",
+     "citat": "DANVA er interesseorganisationen for alle, der arbejder professionelt med vand og spildevand."
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "adgang",
+   "vaerdier": [
+    "HTML",
+    "PDF"
+   ],
+   "note": "Lovstof og nyheder findes som HTML, og 'Vand i tal', årsberetninger og referater som PDF. Benchmarking og visse ydelser er medlemsfordele.",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/om-danva/medlemskab/",
+     "citat": "Adgang til benchmarking Adgang til fælles projekter"
+    },
+    {
+     "url": "https://www.danva.dk/lovstof/vand-spildevand/vandsektorloven/",
+     "citat": "Vandsektorloven (LBK nr. 265 af 06/03/2025) Dette er den konsoliderede udgave af hovedloven."
+    },
+    {
+     "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+     "citat": "VAND I TAL 2025 DANMARK STATISTIK & BENCHMARKING"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "identifikatorer",
+   "andet": "CVR 29031215. Adresse: Vandhuset, Godthåbsvej 83, 8660 Skanderborg, med kontor i København på Vester Farimagsgade 1, 1606 København V.",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/om-danva/forening/",
+     "citat": "Tlf.: 70 21 00 55 danva@danva.dk CVR: 29031215"
+    }
+   ]
+  },
+  {
+   "id": "org-danva",
+   "felt": "opdatering",
+   "frekvens": "'Vand i Tal' er udgivet for 2024 (data fra 2023) og 2025 (data fra 2024). Nyheder offentliggøres med dato, fx 17/12 2026.",
+   "versionshistorik": "Udgaver af 'Vand i Tal' (2024 og 2025), årsberetninger og referater fra generalforsamlinger.",
+   "belaeg": [
+    {
+     "url": "https://www.danva.dk/media/11419/vand-i-tal-2025-k10-final2.pdf",
+     "citat": "I alt har 78 drikkevandsselskaber og 91 spildevandsselskaber deltaget i indberetningen til Vand i tal 2025 med data fra 2024."
+    },
+    {
+     "url": "https://www.danva.dk/media/10653/7170083_vand-i-tal-2024-web.pdf",
+     "citat": "Vand i tal 2024 med data fra 2023."
+    },
+    {
+     "url": "https://www.danva.dk/om-danva/forening/",
+     "citat": "Referat fra DANVAs generalforsamling 21. maj 2026"
+    },
+    {
+     "url": "https://www.danva.dk/",
+     "citat": "17/12 2026 Lovforslag om sprøjteforbud er afgørende for danskernes drikkevand"
+    },
+    {
+     "url": "https://www.danva.dk/media/7591/bilag-21-danva-aarsberetning-2021.pdf",
+     "citat": "ÅRSBERETNING 2021 For perioden 07. marts 2020 - 07. marts 2021"
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "hjemmel",
+   "tekst": "Selvejende institution ('selvejende videncenter' iflg. DBI's egen retningslinje fra 2009) og et af de syv godkendte teknologiske serviceinstitutter (GTS) under Uddannelses- og Forskningsstyrelsen. GTS-instituttet har resultatkontrakt for 2025-2028. Certificering varetages bl.a. af selskabet DBI Certification A/S.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/files/Pdf/Retningslinjer/DBI_Retningslinie_003%202009%20%203udgave.pdf",
+     "citat": "DBI - Dansk Brand- og sikringsteknisk Institut er et selvejende videncenter, der arbejder inden for brand- og sikringsteknologi samt skadeforebyggelse."
+    },
+    {
+     "url": "https://ufsn.dk/english/research-and-innovation/framework-for-research-and-innovation/technological-services-and-knowledge-based-networks/the-danish-gts-institutes/",
+     "citat": "There are seven GTS institutes in Denmark."
+    },
+    {
+     "url": "https://ufsn.dk/english/research-and-innovation/framework-for-research-and-innovation/technological-services-and-knowledge-based-networks/the-danish-gts-institutes/",
+     "citat": "DBI (fire and security technology)"
+    },
+    {
+     "url": "https://gts-net.dk/wp-content/uploads/2026/09/GTS-i-tal-2026.pdf",
+     "citat": "Den nuværende resultatkontraktperiode løber fra 2025 til 2028."
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+     "citat": "DBI Certification A/S El Jernholmen 12 2650 Hvidovre"
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "branchevejledning",
+     "bindende": "ukendt",
+     "note": "DBI-retningslinjer (ABA, sprinkler, vandtåge, slukningsanlæg, brandventilation, nødbelysning, el-termografering, virksomhedsgodkendelse og personcertificering)"
+    },
+    {
+     "type": "rettelser og tolkninger",
+     "bindende": "ukendt",
+     "note": "Til retningslinjerne, offentliggjort på brandogsikring.dk"
+    },
+    {
+     "type": "certificering/inspektion",
+     "bindende": "ukendt",
+     "note": "Inspektion af brandsikringsanlæg (brandalarm- og sprinkleranlæg). Certificering ligger i selskabet DBI Certification A/S"
+    },
+    {
+     "type": "brandundersøgelse/rapport",
+     "bindende": "ukendt",
+     "note": "Brandundersøgelser, herunder online-visitering af brandstedet"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI Retningslinje 001, Godkendelse af installationsfirmaer 5. udgave. Maj 2021 48 sider"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Nedenfor kan du se, hvilke rettelser og tolkninger der findes til diverse DBI-publikationer vedr. brandalarmanlæg m.fl."
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Inspektioner af brandsikringsanlæg Inspektioner af sprinkleranlæg"
+    },
+    {
+     "url": "https://erhvervsstyrelsen.dk/oversigt-over-kontrolinstanser",
+     "citat": "DBI Certification A/S El Jernholmen 12 2650 Hvidovre"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/brandundersoegelser/online-visitering/",
+     "citat": "En online-visitering gør det hurtigt klart, om der er grund til at få foretaget en regulær brandundersøgelse."
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "url",
+   "vaerdi": "https://brandogsikring.dk/",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/",
+     "citat": "DBI - Dansk Brand- og sikringsteknisk Institut Jernholmen 12 2650 Hvidovre Tlf. 36 34 90 00"
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "adgang",
+   "vaerdier": [
+    "betalingsmur",
+    "PDF",
+    "HTML"
+   ],
+   "note": "Retningslinjer sælges som e-bøger (Molio) og via DBI's webshop. DBI-medlemmer kan hente nogle gratis. Rettelser, tolkninger og nyheder er frit tilgængelige som HTML/PDF på brandogsikring.dk.",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "Du kan købe retningslinjen som e-bog hos Molio her."
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DBI-medlemmer kan logge ind på medlemssiden og hente retningslinjen gratis."
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "DKK 299,00 (medlem) DKK 334,00 (ikke medlem)"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Nedenfor kan du se, hvilke rettelser og tolkninger der findes til diverse DBI-publikationer vedr. brandalarmanlæg m.fl."
+    },
+    {
+     "url": "https://brandogsikring.dk/files/Pdf/tekniskeudvalg/sprinkler-%20og%20vandt%C3%A5gesystemer/Rettelser%20til%20RTL251_4001udg3.pdf",
+     "citat": "Rettelser DBI Retningslinje 251/4001 3. udgave December 2021"
+    },
+    {
+     "url": "https://brandogsikring.dk/webshop/",
+     "citat": "Nogle udgivelser fås både som papirudgave og e-bog – andre kun i et af formaterne."
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "identifikatorer",
+   "andet": "CVR 65196816. Adresse Jernholmen 12, 2650 Hvidovre. Domæne brandogsikring.dk",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/",
+     "citat": "DBI - Dansk Brand- og sikringsteknisk Institut Jernholmen 12 2650 Hvidovre Tlf. 36 34 90 00 E-mail: dbi@brandogsikring.dk CVR-nummer: 65196816"
+    }
+   ]
+  },
+  {
+   "id": "org-dbi",
+   "felt": "opdatering",
+   "frekvens": "Løbende: nyheder og nye udgaver af retningslinjer (fx 2021-2026)",
+   "versionshistorik": "Retningslinjerne udgavenummereres. Rettelser og tolkninger publiceres separat pr. retningslinje",
+   "belaeg": [
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Det tekniske udvalg vedr. brandalarmanlæg m.fl. udarbejder relevante nye retningslinjer, reviderer eksisterende retningslinjer"
+    },
+    {
+     "url": "https://brandogsikring.dk/brand/inspektion/brandalarmanlaeg/rettelser-og-tolkninger-vedr.-brandalarmanlaeg-m.-fl./",
+     "citat": "Ønsker du løbende at modtage information om rettelser og tolkninger til DBI's retningslinjer"
+    },
+    {
+     "url": "https://brandogsikring.dk/udgivelser/udgivelser-fra-dbi/retningslinjer/",
+     "citat": "5. udgave. august 2026"
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Bemærkningen om praktisk bindende virkning er udeladt af DBI-vejledningernes dokumenttyper, fordi ingen side viser den. Belæg for Afdeling C er tilføjet. QGIS-pluginet er udeladt af Miljøportalens adgangsnote, fordi det kun ses på en ikke-officiel side. Det tidligere navn på tilbudsloven siger nu også, at loven ved vedtagelsen i 2005 havde sit nuværende navn. Ordet årligt om Klagenævnet for Udbuds årsberetning er erstattet af de viste årgange. Miljøportalens adgangsnote er skåret ned til det, hjælpesiderne viser; licens, downloadkilde, ændret adresse og kravet fra 1/5/2027 er udeladt."
+}

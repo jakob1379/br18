@@ -1,0 +1,560 @@
+{
+ "batch": "40",
+ "plan": [
+  {
+   "id": "a17-0054",
+   "hvor": "bek-badevand.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0055",
+   "hvor": "bek-badevand.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0056",
+   "hvor": "bek-badevand.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Adressen er prøvet som dokumentets adresse på ELI-siden; kopien viser XML-udgaven."
+  },
+  {
+   "id": "a17-2861",
+   "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-badevand",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0159",
+   "hvor": "bek-eksplosionsfarlige-omraader.dokumenttyper",
+   "finder": "delvist",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "forslag": "sandsynlig",
+   "mangler": "Undtagelsen for fremstilling og håndtering af eksplosivstoffer og udvinding af mineraler ses ikke",
+   "begrundelse": "Type, zoner, virkeområde og godkendelseskrav ses i Beredskabsstyrelsens vejledning. Undtagelserne står ikke dér; bekendtgørelsens egen tekst findes kun som PDF, som ikke kan hentes.",
+   "dommer_grund": "Sand påstand sænket: type og bindende virkning følger af, at det er en bekendtgørelse. Kun notens undtagelse for eksplosivstoffer og mineraludvinding er ikke vist.",
+   "tredje_grund": "Kernen (type bekendtgørelse, bindende efter typen) er vist; zoner, virkeområde og godkendelseskrav i noten er også vist. Undtagelsen for eksplosivstoffer og mineraludvinding er en sidedetalje, men den står på ingen læst side og er fortsat udokumenteret.",
+   "tredje_citat": "Indenrigs- og Sundhedsministeriet har med bekendtgørelse nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder indført pligt for disse virksomheder til at foretage identifikation og afmærkning af eksplosionsfarlige områder."
+  },
+  {
+   "id": "a17-2521",
+   "hvor": "kant bek-eksplosionsfarlige-omraader|henviser_til|bek-eksplosiv-atmosfaere",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Selve henvisningen i BEK 590/2003 til BEK 478/2003 ses ikke i bekendtgørelsens tekst",
+   "begrundelse": "DTU's rapport og Beredskabsstyrelsens vejledning viser sammenhængen i virkeområdet. BEK 590's tekst findes kun som PDF, som ikke kan hentes.",
+   "dommer_grund": "Ingen tekst viser, at BEK 590 selv henviser til BEK 478; DTU's rapport og vejledningen viser kun sammenhængen i virkeområdet.",
+   "tredje_grund": "DTU forbinder de to bekendtgørelser med egne ord. Ingen læst side viser, at BEK 590 selv nævner BEK 478; kopien af BEK 590 har kun metadata. BRS-vejledningen nævner begge, men ikke en henvisning mellem dem.",
+   "tredje_citat": "Virksomheder der er omfattet af arbejdstilsynets bekendtgørelse om arbejde i forbindelse med eksplosiv atmosfære skal, jf. Indenrigs- og Sundhedsministeriets bekendtgørelser nr. 590 af 26. juni 2003 om klassifikation af eksplosionsfarlige områder /ref. [1]/, udarbejde en zoneklassifikationsrapport."
+  },
+  {
+   "id": "a17-0160",
+   "hvor": "bek-eksplosiv-atmosfaere.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2965",
+   "hvor": "kant bek-eksplosiv-atmosfaere|implementerer_EU|eu-dir-1999-92",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen havde en arbejdsnote om, at en afløser ikke er fundet, og kildeangivelsen TEKNIQ. Retsinformation fører BEK 478 som gældende, ændret ved BEK 1878/2023.",
+   "tredje_grund": "Rettelsen står: BRS viser gennemførelsen ved BEK 590 og BEK 478, og Retsinformation fører BEK 478 som Valid. Arbejdsnoten om manglende afløser og kilden TEKNIQ hører ikke i teksten.",
+   "tredje_citat": "Pligten til at udarbejde en udvidet arbejdspladsvurdering er gennemført med Arbejdstilsynets bekendtgørelse nr. 478 af 10. juni 2003."
+  },
+  {
+   "id": "a17-0510",
+   "hvor": "eu-acer.tidligere_navne[Agentur for Samarbejde mellem Energireguleringsmyndigheder (Agency for the Cooperation of Energy Regulators), oprettet ved forordning (EF) nr. 713/2009]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0511",
+   "hvor": "eu-acer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0512",
+   "hvor": "eu-acer.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0513",
+   "hvor": "eu-acer.identifikatorer",
+   "finder": "baerer-ikke",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "ukendt",
+   "begrundelse": "Feltet er tomt: der står intet nummer, som en side kan vise. Hverken ACER's side eller forordning 2019/942 bærer, at agenturet ingen identifikatorer har.",
+   "dommer_grund": "Feltet har ingen værdi, og intet belæg siger, at ACER ingen identifikatorer har.",
+   "tredje_grund": "Feltet har ingen værdi. Hverken ACERs side over retsgrundlaget eller forordning 2019/942 viser en identifikator for agenturet eller siger, at der ingen er. Der er intet at bekræfte.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-2712",
+   "hvor": "kant eu-reg-2011-1227|hjemmel_for|eu-acer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0520",
+   "hvor": "eu-dec-2011-833.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0521",
+   "hvor": "eu-dec-2011-833.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0522",
+   "hvor": "eu-dec-2011-833.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0524",
+   "hvor": "eu-dec-2011-833.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3213",
+   "hvor": "kant eu-kommissionen|udsteder|eu-dec-2011-833",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0571",
+   "hvor": "eu-dir-1999-92.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0572",
+   "hvor": "eu-dir-1999-92.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0573",
+   "hvor": "eu-dir-1999-92.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0575",
+   "hvor": "eu-dir-1999-92.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2544",
+   "hvor": "kant eu-dir-1999-92|henviser_til|eu-dir-2014-34",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0634",
+   "hvor": "eu-dir-2006-42.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til TEUF art. 114 ses ikke på siden; kernen (EF art. 95 og art. 251) står i præamblen."
+  },
+  {
+   "id": "a17-0635",
+   "hvor": "eu-dir-2006-42.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0636",
+   "hvor": "eu-dir-2006-42.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0638",
+   "hvor": "eu-dir-2006-42.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde arbejdsnoten om, at CELEX er udledt af nummeret; CELEX 32006L0042 står på siden.",
+   "tredje_grund": "Rettelsen står: CELEX 32006L0042 står på EUR-Lex, så noten om, at CELEX er udledt af nummeret, skal væk.",
+   "tredje_citat": "Document 32006L0042 Help Print Text Document information"
+  },
+  {
+   "id": "a17-0639",
+   "hvor": "eu-dir-2006-42.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at direktivet ikke opdateres; frekvensen er rettet til de datoer, siderne viser.",
+   "tredje_grund": "Rettelsen står: værdien 'ingen' opdatering modsiges af konsolideringen 30/05/2026 (ændret bl.a. ved direktiv (EU) 2024/2749).",
+   "tredje_citat": "Current consolidated version: 30/05/2026"
+  },
+  {
+   "id": "a17-0640",
+   "hvor": "eu-dir-2006-7.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0641",
+   "hvor": "eu-dir-2006-7.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0642",
+   "hvor": "eu-dir-2006-7.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0644",
+   "hvor": "eu-dir-2006-7.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Siden viser den fulde ELI http://data.europa.eu/eli/dir/2006/7/oj; registrets korte form er en del af den."
+  },
+  {
+   "id": "a17-2958",
+   "hvor": "kant bek-badevand|implementerer_EU|eu-dir-2006-7",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0665",
+   "hvor": "eu-dir-2008-98.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Henvisningen til TEUF art. 192, stk. 1, ses ikke på siden; kernen (EF art. 175, stk. 1) står i præamblen."
+  },
+  {
+   "id": "a17-0666",
+   "hvor": "eu-dir-2008-98.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0667",
+   "hvor": "eu-dir-2008-98.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0669",
+   "hvor": "eu-dir-2008-98.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0670",
+   "hvor": "eu-dir-2008-98.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0686",
+   "hvor": "eu-dir-2009-148.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0687",
+   "hvor": "eu-dir-2009-148.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0688",
+   "hvor": "eu-dir-2009-148.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0690",
+   "hvor": "eu-dir-2009-148.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde arbejdsnoten om, at CELEX er udledt af nummeret; CELEX 32009L0148 står på siden.",
+   "tredje_grund": "Rettelsen står: CELEX 32009L0148 står på EUR-Lex, så noten om udledning skal væk.",
+   "tredje_citat": "Document 32009L0148 Help Print Text Document information"
+  },
+  {
+   "id": "a17-0691",
+   "hvor": "eu-dir-2009-148.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at direktivet sjældent ændres; frekvensen er rettet til den dato, siden viser.",
+   "tredje_grund": "Rettelsen står: ingen læst side bruger ordet 'sjælden' eller tilsvarende; siden viser kun datoen.",
+   "tredje_citat": "Current consolidated version: 20/12/2023"
+  },
+  {
+   "id": "a17-0701",
+   "hvor": "eu-dir-2010-75.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0702",
+   "hvor": "eu-dir-2010-75.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0703",
+   "hvor": "eu-dir-2010-75.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0705",
+   "hvor": "eu-dir-2010-75.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0706",
+   "hvor": "eu-dir-2010-75.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0906",
+   "hvor": "eu-reg-2011-1227.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0907",
+   "hvor": "eu-reg-2011-1227.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0908",
+   "hvor": "eu-reg-2011-1227.url",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Adressen var ACER's oversigt over retsgrundlaget, ikke forordningens egen side. Forordningens egen adresse er ELI-adressen.",
+   "tredje_grund": "Rettelsen står: ACERs oversigt over retsgrundlaget er ikke forordningens egen side; ELI-adressen viser selve forordningen.",
+   "tredje_citat": "Regulation (EU) No 1227/2011 of the European Parliament and of the Council of 25 October 2011 on wholesale energy market integrity and transparency"
+  },
+  {
+   "id": "a17-0919",
+   "hvor": "eu-reg-2012-528.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0920",
+   "hvor": "eu-reg-2012-528.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0921",
+   "hvor": "eu-reg-2012-528.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0922",
+   "hvor": "eu-reg-2012-528.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den gældende konsoliderede udgave er 23/11/2026, ikke 19/08/2026.",
+   "tredje_grund": "Rettelsen står: gældende konsoliderede udgave er 23/11/2026, ikke 19/08/2026.",
+   "tredje_citat": "Current consolidated version: 23/11/2026 ELI: http://data.europa.eu/eli/reg/2012/528/oj"
+  },
+  {
+   "id": "a17-0954",
+   "hvor": "eu-reg-2019-1021.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0955",
+   "hvor": "eu-reg-2019-1021.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0956",
+   "hvor": "eu-reg-2019-1021.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0958",
+   "hvor": "eu-reg-2019-1021.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den gældende konsoliderede udgave er 16/12/2026, ikke 01/01/2026, og ordene om, hvilken udgave der var set, var en arbejdsnote.",
+   "tredje_grund": "Rettelsen står: gældende konsoliderede udgave er 16/12/2026, ikke 01/01/2026.",
+   "tredje_citat": "Current consolidated version: 16/12/2026"
+  },
+  {
+   "id": "a17-0959",
+   "hvor": "eu-reg-2019-943.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0960",
+   "hvor": "eu-reg-2019-943.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0961",
+   "hvor": "eu-reg-2019-943.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0962",
+   "hvor": "eu-reg-2019-943.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator, fix before more batches:\n1. WebSearch is exhausted: the turn's shared budget of 200 calls was already used up. Both of my calls were refused (0 searches run). Later batches cannot search, so their \"one other official source\" rests on links in cached pages.\n2. populate.get caches an empty EUR-Lex bot-check response as a valid copy for 7 days (several 0-byte .raw files). Earlier batches may have written \"page not readable\" for that reason. Tonight most EUR-Lex pages loaded in full; only data.europa.eu/eli/reg/2023/1230/oj came back empty.\n3. Batch: a17-0513 (eu-acer.identifikatorer = {}) is an empty value that no quote can show. I gave it baerer-ikke/ukendt. The batch generator should probably drop or rule such claims.\n4. BEK 590/2003 and BEK 478/2003 are PDF only on Retsinformation; populate returns metadata only. Because of this a17-0159 and a17-2521 are delvist.\n5. Dead or blocked cited sources: at.dk/arbejdsmiljoe/...atex.../regler, the tekniq.dk ATEX page and the curia page return 404; ft.dk and sik.dk could not be fetched. Working replacements are at.dk/faa-viden/... and the brs.dk ATEX pages.\n\nClaims I am least sure of:\n- a17-0908: I changed the REMIT url from ACER's overview page to the regulation's ELI address. This is a judgment call.\n- a17-2521: delvist rests on a DTU report plus the Beredskabsstyrelsen guide; a strict reader could call it baerer-ikke.\n- a17-0159: delvist rather than rettet. The exemption sentence in the note is unproven.\n- a17-0575 and a17-0644: holder, although the registry's ELI forms differ from the full data.europa.eu/.../oj form. ELI formats are inconsistent across EU nodes.\n- a17-0634 and a17-0665: holder; the side reference to today's TFEU article is not quoted.\n\nThe 8 corrections:\n- a17-2965: working note removed from the edge text. The tool cannot change the text of a verified edge, so it is marked haand=beskrivelse.\n- a17-0638 and a17-0690: working note removed.\n- a17-0639 and a17-0691: unsupported frequency word replaced.\n- a17-0908: url (above).\n- a17-0922: current consolidated version is 23/11/2026.\n- a17-0958: current consolidated version is 16/12/2026.\n\nNot waiting for Retsinformation. I did not run apply and did not change the registry.",
+  "judge": "63 verdicts. By finder outcome: holder 52 = 52 baerer; rettet 8 = 8 baerer; delvist 2 = 1 baerer + 1 delvist; baerer-ikke 1 = 1 baerer-ikke. undersoegt \"nej\": 0.\n\nLowered wrongly: bek-eksplosionsfarlige-omraader.dokumenttyper. Type and binding effect follow from it being a bekendtgoerelse; only the note's exception for explosives manufacture and mineral extraction is unshown. Restoring it leaves that sentence of the note unevidenced in the registry, so cut it or find a source.\n\nUpheld: (1) kant bek-eksplosionsfarlige-omraader -> bek-eksplosiv-atmosfaere: nothing shows that BEK 590's own text refers to BEK 478. This is a close call, because the DTU report ties the two scopes together. (2) eu-acer.identifikatorer: the field is empty.\n\nWeak spots passed as baerer because they are side details, not evidenced on the page: \"nu TEUF art. ...\" mappings in several hjemmel fields (notably eu-dir-2006-42 and eu-dir-2008-98). Also, that BEK 590/2003 is still in force today rests only on a 2003 BRS guide (kant bek-eksplosiv-atmosfaere -> eu-dir-1999-92).",
+  "third": "How to read the counts: baerer/delvist/baerer_ikke are the final verdicts over all 63 claims. upheld/restored cover the 11 entries in dom2: 8 'rettet' changes and 2 lowerings upheld (a17-2521, a17-0513), 1 lowering restored (a17-0159).\n\n1. a17-0159 is restored on its core (document type, binding by type). The note also says that explosives manufacture/handling and mineral extraction are exempt from BEK 590. I found that on no page about BEK 590. Delete the sentence or keep it explicitly unverified; do not let the 'verificeret' mark cover it.\n2. BEK 590/2003 has only metadata in the cached copy, so a17-2521 (BEK 590 refers to BEK 478) and the exemption above cannot be checked until someone reads the PDF.\n3. a17-0513: the identifikatorer field has no value, so no page can ever support it. Remove the field or its mark instead of treating this as a source problem.\n\nI fetched nothing and read only cached copies. I changed no file except dom2.json."
+ }
+}

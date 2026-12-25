@@ -1,0 +1,351 @@
+[
+ {
+  "id": "a17-0094",
+  "hvor": "bek-bygge-og-anlaeg.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0095",
+  "hvor": "bek-bygge-og-anlaeg.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0096",
+  "hvor": "bek-bygge-og-anlaeg.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2639",
+  "hvor": "kant vejl-at-bygge-og-anlaeg|henviser_til|bek-bygge-og-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2737",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-bygge-og-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3317",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-bygge-og-anlaeg",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0247",
+  "hvor": "bek-kemiske-agenser.tidligere_navne[BEK nr. 381 af 12/04/2023 om arbejde med stoffer og materialer (kemiske agenser) (ophævet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0248",
+  "hvor": "bek-kemiske-agenser.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0249",
+  "hvor": "bek-kemiske-agenser.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0250",
+  "hvor": "bek-kemiske-agenser.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0252",
+  "hvor": "bek-kemiske-agenser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser en fast frekvens \"efter EU-ændringer\"; erstattet af de datoer, siden viser."
+ },
+ {
+  "id": "a17-2742",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-kemiske-agenser",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0378",
+  "hvor": "bek-skiftende-arbejdssteder.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0379",
+  "hvor": "bek-skiftende-arbejdssteder.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2534",
+  "hvor": "kant bek-skiftende-arbejdssteder|henviser_til|bek-bygge-og-anlaeg",
+  "udfald": "holder",
+  "begrundelse": "Undtagelsen har en modundtagelse for kapitel 9 ved kortvarigt arbejde; sidedetalje."
+ },
+ {
+  "id": "a17-2746",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-skiftende-arbejdssteder",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0400",
+  "hvor": "bek-systematisk-arbejdsmiljoearbejde.tidligere_navne[BEK nr. 65 af 22/01/2024 om systematisk arbejdsmiljøarbejde (ophævet)]",
+  "udfald": "rettet",
+  "begrundelse": "BEK 65/2024 trådte i kraft 1. februar 2024, ikke i januar."
+ },
+ {
+  "id": "a17-0401",
+  "hvor": "bek-systematisk-arbejdsmiljoearbejde.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Indledningen nævner også § 6 e og § 7 a og har stk.-angivelser; arbejdsnoten fjernet."
+ },
+ {
+  "id": "a17-0402",
+  "hvor": "bek-systematisk-arbejdsmiljoearbejde.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0403",
+  "hvor": "bek-systematisk-arbejdsmiljoearbejde.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2747",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|bek-systematisk-arbejdsmiljoearbejde",
+  "udfald": "rettet",
+  "begrundelse": "Kantens paragraffer manglede § 6 e og § 7 a samt stk.-angivelser.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-3324",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-systematisk-arbejdsmiljoearbejde",
+  "udfald": "rettet",
+  "begrundelse": "Den gamle tekst gjorde ministeriet til formel udsteder; bekendtgørelsen er underskrevet i Arbejdstilsynet.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0408",
+  "hvor": "bek-tekniske-hjaelpemidler-indretning.tidligere_navne[BEK nr. 429 af 05/04/2022 om indretning af tekniske hjælpemidler (ophævet)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0409",
+  "hvor": "bek-tekniske-hjaelpemidler-indretning.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Noten \"Luftfart er undtaget\" er forenklet: udstyr, der anvendes på landjorden, er ikke undtaget."
+ },
+ {
+  "id": "a17-0410",
+  "hvor": "bek-tekniske-hjaelpemidler-indretning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0412",
+  "hvor": "bek-tekniske-hjaelpemidler-indretning.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Intet viser frekvensen \"sjælden\". Sag 65179 var en høring med frist 25/06/2021, ikke et udkast til ændring; den er fjernet."
+ },
+ {
+  "id": "a17-3325",
+  "hvor": "kant sty-arbejdstilsynet|udsteder|bek-tekniske-hjaelpemidler-indretning",
+  "udfald": "rettet",
+  "begrundelse": "Udstederen var angivet som udledt; underskriften viser Arbejdstilsynet, ikke ministeriet som formel udsteder.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1233",
+  "hvor": "kilde-virk-nye-regler.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "\"Ingen lovhjemmel\" og \"regeringens ordning\" ses ikke på nogen side og er udeladt. Virk-punktet er 3.5.2.4. pilot.virk.dk svarede 403."
+ },
+ {
+  "id": "a17-1234",
+  "hvor": "kilde-virk-nye-regler.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1235",
+  "hvor": "kilde-virk-nye-regler.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1236",
+  "hvor": "kilde-virk-nye-regler.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Eksemplet idx=780 ligger ud over listens 601 resultater; eksemplerne og bemærkningen om ikke set API/RSS er fjernet."
+ },
+ {
+  "id": "a17-1237",
+  "hvor": "kilde-virk-nye-regler.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1238",
+  "hvor": "kilde-virk-nye-regler.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"Løbende\" ses ikke. Spejlingen på businessindenmark.virk.dk er udeladt, ikke kontrolleret. Virks vejledningsside siger seks måneder, oversigten 12."
+ },
+ {
+  "id": "a17-1246",
+  "hvor": "lov-1656-2024-arbejdsmarkedsraad.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1247",
+  "hvor": "lov-1656-2024-arbejdsmarkedsraad.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1248",
+  "hvor": "lov-1656-2024-arbejdsmarkedsraad.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2606",
+  "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|henviser_til|lov-arbejdsmiljoeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1583",
+  "hvor": "min-beskaeftigelse-og-ligestilling.tidligere_navne[Beskæftigelsesministeriet]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1584",
+  "hvor": "min-beskaeftigelse-og-ligestilling.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1585",
+  "hvor": "min-beskaeftigelse-og-ligestilling.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1586",
+  "hvor": "min-beskaeftigelse-og-ligestilling.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1587",
+  "hvor": "min-beskaeftigelse-og-ligestilling.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten \"Ingen API eller RSS set\" fjernet."
+ },
+ {
+  "id": "a17-1588",
+  "hvor": "min-beskaeftigelse-og-ligestilling.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1589",
+  "hvor": "min-beskaeftigelse-og-ligestilling.licens",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoter og en egen retlig slutning om øvrigt indhold på bm.dk fjernet. LOV 1302/2026 ændrer ophavsretsloven fra 1/1/2027."
+ },
+ {
+  "id": "a17-1590",
+  "hvor": "min-beskaeftigelse-og-ligestilling.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "\"Løbende\", lovforslagsoversigternes hyppighed og \"senest set okt. 2026\" er erstattet af sidens datoer."
+ },
+ {
+  "id": "a17-1591",
+  "hvor": "min-beskaeftigelse-og-ligestilling.baseline",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+    "citat": "at bestemme at betegnelsen for Beskæftigelsesministeriet ændres til Beskæftigelses- og Ligestillingsministeriet"
+   },
+   {
+    "url": "https://bm.dk/",
+    "citat": "Beskæftigelses- og Ligestillingsministeriet Holmens Kanal 20 1060 København K"
+   }
+  ]
+ },
+ {
+  "id": "a17-1994",
+  "hvor": "raad-arbejdsmarkedsraadet.tidligere_navne[Arbejdsmiljørådet (nedlagt ved lov nr. 1656 af 30/12/2024; opgaverne samlet med Beskæftigelsesrådets i Arbejdsmarkedsrådet)]",
+  "udfald": "holder",
+  "begrundelse": "Rådet erstattede også Tilsynsrådet; navnetekstens opregning er ikke udtømmende."
+ },
+ {
+  "id": "a17-1995",
+  "hvor": "raad-arbejdsmarkedsraadet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1996",
+  "hvor": "raad-arbejdsmarkedsraadet.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1997",
+  "hvor": "raad-arbejdsmarkedsraadet.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1998",
+  "hvor": "raad-arbejdsmarkedsraadet.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten om ikke fundne referater og dagsordener fjernet."
+ },
+ {
+  "id": "a17-1999",
+  "hvor": "raad-arbejdsmarkedsraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Henvisningen til themis.dk er erstattet af BEK 218. ELI-adressen uden /pdf."
+ },
+ {
+  "id": "a17-2720",
+  "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|hjemmel_for|raad-arbejdsmarkedsraadet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2754",
+  "hvor": "kant lov-arbejdsmiljoeloven|hjemmel_for|raad-arbejdsmarkedsraadet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3052",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|raad-arbejdsmarkedsraadet",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2000",
+  "hvor": "raad-arbejdsmiljoeraadet.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2001",
+  "hvor": "raad-arbejdsmiljoeraadet.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "§ 66 nævner ikke indstilling om midlernes anvendelse eller om tværgående aktiviteter (dem iværksætter rådet selv)."
+ },
+ {
+  "id": "a17-2002",
+  "hvor": "raad-arbejdsmiljoeraadet.identifikatorer",
+  "udfald": "rettet",
+  "begrundelse": "Arbejdsnoten \"sekundærkilde\" erstattet af BEK 218. ELI-adressen uden /pdf."
+ },
+ {
+  "id": "a17-2607",
+  "hvor": "kant lov-1656-2024-arbejdsmarkedsraad|henviser_til|raad-arbejdsmiljoeraadet",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1656",
+    "citat": "§ 2 I lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 2062 af 16. november 2021, som ændret senest ved lov nr. 629 af 11. juni 2024, foretages følgende ændringer: 1. I § 14, stk. 1, udgår »efter udtalelse fra Arbejdsmiljørådet, jf. § 66, stk. 3, 3. pkt.,«."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1656",
+    "citat": "5. Kapitel 12 affattes således: Kapitel 12 Arbejdsmarkedsrådet § 66. Arbejdsmarkedsrådet rådgiver om og drøfter forhold og aktuelle udfordringer på arbejdsmarkedet af relevans for beskæftigelsesministeren"
+   },
+   {
+    "url": "https://bm.dk/ministeriet/organisationen/raad-naevn-og-udvalg/arbejdsmarkedsraadet",
+    "citat": "Arbejdsmarkedsrådet erstatter det tidligere Beskæftigelsesråd, Arbejdsmiljøråd og Tilsynsråd."
+   }
+  ]
+ },
+ {
+  "id": "a17-3053",
+  "hvor": "kant min-beskaeftigelse-og-ligestilling|ressortansvar|raad-arbejdsmiljoeraadet",
+  "udfald": "rettet",
+  "begrundelse": "Den indsatte note med dato 28/10/2026 og \"i kraft senest\" er ryddet op.",
+  "haand": "beskrivelse"
+ }
+]

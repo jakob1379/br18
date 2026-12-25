@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 130 · kanter: 220
+Noder: 130 · kanter: 219
 
 ```mermaid
 flowchart LR
@@ -76,7 +76,7 @@ flowchart LR
     min_oekonomi_og_indenrigs["Økonomi- og Indenrigsministeriet"]:::ministerium
     eu_dir_2010_31["Direktiv 2010/31/EU om bygningers energimæssige ydeevne (EPBD, som ændret ved 2018/844) (ophævet)"]:::nedlagt
     eu_dir_2012_27["Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet (EED) (ophævet)"]:::nedlagt
-    eu_dec_2012_21["Kommissionens afgørelse 2012/21/EU af 20. december 2011 om SGEI-kompensation (ophævet)"]:::nedlagt
+    org_statsforvaltningen["Statsforvaltningen (nedlagt)"]:::nedlagt
     lov_adoptionsloven["Adoptionsloven"]:::retsakt
     lov_barnets_lov["Barnets lov"]:::retsakt
     bek_faderskab_groenland["Bekendtgørelse for Grønland om Rigsombudsmandens behandling af sager om faderskab og medmoderskab (BEK nr. 318 af 27/03/2024)"]:::retsakt
@@ -153,6 +153,7 @@ flowchart LR
     min_boern_aeldre_og_bolig -->|klageinstans| sty_social_og_boligstyrelsen
     sty_ankestyrelsen -->|klageinstans| kommune_alle
     sty_ankestyrelsen -->|klageinstans| org_udbetaling_danmark
+    min_social -.->|ressortansvar| org_statsforvaltningen
     min_social -->|ressortansvar| lov_retssikkerhedsloven_social
     min_social -->|ressortansvar| sty_ankestyrelsen
     min_social -->|ressortansvar| sty_social_og_boligstyrelsen
@@ -164,9 +165,6 @@ flowchart LR
     sty_ankestyrelsen -->|tilsyn| region_alle
     sty_social_og_boligstyrelsen -->|tilsyn| fond_danak
     sty_social_og_boligstyrelsen -->|tilsyn| org_almene_boligorganisationer
-    min_social -->|udsteder| bek_almen_drift
-    min_social -->|udsteder| bek_almen_udlejning
-    min_social -->|udsteder| kilde_parallelsamfundslister
     naevn_arbejdsmiljoeklagenaevnet -->|udsteder| kilde_ast_amkn
     sty_ankestyrelsen -->|udsteder| kilde_ast_amkn
     sty_ankestyrelsen -->|udsteder| kilde_ast_principmeddelelser
@@ -177,7 +175,7 @@ flowchart LR
     sty_social_og_boligstyrelsen -->|udsteder| bek_certificering
     sty_social_og_boligstyrelsen -->|udsteder| bek_danak_byggevarer
     sty_social_og_boligstyrelsen -->|udsteder| kilde_bygningsreglementet_dk
-    sty_social_og_boligstyrelsen -->|udsteder| kilde_parallelsamfundslister
+    sty_social_og_boligstyrelsen -.->|udsteder| kilde_parallelsamfundslister
     sty_social_og_boligstyrelsen -->|udsteder| std_eurocodes
     sty_social_og_boligstyrelsen -->|udsteder| vejl_almen_vejledninger
     sty_social_og_boligstyrelsen -->|udsteder| vejl_br18_brandvejledninger
@@ -345,12 +343,13 @@ flowchart LR
     lov_serviceloven -->|hjemmel_for| bek_viso
     lov_barnets_lov -->|hjemmel_for| bek_viso
     min_social -->|ressortansvar| bek_klageafskaering_sbst_tilskud
+    sty_social_og_boligstyrelsen -->|udsteder| bek_almen_drift
+    sty_social_og_boligstyrelsen -->|udsteder| bek_almen_udlejning
     bek_br18 -->|hjemmel_for| reg_byggesagsgebyr
     bek_byggevarer_cpr2011 -->|hjemmel_for| sty_erhvervsstyrelsen
     bek_byggevarer_cpr2024 -.->|hjemmel_for| sty_erhvervsstyrelsen
     bek_certificering -->|hjemmel_for| org_certificeringsorganer
     bek_danak_byggevarer -->|hjemmel_for| fond_danak
-    bek_almen_drift -->|implementerer_EU| eu_dec_2012_21
     bek_br18 -->|implementerer_EU| eu_dir_2010_31
     bek_br18 -.->|implementerer_EU| eu_dir_2024_1275
     bek_byggevarer_cpr2011 -->|implementerer_EU| eu_reg_2011_305

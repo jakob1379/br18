@@ -1,0 +1,581 @@
+{
+ "batch": "17",
+ "plan": [
+  {
+   "id": "a17-0099",
+   "hvor": "bek-byggevarer-cpr2011.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2690",
+   "hvor": "kant bek-byggevarer-cpr2011|hjemmel_for|sty-erhvervsstyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2960",
+   "hvor": "kant bek-byggevarer-cpr2011|implementerer_EU|eu-reg-2011-305",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0321",
+   "hvor": "bek-personlige-vaernemidler-indretning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0525",
+   "hvor": "eu-dec-2012-21.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0526",
+   "hvor": "eu-dec-2012-21.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0527",
+   "hvor": "eu-dec-2012-21.identifikatorer",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Et internt id stod i parentes i teksten. Oplysningerne i øvrigt holder.",
+   "dommer_grund": "Den angivne ELI-adresse vises ingen steder; kilden giver dec/2012/21(1)/oj, mens værdien udelader /oj. CELEX, EUT-henvisning og ophævelse bæres.",
+   "tredje_grund": "Dommerens delvist står. ELI er http://data.europa.eu/eli/dec/2012/21(1)/oj. Værdiens eur-lex-adresse uden /oj åbner en søgeresultatside med to dokumenter (cachet kopi af netop den adresse). Ret eli; CELEX, EUT og ophævelse holder.",
+   "tredje_citat": "OJ L 7, 11.1.2012, p. 3 , ELI: http://data.europa.eu/eli/dec/2012/21(1)/oj || Query: DN = \"32012D0021\" OR DN = \"32025D2630\""
+  },
+  {
+   "id": "a17-0528",
+   "hvor": "eu-dec-2012-21.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0529",
+   "hvor": "eu-dec-2025-2630.tidligere_navne[Kommissionens afgørelse 2012/21/EU (afløst; eu-dec-2012-21)]",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "Fjern det gamle tidligere navn 'Kommissionens afgørelse 2012/21/EU (afløst; eu-dec-2012-21)' på eu-dec-2025-2630.",
+   "ny_hvor": [
+    "eu-dec-2025-2630.tidligere_navne[Kommissionens afgørelse 2012/21/EU]"
+   ],
+   "begrundelse": "Navnet rummede et internt id, og perioden sluttede 2025-12; ophævelsen virker først fra 8/1 2026.",
+   "tredje_grund": "Rettelsen står: ophævelsen virker fra 8/1 2026, så perioden slutter ikke 2025-12, og det interne id hører ikke til navnet.",
+   "tredje_citat": "Repeal 32012D0021 08/01/2026"
+  },
+  {
+   "id": "a17-0530",
+   "hvor": "eu-dec-2025-2630.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Den afskaffede rapportering var ikke halvårlig: 2012/21/EU krævede en rapport hvert andet år.",
+   "tredje_grund": "Rettelsen står: rapporteringen var hvert andet år, ikke halvårlig.",
+   "tredje_citat": "Each Member State shall submit a report on the implementation of this Decision to the Commission every 2 years."
+  },
+  {
+   "id": "a17-0531",
+   "hvor": "eu-dec-2025-2630.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0532",
+   "hvor": "eu-dec-2025-2630.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Teksten havde arbejdsbemærkninger og en sluttet ikrafttrædelsesdato; EUR-Lex angiver ikrafttræden 8/1/2026.",
+   "tredje_grund": "Rettelsen står: ikrafttrædelsen 8/1 2026 står direkte på EUR-Lex og skal ikke angives som slutning.",
+   "tredje_citat": "Date of effect: 08/01/2026; Entry into force"
+  },
+  {
+   "id": "a17-0533",
+   "hvor": "eu-dec-2025-2630.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3215",
+   "hvor": "kant eu-kommissionen|udsteder|eu-dec-2025-2630",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0775",
+   "hvor": "eu-dir-2014-94.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0776",
+   "hvor": "eu-dir-2014-94.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0777",
+   "hvor": "eu-dir-2014-94.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0779",
+   "hvor": "eu-dir-2014-94.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "ELI-feltet havde en arbejdsbemærkning; EUR-Lex angiver ELI-adressen direkte.",
+   "tredje_grund": "Rettelsen står: ELI står som fuld adresse; arbejdsbemærkningen er fjernet.",
+   "tredje_citat": "Repealed by 32023R1804 ELI: http://data.europa.eu/eli/dir/2014/94/oj"
+  },
+  {
+   "id": "a17-0780",
+   "hvor": "eu-dir-2014-94.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0781",
+   "hvor": "eu-dir-2014-94.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0782",
+   "hvor": "eu-dir-2015-1535.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0783",
+   "hvor": "eu-dir-2015-1535.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0784",
+   "hvor": "eu-dir-2015-1535.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0786",
+   "hvor": "eu-dir-2015-1535.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0787",
+   "hvor": "eu-dir-2015-1535.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2709",
+   "hvor": "kant eu-dir-2015-1535|hjemmel_for|kilde-tris",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0788",
+   "hvor": "eu-dir-2018-2001.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0789",
+   "hvor": "eu-dir-2018-2001.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0790",
+   "hvor": "eu-dir-2018-2001.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0792",
+   "hvor": "eu-dir-2018-2001.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsbemærkninger om kilder og usete konsolideringer; EUR-Lex angiver 16/07/2024 som gældende konsolidering.",
+   "tredje_grund": "Rettelsen står: arbejdsbemærkningerne er fjernet, og 16/07/2024 er gældende konsolidering.",
+   "tredje_citat": "In force: This act has been changed. Current consolidated version: 16/07/2024 ELI: http://data.europa.eu/eli/dir/2018/2001/oj"
+  },
+  {
+   "id": "a17-0793",
+   "hvor": "eu-dir-2018-2001.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0794",
+   "hvor": "eu-dir-2018-2001.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Versionshistorikken henviste til arbejdskilder (resumé, FAOLEX-kopi); ændringsakterne står i den konsoliderede tekst.",
+   "tredje_grund": "Rettelsen står: ændringsakterne M1-M4 står i den konsoliderede tekst; henvisningerne til resumé og FAOLEX var arbejdsnoter.",
+   "tredje_citat": "►M3 COMMISSION DELEGATED DIRECTIVE (EU) 2024/1405 of 14 March 2024 L 1405 1 17.5.2024 ►M4 DIRECTIVE (EU) 2024/1711 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 June 2024"
+  },
+  {
+   "id": "a17-0878",
+   "hvor": "eu-kommissionen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "SGEI-henvisningen pegede på den ophævede 2012/21/EU, og art. 290–291 havde en arbejdsbemærkning; begge artikler er nu belagt.",
+   "tredje_grund": "Rettelsen står: SGEI-eksemplet er nu (EU) 2025/2630, og art. 290-291 er belagt, så forbeholdet udgår.",
+   "tredje_citat": "Having regard to the Treaty on the Functioning of the European Union, and in particular Article 106(3) thereof"
+  },
+  {
+   "id": "a17-0879",
+   "hvor": "eu-kommissionen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplet 2012/21/EU er ophævet 8/1 2026 og afløst af (EU) 2025/2630.",
+   "tredje_grund": "Rettelsen står: eksemplet 2012/21/EU er ophævet og erstattet af (EU) 2025/2630.",
+   "tredje_citat": "Repeal 32012D0021 08/01/2026"
+  },
+  {
+   "id": "a17-0880",
+   "hvor": "eu-kommissionen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0881",
+   "hvor": "eu-kommissionen.adgang",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0882",
+   "hvor": "eu-kommissionen.identifikatorer",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Dokumentnummeret har ikke altid formen C/ÅÅÅÅ/nnnn: 2012/21/EU har C(2011) 9380.",
+   "dommer_grund": "Nummerformerne C/ÅÅÅÅ/nnnn og C(ÅÅÅÅ) nnnn fremstilles som praksis ud fra ét eksempel hver.",
+   "tredje_grund": "Dommerens delvist står, men med anden grund: to eksempler pr. form findes, men \"ældre afgørelser har formen C(ÅÅÅÅ) nnnn\" modsiges. C(2025) 5066 er fra 2025 (BEK 425/2026), og 2019/1372 har begge former (eur-lex.europa.eu/eli/dec_impl/2019/1372/oj). Slet \"ældre\"-leddet.",
+   "tredje_citat": "(notified under document C(2019) 6026) (Text with EEA relevance.) C/2019/6026 || (meddelt under nummer C(2025) 5066)"
+  },
+  {
+   "id": "a17-0883",
+   "hvor": "eu-kommissionen.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0884",
+   "hvor": "eu-kommissionen.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Juni og juli belægges af et fagmedie; det er eksempler."
+  },
+  {
+   "id": "a17-3214",
+   "hvor": "kant eu-kommissionen|udsteder|eu-dec-2012-21",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3217",
+   "hvor": "kant eu-kommissionen|udsteder|kilde-tris",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "haand": "beskrivelse",
+   "begrundelse": "Beskrivelsen var en arbejdsbemærkning ('DG GROW ikke set'); DG'et fremgår af notifikationen.",
+   "dommer_grund": "Siderne viser, at medlemsstaterne notificerer til Kommissionen; DG GROW udsender Kommissionens meddelelser. At notifikationerne kommer fra DG GROW, vises ikke.",
+   "tredje_grund": "Dommerens delvist står: notifikationerne kommer fra medlemsstaterne. Fra DG GROW kommer Kommissionens meddelelse om dem. Skriv \"DG GROW udsender Kommissionens meddelelser om notifikationerne\"; kanten selv holder.",
+   "tredje_citat": "Member States notify their legislative projects regarding products and Information Society services to the Commission || Kommissionens meddelelse - TRIS/(2025) 2535 Direktiv (EU) 2015/1535"
+  },
+  {
+   "id": "a17-3218",
+   "hvor": "kant eu-kommissionen|udsteder|std-harmoniserede-standarder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsbemærkning 'faglig viden' fjernet. Selve standarderne udarbejdes af CEN, CENELEC og ETSI; Kommissionen offentliggør kun henvisningerne.",
+   "tredje_grund": "Rettelsen står: CEN, CENELEC og ETSI udarbejder; Kommissionen anmoder og offentliggør henvisningerne. Arbejdsbemærkningen udgår.",
+   "tredje_citat": "It is created following a request from the European Commission to one of these organisations."
+  },
+  {
+   "id": "a17-0934",
+   "hvor": "eu-reg-2016-425.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0935",
+   "hvor": "eu-reg-2016-425.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0936",
+   "hvor": "eu-reg-2016-425.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0937",
+   "hvor": "eu-reg-2016-425.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0973",
+   "hvor": "eu-reg-2023-1804.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0974",
+   "hvor": "eu-reg-2023-1804.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0975",
+   "hvor": "eu-reg-2023-1804.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0977",
+   "hvor": "eu-reg-2023-1804.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Seneste konsoliderede version er 8/1 2026, ikke 14/4 2025; delegeret forordning 2025/656 manglede.",
+   "tredje_grund": "Rettelsen står: seneste konsolidering er 8/1 2026, og 2025/656 manglede.",
+   "tredje_citat": "Access current version (08/01/2026) || COMMISSION DELEGATED REGULATION (EU) 2025/656 of 2 April 2025"
+  },
+  {
+   "id": "a17-2564",
+   "hvor": "kant eu-reg-2023-1804|henviser_til|eu-dir-2014-94",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1223",
+   "hvor": "kilde-tris.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1224",
+   "hvor": "kilde-tris.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1225",
+   "hvor": "kilde-tris.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1226",
+   "hvor": "kilde-tris.adgang",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Udkast og udskrifter leveres som PDF, ikke kun HTML; noten havde arbejdsbemærkninger om adressemønstre. PDF-adresserne er åbnet.",
+   "dommer_grund": "Værdien PDF vises hverken i citater eller kontekst; adresserne og sidernes tekst nævner ikke filformatet.",
+   "tredje_grund": "Dommerens sænkning ophæves; finderens nye værdi (HTML, PDF) holder. Begge adresser (/da/notification/27262/print og /en/notification/26444/text/D/DA) leverer PDF-filer (cachede kopier begynder med %PDF). Dommeren kunne ikke se filformatet.",
+   "tredje_citat": "Kommissionens meddelelse - TRIS/(2025) 2535 Direktiv (EU) 2015/1535 || Bekendtgørelse om ikrafttræden af § 2, stk. 3-6, og § 6, stk. 5 og 6"
+  },
+  {
+   "id": "a17-2051",
+   "hvor": "std-cenelec.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2052",
+   "hvor": "std-cenelec.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2053",
+   "hvor": "std-cenelec.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2054",
+   "hvor": "std-cenelec.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Omfatter kun fire standarder' er ikke belagt i dag: FAQ åbner for gratis læseadgang til flere efter anmodning. 'Rimeligt gebyr' står ikke.",
+   "tredje_grund": "Rettelsen står: \"rimeligt gebyr\" ses ikke, og FAQ åbner for læseadgang til flere standarder efter anmodning. Portalens \"kun fire\" er kun vist for juni 2024.",
+   "tredje_citat": "However, free access may be available for certain standards referenced in European legislation, upon request to the European Commission."
+  },
+  {
+   "id": "a17-2055",
+   "hvor": "std-cenelec.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Parentesen om HD 384 byggede efter egen oplysning på en sekundærkilde og er udeladt.",
+   "tredje_grund": "Rettelsen står: HD 384 ses ikke i nogen cachet kilde for påstanden, og \"ifølge sekundærkilde\" er en arbejdsnote.",
+   "tredje_citat": "IEC 60364-6:2016 provides requirements for initial and periodic verification of an electrical installation."
+  },
+  {
+   "id": "a17-2056",
+   "hvor": "std-cenelec.licens",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Guide 10 nævner ikke distributører og licenstagere i selve anvendelsesområdet; de bindes ved aftale."
+  },
+  {
+   "id": "a17-2057",
+   "hvor": "std-cenelec.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Eksemplet 'afløste udgaven fra 2007' bæres ikke: den finske standardorganisations side angiver HD 60364-6:2015 som den afløste udgave.",
+   "tredje_grund": "Rettelsen står: SFS angiver 2015-udgaven som afløst, ikke en udgave fra 2007.",
+   "tredje_citat": "Replaces: HD 60364-6:2015"
+  },
+  {
+   "id": "a17-3302",
+   "hvor": "kant std-cenelec|udsteder|std-harmoniserede-standarder",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Arbejdsbemærkningen 'faglig viden' fjernet; forholdet er nu belagt.",
+   "tredje_grund": "Rettelsen står: forholdet er belagt, så \"faglig viden\" udgår.",
+   "tredje_citat": "At EC’s request, CEN and CENELEC develop Harmonized Standards (hENs)"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n1. EUR-Lex licence claims (a17-0780, 0787, 0793) carry no regel_kandidat. EUR-Lex's legal notice and data-reuse pages came back empty (probably a bot check). I marked them holder on a 2016 Publications Office brochure, Decision 2011/833 art. 9 and the europa.eu legal notice. Other batches probably hold the same text: decide one rule, or give finders these three sources, so the outcomes agree.\n2. Internal node ids stand in text a reader sees: a17-0527 (identifikatorer) and a17-0529 (former name). Both are corrected here. Other ids of the same kind are likely elsewhere in the registry; a mechanical search would find them.\n3. a17-0529 has a new key (ny_hvor). The old former-name entry must be removed by hand.\n4. Edge texts to change by hand: a17-3217, 3218, 3302.\n5. The edge \"Europa-Kommissionen udsteder harmoniserede standarder\" (a17-3218) is doubtful. CEN, CENELEC and ETSI write the standards; the Commission publishes only the references. I kept the edge and rewrote its text. Someone should decide whether it should stand.\n6. The batch cites many secondary pages and no official one for the EU claims. The official pages were reachable through links on EUR-Lex pages.\n7. These sites refused and were not retried: ft.dk, stateaid.gov.mt, efta.int, regjeringen.no, evs.ee, webstore.ansi.org (403). standard.no gave 404.\n\nLeast sure:\n- a17-2057: the Finnish standards body's page names HD 60364-6:2015, not the 2007 edition, as the one replaced. It is a secondary source, so I removed the year instead of putting in 2015.\n- a17-2054: I rewrote \"only four standards\" because CENELEC's FAQ mentions free access to other standards on request.\n- a17-1224: \"vejledende\" rests on the definition of a draft technical regulation, not on a sentence that says it is not binding.\n- a17-0780, 0787, 0793: see point 1.\n- a17-0884: June and July 2026 packages are shown only by a trade news page (LexisNexis). They are examples, not the core of the claim.\n- a17-2055 and 2057 also rest partly on secondary catalogue pages (SFS, GlobalSpec).",
+  "judge": "63 entries: holder 45 baerer; rettet 14 baerer, 4 delvist. No delvist/baerer-ikke/kunne-ikke findings, so 0 lowerings and 0 undersoegt=nej.\nDelvist, all on corrected values:\n(1) eu-kommissionen udsteder kilde-tris: the new description says the notifications come from DG GROW; the page says Member States notify the Commission.\n(2) eu-dec-2012-21 identifikatorer: the ELI value lacks /oj and appears nowhere in that form.\n(3) eu-kommissionen identifikatorer: document-number schemes C/YYYY/nnnn and C(YYYY) nnnn each rest on one example.\n(4) kilde-tris adgang: PDF is not stated in any quote or context. Borderline: the extracted text looks like PDF extraction (ligatures, no web navigation), so fetching the content type would probably settle it.\nNot lowered, but check: the edge eu-kommissionen udsteder std-harmoniserede-standarder contradicts its own description (CEN/CENELEC/ETSI draft them, the Commission only publishes references). It passes only because the claim states that reservation; consider changing or dropping the edge type. I did not open the status file or any source page.",
+  "third": "18 claims read; all are finder \"rettet\" (no finder delvist or baerer-ikke). The counts cover these 18 only.\n\nHow to read the labels:\n- Where the judge said baerer, \"opretholdt\" means the finder's correction stands.\n- a17-1226 \"genoprettet\" means the judge's lowering is lifted and the NEW value (HTML, PDF) should be applied. It does not mean keep the old registry value.\n\nThree claims still need a text fix before they can be marked verified:\n- a17-0527: the eli value is wrong. The eur-lex address without /oj opens a search result page. The ELI is http://data.europa.eu/eli/dec/2012/21(1)/oj.\n- a17-0882: \"older decisions have the form C(YYYY) nnnn\" is false. C(2025) 5066 is a 2025 decision, so drop the age distinction. The judge's reason (one example per form) does not hold.\n- a17-3217: the notifications come from the member states, not from DG GROW. DG GROW issues the Commission's message about them. The edge itself holds.\n\nResidual risks:\n- a17-2054: the new note says in the present tense that Dansk Standard's portal has the four standards. The source is a June 2024 page that says more may be added.\n- a17-2057: \"the 2007 edition was not the replaced one\" rests on a single national body's page (SFS lists 2015).\n\nNothing was fetched; all pages were read from cached copies. All quotes in the file were matched against those copies by script, not with populate.py review."
+ }
+}

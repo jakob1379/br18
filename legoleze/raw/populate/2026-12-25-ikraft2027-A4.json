@@ -1,0 +1,721 @@
+[
+ {
+  "node": "bek-vd-opgaver",
+  "i_dag": {
+   "dokument": "BEK nr. 845 af 25/06/2025 om Vejdirektoratets opgaver og beføjelser",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/845",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1181 af 02/12/2026 om Vejdirektoratets opgaver og beføjelser samt klageadgang",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1181",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "citat": "§ 40. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 845 af 25. juni 2025 om Vejdirektoratets opgaver og beføjelser ophæves."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "Henlægger transportministerens beføjelser ... efter lov om offentlige veje, lov om private fællesveje ..., færdselsloven, planloven og lov om vejafgift. Præamblen i BEK 845/2025 er ikke set.",
+    "boer_staa": "Udstedt i medfør af vejlovens § 6, stk. 3, §§ 130 og 131, privatvejslovens § 90, færdselslovens § 134 a, stk. 1 og 2, jernbanelovens § 112, stk. 1, og § 113, stk. 1, § 13 i lov om vejafgift og den ulovbestemte delegationsadgang. Planloven står ikke i indledningen, men beføjelser efter den er delegeret i § 12.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 435 af 24. april 2024, § 90 i lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, § 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 1312 af 26. november 2024, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven"
+    }
+   },
+   {
+    "felt": "kant min-by-land-og-transport|klageinstans|sty-vejdirektoratet: beskrivelse",
+    "staar": "Kun sager, hvor Vejdirektoratet selv er part, afgøres af Transportministeriet; ellers udøver direktoratet ministerens klagekompetence.",
+    "boer_staa": "Vejdirektoratets afgørelser kan i øvrigt påklages til transportministeren inden 4 uger, medmindre kapitel 9-12 siger andet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/845",
+     "citat": "§ 27. Medmindre andet følger af kapitel 9-12 kan Vejdirektoratets afgørelser påklages til transportministeren. Stk. 2. Klagefristen er 4 uger fra den dag afgørelsen er meddelt den pågældende."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om Vejdirektoratets opgaver og beføjelser samt klageadgang (BEK nr. 1181 af 2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1181",
+    "lovtidende": "BEK nr. 1181 af 02/12/2026",
+    "tidligere": "BEK nr. 845 af 25/06/2025"
+   },
+   "katalog_id": "lta-2026-1181"
+  },
+  "kanter": [
+   {
+    "kant": "lov-vejloven|hjemmel_for|bek-vd-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen i den nye bekendtgørelse nævner vejlovens § 6, stk. 3, §§ 130 og 131. Kildeadressen skifter til BEK 1181/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 435 af 24. april 2024, § 90 i lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, § 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 118 af 12. januar 2026, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven"
+    }
+   },
+   {
+    "kant": "lov-privatvejsloven|hjemmel_for|bek-vd-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "§ 90 i privatvejsloven står i indledningen; § 5 delegerer § 25, stk. 2, § 27, stk. 3, § 87 og § 97 uændret. Beskrivelsen skal nævne BEK 1181/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 5. By-, land- og transportministerens beføjelser i § 25, stk. 2, § 27, stk. 3, § 87 og § 97 i lov om private fællesveje udøves af Vejdirektoratet, jf. dog stk. 2."
+    }
+   },
+   {
+    "kant": "lov-faerdselsloven|hjemmel_for|bek-vd-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Færdselslovens § 134 a, stk. 1 og 2, står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "I medfør af § 6, stk. 3, § 130 og § 131 i lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 435 af 24. april 2024, § 90 i lov om private fællesveje, jf. lovbekendtgørelse nr. 1050 af 17. september 2024, § 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 118 af 12. januar 2026, § 112, stk. 1, og § 113, stk. 1, i jernbaneloven"
+    }
+   },
+   {
+    "kant": "lov-jernbaneloven|hjemmel_for|bek-vd-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Jernbanelovens § 112, stk. 1, og § 113, stk. 1, står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 112, stk. 1, og § 113, stk. 1, i jernbaneloven, jf. lovbekendtgørelse nr. 1091 af 11. august 2023, og § 13 i lov om vejafgift, jf. lovbekendtgørelse nr. 647 af 28. maj 2025, og den ulovbestemte adgang til at delegere til en underordnet myndighed, fastsættes:"
+    }
+   },
+   {
+    "kant": "lov-vejafgift|hjemmel_for|bek-vd-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "§ 13 i lov om vejafgift står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 112, stk. 1, og § 113, stk. 1, i jernbaneloven, jf. lovbekendtgørelse nr. 1091 af 11. august 2023, og § 13 i lov om vejafgift, jf. lovbekendtgørelse nr. 647 af 28. maj 2025, og den ulovbestemte adgang til at delegere til en underordnet myndighed, fastsættes:"
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|delegation|sty-vejdirektoratet",
+    "afgoerelse": "beholdes",
+    "grund": "Delegationen videreføres (bl.a. planloven i § 12). Beskrivelse og kilder skal skifte til BEK 1181/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 12. By-, land- og transportministerens beføjelser i § 19, stk. 3, § 27, stk. 2, § 29 og § 58, jf. § 59, stk. 1, i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, som ændret § 1 i lov nr. 116 af 20. februar 2025, udøves af Vejdirektoratet."
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|klageinstans|sty-vejdirektoratet",
+    "afgoerelse": "beholdes",
+    "grund": "Ministeriet er fortsat klageinstans. Beskrivelsen skal have både hovedreglen (§ 29, 4 ugers frist, med undtagelser i kapitel 9-12) og reglen om sager, hvor direktoratet er part (§§ 3, 5 og 7).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 29. Medmindre andet følger af kapitel 9-12 kan Vejdirektoratets afgørelser påklages til by-, land- og transportministeren. Stk. 2. Klagefristen er 4 uger fra den dag afgørelsen er meddelt den pågældende."
+    }
+   },
+   {
+    "kant": "sty-vejdirektoratet|klageinstans|kommune-alle",
+    "afgoerelse": "beholdes",
+    "grund": "Direktoratet udøver fortsat ministerens beføjelse efter vejlovens § 132 og privatvejslovens § 87. Kilden skal skifte.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 3. By-, land- og transportministerens beføjelser i § 12, stk. 2, § 14, § 17, stk. 2, § 44, stk. 8, § 45, § 129, stk. 1, § 130, § 132 og § 133 a i lov om offentlige veje m.v. udøves af Vejdirektoratet, jf. dog stk. 2 og 3."
+    }
+   },
+   {
+    "kant": "sty-vejdirektoratet|klageinstans|org-sund-og-baelt-holding",
+    "afgoerelse": "beholdes",
+    "grund": "§ 13 delegerer fortsat vejafgiftslovens § 11, stk. 1 og 3, og § 12. Beskrivelsen skal nævne BEK 1181/2026 § 13; § 38 afskærer klage til ministeren over afgørelser efter § 11, stk. 1.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 13. By-, land- og transportministerens beføjelser i § 11, stk. 1 og 3, og § 12 i lov om vejafgift udøves af Vejdirektoratet."
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|ressortansvar|lov-vejloven",
+    "afgoerelse": "beholdes",
+    "grund": "Kanten hviler på vejloven; kun henvisningen til BEK 845/2025 i kilderne skal skifte til BEK 1181/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1181",
+     "citat": "§ 1. Vejdirektoratet er et direktorat under By-, Land- og Transportministeriet."
+    }
+   }
+  ],
+  "aabne": [
+   "BEK 1181/2026 er ikke i den lokale dokumentfortegnelse; katalog_id lta-2026-1181 følger mønstret og findes først efter næste udtræk.",
+   "Uddrag i sty-vejdirektoratet (hjemmel, opdatering, note) nævner BEK 845/2025 og skal skifte til BEK 1181/2026 samme dag.",
+   "§ 3 delegerer i den nye bekendtgørelse kun § 44, stk. 8, hvor BEK 845/2025 delegerede hele vejlovens § 44. Ingen relation i registeret hviler på det.",
+   "Skal relationen lov-planloven|henviser_til eller en tilsvarende oprettes for § 12? Ingen findes i dag; delegationskanten dækker forholdet."
+  ]
+ },
+ {
+  "node": "bek-trafikstyrelsen-opgaver",
+  "i_dag": {
+   "dokument": "BEK nr. 169 af 27/01/2026, ændret ved BEK nr. 906 af 20/10/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/169",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "citat": "§ 30. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1182 af 02/12/2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "citat": "§ 30. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "url.vaerdi",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 30. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.eli",
+    "staar": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "boer_staa": "https://www.retsinformation.dk/eli/lta/2026/169",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 30. Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
+    }
+   },
+   {
+    "felt": "identifikatorer.lovtidende",
+    "staar": "BEK nr. 1182 af 02/12/2026",
+    "boer_staa": "BEK nr. 169 af 27/01/2026",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 29. Bekendtgørelsen træder i kraft den 30. januar 2026."
+    }
+   },
+   {
+    "felt": "identifikatorer.senere_aendringer",
+    "staar": "[] (ingen)",
+    "boer_staa": "BEK nr. 906 af 20/10/2026 (i kraft 23/10/2026) har indsat kapitel 4 a om mink; desuden ophæves bekendtgørelsen af BEK 1182/2026 fra 1/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/906",
+     "citat": "§ 1 I bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter foretages følgende ændring: 1. Efter kapitel 4 indsættes: Kapitel 4 a Beføjelser efter lov om aflivning af og midlertidigt forbud mod hold af mink"
+    }
+   },
+   {
+    "felt": "note",
+    "staar": "BEK nr. 169 af 2026 gælder til 31. december 2026 (uden omtale af ændringen).",
+    "boer_staa": "Tilføj, at BEK nr. 169 gælder med ændringen ved BEK nr. 906 af 20/10/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/906",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 23. oktober 2026."
+    }
+   },
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "Vejlovens § 131 samt bestemmelser i jernbane-, luftfarts-, færdsels-, trafikselskabs-, post-, havne- og metrolovene (delegation).",
+    "boer_staa": "Tilføj lov om en Cityring § 17, stk. 1 og 5.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 17, stk. 1 og 5, i lov om en Cityring, jf. lovbekendtgørelse nr. 1939 af 30. september 2021"
+    }
+   },
+   {
+    "felt": "hul 'Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027': beskrivelse",
+    "staar": "§ 22 (Cityring, ny)",
+    "boer_staa": "Klagereglen for Cityringen findes allerede i dag som § 21; den bliver § 22.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/169",
+     "citat": "§ 21. Afgørelser truffet af Trafikstyrelsen efter § 15 i lov om en Cityring eller regler fastsat i medfør heraf, jf. § 5 i denne bekendtgørelse, kan ikke påklages til transportministeren eller anden administrativ myndighed."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter (BEK nr. 1182 af 2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1182",
+    "lovtidende": "BEK nr. 1182 af 02/12/2026",
+    "lovtidende_tidligere": "BEK nr. 169 af 27/01/2026"
+   },
+   "katalog_id": "lta-2026-1182"
+  },
+  "kanter": [
+   {
+    "kant": "lov-vejloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Vejlovens § 131 står i indledningen til BEK 1182/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "I medfør af § 131 i lov om offentlige veje m.v., jf. lovbekendtgørelse nr. 435 af 24. april 2024, § 99, § 112, stk. 1"
+    }
+   },
+   {
+    "kant": "lov-jernbaneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Jernbanelovens §§ 99, 112 og 113 står i indledningen. BJ-bestemmelsen flytter fra § 18 til § 19; beskrivelsen skal rettes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 19. Forskrifter og tekniske specifikationer, der udstedes af Trafikstyrelsen efter §§ 29 og 56 i jernbaneloven, kan udfærdiges som Bestemmelser for Jernbane (BJ)."
+    }
+   },
+   {
+    "kant": "lov-postloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Postlovens § 27 står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 31 i lov om trafikselskaber, jf. lovbekendtgørelse nr. 537 af 19. maj 2025, § 27 i postloven, jf. lovbekendtgørelse nr. 151 af 8. februar 2024"
+    }
+   },
+   {
+    "kant": "lov-trafikselskabsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Trafikselskabslovens § 31 står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 31 i lov om trafikselskaber, jf. lovbekendtgørelse nr. 537 af 19. maj 2025, § 27 i postloven, jf. lovbekendtgørelse nr. 151 af 8. februar 2024"
+    }
+   },
+   {
+    "kant": "lov-luftfartsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Luftfartslovens §§ 1 a, 152, 152 a, 153 og 153 a står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 1 a, § 152, § 152 a, § 153, stk. 2, og § 153 a, stk. 3-5, i lov om luftfart, jf. lovbekendtgørelse nr. 570 af 19. maj 2025"
+    }
+   },
+   {
+    "kant": "lov-faerdselsloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Færdselslovens § 134 a står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 134 a, stk. 1 og 2, i færdselsloven, jf. lovbekendtgørelse nr. 118 af 12. januar 2026"
+    }
+   },
+   {
+    "kant": "lov-havneloven|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "Havnelovens § 17 a står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 17 a i lov om havne, jf. lovbekendtgørelse nr. 116 af 24. januar 2024"
+    }
+   },
+   {
+    "kant": "lov-metroselskabet|hjemmel_for|bek-trafikstyrelsen-opgaver",
+    "afgoerelse": "beholdes",
+    "grund": "§ 27 i metroloven står i indledningen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 27 i lov om Metroselskabet I/S og Udviklingsselskabet By og Havn I/S, jf. lovbekendtgørelse nr. 569 af 19. maj 2025"
+    }
+   },
+   {
+    "kant": "bek-trafikstyrelsen-opgaver|hjemmel_for|sty-trafikstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "§ 1 nævner nu By-, Land- og Transportministeriet; kundgørelse står fortsat i kapitel 3 og klageadgang i kapitel 4.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 1. Trafikstyrelsen er en styrelse under By-, Land- og Transportministeriet."
+    }
+   },
+   {
+    "kant": "sty-trafikstyrelsen|udsteder|kilde-trafikstyrelsen-bl-bj",
+    "afgoerelse": "beholdes",
+    "grund": "BL og BJ kundgøres fortsat på styrelsens hjemmeside (§§ 19 og 20). Kilden skal skifte til BEK 1182/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "Bestemmelser for Civil Luftfart (BL) kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|delegation|sty-trafikstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "Planlovens § 29 flytter fra § 16 til § 17. Beskrivelsen siger det allerede; kilden skal skifte, og beføjelserne efter minkloven (§ 14) kan nævnes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 17. Beføjelser, der er tillagt by-, land- og transportministeren i medfør af § 29 i lov om planlægning, jf. lovbekendtgørelse nr. 572 af 29. maj 2024, som ændret ved § 1 i lov nr. 203 af 25. februar 2025, udøves af Trafikstyrelsen."
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|ressortansvar|lov-metroselskabet",
+    "afgoerelse": "beholdes",
+    "grund": "BEK 1182/2026 § 11 omtaler beføjelserne som by-, land- og transportministerens. Beskrivelsen skal kun nævne den nye bekendtgørelse.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "§ 11. By-, land- og transportministerens beføjelser i § 24, stk. 3-5, § 25, stk. 1, og § 26, stk. 1, i lov om Metroselskabet I/S og Udviklingsselskabet By og Havn I/S udøves af Trafikstyrelsen."
+    }
+   },
+   {
+    "kant": "min-by-land-og-transport|klageinstans|sty-trafikstyrelsen",
+    "afgoerelse": "ny",
+    "grund": "Mangler i registeret, også i dag (BEK 169/2026 § 20, stk. 2-4). Visse jernbaneafgørelser kan påklages til ministeren inden 4 uger; fra 1/1/2027 står reglen i § 21.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "Stk. 2. Afgørelser om, hvorvidt personer på jernbaneområdet besidder de nødvendige helbredsmæssige og faglige kvalifikationer, kan påklages til by-, land- og transportministeren."
+    }
+   }
+  ],
+  "aabne": [
+   "Ejeren skal afgøre, om adresse og identifikatorer rettes tilbage til BEK 169/2026 for den sidste uge, eller om registeret lader dem pege på den udstedte afløser, til skiftet udføres.",
+   "Lov om en Cityring indgår i indledningen både i dag og fra 2027, men registeret har ingen node for loven; relationen kræver en ny node.",
+   "BEK 1182/2026 er ikke i den lokale dokumentfortegnelse; katalog_id lta-2026-1182 følger mønstret.",
+   "Fra 1/1/2027 skal sty-trafikstyrelsen (hjemmel, dokumenttyper, note) og kilde-trafikstyrelsen-bl-bj (note) have nye paragrafnumre: RID § 18, BJ § 19, BL § 20; klage §§ 21-29."
+  ]
+ },
+ {
+  "node": "lov-masteloven",
+  "i_dag": {
+   "dokument": "LBK nr. 420 af 10/03/2021 (masteloven) med ændringerne ved lov nr. 1555 af 12/12/2023 § 3 (de ikrafttrådte dele) og lov nr. 698 af 20/06/2025 § 20",
+   "eli": "https://www.retsinformation.dk/eli/lta/2021/420",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+    "citat": "§ 51. Loven træder i kraft den 1. januar 2027. Stk. 2. Følgende love ophæves: 1) Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål og udnyttelse af infrastruktur til opsætning af trådløse adgangspunkter med lille rækkevidde m.v., jf. lovbekendtgørelse nr. 420 af 10. marts 2021."
+   }
+  },
+  "fra_2027": {
+   "dokument": "LOV nr. 1274 af 15/12/2026, teleinfrastrukturloven",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1274",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+    "citat": "§ 51. Loven træder i kraft den 1. januar 2027. Stk. 2. Følgende love ophæves: 1) Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål og udnyttelse af infrastruktur til opsætning af trådløse adgangspunkter med lille rækkevidde m.v., jf. lovbekendtgørelse nr. 420 af 10. marts 2021."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "kant lov-masteloven|hjemmel_for|naevn-planklagenaevnet: beskrivelse",
+    "staar": "En ældre affattelse sendte klager over bygningsmyndighedens afgørelser til klima-, energi- og forsyningsministeren.",
+    "boer_staa": "Det er ikke en ældre affattelse: § 23 har i dag stadig den klagevej (ressortet er siden flyttet). Sætningen skal rettes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/420",
+     "citat": "§ 23. Klage over bygningsmyndighedens afgørelser efter § 3, stk. 1 og 2, § 8, stk. 1, og § 11, stk. 1 og 2, indgives til klima-, energi- og forsyningsministeren."
+    }
+   },
+   {
+    "felt": "hjemmel.tekst (udeladelse)",
+    "staar": "Kun § 22, stk. 1 (Planklagenævnet) og § 18 (Energistyrelsen).",
+    "boer_staa": "Tilføj § 23 (klage over bygningsmyndighedens afgørelser til ministeren) og § 24 (klage over visse af Energistyrelsens afgørelser til Teleklagenævnet).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2021/420",
+     "citat": "§ 24. Klager over Energistyrelsens afslag efter § 15, stk. 1, herunder klager over Energistyrelsens sagsbehandling i forbindelse hermed, og klager over Energistyrelsens afgørelser efter § 23 a, stk. 3, kan indbringes for det i medfør af lov om konkurrence- og forbrugerforhold på telemarkedet"
+    }
+   },
+   {
+    "felt": "kant lov-masteloven|hjemmel_for|naevn-planklagenaevnet: beskrivelse (udeladelse)",
+    "staar": "Ingen klagefrist.",
+    "boer_staa": "Klagen skal være indgivet skriftligt inden 4 uger (§ 22, stk. 2, indsat fra 28/12/2023).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1555",
+     "citat": "Stk. 2. Klage over landzonemyndighedens afgørelser, jf. stk. 1, skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt klageren."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Teleinfrastrukturloven (lov nr. 1274 af 15/12/2026)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1274",
+    "lovtidende": "LOV nr. 1274 af 15/12/2026"
+   },
+   "katalog_id": "lta-2026-1274"
+  },
+  "kanter": [
+   {
+    "kant": "lov-masteloven|henviser_til|lov-planloven",
+    "afgoerelse": "flyttes",
+    "grund": "Til lov-teleinfrastrukturloven: § 48, stk. 6, lader planlovens §§ 59 og 60 og § 62, stk. 1, 1. pkt., gælde for klagesager om mastevilkår. Planlovens § 58 nævnes ikke i den paragraf.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Stk. 6. §§ 59 og 60 og § 62, stk. 1, 1. pkt., i lov om planlægning og § 11 c i lov om Planklagenævnet finder tilsvarende anvendelse i sager efter stk. 1."
+    }
+   },
+   {
+    "kant": "lov-masteloven|hjemmel_for|naevn-planklagenaevnet",
+    "afgoerelse": "flyttes",
+    "grund": "Til lov-teleinfrastrukturloven § 48, stk. 1. Indholdet snævres ind: kun klager over landzonemyndighedens vilkår efter § 28, stk. 1, om telemasters dimensionering.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 48. Klager over landzonemyndighedens vilkår fastsat efter § 28, stk. 1, indgives til Planklagenævnet."
+    }
+   },
+   {
+    "kant": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+    "afgoerelse": "udgaar",
+    "grund": "Loven ophæves 1/1/2027; kanten afløses af ressortansvar for teleinfrastrukturloven.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 51. Loven træder i kraft den 1. januar 2027. Stk. 2. Følgende love ophæves: 1) Lov om etablering og fælles udnyttelse af master til radiokommunikationsformål og udnyttelse af infrastruktur til opsætning af trådløse adgangspunkter med lille rækkevidde m.v., jf. lovbekendtgørelse nr. 420 af 10. marts 2021."
+    }
+   },
+   {
+    "kant": "lov-masteloven|implementerer_EU|eu-dir-2018-1972",
+    "afgoerelse": "flyttes",
+    "grund": "Til lov-teleinfrastrukturloven: titelnoten nævner samme direktiv.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Loven indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv (EU) 2018/1972 af 11. december 2018 om oprettelse af en europæisk kodeks for elektronisk kommunikation (omarbejdning)"
+    }
+   },
+   {
+    "kant": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-teleinfrastrukturloven",
+    "afgoerelse": "ny",
+    "grund": "Loven hører under forsknings-, uddannelses- og digitaliseringsministeren.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 44. Forsknings-, uddannelses- og digitaliseringsmini‍steren kan ikke give Digitaliseringsstyrelsen instruks om styrelsens administration af denne lov"
+    }
+   },
+   {
+    "kant": "lov-teleinfrastrukturloven|hjemmel_for|sty-digitaliseringsstyrelsen",
+    "afgoerelse": "ny",
+    "grund": "Styrelsen bilægger tvister om adgang og fører tilsyn (§§ 31-39).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Stk. 2. Tvister om adgang i overensstemmelse med §§ 4 og 9 kan indbringes for Digitaliseringsstyrelsen."
+    }
+   },
+   {
+    "kant": "lov-teleinfrastrukturloven|hjemmel_for|naevn-teleklagenaevnet",
+    "afgoerelse": "ny",
+    "grund": "§ 46 henlægger klager til Teleklagenævnet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 46. Klager over Digitaliseringsstyrelsens afgørelser efter § 19, stk. 1, § 32, stk. 1, og § 36, stk. 1, og regler fastsat i medfør af § 36, stk. 3, og påbud efter § 34, stk. 4, som vedrører sager omfattet af § 32, herunder klager over Digitaliseringsstyrelsens sagsbehandling i forbindelse hermed, kan indbringes for Teleklagenævnet."
+    }
+   },
+   {
+    "kant": "naevn-teleklagenaevnet|klageinstans|sty-digitaliseringsstyrelsen",
+    "afgoerelse": "beholdes",
+    "grund": "Kanten findes (frekvensloven); beskrivelse og belæg udvides med teleinfrastrukturlovens § 46. Domstolsprøvelse først efter nævnet (§ 46, stk. 4).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 46. Klager over Digitaliseringsstyrelsens afgørelser efter § 19, stk. 1, § 32, stk. 1, og § 36, stk. 1, og regler fastsat i medfør af § 36, stk. 3, og påbud efter § 34, stk. 4, som vedrører sager omfattet af § 32, herunder klager over Digitaliseringsstyrelsens sagsbehandling i forbindelse hermed, kan indbringes for Teleklagenævnet."
+    }
+   },
+   {
+    "kant": "sty-digitaliseringsstyrelsen|klageinstans|kommune-alle",
+    "afgoerelse": "beholdes",
+    "grund": "Kanten findes (MitID); udvides med § 48, stk. 2: klage over bygningsmyndighedens vilkår inden 4 uger, endelig administrativt (stk. 7).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Stk. 2. Klager over bygningsmyndighedens vilkår fastsat efter § 28, stk. 1, indgives til Digitaliseringsstyrelsen, inden 4 uger efter at afgørelsen, der indeholder vilkårene, er meddelt."
+    }
+   },
+   {
+    "kant": "naevn-planklagenaevnet|klageinstans|kommune-alle",
+    "afgoerelse": "beholdes",
+    "grund": "§ 48, stk. 1: landzonemyndighedens vilkår efter § 28, stk. 1. Kanten findes (planloven); beskrivelsen suppleres.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "§ 48. Klager over landzonemyndighedens vilkår fastsat efter § 28, stk. 1, indgives til Planklagenævnet."
+    }
+   },
+   {
+    "kant": "dom-domstolene|domstolsproevelse|sty-digitaliseringsstyrelsen",
+    "afgoerelse": "ny",
+    "grund": "§ 47, stk. 3: visse tvistafgørelser skal indbringes for domstolene inden en frist, senest 6 måneder. § 48, stk. 7, har 6 måneders søgsmålsfrist.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Stk. 3. Digitaliseringsstyrelsens afgørelser i sager efter §§ 31 og 33, § 34, stk. 1 og 2, §§ 35, 37 og 38 og § 39, stk. 1-3, skal indbringes for domstolene inden udløbet af en eventuel tidsfrist for efterlevelse"
+    }
+   },
+   {
+    "kant": "lov-teleinfrastrukturloven|henviser_til|lov-planloven",
+    "afgoerelse": "ny",
+    "grund": "Se § 48, stk. 6 (afløser mastelovens henvisning).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1274",
+     "citat": "Stk. 6. §§ 59 og 60 og § 62, stk. 1, 1. pkt., i lov om planlægning og § 11 c i lov om Planklagenævnet finder tilsvarende anvendelse i sager efter stk. 1."
+    }
+   }
+  ],
+  "aabne": [
+   "Ejeren skal afgøre, om lov-masteloven beholdes som ophævet node med en ny node for teleinfrastrukturloven (forudsat i kanterne her), eller om noden omdøbes. Teleinfrastrukturloven ophæver også graveadgangsloven (LBK 845/2019), så den er ikke kun mastelovens afløser.",
+   "Forordning (EU) 2024/1309, som loven supplerer (§ 1, stk. 1), har ingen node; skal den oprettes?",
+   "Hvem afgiver i praksis den radiotekniske udtalelse efter § 18 i dag? Lovteksten siger Energistyrelsen; nodens note siger det samme. Delegationen til Digitaliseringsstyrelsen er ikke efterprøvet.",
+   "§ 3, nr. 1-4 og 7-9, i lov nr. 1555/2023 sættes i kraft af ministeren; der er ikke fundet nogen ikrafttrædelsesbekendtgørelse (Retsinformations henvisninger for loven viser kun BEK 752/2024 om § 2, nr. 16).",
+   "Regler udstedt efter masteloven gælder videre (§ 51, stk. 3).",
+   "BEK nr. 1396 og 1397 af 16/12/2026, som Retsinformation fører under teleinfrastrukturloven, er ikke læst.",
+   "§ 23 og § 24 har i dag ingen kanter i registeret; de falder bort 1/1/2027, så de er ikke foreslået som nye.",
+   "Nodens note nævner ikke, at LBK 420/2021 er ændret; katalog_id lta-2026-1274 følger mønstret og findes først efter næste udtræk."
+  ]
+ },
+ {
+  "node": "bek-raad-el-og-gasteknisk-sikkerhed",
+  "i_dag": {
+   "dokument": "BEK nr. 1170 af 14/11/2024 om Rådet for El- og Gasteknisk Sikkerhed",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret; status ophævet fra 1/1/2027",
+   "url": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "identifikatorer": {
+    "ophaevet_ved": "BEK nr. 962 af 04/11/2026",
+    "ophaevet_ved_eli": "https://www.retsinformation.dk/eli/lta/2026/962"
+   },
+   "katalog_id": "lta-2024-1170 (uændret; dokumentet bliver historisk)"
+  },
+  "kanter": [
+   {
+    "kant": "lov-elsikkerhedsloven|hjemmel_for|bek-raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen ophæves 1/1/2027 uden afløser. Skal en ophævet node bevare sin hjemmelskant, er det ejerens valg.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   },
+   {
+    "kant": "bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen, der nedsætter rådet, ophæves uden afløser.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   }
+  ],
+  "aabne": [
+   "Skal ophævede noder slettes eller bevares med status ophævet?"
+  ]
+ },
+ {
+  "node": "raad-el-og-gasteknisk-sikkerhed",
+  "i_dag": {
+   "dokument": "BEK nr. 1170 af 14/11/2024, udstedt efter elsikkerhedslovens § 25 (LBK nr. 57 af 19/01/2026)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1170",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+    "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "uændret; status nedlagt fra 1/1/2027",
+   "url": "ikke fundet",
+   "identifikatorer": {
+    "nedlagt": "1/1/2027",
+    "grundlag": "BEK nr. 962 af 04/11/2026 og høringen over udkastet"
+   },
+   "katalog_id": "ikke relevant (råd)"
+  },
+  "kanter": [
+   {
+    "kant": "bek-raad-el-og-gasteknisk-sikkerhed|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Bekendtgørelsen ophæves.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/962",
+     "citat": "§ 1. Bekendtgørelse nr. 1170 af 14. november 2024 om Rådet for El- og Gasteknisk Sikkerhed ophæves. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   },
+   {
+    "kant": "lov-elsikkerhedsloven|hjemmel_for|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "§ 25 står fortsat i loven som en kan-bestemmelse, men rådet nedlægges. Alternativt beholdes kanten på et nedlagt råd (ejerens valg).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/57",
+     "citat": "§ 25. Erhvervsministeren kan etablere Rådet for El- og Gasteknisk Sikkerhed, som yder rådgivning til ministeren vedrørende den sikkerhedstekniske udvikling på el- og gasområdet."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|raad-el-og-gasteknisk-sikkerhed",
+    "afgoerelse": "udgaar",
+    "grund": "Et nedlagt råd har intet løbende ressort; følg samme regel som for andre nedlagte instanser.",
+    "citat": {
+     "url": "https://hoeringsportalen.dk/Hearing/Details/71438",
+     "citat": "Ophævelsen vil medføre, at rådet nedlægges."
+    }
+   }
+  ],
+  "aabne": [
+   "Nedlæggelsen står ikke i BEK 962/2026, men i høringen: Ophævelsen vil medføre, at rådet nedlægges. (https://hoeringsportalen.dk/Hearing/Details/71438; læst i den gemte kopi fra 23/12/2026).",
+   "Elsikkerhedslovens § 25 bliver stående, så ministeren kan etablere rådet igen. Status nedlagt eller en anden markering?",
+   "Nodens note rummer arbejdsord ('sekundærkilde', 'læst 2026-11-12'), som bør ud ved skiftet."
+  ]
+ },
+ {
+  "node": "lov-visse-produkter",
+  "i_dag": {
+   "dokument": "LOV nr. 155 af 20/02/2013, ændret ved lov nr. 238/2014 § 2 og lov nr. 197/2018; §§ 1, 4, 5 og 11-27 er ophævet ved lov nr. 799/2020 § 45",
+   "eli": "https://www.retsinformation.dk/eli/lta/2013/155",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+    "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "fra_2027": null,
+  "forkert_i_dag": [
+   {
+    "felt": "hjemmel.tekst og note (udeladelse)",
+    "staar": "Loven ophæves først den 1. januar 2027; intet om delvis ophævelse.",
+    "boer_staa": "§§ 1, 4, 5 og 11-27 blev ophævet 1/7/2020 ved lov om produkter og markedsovervågning § 45; resten ophæves 1/1/2027.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "§ 45. I lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter, som ændret ved § 2 i lov nr. 238 af 18. marts 2014 og lov nr. 197 af 13. marts 2018, foretages følgende ændring: 1. §§ 1, 4, 5 og 11-27 ophæves."
+    }
+   },
+   {
+    "felt": "note (dato for den delvise ophævelse)",
+    "staar": "ikke nævnt",
+    "boer_staa": "Lov nr. 799/2020, herunder § 45, trådte i kraft den 1. juli 2020.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/799",
+     "citat": "§ 38. Loven træder i kraft den 1. juli 2020, jf. dog stk. 2 og 3."
+    }
+   },
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "som er sat i kraft fra den 1. januar 2027",
+    "boer_staa": "som sættes i kraft den 1. januar 2027 (BEK nr. 959 af 04/11/2026).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "uændret; status ophævet fra 1/1/2027",
+   "url": "https://www.retsinformation.dk/eli/lta/2013/155",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2013/155",
+    "lovtidende": "LOV nr. 155 af 20/02/2013",
+    "ophaevet_ved": "lov om produkter og markedsovervågning § 40 (LBK nr. 22 af 08/01/2026), sat i kraft ved BEK nr. 959 af 04/11/2026"
+   },
+   "katalog_id": "lta-2013-155 (uændret; dokumentet bliver historisk)"
+  },
+  "kanter": [
+   {
+    "kant": "lov-produktloven|henviser_til|lov-visse-produkter",
+    "afgoerelse": "beholdes",
+    "grund": "§ 40 ophæver loven; BEK 959/2026 sætter den i kraft 1/1/2027. Regler udstedt efter loven gælder videre (§ 41).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 40. Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter ophæves."
+    }
+   }
+  ],
+  "aabne": [
+   "Skal den ophævede lov bevares som node? Regler udstedt efter den gælder videre efter § 41, indtil de afløses.",
+   "Noden har ingen hjemmelskanter til bekendtgørelser udstedt efter loven; hvilke af dem der stadig hviler på den, er ikke undersøgt her."
+  ]
+ }
+]

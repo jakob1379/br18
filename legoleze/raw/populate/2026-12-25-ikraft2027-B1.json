@@ -1,0 +1,109 @@
+[
+ {
+  "akt": "lta-2025-719",
+  "eli": "https://www.retsinformation.dk/eli/lta/2025/719",
+  "ikrafttraeden": {
+   "dato": "2027-01-01",
+   "citat": {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/719",
+    "citat": "§ 1, nr. 1-3, 7 og 28-30, § 2, nr. 1-3, 5-8 og 10, § 4, nr. 8, § 5, nr. 2, 5 og 6, § 7, nr. 2, § 9, § 10, nr. 8, og §§ 11-16 og 18-23 træder i kraft den 1. januar 2027."
+   }
+  },
+  "lovnoder": [
+   "lov-regionsloven",
+   "lov-planloven",
+   "lov-sundhedsloven",
+   "lov-psykiatriloven",
+   "lov-autorisation-sundhedspersoner",
+   "lov-boligforholdsloven",
+   "lov-institutioner-almengymnasiale",
+   "lov-komiteloven",
+   "lov-trafikselskabsloven",
+   "lov-kommunal-og-regionalvalgloven",
+   "lov-videnskabsetik-medicinsk-udstyr"
+  ],
+  "aendringer": [
+   {
+    "node": "lov-regionsloven",
+    "hvad_er_forkert_fra_2027": "navn: lovens titel er herefter 'Regionsloven'; det lange navn bliver et tidligere navn.",
+    "ny_vaerdi_eller_kant": "navn: Regionsloven; tidligere_navne: Lov om regioner og om nedlæggelse af amtskommunerne, Hovedstadens Udviklingsråd og Hovedstadens Sygehusfællesskab (periode til 31/12/2026)",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "Den bekendtgjorte titel »Regionsloven« træder i kraft den 1. januar 2027, jf. § 24, stk. 5, i lov nr. 719 af 20. juni 2025."
+    }
+   },
+   {
+    "node": "lov-regionsloven",
+    "hvad_er_forkert_fra_2027": "identifikatorer.andet siger 'Pr. 1/1/2027 får loven titlen Regionsloven, og § 1 ændres'. § 1 ophæves (ændres ikke), og det sker nu.",
+    "ny_vaerdi_eller_kant": "identifikatorer.andet: loven har fra 1/1/2027 titlen 'Regionsloven'; § 1 er ophævet fra samme dag.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "Ophævelsen af § 1 træder i kraft den 1. januar 2027, jf. § 24, stk. 5, i lov nr. 719 af 20. juni 2025."
+    }
+   },
+   {
+    "node": "region-alle",
+    "hvad_er_forkert_fra_2027": "navn 'Regionerne (5 regionsråd)': regionsloven § 8 opregner herefter fire regionsråd (Østdanmark, Midtjylland, Syddanmark, Nordjylland).",
+    "ny_vaerdi_eller_kant": "navn: Regionerne (4 regionsråd)",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/719",
+     "citat": "§ 8. Regionsrådenes medlemstal fastsættes som følger: 1) 47 medlemmer i regionsrådet for Region Østdanmark. 2) 31 medlemmer i regionsrådet for Region Midtjylland. 3) 31 medlemmer i regionsrådet for Region Syddanmark. 4) 25 medlemmer i regionsrådet for Region Nordjylland."
+    }
+   },
+   {
+    "node": "kant plan-fingerplan-2019|henviser_til|kommune-alle",
+    "hvad_er_forkert_fra_2027": "beskrivelse: planlovens § 5 h afgrænser ikke længere hovedstadsområdet ved 'Region Hovedstaden uden Bornholm', men opregner kommunerne enkeltvis.",
+    "ny_vaerdi_eller_kant": "beskrivelse: Hovedstadsområdet er afgrænset i planlovens § 5 h, der opregner 34 kommuner (de samme som hidtil). Kantens endepunkter beholdes.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/719",
+     "citat": "§ 5 h. Hovedstadsområdet omfatter i denne lov Albert‍slund, Allerød, Ballerup, Brøndby, Dragør, Egedal, Fredensborg, Frederiksberg, Frederikssund, Furesø, Gentofte, Gladsaxe, Glostrup, Greve, Gribskov, Halsnæs, Helsingør, Herlev, Hillerød, Hvidovre, Høje-Taastrup, Hørsholm, Ishøj, Københavns, Køge, Lejre, Lyngby-Taarbæk, Roskilde, Rudersdal, Rødovre, Solrød, Stevns, Tårnby og Vallensbæk Kommuner."
+    }
+   }
+  ],
+  "ingen_aendring": [
+   "lov-sundhedsloven",
+   "lov-psykiatriloven",
+   "lov-autorisation-sundhedspersoner",
+   "lov-boligforholdsloven",
+   "lov-institutioner-almengymnasiale",
+   "lov-komiteloven",
+   "lov-trafikselskabsloven",
+   "lov-kommunal-og-regionalvalgloven",
+   "lov-videnskabsetik-medicinsk-udstyr"
+  ],
+  "aabne": [
+   {
+    "emne": "lov-videnskabsetik-medicinsk-udstyr: lov 719 § 16 træder aldrig i kraft",
+    "tekst": "Lov 1305/2026 § 4 ophæver § 16 i lov 719/2025 og ændrer ikrafttrædelsesreglen til §§ 11-15. Ændringerne af medicinsk udstyr-loven kommer i stedet af lov 1305/2026 § 2. Citatet for ikrafttræden ovenfor er lov 719, som den blev udstedt.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1305",
+     "citat": "foretages følgende ændringer: 1. § 16 ophæves. 2. I § 24"
+    }
+   },
+   {
+    "emne": "Sundhedsråd fra 1. januar 2027",
+    "tekst": "§ 1, nr. 8-16 og 18-27 (bl.a. forretningsudvalg og sundhedsråd) trådte i kraft 1/7/2025, men finder først anvendelse fra 1/1/2027 for Nordjylland, Midtjylland og Syddanmark (§ 25, stk. 2); for Region Hovedstaden og Sjælland gælder overgangsloven. Ingen registerværdi bliver forkert, men hullet 'Sundhedsråd fra 1. januar 2027' skal behandles efter årsskiftet (sundhedsrådene har selvstændig umiddelbar forvaltning og mangler som instans).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/719",
+     "citat": "§ 1, nr. 8-16 og 18-27, finder ikke anvendelse for Region Nordjylland, Region Midtjylland og Region Syddanmark før den 1. januar 2027, medmindre det følger overgangsloven eller regler udstedt i medfør heraf."
+    }
+   },
+   {
+    "emne": "Senere love, jeg ikke har vurderet",
+    "tekst": "Registerets senere_aendringer nævner lov 1305/2026 (komitéloven og medicinsk udstyr), 1274/2026 (planloven) og 1308/2026 (sundhedsloven), som ikke står blandt scoutens ni ændringsakter. Kun 1305/2026 § 4 er set her. Kontrollér, at nogen læser dem (1305 indfører en 'kompetent afgørelsesmyndighed' for projekter med lavere risiko, som kan berøre de videnskabsetiske komitéer)."
+   },
+   {
+    "emne": "Tekster, der forældes, men ikke ændres af lov 719",
+    "tekst": "lov-kommunal-og-regionalvalgloven (note: '§ 19, stk. 3, ændres 1. januar 2027'), naevn-regionernes-loennings-og-takstnaevn (note 'Indtil da er der ni medlemmer' – korrekt, men historisk), org-danske-regioner ('de fem regioner'), tilsyn-socialtilsynene og bek-socialtilsyn (Region Hovedstaden/Sjælland som stedangivelse), region-alle licens (Region Sjællands hjemmeside). Sproglig ajourføring, ikke efterprøvet mod kilder."
+   },
+   {
+    "emne": "Forkert allerede i dag på lov-regionsloven",
+    "tekst": "Noten siger, at gældende LBK-nummer og ELI ikke er fundet, men identifikatorer angiver LBK 1031/2025 med ELI, som Retsinformation viser som gældende. identifikatorer.andet siger, at § 1 'ændres'; den ophæves.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1031",
+     "citat": "Ophævelsen af § 1 træder i kraft den 1. januar 2027, jf. § 24, stk. 5, i lov nr. 719 af 20. juni 2025."
+    }
+   }
+  ]
+ }
+]

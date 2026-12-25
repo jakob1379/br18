@@ -1,0 +1,621 @@
+{
+ "batch": "32",
+ "plan": [
+  {
+   "id": "a17-2685",
+   "hvor": "kant bek-affaldsaktoer|hjemmel_for|reg-affaldsregulativer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3110",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|bek-affaldsaktoer",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Ressortet ses. Orienteringen af udvalget (sidedetalje i beskrivelsen) er ikke efterset: ft.dk svarede 403.",
+   "dommer_grund": "Beskrivelsens udsagn om orientering af KEF-udvalget og ikrafttræden 1/1/2025 vises ikke; kun selve ressortet for affald er belagt.",
+   "tredje_grund": "Kernen (ressortet i dag) og ikrafttræden 1/1/2025 vises. Orienteringen af KEF-udvalget er en sidedetalje, som ikke er set (ft.dk ikke hentet); beskrivelsen bør omskrives til ressortet.",
+   "tredje_citat": "§ 16. Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet. || § 64. Bekendtgørelsen træder i kraft den 1. januar 2025."
+  },
+  {
+   "id": "a17-0019",
+   "hvor": "bek-almen-stoette.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten var en arbejdsnote (gennemgangen byggede på forgængeren BEK 40/2026). Indholdet er nu set i BEK 735/2026.",
+   "tredje_grund": "Gammel note var en arbejdsnote om, at gennemgangen byggede på forgængeren. Den nye note er dækket af BEK 735 og 803; intet indhold tabt.",
+   "tredje_citat": "§ 64. Bekendtgørelsen træder i kraft den 4. september 2026. Stk. 2. Bekendtgørelse nr. 40 af 13. januar 2026 om støtte til almene boliger m.v. ophæves. || I bekendtgørelse nr. 735 af 1. september 2026 om støtte til almene boliger m.v. foretages følgende ændring"
+  },
+  {
+   "id": "a17-0020",
+   "hvor": "bek-almen-stoette.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2724",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|bek-almen-stoette",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3057",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-almen-stoette",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0030",
+   "hvor": "bek-andelsbolig-oplysningspligt.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0031",
+   "hvor": "bek-andelsbolig-oplysningspligt.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3059",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-andelsbolig-oplysningspligt",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Lov om andelsboligforeninger og andre boligfællesskaber, som bekendtgørelsen er udstedt efter, hører under boligministeriet.",
+   "begrundelse": "Beskrivelsen indeholdt et internt id.",
+   "tredje_grund": "Kun det interne id er fjernet; substansen er uændret og vist. Ingen sænkning.",
+   "tredje_citat": "sager vedrørende lov om andelsboligforeninger og andre boligfællesskaber"
+  },
+  {
+   "id": "a17-0201",
+   "hvor": "bek-friplejeboliger-etablering.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0202",
+   "hvor": "bek-friplejeboliger-etablering.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-0203",
+   "hvor": "bek-friplejeboliger-etablering.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2820",
+   "hvor": "kant lov-friplejeboligloven|hjemmel_for|bek-friplejeboliger-etablering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3061",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-friplejeboliger-etablering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2528",
+   "hvor": "kant bek-indsatsprogrammer|henviser_til|plan-vandomraadeplaner",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Indsatsprogrambekendtgørelsen stiller krav for tredje vandområdeplanperiode (2021-2027). Det bindende indhold af vandplanlægningen står i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser.",
+   "begrundelse": "Indsatsprogrammerne er ikke den eneste bindende del; miljømål og andre bekendtgørelser er også bindende.",
+   "tredje_grund": "Gammel tekst gør indsatsprogrammerne til den eneste bindende del; siden nævner også miljømål og andre bekendtgørelser.",
+   "tredje_citat": "Det bindende indhold i implementeringen af vandrammedirektivet er udmøntet i bekendtgørelser om miljømål og indsatsprogrammer og en række andre bekendtgørelser."
+  },
+  {
+   "id": "a17-0353",
+   "hvor": "bek-ressortoverfoersel-bolig-2026.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Bekendtgørelsen bygger også på kongelig resolution af 5. juni 2026.",
+   "tredje_grund": "Bekendtgørelsen bygger på to resolutioner; den gamle tekst nævner kun den ene.",
+   "tredje_citat": "kongelig resolution af 3. juni 2026 og kongelig resolution af 5. juni 2026 fastsat følgende bestemmelser vedrørende forretningernes fordeling mellem ministrene"
+  },
+  {
+   "id": "a17-2532",
+   "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-almenboligloven",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Bekendtgørelsen nævner ikke almenboligloven, kun sagsområdet",
+   "begrundelse": "BEK 514 overfører sagsområdet almene boliger, men nævner ikke almenboligloven.",
+   "dommer_grund": "BEK 514 overfører sagsområdet almene boliger, men den viste tekst henviser ikke til almenboligloven.",
+   "tredje_grund": "BEK 514 og resolutionen nævner sagsområdet almene boliger, men ingen steder lov om almene boliger. En henvisning fra dokument til dokument er ikke vist.",
+   "tredje_citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+  },
+  {
+   "id": "a17-2533",
+   "hvor": "kant bek-ressortoverfoersel-bolig-2026|henviser_til|lov-byfornyelsesloven",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Bekendtgørelsen nævner ikke byfornyelsesloven, kun sagsområdet",
+   "begrundelse": "BEK 514 overfører sagsområdet byfornyelse, men nævner ikke byfornyelsesloven.",
+   "dommer_grund": "BEK 514 overfører sagsområdet byfornyelse, men den viste tekst henviser ikke til byfornyelsesloven.",
+   "tredje_grund": "BEK 514 og resolutionen nævner sagsområdet byfornyelse, men ingen steder byfornyelsesloven. En henvisning til loven er ikke vist.",
+   "tredje_citat": "2) fra Social- og Boligministeriet: ressortansvaret for sager vedrørende ældreboliger, almene boliger, studie- og ungdomsboliger, friplejeboliger, privat udlejning og byfornyelse"
+  },
+  {
+   "id": "a17-0376",
+   "hvor": "bek-sideaktiviteter-almene.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2728",
+   "hvor": "kant lov-almenboligloven|hjemmel_for|bek-sideaktiviteter-almene",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3062",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|bek-sideaktiviteter-almene",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1010",
+   "hvor": "fond-blandede-byer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1011",
+   "hvor": "fond-blandede-byer.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3063",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|fond-blandede-byer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ressortet ses i lov 724/2026. Lovforslagsnummeret L 18 er ikke efterset: folketingstidende.dk svarede 403."
+  },
+  {
+   "id": "a17-1190",
+   "hvor": "kilde-parallelsamfundslister.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1191",
+   "hvor": "kilde-parallelsamfundslister.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1192",
+   "hvor": "kilde-parallelsamfundslister.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnote om søgning fjernet; de gamle PDF-filer på sm.dk findes ikke længere (404).",
+   "tredje_grund": "Værdien PDF er uændret. Den gamle note har _UA-versioner og ældre lister online; nyhedssiden 2026 linker ingen _UA-fil. sm.dk-404 er ikke efterprøvet (intet hentet).",
+   "tredje_citat": "Liste over parallelsamfund pr. 1. december 2026 I henhold til almenboliglovens § 61 a"
+  },
+  {
+   "id": "a17-1193",
+   "hvor": "kilde-parallelsamfundslister.identifikatorer",
+   "finder": "kunne-ikke-kontrolleres",
+   "dommer": "baerer-ikke",
+   "tredje": "opretholdt",
+   "handling": "uaendret",
+   "haand": "Fjern feltet identifikatorer på kilde-parallelsamfundslister",
+   "begrundelse": "Påstanden har ingen værdi: feltet har kun kilder, så der er intet at finde citat for. Kilderne på sm.dk svarer 404.",
+   "dommer_grund": "Ingen værdi og intet belæg at bedømme.",
+   "tredje_grund": "Feltet har ingen værdi i registret, kun kilder og mærket verificeret. Der er intet at belægge; fjern feltet.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-3067",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|kilde-parallelsamfundslister",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ressortet ses. Fremsættelsesdatoen for L 18 (sidedetalje) er ikke efterset: folketingstidende.dk svarede 403."
+  },
+  {
+   "id": "a17-3272",
+   "hvor": "kant min-social|udsteder|kilde-parallelsamfundslister",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant min-boern-aeldre-og-bolig|udsteder|kilde-parallelsamfundslister"
+   ],
+   "begrundelse": "Listerne udgives nu af Børne-, Ældre- og Boligministeriet. Kilden for 2025-listen på sm.dk svarer 404.",
+   "tredje_grund": "Udgiveren i dag er Børne-, Ældre- og Boligministeriet, ikke min-social. 2025-listen på sbst.dk siger kun boligministeren.",
+   "tredje_citat": "offentliggør børne-, ældre- og boligministeren hvert år den 1. december en liste over parallelsamfund || Det fremgår af de årlige lister, som Børne-, Ældre- og Boligministeriet offentliggør i dag."
+  },
+  {
+   "id": "a17-1299",
+   "hvor": "lov-byfornyelsesloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1300",
+   "hvor": "lov-byfornyelsesloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ikke fundet nyere LBK er fjernet; paragraffen i LOV 679/2023 er tilføjet.",
+   "tredje_grund": "Kun arbejdsnoten om ikke fundet LBK er fjernet og § 27 tilføjet. Intet indhold tabt.",
+   "tredje_citat": "§ 27 I lov om byfornyelse og udvikling af byer, jf. lovbekendtgørelse nr. 794 af 27. april 2021, som ændret ved § 1 i lov nr. 889 af 21. juni 2022, foretages følgende ændring"
+  },
+  {
+   "id": "a17-3072",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-byfornyelsesloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1335",
+   "hvor": "lov-ekspropriationsprocesloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Arbejdsnoter fjernet (afvigende dato fra et lovforslag, 'se noten'). Den ventede nye lov fra 2028 er udeladt: kun lovforslaget L 17 er set, og den er ikke gældende ret.",
+   "tredje_grund": "Sænkningen er forkert: samme side viser L 17 vedtaget og i kraft 1/1/2028, så sætningen holder (finderen så kun lovforslaget). Genopret den; arbejdsnoterne (2015-datoen, se noten) må gerne ud.",
+   "tredje_citat": "Forslaget er vedtaget. For stemte 111 || § 46. Loven træder i kraft den 1. januar 2028. Stk. 2. Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 386 af 13. april 2023, ophæves."
+  },
+  {
+   "id": "a17-1336",
+   "hvor": "lov-ekspropriationsprocesloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1337",
+   "hvor": "lov-ekspropriationsprocesloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3079",
+   "hvor": "kant min-by-land-og-transport|ressortansvar|lov-ekspropriationsprocesloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: By-, Land- og Transportministeriet (indtil juni 2026 Transportministeriet) har ressortansvaret for loven, jf. LBK nr. 386/2023. Efter loven nedsætter transportministeren ekspropriations- og taksationskommissionerne.",
+   "begrundelse": "Den nye lov, ministeriet 'forbereder', er udeladt: forventet fremtidig ændring uden officiel kilde.",
+   "tredje_grund": "Gammel tekst siger, at ministeren forbereder en ny lov; den er vedtaget, så ordlyden er forældet. Men rettelsen bør nævne: vedtaget, i kraft 1/1/2028.",
+   "tredje_citat": "Forslaget er vedtaget. For stemte 111 || § 46. Loven træder i kraft den 1. januar 2028. Stk. 2. Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 386 af 13. april 2023, ophæves."
+  },
+  {
+   "id": "a17-1376",
+   "hvor": "lov-friplejeboligloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1377",
+   "hvor": "lov-friplejeboligloven.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Udstedelsesdatoen er 28/10/2025; arbejdsnoten 'ikke set' er fjernet.",
+   "tredje_grund": "Udstedelsesdatoen 28/10/2025 står i metadata; den gamle note sagde ikke set.",
+   "tredje_citat": "Bekendtgørelse af lov om friplejeboliger 2025 2025-10-28 2025-10-31"
+  },
+  {
+   "id": "a17-1378",
+   "hvor": "lov-friplejeboligloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3074",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|lov-friplejeboligloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1556",
+   "hvor": "lov-vandplanlaegningsloven.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1557",
+   "hvor": "lov-vandplanlaegningsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2938",
+   "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|bek-indsatsprogrammer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse: Indsatsprogrambekendtgørelsen (BEK nr. 1669 af 8/12/2025) er udstedt i medfør af lov om vandplanlægning, § 19, stk. 1, § 20, stk. 4-7, og § 32.",
+   "begrundelse": "Arbejdsnoten 'Angivelsen er læst i præamblen' er fjernet.",
+   "tredje_grund": "Kun en arbejdsnote er fjernet; hjemlen er uændret og vist.",
+   "tredje_citat": "I medfør af § 19, stk. 1, § 20, stk. 4-7, og § 32 i lov om vandplanlægning, jf. lovbekendtgørelse nr. 126 af 26. januar 2017, fastsættes efter bemyndigelse:"
+  },
+  {
+   "id": "a17-2940",
+   "hvor": "kant lov-vandplanlaegningsloven|hjemmel_for|plan-vandomraadeplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1766",
+   "hvor": "naevn-ekspropriationskommissionerne.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Udeladt: forventet ny lov 2028 (kun høring), 'gældende pr. juni 2026' og datoen 1/9/2016 for sekretariatet, som ingen hentet side viser.",
+   "tredje_grund": "Genopret kun sætningen om ny lov: høring okt.-nov. 2025, i kraft 1/1/2028, nu vedtaget. Fjernelsen af 1/9/2016 (intet belæg i cachen) og gældende pr. juni 2026 kan stå.",
+   "tredje_citat": "Forslaget er vedtaget. For stemte 111 || § 46. Loven træder i kraft den 1. januar 2028. Stk. 2. Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 386 af 13. april 2023, ophæves. || Et udkast til lovforslag har i perioden fra den 13. oktober 2025 til den 17. november 2025 (35 dage) været sendt i høring"
+  },
+  {
+   "id": "a17-1767",
+   "hvor": "naevn-ekspropriationskommissionerne.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "ret-og-saenk",
+   "begrundelse": "Ingen hentet side siger, at taksationskendelser og forlig er bindende (kun 'endeligt fastsat'); ft.dk svarede 403.",
+   "dommer_grund": "Erstatningskendelsens bindende virkning vises ikke; citatet fra vejledningen gælder kun ekspropriationens virkning.",
+   "tredje_grund": "Siden siger endeligt, ikke bindende; ukendt for taksationskendelse og forlig står. Dommeren har ret: erstatningskendelsens bindende virkning vises heller ikke (kun ekspropriationens), så første type bør også være ukendt.",
+   "tredje_citat": "Erstatningen kan udbetales, når den er endelig fastsat. Det er den, når der er indgået forlig, eller et skriftligt erstatningsforslag er tiltrådt, eller ekspropriationskommissionen har afsagt kendelse, som ikke ankes, eller taksationskommissionen har afsagt kendelse."
+  },
+  {
+   "id": "a17-1768",
+   "hvor": "naevn-ekspropriationskommissionerne.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Udeladt: forventet ny lov 2028 og arbejdsnoten 'nummer ikke fundet'.",
+   "tredje_grund": "Ny lov i kraft 1/1/2028 er vist og vedtaget; fjernelsen var forkert. Kun arbejdsnoten nummer ikke fundet kan udgå.",
+   "tredje_citat": "Forslaget er vedtaget. For stemte 111 || § 46. Loven træder i kraft den 1. januar 2028. Stk. 2. Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 386 af 13. april 2023, ophæves."
+  },
+  {
+   "id": "a17-2800",
+   "hvor": "kant lov-ekspropriationsprocesloven|hjemmel_for|naevn-ekspropriationskommissionerne",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "haand": "beskrivelse: Ekspropriationsprocesloven (LBK nr. 386 af 13/04/2023) giver transportministeren hjemmel til at nedsætte ekspropriationskommissioner og fastsætte deres forretningsområde. Loven regulerer også taksationskommissionerne (5 medlemmer), og efter § 7 a er begge kommissionstyper uafhængige.",
+   "begrundelse": "Den forventede afløsning 1/1/2028 er udeladt: ikke gældende ret og ingen hentet officiel kilde.",
+   "tredje_grund": "Sætningen om afløsning 1/1/2028 holder: L 17 § 46 ophæver LBK 386/2023 fra den dato. Fjernelsen var forkert.",
+   "tredje_citat": "§ 46. Loven træder i kraft den 1. januar 2028. Stk. 2. Lov om fremgangsmåden ved ekspropriation vedrørende fast ejendom, jf. lovbekendtgørelse nr. 386 af 13. april 2023, ophæves. || Forslaget er vedtaget. For stemte 111"
+  },
+  {
+   "id": "a17-1988",
+   "hvor": "plan-vandomraadeplaner.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1989",
+   "hvor": "plan-vandomraadeplaner.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Planen er ikke 'blandet': styrelsen skriver, at vandområdeplanerne ikke er retligt bindende.",
+   "tredje_grund": "Siden viser en anden værdi end blandet: planen er ikke retligt bindende.",
+   "tredje_citat": "Vandområdeplanerne er ikke retligt bindende. || De bindende miljømål og indsatsprogrammer fastsættes i bekendtgørelser."
+  },
+  {
+   "id": "a17-1990",
+   "hvor": "plan-vandomraadeplaner.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3269",
+   "hvor": "kant min-natur-og-dyrevelfaerd|udsteder|plan-vandomraadeplaner",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2023",
+   "hvor": "reg-affaldsregulativer.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2024",
+   "hvor": "reg-affaldsregulativer.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2025",
+   "hvor": "reg-affaldsregulativer.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Arbejdsnoten om ikke undersøgte databaseformater er fjernet.",
+   "tredje_grund": "Kun arbejdsnoten om databaseformater er fjernet; værdien PDF og indrapporteringen står.",
+   "tredje_citat": "Stk. 4. Kommunalbestyrelsen skal offentliggøre de efter stk. 1 vedtagne regulativer ved indrapportering til den nationale regulativdatabase, der er tilgængelig på https://nstar.ens.dk/."
+  },
+  {
+   "id": "a17-2026",
+   "hvor": "reg-affaldsregulativer.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2027",
+   "hvor": "reg-affaldsregulativer.opdatering",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "'Ofte årligt' ses ikke for regulativer, kun for gebyrbladet. Køges høringsudkast er udeladt (udkast).",
+   "tredje_grund": "Hyppighedsordet ofte årligt vises kun for gebyrbladet, ikke for regulativer; Køges høringsudkast er ikke en udgave.",
+   "tredje_citat": "Kommunalbestyrelsen vedtager efter affaldsaktørbekendtgørelsen én gang årligt et gebyrblad"
+  },
+  {
+   "id": "a17-2633",
+   "hvor": "kant reg-affaldsregulativer|henviser_til|bek-affald",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2440",
+   "hvor": "vejl-tilsyn-almen-boligsektor.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Sætningen om, at vejledningen ikke er bindende, ses ikke og strider mod dokumenttypens 'ukendt'; § 169 om de selvejende er tilføjet.",
+   "tredje_grund": "Intet sted siger, at vejledningen ikke er bindende (kun at ikke-lovregulerede reaktioner ikke er det). § 169 er korrekt tilføjet.",
+   "tredje_citat": "§ 169. Bestemmelserne i dette kapitel finder med undtagelse af § 164, stk. 2 og 3, tilsvarende anvendelse på selvejende almene ungdoms- og ældreboliger."
+  },
+  {
+   "id": "a17-2441",
+   "hvor": "vejl-tilsyn-almen-boligsektor.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2680",
+   "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|lov-almenboligloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2681",
+   "hvor": "kant vejl-tilsyn-almen-boligsektor|henviser_til|naevn-beboerklagenaevn",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Vejledningens kapitel 2 handler om forholdet til beboerklagenævnet."
+  },
+  {
+   "id": "a17-3076",
+   "hvor": "kant min-boern-aeldre-og-bolig|ressortansvar|vejl-tilsyn-almen-boligsektor",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3388",
+   "hvor": "kant sty-social-og-boligstyrelsen|udsteder|vejl-tilsyn-almen-boligsektor",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "For the orchestrator:\n(1) a17-1193 has no value to check (the identifikatorer field holds only sources). It is kunne-ikke-kontrolleres, with haand to remove the field.\n(2) folketingstidende.dk and ft.dk answered 403, so I stopped using both.\n(3) The three 2025 parallel-society PDFs on sm.dk gave 404. The registry also cites them in edges outside this batch (hjemmel_for lov-almenboligloven to kilde-parallelsamfundslister, udsteder sty-social-og-boligstyrelsen).\n(4) The turn's WebSearch budget was used up: one attempt, not performed. No claim had a web search for a second source.\n(5) Edge-text corrections on already verified edges, and edges whose key changes (a17-3272), are in haand and need manual handling.\n\nLeast certain:\n- a17-1767: binding lowered to ukendt for two document types under the brief's own-quote rule, although they are probably binding.\n- a17-2532 and a17-2533 (delvist): BEK 514/2026 names the subject areas, not the acts.\n- Also review a17-3272, a17-1989, a17-2528 and a17-3059.\n- a17-1335: the original law number is quoted from the explanatory notes of bill L 17, where the tool labels the paragraph § 47. The new law expected in 2028 is left out because only the bill was seen.\n\nNot checked: the L 18 bill number (a17-3063), its presentation date (a17-3067) and the committee orientation detail (a17-3110). These are side details, noted in status. No claims are waiting on Retsinformation.",
+  "judge": "65 verdicts. By finder outcome: holder 42 baerer, 1 delvist; rettet 18 baerer, 1 delvist; delvist 2 delvist; kunne-ikke 1 baerer-ikke. No undersoegt \"nej\". No claim lowered wrongly by the finder.\n\nMost serious:\n1. min-klima-energi-og-forsyning ressortansvar bek-affaldsaktoer: the published description says the minister informed the KEF committee (in force 1/1/2025). No quote shows it; only the transfer of the waste area is shown. This is a judgement call, since the relation itself is carried. Rewrite the description.\n2. naevn-ekspropriationskommissionerne dokumenttyper: the compensation ruling (erstatningskendelse) is still marked bindende with no evidence, although the finder set taksationskendelse and forlig to ukendt for that reason.\n3. BEK 514 henviser_til almenboligloven and byfornyelsesloven: it names the subject areas, not the acts. Both lowerings upheld.\n\nNot counted against any verdict: the findings file's noter says responsibility for the parallel-society effort moved to Udlændinge- og Integrationsministeriet (BEK 514 § 20), while the § 61 a lists still come from BÆBM. No quote in the review file shows the § 20 transfer. The \"L 18\" bill number in two descriptions is also shown nowhere.\n\nJudged only from the findings and review files; no web pages, registry or status file.",
+  "third": "Counts: baerer/delvist/baerer-ikke are final verdicts for all 65 claims after this reading; upheld and restored cover the 23 claims read. Delvist: a17-2532, a17-2533, a17-1767. Baerer-ikke: a17-1193 (field has no value).\n\n1. Do not apply \"genoprettet\" mechanically. The finder removed the coming expropriation act as unsupported (a17-1335, 1766, 1768, 2800), but the cached L 17 page says \"Forslaget er vedtaget\", with § 46 in force 2028-01-01 and LBK 386/2023 repealed. Restore only that fact. The working notes may still go, as may the unsupported date 1/9/2016 in a17-1766. a17-3079 is upheld because \"forbereder\" is stale, but it should also say the law is adopted.\n2. The L 17 page shows the bill as introduced plus the vote. I saw no law number or adopted text, so check that before stating more. The registry may also need the new act as a node.\n3. a17-1767: the first document type (ekspropriationsbeslutning og erstatningskendelse) is still \"bindende\", but nothing I read says the compensation ruling is binding, only \"endeligt fastsat\".\n4. a17-3110: restored on the ministry relation only. The description about informing the KEF committee was not seen (ft.dk has no cached copy).\n5. Outside my scope, not judged again: BEK 514 § 20 moves \"indsatsen mod parallelsamfund\" to Udlændinge- og Integrationsministeriet. The edge min-boern-aeldre-og-bolig ressortansvar for kilde-parallelsamfundslister rests on almene boliger and who publishes the lists, so it is worth a check.\n6. Nothing was fetched, so the sm.dk 404s behind a17-1192 and 3272 are unchecked. The search for 1/9/2016 covered only what is in the local cache."
+ }
+}

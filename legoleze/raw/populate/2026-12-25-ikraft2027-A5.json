@@ -1,0 +1,345 @@
+[
+ {
+  "node": "bek-affald-import-eksport",
+  "i_dag": {
+   "dokument": "BEK nr. 1365 af 29/11/2024",
+   "eli": "https://www.retsinformation.dk/eli/lta/2024/1365",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "citat": "Stk. 2. Bekendtgørelse nr. 1365 af 29. november 2024 om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen) ophæves."
+   },
+   "overgang": "BEK nr. 1365 bruges efter 1/1/2027 fortsat for overførsler, hvor anmeldelse og bestemmelsesmyndighedens bekræftelse ligger før 21/5/2026.",
+   "citat_overgang": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "citat": "Stk. 3. Bekendtgørelse nr. 1365 af 29. november 2024 om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr finder fortsat anvendelse for overførsler, for hvilke der før den 21. maj 2026 er 1) indgivet en anmeldelse i overensstemmelse med artikel 4 i forordning (EF) nr. 1013/2006 om overførsel af affald, og 2) er givet bekræftelse fra den kompetente bestemmelsesmyndighed i overensstemmelse med artikel 8 i nævnte forordning"
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1006 af 16/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1006",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "citat": "§ 18. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "note",
+    "staar": "Udstedt af Miljøstyrelsen, som anmeldelser efter § 3 sendes til.",
+    "boer_staa": "Udstedt af Miljø- og Ligestillingsministeriet. Anmeldelser efter § 3 sendes til Miljøstyrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/1365",
+     "citat": "Magnus Heunicke Anne Kamstrup Miljø- og Ligestillingsministeriet"
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1006",
+    "lovtidende": "BEK nr. 1006 af 16/11/2026",
+    "accession": "B20260100605"
+   },
+   "katalog_id": "lta-2026-1006",
+   "hjemmel": "Lov om miljøbeskyttelse, § 44, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 a, stk. 1 og 2, og § 110, stk. 3",
+   "note": "Udstedt af Klima-, Energi- og Forsyningsministeriet. Energistyrelsen er kompetent myndighed efter forordning (EU) 2024/1157 (§ 3) og fører tilsyn (§ 15). BEK nr. 1365 af 29/11/2024 bruges fortsat for overførsler, hvor anmeldelse og bestemmelsesmyndighedens bekræftelse ligger før 21/5/2026 (§ 18, stk. 3)."
+  },
+  "kanter": [
+   {
+    "kant": "min-klima-energi-og-forsyning|ressortansvar|bek-affald-import-eksport",
+    "afgoerelse": "beholdes",
+    "grund": "Afløseren hører under samme ministerium. Ny beskrivelse: »Bekendtgørelsen hører under Klima-, Energi- og Forsyningsministeriet.«",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om overførsel af affald"
+    }
+   },
+   {
+    "kant": "lov-miljoebeskyttelsesloven|hjemmel_for|bek-affald-import-eksport",
+    "afgoerelse": "beholdes",
+    "grund": "Samme hjemmelslov. § 79 b, stk. 1, nr. 12, er nu nr. 13, og § 89 a, stk. 3, nævnes ikke længere. Lovbekendtgørelsen er nr. 842 af 11/09/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "I medfør af § 44, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, nr. 13, § 80, stk. 1 og 2, § 89 a, stk. 1 og 2, og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 842 af 11. september 2026, fastsættes:"
+    }
+   },
+   {
+    "kant": "sty-energistyrelsen|tilsyn|bek-affald-import-eksport",
+    "afgoerelse": "ny",
+    "grund": "Fra 1/1/2027 fører Energistyrelsen tilsynet. Kommunalbestyrelsens tilsyn efter den hidtidige § 17, stk. 2, er ikke videreført.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1006",
+     "citat": "§ 15. Energistyrelsen fører tilsyn med, at forordningens bestemmelser og bestemmelserne i denne bekendtgørelse overholdes."
+    }
+   }
+  ],
+  "aabne": [
+   "Registeret har ingen tilsynsrelation for den gældende bekendtgørelse, selv om § 17 giver Miljøstyrelsen og kommunalbestyrelsen tilsyn indtil 31/12/2026. Tag stilling til, om den skal med nu.",
+   "Begge bekendtgørelser gennemfører dele af direktiv 2012/19/EU, og den nye supplerer forordning (EU) 2024/1157. Registeret har ikke de to EU-retsakter og ingen EU-relation fra bekendtgørelsen.",
+   "Tag stilling til, hvordan den fortsatte anvendelse af BEK nr. 1365 (§ 18, stk. 3) skal vises, når noden skifter dokument.",
+   "Hullet »Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet« vil have udstederrelationen fra Energistyrelsen til denne bekendtgørelse fjernet. Registeret har ikke relationen længere.",
+   "Navnet i registeret ender på »import-/eksportbekendtgørelsen«, den gældende bekendtgørelses titel på »import-/eksportbekendtgørelse«. Det bliver rigtigt ved skiftet."
+  ]
+ },
+ {
+  "node": "bek-import-af-planter",
+  "i_dag": {
+   "dokument": "BEK nr. 550 af 26/05/2025",
+   "eli": "https://www.retsinformation.dk/eli/lta/2025/550",
+   "i_kraft_til": "2026-12-31",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+    "citat": "Stk. 2. Bekendtgørelse nr. 550 af 26. maj 2025 om import, transit og omladning af sendinger af planter og planteprodukter m.v. ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 1041 af 24/11/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2026/1041",
+   "i_kraft_fra": "2027-01-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+    "citat": "§ 17. Bekendtgørelsen træder i kraft den 1. januar 2027."
+   }
+  },
+  "forkert_i_dag": [],
+  "skifte": {
+   "navn": "Bekendtgørelse om import, transit og omladning af sendinger af planter og planteprodukter m.v.",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/1041",
+    "lovtidende": "BEK nr. 1041 af 24/11/2026",
+    "accession": "B20260104105"
+   },
+   "katalog_id": "ikke fundet (bekendtgørelsen er ikke i dokumentfortegnelsen; forventet id lta-2026-1041)",
+   "hjemmel": "§ 3, stk. 1, § 4, stk. 1, § 10, stk. 1 og 2, § 15, stk. 1, § 24, stk. 2 og 3, og § 25, stk. 1, i lov om planter og plantesundhed m.v.",
+   "note": "Udstedt af Styrelsen for Grøn Arealomlægning og Vandmiljø, som virksomheder registreres hos (§ 3), og som udpeger grænsekontrolsteder og godkender andre kontrolsteder (§§ 11 og 12)."
+  },
+  "kanter": [
+   {
+    "kant": "min-natur-og-dyrevelfaerd|ressortansvar|bek-import-af-planter",
+    "afgoerelse": "beholdes",
+    "grund": "Den nye bekendtgørelse angiver selv ministeriet. Ny beskrivelse: »Bekendtgørelsen hører under Ministeriet for Natur og Dyrevelfærd.«",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+     "citat": "Ministeriet for Natur og Dyrevelfærd Styrelsen for Grøn Arealomlægning og Vandmiljø Bekendtgørelse om import"
+    }
+   },
+   {
+    "kant": "lov-plantesundhedsloven|hjemmel_for|bek-import-af-planter",
+    "afgoerelse": "beholdes",
+    "grund": "Samme hjemmelslov. § 24, stk. 3, er kommet til.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+     "citat": "I medfør af § 3, stk. 1, § 4, stk. 1, § 10, stk. 1 og 2, § 15, stk. 1, § 24, stk. 2 og 3, og § 25, stk. 1, i lov om planter og plantesundhed m.v."
+    }
+   },
+   {
+    "kant": "sty-groen-arealomlaegning-og-vandmiljoe|udsteder|bek-import-af-planter",
+    "afgoerelse": "ny",
+    "grund": "Bekendtgørelsen er underskrevet i styrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1041",
+     "citat": "Lars Gregersen Kristine Riskær Styrelsen for Grøn Arealomlægning og Vandmiljø"
+    }
+   }
+  ],
+  "aabne": [
+   "Noten siger, at det ikke er belagt, hvem der har overtaget registreringen efter Landbrugs- og Fiskeristyrelsen. Det er kun afklaret fra 1/1/2027 (§ 3 i BEK nr. 1041). Hvem der tager imod registreringer frem til da, er ikke undersøgt.",
+   "Ingen af de to bekendtgørelser har klage- eller tilsynsbestemmelser. Fodnoterne nævner kun EU-gennemførelsesafgørelser (den nye har ikke længere 2012/697/EU), og registeret har ingen EU-relationer fra bekendtgørelsen."
+  ]
+ },
+ {
+  "node": "bek-trykbaerende-udstyr",
+  "i_dag": {
+   "dokument": "BEK nr. 190 af 19/02/2015, ændret ved BEK nr. 480 af 25/05/2016 og BEK nr. 493 af 28/05/2026",
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/190",
+   "i_kraft_til": null,
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+    "citat": "§ 41. Regler fastsat i medfør af lov om produktsikkerhed, jf. lovbekendtgørelse nr. 3 af 3. januar 2019, elsikkerhedsloven, jf. lovbekendtgørelse nr. 26 af 10. januar 2019, gassikkerhedsloven, lov nr. 61 af 30. januar 2018, lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 2 af 3. januar 2019, og lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter forbliver i kraft, indtil de ophæves eller erstattes af regler fastsat i medfør af denne lov."
+   }
+  },
+  "fra_2027": {
+   "dokument": "BEK nr. 190 af 19/02/2015 (uændret)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2015/190",
+   "i_kraft_fra": "2016-07-19 (senest ændret pr. 30/05/2026)",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+    "citat": "§ 10. Bekendtgørelsen træder i kraft den 19. juli 2016, jf. dog stk. 2 og 3."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "identifikatorer.katalog_note",
+    "staar": "Retsinformation markerer BEK nr. 190 af 19/02/2015 som historisk (2026-11-04). Hjemmelsloven, lov nr. 155 af 20/02/2013 om indretning m.v. af visse produkter, ophæves 1. januar 2027 [...] En afløser er ikke fundet.",
+    "boer_staa": "Feltet udgår. Retsinformation viser BEK nr. 190 af 19/02/2015 som gældende, og hjemlen er lov om produkter og markedsovervågning, så ophævelsen af lov nr. 155 af 20/02/2013 den 1. januar 2027 berører ikke bekendtgørelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+     "citat": "2015-02-19 2015-02-26 2026-11-19 Valid 190 Lovtidende A"
+    }
+   },
+   {
+    "felt": "note",
+    "staar": "Hjemlen er ikke set [...] BEK nr. 190 af 19/02/2015 er markeret historisk, men er ikke ophævet endnu.",
+    "boer_staa": "Bekendtgørelsen gennemfører direktiv 2014/68/EU og har siden 30/05/2026 hjemmel i lov om produkter og markedsovervågning. Erhvervsstyrelsen er trådt i stedet for Arbejdstilsynet. Anvendelsen af trykbærende udstyr reguleres for sig i bekendtgørelsen om anvendelse af trykbærende udstyr, som hører til Arbejdstilsynets område.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "2. Indledningen affattes således: I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse: 3. Overalt i bekendtgørelsen ændres »Arbejdstilsynet« til: »Erhvervsstyrelsen«."
+    }
+   },
+   {
+    "felt": "identifikatorer.senere_aendringer",
+    "staar": "BEK nr 959 af 04/11/2026 står som senere ændring af bekendtgørelsen.",
+    "boer_staa": "Kun BEK nr. 480 af 25/05/2016 og BEK nr. 493 af 28/05/2026. BEK nr. 959 sætter § 40 i produktloven i kraft og ændrer ikke bekendtgørelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/959",
+     "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft."
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Bekendtgørelse om indretning m.v. af trykbærende udstyr",
+   "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2015/190",
+    "lovtidende": "BEK nr. 190 af 19/02/2015, ændret ved BEK nr. 480 af 25/05/2016 og BEK nr. 493 af 28/05/2026"
+   },
+   "katalog_id": "lta-2015-190 (uændret; dokumentfortegnelsen har den stadig som historisk)"
+  },
+  "kanter": [
+   {
+    "kant": "bek-trykbaerende-udstyr|implementerer_EU|eu-dir-2014-68",
+    "afgoerelse": "beholdes",
+    "grund": "Titelfodnoten nævner direktivet, nu som ændret ved direktiv (EU) 2024/2749.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2014/68/EU af 15. maj 2014 om harmonisering af medlemsstaternes lovgivning om tilgængeliggørelse på markedet af trykbærende udstyr"
+    }
+   },
+   {
+    "kant": "sty-erhvervsstyrelsen|udsteder|bek-trykbaerende-udstyr",
+    "afgoerelse": "beholdes",
+    "grund": "Ændringsbekendtgørelsen fra 2026 er underskrevet i Erhvervsstyrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "Katrine Winding Heidi Pedersen Erhvervsstyrelsen"
+    }
+   },
+   {
+    "kant": "lov-produktloven|hjemmel_for|bek-trykbaerende-udstyr",
+    "afgoerelse": "beholdes",
+    "grund": "Indledningen nævner produktlovens §§ 8, 26, 31 og 37. Ændringen af produktloven pr. 1/1/2027 (lov nr. 1288 af 15/12/2026) ændrer i § 37 kun en nummerhenvisning.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+    }
+   },
+   {
+    "kant": "sty-erhvervsstyrelsen|tilsyn|bek-trykbaerende-udstyr",
+    "afgoerelse": "beholdes",
+    "grund": "Bekendtgørelsen lægger selv markedsovervågningen hos Erhvervsstyrelsen.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/493",
+     "citat": "§ 6 c. Erhvervsstyrelsen prioriterer markedsovervågningsaktiviteter og bistand til andre markedsovervågningsmyndighederne i henhold til artikel 43e, i bilag 1."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|bek-trykbaerende-udstyr",
+    "afgoerelse": "ny",
+    "grund": "Relationen mangler i dag. Retsinformation fører bekendtgørelsen under Erhvervsministeriet.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/190",
+     "citat": "Erhvervsministeriet Arbejdstilsynet Bekendtgørelse om indretning m.v. af trykbærende udstyr"
+    }
+   }
+  ],
+  "aabne": [
+   "Noden skal ikke skifte 1/1/2027. Der er ikke fundet en ophævelse eller afløser. Åbnet er BEK nr. 483, 484, 956, 957, 959 og 1403 af 2026, lov nr. 1288 af 2026 og produktloven (LBK nr. 22 af 2026), ikke alle 21 forskrifter, Retsinformation fører under loven.",
+   "Retsinformations historisk-mærke fra 4/11/2026, som dokumentfortegnelsen bygger på, er væk: siden viser status gældende (slået op 25/12/2026). Fortegnelsen bør hentes igen for dette dokument.",
+   "Hullet om retsakter, der er aktive i registeret, men ikke gældende i dokumentfortegnelsen, bør ikke længere omfatte denne bekendtgørelse."
+  ]
+ },
+ {
+  "node": "lov-tilbudsloven",
+  "i_dag": {
+   "dokument": "LBK nr. 1410 af 07/12/2007 med senere ændringer",
+   "eli": "https://www.retsinformation.dk/eli/lta/2007/1410",
+   "i_kraft_til": "2027-06-30",
+   "citat_ophaevelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "citat": "Stk. 3. § 1, nr. 1-7, 10, 11 og 13-20, § 2, nr. 1-5 og 7, og § 3 træder i kraft den 1. juli 2027."
+   },
+   "citat_ophaevelsesbestemmelse": {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "citat": "§ 3 Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+   }
+  },
+  "fra_2027": {
+   "dokument": "LBK nr. 1410 af 07/12/2007 med senere ændringer (uændret; ophæves først 1/7/2027)",
+   "eli": "https://www.retsinformation.dk/eli/lta/2007/1410",
+   "i_kraft_fra": "2005-09-01",
+   "citat_ikrafttraeden": {
+    "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "citat": "§ 17. Loven træder i kraft den 1. september 2005 og har virkning for opgaver, der udbydes fra dette tidspunkt."
+   }
+  },
+  "forkert_i_dag": [
+   {
+    "felt": "tidligere_navne",
+    "staar": "»Lov om indhentning af tilbud i bygge- og anlægssektoren«, 2005-31/12/2015, ændret fra 1/1/2016 til »lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter«",
+    "boer_staa": "Omvendt: tidligere navn »Lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter« (lovbekendtgørelsen af 2007, indtil 31/12/2015). Fra 1/1/2016 hedder loven »Lov om indhentning af tilbud i bygge- og anlægssektoren«.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "§ 198. I lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, som ændret ved § 2 i lov nr. 618 af 14. juni 2011 og § 1 i lov nr. 1234 af 18. december 2012, foretages følgende ændringer: 1. Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+    }
+   },
+   {
+    "felt": "hjemmel.tekst",
+    "staar": "udbudsloven, der pr. 1/1/2016 ændrede titlen til »lov om indhentning af tilbud på visse offentlige og offentligt støttede kontrakter«",
+    "boer_staa": "udbudsloven, der pr. 1/1/2016 ændrede titlen til »lov om indhentning af tilbud i bygge- og anlægssektoren«",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1564",
+     "citat": "1. Lovens titel affattes således: Lov om indhentning af tilbud i bygge- og anlægssektoren"
+    }
+   }
+  ],
+  "skifte": {
+   "navn": "Lov om indhentning af tilbud i bygge- og anlægssektoren (tilbudsloven)",
+   "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+   "identifikatorer": {
+    "eli": "https://www.retsinformation.dk/eli/lta/2007/1410",
+    "lovtidende": "LBK nr. 1410 af 07/12/2007"
+   },
+   "katalog_id": "lta-2007-1410 (uændret)"
+  },
+  "kanter": [
+   {
+    "kant": "lov-klagenaevn-for-udbud-loven|henviser_til|lov-tilbudsloven",
+    "afgoerelse": "beholdes",
+    "grund": "Henvisningen gælder 1/1/2027. Den udgår 1/7/2027 (lov nr. 1290, § 2, nr. 3). Klager over udbud iværksat før da behandles efter de hidtidige regler (§ 4, stk. 6).",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/448",
+     "citat": "Stk. 2. Loven finder endvidere anvendelse ved håndhævelsen af 1) udbudsloven og regler udstedt i medfør af denne lov, jf. dog stk. 4, 2) EU-retten vedrørende indgåelse af offentlige kontrakter og kontrakter inden for forsyningsvirksomhed (EU-udbudsreglerne), 3) EU’s økonomiske sanktioner over for tredjelande, som er udstedt i medfør af Traktaten om Den Europæiske Unions Funktionsmåde, og som vedrører indgåelse af offentlige kontrakter, og 4) lov om indhentning af tilbud i bygge- og anlægssektoren."
+    }
+   },
+   {
+    "kant": "min-erhverv|ressortansvar|lov-tilbudsloven",
+    "afgoerelse": "beholdes",
+    "grund": "Loven hører under Erhvervsministeriet. Beskrivelsens omtale af et lovforslag kan erstattes af, at loven ophæves 1/7/2027 ved lov nr. 1290 af 15/12/2026.",
+    "citat": {
+     "url": "https://www.retsinformation.dk/eli/lta/2007/1410",
+     "citat": "Erhvervsministeriet Konkurrencestyrelsen Bekendtgørelse af lov om indhentning af tilbud"
+    }
+   }
+  ],
+  "aabne": [
+   "Ingen ændring 1/1/2027. Loven gælder til og med 30/6/2027, selv om Retsinformation har mærket lovbekendtgørelsen historisk 15/12/2026. Status »aktiv« er rigtig. Udbud iværksat før 1/7/2027 følger fortsat de hidtidige regler (lov nr. 1290, § 4, stk. 5).",
+   "Hullet »Seks retsakter er historiske hos Retsinformation uden en afløser i registeret« siger, at tilbudsloven ingen afløser har med samme emne. Lov nr. 1290 indsætter pr. 1/7/2027 regler i udbudsloven (§ 193 a) om bygge- og anlægskontrakter fra 5 mio. kr. uden klar grænseoverskridende interesse. Tag stilling til, om det skal nævnes.",
+   "Hvornår titlen »på visse offentlige og offentligt støttede kontrakter« kom til, er ikke fundet: Retsinformations XML for lov nr. 572 af 2007 har ingen lovtekst.",
+   "Lov nr. 1290 skriver »Erhvervs- og konkurrencekraftsministeren«, mens registeret kalder ministeriet Erhvervsministeriet. Ikke undersøgt."
+  ]
+ }
+]

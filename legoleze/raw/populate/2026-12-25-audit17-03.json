@@ -1,0 +1,1140 @@
+{
+ "omraade": "audit17-03",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "lov-adresseloven",
+   "type": "hjemmel_for",
+   "to": "kommune-alle",
+   "beskrivelse": "Kommunalbestyrelsen er adressemyndighed og fastsætter vejnavne og adresser samt fører adresseregisteret",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 2. Kommunalbestyrelsen er adressemyndighed og fastsætter alle vejnavne og adresser samt supplerende bynavne i kommunen i overensstemmelse med reglerne i denne lov og regler udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "Stk. 3. Hver kommune fører registeret efter regler, der fastsættes af energi-, forsynings- og klimaministeren."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-adresseloven",
+   "beskrivelse": "Adresseloven hører under klima-, energi- og forsyningsministeren (i lovteksten energi-, forsynings- og klimaministeren), som driver Danmarks Adresseregister og fastsætter regler. Beføjelserne er efter § 19, stk. 1 henlagt til Klimadatastyrelsen (BEK 485/2025, i kraft 1/6/2025; tidligere SDFI efter BEK 856/2023), som 1/12/2026 blev en del af DMI, Kort og Grunddata; fra 1/1/2027 er de henlagt til den styrelse ved BEK 1459/2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 12. Energi-, forsynings- og klimaministeren etablerer, driver, vedligeholder og videreudvikler Danmarks Adresseregister"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/485",
+     "citat": "Henlæggelse af beføjelser i adresseloven § 4. Følgende beføjelser i adresseloven udøves af Klimadatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "Bekendtgørelsen træder i kraft 1. januar 2027."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+    }
+   ]
+  },
+  {
+   "from": "lov-undergrundsloven",
+   "type": "hjemmel_for",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Energistyrelsen er rettighedsmyndighed efter undergrundsloven.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet: 1) Lov om anvendelse af Danmarks undergrund (Undergrundsloven)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1461",
+     "citat": "§ 37. Klima-, energi- og forsyningsministeren kan bemyndige Energistyrelsen og andre statslige myndigheder til at udøve beføjelser, der ved loven er tillagt klima-, energi- og forsyningsministeren."
+    }
+   ]
+  },
+  {
+   "from": "lov-undergrundsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2009-31",
+   "beskrivelse": "Kap. 6 a (§§ 23 e–23 v) om geologisk lagring af CO2 gennemfører dele af CCS-direktivet 2009/31/EF og blev indsat ved L 141 (2010/11). Det suppleres af bekendtgørelsen om geologisk lagring af CO2 (BEK nr. 845 af 26/06/2024), som også gennemfører dele af direktivet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1461",
+     "citat": "dele af Europa-Parlamentets og Rådets direktiv 2009/31/EF af 23. april 2009 om geologisk lagring af kuldioxid"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/612",
+     "citat": "I overskriften til kapitel 6 a udgår »og rørført transport heraf«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/845",
+     "citat": "Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentet og Rådets direktiv 2009/31/EF af 23. april 2009 om geologisk lagring af kuldioxid"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/845",
+     "citat": "Bekendtgørelse nr. 1425 af 30. november 2016 om geologisk lagring af CO 2 m.v. ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201012L00141",
+     "citat": "Lovforslaget indeholder bestemmelse der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2009/31/EF af 23. april 2009 om geologisk lagring af kuldioxid"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/201012L00141",
+     "citat": "Kapitel 6 a Særlige bestemmelser om geologisk lagring og rørført transport af CO 2 (kuldioxid)"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-undergrundsloven",
+   "beskrivelse": "Undergrundsloven (LBK nr. 1461 af 29/11/2023, senere ændret bl.a. ved § 19 i lov nr. 697 af 20/06/2025) administreres af Klima-, Energi- og Forsyningsministeriet/Energistyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet: 1) Lov om anvendelse af Danmarks undergrund (Undergrundsloven)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/697",
+     "citat": "§ 19. I lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461 af 29. november 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "§ 1 I lov om anvendelse af Danmarks undergrund, jf. lovbekendtgørelse nr. 1461"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1299",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Lov om ændring af lov om anvendelse af Danmarks undergrund og lov om kontinentalsoklen"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-energinetloven",
+   "beskrivelse": "Lov om Energinet hører under Klima-, Energi- og Forsyningsministeriet. Ministeren udpegede Energinets bestyrelsesformand i juli 2026.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "§ 61. Energistyrelsen udøver på klima-, energi- og forsyningsministerens vegne de beføjelser, som ministeren tillægges i medfør af § 4, stk. 8, i lov om Energinet."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/jul/tommy-ahlers-er-ny-bestyrelsesformand-for-energinet",
+     "citat": "Klima-, energi- og forsyningsminister Samira Nawa udpeger en ny bestyrelse for Energinet, der også får ny bestyrelsesformand."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/jul/tommy-ahlers-er-ny-bestyrelsesformand-for-energinet",
+     "citat": "Publiceret 02-07-2026"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-gasforsyningsloven",
+   "beskrivelse": "Gasforsyningsloven (tidligere naturgasforsyningsloven) hører under KEFM. LOV 341/2025 er registreret under KEFM.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "§ 1 I lov om gasforsyning, jf. lovbekendtgørelse nr. 1286"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1300",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Lov om ændring"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/465",
+     "citat": "Lovændringen vedrører en ændring overalt i loven af ”lov om naturgasforsyning” til ”lov om gasforsyning”"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/341",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Lov om ændring af lov om gasforsyning, lov om Energinet og lov om anvendelse af Danmarks undergrund"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "lov-udstykningsloven",
+   "beskrivelse": "Udstykning og matrikel",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/",
+     "citat": "Vejledning inden for søkortområdet Lovgivning Lov om stedbestemt information Udstykningsloven"
+    },
+    {
+     "url": "https://gst.dk/",
+     "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://gst.dk/",
+     "citat": "Matriklen er ejendommenes CPR-register"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "org-energinet",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "sty-energistyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 1. Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "sty-geodatastyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/",
+     "citat": "En del af Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "sty-klimadatastyrelsen",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026 – instansen er nedlagt 1/12/2026",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "ressortansvar",
+   "to": "tilsyn-forsyningstilsynet",
+   "beskrivelse": "Organisatorisk ressortansvar pr. 28/10/2026",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    }
+   ]
+  },
+  {
+   "from": "org-energinet",
+   "type": "udsteder",
+   "to": "tf-energinet-forskrifter",
+   "beskrivelse": "Energinet er ansvarlig for de tekniske forskrifter for nettilslutning (TF 3.x.x), som netvirksomhederne administrerer. Forskrifterne og høringsmaterialet ligger på energinet.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "§ 8. Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet, som er nødvendige for, at Energinet kan varetage sine opgaver. Forskrifterne skal indeholde følgende: 1) Tekniske forskrifter for tilslutning af elproduktionsanlæg til det kollektive elforsyningsnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "§ 62. Energinets forskrifter efter §§ 8 og 9 kundgøres ikke i Lovtidende men på www.energinet.dk."
+    },
+    {
+     "url": "https://energinet.dk/media/mashvycs/tf-3_2_3-termiske-kraftvaerker-1_5-mw-eller-mere.pdf",
+     "citat": "De tekniske forskrifter administreres af de enkelte netvirksomheder."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "klageinstans",
+   "to": "org-energimaerkningsfirmaer",
+   "beskrivelse": "En klage over et energimærke går først til det certificerede firma (frist 1 år efter indberetningen; for en ny ejer 1 år efter den aftalte overtagelsesdag, dog højst 6 år fra rapportens datering, jf. BEK 549/2023 § 38, stk. 1) og derefter til Energistyrelsen, hvis afgørelse kan påklages til Energiklagenævnet",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "§ 38. Klager over faglige og kvalitetsmæssige forhold vedrørende energimærkninger og andre ydelser udført af certificerede energimærkningsfirmaer behandles af det certificerede energimærkningsfirma, som har udarbejdet energimærkningen. Klagen skal være modtaget i det certificerede energimærkningsfirma senest 1 år efter indberetningen af energimærkningsrapporten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Hvis bygningen efter indberetningen af energimærkningsrapporten får ny ejer, skal klagen være modtaget i det certificerede energimærkningsfirma senest 1 år efter den overtagelsesdag, som er aftalt mellem sælger og køber, dog senest 6 år fra energimærkningsrapportens datering."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "Stk. 4. Inden 4 uger efter at det certificerede energimærkningsfirma har meddelt sin afgørelse af en klage, jf. stk. 3, kan denne afgørelse påklages til Energistyrelsen, der behandler og afgør klagen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "§ 40. Følgende afgørelser truffet af Energistyrelsen kan påklages til Energiklagenævnet: 1) Energistyrelsens afgørelse af klagesag, jf. § 38, stk. 4 og § 41."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "udsteder",
+   "to": "bek-systemansvar",
+   "beskrivelse": "BEK 895/2026 er underskrevet i Klima-, Energi- og Forsyningsministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Nej P.M.V.\\nLars Frelle-Petersen Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v."
+    }
+   ]
+  },
+  {
+   "from": "sty-energistyrelsen",
+   "type": "udsteder",
+   "to": "kilde-ens-dk",
+   "beskrivelse": "Energistyrelsen driver ens.dk",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/om-os/datapolitik",
+     "citat": "Ophavsretten til hjemmesiden og rettighederne til dets indhold og design tilhører Energistyrelsen."
+    }
+   ]
+  },
+  {
+   "from": "min-klima-energi-og-forsyning",
+   "type": "delegation",
+   "to": "sty-geodatastyrelsen",
+   "beskrivelse": "BEK 1791/2025 om henlæggelse af opgaver og beføjelser til Geodatastyrelsen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "Bekendtgørelse om henlæggelse af opgaver og beføjelser til Geodatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1791",
+     "citat": "§ 1. Geodatastyrelsen er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    }
+   ]
+  },
+  {
+   "from": "sty-geodatastyrelsen",
+   "type": "udsteder",
+   "to": "kilde-datafordeleren",
+   "beskrivelse": "Registerejer for Matriklen, der udstilles via Datafordeleren (bidragende myndighed; platformen drives af DMI, Kort og Grunddata, til 1/12/2026 Klimadatastyrelsen). Geodatastyrelsen deltager i overgangen til den nye Datafordeler.",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/Media/639094354020712912/%C3%85rsrapport%202025.pdf",
+     "citat": "GST det nationale registeransvar for tre grunddataregistre: Matriklen"
+    },
+    {
+     "url": "https://gst.dk/Media/639094354020712912/%C3%85rsrapport%202025.pdf",
+     "citat": "I regi af grunddataprogrammet har GST bidraget til overgangen til en moderniseret datafordeler"
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+    }
+   ]
+  },
+  {
+   "from": "sty-klimadatastyrelsen",
+   "type": "udsteder",
+   "to": "kilde-datafordeleren",
+   "beskrivelse": "Drev Datafordeleren til 1/12/2026; derefter 'DMI, Kort og Grunddata' (sty-dmi-kort-og-grunddata)",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Klimadatastyrelsen har i dag ca. 250 ansatte og er ansvarlig for grunddata og driver systemet bag Danmarks Adresseregister og Datafordeleren"
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "drives i dag af Danmarks Meteorologiske Institut, Kort og Grunddata (DMIKG)."
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (grunddata, fx matrikel, BBR, adresser, fikspunkter)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "Det er grunddata om personer, virksomheder, adresser, fast ejendom, geografiske data og kort."
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/om-datafordeleren/",
+     "citat": "Datafordeleren giver stabil og sikker adgang til frie og sammenhængende grunddata"
+    }
+   ]
+  },
+  {
+   "id": "kilde-datafordeleren",
+   "felt": "adgang",
+   "vaerdier": [
+    "API",
+    "bulk"
+   ],
+   "note": "Moderniseret Datafordeler med GraphQL-tjenester og Fildownload (HTTPS); adgang kræver bruger og IT-system i Datafordelerens Administration med API-key eller OAuth. Ikke-moderniserede tjenester, herunder REST-tjenester, lukker 15/1/2027. Beskyttede data kræver ansøgning.",
+   "belaeg": [
+    {
+     "url": "https://datafordeler.dk/vejledning/transitionsnetvaerk/",
+     "citat": "Data er tilgængeligt i entiteter via GraphQL og Fildownload. Anvendere med ønske om at hente beskyttede data skal søge om adgang via Datafordeler Administration"
+    },
+    {
+     "url": "https://datafordeler.dk/vejledning/transitionsnetvaerk/",
+     "citat": "Følgende ikke-moderniserede tjenester og funktioner lukker på Datafordeleren 15. januar 2027: Adgang med Webbruger/Tjenestebruger, Sammenstillede WFS-tjenester på Geoserver, REST-tjenester, WMS/WMTS/WCS på ikke-moderniseret adgang, Hændelser, og Filudtræk."
+    }
+   ]
+  },
+  {
+   "id": "lov-adresseloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov (LOV nr. 136 af 01/02/2017). § 2: kommunalbestyrelsen er adressemyndighed og fastsætter alle vejnavne, adresser og supplerende bynavne. § 14: adressemyndigheden registrerer i Danmarks Adresseregister. § 16: ministeren (energi-, forsynings- og klimaministeren) sikrer, at registrets oplysninger er offentligt tilgængelige. § 19, stk. 1 er hjemmel for henlæggelse af beføjelser til en styrelse: tidligere SDFE og SDFI (BEK 856/2023), Klimadatastyrelsen (BEK 485/2025, i kraft 1/6/2025) og fra 1/1/2027 DMI, Kort og Grunddata (BEK 1459/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 2. Kommunalbestyrelsen er adressemyndighed og fastsætter alle vejnavne og adresser samt supplerende bynavne i kommunen i overensstemmelse med reglerne i denne lov og regler udstedt i medfør heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 14. Adressemyndigheden registrerer i Danmarks Adresseregister oplysninger om vejnavne, adresser og supplerende bynavne, som er fastsat efter denne lov eller regler udstedt i medfør af loven."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 16. Energi-, forsynings- og klimaministeren sikrer, at Danmarks Adresseregisters oplysninger om vejnavne og adresser, jf. § 14, stk. 2 og 3, og oplysninger om supplerende bynavne og postnumre, jf. § 14, stk. 4, vederlagsfrit stilles til rådighed digitalt og gøres tilgængelige"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 19. Energi-, forsynings- og klimaministeren kan bemyndige en statslig myndighed under Energi-, Forsynings- og Klimaministeriet til at udøve de beføjelser, der i denne lov er tillagt ministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/485",
+     "citat": "Bekendtgørelsen træder i kraft 1. juni 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1459",
+     "citat": "Bekendtgørelsen træder i kraft 1. januar 2027."
+    }
+   ]
+  },
+  {
+   "id": "lov-adresseloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "gør vitterligt: Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov:"
+    }
+   ]
+  },
+  {
+   "id": "lov-adresseloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/136/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/136",
+     "citat": "§ 2. Kommunalbestyrelsen er adressemyndighed og fastsætter alle vejnavne og adresser samt supplerende bynavne i kommunen i overensstemmelse med reglerne i denne lov og regler udstedt i medfør heraf."
+    }
+   ]
+  },
+  {
+   "id": "lov-undergrundsloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov; kap. 6 a om geologisk lagring af CO2",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/612",
+     "citat": "I overskriften til kapitel 6 a udgår »og rørført transport heraf«."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/612",
+     "citat": "Loven træder i kraft den 1. juli 2024."
+    }
+   ]
+  },
+  {
+   "id": "lov-undergrundsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1461",
+     "citat": "Bekendtgørelse af lov om anvendelse af Danmarks undergrund"
+    }
+   ]
+  },
+  {
+   "id": "lov-undergrundsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2023/1461/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1461",
+     "citat": "Bekendtgørelse af lov om anvendelse af Danmarks undergrund"
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "tidligere_navne",
+   "navn": "Energi-, Forsynings- og Klimaministeriet",
+   "periode": "–2019-06-27",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "Betegnelsen for Energi-, Forsynings- og Klimaministeriet ændres til Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "kongelig resolution af 27. juni 2019 fastsat følgende bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "tidligere_navne",
+   "navn": "Klima-, Energi- og Bygningsministeriet",
+   "periode": "2011-10-03 – 2015-06-28",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/184",
+     "citat": "Det hidtidige Klima- og Energiministerium omdannes til et Klima-, Energi- og Bygningsministerium"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/184",
+     "citat": "ved kongelige resolutioner af 3. oktober 2011"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+     "citat": "Det hidtidige Klima-, Energi- og Bygningsministerium omdannes til et Energi-, Forsynings- og Klimaministerium"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2015/1229",
+     "citat": "ved kongelig resolution af 28. juni 2015 fastsat følgende bestemmelser"
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "hjemmel",
+   "tekst": "Ministeriet har heddet Klima-, Energi- og Forsyningsministeriet siden regeringsdannelsen 27/6/2019. Ressortområdet blev udvidet med affald inkl. bygge- og anlægsaffald ved kgl. resolution af 3/6/2026 (BEK nr. 514 af 08/06/2026)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "Betegnelsen for Energi-, Forsynings- og Klimaministeriet ændres til Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2019/794",
+     "citat": "kongelig resolution af 27. juni 2019 fastsat følgende bestemmelser"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "Ressortansvaret for sager vedrørende affald overføres fra Miljø- og Ligestillingsministeriet til Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+     "citat": "kongelig resolution af 3. juni 2026"
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lovforslag",
+     "bindende": "vejledende",
+     "note": "forarbejde; ikke retligt bindende, før det er vedtaget og stadfæstet"
+    },
+    {
+     "type": "lovbekendtgørelse",
+     "bindende": "bindende"
+    },
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/ft/202512L00107",
+     "citat": "Fremsat den 4. februar 2026 af klima-, energi- og forsyningsministeren (Lars Aagaard) Forslag til Lov om ændring af lov om elforsyning"
+    },
+    {
+     "url": "https://regeringen.dk/grundloven/",
+     "citat": "Et af folketinget vedtaget lovforslag får lovskraft, når det senest 30 dage efter den endelige vedtagelse stadfæstes af kongen."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse af lov om elforsyning"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v."
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "url",
+   "vaerdi": "https://www.kefm.dk/kontakt",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Kontakt | Klima-, Energi- og Forsyningsministeriet"
+    },
+    {
+     "url": "https://www.kefm.dk/kontakt",
+     "citat": "Har du spørgsmål af teknisk eller faglig karakter inden for ministeriets ansvarsområder, kan du henvende dig direkte til ministeriets faglige institutioner. Energistyrelsen Geodatastyrelsen Klimadatastyrelsen DMI GEUS Energinet Forsyningstilsynet Klimarådet"
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "identifikatorer",
+   "andet": "Minister: Samira Nawa (RV), klima-, energi- og forsyningsminister fra 3/6/2026",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/jun/samira-nawa-er-ny-klima-energi-og-forsyningsminister",
+     "citat": "Publiceret 03-06-2026 KEFM Danmark har fået en ny regering, og statsministeren har udpeget Samira Nawa som ny klima, energi- og forsyningsminister."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/jun/samira-nawa-er-ny-klima-energi-og-forsyningsminister",
+     "citat": "Samira Nawa (RV) er udpeget som ny minister."
+    }
+   ]
+  },
+  {
+   "id": "min-klima-energi-og-forsyning",
+   "felt": "licens",
+   "tekst": "Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke ophavsretligt beskyttede (ophavsretslovens § 9, stk. 1). Selvstændige værker i dem er undtaget (§ 9, stk. 2).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "§ 9. Love, administrative forskrifter, retsafgørelser og lignende offentlige aktstykker er ikke genstand for ophavsret."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1093",
+     "citat": "Bestemmelsen i stk. 1 gælder ikke for værker, der fremtræder som selvstændige bidrag i de i stk. 1 nævnte aktstykker."
+    }
+   ]
+  },
+  {
+   "id": "org-energinet",
+   "felt": "hjemmel",
+   "tekst": "Lov om Energinet (oprindelig lov nr. 1384 af 20/12/2004), jf. LBK nr. 271 af 09/03/2023 med senere ændringer, bl.a. LOV nr. 341 af 03/04/2025 og LOV nr. 1768 af 29/12/2025 (kapacitetsmekanismer og Energinets mulige ejerskab og drift af trykluftslager; i kraft 1/1/2026).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/271",
+     "citat": "Bekendtgørelse af lov om Energinet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/271",
+     "citat": "Lov nr. 1384 af 20. december 2004 er sat i kraft den 1. januar 2005"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1768",
+     "citat": "§ 2 I lov om Energinet, jf. lovbekendtgørelse nr. 271 af 9. marts 2023"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1768",
+     "citat": "Loven træder i kraft den 1. januar 2026."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/341",
+     "citat": "Lov om ændring af lov om gasforsyning, lov om Energinet og lov om anvendelse af Danmarks undergrund"
+    }
+   ]
+  },
+  {
+   "id": "org-energinet",
+   "felt": "url",
+   "vaerdi": "https://www.energinet.dk/Om-os/",
+   "belaeg": [
+    {
+     "url": "https://www.energinet.dk/Om-os/",
+     "citat": "Om Energinet Gå til indhold"
+    }
+   ]
+  },
+  {
+   "id": "org-energinet",
+   "felt": "licens",
+   "tekst": "Data på Energi Data Service (energidataservice.dk) er udgivet under Creative Commons CC BY 4.0, med kildeangivelse 'Energinet (www.energidataservice.dk)'. CC BY 4.0 gælder ikke for datasættene Day-Ahead Prices, Elspot Prices, Imbalance Price, Gas Daily Balancing Price og Gas Monthly Neutral Price DKK/kWh.",
+   "belaeg": [
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Data udstillet på Energi Data Service er underlagt vilkårene fra Creative Commons CC-BY 4.0."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Kilde: Energinet (www.energidataservice.dk)."
+    },
+    {
+     "url": "https://energidataservice.dk/terms-and-conditions",
+     "citat": "Creative Commons CC BY 4.0-licensen gælder ikke for de datasæt, der fremgår af listen nedenfor. Day-Ahead Prices Elspot Prices Imbalance Price Gas Daily Balancing Price Gas Monthly Neutral Price DKK/kWh"
+    }
+   ]
+  },
+  {
+   "id": "sty-dataforsyning-og-infrastruktur",
+   "felt": "hjemmel",
+   "tekst": "Styrelsen var en statslig styrelse under Klima-, Energi- og Forsyningsministeriet, og dens beføjelser og opgaver var henlagt ved BEK nr. 856 af 20/06/2023 om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur (afløste BEK nr. 236 af 17/02/2021). Det gjaldt bl.a. efter lov om Ledningsejerregistret (LER), adresseloven og lovgivningen om geografisk information/infrastruktur for geografisk information. Efter navneskiftet er den afløst af en tilsvarende bekendtgørelse om henlæggelse af beføjelser og opgaver til Klimadatastyrelsen (BEK nr. 485 af 14/05/2025, i kraft 1/6/2025). Historik: oprettet 1/1/2016 som SDFE ved delingen af Geodatastyrelsen, omdøbt SDFI i juni 2022 og Klimadatastyrelsen i 2024. Klimadatastyrelsen og DMI blev 1/12/2026 lagt sammen til 'DMI, Kort og Grunddata'.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Infrastruktur"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "§ 26, stk. 1, i lov om ledningsejerregistret, lov nr. 564 af 10. maj 2022, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Stk. 2. Bekendtgørelse nr. 236 af 17. februar 2021 om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Effektivisering ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/485",
+     "citat": "Bekendtgørelse om henlæggelse af beføjelser og opgaver til Klimadatastyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/485",
+     "citat": "Bekendtgørelsen træder i kraft 1. juni 2025."
+    },
+    {
+     "url": "https://sdfe.dk/media/2916171/sdfe_aarsrapport-2015.pdf",
+     "citat": "I efteråret 2015 blev det i forbindelse med Regeringens plan for bedre balance i Danmark besluttet, at GST skal opdeles i to styrelser, den nye Geodatastyrelsen (GST) og Styrelsen for Dataforsyning og Effektivisering (SDFE). Denne opdeling blev effektueret med udgangen af 2015."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Styrelsen blev oprettet den 1. januar 2016 som Styrelsen for Dataforsyning og Effektivisering og skiftede navn til Klimadatastyrelsen i 2024."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Klima-, Energi- og Forsyningsministeriet har besluttet, at DMI og Klimadatastyrelsen sammenlægges til én ny styrelse: DMI, Kort og Grunddata."
+    },
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Sammenlægningen træder i kraft den 1. december 2026"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10117",
+     "citat": "pr. d. 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering og pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur"
+    }
+   ]
+  },
+  {
+   "id": "sty-dataforsyning-og-infrastruktur",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning (fx VEJ nr. 9449 af 29/05/2023 til LER-loven og -bekendtgørelsen; adresser og geodata)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "afgørelse efter bl.a. ledningsejerregisterloven og adresseloven (delegeret ved BEK nr. 856/2023, som også regulerer klageadgangen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9449",
+     "citat": "Vejledning om lov og bekendtgørelse om Ledningsejerregistret 2023 2023-05-29"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9449",
+     "citat": "Vejledningen er udarbejdet som hjælp til den juridiske fortolkning af LER-loven og LER-bekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Følgende beføjelser i lov om ledningsejerregistret udøves af Styrelsen for Dataforsyning og Infrastruktur:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Afskæring af klageadgang § 5. Afgørelser, som Styrelsen for Dataforsyning og Infrastruktur træffer som klagemyndighed i medfør af beføjelsen i § 4, nr. 18, kan ikke indbringes for klima-, energi- og forsyningsministeren."
+    }
+   ]
+  },
+  {
+   "id": "sty-dataforsyning-og-infrastruktur",
+   "felt": "identifikatorer",
+   "andet": "Delegationsbekendtgørelse: BEK nr. 856/2023 (retsinformation eli/lta/2023/856), som afløste BEK nr. 236 af 17/02/2021 (eli/lta/2021/236). LER-vejledning: VEJ nr. 9449 af 29/05/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/856",
+     "citat": "Stk. 2. Bekendtgørelse nr. 236 af 17. februar 2021 om henlæggelse af beføjelser og opgaver til Styrelsen for Dataforsyning og Effektivisering ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9449",
+     "citat": "Vejledning om lov og bekendtgørelse om Ledningsejerregistret 2023 2023-05-29"
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "hjemmel",
+   "tekst": "Styrelse under Klima-, Energi- og Forsyningsministeriet, nedsat efter lov om energipolitiske foranstaltninger. Opgaver og beføjelser er fastsat i BEK nr. 244 af 03/02/2026 om Energistyrelsens opgaver og beføjelser (i kraft 6/2/2026; den afløste BEK nr. 840 af 25/06/2025). Styrelsen rådgiver og er kompetent myndighed efter EU-regler. Den udøver ministerens beføjelser efter el-, gas-, VE-, fjernvarme-, energieffektivitets-, undergrunds-, vandsektor- og CO2-lovgivningen samt på energiberedskabsområdet, for så vidt de ikke er delegeret til Forsyningstilsynet. Visse af styrelsens afgørelser kan ikke påklages. Efter affaldsbekendtgørelsen (BEK nr. 810 af 22/09/2026) træffer Energistyrelsen bl.a. afgørelse om, hvorvidt et stof eller en genstand er affald.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 1. Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Energistyrelsen yder rådgivning og anden bistand inden for klima-, energi- og forsyningsområdet til klima-, energi- og forsyningsministeren og andre myndigheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 3. Energistyrelsen udøver beføjelser som Danmarks kompetente myndighed"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 4. Hvor klima-, energi- og forsyningsministeren i henhold til nedenstående lovgivning tillægges beføjelser, jf. dog § 5 samt §§ 9-18, udøver Energistyrelsen disse beføjelser på ministerens vegne samt modtager underretning og materiale på vegne af ministeren, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet: 1) Lov om anvendelse af Danmarks undergrund (Undergrundsloven)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "§ 20. Afgørelser, som Energistyrelsen træffer i medfør af lovene i § 4, stk. 1, nr. 4-10, 13-17, 23, 24, 26-30 og 32-34 kan ikke indbringes for klima-, energi- og forsyningsministeren."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+     "citat": "Bekendtgørelsen træder i kraft den 6. februar 2026. Stk. 2. Bekendtgørelse nr. 840 af 25. juni 2025 om Energistyrelsens opgaver og beføjelser ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "§ 4. Energistyrelsen træffer afgørelse, om et stof eller en genstand er affald."
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR 59778714; EAN 5798000020009; ENS; j.nr. med årstal og løbenummer, fx 2026-12088 og 2024-13676",
+   "belaeg": [
+    {
+     "url": "https://ens.dk/media/5843/download",
+     "citat": "CVR 59 77 87 14 EAN nummer: 5798000020009"
+    },
+    {
+     "url": "https://ens.dk/forsyning-og-forbrug/love-og-regler-paa-affaldsomraadet",
+     "citat": "Kontakt Energistyrelsen Tlf.: 33 92 67 00 Mail: Ens@ens.dk"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "j.nr. 2026-12088 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om affald"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1286",
+     "citat": "j.nr. 2024-13676 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse af lov om gasforsyning"
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Kort- og Matrikelstyrelsen",
+   "periode": "–2012-12-31",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "Overalt i loven ændres »Kort- og Matrikelstyrelsen« til: »Geodatastyrelsen«"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2012/1392",
+     "citat": "Loven træder i kraft den 1. januar 2013."
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "afgørelse (matrikulære sager, udstykning)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "datasæt (matriklen)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/53",
+     "citat": "kan Geodatastyrelsen påbyde aftalen ophævet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/53",
+     "citat": "straffes med bøde den, der 1) overtræder § 21, stk. 1, § 36, stk. 4, eller § 45, stk. 1, eller 2) undlader at efterkomme et påbud efter § 22."
+    },
+    {
+     "url": "https://gst.dk/Media/639094354020712912/%C3%85rsrapport%202025.pdf",
+     "citat": "Geodatastyrelsen (GST) er myndighed for ejendomsregistreringen og Matriklen i Danmark."
+    }
+   ]
+  },
+  {
+   "id": "sty-geodatastyrelsen",
+   "felt": "url",
+   "vaerdi": "https://gst.dk/",
+   "belaeg": [
+    {
+     "url": "https://gst.dk/",
+     "citat": "Geodatastyrelsen Vi sikrer let tilgængelig og troværdig data om havet og fast ejendom."
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "tidligere_navne",
+   "navn": "Styrelsen for Dataforsyning og Effektivisering (SDFE)",
+   "periode": "2016 – 2022-06",
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Styrelsen blev oprettet den 1. januar 2016 som Styrelsen for Dataforsyning og Effektivisering og skiftede navn til Klimadatastyrelsen i 2024."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/10117",
+     "citat": "pr. d. 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering og pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur"
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "datasæt (grunddata)",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.kefm.dk/aktuelt/nyheder/2026/sep/dmi-og-klimadatastyrelsen-sammenlaegges-til-ny-styrelse",
+     "citat": "Klimadatastyrelsen har i dag ca. 250 ansatte og er ansvarlig for grunddata"
+    }
+   ]
+  },
+  {
+   "id": "sty-klimadatastyrelsen",
+   "felt": "identifikatorer",
+   "andet": "CVR 37284114",
+   "belaeg": [
+    {
+     "url": "https://pilot.virk.dk/myndigheder/stat/KDS/selvbetjening/Mastedatabasen/gdpr",
+     "citat": "Klimadatastyrelsen Sankt Kjelds Plads 11 2100 København Ø CVR: 37284114"
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "teknisk forskrift (TF 3.x.x, fx TF 3.2.1, 3.2.2, 3.2.3, 3.2.7, 3.3.1, 3.4.3)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "markedsforskrift (fx Forskrift D2 om elmåling, Forskrift F om EDI-kommunikation, Forskrift H1)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "nationale krav efter EU-netregler (NC RfG, v. 6 af 17/04/2026)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "Betingelser for Gastransport (gas)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning til teknisk forskrift (fx TF 5.4.1)",
+     "bindende": "vejledende"
+    },
+    {
+     "type": "høringsbrev/høringsnotat",
+     "bindende": "ukendt"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://energinet.dk/media/0iucjnbn/teknisk-forskrift-3-2-1-for-elproducerende-anlæg-på-11-kw-eller-derunder_v-1-juni-2008.pdf",
+     "citat": "Formålet med den tekniske forskrift TF 3.2.1 er at fastlægge de tekniske og funktionelle minimumskrav, som elproducerende anlæg med en mærkeeffekt på 11 kW elektrisk effekt eller derunder, dog med maksimalstrøm op til 16 A pr. fase, skal overholde i tilslutningspunktet, når de er tilsluttet det kollektive elforsyningsnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "§ 8. Energinet skal efter drøftelse med net- og transmissionsvirksomheder udarbejde forskrifter for benyttelsen af det kollektive elforsyningsnet, som er nødvendige for, at Energinet kan varetage sine opgaver. Forskrifterne skal indeholde følgende: 1) Tekniske forskrifter for tilslutning af elproduktionsanlæg til det kollektive elforsyningsnet."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Markedsforskrifter, jf. stk. 1, nr. 3 og 4, skal metodegodkendes af Forsyningstilsynet"
+    },
+    {
+     "url": "https://energinet.dk/media/1yxfbmhj/forskriftfedikommunikation.pdf",
+     "citat": "Nærværende forskrift er en samling af de principper og regler, der beskriver, hvordan EDI-meddelelser skal udveksles i det danske el- og gasmarked."
+    },
+    {
+     "url": "https://www.energinet.dk/media/mmmnzv4j/nc-rfg-nationale-krav-for-nettilslutning-af-produktionsanlaeg-v-6-17-04-2026.pdf",
+     "citat": "Kravene gælder for tilslutninger efter 28. maj 2025."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1194",
+     "citat": "§ 5. Transmissionsselskaberne skal efter drøftelse med distributions-, lager- og LNG-selskaber samt andre relevante markedsaktører udarbejde vilkår og betingelser for benyttelsen af gassystemet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1194",
+     "citat": "Stk. 2. De i stk. 1 nævnte parter og systembrugere skal efter vilkår og betingelser fastsat af transmissionsselskabet i medfør af § 5, stk. 1, anmelde planer for udnyttelse af transmissionskapaciteten til transmissionsselskabet"
+    },
+    {
+     "url": "https://energinet.dk/media/wmxbofj4/vejledning-til-teknisk-forskrift-541-revisionsplanlgning.pdf",
+     "citat": "I tilfælde af afvigelsermellemforskriftenog dennevejledninger forskriftengældende."
+    },
+    {
+     "url": "https://energinet.dk/media/dnskatid/20_05945-10-hoeringsbrev-teknisk-forskrift-3-4-2.pdf",
+     "citat": "HØRINGSBREV - TEKNISK FORSKRIFT 3.4.2"
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "identifikatorer",
+   "andet": "TF 3.x.x-nummerering (fx TF 3.2.1, 3.2.3, 3.2.4, 3.3.1 og 3.4.2) med versions- og revisionsnumre",
+   "belaeg": [
+    {
+     "url": "https://energinet.dk/media/0iucjnbn/teknisk-forskrift-3-2-1-for-elproducerende-anlæg-på-11-kw-eller-derunder_v-1-juni-2008.pdf",
+     "citat": "Teknisk Forskrift 3.2.1 for elproducerende anlæg på 11 kW eller derunder 1.1"
+    },
+    {
+     "url": "https://energinet.dk/media/mashvycs/tf-3_2_3-termiske-kraftvaerker-1_5-mw-eller-mere.pdf",
+     "citat": "Teknisk forskrift for nettilslutning TF 3.2.3 Version 5.1 1. oktober 2008"
+    },
+    {
+     "url": "https://energinet.dk:443/media/ijkfe1wl/tf-3_2_4-version-4_1.pdf",
+     "citat": "Teknisk forskrift for nettilslutning TF 3.2.4 Version 4.1"
+    },
+    {
+     "url": "https://energinet.dk/media/mb0e5njw/hoeringsnotat-teknisk-forskrift-331-for-elektriske-energilageranlaeg-revision-2-december-2019.pdf",
+     "citat": "revision af teknisk forskrift 3.3.1 for elektriske energilageranlæg"
+    },
+    {
+     "url": "https://energinet.dk/media/dnskatid/20_05945-10-hoeringsbrev-teknisk-forskrift-3-4-2.pdf",
+     "citat": "HØRINGSBREV - TEKNISK FORSKRIFT 3.4.2"
+    }
+   ]
+  },
+  {
+   "id": "tf-energinet-forskrifter",
+   "felt": "opdatering",
+   "frekvens": "løbende revisioner med høring",
+   "versionshistorik": "Versioner pr. forskrift. Ældre versioner gælder fortsat for anlæg, der er nettilsluttet før en skæringsdato.",
+   "belaeg": [
+    {
+     "url": "https://energinet.dk/media/mashvycs/tf-3_2_3-termiske-kraftvaerker-1_5-mw-eller-mere.pdf",
+     "citat": "Energinet.dk er ansvarlig for de tekniske forskrifter, og at forskrifterne følges og løbende tilpasses fremtidens kollektive elforsyningsnet i Danmark."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Stk. 2. Høring over forslag til Energinets forskrifter og forslag til ændringer af Energinets forskrifter offentliggøres på www.energinet.dk."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/895",
+     "citat": "Stk. 3. Tidligere kundgjorte ændringer af Energinets forskrifter kan tilgås via www.energinet.dk."
+    },
+    {
+     "url": "https://energinet.dk/media/0iucjnbn/teknisk-forskrift-3-2-1-for-elproducerende-anlæg-på-11-kw-eller-derunder_v-1-juni-2008.pdf",
+     "citat": "som er tilsluttet det kollektive elforsyningsnet før den 1. januar 2011, skal overholde den på idriftsættelsestidspunktet gældende forskrift."
+    }
+   ]
+  },
+  {
+   "id": "sty-energistyrelsen",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse (fx affaldsbekendtgørelsen BEK 810/2026)",
+     "bindende": "bindende"
+    },
+    {
+     "type": "vejledning/håndbog",
+     "bindende": "blandet"
+    },
+    {
+     "type": "afgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+     "citat": "Bekendtgørelse om affald"
+    },
+    {
+     "url": "https://ens.dk/analyser-og-statistik/lovgivning-om-energimaerkning",
+     "citat": "Energistyrelsens retningslinjer for energikonsulenter fremgår af 'Håndbog for energikonsulenter'"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/549",
+     "citat": "De certificerede energimærkningsfirmaer skal endvidere 1) efterkomme afgørelser truffet af Energistyrelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/548",
+     "citat": "Spalten til venstre indeholder juridisk bindende regler, der skal overholdes ved udarbejdelse af energimærkninger, og spalten til højre indeholder vejledende kommentarer til de bindende regler."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": "Belæg for juni 2022 som slutdato for navnet Styrelsen for Dataforsyning og Effektivisering er tilføjet. Måneden for navneskiftet til Klimadatastyrelsen er udeladt, fordi kun året er vist. Energistyrelsens dokumenttyper beholder værdien blandet for vejledninger og håndbøger; håndbogen for energikonsulenter viser både bindende og vejledende dele. Lov nr. 1299 af 2026 er føjet til belægget for ministeriets ansvar for undergrundsloven. Datoen for licensen på Energi Data Service er udeladt, fordi den ikke er vist. Et afskåret citat fra undergrundsloven er fjernet fra belægget for kapitel 6 a. Oplysningen om L 141 (2010/11) er sat tilbage i teksten om kapitel 6 a med belæg fra lovforslaget."
+}

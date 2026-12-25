@@ -1,0 +1,409 @@
+[
+ {
+  "id": "a17-0091",
+  "hvor": "bek-bsf-eftersyn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten gav alle tre afdelinger to eftersyn. Efter § 4 kan Afdeling C nøjes med ét."
+ },
+ {
+  "id": "a17-0092",
+  "hvor": "bek-bsf-eftersyn.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2518",
+  "hvor": "kant bek-bsf-eftersyn|henviser_til|lov-almenboligloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2726",
+  "hvor": "kant lov-almenboligloven|hjemmel_for|bek-bsf-eftersyn",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0144",
+  "hvor": "bek-drikkevand.tidligere_navne[Bekendtgørelse om vandkvalitet og tilsyn med vandforsyningsanlæg (BEK nr. 221 af 25/02/2025, ophævet 1/12/2025)]",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0145",
+  "hvor": "bek-drikkevand.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0146",
+  "hvor": "bek-drikkevand.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0149",
+  "hvor": "bek-drikkevand.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger 'efter behov'; frekvensen er erstattet af datoerne. 'Gældende pr. 24/6/2026' var en arbejdsnote."
+ },
+ {
+  "id": "a17-2964",
+  "hvor": "kant bek-drikkevand|implementerer_EU|eu-dir-2020-2184",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3262",
+  "hvor": "kant min-miljoe|udsteder|bek-drikkevand",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0182",
+  "hvor": "bek-energimaerkning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0183",
+  "hvor": "bek-energimaerkning.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2524",
+  "hvor": "kant bek-energimaerkning|henviser_til|kilde-emo",
+  "udfald": "holder",
+  "begrundelse": "Bekendtgørelsen nævner energimærkningsordningen og indberetning til Energistyrelsen, ikke navnet EMO."
+ },
+ {
+  "id": "a17-2813",
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-energimaerkning",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0197",
+  "hvor": "bek-fredningsnaevn-forretningsorden.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0198",
+  "hvor": "bek-fredningsnaevn-forretningsorden.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0199",
+  "hvor": "bek-fredningsnaevn-forretningsorden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0200",
+  "hvor": "bek-fredningsnaevn-forretningsorden.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2526",
+  "hvor": "kant bek-fredningsnaevn-forretningsorden|henviser_til|naevn-fredningsnaevn",
+  "udfald": "holder",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/842",
+    "citat": "§ 1. Formanden for et fredningsnævn tilrettelægger fredningsnævnets arbejde, fastsætter tid og sted for nævnets møder og drager omsorg for udførelsen af nævnets beslutninger. Stk. 2. Formanden sørger for, at der knyttes sekretærbistand til fredningsnævnet."
+   }
+  ]
+ },
+ {
+  "id": "a17-2883",
+  "hvor": "kant lov-naturbeskyttelsesloven|hjemmel_for|bek-fredningsnaevn-forretningsorden",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0221",
+  "hvor": "bek-godkendelse.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Hjemlen var kun angivet som kapitel 5. Indledningen nævner også bestemmelser uden for kapitel 5 og §§ i lov om forurenet jord."
+ },
+ {
+  "id": "a17-0222",
+  "hvor": "bek-godkendelse.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0223",
+  "hvor": "bek-godkendelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2864",
+  "hvor": "kant lov-miljoebeskyttelsesloven|hjemmel_for|bek-godkendelse",
+  "udfald": "holder",
+  "begrundelse": "Indledningen nævner også paragraffer uden for kapitel 5 og lov om forurenet jord; hele listen hører til bekendtgørelsens hjemmel."
+ },
+ {
+  "id": "a17-2970",
+  "hvor": "kant bek-godkendelse|implementerer_EU|eu-dir-2010-75",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3263",
+  "hvor": "kant min-miljoe|udsteder|bek-godkendelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0228",
+  "hvor": "bek-haandbog-energikonsulenter.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0229",
+  "hvor": "bek-haandbog-energikonsulenter.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten manglede, at håndbogen selv gør højre spalte og de tekniske bilag vejledende."
+ },
+ {
+  "id": "a17-0230",
+  "hvor": "bek-haandbog-energikonsulenter.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2523",
+  "hvor": "kant bek-energimaerkning|henviser_til|bek-haandbog-energikonsulenter",
+  "udfald": "holder",
+  "begrundelse": "Overgangsreglen gælder faglige og kvalitetsmæssige forhold og sager om kvalitetssikring, ikke enhver tvist."
+ },
+ {
+  "id": "a17-2527",
+  "hvor": "kant bek-haandbog-energikonsulenter|henviser_til|bv-build-anvisning-213",
+  "udfald": "rettet",
+  "begrundelse": "Teksten var en arbejdsnote ('faglig viden; kun metadata'). Henvisningen står i § 2 og bilag 1.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2815",
+  "hvor": "kant lov-energimaerkningsloven|hjemmel_for|bek-haandbog-energikonsulenter",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0339",
+  "hvor": "bek-plst-henlaeggelse.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0340",
+  "hvor": "bek-plst-henlaeggelse.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2842",
+  "hvor": "kant lov-kolonihaveloven|hjemmel_for|bek-plst-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2899",
+  "hvor": "kant lov-planloven|hjemmel_for|bek-plst-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2926",
+  "hvor": "kant lov-sommerhusloven|hjemmel_for|bek-plst-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3396",
+  "hvor": "kant min-by-land-og-kirke|udsteder|bek-plst-henlaeggelse",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0866",
+  "hvor": "eu-dom-c-588-21-p.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0867",
+  "hvor": "eu-dom-c-588-21-p.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "EUR-Lex gav en tom side for dommen på begge adresser. Meddelelsen og generaladvokatens forslag kunne læses, men viser ikke denne adresse."
+ },
+ {
+  "id": "a17-0869",
+  "hvor": "eu-dom-c-588-21-p.identifikatorer",
+  "udfald": "delvist",
+  "begrundelse": "Dommens eget CELEX-nummer står kun i adressen. ECLI-nummeret fandtes kun på ét ikke-officielt site (ILPLab), ikke på EUR-Lex-meddelelsen eller pressemeddelelsen.",
+  "belaeg": [
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+    "citat": "Judgment of the Court (Grand Chamber) of 5 March 2024 – Public.Resource.Org Inc., Right to Know CLG v European Commission and Others (Case C-588/21 P)"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+    "citat": "Operative part of the judgment The Court: 1. Sets aside the judgment of the General Court of the European Union of 14 July 2021, Public.Resource.Org and Right to Know v Commission (T-185/19, EU:T:2021:445);"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+    "citat": "2. Annuls Commission Decision C(2019) 639 final of 22 January 2019;"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+    "citat": "Official Journal of the European Union EN C series C/2024/2900 6.5.2024"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CA0588",
+    "citat": "Document 62021CA0588"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+    "citat": "62021CC0588 OPINION OF ADVOCATE GENERAL MEDINA delivered on 22 June 2023 ( 1 ) Case C‑588/21 P"
+   },
+   {
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+    "citat": "PRESS RELEASE No 41/24 Luxembourg, 5 March 2024 Judgment of the Court in Case C-588/21 P"
+   },
+   {
+    "url": "https://ilplab.nl/wp-content/uploads/sites/2/2025/12/251219-ILPLab-copyright-standards.pdf",
+    "citat": "PublicResourceOrg v European Commission [2024] CJEU ECLI:EU:C:2024:201"
+   }
+  ],
+  "mangler": "ECLI:EU:C:2024:201 og CELEX 62021CJ0588",
+  "forslag": "sandsynlig",
+  "soegt": [
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A62021CJ0588",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62021CJ0588",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202402900",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CA0588",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62021CC0588",
+   "https://curia.europa.eu/site/upload/docs/application/pdf/2024-03/cp240041en.pdf",
+   "https://ilplab.nl/wp-content/uploads/sites/2/2025/12/251219-ILPLab-copyright-standards.pdf",
+   "https://verfassungsblog.de/?p=79232",
+   "https://www.maastrichtuniversity.nl/node/58009"
+  ]
+ },
+ {
+  "id": "a17-2556",
+  "hvor": "kant eu-dom-c-588-21-p|henviser_til|eu-reg-2001-1049",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3211",
+  "hvor": "kant eu-domstolen|udsteder|eu-dom-c-588-21-p",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0870",
+  "hvor": "eu-domstolen.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0871",
+  "hvor": "eu-domstolen.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0872",
+  "hvor": "eu-domstolen.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0873",
+  "hvor": "eu-domstolen.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten havde arbejdsnoter om API, bulk og en ikke set PDF. PDF'en er nu åbnet."
+ },
+ {
+  "id": "a17-0874",
+  "hvor": "eu-domstolen.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "Søgning på sagsnummer eller sagsnavn i InfoCuria og at sagen stadig verserer er ikke set; FAQ-siden kunne ikke hentes. Nummerformerne er belagt med eksempler."
+ },
+ {
+  "id": "a17-0875",
+  "hvor": "eu-domstolen.licens",
+  "udfald": "holder",
+  "begrundelse": "Den ældre InfoCuria-ansvarsfraskrivelse kræver desuden, at gengivne tekster angives som ikke autentiske og gratis; ophavsretssiden nævner ikke det krav."
+ },
+ {
+  "id": "a17-1012",
+  "hvor": "fond-byggeskadefonden.tidligere_navne[Byggeskadefonden vedrørende Bygningsfornyelse (fusioneret ind som afdeling C; fond-byggeskadefonden-bygningsfornyelse)]",
+  "udfald": "rettet",
+  "begrundelse": "Navnet indeholdt en arbejdsnote og et internt node-id. Sammenlægningen pr. 1/1/2021 (Afdeling C) er belagt.",
+  "haand": "Fjern det gamle tidligere navn 'Byggeskadefonden vedrørende Bygningsfornyelse (fusioneret ind som afdeling C; fond-byggeskadefonden-bygningsfornyelse)' på fond-byggeskadefonden.",
+  "ny_hvor": [
+   "fond-byggeskadefonden.tidligere_navne[Byggeskadefonden vedrørende Bygningsfornyelse]"
+  ]
+ },
+ {
+  "id": "a17-1013",
+  "hvor": "fond-byggeskadefonden.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Teksten havde arbejdsnoter om kilderne. Indholdet er nu belagt i LBK 207/2026; LOV 724/2026 nævner ikke fonden."
+ },
+ {
+  "id": "a17-1014",
+  "hvor": "fond-byggeskadefonden.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsnoten om klageadgang (tvister står i BEK 2140 § 25). 'Regnskab og organisation' er ikke et dokument; bekendtgørelsen nævner årsrapporter."
+ },
+ {
+  "id": "a17-1015",
+  "hvor": "fond-byggeskadefonden.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1016",
+  "hvor": "fond-byggeskadefonden.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Fjernet arbejdsnoten om API/RSS. Sætningen om indrapportering i en portal kunne ikke belægges (kun sidetitler kan læses)."
+ },
+ {
+  "id": "a17-1017",
+  "hvor": "fond-byggeskadefonden.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1068",
+  "hvor": "kilde-curia.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1069",
+  "hvor": "kilde-curia.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1070",
+  "hvor": "kilde-curia.identifikatorer",
+  "udfald": "baerer-ikke",
+  "begrundelse": "Feltet er tomt: der er ingen identifikator at kontrollere, så mærket verificeret har intet indhold.",
+  "forslag": "ukendt",
+  "soegt": [
+   "https://curia.europa.eu/site/jcms/p1_1000063986/da/det-nye-infocuria-database-og-sgevaerktj-for-retspraksis",
+   "https://curia.europa.eu/site/jcms/d2_5118/da/retspraksis"
+  ]
+ },
+ {
+  "id": "a17-1071",
+  "hvor": "kilde-curia.licens",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3212",
+  "hvor": "kant eu-domstolen|udsteder|kilde-curia",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1099",
+  "hvor": "kilde-ens-dk.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1100",
+  "hvor": "kilde-ens-dk.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1101",
+  "hvor": "kilde-ens-dk.adgang",
+  "udfald": "rettet",
+  "begrundelse": "Noten havde arbejdsnoter om et ikke fundet API og en gammel URL-struktur."
+ },
+ {
+  "id": "a17-1417",
+  "hvor": "lov-kolonihaveloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1418",
+  "hvor": "lov-kolonihaveloven.dokumenttyper",
+  "udfald": "holder"
+ }
+]

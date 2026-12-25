@@ -1,0 +1,1030 @@
+{
+ "omraade": "audit17-18",
+ "noder": [],
+ "kanter": [
+  {
+   "from": "vejl-individuel-maaling",
+   "type": "henviser_til",
+   "to": "bek-individuel-maaling",
+   "beskrivelse": "Vejledningen uddyber bekendtgørelsen om individuel måling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Vejledning til bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2020 2020-12-03 2020-12-04 2023-04-29 Valid 9880"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Denne vejledning uddyber og præciserer bestemmelserne i bekendtgørelse nr. 563 af 2. juni 2014 om individuel måling af el, gas, vand, varme og køling, som ændret ved bekendtgørelse nr. 1291 af 8. december 2014 og ved bekendtgørelse nr. 1383 af 21. september 2020."
+    }
+   ]
+  },
+  {
+   "from": "lov-byggeloven",
+   "type": "hjemmel_for",
+   "to": "bek-individuel-maaling",
+   "beskrivelse": "BEK 563/2014 om individuel måling er udstedt i medfør af byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2. Ændringsbekendtgørelserne BEK 1291/2014 og BEK 1383/2020 har affattet indledningen på ny med de samme paragraffer.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2014 2014-06-02 2014-06-04 2025-09-30 Valid 563"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/1291",
+     "citat": "1. Indledningen affattes således: I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes efter bemyndigelse:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1383",
+     "citat": "2. Indledningen affattes således: I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 1525 af 13. december 2019"
+    }
+   ]
+  },
+  {
+   "from": "bek-individuel-maaling",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2012-27",
+   "beskrivelse": "Den oprindelige 2014-bekendtgørelse om individuel måling gennemførte dele af energieffektivitetsdirektivet 2012/27/EU, herunder artikel 9 om måling.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2014 2014-06-02 2014-06-04 2025-09-30 Valid 563"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/27/EU af 25. oktober 2012 om energieffektivitet,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Den 2. juni 2014 trådte ændringerne i målerbekendtgørelsen i kraft. Ændringerne har til formål at implementere energieffektiviseringsdirektivets artikel 9."
+    }
+   ]
+  },
+  {
+   "from": "bek-individuel-maaling",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2023-1791",
+   "beskrivelse": "Ændringen i BEK 1147/2025 opdaterer henvisningen til energieffektivitetsdirektivet (EU) 2023/1791.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1147",
+     "citat": "1. Fodnoten til bekendtgørelsens titel affattes således: 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv(EU) 2023/1791 af 13. september 2023 om energieffektivitet og om ændring af forordning (EU) 2023/995 (omarbejdning)"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1147",
+     "citat": "I bekendtgørelse nr. 563 af 2. juni 2014 om individuel måling af el, gas, vand, varme og køling, som ændret ved bekendtgørelse nr. 1291 af 8. december 2014 og bekendtgørelse nr. 1383 af 21. september 2020, foretages følgende ændring:"
+    }
+   ]
+  },
+  {
+   "from": "sty-arbejdstilsynet",
+   "type": "udsteder",
+   "to": "bek-kontrol-risiko-stoerre-uheld",
+   "beskrivelse": "BEK 600/2026 er udstedt af Arbejdstilsynet (j.nr. 2025-142269) og afløste BEK 370/2016, som var ændret ved BEK 1865/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer 2026 2026-06-29 2026-06-29 2026-06-30 Valid 600"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Nej Marianne Sørensen Sofie Bisbjerg Arbejdstilsynet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Arbejdstilsynet, j.nr. 2025-142269"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Stk. 2. Bekendtgørelse nr. 370 af 19. april 2016 om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2023/1865",
+     "citat": "§ 1 I bekendtgørelse nr. 370 af 19. april 2016 om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer foretages følgende ændring:"
+    }
+   ]
+  },
+  {
+   "from": "lov-arbejdsmiljoeloven",
+   "type": "hjemmel_for",
+   "to": "bek-risiko",
+   "beskrivelse": "Medhjemmel: BEK 372/2016 er også udstedt i medfør af arbejdsmiljølovens § 74, stk. 1, § 78 a, stk. 3, og § 80.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 74, stk. 1, § 78 a, stk. 3, og § 80 i lov om arbejdsmiljø, jf. lovbekendtgørelse nr. 1072 af 7. september 2010, som ændret ved lov nr. 54 af 27. januar 2015,"
+    }
+   ]
+  },
+  {
+   "from": "lov-beredskabsloven",
+   "type": "hjemmel_for",
+   "to": "bek-risiko",
+   "beskrivelse": "Medhjemmel: BEK 372/2016 er også udstedt i medfør af beredskabslovens § 33, stk. 1-4 og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 33, stk. 1-4, og stk. 6, nr. 2, § 36, stk. 2, og § 70, stk. 4, i beredskabsloven, jf. lovbekendtgørelse nr. 660 af 10. juni 2009, som ændret ved lov nr. 514 af 26. maj 2014,"
+    }
+   ]
+  },
+  {
+   "from": "lov-fyrvaerkeriloven",
+   "type": "hjemmel_for",
+   "to": "bek-risiko",
+   "beskrivelse": "BEK 372/2016 er bl.a. udstedt i medfør af lov om fyrværkeri og andre pyrotekniske artikler (dengang LBK 363/2013, ændret ved lov 267/2014).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 3, nr. 1, 6, 7, 11, 12 og 13, § 3 a, stk. 4, og § 7, stk. 2, i lov om fyrværkeri og andre pyrotekniske artikler, jf. lovbekendtgørelse nr. 363 af 9. april 2013, som ændret ved lov nr. 267 af 25. marts 2014,"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsen (BEK 372/2016) er udstedt i medfør af bl.a. miljøbeskyttelseslovens § 7, stk. 1, nr. 1, 2, 7 og 9, og § 7 a, stk. 1 (Retsinformation).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "I medfør af § 7, stk. 1, nr. 1, 2, 7 og 9, § 7 a, stk. 1, § 33, stk. 3, § 35, stk. 2, § 35 d, § 39, stk. 3 og 4, § 67, § 73, stk. 1 og 3, § 79, § 79 b, stk. 1, nr. 1, 4, 5, 7, 10 og 13, § 79 c, § 80, stk. 1 og 2, § 89 b og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 1317 af 19. november 2015,"
+    }
+   ]
+  },
+  {
+   "from": "bek-risiko",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2012-18",
+   "beskrivelse": "BEK 372/2016 gennemfører Seveso III-direktivet (2012/18/EU) sammen med bl.a. BEK 600/2026 om arbejdsmiljøet, der afløste BEK 370/2016, og BEK 371/2016 om planlægning omkring risikovirksomheder.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Stk. 2. Bekendtgørelse nr. 370 af 19. april 2016 om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer ophæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/371",
+     "citat": "Bekendtgørelse om planlægning omkring risikovirksomheder 1) Bekendtgørelsen indeholder bestemmelser, der gennemfører dele af Europa-Parlamentets og Rådets direktiv 2012/18/EU af 4. juli 2012 om kontrol med risikoen for større uheld med farlige stoffer og om ændring og efterfølgende ophævelse af Rådets direktiv 96/82/EF,"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "ressortansvar",
+   "to": "bek-risiko",
+   "beskrivelse": "Risikobekendtgørelsen hører under Miljøministeriet med Miljøstyrelsen som myndighed. Miljø- og Ligestillingsministeriet skiftede den 3. juni 2026 navn til Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "overføres fra Beskæftigelsesministeriet, Forsvarsministeriet, Erhvervs- og Vækstministeriet og Justitsministeriet til Miljø- og Fødevareministeriet."
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Paolo Perotti Christian Buch Østrup Miljøministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/842",
+     "citat": "Bekendtgørelse af lov om miljøbeskyttelse 2026 2026-09-11 2026-09-30 2026-12-19 Valid 842 Miljøbeskyttelsesloven"
+    }
+   ]
+  },
+  {
+   "from": "min-miljoe",
+   "type": "udsteder",
+   "to": "bek-risiko",
+   "beskrivelse": "BEK 372/2016 er udstedt af Miljø- og Fødevareministeriet. Bekendtgørelsen hører i dag under Miljøministeriet.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Nej Esben Lunde Larsen Michel Schilling Miljø- og Fødevareministeriet"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Miljøministeriet Miljøstyrelsen Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer"
+    },
+    {
+     "url": "https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf",
+     "citat": "at bestemme at betegnelsen for Miljø- og Ligestillingsministeriet ændres til Miljøministeriet"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoebeskyttelsesloven",
+   "type": "hjemmel_for",
+   "to": "bek-selektiv-nedrivning",
+   "beskrivelse": "Udstedt i medfør af miljøbeskyttelseslovens § 44, stk. 1, § 45 c, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, § 88, stk. 1, § 92 og § 110, stk. 3 (LBK 48/2024 som ændret ved lov 323/2024).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde 2024 2024-05-21 2024-05-24 2026-11-24 Valid 496"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "I medfør af § 44, stk. 1, § 45 c, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, § 88, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 48 af 12. januar 2024, som ændret ved lov nr. 323 af 2. april 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoeoplysningsloven",
+   "type": "henviser_til",
+   "to": "lov-forvaltningsloven",
+   "beskrivelse": "Aktindsigt efter forvaltningslovens regler suppleret af miljøoplysningsloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger 2017 2017-08-16 2017-08-18 2026-11-24 Valid 980 Miljøoplysningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "§ 2. Enhver har under de betingelser og med de undtagelser, der følger af lov om offentlighed i forvaltningen og forvaltningsloven, ret til at blive gjort bekendt med miljøoplysninger,"
+    }
+   ]
+  },
+  {
+   "from": "lov-miljoeoplysningsloven",
+   "type": "implementerer_EU",
+   "to": "eu-dir-2003-4",
+   "beskrivelse": "Gennemfører miljøoplysningsdirektivet og Århus-konventionen",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "1) Loven indeholder bestemmelser, der gennemfører Europa-Parlamentets og Rådets direktiv 2003/4/EF af 28. januar 2003 om offentlig adgang til miljøoplysninger"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Europa-Parlamentets og Rådets direktiv 2003/4/EF gennemfører Århus-konventionens regler om aktindsigt i miljøoplysninger og aktiv formidling af miljøoplysninger i EU-retten."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "I 2000 blev miljøoplysningsloven ændret ved § 1 i lov nr. 447 af 31. maj 2000, hvorved bestemmelser om aktindsigt i miljøoplysninger i konventionen om adgang til oplysninger, offentlig deltagelse i beslutningsprocesser samt adgang til klage og domstolsprøvelse på miljøområdet (Århus - konventionen) blev gennemført i dansk ret."
+    }
+   ]
+  },
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "kilde-lovtidende",
+   "beskrivelse": "Vejledningen henviser til kundgørelse på lovtidende.dk.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Efter disse regler er offentliggørelse i Lovtidende (lovtidende.dk) en betingelse for en bekendtgørelses eller kongelig anordnings ikrafttræden og dermed en betingelse for, at den kan håndhæves."
+    }
+   ]
+  },
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "kilde-retsinformation",
+   "beskrivelse": "Administrative forskrifter bør som udgangspunkt også indlægges i Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Bekendtgørelser og kongelige anordninger skal, ligesom andre administrative forskrifter og love, desuden som udgangspunkt indlægges i Retsinformation"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Cirkulærer og vejledninger skal derimod, ligesom andre administrative forskrifter og love, som udgangspunkt indlægges i Retsinformation"
+    }
+   ]
+  },
+  {
+   "from": "vejl-administrative-forskrifter",
+   "type": "henviser_til",
+   "to": "lov-lovtidendeloven",
+   "beskrivelse": "Kundgørelse i Lovtidende efter lovtidendeloven er en betingelse for, at bekendtgørelser træder i kraft.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Efter lovtidendeloven, jf. lovbekendtgørelse nr. 1098 af 10. august 2016, er kundgørelse en betingelse for, at en forskrift kan træde i kraft og dermed håndhæves over for borgere, virksomheder m.v."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "udsteder",
+   "to": "vejl-administrative-forskrifter",
+   "beskrivelse": "Justitsministeriet har udstedt VEJ nr. 9594 af 09/07/2021.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Justitsministeriet, den 9. juli 2021 Nick Hækkerup / Morten Holland Heide VEJ nr 9594 af 09/07/2021"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen gælder for udkast til administrative forskrifter, der sendes i høring fra den 1. august 2021. Vejledning nr. 153 af 22. september 1987 om udarbejdelse af administrative forskrifter bortfalder."
+    }
+   ]
+  },
+  {
+   "from": "sty-trafik-bygge-og-boligstyrelsen",
+   "type": "udsteder",
+   "to": "vejl-individuel-maaling",
+   "beskrivelse": "VEJ nr. 9880 af 3/12/2020 er udstedt af Trafik-, Bygge- og Boligstyrelsen.",
+   "belaeg": [
+    {
+     "url": "https://retsinformation.dk/api/pdf/217942",
+     "citat": "Trafik-, Bygge- og Boligstyrelsen, den 3. december 2020 VEJ nr 9880 af 03/12/2020"
+    }
+   ]
+  },
+  {
+   "from": "vejl-lovkvalitet",
+   "type": "henviser_til",
+   "to": "vejl-administrative-forskrifter",
+   "beskrivelse": "Lovkvalitetsvejledningen skal læses sammen med vejledningen om administrative forskrifter. Tilsammen dækker de hele regeludstedelsen.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet 2023 2023-11-23 2023-11-24 2023-11-24 Valid 9964"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledningen skal ses i sammenhæng med vejledning om administrative forskrifter, som omfatter den efterfølgende udmøntning af loven ved bekendtgørelser, kongelige anordninger, cirkulærer og vejledninger. Vejledning om lovkvalitet og vejledning om administrative forskrifter udgør således til sammen en beskrivelse af alle dele af lovgivningsarbejdet."
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "udsteder",
+   "to": "vejl-lovkvalitet",
+   "beskrivelse": "Justitsministeriet udgiver lovkvalitetsvejledningen (2017/2018, nu VEJ nr. 9964 af 23/11/2023).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet 2023 2023-11-23 2023-11-24 2023-11-24 Valid 9964"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning nr. 9539 af 26. juni 2018 om lovkvalitet bortfalder. Justitsministeriet, den 23. november 2023 Peter Hummelgaard / Morten Holland Heide"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9539",
+     "citat": "Vejledning om lovkvalitet af 15. december 2017 bortfalder. Juni, 2018 Søren Pape Poulsen Justitsminister"
+    }
+   ]
+  },
+  {
+   "from": "vejl-miljoeoplysningsloven",
+   "type": "henviser_til",
+   "to": "lov-miljoeoplysningsloven",
+   "beskrivelse": "Vejledning (VEJ 10564/2006) til miljøoplysningsloven",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger 2006 2006-06-14 2008-07-23 2026-11-24 Valid 10564"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "A20170098029 2017-08-16 Bekendtgørelse af lov om aktindsigt i miljøoplysninger"
+    }
+   ]
+  },
+  {
+   "from": "sty-miljoestyrelsen",
+   "type": "udsteder",
+   "to": "vejl-miljoeoplysningsloven",
+   "beskrivelse": "Miljøstyrelsen har udgivet vejledningen fra 2006.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Miljøministeriet Miljøstyrelsen Vejledning til lov om aktindsigt i miljøoplysninger"
+    },
+    {
+     "url": "https://albertslund.dk/media/wmxhokwz/mst_2006_vejledning-til-lov-om-aktindsigt-i-miljoeoplysninger.pdf",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger Vejledning fra Miljøstyrelsen Nr. 3 2006"
+    }
+   ]
+  },
+  {
+   "from": "vejl-offentlighedsloven",
+   "type": "henviser_til",
+   "to": "lov-offentlighedsloven",
+   "beskrivelse": "Vejledningen gennemgår offentlighedslovens anvendelsesområde, aktindsigt og undtagelser.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Vejledning om lov om offentlighed i forvaltningen 2013 2013-12-19 2013-12-28 2020-02-27 Valid 9847"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "1.1. Den 1. januar 2014 træder en ny offentlighedslov (lov nr. 606 af 12. juni 2013 om offentlighed i forvaltningen) i kraft."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "3. Lovens anvendelsesområde 3.1 Den offentlige forvaltning 3.2 Institutioner, foreninger og forsyningsvirksomheder mv. 3.3 Offentligt ejede selskaber 3.4 Øvrige selskaber, institutioner og foreninger mv. 3.5 Opgaver, som påhviler det offentlige 4. Retten til aktindsigt mv."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "5. Sager undtaget fra aktindsigt 5.1 Sager inden for strafferetsplejen 5.2 Sager om lovgivning 5.3 Sager om ansættelse eller forfremmelse og personalesager 5.4 Sager om førelse af en kalender 6. Undtagelse af dokumenter fra aktindsigt"
+    }
+   ]
+  },
+  {
+   "from": "min-justits",
+   "type": "udsteder",
+   "to": "vejl-offentlighedsloven",
+   "beskrivelse": "Justitsministeriet har udstedt VEJ nr. 9847 af 19/12/2013.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Vejledning om lov om offentlighed i forvaltningen 2013 2013-12-19 2013-12-28 2020-02-27 Valid 9847"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Nej Justitsministeriet Justitsmin., j.nr. 2013-760-0214 Justitsministeriet Vejledning om lov om offentlighed i forvaltningen"
+    }
+   ]
+  }
+ ],
+ "rettelser": [
+  {
+   "id": "bek-individuel-maaling",
+   "felt": "hjemmel",
+   "tekst": "Byggelovens § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2 (LBK nr. 1185 af 14/10/2010 som ændret ved lov nr. 640 af 12/06/2013)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2014 2014-06-02 2014-06-04 2025-09-30 Valid 563"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2020/1383",
+     "citat": "2. Indledningen affattes således: I medfør af § 4 A, § 28, stk. 4, § 30, stk. 2, og § 31, stk. 2, i byggeloven, jf. lovbekendtgørelse nr. 1185 af 14. oktober 2010, som ændret ved lov nr. 640 af 12. juni 2013, fastsættes efter bemyndigelse i henhold til § 12 i bekendtgørelse nr. 1525 af 13. december 2019"
+    }
+   ]
+  },
+  {
+   "id": "bek-individuel-maaling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2014 2014-06-02 2014-06-04 2025-09-30 Valid 563"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "§ 16. Bekendtgørelsen træder i kraft den 5. juni 2014."
+    }
+   ]
+  },
+  {
+   "id": "bek-individuel-maaling",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2014/563/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2014 2014-06-02 2014-06-04 2025-09-30 Valid 563"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2014/563",
+     "citat": "Bekendtgørelsen omfatter målere, der installeres eller er installeret i eller uden for en bygning for at måle bygningens forbrug af el, gas, koldt vand, varmt vand, varme eller køling."
+    }
+   ]
+  },
+  {
+   "id": "bek-kontrol-risiko-stoerre-uheld",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer 2026 2026-06-29 2026-06-29 2026-06-30 Valid 600"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "§ 14. Bekendtgørelsen træder i kraft den 1. juli 2026."
+    }
+   ]
+  },
+  {
+   "id": "bek-kontrol-risiko-stoerre-uheld",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2026/600",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "Bekendtgørelse om kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer 2026 2026-06-29 2026-06-29 2026-06-30 Valid 600"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2026/600",
+     "citat": "§ 1. Denne bekendtgørelse fastsætter bestemmelser vedrørende kontrol med arbejdsmiljøet ved risiko for større uheld med farlige stoffer."
+    }
+   ]
+  },
+  {
+   "id": "bek-risiko",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende",
+     "note": "Kolonne 2-/3-virksomheder (risikovirksomheder), sikkerhedsdokument/-rapport, interne og eksterne beredskabsplaner"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Risikovirksomheder er enten kolonne 2-virksomheder eller kolonne 3-virksomheder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "2) Sikkerhedsdokument (kolonne 2-virksomheder) eller sikkerhedsrapport (kolonne 3-virksomheder)."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "1) En intern beredskabsplan med de oplysninger, som er nævnt i bilag 5, del 1,"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 15. For hver kolonne 3-virksomhed udarbejder politiet og kommunalbestyrelsen en ekstern beredskabsplan"
+    }
+   ]
+  },
+  {
+   "id": "bek-risiko",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2016/372/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "Bekendtgørelse om kontrol med risikoen for større uheld med farlige stoffer 2016 2016-04-25 2016-04-26 2026-11-24 Valid 372 Risikobekendtgørelsen"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2016/372",
+     "citat": "§ 1. Denne bekendtgørelse fastsætter regler om forebyggelse af større uheld på og omkring risikovirksomheder, herunder enkeltanlæg og oplag, hvor farlige stoffer kan forekomme, samt regler om begrænsning af følgerne af større uheld for menneskers sundhed og for miljøet."
+    }
+   ]
+  },
+  {
+   "id": "bek-selektiv-nedrivning",
+   "felt": "hjemmel",
+   "tekst": "Lov om miljøbeskyttelse, jf. LBK nr. 48 af 12/01/2024 som ændret ved lov nr. 323 af 02/04/2024: § 44, stk. 1, § 45 c, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, § 88, stk. 1, § 92 og § 110, stk. 3.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde 2024 2024-05-21 2024-05-24 2026-11-24 Valid 496"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "I medfør af § 44, stk. 1, § 45 c, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, § 88, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 48 af 12. januar 2024, som ændret ved lov nr. 323 af 2. april 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "bek-selektiv-nedrivning",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "bekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "Bekendtgørelse om håndtering af affald og materialer fra bygge- og nedrivningsarbejde 2024 2024-05-21 2024-05-24 2026-11-24 Valid 496"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2024/496",
+     "citat": "I medfør af § 44, stk. 1, § 45 c, stk. 1, § 46 a, stk. 2, § 67, § 79 b, stk. 1, § 88, stk. 1, § 92 og § 110, stk. 3, i lov om miljøbeskyttelse, jf. lovbekendtgørelse nr. 48 af 12. januar 2024, som ændret ved lov nr. 323 af 2. april 2024, fastsættes:"
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoeoplysningsloven",
+   "felt": "hjemmel",
+   "tekst": "Selvstændig lov; LBK nr. 102 af 26/01/2017 med ændringer fra § 3 i lov nr. 668 af 08/06/2017 (konsolideret som eli/lta/2017/980)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger 2017 2017-08-16 2017-08-18 2026-11-24 Valid 980 Miljøoplysningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Herved bekendtgøres lov om aktindsigt i miljøoplysninger, jf. lovbekendtgørelse nr. 102 af 26. januar 2017, med de ændringer, der følger af § 3 i lov nr. 668 af 8. juni 2017."
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoeoplysningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "lov/lovbekendtgørelse",
+     "bindende": "bindende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger 2017 2017-08-16 2017-08-18 2026-11-24 Valid 980 Miljøoplysningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Herved bekendtgøres lov om aktindsigt i miljøoplysninger, jf. lovbekendtgørelse nr. 102 af 26. januar 2017, med de ændringer, der følger af § 3 i lov nr. 668 af 8. juni 2017."
+    }
+   ]
+  },
+  {
+   "id": "lov-miljoeoplysningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/lta/2017/980/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "Bekendtgørelse af lov om aktindsigt i miljøoplysninger 2017 2017-08-16 2017-08-18 2026-11-24 Valid 980 Miljøoplysningsloven"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2017/980",
+     "citat": "§ 1. Loven gælder for alle myndigheder m.v., der er omfattet af § 1 i lov om offentlighed i forvaltningen."
+    }
+   ]
+  },
+  {
+   "id": "vejl-administrative-forskrifter",
+   "felt": "hjemmel",
+   "tekst": "Fastlægger forskellen mellem bekendtgørelser (kræver lovhjemmel), cirkulærer (lovhjemmel eller over-/underordnelse) og vejledninger (ikke bindende, ingen hjemmel nødvendig). Kundgørelse i Lovtidende er en betingelse for, at bekendtgørelser træder i kraft. Forskrifter bør også indlægges i Retsinformation.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Bekendtgørelser udstedes i medfør af en bemyndigelse i en lov til at fastsætte regler om det pågældende spørgsmål"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Cirkulærer retter sig mod andre myndigheder og udstedes enten i medfør af en lovbemyndigelse eller i medfør af det over-/underordnelsesforhold, der består mellem f.eks. en minister og en underliggende styrelse."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Efter disse regler er offentliggørelse i Lovtidende (lovtidende.dk) en betingelse for en bekendtgørelses eller kongelig anordnings ikrafttræden og dermed en betingelse for, at den kan håndhæves."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Bekendtgørelser og kongelige anordninger skal, ligesom andre administrative forskrifter og love, desuden som udgangspunkt indlægges i Retsinformation"
+    }
+   ]
+  },
+  {
+   "id": "vejl-administrative-forskrifter",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen gælder for udkast til administrative forskrifter, der sendes i høring fra den 1. august 2021. Vejledning nr. 153 af 22. september 1987 om udarbejdelse af administrative forskrifter bortfalder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-administrative-forskrifter",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/api/pdf/224555",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen gælder for udkast til administrative forskrifter, der sendes i høring fra den 1. august 2021. Vejledning nr. 153 af 22. september 1987 om udarbejdelse af administrative forskrifter bortfalder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Justitsministeriet, den 9. juli 2021 Nick Hækkerup / Morten Holland Heide VEJ nr 9594 af 09/07/2021"
+    }
+   ]
+  },
+  {
+   "id": "vejl-administrative-forskrifter",
+   "felt": "identifikatorer",
+   "lovtidende": "VEJ nr. 9594 af 09/07/2021",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Justitsministeriet, den 9. juli 2021 Nick Hækkerup / Morten Holland Heide VEJ nr 9594 af 09/07/2021"
+    }
+   ]
+  },
+  {
+   "id": "vejl-administrative-forskrifter",
+   "felt": "opdatering",
+   "frekvens": "Udgaver fra 22/09/1987 og 09/07/2021",
+   "versionshistorik": "VEJ nr. 9594 af 09/07/2021 gælder for udkast, der sendes i høring fra den 1. august 2021. Vejledning nr. 153 af 22/09/1987 bortfaldt.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen gælder for udkast til administrative forskrifter, der sendes i høring fra den 1. august 2021. Vejledning nr. 153 af 22. september 1987 om udarbejdelse af administrative forskrifter bortfalder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Justitsministeriet, den 9. juli 2021 Nick Hækkerup / Morten Holland Heide VEJ nr 9594 af 09/07/2021"
+    }
+   ]
+  },
+  {
+   "id": "vejl-individuel-maaling",
+   "felt": "hjemmel",
+   "tekst": "Vejledning til bekendtgørelse nr. 563 af 02/06/2014 om individuel måling af el, gas, vand, varme og køling (ændret ved BEK 1291/2014, 1383/2020 og 1147/2025). Vejledningen er ikke bindende og kræver ikke selvstændig lovhjemmel.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Denne vejledning uddyber og præciserer bestemmelserne i bekendtgørelse nr. 563 af 2. juni 2014 om individuel måling af el, gas, vand, varme og køling, som ændret ved bekendtgørelse nr. 1291 af 8. december 2014 og ved bekendtgørelse nr. 1383 af 21. september 2020."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1147",
+     "citat": "I bekendtgørelse nr. 563 af 2. juni 2014 om individuel måling af el, gas, vand, varme og køling, som ændret ved bekendtgørelse nr. 1291 af 8. december 2014 og bekendtgørelse nr. 1383 af 21. september 2020, foretages følgende ændring:"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-individuel-maaling",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Vejledning til bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2020 2020-12-03 2020-12-04 2023-04-29 Valid 9880"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Vejledningen giver mere konkrete anvisninger på og forslag til udmøntningen heraf."
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-individuel-maaling",
+   "felt": "url",
+   "vaerdi": "https://retsinformation.dk/api/pdf/217942",
+   "belaeg": [
+    {
+     "url": "https://retsinformation.dk/api/pdf/217942",
+     "citat": "VEJ nr 9880 af 03/12/2020 (Gældende) Vejledning til bekendtgørelse om individuel måling af el, gas, vand, varme og køling"
+    }
+   ]
+  },
+  {
+   "id": "vejl-individuel-maaling",
+   "felt": "identifikatorer",
+   "lovtidende": "VEJ nr. 9880 af 03/12/2020",
+   "andet": "Retsinformation dokument-id 217942; gælder fra 1/1/2021 og afløste vejledningen fra 2015 (VEJ nr. 11032)",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "217942 Vejledning til bekendtgørelse om individuel måling af el, gas, vand, varme og køling"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Vejledning til bekendtgørelse om individuel måling af el, gas, vand, varme og køling 2020 2020-12-03 2020-12-04 2023-04-29 Valid 9880"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2020/9880",
+     "citat": "Vejledningen er gældende fra den 1. januar 2021 og erstatter Vejledning nr. 11032 af 18/11/2015."
+    }
+   ]
+  },
+  {
+   "id": "vejl-lovkvalitet",
+   "felt": "hjemmel",
+   "tekst": "Intern statslig vejledning om udarbejdelse af lovforslag. Skal læses sammen med vejledningen om administrative forskrifter.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet 2023 2023-11-23 2023-11-24 2023-11-24 Valid 9964"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet, der i dag er det vigtigste redskab ved udarbejdelsen af lovforslag, foreligger hermed i en ny udgave."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledningen skal ses i sammenhæng med vejledning om administrative forskrifter, som omfatter den efterfølgende udmøntning af loven ved bekendtgørelser, kongelige anordninger, cirkulærer og vejledninger."
+    }
+   ]
+  },
+  {
+   "id": "vejl-lovkvalitet",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet 2023 2023-11-23 2023-11-24 2023-11-24 Valid 9964"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-lovkvalitet",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2023/9964/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet 2023 2023-11-23 2023-11-24 2023-11-24 Valid 9964"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning om lovkvalitet, der i dag er det vigtigste redskab ved udarbejdelsen af lovforslag, foreligger hermed i en ny udgave."
+    }
+   ]
+  },
+  {
+   "id": "vejl-lovkvalitet",
+   "felt": "opdatering",
+   "frekvens": "Udgaver fra 2000, 2005, december 2017, juni 2018 og november 2023",
+   "versionshistorik": "VEJ nr. 9539 af 26/06/2018 afløste vejledningen af 15/12/2017 og blev selv afløst af VEJ nr. 9964 af 23/11/2023.",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9539",
+     "citat": "Den første vejledning, der udkom i 2000, blev revideret og opdateret i 2005."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2018/9539",
+     "citat": "Vejledning om lovkvalitet af 15. december 2017 bortfalder."
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2023/9964",
+     "citat": "Vejledning nr. 9539 af 26. juni 2018 om lovkvalitet bortfalder. Justitsministeriet, den 23. november 2023"
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoeoplysningsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger 2006 2006-06-14 2008-07-23 2026-11-24 Valid 10564"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-miljoeoplysningsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2006/10564/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Vejledning til lov om aktindsigt i miljøoplysninger 2006 2006-06-14 2008-07-23 2026-11-24 Valid 10564"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2006/10564",
+     "citat": "Ved lov nr. 292 af 27. april 1994 om aktindsigt i miljøoplysninger (miljøoplysningsloven) blev Rådets direktiv 90/3 13/EØF om fri adgang til miljøoplysninger gennemført i dansk ret."
+    }
+   ]
+  },
+  {
+   "id": "vejl-offentlighedsloven",
+   "felt": "hjemmel",
+   "tekst": "Administrativ vejledning til offentlighedsloven (lov nr. 606 af 2013, i kraft 01/01/2014).",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Vejledning om lov om offentlighed i forvaltningen 2013 2013-12-19 2013-12-28 2020-02-27 Valid 9847"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "1.1. Den 1. januar 2014 træder en ny offentlighedslov (lov nr. 606 af 12. juni 2013 om offentlighed i forvaltningen) i kraft."
+    }
+   ]
+  },
+  {
+   "id": "vejl-offentlighedsloven",
+   "felt": "dokumenttyper",
+   "liste": [
+    {
+     "type": "vejledning",
+     "bindende": "vejledende"
+    }
+   ],
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Vejledning om lov om offentlighed i forvaltningen 2013 2013-12-19 2013-12-28 2020-02-27 Valid 9847"
+    },
+    {
+     "url": "https://www.retsinformation.dk/api/pdf/224555",
+     "citat": "Vejledningen omfatter for det andet vejledninger, det vil sige ministeriers og andre administrative myndigheders orienterende meddelelser. Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+    }
+   ]
+  },
+  {
+   "id": "vejl-offentlighedsloven",
+   "felt": "url",
+   "vaerdi": "https://www.retsinformation.dk/eli/retsinfo/2013/9847/pdf",
+   "belaeg": [
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "Vejledning om lov om offentlighed i forvaltningen 2013 2013-12-19 2013-12-28 2020-02-27 Valid 9847"
+    },
+    {
+     "url": "https://www.retsinformation.dk/eli/retsinfo/2013/9847",
+     "citat": "1.1. Den 1. januar 2014 træder en ny offentlighedslov (lov nr. 606 af 12. juni 2013 om offentlighed i forvaltningen) i kraft."
+    }
+   ]
+  }
+ ],
+ "huller": [],
+ "noter": ""
+}

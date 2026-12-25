@@ -1,0 +1,588 @@
+{
+ "batch": "03",
+ "plan": [
+  {
+   "id": "a17-1072",
+   "hvor": "kilde-datafordeleren.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1073",
+   "hvor": "kilde-datafordeleren.adgang",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Noten havde et internt kildenavn og lod de ældre REST-tjenester have kørt parallelt; alle ikke-moderniserede tjenester, herunder REST, lukker 15/1-2027.",
+   "tredje_grund": "Ændringen står: \"(Lovguiden)\" er en arbejdsnote og skal ud. Bemærk, at paralleldriften ikke var forkert (den løber stadig til 15/1-2027); ny tekst siger det samme som lukkedato. Side: https://datafordeler.dk/vejledning/transitionsnetvaerk/",
+   "tredje_citat": "Paralleldrift på Datafordeleren ophører den 15. januar 2027"
+  },
+  {
+   "id": "a17-1250",
+   "hvor": "lov-adresseloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet bemærkningen om, at der ikke er fundet en lovbekendtgørelse.",
+   "tredje_grund": "Fjernet tekst (\"der er ikke fundet nogen lovbekendtgørelse\") er en søgenote, ikke et faktum; ingen side siger det. Resten uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1251",
+   "hvor": "lov-adresseloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1252",
+   "hvor": "lov-adresseloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2721",
+   "hvor": "kant lov-adresseloven|hjemmel_for|kommune-alle",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3111",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-adresseloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1550",
+   "hvor": "lov-undergrundsloven.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Rørført transport af CO2 udgik af kap. 6 a ved lov nr. 612 af 2024 (i kraft 1/7-2024).",
+   "tredje_grund": "LBK 1461/2023 har stadig ordene, men lov 612/2024 § 34 nr. 1 fjerner dem (i kraft 1/7-2024). Finderens tredje citat fra LBK 1461 er afskåret lige før \"og rørført transport heraf\" og bør ikke bruges som belæg.",
+   "tredje_citat": "I overskriften til kapitel 6 a udgår »og rørført transport heraf«."
+  },
+  {
+   "id": "a17-1551",
+   "hvor": "lov-undergrundsloven.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1552",
+   "hvor": "lov-undergrundsloven.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2930",
+   "hvor": "kant lov-undergrundsloven|hjemmel_for|sty-energistyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Ordet rettighedsmyndighed står ikke; styrelsen udøver ministerens beføjelser efter loven (BEK 244/2026 § 4)."
+  },
+  {
+   "id": "a17-3015",
+   "hvor": "kant lov-undergrundsloven|implementerer_EU|eu-dir-2009-31",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Rørført transport er udgået af kap. 6 a, og CCS-bekendtgørelsen er nu BEK 845/2024 (1425/2016 ophævet). Oplysningen om L 141 (2010/11) kunne ikke efterses og er udeladt.",
+   "tredje_grund": "BEK 1425/2016 er afløst af BEK 845/2024 (§ 28), og rørført transport er ude af kap. 6 a. Udeladelsen af L 141 (2010/11) er ikke begrundet i modstrid: oplysningen er blot ikke vist på nogen læsbar side (sidedetalje).",
+   "tredje_citat": "Bekendtgørelse nr. 1425 af 30. november 2016 om geologisk lagring af CO 2 m.v. ophæves."
+  },
+  {
+   "id": "a17-3120",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-undergrundsloven",
+   "finder": "rettet",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten havde en dateret gyldighedsbemærkning, et udkast til udvalget og en forventning om fremtiden.",
+   "dommer_grund": "Intet belæg efter 3/6/2026 viser ministeriet for undergrundsloven: BEK 244 er fra februar, lov 697 fra 2025, og lov 1299/2026 viser intet ministerium.",
+   "tredje_grund": "Dommerens sænkning afvises: lov nr. 1299 er dateret 15/12-2026, altså efter 3/6-2026, og viser ministeriet (ressortfelt, underskriver Samira Nawa). Finderens nye tekst uden arbejdsnoter bærer. Side: https://www.retsinformation.dk/eli/lta/2026/1299",
+   "tredje_citat": "Klima-, Energi- og Forsyningsministeriet Energistyrelsen Lov om ændring af lov om anvendelse af Danmarks undergrund og lov om kontinentalsoklen"
+  },
+  {
+   "id": "a17-1665",
+   "hvor": "min-klima-energi-og-forsyning.tidligere_navne[Energi-, Forsynings- og Klimaministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1666",
+   "hvor": "min-klima-energi-og-forsyning.tidligere_navne[Klima-, Energi- og Bygningsministeriet]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1667",
+   "hvor": "min-klima-energi-og-forsyning.hjemmel",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Overførslen gælder sager vedrørende affald uden undtagelse; bygge- og anlægsaffald nævnes ikke særskilt."
+  },
+  {
+   "id": "a17-1668",
+   "hvor": "min-klima-energi-og-forsyning.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1669",
+   "hvor": "min-klima-energi-og-forsyning.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1670",
+   "hvor": "min-klima-energi-og-forsyning.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1671",
+   "hvor": "min-klima-energi-og-forsyning.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet bemærkningen om, at særskilte vilkår for webindhold ikke er fundet.",
+   "tredje_grund": "Fjernet sætning (\"vilkår ... er ikke fundet\") er en søgenote; ophavsretsreglen er uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1672",
+   "hvor": "min-klima-energi-og-forsyning.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3115",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-energinetloven",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "beskrivelse",
+   "begrundelse": "Teksten havde en kontrolbemærkning om et ressortområde.",
+   "tredje_grund": "Kun arbejdsbemærkningen (\"området ..., verificeret\") er fjernet; relationen bæres.",
+   "tredje_citat": "Energistyrelsen udøver på klima-, energi- og forsyningsministerens vegne de beføjelser, som ministeren tillægges i medfør af § 4, stk. 8, i lov om Energinet."
+  },
+  {
+   "id": "a17-3117",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-gasforsyningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3119",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|lov-udstykningsloven",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3123",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|org-energinet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+  },
+  {
+   "id": "a17-3125",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-energistyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+  },
+  {
+   "id": "a17-3126",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-geodatastyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+  },
+  {
+   "id": "a17-3127",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|sty-klimadatastyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+  },
+  {
+   "id": "a17-3129",
+   "hvor": "kant min-klima-energi-og-forsyning|ressortansvar|tilsyn-forsyningstilsynet",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "Datoen 28/10-2026 kan ikke ses; ministeriets side viser forholdet i dag."
+  },
+  {
+   "id": "a17-1880",
+   "hvor": "org-energinet.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet bemærkningen om, at der ikke er fundet en nyere lovbekendtgørelse.",
+   "tredje_grund": "Fjernet sætning om, at ingen nyere lovbekendtgørelse er fundet pr. 28/10, er en søgenote. Resten uændret.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1881",
+   "hvor": "org-energinet.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-1882",
+   "hvor": "org-energinet.adgang",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "haand": "Noten bør ikke nævne det interne id kilde-energidataservice",
+   "mangler": "HTML-dokumenter som læsbar tekst",
+   "begrundelse": "Kun PDF er vist. Energinets HTML-sider viser tekst først med script.",
+   "dommer_grund": "Værdien HTML, siden 'Data om energi' og udgivelsen af planer og rapporter vises ikke; kun én PDF er vist.",
+   "tredje_grund": "Værdien HTML er ikke vist: alle læsbare energinet.dk-HTML-sider giver kun titel og \"Gå til indhold\". PDF er vist, og sidetitlen viser, at \"Data om energi\" findes.",
+   "tredje_citat": "Data om energi Gå til indhold"
+  },
+  {
+   "id": "a17-1883",
+   "hvor": "org-energinet.identifikatorer",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Vedtægter af 24. november 2023 (dok. 13/90360-227)",
+   "begrundelse": "CVR-nummeret er vist. Vedtægterne med dato og dokumentnummer kunne ikke hentes (404).",
+   "dommer_grund": "CVR-nummeret vises, men vedtægternes dato 24/11 2023 og dokumentnummer 13/90360-227 vises ingen steder.",
+   "tredje_grund": "Kun CVR er vist. Vedtægter af 24/11-2023 og dok. 13/90360-227 findes ikke i nogen cachet side (søgt i hele cachen; kun dok. 13/90360-256 og -261, andre dokumenter).",
+   "tredje_citat": "(CVR-nr. 28 98 06 71)"
+  },
+  {
+   "id": "a17-1884",
+   "hvor": "org-energinet.licens",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet bemærkningen om, at der ikke er set en licens for andet indhold. Datoen 11/3-2024 er ikke vist.",
+   "tredje_grund": "Fjernet sætning om, at ingen licens er set for øvrigt indhold, er en søgenote. Bemærk: datoen \"siden 11/3/2024\" står stadig i ny tekst, men er ikke vist på vilkårssiden.",
+   "tredje_citat": ""
+  },
+  {
+   "id": "a17-1885",
+   "hvor": "org-energinet.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3289",
+   "hvor": "kant org-energinet|udsteder|tf-energinet-forskrifter",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft",
+   "begrundelse": "At netvirksomhederne administrerer forskrifterne, står i en udgave mærket historisk (TF 3.2.3)."
+  },
+  {
+   "id": "a17-2152",
+   "hvor": "sty-dataforsyning-og-infrastruktur.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet arbejdsbemærkninger om søgt oprettelseslov og om to datoer for navneskiftet. Månederne juni 2022 og august 2024 er ikke vist.",
+   "tredje_grund": "Fjernelsen af arbejdsnoterne står. Finderens \"juni 2022 ikke vist\" er forkert: citatet viser det (https://www.retsinformation.dk/eli/retsinfo/2023/10117). Kun august 2024 mangler citat.",
+   "tredje_citat": "pr. d. 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering og pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur"
+  },
+  {
+   "id": "a17-2153",
+   "hvor": "sty-dataforsyning-og-infrastruktur.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side siger, at styrelsens afgørelser er bindende; sat til ukendt.",
+   "tredje_grund": "Intet sted siges styrelsens afgørelser efter LER-loven eller adresseloven at være bindende; udelukket rekurs siger ikke det. \"ukendt\" står.",
+   "tredje_citat": "Afgørelser, som Styrelsen for Dataforsyning og Infrastruktur træffer som klagemyndighed i medfør af beføjelsen i § 4, nr. 18, kan ikke indbringes for klima-, energi- og forsyningsministeren."
+  },
+  {
+   "id": "a17-2154",
+   "hvor": "sty-dataforsyning-og-infrastruktur.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2160",
+   "hvor": "sty-energistyrelsen.hjemmel",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Styrelsen er nedsat efter en lov, ikke administrativt oprettet. Affald: styrelsen afgør, om noget er affald. Interne ELI-stier er fjernet, og den afløste bekendtgørelse er 840/2025.",
+   "tredje_grund": "Siden modsiger \"administrativt oprettet\". \"Administrerende myndighed fra juni 2026\" er ikke vist; BEK 810 § 4 bærer den nye formulering. BEK 244 gælder til 31/12-2026 (afløses af BEK 1439/2026 1/1-2027).",
+   "tredje_citat": "Energistyrelsen, nedsat efter lov om energipolitiske foranstaltninger, er en styrelse under Klima-, Energi- og Forsyningsministeriet."
+  },
+  {
+   "id": "a17-2161",
+   "hvor": "sty-energistyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "genoprettet",
+   "handling": "behold-oprindelig-med-tredjes-citat",
+   "begrundelse": "Ingen side viser, at vejledning/håndbog samlet er 'blandet'; sat til ukendt.",
+   "tredje_grund": "\"blandet\" for vejledning/håndbog er vist: Håndbog for Energikonsulenter (BEK 548/2023, Valid) har både bindende regler og vejledende kommentarer. Sænkningen til \"ukendt\" skal ikke gennemføres. Side: https://www.retsinformation.dk/eli/lta/2023/548",
+   "tredje_citat": "Spalten til venstre indeholder juridisk bindende regler, der skal overholdes ved udarbejdelse af energimærkninger, og spalten til højre indeholder vejledende kommentarer til de bindende regler."
+  },
+  {
+   "id": "a17-2162",
+   "hvor": "sty-energistyrelsen.identifikatorer",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Fjernet bemærkningen om, at j.nr.-formatet ikke er efterprøvet, og indsat to eksempler fra bekendtgørelser.",
+   "tredje_grund": "Det gamle eksempel 2025-14239 findes ikke i nogen cachet side, og \"ikke efterprøvet\" er en arbejdsnote. Nye eksempler er vist.",
+   "tredje_citat": "j.nr. 2026-12088 Klima-, Energi- og Forsyningsministeriet Energistyrelsen Bekendtgørelse om affald"
+  },
+  {
+   "id": "a17-2163",
+   "hvor": "sty-energistyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3044",
+   "hvor": "kant sty-energistyrelsen|klageinstans|org-energimaerkningsfirmaer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3346",
+   "hvor": "kant sty-energistyrelsen|udsteder|bek-systemansvar",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "haand": "fjern den gamle kant",
+   "ny_hvor": [
+    "kant min-klima-energi-og-forsyning|udsteder|bek-systemansvar"
+   ],
+   "begrundelse": "Systemansvarsbekendtgørelsen (BEK 895/2026) er underskrevet på ministerens vegne i ministeriet; styrelsen står kun med journalnummer.",
+   "tredje_grund": "BEK 895/2026 er underskrevet P.M.V. i ministeriets navn (Frelle-Petersen omtales som departementschef på KEFM-nyheden); Energistyrelsen står kun med journalnummer og i hovedet. Gammel kant fjernes.",
+   "tredje_citat": "Lars Frelle-Petersen Peter Christian Baggesgaard Hansen Klima-, Energi- og Forsyningsministeriet"
+  },
+  {
+   "id": "a17-3347",
+   "hvor": "kant sty-energistyrelsen|udsteder|kilde-ens-dk",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2170",
+   "hvor": "sty-geodatastyrelsen.tidligere_navne[Kort- og Matrikelstyrelsen]",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2171",
+   "hvor": "sty-geodatastyrelsen.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side viser, at datasættet matriklen er 'blandet'; sat til ukendt.",
+   "tredje_grund": "Ingen cachet side siger, at datasættet matriklen er delvis bindende, delvis vejledende; \"juridisk grundlag\" siger ikke \"blandet\". \"ukendt\" står.",
+   "tredje_citat": "Geodatastyrelsen (GST) er myndighed for ejendomsregistreringen og Matriklen i Danmark."
+  },
+  {
+   "id": "a17-2172",
+   "hvor": "sty-geodatastyrelsen.url",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2173",
+   "hvor": "sty-geodatastyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2504",
+   "hvor": "kant min-klima-energi-og-forsyning|delegation|sty-geodatastyrelsen",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3354",
+   "hvor": "kant sty-geodatastyrelsen|udsteder|kilde-datafordeleren",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2178",
+   "hvor": "sty-klimadatastyrelsen.tidligere_navne[Styrelsen for Dataforsyning og Effektivisering (SDFE)]",
+   "finder": "holder",
+   "dommer": "delvist",
+   "tredje": "genoprettet",
+   "handling": "bekraeft-med-tredjes-citat",
+   "begrundelse": "Slutmåneden juni 2022 er ikke vist; ministeriets nyhed nævner ikke mellemnavnet SDFI.",
+   "dommer_grund": "Periodens slutdato 2022-06 vises ikke; KEFM-siden nævner kun navneskiftet fra SDFE til Klimadatastyrelsen i 2024, ikke SDFI.",
+   "tredje_grund": "Dommerens sænkning afvises: perioden 2016 til juni 2022 står ordret i tekstanmærkningerne til finansloven 2024 (https://www.retsinformation.dk/eli/retsinfo/2023/10117). Belægget bør føjes til fundet.",
+   "tredje_citat": "pr. d. 1. januar 2016 Styrelsen for Dataforsyning og Effektivisering og pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur"
+  },
+  {
+   "id": "a17-2179",
+   "hvor": "sty-klimadatastyrelsen.tidligere_navne[Styrelsen for Dataforsyning og Infrastruktur (SDFI)]",
+   "finder": "delvist",
+   "dommer": "delvist",
+   "tredje": "opretholdt",
+   "handling": "saenk",
+   "forslag": "sandsynlig",
+   "mangler": "Perioden juni 2022 til 15. august 2024",
+   "begrundelse": "Navnet og overgangen til Klimadatastyrelsen er vist, men ingen af periodens to datoer.",
+   "dommer_grund": "Ingen af periodens datoer, juni 2022 og 15/8 2024, vises; kun navnet og årstallet 2024 for navneskiftet.",
+   "tredje_grund": "Starten juni 2022 er nu vist (https://www.retsinformation.dk/eli/retsinfo/2023/10117), men slutdatoen 15/8-2024 er ikke vist nogen steder; kgl. res. 15/8-2024 (BEK 959) handler ikke om navnet. KEFM viser kun året 2024. Perioden \"2022-06 – 2024\" ville bære.",
+   "tredje_citat": "pr. juni 2022 Styrelsen for Dataforsyning og Infrastruktur"
+  },
+  {
+   "id": "a17-2180",
+   "hvor": "sty-klimadatastyrelsen.dokumenttyper",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2182",
+   "hvor": "sty-klimadatastyrelsen.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2183",
+   "hvor": "sty-klimadatastyrelsen.baseline",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-3356",
+   "hvor": "kant sty-klimadatastyrelsen|udsteder|kilde-datafordeleren",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2282",
+   "hvor": "tf-energinet-forskrifter.dokumenttyper",
+   "finder": "rettet",
+   "dommer": "baerer",
+   "tredje": "opretholdt",
+   "handling": "ret",
+   "begrundelse": "Ingen side viser, at høringsbreve og høringsnotater er vejledende; sat til ukendt.",
+   "tredje_grund": "Hverken høringsbrev eller høringsnotat kalder sig vejledende. \"ukendt\" står.",
+   "tredje_citat": "HØRINGSBREV - TEKNISK FORSKRIFT 3.4.2"
+  },
+  {
+   "id": "a17-2284",
+   "hvor": "tf-energinet-forskrifter.identifikatorer",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  },
+  {
+   "id": "a17-2285",
+   "hvor": "tf-energinet-forskrifter.opdatering",
+   "finder": "holder",
+   "dommer": "baerer",
+   "tredje": null,
+   "handling": "bekraeft"
+  }
+ ],
+ "noter_fra_laeserne": {
+  "finder": "Fix before more batches:\n1. WebSearch has a shared cap of 200 calls per turn across all agents, and it is now used up. The brief's \"40 per batch\" cannot be met. I used about 9. Later finders get no search.\n2. The quote check does not find a quote that starts right after a literal \"\\n\" in Retsinformation metadata (for example \"Energistyrelsen, j.nr. ...\"). The brief should say to start the quote later.\n3. Many batch sources are only lovguiden.dk, lex.dk or themis.dk. Some list cache null although a copy exists.\n4. Cached division-of-tasks orders (BEK 184/2012, 1229/2015, 794/2019, 514/2026) settle ministry names and periods. The brief could point to them. Grep the rendered text, because soft hyphens hide matches in the raw files.\n5. Energinet HTML pages are empty script shells, so \"adgang: HTML\" cannot be quoted (a17-1882).\n6. BEK 244/2026, 485/2025 and 1194/2025 are marked Historic on Retsinformation but apply until their 2027-01-01 repeal (485 was also read as history here).\n\nFor the integrator:\n- a17-3346: the correct ministry edge already exists in the registry, so only the old sty-energistyrelsen edge needs removing.\n- a17-3356 (holder) keeps an internal id \"(sty-dmi-kort-og-grunddata)\" in its published description. The a17-1882 note has \"kilde-energidataservice\".\n\nLeast sure:\n- a17-2930: holder, but the word \"rettighedsmyndighed\" is not on any page.\n- a17-2178: holder with only the start date shown.\n- a17-2179: delvist, neither date shown.\n- a17-3346: rettet by signature.\n- a17-2153, 2161, 2171 and 2282: one \"bindende\" value lowered to \"ukendt\".\n- a17-3015: rettet text drops the unverified \"L 141 (2010/11)\".\n- a17-2282: the quote for vejledning comes from a PDF whose extracted text has words run together.\n- a17-3289: the \"netvirksomheder administrerer\" part rests on a regulation marked historical.",
+  "judge": "Per finder outcome: holder 41 = 40 baerer + 1 delvist; rettet 17 = 16 baerer + 1 delvist; delvist 3 = 3 delvist (all upheld, undersoegt ja). No undersoegt nej, no unnecessary corrections.\n\nLowered against the finder:\n(1) KEFM -> undergrundsloven (rettet): nothing dated 3/6/2026 or later shows the ministry for this act. BEK 244 is from February and lov 1299/2026 shows no ministry field.\n(2) Klimadatastyrelsen former name SDFE (holder): end date 2022-06 is shown nowhere, and the quoted KEFM page only gives the rename to Klimadatastyrelsen in 2024. The finder lowered the sibling SDFI claim for the same missing date but passed this one.\n\nPassed on side-detail grounds, but should be fixed:\n- The new values for org-energinet.licens ('siden 11/3/2024') and sty-dataforsyning-og-infrastruktur.hjemmel ('juni 2022', 'august 2024') keep dates that the finder's own begrundelse says are not shown.\n- Retsinformation metadata marks BEK 485/2025 'Historic' with date 2026-12-18, while the adresseloven claims treat it as in force until BEK 1459/2026 takes effect on 1/1/2027. Check this gap.\n\nJudgement calls a third reader could contest: the sty-energistyrelsen baseline passed although its own entry has no ministry evidence dated after 3/6/2026 (other entries in the file do), and the org-energinet baseline type 'offentlig-virksomhed' is only shown under another URL in the file.\n\nNot checked: nothing outside the findings and review files; no web pages or registry.",
+  "third": "Counting: baerer/delvist/baerer_ikke are the state of all 61 claims after the third reading. upheld/restored cover the 21 claims I re-read; \"upheld\" includes rettet edits that only remove working notes.\n\nRestored: a17-2161 (the finder lowered \"blandet\" to \"ukendt\", but HB2023, BEK 548/2023, says it holds both binding rules and guiding comments); a17-3120 (the judge missed that lov 1299 of 15/12-2026 shows the ministry); a17-2178 (June 2022 is stated in eli/retsinfo/2023/10117). dom2.json does not add these quotes to the findings or review files, and a17-2161 still has \"ukendt\" in the findings file until someone changes it back to \"blandet\".\n\nStill partial: a17-1882 (HTML not shown), a17-1883 (articles of association date and doc no. not shown), a17-2179 (end date 15/8-2024 not shown).\n\nLoose ends:\n- a17-1884 keeps \"siden 11/3/2024\" although the finder says the date is not shown.\n- a17-3015 drops \"L 141 (2010/11)\", which is not contradicted, only unshown.\n- In a17-1550 one of the finder's quotes from LBK 1461 is cut off just before \"og rørført transport heraf\", so it reads as if the words were already gone.\n- From 1/1-2027 BEK 244 is replaced by BEK 1439/2026, which affects a17-2160 and the evidence for a17-3120.\n\nNot checked: claims with outcome holder that the judge passed, and anything outside the cached copies (nothing was fetched)."
+ }
+}

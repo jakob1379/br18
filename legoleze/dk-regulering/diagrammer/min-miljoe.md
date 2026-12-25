@@ -100,7 +100,7 @@ flowchart LR
     bek_jordflytning["Bekendtgørelse om anmeldelse og dokumentation i forbindelse med flytning af jord (jordflytningsbekendtgørelsen)"]:::retsakt
     bek_restprodukter["Bekendtgørelse om anvendelse af restprodukter, jord og sorteret bygge- og anlægsaffald (restproduktbekendtgørelsen)"]:::retsakt
     bek_badevand["Bekendtgørelse om badevand og badeområder (badevandsbekendtgørelsen, BEK nr. 917 af 2016)"]:::retsakt
-    bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 952 af 2025)"]:::retsakt
+    bek_bekaempelsesmidler["Bekendtgørelse om bekæmpelsesmidler (BEK nr. 1516 af 02/12/2025)"]:::retsakt
     bek_bemyndigede_organer_drikkevand["Bekendtgørelse om bemyndigede organer, der udfører tredjepartskontrol med produkter i kontakt med drikkevand (BEK nr. 1063 af 2025)"]:::retsakt
     bek_brugerbetaling_miljoe["Bekendtgørelse om brugerbetaling for godkendelse, tilsyn m.v. (brugerbetalingsbekendtgørelsen)"]:::retsakt
     bek_gas_certificering_tredjelande["Bekendtgørelse om certificering af transmissionsselskaber, som kontrolleres af en eller flere fysiske eller juridiske personer fra et eller flere lande udenfor EU"]:::retsakt
@@ -313,7 +313,7 @@ flowchart LR
     min_miljoe -->|ressortansvar| sty_by_og_landskabsstyrelsen
     min_miljoe -->|ressortansvar| sty_kystdirektoratet
     min_miljoe -->|ressortansvar| sty_miljoestyrelsen
-    min_miljoe -->|ressortansvar| sty_planstyrelsen
+    min_miljoe -.->|ressortansvar| sty_planstyrelsen
     fond_danak -->|tilsyn| org_certificeringsorganer
     ombud_folketingets_ombudsmand -->|tilsyn| sty_miljoestyrelsen
     sty_kystdirektoratet -.->|tilsyn| kommune_alle
@@ -346,7 +346,6 @@ flowchart LR
     region_alle -->|udsteder| plan_raastofplan
     sty_by_og_landskabsstyrelsen -->|udsteder| vejl_planloven_vejledninger
     sty_miljoestyrelsen -.->|udsteder| bek_olietanke
-    sty_miljoestyrelsen -->|udsteder| bek_risiko
     sty_miljoestyrelsen -->|udsteder| kilde_dma
     sty_miljoestyrelsen -->|udsteder| kilde_mst_dk
     sty_miljoestyrelsen -->|udsteder| vejl_habitatvejledning
@@ -551,6 +550,7 @@ flowchart LR
     lov_miljoebeskyttelsesloven -->|hjemmel_for| bek_stoej_vindmoeller
     lov_havmiljoeloven -->|hjemmel_for| bek_stoej_vindmoeller
     vejl_stoej_vindmoeller -->|henviser_til| bek_stoej_vindmoeller
+    min_miljoe -->|udsteder| bek_habitat
     bek_affald -->|hjemmel_for| plan_affaldsplan
     bek_affaldsaktoer -->|hjemmel_for| reg_affaldsregulativer
     bek_affald -->|implementerer_EU| eu_dir_2008_98

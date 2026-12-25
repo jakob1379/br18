@@ -1,0 +1,328 @@
+[
+ {
+  "id": "a17-0005",
+  "hvor": "bek-affald.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0006",
+  "hvor": "bek-affald.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0114",
+  "hvor": "bek-campingreglement.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0115",
+  "hvor": "bek-campingreglement.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen ender på /pdf; kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-0122",
+  "hvor": "bek-co2-forskningslagring.hjemmel",
+  "udfald": "holder",
+  "begrundelse": "BEK 261 er mærket historisk, men ophæves først 1. januar 2027 (BEK 1263/2026) og gælder i dag."
+ },
+ {
+  "id": "a17-0123",
+  "hvor": "bek-co2-forskningslagring.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Den anførte kilde BEK 974/2022 er ophævet; kontrolleret mod BEK 261, der gælder til 31. december 2026."
+ },
+ {
+  "id": "a17-0168",
+  "hvor": "bek-elevatorer.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2966",
+  "hvor": "kant bek-elevatorer|implementerer_EU|eu-dir-2014-33",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0305",
+  "hvor": "bek-miljoevurdering.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0306",
+  "hvor": "bek-miljoevurdering.url",
+  "udfald": "holder",
+  "begrundelse": "Adressen ender på /pdf; kontrolleret som dokumentets adresse på ELI-siden."
+ },
+ {
+  "id": "a17-0319",
+  "hvor": "bek-personlige-vaernemidler.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0320",
+  "hvor": "bek-personlige-vaernemidler.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0417",
+  "hvor": "bek-trykbaerende-udstyr.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2984",
+  "hvor": "kant bek-trykbaerende-udstyr|implementerer_EU|eu-dir-2014-68",
+  "udfald": "rettet",
+  "begrundelse": "Bilag 1 er affattet på ny ved BEK 493/2026; BEK 480/2016 er ikke længere seneste affattelse.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-0459",
+  "hvor": "bv-build-anvisning-213.tidligere_navne[SBi-anvisning 213]",
+  "udfald": "holder",
+  "begrundelse": "Høringsudkastet er ikke åbnet, og folketingssvaret (BOU spm. 88) kunne ikke hentes (ft.dk svarer 403); navnets fortsatte brug er vist uden dem."
+ },
+ {
+  "id": "a17-0460",
+  "hvor": "bv-build-anvisning-213.adgang",
+  "udfald": "holder",
+  "begrundelse": "Citatet står i reglementets energikapitel; vejledningen om energiforbrug skriver 'Anvisning og beregningsprogram'."
+ },
+ {
+  "id": "a17-0481",
+  "hvor": "cirk-retsinformation-afgoerelser.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2541",
+  "hvor": "kant cirk-retsinformation-afgoerelser|henviser_til|kilde-retsinformation",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0482",
+  "hvor": "cirk-rigsadvokatmeddelelsen-arbejdsmiljoe.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Ordet 'bindende' står ikke; det bindende vises ved status som cirkulære og ved skal- og bør-regler."
+ },
+ {
+  "id": "a17-2542",
+  "hvor": "kant cirk-rigsadvokatmeddelelsen-arbejdsmiljoe|henviser_til|lov-arbejdsmiljoeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-0876",
+  "hvor": "eu-echa.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Ordet 'bindende' står ikke om agenturets afgørelser; vist ved pligten til at efterkomme dem. Vejledningens karakter vist ved, at den skal bistå."
+ },
+ {
+  "id": "a17-0877",
+  "hvor": "eu-echa.url",
+  "udfald": "kunne-ikke-kontrolleres",
+  "begrundelse": "echa.europa.eu svarer 403, og citatet skal stå på agenturets eget domæne."
+ },
+ {
+  "id": "a17-1036",
+  "hvor": "kilde-ast-amkn.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger, at nyhedsbreve, årsberetninger eller afgørelser er vejledende eller bindende; sat til ukendt. Arbejdsnoten om 2004 og 2019 er fjernet."
+ },
+ {
+  "id": "a17-1037",
+  "hvor": "kilde-ast-amkn.identifikatorer",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1040",
+  "hvor": "kilde-ast-principmeddelelser.opdatering",
+  "udfald": "rettet",
+  "begrundelse": "Ingen side siger 'løbende'; erstattet af de tal, databasens årsfilter viser."
+ },
+ {
+  "id": "a17-2576",
+  "hvor": "kant kilde-ast-principmeddelelser|henviser_til|lov-boligstoetteloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1277",
+  "hvor": "lov-bbr-loven.dokumenttyper",
+  "udfald": "holder",
+  "begrundelse": "Den anførte BEK 925/2021 handler om finansiering; kontrolleret mod LBK 797/2019."
+ },
+ {
+  "id": "a17-2760",
+  "hvor": "kant lov-bbr-loven|hjemmel_for|kommune-alle",
+  "udfald": "rettet",
+  "begrundelse": "Teksten henviste til Lovguiden som kilde; henvisningen er fjernet. Indholdet står i LBK 797/2019.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-1332",
+  "hvor": "lov-ejerlejlighedsloven.hjemmel",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1333",
+  "hvor": "lov-ejerlejlighedsloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Noten indeholdt arbejdsbemærkningen 'Ingen LBK er set'; den er fjernet."
+ },
+ {
+  "id": "a17-1366",
+  "hvor": "lov-erhvervslejeloven.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Bemærkningerne om advokatkilde og ubekræftet ændring er fjernet (Retsinformation viser ingen ændringer af LBK 1446). 'Overvejende deklaratorisk' erstattet af § 4."
+ },
+ {
+  "id": "a17-1367",
+  "hvor": "lov-erhvervslejeloven.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "Loven gælder i dag som lovbekendtgørelse (LBK 1446/2022)."
+ },
+ {
+  "id": "a17-2492",
+  "hvor": "lov-forbrugerklageloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2489",
+  "hvor": "lov-forsikringsvirksomhed.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1396",
+  "hvor": "lov-havmiljoeloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2494",
+  "hvor": "lov-hjemrejseloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2487",
+  "hvor": "lov-hvidvaskloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2491",
+  "hvor": "lov-indskyder-og-investorgarantiordning.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2461",
+  "hvor": "lov-it-tilsynsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1405",
+  "hvor": "lov-jagtloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2486",
+  "hvor": "lov-kapitalmarkedsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2473",
+  "hvor": "lov-klage-og-erstatningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2474",
+  "hvor": "lov-laegemiddelloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2475",
+  "hvor": "lov-psykiatriloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2459",
+  "hvor": "lov-skatteforvaltningsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3398",
+  "hvor": "kant min-skat-og-vaekst|ressortansvar|lov-skatteforvaltningsloven",
+  "udfald": "rettet",
+  "begrundelse": "Ministeren hedder i dag skatte- og vækstministeren.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2460",
+  "hvor": "lov-spilleloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2471",
+  "hvor": "lov-sundhedsloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3399",
+  "hvor": "kant min-sundhed-og-kirke|ressortansvar|lov-sundhedsloven",
+  "udfald": "rettet",
+  "begrundelse": "Tilføjelsen om gammelt ministernavn passer ikke: LBK 896/2026 bruger 'sundhedsministeren'; det gamle navn står kun i to gengivne ikrafttrædelsesbestemmelser.",
+  "haand": "beskrivelse"
+ },
+ {
+  "id": "a17-2493",
+  "hvor": "lov-udlaendingeloven.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-3400",
+  "hvor": "kant min-udlaendinge-og-integration|ressortansvar|lov-udlaendingeloven",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-1787",
+  "hvor": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.dokumenttyper",
+  "udfald": "rettet",
+  "begrundelse": "'Endelig' siger ikke bindende, og intet andet er fundet; sat til ukendt. Citatet om endelighed står i lovforslaget til LOV 1715/2016."
+ },
+ {
+  "id": "a17-1925",
+  "hvor": "org-udbetaling-danmark.identifikatorer",
+  "udfald": "holder",
+  "begrundelse": "'Hjemsted Hillerød Kommune' er ikke set i LBK 975/2026 eller på de åbnede ATP- og borger.dk-sider; adresse, lov og forkortelse er vist."
+ },
+ {
+  "id": "a17-1926",
+  "hvor": "org-voldgiftsnaevnet-byggeri.hjemmel",
+  "udfald": "rettet",
+  "begrundelse": "Sætningen om en sekundærkilde og LBK 1184/2018 er fjernet (LOV 553/2005 gælder; 1184/2018 er en dagpengebekendtgørelse). Ikrafttræden 1/7/2005 og UNCITRAL er ikke set."
+ },
+ {
+  "id": "a17-1927",
+  "hvor": "org-voldgiftsnaevnet-byggeri.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2629",
+  "hvor": "kant plan-klimatilpasning|henviser_til|plan-kommuneplan",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2037",
+  "hvor": "reg-lbf-regulativer.adgang",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2082",
+  "hvor": "std-ds-en-1717.dokumenttyper",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2326",
+  "hvor": "vejl-at-bygge-og-anlaeg.url",
+  "udfald": "holder"
+ },
+ {
+  "id": "a17-2353",
+  "hvor": "vejl-ens-energivejledninger.adgang",
+  "udfald": "holder"
+ }
+]
