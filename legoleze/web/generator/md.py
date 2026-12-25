@@ -21,7 +21,7 @@ MARKUP = re.compile(r"([\\`*_{}\[\]#|])")
 LISTESTART = re.compile(r"^(\d*)([-+.)])")
 FORKORTELSE = re.compile(r"(?i)(?:\.\w*|\b(?:[a-zæøå]|mv|mm|mfl|fl|osv|etc|kr|lign|nr|stk|pkt|art|bil|tab|inc|ltd|pct|adm|vet|sj|ff|vurd|omkost|anmod|efterbeskat|koncernomstrukt))\.$")
 MAKS_KILDENAVN = 40
-UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
+UUID = re.compile(r"(?i)(?:[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}|[0-9a-f]{32})")
 FILENDELSE = re.compile(r"(?i)\.(?:pdf|html?|as[hp]x|php|do|xml|txt)$")
 ORD_I_SIDENAVN = re.compile(
     r"(?<!\w)(?!(?i:default|index|html|txt|all|lsu|nim|cellar1|doc|oj|eng|dan)\b|(?i:en|da)$)\d*[^\W\d_]{2,}\d*[^\W\d_]*(?!\w)"
@@ -129,11 +129,9 @@ def sidenavn(url: str) -> str:
     if not dele:
         return "forside"
     navn = led_som_ord(dele[-1])
-    if STAAR_ALENE.fullmatch(navn):
-        return navn
     if MED_LEDDET_FORAN.fullmatch(navn):
         return " ".join(led_som_ord(led) for led in dele[-2:] if not (led.isdigit() and len(led) > 4)).strip()
-    if not ORD_I_SIDENAVN.search(navn):
+    if not STAAR_ALENE.fullmatch(navn) and not ORD_I_SIDENAVN.search(navn):
         return ""
     if len(navn) <= MAKS_KILDENAVN:
         return navn

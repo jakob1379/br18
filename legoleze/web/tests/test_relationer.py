@@ -83,7 +83,7 @@ def sted(ud: Path, id: str) -> str | None:
 
 
 def sektion(ud: Path, sti: str, titel: str) -> tuple[int, str] | None:
-    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)}(?: \(([\d.]+)\)|(?![^<]*\()).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
+    fundet = re.search(rf"(?s)<h2\b[^>]*>{re.escape(titel)}(?: \(([\d.]+)\))?(?=\s*<).*?</h2>(.*?)(?=<h2\b|</article>)", artikel(ud, sti))
     return (int((fundet[1] or "0").replace(".", "")), fundet[2]) if fundet else None
 
 
@@ -380,9 +380,9 @@ class RelationerTest(unittest.TestCase):
         )
 
     def test_ukendt_udsteder_naevnes_en_gang(self) -> None:
-        felter = dict(re.findall(r"(?s)<tr>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>", artikel(bygget(), "dok/lta-1938-247")))
+        felter = re.findall(r"(?s)<tr>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>", artikel(bygget(), "dok/lta-1938-247"))
 
-        self.assertEqual(tekst(felter["Udstedt af"]), "Ukendt")
+        self.assertEqual([tekst(vaerdi) for felt, vaerdi in felter if tekst(felt) == "Udstedt af"], ["Ukendt"])
 
     def test_ressort_i_oplysningerne_siger_altid_kilden_eller_at_den_mangler(self) -> None:
         proevet = uden_kilde = 0
