@@ -74,7 +74,7 @@ flowchart LR
     kilde_star_arvid["ARVID: afgørelser m.m. i klagesager om arbejdsløshedsforsikring og efterløn (STAR)"]:::kilde
     org_a_kasser["Anerkendte arbejdsløshedskasser (a-kasser)"]:::kilde
     kilde_ast_amkn["Ankestyrelsen – Arbejdsmiljøklagenævnets publikationer (ast.dk)"]:::kilde
-    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser og tilsynsudtalelser"]:::kilde
+    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser"]:::kilde
     org_autoriserede_arbejdsmiljoeraadgivere["Autoriserede arbejdsmiljørådgivere"]:::kilde
     org_bfa_bygge_og_anlaeg["BFA Bygge & Anlæg (Branchefællesskabet for arbejdsmiljø i bygge og anlæg)"]:::kilde
     bv_bfa_branchevejledninger["BFA Bygge & Anlæg – branchevejledninger"]:::kilde

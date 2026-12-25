@@ -91,7 +91,7 @@ flowchart LR
     lov_beredskabsloven -->|hjemmel_for| bek_brandsyn
     lov_beredskabsloven -->|hjemmel_for| bek_brs_henlaeggelse
     lov_beredskabsloven -.->|hjemmel_for| bek_brs_ophaevelse_2021
-    lov_beredskabsloven -->|hjemmel_for| bek_eksplosionsfarlige_omraader
+    lov_beredskabsloven -.->|hjemmel_for| bek_eksplosionsfarlige_omraader
     lov_beredskabsloven -->|hjemmel_for| bek_risiko
     lov_beredskabsloven -->|hjemmel_for| bek_risikobaseret_dimensionering
     lov_beredskabsloven -->|hjemmel_for| kommune_alle

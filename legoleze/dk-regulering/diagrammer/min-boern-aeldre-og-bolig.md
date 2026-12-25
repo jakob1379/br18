@@ -3,7 +3,7 @@
 > Genereret af `scripts/build.py` fra `registry.yaml` (dato 2026-10-28). Redigér ikke i hånden.
 > Fuldt optrukne pile = `verificeret`; stiplede = `sandsynlig`/`ukendt`. Grå stiplede bokse = nedlagt/omdøbt/ophævet.
 
-Noder: 134 · kanter: 298
+Noder: 134 · kanter: 297
 
 ```mermaid
 flowchart LR
@@ -173,12 +173,11 @@ flowchart LR
     bek_ressortoverfoersel_bolig_2026 -->|henviser_til| lov_byggeloven
     bek_ressortoverfoersel_bolig_2026 -.->|henviser_til| lov_lejeloven
     bv_sbi_anvisninger -->|henviser_til| bek_br18
-    kilde_bke_afgoerelser -->|henviser_til| bek_br18
+    kilde_bke_afgoerelser -.->|henviser_til| bek_br18
     kilde_bke_afgoerelser -->|henviser_til| lov_byggeloven
     kilde_fob_database -->|henviser_til| lov_byggeloven
     kilde_lovguiden -->|henviser_til| kilde_bke_afgoerelser
     kilde_mrf -->|henviser_til| lov_byggeloven
-    lov_almenboligloven -->|henviser_til| eu_dec_2012_21
     lov_almenlejeloven -.->|henviser_til| lov_lejeloven
     lov_erhvervslejeloven -.->|henviser_til| lov_lejeloven
     vejl_almen_vejledninger -->|henviser_til| bek_almen_udlejning

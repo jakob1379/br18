@@ -545,7 +545,6 @@ flowchart LR
     sty_naevnenes_hus -->|udsteder| kilde_mfkn_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_naevneneshus_afgoerelser
     sty_naevnenes_hus -->|udsteder| kilde_pkn_afgoerelser
-    sty_sikkerhedsstyrelsen -->|udsteder| bek_atex_produkter
     sty_sikkerhedsstyrelsen -->|udsteder| bek_autorisation
     sty_sikkerhedsstyrelsen -.->|udsteder| bek_elinstallationer
     sty_sikkerhedsstyrelsen -->|udsteder| bek_gasinstallationer
@@ -954,6 +953,7 @@ flowchart LR
     bek_soefartsstyrelsen_henlaeggelse -->|hjemmel_for| bek_fritidsfartoejer_personlige_fartoejer
     bek_henlaeggelse_erhvervsstyrelsen_boligfaellesskaber -->|henviser_til| lov_erhvervslejeloven
     naevn_miljoe_og_foedevareklagenaevnet -->|klageinstans| fond_danak
+    sty_erhvervsstyrelsen -.->|udsteder| bek_atex_produkter
     bek_risiko -->|implementerer_EU| eu_dir_2012_18
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| sty_faerdselsstyrelsen
     bek_faerdselsstyrelsen_opgaver -->|hjemmel_for| bek_farligt_gods_vejtransport

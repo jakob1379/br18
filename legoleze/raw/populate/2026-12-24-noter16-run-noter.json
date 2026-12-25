@@ -220,10 +220,12 @@
  },
  "efter-review": {
   "registry_fejl": [
-   "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle: beskrivelsens punkt (d) om affald strider mod § 72 i BEK nr. 810/2026 (affaldsbekendtgørelsen), hvorefter afgørelser efter bekendtgørelsen ikke kan påklages til anden administrativ myndighed. Ikke rettet.",
-   "sty-miljoestyrelsen.note: der står stadig en ældre sætning om delingen fra 1/6/2026 ved siden af den nye om organisationsdiagrammet pr. 1/12/2026. Ikke rettet.",
-   "lov-nis2.note siger, at Center for Cybersikkerhed i dag er en del af Styrelsen for Samfundssikkerhed, mens den nye relation min-forsvar|ressortansvar|lov-center-for-cybersikkerhed siger, at centret er en del af Forsvarets Efterretningstjeneste (loven § 1, stk. 2), og at de operative dele ikke blev overført. De to udsagn er ikke holdt op mod hinanden. Ikke rettet."
+   "ressortomlaegninger: Overførslen af byggeri fra Erhvervs- og Vækstministeriet til Klima-, Energi- og Bygningsministeriet mangler. BEK nr. 184 af 27/02/2012 samler fire kongelige resolutioner (3/10/2011, 5/10/2011, 14/12/2011 og 27/1/2012), og det er ikke fundet, hvilken der flyttede byggeriet.",
+   "plan-klimatilpasning|henviser_til|plan-kommuneplan; lov-planloven|hjemmel_for|plan-klimatilpasning; kommune-alle|udsteder|plan-klimatilpasning; bek-br18|implementerer_EU|eu-dir-2024-1275; lov-byggeloven|implementerer_EU|eu-dir-2024-1275; sty-energistyrelsen|udsteder|bek-haandbog-energikonsulenter: Relationerne har stadig filadresser på prodstoragehoeringspo.blob.core.windows.net som kilde. De svarer HTTP 409; høringssagen på hoeringsportalen.dk skal findes for hver.",
+   "sty-sundhedsdatastyrelsen: Navnet: sundhedsloven (LBK nr. 896/2026) bruger Digital Sundhed Danmark, mens BEK nr. 591/2026 overfører Sundhedsdatastyrelsens aktiver, opgaver og ansatte til Digital Sundhed Danmark den 1/1/2027. Navn og hjemmel skal ses efter igen efter 1/1/2027.",
+   "katalog_id: 14-16 ældre opslag mangler katalog_id, selv om deres dokument står i dokumentfortegnelsen. De ti nye fra runden har fået det.",
+   "populate.py ajour: Kommandoen flytter et opslag til afløseren, så snart Retsinformation mærker den gældende retsakt historisk, også når afløseren først træder i kraft senere. Det gav de fire forkerte adresser i p129."
   ],
-  "problemer": "Set under fletningen eller af kontrollanterne af forslagene. Intet af det er kontrolleret."
+  "problemer": "Set under rettelsen efter de blinde gennemgange. Rundens tre tidligere poster er rettet eller gælder ikke længere."
  }
 }

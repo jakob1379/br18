@@ -1683,6 +1683,10 @@
    {
     "url": "https://www.retsinformation.dk/eli/lta/2026/244",
     "citat": "Følgende beføjelser efter lov om anvendelse af Danmarks undergrund delegeres ikke til Energistyrelsen: 1) Meddelelse af tilladelse med eneret til efterforskning og indvinding af råstoffer"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "citat": "§ 9. Følgende beføjelser, jf. §§ 4 og 5, delegeres ikke til Energistyrelsen:"
    }
   ],
   "batch": "energi-2"
@@ -3430,5 +3434,3308 @@
   "belaeg": [],
   "batch": "haand",
   "grund": "Opgjort efter runden: de fem forhold og tolv af de seksten oplysninger har nu andre kilder."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "navn",
+  "fra": "Ankestyrelsens principmeddelelser og tilsynsudtalelser",
+  "til": "Ankestyrelsens principmeddelelser",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": " Tilsynsudtalelser: løbenummer + kommune i filnavnet (fx '288_Glostrup_Kommune_…', '419_esbjerg_kommune_-_udtalelse_…'), hostet på ast.dk og cdn2.gopublic.dk/ankestyrelsen.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/api/pdf/241255",
+   "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871520042321892/419_esbjerg_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf",
+   "https://cdn2.gopublic.dk/ankestyrelsen/Media/638871522708282357/436_hjoerring_kommune_-_udtalelse_-_overholdelse_af_kommunestyrelsesloven.pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/api/pdf/241255"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "krydsref_moenstre",
+  "fra": [
+   "principmeddelelse 34-23",
+   "principmeddelelse",
+   "Ankestyrelsens udtalelse af",
+   "principmeddelelse 39-17",
+   "Ankestyrelsens udtalelse af <dato> om <kommune> Kommune"
+  ],
+  "til": [
+   "principmeddelelse 34-23",
+   "principmeddelelse",
+   "principmeddelelse 39-17"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "ingest.begrundelse",
+  "fra": "Kommunaltilsynet med bygge- og plansager er relevant. Principmeddelelserne overlapper Retsinformation.",
+  "til": "Principmeddelelserne overlapper Retsinformation.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "licens.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "At principmeddelelser er omfattet af § 9, er en slutning; citatet viser kun den almindelige regel."
+ },
+ {
+  "note": "p171",
+  "element": "sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Principmeddelelser (fx 34-23) og tilsynsudtalelser",
+  "til": "Principmeddelelser (fx 34-23)",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "p171",
+  "element": "sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/api/pdf/241255",
+   "https://www.ast.dk/nyhedsarkiv/2026/maj/ankestyrelsen-afslutter-tilsynssager-mod-langeland-kommune"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/api/pdf/241255",
+   "https://www.ast.dk/for-myndigheder/om-principmeddelelser"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Tilsynsudtalelserne har deres egen kilde, og hjemmel, dokumenttyper, adgang og licens handler allerede kun om principmeddelelser."
+ },
+ {
+  "note": "efter-review",
+  "element": "eu-dir-2009-147",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv"
+  ],
+  "til": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32009L0147%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+   "https://eur-lex.europa.eu/eli/dir/2009/147/oj",
+   "https://eur-lex.europa.eu/eli/dir/2009/147/corrigendum/2025-11-03/oj/eng/pdf",
+   "https://eumonitor.eu/9353000/1/j9vvik7m1c3gyxp/vj3ecgdjkizv"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget i Cellar viser kun CELEX og ELI; de tidligere kilder bærer EUT-henvisning, konsolidering og berigtigelse."
+ },
+ {
+  "note": "efter-review",
+  "element": "eu-dir-2000-60",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv"
+  ],
+  "til": [
+   "https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20PREFIX%20owl%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%20select%20%3Fcelex%20%3Feli%20where%20%7B%20%3Fw%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32000L0060%3E%20%3B%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20%3B%20cdm%3Aresource_legal_eli%20%3Feli%20%7D&format=text%2Fcsv",
+   "https://eur-lex.europa.eu/eli/dir/2000/60/oj?locale=en",
+   "https://eur-lex.europa.eu/eli/dir/2000/60",
+   "https://eur-lex.europa.eu/eli/dir/2000/60/ojv"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget i Cellar viser kun CELEX og ELI; de tidligere kilder bærer EUT-henvisning, konsolidering og berigtigelse."
+ },
+ {
+  "note": "efter-review",
+  "element": "eu-dir-2009-147",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " CELEX følger standardformatet (formatkontrol).",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "CELEX-nummeret er bekræftet i Cellar."
+ },
+ {
+  "note": "efter-review",
+  "element": "eu-dir-2000-60",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " CELEX følger standardformatet (formatkontrol).",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "CELEX-nummeret er bekræftet i Cellar."
+ },
+ {
+  "note": "p179",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "(d) affaldsafgørelser efter MBL/BEK 810/2026 – klagereglerne er lovbestemte og ændres ikke af ressortoverførslen ved kgl. res., men klagevejen efter 3/6/2026 er ikke efterprøvet (sandsynlig);",
+  "til": "(d) affaldsafgørelser, der træffes direkte efter miljøbeskyttelsesloven, men klagevejen efter ressortoverførslen 3/6/2026 er ikke afklaret (sandsynlig); afgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72);",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 72. Afgørelser efter denne bekendtgørelse kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Teksten modsagde § 72 i BEK 810/2026."
+ },
+ {
+  "note": "p179",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|kommune-alle",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.randers.dk/media/3bvhxcro/vvm-screeningsafgoerelse-landsbygaden-32-1109.pdf",
+   "https://vardekommune.dk/wp-content/uploads/2023/07/Bilag-4-Klagevejledning.pdf",
+   "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+   "https://adm.glostrup.dk/Media/638489560532414098/klagevejledning-miljoebeskyttelsessloven.pdf",
+   "https://www.lovguiden.dk/loven/milj%C3%B8beskyttelsesloven/kapitel-11-12",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.240.pdf",
+   "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet",
+   "https://www.lovguiden.dk/loven/lov-nr-1715-af-27-12-2016/24",
+   "https://www.lovguiden.dk/loven/kystbeskyttelsesloven/18",
+   "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+   "https://mfkn.naevneneshus.dk/media/documents/18-05592.pdf",
+   "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_18-08798_anonymiseret.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.132.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2021/MRF.2021.185.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.136.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/964"
+  ],
+  "til": [
+   "https://www.randers.dk/media/3bvhxcro/vvm-screeningsafgoerelse-landsbygaden-32-1109.pdf",
+   "https://vardekommune.dk/wp-content/uploads/2023/07/Bilag-4-Klagevejledning.pdf",
+   "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_20-06822_anonymiseret.pdf",
+   "https://adm.glostrup.dk/Media/638489560532414098/klagevejledning-miljoebeskyttelsessloven.pdf",
+   "https://www.lovguiden.dk/loven/milj%C3%B8beskyttelsesloven/kapitel-11-12",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.240.pdf",
+   "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet",
+   "https://www.lovguiden.dk/loven/lov-nr-1715-af-27-12-2016/24",
+   "https://www.lovguiden.dk/loven/kystbeskyttelsesloven/18",
+   "https://filer.slagelse.dk/SlagelseDK/Projekter/Hoejvandssikring-Halsskov/Omraade1/2026/2026-05-13/13.%20maj%20-%20afgoerelse%20fra%20Miljoe-%20og%20Foedevareklagenaevnet.PDF",
+   "https://mfkn.naevneneshus.dk/media/documents/18-05592.pdf",
+   "https://mfkn.naevneneshus.dk/media/documents/Afgørelse_18-08798_anonymiseret.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.132.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2021/MRF.2021.185.pdf",
+   "https://jura.ku.dk/miljoeretlig-forskningsportal/research-files/afgoerelser-og-domme/2024/MRF_2024.136.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/964",
+   "https://www.retsinformation.dk/eli/lta/2026/810"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden til § 72."
+ },
+ {
+  "note": "p179",
+  "element": "naevn-energiklagenaevnet",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Det er ukendt, om affaldsafgørelser påklages hertil efter overførslen af affaldsområdet til KEFM.",
+  "til": "Affaldsafgørelser efter affaldsbekendtgørelsen (BEK 810/2026) kan ikke påklages til anden administrativ myndighed (§ 72); for afgørelser, der træffes direkte efter miljøbeskyttelsesloven, er klagevejen efter overførslen af affaldsområdet til KEFM ikke afklaret.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/810",
+    "citat": "§ 72. Afgørelser efter denne bekendtgørelse kan ikke påklages til anden administrativ myndighed."
+   }
+  ],
+  "batch": "haand",
+  "grund": "§ 72 i BEK 810/2026 afgør en del af spørgsmålet."
+ },
+ {
+  "note": "p119",
+  "element": "min-forsvar|ressortansvar|lov-center-for-cybersikkerhed",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Netsikkerhedstjenesten og centrets øvrige operative defensive dele blev ikke overført til Ministeriet for Samfundssikkerhed og Beredskab (BEK nr. 1005/2024, § 1). Centret er en del af Forsvarets Efterretningstjeneste (lovens § 1, stk. 2), som ligger under Forsvarsministeriet.",
+  "til": "Lovens § 1, stk. 2 (LBK nr. 836/2019), beskriver centret som en del af Forsvarets Efterretningstjeneste, der ligger under Forsvarsministeriet. I 2024 blev centret overført til Ministeriet for Samfundssikkerhed og Beredskab bortset fra Netsikkerhedstjenesten og de øvrige dele, der varetager den operative defensive cyberindsats (BEK nr. 1005/2024, § 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "herunder Center for Cybersikkerhed bortset fra Netsikkerhedstjenesten og de øvrige dele af Center for Cybersikkerhed, som varetager den operative defensive cyberindsats"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/836",
+    "citat": "Center for Cybersikkerhed er en del af Forsvarets Efterretningstjeneste."
+   },
+   {
+    "url": "https://www.fe-ddis.dk/da/om-os/",
+    "citat": "Her kan du se en oversigt over de styrelser og myndigheder, der ligger under Forsvarsministeriet. Forsvarsministeriet Forsvaret Etablissement- og Terrænkommandoen Personelkommandoen Forsvarsakademiet Veterancentret HR-portalen Hjemmeværnet Forsvarets Efterretningstjeneste"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Lovens ordlyd fra 2019 stod som en beskrivelse af i dag; kun de operative dele blev i Forsvarsministeriet."
+ },
+ {
+  "note": "p119",
+  "element": "lov-nis2",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Center for Cybersikkerhed er i dag en del af Styrelsen for Samfundssikkerhed.",
+  "til": "Den del af Center for Cybersikkerhed, der i 2024 blev overført til Ministeriet for Samfundssikkerhed og Beredskab, er i dag en del af Styrelsen for Samfundssikkerhed.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Netsikkerhedstjenesten og de øvrige operative defensive dele blev ikke overført."
+ },
+ {
+  "note": "efter-review",
+  "element": "lov-almenboligloven|henviser_til|eu-dec-2012-21",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "Historisk henvisning: bemærkningerne til L 108, fremsat i 2023, anså almene boligorganisationer for omfattet af SGEI-afgørelsen af 20. december 2011 (2012/21/EU). Afgørelsen er siden ophævet ved afgørelse (EU) 2025/2630.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Forholdet gjaldt kun tidligere: afgørelsen er ophævet, og den gældende relation til afgørelse (EU) 2025/2630 findes. Kendsgerningen er flyttet til lovens note."
+ },
+ {
+  "note": "efter-review",
+  "element": "lov-almenboligloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "de foreslåede bestemmelser vurderes at være i overensstemmelse med afgørelsen.",
+  "til": "de foreslåede bestemmelser vurderes at være i overensstemmelse med afgørelsen. Bemærkningerne til L 108 (2023) byggede på den tidligere afgørelse 2012/21/EU, som er ophævet.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/235727",
+    "citat": "Almene boligorganisationer anses for at være omfattet af Kommissionens afgørelse af 20. december 2011 om anvendelse af bestemmelserne i artikel 106, stk. 2"
+   },
+   {
+    "url": "https://www.retsinformation.dk/api/pdf/235727",
+    "citat": "Fremsat den 12. april 2023 af social- og boligministeren"
+   },
+   {
+    "url": "https://eur-lex.europa.eu/eli/dec/2025/2630/oj/eng",
+    "citat": "Article 10 Repeal Decision 2012/21/EU is hereby repealed."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kendsgerningen fra den fjernede relation til afgørelse 2012/21/EU."
+ },
+ {
+  "note": "p044",
+  "element": "sty-sikkerhedsstyrelsen|udsteder|bek-atex-produkter",
+  "aendring": "fjern-kant",
+  "felt": "beskrivelse",
+  "fra": "BEK 811/2022 er udstedt under Erhvervsministeriet med Sikkerhedsstyrelsen som ansvarlig myndighed (Retsinformation; gældende ved udskrift 14/12/2025). Sikkerhedsstyrelsen indgår fra 1/1/2026 i Erhvervsstyrelsen, så udstederen er historisk pr. 28/10/2026.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Relationen beskrev den ophævede BEK nr. 811 af 03/06/2022; BEK nr. 484 af 28/05/2026 har Erhvervsstyrelsen som myndighed."
+ },
+ {
+  "note": "p044",
+  "element": "sty-erhvervsstyrelsen|udsteder|bek-atex-produkter",
+  "aendring": "ny-kant",
+  "felt": "beskrivelse",
+  "fra": "",
+  "til": "BEK nr. 484 af 28/05/2026 har Erhvervsstyrelsen som myndighed på Retsinformation (Erhvervsministeriet, j.nr. 00-02-000028).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+    "citat": "Erhvervsmin.,\nErhvervsstyrelsen, j.nr. 00-02-000028"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Erstatter relationen fra Sikkerhedsstyrelsen. Sandsynlig, fordi ingen blind kontrollant har læst den."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning (produktloven) med senere ændringer – ikke arbejdsmiljøloven",
+  "til": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning (LBK nr. 22 af 08/01/2026) – ikke arbejdsmiljøloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+    "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22. af 8. januar 2026, fastsættes efter bemyndigelse:"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2022/811/pdf",
+   "https://www.retsinformation.dk/api/pdf/231544"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2022/811/pdf",
+   "https://www.retsinformation.dk/api/pdf/231544"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "url.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/484",
+   "https://www.retsinformation.dk/eli/lta/2022/811/pdf",
+   "https://www.retsinformation.dk/api/pdf/231544"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/484"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "PDF-manifestationen via ELI og printudgaven (api/pdf) er set på retsinformation.dk. HTML-visningen og bekendtgørelsens ELI-adresse er ikke set.",
+  "til": "Bekendtgørelsen ligger på retsinformation.dk med ELI-adresse. PDF-udgaven er set for forgængeren, BEK nr. 811 af 03/06/2022.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "adgang.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2022/811/pdf",
+   "https://www.retsinformation.dk/api/pdf/231544"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/484",
+   "https://www.retsinformation.dk/eli/lta/2022/811/pdf",
+   "https://www.retsinformation.dk/api/pdf/231544"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": "Udstedt af Erhvervsministeriet med Sikkerhedsstyrelsen som myndighed (nu Erhvervsstyrelsen). Hjemmel: lov nr. 799 af 09/06/2020 om produkter og markedsovervågning. Gennemfører direktiv 2014/34/EU, som ændret ved direktiv (EU) 2024/2749. Kun /pdf-formen af ELI'en er set.",
+  "til": "Udstedt af Erhvervsministeriet med Erhvervsstyrelsen som myndighed. Hjemmel: lov om produkter og markedsovervågning, LBK nr. 22 af 08/01/2026. Gennemfører direktiv 2014/34/EU, som ændret ved direktiv (EU) 2024/2749.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+    "citat": "Erhvervsmin.,\nErhvervsstyrelsen, j.nr. 00-02-000028"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/484",
+    "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22. af 8. januar 2026, fastsættes efter bemyndigelse:"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p044",
+  "element": "bek-atex-produkter",
+  "aendring": "konsistens",
+  "felt": "krydsref_moenstre",
+  "fra": [
+   "ATEX-bekendtgørelsen",
+   "bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære",
+   "bekendtgørelse nr. 811 af 3. juni 2022",
+   "BEK nr 811 af 03/06/2022",
+   "direktiv 2014/34/EU",
+   "ATEX-produktdirektivet"
+  ],
+  "til": [
+   "bekendtgørelse nr. 484 af 28. maj 2026",
+   "BEK nr 484 af 28/05/2026",
+   "ATEX-bekendtgørelsen",
+   "bekendtgørelse om produkter til anvendelse i en potentielt eksplosiv atmosfære",
+   "bekendtgørelse nr. 811 af 3. juni 2022",
+   "BEK nr 811 af 03/06/2022",
+   "direktiv 2014/34/EU",
+   "ATEX-produktdirektivet"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget handler nu om BEK nr. 484 af 28/05/2026; teksten beskrev den ophævede BEK nr. 811 af 03/06/2022."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.eli",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1131",
+  "til": "https://www.retsinformation.dk/eli/lta/2025/1479",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende",
+  "fra": "BEK nr. 1131 af 01/12/2026",
+  "til": "BEK nr. 1479 af 02/12/2025",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende_tidligere",
+  "fra": "BEK nr 1479 af 02/12/2025",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.katalog_note",
+  "fra": "Tidligere registreret version BEK nr. 1479 af 02/12/2025 er historisk (2026-12-03); afløseren er læst hos Retsinformation (2026-12-20) og træder i kraft 1/1/2027; til da gælder BEK nr. 1479.",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-affaldsvarmeprisloft",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": "Officiel titel: Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg; ikrafttræden 1/1/2027; ophæver BEK nr. 1479 af 02/12/2025",
+  "til": "Officiel titel: Bekendtgørelse om et prisloft og maksimalpris for opvarmet vand eller damp fra affaldsforbrændingsanlæg. BEK nr. 1131 af 01/12/2026 træder i kraft 1/1/2027 og ophæver da denne bekendtgørelse.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "url.vaerdi",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1164",
+  "til": "https://www.retsinformation.dk/eli/lta/2025/1455",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "url.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1164",
+   "https://www.retsinformation.dk/eli/lta/2025/1455"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2025/1455"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "url.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.eli",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1164",
+  "til": "https://www.retsinformation.dk/eli/lta/2025/1455",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende",
+  "fra": "BEK nr. 1164 af 01/12/2026",
+  "til": "BEK nr. 1455 af 01/12/2025",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende_tidligere",
+  "fra": "BEK nr. 1455 af 01/12/2025",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.katalog_note",
+  "fra": "Tidligere registreret version BEK nr. 1455 af 01/12/2025 er historisk (2026-12-04); gældende version er læst hos Retsinformation (2026-12-20).",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": "Ældre udgave fra Trafik-, Bygge- og Boligstyrelsen (2018) med hjemmel i byggelovens § 25 F, stk. 4, og § 28; omfatter både forsikringsselskabers gebyrer for byggeskadeforsikring og kommunernes maksimale faste gebyr.",
+  "til": "Ældre udgave fra Trafik-, Bygge- og Boligstyrelsen (2018) med hjemmel i byggelovens § 25 F, stk. 4, og § 28; omfatter både forsikringsselskabers gebyrer for byggeskadeforsikring og kommunernes maksimale faste gebyr. BEK nr. 1164 af 01/12/2026 træder i kraft 1/1/2027 og ophæver da denne bekendtgørelse.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "url.vaerdi",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1040",
+  "til": "https://www.retsinformation.dk/eli/lta/2015/1452",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "url.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1040",
+   "https://www.retsinformation.dk/eli/lta/2015/1452"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2015/1452"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "url.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.eli",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1040",
+  "til": "https://www.retsinformation.dk/eli/lta/2015/1452",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende",
+  "fra": "BEK nr. 1040 af 24/11/2026",
+  "til": "BEK nr. 1452 af 07/12/2015",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende_tidligere",
+  "fra": "BEK nr. 1452 af 07/12/2015",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.katalog_note",
+  "fra": "Tidligere registreret version BEK nr. 1452 af 07/12/2015 er historisk (2026-11-24); afløseren er læst hos Retsinformation (2026-12-20) og træder i kraft 1/1/2027; til da gælder BEK nr. 1452.",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-jordflytning",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": null,
+  "til": "BEK nr. 1040 af 24/11/2026 træder i kraft 1/1/2027 og ophæver da denne bekendtgørelse.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "url.vaerdi",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1182",
+  "til": "https://www.retsinformation.dk/eli/lta/2026/169",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "url.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "https://www.retsinformation.dk/eli/lta/2026/169"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/169"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "url.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.eli",
+  "fra": "https://www.retsinformation.dk/eli/lta/2026/1182",
+  "til": "https://www.retsinformation.dk/eli/lta/2026/169",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende",
+  "fra": "BEK nr. 1182 af 02/12/2026",
+  "til": "BEK nr. 169 af 27/01/2026",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende_tidligere",
+  "fra": "BEK nr. 169 af 27/01/2026",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.katalog_note",
+  "fra": "Tidligere registreret version BEK nr. 169 af 27/01/2026 er historisk (2026-12-07); afløseren er læst hos Retsinformation (2026-12-20) og træder i kraft 1/1/2027; til da gælder BEK nr. 169.",
+  "til": null,
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Feltet beskrev den gældende bekendtgørelse som den tidligere."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": null,
+  "til": "BEK nr. 1182 af 02/12/2026 træder i kraft 1/1/2027 og ophæver da denne bekendtgørelse.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene pegede på den bekendtgørelse, der først træder i kraft 1/1/2027; den gældende står nu. Sandsynlig, fordi Retsinformation allerede mærker den gældende som historisk."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.senere_aendringer",
+  "fra": [],
+  "til": [
+   {
+    "betegnelse": "BEK nr 906 af 20/10/2026",
+    "eli": "https://www.retsinformation.dk/eli/lta/2026/906"
+   }
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/906",
+    "citat": "Efter kapitel 4 indsættes:"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Ændringen manglede."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "https://www.retsinformation.dk/eli/lta/2026/169"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1182",
+   "https://www.retsinformation.dk/eli/lta/2026/169",
+   "https://www.retsinformation.dk/eli/lta/2026/906"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ændringsbekendtgørelsen."
+ },
+ {
+  "note": "p129",
+  "element": "bek-trafikstyrelsen-opgaver",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "BEK nr. 1182 af 02/12/2026, som adresse og identifikatorer peger på, træder i kraft 1. januar 2027 og ophæver den.",
+  "til": "Den er ændret ved BEK nr. 906 af 20/10/2026, der indsatte kapitel 4 a om mink. BEK nr. 1182 af 02/12/2026 træder i kraft 1. januar 2027 og ophæver den.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen og numrene viser nu den gældende bekendtgørelse."
+ },
+ {
+  "note": "p129",
+  "element": "Ajourføring af Trafikstyrelsens opgavebekendtgørelse pr. 1. januar 2027",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": ", men adressen i bekendtgørelsens opslag i registeret peger allerede på BEK 1182/2026.",
+  "til": ".",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen viser nu den gældende bekendtgørelse."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Kun kommunale sekundærkilder; søgningen stoppede, før den gældende bekendtgørelse kunne findes.",
+  "til": "BEK nr. 1455 af 01/12/2025 gælder til og med 31/12/2026.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Den gældende bekendtgørelse er fundet."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " Kontrolleret 28/10/2026: To søgninger fandt ikke den gældende bekendtgørelse.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Den gældende bekendtgørelse er fundet."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "BEK 1164/2026 træder i kraft samme dag og har",
+  "til": "BEK 1164/2026 træder i kraft samme dag, ophæver BEK 1455/2025 og har",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Afløseren er nævnt."
+ },
+ {
+  "note": "p129",
+  "element": "bek-byggesagsgebyr",
+  "aendring": "konsistens",
+  "felt": "ingest.begrundelse",
+  "fra": "Nummeret skal først findes på Retsinformation.",
+  "til": "Bekendtgørelsen ligger på Retsinformation.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Nummeret er fundet."
+ },
+ {
+  "note": "p083",
+  "element": "bek-maskiner",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Lov nr. 799 af 09/06/2020 om produkter og markedsovervågning, som ændret ved lov nr. 782 af 04/05/2021 – ikke arbejdsmiljøloven",
+  "til": "§ 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026 (indledningen som affattet ved BEK nr. 494/2026) – ikke arbejdsmiljøloven",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+    "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+    "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+   }
+  ],
+  "batch": "haand",
+  "grund": "BEK nr. 494/2026 gav bekendtgørelsen en ny indledning fra 30. maj 2026."
+ },
+ {
+  "note": "p083",
+  "element": "bek-maskiner",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/api/pdf/223619"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/494"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "BEK nr. 494/2026 gav bekendtgørelsen en ny indledning fra 30. maj 2026."
+ },
+ {
+  "note": "p083",
+  "element": "bek-maskiner",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Retsinformation viser, at bekendtgørelsen er udstedt efter produktloven (lov 799/2020), ikke arbejdsmiljøloven.",
+  "til": "Bekendtgørelsen er udstedt i 2021 efter produktloven (lov 799/2020), ikke arbejdsmiljøloven; med BEK nr. 494/2026 er hjemlen produktloven som bekendtgjort ved LBK nr. 22 af 8. januar 2026.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+    "citat": "I medfør af § 8, § 26, stk. 2, § 31, stk. 1 og 2, og § 37, stk. 3, i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, fastsættes efter bemyndigelse:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/494",
+    "citat": "Bekendtgørelsen træder i kraft den 30. maj 2026."
+   }
+  ],
+  "batch": "haand",
+  "grund": "BEK nr. 494/2026 gav bekendtgørelsen en ny indledning fra 30. maj 2026."
+ },
+ {
+  "note": "efter-review",
+  "element": "naevn-miljoe-og-foedevareklagenaevnet|klageinstans|fond-danak",
+  "aendring": "konsistens",
+  "felt": "domaener",
+  "fra": [
+   "brand"
+  ],
+  "til": [
+   "foedevarer",
+   "klage-tilsyn-praksis"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Emneordet var et arbejdsområde, ikke relationens emne."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven",
+  "aendring": "konsistens",
+  "felt": "domaener",
+  "fra": [
+   "bolig"
+  ],
+  "til": [
+   "kommunalt",
+   "klage-tilsyn-praksis"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Emneordet var et arbejdsområde, ikke relationens emne."
+ },
+ {
+  "note": "p424",
+  "element": "dom-landsretterne|klageinstans|dom-boligretten",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Anke af boligrettens domme til landsretten efter retsplejelovens § 368 (krav på højst 20.000 kr. kræver Procesbevillingsnævnets tilladelse) og kære af kendelser. Landsretten kan afvise anke efter § 368 a.",
+  "til": "Anke af boligrettens domme til landsretten efter retsplejelovens § 368, stk. 1 (angår sagen krav, der efter påstanden har en værdi af højst 50.000 kr., kræver anken Procesbevillingsnævnets tilladelse), og kære af kendelser og beslutninger efter § 389. Landsretten kan afvise anke efter § 368 a.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 368. Domme afsagt af en byret kan af parterne ankes til den landsret, i hvis kreds byretten ligger. Angår sagen krav, der efter påstanden har en økonomisk værdi af højst 50.000 kr., kan dommen kun ankes med Procesbevillingsnævnets tilladelse, jf. stk. 2."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "Reglerne i dette kapitel anvendes på byretssager, herunder boligretssager, om følgende krav"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 389. Kendelser og beslutninger, der er afsagt af en byret, kan, medmindre andet er bestemt i loven, kæres til den landsret, i hvis kreds byretten ligger."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1330",
+    "citat": "§ 368 a. Landsretten kan afvise at behandle en sag i 2. instans, hvis der ikke er udsigt til, at sagen vil få et andet udfald end i byretten"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Beløbsgrænsen er 50.000 kr. efter LBK nr. 1330/2026, ikke 20.000 kr."
+ },
+ {
+  "note": "p424",
+  "element": "dom-landsretterne|klageinstans|dom-boligretten",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://domstol.dk:443/media/rgxdiymq/38036-ol.pdf",
+   "https://www.lovguiden.dk/dokument/landsretten/8624-landsrettens-beslutning-om-afvisning-af-ankesag-i-lejeretssag",
+   "https://www.lovguiden.dk/dokument/landsretten/8381-sag-afvist-grundet-manglende-behandling-i-huslejenævn",
+   "https://www.lovguiden.dk/dokument/landsretten/9807-københavns-byrets-kendelse-om-lægdommers-habilitet-stadfæstes",
+   "https://www.lovguiden.dk/dokument/landsretten/9827-kære-vedrørende-afvisning-af-sammenlægning-af-sager-om-huslejestigning"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1330"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Beløbsgrænsen er 50.000 kr. efter LBK nr. 1330/2026, ikke 20.000 kr."
+ },
+ {
+  "note": "p238",
+  "element": "naevn-beboerklagenaevn",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Almenlejeloven (LBK 928/2019 med senere ændringer): der nedsættes et beboerklagenævn i hver kommune (§ 96 ifølge Lovguidens oversigt). Nævnet består af en formand med juridisk kandidateksamen, beskikket af ministeren efter indstilling fra kommunalbestyrelsen, og to medlemmer, som kommunalbestyrelsen udpeger efter indstilling fra boligorganisationerne og de større lejerforeninger. I visse sager indtræder et socialt sagkyndigt medlem (§ 97). Afgørelsesfristen står i § 105 og indbringelse for boligretten i § 106. Københavns Kommunes beskikkelse for perioden 1/6/2026–31/5/2030 bekræfter, at ordningen gælder i 2026.",
+  "til": "Almenlejeloven (LBK 928/2019) § 96: i kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter loven; flere kommuner kan i fællesskab etablere fælleskommunale nævn. § 97: en formand og to andre medlemmer. Formanden beskikkes efter indstilling fra kommunalbestyrelsen (lovteksten nævner Transport- og Boligministeriet) og skal have juridisk kandidateksamen; de to medlemmer udpeges af kommunalbestyrelsen efter indstilling fra de almene boligorganisationer og de større lejerforeninger. I sager efter kapitel 13 tiltrædes nævnet af en socialt sagkyndig uden stemmeret. Afgørelsesfristen står i § 105 og indbringelse for boligretten i § 106.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "Stk. 3. De i stk. 1 nævnte to medlemmer udpeges af kommunalbestyrelsen efter indstilling af henholdsvis de almene boligorganisationer, der har afdelinger i kommunen, og de større lejerforeninger i kommunen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "Stk. 5. I sager om tvister efter kapitel 13 tiltrædes nævnet af en person, der er sagkyndig med hensyn til sociale forhold. Den socialt sagkyndige udpeges af kommunalbestyrelsen. Den socialt sagkyndige har ikke stemmeret"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 105. Beboerklagenævnet skal træffe afgørelse senest 4 uger fra det tidspunkt, hvor nævnet har modtaget svar efter § 102, stk. 2, eller efter § 103, stk. 4"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 106. Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten. Indbringelse må ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne. Ved beregningen af fristen ses der bort fra juli måned."
+   }
+  ],
+  "batch": "haand",
+  "grund": "§ 96 kræver kun nævn i kommuner med almene boliger; teksten er læst på Retsinformation."
+ },
+ {
+  "note": "p238",
+  "element": "naevn-beboerklagenaevn",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/almenlejeloven/97",
+   "https://www.lovguiden.dk/loven/almenlejeloven",
+   "https://www.lovguiden.dk/loven/almenlejeloven/106",
+   "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-21052026/referat/punkt-42"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2019/928"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "§ 96 kræver kun nævn i kommuner med almene boliger; teksten er læst på Retsinformation."
+ },
+ {
+  "note": "p238",
+  "element": "naevn-beboerklagenaevn",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Hjemlen (§§ 96-97, 105-106) bygger på Lovguidens gengivelse af LBK 928/2019 og en dagsorden fra Københavns Kommune fra maj 2026.",
+  "til": "Hjemlen (§§ 96-97 og 105-106) er læst i LBK 928/2019 på Retsinformation.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "§ 96 kræver kun nævn i kommuner med almene boliger; teksten er læst på Retsinformation."
+ },
+ {
+  "note": "p238",
+  "element": "lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Almenlejeloven regulerer beboerklagenævnene: nedsættelse (§ 96), sammensætning (§ 97; formanden beskikkes af ministeren efter indstilling fra kommunalbestyrelsen), afgørelsesfrist (§ 105) og indbringelse for boligretten (§ 106)",
+  "til": "Almenlejeloven regulerer beboerklagenævnene: nedsættelse i kommuner med almene boliger (§ 96), sammensætning (§ 97), afgørelsesfrist (§ 105) og indbringelse for boligretten (§ 106).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 96. I kommuner med almene boliger nedsættes et eller flere beboerklagenævn til afgørelse af tvister efter denne lov. Flere kommuner kan i fællesskab etablere fælleskommunale beboerklagenævn."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 97. Et beboerklagenævn skal bestå af en formand og to andre medlemmer. Stk. 2. Formanden beskikkes af Transport- og Boligministeriet efter indstilling fra kommunalbestyrelsen. Formanden skal have bestået juridisk kandidateksamen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 105. Beboerklagenævnet skal træffe afgørelse senest 4 uger fra det tidspunkt, hvor nævnet har modtaget svar efter § 102, stk. 2, eller efter § 103, stk. 4"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2019/928",
+    "citat": "§ 106. Beboerklagenævnets afgørelse kan af hver af parterne indbringes for boligretten. Indbringelse må ske senest 4 uger efter, at underretning om nævnets afgørelse er meddelt parterne. Ved beregningen af fristen ses der bort fra juli måned."
+   }
+  ],
+  "batch": "haand",
+  "grund": "§ 96 kræver kun nævn i kommuner med almene boliger; teksten er læst på Retsinformation."
+ },
+ {
+  "note": "p238",
+  "element": "lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/almenlejeloven/97",
+   "https://www.lovguiden.dk/loven/almenlejeloven/106",
+   "https://danskelove.dk/almenlejeloven/106",
+   "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-21052026/referat/punkt-42"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2019/928"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "§ 96 kræver kun nævn i kommuner med almene boliger; teksten er læst på Retsinformation."
+ },
+ {
+  "note": "p311",
+  "element": "naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Folkeskoleloven § 51, stk. 9, og § 51 b: kommunalbestyrelsens afgørelser om henvisning til specialundervisning i behandlings- og specialundervisningstilbud kan inden 4 uger indbringes for nævnet; klagen indgives til den myndighed, der traf afgørelsen.",
+  "til": "Folkeskoleloven § 51, stk. 9, og § 51 b: kommunalbestyrelsens afgørelser om henvisning til specialundervisning i behandlings- og specialundervisningstilbud kan inden 4 uger indbringes for nævnet; klagen indgives til den myndighed, der traf afgørelsen. STU-loven (LBK 983/2026) § 12, stk. 2: den unge kan indbringe afgørelser efter § 3, § 7, stk. 2, og § 8, stk. 1, 3 og 4, og om uddannelsens indhold. Lov om specialundervisning for voksne (LBK 118/2025) § 7 a: klage over kommunalbestyrelsens afgørelse inden 4 uger (loven kalder nævnet Klagenævnet for vidtgående specialundervisning, jf. folkeskolelovens § 51 a).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "citat": "Kommunalbestyrelsens afgørelser om henvisning eller afslag på henvisning til specialundervisning i behandlings- og specialundervisningstilbud og specialundervisningstilbud på et børne- og ungehjem"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "citat": "samt afgørelser om at tilbagekalde en henvisning kan inden 4 uger fra afgørelsens meddelelse af forældrene, jf. § 54, stk. 1, indbringes for Klagenævnet for Specialundervisning, jf. § 51 a."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "citat": "Klage til Klagenævnet for Specialundervisning, jf. § 51, stk. 3-5, 8 og 9, skal indgives til den myndighed, der har truffet afgørelsen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/983",
+    "citat": "Kommunalbestyrelsens afgørelser efter § 3, § 7, stk. 2, og § 8, stk. 1, 3 og 4, kan af den unge indbringes for Klagenævnet for Specialundervisning. Det samme gælder kommunalbestyrelsens afgørelser om indholdet af den særligt tilrettelagte ungdomsuddannelse."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/118",
+    "citat": "Klage over kommunalbestyrelsens afgørelse kan, inden 4 uger fra afgørelsen er meddelt til klageren, indbringes for Klagenævnet for vidtgående specialundervisning, jf. § 51 a i lov om folkeskolen."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/870",
+    "citat": "§ 51 a. Klagenævnet for Specialundervisning nedsættes af undervisningsministeren."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Nævnet er også klageinstans efter STU-loven og lov om specialundervisning for voksne."
+ },
+ {
+  "note": "p311",
+  "element": "naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/870"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/870",
+   "https://www.retsinformation.dk/eli/lta/2026/983",
+   "https://www.retsinformation.dk/eli/lta/2025/118"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Nævnet er også klageinstans efter STU-loven og lov om specialundervisning for voksne."
+ },
+ {
+  "note": "p388",
+  "element": "naevn-abortankenaevnet|klageinstans|naevn-abortnaevnet",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Sundhedslovens § 97, stk. 3: Abortnævnets afgørelser kan indbringes for Abortankenævnet; dets afgørelser er endelige administrativt (§ 98, stk. 3).",
+  "til": "Sundhedslovens § 97, stk. 3, og § 108, stk. 2 (sterilisation): Abortnævnets afgørelser kan indbringes for Abortankenævnet; dets afgørelser kan ikke indbringes for anden administrativ myndighed (§ 98, stk. 3).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "Stk. 3. Abortnævnets afgørelser kan indbringes for Abortankenævnet, jf. § 98."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "§ 108. Sager efter § 106, stk. 2, og §§ 107, 110 og 111 afgøres af Abortnævnet, der er oprettet i henhold til § 97. Stk. 2. Abortnævnets afgørelse kan indbringes for Abortankenævnet, der er oprettet i henhold til § 98."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/896",
+    "citat": "Stk. 3. Abortankenævnets afgørelser kan ikke indbringes for anden administrativ myndighed."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Sterilisationssager kan også indbringes for Abortankenævnet."
+ },
+ {
+  "note": "p309",
+  "element": "min-undervisning|ressortansvar|sty-stuk",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Styrelse under Undervisningsministeriet (styrelsens egen side bruger endnu det gamle ministerienavn).",
+  "til": "Styrelse under Undervisningsministeriet.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Styrelsens organisationsside bruger nu ministeriets nuværende navn."
+ },
+ {
+  "note": "p407",
+  "element": "min-oekonomi-og-indenrigs",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "Økonomisk Redegørelse (publikation)",
+    "bindende": "ukendt"
+   }
+  ],
+  "til": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   }
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 14 flyttede udgivelsen til Skatte- og Vækstministeriet."
+ },
+ {
+  "note": "p407",
+  "element": "min-oekonomi-og-indenrigs",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/948",
+   "https://www.oim.dk/ministeriet"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/948"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 14 flyttede udgivelsen til Skatte- og Vækstministeriet."
+ },
+ {
+  "note": "p407",
+  "element": "min-skat-og-vaekst",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende",
+    "note": "bl.a. BEK nr. 1010 af 24/10/2012 om ajourføring af Bygnings- og Boligregistret (BBR), ændret ved BEK nr. 1338/2013, 74/2016 og 1315/2016; gældende pr. Retsinformation-udskrift 20/12/2025; udstedt under Skatteministeriet (omdøbt til Skatte- og Vækstministeriet 3/6/2026)"
+   }
+  ],
+  "til": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende"
+   },
+   {
+    "type": "Økonomisk Redegørelse (publikation)",
+    "bindende": "ukendt",
+    "note": "Udgivelsen er flyttet fra Økonomiministeriet til ministeriet, jf. BEK nr. 514/2026 § 14."
+   }
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+    "citat": "Bekendtgørelse om undtagelse fra regulering for Den Europæiske Investeringsbanks virke i Grønland"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/809",
+    "citat": "Skatte- og Vækstmin., j.nr. 2026-4018"
+   },
+   {
+    "url": "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+    "citat": "Skatte- og Vækstministeriet Aktuelt Publikationer Rapporter Økonomisk Redegørelse December 2026 15-12-2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "2) fra Økonomiministeriet: ressortansvaret for sager vedrørende udarbejdelse af konjunkturovervågning og -vurdering og sager vedrørende udgivelse af Økonomisk Redegørelse"
+   }
+  ],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 14 flyttede udgivelsen til Skatte- og Vækstministeriet."
+ },
+ {
+  "note": "p407",
+  "element": "min-skat-og-vaekst",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/api/pdf/143662",
+   "https://www.retsinformation.dk/eli/lta/2016/1315/pdf",
+   "https://www.retsinformation.dk/eli/lta/2016/74/pdf",
+   "https://www.bolius.dk/aendring-i-bbr-ret-nemt-fejl-i-ret-bbr-oplysninger-57478"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/809",
+   "https://svmn.dk/aktuelt/publikationer/rapporter/okonomisk-redegoerelse-december-2026",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "BEK nr. 514/2026 § 14 flyttede udgivelsen til Skatte- og Vækstministeriet."
+ },
+ {
+  "note": "p120",
+  "element": "Ophørte forhold, der står i registeret som historiske",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "De 11 historiske forhold er gennemgået 23/12/2026 efter registerets regel: et forhold, der kun gjaldt tidligere, fjernes, når det, det går til, er ophævet eller nedlagt, eller findes i dag og har sit gældende forhold. Undtaget er, hvem der udstedte et dokument, der stadig bruges, og hvilket ministerium en nedlagt myndighed hørte under, mens den fandtes. Ni af de 11 er fjernet 25/12/2026. To står: naevn-natur-og-miljoeklagenaevnet som klageinstans for kommune-alle fra 2011 til 2017 (gældende: naevn-planklagenaevnet og naevn-miljoe-og-foedevareklagenaevnet) og sty-beredskabsstyrelsen som udsteder af bek-driftsmaessige-forskrifter, der er ophævet. De er rigtige som historie og er registerets eneste oplysning om nævnets klagevej over kommunerne og om, hvem der udstedte bekendtgørelsen. Åbent er, om de to skal fjernes efter reglen eller beholdes som historie. Efter fjernelsen har naevn-naturklagenaevnet ingen forhold til andre dele af registeret.",
+  "til": "To forhold, der ikke gælder i dag, står som historie: Natur- og Miljøklagenævnet var klageinstans over kommunerne fra 2011 til 2017 (i dag er det Planklagenævnet og Miljø- og Fødevareklagenævnet), og Beredskabsstyrelsen udstedte bekendtgørelsen om driftsmæssige forskrifter, der er ophævet. De er med, fordi ingen anden oplysning i registeret viser dem. Naturklagenævnet, der blev nedlagt i 2010, har ingen forhold til andre dele af registeret.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten var en vedligeholdelseslog, ikke oplysning til læseren."
+ },
+ {
+  "note": "p415",
+  "element": "lov-grundloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "§ 55 ombudsmand, § 63 domstolsprøvelse (faglig viden).",
+  "til": "Grundlovens § 55 handler om Folketingets Ombudsmand og § 63 om domstolenes prøvelse af øvrighedsmyndighedens grænser.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "§ 55 er belagt med citat; et forbehold om faglig viden er ikke oplysning til læseren."
+ },
+ {
+  "note": "p378",
+  "element": "Reform af huslejenævnene",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.sm.dk/Media/639011283116161947/Aftale%20om%20fremtidens%20huslejenvn.pdf",
+   "https://www.sm.dk/Media/638816944638451553/Gennemgang%20af%20rapport%20om%20huslejenvnenes%20organisering.pdf",
+   "https://www.retsinformation.dk/eli/lta/2022/342",
+   "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+   "https://www.retsinformation.dk/eli/ft/202612L00085",
+   "https://via.ritzau.dk/pressemeddelelse/15216468/regeringens-lovprogram-lover-godt-for-lejerne?publisherId=13562877"
+  ],
+  "til": [
+   "https://www.sm.dk/Media/638816944638451553/Gennemgang%20af%20rapport%20om%20huslejenvnenes%20organisering.pdf",
+   "https://www.retsinformation.dk/eli/lta/2022/342",
+   "https://stm.dk/media/bnzpe5j3/lovgivning-folketingsaaret-2026-2027.pdf",
+   "https://www.retsinformation.dk/eli/ft/202612L00085",
+   "https://via.ritzau.dk/pressemeddelelse/15216468/regeringens-lovprogram-lover-godt-for-lejerne?publisherId=13562877"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen findes ikke længere."
+ },
+ {
+  "note": "p158",
+  "element": "lov-trossamfundsloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Ingen klagebestemmelse fundet i denne søgning, og den er ikke gennemlæst fuldt ud.",
+  "til": "LBK nr. 338/2026 har ingen klagebestemmelse.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kontrollanten søgte hele teksten igennem uden at finde en klagebestemmelse."
+ },
+ {
+  "note": "p275",
+  "element": "bek-selektiv-nedrivning",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "At ministeriet er KEFM, er en slutning ud fra overførslen af affald inkl. bygge- og anlægsaffald 3/6/2026 (verificeret); snitfladen til Miljøstyrelsens Cirkulær Økonomi er uafklaret, så alternativet er min-miljoe.",
+  "til": "Ressortansvaret for affald er overført til Klima-, Energi- og Forsyningsministeriet (BEK nr. 514 af 2026 § 16), og Retsinformation fører bekendtgørelsen under dette ministerium. Miljøstyrelsens Center for cirkulær økonomi overflyttes til Energistyrelsen (ens.dk).",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ressorten og snitfladen til Miljøstyrelsen er afklaret; de to forslag er lagt sammen."
+ },
+ {
+  "note": "p091",
+  "element": "tf-energinet-forskrifter",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "En indeksside er ikke set.",
+  "til": "Forsyningstilsynet henviser til siden Regler for elmarkedet på Energinets hjemmeside for de gældende markedsforskrifter.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Indekssiden er kendt."
+ },
+ {
+  "note": "efter-review",
+  "element": "lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": ", da Retsinformations XML kun har metadata.",
+  "til": ".",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "En bemærkning om værktøjet, ikke oplysning til læseren."
+ },
+ {
+  "note": "efter-review",
+  "element": "lov-beredskabsloven|hjemmel_for|bek-eksplosionsfarlige-omraader",
+  "aendring": "konsistens",
+  "felt": "sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Retsinformation viser kun, at bekendtgørelsen vedrører loven; hjemmelsparagraffen er ikke set."
+ },
+ {
+  "note": "efter-review",
+  "element": "sty-udlaendingestyrelsen",
+  "aendring": "konsistens",
+  "felt": "licens.tekst",
+  "fra": "Fælles landerapport om Rwanda (december 2026), hentet på cde.dk, hvor CDE's landerapporter findes fra 16/12/2026: 'All rights reserved to the participating authorities. The report may be quoted with clear source reference.'",
+  "til": "For den fælles landerapport om Rwanda (december 2026) gælder: 'All rights reserved to the participating authorities. The report may be quoted with clear source reference.' Vilkår for styrelsens øvrige materiale er ikke fundet.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Vilkåret hører til én rapport; hvor den er hentet, er ikke oplysning til læseren."
+ },
+ {
+  "note": "efter-review",
+  "element": "sty-skibsregistrator",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "url er Søfartsstyrelsens side",
+  "til": "adressen er Søfartsstyrelsens side",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Et feltnavn stod i teksten."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-driftsmaessige-forskrifter",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " (bek-brand-telte-campingomraader)",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Et internt id stod i teksten."
+ },
+ {
+  "note": "efter-review",
+  "element": "eu-dir-2023-2413",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Den danske gennemførelse er delvist efterprøvet: BEK nr. 487 af 15/05/2025 gennemfører dele af direktivet, og BR18 er meddelt Kommissionen som gennemførelse; om BR18 gennemfører artikel 15 a om VE i bygninger, er ikke efterprøvet.",
+  "til": "BEK nr. 487 af 15/05/2025 gennemfører dele af direktivet, og BR18 er meddelt Kommissionen som gennemførelse; det er ikke afklaret, om BR18 gennemfører artikel 15 a om VE i bygninger.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten begyndte med, hvor langt en kontrol var nået."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-maskinforordning-supplerende",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Konflikten 486/494 er afklaret: 486 ændrer BEK 727/2024, mens 494 (Lovguiden) ændrer BEK 1094/2021. Paragrafnumrene i dokumenttyper er BEK 727/2024's, som gælder",
+  "til": "BEK 486/2026 ændrer BEK 727/2024, mens BEK 494/2026 ændrer BEK 1094/2021. De nævnte paragrafnumre er BEK 727/2024's, som gælder",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Et feltnavn og en arbejdsbemærkning stod i teksten."
+ },
+ {
+  "note": "efter-review",
+  "element": "Klageadgang efter Afskedigelsesnævnet, Tvistighedsnævnet og Ligebehandlingsnævnet til domstolene",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": ", men det læste uddrag siger kun \"nævnet\", så domstolsprøvelsen er sandsynlig.",
+  "til": "; paragraffen handler om Tvistighedsnævnets afgørelser (stk. 1).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/381",
+    "citat": "Senest 8 uger efter, at nævnet har truffet afgørelse, kan sagen af hver af parterne indbringes for domstolene."
+   }
+  ],
+  "batch": "haand",
+  "grund": "§ 65 er læst i sin helhed: stk. 1 nævner Tvistighedsnævnet, og stk. 4 følger efter."
+ },
+ {
+  "note": "efter-review",
+  "element": "min-statsministeriet",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Den seneste er BEK nr. 514 af 08/06/2026, som bygger på kgl. res. af 3. og 5. juni 2026 og står som gældende ved udskrift 18/10/2026. En senere kgl. res. af 2. september 2026 flyttede GUDP til Erhvervsministeriet (uden for registerets oprindelige områder).",
+  "til": "Regeringsdannelsens er BEK nr. 514 af 08/06/2026, som bygger på kgl. res. af 3. og 5. juni 2026. Senere er kommet BEK nr. 806/2026 (kgl. res. af 2. september 2026), der flyttede GUDP til Erhvervsministeriet, og BEK nr. 958/2026 (kgl. res. af 27. oktober 2026), der flyttede BBR-loven til Klima-, Energi- og Forsyningsministeriet.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "BEK nr. 514 er ikke den seneste."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-tilbudsportalen-delegation",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2026-520",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-viso",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2025-421",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-klageafskaering-sbst-tilskud",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2026-163",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-folkekirkens-kirkebygninger-og-kirkegaarde",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2025-1813",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2016-1084",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-friplejeboligleverandoerer-certificering",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2025-580",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "cirk-retsinformation-pligtaflevering",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "mt-1996-27",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-stoej-vindmoeller",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2024-995",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "bek-tvangsbehandling-herstedvester",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2002-852",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "efter-review",
+  "element": "lov-center-for-cybersikkerhed",
+  "aendring": "konsistens",
+  "felt": "katalog_id",
+  "fra": null,
+  "til": "lta-2019-836",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Dokumentet står i dokumentfortegnelsen, men opslaget havde ingen henvisning til det."
+ },
+ {
+  "note": "p106",
+  "element": "bek-ens-opgaver",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Ministeren beholder visse større tilladelser, regeludstedelsen og de strategiske beslutninger. Efter 2024-udgaven udøver styrelsen ministerens beføjelser, for så vidt de ikke er delegeret til Forsyningstilsynet.",
+  "til": "Efter § 5, stk. 1, udøver Energistyrelsen også ministerens beføjelser til at fastsætte regler efter lovene i § 4, for så vidt de ikke er delegeret til Forsyningstilsynet. Visse beføjelser, bl.a. visse tilladelser, forbliver hos ministeren (§§ 9-18).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "citat": "Hvor klima-, energi- og forsyningsministeren i henhold til lovene nævnt i § 4 er tillagt beføjelser til at fastsætte regler, udøver Energistyrelsen disse beføjelser på ministerens vegne, for så vidt disse beføjelser ikke er delegeret til Forsyningstilsynet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/244",
+    "citat": "§ 9. Følgende beføjelser, jf. §§ 4 og 5, delegeres ikke til Energistyrelsen:"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Noten sagde stadig, at ministeren beholder regeludstedelsen."
+ },
+ {
+  "note": "p266",
+  "element": "dom-den-saerlige-klageret",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "§ 1 a, nr. 4, viser, at klageretten behandler klager over advarsler efter § 48, men ikke hvem der meddeler dem; en klagevej fra domstolene er derfor ikke angivet ud fra den bestemmelse.",
+  "til": "Sager om advarsler efter § 48 behandles af rettens præsident, og er det en præsident for byretten, landsretten, Sø- og Handelsretten eller Tinglysningsretten, af præsidenten for den nærmeste overordnede ret (§ 48, stk. 2). En advarsel kan påklages til klageretten (§ 48 a, stk. 1).",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Hvem der giver advarslen, er fundet."
+ },
+ {
+  "note": "p181",
+  "element": "lov-kemikalieloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Kontrolleret okt. 2026: LBK 6/2023 er historisk, og det gældende LBK-nummer er ikke fundet. Hvilket af Retsinformation-dokument-id'erne 229293 og 233530 der er LBK 6/2023 hhv. 244/2022, er ikke fastslået.",
+  "til": "Gældende lovbekendtgørelse er LBK nr. 1200 af 25/09/2025, der bekendtgør loven, jf. LBK nr. 6 af 04/01/2023, med ændringerne fra lov nr. 1469 af 10/12/2024.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Det gældende nummer er fundet."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-domsdatabasen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Domme før 2022 citeres",
+  "til": "Ældre domme citeres",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-hoejesteret",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "(pseudonymiseret, fra 2022)",
+  "til": "(pseudonymiseret, afgørelser fra 2020 og frem)",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "dom-domstolene",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "udvalgte domme fra 2022",
+  "til": "udvalgte domme fra 2020 og frem",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "efter-review",
+  "element": "UfR/Karnov og miljøretlige domssamlinger bag betalingsmur",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "udvalgte, nyere domme (fra 2022)",
+  "til": "udvalgte domme fra 2020 og frem samt en række ældre",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Databasen dækker afgørelser fra 2020 og frem; 2022 er året, den åbnede."
+ },
+ {
+  "note": "p214",
+  "element": "vejl-mst-vejledninger",
+  "aendring": "konsistens",
+  "felt": "url.vaerdi",
+  "fra": "https://mst.dk/media/adwitffx/vejledning_om_regulering_af_visse_midlertidige_aktiviteter_2017.pdf",
+  "til": "https://mst.dk/publikationer",
+  "belaeg": [
+   {
+    "url": "https://mst.dk/publikationer",
+    "citat": "Publikationer Læs alle publikationer fra Miljøstyrelsen."
+   },
+   {
+    "url": "https://mst.dk/publikationer",
+    "citat": "Vejledning til bekendtgørelse om beregning af samfundsøkonomisk hensigtsmæssighed ved forsyning af områder med grundvandssænkende foranstaltninger"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Adressen er Miljøstyrelsens publikationsliste."
+ },
+ {
+  "note": "p214",
+  "element": "vejl-mst-vejledninger",
+  "aendring": "konsistens",
+  "felt": "url.kilder",
+  "fra": [
+   "https://mst.dk/media/adwitffx/vejledning_om_regulering_af_visse_midlertidige_aktiviteter_2017.pdf"
+  ],
+  "til": [
+   "https://mst.dk/publikationer"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen er Miljøstyrelsens publikationsliste."
+ },
+ {
+  "note": "p214",
+  "element": "vejl-mst-vejledninger",
+  "aendring": "konsistens",
+  "felt": "url.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Adressen er Miljøstyrelsens publikationsliste."
+ },
+ {
+  "note": "p052",
+  "element": "sty-energistyrelsen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "indtil juli 2015",
+  "til": "indtil 28. juni 2015",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Overførslen skete ved kgl. res. af 28. juni 2015."
+ },
+ {
+  "note": "p052",
+  "element": "min-klima-energi-og-forsyning",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "indtil juli 2015",
+  "til": "indtil 28. juni 2015",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Overførslen skete ved kgl. res. af 28. juni 2015."
+ },
+ {
+  "note": "p052",
+  "element": "min-boern-aeldre-og-bolig",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "til juli 2015",
+  "til": "til 28. juni 2015",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Overførslen skete ved kgl. res. af 28. juni 2015."
+ },
+ {
+  "note": "p052",
+  "element": "min-boern-aeldre-og-bolig",
+  "aendring": "konsistens",
+  "felt": "krydsref_moenstre.8",
+  "fra": "klima-, energi- og bygningsministeren (til juli 2015)",
+  "til": "klima-, energi- og bygningsministeren (til 28. juni 2015)",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Overførslen skete ved kgl. res. af 28. juni 2015."
+ },
+ {
+  "note": "p230",
+  "element": "lov-vandplanlaegningsloven",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": " Om der er en nyere LBK pr. 28/10/2026, er ikke set.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "LBK nr. 126/2017 er den gældende; ændringen fra 2026 står i opslaget."
+ },
+ {
+  "note": "p230",
+  "element": "lov-vandplanlaegningsloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "LBK 126/2017 er set; om den er afløst af en nyere konsolidering, er ikke afklaret (adressen er derfor sandsynlig).",
+  "til": "LBK nr. 126 af 26/01/2017 er den gældende lovbekendtgørelse; LOV nr. 759 af 08/09/2026 § 60 ændrer den.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "LBK nr. 126/2017 er den gældende; ændringen fra 2026 står i opslaget."
+ },
+ {
+  "note": "p206",
+  "element": "sty-landbrugsstyrelsen",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Administrativt oprettet styrelse. NaturErhvervstyrelsen blev omdøbt til Landbrugs- og Fiskeristyrelsen pr. 1/2/2017 og senere i 2017 (senest 8/12/2017) til Landbrugsstyrelsen. Ved kgl. res. af 29/8/2024 blev størstedelen overført til Ministeriet for Grøn Trepart og omdøbt til Styrelsen for Grøn Arealomlægning og Vandmiljø (navneskiftet gennemført i bl.a. BEK nr. 1086/2024, i kraft 17/10/2024). Restopgaverne overgik til Fiskeristyrelsen, der blev omdøbt til Landbrugs- og Fiskeristyrelsen; den blev pr. 1/1/2026 fusioneret med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri.",
+  "til": "NaturErhvervstyrelsen fik 1/2/2017 navnet Landbrugs- og Fiskeristyrelsen, som ved kgl. res. af 7/8/2017 ophørte som institution; Landbrugsstyrelsen blev rammen for landbrugsområdet. Ved kgl. res. af 29/8/2024 blev hovedparten sammenlagt med omkring halvdelen af Miljøstyrelsen i Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV), og dele blev overført til en ny Landbrugs- og Fiskeristyrelse. Den blev 1/1/2026 lagt sammen med Fødevarestyrelsen til Styrelsen for Fødevarer, Landbrug og Fiskeri, hvis opgaver 6/7/2026 blev fordelt på fem ministerområder. Planter og biosikkerhed ligger nu i SGAV.",
+  "belaeg": [
+   {
+    "url": "https://lex.dk/NaturErhvervstyrelsen",
+    "citat": "Fra 1. februar 2017 blev navnet ændret til Landbrugs- og Fiskeristyrelsen og enkelte opgaver omlagt til andre styrelser."
+   },
+   {
+    "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+    "citat": "Landbrugs- og Fiskeristyrelsen eksisterer som følge af Kgl. Resolution d. 7. august 2017, hvormed fiskeriområdet overgik til Udenrigsministeriets ressort, ikke længere som institution."
+   },
+   {
+    "url": "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+    "citat": "Landbrugsstyrelsen er rammen for landbrugsområdet, mens fiskeriområdet er overgået til Udenrigsministeriet"
+   },
+   {
+    "url": "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+    "citat": "Som følge af den kongelige resolution af 29. august 2024 blev dele af Landbrugsstyrelsen overført til den nye Landbrugsog Fiskeristyrelse, mens hovedparten af Landbrugsstyrelsen blev sammenlagt med omkring halvdelen af Miljøstyrelsen i den nye Styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+   },
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+    "citat": "Fødevarestyrelsen og Landbrugs- og Fiskeristyrelsen er fra 1. januar 2026 én samlet styrelse med navnet: Styrelsen for Fødevarer, Landbrug og Fiskeri."
+   },
+   {
+    "url": "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+    "citat": "Fra den 6. juli 2026 er ressortomlægningen af Styrelsen for Fødevarer, Landbrug og Fiskeri trådt i kraft. Det betyder, at styrelsens opgaver fremover er fordelt på fem ministerområder."
+   },
+   {
+    "url": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen",
+    "citat": "Planter og biosikkerhed er overdraget til Ministeriet for Natur og Dyrevelfærd til styrelsen for Grøn Arealomlægning og Vandmiljø (SGAV)"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Oplysningen om fusionen 1/1/2026 stod på kilder, der ikke viste den; »administrativt oprettet« har intet belæg."
+ },
+ {
+  "note": "p206",
+  "element": "sty-landbrugsstyrelsen",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2024/1086/pdf",
+   "https://lex.dk/NaturErhvervstyrelsen",
+   "https://lbst.dk/Media/638581845564180922/Referat_af_moedet_den_8._december_2017_-_godkendt.pdf",
+   "https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd",
+   "https://landbrugsavisen.dk/trepartsministerium-faar-to-styrelser-som-hjaelp-til-omfattende-forandring-223596"
+  ],
+  "til": [
+   "https://lex.dk/NaturErhvervstyrelsen",
+   "https://fvm.dk/Media/638484365839957568/Landbrugsstyrelsen_AArsrapport_2017.pdf",
+   "https://fvm.dk/Media/638781585164540069/2024%20%C3%85rsrapport%20Landbrugsstyrelsen.pdf",
+   "https://foedevarestyrelsen.dk/nyheder/webnyheder/2025/dec/sammenlaegning",
+   "https://foedevarestyrelsen.dk/nyheder/webnyheder/2026/jul/fvst",
+   "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Oplysningen om fusionen 1/1/2026 stod på kilder, der ikke viste den; »administrativt oprettet« har intet belæg."
+ },
+ {
+  "note": "p206",
+  "element": "sty-landbrugsstyrelsen",
+  "aendring": "konsistens",
+  "felt": "hjemmel.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Oplysningen om fusionen 1/1/2026 stod på kilder, der ikke viste den; »administrativt oprettet« har intet belæg."
+ },
+ {
+  "note": "p267",
+  "element": "vejl-naturbeskyttelse-vejledninger",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Dækker flere vejledninger under ét (§ 3, byggelinjer, fredning); udgiver efter 2024 ikke fundet.",
+  "til": "Dækker flere vejledninger under ét (§ 3, byggelinjer, fredning). Vejledning nr. 40 (2019) og nr. 62 (2022) er udgivet af Miljøstyrelsen; vejledningen om § 3 ligger på sgavmst.dk. Hvem der udgiver dem efter 2024, er ikke fundet.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Udgiveren af de enkelte vejledninger er fundet, men ikke efter 2024."
+ },
+ {
+  "note": "p340",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "udkast til lovforslag/bekendtgørelser",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "høringssvar",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "udkast til lovforslag/bekendtgørelser",
+    "bindende": "ukendt",
+    "note": "fx udkast til bekendtgørelse om energimærkning af bygninger (høringsfrist 15/1/2026)"
+   },
+   {
+    "type": "høringssvar",
+    "bindende": "ukendt"
+   }
+  ],
+  "belaeg": [
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+    "citat": "Energistyrelsen sender hermed vedlagte udkast til bekendtgørelse om energimærkning af bygninger i høring."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70855",
+    "citat": "Energistyrelsen skal venligst anmode om at modtage eventuelle høringssvar senest den 15. januar 2026."
+   },
+   {
+    "url": "https://hoeringsportalen.dk/Hearing/Details/70831",
+    "citat": "Energistyrelsen sender hermed vedlagte lovforslag om ændring af lov om fremme af energibesparelser i bygninger"
+   }
+  ],
+  "batch": "haand",
+  "grund": "De tidligere kilder var filadresser i portalens lager; høringssagerne selv er nu kilde."
+ },
+ {
+  "note": "p340",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://hoeringsportalen.dk/Hearing/Details/70831",
+   "https://prodstoragehoeringspo.blob.core.windows.net/099a24ed-d17f-48ce-9e44-b14122500bae/Bekendtg%C3%B8relse%20om%20energim%C3%A6rkning%20af%20bygninger.pdf"
+  ],
+  "til": [
+   "https://hoeringsportalen.dk/Hearing/Details/70855",
+   "https://hoeringsportalen.dk/Hearing/Details/70831"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "De tidligere kilder var filadresser i portalens lager; høringssagerne selv er nu kilde."
+ },
+ {
+  "note": "p340",
+  "element": "kilde-hoeringsportalen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "De tidligere kilder var filadresser i portalens lager; høringssagerne selv er nu kilde."
+ },
+ {
+  "note": "p463",
+  "element": "Retsakter i registeret, der er markeret historiske hos Retsinformation",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Oversigten viser, hvad der skal ændres i registeret 1/1/2027. Afklaret 23/12/2026: De to ændringslove er historiske, fordi de er indarbejdet (Retsinformation: 'Konsolideret ved'): LOV 340/2025 i LBK 1108/2025 og LOV 302/2026 i LBK 442/2026 (§ 1) og LBK 681/2026 (§ 2). For retsakter, der først ophæves senere, er ophævelsesdatoen angivet: 1/1/2027 (bek-raad-el-og-gasteknisk-sikkerhed (rådet, raad-el-og-gasteknisk-sikkerhed, nedlægges samme dag), bek-co2-forskningslagring, bek-graensevaerdier-kemiske-agenser, bek-vd-opgaver, bek-ens-opgaver (afløses af BEK 1439/2026), bek-gasanlaeg (BEK 1251/2026, § 131), bek-roerledninger-gas (BEK 1252/2026, § 123; adresse, identifikatorer og hjemmel skifter på begge), bek-a-kassers-vejledningspligt (BEK 1372/2026), lov-masteloven, lov-aktiv-beskaeftigelsesindsats, lov-organisering-beskaeftigelsesindsatsen), 20/1/2027 (bek-maskiner), 1/7/2027 (lov-tilbudsloven) og 1/7/2028 (lov-beskikkede-bygningssagkyndige). De skal flyttes til afløseren, når datoen er nået; det sker automatisk for bekendtgørelser med uændret titel, så snart Retsinformation mærker dem historiske, også før afløseren er i kraft. Eksempeldokumenterne under de samlede vejledninger (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende i registerets dokumentfortegnelse (status 12/11/2026). Navn og adresse svarer til hinanden for alle fire samlede vejledninger: vejl-at-vejledninger peger på Arbejdstilsynets oversigt over AT-vejledninger, vejl-boligstoette-satser og vejl-habitatvejledning er navngivet efter det dokument, de peger på, og vejl-planloven-vejledninger peger på Plan- og Landdistriktsstyrelsens oversigt over publikationer og vejledninger. Seks retsakter får desuden en ny bekendtgørelse, der er kundgjort og træder i kraft 1/1/2027: bek-asbest (BEK 1002/2026), bek-bygherrens-pligter (BEK 1003/2026), bek-energisyn (BEK 1092/2026), bek-skatteankestyrelsen-visse-klager (BEK 1094/2026), bek-affald-import-eksport (BEK 1006/2026) og bek-import-af-planter; registeret viser i dag den gældende.",
+  "til": "Oversigten viser, hvad der skal ændres i registeret 1/1/2027. Afklaret 23/12/2026: De to ændringslove er historiske, fordi de er indarbejdet (Retsinformation: 'Konsolideret ved'): LOV 340/2025 i LBK 1108/2025 og LOV 302/2026 i LBK 442/2026 (§ 1) og LBK 681/2026 (§ 2). For retsakter, der først ophæves senere, er ophævelsesdatoen angivet: 1/1/2027 (bek-raad-el-og-gasteknisk-sikkerhed (rådet, raad-el-og-gasteknisk-sikkerhed, nedlægges samme dag), bek-co2-forskningslagring, bek-graensevaerdier-kemiske-agenser, bek-vd-opgaver, bek-ens-opgaver (afløses af BEK 1439/2026), bek-gasanlaeg (BEK 1251/2026, § 131), bek-roerledninger-gas (BEK 1252/2026, § 123; adresse, identifikatorer og hjemmel skifter på begge), bek-a-kassers-vejledningspligt (BEK 1372/2026), lov-masteloven, lov-aktiv-beskaeftigelsesindsats, lov-organisering-beskaeftigelsesindsatsen), 20/1/2027 (bek-maskiner), 1/7/2027 (lov-tilbudsloven) og 1/7/2028 (lov-beskikkede-bygningssagkyndige). De skal flyttes til afløseren, når datoen er nået; det sker automatisk for bekendtgørelser med uændret titel, så snart Retsinformation mærker dem historiske, også før afløseren er i kraft. Eksempeldokumenterne under de samlede vejledninger (VEJ 9925/2020, VEJ 10076/2018 og VEJ 9336/2026) er alle gældende i registerets dokumentfortegnelse (status 12/11/2026). Navn og adresse svarer til hinanden for alle fire samlede vejledninger: vejl-at-vejledninger peger på Arbejdstilsynets oversigt over AT-vejledninger, vejl-boligstoette-satser og vejl-habitatvejledning er navngivet efter det dokument, de peger på, og vejl-planloven-vejledninger peger på Plan- og Landdistriktsstyrelsens oversigt over publikationer og vejledninger. Seks retsakter får desuden en ny bekendtgørelse, der er kundgjort og træder i kraft 1/1/2027: bek-asbest (BEK 1002/2026), bek-bygherrens-pligter (BEK 1003/2026), bek-energisyn (BEK 1092/2026), bek-skatteankestyrelsen-visse-klager (BEK 1094/2026), bek-affald-import-eksport (BEK 1006/2026) og bek-import-af-planter; registeret viser i dag den gældende. Fire bekendtgørelser afløses også 1/1/2027, og registeret viser til da de gældende: affaldsvarmeprisloftet (BEK 1131/2026), gebyret i byggesager (BEK 1164/2026), jordflytning (BEK 1040/2026) og Trafikstyrelsens opgaver (BEK 1182/2026). Arbejdsmarkedsrådets hjemmel skifter samme dag fra § 23 i lov om organisering og understøttelse af beskæftigelsesindsatsen m.v. til § 156 i lov nr. 1272 af 15/12/2026.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Fem skift 1/1/2027 manglede i oversigten."
+ },
+ {
+  "note": "p463",
+  "element": "Retsakter i registeret, der er markeret historiske hos Retsinformation",
+  "aendring": "konsistens",
+  "felt": "noder",
+  "fra": [
+   "bek-raad-el-og-gasteknisk-sikkerhed",
+   "bek-co2-forskningslagring",
+   "bek-driftsmaessige-forskrifter",
+   "lov-boligreguleringsloven",
+   "lov-christianialoven",
+   "lov-lejeloven-1979",
+   "bek-autoriserede-arbejdsmiljoeraadgivere",
+   "bek-varme-prisregulering-indberetning",
+   "vejl-at-vejledninger",
+   "vejl-boligstoette-satser",
+   "vejl-habitatvejledning",
+   "vejl-planloven-vejledninger",
+   "bek-graensevaerdier-kemiske-agenser",
+   "bek-vd-opgaver",
+   "lov-masteloven",
+   "lov-aktiv-beskaeftigelsesindsats",
+   "lov-organisering-beskaeftigelsesindsatsen",
+   "bek-maskiner",
+   "lov-tilbudsloven",
+   "lov-beskikkede-bygningssagkyndige",
+   "lov-340-2025-arbejdsmiljoe-boeder",
+   "lov-302-2026-arbejdsmiljoe-faengsel",
+   "bek-ens-opgaver",
+   "bek-gasanlaeg",
+   "bek-roerledninger-gas"
+  ],
+  "til": [
+   "bek-raad-el-og-gasteknisk-sikkerhed",
+   "bek-co2-forskningslagring",
+   "bek-driftsmaessige-forskrifter",
+   "lov-boligreguleringsloven",
+   "lov-christianialoven",
+   "lov-lejeloven-1979",
+   "bek-autoriserede-arbejdsmiljoeraadgivere",
+   "bek-varme-prisregulering-indberetning",
+   "vejl-at-vejledninger",
+   "vejl-boligstoette-satser",
+   "vejl-habitatvejledning",
+   "vejl-planloven-vejledninger",
+   "bek-graensevaerdier-kemiske-agenser",
+   "bek-vd-opgaver",
+   "lov-masteloven",
+   "lov-aktiv-beskaeftigelsesindsats",
+   "lov-organisering-beskaeftigelsesindsatsen",
+   "bek-maskiner",
+   "lov-tilbudsloven",
+   "lov-beskikkede-bygningssagkyndige",
+   "lov-340-2025-arbejdsmiljoe-boeder",
+   "lov-302-2026-arbejdsmiljoe-faengsel",
+   "bek-ens-opgaver",
+   "bek-gasanlaeg",
+   "bek-roerledninger-gas",
+   "bek-affaldsvarmeprisloft",
+   "bek-byggesagsgebyr",
+   "bek-jordflytning",
+   "bek-trafikstyrelsen-opgaver",
+   "raad-arbejdsmarkedsraadet"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "De opslag, som de tilføjede skift gælder."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Civilstyrelsen er sekretariat for",
+  "til": "Styrelsen behandler sager om fri proces og arvesager efter arvelovens §§ 52, 92 og 95. Civilstyrelsen er sekretariat for",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "c) Afgørelse af sager om afståelse af arv, der tilfalder staten, jf. arvelovens § 95."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opgaverne manglede i noten."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Oprettet 15/10/2004 som styrelse under Justitsministeriet ved fusion af dele af Civilretsdirektoratet, Sekretariatet for Retsinformation og Erstatningsnævnets sekretariat. Lovtidendeloven (LBK nr. 1098/2016) lægger driften af den elektroniske Lovtidende hos justitsministeren; Civilstyrelsen er udgiver.",
+  "til": "Oprettet som ny styrelse under Justitsministeriet (ressortomlægning 2004) med bl.a. fri proces, fonde og værgemål, Sekretariatet for Retsinformation og Erstatningsnævnets sekretariat. Justitsministeren forestår drift af Lovtidende i elektronisk form (lovtidendeloven § 1 a); styrelsen udgiver Lovtidende og Statstidende og driver Retsinformation. Den er fondsmyndighed for alle ikke-erhvervsdrivende fonde, behandler sager om fri proces, er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter og sekretariatsbetjener Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet. Arvesager efter arvelovens §§ 52, 92 og 95 blev overført til styrelsen fra 1/1/2019, fra 15/11/2026 også efter arveloven som sat i kraft for Grønland.",
+  "belaeg": [
+   {
+    "url": "https://themis.dk/synopsis/docs/Ressortomlaegning_i_Civilretsdirektoratet.html",
+    "citat": "Civilretsdirektoratets øvrige arbejdsområder er samtidig overført til Civilstyrelsen, som er en ny styrelse under Justitsministeriet. I Civilstyrelsen samles desuden Sekretariatet for Retsinformation og Erstatningsnævnets sekretariat."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1098",
+    "citat": "Justitsministeren forestår drift af Lovtidende i elektronisk form."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Vores kerneopgaver er navnlig juridisk sagsbehandling af f.eks. sager om fonde, fri proces, advokatbeskikkelser og udlændinges erhvervelse af fast ejendom."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Det er også en kerneopgave for os at yde sekretariatsbetjening til Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+    "citat": "Civilstyrelsen er fondsmyndighed for alle ikke-erhvervsdrivende fonde."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+    "citat": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "idet behandlingen af sagerne ved cirkulære nr. 10068 af 14. december 2018 blev overført til Civilstyrelsen fra den 1. januar 2019."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "således at Civilstyrelsen fra den 15. november 2026 varetager følgende opgaver på arveområdet efter henholdsvis den danske arvelov og arveloven, som sat i kraft for Grønland"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opgaverne er belagt med styrelsens egne sider. Kontrollantens forbehold om arvelovens §§ 92 og 95 er opfyldt af cirkulæreskrivelse nr. 10243/2026, litra b og c."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://themis.dk/synopsis/docs/Ressortomlaegning_i_Civilretsdirektoratet.html",
+   "https://www.retsinformation.dk/eli/lta/2016/1098/pdf"
+  ],
+  "til": [
+   "https://themis.dk/synopsis/docs/Ressortomlaegning_i_Civilretsdirektoratet.html",
+   "https://www.retsinformation.dk/eli/lta/2016/1098",
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.civilstyrelsen.dk/sagsomraader/fonde",
+   "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10243"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opgaverne er belagt med styrelsens egne sider. Kontrollantens forbehold om arvelovens §§ 92 og 95 er opfyldt af cirkulæreskrivelse nr. 10243/2026, litra b og c."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "kundgørelse i Lovtidende (tidligere også Ministerialtidende)",
+    "bindende": "bindende"
+   },
+   {
+    "type": "udgivelse af Statstidende",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "drift af Retsinformation og produktionssystemet Lex Dania",
+    "bindende": "ukendt",
+    "note": "driftsopgave"
+   },
+   {
+    "type": "vejledning om kundgørelse og afleveringsfrister",
+    "bindende": "vejledende"
+   }
+  ],
+  "til": [
+   {
+    "type": "kundgørelse i Lovtidende (tidligere også Ministerialtidende)",
+    "bindende": "bindende"
+   },
+   {
+    "type": "udgivelse af Statstidende",
+    "bindende": "ukendt"
+   },
+   {
+    "type": "drift af Retsinformation",
+    "bindende": "ukendt",
+    "note": "driftsopgave"
+   },
+   {
+    "type": "afgørelse i sager om fonde, fri proces, arv og værgemål/fremtidsfuldmagter",
+    "bindende": "ukendt"
+   }
+  ],
+  "belaeg": [
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "citat": "The electronic edition of the legal journal has been legally binding since 1 January 2008."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Styrelsen er endvidere ansvarlig for at udgive den elektroniske Lovtidende og Statstidende samt for driften af Retsinformation.dk."
+   },
+   {
+    "url": "https://op.europa.eu/en/web/forum/denmark-oj",
+    "citat": "Retsinformation informs the authorities of practical issues related to the publication of laws in the official journal, and serves as a helpdesk for the production system."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Vores kerneopgaver er navnlig juridisk sagsbehandling af f.eks. sager om fonde, fri proces, advokatbeskikkelser og udlændinges erhvervelse af fast ejendom."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+    "citat": "Civilstyrelsen er klageinstans for Familieretshusets afgørelser om værgemål og fremtidsfuldmagter."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2026/10243",
+    "citat": "c) Afgørelse af sager om afståelse af arv, der tilfalder staten, jf. arvelovens § 95."
+   },
+   {
+    "url": "https://www.civilstyrelsen.dk/om-os",
+    "citat": "Det er også en kerneopgave for os at yde sekretariatsbetjening til Erstatningsnævnet, Retslægerådet, Rådet for Offerfonden og Indsamlingsnævnet."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Vejledningen og systemet Lex Dania har intet belæg, og sekretariatsbetjening er ikke en dokumenttype."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://op.europa.eu/en/web/forum/denmark-oj"
+  ],
+  "til": [
+   "https://op.europa.eu/en/web/forum/denmark-oj",
+   "https://www.civilstyrelsen.dk/om-os",
+   "https://www.civilstyrelsen.dk/sagsomraader/vaergemaal-og-fremtidsfuldmagter",
+   "https://www.retsinformation.dk/eli/retsinfo/2026/10243"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Vejledningen og systemet Lex Dania har intet belæg, og sekretariatsbetjening er ikke en dokumenttype."
+ },
+ {
+  "note": "p192",
+  "element": "sty-civilstyrelsen",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Vejledningen og systemet Lex Dania har intet belæg, og sekretariatsbetjening er ikke en dokumenttype."
+ },
+ {
+  "note": "p174",
+  "element": "kilde-mfkn-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "opdatering.versionshistorik",
+  "fra": "ikke relevant",
+  "til": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen. Nævnenes Hus har desuden samlede oversigter over tidligere afgørelser: fredningsafgørelser og principielle afgørelser fra Naturklagenævnet, Natur- og Miljøklagenævnet og Overfredningsnævnet.",
+  "belaeg": [
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+    "citat": "Alle afgørelser fra Miljø- og Fødevareklagenævnet er samlet på afgørelsesportalen."
+   },
+   {
+    "url": "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/",
+    "citat": "Oversigt over fredningsafgørelser Oversigt over Naturklagenævnets principielle afgørelser Oversigt over Natur- og miljøklagenævets principielle afgørelser Overfredningsnævnets principielle afgørelser"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Nævnenes Hus har oversigter over tidligere afgørelser."
+ },
+ {
+  "note": "p174",
+  "element": "kilde-mfkn-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://mfkn.naevneneshus.dk/#content"
+  ],
+  "til": [
+   "https://mfkn.naevneneshus.dk/#content",
+   "https://naevneneshus.dk/naevnsoversigt/miljoe-og-foedevareklagenaevnet/tidligere-afgoerelser/"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden til oversigterne."
+ },
+ {
+  "note": "p307",
+  "element": "min-erhverv|ressortansvar|lov-tilbudsloven",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Tilbudsloven hører under Erhvervsministeriet. Konkurrence- og Forbrugerstyrelsen administrerer den og har forberedt ophævelsesforslaget, som erhvervsministeren fremsatte 18/2/2026 (L 113, henvist til Erhvervsudvalget).",
+  "til": "Tilbudsloven hører under Erhvervsministeriet, og Konkurrence- og Forbrugerstyrelsen administrerer den. § 3 i lov nr. 1290 af 15/12/2026 ophæver loven fra 1/7/2027 (§ 4, stk. 3).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1290",
+    "citat": "Lov om indhentning af tilbud i bygge- og anlægssektoren, jf. lovbekendtgørelse nr. 1410 af 7. december 2007, ophæves."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Ophævelsen er vedtaget; teksten omtalte kun forslaget."
+ },
+ {
+  "note": "p307",
+  "element": "min-erhverv|ressortansvar|lov-tilbudsloven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.lovguiden.dk/folketinget/sager/lovforslag/104642",
+   "https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf",
+   "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf"
+  ],
+  "til": [
+   "https://www.lovguiden.dk/folketinget/sager/lovforslag/104642",
+   "https://kfst.dk/media/mtplm5vh/konkurrence-og-forbrugerstyrelsens-aarsrapport-2025.pdf",
+   "https://klfu.naevneneshus.dk/media/documents/konkurrencestyrelsen-mod-taarnby-kommune.pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/1290"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ophævelsesloven."
+ },
+ {
+  "note": "p362",
+  "element": "sty-miljoestyrelsen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Kystdirektoratet er en enhed i styrelsen (sty-kystdirektoratet) og integreres i den.",
+  "til": "Kystdirektoratet er integreret i styrelsen og har ikke længere en enhed med eget navn i diagrammet, men navnet bruges stadig i afgørelser.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kystdirektoratet har ikke længere en enhed med eget navn i organisationsdiagrammet."
+ },
+ {
+  "note": "p362",
+  "element": "lov-naturbeskyttelsesloven|hjemmel_for|sty-miljoestyrelsen",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Kystdirektoratet, der er en enhed i Miljøstyrelsen med fælles CVR (25798376)",
+  "til": "Kystdirektoratet, der er en del af Miljøstyrelsen med fælles CVR-nummer (25798376)",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kystdirektoratet har ikke længere en enhed med eget navn i organisationsdiagrammet."
+ },
+ {
+  "note": "p362",
+  "element": "min-miljoe|delegation|sty-kystdirektoratet",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "BEK nr. 269 af 06/03/2020 kapitel 2 (§ 20): Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler på kystbeskyttelsesområdet m.v. Bekendtgørelsen er stadig gældende og står endnu i Retsinformation under Ministeriet for Natur og Dyrevelfærd, selv om direktoratet er flyttet til Miljøministeriet.",
+  "til": "BEK nr. 269 af 06/03/2020 §§ 19-20: Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler efter de love, der er nævnt i §§ 21, 23 og 25-26, på områderne i § 19 (bl.a. kystbeskyttelse, strandbeskyttelse og klitfredning). Direktoratet blev i 2024 overført til Miljøstyrelsen under Miljøministeriet. Bekendtgørelsen står endnu i Retsinformation under Ministeriet for Natur og Dyrevelfærd.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "Kystdirektoratet varetager miljøministerens beføjelser til at fastsætte regler efter de i bekendtgørelsens § 21, § 23 og §§ 25-26 nævnte love på de i § 19 nævnte områder."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2020/269",
+    "citat": "Kystdirektoratet rådgiver miljøministeren og varetager myndighedsopgaver inden for kystbeskyttelse, statens højhedsret over søterritoriet, strandbeskyttelse samt klitfredning."
+   },
+   {
+    "url": "https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd",
+    "citat": "Den blev i 2024 overflyttet fra Miljøministeriet til det nye Ministerium for Grøn Trepart. Kystdirektoratet , som var en del af Naturstyrelsen, blev i den forbindelse overført til Miljøstyrelsen under Miljøministeriet."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Delegationen er fra 2020; teksten siger nu, hvor direktoratet hører hjemme i dag."
+ },
+ {
+  "note": "p362",
+  "element": "min-miljoe|delegation|sty-kystdirektoratet",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://sonderborgkommune.dk/sites/default/files/%5BHoeringer_vedhaeftede_filer%5D/Bilag%201%20Himmark%20Strand%20VVM-afgr%C3%A6nsning%20ver.%207%20%2818-03-2026%29.pdf",
+   "https://www.lovguiden.dk/loven/bekendtgørelse-om-henlæggelse-af-opgaver-og-beføjelser-til-naturstyrelsen-herunder-kystdirektoratet",
+   "https://www.retsinformation.dk/eli/lta/2016/797/pdf",
+   "https://www.retsinformation.dk/eli/lta/2019/95/pdf",
+   "https://www.retsinformation.dk/eli/lta/2020/654/pdf",
+   "https://www.retsinformation.dk/eli/lta/2018/1062/pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2020/269",
+   "https://lex.dk/Ministeriet_for_Natur_og_Dyrevelf%C3%A6rd"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Delegationen er fra 2020; teksten siger nu, hvor direktoratet hører hjemme i dag."
+ },
+ {
+  "note": "p374",
+  "element": "cirk-retsinformation-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Grundlaget for, at nævnsafgørelser (praksis) ligger i Retsinformation. Retsinformation har cirkulæret (CIR nr. 85) med status Valid, og Civilstyrelsen henviser til det for de nærmere regler om indlæggelse og ajourføring af afgørelser. En hjemmelsbestemmelse er ikke fundet.",
+  "til": "Grundlaget for, at nævnsafgørelser (praksis) ligger i Retsinformation. Retsinformation har cirkulæret (CIR nr. 85) med status Valid, og Civilstyrelsen henviser til det for de nærmere regler om indlæggelse og ajourføring af afgørelser. En hjemmelsbestemmelse er ikke fundet. Cirkulærets tekst kan ikke læses på Retsinformation, som kun viser titel, dato og status.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Hvorfor hjemlen ikke er fundet."
+ },
+ {
+  "note": "p209",
+  "element": "naevn-procesbevillingsnaevnet",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Nævnets plads i domstolssystemet (byret, landsret, Højesteret), fx ved domstolsprøvelse af nævnsafgørelser, er ikke angivet.",
+  "til": "Nævnet giver bl.a. tredjeinstansbevilling til Højesteret. Dets øvrige opgaver i forhold til byretterne og landsretterne er ikke beskrevet her.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Noten sagde, at nævnets plads i domstolssystemet ikke er angivet, selv om forholdet til Højesteret er med."
+ },
+ {
+  "note": "efter-review",
+  "element": "uafklarede_konflikter",
+  "aendring": "konsistens",
+  "felt": "16",
+  "fra": "Metodebegrænsning: der kunne ikke søges mere, mens uoverensstemmelserne blev afklaret. Landsbyggefondens ressort, andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren/Digitaliseringsstyrelsen efter 3/6/2026 kunne derfor ikke efterprøves yderligere.",
+  "til": "Andelsboligloven og ejerlejlighedsloven samt placeringen af Datafordeleren og Digitaliseringsstyrelsen efter 3/6/2026 er ikke afklaret.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten henviste til en kontrol, ikke til selve spørgsmålet."
+ },
+ {
+  "note": "p276",
+  "element": "min-erhverv|ressortansvar|lov-mfkn-loven",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Der er ingen kilde efter 3/6/2026, og ingen flytning er nævnt.",
+  "til": "BEK nr. 567 af 24/06/2026, udstedt bl.a. efter lovens § 11, stk. 3, står også under Erhvervsministeriet.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Der er nu en kilde efter 3/6/2026."
+ },
+ {
+  "note": "p276",
+  "element": "min-erhverv|ressortansvar|lov-mfkn-loven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.eu.dk/samling/20211/lovforslag/L135/spm/16/svar/1872395/2556329.pdf",
+   "https://eu.dk/samling/20211/lovforslag/l135/spm/15/svar/1872396/2556331.pdf",
+   "https://www.ft.dk/samling/20211/lovforslag/L135/spm/20/svar/1887444/2581294.pdf",
+   "https://www.ft.dk/ripdf/samling/20231/lovforslag/l167/20231_l167_som_fremsat.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/1555/pdf"
+  ],
+  "til": [
+   "https://www.eu.dk/samling/20211/lovforslag/L135/spm/16/svar/1872395/2556329.pdf",
+   "https://eu.dk/samling/20211/lovforslag/l135/spm/15/svar/1872396/2556331.pdf",
+   "https://www.ft.dk/samling/20211/lovforslag/L135/spm/20/svar/1887444/2581294.pdf",
+   "https://www.ft.dk/ripdf/samling/20231/lovforslag/l167/20231_l167_som_fremsat.pdf",
+   "https://www.retsinformation.dk/eli/lta/2025/1555/pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/567"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden efter 3/6/2026."
+ },
+ {
+  "note": "p097",
+  "element": "Klage og tilsyn pr. forskrift er læst maskinelt af dokumentets egen tekst og kun for et udsnit af forskrifterne",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Teleklagenævnet over Klimadatastyrelsen er lukket uden klagevej: tilsynet med radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen, og Teleklagenævnet står som klageinstans for Digitaliseringsstyrelsen;",
+  "til": "Teleklagenævnet over Klimadatastyrelsen er ikke lagt ind: radioudstyrslovens § 45 nævner stadig Styrelsen for Dataforsyning og Infrastruktur, tilsynet med radioudstyr, der er taget i brug, føres i dag af Digitaliseringsstyrelsen, som Teleklagenævnet er klageinstans for, og hvem der træffer de øvrige afgørelser efter loven, er ikke afklaret;",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Klagevejen er ikke afklaret for de øvrige afgørelser efter loven."
+ },
+ {
+  "note": "p276",
+  "element": "lov-raastofloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Ressortet (min-miljoe) er udledt af MIM's folketingssvar om regionernes miljøopgaver og er ikke set i en kilde efter 3/6/2026 (sandsynlig).",
+  "til": "Retsinformation fører loven under Miljøministeriet (kontrolleret 20/12/2026).",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ressorten er set hos Retsinformation efter 3/6/2026."
+ },
+ {
+  "note": "p030",
+  "element": "lov-boligstoetteloven",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.lovtidende",
+  "fra": "LBK nr. 995 af 01/07/2025 (markeret 'Gældende' på en Retsinformation-udskrift)",
+  "til": "LBK nr. 995 af 01/07/2025",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+    "citat": "Herved bekendtgøres lov om individuel boligstøtte, jf. lovbekendtgørelse nr. 229 af 12. februar 2021"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opslaget er set på Retsinformation; forbeholdene er forældede."
+ },
+ {
+  "note": "p030",
+  "element": "lov-boligstoetteloven",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": "Ændret ved LOV nr. 1628 af 16/12/2025 § 4. En ny LBK, der indarbejder ændringen, er ikke set. Ifølge søgeuddrag henviser Beskæftigelsesministeriets satsvejledning for 2026 til LBK 995/2025. Tidligere LBK nr. 229 af 12/02/2021 (historisk). ELI-siden er ikke set; dokument-id er api/pdf/250195.",
+  "til": "Ændret ved LOV nr. 1628 af 16/12/2025 § 4. LBK nr. 995 af 01/07/2025 bekendtgør loven på ny efter LBK nr. 229 af 12/02/2021.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2025/995",
+    "citat": "Herved bekendtgøres lov om individuel boligstøtte, jf. lovbekendtgørelse nr. 229 af 12. februar 2021"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Opslaget er set på Retsinformation; forbeholdene er forældede."
+ },
+ {
+  "note": "p030",
+  "element": "lov-boligstoetteloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": " Ældre forbehold om manglende ELI eller ubekræftet version er dermed overhalet.",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Opslaget er set på Retsinformation; forbeholdene er forældede."
+ },
+ {
+  "note": "p417",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Teleinfrastrukturloven (LOV nr. 1274 af 15/12/2026) under Forsknings-, Uddannelses- og Digitaliseringsministeriet ophæver masteloven, når den træder i kraft 1/1/2027.",
+  "til": "Masteloven blev ved kgl. res. af 29. august 2024 overført til Digitaliseringsministeriet (BEK 1005/2024), hvis opgaver BEK 514/2026 §§ 4-5 har lagt i det nuværende Forsknings-, Uddannelses- og Digitaliseringsministerium. Teleinfrastrukturloven (LOV nr. 1274 af 15/12/2026) ophæver masteloven, når den træder i kraft 1/1/2027.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "lov om etablering og fælles udnyttelse af master til radiokommunikationsformål og udnyttelse af infrastruktur til opsætning af trådløse adgangspunkter med lille rækkevidde m.v. (masteloven)"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1005",
+    "citat": "Det hidtidige Ministerium for Digitalisering og Ligestilling omdannes til et Digitaliseringsministerium, således at der til dette ministerium overføres følgende sagsområder"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Digitaliseringsministeriet nedlægges, således at de til dette ministerium hørende forretninger overføres til Uddannelses- og Forskningsministeriet."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/514",
+    "citat": "Betegnelsen for Uddannelses- og Forskningsministeriet ændres til Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Teksten sagde ikke, hvorfor loven hører under ministeriet i dag."
+ },
+ {
+  "note": "p417",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1274"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten sagde ikke, hvorfor loven hører under ministeriet i dag."
+ },
+ {
+  "note": "p417",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://www.retsinformation.dk/eli/lta/2026/514"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2024/1005",
+   "https://www.retsinformation.dk/eli/lta/2026/514",
+   "https://www.retsinformation.dk/eli/lta/2026/1274"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden til ophævelsen."
+ },
+ {
+  "note": "p312",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Nævnet har sekretariat i en styrelse under ministeriet.",
+  "til": "Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet.",
+  "belaeg": [
+   {
+    "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+    "citat": "Nævnet har sekretariat hos Uddannelses- og Forskningsstyrelsen, en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+   },
+   {
+    "url": "https://ufsn.dk/om-os",
+    "citat": "Uddannelses- og Forskningsstyrelsen er en styrelse under Forsknings-, Uddannelses- og Digitaliseringsministeriet."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Styrelsen er nu nævnt ved navn."
+ },
+ {
+  "note": "p312",
+  "element": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/"
+  ],
+  "til": [
+   "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/kvalifikationsnaevnet/om-naevnet/",
+   "https://ufsn.dk/om-os"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Styrelsen er nu nævnt ved navn."
+ },
+ {
+  "note": "p328",
+  "element": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Loven hører under Udlændinge- og Integrationsministeriet.",
+  "til": "Loven hører under Udlændinge- og Integrationsministeriet: BEK nr. 1144 af 02/12/2026, udstedt efter § 12, stk. 8, har dette ministerium.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+    "citat": "I medfør af § 12, stk. 8, i integrationsloven, jf. lovbekendtgørelse nr. 453 af 16. april 2026, fastsættes:"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/1144",
+    "citat": "Udlændinge- og Integrationsmin., j.nr. 2026-15314"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Teksten siger nu, hvad ressorten bygger på."
+ },
+ {
+  "note": "p328",
+  "element": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/453"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1144"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten siger nu, hvad ressorten bygger på."
+ },
+ {
+  "note": "p328",
+  "element": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/1144"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/1144",
+   "https://www.retsinformation.dk/eli/lta/2026/453"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Den gældende lovbekendtgørelse."
+ },
+ {
+  "note": "p245",
+  "element": "plan-fingerplan-2019",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.andet",
+  "fra": "Revision blev sat i gang i marts 2025. Der er ikke fundet nogen vedtaget afløser og ingen ændringer fra 2023–2026.",
+  "til": "Plan- og Landdistriktsstyrelsen forventer at sende et forslag til en mindre ændring af fingerplanen i offentlig høring i starten af 2027.",
+  "belaeg": [
+   {
+    "url": "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen",
+    "citat": "vil blive sendt i offentlig høring i starten af 2027."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Der er en ny ændring på vej."
+ },
+ {
+  "note": "p245",
+  "element": "plan-fingerplan-2019",
+  "aendring": "konsistens",
+  "felt": "identifikatorer.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2019/312/pdf",
+   "https://www.retsinformation.dk/eli/lta/2022/1087/pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9281/pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2022/9790/pdf",
+   "https://www.ft.dk/samling/20211/almdel/BOU/bilag/148/2602977.pdf",
+   "https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-03062025/referat/punkt-9"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2019/312/pdf",
+   "https://www.retsinformation.dk/eli/lta/2022/1087/pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2019/9281/pdf",
+   "https://www.retsinformation.dk/eli/retsinfo/2022/9790/pdf",
+   "https://www.ft.dk/samling/20211/almdel/BOU/bilag/148/2602977.pdf",
+   "https://www.kk.dk/dagsordener-og-referater/%C3%98konomiudvalget/m%C3%B8de-03062025/referat/punkt-9",
+   "https://www.plst.dk/landsplanlaegning/fingerplanen/mindre-aendring-af-fingerplanen"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden til den kommende ændring."
+ },
+ {
+  "note": "p318",
+  "element": "lov-straffuldbyrdelsesloven",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2023/201"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/982"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "LBK nr. 201/2023 er historisk; LBK nr. 982/2026 gælder."
+ },
+ {
+  "note": "p318",
+  "element": "lov-straffuldbyrdelsesloven",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2026/982",
+   "https://www.retsinformation.dk/eli/lta/2023/201"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/982"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "LBK nr. 201/2023 er historisk; LBK nr. 982/2026 gælder."
+ },
+ {
+  "note": "p227",
+  "element": "lov-naturbeskyttelsesloven",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "kommunernes myndighedsrolle er faglig slutning.",
+  "til": "kommunalbestyrelsen påser overholdelsen af loven (§ 73, stk. 1), og dens afgørelser kan påklages til Miljø- og Fødevareklagenævnet (§ 78, stk. 1).",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kommunernes rolle står i loven."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Fortolkning af BR18, fx brandklasse (2025)",
+  "til": "Byggeklageenhedens afgørelser henviser til BR18, fx en afgørelse om en nabos klage, hvor BR18 § 394, stk. 2, er påberåbt.",
+  "belaeg": [
+   {
+    "url": "https://www.hedensted.dk/Agenda/GetFile?filePath=%2Fdagsorden%2FUdvalget_for_Teknik_%2F05-03-2025%2FDagsorden%28ID93%29%2FBilag%2FPunkt_46_Bilag_4_Afgoerelse+fra+Byggeklageenheden.pdf&fileName=Punkt+46+-+Bilag+4+-+Afg%C3%B8relse+fra+Byggeklageenheden",
+    "citat": "Desuden har klageren anført, at der ikke er sket tinglysning af de fælles friarealer på ejendommen i overensstemmelse med BR18, § 394, stk. 2. 2. Byggeklageenhedens bemærkninger og afgørelse"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Kun én afgørelse er belæg, og klageren har påberåbt sig bestemmelsen."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-bke-afgoerelser|henviser_til|bek-br18",
+  "aendring": "konsistens",
+  "felt": "sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kun én afgørelse er belæg, og klageren har påberåbt sig bestemmelsen."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-finanstilsynet-tilsynsreaktioner",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste.0.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden siger, at praksis binder Finanstilsynet, ikke at typerne er retligt bindende."
+ },
+ {
+  "note": "efter-review",
+  "element": "kilde-finanstilsynet-tilsynsreaktioner",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste.1.bindende",
+  "fra": "bindende",
+  "til": "ukendt",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Kilden siger, at praksis binder Finanstilsynet, ikke at typerne er retligt bindende."
+ },
+ {
+  "note": "p162",
+  "element": "kilde-ean-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "opdatering.versionshistorik",
+  "fra": "årsberetninger på nævnets side fra 2019 til 2025",
+  "til": "nævnets side lister årsberetninger for 2019 til 2025; beretningen for 2018 ligger også som PDF",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Beretningen for 2018 findes, men står ikke på siden."
+ },
+ {
+  "note": "p162",
+  "element": "kilde-ean-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+   "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/"
+  ],
+  "til": [
+   "https://naevneneshus.dk/media/dikp1okt/aarsberetning-2024.pdf",
+   "https://naevneneshus.dk/naevnsoversigt/erhvervsankenaevnet/aarsberetninger/",
+   "https://naevneneshus.dk/media/vdddeaw0/aarsberetning-ean-2018.pdf"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Beretningen for 2018."
+ },
+ {
+  "note": "p233",
+  "element": "plan-lokalplan",
+  "aendring": "konsistens",
+  "felt": "hjemmel.tekst",
+  "fra": "Planloven (LBK nr. 572 af 29/05/2024 som ændret), kap. 5 'Lokalplanlægning' (§ 13 ff.). Lokalplaner tilvejebringes efter reglerne i kap. 6. De må ikke stride mod kommuneplanen (§ 13, stk. 1, nr. 1) eller mod regler og beslutninger efter §§ 3 og 5 j (§ 13, stk. 1, nr. 2), så en lokalplan i strid med kommuneplanen kræver et kommuneplantillæg. Et offentliggjort forslag har foreløbige retsvirkninger (§ 17, stk. 1, højst 1 år), og der er offentlig høring i mindst 4 uger. Den endelige plan er bindende, og der kan dispenseres efter § 19 (§§ 17 og 19 er belagt af tidligere fundne kilder). Klagefristen er 4 uger fra offentlig bekendtgørelse (§ 60, indført ved lov fra 2023). Ældre byplanvedtægter, der stadig gælder, har ifølge Bolius i praksis samme betydning som lokalplaner; selve lovbestemmelsen er ikke set.",
+  "til": "Planloven (LBK nr. 572/2024 med senere ændringer), kap. 5 'Lokalplanlægning'. Lokalplaner tilvejebringes efter reglerne i kap. 6 og må ikke stride mod bl.a. kommuneplanen (§ 13). Et offentliggjort forslag har foreløbige retsvirkninger (§ 17), højst et år. Indsigelsesfristen for forslag er mindst 4 uger, for lokalplaner af mindre betydning mindst 2 uger (§ 24). Efter offentlig bekendtgørelse må der ikke etableres forhold i strid med planen uden dispensation (§ 18); dispensation gives efter bl.a. § 19. Klagefristen er 4 uger (§ 60). Ældre byplanvedtægter bortfalder, i det omfang de er uforenelige med en lokalplan, og kan ophæves ved lokalplan (§ 68, stk. 2).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "Kapitel 5 Lokalplanlægning § 13. Kommunalbestyrelsen kan tilvejebringe lokalplaner efter reglerne i kapitel 6. En lokalplan må ikke stride mod 1) kommuneplanen, 2) regler eller beslutninger efter §§ 3 og 5 j"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "§ 17. Når et forslag til lokalplan er offentliggjort efter § 24, må ejendomme, der er omfattet af forslaget, ikke bebygges eller i øvrigt udnyttes på en måde, der skaber risiko for en foregribelse"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "højst i et år efter forslagets offentliggørelse."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "§ 18. Når der er foretaget offentlig bekendtgørelse af en lokalplan efter § 30, må der ikke retligt eller faktisk etableres forhold i strid med planens bestemmelser"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "§ 19. Kommunalbestyrelsen kan dispensere fra bestemmelser i en lokalplan"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "For forslag til lokalplaner kan kommunalbestyrelsen fastsætte en frist på mindst 4 uger for fremsættelse af indsigelser m.v. mod planforslaget"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "For forslag til lokalplaner af mindre betydning kan kommunalbestyrelsen fastsætte en frist på mindst 2 uger"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "Klage over afgørelser, der er nævnt i § 58, stk. 1, og § 58 a, skal være indgivet skriftligt, inden 4 uger efter at afgørelsen er meddelt."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/572",
+    "citat": "Følgende planer m.v. i henhold til den hidtidige bygge- og byplanlovgivning bortfalder i den udstrækning, de er uforenelige med en lokalplan, og kan i øvrigt ophæves ved bestemmelser herom i en lokalplan: Byplanvedtægter"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Teksten er læst i planloven på Retsinformation. Datoen, som kontrollanten savnede belæg for, er taget ud."
+ },
+ {
+  "note": "p233",
+  "element": "plan-lokalplan",
+  "aendring": "konsistens",
+  "felt": "hjemmel.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/planloven/13",
+   "https://danskelove.dk/planloven/13",
+   "https://ft.dk/samling/20151/almdel/eru/spm/71/svar/1295346/1593317.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/1790/pdf",
+   "https://www.bolius.dk/alt-du-skal-vide-om-lokalplaner-18113"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2024/572"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten er læst i planloven på Retsinformation. Datoen, som kontrollanten savnede belæg for, er taget ud."
+ },
+ {
+  "note": "efter-review",
+  "element": "sty-sundhedsdatastyrelsen",
+  "aendring": "konsistens",
+  "felt": "opdatering.frekvens",
+  "fra": "hjemmesiden opdateres ikke længere; lukker 1. januar 2027",
+  "til": "den gamle hjemmeside, sundhedsdatastyrelsen.dk, opdateres ikke længere og lukker 1. januar 2027; nyt indhold ligger på digitalsundheddanmark.dk",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Det er den gamle hjemmeside, der lukker; styrelsens indhold ligger nu på digitalsundheddanmark.dk."
+ },
+ {
+  "note": "efter-review",
+  "element": "sty-sundhedsdatastyrelsen",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "Nyheder 2015-2025 som sider, med RSS-feed. Hjemmesiden opdateres ikke længere og lukker 1. januar 2027.",
+  "til": "Nyheder 2015-2025 som sider med RSS-feed på den gamle hjemmeside, sundhedsdatastyrelsen.dk, som ikke opdateres længere og lukker 1. januar 2027. Nyt indhold ligger på digitalsundheddanmark.dk.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Det er den gamle hjemmeside, der lukker; styrelsens indhold ligger nu på digitalsundheddanmark.dk."
+ },
+ {
+  "note": "efter-review",
+  "element": "sty-sundhedsdatastyrelsen",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Styrelsens websted opdateres ikke længere og lukker 1/1/2027.",
+  "til": "Den gamle hjemmeside, sundhedsdatastyrelsen.dk, opdateres ikke længere og lukker 1/1/2027; den nye er digitalsundheddanmark.dk.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Det er den gamle hjemmeside, der lukker; styrelsens indhold ligger nu på digitalsundheddanmark.dk."
+ },
+ {
+  "note": "p026",
+  "element": "tf-gasser",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "(punkt 1.3.19).",
+  "til": "(punkt 1.3.19). Den henvisning er fra 2010: Gasreglementet (BEK nr. 514 af 1981) og afsnit B-20, B-40 og B-41 blev ophævet 1/7/2022 ved BEK nr. 703/2022.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Teksten gengav en henvisning til det ophævede gasreglement som gældende."
+ },
+ {
+  "note": "p131",
+  "element": "lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "LOV 61/2018 + BEK 239/2018 fastsætter GAR's nationale elementer; om gasmateriel fortsat er omfattet efter LOV 1637/2025, er uafklaret.",
+  "til": "LOV 61/2018 og BEK 239/2018 fastsætter de nationale regler til forordningen om gasapparater. BEK 239/2018 er senest ændret ved BEK nr. 485 af 28/05/2026, og gassikkerhedsloven (LBK 257/2026 § 31, stk. 3) henviser til forordningen.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Spørgsmålet om gasmateriel er afklaret."
+ },
+ {
+  "note": "p131",
+  "element": "lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2018/61/pdf",
+   "https://www.retsinformation.dk/eli/lta/2018/239/pdf",
+   "https://www.sik.dk/en/business/legislation/gas/gas-regulation",
+   "https://www.retsinformation.dk/eli/lta/2025/1637/pdf"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2018/61/pdf",
+   "https://www.retsinformation.dk/eli/lta/2018/239/pdf",
+   "https://www.sik.dk/en/business/legislation/gas/gas-regulation",
+   "https://www.retsinformation.dk/eli/lta/2025/1637/pdf",
+   "https://www.retsinformation.dk/eli/lta/2026/485",
+   "https://www.retsinformation.dk/eli/lta/2026/257"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "De gældende regler."
+ },
+ {
+  "note": "p131",
+  "element": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "LOV 1637/2025 erstatter Sikkerhedsstyrelsen med Erhvervsstyrelsen i gassikkerhedsloven; kontrollerne af oplysningen var uenige, og gasmateriels placering efter ændringen er uafklaret – derfor sandsynlig.",
+  "til": "LOV 1637/2025 erstatter Sikkerhedsstyrelsen med Erhvervsstyrelsen i gassikkerhedsloven, og BEK nr. 485 af 28/05/2026 gør det samme i BEK 239/2018 om gasmateriel.",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Uenigheden mellem to kontroller er ikke oplysning til læseren, og BEK 485/2026 afklarer placeringen."
+ },
+ {
+  "note": "p131",
+  "element": "sty-erhvervsstyrelsen|tilsyn|eu-reg-2016-426",
+  "aendring": "konsistens",
+  "felt": "kilder",
+  "fra": [
+   "https://www.retsinformation.dk/eli/lta/2025/1637/pdf",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+   "https://www.sik.dk/en/business/legislation/gas/gas-regulation"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2025/1637/pdf",
+   "https://erhvervsstyrelsen.dk/sikkerhedsstyrelsen-en-del-af-erhvervsstyrelsen",
+   "https://www.sik.dk/en/business/legislation/gas/gas-regulation",
+   "https://www.retsinformation.dk/eli/lta/2026/485"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ændringen i BEK 239/2018."
+ },
+ {
+  "note": "p336",
+  "element": "min-natur-og-dyrevelfaerd",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.liste",
+  "fra": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende",
+    "note": "fx BEK nr. 580 af 24/06/2026 (konditionalitetsbekendtgørelsen) og BEK nr. 698 af 20/08/2026 om tilskud fra Dyrevelfærdspuljen 2026"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "vejledende",
+    "note": "fx SGAV's Vejledning til Dyrevelfærdspuljen 2026 (lbst.dk)"
+   },
+   {
+    "type": "lovbekendtgørelse",
+    "bindende": "bindende",
+    "note": "ressort for bl.a. naturbeskyttelsesloven (LBK 927/2024, udstedt før ressortoverførslen; senest ændret ved LOV 263/2026)"
+   }
+  ],
+  "til": [
+   {
+    "type": "bekendtgørelse",
+    "bindende": "bindende",
+    "note": "fx BEK nr. 580 af 24/06/2026 (konditionalitet 2026)"
+   },
+   {
+    "type": "vejledning",
+    "bindende": "vejledende"
+   },
+   {
+    "type": "lovbekendtgørelse",
+    "bindende": "bindende",
+    "note": "fx naturbeskyttelsesloven (LBK nr. 927 af 28/06/2024)"
+   }
+  ],
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/580",
+    "citat": "Bekendtgørelse om konditionalitet og social konditionalitet for 2026"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+    "citat": "Vejledninger er ikke retligt bindende og kan derfor udstedes uden hjemmel i lov"
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/927",
+    "citat": "Herved bekendtgøres lov om naturbeskyttelse, jf. lovbekendtgørelse nr. 1392 af 4. oktober 2022"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "min-natur-og-dyrevelfaerd",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/konditionalitetsbekendtgørelsen/1",
+   "https://www.lovguiden.dk/loven/naturbeskyttelsesloven/93",
+   "https://www.lovguiden.dk/loven/lov-nr-263-af-11-02-2026/4"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2026/580",
+   "https://www.retsinformation.dk/eli/retsinfo/2021/9594",
+   "https://www.retsinformation.dk/eli/lta/2024/927"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "min-natur-og-dyrevelfaerd",
+  "aendring": "konsistens",
+  "felt": "dokumenttyper.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+  "aendring": "konsistens",
+  "felt": "opdatering.frekvens",
+  "fra": "Ophørt 2017-01-31",
+  "til": "Ophørt pr. 1. februar 2017",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Loven træder i kraft den 1. februar 2017."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Verserende klagesager i Natur- og Miljøklagenævnet eller Klagecenter for Fødevarer, Landbrug og Fiskeri, der ikke er færdigbehandlet ved denne lovs ikrafttræden, færdigbehandles og afgøres af Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+  "aendring": "konsistens",
+  "felt": "opdatering.versionshistorik",
+  "fra": "ukendt",
+  "til": "Verserende klagesager blev overført til Miljø- og Fødevareklagenævnet (LOV nr. 1715 af 27/12/2016).",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Loven træder i kraft den 1. februar 2017."
+   },
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2016/1715",
+    "citat": "Verserende klagesager i Natur- og Miljøklagenævnet eller Klagecenter for Fødevarer, Landbrug og Fiskeri, der ikke er færdigbehandlet ved denne lovs ikrafttræden, færdigbehandles og afgøres af Miljø- og Fødevareklagenævnet"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+  "aendring": "konsistens",
+  "felt": "opdatering.kilder",
+  "fra": [
+   "https://www.lovguiden.dk/loven/lov-nr-1715-af-27-12-2016/24",
+   "https://www.lovguiden.dk/loven/2020-13-alt-for-lange-sagsbehandlingstider-flere-år-efter-udflytning-af-nævn/2-overordnet-om-miljø-og-fødevareklagenævnet"
+  ],
+  "til": [
+   "https://www.retsinformation.dk/eli/lta/2016/1715"
+  ],
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
+  "aendring": "konsistens",
+  "felt": "opdatering.sikkerhed",
+  "fra": "verificeret",
+  "til": "sandsynlig",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Lovguiden var eneste kilde."
+ },
+ {
+  "note": "p336",
+  "element": "Lovguiden som eneste kilde til mange numre",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Syv oplysninger gør: dokumenttyper for min-natur-og-dyrevelfaerd og opdatering for naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri (begge verificeret), oplysningen om",
+  "til": "Fem oplysninger gør: oplysningen om",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "To oplysninger har nu kilder på Retsinformation."
+ },
+ {
+  "note": "efter-review",
+  "element": "tilsyn-forsyningstilsynet|udsteder|kilde-forsyningstilsynet-afgoerelser",
+  "aendring": "konsistens",
+  "felt": "beskrivelse",
+  "fra": "Forsyningstilsynet offentliggør sine afgørelser efter sektorlovene, herunder påbud og tilkendegivelser, på tilsynets hjemmeside og i afgørelsesdatabasen (jf. elforsyningslovens § 78 b). Tilsynet udgiver også årsrapporter og analyser.",
+  "til": "Forsyningstilsynet offentliggør sine afgørelser efter elforsyningsloven på tilsynets hjemmeside (§ 78 b) og har en afgørelsesdatabase med afgørelser og tilkendegivelser.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2026/544",
+    "citat": "Forsyningstilsynet offentliggør sine afgørelser truffet i henhold til regler i denne lov eller regler udstedt i henhold til loven på tilsynets hjemmeside."
+   },
+   {
+    "url": "https://forsyningstilsynet.dk/",
+    "citat": "1. april 2022 åbnede Forsyningstilsynets nye afgørelsesdatabase, hvor vi har samlet alle tidligere afgørelser og tilkendegivelser"
+   }
+  ],
+  "batch": "haand",
+  "grund": "Pligten til at offentliggøre står i elforsyningsloven."
+ },
+ {
+  "note": "efter-review",
+  "element": "naevn-sundhedsvaesenets-disciplinaernaevn",
+  "aendring": "konsistens",
+  "felt": "note",
+  "fra": "Anonymiserede afgørelser offentliggøres kun hvis principielle eller af almen interesse (BEK 1496/2024 § 12).",
+  "til": "Afgørelser offentliggøres anonymiseret, når de er af principiel betydning eller har almen interesse og er egnede som vejledning om nævnets praksis (BEK 1496/2024 § 12); årsberetningen for 2025 nævner også afgørelser, der kan medvirke til læring.",
+  "belaeg": [
+   {
+    "url": "https://www.retsinformation.dk/eli/lta/2024/1496",
+    "citat": "Nævnets afgørelser offentliggøres i anonymiseret form, hvis de er af principiel betydning eller har almen interesse og er egnede som vejledning om nævnets praksis."
+   }
+  ],
+  "batch": "haand",
+  "grund": "Teksten gengav kun en del af § 12."
+ },
+ {
+  "note": "efter-review",
+  "element": "naevn-abortnaevnet",
+  "aendring": "konsistens",
+  "felt": "adgang.note",
+  "fra": "Udvalgte resuméer af afgørelser som tekstsider på stpk.dk;",
+  "til": "Resuméer af afgørelser som tekstsider på stpk.dk, hvor nævnet løbende offentliggør resuméer af alle afgørelser, der kan anonymiseres;",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Ikke kun udvalgte afgørelser."
+ },
+ {
+  "note": "p026",
+  "element": "Tekniske forskrifter for brandfarlige væsker, gasser og oplag",
+  "aendring": "hul",
+  "felt": "beskrivelse",
+  "fra": "Afklaret 2026-12-23: oplag af brændbart affald er omfattet af BEK 1070/2020 (BRS' vejledning fra 2020 nævner det udtrykkeligt); zoneklassificering følger bekendtgørelsen om klassifikation af eksplosionsfarlige områder, som alle tre tekniske forskrifter henviser til. BEK 703/2022 er læst: § 1 ophæver bl.a. BEK 514/1981 (Gasreglementet) og afsnit B-20, B-40 og B-41 fra 1/7/2022. Snitfladen til gassikkerhedsreglerne står i noten på tf-gasser (LBK 257/2026 § 1, stk. 4; BEK 1444/2010, bilag 1, punkt 1.2.1 og 1.3.19).",
+  "til": "",
+  "belaeg": [],
+  "batch": "haand",
+  "grund": "Spørgsmålene er afklaret, og svarene står på de tekniske forskrifter selv."
  }
 ]

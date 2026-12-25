@@ -1,19 +1,5 @@
 [
  {
-  "id": "p011",
-  "runde": "huller2",
-  "batch": "bolig-3",
-  "noter16": "bolig-1",
-  "note": "naevn-beboerklagenaevn.hjemmel: rests on Lovguiden only, although the text can be read at retsinformation.dk/eli/lta/2019/928 §§ 96-106. Not corrected, because the gap does not ask for it.",
-  "elementer": [
-   "naevn-beboerklagenaevn"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "naevn-beboerklagenaevn.hjemmel er taget ud før fletningen, se noter i rundens fundfil. Forslaget om naevn-beboerklagenaevn.note er ikke anvendt: Holdt ikke hos kontrollanten: Citaterne viser kun §§ 96 og 106; §§ 97, 100-101 og 105 er ikke citeret, men står på siden. Nodens hjemmel-felt henviser desuden stadig til Lovguiden. Rettelsen af hjemlen blev leveret under p238 og afvist dér.",
-  "agent": "Hjemlen er belagt med LBK 928/2019 §§ 96-97, 100-101 og 105-106."
- },
- {
   "id": "p017",
   "runde": "huller2",
   "batch": "brand-3",
@@ -26,34 +12,6 @@
   "delvist_rettet": false,
   "grund": "Spørgsmål om konvention, som afgøres i JGA-591 og JGA-593: Konvention for udstedt, endnu ikke ikrafttrådt bekendtgørelse.",
   "agent": "status 'aktiv'; noten: træder i kraft 1/1/2027 (§ 233)."
- },
- {
-  "id": "p026",
-  "runde": "huller2",
-  "batch": "brand-2",
-  "noter16": "brand-1",
-  "note": "tf-gasser: the note says the interface to the gas safety rules is unverified. Note proposal delivered.",
-  "elementer": [
-   "tf-gasser"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Hullet om de tekniske forskrifter er skrevet om, men ikke lukket: snitfladen til gassikkerhedsreglerne står nu i noten på tf-gasser, så hullet kan fjernes næste gang, hullerne gennemgås.",
-  "agent": "Snæver sætning skrevet ud fra LBK 257/2026 § 1, stk. 4, og bilag 1, punkt 1.2.1 og 1.3.19."
- },
- {
-  "id": "p030",
-  "runde": "huller2",
-  "batch": "bolig-1",
-  "noter16": "bolig-2",
-  "note": "lov-boligstoetteloven: identifikatorer.andet siger, at ELI-siden ikke er set; det er forældet",
-  "elementer": [
-   "lov-boligstoetteloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "lov-boligstoetteloven.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget om lov-boligstoetteloven.note er ikke anvendt: Holdt ikke hos kontrollanten: Sætningen er ikke forkert: identifikatorer.andet har stadig forbeholdet (ELI-siden er ikke set, ny LBK ikke set), så den er ikke overflødig. Ret forbeholdet først.",
-  "agent": "identifikatorer.andet omskrevet uden forbeholdet om ELI og uden søgeuddrags-sætningen."
  },
  {
   "id": "p042",
@@ -78,9 +36,9 @@
   "elementer": [
    "lov-byggeloven"
   ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om ressortomlaegninger.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: 27/2/2012 er bekendtgørelsens dato, ikke flytningens: BEK 184 henviser til kongelige resolutioner 3/10/2011-27/1/2012. Øvrigt indhold stemmer; ret dato og retsakt. Forslaget om Historiske ressortkanter for byggeloven og BR18.beskrivelse er ikke anvendt: Forudsætter posten fra 2012 (byggeri#3), som ikke holdt.",
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Bekendtgørelsen fra 27/2/2012 samler fire kongelige resolutioner (3/10/2011, 5/10/2011, 14/12/2011 og 27/1/2012). Hvilken af dem der flyttede byggeriet, er ikke fundet, så posten i ressortomlaegninger er ikke lagt ind. »juli 2015« om den næste flytning er rettet til 28. juni 2015.",
   "agent": "BEK 184/2012 § 7, nr. 3, bekræftet. Bekendtgørelsen samler flere resolutioner, så datoen er bekendtgørelsens. Indarbejdes i hånden."
  },
  {
@@ -96,20 +54,6 @@
   "delvist_rettet": false,
   "grund": "Spørgsmål om konvention, som afgøres i JGA-591 og JGA-593: Konventionsspørgsmål: udstedt, ikke i kraft, og forgængeren markeret historisk før ophævelsen.",
   "agent": "url og eli peger på BEK 956/2026 (i kraft 20/1/2027); BEK 727/2024 står som historisk hos Retsinformation fra 2026-11-03."
- },
- {
-  "id": "p083",
-  "runde": "huller2",
-  "batch": "arbejdsmiljoe-2",
-  "noter16": "arbejdsmiljoe-1",
-  "note": "bek-maskiner: identifikatorer.andet and the note say BEK 494/2026 is known only from Lovguiden and not confirmed at Retsinformation. I read it there today: it amends BEK 1094/2021 from 2026-05-30, rewrites the preamble to cite LBK 22/2026 and changes Sikkerhedsstyrelsen to Erhvervsstyrelsen throughout. The hjemmel field still cites lov 799/2020.",
-  "elementer": [
-   "bek-maskiner"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "bek-maskiner.hjemmel blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 494/2026 bekræftet på Retsinformation; hjemmel, forbehold og kanttekst ajourført."
  },
  {
   "id": "p084",
@@ -130,20 +74,6 @@
   "agent": "Fem af de seks styrelseskanter findes (import-eksport er væk). meta.kanttyper.udsteder siger underskriftsstedet, ikke den administrerende myndighed."
  },
  {
-  "id": "p091",
-  "runde": "huller2",
-  "batch": "energi-1",
-  "noter16": "energi-1",
-  "note": "tf-energinet-forskrifter.adgang: the note says no index page has been seen. Forsyningstilsynet links to energinet.dk/regler/el/elmarked/ for the market regulations in force, and an earlier round saw energinet.dk/regler/el/nettilslutning/ for the technical regulations.",
-  "elementer": [
-   "tf-energinet-forskrifter"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "tf-energinet-forskrifter.adgang blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Elmarked-henvisningen er belagt hos Forsyningstilsynet. /nettilslutning/ er ikke efterprøvet (energinet.dk afviser ClaudeBot). Gammel notetekst om historiske PDF-versioner udgår; nodens note dækker det."
- },
- {
   "id": "p097",
   "runde": "huller2",
   "batch": "digitalisering-tele-2",
@@ -154,7 +84,7 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget om Klage- og tilsynskanter pr. forskrift er læst mekanisk af dokumentets egen tekst og kun for tekstlagets udsnit.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Tilsyn med udstyr i brug viser ikke, hvem der træffer alle afgørelser efter loven (markedskontrol: Sikkerhedsstyrelsen). Samme hultekst siger stadig, at parret er åbent.",
+  "grund": "Hulteksten siger nu, at parret Teleklagenævnet over Klimadatastyrelsen ikke er lagt ind, og hvorfor: hvem der træffer de øvrige afgørelser efter radioudstyrsloven, er ikke afklaret.",
   "agent": "Radioudstyrslovens § 45 nævner stadig Styrelsen for Dataforsyning og Infrastruktur, men Digitaliseringsstyrelsen fører i dag tilsynet; hulteksten rettes to steder. Kanten står allerede."
  },
  {
@@ -184,21 +114,6 @@
   "delvist_rettet": true,
   "grund": "Forslaget om eu-dir-2025-2360.domaener er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: domænemærkning er ikke et faktum, citatet kan afgøre; 41 af 82 eu-direktiv-noder har domænet eu, 41 har det ikke.",
   "agent": "CELEX set (sekundær kilde; EUR-Lex svarer med botkontrol, EFTA 403 til værktøjet). Domænet eu foreslået tilføjet."
- },
- {
-  "id": "p106",
-  "runde": "huller2",
-  "batch": "energi-3",
-  "noter16": "energi-2",
-  "note": "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen: the edge describes rule-making as staying with the minister. BEK 244/2026 § 5, stk. 1 delegates it to Energistyrelsen in general; § 5, stk. 3 excepts miljoebeskyttelsesloven.",
-  "elementer": [
-   "min-klima-energi-og-forsyning|delegation|sty-energistyrelsen",
-   "bek-ens-opgaver"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Forslaget om bek-ens-opgaver.note er ikke anvendt: Holdt ikke hos kontrollanten: Citaterne viser ikke spændet §§ 9-18 (kun én undtagelse, fra § 10). Resten stemmer med § 5 i BEK 244/2026, og spændet er rigtigt på siden; tilføj citat.",
-  "agent": "§ 5, stk. 1, delegerer regeludstedelsen; stk. 3 undtager miljøbeskyttelsesloven. Kant og note rettes."
  },
  {
   "id": "p119",
@@ -233,7 +148,7 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget om naevn-natur-og-miljoeklagenaevnet|klageinstans|kommune-alle.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: kanten er korrekt mærket HISTORISK, og registry beholder sådanne. Citaterne modsiger den ikke; den er eneste udsagn om nævnets tidligere klagevej over kommunerne. Forslaget om sty-beredskabsstyrelsen|udsteder|bek-driftsmaessige-forskrifter.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: Beredskabsstyrelsen udstedte faktisk BEK 212/2008; ophævelsen modsiger ikke udsteder-kanten, som er mærket HISTORISK og er eneste udsteder-kant til bekendtgørelsen. Forslaget om Historiske kanter fra før reglen i runde 7.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Alle 11 kanter står endnu, og citaterne viser ingen fjernelse. Selv efter fjernelse efterlader ændringen et hul, der beskriver kanterne; hele hullet bør da fjernes.",
+  "grund": "Konvention: om relationer mærket historisk må blive stående. Klagevejen fra Natur- og Miljøklagenævnet over kommunerne og Beredskabsstyrelsen som udsteder af bekendtgørelsen om driftsmæssige forskrifter er beholdt, fordi de er de eneste udsagn om de to forhold; de ni andre er fjernet. Hulteksten er skrevet om til læseren.",
   "agent": "11 fjern-kant-forslag efter runde 7-reglen; gældende kanter findes, hvor målet består. Hullet lukkes. naevn-naturklagenaevnet står derefter uden kanter."
  },
  {
@@ -253,23 +168,6 @@
   "agent": "Retsinformation angiver Erhvervsministeriet for LOV 1658/2016, BEK 20/2024 og BEK 824/2025, og registry har min-erhverv. Ønsket gælder katalogets klassifikation, som ingen af de tre filer kan ændre. BEK 656/2023 står under Social- og Boligministeriet."
  },
  {
-  "id": "p129",
-  "runde": "huller2",
-  "batch": "el-gas-vvs-1",
-  "noter16": "blandet-3",
-  "note": "Likely cause for the three nodes above: ajour trusts Retsinformation's historic mark on the predecessor, which is set before the successor takes effect. Other nodes with orders that commence 1/1/2027 may have the same error; not checked.",
-  "elementer": [
-   "bek-affaldsvarmeprisloft",
-   "bek-byggesagsgebyr",
-   "bek-jordflytning",
-   "bek-trafikstyrelsen-opgaver"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "bek-affaldsvarmeprisloft.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-byggesagsgebyr.url blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-byggesagsgebyr.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-jordflytning.url blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-jordflytning.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-trafikstyrelsen-opgaver.url blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). bek-trafikstyrelsen-opgaver.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget om bek-trafikstyrelsen-opgaver.note er ikke anvendt: Holdt ikke hos kontrollanten: Url og identifikatorer peger stadig på BEK 1182, så ledsætningen er sand. Rettelsen til BEK 169 fik 'delvist' af kontrollanterne. Nøglerne katalog_note og lovtidende_tidligere er ikke fjernet, fordi rettelserne af identifikatorer blev afvist. bek-affaldsvarmeprisloft har nu url til BEK 1479/2025, som gælder til 1/1/2027, mens identifikatorer stadig er BEK 1131/2026; bek-byggesagsgebyr, bek-jordflytning og bek-trafikstyrelsen-opgaver peger stadig på bekendtgørelser, der først gælder fra 1/1/2027. BEK nr. 906 af 20/10/2026 mangler i senere_aendringer på bek-trafikstyrelsen-opgaver.",
-  "agent": "Fjern nøglerne katalog_note og lovtidende_tidligere på de fire noders identifikatorer (forældede); Trafikstyrelsens: senere_aendringer mangler BEK nr 906 af 20/10/2026 (2026/906). Ret ajour, ellers flyttes noderne igen."
- },
- {
   "id": "p131",
   "runde": "huller2",
   "batch": "el-gas-vvs-1",
@@ -279,9 +177,9 @@
    "lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426",
    "lov-gassikkerhedsloven|henviser_til|eu-reg-2016-426"
   ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om lov-gassikkerhedsloven|implementerer_EU|eu-reg-2016-426.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Citaterne modsiger ikke kanten: loven har bødehjemmel for forordningen, og BEK 239 under loven gennemfører den. Kun parentesen om uafklarethed er forældet.",
+  "udfald": "rettet",
+  "delvist_rettet": true,
+  "grund": "Konvention: om en lov, der kun har straf og bemyndigelser til en forordning, må stå med relationstypen implementerer_EU. Teksten er rettet: spørgsmålet om gasmateriel er afklaret med BEK nr. 485/2026.",
   "agent": "LBK 257/2026 nævner kun forordning 2016/426 i § 31, stk. 3. implementerer_EU-kanten foreslås fjernet; henviser_til og bek-gasmateriels kant består."
  },
  {
@@ -315,105 +213,6 @@
   "agent": "Indledningen til BEK 1193/2025 viser paragrafferne fra begge love; nodens note og to kantbeskrivelser rettes."
  },
  {
-  "id": "p158",
-  "runde": "huller2",
-  "batch": "kirke",
-  "noter16": "blandet-3",
-  "note": "lov-trossamfundsloven: the note 'ikke gennemlæst fuldt ud' is outdated; the gap text says LBK 338/2026 was read in full on 2026-12-22.",
-  "elementer": [
-   "lov-trossamfundsloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om lov-trossamfundsloven.note er ikke anvendt: Holdt ikke hos kontrollanten: Citatet viser ikke fraværet af klagebestemmelse, og det kan ikke citeres. Egen søgning i sidens tekst efter klage/indbring/påklag/domstol/rekurs gav dog nul træf.",
-  "agent": "LBK 338/2026 har ingen klagebestemmelse; forbeholdet i noten er forældet."
- },
- {
-  "id": "p162",
-  "runde": "huller2",
-  "batch": "finansiel-1",
-  "noter16": "el-gas-vvs-2",
-  "note": "kilde-ean-afgoerelser.opdatering: gives annual reports 'fra 2019 til 2025', but the annual report page links to reports for 2018 to 2024 (probably publication years, not report years).",
-  "elementer": [
-   "kilde-ean-afgoerelser"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "kilde-ean-afgoerelser.opdatering blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Noten holder: siden linker filer for 2018-2024 (2018-linket har ingen synlig tekst); 'Årsberetning 2025' har tom href, så ingen fil."
- },
- {
-  "id": "p169",
-  "runde": "huller2",
-  "batch": "finansiel-2",
-  "noter16": "el-gas-vvs-1",
-  "note": "lta-2011-456 (catalog): the complaint edge from Erhvervsankenævnet (§ 220) is outdated. LBK 935/2012 republishes lov 456/2011, LBK 333/2013 republishes LBK 935/2012, and lov 597/2013 § 193, stk. 5, repeals it on 22/7/2014.",
-  "elementer": [
-   "naevn-erhvervsankenaevnet|klageinstans|lta-2011-456"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om naevn-erhvervsankenaevnet|klageinstans|lta-2011-456.beskrivelse er ikke anvendt: Forslaget gælder en relation i dokumentfortegnelsen (katalog/kanter.jsonl), ikke registry.yaml: kræver en række i raw/populate/2026-12-17-foraeldede-kanter.tsv.",
-  "agent": "Kæden LOV 456, LBK 935, LBK 333 og ophævelsen i lov 597/2013 § 193, stk. 5, er citeret. Kanten ligger kun i kataloget; rettes i forældede-kanter-listen."
- },
- {
-  "id": "p171",
-  "runde": "huller2",
-  "batch": "klage-tilsyn-praksis-1",
-  "noter16": "bolig-2",
-  "note": "kilde-ast-principmeddelelser: navn og indhold overlapper kilde-ast-tilsynsudtalelser. Noten i adgang ('Databasens indgangsside og API er ikke set', 'ikke set, hvor principmeddelelserne ligger') er forældet; en rettelse er leveret.",
-  "elementer": [
-   "kilde-ast-principmeddelelser",
-   "kilde-ast-tilsynsudtalelser"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "kilde-ast-principmeddelelser.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget om kilde-ast-principmeddelelser.navn er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: opdeling af noden er et modelvalg. Citaterne viser ikke navnet, og noden dækker stadig udtalelser i hjemmel, dokumenttyper og identifikatorer. Forslaget om sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: målnoden hedder 'principmeddelelser og tilsynsudtalelser', så den gamle tekst er ikke forkert. Opdelingen mellem de to kildenoder er et valg. Mønstrene om »Ankestyrelsens udtalelse af« i krydsref_moenstre og sætningen om kommunaltilsynet i ingest på kilde-ast-principmeddelelser er ikke fjernet: opdelingen mellem de to kilder er efter kontrollantens dom et modelvalg.",
-  "agent": "Fjern krydsref_moenstre 'Ankestyrelsens udtalelse af …' (to stk.) og ingest-sætningen om kommunaltilsynet på kilde-ast-principmeddelelser."
- },
- {
-  "id": "p174",
-  "runde": "huller2",
-  "batch": "klage-tilsyn-praksis-1",
-  "noter16": "datakilder-standarder-1",
-  "note": "kilde-mfkn-afgoerelser: opdatering.versionshistorik er 'ikke relevant', selv om Nævnenes Hus' oversigter linker til ældre afgørelser fra Naturklagenævnet og Overfredningsnævnet på portalen.",
-  "elementer": [
-   "kilde-mfkn-afgoerelser"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "kilde-mfkn-afgoerelser.opdatering blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Versionshistorik rettet. frekvens sat til 'løbende' efter forretningsordenens § 15; datoen 'nyeste set' udgår."
- },
- {
-  "id": "p181",
-  "runde": "huller2",
-  "batch": "miljoe-2",
-  "noter16": "miljoe-2",
-  "note": "lov-kemikalieloven: the note says the current LBK number is not found, but the node itself holds LBK 1200/2025.",
-  "elementer": [
-   "lov-kemikalieloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om lov-kemikalieloven.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (klage-tilsyn-praksis#0 og miljoe-2#0); ingen af dem er anvendt.",
-  "agent": "LBK 1200/2025 er gældende ifølge Retsinformation; den forældede sætning i noten erstattes."
- },
- {
-  "id": "p192",
-  "runde": "huller2",
-  "batch": "familie-person",
-  "noter16": "arbejdsmiljoe-2",
-  "note": "sty-civilstyrelsen: hjemmel, dokumenttyper og note dækker kun kundgørelse og Retsinformation, ikke arv, fonde, fri proces, værgemål og sekretariatsopgaver. Se noteforslagene.",
-  "elementer": [
-   "sty-civilstyrelsen"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "sty-civilstyrelsen.hjemmel blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). sty-civilstyrelsen.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget om sty-civilstyrelsen.note er ikke anvendt: Holdt ikke hos kontrollanten: Citaterne viser kun § 95, ikke §§ 52 og 92. Siden 10243 nævner alle tre (pkt. a-c); tilføj citat herfor, så bærer det.",
-  "agent": "Arv, fonde, fri proces, værgemål og sekretariat er belagt. Arvesagerne overgik 1/1/2019; 15/11/2026 gælder Grønland."
- },
- {
   "id": "p194",
   "runde": "huller2",
   "batch": "familie-person",
@@ -426,20 +225,6 @@
   "delvist_rettet": false,
   "grund": "Spørgsmål om konvention, som afgøres i JGA-591 og JGA-593: Konventionsvalg: skal særlige afdelinger af byretten have egne noder?",
   "agent": "dom-boligretten er egen node; der er ingen node for familieretten."
- },
- {
-  "id": "p206",
-  "runde": "huller2",
-  "batch": "foedevarer-1",
-  "noter16": "natur-vand-kyst",
-  "note": "sty-landbrugsstyrelsen.hjemmel: the chain for the remaining tasks ends at SFLF; planter og biosikkerhed are now in sty-groen-arealomlaegning-og-vandmiljoe.",
-  "elementer": [
-   "sty-landbrugsstyrelsen"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "sty-landbrugsstyrelsen.hjemmel blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Delingen 6/7/2026 og placeringen af planter og biosikkerhed i SGAV tilføjet; kæden er samtidig belagt med årsrapporter."
  },
  {
   "id": "p207",
@@ -467,37 +252,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "Forslaget om eu-domstolen|henviser_til|eu-dir-1992-43.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: citatet modsiger ikke kanten; fjernelsen hviler alene på reglen henviser_til dokument-til-dokument. Faktum står også på dommenes egne kanter. Forslaget om naevn-procesbevillingsnaevnet|henviser_til|dom-hoejesteret.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: citatet bekræfter faktum; kun kanttypen er forkert. Kanten er eneste udsagn om tredjeinstansbevillingen, og nodens note siger, den ikke er lagt som kant. Forslaget om naevn-procesbevillingsnaevnet.note er ikke anvendt: Holdt ikke hos kontrollanten: 'Småsager' står ikke i citaterne og er forkert: § 368 gælder krav op til 50.000 kr.; småsagsprocessen (§ 400) går til 100.000 kr.",
+  "grund": "Konvention: om en instans må have relationer af typen henviser_til. Relationerne fra EU-Domstolen til direktiv 92/43/EØF og fra Procesbevillingsnævnet til Højesteret er rigtige i indhold og er beholdt. Noten på Procesbevillingsnævnet er rettet.",
   "agent": "Alle tre henviser_til-kanter fra instanser foreslås fjernet; dommene C-323/17 og C-473/19 har allerede kanter til direktivet. Procesbevillingsnævnets bevillingskompetence flyttes til noten."
- },
- {
-  "id": "p214",
-  "runde": "huller2",
-  "batch": "miljoe-3",
-  "noter16": "miljoe-2",
-  "note": "vejl-mst-vejledninger: url points to one 2017 PDF, not to a collection of guides",
-  "elementer": [
-   "vejl-mst-vejledninger"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "vejl-mst-vejledninger.url blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "mst.dk/publikationer er Miljøstyrelsens samlede publikationsoversigt, som også rummer vejledninger. En ren vejledningsoversigt er ikke fundet."
- },
- {
-  "id": "p218",
-  "runde": "huller2",
-  "batch": "miljoe-3",
-  "noter16": "miljoe-2",
-  "note": "sty-energistyrelsen and bek-selektiv-nedrivning: notes call the interface with Miljøstyrelsen's Cirkulær Økonomi unresolved; ens.dk now settles it",
-  "elementer": [
-   "bek-selektiv-nedrivning",
-   "sty-energistyrelsen"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om bek-selektiv-nedrivning.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (miljoe-1#3 og miljoe-2#1); ingen af dem er anvendt.",
-  "agent": "ens.dk bekræfter, at Center for cirkulær økonomi overflyttes til Energistyrelsen. sty-energistyrelsens note beskriver det allerede."
  },
  {
   "id": "p226",
@@ -510,66 +266,8 @@
   ],
   "udfald": "rettet",
   "delvist_rettet": true,
-  "grund": "sty-landbrugsstyrelsen.tidligere_navne[FødevareErhverv] blev afvist ved fletningen (noden har allerede navnet). Kilderne er tilføjet på navnet FødevareErhverv, men sikkerheden er stadig sandsynlig.",
+  "grund": "Kilderne er tilføjet på navnet FødevareErhverv, men sikkerheden er stadig sandsynlig: BEK 76/2012 viser kun skiftet til NaturErhvervstyrelsen, ikke hele kæden til Landbrugsstyrelsen.",
   "agent": "BEK 952/2011 og 76/2012 bekræfter navnet. Værktøjet afviser et kendt navn: føj kilderne til tidligere_navne FødevareErhverv og hæv sikkerheden i hånden."
- },
- {
-  "id": "p227",
-  "runde": "huller2",
-  "batch": "miljoe-4",
-  "noter16": "kommunalt-1",
-  "note": "lov-naturbeskyttelsesloven: the note still calls the municipalities' role 'faglig slutning' and §§ 3 and 65 'faglig viden'. §§ 65, 73 and 78 have now been read; a note proposal is written.",
-  "elementer": [
-   "lov-naturbeskyttelsesloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "Forslaget om lov-naturbeskyttelsesloven.note er ikke anvendt: Holdt ikke hos kontrollanten: 'Miljøministeren påser § 15' gengiver LBK 927 fra juni 2024; BEK 1005/2024 flyttede senere strandbeskyttelseslinjen fra Miljøministeriet, som noten selv siger. Kommunedelen holder.",
-  "agent": "LBK 927/2024 §§ 65, 73 og 78 bærer kommunernes rolle; § 65 b omfatter klitfredning."
- },
- {
-  "id": "p230",
-  "runde": "huller2",
-  "batch": "miljoe-4",
-  "noter16": "eu",
-  "note": "lov-vandplanlaegningsloven: identifikatorer.andet and the note say a newer LBK is unsettled, but the node was checked against Retsinformation on 2026-12-22.",
-  "elementer": [
-   "lov-vandplanlaegningsloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "lov-vandplanlaegningsloven.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). Forslaget om lov-vandplanlaegningsloven.note er ikke anvendt: Holdt ikke hos kontrollanten: LOV 759/2026 § 57: loven træder i kraft 1/1/2027, også § 60. 'Den er ændret ved § 60' fremstiller kommende ret som gældende.",
-  "agent": "LBK 126/2017 er gældende ifølge Retsinformation; LOV 759/2026 § 60 ændrer den. Forbeholdet fjernet."
- },
- {
-  "id": "p233",
-  "runde": "huller2",
-  "batch": "kommunalt",
-  "noter16": "kommunalt-2",
-  "note": "plan-lokalplan: the note says the 'planklagebekendtgørelse' is not identified and calls the deadline only 'sandsynlig'. The order is bek-planklage-udnyttelse-klagefrist (BEK 130/2017, repealed by BEK 20/2024), and the deadline is in planloven § 60. The node also cites lovguiden.dk and danskelove.dk.",
-  "elementer": [
-   "plan-lokalplan",
-   "bek-planklage-udnyttelse-klagefrist"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "plan-lokalplan.hjemmel blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Hjemmel belagt i LBK 572/2024; lovguiden, danskelove og Bolius udgår. Tekst rettet: høringsfrist kan være 2 uger ved mindre lokalplaner (§ 24)."
- },
- {
-  "id": "p238",
-  "runde": "huller2",
-  "batch": "kommunalt",
-  "noter16": "bolig-3",
-  "note": "naevn-beboerklagenaevn: hjemmel rests on lovguiden.dk and says a board is set up in every municipality. § 96 says municipalities with almene boliger. A rettelse with the act's own text is delivered.",
-  "elementer": [
-   "naevn-beboerklagenaevn",
-   "lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "naevn-beboerklagenaevn.hjemmel blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). lov-almenlejeloven|hjemmel_for|naevn-beboerklagenaevn blev afvist ved fletningen (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Forslaget om naevn-beboerklagenaevn.note er ikke anvendt: Holdt ikke hos kontrollanten: Nodens hjemmel hviler stadig på Lovguiden; hjemmelsrettelsen fik 'delvist'. Forslaget strider desuden mod bolig-1#0 om samme sætning. Nævnets hjemmel siger stadig, at der nedsættes et nævn i alle kommuner (§ 96 siger kommuner med almene boliger), og relationen fra lov-almenlejeloven bygger stadig på Lovguiden og danskelove.dk. Rettelsen af relationen er dømt baerer, men værktøjet erstatter ikke en relation med samme sikkerhed.",
-  "agent": "§ 96: kommuner med almene boliger nedsætter et eller flere nævn. Ingen senere ændringslov på listen giver træf på ændring af §§ 96, 97 eller 106."
  },
  {
   "id": "p239",
@@ -584,50 +282,6 @@
   "delvist_rettet": true,
   "grund": "naevn-taksationsmyndighederne.adgang er taget ud før fletningen, se noter i rundens fundfil.",
   "agent": "Adgang og ingest nævner Praksisportalen; kilden lover kun eksempler på kendelser, så adgang.vaerdier forbliver ukendt. Datoen 1/1/2028 var allerede rettet."
- },
- {
-  "id": "p245",
-  "runde": "huller2",
-  "batch": "plan-1",
-  "noter16": "plan-2",
-  "note": "plan-fingerplan-2019: identifikatorer.andet mentions only the revision started in March 2025. PLST now describes a decided minor change, with a proposal expected in public hearing in early 2027.",
-  "elementer": [
-   "plan-fingerplan-2019"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "plan-fingerplan-2019.identifikatorer blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Ændringen tilføjet i andet (står allerede i opdatering). Udeladt: revisionsstart marts 2025 (overhalet) og den ubelagte sætning om ingen afløser."
- },
- {
-  "id": "p266",
-  "runde": "huller2",
-  "batch": "retspleje",
-  "noter16": "blandet-4",
-  "note": "dom-den-saerlige-klageret: note says it is not shown who issues warnings under section 48. Section 48(2) says the president of the court, or for court presidents the president of the nearest superior court. The omitted klageinstans edge could be reconsidered (section 48 a).",
-  "elementer": [
-   "dom-den-saerlige-klageret",
-   "dom-den-saerlige-klageret|klageinstans|dom-domstolene"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om dom-den-saerlige-klageret.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (blandet-4#2 og blandet-5#2); ingen af dem er anvendt.",
-  "agent": "§ 48, stk. 2, og § 48 a viser behandler og klagevej; noten rettes."
- },
- {
-  "id": "p267",
-  "runde": "huller2",
-  "batch": "natur-vand-kyst-3",
-  "noter16": "natur-vand-kyst",
-  "note": "vejl-naturbeskyttelse-vejledninger.adgang: note and sources point to mst.dk pages on § 3 that return 404; the content is now on sgavmst.dk (a rettelse is delivered). The node's remark that the publisher after 2024 was not found is also outdated.",
-  "elementer": [
-   "vejl-naturbeskyttelse-vejledninger",
-   "sty-miljoestyrelsen|udsteder|vejl-naturbeskyttelse-vejledninger"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om vejl-naturbeskyttelse-vejledninger.note er ikke anvendt: Holdt ikke hos kontrollanten: New facts are confirmed, but no quote shows a publisher after 2024; hosting on sgavmst.dk is not that. Keep the reservation and add the facts.",
-  "agent": "PDF'erne viser Miljøstyrelsen som udgiver, og § 3-vejledningen ligger på sgavmst.dk."
  },
  {
   "id": "p270",
@@ -660,38 +314,6 @@
   "agent": "Kanten er sandsynlig og siger, at styrelsen vises som administrerende myndighed, ikke udsteder."
  },
  {
-  "id": "p275",
-  "runde": "huller2",
-  "batch": "miljoe-1",
-  "noter16": "miljoe-1",
-  "note": "bek-selektiv-nedrivning: note still calls the KEFM ministry an unresolved inference",
-  "elementer": [
-   "bek-selektiv-nedrivning",
-   "min-klima-energi-og-forsyning|ressortansvar|bek-selektiv-nedrivning"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om bek-selektiv-nedrivning.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (miljoe-1#3 og miljoe-2#1); ingen af dem er anvendt.",
-  "agent": "BEK 514/2026 § 16 og Retsinformations ministeriefelt afgør ressortet."
- },
- {
-  "id": "p276",
-  "runde": "huller2",
-  "batch": "miljoe-1",
-  "noter16": "klage-tilsyn-praksis",
-  "note": "lov-mfkn-loven, lov-vandloebsloven, lov-kemikalieloven, lov-raastofloven: notes hold outdated reservations about ressort or LBK numbers",
-  "elementer": [
-   "lov-mfkn-loven",
-   "lov-vandloebsloven",
-   "lov-kemikalieloven",
-   "lov-raastofloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "min-erhverv|ressortansvar|lov-mfkn-loven blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). min-natur-og-dyrevelfaerd|ressortansvar|lov-vandloebsloven blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig). Forslaget om lov-kemikalieloven.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (klage-tilsyn-praksis#0 og miljoe-2#0); ingen af dem er anvendt.",
-  "agent": "Forældede LBK- og ressortforbehold foreslås ryddet. Råstoflovens ressortforbehold bevares: ingen ressortkilde efter 3/6/2026 fundet."
- },
- {
   "id": "p279",
   "runde": "huller2",
   "batch": "miljoe-1",
@@ -721,50 +343,6 @@
   "agent": "ministerium: min-boern-aeldre-og-bolig (fagligt); beskrivelsen nævner, at Nævnenes Hus ligger under min-erhverv."
  },
  {
-  "id": "p307",
-  "runde": "huller2",
-  "batch": "plan-3",
-  "noter16": "klage-praksis-kilder-eu",
-  "note": "lov-tilbudsloven: hjemmel and andet still describe the repeal as a proposal not adopted. LOV 1290/2026 § 3 repeals the act on 1/7/2027. Batch datakilder-standarder-3 delivers a correction for identifikatorer only.",
-  "elementer": [
-   "lov-tilbudsloven",
-   "min-erhverv|ressortansvar|lov-tilbudsloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om min-erhverv|ressortansvar|lov-tilbudsloven.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Repeal is shown, but the new text drops that Konkurrence- og Forbrugerstyrelsen administers the act until 1/7/2027; only statement of it. Keep that clause.",
-  "agent": "LOV 1290/2026 § 3 og § 4, stk. 3, ophæver loven fra 1/7/2027; kantens beskrivelse omskrives."
- },
- {
-  "id": "p311",
-  "runde": "huller2",
-  "batch": "undervisning",
-  "noter16": "blandet-5",
-  "note": "naevn-klagenaevnet-specialundervisning: the klageinstans edge to kommune-alle describes only folkeskoleloven. STU-loven (LBK 983/2026) § 12, stk. 2 and lov om specialundervisning for voksne (LBK 118/2025) § 7 a also give a right of complaint to the board.",
-  "elementer": [
-   "naevn-klagenaevnet-specialundervisning",
-   "naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "naevn-klagenaevnet-specialundervisning|klageinstans|kommune-alle blev afvist ved fletningen (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Relationen i registeret er derfor stadig ufuldstændig: den nævner kun folkeskoleloven. Rettelsen er dømt baerer, men værktøjet erstatter ikke en relation med samme sikkerhed.",
-  "agent": "STU-loven § 12, stk. 2, og LBK 118/2025 § 7 a tilføjet."
- },
- {
-  "id": "p312",
-  "runde": "huller2",
-  "batch": "undervisning",
-  "noter16": "baseline",
-  "note": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet: only 'sandsynlig' today. It is delivered again in this batch with two quotes.",
-  "elementer": [
-   "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "min-forskning-uddannelse-og-digitalisering|ressortansvar|naevn-kvalifikationsnaevnet blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig).",
-  "agent": "Nævnets og styrelsens egne sider viser i dag sekretariatet og styrelsens ministerium."
- },
- {
   "id": "p313",
   "runde": "huller2",
   "batch": "transport",
@@ -777,20 +355,6 @@
   "delvist_rettet": false,
   "grund": "Spørgsmål om konvention, som afgøres i JGA-591 og JGA-593: Konvention om udstedt, ikke ikrafttrådt bekendtgørelse.",
   "agent": "url og identifikatorer: BEK 1182/2026; navn og hjemmel: BEK 169/2026; note og hul forklarer det."
- },
- {
-  "id": "p318",
-  "runde": "huller2",
-  "batch": "strafferet-politi-2",
-  "noter16": "strafferet-politi",
-  "note": "lov-straffuldbyrdelsesloven: hjemmel and dokumenttyper still cite only the historic LBK nr. 201 of 2023 as source; url and identifikatorer already point to LBK nr. 982 of 2026.",
-  "elementer": [
-   "lov-straffuldbyrdelsesloven"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "lov-straffuldbyrdelsesloven.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Kilden skiftet til LBK 982/2026, som Retsinformation viser som gældende."
  },
  {
   "id": "p327",
@@ -806,20 +370,6 @@
   "delvist_rettet": false,
   "grund": "Konvention: registry'et fører Beskæftigelsesudvalget som del af sty-ankestyrelsen (klagekanter og forretningsorden peger dér). En egen node er et modelvalg, der bør gælde alle udvalgets klagekanter.",
   "agent": "Konvention: registry'et fører Beskæftigelsesudvalget som del af sty-ankestyrelsen (klagekanter og forretningsorden peger dér). En egen node er et modelvalg, der bør gælde alle udvalgets klagekanter."
- },
- {
-  "id": "p328",
-  "runde": "huller2",
-  "batch": "udlaendinge",
-  "noter16": "baseline",
-  "note": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven is only sandsynlig and I did not redeliver it. BEK 1144 of 02/12/2026, issued under integrationsloven § 12, stk. 8, has the ministry field Udlændinge- og Integrationsministeriet and could carry it. BEK 1451/2026 under the same act belongs to Beskæftigelses- og Ligestillingsministeriet, so the responsibility may be shared.",
-  "elementer": [
-   "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "min-udlaendinge-og-integration|ressortansvar|lov-integrationsloven blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig).",
-  "agent": "BEK 1144/2026 bærer ressorten. BLM udsteder også forskrifter efter enkelte bestemmelser (BEK 1451 og 1348/2026), men loven som helhed står under UIM; kanten er ikke delt."
  },
  {
   "id": "p333",
@@ -891,36 +441,6 @@
   "agent": "Konvention: om Retsinformations 'vedrører' alene må bære hjemmel_for til vejledninger, er en regel i populate.py, som jeg ikke må redigere."
  },
  {
-  "id": "p336",
-  "runde": "huller2",
-  "batch": "efter-review",
-  "noter16": "kommunalt-2",
-  "note": "16 felter og 5 kanter uden for kilde-lovguiden hviler kun på lovguiden.dk (hullet 'Lovguiden som eneste kilde til mange numre' nævner kanterne).",
-  "elementer": [
-   "bek-affaldsaktoer",
-   "kilde-ministerialtidende",
-   "lov-andelsboligloven",
-   "lov-domstolsstyrelsesloven",
-   "lov-lejeloven-1979",
-   "lov-lovtidendeloven",
-   "lov-museumsloven",
-   "lov-ombudsmandsloven",
-   "lov-videreanvendelsesloven",
-   "min-natur-og-dyrevelfaerd",
-   "naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri",
-   "vejl-indsatsprogrammer",
-   "kilde-bke-afgoerelser|henviser_til|bek-br18",
-   "bek-projektbekendtgoerelsen|hjemmel_for|plan-varmeplanlaegning",
-   "bek-personlige-vaernemidler-indretning|implementerer_EU|eu-reg-2016-425",
-   "min-klima-energi-og-forsyning|ressortansvar|lov-landinspektoerloven",
-   "tilsyn-forsyningstilsynet|udsteder|kilde-forsyningstilsynet-afgoerelser"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "min-natur-og-dyrevelfaerd.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri.opdatering blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). dokumenttyper for min-natur-og-dyrevelfaerd og opdatering for naevn-klagecenter-for-foedevarer-landbrug-og-fiskeri bygger stadig kun på Lovguiden; det samme gør grundlaget for naevn-beboerklagenaevn og naevn-huslejenaevn og tre tidligere navne. Hullet »Lovguiden som eneste kilde til mange numre« nævner dem.",
-  "agent": "Fjern lovguiden-kilder, der bevares ved uændret værdi (hjemmel 'ikke relevant'). Fem verificerede/sandsynlige kanter: apply hæver ikke verificerede; erstat deres kilder med de citerede. Tidligere_navne og baseline ikke behandlet."
- },
- {
   "id": "p339",
   "runde": "huller2",
   "batch": "efter-review",
@@ -934,20 +454,6 @@
   "delvist_rettet": false,
   "grund": "Spørgsmål om konvention, som afgøres i JGA-591 og JGA-593: Konvention: underskrivende ministerium eller administrerende styrelse som udsteder.",
   "agent": "Kanten siger selv, at styrelsen er administrerende myndighed, ikke udsteder; ministeriets udstederkant er verificeret."
- },
- {
-  "id": "p340",
-  "runde": "noter15",
-  "batch": "arbejdsmiljoe-1",
-  "noter16": "arbejdsmiljoe-2",
-  "note": "kilde-hoeringsportalen.dokumenttyper: kilden på prodstoragehoeringspo.blob.core.windows.net svarer HTTP 409; dokumenterne ligger nu under hoeringsportalen.dk/Hearing/<guid>/Documents/.",
-  "elementer": [
-   "kilde-hoeringsportalen"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "kilde-hoeringsportalen.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "Blob-adressen erstattet af høringssiden 70855, som linker til PDF'en. Høringssvar sat til ukendt: intet citat siger vejledende."
  },
  {
   "id": "p342",
@@ -993,21 +499,6 @@
   "agent": "opdatering citerer to lovguiden.dk-sider og lex.dk ved siden af kfst.dk."
  },
  {
-  "id": "p351",
-  "runde": "noter15",
-  "batch": "bolig-1",
-  "noter16": "bolig-3",
-  "note": "kilde-ast-principmeddelelser: navnet dækker også tilsynsudtalelser, som har egen node (kilde-ast-tilsynsudtalelser).",
-  "elementer": [
-   "kilde-ast-principmeddelelser",
-   "kilde-ast-tilsynsudtalelser"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "kilde-ast-principmeddelelser.identifikatorer er taget ud før fletningen, se noter i rundens fundfil. Forslaget om kilde-ast-principmeddelelser.navn er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: page does not exclude tilsynsudtalelser, and the node (dokumenttyper, hjemmel, udsteder edge) still covers them. Renaming alone is a scope choice. Forslaget om kilde-ast-principmeddelelser|henviser_til|lov-kommunestyrelsesloven.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Citatet modsiger ikke kanten: noden hedder 'principmeddelelser og tilsynsudtalelser'. Kanten er registryets eneste henvisning til kommunestyrelsesloven for tilsynsudtalelser. Forslaget om sty-ankestyrelsen|udsteder|kilde-ast-principmeddelelser.beskrivelse er ikke anvendt: Holdt ikke hos kontrollanten: Konvention: afgrænsning mellem to noder. Citatet modsiger ikke teksten; noden hedder stadig 'principmeddelelser og tilsynsudtalelser' med begge dokumenttyper. Mønstrene om »Ankestyrelsens udtalelse af« i krydsref_moenstre på kilde-ast-principmeddelelser er ikke fjernet: opdelingen mellem de to kilder er efter kontrollantens dom et modelvalg.",
-  "agent": "Tilsynsudtalelser har egen node. Fjern i hånden: 'og tilsynsudtalelser' i kilde-ast-principmeddelelser.licens.tekst og krydsref-mønstrene 'Ankestyrelsens udtalelse af'."
- },
- {
   "id": "p352",
   "runde": "noter15",
   "batch": "brand-1",
@@ -1040,34 +531,6 @@
   "delvist_rettet": false,
   "grund": "Siden bekræfter i indlejrede data: DS 469:2013/Till.1:2026, M401429, publishedDate 2026-09-28, status Udgivet. Værktøjet læser siden som tom; verificeret felt afviser rettelsen. Tilføj i hånden.",
   "agent": "Siden bekræfter i indlejrede data: DS 469:2013/Till.1:2026, M401429, publishedDate 2026-09-28, status Udgivet. Værktøjet læser siden som tom; verificeret felt afviser rettelsen. Tilføj i hånden."
- },
- {
-  "id": "p362",
-  "runde": "noter15",
-  "batch": "el-gas-vvs-1",
-  "noter16": "el-gas-vvs-1",
-  "note": "min-miljoe|delegation|sty-kystdirektoratet: eli/lta/2016/797/pdf (den ophævende ændring) og lovguiden-kilden står også i kilderne og bør efterses, når 580/2013 fjernes.",
-  "elementer": [
-   "min-miljoe|delegation|sty-kystdirektoratet"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "min-miljoe|delegation|sty-kystdirektoratet blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig).",
-  "agent": "Ny kant bygger på BEK 269/2020 og erstatter kilderne; sætningen om Ministeriet for Natur og Dyrevelfærd udgår. Hæves den ikke af apply, står de gamle kilder."
- },
- {
-  "id": "p374",
-  "runde": "noter15",
-  "batch": "klage-praksis-kilder-eu-2",
-  "noter16": "klage-praksis-kilder-eu",
-  "note": "cirk-retsinformation-afgoerelser.adgang: reglen retsinformation-adgang lover HTML/PDF/XML, men XML-svaret for /eli/mt/1988/85 har kun metadata, ingen cirkulæretekst (browservisningen er ikke set).",
-  "elementer": [
-   "cirk-retsinformation-afgoerelser"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om cirk-retsinformation-afgoerelser.note er ikke anvendt: Holdt ikke hos kontrollanten: Citatet viser kun metadata. Påstanden om, at /pdf-adressen svarede 404, vises ikke af noget citat.",
-  "agent": "XML har kun metadata og /pdf svarer 404; noteret på noden. HTML-visningen (JavaScript) er ikke efterprøvet; den arvede formatliste er uændret."
  },
  {
   "id": "p375",
@@ -1110,21 +573,6 @@
   "delvist_rettet": false,
   "grund": "echa.europa.eu/legal-notice svarede 403 og er ikke omgået. Kræver, at nogen læser ECHA's legal notice i en browser; certifico.com er sekundær og bør udgå derefter.",
   "agent": "echa.europa.eu/legal-notice svarede 403 og er ikke omgået. Kræver, at nogen læser ECHA's legal notice i en browser; certifico.com er sekundær og bør udgå derefter."
- },
- {
-  "id": "p388",
-  "runde": "noter15",
-  "batch": "sundhed",
-  "noter16": "sundhed",
-  "note": "naevn-abortankenaevnet.hjemmel: nævner kun sager efter § 97, stk. 3; § 108, stk. 2 (LBK 896/2026) sender også sterilisationssager til nævnet. Samme i klageinstans-kanten naevn-abortankenaevnet|klageinstans|naevn-abortnaevnet.",
-  "elementer": [
-   "naevn-abortankenaevnet",
-   "naevn-abortankenaevnet|klageinstans|naevn-abortnaevnet"
-  ],
-  "udfald": "rettet",
-  "delvist_rettet": true,
-  "grund": "naevn-abortankenaevnet|klageinstans|naevn-abortnaevnet blev afvist ved fletningen (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Hjemlen er rettet, men relationen fra naevn-abortankenaevnet til naevn-abortnaevnet nævner stadig ikke sterilisationssager (§ 108, stk. 2).",
-  "agent": "§ 108, stk. 2 sender sterilisationssager til Abortankenævnet."
  },
  {
   "id": "p394",
@@ -1260,21 +708,6 @@
   "agent": "dokumenttyper og klageinstans-kanten citerer BEK 1744 af 30/12/2024."
  },
  {
-  "id": "p407",
-  "runde": "min12",
-  "batch": "oekonomi-og-indenrigs",
-  "noter16": "baseline",
-  "note": "min-oekonomi-og-indenrigs: dokumenttyper lists 'Økonomisk Redegørelse (publikation)', but the royal resolution of 3 June 2026 (https://stm.dk/media/nishv4wc/kgl-resolution-af-3-juni-2026.pdf) moves the publication of Økonomisk Redegørelse and the monitoring of the business cycle from Økonomiministeriet to Skatte- og Vækstministeriet. The ministry's own page https://www.oim.dk/ministeriet still says that it publishes it, so the sources conflict.",
-  "elementer": [
-   "min-oekonomi-og-indenrigs",
-   "min-skat-og-vaekst"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "min-oekonomi-og-indenrigs.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret). min-skat-og-vaekst.dokumenttyper blev afvist ved fletningen (ny sikkerhed sandsynlig er lavere end den eksisterende verificeret).",
-  "agent": "BEK 514/2026 § 14 flyttede udgivelsen; oim.dk-teksten er forældet. Den gamle BBR-note på Skatte- og Vækstministeriets bekendtgørelser er udeladt, da BBR flyttede 1/11/2026."
- },
- {
   "id": "p409",
   "runde": "min12",
   "batch": "kommuner-regioner",
@@ -1304,34 +737,6 @@
   "agent": "ministerium 'ingen'; note: 'hører under Folketinget, ikke et ministerium'."
  },
  {
-  "id": "p417",
-  "runde": "min12",
-  "batch": "forskning-uddannelse-og-digitalisering",
-  "noter16": "baseline",
-  "note": "min-forskning-uddannelse-og-digitalisering -> ressortansvar -> lov-masteloven: weak edge not re-delivered. No quote found that says which ministry the act belongs to today; digst.dk only describes the act. The edge's current source is LOV 1274 of 15/12/2026, which enters into force on 1/1/2027, so it does not show the law in force today.",
-  "elementer": [
-   "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "min-forskning-uddannelse-og-digitalisering|ressortansvar|lov-masteloven blev afvist ved fletningen (ny sikkerhed sandsynlig er ikke højere end den eksisterende sandsynlig).",
-  "agent": "BEK 1005/2024 § 5 nævner masteloven; BEK 514/2026 §§ 4-5 fører området til FUDM. Stærkere end ministeriefeltet på den ældre LBK 420/2021."
- },
- {
-  "id": "p424",
-  "runde": "min12",
-  "batch": "domstole",
-  "noter16": "bolig-3",
-  "note": "dom-landsretterne -> dom-boligretten (klageinstans): the description says claims up to 20.000 kr. need Procesbevillingsnævnet's permission; retsplejelovens § 368, stk. 1, in LBK 1330/2026 says 50.000 kr.",
-  "elementer": [
-   "dom-landsretterne|klageinstans|dom-boligretten"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "dom-landsretterne|klageinstans|dom-boligretten blev afvist ved fletningen (ny sikkerhed verificeret er ikke højere end den eksisterende verificeret). Den gamle tekst står derfor stadig i registeret og er forkert: relationen fra landsretterne til boligretten siger 20.000 kr., mens retsplejelovens § 368, stk. 1 (LBK 1330/2026), siger 50.000 kr. Rettelsen er dømt baerer, men værktøjet erstatter ikke en relation med samme sikkerhed.",
-  "agent": "Retsplejelovens § 368, stk. 1, i LBK 1330/2026 siger højst 50.000 kr."
- },
- {
   "id": "p426",
   "runde": "min12",
   "batch": "domstole",
@@ -1358,22 +763,8 @@
   ],
   "udfald": "staar",
   "delvist_rettet": false,
-  "grund": "dom-byretterne|udsteder|kilde-domsdatabasen er taget ud før fletningen, se noter i rundens fundfil. dom-landsretterne|udsteder|kilde-domsdatabasen er taget ud før fletningen, se noter i rundens fundfil. dom-hoejesteret|udsteder|kilde-domsdatabasen er taget ud før fletningen, se noter i rundens fundfil.",
+  "grund": "Konvention: om en domstol er udsteder af en database, som Domstolsstyrelsen driver. Domsdatabasens egen side nævner retterne som dem, dommene kommer fra, ikke som udgivere; de tre relationer er uændrede og sandsynlige.",
   "agent": "Domsdatabasens egen side nævner alle tre retsinstanser."
- },
- {
-  "id": "p429",
-  "runde": "min12",
-  "batch": "domstole",
-  "noter16": "blandet-5",
-  "note": "dom-den-saerlige-klageret: the note says it is not shown who gives warnings; retsplejelovens § 48, stk. 2, and § 48 a show it is the court's president",
-  "elementer": [
-   "dom-den-saerlige-klageret"
-  ],
-  "udfald": "staar",
-  "delvist_rettet": false,
-  "grund": "Forslaget om dom-den-saerlige-klageret.note er ikke anvendt: To forslag ændrer samme sætning forskelligt (blandet-4#2 og blandet-5#2); ingen af dem er anvendt.",
-  "agent": "§ 48, stk. 2: retspræsidenten behandler advarselssagerne."
  },
  {
   "id": "p430",
@@ -1517,6 +908,37 @@
   "udfald": "staar",
   "delvist_rettet": false,
   "grund": "Opfølgning efter 1/1/2027: skift de tre bekendtgørelser ud med de nye.",
+  "agent": ""
+ },
+ {
+  "id": "opfoelgning-2",
+  "runde": "noter16",
+  "batch": "haand",
+  "noter16": "blandet-3",
+  "note": "Fire opslag viser nu den gældende bekendtgørelse, som afløses 1/1/2027: BEK 1479/2025 af BEK 1131/2026, BEK 1455/2025 af BEK 1164/2026, BEK 1452/2015 af BEK 1040/2026 og BEK 169/2026 af BEK 1182/2026.",
+  "elementer": [
+   "bek-affaldsvarmeprisloft",
+   "bek-byggesagsgebyr",
+   "bek-jordflytning",
+   "bek-trafikstyrelsen-opgaver"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Opfølgning efter 1/1/2027: skift adresse, numre og katalog_id til de nye. `populate.py ajour` flytter dem, så snart Retsinformation mærker den gamle historisk, også før den nye er i kraft; kør den derfor ikke på dem før 1/1/2027.",
+  "agent": ""
+ },
+ {
+  "id": "opfoelgning-3",
+  "runde": "noter16",
+  "batch": "haand",
+  "noter16": "bolig-2",
+  "note": "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber: Retsinformation viser Social- og Boligministeriet, mens BEK nr. 514/2026 § 11 har flyttet området til Børne-, Ældre- og Boligministeriet.",
+  "elementer": [
+   "bek-henlaeggelse-erhvervsstyrelsen-boligfaellesskaber"
+  ],
+  "udfald": "staar",
+  "delvist_rettet": false,
+  "grund": "Konvention: om et opslag skal vise det ministerium, Retsinformation nævner, eller det, der har ressorten i dag.",
   "agent": ""
  }
 ]

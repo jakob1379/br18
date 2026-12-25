@@ -52,7 +52,7 @@ flowchart LR
     org_certificeringsorganer["Akkrediterede certificeringsorganer for brandrådgivere (og statikere)"]:::kilde
     org_almene_boligorganisationer["Almene boligorganisationer og afdelinger"]:::kilde
     kilde_ast_amkn["Ankestyrelsen – Arbejdsmiljøklagenævnets publikationer (ast.dk)"]:::kilde
-    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser og tilsynsudtalelser"]:::kilde
+    kilde_ast_principmeddelelser["Ankestyrelsens principmeddelelser"]:::kilde
     kilde_ast_tilsynsudtalelser["Ankestyrelsens udtalelsesdatabase (kommunaltilsynet)"]:::kilde
     org_dukh["Den Uvildige Konsulentordning på Handicapområdet (DUKH)"]:::kilde
     std_eurocodes["Eurocodes (DS/EN 1990-1999) med danske nationale annekser"]:::kilde

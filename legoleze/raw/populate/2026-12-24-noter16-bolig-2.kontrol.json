@@ -37,7 +37,8 @@
     "andel": 1.0
    }
   ],
-  "genbelagt": "sandsynlig → verificeret"
+  "genbelagt": "sandsynlig → verificeret",
+  "efter_review": "Fjernet: forholdet gjaldt kun, indtil afgørelsen blev ophævet, og relationen til afgørelse (EU) 2025/2630 findes. Kendsgerningen står i lovens note."
  },
  {
   "hvor": "kant kilde-ast-tilsynsudtalelser|henviser_til|lov-kommunestyrelsesloven",
@@ -54,7 +55,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Emneordet er rettet fra bolig til kommunalt."
  },
  {
   "hvor": "rettelse lov-boligstoetteloven.identifikatorer",
@@ -72,7 +74,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "De forældede forbehold er taget ud i hånden; sikkerheden er uændret, og datoen for lov nr. 1628 står på ændringens egen side."
  },
  {
   "hvor": "rettelse kilde-ast-principmeddelelser.identifikatorer",
@@ -90,7 +93,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Delen om tilsynsudtalelser er taget ud i hånden, fordi de har deres egen kilde; sikkerheden er uændret."
  },
  {
   "hvor": "rettelse kilde-ast-principmeddelelser.licens",
@@ -102,6 +106,7 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Sat tilbage til sandsynlig: citatet viser kun den almindelige regel i § 9; at principmeddelelser er omfattet, er en slutning."
  }
 ]

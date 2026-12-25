@@ -65,7 +65,8 @@
     "andel": 1.0
    }
   ],
-  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret"
+  "afvist": "ny sikkerhed sandsynlig er lavere end den eksisterende verificeret",
+  "efter_review": "Det forældede forbehold om en nyere lovbekendtgørelse er taget ud i hånden; sikkerheden er uændret."
  },
  {
   "hvor": "rettelse eu-dir-2009-147.identifikatorer",
@@ -77,7 +78,8 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Kilderne til EUT-henvisning, konsolidering og berigtigelse er sat tilbage; Cellar viser kun CELEX og ELI."
  },
  {
   "hvor": "rettelse eu-dir-2000-60.identifikatorer",
@@ -89,6 +91,7 @@
     "status": "ok",
     "andel": 1.0
    }
-  ]
+  ],
+  "efter_review": "Kilderne til EUT-henvisning og konsolidering er sat tilbage; Cellar viser kun CELEX og ELI."
  }
 ]
