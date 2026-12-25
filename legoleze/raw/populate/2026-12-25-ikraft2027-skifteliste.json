@@ -21854,35 +21854,28 @@
   },
   {
    "dato": "2027-01-01",
-   "slags": "kant-udgaar",
+   "slags": "tekst",
    "element": "min-sundhed-og-kirke|ressortansvar|org-det-forberedende-digital-sundhed-danmark",
-   "felt": "kant",
-   "nu": {
-    "beskrivelse": "Hører under Sundheds- og Kirkeministeriet som led i overgangen til Digital Sundhed Danmark.",
-    "kilder": [
-     "https://www.retsinformation.dk/eli/lta/2025/1758",
-     "https://www.retsinformation.dk/eli/lta/2026/591",
-     "https://www.retsinformation.dk/eli/lta/2026/1261"
-    ]
-   },
-   "ret_til": null,
+   "felt": "beskrivelse",
+   "nu": "Hører under Sundheds- og Kirkeministeriet som led i overgangen til Digital Sundhed Danmark.",
+   "ret_til": "Historisk: Hørte under Sundheds- og Kirkeministeriet som led i overgangen til Digital Sundhed Danmark. Ophørte 1/1/2027, da Digital Sundhed Danmark blev etableret (BEK nr. 1261 af 27/11/2026).",
    "belaeg": [
     {
      "kilde": "LOV nr. 1758 af 29/12/2025, § 34, stk. 2",
      "url": "https://www.retsinformation.dk/eli/lta/2025/1758",
-     "citat": "Det Forberedende Digital Sundhed Danmarks funktionsperiode ophører med den endelige etablering"
+     "citat": "Det Forberedende Digital Sundhed Danmarks funktionsperiode ophører med den endelige etablering af Digital Sundhed Danmark."
     },
     {
      "kilde": "BEK nr. 1261 af 27/11/2026",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1261",
-     "citat": "§ 1. Digital Sundhed Danmark etableres den 1. januar 2027. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+     "citat": "Sundheds- og Kirkeministeriet Bekendtgørelse om etablering af Digital Sundhed Danmark I medfør af § 34, stk. 3, i lov nr. 1758 af 29. december 2025 om Digital Sundhed Danmark fastsættes: § 1. Digital Sundhed Danmark etableres den 1. januar 2027. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
     }
    ],
    "fra": "E1",
    "reviewer": [
-    "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+    "ikke-kontrolleret: Rettet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet rettelsen."
    ],
-   "bemaerkning": "Registeret beholder i dag ressortrelationer på andre nedlagte styrelser. Følges den praksis, skal relationen i stedet beskrives som historisk."
+   "bemaerkning": "Post 502 lader den tilsvarende relation til Sundhedsdatastyrelsen udgå. Ejeren bør vælge det samme for begge."
   },
   {
    "dato": "2027-01-01",
@@ -22000,6 +21993,11 @@
      "citat": "Reglement for international jernbanetransport af farligt gods (RID-reglementet) af 1. maj 2015 og senere ændringer heraf indføres ikke i Lovtidende, jf. § 99, stk. 1, i jernbaneloven."
     },
     {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 18, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "RID-reglementet og senere ændringer heraf kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
+    },
+    {
      "kilde": "BEK nr. 1182 af 02/12/2026, § 19, stk. 3",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
      "citat": "De i stk. 1 nævnte forskrifter og tekniske specifikationer, der udfærdiges som BJ’er, indføres ikke i Lovtidende, men kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
@@ -22010,6 +22008,11 @@
      "citat": "Tekniske forskrifter, der udstedes af Trafikstyrelsen efter § 6, kundgøres ikke i Lovtidende"
     },
     {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 20, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "Tekniske forskrifter, der er undtaget fra kundgørelse i Lovtidende, jf. stk. 1, udfærdiges som Bestemmelser for Civil Luftfart (BL), jf. dog stk. 4-8. Bestemmelser for Civil Luftfart (BL) kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
+    },
+    {
      "kilde": "BEK nr. 1182 af 02/12/2026, § 30",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
@@ -22017,7 +22020,7 @@
    ],
    "fra": "E1",
    "reviewer": [
-    "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+    "ikke-kontrolleret: Rettet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet rettelsen."
    ]
   },
   {
@@ -22039,6 +22042,11 @@
      "citat": "Reglement for international jernbanetransport af farligt gods (RID-reglementet) af 1. maj 2015 og senere ændringer heraf indføres ikke i Lovtidende, jf. § 99, stk. 1, i jernbaneloven."
     },
     {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 18, stk. 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "RID-reglementet og senere ændringer heraf kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
+    },
+    {
      "kilde": "BEK nr. 1182 af 02/12/2026, § 19, stk. 3",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
      "citat": "De i stk. 1 nævnte forskrifter og tekniske specifikationer, der udfærdiges som BJ’er, indføres ikke i Lovtidende, men kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
@@ -22049,6 +22057,11 @@
      "citat": "Tekniske forskrifter, der udstedes af Trafikstyrelsen efter § 6, kundgøres ikke i Lovtidende"
     },
     {
+     "kilde": "BEK nr. 1182 af 02/12/2026, § 20, stk. 3",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
+     "citat": "Tekniske forskrifter, der er undtaget fra kundgørelse i Lovtidende, jf. stk. 1, udfærdiges som Bestemmelser for Civil Luftfart (BL), jf. dog stk. 4-8. Bestemmelser for Civil Luftfart (BL) kundgøres ved offentliggørelse på Trafikstyrelsens hjemmeside www.trafikstyrelsen.dk."
+    },
+    {
      "kilde": "BEK nr. 1182 af 02/12/2026, § 30",
      "url": "https://www.retsinformation.dk/eli/lta/2026/1182",
      "citat": "Bekendtgørelsen træder i kraft den 1. januar 2027. Stk. 2. Bekendtgørelse nr. 169 af 27. januar 2026 om Trafikstyrelsens opgaver og beføjelser, klageadgang og kundgørelse af visse af Trafikstyrelsens forskrifter ophæves."
@@ -22056,7 +22069,7 @@
    ],
    "fra": "E1",
    "reviewer": [
-    "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+    "ikke-kontrolleret: Rettet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet rettelsen."
    ]
   },
   {
@@ -25239,14 +25252,19 @@
    "ret_til": "Retsinformation har den oprindelige LOV 155/2013 som PDF; loven blev ophævet 1/1/2027. Lovguiden har en HTML-visning.",
    "belaeg": [
     {
-     "kilde": "BEK nr. 959 af 04/11/2026, § 1",
+     "kilde": "LBK nr. 22 af 08/01/2026, § 40",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/22",
+     "citat": "§ 40. Lov nr. 155 af 20. februar 2013 om indretning m.v. af visse produkter ophæves."
+    },
+    {
+     "kilde": "BEK nr. 959 af 04/11/2026, §§ 1 og 2",
      "url": "https://www.retsinformation.dk/eli/lta/2026/959",
      "citat": "§ 1. § 40 i lov om produkter og markedsovervågning, jf. lovbekendtgørelse nr. 22 af 8. januar 2026, sættes i kraft. § 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
     }
    ],
    "fra": "E3",
    "reviewer": [
-    "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+    "ikke-kontrolleret: Rettet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet rettelsen."
    ]
   },
   {
@@ -25306,9 +25324,9 @@
    "ret_til": "Forening: interesse- og arbejdsgiverorganisation for de fire regioner (til og med 31/12/2026 fem regioner). Arbejder efter egne vedtægter (seneste vedtaget på generalforsamlingen 10/4/2025). Oprettet i 2006 som afløser for Amtsrådsforeningen i forbindelse med strukturreformen. Ingen myndighedskompetence. Forhandler bl.a. den årlige økonomiaftale med regeringen og overenskomster for regionalt ansatte.",
    "belaeg": [
     {
-     "kilde": "LOV nr. 719 af 20/06/2025, § 8",
+     "kilde": "LOV nr. 719 af 20/06/2025, § 1, nr. 7 (regionslovens § 8)",
      "url": "https://www.retsinformation.dk/eli/lta/2025/719",
-     "citat": "§ 8. Regionsrådenes medlemstal fastsættes som følger: 1) 47 medlemmer i regionsrådet for Region Østdanmark. 2) 31 medlemmer i regionsrådet for Region Midtjylland. 3) 31 medlemmer i regionsrådet for Region Syddanmark. 4) 25 medlemmer i regionsrådet for Region Nordjylland."
+     "citat": "7. § 8 affattes således: § 8. Regionsrådenes medlemstal fastsættes som følger: 1) 47 medlemmer i regionsrådet for Region Østdanmark. 2) 31 medlemmer i regionsrådet for Region Midtjylland. 3) 31 medlemmer i regionsrådet for Region Syddanmark. 4) 25 medlemmer i regionsrådet for Region Nordjylland."
     },
     {
      "kilde": "LOV nr. 719 af 20/06/2025, § 24, stk. 5",
@@ -25318,7 +25336,7 @@
    ],
    "fra": "E3",
    "reviewer": [
-    "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+    "ikke-kontrolleret: Rettet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet rettelsen."
    ]
   },
   {
@@ -25362,6 +25380,113 @@
    "fra": "E3",
    "reviewer": [
     "ikke-kontrolleret: Tilføjet efter kontrollen af listen. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+   ]
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "tekst",
+   "element": "bek-konkurrenceankenaevnet",
+   "felt": "identifikatorer.lovtidende",
+   "nu": "BEK nr. 496 af 17/03/2021, ændret ved BEK nr. 672 af 15/06/2025 (i kraft 01/07/2025)",
+   "ret_til": "BEK nr. 496 af 17/03/2021, ændret ved BEK nr. 672 af 15/06/2025 (i kraft 01/07/2025) og BEK nr. 1115 af 30/11/2026 (i kraft 01/01/2027)",
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "I bekendtgørelse nr. 496 af 17. marts 2021 om Konkurrenceankenævnet, som ændret ved bekendtgørelse nr. 672 af 15. juni 2025, foretages følgende ændringer:"
+    },
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "E4",
+   "reviewer": [
+    "ikke-kontrolleret: Tilføjet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+   ]
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "tekst",
+   "element": "bek-konkurrenceankenaevnet",
+   "felt": "hjemmel.tekst",
+   "nu": "Udstedt i medfør af konkurrencelovens § 21, stk. 3 (basisbekendtgørelsen BEK nr. 496 af 17/03/2021, jf. LBK nr. 360 af 04/03/2021). Ændret ved BEK nr. 672 af 15/06/2025, i kraft 01/07/2025. Ankenævnet behandler klager over afgørelser fra Konkurrencerådet og Konkurrence- og Forbrugerstyrelsen i det omfang, konkurrenceloven fastsætter.",
+   "ret_til": "Udstedt i medfør af konkurrencelovens § 21, stk. 3 (basisbekendtgørelsen BEK nr. 496 af 17/03/2021, jf. LBK nr. 360 af 04/03/2021). Ændret ved BEK nr. 672 af 15/06/2025, i kraft 01/07/2025, og ved BEK nr. 1115 af 30/11/2026, i kraft 01/01/2027. Ankenævnet behandler klager over afgørelser fra Konkurrencerådet og Konkurrence- og Forbrugerstyrelsen i det omfang, konkurrenceloven fastsætter.",
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "I bekendtgørelse nr. 496 af 17. marts 2021 om Konkurrenceankenævnet, som ændret ved bekendtgørelse nr. 672 af 15. juni 2025, foretages følgende ændringer:"
+    },
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "E4",
+   "reviewer": [
+    "ikke-kontrolleret: Tilføjet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+   ]
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "kilde-skifter",
+   "element": "bek-konkurrenceankenaevnet",
+   "felt": "hjemmel.kilder",
+   "nu": [
+    "https://www.retsinformation.dk/eli/lta/2021/496",
+    "https://www.retsinformation.dk/eli/lta/2025/672",
+    "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+    "https://www.retsinformation.dk/eli/lta/2025/672/pdf"
+   ],
+   "ret_til": [
+    "https://www.retsinformation.dk/eli/lta/2021/496",
+    "https://www.retsinformation.dk/eli/lta/2025/672",
+    "https://www.retsinformation.dk/eli/lta/2026/1115",
+    "https://www.retsinformation.dk/eli/lta/2021/496/pdf",
+    "https://www.retsinformation.dk/eli/lta/2025/672/pdf"
+   ],
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "I bekendtgørelse nr. 496 af 17. marts 2021 om Konkurrenceankenævnet, som ændret ved bekendtgørelse nr. 672 af 15. juni 2025, foretages følgende ændringer:"
+    },
+    {
+     "kilde": "BEK nr. 1115 af 30/11/2026, § 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1115",
+     "citat": "§ 2 Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "E4",
+   "reviewer": [
+    "ikke-kontrolleret: Tilføjet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
+   ]
+  },
+  {
+   "dato": "2027-01-01",
+   "slags": "tekst",
+   "element": "lov-miljoevurderingsloven",
+   "felt": "identifikatorer.lovtidende",
+   "nu": "LBK nr. 4 af 03/01/2023 (Lovguiden angiver den som gældende under Ministeriet for Natur og Dyrevelfærd); titel ændret til 'lov om miljøvurderinger' ved LOV nr. 560 af 27/05/2025; senest ændret ved LOV nr. 355 af 03/03/2026",
+   "ret_til": "LBK nr. 4 af 03/01/2023 (Lovguiden angiver den som gældende under Ministeriet for Natur og Dyrevelfærd); titel ændret til 'lov om miljøvurderinger' ved LOV nr. 560 af 27/05/2025; senest ændret ved BEK nr. 1171 af 02/12/2026 (bilag 2)",
+   "belaeg": [
+    {
+     "kilde": "BEK nr. 1171 af 02/12/2026, indledningen og § 1",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "I medfør af § 44, stk. 4, i lov om miljøvurderinger, jf. lovbekendtgørelse nr. 4 af 3. januar 2023, fastsættes efter bemyndigelse: § 1. Lovens bilag 2 ændres som angivet i bilag 1 til denne bekendtgørelse."
+    },
+    {
+     "kilde": "BEK nr. 1171 af 02/12/2026, § 2",
+     "url": "https://www.retsinformation.dk/eli/lta/2026/1171",
+     "citat": "§ 2. Bekendtgørelsen træder i kraft den 1. januar 2027."
+    }
+   ],
+   "fra": "E4",
+   "reviewer": [
+    "ikke-kontrolleret: Tilføjet efter gennemgangen af de nye poster. Citaterne er slået op ordret i kilden, men ingen anden har efterprøvet posten."
    ]
   }
  ],
@@ -27028,6 +27153,51 @@
    "afsnit": "skift",
    "index": 300,
    "grund": "Registerets tekst er rettet efter dokumentfortegnelsen den 25/12/2026 og nævner kun de to ændringslove. nu og ret_til er registerets nye værdi, for skiftet ændrer den ikke."
+  },
+  {
+   "afsnit": "skift",
+   "index": 659,
+   "grund": "Relationen udgår ikke, men beskrives som historisk, som registeret gør på andre nedlagte myndigheder."
+  },
+  {
+   "afsnit": "skift",
+   "index": 664,
+   "grund": "Citaterne, der viser, at RID-reglementet og BL kundgøres på Trafikstyrelsens hjemmeside, er tilføjet."
+  },
+  {
+   "afsnit": "skift",
+   "index": 665,
+   "grund": "Citaterne, der viser, at RID-reglementet og BL kundgøres på Trafikstyrelsens hjemmeside, er tilføjet."
+  },
+  {
+   "afsnit": "skift",
+   "index": 775,
+   "grund": "Citatet, der viser, at lovens § 40 ophæver lov nr. 155/2013, er tilføjet."
+  },
+  {
+   "afsnit": "skift",
+   "index": 778,
+   "grund": "Kildeangivelsen er rettet: medlemstallene står i § 1, nr. 7, som affatter regionslovens § 8."
+  },
+  {
+   "afsnit": "skift",
+   "index": 781,
+   "grund": "Ny post: BEK nr. 1115/2026 ændrer bekendtgørelsen fra 1/1/2027."
+  },
+  {
+   "afsnit": "skift",
+   "index": 782,
+   "grund": "Ny post: BEK nr. 1115/2026 ændrer bekendtgørelsen fra 1/1/2027."
+  },
+  {
+   "afsnit": "skift",
+   "index": 783,
+   "grund": "Ny post: kilden til ændringen i post 782."
+  },
+  {
+   "afsnit": "skift",
+   "index": 784,
+   "grund": "Ny post: BEK nr. 1171/2026 er den seneste ændring af loven fra 1/1/2027."
   }
  ],
  "flettet_med_registeret": {
