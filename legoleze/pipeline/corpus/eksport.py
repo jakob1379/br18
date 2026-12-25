@@ -135,6 +135,7 @@ SAMLINGER = {"lta": 1, "ltb": 2, "ltc": 3, "mt": 4, "retsinfo": 5, "ft": 6, "fob
 ANDRE = ("ltb", "ltc", "mt", "retsinfo", "fob", "ft")
 PRAKSIS = {"endelig-adm-afgørelse", "afgørelse", "udtalelse", "udtalelser", "dom", "kommentar"}
 METODE = "retsinformation-eksport"
+UDEN_FELT = {"arvet": "overtaget fra den lovgivning, dokumentet hører under", "haiku": "maskinelt klassificeret ud fra dokumentets titel, type og myndighed"}
 PRAEAMBEL = "praeambel"
 FODNOTE = "fodnote"
 XMLTEKST = "xml-tekst"
@@ -644,7 +645,7 @@ ALIAS = {"kommunalbestyrelsen": "kommune-alle", "kommunen": "kommune-alle", "kom
          "dansk vand og spildevandsforening": "org-danva", "de taksationsmyndigheder": "naevn-taksationsmyndighederne",
          "de ekspropriations og taksationsmyndigheder": "naevn-ekspropriationskommissionerne", "ekspropriations og taksationsmyndighederne": "naevn-ekspropriationskommissionerne",
          "huslejenævnet": "naevn-huslejenaevn", "skatteankenævnene": "naevn-skatteankenaevn", "vurderingsankenævnene": "naevn-vurderingsankenaevn",
-         "motorankenævnene": "naevn-motorankenaevn", "skatteankeforvaltningen": "sty-skatteankestyrelsen", "statsadvokaten": "sty-statsadvokaterne",
+         "motorankenævnene": "naevn-motorankenaevn", "skatteankeforvaltningen": "sty-skatteankestyrelsen", "patentankenævnet": "naevn-ankenaevnet-patenter-varemaerker", "statsadvokaten": "sty-statsadvokaterne",
          "provstiudvalget": "tilsyn-provstiudvalgene", "trafik og byggestyrelsen": "sty-trafik-bygge-og-boligstyrelsen", "københavns kommune": "kommune-alle"}
 SAETNING = re.compile(r"(?<=[.;])\s+(?=[A-ZÆØÅ])")
 KLAGE = re.compile(r"(?:\b(?:påklages?|klages|indbringes?|anke[sr]?)\b(?P<m>[^.;]{0,160}?)\b(?:til|for)|\bklager? til)\s+(?P<end>(?:en\s+)?anden administrativ myndighed end\s+)?",
@@ -920,14 +921,32 @@ def euindeks(kanter: list[dict], ids: dict) -> None:
     for e in kanter:
         if e["type"] == "implementerer_EU":
             fra[e["to"]].add(e["from"])
-    eu = {r["id"]: r for r in map(json.loads, (KAT / "eu_index.jsonl").open(encoding="utf-8")) if r.get("fra") != FODNOTE}
+    celex = lambda c: {"celex": c, "kilder": [K.CELEX_HELP], "sikkerhed": "sandsynlig", "kilde_note": K.CELEX_NOTE}
+    eu = {r["id"]: {**r, "identifikatorer": celex(r["identifikatorer"]["celex"])} for r in map(json.loads, (KAT / "eu_index.jsonl").open(encoding="utf-8")) if r.get("fra") != FODNOTE}
     for eid in sorted(set(fra) - set(eu)):
         t, aar, nr = eid.split("-")[1:]
         eu[eid] = {"id": eid, "type": {"dir": "eu-direktiv", "reg": "eu-forordning", "dec": "eu-afgørelse"}[t],
-                   "identifikatorer": {"celex": K.eu_id(f"{t}:{aar}/{nr}")[1], "kilder": [K.CELEX_HELP], "sikkerhed": "verificeret",
-                                       "kilde_note": "CELEX afledt af den citerede retsakts år og nummer efter EUR-Lex' CELEX-syntaks (sektor 3)."},
+                   "identifikatorer": celex(K.eu_id(f"{t}:{aar}/{nr}")[1]),
                    "registry_id": None, "n_dok": len(fra[eid]), "n_gaeldende": sum(ids[i]["status"]["vaerdi"] == "gældende" for i in fra[eid]), "fra": FODNOTE}
     (KAT / "eu_index.jsonl").write_text("".join(linje({**r, "n_implementerer": len(fra.get(r["id"], ()))}) for r in eu.values()), encoding="utf-8")
+
+
+def anden_instans(titel: str, node: str, instanser: dict) -> bool:
+    """Nævner titlen en anden instans end node som den, der har truffet afgørelsen ("Ligebehandlingsnævnets afgørelse om ...")? Så er Retsinformations felt om den administrerende myndighed ikke
+    udstederen. Et ministerium tæller ikke: det kan være sekretariat for nævnet. En titel som "Finanstilsynets afgørelse i henhold til ..." nævner den afgørelse, sagen handler om."""
+    m = re.match(r"(.{3,120}?)s (?:afgørelse|kendelse|udtalelse) (?:om|i sag)\b", titel, re.IGNORECASE)
+    navngivet = instanser.get(P.norm(m[1]), (node,))[0] if m else node
+    return navngivet != node and not any(x.startswith("min-") for x in (navngivet, node))
+
+
+def ressortkant(d: dict) -> dict | None:
+    """ressortansvar fra dokumentets ministerium (klassificer). Metoden er Retsinformations eksport, når ministeriet er læst i dens felt, og ellers den, ministeriet er fundet med (UDEN_FELT).
+    Et ministerium fundet på anden vis (fx fra registeret) giver ingen kant her: den ville stå som oplyst af Retsinformation."""
+    m = d["ministerium"]
+    if m["metode"] not in ("retsinformation", *UDEN_FELT):
+        return None
+    return {"from": m["vaerdi"], "type": "ressortansvar", "to": d["id"], "beskrivelse": f"Nuværende ressort, {UDEN_FELT[m['metode']]}" if m["metode"] in UDEN_FELT else f"Nuværende ressort ({m['metode']})",
+            "kilder": d["kilder"] if m["sikkerhed"] == "verificeret" else [], "sikkerhed": m["sikkerhed"], "metode": m["metode"] if m["metode"] in UDEN_FELT else METODE}
 
 
 def udstederkant(d: dict, node: str, nuvaerende: bool) -> dict:
@@ -937,12 +956,17 @@ def udstederkant(d: dict, node: str, nuvaerende: bool) -> dict:
             "beskrivelse": "administrerende myndighed for afgørelsen eller udtalelsen ifølge Retsinformation" + ("" if nuvaerende else " (under et tidligere navn)")}
 
 
+def forkort(s: str) -> str:
+    """Sætningen, skåret ved et mellemrum og med " …", når den er over 400 tegn."""
+    return s if len(s) <= 400 else s[:399].rsplit(" ", 1)[0] + " …"
+
+
 def bestemmelseskant(d: dict, node: str, type_: str, udsagn: dict, senere: list[str]) -> dict:
     """Klageinstans-, tilsyns- eller domstolsprøvelseskanten fra node til dokumentet d, læst i dets egne bestemmelser (udsagn: her er (bestemmelse, sætning)-parrene,
     afgoerelse_af de myndigheder, hvis afgørelser klagen gælder, omdoebt_ved de ændringsforskrifter, hvis gennemgående navneskift har flyttet kanten eller en afgørende myndighed til en anden
     instans end den, sætningen nævner (omdoeb); senere: senere_aendret). Er d ikke gældende efter katalogets status (pr. statusdatoen),
     får kanten dokumentstatus med dokumentets status, så den kan frasorteres uden opslag i dokumentet."""
-    return {"from": node, "type": type_, "to": d["id"], "beskrivelse": udsagn["her"][0][1][:400], "kilder": d["kilder"][:1], "sikkerhed": "sandsynlig",
+    return {"from": node, "type": type_, "to": d["id"], "beskrivelse": forkort(udsagn["her"][0][1]), "kilder": d["kilder"][:1], "sikkerhed": "sandsynlig",
             "metode": BESTEMMELSE, "to_bestemmelse": list(dict.fromkeys(par for par, _ in udsagn["her"])),
             **({"afgoerelse_af": list(dict.fromkeys(udsagn["afgoerelse_af"]))} if udsagn["afgoerelse_af"] else {}), **({"senere_aendret_ved": senere} if senere else {}),
             **({"omdoebt_ved": list(dict.fromkeys(o))} if (o := udsagn.get("omdoebt_ved")) else {}),
@@ -1701,7 +1725,7 @@ def katalog() -> dict:
         udfald["flere bekræftede"] += len(ok) > 1
     stats["love med afløserkandidater"] = dict(udfald)
     stats["dokumenter ført videre til afløserens gældende version"] = foelg_afloeser(ids, fund)
-    gamle, navnetal = ret_navnekanter([e for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE)],
+    gamle, navnetal = ret_navnekanter([e for e in map(json.loads, (KAT / "kanter.jsonl").open(encoding="utf-8")) if e.get("metode") not in (METODE, PRAEAMBEL, FODNOTE, XMLTEKST, BESTEMMELSE, *UDEN_FELT)],
                                     ids, eks, raa, bekendtgjort)
     stats["henvisninger ved navn"] = dict(navnetal)
     for e in gamle:
@@ -1862,18 +1886,17 @@ def katalog() -> dict:
     stats["implementerer_EU fra fodnoter"] = sum(e.get("metode") == FODNOTE for e in kanter)
     stats["henviser_til fra hentet tekst"] = sum(e.get("metode") == XMLTEKST for e in kanter)
     euindeks(kanter, ids)
-    instans = myndigheder(reg)
+    instans = {**{k: (v, True) for k, v in ALIAS.items()}, **myndigheder(reg)}
     for d in andre:
         fra = instans.get(P.norm(eks[d["id"]].get("AdministrerendeMyndighed", ""))) if d["type"] in PRAKSIS or d["id"].startswith("fob-") else None
-        if fra:
+        if fra and (d["id"].startswith("fob-") or not anden_instans(d["navn"], fra[0], instans)):
             kanter.append(udstederkant(d, *fra))
     stats["udsteder-kanter"] = sum(e["type"] == "udsteder" for e in kanter)
     nye_ids = {d["id"] for d in nye}
     for d in alle:
         m = d.get("ministerium") or {}
         if d["status"]["vaerdi"] == "gældende" and m.get("vaerdi") and (d["id"] in ri or d["id"] in nye_ids):
-            kanter.append({"from": m["vaerdi"], "type": "ressortansvar", "to": d["id"], "beskrivelse": f"Nuværende ressort ({m['metode']})",
-                           "kilder": d["kilder"] if m["sikkerhed"] == "verificeret" else [], "sikkerhed": m["sikkerhed"], "metode": METODE})
+            kanter += filter(None, [ressortkant(d)])
     stats["hjemmel_for-kanter"] = sum(e["type"] == "hjemmel_for" for e in kanter)
     for d in docs:
         d.pop("registry_ids", None)
@@ -1925,7 +1948,7 @@ def selftest() -> None:
     assert linje({"a": "æ\u2029b\x85c"}) == '{"a": "æ\\u2029b\\u0085c"}\n' and json.loads(linje({"a": "æ\u2029b"})) == {"a": "æ\u2029b"}
     csvtekst = '"Rank";"DokumentType";"Titel";"Historisk";"EliUrl"\r\n"B";"Bekendtgørelse";"Bekendtgørelse om æbler";"";"https://retsinformation.dk/eli/lta/2026/5"\r\n'
     assert raekker(csvtekst.encode("utf-16-le")) == [{"DokumentType": "Bekendtgørelse", "Titel": "Bekendtgørelse om æbler", "EliUrl": "https://retsinformation.dk/eli/lta/2026/5"}]
-    global EKS
+    global EKS, KAT
     gem, tmp, kald = (EKS, P.get, P.CACHE, P.SITEMAP), Path(tempfile.mkdtemp()), []
     EKS, P.CACHE, P.SITEMAP = tmp / "eksport", tmp / "cache", tmp / "sitemap.jsonl"
     tre_dage = (datetime.datetime.now() - datetime.timedelta(days=3)).timestamp()
@@ -2874,6 +2897,25 @@ def selftest() -> None:
     assert ny[2]["ministerium"]["metode"] == "haiku" and [x["id"] for x in rest] == ["n3"]
     bek = {"id": "b1", "type": "bekendtgørelse", "status": {"vaerdi": "gældende"}, "territorium": "DK", "dokumentrolle": "hoved", "retsomraade": "frugt",
            "udstedt_af": {"vaerdi": "X"}, "ministerium": {"sikkerhed": "verificeret"}, "registry_ids": ["bek-x"]}
+    r_kant = lambda metode, sikkerhed: ressortkant({"id": "lta-2026-5", "kilder": ["k"], "ministerium": {"vaerdi": "min-ae", "sikkerhed": sikkerhed, "metode": metode}})
+    assert r_kant("retsinformation", "verificeret") == {"from": "min-ae", "type": "ressortansvar", "to": "lta-2026-5", "beskrivelse": "Nuværende ressort (retsinformation)", "kilder": ["k"],
+                                                        "sikkerhed": "verificeret", "metode": METODE}
+    assert [(k["metode"], k["sikkerhed"], k["kilder"], "(" in k["beskrivelse"]) for k in (r_kant("arvet", "sandsynlig"), r_kant("haiku", "sandsynlig"))] == [
+        ("arvet", "sandsynlig", [], False), ("haiku", "sandsynlig", [], False)]
+    assert r_kant("registry", "sandsynlig") is None
+    lig = {"ligebehandlingsnævnet": ("naevn-lig", True), "ankenævnet for su": ("naevn-su", True), "æbleministeriet": ("min-ae", True)}
+    assert anden_instans("Ligebehandlingsnævnets afgørelse om alder", "naevn-su", lig) and not any(anden_instans(t, n, lig) for t, n in (
+        ("Ligebehandlingsnævnets afgørelse om alder", "naevn-lig"), ("Ligebehandlingsnævnets afgørelse om alder", "min-ae"), ("Æbleministeriets afgørelse om alder", "naevn-su"),
+        ("Ukendtnævnets afgørelse om alder", "naevn-su"), ("Ligebehandlingsnævnets afgørelse i henhold til tidligere kendelse", "naevn-su"), ("Afgørelse om Ligebehandlingsnævnets afgørelse", "naevn-su")))
+    assert forkort("a" * 400) == "a" * 400 and forkort("æble " * 100) == "æble " * 79 + "…"
+    rigtig, KAT = KAT, Path(tempfile.mkdtemp())
+    (KAT / "eu_index.jsonl").write_text(linje({"id": "eu-dir-1992-43", "identifikatorer": {"celex": "31992L0043", "kilder": [], "sikkerhed": "verificeret"}}), encoding="utf-8")
+    euindeks([{"type": "implementerer_EU", "from": "lta-1-1", "to": e} for e in ("eu-dir-1992-43", "eu-dir-2024-1788")], {"lta-1-1": {"status": {"vaerdi": "gældende"}}})
+    eu = [json.loads(x) for x in (KAT / "eu_index.jsonl").open(encoding="utf-8")]
+    shutil.rmtree(KAT)
+    KAT = rigtig
+    assert [(x["identifikatorer"]["celex"], x["identifikatorer"]["sikkerhed"], x["identifikatorer"]["kilde_note"]) for x in eu] == [
+        (c, "sandsynlig", K.CELEX_NOTE) for c in ("31992L0043", "32024L1788")]
     maalt = [bek, {**bek, "id": "b2", "ministerium": {"sikkerhed": "ukendt"}, "registry_ids": []}, {**bek, "id": "l1", "type": "lov"}, {**bek, "id": "g1", "territorium": "GL"},
              {**bek, "id": "a1", "dokumentrolle": "ændring"}, {**bek, "id": "h1", "status": {"vaerdi": "historisk"}}, {**bek, "id": "u1", "retsomraade": None}]
     tal = daekning(maalt, [{"from": "b2", "type": "henviser_til", "to": "lta-1-1", "beskrivelse": "nævner loven"}], {"b1", "l1"})

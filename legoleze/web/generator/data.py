@@ -77,7 +77,10 @@ def samling(dok: dict) -> str:
 
 
 def udstedt(dok: dict) -> str:
+    """1. januar i en udtalelse fra ombudsmanden eller en vejledning mv. er Retsinformations udfyldning, når kun året kendes."""
     dato = dok["datoer"].get("udstedt") or ""
+    if samling(dok) in ("fob", "retsinfo") and dato != UDEN_DATO:
+        dato = dato.removesuffix("-01-01")
     return "" if dato == UDEN_DATO else dato
 
 

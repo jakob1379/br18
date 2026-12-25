@@ -53,7 +53,7 @@ class EuTest(unittest.TestCase):
         self.assertIn(f"CELEX {post['identifikatorer']['celex']}", tekst(indhold))
         self.assertIn(f'href="{post["url"]["vaerdi"]}"', indhold)
         self.assertNotIn(INGEN_TITEL, tekst(indhold))
-        self.assertNotIn("CELEX-nummeret er", tekst(indhold))
+        self.assertNotIn("Sikkerhed for CELEX-nummeret", tekst(indhold))
 
     def test_retsakt_med_node_viser_registerets_paastande(self) -> None:
         self.assertIn(node(MED_NODE)["hjemmel"]["tekst"].split(".")[0], tekst(artikel(bygget(), f"eu/{MED_NODE}")))
@@ -134,7 +134,7 @@ class EuTest(unittest.TestCase):
         self.assertIn("Opdigtet hul om retsakten", indhold)
         identifikatorer = eu_raekker()[MED_NODE]["identifikatorer"]
         self.assertIn(f"CELEX {identifikatorer['celex']}", indhold)
-        self.assertIn("CELEX-nummeret er", indhold)
+        self.assertIn("Sikkerhed for CELEX-nummeret: ", indhold)
         self.assertIn(identifikatorer["kilde_note"], indhold)
         self.assertEqual(kontroller(ud / "site", ud.parent / "data"), [])
 

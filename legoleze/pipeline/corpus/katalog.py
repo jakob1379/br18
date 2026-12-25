@@ -13,6 +13,7 @@ OUT = os.path.join(SP, 'dk-regulering', 'katalog')
 REPO = 'https://github.com/Ansvar-Systems/danish-law-mcp'
 COMMIT = 'da22657b7aa604e0a900d69b2b60a7b0c424b0cb'
 CELEX_HELP = 'https://eur-lex.europa.eu/content/help/eurlex-content/celex-number.html'
+CELEX_NOTE = "Nummeret er dannet af retsaktens år og nummer efter EUR-Lex' opbygning af CELEX-numre og er ikke slået op hos EUR-Lex."
 CODES = {'STM': 'min-statsministeriet', 'OIM': 'min-oekonomi-og-indenrigs', 'UM': 'min-udenrigs', 'EM': 'min-erhverv', 'FM': 'min-finans',
          'JM': 'min-justits', 'FUD': 'min-forskning-uddannelse-og-digitalisering', 'KEFM': 'min-klima-energi-og-forsyning',
          'BLT': 'min-by-land-og-transport', 'UIM': 'min-udlaendinge-og-integration', 'UVM': 'min-undervisning', 'BLM': 'min-beskaeftigelse-og-ligestilling',
@@ -142,8 +143,7 @@ def main():
         for eid, e in sorted(eu.items(), key=lambda x: -x[1]['n_dok']):
             t = eid.split('-')[1]
             fh.write(json.dumps({'id': eid, 'type': {'dir': 'eu-direktiv', 'reg': 'eu-forordning', 'dec': 'eu-afgørelse'}[t],
-                                 'identifikatorer': {'celex': e['celex'], 'kilder': [CELEX_HELP], 'sikkerhed': 'verificeret',
-                                                     'kilde_note': 'CELEX afledt af den citerede retsakts år og nummer efter EUR-Lex\' CELEX-syntaks (sektor 3).'},
+                                 'identifikatorer': {'celex': e['celex'], 'kilder': [CELEX_HELP], 'sikkerhed': 'sandsynlig', 'kilde_note': CELEX_NOTE},
                                  'registry_id': eid if eid in reg_ids else None, 'n_dok': e['n_dok'], 'n_gaeldende': e['n_gaeldende'],
                                  'n_implementerer': e['implementeres_af']}, ensure_ascii=False) + '\n')
     st['edges'] = len(E); st['eu'] = len(eu)

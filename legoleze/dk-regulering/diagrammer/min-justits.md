@@ -93,7 +93,7 @@ flowchart LR
     kilde_tinglysningssystemet["Tinglysningssystemet: tingbogen, bilbogen, andelsboligbogen og personbogen (tinglysning.dk)"]:::kilde
     kilde_ugeskrift_for_retsvaesen["Ugeskrift for Retsvæsen (UfR, Karnov Group)"]:::kilde
     kilde_at_dk["at.dk (Arbejdstilsynets hjemmeside)"]:::kilde
-    kilde_danish_law_mcp["danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A"]:::kilde
+    kilde_danish_law_mcp["danish-law-mcp (Ansvar Systems): samlet kopi af Retsinformations Lovtidende A"]:::kilde
     naevn_advokatnaevnet["Advokatnævnet"]:::klage
     naevn_bibeskaeftigelsesnaevnet["Bibeskæftigelsesnævnet"]:::klage
     dom_byretterne["Byretterne"]:::klage

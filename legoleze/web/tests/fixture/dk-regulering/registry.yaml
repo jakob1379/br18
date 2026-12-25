@@ -111,9 +111,9 @@ nodes:
   identifikatorer:
     lovtidende: BEK nr 1170 af 14/11/2024 (Lovtidende A 15/11/2024; i kraft 1/1/2025)
     eli: https://www.retsinformation.dk/eli/lta/2024/1170
-    katalog_note: Ophæves med virkning fra 1. januar 2027 ved BEK nr. 962 af 04/11/2026 om ophævelse af bekendtgørelse om Rådet for El- og Gasteknisk
-      Sikkerhed (§§ 1-2, https://www.retsinformation.dk/eli/lta/2026/962). Retsinformation markerer allerede BEK nr. 1170 af 14/11/2024 som historisk
-      (2026-11-04), selv om den gælder året ud. Læst 2026-11-12.
+    katalog_note: Ophæves med virkning fra 1. januar 2027 ved BEK nr. 962 af 04/11/2026 om ophævelse af bekendtgørelse om Rådet for El- og Gasteknisk Sikkerhed
+      (§§ 1-2, https://www.retsinformation.dk/eli/lta/2026/962). Retsinformation markerer allerede BEK nr. 1170 af 14/11/2024 som historisk
+      (2026-11-04), selv om den gælder året ud. Oplysningerne er fra 12/11/2026.
     senere_aendringer:
     - betegnelse: BEK nr 962 af 04/11/2026
       eli: https://www.retsinformation.dk/eli/lta/2026/962
@@ -254,9 +254,9 @@ nodes:
     sikkerhed: verificeret
     regel: retsinformation-opdatering
   krydsref_moenstre: []
-  note: 'I kraft 1/7/2022 og erstatter BEK nr. 28 af 8/1/2016. Udstedt af Indenrigs- og Boligministeriet; retsinformation angiver nu Social- og
+  note: I kraft 1/7/2022 og erstatter BEK nr. 28 af 8/1/2016. Udstedt af Indenrigs- og Boligministeriet; retsinformation angiver nu Social- og
     Boligministeriet. Gælder private udlejningsejendomme i regulerede kommuner med en 10-årig vedligeholdelsesplan, der revideres årligt. Den
-    præcise adresse er ikke fundet. Slået op hos Retsinformation 12/11/2026: BEK nr. 752 af 30/05/2022 er gældende (lta/2022/752).'
+    præcise adresse er ikke fundet. BEK nr. 752 af 30/05/2022 er gældende ifølge Retsinformation (pr. 12/11/2026).
   katalog_id: lta-2022-752
 - id: dom-boligretten
   proveniens:
@@ -270,11 +270,11 @@ nodes:
   - bolig
   tidligere_navne: []
   hjemmel:
-    tekst: 'Lejelovens § 202 (kap. 25 ''Boligretten'', §§ 202-203): lejetvister, som huslejenævnet eller ankenævnet i Københavns Kommune ikke
-      kan behandle, indbringes for byretten, der i disse sager kaldes boligretten. Parterne kan aftale at gå direkte til boligretten. Lov om boligforhold
+    tekst: 'Lejelovens § 202 (kap. 25 ''Boligretten'', §§ 202-203): lejetvister, som huslejenævnet eller ankenævnet i Københavns Kommune ikke kan
+      behandle, indbringes for byretten, der i disse sager kaldes boligretten. Parterne kan aftale at gå direkte til boligretten. Lov om boligforhold
       §§ 88-97 regulerer indbringelse af nævnsafgørelser (§ 88, frist 4 uger), byrettens behandling af sager for boligretten (§ 91) og lægdommere
       fra grundejer- og lejerlister, der kun medvirker efter begæring (§ 93). For beboerklagenævnenes afgørelser gælder almenlejelovens § 106.
-      Retsplejeloven gælder for processen i øvrigt (faglig viden).'
+      Retsplejeloven gælder for processen i øvrigt (uden kilde).'
     kilder:
     - https://danskelove.dk/lejeloven/202
     - https://www.lovguiden.dk/praksisoversigt/boligret-saerlig-domstol-naevnsindbringelse
@@ -344,11 +344,11 @@ nodes:
     vaerdi: 4
     besvaer: 4
     begrundelse: Central lejeretlig praksis, men kun et udvalg offentliggøres
-  note: 'Domstolene er uafhængige, og administrationen varetages af sty-domstolsstyrelsen. Hjemlen er afklaret: lejelovens § 202 (ikke § 207)
-    samt lov om boligforhold §§ 88-97 (danskelove, Lovguiden og kk.dk). Retsplejeloven er ikke hjemlen: den indeholder kun de almindelige procesregler
-    og opretter ikke boligretten. Krydsreferencemønstrene for TBB, UfR og sagsnumre er faglig viden. Anke og kære går til landsretten (dom-landsretterne).
-    Forenklet proces (småsagsproces): retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026), gælder for boligretssager med en værdi på højst 50.000
-    kr. (øvrige byretssager 100.000 kr.).'
+  note: 'Domstolene er uafhængige, og administrationen varetages af sty-domstolsstyrelsen. Hjemlen er afklaret: lejelovens § 202 (ikke § 207) samt
+    lov om boligforhold §§ 88-97 (danskelove, Lovguiden og kk.dk). Retsplejeloven er ikke angivet som hjemmel, fordi den kun indeholder de almindelige
+    procesregler og ikke opretter boligretten. Formen på henvisninger til TBB, UfR og sagsnumre er ikke underbygget med en kilde. Anke og kære
+    går til landsretten (dom-landsretterne). Forenklet proces (småsagsproces): retsplejelovens § 400, stk. 1, nr. 1 (LBK 1330/2026), gælder
+    for boligretssager med en værdi på højst 50.000 kr. (øvrige byretssager 100.000 kr.).'
   baseline:
     kilder:
     - https://lex.dk/Lejeloven
@@ -556,7 +556,7 @@ nodes:
       bindende: vejledende
     - type: cirkulære
       bindende: blandet
-      note: Ikke set i kilderne – faglig viden (sandsynlig)
+      note: Ikke set i kilderne (uden kilde) (sandsynlig)
     kilder:
     - https://www.retsinformation.dk/eli/lta/2024/668/pdf
     - https://www.retsinformation.dk/eli/lta/2026/842
@@ -568,7 +568,6 @@ nodes:
     kilder:
     - https://retsinformation.dk
     sikkerhed: verificeret
-    kilde_note: Forsiden er set i en søgning.
   adgang:
     vaerdier:
     - ELI
@@ -578,10 +577,10 @@ nodes:
     note: 'ELI-stier: /eli/lta/ÅÅÅÅ/NNN (love og bekendtgørelser), /eli/retsinfo/ÅÅÅÅ/NNNNN (vejledninger) og /eli/fob/ÅÅÅÅ/NNNN (ombudsmandsudtalelser).
       PDF via /api/pdf/<id>. Officiel REST-API (''Retsinformation høsteservice'', vejledning v1.3 revideret 13/09/2023): JSON, åbne data uden
       certifikatkrav, tjeneste til hentning af ændrede dokumenter og URL-versionering. Der må højst foretages ét kald pr. 10 sekunder (ellers
-      HTTP 429). Åbningstiden er 03.00–23.45 (oplysning fra 2022). Efter nedetid kan man hente tilbage i tid inden for en begrænset periode. Dokumentationen
-      ligger på api.retsinformation.dk. Den tidligere SOAP-webservice blev nedlagt i 2022. Civilstyrelsens betingelser for åbne data nævner to
-      kanaler: høsteservicen på api.retsinformation.dk og ELI channels (ELI sitemap og ELI Atom Feed). Høsteservicens datoparameter skal ligge
-      inden for de seneste 10 dage (læst 2026-11-12).'
+      HTTP 429). Åbningstiden er 03.00–23.45 (oplysning fra 2022). Efter nedetid kan man hente tilbage i tid inden for en begrænset periode.
+      Dokumentationen ligger på api.retsinformation.dk. Den tidligere SOAP-webservice blev nedlagt i 2022. Civilstyrelsens betingelser for åbne
+      data nævner to kanaler: høsteservicen på api.retsinformation.dk og ELI channels (ELI sitemap og ELI Atom Feed). Høsteservicens datoparameter
+      skal ligge inden for de seneste 10 dage (pr. 12/11/2026).'
     kilder:
     - https://www.retsinformation.dk/offentlig/vejledning/Retsinformation%20REST%20API%20vejledning%20v1.pdf
     - https://lovguiden.dk/det-offentlige/civilstyrelsen/2022-07-04-retsinformation-nedlaegger-webservice-baseret-paa-soap-api
@@ -659,13 +658,13 @@ nodes:
     begrundelse: 'Rygraden i alle hjemmelskæder: stabile ELI''er og PDF/HTML. Der findes formentlig et høst-API, men dokumentation og ratebegrænsninger
       skal efterprøves.'
   note: 'Drives af Civilstyrelsen (sty-civilstyrelsen, min-justits; sandsynlig). Primær kilde for love, lovbekendtgørelser, bekendtgørelser og
-    vejledninger i alle domæner og rygraden i hjemmelskæderne. Portalens forside er ikke set, og adressen er derfor ikke angivet. Tidligere url-værdier
-    pegede på enkeltdokumenter (bl.a. byggelovens og planlovens ELI, almenboliglovens LBK, elsikkerhedslovens PDF og miljøbeskyttelsesloven) og
-    er fjernet. Eksempel-ELI: https://www.retsinformation.dk/eli/lta/2024/927 (naturbeskyttelsesloven). Civilstyrelsens betingelser og høsteservicens
-    beskrivelse er læst 2026-11-12 (se adgang og licens). Sitemappet (/sitemap.xml?page=1–21) lister ELI-adresser for alle samlinger med ændringsdato.
-    Søgeresultater kan eksporteres som CSV (api/documentsearch/csv?ppm=<samling>&yl=<år>&yh=<år>, afprøvet 12/11/2026): ét kald giver metadata
-    for alle dokumenter i samlingen for årsintervallet. Alle syv samlinger, 194.553 dokumenter, kunne hentes på 90 kald. Sitemap lister 7.671
-    administrative adresser, som eksporten ikke har; fem prøvede gav 404. Retsinformation og Lovtidende bruger samme dokument-id.'
+    vejledninger i alle domæner og rygraden i hjemmelskæderne. Eksempel-ELI: https://www.retsinformation.dk/eli/lta/2024/927 (naturbeskyttelsesloven).
+    Civilstyrelsens betingelser står under adgang og licens. Sitemappet (/sitemap.xml?page=1–21) lister ELI-adresser for alle samlinger med
+    ændringsdato. Søgeresultater kan eksporteres som CSV (api/documentsearch/csv?ppm=<samling>&yl=<år>&yh=<år>): én forespørgsel giver metadata
+    for alle dokumenter i samlingen for årsintervallet. De syv samlinger har tilsammen 194.553 dokumenter. Sitemappet lister 7.671 administrative
+    adresser, som eksporten ikke har; de fem, der er efterprøvet, fører ikke til et dokument. Retsinformation og Lovtidende bruger samme dokument-id.
+    Ressortfeltet følger ikke altid en ressortomlægning: fødevareloven (LBK nr. 32 af 14/01/2025) står under Ministeriet for Fødevarer, Landbrug
+    og Fiskeri, som blev nedlagt ved kgl. res. af 3. juni 2026.'
 - id: lov-almenlejeloven
   navn: Lov om leje af almene boliger (almenlejeloven)
   type: lov
@@ -825,7 +824,7 @@ nodes:
   adgang:
     vaerdier:
     - PDF
-    note: Den konsoliderede udskrift på Retsinformation (api/pdf/215128) er markeret som gældende. Værks-ELI'en er ikke set.
+    note: Den konsoliderede PDF-udgave på Retsinformation er markeret som gældende.
     kilder:
     - https://retsinformation.dk/api/pdf/215128
     sikkerhed: verificeret
@@ -890,8 +889,8 @@ nodes:
     begrundelse: Gældende lov findes som PDF-udskrift på Retsinformation
   note: 'URL og nummer er nu verificeret (Retsinformation 215128, Lovguiden og themis). Ressorten ligger efter 3/6/2026 hos BÆBM: BEK 514/2026
     § 11 overfører sager vedrørende loven dertil. LOV 1641/2025 ændrede ejerlejlighedsloven sammen med lejeloven, almenlejeloven og andelsboligloven;
-    lovforslaget blev fremsat i okt. 2025 af social- og boligministeren, hvilket viser, at lovene havde fælles ressort før 3/6/2026. Slået op
-    hos Retsinformation 13/11/2026: LOV nr. 908 af 18/06/2020 er gældende (lta/2020/908).'
+    lovforslaget blev fremsat i okt. 2025 af social- og boligministeren, hvilket viser, at lovene havde fælles ressort før 3/6/2026. LOV nr.
+    908 af 18/06/2020 er gældende ifølge Retsinformation (pr. 13/11/2026).'
   katalog_id: lta-2020-908
 - id: lov-kommunestyrelsesloven
   navn: Kommunestyrelsesloven (lov om kommunernes styrelse)
@@ -984,13 +983,13 @@ nodes:
     vaerdi: 4
     besvaer: 1
     begrundelse: Hjemmel for kommunaltilsynet. / Grundlaget for kommunal kompetence, offentliggørelse og tilsyn.
-  note: 'Medtaget for at vise tilsynsvejen over kommunale byggesager. LBK 13/2026 nævner endnu indenrigs- og sundhedsministeren. LBK''en nævner
-    stadig indenrigs- og sundhedsministeren (fra før 3/6/2026). Tilsynet står i kapitel VI; ifølge søgeuddrag angiver § 47, at Ankestyrelsen varetager
-    tilsynet uden instruktionsbeføjelse for ministeren. Et lovforslag om et nyt tilsyn er planlagt til 1/7/2027. Regionsloven er kortlagt som
-    lov-regionsloven. Ressorthistorik: min-indenrigs-og-bolig (21/1/2021–15/12/2022) → Indenrigs- og Sundhedsministeriet, nu min-sundhed-og-kirke
-    (15/12/2022–3/6/2026) → min-oekonomi-og-indenrigs (fra 3/6/2026; kgl. res. 3/6/2026, BEK 514/2026). Kommunale fællesskaber (fx fælleskommunale
-    redningsberedskaber) godkendes efter faglig viden efter lovens § 60; det er ikke efterprøvet. På brandområdet: § 60 er grundlaget for de fælleskommunale
-    redningsberedskaber; tilsynskapitlet for Ankestyrelsens tilsyn. LBK 13/2026 nævner stadig indenrigs- og sundhedsministeren.'
+  note: 'Loven viser tilsynsvejen for kommunale byggesager. LBK 13/2026 nævner stadig indenrigs- og sundhedsministeren (fra før 3/6/2026). Tilsynet
+    står i kapitel VI; § 47 angiver, at Ankestyrelsen varetager tilsynet uden instruktionsbeføjelse for ministeren. Et lovforslag om et nyt
+    tilsyn er planlagt til 1/7/2027. Regionsloven er kortlagt som lov-regionsloven. Ressorthistorik: min-indenrigs-og-bolig (21/1/2021–15/12/2022)
+    → Indenrigs- og Sundhedsministeriet, nu min-sundhed-og-kirke (15/12/2022–3/6/2026) → min-oekonomi-og-indenrigs (fra 3/6/2026; kgl. res.
+    3/6/2026, BEK 514/2026). Kommunale fællesskaber (fx fælleskommunale redningsberedskaber) godkendes formentlig efter lovens § 60; det er
+    ikke efterprøvet. På brandområdet er § 60 grundlaget for de fælleskommunale redningsberedskaber, og tilsynskapitlet er grundlaget for Ankestyrelsens
+    tilsyn.'
   katalog_id: lta-2026-13
 - id: lov-lejeloven
   navn: Lov om leje (lejeloven)
@@ -1130,8 +1129,8 @@ nodes:
   note: 'Paragraffen om boligretten er afklaret: det er lejelovens § 202 (kap. 25 Boligretten, §§ 202-203), suppleret af lov om boligforhold §§
     88-97. Lovguidens ''/lejeloven/207'' handler om ophævelsen af boligreguleringsloven, ikke om boligretten. Lejeloven fra 2022 og lov om boligforhold
     afløste tilsammen den tidligere lejelov og boligreguleringsloven pr. 1/7/2022. Ressorten ligger hos BÆBM fra 3/6/2026. LOV 1641/2025 blev
-    fremsat i okt. 2025 af social- og boligministeren og ændrede samtidig lejeloven, almenlejeloven, andelsboligloven og ejerlejlighedsloven (Lovguiden).
-    Slået op hos Retsinformation 13/11/2026: LOV nr. 341 af 22/03/2022 er gældende (lta/2022/341).'
+    fremsat i okt. 2025 af social- og boligministeren og ændrede samtidig lejeloven, almenlejeloven, andelsboligloven og ejerlejlighedsloven
+    (Lovguiden). LOV nr. 341 af 22/03/2022 er gældende ifølge Retsinformation (pr. 13/11/2026).'
   katalog_id: lta-2022-341
 - id: lov-lejeloven-1979
   navn: Lov om leje (den tidligere lejelov fra 1979; senest LBK 927/2019)
@@ -1186,8 +1185,8 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2022/341/xml
     sikkerhed: verificeret
     gaeldende_i_katalog: lta-2022-341
-    katalog_note: 'LBK nr. 927 af 04/09/2019 er historisk hos Retsinformation (markeret 29/3/2022; oplysningen er hentet 12/6/2026). Gældende
-      version i høsten: LOV nr. 341 af 22/03/2022 (lta-2022-341).'
+    katalog_note: 'LBK nr. 927 af 04/09/2019 er historisk hos Retsinformation (markeret 29/3/2022; pr. 12/6/2026). Gældende version samme sted: LOV nr.
+      341 af 22/03/2022 (lta-2022-341).'
   licens:
     tekst: 'Ikke genstand for ophavsret, jf. ophavsretslovens § 9, stk. 1 (love, administrative forskrifter, retsafgørelser og lignende offentlige
       aktstykker). Teksten kan frit gengives og genbruges. Undtagelse: værker der fremtræder som selvstændige bidrag i aktstykket (fx bilag med
@@ -1282,7 +1281,7 @@ nodes:
     - https://themis.dk/synopsis/docs/Lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyheder, pressemeddelelser og lovforslagsoversigter opdateres flere gange om måneden; senest set okt. 2026)
+    frekvens: løbende (nyheder, pressemeddelelser og lovforslagsoversigter opdateres flere gange om måneden; de seneste fundne er fra okt. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden; retsakternes versioner findes på Retsinformation)
     kilder:
     - https://bm.dk/nyheder/nyheder/2026/10/lovforslag-om-implementering-af-loengennemsigtighedsdirektiv-fremsaettes
@@ -1488,7 +1487,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyheder flere gange om måneden; senest set 9/10/2026)
+    frekvens: løbende (nyheder flere gange om måneden; senest 9/10/2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.em.dk/aktuelt/nyheder/2026/okt/nu-faar-demokratiske-virksomheder-deres-egne-anbefalinger-for-god-ledelse-
@@ -1662,7 +1661,7 @@ nodes:
     - https://themis.dk/synopsis/docs/Lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (pressemeddelelser og lovforslag i høring flere gange om måneden; senest set sep. 2026)
+    frekvens: løbende (pressemeddelelser og lovforslag i høring flere gange om måneden; de seneste fundne er fra sep. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.justitsministeriet.dk/pressemeddelelse/nyt-lovforslag-justitsminister-nicolai-wammen-vil-stramme-grebet-om-kriminelle-familier-og-bander/
@@ -1673,11 +1672,11 @@ nodes:
   - justitsministeren
   note: 'Minister pr. 2026-10-28: Nicolai Wammen (S), justitsminister. Ministeren er verificeret. Ministeriets rolle her er kun sandsynlig: Retsinformation
     og Lovtidende drives af Civilstyrelsen (EU''s Publikationskontor og civilstyrelsen.dk), og Domsdatabasen drives af Domstolsstyrelsen (domstolsstyrelseslovens
-    § 9 a, BEK 2021/2708). At begge hører under Justitsministeriets ressort, er ikke set direkte i et søgeuddrag. Boligretssager behandles ved
-    domstolene. Overtog håndhævelse af dyrevelfærd 3/6/2026. Medtaget som ressort for Civilstyrelsen (Retsinformation/Lovtidende), Domstolsstyrelsen
-    (Domsdatabasen) og Rigsadvokaten (anklage i arbejdsmiljøstraffesager). At de tre hører under ministeriet, er kun sandsynligt. Minister Nicolai
-    Wammen (S). Civilstyrelsen og Domstolsstyrelsen hører til ministeriets område. Ressorttilknytningen er sandsynlig. Adressen justitsministeriet.dk
-    er set i Civilstyrelsens mål- og resultatplan 2024, men forsiden er ikke set.'
+    § 9 a, BEK 2021/2708). At begge hører under Justitsministeriets ressort, er ikke bekræftet direkte i en kilde. Boligretssager behandles
+    ved domstolene. Overtog håndhævelse af dyrevelfærd 3/6/2026. Medtaget som ressort for Civilstyrelsen (Retsinformation/Lovtidende), Domstolsstyrelsen
+    (Domsdatabasen) og Rigsadvokaten (anklage i arbejdsmiljøstraffesager). At de tre hører under ministeriet, er kun sandsynligt. Relevante
+    her er Civilstyrelsen og Domstolsstyrelsen; ressorttilknytningen er sandsynlig. Domænet justitsministeriet.dk fremgår af Civilstyrelsens
+    mål- og resultatplan 2024; forsidens adresse er ikke efterprøvet.'
   baseline:
     kilder:
     - https://stm.dk/presse/pressemeddelelser/2026/regeringen-mette-frederiksen-iii/
@@ -1736,17 +1735,18 @@ nodes:
     - https://themis.dk/synopsis/docs/lovsamling/Ophavsretsloven.html
     sikkerhed: verificeret
   opdatering:
-    frekvens: pressemeddelelser og nyheder; seneste set 21. og 18. december 2026
+    frekvens: pressemeddelelser og nyheder; de seneste fundne er fra 21. og 18. december 2026
     versionshistorik: ukendt
     kilder:
     - https://kum.dk/aktuelt/nyheder
     sikkerhed: verificeret
   krydsref_moenstre:
   - kulturministeren
-  note: 'Minister pr. 2026-10-28: Zenia Stampe (RV), kulturminister. Relevant her for bygningsfredning og bevaring (Slots- og Kulturstyrelsen
-    og Det Særlige Bygningssyn). Arkitekturpolitik hører med (sandsynlig). Jakob Engel-Schmidt var kulturminister fra dec. 2022 til 3/6/2026.
-    Minister Zenia Stampe (RV) fra 3/6/2026. Minister Zenia Stampe (RV). At ophavsretsloven hører hertil, er faglig viden (sandsynlig). Medieansvar
-    ligger hos Justitsministeriet, mens radio og tv, kulturbidrag, ophavsret, biblioteksafgift og Dansk Sprognævn hører under Kulturministeriet.'
+  note: 'Minister pr. 2026-10-28: Zenia Stampe (RV), kulturminister fra 3/6/2026. Jakob Engel-Schmidt var kulturminister fra dec. 2022 til 3/6/2026.
+    Inden for registerets otte oprindelige områder er ministeriet relevant for bygningsfredning og bevaring (Slots- og Kulturstyrelsen og Det
+    Særlige Bygningssyn). Arkitekturpolitik hører med (sandsynlig). At ophavsretsloven hører hertil, er ikke underbygget med en kilde (sandsynlig).
+    Medieansvar ligger hos Justitsministeriet, mens radio og tv, kulturbidrag, ophavsret, biblioteksafgift og Dansk Sprognævn er kortlagt under
+    Kulturministeriet (12/11/2026; se området kultur og medier).'
   baseline:
     kilder:
     - https://www.altinget.dk/kultur/artikel/zenia-stampe-bliver-ny-kulturminister
@@ -2091,7 +2091,7 @@ nodes:
     - https://svmn.dk/aktuelt/publikationer/rapporter
     - https://svmn.dk/aktuelt/presse-nyheder/pressemeddelelsesarkiv
     sikkerhed: verificeret
-    note: Nyheder som sider og rapporter som PDF. Oversigterne udfyldes af script ('Henter data...'); pressemeddelelsesarkivet dækker 2001-2017.
+    note: Nyheder som sider og rapporter som PDF. Oversigterne vises først, når siden åbnes i en browser; pressemeddelelsesarkivet dækker 2001-2017.
   identifikatorer:
     kilder:
     - https://svmn.dk/kontakt
@@ -2200,7 +2200,7 @@ nodes:
     - https://www.retsinformation.dk/eli/lta/2023/1093/pdf
     sikkerhed: verificeret
   opdatering:
-    frekvens: løbende (nyheder flere gange om måneden; senest set sep. 2026)
+    frekvens: løbende (nyheder flere gange om måneden; de seneste fundne er fra sep. 2026)
     versionshistorik: ikke relevant (ingen versionshistorik på hjemmesiden)
     kilder:
     - https://www.sm.dk/nyheder/nyhedsarkiv/2026/aug/socialminister-ny-hjemloesetaelling-er-nedslaaende
@@ -2586,16 +2586,21 @@ nodes:
     begrundelse: 'Central udsteder af fortolkende vejledninger; mange findes kun som PDF / Udsteder BR18-ændringer, vejledninger og Q&A, som er
       kerneled i kæden byggelov → BR18 → vejledning. Dokumenterne findes som HTML/PDF, og der er ikke fundet API. / Udgiver BR18 og vejledninger
       på bygningsreglementet.dk (HTML/PDF). Vilkårene på sbst.dk: teksten er beskyttet af ophavsret og kan citeres med kildeangivelse.'
-  note: 'Ligger organisatorisk under min-social (organisationsdiagrammer pr. 3/6/2026 og 1/7/2026), men administrerer bolig- og byggeriregler
-    for min-boern-aeldre-og-bolig; BEK 734/2026 er registreret under ''Børne-, Ældre- og Boligmin., Social- og Boligstyrelsen''. Ifølge Byens
-    Ejendom flytter byggeridelen, og lex.dk skriver, at styrelsen ''forventes opdelt'' (uafklaret). Pr. 28/10/2026 er der ikke fundet nogen ny
-    styrelse; status aktiv er bekræftet af materiale på sbst.dk fra 3. kvartal 2026. Hovedsæde i Odense. Styrelsen er under nedskæringer: ca.
-    550 årsværk i 2024, forventet ca. 330 i 2028 (https://www.sbst.dk/Media/638925715378882240/Budgetanalyse_SBST_Sammenfatning_SEP25.pdf). Et
-    folketingssvar fra 2023 kalder SBST tilsynsmyndighed efter almenboligloven; rækkevidden er uafklaret. Forgængerne er sty-bolig-og-planstyrelsen
-    og sty-trafik-bygge-og-boligstyrelsen. Delegationsbekendtgørelsen er bek-sbst-opgaver (BEK 519/2023). Kontrolleret 28/10/2026: Delegationsgrundlaget
+  note: 'Ligger organisatorisk under min-social (organisationsdiagrammer pr. 3/6/2026 og 1/7/2026), men administrerer bolig- og byggeriregler for
+    min-boern-aeldre-og-bolig; BEK 734/2026 er registreret under ''Børne-, Ældre- og Boligmin., Social- og Boligstyrelsen''. Finanslovforslaget
+    for 2027 fører CVR-nr. 26144698 som Socialstyrelsen under § 15 (Socialministeriet) og har bolig- og byggekontoen 18.11.13 Bolig, byggeri
+    og Christiania under § 18 (Børne-, Ældre- og Boligministeriet), hvor Social- og Boligstyrelsen stadig nævnes. En formel deling eller et
+    navneskift er ikke dokumenteret. Hovedsæde i Odense. Styrelsen er under nedskæringer: ca. 550 årsværk i 2024, forventet ca. 330 i 2028 (https://www.sbst.dk/Media/638925715378882240/Budgetanalyse_SBST_Sammenfatning_SEP25.pdf).
+    Et folketingssvar fra 2023 kalder SBST tilsynsmyndighed efter almenboligloven; rækkevidden er uafklaret. Forgængerne er sty-bolig-og-planstyrelsen
+    og sty-trafik-bygge-og-boligstyrelsen. Delegationsbekendtgørelsen er bek-sbst-opgaver (BEK 519/2023). Pr. 28/10/2026: Delegationsgrundlaget
     BEK 519/2023 er fundet; tidligere stod der fejlagtigt ''ingen delegationsbekendtgørelse fundet''. SBST er bemyndigende myndighed efter forordning
-    2024/3110 art. 43, stk. 1, og har delegeret notifikationsopgaverne til DANAK ved BEK 1744/2025. Styrelsen driver bygningsreglementet.dk og
-    udarbejder de danske nationale annekser til Eurocodes.'
+    2024/3110 art. 43, stk. 1, og har delegeret notifikationsopgaverne til DANAK ved BEK 1744/2025. Styrelsen driver bygningsreglementet.dk
+    og udarbejder de danske nationale annekser til Eurocodes. På Christianiaområdet er Social- og Boligstyrelsen grundejer og udlejer og administrerer
+    aftalen mellem Fonden Fristaden Christiania og staten; styrelsen skal følge op på, at aftalerne om genopretning, vedligeholdelse og drift
+    af volden efterleves. Styrelsens auditfunktion efter lov om socialtilsyn ophørte ved lov nr. 1689 af 30/12/2024, som ophævede lovens kapitel
+    5 og trådte i kraft 1. januar 2025. Styrelsens afgørelser om påbud og om markering i Tilbudsportalen (servicelovens § 14, stk. 5 og 6) kan
+    ikke indbringes for anden administrativ myndighed (§ 14, stk. 7); det samme gælder VISO''s afgørelser om ydelser efter barnets lov §§ 165
+    og 166 (§ 168).'
   baseline:
     kilder:
     - https://www.sm.dk/ministeriet/organisation
@@ -2639,7 +2644,6 @@ nodes:
   identifikatorer:
     eli: https://www.retsinformation.dk/eli/retsinfo/2025/9886
     lovtidende: VEJ nr. 9886 af 04/09/2025
-    andet: PDF-manifestation; værks-ELI ikke set
     senere_aendringer: []
     aendringer_kontrolleret: '2026-12-22'
     kilder:
@@ -3366,7 +3370,7 @@ nodes:
     lovtidende: LBK nr. 929 af 04/09/2019 (sidste konsolidering; ophævet pr. 01/07/2022)
     andet: Ophævet ved § 207 i LOV nr. 341 af 22/03/2022 (lejeloven) med virkning fra 01/07/2022. De offentligretlige regler er videreført i lov
       om boligforhold (LOV nr. 342 af 22/03/2022). Loven blev senest ændret før ophævelsen ved en ændringslov fra 2020 om bopælspligt i nyetablerede
-      boliger. Kun PDF-manifestationen er set, ikke værks-ELI'en.
+      boliger.
     kilder:
     - https://www.retsinformation.dk/eli/lta/2019/929/pdf
     - https://www.lovguiden.dk/loven/lejeloven/207
@@ -3476,10 +3480,10 @@ nodes:
     sikkerhed: verificeret
   krydsref_moenstre:
   - Rådet for El- og Gasteknisk Sikkerhed
-  note: Giver råd ved nye el- og gasforskrifter. Hjemlen er nu identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen
-    oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1. januar
-    2027 ved BEK nr. 962 af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, læst 2026-11-12); elsikkerhedslovens § 25 er en kan-bestemmelse,
-    og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.
+  note: Giver råd ved nye el- og gasforskrifter. Hjemlen er identificeret (lov 637/2024 § 3, sekundærkilde). Høringen over udkastet til ophævelsesbekendtgørelsen
+    oplyser, at ophævelsen vil medføre, at rådet nedlægges (1/1/2027). Bekendtgørelsen om rådet (BEK nr. 1170 af 14/11/2024) ophæves pr. 1.
+    januar 2027 ved BEK nr. 962 af 04/11/2026 (https://www.retsinformation.dk/eli/lta/2026/962, pr. 12/11/2026); elsikkerhedslovens § 25 er
+    en kan-bestemmelse, og ophævelsesbekendtgørelsen siger ikke, om rådet nedlægges.
 edges:
 - type: delegation
   proveniens:
@@ -3899,9 +3903,12 @@ huller:
   - Forbruger Europa
 - emne: AB 18/ABR 18/ABT 18
   type: ikke-fundet
-  beskrivelse: 'Udgiver (Trafik-, Bygge- og Boligstyrelsen) og status (gældende på Retsinformation: VEJ 9632/2018, 9021/2019, 9022/2019) er nu
-    kortlagt. Åbent: cirkulære om statslig anvendelse af AB 18, ABR 18 og ABT 18; kun cirkulærer om AB 72 og AB 92 er fundet (søgt 22/12/2026
-    hos Retsinformation og på nettet).'
+  beskrivelse: 'Intet cirkulære om statslig anvendelse af AB 18, ABR 18 eller ABT 18 er fundet (i registerets dokumentfortegnelse, på Retsinformation
+    og i Bygningsstyrelsens regeloversigt på bygst.dk). CIR 9006/2019 ophævede AB 92-cirkulæret (nr. 21/1993) og ABR 89-cirkulæret (nr. 30/1990)
+    fra 4/1/2019. Statslige bygherrers brug er beskrevet i Bygherrevejledning 2019 (følg-eller-forklar), og CIR 144/1983 om Byggestyrelsens
+    bygherrevejledning er gældende i dokumentfortegnelsen. Ikke afklaret: om CIR 144/1983 pålægger statslige bygherrer at følge vejledningen,
+    og om det også gælder 2019-udgaven; Retsinformation har ikke teksten i søgbar form, så det kræver den trykte Ministerialtidende eller svar
+    fra Bygningsstyrelsen.'
   noder: []
   kilder:
   - https://www.retsinformation.dk/eli/retsinfo/2018/9632
@@ -3922,14 +3929,11 @@ huller:
   - Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.
 - emne: 'Retsinformation: høst-API, bulk og genbrugsvilkår'
   type: ingen-api
-  beskrivelse: 'Afklaret 2026-11-12: Civilstyrelsens betingelser (retsinformation.dk/static/api.html) giver gratis, ikke-eksklusiv og ubegrænset
-    brugsret og nævner to kanaler: høsteservicen på api.retsinformation.dk og ELI channels (ELI sitemap og Atom-feed). Høsteservicen giver ændrede
-    dokumenter for ét døgn, datoen skal ligge inden for de seneste 10 dage, åbningstiden er 03:00–23:45, og der må kaldes én gang pr. 10 sekunder.
-    Et egentligt bulk-dump findes ikke, men sidens søgeeksport (api/documentsearch/csv) giver metadata for alle dokumenter i en samling pr. årsinterval;
-    alle syv samlinger er hentet på 90 kald. Fuld tekst kræver stadig ét kald pr. dokument (<ELI>/xml). Tilbage: tidspunktskonsolidering (teksten,
-    som den gjaldt på en given dato) er ikke fundet, Atom-feedets adresse er ikke set, og der er ingen dokumenteret API for at.dk/regler.at.dk.
-    En delvis hentning (23/11/2026 for Lovtidende A 2013, 2023, 2025 og 2026) ajourfører kun de hentede års dokumenter: har en lov ingen tidslinje,
-    kan en ældre version fra et år uden for hentningen stå som gældende ved siden af den nyere, indtil dens år hentes igen. Det er ikke rettet.'
+  beskrivelse: 'Civilstyrelsens betingelser giver fri brugsret og nævner to kanaler: høsteservicen (api.retsinformation.dk) og ELI channels. Ikke afklaret:
+    (1) ELI Atom-feedets adresse. Betingelserne henviser til www.retsinformation.dk/eli/technicaldocumentation/eli-channels, som kræver JavaScript
+    og skal læses i en browser. (2) Teksten, som den gjaldt på en given dato, er ikke fundet som tjeneste. (3) En dokumenteret API for at.dk
+    eller regler.at.dk er ikke fundet. (4) Kendt begrænsning i registerets dokumentfortegnelse, ikke hos kilden: når kun enkelte år er hentet
+    igen, kan en ældre lovversion uden tidslinje stå som gældende ved siden af den nyere.'
   noder:
   - kilde-retsinformation
   kilder:
@@ -3961,12 +3965,15 @@ huller:
   - 'Retsinformations høst-API: ændringsvindue og bulk'
 - emne: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur
   type: betalingsmur
-  beskrivelse: 'Standardtekster sælges af Dansk Standard/CEN og er ophavsretligt beskyttede (ophavsretslovens § 9, stk. 2); kun referencer (EUT)
-    og metadata er åbne. Berører bl.a. DS 418, DS 432, DS 439, DS 469, DS/HD 60364, DS/EN 50110, DS/EN 1717, DS/EN 13501, Eurocodes med nationale
-    annekser (bl.a. brandparter) og harmoniserede standarder; BUILD-anvisning 213 kræver Pro-abonnement på anvisninger.dk. Dansk Standard kræver
-    som udgangspunkt en licensaftale, før standarder bruges med AI (23/12/2026). Ikke fundet: om DS eller ministerier giver gratis læseadgang
-    til standarder henvist i BR18 eller elinstallationsreglerne, om de nationale annekser er gratis, og om EU-Domstolens dom C-588/21 P (5/3/2024)
-    om adgang til harmoniserede standarder har ændret dansk praksis. Kun metadata (nummer, titel, version, nationalt anneks) registreres.'
+  beskrivelse: Standardtekster sælges af Dansk Standard og er ophavsretligt beskyttede; registeret har kun nummer, titel, version og nationalt anneks.
+    Dansk Standards Read Only Portal giver registrerede brugere læseadgang til bestemte harmoniserede standarder, bl.a. DS/EN 13501-1:2018 og
+    DS/EN 1991-2:2003, men forbeholder rettigheder mod tekst- og datamining, og Dansk Standard kræver som udgangspunkt en licensaftale, før
+    standarder bruges med AI. Standarderne i BEK 1082/2016 og BEK 1608/2017 kan gennemses ved Sikkerhedsstyrelsen (§ 4 i begge). De danske nationale
+    annekser ligger frit på ds.dk og bygningsreglementet.dk. BUILD-anvisning 213 kræver Pro-abonnement på anvisninger.dk. DS 418, DS 432, DS
+    439, DS 469, DS/HD 60364, DS/EN 50110 og DS/EN 1717 stod pr. 23/12/2026 ikke på portalens liste, og hverken BR18 (BEK 1399/2019) eller de
+    syv ændringsbekendtgørelser fra december 2023 til december 2025 har regler efter byggelovens § 6 E om, hvordan indholdet kan indhentes.
+    Om EU-Domstolens dom C-588/21 P (5/3/2024) om adgang til harmoniserede standarder har ændret dansk praksis, er ikke fundet. Teksterne kræver
+    køb; det kan kun ændres af en regel efter § 6 E eller en aftale med Dansk Standard.
   noder:
   - std-ds-439
   kilder: []
@@ -3986,8 +3993,8 @@ huller:
   - 'Dansk Standard: betalingsmur og adgang til standarder, der henvises til i lovgivning'
 - emne: Retsakter, der står som aktive i registeret, men ikke som gældende i registerets dokumentfortegnelse
   type: ikke-fundet
-  beskrivelse: 'Kontrolleret 24/12/2026 kun mod registerets dokumentfortegnelse (status 12/11/2026): en afløser, der er i kraft, er ikke fundet
-    for retsakter, der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter. bek-raad-el-og-gasteknisk-sikkerhed
+  beskrivelse: 'Ifølge registerets dokumentfortegnelse (status 12/11/2026; pr. 24/12/2026): en afløser, der er i kraft, er ikke fundet for retsakter,
+    der står som aktive i registeret, men som historiske dér. Registeret peger derfor fortsat på de samme dokumenter. bek-raad-el-og-gasteknisk-sikkerhed
     (ophæves 1/1/2027 ved BEK 962/2026): retsakten gælder endnu.'
   noder:
   - bek-raad-el-og-gasteknisk-sikkerhed

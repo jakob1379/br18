@@ -4651,5 +4651,286 @@
   "belaeg": [
    "https://www.retsinformation.dk/eli/lta/2026/810"
   ]
+ },
+ {
+  "id": "a17-2077",
+  "batch": "33",
+  "element": "std-ds-469",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i std-ds-469.dokumenttyper",
+  "fra": "Titlen er ikke underbygget med en kilde. En henvisning til standarden er ikke fundet i BR18-teksten. Henvisningen kan stå i en vejledning frem for i selve BR18.",
+  "til": "BR18 § 387, stk. 2, og § 388 henviser til standarden.",
+  "belaeg": [
+   "https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf"
+  ]
+ },
+ {
+  "id": "a17-2512",
+  "batch": "11",
+  "element": "std-ds-418",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i bek-br18|henviser_til|std-ds-418",
+  "fra": "At BR18 og HB henviser til standarden, er ikke underbygget med en kilde (sandsynlig).",
+  "til": "BR18 § 256, nr. 1, henviser til standarden, og det gør Håndbog for Energikonsulenter (BEK 548/2023) også.",
+  "belaeg": [
+   "https://www.bygningsreglementet.dk/media/e1yd0sbm/krav.pdf",
+   "https://www.retsinformation.dk/eli/lta/2023/548"
+  ]
+ },
+ {
+  "id": "a17-2077",
+  "batch": "33",
+  "element": "bek-br18",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i std-ds-469.dokumenttyper",
+  "fra": "En henvisning til DS 469 er ikke fundet i BR18-teksten.",
+  "til": "§ 387, stk. 2, og § 388 henviser til DS 469.",
+  "belaeg": [
+   "https://www.bygningsreglementet.dk/media/0elp24q5/krav.pdf"
+  ]
+ },
+ {
+  "id": "a17-2045",
+  "batch": "12",
+  "element": "std-cen",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i std-cen.hjemmel",
+  "fra": "Oplysningerne er ikke underbygget med en kilde.",
+  "til": "",
+  "belaeg": [
+   "https://boss.cen.eu/media/BOSS%20CEN/ref/cen_statutes_e.pdf",
+   "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:316:0012:0033:EN:PDF",
+   "https://experts.cen.eu/media/Experts/Trainings/2022/01_cen-cenelec_standardization_system.pdf"
+  ]
+ },
+ {
+  "id": "a17-0769",
+  "batch": "39",
+  "element": "eu-dir-2014-53",
+  "felt": "adgang.note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i eu-dir-2014-53.opdatering",
+  "fra": "(den seneste fundne er fra 28/12/2024)",
+  "til": "(den seneste fundne er fra 30/05/2026)",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/dir/2014/53/oj"
+  ]
+ },
+ {
+  "id": "a17-0679",
+  "batch": "45",
+  "element": "eu-dir-2009-125",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i eu-dir-2009-125.identifikatorer",
+  "fra": "Status 'ophævet' er ikke underbygget med en kilde.",
+  "til": "Ophævet ved forordning (EU) 2024/1781 med virkning fra 18/7/2024.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/eli/dir/2009/125/oj/eng",
+   "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/eng"
+  ]
+ },
+ {
+  "id": "a17-0933",
+  "batch": "12",
+  "element": "eu-reg-2016-364",
+  "felt": "adgang.note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i eu-reg-2016-364.identifikatorer",
+  "fra": "En ELI-side på EUR-Lex er ikke fundet.",
+  "til": "",
+  "belaeg": [
+   "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364"
+  ]
+ },
+ {
+  "id": "a17-0933",
+  "batch": "12",
+  "element": "eu-reg-2016-364",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i eu-reg-2016-364.identifikatorer",
+  "fra": "Status 'aktiv' er ikke bekræftet på EUR-Lex.",
+  "til": "EUR-Lex viser forordningen som gældende.",
+  "belaeg": [
+   "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32016R0364"
+  ]
+ },
+ {
+  "id": "a17-1851",
+  "batch": "25",
+  "element": "org-build-aau",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i org-build-aau.tidligere_navne",
+  "fra": "Navnehistorikken er hverken efterprøvet eller underbygget med en kilde.",
+  "til": "Fusionen med Institut for Byggeri og Anlæg 1/1/2020 er bekræftet; resten af navnehistorikken er ikke efterprøvet.",
+  "belaeg": [
+   "https://vbn.aau.dk/ws/files/346638976/BUILD_forskningseksempler_2019.pdf",
+   "https://lex.dk/Statens_Byggeforskningsinstitut",
+   "https://ing.dk/holdning/3-gange-byggeforskere"
+  ]
+ },
+ {
+  "id": "a17-2215",
+  "batch": "22",
+  "element": "sty-naturstyrelsen",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i sty-naturstyrelsen.tidligere_navne",
+  "fra": "Ingen af de to forgængere er efterprøvet eller underbygget med en kilde: Naturstyrelsen blev dannet",
+  "til": "Naturstyrelsen blev dannet",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2010/1411",
+   "https://www.retsinformation.dk/eli/lta/2011/59",
+   "https://www.retsinformation.dk/eli/lta/1986/844"
+  ]
+ },
+ {
+  "id": "a17-2975",
+  "batch": "20",
+  "element": "eu-dir-2018-844",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i bek-ladestandere|implementerer_EU|eu-dir-2018-844",
+  "fra": "(ifølge betænkningen til L 13; koblingen til 2018/844 er ikke underbygget med en kilde)",
+  "til": "(ifølge betænkningen til L 13)",
+  "belaeg": [
+   "https://bygningsreglementet.dk/media/mzxl0prd/vejledning-om-laderstander.pdf",
+   "https://www.bygningsreglementet.dk/media/534luuaa/vejledning-om-laderstander.pdf"
+  ]
+ },
+ {
+  "id": "a17-3106",
+  "batch": "23",
+  "element": "min-justits",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i min-justits|ressortansvar|sty-civilstyrelsen",
+  "fra": "Ministeriets rolle her er kun sandsynlig: Retsinformation",
+  "til": "Retsinformation",
+  "belaeg": [
+   "https://www.ft.dk/samling/20241/almdel/REU/bilag/338/3063452.pdf",
+   "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+   "https://admin.civilstyrelsen.dk/Media/638733131098670577/Civilstyrelsens%20m%c3%a5l%20-og%20resultatplan%202025.pdf"
+  ]
+ },
+ {
+  "id": "a17-3106",
+  "batch": "23",
+  "element": "min-justits",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i min-justits|ressortansvar|sty-civilstyrelsen",
+  "fra": "At begge hører under Justitsministeriets ressort, er ikke bekræftet direkte i en kilde.",
+  "til": "Begge hører under Justitsministeriet.",
+  "belaeg": [
+   "https://www.ft.dk/samling/20241/almdel/REU/bilag/338/3063452.pdf",
+   "https://www.justitsministeriet.dk/wp-content/uploads/2024/01/Maal-og-resultatplan-2024-Civilstyrelsen-1.pdf",
+   "https://admin.civilstyrelsen.dk/Media/638733131098670577/Civilstyrelsens%20m%c3%a5l%20-og%20resultatplan%202025.pdf"
+  ]
+ },
+ {
+  "id": "a17-3108",
+  "batch": "25",
+  "element": "min-justits",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i min-justits|ressortansvar|sty-rigsadvokaten",
+  "fra": "At de tre hører under ministeriet, er kun sandsynligt.",
+  "til": "",
+  "belaeg": [
+   "https://www.ft.dk/samling/20171/spoergsmaal/s983/svar/1508915/1935496.pdf",
+   "https://www.justitsministeriet.dk/wp-content/uploads/2025/02/Bilag-1-Maal-og-resultatplan-2025-RA-paategnet.pdf",
+   "https://lovguiden.dk/det-offentlige/justitsministeriet/2026-02-03-ny-rigsadvokat"
+  ]
+ },
+ {
+  "id": "a17-3107",
+  "batch": "30",
+  "element": "min-justits",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i min-justits|ressortansvar|sty-domstolsstyrelsen",
+  "fra": "Civilstyrelsen og Domstolsstyrelsen; ressorttilknytningen er sandsynlig.",
+  "til": "Civilstyrelsen og Domstolsstyrelsen.",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2017/390/pdf",
+   "https://lex.dk/Domstolsstyrelsen",
+   "https://e-justice.europa.eu/topics/taking-legal-action/legal-systems-eu-and-national/national-justice-systems/dk_da"
+  ]
+ },
+ {
+  "id": "a17-3108",
+  "batch": "25",
+  "element": "sty-rigsadvokaten",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i min-justits|ressortansvar|sty-rigsadvokaten",
+  "fra": "Ressortministeriet er udledt og ikke fundet direkte i en kilde.",
+  "til": "Justitsministeren er overordnet og fører tilsyn med de offentlige anklagere (retsplejelovens § 98).",
+  "belaeg": [
+   "https://www.ft.dk/samling/20171/spoergsmaal/s983/svar/1508915/1935496.pdf",
+   "https://www.justitsministeriet.dk/wp-content/uploads/2025/02/Bilag-1-Maal-og-resultatplan-2025-RA-paategnet.pdf",
+   "https://lovguiden.dk/det-offentlige/justitsministeriet/2026-02-03-ny-rigsadvokat"
+  ]
+ },
+ {
+  "id": "a17-1023",
+  "batch": "08",
+  "element": "bek-certificering",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i fond-danak|tilsyn|org-certificeringsorganer",
+  "fra": "ifølge vejledningen; ordlyden i BEK 1693/2023 er ikke efterprøvet.",
+  "til": "ifølge BEK 1693/2023.",
+  "belaeg": [
+   "https://www.lovguiden.dk/loven/certificeringsbekendtgørelsen/3",
+   "https://www.retsinformation.dk/eli/lta/2023/1693/pdf",
+   "https://www.bygningsreglementet.dk/media/dtmdb5wp/certificering_statikere_brandradgivere.pdf"
+  ]
+ },
+ {
+  "id": "a17-2304",
+  "batch": "05",
+  "element": "tilsyn-forsyningstilsynet",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i tilsyn-forsyningstilsynet.adgang",
+  "fra": "Tilsynets egen indgang er ikke fundet; kun en høringsliste som PDF er fundet.",
+  "til": "",
+  "belaeg": [
+   "https://afg.forsyningstilsynet.dk/",
+   "https://afg.forsyningstilsynet.dk/h/42c520c9-70bc-4643-93f3-3f63bb755d28/eb495069e60043a1878ab9ec39685c46?showExact=true",
+   "https://afg.forsyningstilsynet.dk/h/42c520c9-70bc-4643-93f3-3f63bb755d28/4b19063b8cec4fdfbb3710b8619e2ba3"
+  ]
+ },
+ {
+  "id": "a17-3350",
+  "batch": "09",
+  "element": "kilde-virk-nye-regler",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i sty-erhvervsstyrelsen|udsteder|kilde-virk-nye-regler",
+  "fra": "(virk.dk er Erhvervsstyrelsens portal; ikke underbygget med en kilde)",
+  "til": "(styrelsen er dataansvarlig for Virk)",
+  "belaeg": [
+   "https://virk.dk/vejledning/virk-om-virk/privatlivspolitik/",
+   "https://pilot.virk.dk/assets/ShFro6rLJnJLbSchvsM0T/Samarbejdsaftale%20omkring%20Virk_2021.pdf",
+   "https://erhvervsstyrelsen.dk/om-hjemmesiden"
+  ]
+ },
+ {
+  "id": "a17-3207",
+  "batch": "11",
+  "element": "fond-danak",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i sty-social-og-boligstyrelsen|tilsyn|fond-danak",
+  "fra": "efter BEK 1744/2025 (sandsynlig).",
+  "til": "efter BEK 1744/2025 (§ 4).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1744/pdf",
+   "https://www.lovguiden.dk/dokument/hoeringsportalen/24-10-2025-revision-af-regler-for-kontrol-med-byggevarer-ny-bekendtgoerelse-tilpasser-danak-s-opgaver-til-ny-eu-forordning",
+   "https://www.retsinformation.dk/eli/lta/2025/1744"
+  ]
+ },
+ {
+  "id": "a17-3207",
+  "batch": "11",
+  "element": "bek-danak-byggevarer",
+  "felt": "note",
+  "aendring": "Ved fletningen med tekstrunden modsagde bemærkningen det, gennemgangen har vist i sty-social-og-boligstyrelsen|tilsyn|fond-danak",
+  "fra": "varetagelse af opgaverne (ifølge et uddrag, ikke efterprøvet).",
+  "til": "varetagelse af opgaverne (§ 4).",
+  "belaeg": [
+   "https://www.retsinformation.dk/eli/lta/2025/1744/pdf",
+   "https://www.lovguiden.dk/dokument/hoeringsportalen/24-10-2025-revision-af-regler-for-kontrol-med-byggevarer-ny-bekendtgoerelse-tilpasser-danak-s-opgaver-til-ny-eu-forordning",
+   "https://www.retsinformation.dk/eli/lta/2025/1744"
+  ]
  }
 ]

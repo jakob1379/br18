@@ -1,0 +1,874 @@
+[
+ {
+  "element": "katalog/retsinformation_*.jsonl (726 gældende dokumenter, 5 værdier)",
+  "felt": "udstedt_af.vaerdi",
+  "uddrag": "Fødevareministeriet / Ministeriet for Fødevarer, Landbrug og Fiskeri · sandsynlig udledt af dokumentets kode hos Retsinformation",
+  "klasse": "andet",
+  "hvorfor": "Feltet Udstedt af viser to eller tre ministernavne med skråstreg, så læseren ikke kan se, hvem der udstedte.",
+  "sider": 725
+ },
+ {
+  "element": "kilde-danish-law-mcp",
+  "felt": "navn",
+  "uddrag": "danish-law-mcp (Ansvar Systems): bulk-høst af Retsinformation, Lovtidende A, Datakilde",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Names an internal scraping tool and its harvest method inside the reader-facing Kilder list. A member of the public cannot act on it and it reads as a build note, not a source description.",
+  "sider": 14
+ },
+ {
+  "element": "katalog/eu_index.jsonl (alle 1.986 rækker); sættes i pipeline/corpus/eksport.py og katalog.py",
+  "felt": "identifikatorer.kilde_note",
+  "uddrag": "CELEX-nummeret er verificeret. CELEX afledt af den citerede retsakts år og nummer efter EUR-Lex' CELEX-syntaks (sektor 3).",
+  "klasse": "modsigelse",
+  "hvorfor": "Samme sætning kalder CELEX-nummeret verificeret og afledt. Kendt fra første rettelsesrunde; ikke rettet.",
+  "sider": 1279
+ },
+ {
+  "element": "eu-dir-2025-2360",
+  "felt": "note",
+  "uddrag": "CELEX 32025L2360 er udledt efter standardformat og ikke set, derfor er identifikatorer samlet sat til sandsynlig.",
+  "klasse": "modsigelse",
+  "hvorfor": "The Identifikatorer section under the same page carries the line 'Sikkerhed: verificeret' with EUR-Lex sources. The fold note says the identifiers are only probable because the CELEX was never seen. Both cannot be true for the same block. The note is also written to the maintainers.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Ophørte forhold, der står i registeret som historiske",
+  "felt": "beskrivelse",
+  "uddrag": "De 11 historiske forhold er gennemgået 23/12/2026 efter registerets regel",
+  "klasse": "arbejdsnote",
+  "hvorfor": "The fold 'Kendte huller' is an internal review log: what was reviewed on a date, the rule applied, and 'Ingen af de 11 er fjernet endnu.' A public reader gets nothing from it and it exposes the maintenance process. The status marker '(Uklart)' is internal too.",
+  "sider": 16
+ },
+ {
+  "element": "eu-reg-2017-1369",
+  "felt": "adgang.note",
+  "uddrag": "PDF-manifestationen på EUR-Lex er en slutning",
+  "klasse": "modsigelse",
+  "hvorfor": "The Adgang section lists 'ELI, HTML, PDF' with 'Sikkerhed: verificeret' from eur-lex.europa.eu. The note says the PDF is only an inference. The reader cannot tell whether the PDF is confirmed.",
+  "sider": 2
+ },
+ {
+  "element": "eu-reg-2017-1369",
+  "felt": "note",
+  "uddrag": "efter fusionen 1/1/2026 er det sandsynligvis Erhvervsstyrelsen",
+  "klasse": "modsigelse",
+  "hvorfor": "The Sikkerhedsstyrelsen Begrundelse states as fact 'Fra 1/1/2026 varetages markedsovervågningen af Erhvervsstyrelsen.' The note under Kendte huller says it is only probable and calls the change a merger ('fusionen') where the Begrundelse calls it a reorganization ('ressortomlægningen'). The reader sees a firm date and an uncertain one.",
+  "sider": 1
+ },
+ {
+  "element": "eu-dir-1992-43",
+  "felt": "note",
+  "uddrag": "CELEX-nummeret er udledt efter standardformatet (formatkontrol) og er ikke set i søgeresultater",
+  "klasse": "modsigelse",
+  "hvorfor": "The Identifikatorer block gives 'CELEX-nummer: 31992L0043' under 'Sikkerhed: verificeret', but the fold note says the same CELEX number was only derived by format and never seen in any source. Same contradiction pattern as the 2025/2360 page.",
+  "sider": 1
+ },
+ {
+  "element": "registerets implementerer_EU-kanter med den faste sætning",
+  "felt": "beskrivelse",
+  "uddrag": "Retsinformation fører forskriften blandt dem, der implementerer direktivet.",
+  "klasse": "andet",
+  "hvorfor": "The same justification sentence repeats under about 25 Gennemført items. It adds no information about each law and makes the fold look padded. Either drop it or write a reason that differs per item.",
+  "sider": 132
+ },
+ {
+  "element": "registerets EU-noder (68 sider)",
+  "felt": "opdatering.versionshistorik",
+  "uddrag": "Versionshistorik: EUR-Lex opdateres dagligt. EU-Tidende udkommer dagligt mandag–fredag",
+  "klasse": "tom-eller-intetsigende-blok",
+  "hvorfor": "The block under 'Opdatering' is a general explainer of how EUR-Lex works. It says nothing about this directive's version history, which is what the heading promises. The same text is on every EU act page.",
+  "sider": 68
+ },
+ {
+  "element": "katalog/retsinformation_fob.jsonl (udtalelse 2019-14 m.fl.: nr. 14 og nr. 9472 af 2019)",
+  "felt": "dokumentrækker, datoer.udstedt",
+  "uddrag": "### 2019-14. Forsinket aktindsigt kan ikke begrundes med valgfrihed med hensyn til fremgangsmåde ved gennemførelse af ekstrahering | nr. 9472 af 2019 · 08-05-2019 | nr. 14 af 2019 · 01-01-2019",
+  "klasse": "modsigelse",
+  "hvorfor": "The same ombudsman statement (2019-14) is listed twice: once under 'Maj 2019' dated 08-05-2019 and once under 'Januar 2019' dated 01-01-2019. A reader cannot tell which date is right, and the duplicate also looks like two different cases.",
+  "sider": 4
+ },
+ {
+  "element": "katalog/retsinformation_fob.jsonl (2.016 af 2.869 gældende har 1. januar)",
+  "felt": "datoer.udstedt",
+  "uddrag": "nr. 12 af 2019 · 01-01-2019 | nr. 13 af 2019 · 01-01-2019 | nr. 14 af 2019 · 01-01-2019",
+  "klasse": "andet",
+  "hvorfor": "1. januar ser ud til at være en pladsholder og læses som udstedelsesdato.",
+  "sider": 116
+ },
+ {
+  "element": "bek-habitat",
+  "felt": "note",
+  "uddrag": "Slået op hos Retsinformation 12/11/2026: BEK nr. 1098 af 21/08/2023 er gældende (lta/2023/1098). Ældre forbehold om manglende ELI eller ubekræftet version er dermed overhalet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Editor's verification log (what was looked up, when, and that older caveats are 'overhalet') sits in the reader-facing footer under 'Kendte huller'. A member of the public gets no use from it and it reads as internal notes.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Dansk gennemførelse af IED 2.0 (direktiv 2024/1785)",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: om lovforslaget er fremsat (ft.dk afviser automatiske opslag) og de endelige love og bekendtgørelser, som endnu ikke findes.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Describes a blocked source (bot check on ft.dk) and an open research question. This is a worker's note about what could not be fetched, not information for a reader of a law page.",
+  "sider": 6
+ },
+ {
+  "element": "bek-miljoetilsyn",
+  "felt": "note",
+  "uddrag": "Gældende pr. udskrift 14/12/2025",
+  "klasse": "modsigelse",
+  "hvorfor": "Header says 'Gældende pr. 12-11-2026', but the footer says the status is from a print of 14/12/2025. The same page cites LBK nr. 964 af 19/10/2026 in its Hjemmel, which cannot exist in a December 2025 print. The two dates cannot both describe this page.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Seks retsakter er historiske hos Retsinformation uden en afløser i registeret",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent er kun opdateringen af registeret: fra 1/1/2027 skal BEK 1181/2026, lov 1274/2026 og lov 1272/2026 med i registeret",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A to-do list for the registry maintainers ('Åbent ... skal ... føres over') written into the page for readers. It describes a pending data task, not the law's status.",
+  "sider": 7
+ },
+ {
+  "element": "hul: Dagens ressortministerium for voksenansvarsloven, børneloven og bidragsopkrævningsloven",
+  "felt": "beskrivelse",
+  "uddrag": "Ingen kilde dateret efter 3. juni 2026 er fundet, der navngiver lovene sammen med Socialministeriet",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Search result ('no source found after 3 June 2026') under 'Kendte huller' reports what was searched and not found. It is a research log entry. An honest 'ukendt' once would do; this is a methodology note.",
+  "sider": 4
+ },
+ {
+  "element": "hul: Styrelser som udsteder af forskrifter, der er underskrevet i ministeriet",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: seks angivelser strider mod reglen og skal fjernes: Miljøstyrelsen som udsteder af Bekendtgørelse om indretning, etablering og drift af olietanke",
+  "klasse": "arbejdsnote",
+  "hvorfor": "This is a working note for the editors (open items, what must be removed, 'Kendte huller', 'set i en udskrift'). It is not reader content. The same block also has 'Adgang, bemærkning: ELI-PDF og api/pdf-udskrift set på Retsinformation'.",
+  "sider": 8
+ },
+ {
+  "element": "min-by-land-og-transport|ressortansvar|lov-landdistriktsfonden",
+  "felt": "beskrivelse",
+  "uddrag": "Det er sandsynligt, men ikke verificeret, at LAG-ressorten under denne lov nu ligger hos BLTM. (also: Ressort efter juni 2026 er antaget.)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Editors' uncertainty note written as if to a colleague ('sandsynligt, men ikke verificeret', 'er antaget'). The abbreviation BLTM is never expanded, so a reader cannot follow it. It also tells the reader the Ressort is not confirmed.",
+  "sider": 2
+ },
+ {
+  "element": "lov-havstrategiloven",
+  "felt": "identifikatorer.katalog_note",
+  "uddrag": "Identifikatorer, bemærkning om udgaven: Tidligere registreret version LBK nr. 1161 af 25/11/2019 er historisk (2024-02-06); gældende version er læst af Retsinformations tidslinje (2026-11-12).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "'er læst af ... tidslinje' describes how the editors read a timeline, not a fact about the law. It is a working note placed in the identifier block, where a reader expects the identifiers.",
+  "sider": 22
+ },
+ {
+  "element": "lov-havstrategiloven",
+  "felt": "identifikatorer.andet",
+  "uddrag": "Andet: Trafikstyrelsen (2026) henviser til retsinformations 2024/123-post; tekst tilgængelig som lovtidende api/pdf/239007.",
+  "klasse": "raa-id-eller-kode",
+  "hvorfor": "A raw API path and internal post number ('api/pdf/239007', '2024/123-post') are shown as text. The reader gets a path they cannot open, and the line is a provenance note, not identifier information.",
+  "sider": 1
+ },
+ {
+  "element": "bek-provstiudvalgenes-og-budgetudvalgenes-virksomhed",
+  "felt": "adgang.note",
+  "uddrag": "### Adgang … Formater: HTML, PDF, XML … Adgang, bemærkning: … Formatet kan være HTML, PDF eller XML.",
+  "klasse": "dobbelt-blok",
+  "hvorfor": "The same fact (available formats: HTML, PDF, XML) is given twice in the Adgang block and again in the bemærkning note, in different wording. The same applies to 'Sprog: dansk' and 'Alle dokumenter findes kun på dansk'.",
+  "sider": 530
+ },
+ {
+  "element": "hul: Licens/genbrugsvilkår for BL/BJ, Jernbanenævnets og Ankenævnets afgørelser; nummersystem og opdatering for Jernbanenævnets og Ankenævnets afgørelser",
+  "felt": "beskrivelse",
+  "uddrag": "Kun licensen er åben; nummersystem og opdatering er belagt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Arbejdsnote om, hvad der er belagt. »Åben« betyder uafklaret og kan læses som fri licens.",
+  "sider": 4
+ },
+ {
+  "element": "kilde-tris",
+  "felt": "note",
+  "uddrag": "om udkastet svarer til BEK 1831, 1832 eller begge, er ikke fastslået.",
+  "klasse": "modsigelse",
+  "hvorfor": "The Henviser til section states as settled that notification 2025/0520/DK is the draft for BEK 1832/2025 ('er udkastet til bekendtgørelsen ... (BEK 1832/2025)'). The Kendte huller / notes say it is not established whether the draft matches BEK 1831, 1832 or both. Both cannot be true.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Retsakter i registeret, der er markeret historiske hos Retsinformation",
+  "felt": "beskrivelse",
+  "uddrag": "Afklaret 23/12/2026: De to ændringslove er historiske, fordi de er indarbejdet",
+  "klasse": "arbejdsnote",
+  "hvorfor": "This is a research log entry (what was checked and resolved on a given date), inside a reader-facing gap list. It also has the register's internal 'Oversigten viser, hvad der skal ændres i registeret' wording. A public reader gets no usable information from it.",
+  "sider": 21
+ },
+ {
+  "element": "hul: Vilkår for genbrug af nævnenes praksis og baggrundsmateriale",
+  "felt": "beskrivelse",
+  "uddrag": "Åbnet 2026-12-23 uden vilkår: fln.dk (forside, sitemap, cookies, persondata, presse, baggrundsmateriale og siden om baggrundsmaterialet)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A log of which pages were opened on a given date and found without terms. It is a working note about the crawl, not a fact about the source. It is also a list of URL slugs, which a reader cannot use.",
+  "sider": 7
+ },
+ {
+  "element": "kilde-kirkeministeriets-afgoerelser",
+  "felt": "note",
+  "uddrag": "de samme PDF'er gav 404 på skim.dk 2026-12-23.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A tool/fetch result (404 on a given day) written into the page. It reads as the author's crawl log, and it tells a reader that some links may be broken without saying which ones.",
+  "sider": 1
+ },
+ {
+  "element": "kilde-jernbanenaevnet-afgoerelser og naevn-jernbanenaevnet",
+  "felt": "adgang.note",
+  "uddrag": "publikationslisten har år tilbage til 2011, og posterne udfyldes af script.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Leaks an implementation detail of how the data is produced ('filled in by script') into the description of the source for the public. It is not relevant to a reader of the source.",
+  "sider": 2
+ },
+ {
+  "element": "kilde-certificerede-brandraadgivere-statikere",
+  "felt": "note",
+  "uddrag": "Viste 23/12/2026 495 certificerede brandrådgivere og 251 certificerede statikere.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A count taken from a visit on one date, written as a note. It is a snapshot figure that goes stale and reads as a crawl observation, not a description of the database.",
+  "sider": 1
+ },
+ {
+  "element": "kilde-fbb + kilde-fbb|henviser_til|kilde-kulturarvskortet",
+  "felt": "adgang.note / beskrivelse",
+  "uddrag": "Siden vedligeholdes ikke længere og henviser til Kulturarvskortet for fredede bygninger.",
+  "klasse": "dobbelt-blok",
+  "hvorfor": "The same fact is given twice on the page: in the Adgang, bemærkning block, and again, nearly verbatim, in the Henviser til block ('FBB-siden vedligeholdes ikke længere og henviser til Kulturarvskortet for fredede bygninger.'). The Hyppighed line says the same a third time.",
+  "sider": 2
+ },
+ {
+  "element": "hul: FBB-lukning og GeoFA som afløser",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: GeoFA's adgang og licens (SQL-api og CC BY 4.0 er kun set, ikke belagt)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Working-note language ('only seen, not verified') inside the open-questions list. A reader cannot act on whether a licence was seen or verified, and the text reads as the researcher's to-do list.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Standarder (DS, DS/EN, Eurocodes, harmoniserede standarder) bag betalingsmur",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: DS 418, DS 432, DS 439, DS 469, DS/HD 60364, DS/EN 50110 og DS/EN 1717 står ikke på portalens liste (læst 2026-12-23)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A list of standards checked on a given day, phrased as an open research item. It is an internal to-do rather than a fact about the source, and the reader is given no way to resolve it.",
+  "sider": 19
+ },
+ {
+  "element": "hul: Nummersystem for Valgnævnets og Lønningsnævnets afgørelser og udtalelser og for ministeriets valgskrivelser",
+  "felt": "beskrivelse",
+  "uddrag": "Partinavneregistret og valgskrivelserne er kun set identificeret ved navn og dato.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Off-topic: this is about the Valgnævnet and election letters, not the Lønningsnævn, and it reads as the researcher's notes from another source. The phrase 'only seen identified by name and date' is a working note.",
+  "sider": 5
+ },
+ {
+  "element": "kilde-juridisk-vejledning",
+  "felt": "note",
+  "uddrag": "Officiel formulering om bindende virkning findes under 'Bindende virkning' (oid=80437).",
+  "klasse": "raa-id-eller-kode",
+  "hvorfor": "An internal CMS object id ('oid=80437') is shown as text in the reader-facing description. It means nothing to a member of the public.",
+  "sider": 1
+ },
+ {
+  "element": "vejl-pvs-guidelines-varemaerker",
+  "felt": "note",
+  "uddrag": "seneste brugerbrev set: 18/12/2026",
+  "klasse": "arbejdsnote",
+  "hvorfor": "'set' here is a research-visit note (the researcher looked at the page on a given date), not a fact about the guideline. It reads as a crawl log entry.",
+  "sider": 1
+ },
+ {
+  "element": "kilde-tris",
+  "felt": "licens.tekst",
+  "uddrag": "Kommissionsdokumenter: genbrug jf. afgørelse 2011/833/EU – faglig viden (ikke efterprøvet)",
+  "klasse": "andet",
+  "hvorfor": "'faglig viden' is a category tag from the data model, leaked into the licence line as if it were a licence type. The same tag appears in other pages ('Eurocodes udarbejdes af CEN/TC 250 – faglig viden'), and a reader cannot interpret it.",
+  "sider": 1
+ },
+ {
+  "element": "noder med denne faste sætning, bl.a. bek-affald, eu-reg-2011-305",
+  "felt": "*.kilde_note",
+  "uddrag": "Der er ikke fundet en kilde til påstanden; den bygger på en sprogmodels viden og er ikke efterprøvet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Research-process note about a language model's knowledge, shown to the public in place of a source. A reader cannot tell what the claim rests on and sees the pipeline talking to itself.",
+  "sider": 9
+ },
+ {
+  "element": "hul: Kommunale planer, regulativer og afgørelser: PDF uden fælles indeks",
+  "felt": "beskrivelse",
+  "uddrag": "Afklaret 2026-12-23: flere typer indberettes nationalt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Dated working note ('Afklaret', 'Åbent:' items, 'Kilder' lists of search hits) inside the Kendte huller block. It reads as a status log for the editors, not as information for a citizen.",
+  "sider": 12
+ },
+ {
+  "element": "hul: Nuværende ressort er klassificeret, ikke slået op, for 10789 af de 14078 gældende dokumenter fra Lovtidende A",
+  "felt": "beskrivelse (mod nodens ministerium)",
+  "uddrag": "Ministerium: Ministeriet for Natur og Dyrevelfærd",
+  "klasse": "modsigelse",
+  "hvorfor": "The header states the ministry as fact, while the note under it says 'Det er en slutning, og ressortansvaret er ikke angivet'. The page asserts and disclaims the same ministry.",
+  "sider": 30
+ },
+ {
+  "element": "hul: brs.dk: uigennemsigtige link-URL'er og ukendt versionshistorik",
+  "felt": "emne/beskrivelse",
+  "uddrag": "brs.dk: uigennemsigtige link-URL'er og ukendt versionshistorik (Ingen maskinel adgang): Delvist lukket 2026-12-23",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Editor's status line about what was 'closed' and when, including access-method commentary. A reader finds a gap-tracking entry with no way to act on it.",
+  "sider": 4
+ },
+ {
+  "element": "kilde-dataetisk-raad-pressemeddelelser",
+  "felt": "adgang.note",
+  "uddrag": "rapporterne selv ligger på rådets egen hjemmeside, som ikke kunne læses.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A tool-failure note ('ikke kunne læses') about the crawler, shown as page content. It tells the reader the pipeline failed, not what the source contains.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Forbrugerklagenævnets afgørelser: nummersystem og vilkår",
+  "felt": "beskrivelse",
+  "uddrag": "portalens HTML er en scriptskal med kun forside, lovområder, søgetips, kontakt og søgning i sitemappet (læst 2026-12-23)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Describes what the crawler saw (script shell, read date) rather than what the portal offers. A reader is told about a scraping limitation, not how to find decisions.",
+  "sider": 2
+ },
+ {
+  "element": "kilde-ast-amkn",
+  "felt": "note",
+  "uddrag": "Udgivelser fra 2000–2026 er set; den tidligere angivelse 'de nyeste observerede udgivelser er fra 2013' var forkert.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A self-correction of an earlier data entry, written for the editors. It exposes the revision history of the record in the body text of the page.",
+  "sider": 1
+ },
+ {
+  "element": "kilde-stpk-abortankenaevnet-resumeer",
+  "felt": "note",
+  "uddrag": "Oversigten viste ingen resultater ved hentning 2026-12-23; enkelte resuméer kan åbnes direkte.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A note about what a fetch returned on a given day. A reader cannot act on it and it contradicts the page's presentation of the list as a source.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Frekvensregistret og digst.dk's frekvenstilladelser: vilkår for genbrug og opdatering",
+  "felt": "beskrivelse",
+  "uddrag": "(set 2026-12-23 på de to sider; sitenes øvrige sider er ikke gennemgået for vilkår)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Editors' record of which pages were viewed on which day and what was not reviewed. This is process text, not a fact about the register.",
+  "sider": 3
+ },
+ {
+  "element": "std-en-13501",
+  "felt": "note",
+  "uddrag": "Kun metadata. De gamle danske betegnelser i klammer (klasse A/B materiale, BD-bygningsdel) bruges stadig i vejledninger (indlært viden).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "'Indlært viden' is the model's own memory, stated as a source note. A reader cannot check it and it reads as a disclaimer about the writer, not the standard.",
+  "sider": 1
+ },
+ {
+  "element": "plan-lokalplan",
+  "felt": "hjemmel.tekst",
+  "uddrag": "(§§ 17 og 19 er belagt af tidligere fundne kilder)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A note about which earlier search hits support the sections. It is process bookkeeping inside a legal-status paragraph.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Vilkår for genbrug af Finansministeriets samlinger",
+  "felt": "beskrivelse",
+  "uddrag": "Der er ikke fundet vilkår for genbrug på de åbnede sider for ØAV, PAV, cirkulæresiden, domme og kendelser",
+  "klasse": "andet",
+  "hvorfor": "The Kendte huller text is the same block as on the kilde-pav page and talks about other sites (ØAV, PAV, domme). On the statusrapporter page it is misattributed and reads as a reference to a different source.",
+  "sider": 6
+ },
+ {
+  "element": "kilde-retsforskrifter-paa-groenlandsk",
+  "felt": "note (gentaget i hul)",
+  "uddrag": "Statsministeriets vejledning fra 2023 siger, at oversættelserne fra 2023 i stedet gøres tilgængelige på nalunaarutit.gl.",
+  "klasse": "dobbelt-blok",
+  "hvorfor": "The same fact appears twice on the page: once in the note under the header and again in the 'Hvor de grønlandske versioner ... samles efter 2023' gap, each restating the Statsministeriets vejledning point about nalunaarutit.gl.",
+  "sider": 1
+ },
+ {
+  "element": "vejl-pvs-guidelines-patenter, -brugsmodeller, -varemaerker, -design",
+  "felt": "adgang.note",
+  "uddrag": "Adgang, bemærkning: Artikler, der er forbundet med links.",
+  "klasse": "brudt-saetning",
+  "hvorfor": "A fragment with no verb that does not say what the access situation is. A reader cannot tell whether the content is blocked, paywalled or only linked.",
+  "sider": 4
+ },
+ {
+  "element": "hul: Forbrugerombudsmandens sager og retningslinjer: licens",
+  "felt": "beskrivelse",
+  "uddrag": "Ingen tekst om ophavsret eller vilkår for genbrug er fundet: Om hjemmesiden og find-sager (læst 2026-12-22 og 2026-12-23)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Lists the pages that were read and on which dates, as evidence for a missing licence. A reader needs the fact that the licence is unknown, not the log of the search.",
+  "sider": 3
+ },
+ {
+  "element": "kilde-rigsadvokatmeddelelsen",
+  "felt": "note",
+  "uddrag": "Samlingen er ét dokument med mange afsnit; registeret har bevidst ikke et opslag for hvert afsnit",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en besked fra dem, der bygger registeret, til andre registerbyggere om, hvad der ikke er lavet. Den er ikke skrevet til en læser, der vil vide, hvad samlingen indeholder.",
+  "sider": 1
+ },
+ {
+  "element": "hul: bygningsreglementet.dk: intet API og ustabile URL'er",
+  "felt": "beskrivelse",
+  "uddrag": "Om arkivets localhost-links er rettet, er ikke belagt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en intern arbejdsnote om en fejl i det offentlige arkiv (localhost-links). Den siger til læseren, at fejlen ikke er bekræftet rettet. Det hører til i et udviklingsnotat, ikke på siden.",
+  "sider": 4
+ },
+ {
+  "element": "hul: NIM-dækning og -kvalitet for Danmark",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: en samlet afstemning af NIM mod Retsinformation direktiv for direktiv; det er en dataopgave, ikke et opslag.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Den siger til læseren, at et arbejde ikke er gjort endnu, og at det er en intern dataopgave. Det fortæller ikke, hvad der kan slås op nu.",
+  "sider": 2
+ },
+ {
+  "element": "kilde-spillemyndigheden-afgoerelser",
+  "felt": "adgang.note",
+  "uddrag": "Oversigten hentes dynamisk ('Henter data...') på siden; ingen API fundet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "'Henter data...' er en indlæsningsbesked fra en hentet side, og 'ingen API fundet' er en arbejdsnote. En læser får en afbrudt side og en forklaring, der ikke er til dem.",
+  "sider": 1
+ },
+ {
+  "element": "kilde-rn-kendelser",
+  "felt": "adgang.note",
+  "uddrag": "Portalens liste udfyldes med script og kan ikke læses i den rå side.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en teknisk note om, hvordan dataene hentes og kan læses af en maskine. En læser, der vil se kendelserne, får ingen hjælp af den.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Listerne på cpr.dk over orienteringsbreve og meddelelser fra CPR",
+  "felt": "beskrivelse",
+  "uddrag": "Listerne indlæses med script og står ikke i sidens HTML.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en teknisk note til dem, der bygger registeret, ikke til en borger. Den fortæller ikke, hvor listen kan findes.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Vilkår for genbrug af kilderne hos Auditørkorpset, FE, TET og Forsvarsakademiet",
+  "felt": "beskrivelse",
+  "uddrag": "Forsvarsakademiets side om copyright handler om studerendes kopiering.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en vurdering af, hvad en anden side handler om, skrevet som research-note. Læseren får ikke svar på, om han må genbruge dokumenterne.",
+  "sider": 6
+ },
+ {
+  "element": "hul: Nummersystem for landenotater, landerapporter, forbudsliste og MÆRKs publikationer",
+  "felt": "beskrivelse",
+  "uddrag": "De åbnede sider viser titel og dato, men intet dokumentnummer.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note om, hvad der blev åbnet under research. Den står under 'Kendte huller' i en borgervendt side og gør det ikke tydeligt, om dokumentnummeret findes et andet sted.",
+  "sider": 5
+ },
+ {
+  "element": "hul: Vilkår for genbrug af Datatilsynets afgørelser og vejledninger",
+  "felt": "beskrivelse",
+  "uddrag": "For afgørelserne og for webstedet som helhed er der ingen vilkårstekst: set 2026-12-22 og 2026-12-23 på forsiden",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en logbog over dato og sider, der er kigget på. Det står i kildebeskrivelsen og bliver stående som gældende for en borger, selv om det er en søgerapport.",
+  "sider": 3
+ },
+ {
+  "element": "min-klima-energi-og-forsyning|ressortansvar|bek-bbr-finansiering-kombit",
+  "felt": "beskrivelse",
+  "uddrag": "Retsinformations ministeriefelt på bekendtgørelsen viser stadig Skatte- og Vækstministeriet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note til dem, der vedligeholder data, om hvad et felt i kildesystemet viser i dag. En borger forstår ikke, hvad 'viser stadig' betyder, eller hvorfor siden taler om et ministeriefelt. Ressort-forskellen i sig er kendt; det er selve notatets form, der er arbejdsnote.",
+  "sider": 2
+ },
+ {
+  "element": "bek-klagenaevnet-for-udbud (mod katalogets lta-2011-887)",
+  "felt": "identifikatorer.senere_aendringer",
+  "uddrag": "Ændret af 2 senere ændringsbekendtgørelser. Teksten er som udstedt. / Senere ændringer: BEK nr 550 af 29/05/2013; BEK nr 178 af 11/02/2016; BEK nr 1116 af 30/11/2026",
+  "klasse": "modsigelse",
+  "hvorfor": "Siden siger to ændringer i headeren, men lister tre i Identifikatorer, og den tredje (BEK 1116/2026) optræder ikke under Henvist til af. Læseren kan ikke se, hvilken liste der er rigtig.",
+  "sider": 1
+ },
+ {
+  "element": "hul: El- og gasunderbekendtgørelser: gældende status og gaspakken 2025",
+  "felt": "beskrivelse",
+  "uddrag": "Delvist lukket 2026-12-23: BEK 1701, 1702 og 1703/2025 på gasområdet er identificeret",
+  "klasse": "arbejdsnote",
+  "hvorfor": "En statusnote til redaktionen ('Delvist lukket', '(Uklart)', 'det er ikke belagt med citat', 'En ny bekendtgørelse ... er ikke udstedt') står på siden som om den var indhold. Den handler om, hvad registeret har fundet og ikke fundet.",
+  "sider": 9
+ },
+ {
+  "element": "lov-postloven, lov-buskoerselsloven",
+  "felt": "note",
+  "uddrag": "Retsinformation viser slutdato 23/06/2026.",
+  "klasse": "modsigelse",
+  "hvorfor": "Siden siger 'Gældende pr. 12-11-2026' og 'Senere ændringer kontrolleret: 23-12-2026', men en note på samme side siger, at Retsinformation viser en slutdato 23/06/2026, altså før begge datoer. Begge kan ikke være rigtige.",
+  "sider": 2
+ },
+ {
+  "element": "registerets hjemmel_for-kanter med den faste sætning",
+  "felt": "beskrivelse",
+  "uddrag": "Retsinformation fører den første som lovgivning, den anden vedrører.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Begrundelsen for en række i 'Regler udstedt med hjemmel i denne' er en intern klassificeringsnote. Den forklarer ikke for læseren, hvorfor BEK 169/2026 og den anden bekendtgørelse hører til listen.",
+  "sider": 203
+ },
+ {
+  "element": "katalog/kanter.jsonl lta-2017-1338|henviser_til|lta-2015-67",
+  "felt": "titel-navnematch (teksten siger nr. 75)",
+  "uddrag": "BEK nr. 67 af 28/01/2015 (ikke gældende) / bekendtgørelse nr. 75 af 28. januar 2015",
+  "klasse": "modsigelse",
+  "hvorfor": "Samme bekendtgørelse fra 28. januar 2015 har to nummer på siden: 67 under Henviser til og 75 i ændringsteksten under § 1. Det kan ikke være begge rigtige.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Danmarks Miljøportal og DKjord: API og licens",
+  "felt": "beskrivelse",
+  "uddrag": "miljoeportal.dk og support.miljoeportal.dk svarede 403 med botkontrol, og arealdata.miljoeportal.dk viser kun indhold med script.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Læseren får en teknisk fejllog om blokerede hentninger i stedet for svar. Det fortæller intet om, hvordan man får adgang til data, og 'botkontrol' er en undersøgelsesnote, ikke sideindhold.",
+  "sider": 5
+ },
+ {
+  "element": "hul: Kommissionens traktatbrudsregister (INFR)",
+  "felt": "beskrivelse",
+  "uddrag": "Et opslag i registrets søgeside i en browser (medlemsstat Danmark, direktiv 2024/1788) ville afgøre det.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en anbefalet undersøgelse, ikke indhold om Kommissionen. Læseren får at vide, at der mangler et svar, og hvordan redaktøren kunne finde det. Det står i 'Kendte huller' og tilhører arbejdsnoterne.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Europa-Parlamentet og Rådet er ikke angivet som udstedere",
+  "felt": "beskrivelse",
+  "uddrag": "De to institutioner og ca. 80 trivielle angivelser af dem som udstedere er udeladt af pladshensyn og kan dannes maskinelt",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note om datasættets udvalg, skrevet til redaktørerne. Den siger, at data mangler og kunne genereres, og læseren kan ikke bruge den.",
+  "sider": 2
+ },
+ {
+  "element": "hul: Fagministrenes § 29-indsigelse efter L 116",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: delegationsgrundlaget for Slots- og Kulturstyrelsen, SGAV, Digitaliseringsstyrelsen, stifterne og Forsvarets Etablissements- og Terrænkommando.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en liste over det, redaktøren endnu ikke har nået at undersøge, under overskriften 'Uklart'. Det hører til arbejdsnoterne, ikke til en side for borgere.",
+  "sider": 4
+ },
+ {
+  "element": "hul: Grænseflader fra byggeri til BBR/Datafordeleren og bygningsfredning",
+  "felt": "beskrivelse",
+  "uddrag": "om byggeloven eller BR18 henviser til den, er ikke belagt med et citat.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "'Belagt med et citat' er redaktørsprog om, hvad der er verificeret i arkivet, og det fortæller læseren, at der mangler belæg, uden at give det svar, han søger.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Egne sider for domstole og nævn på domstol.dk",
+  "felt": "beskrivelse",
+  "uddrag": "domstol.dk afviser automatiske opslag. Adressen er derfor ikke udfyldt for de grønlandske retter",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note om en blokeret hjemmeside og om et tomt felt. Læseren får ingen adresse, kun et forklaringsbudskab til redaktøren.",
+  "sider": 9
+ },
+ {
+  "element": "hul: Bevillingsnævn, valgbestyrelser, folkeoplysningsudvalg og grundlisteudvalg uden fælles side",
+  "felt": "beskrivelse",
+  "uddrag": "Adressen er ikke udfyldt. Odense lægger sagsoversigter ud, Randers lægger dagsordener og referater i sit dagsordenssystem; en landsdækkende samling er ikke fundet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en sagsoversigt over, hvad redaktøren fandt hos to kommuner. Læseren får hverken en adresse eller et svar, men en søgelog, og 'er ikke udfyldt' er et redaktionelt udsagn.",
+  "sider": 5
+ },
+ {
+  "element": "hul: Hjemmesider: Lønmodtagernes Garantifond, Ankenævnet for ATP, Tilsynsrådet, Seniorpensionsenheden, a-kasserne",
+  "felt": "beskrivelse",
+  "uddrag": "seniorpensionsenheden.dk kunne ikke hentes 2026-12-22",
+  "klasse": "arbejdsnote",
+  "hvorfor": "En hentefejl på en bestemt dato står i teksten som en fakta om styrelsen. Læseren kan ikke bruge det til noget, og 'kunne ikke hentes' er en note om redaktørens forsøg.",
+  "sider": 6
+ },
+ {
+  "element": "hul: Historiske afgørelser fra Statsforvaltningen og NMKN",
+  "felt": "beskrivelse",
+  "uddrag": "nmknafgoerelser.dk kan ikke åbnes. Afklares ved henvendelse til Nævnenes Hus eller Rigsarkivet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en blokeret side og en handlingsanvisning til redaktøren. Læseren kan ikke bruge det, og det hører hjemme i arbejdsnoterne.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Betænkninger fra Retsplejerådet, Straffelovrådet, Strafferetsplejeudvalget og Konkursrådet",
+  "felt": "beskrivelse",
+  "uddrag": "Justitsministeriets oversigt over betænkninger viser ingen poster i sidens statiske tekst; samlingen er ikke oprettet som kilde.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note om, hvad der blev set på en side under undersøgelsen, og om hvordan kilden blev oprettet. Samme tekst står på Strafferetsplejeudvalgets side.",
+  "sider": 5
+ },
+ {
+  "element": "sty-rigsadvokaten, org-advokatsamfundet, raad-dommerudnaevnelsesraadet m.fl. + kanter (LBK 1330/2026 mod katalogets LBK 1298/2025)",
+  "felt": "hjemmel.tekst / beskrivelse",
+  "uddrag": "Bekendtgørelse af lov om rettens pleje, LBK nr. 1298 af 07/11/2025 · fra registeret · kilder: Retsinformation",
+  "klasse": "modsigelse",
+  "hvorfor": "Hjemmel angiver LBK 1298/2025 som retsplejeloven, mens Begrundelse under Hjemmel citerer 'Retsplejeloven (LBK nr. 1330 af 15/12/2026) kap. 10'. Det er to versioner af samme lov side om side, og læseren kan ikke se, hvilken der gælder.",
+  "sider": 24
+ },
+ {
+  "element": "sty-rigsadvokaten",
+  "felt": "note",
+  "uddrag": "Typen 'styrelse' er en tilnærmelse; Rigsadvokaten er anklagemyndighedens øverste led. Ressorten er udledt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Det er en note om, hvordan datamodellen er valgt og om, hvordan ressortansvaret er afledt. Læseren får ingen oplysning om myndigheden, kun om registreringen.",
+  "sider": 1
+ },
+ {
+  "element": "naevn-ankenaevnet-patenter-varemaerker",
+  "felt": "tidligere_navne.periode",
+  "uddrag": "Periode: lovens kortnavn, anvendes stadig i patent-, varemærke- og designloven",
+  "klasse": "andet",
+  "hvorfor": "'Periode' skal være et tidsrum, men står her med et lovnavn. Læseren kan ikke se, hvornår nævnet var aktivt, og feltet er forkert udfyldt.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Rådgivningspåbud og autoriserede arbejdsmiljørådgivere: gældende bekendtgørelser",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: den ordrette 'i medfør af'-opregning i BEK 259/2007. Retsinformation har kun metadata for den.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Research worklog in the 'Kendte huller' block: what is open, what the source lacks, and which paper copy would settle it. It reads as a note to the data team, not as page content for the public.",
+  "sider": 2
+ },
+ {
+  "element": "hul: Beredskabsstyrelsens forgængere og ressorthistorik før 2004",
+  "felt": "beskrivelse",
+  "uddrag": "Folketingstidendes PDF'er for L 132 (1992/93) kunne ikke åbnes.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A tool failure ('could not be opened') reported to the reader as a gap in the page. It says nothing about the authority and leaks the research process.",
+  "sider": 4
+ },
+ {
+  "element": "hul: Statstidende: URL, hjemmel og datering",
+  "felt": "beskrivelse",
+  "uddrag": "robots.txt afviser automatiske opslag på det meste af sitet. Siderne er JavaScript-skaller, så citaterne kan kun læses i en browser",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Crawler and robots.txt status, plus a Statstidende licensing question, sit in the Civilstyrelsen gap notes. Statstidende is a different body, so this is off-topic for this page and reads as a crawl log.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Instanser, hvor kun hjemlen er belagt",
+  "felt": "beskrivelse",
+  "uddrag": "Ankenævnet for Besøgsrestriktioner har ingen offentliggjorte afgørelser på stpk.dk (hverken menuen Afgørelser eller publikationssiden har nævnet med).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A note about a different body (Ankenævnet for Besøgsrestriktioner) sits in the 'Kendte huller' block of the Tipsungdomsnævnet page. A reader of this page cannot act on it, and it is a search log entry.",
+  "sider": 9
+ },
+ {
+  "element": "naevn-natur-og-miljoeklagenaevnet",
+  "felt": "hjemmel.tekst (mod tidligere_navne.periode)",
+  "uddrag": "At Naturklagenævnet og Miljøklagenævnet blev lagt sammen i 2011, er kun sandsynligt.",
+  "klasse": "modsigelse",
+  "hvorfor": "The 'Periode' lines state as fact that the two boards were merged into one on 1/1/2011 ('sammenlagt 1/1/2011'), while the Hjemmel block says that merger is only probable. The reader gets both the certainty and its absence.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Reform af huslejenævnene",
+  "felt": "beskrivelse",
+  "uddrag": "Det er afklaret, når forslaget er fremsat og vedtaget; søg på ft.dk efter februar 2027.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "An instruction to a researcher ('search ft.dk after February 2027') inside the public page. It tells the reader what to do next in the data process, not what the reader needs to know about the board.",
+  "sider": 5
+ },
+ {
+  "element": "raad-raadgivende-udvalg-trossamfund",
+  "felt": "note",
+  "uddrag": "Det er den nærmeste type i typelisten.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A note to the data team about the type list ('typelisten') is in the public fold text. It explains a classification choice to the people who built the list, not to the reader.",
+  "sider": 1
+ },
+ {
+  "element": "org-tekniq",
+  "felt": "tidligere_navne.periode (mod status aktiv)",
+  "uddrag": "Periode: til 2019 (fusion med Arbejdsgiverne til TEKNIQ Arbejdsgiverne – Industri & Installation",
+  "klasse": "modsigelse",
+  "hvorfor": "The 'Periode' line says the organisation ran until 2019 and merged into another body, while the header reads 'Status: Aktiv ifølge registeret'. The page cannot be both active and ended in 2019 without an explanation.",
+  "sider": 1
+ },
+ {
+  "element": "org-tekniq",
+  "felt": "note",
+  "uddrag": "Kun metadata. Udgiver branche-tekniq-vejledninger. Den tidligere URL var en nyhed om nedlæggelsen af Sikkerhedsstyrelsen.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Internal note that the source is 'metadata only' and that an earlier URL pointed to a news item about another authority's closure. It is a source-quality log with a slug-style label, not reader content.",
+  "sider": 1
+ },
+ {
+  "element": "tilsyn-energitilsynet, tilsyn-forsyningstilsynet",
+  "felt": "adgang.note",
+  "uddrag": "cdn1.gopublic.dk/forsyningstilsynet/Media/<id>/...",
+  "klasse": "raa-id-eller-kode",
+  "hvorfor": "An unfilled template placeholder ('<id>') is shown in the text as a source path. A reader sees a literal template token and a path that cannot be followed.",
+  "sider": 2
+ },
+ {
+  "element": "org-skorstensfejere",
+  "felt": "note",
+  "uddrag": "Den tidligere antagelse om kommunalt udpegede skorstensfejere med eneret og hjemmel i beredskabsloven er afkræftet af Social- og Boligstyrelsens vejledning",
+  "klasse": "arbejdsnote",
+  "hvorfor": "The page narrates its own revision history ('the earlier assumption was refuted'). A reader does not need the superseded guess, and the wording reads as a note between editors.",
+  "sider": 1
+ },
+ {
+  "element": "tilsyn-vandsektortilsynet, raad-konkurrenceraadet, sty-konkurrence-og-forbrugerstyrelsen",
+  "felt": "licens.tekst",
+  "uddrag": "Egne genbrugsvilkår på kfst.dk er ikke fundet (søgt 23/12/2026); om § 9 dækker sitets materiale, er ikke afgjort.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A search log with a date ('søgt 23/12/2026') and an open legal question about reuse terms. The reader is given research status, not a licence statement, and cannot tell whether the material is reusable.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Den Særlige Klageret: adresse og afgørelsespraksis",
+  "felt": "beskrivelse",
+  "uddrag": "Det kan kun afklares ved at åbne klagerettens side på domstol.dk i en browser. Websøgning var ikke mulig 23/12/2026.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Tells the reader what the researcher could not do on a given day and what someone should do next. It is a work note in the Kendte huller block, not a fact about the authority.",
+  "sider": 2
+ },
+ {
+  "element": "hul: Dagens ressortministerium for Ankenævnet for Statens Uddannelsesstøtteordninger",
+  "felt": "beskrivelse (mod nodens ministerium)",
+  "uddrag": "Ministerium: Socialministeriet ... der placerer nævnet under Socialministeriet",
+  "klasse": "modsigelse",
+  "hvorfor": "The header states the ministry as Socialministeriet without qualification. The Kendte huller note says no source after 3 June 2026 places the board under Socialministeriet. The page asserts and denies the same ministry.",
+  "sider": 2
+ },
+ {
+  "element": "katalog/kanter.jsonl naevn-ankenaevnet-for-su|udsteder|<Ligebehandlingsnævnets afgørelse nr. 9237 af 2018>",
+  "felt": "udsteder, retsinformation-eksport",
+  "uddrag": "Ligebehandlingsnævnets afgørelse om alder - arbejdsvilkår - parts- og vidneforklaringer, nr. 9237 af 2018, 23-11-2017",
+  "klasse": "andet",
+  "hvorfor": "A decision from the Ligebehandlingsnævnet is listed under Har udstedt for Ankenævnet for Statens Uddannelsesstøtteordninger. A reader would attribute it to the wrong body.",
+  "sider": 1
+ },
+ {
+  "element": "katalog/kanter.jsonl naevn-motorankenaevn|klageinstans|lta-2025-1228 (78 bestemmelseskanter er skåret ved 400 tegn)",
+  "felt": "beskrivelse",
+  "uddrag": "3) Fastsættelse af godtgørelse efter registreringsafgiftslovens § 7 b. 4) Afsla",
+  "klasse": "brudt-saetning",
+  "hvorfor": "Teksten er skåret midt i et ord ved 400 tegn i katalogeksporten.",
+  "sider": 3
+ },
+ {
+  "element": "hul: Ankenævnsafgørelser uden SKM-nummer",
+  "felt": "beskrivelse",
+  "uddrag": "Folketingssvar er ikke læst. Afklares kun ved svar fra Skatteankestyrelsen eller aktindsigt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "Says what the researchers did not read and how the gap could be closed. Reader-facing text should state the fact, not the research process.",
+  "sider": 4
+ },
+ {
+  "element": "min-skat-og-vaekst|ressortansvar|raad-terrorforsikringsraadet",
+  "felt": "beskrivelse",
+  "uddrag": "Medlemmerne udpeges af skatte- og vækstministeren; samme side skriver dog stadig, at rådet hører under Erhvervsministeriets ressort.",
+  "klasse": "modsigelse",
+  "hvorfor": "The header gives Ministerium: Skatte- og Vækstministeriet as fact and Ressort the same. The Begrundelse says the source states the council sits under Erhvervsministeriets ressort. A reader cannot tell which ministry is responsible.",
+  "sider": 2
+ },
+ {
+  "element": "hul: Energinets tekniske forskrifter: ingen oversigt over gældende versioner",
+  "felt": "beskrivelse",
+  "uddrag": "Sidernes tekst kræver JavaScript, og energinet.dk/robots.txt afviser bl.a. AI-robotterne ClaudeBot, anthropic-ai og Claude-Web, så siderne er ikke læst (23/12/2026).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A blocked-page and bot-access note. The reader learns that the researchers were refused by robots.txt, not what the regulations say.",
+  "sider": 3
+ },
+ {
+  "element": "fond-garantifonden-for-skadesforsikringsselskaber",
+  "felt": "hul + url (samme fakta to gange)",
+  "uddrag": "Garantifonden for skadesforsikringsselskabers site (Ikke fundet): Fondens eget site er ikke fundet, så der er ikke angivet nogen adresse.",
+  "klasse": "dobbelt-blok",
+  "hvorfor": "The missing website is stated three times: Officiel adresse: ikke fundet, the 1 kendt hul note, and this Kendte huller entry. The same fact is repeated as separate blocks.",
+  "sider": 1
+ },
+ {
+  "element": "hul: Parallelsamfundsreglerne i almenboligloven: ressort (bestridt)",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: BEK 514/2026 § 20 overfører indsatsen mod parallelsamfund, herunder ghettorepræsentanter og redegørelse, til Udlændinge- og Integrationsministeriet",
+  "klasse": "arbejdsnote",
+  "hvorfor": "An open research question about which almenboligsregler transfer, in the Kendte huller block. The reader is given an unresolved ministry dispute with a working note, not a stated fact.",
+  "sider": 4
+ },
+ {
+  "element": "raad-udvalget-for-forretningsordenen",
+  "felt": "note",
+  "uddrag": "Siden på ft.dk kan ikke åbnes (botkontrol 23/12/2026), så adressen er ikke udfyldt.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A bot-check note about a blocked site, written as a reason for the empty address field. A reader sees a tool failure, not a fact about the board.",
+  "sider": 8
+ },
+ {
+  "element": "hul: Ressort for lov om Metroselskabet I/S og Udviklingsselskabet By & Havn I/S",
+  "felt": "beskrivelse",
+  "uddrag": "Retsinformations ministeriefelt på LBK 569/2025 siger Finansministeriet (set 2026-12-23)",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A research log entry with a viewing date, placed in the Kendte huller block. It shows the source disagreement the researchers did not resolve, with internal dates and BEK numbers.",
+  "sider": 3
+ },
+ {
+  "element": "sty-naturstyrelsen",
+  "felt": "note",
+  "uddrag": "Medtaget for at dække naturområdet (intet særskilt natur-domæne).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A note from the data makers about why the entry exists and how the domain was chosen. It is not information about the authority for a reader.",
+  "sider": 1
+ },
+ {
+  "element": "org-dbi",
+  "felt": "note",
+  "uddrag": "Hjemmesidens adresse er ikke bekræftet (dbi-net.dk er ikke set).",
+  "klasse": "arbejdsnote",
+  "hvorfor": "States that the researchers did not look at a site, in a note about the data. The header shows the same organisation's address as verified, so the reader is given two different statuses.",
+  "sider": 1
+ },
+ {
+  "element": "hul: 5726 gældende dokumenter fra Lovtidende A (41 %) har ingen tekst",
+  "felt": "emne (beskrivelsen siger 5.765)",
+  "uddrag": "5726 gældende dokumenter fra Lovtidende A (41 %) har ingen tekst",
+  "klasse": "modsigelse",
+  "hvorfor": "The heading gives 5726 documents without text, but the first body paragraph says 'Optalt 2026-12-23: 5.765 af 14.101 gældende dokumenter i Lovtidende A har ingen paragraffer'. The body's sub-counts (1.479 + 625 + 3.661 = 5.765) confirm 5.765, so the heading number is wrong and a reader cannot tell which figure is true.",
+  "sider": 2
+ },
+ {
+  "element": "hul: Lov om hold af dyr og forordning (EF) nr. 178/2002 m.fl.",
+  "felt": "beskrivelse",
+  "uddrag": "Åbent: forordningens adresse og CELEX-nummer er ikke belagt, fordi EUR-Lex ikke kunne læses 23/12/2026.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "This is a work note: a site that could not be read on a given day, and what is still open. A reader gets a process log, not a statement of the law. The same pattern (Åbent:, Afklaret 2026-12-23:, Undersøgt 23/12/2026., Løst 23/12/2026:) appears across the page.",
+  "sider": 1
+ },
+ {
+  "element": "hul: AB 18/ABR 18/ABT 18",
+  "felt": "beskrivelse",
+  "uddrag": "Intet cirkulære om statslig anvendelse af AB 18, ABR 18 eller ABT 18 er fundet",
+  "klasse": "arbejdsnote",
+  "hvorfor": "The rest of the sentence lists which registers were searched and how many web searches were run on 23/12/2026. That is a search log written for the maintainers. A reader is told what the team did not find on one day, not what is true of the rules.",
+  "sider": 1
+ },
+ {
+  "element": "konflikt: Metodebegrænsning: der kunne ikke søges mere, mens uoverenss",
+  "felt": "uafklarede_konflikter",
+  "uddrag": "Metodebegrænsning: der kunne ikke søges mere, mens uoverensstemmelserne blev afklaret.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "A limit on the tool or the search budget, stated as a method caveat in the public text. It says nothing about the law, and it tells the reader that the work was cut short by process rather than by the content.",
+  "sider": 1
+ },
+ {
+  "element": "konflikt: Kystbeskyttelse: Den ene gennemgang havde 'sandsynlig' og de",
+  "felt": "uafklarede_konflikter",
+  "uddrag": "Den ene gennemgang havde 'sandsynlig' og den anden 'verificeret' for Miljøministeriet.",
+  "klasse": "arbejdsnote",
+  "hvorfor": "This refers to two internal review passes whose results disagreed. It is the team's conflict log. A reader sees 'gennemgang' (a review pass) with no way to know what that is, and the item is then left open.",
+  "sider": 1
+ }
+]

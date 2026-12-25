@@ -325,13 +325,24 @@ class RegisterTest(unittest.TestCase):
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
         punkter = [tekst(p) for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(ud, f"kilder/{id}"))]
         self.assertIn("Licens: ukendt (Djøf Forlag)", punkter)
-        self.assertIn("Opdatering (Hyppighed, Versionshistorik): ukendt", punkter)
+        self.assertIn("Opdatering (Hyppighed, Opdatering og versioner): ukendt", punkter)
+
+    def test_ministeriet_har_samme_markering_som_ressortkanten(self) -> None:
+        def ret(register: dict) -> None:
+            kant = next(e for e in register["edges"] if (e["type"], e["to"]) == ("ressortansvar", "sty-social-og-boligstyrelsen"))
+            kant["sikkerhed"] = "sandsynlig"
+
+        resultat, ud = byg_aendret(lambda data: ret_register(data, ret))
+
+        self.assertEqual(resultat.returncode, 0, resultat.stderr)
+        linjer = [tekst(re.search(r"(?s)<p>Ministerium: .*?</p>", artikel(rod, "myndigheder/sty-social-og-boligstyrelsen"))[0]) for rod in (bygget(), ud)]
+        self.assertEqual(linjer[1], f"{linjer[0]} · sandsynlig")
 
     def test_oplysninger_med_samme_manglende_svar_staar_paa_en_linje(self) -> None:
         punkter = [tekst(p) for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(bygget(), "myndigheder/org-almene-boligorganisationer"))]
 
         self.assertIn("Officiel adresse: ikke fundet · ukendt", punkter)
-        self.assertIn("Adgang, Licens, Opdatering (Hyppighed, Versionshistorik): ukendt", punkter)
+        self.assertIn("Adgang, Licens, Opdatering (Hyppighed, Opdatering og versioner): ukendt", punkter)
 
     def test_en_manglende_kilde_naevnes_ikke_ved_et_ukendt_svar_men_ved_andre(self) -> None:
         punkter = [
