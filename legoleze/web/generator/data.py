@@ -23,6 +23,7 @@ EU_NUMMER = re.compile(r"eu-\w+-(\d{4})-(\d+)")
 ID_I_TEKST = re.compile(r"(?<![\w/.-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/]|-\w)")
 # "ukendt" er også et almindeligt ord, så det er kun en markering, når det står alene.
 PARENTES_ELLER_MARKERING = re.compile(r"[()]|(?<![\w/#-])(?:verificeret|sandsynlig)(?![\w-])|(?:(?<=\()|(?<=[,;] ))ukendt(?=[),;])")
+ID_EFTER_PARENTES = re.compile(r"(?<=\()[a-z0-9]+(?:-[a-z0-9]+)+(?=[),;])")
 FELTNAVN = re.compile(r"(?<![\w/.-])[a-z]+(?:_[A-Za-z]+)+(?![\w/]|\.\w)")
 
 LAG = {
@@ -237,7 +238,7 @@ class Data:
 
     def link(self, id: str, fra: str) -> str:
         id = self.egen_id(id)
-        navn = md.esc(self.navn(id))
+        navn = md.esc(md.uden_punktum(self.navn(id)))
         if sti := self.sti(id):
             navn = f"[{navn}]({md.relativ(sti, fra)})"
         if (dok := self.dokumenter.get(id)) and not gaeldende(dok):
@@ -250,7 +251,7 @@ class Data:
     def prosa(self, tekst: str, fra: str) -> str:
         """Registerets prosa med navne og links i stedet for id'er, danske ord for datakoder og links på markeringer i parentes."""
         tekst = tekst.replace("domstolsproevelse", "domstolsprøvelse")
-        tekst = md.esc(FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", tekst))
+        tekst = md.esc(FELTNAVN.sub(lambda m: f"»{m[0].replace('_', ' ')}«", self._uden_gentaget_navn(tekst)))
         dybde = 0
 
         def maerke(m: re.Match[str]) -> str:
@@ -264,6 +265,16 @@ class Data:
             return m[0]
 
         return PARENTES_ELLER_MARKERING.sub(maerke, ID_I_TEKST.sub(lambda m: self._id_i_prosa(m[0], fra), tekst))
+
+    def _uden_gentaget_navn(self, tekst: str) -> str:
+        """Står id'et i parentes lige efter sit eget navn, tager det navnets plads, så navnet står én gang og med link."""
+        for id in dict.fromkeys(ID_EFTER_PARENTES.findall(tekst)):
+            if (egen := self.egen_id(id)) in self.dokumenter and egen not in self.gaeldende:
+                continue
+            navn = self.navn(egen)
+            navne = "|".join(map(re.escape, (navn, re.split(r" – | \(", navn)[0])))
+            tekst = re.sub(rf"(?i)(?<!\w)(?:{navne}) \({id}(\)|[,;] )", lambda m, id=id: id if m[1] == ")" else f"{id} (", tekst)
+        return tekst
 
     def _id_i_prosa(self, id: str, fra: str) -> str:
         if any(id in kendte for kendte in (self.noder, self.dokumenter, self.eu)):

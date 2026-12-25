@@ -26,7 +26,7 @@ NODER = {n["id"]: n for n in REGISTER["nodes"]}
 EU = {e["id"] for e in laes_linjer(FIXTURE / "dk-regulering/katalog/eu_index.jsonl")}
 KENDTE_ID = "|".join(map(re.escape, sorted({*NODER, *EU, *dokumenter()}, key=len, reverse=True)))
 ID = re.compile(rf"(?<![\w/.-])(?:{KENDTE_ID})(?![\w/]|-\w)")
-OMSKREVET = re.compile(rf"{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
+OMSKREVET = re.compile(rf" \((?:{KENDTE_ID})\)|{ID.pattern}|\bmin-[a-z-]+[a-z]|(?<![\w/.-])[a-z]+(?:_[a-z]+)+(?![\w/]|\.\w)|\b[Rr]egistry(?:'ets|'et)?\b|domstolsproevelse")
 BINDENDE = {
     "bindende": "bindende",
     "vejledende": "vejledende",
@@ -78,7 +78,10 @@ def underafsnit(html_: str) -> dict[str, str]:
     for overskrift, indhold in re.findall(r"(?s)<h3\b[^>]*>(.*?)</h3>(.*?)(?=<h[1-3]\b|</article>)", html_):
         afsnit.setdefault(tekst(overskrift), indhold)
     for punkt in re.findall(r"(?s)<li>(.*?)</li>", html_.partition(">Fra registeret")[2].partition("<h3")[0]):
-        afsnit.setdefault(tekst(punkt).partition(":")[0], punkt)
+        for navn in re.sub(r" \([^)]*\)", "", tekst(punkt).partition(":")[0]).split(", "):
+            afsnit.setdefault(navn, punkt)
+    if boks := re.search(r"(?s)<p\b[^>]*>\s*Officiel adresse: .*?(?=</div>)", html_):
+        afsnit.setdefault("Officiel adresse", boks[0])
     return afsnit
 
 
@@ -123,8 +126,8 @@ class RegisterTest(unittest.TestCase):
             if (urlsplit(url).hostname or "").endswith("retsinformation.dk"):
                 url = url.removesuffix("/xml")
             self.assertIn(unquote(url), hrefs)
-        if not paastand["kilder"]:
-            self.assertIn("kilde ikke angivet", tekst(html_))
+        if not paastand["kilder"] and mark != "ukendt":
+            self.assertIn("ikke angivet", tekst(html_))
         for noegle, v in paastand.items():
             if noegle in ("kilder", "sikkerhed", "regel", "navn", *NOTEFELTER) or v in (None, "", []):
                 continue
@@ -246,7 +249,7 @@ class RegisterTest(unittest.TestCase):
                 punkter = [p for p in indeks if p["location"].partition("#")[0] == f"{s}/"]
                 self.assertEqual(len(punkter), 1)
                 self.assertEqual(punkter[0]["title"], node["navn"])
-                self.assertNotIn("Sikkerhed:", tekst(punkter[0]["text"]))
+                self.assertNotRegex(tekst(punkter[0]["text"]), r"Sikkerhed:|kilder?:")
                 self.assertNotRegex(tekst(punkter[0]["text"]), r"\d+ noter? fra registeret")
                 if note := node.get("note"):
                     self.assertNotIn(kendetegn(note), uden_mellemrum(tekst(punkter[0]["text"])).casefold())
@@ -321,8 +324,24 @@ class RegisterTest(unittest.TestCase):
 
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
         punkter = [tekst(p) for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(ud, f"kilder/{id}"))]
-        self.assertIn("Licens: Ukendt (Djøf Forlag) · ukendt · kilde ikke angivet", punkter)
-        self.assertIn("Opdatering: Ukendt (Hyppighed, Versionshistorik) · ukendt · kilde ikke angivet", punkter)
+        self.assertIn("Licens: ukendt (Djøf Forlag)", punkter)
+        self.assertIn("Opdatering (Hyppighed, Versionshistorik): ukendt", punkter)
+
+    def test_oplysninger_med_samme_manglende_svar_staar_paa_en_linje(self) -> None:
+        punkter = [tekst(p) for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(bygget(), "myndigheder/org-almene-boligorganisationer"))]
+
+        self.assertIn("Officiel adresse: ikke fundet · ukendt", punkter)
+        self.assertIn("Adgang, Licens, Opdatering (Hyppighed, Versionshistorik): ukendt", punkter)
+
+    def test_en_manglende_kilde_naevnes_ikke_ved_et_ukendt_svar_men_ved_andre(self) -> None:
+        punkter = [
+            tekst(p) for id, node in NODER.items() if (s := sted(node))
+            for p in re.findall(r"(?s)<li>(.*?)</li>", artikel(bygget(), s).partition(">Fra registeret")[2].partition("<h3")[0])
+        ]
+
+        self.assertFalse([p for p in punkter if re.search(r"ukendt · ukendt|ukendt · kilde ikke angivet", p, re.IGNORECASE)])
+        self.assertIn("Licens: ikke relevant (instans) · sandsynlig · kilde ikke angivet", punkter)
+        self.assertNotIn("Kilder: kilde ikke angivet", tekst(artikel(bygget(), "myndigheder/sty-bolig-og-planstyrelsen")))
 
     def test_officiel_adresse_er_en_kort_linje(self) -> None:
         proevet = 0
@@ -335,6 +354,7 @@ class RegisterTest(unittest.TestCase):
                 html_ = artikel(bygget(), s)
                 self.assertNotRegex(html_, r"<h3[^>]*>Officiel adresse")
                 self.assertNotIn(f">{adresse}</a>", underafsnit(html_)["Officiel adresse"])
+                self.assertEqual(tekst(html_).count("Officiel adresse:"), 1)
         self.assertTrue(proevet)
 
     def test_ukendt_sprog_stopper_bygningen(self) -> None:
@@ -348,7 +368,7 @@ class RegisterTest(unittest.TestCase):
         self.assertNotEqual(resultat.returncode, 0)
         self.assertIn("Ukendt sprog: 'xx'", resultat.stdout + resultat.stderr)
 
-    def test_manglende_kilde_og_adresse_er_tekst(self) -> None:
+    def test_manglende_adresse_er_tekst(self) -> None:
         id = next(i for i, n in NODER.items() if n["type"] == "dokumentkilde" and n["status"] == "aktiv")
 
         def ret(register: dict) -> None:
@@ -360,7 +380,6 @@ class RegisterTest(unittest.TestCase):
         self.assertEqual(resultat.returncode, 0, resultat.stderr)
         afsnit = underafsnit(artikel(ud, f"kilder/{id}"))["Officiel adresse"]
         self.assertIn("ikke fundet", tekst(afsnit))
-        self.assertIn("kilde ikke angivet", tekst(afsnit))
         self.assertEqual(len(links(afsnit)), 1)
 
 
