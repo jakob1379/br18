@@ -1,11 +1,11 @@
 {
  "dato": "2026-12-25",
  "sag": "JGA-630",
- "om": "Kanter, der er dømt forkerte i de to mål kanter-uden-dom-2026-12-25 og henviser-til-2026-12-25 (dk-regulering/eval/genfinding.jsonl). Læseren er ikke rettet, og kanterne står stadig i kataloget. For henviser_til er det kun de forkerte i et udtag på 403.",
+ "om": "Kanter, der er dømt forkerte i de tre mål kanter-uden-dom-2026-12-25, henviser-til-2026-12-25 og kanter-med-aendringsdom-2026-12-25 (dk-regulering/eval/genfinding.jsonl). De 10 fra det sidste har feltet \"maal\"; de 46 andre er fra de to første. Listen er, som kanterne stod, da de blev dømt. Læseren er rettet bagefter samme dag, og reglerne er rettet igen, da ændringerne selv var dømt (målet laeserens-rettelser-2026-12-25): 46 af de 56 er væk fra kataloget, og feltet \"gjort\" siger for hver klasse, hvad der er gjort. For henviser_til er det kun de forkerte i et udtag på 403.",
  "optaelling": "\"rammes\" er talt af engangsskripter på kataloget 2026-12-25: for klage og tilsyn de kanter, hvor hver sætning, læseren læser kanten af, passer på den foreslåede regel; for henviser_til alle kanter, reglen ville flytte eller fjerne. \"domme_paa_de_ramte\" siger, hvad de ramte kanter er dømt til her og i den tidligere stikprøve; \"mister_kun_en_saetning\" er kanter, der bliver stående, men støttes af færre sætninger.",
  "klasser": {
   "klageinstans: klage-over-privat": {
-   "antal": 13,
+   "antal": 20,
    "fejl": "Klage over en virksomheds forhold eller en tvist mellem private læst som klage over en myndigheds afgørelse.",
    "aendring": "eksport.laeser (steder): spring en klagesætning over, når den siger \"kan (ligeledes) klage til X over …\" uden ordet afgørelse eller beslutning, når den taler om klage over \"virksomhedens afgørelser\", \"selskaber\", \"afslag på anmodninger om adgang til systemet\", \"efterlevelse af deres oplysningspligt\" eller \"en aftale mellem en forbruger og en erhvervsdrivende\", og når instansen kun afgør tvister mellem private (Tvistighedsnævnet, Ankenævnet på Energiområdet, Ligebehandlingsnævnet). \"Netvirksomheders afgørelser … kan påklages til Forsyningstilsynet\" skal blive stående: de er dømt rigtige.",
    "rammes": {
@@ -17,10 +17,17 @@
     },
     "mister_kun_en_saetning": 1
    },
-   "bemaerkning": "Den ene ikke dømte kant, reglen rammer, er klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet."
+   "bemaerkning": "Den ene ikke dømte kant, reglen rammer, er klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet.",
+   "gjort": {
+    "regel": "eksport.PRIVATKLAGE og PRIVATNAEVN. En klagesætning tæller ikke, når det, der klages over, er en privat part eller dens forhold: virksomheder, selskaber, personer, en advokat, landinspektør eller revisor, manglende adgang, forhandlinger, priser og betingelser, afslag på adgang til et system eller en aftale mellem en forbruger og en erhvervsdrivende. Syv nævn, der afgør tvister med private eller klager over private erhvervsdrivende, giver kun en kant, når sætningen selv nævner en myndighed, der har truffet afgørelsen. En kant kræver mindst én sætning, der selv lægger klagen hos instansen; de andre sætninger tæller stadig med i kantens bestemmelser.",
+    "fjernet": 22,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen af de 20 dømte. Det første udkast fjernede også \"kan klage til X over\" uden ordet afgørelse; det led er taget ud.",
+    "bemaerkning": "To af de 22 er ikke dømt: Revisornævnet i lta-2008-468 og Disciplinærnævnet for Ejendomsmæglere i lta-2014-526, begge historiske love."
+   }
   },
   "klageinstans: kompetenceafgraensning": {
-   "antal": 2,
+   "antal": 3,
    "fejl": "Klageorganets egen forretningsorden siger, hvilke klager det behandler, og henviser til anden lovgivning for klageadgangen.",
    "aendring": "eksport.laeser (BEHANDLER): spring \"X behandler klager over …\" over, når resten af sætningen siger \"ved lov\" eller \"efter lovgivningen\".",
    "rammes": {
@@ -31,10 +38,15 @@
     },
     "mister_kun_en_saetning": 1
    },
-   "bemaerkning": "Den ene af de to, klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet, er dømt rigtig i det tidligere mål bemyndigelse-persontilsyn. Afgør først, om et nævns egen forretningsorden er en klagevej; ellers fjerner reglen en kant, en tidligere dom siger er rigtig."
+   "bemaerkning": "Den ene af de to, klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet, er dømt rigtig i det tidligere mål bemyndigelse-persontilsyn. Afgør først, om et nævns egen forretningsorden er en klagevej; ellers fjerner reglen en kant, en tidligere dom siger er rigtig.",
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Alle tre kanter. Klagenævnets egen forretningsorden har to modsatte domme, og om den er en klagevej, er ikke afgjort."
+   }
   },
   "klageinstans: frist-eller-klageberettigelse": {
-   "antal": 2,
+   "antal": 3,
    "fejl": "Fremgangsmåde eller gebyr for en klage, som bestemmelsen forudsætter, men ikke giver.",
    "aendring": "eksport.laeser (KLAGE): lad \"Klage til X indgives …\" (uden \"over en afgørelse\") og \"For behandling af klager, der indbringes for X, … gebyr\" støtte en kant, som en anden sætning giver, men ikke give en kant alene.",
    "rammes": {
@@ -47,7 +59,30 @@
     },
     "mister_kun_en_saetning": 57
    },
-   "bemaerkning": "To af de ramte er dømt rigtige (klageinstans|lta-2023-1091|naevn-jernbanenaevnet, samme slags gebyrregel, og klageinstans|lta-2025-1368|sty-kystdirektoratet). Afgør først, om en gebyrregel er en klagevej; ellers fjerner reglen kanter, en tidligere dom siger er rigtige."
+   "bemaerkning": "To af de ramte er dømt rigtige (klageinstans|lta-2023-1091|naevn-jernbanenaevnet, samme slags gebyrregel, og klageinstans|lta-2025-1368|sty-kystdirektoratet). Afgør først, om en gebyrregel er en klagevej; ellers fjerner reglen kanter, en tidligere dom siger er rigtige.",
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Alle tre kanter. Reglen om, hvor en klage indgives (klageinstans|lta-2025-468|naevn-energiklagenaevnet), er taget ud igen: kanten er dømt forkert i det ene mål og rigtig i det andet. Gebyrreglen (klageinstans|lta-2026-568|naevn-energiklagenaevnet): samme ordlyd er dømt rigtig for Jernbanenævnet. \"Regler om frister for klage til Forsyningstilsynet\" (klageinstans|lta-2018-690|tilsyn-forsyningstilsynet): se klassen bemyndigelse."
+   }
+  },
+  "klageinstans: bemyndigelse": {
+   "antal": 1,
+   "fejl": "Klagevejen er kun nævnt i en bemyndigelse til en minister til at fastsætte regler om klage eller klagefrister.",
+   "aendring": "Ingen ny. \"Regler om frister for klage til X\" er ladt stå, siden læseren holdt op med at læse \"regler om adgang til at klage til X\".",
+   "rammes": {
+    "kanter_i_kataloget": 2,
+    "heraf_paa_gaeldende_dokumenter": 2,
+    "domme_paa_de_ramte": {
+     "forkert": 2
+    }
+   },
+   "bemaerkning": "Samme ordlyd i LOV nr. 690 af 2018 (klageinstans|lta-2018-690|tilsyn-forsyningstilsynet) er dømt forkert i klassen frist-eller-klageberettigelse. Begge er også dømt forkerte i målet bemyndigelse-persontilsyn.",
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Kanten, fordi loven et andet sted nævner klage til Forsyningstilsynet."
+   }
   },
   "klageinstans: samme-navn": {
    "antal": 1,
@@ -60,6 +95,13 @@
      "forkert": 1
     },
     "mister_kun_en_saetning": 0
+   },
+   "gjort": {
+    "regel": "eksport.FAELLESNAVNE: \"eksamensudvalget\" uden mere slår ikke op på en node.",
+    "fjernet": 1,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen.",
+    "bemaerkning": "Ordlyden er set i ét dokument."
    }
   },
   "tilsyn: henvisning-til-andet-tilsyn": {
@@ -76,7 +118,14 @@
     },
     "mister_kun_en_saetning": 22
    },
-   "bemaerkning": "Én af de ramte er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen, \"Hvor Miljøstyrelsen er tilsynsmyndighed\"), så bisætningsleddet er det mindst sikre. De tre ikke dømte er betalingsregler for Forsyningstilsynet med samme relativsætning."
+   "bemaerkning": "Én af de ramte er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen, \"Hvor Miljøstyrelsen er tilsynsmyndighed\"), så bisætningsleddet er det mindst sikre. De tre ikke dømte er betalingsregler for Forsyningstilsynet med samme relativsætning.",
+   "gjort": {
+    "regel": "eksport.SOM_FOERER, HVOR_ER og OMTALT: som foreslået, men \"hvor X er tilsynsmyndighed\" kun inde i en sætning, og kun i forskrifter, der ikke er love. En lov er selv stedet, hvor tilsynet er givet. En sætning med et forbehold (undtagen, bortset fra) tæller stadig (eksport.FORBEHOLD).",
+    "fjernet": 8,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "tilsyn|lta-2011-1189|kommune-alle: \"Hvor X er tilsynsmyndighed\" først i sætningen er samme form som en kant, der er dømt rigtig (tilsyn|lta-2019-1536|sty-miljoestyrelsen). De tre love med Forsyningstilsynet (lta-2018-690, lta-2024-1031 og lta-2024-1036) står: evalueringens facit har tilsynet i den sidste.",
+    "bemaerkning": "Syv af de otte er i listen her; den ottende, tilsyn|lta-2014-1249|ombud-forbrugerombudsmanden, var dømt forkert i stikprøven fra 2026-11-21."
+   }
   },
   "tilsyn: til-brug-for-tilsyn": {
    "antal": 1,
@@ -89,6 +138,12 @@
      "forkert": 2
     },
     "mister_kun_en_saetning": 1
+   },
+   "gjort": {
+    "regel": "eksport.OMTALT: som foreslået, kun lige foran \"X's tilsyn (kontrol) med\".",
+    "fjernet": 2,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Ingen."
    }
   },
   "tilsyn: godkendelse-eller-udbetaling": {
@@ -102,6 +157,11 @@
      "forkert": 1
     },
     "mister_kun_en_saetning": 0
+   },
+   "gjort": {
+    "regel": null,
+    "fjernet": 0,
+    "ladt_staa": "Kanten. En regel ville kun ramme den ene."
    }
   },
   "henviser_til: version-navn": {
@@ -122,7 +182,22 @@
     },
     "den_rigtige_kant_findes_i_forvejen": 779
    },
-   "bemaerkning": "Reglen rammer alle 13 forkerte og ingen af de 118 navnekanter til love, der er dømt rigtige i udtaget. Den kræver, at lovfamilierne er rigtige; de er ikke efterprøvet."
+   "bemaerkning": "Reglen rammer alle 13 forkerte og ingen af de 118 navnekanter til love, der er dømt rigtige i udtaget. Den kræver, at lovfamilierne er rigtige; de er ikke efterprøvet.",
+   "gjort": {
+    "regel": "eksport.ret_navnekanter og versionsvaelger: kanten går til den seneste version, der er udstedt senest på det citerende dokuments dato, blandt dem, der deler lovens tidslinje, dem med samme navn i samme familie og en afløser med samme navn. Af to versioner fra samme dag vælges kun en med højere nummer end dokumentets eget, når dokumentet selv er en lov.",
+    "navnekanter_til_love": 64286,
+    "gik_allerede_til_versionen": 57522,
+    "flyttet": 3208,
+    "lagt_sammen_med_en_kant_der_fandtes": 586,
+    "fjernet_versionen_er_dokumentet_selv": 6,
+    "staar_familie_eller_datoer_afgoer_ikke": 2834,
+    "doemt_rigtige_flyttet_eller_fjernet": 0,
+    "foelger": "517 kanter, der fandtes, har fået omtalernes antal eller metode lagt til, og 6 xml-tekst-kanter og 1 navnekant er afløst af en flyttet titelkant til samme dokument.",
+    "kontrol": "30 tilfældige af de kanter, den første udgave flyttede, er læst på de to dokumenters titler og datoer: 29 passede. Den sidste (børneloven i lta-2004-133, sendt til lov om børns forsørgelse) gav et ekstra vilkår i reglen, og kanten står nu.",
+    "ladt_staa": "henviser_til|lta-2007-780|lta-2018-716: afløseren har et andet navn. Tvivlsomt: 3 kanter fra lta-1995-293 (børns retsstilling) følger tidslinjen til lov om børns forsørgelse. Henvisninger, der er faste til en ældre version (som loven var affattet på en bestemt dag), flyttes også, når teksten kun nævner navnet; det er set i én tekst, lta-2017-980. 11 kanter til højskoleloven og 98, hvor versionen er dokumentet selv, står uden at være afgjort.",
+    "staar_versionen_er_dokumentet_selv": 98,
+    "dommene": "69 af de første 3.932 ændringer er dømt: 62 bedre, 2 værre og 5 uklare. Reglen er derefter snævret ind på fire punkter, og de to er trukket tilbage. (1) Er versionen dokumentet selv, fjernes kanten kun, når den gik til en senere version, eller når den hentede tekst ikke nævner den anden version med nummer; 98 af 104 står nu. (2) En titelkant fra en ikrafttrædelsesforskrift bliver, når loven siden har skiftet det navn, der står i titlen. (3) Er lovens ophævelsesdag ukendt, og er navnet gået over til en anden lov, står kanten. (4) En version fra samme dag med et højere nummer end dokumentet vælges kun, når dokumentet selv er en lov."
+   }
   },
   "henviser_til: version-nummer": {
    "antal": 2,
@@ -135,7 +210,13 @@
      "forkert": 2
     }
    },
-   "bemaerkning": "Tallet er kanter, reglen for version-navn ikke allerede flytter. En tekst kan nævne én version med nummer og loven ved navn et andet sted; efter dommerinstruksen er navnekanten da rigtig, så gennemgå et udtag først."
+   "bemaerkning": "Tallet er kanter, reglen for version-navn ikke allerede flytter. En tekst kan nævne én version med nummer og loven ved navn et andet sted; efter dommerinstruksen er navnekanten da rigtig, så gennemgå et udtag først.",
+   "gjort": {
+    "regel": "eksport.kun_nummereret: navnekanten fjernes kun, når teksten hvert sted sætter en anden versions nummer på navnet, og dokumentet har kanten til den version.",
+    "fjernet": 9,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "De øvrige: teksten nævner også loven ved navn uden nummer, eller dokumentets tekst er ikke hentet, og så er navnekanten rigtig eller kan ikke afgøres."
+   }
   },
   "henviser_til: samme-navn": {
    "antal": 2,
@@ -165,7 +246,21 @@
      }
     }
    },
-   "bemaerkning": "Den ene rigtige dom under årsag 1 er bogføringsloven i LOV nr. 2616 af 2021, som efter kataloget selv er forkert (LBK nr. 648 af 2006 er senere)."
+   "bemaerkning": "Den ene rigtige dom under årsag 1 er bogføringsloven i LOV nr. 2616 af 2021, som efter kataloget selv er forkert (LBK nr. 648 af 2006 er senere).",
+   "gjort": {
+    "regel": "(1) eksport.versionsvaelger: et kort navn går videre til en anden lov, når den har samme korte navn og en tidslinje og er begyndt efter lovens sidste version (postloven og lodsloven). (2) En titelkant til en forskrift, der ikke er en lov, går til den ene forskrift med samme titel, ÆndrerI nævner.",
+    "kort_navn": {
+     "flyttet": 29,
+     "lagt_sammen_med_en_kant_der_fandtes": 3
+    },
+    "titel": {
+     "flyttet": 223,
+     "lagt_sammen_med_en_kant_der_fandtes": 20,
+     "xml_tekst_kant_afloest": 20
+    },
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Bogføringsloven, ferieloven og landbrugsloven, hvor datoerne eller en manglende tidslinje ikke afgør, hvilken lov navnet gælder."
+   }
   },
   "henviser_til: forkert-type": {
    "antal": 1,
@@ -178,7 +273,13 @@
      "forkert": 1
     }
    },
-   "bemaerkning": "Talt i de hentede tekster; for 157 af 8.957 kanter blev ordet foran nummeret ikke fundet."
+   "bemaerkning": "Talt i de hentede tekster; for 157 af 8.957 kanter blev ordet foran nummeret ikke fundet.",
+   "gjort": {
+    "regel": "eksport.anden_type: en xml-tekst-kant udelades, når teksten kalder nummeret lov eller lovbekendtgørelse, dokumentet er en anden type, og titlens ord ikke står ved nummeret.",
+    "fjernet": 2,
+    "doemt_rigtige_roert": 0,
+    "ladt_staa": "Tre kanter, hvor dokumentets titelord står ved nummeret, så kun ordet for typen er forkert."
+   }
   }
  },
  "kanter": [
@@ -507,6 +608,48 @@
    "dom_b": "forkert"
   },
   {
+   "kant": "klageinstans|lta-2024-1031|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: bemyndigelse",
+   "dokument": {
+    "id": "lta-2024-1031",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om fremme af vedvarende energi",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/1031/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 65"
+   ],
+   "saetning": "Klima-, energi- og forsyningsministeren kan endvidere fastsætte regler om frister for klage til Forsyningstilsynet.",
+   "grund": "Enig med begge: § 65 stk. 3 bemyndiger kun ministeren til at fastsætte regler om Forsyningstilsynets klagebehandling og om klagefrister; ingen vist bestemmelse giver selv klagevejen, og stk. 2 afskærer anden administrativ klage over gebyrafgørelser. Ny fejlklasse 'klageinstans: bemyndigelse': klagevejen er kun nævnt i en bemyndigelse til at fastsætte regler om klage eller klagefrister.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
+   "kant": "klageinstans|lta-2018-690|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: frist-eller-klageberettigelse",
+   "dokument": {
+    "id": "lta-2018-690",
+    "type": "lov",
+    "titel": "Lov om Forsyningstilsynet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2018/690/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 78"
+   ],
+   "saetning": "Energi-, forsynings- og klimaministeren kan endvidere fastsætte regler om frister for klage til Forsyningstilsynet.",
+   "grund": "§ 78, stk. 5, bemyndiger kun ministeren til at fastsætte regler om klagebehandling, opsættende virkning og klagefrister; ingen vist bestemmelse giver selv en klagevej til Forsyningstilsynet.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
    "kant": "klageinstans|lta-2025-468|naevn-energiklagenaevnet",
    "type": "klageinstans",
    "klasse": "klageinstans: frist-eller-klageberettigelse",
@@ -545,6 +688,27 @@
    "grund": "Enig med begge dommere. § 1 er kun en gebyrregel: den forudsætter, at klager indbringes for Energiklagenævnet, men ingen vist bestemmelse giver selve klagevejen.",
    "dom_a": "forkert",
    "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2013-680|naevn-landinspektoernaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2013-680",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om landinspektørvirksomhed",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2013/680/xml"
+   },
+   "myndighed": "naevn-landinspektoernaevnet",
+   "myndighed_navn": "Landinspektørnævnet",
+   "bestemmelser": [
+    "§ 9 a"
+   ],
+   "saetning": "Klager over, at en praktiserende landinspektør eller en landinspektørassistent med beskikkelse ved udøvelsen af sin virksomhed har tilsidesat de pligter, som stillingen medfører, kan indbringes for Landinspektørnævnet.",
+   "grund": "§ 9 a giver en klage i første instans over en praktiserende landinspektørs (eller assistents/selskabs) tilsidesættelse af stillingens pligter. Det er klage over en privat erhvervsudøver, ikke over en myndigheds afgørelse, og ingen vist bestemmelse giver en sådan klagevej. Enig med begge dommere.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
   },
   {
    "kant": "klageinstans|lta-2015-1755|sty-miljoestyrelsen",
@@ -607,6 +771,27 @@
    "dom_b": "forkert"
   },
   {
+   "kant": "klageinstans|lta-2021-510|naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2021-510",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om formidling af fast ejendom m.v.",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2021/510/xml"
+   },
+   "myndighed": "naevn-disciplinaernaevnet-ejendomsmaeglere",
+   "myndighed_navn": "Disciplinærnævnet for Ejendomsmæglere",
+   "bestemmelser": [
+    "§ 57"
+   ],
+   "saetning": "Disciplinærnævnet for Ejendomsmæglere behandler klager over personer, som er etableret i et tilsvarende erhverv som ejendomsmæglererhvervet i et andet EU-land, i et EØS-land eller i Schweiz, og som midlertidigt og lejlighedsvis leverer ejendomsmæglerydelser her i landet, jf. § 13, stk. 1.",
+   "grund": "Klagerne angår personer, der leverer ejendomsmæglerydelser, altså private i første instans. Ingen vist bestemmelse giver klage over en myndigheds afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
    "kant": "klageinstans|lta-2022-1047|tilsyn-forsyningstilsynet",
    "type": "klageinstans",
    "klasse": "klageinstans: klage-over-privat",
@@ -647,6 +832,27 @@
    "dom_b": "forkert"
   },
   {
+   "kant": "klageinstans|lta-2023-340|naevn-ankenaevnet-paa-energiomraadet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2023-340",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om forbrugeraftaler om levering af gas",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2023/340/xml"
+   },
+   "myndighed": "naevn-ankenaevnet-paa-energiomraadet",
+   "myndighed_navn": "Ankenævnet på Energiområdet",
+   "bestemmelser": [
+    "§ 15"
+   ],
+   "saetning": "Et selskabs afgørelse af en civilretlig klage efter stk. 1 kan påklages til Ankenævnet på Energiområdet.",
+   "grund": "Uenighed afgjort for B: § 15 gælder forbrugerens civilretlige klage til gasleverandøren eller distributionsselskabet, og bestemmelsen viser ikke, at selskabet handler på statens vegne. Nævnet er første uafhængige instans i en tvist mellem private, ikke klageorgan over en myndigheds afgørelse.",
+   "dom_a": "rigtig",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
    "kant": "klageinstans|lta-2024-1169|tilsyn-forsyningstilsynet",
    "type": "klageinstans",
    "klasse": "klageinstans: klage-over-privat",
@@ -667,6 +873,27 @@
    "dom_b": "forkert"
   },
   {
+   "kant": "klageinstans|lta-2024-151|min-by-land-og-transport",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2024-151",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af postlov",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/151/xml"
+   },
+   "myndighed": "min-by-land-og-transport",
+   "myndighed_navn": "By-, Land- og Transportministeriet",
+   "bestemmelser": [
+    "§ 25"
+   ],
+   "saetning": "Transportministeren behandler klager over postvirksomheder, herunder klager indbyrdes mellem postvirksomheder, vedrørende overholdelsen af denne lov eller bestemmelser fastsat i medfør af loven.",
+   "grund": "§ 25 giver ministeren klager over postvirksomheder, også indbyrdes mellem dem. Det er klager over private virksomheder i første instans, ikke over en myndigheds afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
    "kant": "klageinstans|lta-2024-1779|naevn-ligebehandlingsnaevnet",
    "type": "klageinstans",
    "klasse": "klageinstans: klage-over-privat",
@@ -685,6 +912,27 @@
    "grund": "§ 1 lader nævnet behandle klager over forskelsbehandling (stk. 2-7 efter de ansættelses- og ligebehandlingslove, der nævnes), ikke klager over en myndigheds afgørelser; det er en tvist i første instans, og ingen bestemmelse på linjen giver en klagevej over afgørelser.",
    "dom_a": "forkert",
    "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2024-612|tilsyn-forsyningstilsynet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2024-612",
+    "type": "lov",
+    "titel": "Lov om rørført transport af CO2",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2024/612/xml"
+   },
+   "myndighed": "tilsyn-forsyningstilsynet",
+   "myndighed_navn": "Forsyningstilsynet",
+   "bestemmelser": [
+    "§ 10"
+   ],
+   "saetning": "Forsyningstilsynet behandler klager over priser og betingelser, jf. § 9, stk. 2, 2. pkt., og klager over afslag på ansøgninger om adgang til rørledningsanlæg, jf. § 9, stk. 3 og 4.",
+   "grund": "§ 10, stk. 3: klagerne gælder en rettighedshavers priser, betingelser og afslag på adgang til rørledningsanlæg, altså en tvist mellem private i første instans. Ingen myndigheds afgørelse påklages.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
   },
   {
    "kant": "klageinstans|lta-2025-1286|tilsyn-forsyningstilsynet",
@@ -709,6 +957,30 @@
    "dom_b": "forkert"
   },
   {
+   "kant": "klageinstans|lta-2025-1298|naevn-advokatnaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2025-1298",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om rettens pleje",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/1298/xml"
+   },
+   "myndighed": "naevn-advokatnaevnet",
+   "myndighed_navn": "Advokatnævnet",
+   "bestemmelser": [
+    "§ 124 d",
+    "§ 144",
+    "§ 146",
+    "§ 147 b"
+   ],
+   "saetning": "Klager over de personer, der er nævnt i § 124 c, stk. 1, nr. 2, og som ejer aktier eller anparter i et advokatselskab, kan indbringes for Advokatnævnet i overensstemmelse med reglerne i kapitel 15 a og 15 b.",
+   "grund": "Alle viste klageveje (§§ 124 d, 146, 147 b) gælder klager over private advokater og ejere i første instans; ingen viser klage over en myndigheds afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
+  },
+  {
    "kant": "klageinstans|lta-2025-1810|naevn-ankenaevnet-paa-energiomraadet",
    "type": "klageinstans",
    "klasse": "klageinstans: klage-over-privat",
@@ -728,6 +1000,31 @@
    "grund": "§ 37 giver husholdningsforbrugeren adgang til i første instans at klage over en privat elhandelsvirksomheds afgørelse af en civilretlig klage (stk. 2: afvisning af leveringspligt); § 36, stk. 5, kræver kun oplysning om den adgang. Ingen myndighedsafgørelse påklages.",
    "dom_a": "forkert",
    "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2025-206|naevn-revisornaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: klage-over-privat",
+   "dokument": {
+    "id": "lta-2025-206",
+    "type": "lovbekendtgørelse",
+    "titel": "Bekendtgørelse af lov om godkendte revisorer og revisionsvirksomheder (revisorloven)",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2025/206/xml"
+   },
+   "myndighed": "naevn-revisornaevnet",
+   "myndighed_navn": "Revisornævnet",
+   "bestemmelser": [
+    "§ 40",
+    "§ 43",
+    "§ 43 a",
+    "§ 44 a",
+    "§ 46"
+   ],
+   "saetning": "Klager over, at en revisor ved udførelsen af opgaver efter § 1, stk. 2 og 3, har tilsidesat de pligter, som stillingen medfører, kan indbringes for Revisornævnet.",
+   "grund": "Nævnet behandler i første instans klager over private revisorer, virksomheder og ledelsesmedlemmer; at Erhvervsstyrelsen kan indbringe sagen (§ 40), gør den ikke til klage over en afgørelse.",
+   "dom_a": "forkert",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
   },
   {
    "kant": "klageinstans|lta-2026-381|naevn-tvistighedsnaevnet",
@@ -828,6 +1125,27 @@
    "grund": "Forretningsordenen siger kun, hvilke sager Landsskatteretten behandler, og henviser til anden lovgivning for klageadgangen. Enig med begge dommere.",
    "dom_a": "forkert",
    "dom_b": "forkert"
+  },
+  {
+   "kant": "klageinstans|lta-2021-496|naevn-konkurrenceankenaevnet",
+   "type": "klageinstans",
+   "klasse": "klageinstans: kompetenceafgraensning",
+   "dokument": {
+    "id": "lta-2021-496",
+    "type": "bekendtgørelse",
+    "titel": "Bekendtgørelse om Konkurrenceankenævnet",
+    "adresse": "https://www.retsinformation.dk/eli/lta/2021/496/xml"
+   },
+   "myndighed": "naevn-konkurrenceankenaevnet",
+   "myndighed_navn": "Konkurrenceankenævnet",
+   "bestemmelser": [
+    "§ 1"
+   ],
+   "saetning": "Konkurrenceankenævnet behandler klager over afgørelser, der er truffet af Konkurrencerådet og Konkurrence- og Forbrugerstyrelsen, i det omfang det er fastsat i konkurrenceloven.",
+   "grund": "Nævnets egen bekendtgørelse siger kun, hvilke klager det behandler, og henviser til konkurrenceloven (\"i det omfang det er fastsat i konkurrenceloven\") og i stk. 2 til anden lov for selve klageadgangen. Dommerinstruksen regner netop det som wrong. afgoerelse er right, fordi de to nævnte organer er dem, hvis afgørelser klages.",
+   "dom_a": "rigtig",
+   "dom_b": "forkert",
+   "maal": "kanter-med-aendringsdom-2026-12-25"
   },
   {
    "kant": "klageinstans|lta-2026-25|naevn-arbejdsmiljoeklagenaevnet",

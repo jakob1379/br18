@@ -33,12 +33,12 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet
 | bestemmelser (paragrafnummer) | 427 | 0 | 0 | 100 % | 100 % |
 | implementerer_EU | 36 | 0 | 0 | 100 % | 100 % |
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 36 | 28 | 1 | 56 % | 97 % |
-| klageinstans pr. forskrift | 19 | 0 | 2 | 100 % | 90 % |
-| afgørende myndighed på klagekanten | 7 | 0 | 8 | 100 % | 47 % |
+| klageinstans pr. forskrift | 18 | 0 | 2 | 100 % | 90 % |
+| afgørende myndighed på klagekanten | 7 | 0 | 7 | 100 % | 50 % |
 | tilsynsmyndighed pr. forskrift | 15 | 0 | 7 | 100 % | 68 % |
 | tilsynsmyndighed er en node | 30 | 0 | 3 | 100 % | 91 % |
-| klageinstans er en node | 26 | 0 | 0 | 100 % | 100 % |
-| klagekant mellem de to noder | 14 | 0 | 5 | 100 % | 74 % |
+| klageinstans er en node | 25 | 0 | 1 | 100 % | 96 % |
+| klagekant mellem de to noder | 14 | 0 | 4 | 100 % | 78 % |
 | vejledning → retsakt | 81 | – | 0 | – | 100 % |
 
 ### Runde 2 (kontrol, nuværende stand)
@@ -114,7 +114,7 @@ Led i facit: hjemmel 371, eu 199, klage 117, tilsyn 152, henviser 118. Frafaldet
 | EU-retsakter i XML-metadata (ikke brugt til kanter) | 67 | 6 | 1 | 92 % | 99 % |
 | klageinstans pr. forskrift | 19 | 2 | 2 | 90 % | 90 % |
 | afgørende myndighed på klagekanten | 14 | 0 | 7 | 100 % | 67 % |
-| tilsynsmyndighed pr. forskrift | 20 | 2 | 6 | 91 % | 77 % |
+| tilsynsmyndighed pr. forskrift | 20 | 1 | 6 | 95 % | 77 % |
 | tilsynsmyndighed er en node | 42 | 0 | 5 | 100 % | 89 % |
 | klageinstans er en node | 34 | 0 | 3 | 100 % | 92 % |
 | bestemmelser (paragrafnummer) | 149 | 0 | 0 | 100 % | 100 % |
@@ -167,7 +167,7 @@ Præcision er rigtige af rigtige plus forkerte; "kan ikke afgøres" tæller ikke
 | henvisning-til-andet-tilsyn | 1 | omtale af et tilsyn efter anden lovgivning ("den lovgivning, som X fører tilsyn med") | kendt grænse (registry meta) |
 | undtagelse-jf-dog | 1 | klagevej, som "jf. dog" lægger hos et andet organ | kendt grænse (registry meta) |
 
-Efter rettelserne i læseren findes 90 af stikprøvens 100 klageinstans-kanter stadig i kataloget (78 rigtige, 12 forkerte, præcision 87 %) og 97 af stikprøvens 100 tilsyn-kanter stadig i kataloget (93 rigtige, 4 forkerte, præcision 96 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
+Efter rettelserne i læseren findes 90 af stikprøvens 100 klageinstans-kanter stadig i kataloget (78 rigtige, 12 forkerte, præcision 87 %) og 95 af stikprøvens 100 tilsyn-kanter stadig i kataloget (93 rigtige, 2 forkerte, præcision 98 %). Rettelserne er lavet efter stikprøven, så dette tal er til den pæne side: stikprøven og runde 4 er fra nu af data, læseren er rettet efter, ikke uafhængige kontroller.
 
 ## Domstolsprøvelse
 
@@ -328,9 +328,9 @@ Tallet her er præcision, ikke genfinding: "fundet" er de rigtige kanter, og "ma
 
 Leddene er 581 klageinstans- og tilsyn-kanter fra gældende dokumenters egne bestemmelser (251 og 330), ikke et udtag: alle dem, der hverken er med i stikprøven, i målene `nye-kanter-2026-12-17` og `kant-efter-aendring` eller i dommene over læserens rettelser. 560 af dem har ingen tidligere dom. De 21 andre (17 og 4) er dømt igen: 16 har også en dom i målet `bemyndigelse-persontilsyn` og 5 i `aendringer-domme.jsonl`. 20 af de 21 fik samme dom som før, også Nævnenes Hus i LOV nr. 524 af 2015, som var dømt forkert i forvejen. Den sidste fik den modsatte dom: Arbejdsmiljøklagenævnet i BEK nr. 25 af 2026, § 1, er dømt rigtig af begge dommere i `bemyndigelse-persontilsyn` og forkert af begge dommere og gennemsynet her, fordi nævnets forretningsorden henviser til anden lovgivning for klageadgangen. Tallet nedenfor følger den nye dom; efter den gamle er klageinstans 234 af 251 i stedet for 233. To sprogmodeller har dømt hvert led for sig, blinde for hinanden, kun mod teksten på leddet (`dom_a`, `dom_b`; hvilke modeller er ikke noteret). Et gennemsyn har den endelige dom (`gennemsyn`): det har læst alle led, hvor de ikke begge sagde rigtig, og omkring fem af de øvrige i hvert bundt på 25-30 led. På resten er den endelige dom de to dommeres fælles. Intet menneske har set dommene efter. De to dommere var uenige om 11 led. Den afgørende myndighed er dømt for sig på de 120 klageinstans-kanter, der har en (`afgoerelse`): 120 rigtige, 0 forkerte.
 
-En kant er rigtig, når mindst én af dens bestemmelser bærer den: at en myndigheds afgørelser kan påklages til instansen, eller at instansen fører tilsyn med, at reglerne overholdes. En bemyndigelse til at fastsætte regler, domstolsprøvelse, en ren frist-, gebyr- eller kompetenceregel og en tvist mellem private er ikke en klagevej. De forkerte kanter står i `raw/populate/2026-12-25-eval-forkerte-kanter.json` med sætningen og et forslag til læseren pr. klasse; læseren er ikke rettet.
+En kant er rigtig, når mindst én af dens bestemmelser bærer den: at en myndigheds afgørelser kan påklages til instansen, eller at instansen fører tilsyn med, at reglerne overholdes. En bemyndigelse til at fastsætte regler, domstolsprøvelse, en ren frist-, gebyr- eller kompetenceregel og en tvist mellem private er ikke en klagevej. De forkerte kanter står i `raw/populate/2026-12-25-eval-forkerte-kanter.json` med sætningen og et forslag til læseren pr. klasse; læseren er rettet bagefter samme dag, se målet `laeserens-rettelser-2026-12-25`, og tallet her er fra før.
 
-Forbehold: 222 andre gældende klage- og tilsynskanter (125 og 97) er ikke dømt her, fordi de står i målet `kant-efter-aendring`; det siger, om en senere ændring har flyttet rollen, og ikke, om læseren har læst sætningen rigtigt. Kun 30 af dem har også en dom over læsningen (18 i `bemyndigelse-persontilsyn` og 12 i `aendringer-domme.jsonl`). Grænsen er ikke trukket ens overalt: gebyrreglen for Jernbanenævnet (LBK nr. 1091 af 2023) er dømt rigtig i stikprøven, mens den tilsvarende regel for Energiklagenævnet (BEK nr. 568 af 2026) er dømt forkert her.
+Forbehold: 222 andre gældende klage- og tilsynskanter (125 og 97) er ikke dømt her, fordi de står i målet `kant-efter-aendring`; det siger, om en senere ændring har flyttet rollen, og ikke, om læseren har læst sætningen rigtigt. Kun 30 af dem har også en dom over læsningen (18 i `bemyndigelse-persontilsyn` og 12 i `aendringer-domme.jsonl`). De er dømt bagefter i målet `kanter-med-aendringsdom-2026-12-25`. Grænsen er ikke trukket ens overalt: gebyrreglen for Jernbanenævnet (LBK nr. 1091 af 2023) er dømt rigtig i stikprøven, mens den tilsvarende regel for Energiklagenævnet (BEK nr. 568 af 2026) er dømt forkert her.
 
 | Klasse | Kanter | Tæller som |
 |---|---:|---|
@@ -385,6 +385,82 @@ Forbehold: Hvor loven kun er nævnt ved navn, fik dommerne listen over lovens ve
 | kort+lovom+nr | 9 | 9 | 9 | 0 | 100,0 % | 70,1-100,0 % |
 
 Vægtet efter populationen er præcisionen 94,8 % (95 %-interval 88,9-96,5 %). Vægtene: xml-tekst 50,5 %, titel-navnematch 14,3 %, lovom 13,7 %, nr+dato 9,0 %, tekst-regex 5,2 %, kort 3,8 %, nr 1,8 %, lovom+nr 1,2 %, kort+nr 0,2 %, kort+lovom 0,2 %, kort+lovom+nr 0,1 %.
+
+### Klage- og tilsynskanter, der kun var dømt for, om en senere ændring flyttede rollen (præcision, ikke genfinding)
+
+Tallet her er præcision, ikke genfinding: "fundet" er de rigtige kanter, og "mangler" er de forkerte, der stod i kataloget.
+
+Leddene er de 222 klageinstans- og tilsyn-kanter fra gældende dokumenters egne bestemmelser (125 og 97), som ikke er med i målet `kanter-uden-dom-2026-12-25`, fordi de står i målet `kant-efter-aendring`. Den dom siger kun, om en senere ændring har flyttet rollen, og ikke, om læseren har læst sætningen rigtigt. 30 af dem havde også en dom over læsningen (18 i `bemyndigelse-persontilsyn` og 12 i `aendringer-domme.jsonl`), og ingen af de domme er modsagt her: 23 var dømt rigtige og 2 forkerte som her, og for 5 var kun enkelte af kantens sætninger dømt.
+
+To sprogmodeller har dømt hvert led for sig, blinde for hinanden, kun mod teksten på leddet (`dom_a`, `dom_b`; hvilke modeller er ikke noteret), og et gennemsyn har den endelige dom (`gennemsyn`). Gennemsynet har læst de 13 led, hvor de ikke begge sagde rigtig, og 35 af de 209 andre; på resten er den endelige dom de to dommeres fælles. Intet menneske har set dommene efter. De to dommere var uenige om 3 led. Den afgørende myndighed er dømt for sig på de 63 klageinstans-kanter, der har en (`afgoerelse`): 63 rigtige, 0 forkerte.
+
+Kravene til en rigtig kant er dem i `kanter-uden-dom-2026-12-25`. Tallet er kataloget, som det stod før rettelserne 2026-12-25. Alle 7 kanter i klassen klage over en virksomhed eller tvist mellem private er siden fjernet af læserens regel. De 3 andre forkerte står: Konkurrenceankenævnets egen bekendtgørelse (BEK nr. 496 af 2021), fordi det ikke er afgjort, om et nævns egen forretningsorden er en klagevej, og "regler om frister for klage til Forsyningstilsynet" (LOV nr. 690 af 2018 og LBK nr. 1031 af 2024; de to domme har hver sin klasse for den samme ordlyd). De forkerte kanter står i `raw/populate/2026-12-25-eval-forkerte-kanter.json`.
+
+De to led, der ikke kan afgøres, er tilsyn, som kun er nævnt i en bemyndigelse til en minister (LBK nr. 2166 af 2021 og LBK nr. 544 af 2026).
+
+| Klasse | Kanter | Tæller som |
+|---|---:|---|
+| rigtig | 210 | fundet |
+| klage over en virksomheds forhold eller en tvist mellem private læst som klage over en myndigheds afgørelse | 7 | mangler |
+| klageorganets egen forretningsorden siger, hvilke klager det behandler, og henviser til anden lovgivning for klageadgangen | 1 | mangler |
+| fremgangsmåde eller gebyr for en klage, som bestemmelsen forudsætter, men ikke giver | 1 | mangler |
+| klagevejen er kun nævnt i en bemyndigelse til at fastsætte regler om klage eller klagefrister | 1 | mangler |
+| kan ikke afgøres af teksten | 2 | udenfor |
+
+| Lag | Kanter i kataloget | Dømt | Rigtige | Forkerte | Præcision | 95 %-interval |
+|---|---:|---:|---:|---:|---:|---:|
+| klageinstans | 125 | 125 | 115 | 10 | 92,0 % | 85,9-95,6 % |
+| tilsyn | 97 | 95 | 95 | 0 | 100,0 % | 96,1-100,0 % |
+
+Vægtet efter populationen er præcisionen 95,5 % (95 %-interval 91,7-97,5 %). Vægtene: klageinstans 56,3 %, tilsyn 43,7 %.
+
+### Læserens rettelser 2026-12-25: blev kataloget rigtigere? (præcision for ændringerne, ikke genfinding)
+
+Tallet her er præcision for selve rettelsen, ikke for kataloget: "fundet" er de ændringer, der gjorde kataloget rigtigere, og "mangler" er dem, der gjorde det dårligere. Rigtige og forkerte i tabellen pr. lag er altså ændringer og ikke kanter.
+
+Læseren og kataloget fik 2026-12-25 en regel for hver klasse af fejl i målene `kanter-uden-dom-2026-12-25` og `henviser-til-2026-12-25`. Den første udgave ændrede 4.244 kanter, og 146 af ændringerne er dømt her: alle, der fjernede en klage- eller tilsynskant, en kant med en anden versions nummer eller en kant til en forkert type, og et udtag af de andre (frø 20261226). For en kant, der gik til et nyt dokument, er den nye kant dømt; for en fjernet er den gamle. En ændring er bedre, når den nye kant er rigtig eller den fjernede forkert, og værre omvendt. Kanter, der stod i forvejen og kun fik antallet af omtaler lagt til, er ikke talt med.
+
+Udtaget for `version-navn` og `samme-navn, titel` er kun trukket blandt de kanter, hvis dokument er hentet med tekst (307 af 3.932 og 54 af 243), for dommerne skal have en tekst at dømme mod; kolonnen "Ændrede kanter i kataloget" er dem, der er trukket fra. De 3.814 andre er ikke dømt, og tallet siger ikke noget om dem.
+
+| Regel | Ændrede kanter i alt | Trukket fra | Dømt | Bedre | Værre | Uklare | Reglen efter dommene |
+|---|---:|---:|---:|---:|---:|---:|---|
+| version-navn | 3.932 | 307 | 69 | 62 | 2 | 5 | snævret ind; 3.800 kanter ændret |
+| samme-navn, kort navn | 32 | 32 | 20 | 10 | 0 | 10 | uændret |
+| samme-navn, titel | 243 | 54 | 20 | 20 | 0 | 0 | uændret |
+| version-nummer | 9 | 9 | 9 | 9 | 0 | 0 | uændret |
+| forkert-type | 2 | 2 | 2 | 2 | 0 | 0 | uændret |
+| klage-over-privat | 14 | 14 | 14 | 14 | 0 | 0 | rettet; 22 kanter fjernet |
+| samme-navn, klageinstans | 1 | 1 | 1 | 1 | 0 | 0 | uændret |
+| frist-eller-klageberettigelse | 1 | 1 | 1 | 0 | 1 | 0 | taget ud; kanten er tilbage |
+| henvisning-til-andet-tilsyn | 8 | 8 | 8 | 8 | 0 | 0 | snævret ind; de samme 8 fjernet |
+| til-brug-for-tilsyn | 2 | 2 | 2 | 2 | 0 | 0 | uændret |
+
+De tre ændringer, der gjorde det værre, er trukket tilbage. To var `version-navn`: en lovbekendtgørelse, der nævner sin forgænger med nummer, mistede den kant, og en kant læst af titlen på en ikrafttrædelsesanordning (nr. 1325 af 2019) blev flyttet fra den lov, titlen nævner ved dens gamle navn, til en senere lovbekendtgørelse med et nyt navn. Den tredje var `frist-eller-klageberettigelse`: samme sætning (LOV nr. 468 af 2025 § 17) er dømt forkert i `kanter-uden-dom-2026-12-25` og rigtig her, og så er der ikke grundlag for en regel. Alle 128 ændringer, der er dømt bedre, står stadig.
+
+De 15 uklare: 10 af `samme-navn, kort navn`, fordi dokumentets tekst ikke er hentet, og dommerne kun havde en maskinel optælling af lovnavnet (7 andre dømt på samme optælling er dømt bedre), og 5 af `version-navn`, fordi teksten bruger et ældre eller kortere navn end titlen på den lov, kanten går til. Fire af de fem går til tilbudsloven: kataloget har navnet i teksten som titlen på LOV nr. 338 af 2005 og de to som samme lov, men dommen er ikke ændret.
+
+To sprogmodeller har dømt hvert led for sig, blinde for hinanden og for, hvad reglen havde gjort (`dom_a`, `dom_b`; hvilke modeller er ikke noteret), og et gennemsyn har den endelige dom (`gennemsyn`): det har læst de 60 led, hvor de ikke begge sagde rigtig, og 13 af de 86 andre. De var uenige om 23 led. Intet menneske har set dommene efter. De udvidelser af `klage-over-privat`, der kom bagefter, fjernede 8 kanter mere: 6 er dømt forkerte i målet `kanter-med-aendringsdom-2026-12-25`, og 2 fra historiske love er ikke dømt.
+
+| Klasse | Ændrede kanter | Tæller som |
+|---|---:|---|
+| bedre: den nye kant er rigtig, eller den fjernede var forkert | 128 | fundet |
+| værre: den nye kant er forkert, eller den fjernede var rigtig; alle er trukket tilbage | 3 | mangler |
+| uklar: teksten på leddet afgør det ikke | 15 | udenfor |
+
+| Lag | Ændrede kanter i kataloget | Dømt | Rigtige | Forkerte | Præcision | 95 %-interval |
+|---|---:|---:|---:|---:|---:|---:|
+| version-navn | 307 | 64 | 62 | 2 | 96,9 % | 89,3-99,1 % |
+| samme-navn, kort navn | 32 | 10 | 10 | 0 | 100,0 % | 72,2-100,0 % |
+| samme-navn, titel | 54 | 20 | 20 | 0 | 100,0 % | 83,9-100,0 % |
+| version-nummer | 9 | 9 | 9 | 0 | 100,0 % | 70,1-100,0 % |
+| forkert-type | 2 | 2 | 2 | 0 | 100,0 % | 34,2-100,0 % |
+| klage-over-privat | 14 | 14 | 14 | 0 | 100,0 % | 78,5-100,0 % |
+| samme-navn, klageinstans | 1 | 1 | 1 | 0 | 100,0 % | 20,7-100,0 % |
+| frist-eller-klageberettigelse | 1 | 1 | 0 | 1 | 0,0 % | 0,0-79,3 % |
+| henvisning-til-andet-tilsyn | 8 | 8 | 8 | 0 | 100,0 % | 67,6-100,0 % |
+| til-brug-for-tilsyn | 2 | 2 | 2 | 0 | 100,0 % | 34,2-100,0 % |
+
+Vægtet efter populationen er præcisionen 97,5 % (95 %-interval 91,3-99,2 %). Vægtene: version-navn 71,4 %, samme-navn, kort navn 7,4 %, samme-navn, titel 12,6 %, version-nummer 2,1 %, forkert-type 0,5 %, klage-over-privat 3,3 %, samme-navn, klageinstans 0,2 %, frist-eller-klageberettigelse 0,2 %, henvisning-til-andet-tilsyn 1,9 %, til-brug-for-tilsyn 0,5 %.
 
 ## Forbehold
 
